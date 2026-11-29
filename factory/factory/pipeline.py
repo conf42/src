@@ -877,6 +877,7 @@ class Run:
                 trim = self.plan_trim(key, raw, srt_path)
                 media.normalize(raw, final, cfg["loudness_lufs"], cfg["true_peak_db"], trim.get("start"), trim.get("end"))
                 self.apply_trim(key, srt_path)
+                self.insert_step(key, final, srt_path)   # a clip the speaker sent to go inside the talk (insert.py)
                 self.set(key, "loudness", "done", file=os.path.basename(final),
                          note="trimmed %.1f s at the start, %.1f s at the end" % (trim.get("start") or 0, trim.get("tail") or 0)
                          if trim.get("start") or trim.get("tail") else None)
@@ -894,6 +895,10 @@ class Run:
                     flags.append("edit removed %.0f%% of the talk" % cut)
                 if out["height"] and t["probe"]["height"] and min(out["width"], out["height"]) < 480:
                     flags.append("low resolution")
+                ins = t.get("insert") or {}
+                if ins.get("at") is not None:
+                    flags.append("the speaker's clip (%d min) was put in at %s - check the join" % (round(ins["seconds"] / 60), _stamp(int(ins["at"]))))
+                    cut = 100 * (1 - (out["duration"] - ins["seconds"]) / sent) if sent else 0
                 jump = media.early_cut(final)               # opens on the speaker's setup (OBS, a desktop)?
                 if jump is not None:
                     flags.append("picture changes at 0:%04.1f - check the start (setup screen?)" % jump)
@@ -1020,6 +1025,36 @@ class Run:
             trim["applied"] = True
             self.save()
         self.shift_chapters(key)
+
+    def insert_step(self, key, final, srt_path):
+        """talks.<k>.insert: the clip goes into the finished video where the picture matches its two reference
+        pictures; the transcript and the chapters after it move on. A clip that cannot be put in fails the talk - it
+        must not go out without it unnoticed."""
+        from . import insert
+        t = self.talk(key)
+        ins = t.get("insert")
+        if not ins:
+            return
+        self.set(key, "loudness", "running", label="putting the speaker's clip in")
+        folder = os.path.join(self.dir, "inserts")
+        os.makedirs(folder, exist_ok=True)
+        clip = os.path.join(folder, os.path.basename(ins["name"]))
+        if not os.path.exists(clip):
+            from . import gdrive
+            gdrive.Drive().download(ins["id"], clip, 0, self.note)
+        refs = os.path.join(REPO_RUNS, self.ev["short_url"], "inserts")
+        at = insert.locate(final, os.path.join(refs, ins["before"]), os.path.join(refs, ins["after"]))
+        seconds = insert.splice(final, clip, at, final)
+        if os.path.exists(srt_path):
+            insert.shift_srt(srt_path, at, seconds)
+        with self.lock:
+            ins["at"], ins["seconds"] = at, round(seconds, 2)
+            step = t["steps"].get("chapters") or {}
+            if step.get("chapters"):
+                step["chapters"] = insert.shift_chapters(step["chapters"], at, seconds, ins.get("title") or "Demo", _secs, _stamp)
+            self.save()
+        self.write_chapters()
+        self.note("%s: the speaker's clip (%d s) is in at %s" % (key, seconds, _stamp(int(at))))
 
     def shift_chapters(self, key):
         t = self.talk(key)
