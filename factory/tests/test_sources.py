@@ -339,6 +339,20 @@ def main():
     said = [x["t"] for x in problems.items("extras2027", ex.state, {}, {})]
     check("extras: the set-aside clip is said on the factory page", any("Ada Lovelace also sent" in t for t in said))
 
+    # a clip put into a finished talk: the transcript and the chapters after it move on (insert.py)
+    from factory import insert
+    srt = os.path.join(tmp, "t.srt")
+    with open(srt, "w", encoding="utf-8") as f:
+        f.write("1\n00:05:50,000 --> 00:05:58,500\nbefore\n\n2\n00:05:59,000 --> 00:06:02,000\nafter\n")
+    insert.shift_srt(srt, 357.0, 300.0)
+    got = open(srt, encoding="utf-8").read()
+    check("insert: a cue across the point ends at it, cues after it move on",
+          "00:05:50,000 --> 00:05:57,000" in got and "00:10:59,000 --> 00:11:02,000" in got)
+    ch = insert.shift_chapters([{"at": "0:00", "title": "Intro"}, {"at": "5:29", "title": "Setup"}, {"at": "5:57", "title": "Results"},
+                                {"at": "7:37", "title": "Lessons"}], 357.0, 300.0, "Demo", pipeline._secs, pipeline._stamp)
+    check("insert: the clip is its own chapter and later chapters move on",
+          [(c["at"], c["title"]) for c in ch] == [("0:00", "Intro"), ("5:29", "Setup"), ("5:57", "Demo"), ("10:57", "Results"), ("12:37", "Lessons")])
+
     shutil.rmtree(tmp, ignore_errors=True)
     print("\n%s" % ("ALL PASSED" if not fails else "%d FAILED: %s" % (len(fails), "; ".join(fails))))
     return 1 if fails else 0

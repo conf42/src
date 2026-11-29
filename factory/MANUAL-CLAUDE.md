@@ -72,6 +72,16 @@ on the list.
 
 ## Changelog
 
+- **2026-11-29** - `insert.py`: a clip inside a finished talk. Recipe: (1) find the point in the RECORDING (slide
+  change, in a pause) and make the two reference pictures: `python -m factory insert-refs <recording> <seconds>
+  _db/factory_runs/<event>/inserts/<Name>` (commit both PNGs); (2) the clip as 1080p H.264 + AAC with sound (a silent
+  one gets a quiet room-tone bed, about -53 dB mean), uploaded with `gdrive.Drive().upload` to
+  `intake.Intake(d).bin("Inserts", <event>)`; (3) in state.json `talks.<k>.insert = {id, name, before, after, title}`,
+  the steps publish / download / srt / proofread / loudness / qa and `trim` + `finished` removed, one entry added to
+  `redone` (the new video then replaces the old one on YouTube; delete the old one in Studio); (4) start a pass.
+  `insert_step` runs after the loudness pass, on the final file: `locate` (picture match, the edit moved all times),
+  `splice` (one libx264 encode), `shift_srt`, `shift_chapters` (the clip is its own chapter). No match = the talk fails.
+
 - **2026-11-29** - Intake: `media.stamps_only` (every demux error is an out-of-order sound stamp) -> accept with
   `numbers.resync`, `prepare` re-encodes the sound (picture copied) and verifies; anything else still rejects.
   `pipeline.match`: `Run.lesser` - a second video for a talk with no sound track, or under 60 % of the talk's length,

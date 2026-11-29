@@ -181,6 +181,11 @@ the other one did.
 
 ## Changelog
 
+- **2026-11-29** - **A demo clip inside a talk.** When a speaker sends the demo as its own clip and says where it
+  goes, tell Claude *"put <speaker>'s demo in after slide N"*. Claude adds quiet room sound to a silent clip and the
+  factory puts it into the finished video after the edit, moves the transcript and the chapters, and flags the talk
+  "check the join". Descript never sees the clip (it would cut a part with no words).
+
 - **2026-11-29** - **Two speaker reports, four fixes.** (1) The recorder no longer pauses when the microphone goes
   quiet: a microphone with a noise gate or noise cancelling is silent between sentences, and every thinking pause
   stopped the recording. It now pauses only when the microphone is really gone (unplugged, Bluetooth lost); a long
