@@ -370,6 +370,21 @@
     .upm-manual { margin-top: 20px; padding-top: 14px; border-top: 1px solid var(--edge); display: flex; flex-direction: column; gap: 8px; align-items: center; }
     .upm-manual .btn { min-width: 260px; padding: 10px 16px; font-size: .9rem; text-decoration: none; text-align: center; }
     .upm-manual small { color: var(--muted); font-size: .76rem; }
+    /* feedback (2026-11-29): a note to the team, with screenshots and the recorder's own log */
+    .fb-card { text-align: left; } .fb-card h2 { text-align: center; }
+    .fb-card textarea, .fb-card input[type=email] { display: block; width: 100%; box-sizing: border-box; font: inherit; font-size: .95rem; color: var(--text);
+      background: rgba(8,12,30,.6); border: 1px solid var(--edge); border-radius: 10px; padding: 10px 12px; margin: 0 0 10px; outline: none; }
+    .fb-card textarea { min-height: 120px; resize: vertical; } .fb-card textarea:focus, .fb-card input[type=email]:focus { border-color: var(--hi); }
+    .fb-shots { display: flex; gap: 8px; flex-wrap: wrap; margin: 0 0 4px; } .fb-shots:empty { display: none; }
+    .fb-shots span { position: relative; } .fb-shots img { height: 74px; border-radius: 8px; border: 1px solid var(--edge); display: block; }
+    .fb-shots button { position: absolute; top: -7px; right: -7px; width: 22px; height: 22px; border-radius: 50%; border: 0; background: var(--pink, #ff5e7e); color: #fff; font-weight: 800; cursor: pointer; line-height: 1; }
+    .fb-card .upm-row { justify-content: flex-start; margin-top: 8px; } .fb-card .upm-row .btn { min-width: 0; flex: 1 1 0; }
+    .fb-log { display: flex; gap: 8px; align-items: flex-start; color: var(--muted); font-size: .86rem; margin: 14px 0 0; line-height: 1.4; }
+    .fb-log input { margin-top: 3px; }
+    .fb-pre { max-height: 180px; overflow: auto; background: rgba(8,12,30,.6); border: 1px solid var(--edge); border-radius: 10px; padding: 10px; font-size: .72rem;
+      color: var(--muted); white-space: pre-wrap; word-break: break-word; margin: 8px 0 0; }
+    .fb-card .upm-warn { margin: 12px 0 0; }
+    .fb-end { display: flex; gap: 14px; align-items: center; justify-content: space-between; margin-top: 16px; } .fb-end .btn.go { flex: 0 1 260px; }
     .keep { margin-top: 10px; display: flex; flex-direction: column; gap: 8px; align-items: stretch; text-align: center; }
     .keep small { color: var(--muted); font-size: .8rem; line-height: 1.4; }
     .offline { position: fixed; left: 50%; top: 12px; transform: translateX(-50%); z-index: 95; background: var(--amber); color: #2a1a00;
@@ -572,6 +587,7 @@
       <div class="batt" id="batt" hidden><svg viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg><i><b id="batt-f"></b></i><span id="batt-v"></span></div>
       <button class="ghost" id="recs-btn" data-tip="Your recordings: where each one was saved, plus help with any that got interrupted.">Recordings<i id="recs-dot" hidden></i></button>
       <button class="ghost" id="guide" data-tip="Go through the camera, microphone and sharing steps again.">Setup</button>
+      <button class="ghost" id="fb-btn" data-tip="Something not working, or an idea? Tell the Conf42 team - with a screenshot if you like.">Feedback</button>
     </header>
     <main>
       <section class="left">
@@ -787,6 +803,35 @@
       </div>
     </div>
   </div>
+  <div class="upm" id="fbm" hidden role="dialog" aria-modal="true" aria-label="Feedback">
+    <div class="upm-card fb-card">
+      <div id="fb-form">
+        <h2>Tell us what happened</h2>
+        <p>Something broke, felt odd, or could be better? Your note goes straight to the Conf42 team.</p>
+        <textarea id="fb-text" maxlength="5000" placeholder="What happened? What did you expect instead?"></textarea>
+        <input type="email" id="fb-mail" maxlength="200" placeholder="Your email, if you’d like a reply (optional)" autocomplete="email">
+        <div class="fb-shots" id="fb-shots"></div>
+        <div class="upm-row">
+          <button class="btn" id="fb-shot" type="button" data-tip="Chrome asks what to capture - pick this tab, or the window with the problem.">Take a screenshot</button>
+          <button class="btn" id="fb-file" type="button" data-tip="Add a picture from your computer. You can also paste one here with Ctrl + V.">Add a picture</button>
+          <input type="file" id="fb-pick" accept="image/*" multiple hidden>
+        </div>
+        <label class="fb-log"><input type="checkbox" id="fb-inc" checked><span>Include the recorder’s technical log: your settings, browser, warnings and errors. No video and no sound. <button class="upm-link" id="fb-see" type="button">See it</button></span></label>
+        <pre class="fb-pre" id="fb-pre" hidden></pre>
+        <p class="upm-warn" id="fb-msg" hidden></p>
+        <div class="fb-end">
+          <button class="upm-link" id="fb-close" type="button">Close</button>
+          <button class="btn go" id="fb-send" type="button">Send feedback</button>
+        </div>
+      </div>
+      <div id="fb-done" hidden style="text-align:center">
+        <div class="upm-done">✓</div>
+        <h2>Thank you!</h2>
+        <p>Your feedback is with the Conf42 team.</p>
+        <div class="upm-row" style="justify-content:center"><button class="btn" id="fb-ok" type="button" style="flex:0 1 220px">Close</button></div>
+      </div>
+    </div>
+  </div>
   <div class="banner" id="upres" hidden>
     <span id="upres-text"></span>
     <button class="btn go" id="upres-go" data-tip="Carry on from where it stopped - nothing is sent twice.">Carry on sending</button>
@@ -918,6 +963,7 @@
     // the corgi speaks (Marek 2026-10-23): a bubble, the mouth moving for about as long as the words take to read out
     function say(html, ms, kind) {
       nap();
+      if (kind !== 'tip') flog((kind || 'says') + ': ' + String(html).replace(/<[^>]+>/g, ''));
       if (kind !== 'tip') say.cur = { html: html, kind: kind, until: Date.now() + (ms || 0) };   // a hover tip doesn't replace it for good
       var b = $('bubble'), c = $('corgi');
       var sh = b.querySelector('svg'); if (sh) sh.remove();   // a thought's shape goes with the thought
@@ -1067,7 +1113,17 @@
     }
     nap();
     function toast(t, ms, kind) { say(esc(t), ms, kind); }
-    function status(t, cls) { var el = $('status'); el.className = 'msg ' + (cls || ''); el.innerHTML = t; var k = $('keep'); if (k) k.hidden = true; }
+    // the recorder's own log, for the Feedback form (2026-11-29): what the page said and what went wrong, with the
+    // seconds since the page opened. It lives in this tab only and goes nowhere unless the speaker sends feedback with
+    // "Include the technical log" ticked - and "See it" shows every line first
+    function flog(t) {
+      var b = flog.buf || (flog.buf = []);
+      t = String(t).replace(/\s+/g, ' ').slice(0, 300);
+      if (b.length && b[b.length - 1].t === t) { b[b.length - 1].n++; return; }
+      b.push({ at: Math.round(performance.now() / 1000), t: t, n: 1 });
+      if (b.length > 400) b.splice(0, b.length - 400);
+    }
+    function status(t, cls) { flog('status: ' + String(t).replace(/<[^>]+>/g, '')); var el = $('status'); el.className = 'msg ' + (cls || ''); el.innerHTML = t; var k = $('keep'); if (k) k.hidden = true; }
     function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
     function hms(us) { var s = Math.floor(us / 1e6), h = Math.floor(s / 3600), m = Math.floor(s / 60) % 60; s %= 60; return h + ':' + (m < 10 ? '0' : '') + m + ':' + (s < 10 ? '0' : '') + s; }
     function label(sel) { return ((sel.selectedOptions[0] || {}).textContent || '').replace(/\s*\([0-9a-f]{4}:[0-9a-f]{4}\)\s*$/i, ''); }
@@ -1840,6 +1896,7 @@
 
     worker.onmessage = function (e) {
       var m = e.data;
+      if (/^(warn|error|started|finishing|done|aborted|stills-off)$/.test(m.type)) flog('engine ' + m.type + (m.what ? ' ' + m.what : '') + (m.message ? ': ' + m.message : '') + (m.type === 'started' ? ' ' + m.video + (m.hw ? ' hardware' : ' software') + ', ' + m.audio : ''));
       if (m.type === 'alike') { S.same = m.r > .8 ? Math.min((S.same || 0) + 1, 5) : 0; sameShown(); }
       else if (m.type === 'light') {
         // a dim room at 60 fps: the camera reopened at 30, once, still in setup (the worker reads the light only then)
@@ -2640,6 +2697,108 @@
     var UP_URL = {{ (record_upload_url or '') | tojson }};
     var UP_WORKSPACE = {{ (speaker_workspace_url or '') | tojson }};
     var UP_V = {{ rec_v['record-worker'] | tojson }};
+
+    // ── feedback (2026-11-29): a note to the team with screenshots and the recorder's log. It goes through the upload
+    // script (action "feedback"), which mails it to the script's owner - no address lives in this page ──
+    window.addEventListener('error', function (e) { flog('error: ' + (e.message || '') + (e.filename ? ' @ ' + String(e.filename).split('/').pop() + ':' + e.lineno : '')); });
+    window.addEventListener('unhandledrejection', function (e) { flog('error (promise): ' + ((e.reason && (e.reason.message || e.reason)) || '')); });
+    ['warn', 'error'].forEach(function (k) {
+      var was = console[k];
+      console[k] = function () { try { flog('console.' + k + ': ' + [].map.call(arguments, function (a) { return a && a.message ? a.message : typeof a === 'object' ? JSON.stringify(a) : String(a); }).join(' ')); } catch (e) {} return was.apply(console, arguments); };
+    });
+    var FB = { shots: [], busy: false, MAX: 4 };
+    function fbFacts() {   // the state of the studio right now, in plain lines
+      var t = S.screenTrack, f = [], add = function (k, v) { f.push(k + ': ' + v); };
+      try {
+        add('recorder', UP_V); add('browser', navigator.userAgent); add('page', location.pathname + ' (open ' + Math.round(performance.now() / 1000) + ' s)');
+        add('window', innerWidth + 'x' + innerHeight + ' @' + (window.devicePixelRatio || 1) + ', screen ' + screen.width + 'x' + screen.height);
+        add('event', S.ev ? S.ev.label : '-'); add('speaker', speaker() || '-');
+        add('layout', (S.mode || '-') + ', showing ' + (S.src || '-') + ', slides ' + (S.pdf ? S.pages + ' pages' : 'none') + ', screen ' + (t ? ((t.getSettings && t.getSettings().displaySurface) || 'shared') : 'not shared'));
+        add('camera', S.cam && S.cam[0] ? (S.cam.filter(Boolean).length + ' on') : 'off');
+        add('microphone', (S.micTrack ? label($('mic')) || 'default' : 'none') + (S.micTrack ? (S.micLive ? ', live' : ', NO SOUND') + (S.micHeard ? '' : ', never heard') : ''));
+        add('recording', S.finishing ? 'finishing' : S.recording ? (S.paused ? 'paused' : 'running') + ' at ' + hms(S.recUs || 0) + ', pauses ' + (S.pauseCount || 0) : 'no');
+        add('online', navigator.onLine === false ? 'no' : 'yes'); add('upload', UP_URL ? (UP.busy ? 'sending' : 'idle') : 'off');
+        if (typeof H === 'object' && H) add('encoder', (H.codec || '-') + (H.hw ? ' hardware' : H.codec ? ' software' : '') + (H.busy != null ? ', busy ' + H.busy : ''));
+      } catch (e) { add('facts stopped at', e.message); }
+      return f;
+    }
+    function fbLog() {
+      return fbFacts().join('\n') + '\n\n' + (flog.buf || []).map(function (x) {
+        return '[' + Math.floor(x.at / 60) + ':' + ('0' + x.at % 60).slice(-2) + '] ' + x.t + (x.n > 1 ? '  (x' + x.n + ')' : ''); }).join('\n');
+    }
+    function fbShots() {
+      $('fb-shots').innerHTML = FB.shots.map(function (s, i) { return '<span><img src="' + s.url + '" alt="Screenshot ' + (i + 1) + '"><button type="button" data-i="' + i + '" aria-label="Remove">×</button></span>'; }).join('');
+      $('fb-shot').disabled = $('fb-file').disabled = FB.shots.length >= FB.MAX;
+    }
+    function fbMsg(t) { $('fb-msg').hidden = !t; $('fb-msg').textContent = t || ''; }
+    function fbAdd(src, w, h, name) {   // any picture, at most 1600 px wide, as a JPEG
+      if (FB.shots.length >= FB.MAX) return;
+      var k = Math.min(1, 1600 / w), c = document.createElement('canvas');
+      c.width = Math.round(w * k); c.height = Math.round(h * k);
+      c.getContext('2d').drawImage(src, 0, 0, c.width, c.height);
+      FB.shots.push({ url: c.toDataURL('image/jpeg', .82), name: name });
+      fbShots();
+    }
+    function fbFiles(files) {
+      [].slice.call(files || []).filter(function (f) { return /^image\//.test(f.type); }).forEach(function (f) {
+        var img = new Image(), u = URL.createObjectURL(f);
+        img.onload = function () { fbAdd(img, img.naturalWidth, img.naturalHeight, 'picture'); URL.revokeObjectURL(u); };
+        img.onerror = function () { URL.revokeObjectURL(u); };
+        img.src = u;
+      });
+    }
+    function fbOpen() { $('fb-form').hidden = false; $('fb-done').hidden = true; fbMsg(''); $('fbm').hidden = false; $('fb-text').focus(); fbShots(); }
+    function fbClose() { $('fbm').hidden = true; $('fb-pre').hidden = true; }
+    $('fb-btn').addEventListener('click', function () { this.blur(); fbOpen(); });
+    $('fb-close').addEventListener('click', fbClose); $('fb-ok').addEventListener('click', fbClose);
+    $('fbm').addEventListener('mousedown', function (e) { if (e.target === this && !FB.busy) fbClose(); });
+    $('fbm').addEventListener('keydown', function (e) { e.stopPropagation(); if (e.key === 'Escape' && !FB.busy) fbClose(); });   // (typing here never turns a slide)
+    $('fb-see').addEventListener('click', function (e) { e.preventDefault(); var p = $('fb-pre'); p.hidden = !p.hidden; if (!p.hidden) p.textContent = fbLog(); });
+    $('fb-shots').addEventListener('click', function (e) { var i = e.target.dataset && e.target.dataset.i; if (i != null) { FB.shots.splice(+i, 1); fbShots(); } });
+    $('fb-file').addEventListener('click', function () { $('fb-pick').click(); });
+    $('fb-pick').addEventListener('change', function () { fbFiles(this.files); this.value = ''; });
+    $('fbm').addEventListener('paste', function (e) { var fs = e.clipboardData && e.clipboardData.files; if (fs && fs.length) { e.preventDefault(); fbFiles(fs); } });
+    // a screenshot: Chrome's own picker (this tab offered first), one frame taken, the capture stopped at once. The
+    // form steps aside for the moment so the picture shows the studio, not the form
+    $('fb-shot').addEventListener('click', function () {
+      fbMsg('');
+      navigator.mediaDevices.getDisplayMedia({ video: { width: { ideal: 1920 }, height: { ideal: 1080 } }, audio: false, preferCurrentTab: true }).then(function (s) {
+        var v = document.createElement('video'); v.muted = true; v.srcObject = s;
+        $('fbm').style.visibility = 'hidden';
+        var end = function () { s.getTracks().forEach(function (t) { t.stop(); }); $('fbm').style.visibility = ''; };
+        return v.play().then(function () { return new Promise(function (ok) { setTimeout(ok, 450); }); })
+          .then(function () { if (v.videoWidth) fbAdd(v, v.videoWidth, v.videoHeight, 'screenshot'); end(); }, function (e) { end(); throw e; });
+      }).catch(function (e) { if (!e || e.name !== 'NotAllowedError') fbMsg('The screenshot didn’t work - add a picture instead, or paste one with Ctrl + V.'); });
+    });
+    function fbReport() { return 'Conf42 recorder feedback\n\n' + $('fb-text').value.trim() + '\n\nReply to: ' + ($('fb-mail').value.trim() || '-') + '\n\n--- technical log ---\n' + fbLog() + '\n'; }
+    $('fb-send').addEventListener('click', function () {
+      var text = $('fb-text').value.trim(), mail = $('fb-mail').value.trim(), btn = this;
+      if (FB.busy) return;
+      if (!text && !FB.shots.length) { fbMsg('Write a line about what happened, or add a screenshot.'); $('fb-text').focus(); return; }
+      if (mail && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail)) { fbMsg('That email doesn’t look right - fix it or leave it empty.'); $('fb-mail').focus(); return; }
+      var fail = function (why) {
+        FB.busy = false; btn.disabled = false; btn.textContent = 'Send feedback';
+        flog('feedback not sent: ' + why);
+        $('fb-msg').hidden = false;
+        $('fb-msg').innerHTML = 'It couldn’t be sent (' + esc(why) + '). Try again in a moment, or <button class="upm-link" id="fb-save" type="button">download your note</button> and send it to your Conf42 contact.';
+        $('fb-save').addEventListener('click', function () {
+          var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([fbReport()], { type: 'text/plain' })); a.download = 'Conf42 recorder feedback.txt'; a.click();
+          setTimeout(function () { URL.revokeObjectURL(a.href); }, 5000);
+        });
+      };
+      if (!UP_URL) { fail('sending is switched off'); return; }
+      FB.busy = true; btn.disabled = true; btn.textContent = 'Sending…'; fbMsg('');
+      fetch(UP_URL, { method: 'POST', body: JSON.stringify({ action: 'feedback', text: text, reply: mail, name: speaker() || '', event: S.ev ? { slug: S.ev.slug, label: S.ev.label } : null,
+        recorder: UP_V, log: $('fb-inc').checked ? fbLog() : '', images: FB.shots.map(function (s, i) { return { name: s.name + ' ' + (i + 1) + '.jpg', data: s.url.split(',')[1] }; }),
+        origin: location.origin, website: '' }) })
+        .then(function (r) { return r.json(); })
+        .then(function (j) {
+          if (!j || !j.ok) { fail(j && j.error === 'bad action' ? 'the feedback inbox isn’t switched on yet' : (j && j.error) || 'no answer'); return; }
+          FB.busy = false; btn.disabled = false; btn.textContent = 'Send feedback';
+          FB.shots = []; $('fb-text').value = ''; flog('feedback sent');
+          $('fb-form').hidden = true; $('fb-done').hidden = false; $('fb-pre').hidden = true;
+        }, function () { fail(navigator.onLine === false ? 'you’re offline' : 'the network didn’t answer'); });
+    });
     var UP_CHUNK = 8 * 1024 * 1024, UP_SHORT = 180;
     var OFFLINE = 'Offline, connect to the internet to upload your talk';
     var UP = { busy: false, job: null };
