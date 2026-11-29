@@ -51,7 +51,7 @@
  *   Re-deploy after editing: Deploy -> Manage deployments -> edit -> New version (the URL stays the same).
  */
 
-var VERSION = 9;   // v9: ?list also answers `tabs` {tab title: gid} of Excels_for_WWW (the factory's sheet -> CSV; its token's project has no Sheets API); v8: a talk's "screen stills.zip" for its Talk Highlights (start with only `stills` + folder_id; never part of "complete"); v7: action "sheet" (YouTube links into Excels_for_WWW); v2: finish returns Drive's own size + MD5 per file; v3: recorded pings + ?status (no mails)
+var VERSION = 10;   // v10: action "feedback" (the recorder's Feedback form: a note, screenshots and its log, mailed to the script's owner - NOTIFY_TO if set);v9: ?list also answers `tabs` {tab title: gid} of Excels_for_WWW (the factory's sheet -> CSV; its token's project has no Sheets API); v8: a talk's "screen stills.zip" for its Talk Highlights (start with only `stills` + folder_id; never part of "complete"); v7: action "sheet" (YouTube links into Excels_for_WWW); v2: finish returns Drive's own size + MD5 per file; v3: recorded pings + ?status (no mails)
 var WORKSPACE_ID = '1BBrIvD-vIxdPoDj9jUG5cjPnlD3YWNib';   // "Conf42 Speaker Workspace/Auto upload" (owner mark@sreday.com)
 var MANUAL_ID = '1vM_-_JZ8lgWUUyTmWxgOPxExw-FESPRG';    // "Conf42 Speaker Workspace/Manual upload": speakers drop files by hand
 var ORIGINS = ['https://www.conf42.com', 'https://conf42.com'];
@@ -99,6 +99,7 @@ function doPost(e) {
     if (data.action === 'dispatch') return respond(dispatch(data));
     if (data.action === 'credits') return respond(credits(data));
     if (data.action === 'sheet') return respond(sheet(data));
+    if (data.action === 'feedback') return respond(feedback(data));
   } catch (err) {
     Logger.log(data.action + ': ' + err + '\n' + (err.stack || ''));
     return respond({ ok: false, error: String(err.message || err).slice(0, 200) });
@@ -382,6 +383,50 @@ function credits(data) {
           'Top up: ' + link + NL + '(profile photo, top right > Settings > Usage > Top up)' + NL + NL +
           'Then start the factory again (GitHub Actions > factory cloud > Run workflow) - it carries on where it stopped.' });
   p.setProperty('credits_mail_at', String(Date.now()));
+  return { ok: true };
+}
+
+// The recorder's Feedback form (v10): a speaker's note, up to 4 screenshots (JPEG) and the recorder's own log, as one
+// email to the script's owner (script property NOTIFY_TO, else the account that deployed this). No address is in the
+// page or in this file. Guards: honeypot (doPost), sizes, 40 a day.
+var DAILY_FEEDBACK = 40, MAX_SHOT = 3 * 1024 * 1024;
+function feedback(data) {
+  var NL = String.fromCharCode(10);
+  var text = String(data.text == null ? '' : data.text).replace(/\r/g, '').replace(/[\u0000-\u0008\u000b-\u001f]+/g, ' ').trim().slice(0, 5000);
+  var images = (data.images instanceof Array ? data.images : []).slice(0, 4);
+  if (!text && !images.length) return { ok: false, error: 'empty' };
+  var lock = LockService.getScriptLock();
+  lock.waitLock(10000);
+  try {
+    var day = Utilities.formatDate(new Date(), TZ, 'yyyyMMdd'), p = props();
+    var b = JSON.parse(p.getProperty('feedback') || '{}');
+    if (b.day !== day) b = { day: day, n: 0 };
+    if (b.n + 1 > DAILY_FEEDBACK) return { ok: false, error: 'too many today' };
+    b.n += 1;
+    p.setProperty('feedback', JSON.stringify(b));
+  } finally { lock.releaseLock(); }
+  var name = clean(data.name, 120), ev = data.event || {}, reply = clean(data.reply, 200);
+  if (!/^[^\s@<>]+@[^\s@<>]+\.[^\s@<>]+$/.test(reply)) reply = '';
+  var files = [];
+  images.forEach(function (im, i) {
+    try {
+      var bytes = Utilities.base64Decode(String((im || {}).data || ''));
+      if (bytes.length && bytes.length <= MAX_SHOT) files.push(Utilities.newBlob(bytes, 'image/jpeg', 'screenshot ' + (i + 1) + '.jpg'));
+    } catch (err) {}
+  });
+  var log = String(data.log == null ? '' : data.log).replace(/\r/g, '').slice(0, 200000);
+  if (log) files.push(Utilities.newBlob(log, 'text/plain', 'recorder log.txt'));
+  var mail = {
+    to: props().getProperty('NOTIFY_TO') || Session.getEffectiveUser().getEmail(), name: 'Conf42 recorder',
+    subject: 'Recorder feedback' + (name ? ' - ' + name : '') + (ev.label ? ' (' + clean(ev.label, 100) + ')' : ''),
+    body: (text || '(no text, see the screenshots)') + NL + NL + '--' + NL +
+          'From: ' + (name || 'not said') + NL + 'Event: ' + (clean(ev.label, 100) || '-') + NL +
+          'Reply to: ' + (reply || 'no email left') + NL + 'Recorder: ' + clean(data.recorder, 40) + NL +
+          'Attached: ' + (files.length ? files.map(function (f) { return f.getName(); }).join(', ') : 'nothing'),
+    attachments: files
+  };
+  if (reply) mail.replyTo = reply;
+  MailApp.sendEmail(mail);
   return { ok: true };
 }
 
