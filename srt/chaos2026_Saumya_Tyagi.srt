@@ -1,0 +1,1134 @@
+1
+00:00:00,300 --> 00:00:00,869
+Hello, guys.
+
+2
+00:00:00,976 --> 00:00:02,238
+my name is Saumya Tyagi.
+
+3
+00:00:02,760 --> 00:00:07,676
+I'm a principal software engineer
+at Microsoft AI, and I'm excited
+
+4
+00:00:07,707 --> 00:00:12,081
+to talk in, Conf42
+Chaos Engineering 2026.
+
+5
+00:00:12,761 --> 00:00:18,637
+what we are going to talk about today is,
+why database migrations fail silently.
+
+6
+00:00:19,394 --> 00:00:24,250
+so I have some case studies prepared
+from my side, from my personal
+
+7
+00:00:24,250 --> 00:00:30,772
+experiences that I have actually,
+had during my time in, companies
+
+8
+00:00:30,777 --> 00:00:34,311
+like Amazon, Google, and Coupang.
+
+9
+00:00:34,892 --> 00:00:38,163
+So let's get right into it Okay.
+
+10
+00:00:38,460 --> 00:00:42,189
+So, we are going to go, and talk
+about them problem by problem.
+
+11
+00:00:42,677 --> 00:00:47,120
+So, first problem that we see generally
+when we are actually doing these
+
+12
+00:00:47,126 --> 00:00:51,877
+migrations is, suppose I migrated
+things, everything looked green,
+
+13
+00:00:52,097 --> 00:00:54,207
+but the data was wrong, right?
+
+14
+00:00:54,814 --> 00:00:56,367
+that happens quite frequently.
+
+15
+00:00:56,494 --> 00:01:00,012
+suppose basically, from my personal
+experience, we were migrating a gift
+
+16
+00:01:00,014 --> 00:01:04,062
+card service at Amazon, which was
+basically a zero downtime migration.
+
+17
+00:01:04,341 --> 00:01:06,745
+We noticed API errors were exactly zero.
+
+18
+00:01:07,306 --> 00:01:12,502
+P99 latency actually looked normal,
+but when we did the row count matches,
+
+19
+00:01:12,774 --> 00:01:14,936
+they also actually matched, right?
+
+20
+00:01:15,297 --> 00:01:20,311
+But, when you see, data, into
+depth, what you would notice is
+
+21
+00:01:20,500 --> 00:01:25,492
+there is some, error over there
+where the records are not matching.
+
+22
+00:01:25,618 --> 00:01:29,162
+So availability, what I'm trying to
+convey over here is that availability
+
+23
+00:01:29,162 --> 00:01:31,126
+is not a correctness guarantee.
+
+24
+00:01:31,662 --> 00:01:36,375
+so you need to make sure that, when you
+are doing migration, you have a, deep
+
+25
+00:01:36,399 --> 00:01:40,413
+comparison pipeline ready that you could
+utilize, so that you could actually
+
+26
+00:01:40,431 --> 00:01:45,068
+measure what you have migrated and
+what it looks like in the end system.
+
+27
+00:01:46,068 --> 00:01:48,397
+so let's talk about the setup over here.
+
+28
+00:01:49,843 --> 00:01:53,102
+So the migration, if you think
+about it, it's basically a temporary
+
+29
+00:01:53,106 --> 00:01:54,720
+database distributed system, right?
+
+30
+00:01:55,181 --> 00:01:58,313
+you perform the migration and after
+that, basically you don't care about it.
+
+31
+00:01:58,334 --> 00:02:01,778
+You're basically mainly using the
+new system that you have built.
+
+32
+00:02:02,137 --> 00:02:04,048
+So your application is going to be there.
+
+33
+00:02:04,430 --> 00:02:08,432
+Then you have your source DB, which
+is going to be the database that
+
+34
+00:02:08,438 --> 00:02:10,365
+you are trying to migrate away.
+
+35
+00:02:10,761 --> 00:02:15,651
+So general, flow over there looks like
+that you have a, change data capture
+
+36
+00:02:15,651 --> 00:02:20,940
+pipeline built in from where, the changes
+are being propagated to a target database.
+
+37
+00:02:21,661 --> 00:02:26,918
+And before that, you also have
+to do a historical backfill
+
+38
+00:02:27,401 --> 00:02:28,692
+to the target database, right?
+
+39
+00:02:29,153 --> 00:02:35,082
+And, in the setup, you basically compare
+your reads and reconci- you reconcile
+
+40
+00:02:35,124 --> 00:02:36,784
+records as well in case of mismatches.
+
+41
+00:02:36,784 --> 00:02:43,239
+So that's how the, setup looks
+like so in this scenario, the
+
+42
+00:02:43,239 --> 00:02:46,619
+failure that we see, failure
+number one could be partial writes.
+
+43
+00:02:47,105 --> 00:02:51,719
+So, even if you have a successful request,
+it could basically hide a, failed write.
+
+44
+00:02:52,100 --> 00:02:55,116
+Like if you look into it, because
+application needs to write to
+
+45
+00:02:55,116 --> 00:02:56,482
+two independent stores, right?
+
+46
+00:02:56,486 --> 00:02:57,044
+In our case.
+
+47
+00:02:57,343 --> 00:03:00,674
+So what would happen, suppose a client
+is actually redeeming a gift card,
+
+48
+00:03:01,156 --> 00:03:04,617
+what we would do, we would basically
+commit to the source database.
+
+49
+00:03:04,644 --> 00:03:08,116
+But what happens when our write
+actually fails to the target database?
+
+50
+00:03:08,649 --> 00:03:12,919
+And in this particular case, we are
+actually, since we performed a write
+
+51
+00:03:12,924 --> 00:03:17,166
+to the source DB, but we, successfully,
+we returned a 200 back to the client.
+
+52
+00:03:17,537 --> 00:03:18,863
+Now what happens, right?
+
+53
+00:03:19,245 --> 00:03:22,330
+because the target DB,
+write actually failed.
+
+54
+00:03:22,561 --> 00:03:26,815
+So how do we make sure that this
+write actually eventually gets,
+
+55
+00:03:26,919 --> 00:03:28,432
+propagated to the target DB?
+
+56
+00:03:28,990 --> 00:03:33,951
+So, for this particular thing, the
+test that we need to run is basically
+
+57
+00:03:33,955 --> 00:03:38,179
+that we, we kill the process after the
+source commit in our test pipeline,
+
+58
+00:03:38,453 --> 00:03:43,022
+and we verify that, our replay
+actually repaired the target, right?
+
+59
+00:03:43,487 --> 00:03:48,536
+Because somehow you need to convey
+this particular write that failed to be
+
+60
+00:03:48,536 --> 00:03:50,802
+written in the target DB to be over there.
+
+61
+00:03:51,802 --> 00:03:53,660
+Now let's talk about
+the failure number two.
+
+62
+00:03:54,225 --> 00:03:58,135
+So failure number two is,
+backfill race conditions.
+
+63
+00:03:58,716 --> 00:04:04,904
+So when you're doing a backfill, it
+could actually undo a live update, right?
+
+64
+00:04:05,051 --> 00:04:10,436
+Suppose, that snapshot that you actually
+read, it was correct when it was actually
+
+65
+00:04:10,439 --> 00:04:16,565
+read, but, by the time you actually wrote
+it, it became stale because database
+
+66
+00:04:16,565 --> 00:04:18,923
+writes were happening over there, right?
+
+67
+00:04:18,952 --> 00:04:22,780
+So over here, if you see the
+timeline, so at 10:00 a.m.,
+
+68
+00:04:23,153 --> 00:04:26,249
+your backfill actually
+read like $50 at V7.
+
+69
+00:04:26,949 --> 00:04:32,989
+live redeem was like V8 where we
+redeem it and it become dollar zero.
+
+70
+00:04:33,340 --> 00:04:40,455
+But your backfill ends up writing, dollar
+50 at V7, so you overwrote the update.
+
+71
+00:04:40,809 --> 00:04:45,932
+So for that, generally, used
+fixes basically we perform a
+
+72
+00:04:46,408 --> 00:04:51,064
+atomically compare and update
+of the revision, and we actually
+
+73
+00:04:51,086 --> 00:04:53,677
+retain the delete tombstones, right?
+
+74
+00:04:53,912 --> 00:04:55,508
+And how do we verify it?
+
+75
+00:04:55,634 --> 00:04:59,848
+in my past companies, how did we test
+it during, our migration process?
+
+76
+00:04:59,883 --> 00:05:06,239
+We actually paused a backfill chunk,
+and we-- after that, we updated or
+
+77
+00:05:06,240 --> 00:05:10,615
+deleted its key, and then we try
+to resume it and see, what's the
+
+78
+00:05:10,615 --> 00:05:13,125
+final state is afterwards, right?
+
+79
+00:05:15,056 --> 00:05:18,064
+Now let's talk about the schema
+num-- sorry, failure number three.
+
+80
+00:05:18,645 --> 00:05:20,980
+Failure number three
+could be schema drift.
+
+81
+00:05:21,334 --> 00:05:23,019
+So now we have two databases.
+
+82
+00:05:24,357 --> 00:05:30,731
+they both have, their own schemas, which
+ideally be the same because, I mean,
+
+83
+00:05:30,742 --> 00:05:34,967
+the target database is going to replace
+the source database eventually, right?
+
+84
+00:05:35,453 --> 00:05:39,858
+So, one thing that we need to keep
+in mind, which is important, is that
+
+85
+00:05:39,976 --> 00:05:44,984
+schema compatibility is not the same
+as semantic compatibility, right?
+
+86
+00:05:45,174 --> 00:05:50,251
+So suppose the source contract that we
+have, where we have, balance as 5,000
+
+87
+00:05:50,259 --> 00:05:58,306
+USD, target contract over there, we
+have balance as 5,000, but we don't
+
+88
+00:05:58,311 --> 00:06:00,335
+have a currency code over there, right?
+
+89
+00:06:00,366 --> 00:06:05,814
+So it could be interpreted as, like
+50, dollars could be interpreted
+
+90
+00:06:05,816 --> 00:06:09,601
+as $5,000, for an example, because
+both values are valid integers.
+
+91
+00:06:10,090 --> 00:06:13,821
+But, so neither, database would
+actually raise an error as well, right?
+
+92
+00:06:14,127 --> 00:06:19,127
+So in this case, what generally the
+test that I recommend, doing it,
+
+93
+00:06:19,664 --> 00:06:25,534
+we actually perform-- we do a mixed
+version deployment and, during those
+
+94
+00:06:25,534 --> 00:06:29,541
+deployments, the value types that we
+have, new enum values, we start with
+
+95
+00:06:29,541 --> 00:06:34,832
+null units and, be, be very precise
+with the precision over here, right?
+
+96
+00:06:36,324 --> 00:06:36,647
+Okay.
+
+97
+00:06:37,431 --> 00:06:40,585
+let's talk about failure number
+four, which is very common in
+
+98
+00:06:40,585 --> 00:06:43,897
+distributed system, which is going
+to be the delayed events, right?
+
+99
+00:06:44,245 --> 00:06:49,162
+so what I mean by it is that, one thing we
+need to keep in mind is that arri-arrival
+
+100
+00:06:49,162 --> 00:06:50,559
+order is not a business order.
+
+101
+00:06:51,086 --> 00:06:52,010
+what do I mean by it?
+
+102
+00:06:52,198 --> 00:06:54,377
+so when we are performing
+mutations, right?
+
+103
+00:06:55,828 --> 00:06:58,060
+a retry can happen afterwards.
+
+104
+00:06:58,273 --> 00:07:03,686
+So suppose your source commit order
+was V8 at dollar zero, V9 is dollar 20.
+
+105
+00:07:04,351 --> 00:07:09,827
+So, on the target side, the arrival
+order that you see is, you receive V9
+
+106
+00:07:09,836 --> 00:07:12,449
+first and afterwards you see V8, right?
+
+107
+00:07:13,160 --> 00:07:16,705
+So in this case, what we need to do,
+ideally, we need to reject the V8, right?
+
+108
+00:07:17,129 --> 00:07:22,074
+So, because, V9 was already
+there, so we, reject the V8.
+
+109
+00:07:22,085 --> 00:07:23,759
+So how do we achieve this?
+
+110
+00:07:24,017 --> 00:07:32,269
+Generally, what we do is we, somehow
+try to order, the transaction, records
+
+111
+00:07:32,718 --> 00:07:37,827
+by using, by stamping some sort
+of, like monotonically increasing
+
+112
+00:07:38,201 --> 00:07:40,500
+ID to it, version number to it.
+
+113
+00:07:41,101 --> 00:07:45,237
+and during, the processing, if we
+see that we are seeing something
+
+114
+00:07:45,237 --> 00:07:49,504
+where, the version number is lesser
+than what we have right now, we
+
+115
+00:07:49,592 --> 00:07:51,676
+actually reject those updates, right?
+
+116
+00:07:51,927 --> 00:07:56,469
+And for testing it, what we do, we
+actually reorder, duplicate or replay
+
+117
+00:07:56,469 --> 00:08:01,882
+the events, and we need to see the final
+state is, unchanged in our target database
+
+118
+00:08:02,882 --> 00:08:05,647
+Next thing is,
+incle-incomplete validation.
+
+119
+00:08:05,648 --> 00:08:09,178
+I mean, it sounds quite obvious, but,
+you would be surprised how many times
+
+120
+00:08:09,179 --> 00:08:14,191
+we see it happening in production
+where, the operators are actually
+
+121
+00:08:14,191 --> 00:08:18,177
+just matching the row counts, rather
+than actually doing a deep comparison,
+
+122
+00:08:18,186 --> 00:08:20,658
+which is really important in this case.
+
+123
+00:08:20,952 --> 00:08:24,688
+So two data sets basically have the
+same size, but the business state
+
+124
+00:08:24,689 --> 00:08:26,274
+could be really different, right?
+
+125
+00:08:26,925 --> 00:08:30,798
+So suppose you have a source
+where you have, suppose,
+
+126
+00:08:30,856 --> 00:08:33,634
+gift cards as A17, B42, C19.
+
+127
+00:08:34,169 --> 00:08:37,309
+They have different balances and they are,
+they are at different regions as well.
+
+128
+00:08:37,867 --> 00:08:42,723
+So in the target database, you could
+have, state of the second gift card,
+
+129
+00:08:42,723 --> 00:08:44,476
+which is basically older state, right?
+
+130
+00:08:44,848 --> 00:08:51,122
+So when you perform a, row match, it's
+going to look exactly the same, right?
+
+131
+00:08:51,667 --> 00:08:56,999
+But, m-the emphasis should be on,
+doing a deep comparison as well.
+
+132
+00:08:57,083 --> 00:08:58,119
+Row count is fine.
+
+133
+00:08:58,132 --> 00:09:00,507
+It's basically just a sanity check, right?
+
+134
+00:09:00,560 --> 00:09:01,445
+Quick sanity check.
+
+135
+00:09:01,834 --> 00:09:07,080
+But to give you the correctness guarantee,
+there needs to be a deep check, and
+
+136
+00:09:07,088 --> 00:09:08,711
+for this, the test is really simple.
+
+137
+00:09:08,751 --> 00:09:13,249
+What you would do, you would
+basically, seed a known bad row in the
+
+138
+00:09:13,249 --> 00:09:16,372
+target database, and your validator
+must be able to find the exact
+
+139
+00:09:16,374 --> 00:09:20,261
+key where the wrong diff is Okay.
+
+140
+00:09:20,883 --> 00:09:25,054
+now so we talked about the five common
+types of failures that we generally
+
+141
+00:09:25,095 --> 00:09:27,874
+observe during migrations, right?
+
+142
+00:09:28,317 --> 00:09:30,282
+now let's talk about another thing.
+
+143
+00:09:30,777 --> 00:09:32,524
+the shift that is happening now.
+
+144
+00:09:33,141 --> 00:09:36,948
+the chaos engineering actually
+needs a data envir-en-environment.
+
+145
+00:09:37,543 --> 00:09:43,501
+you, you sh- you need to do more than
+just asking whether the service is
+
+146
+00:09:43,503 --> 00:09:48,151
+running fine or not, because, the
+service could be in a state where it's
+
+147
+00:09:48,151 --> 00:09:52,190
+running, but it's actually not working
+as per the business requirements.
+
+148
+00:09:53,827 --> 00:09:57,369
+For an example, it could
+be put into four buckets.
+
+149
+00:09:57,399 --> 00:09:58,826
+One of them is hypothesis.
+
+150
+00:09:59,246 --> 00:10:03,606
+So when you have a bounded fault,
+every acknowledged mutation
+
+151
+00:10:03,608 --> 00:10:06,009
+is eventually represented
+correctly, we need to make sure.
+
+152
+00:10:07,248 --> 00:10:12,282
+Inject, what we need to do is basically
+we crash writer, pause a worker, delay
+
+153
+00:10:12,282 --> 00:10:15,609
+a record, and deploy a mixed schema
+and see everything is working fine.
+
+154
+00:10:16,551 --> 00:10:21,374
+Observe, we track the divergences,
+oldest unresolved mismatches.
+
+155
+00:10:21,683 --> 00:10:23,821
+We see lag in business invariant.
+
+156
+00:10:24,231 --> 00:10:30,409
+And recover, how do we re-
+recover from inconsistent state if
+
+157
+00:10:30,409 --> 00:10:31,849
+safety limits are crossed or not?
+
+158
+00:10:31,981 --> 00:10:33,143
+That's also we check, right?
+
+159
+00:10:33,462 --> 00:10:37,423
+A passing test means that
+invariants are right or recovered
+
+160
+00:10:38,044 --> 00:10:39,872
+within its defined bound, right?
+
+161
+00:10:40,872 --> 00:10:41,171
+Okay.
+
+162
+00:10:41,641 --> 00:10:46,085
+So, Well, so now we are going to talk
+about the approaches that we generally do.
+
+163
+00:10:46,561 --> 00:10:50,361
+one of them is called shadow
+write, where what we do, we compare
+
+164
+00:10:50,369 --> 00:10:52,274
+both, so s-shadow read, sorry.
+
+165
+00:10:52,754 --> 00:11:00,520
+So, when we are serving the read to
+user from a read request, what we do,
+
+166
+00:11:00,579 --> 00:11:03,917
+the nut-- idea in a nutshell over here
+is that we query both source database
+
+167
+00:11:03,917 --> 00:11:08,606
+and target database, and we make
+sure that, the consumer visible state
+
+168
+00:11:08,688 --> 00:11:10,233
+in this case is actually the same.
+
+169
+00:11:10,556 --> 00:11:12,051
+Both return the same response
+
+170
+00:11:13,051 --> 00:11:16,737
+Over here, with, practice two that
+we have is basically we compare
+
+171
+00:11:16,737 --> 00:11:18,903
+at a common logical point, right?
+
+172
+00:11:19,358 --> 00:11:22,283
+read path sampling catches
+hot records, reconciliation
+
+173
+00:11:22,292 --> 00:11:24,241
+covers cold records too, right?
+
+174
+00:11:24,252 --> 00:11:25,756
+So that's something we
+need to keep in mind.
+
+175
+00:11:26,351 --> 00:11:29,206
+we need to always measure
+the coverage, unresolved
+
+176
+00:11:29,208 --> 00:11:30,777
+mismatches, and time to converge.
+
+177
+00:11:30,777 --> 00:11:35,845
+So we need to have metrics in places
+that basically make sure that we capture
+
+178
+00:11:36,314 --> 00:11:41,926
+all of these, and these fall into fall--
+four buckets, like aligning, comparing,
+
+179
+00:11:41,947 --> 00:11:46,580
+classifying, and then repairing and
+now let's talk about the cutover.
+
+180
+00:11:47,117 --> 00:11:52,880
+Cutover, when we are doing the cutover,
+the five tests I would recommend before
+
+181
+00:11:52,880 --> 00:11:57,621
+running a cutover, would be-- and
+also first we would basically start
+
+182
+00:11:57,637 --> 00:12:01,671
+this in staging, and then we will
+basically expand the blast radius with
+
+183
+00:12:01,698 --> 00:12:03,409
+explicit guide-- guardrails, right?
+
+184
+00:12:03,811 --> 00:12:07,681
+So these are the five f- tests
+that I would definitely perform,
+
+185
+00:12:07,725 --> 00:12:10,057
+which is basically partial
+write as we talked initially.
+
+186
+00:12:10,877 --> 00:12:12,058
+backfill race condition.
+
+187
+00:12:13,347 --> 00:12:16,346
+then we are going to have schema
+drift that we need to see.
+
+188
+00:12:16,846 --> 00:12:20,338
+deployed-- delayed event
+and bad validation, right?
+
+189
+00:12:20,794 --> 00:12:23,790
+In this case, the expected results
+that are going to be is basically the
+
+190
+00:12:23,807 --> 00:12:26,218
+replay stores targets-- restore target.
+
+191
+00:12:26,727 --> 00:12:29,800
+There should not be any state
+regression in case of backfill.
+
+192
+00:12:30,289 --> 00:12:34,981
+There should not be, silent semantic
+change, no loss or double effect, and
+
+193
+00:12:35,046 --> 00:12:36,638
+exact key should be detected, right?
+
+194
+00:12:37,388 --> 00:12:42,950
+And we should ha- also have a recovery
+deadline set and, and abort threshold
+
+195
+00:12:43,356 --> 00:12:48,406
+for every experiment that we are
+doing over here And, during rollout
+
+196
+00:12:48,411 --> 00:12:52,178
+as well, what we need to do is,
+treat reads and writes differently.
+
+197
+00:12:52,912 --> 00:12:54,871
+Move reads and writes separately, right?
+
+198
+00:12:55,020 --> 00:12:59,237
+Keep a proven route back while the
+old system is still compatible, so
+
+199
+00:12:59,239 --> 00:13:03,714
+that in case you need to perform a
+rollback, right, you have-- it's, it's--
+
+200
+00:13:03,819 --> 00:13:06,799
+you have a, way to recover, right?
+
+201
+00:13:07,839 --> 00:13:12,944
+So it's basically, now we are-- so
+the stage one would be basically we
+
+202
+00:13:12,945 --> 00:13:17,684
+replicate the state, then we perform
+shadow reads, then we basically
+
+203
+00:13:17,685 --> 00:13:20,888
+start doing canary reads, and after
+that, we switch the writer when
+
+204
+00:13:20,888 --> 00:13:23,222
+the reads look just fine, right?
+
+205
+00:13:23,361 --> 00:13:25,366
+And then after that, we retire the source.
+
+206
+00:13:26,124 --> 00:13:30,330
+After write cutover, rollback needs
+reverse replication or an equivalent
+
+207
+00:13:30,333 --> 00:13:34,569
+recovery mechanism because you need
+to keep the source database, in sync
+
+208
+00:13:34,571 --> 00:13:36,317
+with the write, data store as well.
+
+209
+00:13:36,941 --> 00:13:42,978
+so a rou-routing fla-flag is
+not a, ro-rollback strategy once
+
+210
+00:13:42,982 --> 00:13:45,329
+the new store accepts the write
+
+211
+00:13:46,329 --> 00:13:46,630
+Okay.
+
+212
+00:13:46,841 --> 00:13:51,262
+Now let's talk about the exit criteria
+We should make the decision on the
+
+213
+00:13:51,265 --> 00:13:54,872
+cutover on the basis of evidence,
+not on basis of the deadline, right?
+
+214
+00:13:55,162 --> 00:13:58,804
+So these are the four decisions
+I would like you to go and make.
+
+215
+00:13:59,412 --> 00:14:03,915
+First would be on the basis of data,
+like all in-scope keys should be
+
+216
+00:14:03,915 --> 00:14:05,568
+checked at the agreed watermark.
+
+217
+00:14:06,284 --> 00:14:08,210
+Zero unexplained critical differences.
+
+218
+00:14:08,379 --> 00:14:12,208
+Freshness, replication log
+lag, and unresolved mismatch
+
+219
+00:14:12,243 --> 00:14:13,629
+is within agreed budget.
+
+220
+00:14:14,109 --> 00:14:17,072
+Behavior, shadow and canary checks
+and business invariant should pass.
+
+221
+00:14:17,497 --> 00:14:20,528
+Latency and errors within--
+should be within our SLOs.
+
+222
+00:14:20,878 --> 00:14:24,424
+Recovery, we have write
+fencing and rollback rehearsed.
+
+223
+00:14:25,546 --> 00:14:29,595
+Again, keep in mind, it's really,
+really important that when write
+
+224
+00:14:29,595 --> 00:14:33,915
+fencing and rollback should be
+rehearsed in case we need-- we don't
+
+225
+00:14:33,916 --> 00:14:36,502
+want to be in a situation where we are
+performing it for the, for the first
+
+226
+00:14:36,504 --> 00:14:38,485
+time when we actually need it, right?
+
+227
+00:14:38,863 --> 00:14:44,332
+And we need to m- have a measured
+RPO and RTO within our tolerance.
+
+228
+00:14:44,502 --> 00:14:44,912
+Okay?
+
+229
+00:14:45,387 --> 00:14:48,318
+keep reconciliation running
+after the cut, cutover.
+
+230
+00:14:48,359 --> 00:14:51,106
+A quiet b- week is
+actually not proof, right?
+
+231
+00:14:51,116 --> 00:14:53,132
+So keep it running for some time
+
+232
+00:14:54,132 --> 00:14:59,539
+Also, so the takeaways from my talks, my
+talk, this talk would be that don't wait
+
+233
+00:14:59,541 --> 00:15:01,125
+for your tr-traffic to prove you wrong.
+
+234
+00:15:02,612 --> 00:15:07,635
+Explicitly define what does correctness
+mean for your system During your
+
+235
+00:15:07,692 --> 00:15:13,472
+test, try to break the migration
+deliberately and cut over only when you
+
+236
+00:15:13,472 --> 00:15:16,438
+feel that the evidence actually hold.
+
+237
+00:15:18,255 --> 00:15:20,625
+Okay, so this is what I wanted to cover.
+
+238
+00:15:20,917 --> 00:15:25,242
+I'm open to any question
+that you, guys have.
+
+239
+00:15:25,273 --> 00:15:29,589
+You could actually reach out to me over
+LinkedIn, and there are other places
+
+240
+00:15:29,590 --> 00:15:33,706
+as well that are actually, mentioned
+on the conference's, speaker page.
+
+241
+00:15:33,911 --> 00:15:36,684
+So feel free to reach out to me in
+case you guys have any question.
+
+242
+00:15:37,106 --> 00:15:38,273
+happy to help you out.
+
+243
+00:15:39,276 --> 00:15:39,697
+Bye-bye.
