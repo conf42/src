@@ -6,7 +6,7 @@ Video: https://www.youtube.com/watch?v=yaTtoU-9KHc
 
 ## Abstract
 
-Azure attacks evolved beyond passwords. Attackers exploit hybrid identities, abuse trusted relationships, and move with alarming sophistication. See real TTPs from Microsoft's Digital Defense Report report via quick demos, then learn strategies to protect your environment and educate users.
+Azure attacks evolved beyond passwords. Attackers exploit hybrid identities, abuse trusted relationships, and move with alarming sophistication. See real TTPs from Microsoft's Digital Defense Report via quick demos, then learn strategies to protect your environment and educate users.
 
 ## Transcript
 

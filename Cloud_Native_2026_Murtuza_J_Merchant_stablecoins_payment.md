@@ -6,7 +6,9 @@ Video: https://www.youtube.com/watch?v=ouu2H0BlDTM
 
 ## Abstract
 
-Cloud architects face a new reality: payment infrastructure is decentralizing. Stablecoins solve cross-border friction at internet speed, but require production-grade reliability - think CloudWatch for onchain reserves, Kubernetes for validator fleets, Terraform for compliance configs. Stablecoins represent the first cloud-native payment infrastructure - programmable, global, 24/7 settlement without intermediaries. This talk dissects their architecture through real-world deployments: Polygon's scaling to 1B+ tx, El Salvador's Chivo Wallet (national Bitcoin rollout).  I'll cover:
+Cloud architects face a new reality: payment infrastructure is decentralizing. Stablecoins solve cross-border friction at internet speed, but require production-grade reliability - think CloudWatch for onchain reserves, Kubernetes for validator fleets, Terraform for compliance configs. Stablecoins represent the first cloud-native payment infrastructure - programmable, global, 24/7 settlement without intermediaries. This talk dissects their architecture through real-world deployments: Polygon's scaling to 1B+ tx, El Salvador's Chivo Wallet (national Bitcoin rollout).
+
+I'll cover:
 
 - Technical stack: Onchain observability, reserve monitoring, real-time compliance
 - Custody & settlement: Multi-sig, institutional-grade rails vs traditional banking

@@ -14,10 +14,10 @@ In this talk, we’ll explore how modern engineering teams use feature flags and
 
 You’ll learn how to:
 
-- Replace high-risk cutovers with controlled, observable progressive rollouts  
-- Measure real outcomes such as performance, cost, and reliability, not just deployment success  
-- Safely test in production with guardrails, governance, and automated rollback  
-- Modernize systems incrementally, retiring legacy components and validating new services without disruption  
+- Replace high-risk cutovers with controlled, observable progressive rollouts
+- Measure real outcomes such as performance, cost, and reliability, not just deployment success
+- Safely test in production with guardrails, governance, and automated rollback
+- Modernize systems incrementally, retiring legacy components and validating new services without disruption
 
 Whether you're replatforming to the cloud, rebuilding APIs, or evolving a monolith into microservices, this session will give you a practical roadmap to reduce risk while accelerating delivery.
 
