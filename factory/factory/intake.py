@@ -192,9 +192,14 @@ def assess(video, info, row, problem, cfg=None):
     if bad:
         rep["numbers"]["verify"] = bad
         tail_only = re.search(r"^(\d+) stream errors", bad) and int(re.search(r"^(\d+)", bad).group(1)) <= 5
-        if not tail_only:
+        stamps = media.stamps_only(video)
+        if stamps and stamps <= 200 and s["video"]["codec"] == "h264":   # (about 4 s of sound at the very most)
+            rep["numbers"]["resync"] = stamps
+            rep["fixes"].append("a moment of sound was stamped out of order - the sound was written out again")
+        elif not tail_only:
             return out("reject", "corrupt")
-        rep["fixes"].append("a few decode errors (the end of an interrupted file) - rewrapped up to the last good part")
+        else:
+            rep["fixes"].append("a few decode errors (the end of an interrupted file) - rewrapped up to the last good part")
     length = s["duration"]
     want = float(meta.get("seconds") or 0)
     if want and length < want - 30:
@@ -470,13 +475,18 @@ def prepare(video, rep, dest):
     if v["codec"] != "h264" or huge:
         return media.render(video, dest, force=True) or dest
     drift = abs((v["duration"] or 0) - (a["duration"] or 0)) > 0.5
-    if a["codec"] != "aac" or drift:
+    resync = (rep.get("numbers") or {}).get("resync")
+    if a["codec"] != "aac" or drift or resync:
         tmp = dest + ".%d.part.mp4" % os.getpid()
         r = media.run([media.tool("ffmpeg"), "-hide_banner", "-loglevel", "error", "-y", "-i", video, "-map", "0:v:0",
                        "-map", "0:a:0", "-c:v", "copy", "-af", "aresample=async=1:first_pts=0", "-c:a", "aac", "-b:a", "192k",
                        "-ar", "48000", "-movflags", "+faststart", tmp])
         if r.returncode != 0:
             raise RuntimeError("sound fix failed: " + r.stderr[-300:])
+        bad = media.verify(tmp) if resync else None
+        if bad:
+            os.remove(tmp)
+            raise RuntimeError("sound fix failed: " + bad)
         os.replace(tmp, dest)
         return dest
     return media.remux(video, dest)

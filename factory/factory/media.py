@@ -140,15 +140,37 @@ def fragmented(path):
         return False
 
 
+def demux_errors(path):
+    """(ffmpeg's exit code, its error lines) for a copy of every stream to nowhere."""
+    r = run([tool("ffmpeg"), "-v", "error", "-i", path, "-map", "0", "-c", "copy", "-f", "null", "-"])
+    return r.returncode, [l for l in r.stderr.splitlines() if l.strip()] or ([r.stderr[-200:] or "ffmpeg stopped"] if r.returncode else [])
+
+
+def stamps_only(path):
+    """How many sound packets are stamped out of order when that is ALL that is wrong with the file (else 0).
+    conf42.com/record can leave a fraction of a second like that when its sound encoder restarts (2026-11-28: a
+    26-minute talk was rejected as corrupt for a quarter second at 0:02). The picture and the sound are whole; the
+    sound only has to be written out again."""
+    code, errors = demux_errors(path)
+    if code != 0 or not errors:
+        return 0
+    return len(errors) if all("non monotonically increasing dts" in e and "stream 1" in e for e in errors) else 0
+
+
+def has_sound(path):
+    """True when the file has a sound track at all (a screen capture of a demo often has none)."""
+    out = run([tool("ffprobe"), "-v", "error", "-select_streams", "a", "-show_entries", "stream=index", "-of", "csv=p=0", path]).stdout
+    return bool(out.strip())
+
+
 def verify(path, expected_seconds=None):
     """None when the video is sound, else what is wrong: the container must demux with no errors (a file two
     ffmpegs wrote into at once fails here in about a second) and last as long as the source (within 2 s)."""
     if not os.path.exists(path) or os.path.getsize(path) < 1024:
         return "missing or empty"
-    r = run([tool("ffmpeg"), "-v", "error", "-i", path, "-map", "0", "-c", "copy", "-f", "null", "-"])
-    errors = [l for l in r.stderr.splitlines() if l.strip()]
-    if r.returncode != 0 or errors:
-        return "%d stream errors, e.g. %s" % (len(errors), (errors or [r.stderr])[0][:120])
+    code, errors = demux_errors(path)
+    if code != 0 or errors:
+        return "%d stream errors, e.g. %s" % (len(errors), (errors or ["ffmpeg stopped"])[0][:120])
     if expected_seconds:
         got = probe(path)["duration"]
         if abs(got - expected_seconds) > 2:

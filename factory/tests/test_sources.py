@@ -295,6 +295,50 @@ def main():
     FakeRun.cfg = {"highlights_from": "2028-01-01"}
     check("highlights: an event before the start date gets none", highlights.make(FakeRun(), "Grace Hopper") == {"none": "before highlights_from"})
 
+    # two videos for one talk are not always two versions (2026-11-29: a silent demo clip replaced the talk)
+    from factory import media, problems
+    lineups["extras2027"] = talks("Ada Lovelace", "Grace Hopper", "Alan Turing")
+    active["extras2027"] = {"short_url": "extras2027", "name": "Extras", "title": "Conf42 Extras 2027", "db_path": ""}
+    facts = {}                                           # file size -> (has sound, seconds): no ffmpeg in this test
+
+    def put(run, name, size, sound, seconds):
+        with open(os.path.join(run.inp, name), "wb") as f:
+            f.write(b"x" * size)
+        facts[size] = (sound, seconds)
+    media.has_sound = lambda p: facts[os.path.getsize(p)][0]
+    media.probe = lambda p: {"width": 1920, "height": 1080, "duration": facts[os.path.getsize(p)][1]}
+    ex = pipeline.Run("extras2027")
+    put(ex, "Ada Lovelace - Conf42 Extras 2027.mp4", 1000, True, 800)
+    put(ex, "Ada Lovelace demo.mp4", 300, False, 300)
+    put(ex, "Alan Turing demo.mp4", 310, False, 200)      # the clip sorts first here, the talk comes second
+    put(ex, "Alan Turing talk.mp4", 1100, True, 900)
+    put(ex, "Grace Hopper.mp4", 1200, True, 1000)
+    ex.match()
+    ada, alan = ex.state["talks"]["Ada Lovelace"], ex.state["talks"]["Alan Turing"]
+    check("extras: a clip with no sound does not replace the talk", os.path.getsize(os.path.join(ex.inp, ada["source"])) == 1000
+          and not ada.get("redone") and [x["file"] for x in ada.get("extras", [])] == ["Ada Lovelace demo.mp4"])
+    check("extras: the clip first, the talk second -> the talk wins and the clip is noted",
+          os.path.getsize(os.path.join(ex.inp, alan["source"])) == 1100 and [x["size"] for x in alan.get("extras", [])] == [310])
+    put(ex, "Grace Hopper rehearsal.mp4", 500, True, 400)
+    put(ex, "Grace Hopper v2.mp4", 1250, True, 950)
+    ex.match()
+    grace = ex.state["talks"]["Grace Hopper"]
+    check("extras: a much shorter video is set aside, a real new version still replaces",
+          os.path.getsize(os.path.join(ex.inp, grace["source"])) == 1250 and [x["size"] for x in grace.get("extras", [])] == [500]
+          and len(grace.get("redone") or []) == 1)
+    check("extras: the cloud does not fetch a set-aside clip again",
+          cloud.legacy_verdict(ex, {}, lineups["extras2027"], "Ada Lovelace demo.mp4", 300, "2027-01-01", None)[0] == "ignore")
+    for f in os.listdir(ex.inp):                         # a fresh cloud runner: nothing here, every version comes again
+        os.remove(os.path.join(ex.inp, f))
+    put(ex, "Grace Hopper.mp4", 1200, True, 1000)
+    put(ex, "Grace Hopper v2.mp4", 1250, True, 950)
+    put(ex, "Grace Hopper rehearsal.mp4", 500, True, 400)
+    ex.match()
+    check("extras: on a fresh runner the talk is made from its newest version, not from whichever file sorts last",
+          os.listdir(ex.inp) == [grace["source"]] and os.path.getsize(os.path.join(ex.inp, grace["source"])) == 1250)
+    said = [x["t"] for x in problems.items("extras2027", ex.state, {}, {})]
+    check("extras: the set-aside clip is said on the factory page", any("Ada Lovelace also sent" in t for t in said))
+
     shutil.rmtree(tmp, ignore_errors=True)
     print("\n%s" % ("ALL PASSED" if not fails else "%d FAILED: %s" % (len(fails), "; ".join(fails))))
     return 1 if fails else 0

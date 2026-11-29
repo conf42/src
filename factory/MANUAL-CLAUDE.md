@@ -72,6 +72,15 @@ on the list.
 
 ## Changelog
 
+- **2026-11-29** - Intake: `media.stamps_only` (every demux error is an out-of-order sound stamp) -> accept with
+  `numbers.resync`, `prepare` re-encodes the sound (picture copied) and verifies; anything else still rejects.
+  `pipeline.match`: `Run.lesser` - a second video for a talk with no sound track, or under 60 % of the talk's length,
+  goes to `talks.<k>.extras` (never the source; `legacy_verdict` answers "ignore" for it, `problems` lists it);
+  `source_size` / `source_name` say which version the talk is made from, so a fresh runner that fetches every version
+  again does not pick by file name order. An extra that belongs inside the talk is put in by hand. Recorder: the
+  dead-microphone pause needs the microphone's track to have ended (`micGone`); the worker leaves out sound packets
+  stamped before the end of the last one written.
+
 - **2026-11-19** - `schedule_sweep` after the release: a talk that missed its schedule (quota, 503) and is not public goes
   public (`YouTube.make_public`), only within 3 days of the release (older events never touched). First case: Sunil
   Gattupalle, MLOps 2026 (quota out at 16:12 UTC). Talk page behind the lock: the Conf42 thumbnail
