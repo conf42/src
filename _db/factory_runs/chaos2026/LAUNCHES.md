@@ -1,5 +1,12 @@
 # Conf42 Chaos Engineering 2026 - factory launches (newest first, written by the factory)
 
+## 2026-11-29 03:21 · cloud (GitHub Actions) · run
+- Drive: 19 files, 1 downloaded (Madhu-ChennaConf42-Chaos-Engineering-2026.pdf), 9 up to date, 0 newer, 0 new
+- processed: Mayank Gupta - done; Sridhar V Potunuru - done
+- finished before, untouched: 12
+- ship: 2 transcripts, 1 decks
+- Descript project Conf42 Chaos Engineering 2026: 15 compositions, 15 published
+
 ## 2026-11-28 14:30 · cloud (GitHub Actions) · run
 - Drive: 19 files, 2 downloaded (Madhu-ChennaConf42-Chaos-Engineering-2026.pdf, Hanif Karimi - Conf42 Chaos Engineering 2026.mp4), 8 up to date, 0 newer, 1 new
 - processed: Hanif Karimi - done
