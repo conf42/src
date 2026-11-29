@@ -31,6 +31,28 @@ def probe(path):
             "duration": float((d.get("format") or {}).get("duration") or 0)}
 
 
+def colour(src):
+    """The video's codec and colour tags: {"codec", "space", "primaries", "transfer", "range"}."""
+    out = run([tool("ffprobe"), "-v", "error", "-select_streams", "v:0", "-show_entries",
+               "stream=codec_name,color_space,color_primaries,color_transfer,color_range", "-of", "json", src]).stdout
+    s = ((json.loads(out or "{}").get("streams") or [{}])[0])
+    return {"codec": s.get("codec_name"), "space": s.get("color_space"), "primaries": s.get("color_primaries"),
+            "transfer": s.get("color_transfer"), "range": s.get("color_range")}
+
+
+def one_look(src):
+    """True when the video is BT.709, TV range, and only its transfer tag may differ. conf42.com/record files are all
+    that, but browsers write the transfer tag differently (bt709 on one machine, sRGB on the next: 2026-11-29, two
+    recordings of one event), and players and editors that read the tag then show the same overlay in two tints.
+    Such a video is tagged plain BT.709 all the way; any other video (a phone's full range, SD) is left as it is."""
+    c = colour(src)
+    return c["space"] == "bt709" and c["primaries"] == "bt709" and c["range"] in ("tv", None, "unknown")
+
+
+TAG = ["-bsf:v", "h264_metadata=colour_primaries=1:transfer_characteristics=1:matrix_coefficients=1:video_full_range_flag=0",
+       "-color_primaries", "bt709", "-color_trc", "bt709", "-colorspace", "bt709", "-color_range", "tv"]
+
+
 def render(src, dst, max_short_side=1080, cq=21, on_progress=None, start=None, end=None, af=None, force=False):
     """Re-encode a source video to a lean H.264/AAC MP4 before the upload (camera .mov files are huge for no gain):
     GPU (NVENC) when there is one, else libx264; short side capped at max_short_side, audio kept at 48 kHz 192k so
@@ -78,15 +100,32 @@ def render(src, dst, max_short_side=1080, cq=21, on_progress=None, start=None, e
         if fragmented(src):                          # a browser recording: rewrapped, the picture and sound untouched
             return remux(src, dst)
         return src
+    retag(part)
     os.replace(part, dst)
     return dst
+
+
+def retag(path):
+    """A BT.709 video whose transfer tag says something else (see one_look) gets the plain BT.709 tags, in the stream
+    and in the file, with no re-encode. Anything else is left alone; a failure leaves the file as it was."""
+    c = colour(path)
+    if c["codec"] != "h264" or c["transfer"] == "bt709" or not one_look(path):
+        return
+    tmp = "%s.tag.%d.mp4" % (path, os.getpid())
+    r = run([tool("ffmpeg"), "-hide_banner", "-loglevel", "error", "-y", "-i", path, "-map", "0", "-c", "copy"] + TAG + ["-movflags", "+faststart", "-f", "mp4", tmp])
+    if r.returncode == 0 and verify(tmp) is None:
+        os.replace(tmp, path)
+    elif os.path.exists(tmp):
+        os.remove(tmp)
 
 
 def remux(src, dst):
     """Rewrap a video into a plain MP4 (one moov, at the front) with no re-encode. Returns dst."""
     part = "%s.%d.part.mp4" % (dst, os.getpid())
+    c = colour(src)
+    tag = TAG if c["codec"] == "h264" and c["transfer"] != "bt709" and one_look(src) else []   # (only the tag: no re-encode)
     r = run([tool("ffmpeg"), "-hide_banner", "-loglevel", "error", "-y", "-i", src, "-map", "0:v:0", "-map", "0:a:0?",
-             "-c", "copy", "-movflags", "+faststart", part])
+             "-c", "copy"] + tag + ["-movflags", "+faststart", part])
     bad = verify(part, probe(src)["duration"]) if r.returncode == 0 else r.stderr[-300:]
     if bad:
         if os.path.exists(part):

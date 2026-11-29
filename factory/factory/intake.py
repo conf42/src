@@ -488,6 +488,7 @@ def prepare(video, rep, dest):
             os.remove(tmp)
             raise RuntimeError("sound fix failed: " + bad)
         os.replace(tmp, dest)
+        media.retag(dest)
         return dest
     return media.remux(video, dest)
 
