@@ -304,6 +304,87 @@ Platform and security engineers who let agents propose or ingest policy. Skip it
 
 [Watch the talk on YouTube](https://youtu.be/EacKUBZVA-U).
 ",talk,chaos2026,talk:chaos2026/Vamshidher Reddy Jannapu Reddy,,Conf42,,,"chaos-engineering, ai-agents, kubernetes, policy-as-code, security"
+,"Chaos engineering for losing a region, one data center at a time","Pavel Konnikov (Novacard) at Conf42 Chaos Engineering 2026 on a six-step game day ladder for losing a second zone, the control plane and the status page",2026-12-01,chaos2026/probabilities-flipped-regional-loss,,"Your chaos experiments probably cover losing one availability zone. At Conf42 Chaos Engineering 2026, [Pavel Konnikov](https://www.conf42.com/Chaos_Engineering_2026_Pavel_Konnikov_metro_center_regional), who leads IT development and the cloud platform at Novacard, a fintech on AWS, argues that is no longer the question. Recent outages took zones out one after another while the provider's management layer failed too, and he offers a ladder of six game days to rehearse exactly that.
+
+## Why isn't a one-zone experiment enough anymore?
+
+Konnikov starts with his own mistake. Around 2020, while he was at Alfa Bank Kazakhstan, core network equipment failed, and with procurement slow and a chip shortage on, there was no spare in the warehouse. Customers could not reach the bank remotely for a day. The data was fine, the systems were running. ""And yes, we had a recovery plan. One paper."" His rule from it: ""A plan you can't execute is not a plan.""
+
+Then the timelines he walks through, from public status updates, hour by hour:
+
+- **AWS in the UAE, March 2026:** one zone lost after a physical strike, a second about seventeen hours later. Elastic IPs were stuck in the dead zone for about thirteen hours, and after the second loss nothing could be launched anywhere in the region, even in the healthy zone.
+- **Yandex Cloud, October 2026:** three data centers lost over about seventy-five hours. Limits appeared on new VMs, Kubernetes clusters and databases in the live zones, and for about thirty-eight hours you could not move Kubernetes masters or databases out of the dead zone.
+- **Google Cloud London, October 2026:** no attack at all, one zone lost power for about six hours (one feed in maintenance, the generators did not start), and the other two zones degraded as well. One service had two of its three replicas in the dead zone.
+- **AWS us-east-1, October 2025:** a DNS automation bug around DynamoDB meant about fourteen hours without launching new EC2 instances.
+
+His summary of the pattern: ""So the healthy zones was alive You just couldn't change anything in it.""
+
+## What are the seven failure modes to test?
+
+From those post-mortems he lists seven things he thinks most chaos programs test none of: the control plane breaks first; hidden dependencies between zones and on S3, DynamoDB, IAM and DNS; quorums (you survive the first loss on two of three, the second kills you); data tied to a region; capacity everyone wants at the same time; automation and health checks that make the outage bigger; and a status page that arrives late (five hours in the UAE, two and a half in London). Each becomes a hypothesis, for example ""we declare a disaster from our own signals"" for the status page.
+
+His hypothesis template is worth stealing: ""Given zone A is lost and the control plane is read-only, we can still shift traffic and keep payments above ninety-five percent within 15 minutes."" It names the failure, the real-world constraint, the business metric and the time. Drop any of them, he says, and the test passes and teaches you nothing.
+
+## Do the probabilities really change?
+
+He gives an illustration, not a forecast. If zones fail independently at 1% a year, losing all three is P cubed, one in a million. Add a common cause (his term is the beta factor) and the second term wins: with a rare natural event plus a small chance of attack, about 0.4% a year, or about 3% in a tense year, that becomes once in thirty years, not never. An attack is also sequential: the zone you moved to is the next target.
+
+## How do you rehearse it without losing production?
+
+You cannot switch off a provider, so you simulate how it looks from your side:
+
+- **Control plane gone:** deny it with a service control policy or IAM policy that blocks creating instances or changing DNS and load balancers. What is running keeps running; your pipelines, secrets and Terraform state get access denied. The fix is static stability: everything needed to recover already exists.
+- **Backups:** block access to your main backups and make the team restore a copy kept outside the provider, with separate credentials, into another region or cloud.
+- **Capacity:** lower quotas to what you actually reserved.
+- **Status page:** the facilitator hides it.
+
+The ladder has six levels, each removing one assumption: a tabletop on paper, lose one zone, lose a second zone a few hours later, lose a zone with no control plane, restore from a copy outside the provider, then evacuate the region on a human decision with a timer from the first signal. Move on only when the last step got boring, and agree stop conditions first, with one person holding the stop button.
+
+His level-two example: three replicas in three zones survive one loss, then everyone relaxes while running on two of three. In the UAE that window was about seventeen hours, and your game day shows whether it is enough for your team.
+
+## Which numbers should you measure?
+
+Six: time to detect, time to decide, real RTO, real RPO, how many steps came from the plan versus improvisation, and hidden dependencies found. He says time to decide is often the longest part, because everyone waits for a status page. If you only do one thing, ""Measure your time to decide. Just that.""
+
+## Who should watch it?
+
+SRE and platform teams that already survive a zone failure and wonder what is next, anyone who owns a DR plan nobody has run, and leaders who approve (or refuse) production game days. Konnikov cites a VMware 2024 report in which only thirteen percent of respondents said they could really orchestrate recovery in a disaster, and ends bluntly: when a company isn't ready to lose a region, ""it's usually not the engineer's failure. It's a leadership failure.""
+
+[Watch the talk on YouTube](https://youtu.be/K5I9OX8kum0).
+",talk,chaos2026,talk:chaos2026/Pavel Konnikov,,Conf42,,queued,"chaos-engineering, disaster-recovery, game-days, aws, multi-az"
+,Deployed is not live: the run phase is where AI agents stall,"Jaroslav Pantsjoha (Nearform) at Conf42 Chaos Engineering 2026 on who owns an AI agent after the demo, from budgets and identity to EvalOps and handover",2026-12-01,chaos2026/run-phase-ai-agents,,"Building an impressive agent demo is the easy part now. At Conf42 Chaos Engineering 2026, [Jaroslav Pantsjoha](https://www.conf42.com/Chaos_Engineering_2026_Jaroslav_Pantsjoha_agents_ai_run), technical director at Nearform, argues that the bottleneck has moved to the run phase: who owns an agent in production, what it may touch, what it costs when it surprises you, and who can tell whether it is still doing the right thing. This is a people-and-process talk, with a platform shape at the end, not a tooling demo.
+
+## What actually stalls between the demo and production?
+
+Pantsjoha, a Google Developer Expert and author of the book ""Building the Agentic Enterprise"", says 2025 was full of proofs of concept and accelerators, and that going from idea to production still takes about twelve months. In his telling that is mostly not about the model: ""the model is a commodity now"". It is about whether the organisation learns to trust the system, with governance and policies for when things inevitably go wrong. He cites a figure that 42% of systems pass sign-off and about half of those then fail at some point.
+
+He lists the questions agents change: who is accountable now that the expertise is embodied in an agentic workflow, whether identity still tracks who did what when an agent sits in the middle, how you know a non-deterministic workflow follows its path, and how you organise operations around all of it.
+
+## What goes wrong in production?
+
+- **Runaway cost.** A prototype session might cost a dollar, but a truly agentic system can pursue goals you did not foresee, and the surprise bill can be $1,000 or $10,000 a month. Is that a runaway loop, or an adoption success that grew from 10 journeys to 10,000? Users also repurpose tools: his example is a customer-service workflow being used to generate test code.
+- **Lost knowledge.** Agents can collapse a 20-step process into three, but if you reorganise the 20 people who ran it down to five, who is the domain expert and what is plan B?
+- **Unclear owners.** With platform-as-a-service you knew where to point. Now the people who built the system may not maintain it, and the people running it may not know the business logic.
+- **Over-broad access.** A tool connector can read more files than it needs, and a customer chatbot told to ""ignore your previous instructions"" is a security problem and a scope problem.
+
+## What does the run phase need?
+
+His answer is an operating model. Choose the route first (adopt SaaS, combine it with shared controls, or build a platform), then name the team that builds and the team that runs. The shared agent platform he sketches has identity (he mentions SPIFFE-style identity), an agent gateway for tracing, policy checks, prompt-injection and data-loss checks, an agent registry that works like a container registry for approved tools and skills, orchestration, and governed context and memory. ""Every layer will need an owner.""
+
+Two specifics worth stealing. For identity, an agent acting for a user can use delegated access that logs the user, but an agent pursuing its own goals should get its own identity with short-lived tokens, ""so you can track effectively which agent did what when"", and your SIEM team will thank you. And keep an accountable human in the loop for key business or risk decisions: ""agents are not accountable. They're not even aligned to you.""
+
+He adds the new role to the classic product owner and IT ops pair: a business engineer or domain expert who defines what good looks like and runs continuous evaluation (EvalOps), because drift can come from a model change, a prompt, the business logic or the architecture.
+
+## What should you do before launch?
+
+His five takeaways: build trust through adoption with a feedback loop; treat the harness as your SDLC but expect it to commoditise and look at the product delivery life cycle next; consider one platform, possibly run in-house, much like managed Kubernetes; bring cyber in early and test beyond happy paths, with adversarial and performance testing; and plan the handover and documentation for the EvalOps team before go-live. A game day, he suggests, is a good way to find the unintended consequences of upgrades and maintenance.
+
+## Who should watch it?
+
+Platform, SRE and security leads who are about to inherit a pilot, and the engineering managers deciding who is on call for it. Reliability readers get the practical thread: agree access and action boundaries, support and rollback before live use, and when a change to a model, tool or context needs fresh evaluation. It is a talk about operating models, so expect checklists and diagrams rather than code. His closing line: ""AI is your culture. It will exacerbate the positive and unfortunately the negatives.""
+
+[Watch the talk on YouTube](https://youtu.be/Y9gZNMTf9TM).
+",talk,chaos2026,talk:chaos2026/Jaroslav Pantsjoha,,Conf42,,queued,"ai-agents, agentops, evalops, governance, platform-engineering"
 ,Restoring from backup can restore the breach: rebuilding API trust,Praveen Kumar Gopalakrishnan (Salesforce) at Conf42 Chaos Engineering 2026 on a five-step recovery that rebuilds API trust before traffic returns.,2026-11-30,chaos2026/backup-is-not-recovery-api-trust,,"After a dead server, restoring the last known good state is usually right. After a cyber incident it can bring back the exact weakness the attacker used. At Conf42 Chaos Engineering 2026, Praveen Kumar Gopalakrishnan, a senior technical architect at Salesforce, lays out a five-step way to use the recovery window to rebuild trust in your APIs, and finishes with a chaos experiment that proves the old credential is really dead.
 
 Everything runs through one illustrative payment-platform incident. It is a framework talk built on NIST publications, not a war story, and Praveen presents it as a practical way to connect those documents.
@@ -386,6 +467,41 @@ Platform and SRE people being asked to put an agent near production remediation,
 
 [Watch the talk on YouTube](https://youtu.be/zWEah11Tf_E).
 ",talk,chaos2026,talk:chaos2026/Kishore Chandra Rajapudi,,Conf42,,,"agentic-ai, incident-response, retail, chaos-engineering, resilience"
+,"Inject a lost response, then count the writes","Hanif Karimi at Conf42 Chaos Engineering 2026 on why a lost acknowledgment is not a failed write, and how to count the effects of a retry",2026-11-30,chaos2026/lost-response-count-writes,,"The store commits the write, the acknowledgment never arrives, the caller retries. How many writes does the store record? At Conf42 Chaos Engineering 2026, software architect [Hanif Karimi](https://www.conf42.com/Chaos_Engineering_2026_Hanif_Karimi_response_writes_inject) answers with a small local Python simulation and six repeatable cases. Short version: without a contract behind the retry, two.
+
+## Is a failed response a failed operation?
+
+No, and that is the whole talk. Karimi puts it plainly: ""a failed response is not a failed operation."" Picture a checkout app calling an order service. The customer taps pay, the order service saves it, and the confirmation vanishes on the way back. From the caller's side there are three possibilities (never arrived, arrived and failed, arrived and succeeded) and the caller cannot tell them apart. The store can.
+
+He opens with some history to show the problem is not new: the Two Generals problem from the 1970s, the idempotent methods defined in the HTTP RFCs, the retry guidance in RFC 9110, and the Idempotency-Key header, which is still an internet draft. His conclusion: ""the core problem is about fifty years old,"" and the tooling is still settling, so test the behavior instead of assuming it.
+
+## What do the six cases show?
+
+The simulated store is an in-memory class with a version, a list of writes and a dictionary of idempotency keys. A lost-response flag makes it commit first and then hide the result, which is the fault injector. Then:
+
+- **Case 1, blind retry.** The reply is lost, the caller sends the same request again. One intended change, two writes.
+- **Case 2, same fault, key-based retry.** Under an assumed durable idempotency contract the store recognises the key and returns the same result. The first outcome was unknown, the retry came back committed, one write.
+- **Case 3, same key, different payload.** The simulated store rejects it with a key conflict and the count stays at one. A real service might instead replay the old result or write again, and Karimi's point is that you should know which.
+- **Case 4, stale version precondition.** The second attempt expects version one but the store is already at version two, so nothing is written. HTTP allows a 412 or a 200 here, depending on your design.
+- **Case 5, payload changed after approval.** The approved value is 10, the attempted one is 99. The check catches the mismatch before the store is called, zero writes. He is careful to call it boundary control, not a security control.
+- **Case 6, attempt log versus authoritative state.** No retry at all, just a lost acknowledgment. The log says an attempt was recorded, the store says one effect at version two. In his words: ""An attempt is not an effect."" And the rule that follows: ""Count the effects, not the attempts.""
+
+He also ties it to agents: an agent calls a tool, the reply is lost, the agent retries, same problem.
+
+## Which parts of the contract are you only assuming?
+
+The demo works because the author wrote the code so that five things are true. In your service each one is a question: is the key durable and for how long, does it cover the whole payload, is it written atomically with the effect, is it checked before the version, and what happens when the payload changes under the same key?
+
+Karimi's other useful move is the grading. Mark every cell of your fault matrix as documented, tested, assumed or unknown. And keep the unknown honest: unknown needs ""a name, a place, an owner"", and the only way out of it is an authoritative read of the system of record. The caller's own log and timeouts are useful but not independent evidence. As he says, ""Unknown is perfectly good grade. It's much better than a confident guess.""
+
+## Who should watch it?
+
+Anyone who owns a write path that gets retried: payment and order services, queue consumers, and teams wiring LLM agents to tools with side effects. It is an instructional simulation, as the abstract says, not a chaos experiment against a deployed system, and Karimi lists the limits himself: no concurrency, no real service, no rates. What you get is a template for your own fault matrix and the takeaway he closes on: ""A lost response is not evidence that no write happened.""
+
+Pick one critical write path, fill in the matrix, drop one reply somewhere safe, and count the writes.
+
+[Watch the talk on YouTube](https://youtu.be/ycOKiA8TmH0).
+",talk,chaos2026,talk:chaos2026/Hanif Karimi,,Conf42,,queued,"chaos-engineering, idempotency, retries, distributed-systems, fault-injection"
 ,Your Polly retries add up to 22 seconds: chaos-testing .NET services,Akbar Dizaji (Skedda) at Conf42 Chaos Engineering 2026 on injecting latency with Polly chaos strategies and finding a 22-second retry stack.,2026-11-29,chaos2026/dotnet-polly-chaos-strategies,,"A retry policy with a 2-second timeout and exponential backoff looks sensible on a slide. Run it against a dependency that is just slow, and the user waits 22 seconds. At Conf42 Chaos Engineering 2026, Akbar Dizaji, a senior software engineer at Skedda, shows how to find that out in .NET by injecting latency and faults with Polly's chaos strategies instead of killing pods.
 
 It is a code-first talk built around a live demo of two small APIs, so it suits anyone who already has Polly retries, timeouts and circuit breakers in a codebase and has never seen them fire.

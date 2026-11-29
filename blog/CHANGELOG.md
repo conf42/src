@@ -3,6 +3,13 @@
 Newest first. One entry per maintenance run (skill conf42-blog): published / scheduled / orphaned / enriched, and
 what's next.
 
+## 2026-11-29 - Nightly writer
+- 3 posts written from transcripts and queued (Status `queued`, released gradually by blog-rollout):
+  - 3 talk posts, Chaos Engineering 2026 (event 2026-12-03, due 2026-11-30 / 2026-12-01): Hanif Karimi (lost responses and retry write counts), Pavel Konnikov (Novacard, regional data center loss game days), Jaroslav Pantsjoha (Nearform, run phase for AI agents).
+- Skipped: sponsor:enterprise2021/snyk/Brian Vermeer ("Live hacking: Breaking into your Java web app") - live exploit demo, still set aside for Marek (as on 2026-11-28).
+- Skipped: talk:golang2025/Krishna Rao Vemula - the transcript (srt/golang2025_Krishna_Rao_Vemula.srt) is a Spring Boot tooling talk, not the "Go-Powered Microservice Architecture" talk in the CSV row; wrong srt, needs a fix in the sheet/srt.
+- Not touched by design: 27 `enrich` items, 1 orphaned, talks waiting for a transcript; no roundups or plugs were proposed by the plan. Remaining backfill_talk_events: iot2024, devsecops2023, python2022, oss2020 (1 talk each).
+
 ## 2026-11-28 - Nightly writer
 - 2 posts written from transcripts and queued (Status `queued`, released gradually by blog-rollout):
   - 1 talk post, Chaos Engineering 2026 (event 2026-12-03, due 2026-12-01): Vamshidher Reddy Jannapu Reddy (Amtrak, poisoned policy rules / AI-agent guardrails).
