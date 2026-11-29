@@ -351,6 +351,11 @@
           <div class="ev-actions">
             
             
+            <a class="btn ev-btn ev-btn-glass ev-tint-red lift" data-bigpicture='{"ytSrc": "654jNLSb40k"}' href="#">
+              <i class="fe fe-youtube me-2"></i>
+              Watch this talk
+            </a>
+            
             
             <a class="btn ev-btn ev-btn-glass lift" href="https://www.conf42.com/chaos2026">
               <i class="fe fe-grid me-2"></i>
@@ -376,6 +381,1249 @@
     <section class="tk-body pt-3 pt-md-4 pb-6" style="--ev: #2D436F; --event-color: #2D436F;">
       <div class="container">
 
+        
+        
+        <div class="tk-watch">
+          <div class="tk-watch-main">
+            <!-- 1. The <iframe> (and video player) will replace the #player <div>. 16:9 card; pinned on phones only -->
+            <div class="tk-player-card sticky">
+              <div id="video-container">
+                <div id="player"></div>
+              </div>
+            </div>
+            <script>
+              // filled from the transcript spans below (the text used to be sent twice: as JSON here and as HTML)
+              var transcript = [];
+
+              // the player (and anything YouTube) loads only once the talk is released
+              function loadYouTubeApi() {
+                var tag = document.createElement('script');
+                tag.src = "https://www.youtube.com/iframe_api";
+                var firstScriptTag = document.getElementsByTagName('script')[0];
+                firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
+              }
+              loadYouTubeApi();
+
+              // 3. This function creates an <iframe> (and YouTube player)
+              //    after the API code downloads.
+              var player;
+              function onYouTubeIframeAPIReady() {
+                player = new YT.Player('player', {
+                  height: '100%',
+                  width: '100%',
+                  videoId: '654jNLSb40k',
+                  playerVars: c42YtVars({ 'playsinline': 1 }),   // top quality unless on a weak connection (base.html)
+                  events: {
+                    'onReady': onPlayerReady,
+                    // 'onStateChange': onPlayerStateChange
+                  }
+                });
+              }
+              function onPlayerReady(event) {
+                console.log("Player ready");
+                var sec = Number(location.href.split("#")[1]);
+                if (sec){
+                  player.seekTo(sec, true);
+                }
+                player.playVideo();
+                highlightParagraph();
+              }
+              // find the number of the paragraph
+              function findParagraph(sec){
+                for (var i = 1; i < transcript.length; i++) {
+                  if (transcript[i].timestamp_s > sec){
+                    return i - 1;
+                  }
+                }
+                return transcript.length - 1;
+              }
+              // move the video to the desired second
+              function seek(sec){
+                if(player){
+                  player.playVideo();
+                  player.seekTo(sec, true);
+                }
+                location.href = location.href.split("#")[0] + "#" + sec;
+                highlightParagraph(sec);
+              }
+              // highlight the right paragraph
+              var prevParagraph;
+              function highlightParagraph(sec) {
+                var currentTime = sec;
+                if (!currentTime && player) {
+                  currentTime = player.getCurrentTime();
+                }
+                if (!currentTime){
+                  console.log("No current time")
+                  return;
+                }
+                var currentParagraph = findParagraph(currentTime);
+                if (currentParagraph !== prevParagraph){
+                  prevParagraph = currentParagraph;
+                  Array.from(document.getElementsByClassName("transcript-chunks")).forEach((e) => {
+                    e.classList.remove('text-selected');
+                  });
+                  var body = document.getElementById("chunk-"+currentParagraph);
+                  body.classList.add('text-selected');
+                  // let the transcript panel react (follow playback), if present
+                  if (window.onChunkHighlighted) onChunkHighlighted(body);
+                }
+              }
+              time_update_interval = setInterval(highlightParagraph, 1000);
+            </script>
+            <div class="tk-bar">
+              <button type="button" class="tk-chip-btn" onclick="copyLinkAtTime()" title="Copy a link to this talk at the current time"><i class="fe fe-clock me-2"></i>Link at current time</button>
+              <span id="copy-link-feedback" class="small-text text-muted"></span>
+              <span class="tk-bar-spacer"></span>
+              <span class="tk-share-label">Share</span>
+              <a class="tk-icon-btn" href="javascript:void(0);" onclick="navigator.clipboard && navigator.clipboard.writeText('https://www.conf42.com/Chaos_Engineering_2026_Mostafa_Aboelnaga_dns_kubernetes_breaking'); var b = this; b.classList.add('done'); setTimeout(function () { b.classList.remove('done'); }, 2000);" title="Copy link"><i class="fe fe-link"></i></a>
+              <a class="tk-icon-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//www.conf42.com/Chaos_Engineering_2026_Mostafa_Aboelnaga_dns_kubernetes_breaking" target="_blank" rel="noopener" title="Share on LinkedIn"><i class="fe fe-linkedin"></i></a>
+              
+            </div>
+            <script>
+              // copy "<talk url>#<seconds>" - the existing deep link format handled by onPlayerReady()
+              function copyLinkAtTime() {
+                var sec = (typeof player !== "undefined" && player && player.getCurrentTime) ? Math.floor(player.getCurrentTime()) : 0;
+                var url = location.href.split("#")[0] + "#" + sec;
+                // 610 -> "10m10s", 3725 -> "1h02m05s"
+                var h = Math.floor(sec / 3600), m = Math.floor((sec % 3600) / 60), s = sec % 60;
+                var pad = function (n) { return (n < 10 ? "0" : "") + n; };
+                var human = (h ? h + "h" + pad(m) : m) + "m" + pad(s) + "s";
+                var feedback = document.getElementById("copy-link-feedback");
+                // fallback shows the URL itself (selectable) and keeps it around long enough to copy by hand
+                function show(msg, ms) {
+                  feedback.textContent = msg;
+                  clearTimeout(feedback._timer);
+                  feedback._timer = setTimeout(function () { feedback.textContent = ""; }, ms || 2500);
+                }
+                if (navigator.clipboard && navigator.clipboard.writeText) {
+                  navigator.clipboard.writeText(url).then(function () { show("Copied link at " + human); }, function () { show(url, 15000); });
+                } else {
+                  show(url, 15000);
+                }
+              }
+            </script>
+          </div>
+
+          
+          <aside class="tk-transcript">
+            <div class="tk-transcript-inner">
+              <div class="tk-transcript-head">
+                <h3>Transcript</h3>
+                <a href="javascript:void(0);" id="transcript-toggle" class="small-text" onclick="toggleTranscript()"><i class="fe fe-eye-off me-1"></i><span>Hide</span></a>
+              </div>
+            <!-- Transcript search (full width of the panel) -->
+            <div class="mt-3 mb-2" id="transcript-toolbar">
+              <input type="search" class="form-control form-control-sm" id="transcript-search" placeholder="Search the transcript..." autocomplete="off" aria-label="Search the transcript">
+            </div>
+            <ul class="list-unstyled mb-3" id="transcript-search-results"></ul>
+
+            <div id="transcript-body" class="transcript-panel">
+              <!-- bar pinned to the top of the panel: match count + playback controls -->
+              <div class="transcript-panel-bar">
+                <span class="transcript-panel-status" id="transcript-search-count"></span>
+                <span class="transcript-panel-actions">
+                  <button type="button" class="transcript-btn" id="transcript-follow" onclick="setFollow(!isFollow())" aria-pressed="false" title="Keep the current cue in view while the video plays">
+                    <i class="fe fe-play me-1"></i>Follow playback
+                  </button>
+                  <button type="button" class="transcript-btn" onclick="jumpToCurrent()" title="Scroll to the cue currently playing">
+                    <i class="fe fe-crosshair me-1"></i>Now playing
+                  </button>
+                </span>
+              </div>
+              <p class="transcript-para">
+            
+            
+            <span id="chunk-0" class="transcript-chunks" title="00:00:00" data-s="0.0" onclick="seek(0.0)">
+              Hi, I'm Mostafa Aboelnaga.
+            </span>
+            
+            
+            <span id="chunk-1" class="transcript-chunks" title="00:00:01" data-s="1.0" onclick="seek(1.0)">
+              I'm engineering manager at SolarWinds, and for the next twenty-five minutes,
+            </span>
+            
+            
+            <span id="chunk-2" class="transcript-chunks" title="00:00:06" data-s="6.0" onclick="seek(6.0)">
+              we are going to take a perfectly healthy Kubernetes cluster and break the one
+            </span>
+            
+            
+            <span id="chunk-3" class="transcript-chunks" title="00:00:12" data-s="12.0" onclick="seek(12.0)">
+              thing almost nobody tests, the DNS.
+            </span>
+            
+            
+            <span id="chunk-4" class="transcript-chunks" title="00:00:15" data-s="15.0" onclick="seek(15.0)">
+              And we will do it live together with a small shop application, and we will watch
+            </span>
+            
+            
+            <span id="chunk-5" class="transcript-chunks" title="00:00:20" data-s="20.0" onclick="seek(20.0)">
+              what five different client strategies, do while the ground shifts under them.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-6" class="transcript-chunks" title="00:00:26" data-s="26.0" onclick="seek(26.0)">
+              Before, let's start from the beginning.
+            </span>
+            
+            
+            <span id="chunk-7" class="transcript-chunks" title="00:00:27" data-s="27.0" onclick="seek(27.0)">
+              Before any HTTP request leaves a pod, a name has to become an address.
+            </span>
+            
+            
+            <span id="chunk-8" class="transcript-chunks" title="00:00:32" data-s="32.0" onclick="seek(32.0)">
+              So when we write catalog, a service exists, it works, and
+            </span>
+            
+            
+            <span id="chunk-9" class="transcript-chunks" title="00:00:36" data-s="36.0" onclick="seek(36.0)">
+              we never think about it again.
+            </span>
+            
+            
+            <span id="chunk-10" class="transcript-chunks" title="00:00:38" data-s="38.0" onclick="seek(38.0)">
+              But these lookups happen actually on every call in most code, and
+            </span>
+            
+            
+            <span id="chunk-11" class="transcript-chunks" title="00:00:43" data-s="43.0" onclick="seek(43.0)">
+              it's network round trip to component that's probably not on your dashboard.
+            </span>
+            
+            
+            <span id="chunk-12" class="transcript-chunks" title="00:00:47" data-s="47.0" onclick="seek(47.0)">
+              So if this question go, goes unanswered, nothing else matter.
+            </span>
+            
+            
+            <span id="chunk-13" class="transcript-chunks" title="00:00:52" data-s="52.0" onclick="seek(52.0)">
+              N-not your retries, not your circuit breaker, not your four nines backend.
+            </span>
+            
+            
+            <span id="chunk-14" class="transcript-chunks" title="00:00:57" data-s="57.0" onclick="seek(57.0)">
+              So today, we will find out what the rest of the system actually
+            </span>
+            
+            
+            <span id="chunk-15" class="transcript-chunks" title="00:01:01" data-s="61.0" onclick="seek(61.0)">
+              does when the round trip fail.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-16" class="transcript-chunks" title="00:01:04" data-s="64.0" onclick="seek(64.0)">
+              So let's start from the left, from, from the pod.
+            </span>
+            
+            
+            <span id="chunk-17" class="transcript-chunks" title="00:01:08" data-s="68.0" onclick="seek(68.0)">
+              So the kubelet writes a resolv.conf in each and every pod,
+            </span>
+            
+            
+            <span id="chunk-18" class="transcript-chunks" title="00:01:14" data-s="74.0" onclick="seek(74.0)">
+              and the name server is a copy.
+            </span>
+            
+            
+            <span id="chunk-19" class="transcript-chunks" title="00:01:16" data-s="76.0" onclick="seek(76.0)">
+              DNS cluster IP is a, a search list of the namespaces and ended five.
+            </span>
+            
+            
+            <span id="chunk-20" class="transcript-chunks" title="00:01:22" data-s="82.0" onclick="seek(82.0)">
+              The resolver in your pod, glibc or musl sends UDP with five
+            </span>
+            
+            
+            <span id="chunk-21" class="transcript-chunks" title="00:01:27" data-s="87.0" onclick="seek(87.0)">
+              seconds timeout and two attempts.
+            </span>
+            
+            
+            <span id="chunk-22" class="transcript-chunks" title="00:01:30" data-s="90.0" onclick="seek(90.0)">
+              That cluster IP is virtual.
+            </span>
+            
+            
+            <span id="chunk-23" class="transcript-chunks" title="00:01:32" data-s="92.0" onclick="seek(92.0)">
+              the, the kube-proxy write, writes it and, to one of the CoreDNS pods.
+            </span>
+            
+            
+            <span id="chunk-24" class="transcript-chunks" title="00:01:38" data-s="98.0" onclick="seek(98.0)">
+              And if there are no CoreDNS pods, some setup rejects the packet
+            </span>
+            
+            
+            <span id="chunk-25" class="transcript-chunks" title="00:01:43" data-s="103.0" onclick="seek(103.0)">
+              route, but fast may just drop it.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-26" class="transcript-chunks" title="00:01:46" data-s="106.0" onclick="seek(106.0)">
+              So CoreDNS answer clusters names from m-memory.
+            </span>
+            
+            
+            <span id="chunk-27" class="transcript-chunks" title="00:01:50" data-s="110.0" onclick="seek(110.0)">
+              It watches services, endpoint slices through the API, still watch and still
+            </span>
+            
+            
+            <span id="chunk-28" class="transcript-chunks" title="00:01:55" data-s="115.0" onclick="seek(115.0)">
+              answers Three, three ways this fail.
+            </span>
+            
+            
+            <span id="chunk-29" class="transcript-chunks" title="00:02:00" data-s="120.0" onclick="seek(120.0)">
+              Like the first, silence.
+            </span>
+            
+            
+            <span id="chunk-30" class="transcript-chunks" title="00:02:03" data-s="123.0" onclick="seek(123.0)">
+              The packet is dropped, the resolver waits for five seconds and tries again.
+            </span>
+            
+            
+            <span id="chunk-31" class="transcript-chunks" title="00:02:07" data-s="127.0" onclick="seek(127.0)">
+              Ten seconds before connect is even called.
+            </span>
+            
+            
+            <span id="chunk-32" class="transcript-chunks" title="00:02:10" data-s="130.0" onclick="seek(130.0)">
+              The fast failure, sometime no endpoint in instant error in some inasters, but the
+            </span>
+            
+            
+            <span id="chunk-33" class="transcript-chunks" title="00:02:16" data-s="136.0" onclick="seek(136.0)">
+              slowness is a throttle, is a throttled, coordination or a slow upstream.
+            </span>
+            
+            
+            <span id="chunk-34" class="transcript-chunks" title="00:02:21" data-s="141.0" onclick="seek(141.0)">
+              Nothing error, everything gets slower.
+            </span>
+            
+            
+            <span id="chunk-35" class="transcript-chunks" title="00:02:23" data-s="143.0" onclick="seek(143.0)">
+              Keeps we'll see in mind every experiment today we will do is
+            </span>
+            
+            
+            <span id="chunk-36" class="transcript-chunks" title="00:02:27" data-s="147.0" onclick="seek(147.0)">
+              one of these or one of them.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-37" class="transcript-chunks" title="00:02:31" data-s="151.0" onclick="seek(151.0)">
+              Here is a detail, like that surprise some people.
+            </span>
+            
+            
+            <span id="chunk-38" class="transcript-chunks" title="00:02:34" data-s="154.0" onclick="seek(154.0)">
+              End with five means that any name with fewer than, than five dots
+            </span>
+            
+            
+            <span id="chunk-39" class="transcript-chunks" title="00:02:39" data-s="159.0" onclick="seek(159.0)">
+              gets the search domain tried first.
+            </span>
+            
+            
+            <span id="chunk-40" class="transcript-chunks" title="00:02:42" data-s="162.0" onclick="seek(162.0)">
+              The short name catalog is the cheap one.
+            </span>
+            
+            
+            <span id="chunk-41" class="transcript-chunks" title="00:02:44" data-s="164.0" onclick="seek(164.0)">
+              The first candidate hit, the fully qualified name without
+            </span>
+            
+            
+            <span id="chunk-42" class="transcript-chunks" title="00:02:47" data-s="167.0" onclick="seek(167.0)">
+              Australian dot has four dots.
+            </span>
+            
+            
+            <span id="chunk-43" class="transcript-chunks" title="00:02:49" data-s="169.0" onclick="seek(169.0)">
+              So it generates four queries and, like the API, like
+            </span>
+            
+            
+            <span id="chunk-44" class="transcript-chunks" title="00:02:54" data-s="174.0" onclick="seek(174.0)">
+              subdomain for like api.stripe.com
+            </span>
+            
+            
+            <span id="chunk-45" class="transcript-chunks" title="00:02:57" data-s="177.0" onclick="seek(177.0)">
+              produce three, guaranteed NXDOMAINS inside the cluster before the real query leaves.
+            </span>
+            
+            
+            <span id="chunk-46" class="transcript-chunks" title="00:03:03" data-s="183.0" onclick="seek(183.0)">
+              and that double every row for A plus, like four As.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-47" class="transcript-chunks" title="00:03:08" data-s="188.0" onclick="seek(188.0)">
+              When DNS is loosey, every extra query is another chance to lose a
+            </span>
+            
+            
+            <span id="chunk-48" class="transcript-chunks" title="00:03:13" data-s="193.0" onclick="seek(193.0)">
+              packet and wait for five seconds.
+            </span>
+            
+            
+            <span id="chunk-49" class="transcript-chunks" title="00:03:16" data-s="196.0" onclick="seek(196.0)">
+              We will see these queries live in, in, in a couple of minutes And by the way, none
+            </span>
+            
+            
+            <span id="chunk-50" class="transcript-chunks" title="00:03:22" data-s="202.0" onclick="seek(202.0)">
+              of these-- none of this is exotic, Every card has an incident report somewhere.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-51" class="transcript-chunks" title="00:03:30" data-s="210.0" onclick="seek(210.0)">
+              The gun, which is a node, a node drain with single replica,
+            </span>
+            
+            
+            <span id="chunk-52" class="transcript-chunks" title="00:03:34" data-s="214.0" onclick="seek(214.0)">
+              an OOM kill, a bad upgrade.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-53" class="transcript-chunks" title="00:03:38" data-s="218.0" onclick="seek(218.0)">
+              Slow, which is CPU limit throttling CoreDNS.
+            </span>
+            
+            
+            <span id="chunk-54" class="transcript-chunks" title="00:03:42" data-s="222.0" onclick="seek(222.0)">
+              The loozy, which is a famous UDP, contract race where parallel A
+            </span>
+            
+            
+            <span id="chunk-55" class="transcript-chunks" title="00:03:46" data-s="226.0" onclick="seek(226.0)">
+              and like quarter A, locks up, coli-collide, and, one get dropped.
+            </span>
+            
+            
+            <span id="chunk-56" class="transcript-chunks" title="00:03:51" data-s="231.0" onclick="seek(231.0)">
+              So P99 explodes while every dashboard stays green.
+            </span>
+            
+            
+            <span id="chunk-57" class="transcript-chunks" title="00:03:56" data-s="236.0" onclick="seek(236.0)">
+              wrong stale watch, server fail from upstream search domain collusion.
+            </span>
+            
+            
+            <span id="chunk-58" class="transcript-chunks" title="00:04:00" data-s="240.0" onclick="seek(240.0)">
+              we will do a reboot reduce, for the first three life.
+            </span>
+            
+            
+            <span id="chunk-59" class="transcript-chunks" title="00:04:04" data-s="244.0" onclick="seek(244.0)">
+              The fourth, maybe we can take it offline or as a homework after this session.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-60" class="transcript-chunks" title="00:04:10" data-s="250.0" onclick="seek(250.0)">
+              and this app is very boring, a front-end calling two backends,
+            </span>
+            
+            
+            <span id="chunk-61" class="transcript-chunks" title="00:04:15" data-s="255.0" onclick="seek(255.0)">
+              catalog and cart by service name.
+            </span>
+            
+            
+            <span id="chunk-62" class="transcript-chunks" title="00:04:18" data-s="258.0" onclick="seek(258.0)">
+              But what's not boring is that we run five copies of this front
+            </span>
+            
+            
+            <span id="chunk-63" class="transcript-chunks" title="00:04:21" data-s="261.0" onclick="seek(261.0)">
+              end, each with different client strategy under the same steady load,
+            </span>
+            
+            
+            <span id="chunk-64" class="transcript-chunks" title="00:04:25" data-s="265.0" onclick="seek(265.0)">
+              so we compare them side by side.
+            </span>
+            
+            
+            <span id="chunk-65" class="transcript-chunks" title="00:04:29" data-s="269.0" onclick="seek(269.0)">
+              The chaos here c-comes from the DNS chaos, which is a hundred
+            </span>
+            
+            
+            <span id="chunk-66" class="transcript-chunks" title="00:04:33" data-s="273.0" onclick="seek(273.0)">
+              and fifty line of Python, UDP proxy, the front end resolve.conf,
+            </span>
+            
+            
+            <span id="chunk-67" class="transcript-chunks" title="00:04:38" data-s="278.0" onclick="seek(278.0)">
+              points added instead of kube-dns.
+            </span>
+            
+            
+            <span id="chunk-68" class="transcript-chunks" title="00:04:41" data-s="281.0" onclick="seek(281.0)">
+              So we got, knobes, add latency, we drop percentage and answer, server fail.
+            </span>
+            
+            
+            <span id="chunk-69" class="transcript-chunks" title="00:04:47" data-s="287.0" onclick="seek(287.0)">
+              Some track, chaos mesh, DNS chaos use small enough, to read over a coffee,
+            </span>
+            
+            
+            <span id="chunk-70" class="transcript-chunks" title="00:04:53" data-s="293.0" onclick="seek(293.0)">
+              plus radius, like one nam-na-namespace.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-71" class="transcript-chunks" title="00:04:58" data-s="298.0" onclick="seek(298.0)">
+              So what each frontend does on every request.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-72" class="transcript-chunks" title="00:05:02" data-s="302.0" onclick="seek(302.0)">
+              Like the naive, which is every, time, happens.
+            </span>
+            
+            
+            <span id="chunk-73" class="transcript-chunks" title="00:05:07" data-s="307.0" onclick="seek(307.0)">
+              The bold, it's only on connect.
+            </span>
+            
+            
+            <span id="chunk-74" class="transcript-chunks" title="00:05:10" data-s="310.0" onclick="seek(310.0)">
+              The cached, rarely and keep the last answer if in doubt.
+            </span>
+            
+            
+            <span id="chunk-75" class="transcript-chunks" title="00:05:14" data-s="314.0" onclick="seek(314.0)">
+              the resilient every time but fails fast and retry.
+            </span>
+            
+            
+            <span id="chunk-76" class="transcript-chunks" title="00:05:18" data-s="318.0" onclick="seek(318.0)">
+              Strict, if I can resolve my dependency, take out my rotation and all of these
+            </span>
+            
+            
+            <span id="chunk-77" class="transcript-chunks" title="00:05:24" data-s="324.0" onclick="seek(324.0)">
+              types or, strategies are reasonable, and are about to look very different.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-78" class="transcript-chunks" title="00:05:30" data-s="330.0" onclick="seek(330.0)">
+              And here is the time that we are going to do the, the demo, and
+            </span>
+            
+            
+            <span id="chunk-79" class="transcript-chunks" title="00:05:34" data-s="334.0" onclick="seek(334.0)">
+              let's really break it, because chaos engineering is not just killing and see.
+            </span>
+            
+            
+            <span id="chunk-80" class="transcript-chunks" title="00:05:40" data-s="340.0" onclick="seek(340.0)">
+              Each experiment has a hypothesis written down first, so we learn
+            </span>
+            
+            
+            <span id="chunk-81" class="transcript-chunks" title="00:05:45" data-s="345.0" onclick="seek(345.0)">
+              something, whether it holds, or not.
+            </span>
+            
+            
+            <span id="chunk-82" class="transcript-chunks" title="00:05:48" data-s="348.0" onclick="seek(348.0)">
+              Four experiment, many- mainly about one core DNS gun, DNS slow,
+            </span>
+            
+            
+            <span id="chunk-83" class="transcript-chunks" title="00:05:53" data-s="353.0" onclick="seek(353.0)">
+              DNS lossy, and routine rollout in the middle of the outage.
+            </span>
+            
+            
+            <span id="chunk-84" class="transcript-chunks" title="00:05:57" data-s="357.0" onclick="seek(357.0)">
+              So we are going to switch to the demo, and again, we will get back to continue.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-85" class="transcript-chunks" title="00:06:03" data-s="363.0" onclick="seek(363.0)">
+              So after the demo, here is a scoreboard from what we saw.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-86" class="transcript-chunks" title="00:06:09" data-s="369.0" onclick="seek(369.0)">
+              Three things to focus about.
+            </span>
+            
+            
+            <span id="chunk-87" class="transcript-chunks" title="00:06:11" data-s="371.0" onclick="seek(371.0)">
+              First, there is no column where everything is green and no
+            </span>
+            
+            
+            <span id="chunk-88" class="transcript-chunks" title="00:06:15" data-s="375.0" onclick="seek(375.0)">
+              row where everything is green.
+            </span>
+            
+            
+            <span id="chunk-89" class="transcript-chunks" title="00:06:17" data-s="377.0" onclick="seek(377.0)">
+              Second, when CoreDNS disappeared and we didn't get errors, we got silence.
+            </span>
+            
+            
+            <span id="chunk-90" class="transcript-chunks" title="00:06:23" data-s="383.0" onclick="seek(383.0)">
+              The kernel dropped our queries, and every naive request hung
+            </span>
+            
+            
+            <span id="chunk-91" class="transcript-chunks" title="00:06:27" data-s="387.0" onclick="seek(387.0)">
+              for ten seconds before failing.
+            </span>
+            
+            
+            <span id="chunk-92" class="transcript-chunks" title="00:06:29" data-s="389.0" onclick="seek(389.0)">
+              Third, the resilient fi- variant, the one built by people who,
+            </span>
+            
+            
+            <span id="chunk-93" class="transcript-chunks" title="00:06:34" data-s="394.0" onclick="seek(394.0)">
+              had been paged before, was the worst in the experiment two.
+            </span>
+            
+            
+            <span id="chunk-94" class="transcript-chunks" title="00:06:39" data-s="399.0" onclick="seek(399.0)">
+              fail fast resolver setting turned the slow DNS into a dead DNS, and
+            </span>
+            
+            
+            <span id="chunk-95" class="transcript-chunks" title="00:06:43" data-s="403.0" onclick="seek(403.0)">
+              the green calls are not virtual.
+            </span>
+            
+            
+            <span id="chunk-96" class="transcript-chunks" title="00:06:46" data-s="406.0" onclick="seek(406.0)">
+              The pooled and cached were fine because they were not asking
+            </span>
+            
+            
+            <span id="chunk-97" class="transcript-chunks" title="00:06:51" data-s="411.0" onclick="seek(411.0)">
+              DNS anything at the moment.
+            </span>
+            
+            
+            <span id="chunk-98" class="transcript-chunks" title="00:06:53" data-s="413.0" onclick="seek(413.0)">
+              Experiment number four shows that the pooled was living,
+            </span>
+            
+            
+            <span id="chunk-99" class="transcript-chunks" title="00:06:57" data-s="417.0" onclick="seek(417.0)">
+              in a, on, on borrowed time.
+            </span>
+            
+            
+            <span id="chunk-100" class="transcript-chunks" title="00:07:00" data-s="420.0" onclick="seek(420.0)">
+              If live results diff- maybe with you would be different, so it's the whole
+            </span>
+            
+            
+            <span id="chunk-101" class="transcript-chunks" title="00:07:05" data-s="425.0" onclick="seek(425.0)">
+              point of writing a hy- a hypothesis first.
+            </span>
+            
+            
+            <span id="chunk-102" class="transcript-chunks" title="00:07:08" data-s="428.0" onclick="seek(428.0)">
+              So I ha- I'm attaching the Git repository, the public GitHub repository, so that
+            </span>
+            
+            
+            <span id="chunk-103" class="transcript-chunks" title="00:07:13" data-s="433.0" onclick="seek(433.0)">
+              you can try the same experiments.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-104" class="transcript-chunks" title="00:07:15" data-s="435.0" onclick="seek(435.0)">
+              Expect that you may get some differences, and that's the whole point.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-105" class="transcript-chunks" title="00:07:20" data-s="440.0" onclick="seek(440.0)">
+              And the whole-- the first lesson that we can take from this, that
+            </span>
+            
+            
+            <span id="chunk-106" class="transcript-chunks" title="00:07:23" data-s="443.0" onclick="seek(443.0)">
+              healthy is not the same as working.
+            </span>
+            
+            
+            <span id="chunk-107" class="transcript-chunks" title="00:07:25" data-s="445.0" onclick="seek(445.0)">
+              four variant state ready through the, the whole outage while failing every
+            </span>
+            
+            
+            <span id="chunk-108" class="transcript-chunks" title="00:07:30" data-s="450.0" onclick="seek(450.0)">
+              request because their probes asked a question in the, the que-- asked
+            </span>
+            
+            
+            <span id="chunk-109" class="transcript-chunks" title="00:07:35" data-s="455.0" onclick="seek(455.0)">
+              a question the process could answer.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-110" class="transcript-chunks" title="00:07:38" data-s="458.0" onclick="seek(458.0)">
+              Strict asked the right question and get punished.
+            </span>
+            
+            
+            <span id="chunk-111" class="transcript-chunks" title="00:07:40" data-s="460.0" onclick="seek(460.0)">
+              Dependency checked in readiness remove all replica together, and its one
+            </span>
+            
+            
+            <span id="chunk-112" class="transcript-chunks" title="00:07:46" data-s="466.0" onclick="seek(466.0)">
+              second probe timeout that couldn't tolerate a two seconds DNS answer
+            </span>
+            
+            
+            <span id="chunk-113" class="transcript-chunks" title="00:07:52" data-s="472.0" onclick="seek(472.0)">
+              Readiness mean, can I take traffic?
+            </span>
+            
+            
+            <span id="chunk-114" class="transcript-chunks" title="00:07:55" data-s="475.0" onclick="seek(475.0)">
+              Preferred degree, degraded mode over removing, remo-removing yourself.
+            </span>
+            
+            
+            <span id="chunk-115" class="transcript-chunks" title="00:08:00" data-s="480.0" onclick="seek(480.0)">
+              Never check dependencies in liveness and put your real health signal
+            </span>
+            
+            
+            <span id="chunk-116" class="transcript-chunks" title="00:08:05" data-s="485.0" onclick="seek(485.0)">
+              on SLO over, an actual request.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-117" class="transcript-chunks" title="00:08:09" data-s="489.0" onclick="seek(489.0)">
+              Lesson two: it's about where time goes.
+            </span>
+            
+            
+            <span id="chunk-118" class="transcript-chunks" title="00:08:13" data-s="493.0" onclick="seek(493.0)">
+              most HTTP reque-- clients start their timeout after the socket is
+            </span>
+            
+            
+            <span id="chunk-119" class="transcript-chunks" title="00:08:18" data-s="498.0" onclick="seek(498.0)">
+              connected, and the socket cannot be connected until the name is resolved.
+            </span>
+            
+            
+            <span id="chunk-120" class="transcript-chunks" title="00:08:23" data-s="503.0" onclick="seek(503.0)">
+              With, glibc default, a single dropped UDP packet lost, five seconds.
+            </span>
+            
+            
+            <span id="chunk-121" class="transcript-chunks" title="00:08:29" data-s="509.0" onclick="seek(509.0)">
+              A second drop costs a ten, and none of that shows in your HTTP timeout.
+            </span>
+            
+            
+            <span id="chunk-122" class="transcript-chunks" title="00:08:35" data-s="515.0" onclick="seek(515.0)">
+              The obvious fix is shorten the resolver timeout, and that's exactly what hurts
+            </span>
+            
+            
+            <span id="chunk-123" class="transcript-chunks" title="00:08:41" data-s="521.0" onclick="seek(521.0)">
+              the resilient variant in experiment two.
+            </span>
+            
+            
+            <span id="chunk-124" class="transcript-chunks" title="00:08:44" data-s="524.0" onclick="seek(524.0)">
+              A one-second, resolver timeout against two seconds DNS made a
+            </span>
+            
+            
+            <span id="chunk-125" class="transcript-chunks" title="00:08:49" data-s="529.0" onclick="seek(529.0)">
+              slow service into a dead one.
+            </span>
+            
+            
+            <span id="chunk-126" class="transcript-chunks" title="00:08:52" data-s="532.0" onclick="seek(532.0)">
+              Set these numbers from measurements, make DNS, a first-class metric in your
+            </span>
+            
+            
+            <span id="chunk-127" class="transcript-chunks" title="00:08:57" data-s="537.0" onclick="seek(537.0)">
+              client, and use single request re, on glibc to dodge the control crash.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-128" class="transcript-chunks" title="00:09:05" data-s="545.0" onclick="seek(545.0)">
+              Lesson three: Bolt looked like the hero for ten minutes.
+            </span>
+            
+            
+            <span id="chunk-129" class="transcript-chunks" title="00:09:09" data-s="549.0" onclick="seek(549.0)">
+              It was non-- not resilient, it was lucky.
+            </span>
+            
+            
+            <span id="chunk-130" class="transcript-chunks" title="00:09:11" data-s="551.0" onclick="seek(551.0)">
+              So Bolt resolves only on connect, so the outage is invisible until
+            </span>
+            
+            
+            <span id="chunk-131" class="transcript-chunks" title="00:09:16" data-s="556.0" onclick="seek(556.0)">
+              a reconnect and a Kubernetes reconnect happens during rollout.
+            </span>
+            
+            
+            <span id="chunk-132" class="transcript-chunks" title="00:09:21" data-s="561.0" onclick="seek(561.0)">
+              The worst possible moment, the cached variant worked for a precious reason.
+            </span>
+            
+            
+            <span id="chunk-133" class="transcript-chunks" title="00:09:27" data-s="567.0" onclick="seek(567.0)">
+              A service cluster is stable, so a stale IP is harmless.
+            </span>
+            
+            
+            <span id="chunk-134" class="transcript-chunks" title="00:09:32" data-s="572.0" onclick="seek(572.0)">
+              The reasons breaks for a headless service where the answer is a, a about IP.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-135" class="transcript-chunks" title="00:09:38" data-s="578.0" onclick="seek(578.0)">
+              Cache the right thing with a TTL you can defend and refresh, in the background.
+            </span>
+            
+            
+            <span id="chunk-136" class="transcript-chunks" title="00:09:43" data-s="583.0" onclick="seek(583.0)">
+              The first version of the cache refreshed synchronously, and sync and stale
+            </span>
+            
+            
+            <span id="chunk-137" class="transcript-chunks" title="00:09:48" data-s="588.0" onclick="seek(588.0)">
+              for ten seconds every thirty seconds.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-138" class="transcript-chunks" title="00:09:52" data-s="592.0" onclick="seek(592.0)">
+              The last one: in the rosy experiment, retries were the clear winner.
+            </span>
+            
+            
+            <span id="chunk-139" class="transcript-chunks" title="00:09:57" data-s="597.0" onclick="seek(597.0)">
+              a dropped packet is a coin flip, and flipping again works.
+            </span>
+            
+            
+            <span id="chunk-140" class="transcript-chunks" title="00:10:01" data-s="601.0" onclick="seek(601.0)">
+              In the slow experiment, they were useless, and in the dead experiment,
+            </span>
+            
+            
+            <span id="chunk-141" class="transcript-chunks" title="00:10:05" data-s="605.0" onclick="seek(605.0)">
+              they tripled the load, on the component that had just died.
+            </span>
+            
+            
+            <span id="chunk-142" class="transcript-chunks" title="00:10:09" data-s="609.0" onclick="seek(609.0)">
+              Retrieved, retries are the right tool for exactly one of our three
+            </span>
+            
+            
+            <span id="chunk-143" class="transcript-chunks" title="00:10:15" data-s="615.0" onclick="seek(615.0)">
+              failures mode, given the-- give them a budget, jitter, and make sure you
+            </span>
+            
+            
+            <span id="chunk-144" class="transcript-chunks" title="00:10:20" data-s="620.0" onclick="seek(620.0)">
+              know which failure you are trying for.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-145" class="transcript-chunks" title="00:10:23" data-s="623.0" onclick="seek(623.0)">
+              Before you make, client-- before you make client clever, make the
+            </span>
+            
+            
+            <span id="chunk-146" class="transcript-chunks" title="00:10:27" data-s="627.0" onclick="seek(627.0)">
+              pl- make the platform boring first.
+            </span>
+            
+            
+            <span id="chunk-147" class="transcript-chunks" title="00:10:30" data-s="630.0" onclick="seek(630.0)">
+              That's a very, important, I would say mindset.
+            </span>
+            
+            
+            <span id="chunk-148" class="transcript-chunks" title="00:10:34" data-s="634.0" onclick="seek(634.0)">
+              Make the platform, make the platform boring.
+            </span>
+            
+            
+            <span id="chunk-149" class="transcript-chunks" title="00:10:36" data-s="636.0" onclick="seek(636.0)">
+              Two, two+ core DNS replica spread across nodes with distribution budget
+            </span>
+            
+            
+            <span id="chunk-150" class="transcript-chunks" title="00:10:41" data-s="641.0" onclick="seek(641.0)">
+              and the proportional autoscaler, like node, local DNS cache.
+            </span>
+            
+            
+            <span id="chunk-151" class="transcript-chunks" title="00:10:46" data-s="646.0" onclick="seek(646.0)">
+              So most lookups never leave the node, and the rest go over TCP.
+            </span>
+            
+            
+            <span id="chunk-152" class="transcript-chunks" title="00:10:52" data-s="652.0" onclick="seek(652.0)">
+              That alone kills the contract race, and fewer queries like short names in
+            </span>
+            
+            
+            <span id="chunk-153" class="transcript-chunks" title="00:10:56" data-s="656.0" onclick="seek(656.0)">
+              namespace, trailing doesn't, dot…
+            </span>
+            
+            
+            <span id="chunk-154" class="transcript-chunks" title="00:10:59" data-s="659.0" onclick="seek(659.0)">
+              trailing dots for external names, the cache plugin, measure it, Measure it
+            </span>
+            
+            
+            <span id="chunk-155" class="transcript-chunks" title="00:11:03" data-s="663.0" onclick="seek(663.0)">
+              through co-core DNS export request duration and response codes, and almost
+            </span>
+            
+            
+            <span id="chunk-156" class="transcript-chunks" title="00:11:08" data-s="668.0" onclick="seek(668.0)">
+              nobody alerts on them and re-rehearse it.
+            </span>
+            
+            
+            <span id="chunk-157" class="transcript-chunks" title="00:11:12" data-s="672.0" onclick="seek(672.0)">
+              Everything you saw, fetch it quarterly in a game, day for one space.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-158" class="transcript-chunks" title="00:11:19" data-s="679.0" onclick="seek(679.0)">
+              And if you, this my one slide, DNS dependency, so treat it like one, okay?
+            </span>
+            
+            
+            <span id="chunk-159" class="transcript-chunks" title="00:11:26" data-s="686.0" onclick="seek(686.0)">
+              You take this one, DNS fail in three shapes, and no single
+            </span>
+            
+            
+            <span id="chunk-160" class="transcript-chunks" title="00:11:30" data-s="690.0" onclick="seek(690.0)">
+              client strategy survive all three.
+            </span>
+            
+            
+            <span id="chunk-161" class="transcript-chunks" title="00:11:32" data-s="692.0" onclick="seek(692.0)">
+              Healthy bots can be completely broken service.
+            </span>
+            
+            
+            <span id="chunk-162" class="transcript-chunks" title="00:11:35" data-s="695.0" onclick="seek(695.0)">
+              Find out.
+            </span>
+            
+            
+            <span id="chunk-163" class="transcript-chunks" title="00:11:36" data-s="696.0" onclick="seek(696.0)">
+              So find out one, when your libraries actually resolve names.
+            </span>
+            
+            
+            <span id="chunk-164" class="transcript-chunks" title="00:11:42" data-s="702.0" onclick="seek(702.0)">
+              The answer will surprise you, and run the experiment yourself.
+            </span>
+            
+            
+            <span id="chunk-165" class="transcript-chunks" title="00:11:46" data-s="706.0" onclick="seek(706.0)">
+              One namespace, a hypothesis, a small proxy, four nodes, and it takes, an
+            </span>
+            
+            
+            <span id="chunk-166" class="transcript-chunks" title="00:11:51" data-s="711.0" onclick="seek(711.0)">
+              afternoon, and you will find something that you couldn't find before.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-167" class="transcript-chunks" title="00:11:57" data-s="717.0" onclick="seek(717.0)">
+              So that's everything.
+            </span>
+            
+            
+            <span id="chunk-168" class="transcript-chunks" title="00:11:59" data-s="719.0" onclick="seek(719.0)">
+              I encourage you to go break your DNS on purpose, a namespace with hypothesis.
+            </span>
+            
+            
+            <span id="chunk-169" class="transcript-chunks" title="00:12:04" data-s="724.0" onclick="seek(724.0)">
+              You can always, check the public repo on GitHub, which is attached in this slide.
+            </span>
+            
+            
+            <span id="chunk-170" class="transcript-chunks" title="00:12:08" data-s="728.0" onclick="seek(728.0)">
+              And yeah, thank you for your
+            </span>
+            
+            
+            <span id="chunk-171" class="transcript-chunks" title="00:12:11" data-s="731.0" onclick="seek(731.0)">
+              time. 
+            </span>
+            
+              </p>
+            </div>
+            <script>
+              transcript = Array.prototype.map.call(document.getElementsByClassName("transcript-chunks"), function (el) {
+                return { text: el.textContent.trim(), timestamp: el.title + ",000", timestamp_s: Number(el.getAttribute("data-s")) };
+              });
+            </script>
+              <span class="tk-transcript-note">Autogenerated. <a href="https://github.com/conf42/src/edit/main/./srt/chaos2026_Mostafa_Aboelnaga.srt" target="_blank">Submit a PR to correct the transcript</a>.</span>
+            </div>
+          </aside>
+          
+        </div>
+        
+          <script>
+            // Transcript panel: show/hide, follow playback, keyword search.
+            // Relies on the globals defined by the video script above:
+            //   transcript (array aligned with #chunk-<i>), seek(sec), highlightParagraph()
+            (function () {
+              var panel = document.getElementById("transcript-body");
+              var toggle = document.getElementById("transcript-toggle");
+              var followBtn = document.getElementById("transcript-follow");
+              var followOn = false;
+              function isFollow() { return followOn; }
+              window.isFollow = isFollow;
+              var searchBox = document.getElementById("transcript-search");
+              var countEl = document.getElementById("transcript-search-count");
+              var resultsEl = document.getElementById("transcript-search-results");
+              var HIDDEN_KEY = "transcript-hidden";
+              var FOLLOW_KEY = "transcript-follow";
+              var MAX_RESULTS = 200;
+
+              function store(key, val) { try { localStorage.setItem(key, val); } catch (e) {} }
+              function load(key) { try { return localStorage.getItem(key); } catch (e) { return null; } }
+              function isHidden() { return panel.classList.contains("hidden"); }
+              function currentChunk() { return panel.querySelector(".text-selected"); }
+
+              // Scroll the panel (never the window) so that `el` sits in the middle of it.
+              // No-op while hidden: offsets are 0 under display:none. Always an instant scroll:
+              // Chrome drops smooth scrolls on a panel that is outside the viewport.
+              function scrollPanelTo(el) {
+                if (!el || isHidden()) return;
+                var bar = panel.querySelector(".transcript-panel-bar");
+                var barH = bar ? bar.offsetHeight : 0;
+                var top = el.offsetTop - (panel.clientHeight + barH) / 2 + el.offsetHeight / 2;
+                panel.scrollTop = Math.max(0, top);
+              }
+
+              // --- show / hide (remembered across talk pages)
+              window.toggleTranscript = function (forceHidden) {
+                var hide = (typeof forceHidden === "boolean") ? forceHidden : !isHidden();
+                panel.classList.toggle("hidden", hide);
+                toggle.querySelector("i").className = hide ? "fe fe-eye me-1" : "fe fe-eye-off me-1";
+                toggle.querySelector("span").textContent = hide ? "Show" : "Hide";
+                store(HIDDEN_KEY, hide ? "1" : "0");
+                if (!hide && followOn) scrollPanelTo(currentChunk());
+              };
+
+              // --- follow playback (remembered across talk pages)
+              window.setFollow = function (on) {
+                followOn = !!on;
+                followBtn.classList.toggle("active", followOn);
+                followBtn.setAttribute("aria-pressed", followOn ? "true" : "false");
+                store(FOLLOW_KEY, on ? "1" : "0");
+                if (on) scrollPanelTo(currentChunk());
+              };
+              // Hook called by highlightParagraph() whenever the highlighted cue changes.
+              window.onChunkHighlighted = function (el) {
+                if (followOn) scrollPanelTo(el);
+              };
+              window.jumpToCurrent = function () {
+                if (isHidden()) toggleTranscript(false);
+                scrollPanelTo(currentChunk());
+              };
+
+              // --- keyword search
+              var lower = transcript.map(function (c) { return c.text.toLowerCase(); });
+              var lastHits = [];
+              var timer;
+              function esc(str) {
+                return str.replace(/[&<>"']/g, function (ch) {
+                  return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch];
+                });
+              }
+              // escape text and wrap every case-insensitive occurrence of q in <mark>
+              function highlight(text, q) {
+                var lo = text.toLowerCase(), out = "", pos = 0, idx;
+                while ((idx = lo.indexOf(q, pos)) !== -1) {
+                  out += esc(text.slice(pos, idx)) + "<mark>" + esc(text.slice(idx, idx + q.length)) + "</mark>";
+                  pos = idx + q.length;
+                }
+                return out + esc(text.slice(pos));
+              }
+              function shortTime(i) { return transcript[i].timestamp.split(",")[0]; }
+              function clearMarks() {
+                lastHits.forEach(function (i) {
+                  var el = document.getElementById("chunk-" + i);
+                  if (el) el.classList.remove("chunk-match");
+                });
+                lastHits = [];
+              }
+              function runSearch() {
+                var q = searchBox.value.trim().toLowerCase();
+                clearMarks();
+                resultsEl.innerHTML = "";
+                if (q.length < 2) { countEl.textContent = ""; return; }
+                var hits = [];
+                for (var i = 0; i < lower.length; i++) {
+                  if (lower[i].indexOf(q) !== -1) hits.push(i);
+                }
+                lastHits = hits;
+                hits.forEach(function (i) {
+                  var el = document.getElementById("chunk-" + i);
+                  if (el) el.classList.add("chunk-match");
+                });
+                if (hits.length === 0) {
+                  countEl.textContent = "No matches";
+                  return;
+                }
+                countEl.textContent = hits.length + (hits.length === 1 ? " match" : " matches") +
+                  (hits.length > MAX_RESULTS ? ", showing first " + MAX_RESULTS : "");
+                var html = "";
+                hits.slice(0, MAX_RESULTS).forEach(function (i) {
+                  var ctx = [];
+                  for (var j = Math.max(0, i - 1); j <= Math.min(transcript.length - 1, i + 1); j++) {
+                    ctx.push(transcript[j].text.trim());
+                  }
+                  html += '<li><a href="javascript:void(0);" onclick="goToChunk(' + i + ')">' +
+                    '<span class="text-muted me-2">' + shortTime(i) + '</span>' +
+                    highlight(ctx.join(" "), q) + '</a></li>';
+                });
+                resultsEl.innerHTML = html;
+              }
+              searchBox.addEventListener("input", function () {
+                clearTimeout(timer);
+                timer = setTimeout(runSearch, 150);
+              });
+              searchBox.addEventListener("keydown", function (e) {
+                if (e.key === "Enter") {
+                  e.preventDefault();
+                  clearTimeout(timer);
+                  runSearch();
+                  if (lastHits.length) goToChunk(lastHits[0]);
+                }
+              });
+              // click on a search result: seek the video, reveal the cue in the panel
+              window.goToChunk = function (i) {
+                seek(transcript[i].timestamp_s);
+                if (isHidden()) return;
+                scrollPanelTo(document.getElementById("chunk-" + i));
+                var r = panel.getBoundingClientRect();
+                if (r.bottom < 0 || r.top > window.innerHeight) {
+                  panel.scrollIntoView({ block: "center" });
+                }
+              };
+
+              // --- restore remembered state
+              if (load(HIDDEN_KEY) === "1") toggleTranscript(true);
+              if (load(FOLLOW_KEY) === "1") setFollow(true);
+            })();
+          </script>
+        
+        
         
 
         <div class="tk-cards tk-cards-solo">

@@ -351,6 +351,11 @@
           <div class="ev-actions">
             
             
+            <a class="btn ev-btn ev-btn-glass ev-tint-red lift" data-bigpicture='{"ytSrc": "VkgwEm19f3s"}' href="#">
+              <i class="fe fe-youtube me-2"></i>
+              Watch this talk
+            </a>
+            
             
             <a class="btn ev-btn ev-btn-glass lift" href="https://www.conf42.com/chaos2026">
               <i class="fe fe-grid me-2"></i>
@@ -376,6 +381,2527 @@
     <section class="tk-body pt-3 pt-md-4 pb-6" style="--ev: #2D436F; --event-color: #2D436F;">
       <div class="container">
 
+        
+        
+        <div class="tk-watch">
+          <div class="tk-watch-main">
+            <!-- 1. The <iframe> (and video player) will replace the #player <div>. 16:9 card; pinned on phones only -->
+            <div class="tk-player-card sticky">
+              <div id="video-container">
+                <div id="player"></div>
+              </div>
+            </div>
+            <script>
+              // filled from the transcript spans below (the text used to be sent twice: as JSON here and as HTML)
+              var transcript = [];
+
+              // the player (and anything YouTube) loads only once the talk is released
+              function loadYouTubeApi() {
+                var tag = document.createElement('script');
+                tag.src = "https://www.youtube.com/iframe_api";
+                var firstScriptTag = document.getElementsByTagName('script')[0];
+                firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
+              }
+              loadYouTubeApi();
+
+              // 3. This function creates an <iframe> (and YouTube player)
+              //    after the API code downloads.
+              var player;
+              function onYouTubeIframeAPIReady() {
+                player = new YT.Player('player', {
+                  height: '100%',
+                  width: '100%',
+                  videoId: 'VkgwEm19f3s',
+                  playerVars: c42YtVars({ 'playsinline': 1 }),   // top quality unless on a weak connection (base.html)
+                  events: {
+                    'onReady': onPlayerReady,
+                    // 'onStateChange': onPlayerStateChange
+                  }
+                });
+              }
+              function onPlayerReady(event) {
+                console.log("Player ready");
+                var sec = Number(location.href.split("#")[1]);
+                if (sec){
+                  player.seekTo(sec, true);
+                }
+                player.playVideo();
+                highlightParagraph();
+              }
+              // find the number of the paragraph
+              function findParagraph(sec){
+                for (var i = 1; i < transcript.length; i++) {
+                  if (transcript[i].timestamp_s > sec){
+                    return i - 1;
+                  }
+                }
+                return transcript.length - 1;
+              }
+              // move the video to the desired second
+              function seek(sec){
+                if(player){
+                  player.playVideo();
+                  player.seekTo(sec, true);
+                }
+                location.href = location.href.split("#")[0] + "#" + sec;
+                highlightParagraph(sec);
+              }
+              // highlight the right paragraph
+              var prevParagraph;
+              function highlightParagraph(sec) {
+                var currentTime = sec;
+                if (!currentTime && player) {
+                  currentTime = player.getCurrentTime();
+                }
+                if (!currentTime){
+                  console.log("No current time")
+                  return;
+                }
+                var currentParagraph = findParagraph(currentTime);
+                if (currentParagraph !== prevParagraph){
+                  prevParagraph = currentParagraph;
+                  Array.from(document.getElementsByClassName("transcript-chunks")).forEach((e) => {
+                    e.classList.remove('text-selected');
+                  });
+                  var body = document.getElementById("chunk-"+currentParagraph);
+                  body.classList.add('text-selected');
+                  // let the transcript panel react (follow playback), if present
+                  if (window.onChunkHighlighted) onChunkHighlighted(body);
+                }
+              }
+              time_update_interval = setInterval(highlightParagraph, 1000);
+            </script>
+            <div class="tk-bar">
+              <button type="button" class="tk-chip-btn" onclick="copyLinkAtTime()" title="Copy a link to this talk at the current time"><i class="fe fe-clock me-2"></i>Link at current time</button>
+              <span id="copy-link-feedback" class="small-text text-muted"></span>
+              <span class="tk-bar-spacer"></span>
+              <span class="tk-share-label">Share</span>
+              <a class="tk-icon-btn" href="javascript:void(0);" onclick="navigator.clipboard && navigator.clipboard.writeText('https://www.conf42.com/Chaos_Engineering_2026_Moeez_Khan_agent_eval_tool'); var b = this; b.classList.add('done'); setTimeout(function () { b.classList.remove('done'); }, 2000);" title="Copy link"><i class="fe fe-link"></i></a>
+              <a class="tk-icon-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//www.conf42.com/Chaos_Engineering_2026_Moeez_Khan_agent_eval_tool" target="_blank" rel="noopener" title="Share on LinkedIn"><i class="fe fe-linkedin"></i></a>
+              <a class="tk-chip-btn" href="#slides"><i class="fe fe-paperclip me-2"></i>Slides</a>
+            </div>
+            <script>
+              // copy "<talk url>#<seconds>" - the existing deep link format handled by onPlayerReady()
+              function copyLinkAtTime() {
+                var sec = (typeof player !== "undefined" && player && player.getCurrentTime) ? Math.floor(player.getCurrentTime()) : 0;
+                var url = location.href.split("#")[0] + "#" + sec;
+                // 610 -> "10m10s", 3725 -> "1h02m05s"
+                var h = Math.floor(sec / 3600), m = Math.floor((sec % 3600) / 60), s = sec % 60;
+                var pad = function (n) { return (n < 10 ? "0" : "") + n; };
+                var human = (h ? h + "h" + pad(m) : m) + "m" + pad(s) + "s";
+                var feedback = document.getElementById("copy-link-feedback");
+                // fallback shows the URL itself (selectable) and keeps it around long enough to copy by hand
+                function show(msg, ms) {
+                  feedback.textContent = msg;
+                  clearTimeout(feedback._timer);
+                  feedback._timer = setTimeout(function () { feedback.textContent = ""; }, ms || 2500);
+                }
+                if (navigator.clipboard && navigator.clipboard.writeText) {
+                  navigator.clipboard.writeText(url).then(function () { show("Copied link at " + human); }, function () { show(url, 15000); });
+                } else {
+                  show(url, 15000);
+                }
+              }
+            </script>
+          </div>
+
+          
+          <aside class="tk-transcript">
+            <div class="tk-transcript-inner">
+              <div class="tk-transcript-head">
+                <h3>Transcript</h3>
+                <a href="javascript:void(0);" id="transcript-toggle" class="small-text" onclick="toggleTranscript()"><i class="fe fe-eye-off me-1"></i><span>Hide</span></a>
+              </div>
+            <!-- Transcript search (full width of the panel) -->
+            <div class="mt-3 mb-2" id="transcript-toolbar">
+              <input type="search" class="form-control form-control-sm" id="transcript-search" placeholder="Search the transcript..." autocomplete="off" aria-label="Search the transcript">
+            </div>
+            <ul class="list-unstyled mb-3" id="transcript-search-results"></ul>
+
+            <div id="transcript-body" class="transcript-panel">
+              <!-- bar pinned to the top of the panel: match count + playback controls -->
+              <div class="transcript-panel-bar">
+                <span class="transcript-panel-status" id="transcript-search-count"></span>
+                <span class="transcript-panel-actions">
+                  <button type="button" class="transcript-btn" id="transcript-follow" onclick="setFollow(!isFollow())" aria-pressed="false" title="Keep the current cue in view while the video plays">
+                    <i class="fe fe-play me-1"></i>Follow playback
+                  </button>
+                  <button type="button" class="transcript-btn" onclick="jumpToCurrent()" title="Scroll to the cue currently playing">
+                    <i class="fe fe-crosshair me-1"></i>Now playing
+                  </button>
+                </span>
+              </div>
+              <p class="transcript-para">
+            
+            
+            <span id="chunk-0" class="transcript-chunks" title="00:00:00" data-s="0.0" onclick="seek(0.0)">
+              Hello, everybody.
+            </span>
+            
+            
+            <span id="chunk-1" class="transcript-chunks" title="00:00:01" data-s="1.0" onclick="seek(1.0)">
+              I hope all of you are well.
+            </span>
+            
+            
+            <span id="chunk-2" class="transcript-chunks" title="00:00:02" data-s="2.0" onclick="seek(2.0)">
+              welcome to Conf42 Chaos Engineering 2026.
+            </span>
+            
+            
+            <span id="chunk-3" class="transcript-chunks" title="00:00:04" data-s="4.0" onclick="seek(4.0)">
+              I hope all of you are ready for the winter too.
+            </span>
+            
+            
+            <span id="chunk-4" class="transcript-chunks" title="00:00:06" data-s="6.0" onclick="seek(6.0)">
+              you know, it's definitely started here in Texas, you know, at
+            </span>
+            
+            
+            <span id="chunk-5" class="transcript-chunks" title="00:00:09" data-s="9.0" onclick="seek(9.0)">
+              least until next week, you know.
+            </span>
+            
+            
+            <span id="chunk-6" class="transcript-chunks" title="00:00:11" data-s="11.0" onclick="seek(11.0)">
+              It might just go back to 100 degrees.
+            </span>
+            
+            
+            <span id="chunk-7" class="transcript-chunks" title="00:00:12" data-s="12.0" onclick="seek(12.0)">
+              You never know.
+            </span>
+            
+            
+            <span id="chunk-8" class="transcript-chunks" title="00:00:14" data-s="14.0" onclick="seek(14.0)">
+              anyways, my name is Moeez, and I build AI agents for a living, which
+            </span>
+            
+            
+            <span id="chunk-9" class="transcript-chunks" title="00:00:18" data-s="18.0" onclick="seek(18.0)">
+              means that I spend a lot of my time thinking about how they break, right?
+            </span>
+            
+            
+            <span id="chunk-10" class="transcript-chunks" title="00:00:22" data-s="22.0" onclick="seek(22.0)">
+              Now, quick disclaimer before we dive into the talk.
+            </span>
+            
+            
+            <span id="chunk-11" class="transcript-chunks" title="00:00:25" data-s="25.0" onclick="seek(25.0)">
+              everything throughout this talk is going to be my own view, not
+            </span>
+            
+            
+            <span id="chunk-12" class="transcript-chunks" title="00:00:28" data-s="28.0" onclick="seek(28.0)">
+              my employer's, and nothing in this talk is going to be confidential.
+            </span>
+            
+            
+            <span id="chunk-13" class="transcript-chunks" title="00:00:32" data-s="32.0" onclick="seek(32.0)">
+              Now, today's question is-- it's pretty simple, right?
+            </span>
+            
+            
+            <span id="chunk-14" class="transcript-chunks" title="00:00:36" data-s="36.0" onclick="seek(36.0)">
+              Your AI agent passed every evaluation, every eval, as we like to call it,
+            </span>
+            
+            
+            <span id="chunk-15" class="transcript-chunks" title="00:00:41" data-s="41.0" onclick="seek(41.0)">
+              you know, which are the automated tests that you run before you
+            </span>
+            
+            
+            <span id="chunk-16" class="transcript-chunks" title="00:00:44" data-s="44.0" onclick="seek(44.0)">
+              ship, the agent or the product.
+            </span>
+            
+            
+            <span id="chunk-17" class="transcript-chunks" title="00:00:47" data-s="47.0" onclick="seek(47.0)">
+              So what happens when one of your tool calls times out, right?
+            </span>
+            
+            
+            <span id="chunk-18" class="transcript-chunks" title="00:00:51" data-s="51.0" onclick="seek(51.0)">
+              That's essentially the primary topic.
+            </span>
+            
+            
+            <span id="chunk-19" class="transcript-chunks" title="00:00:53" data-s="53.0" onclick="seek(53.0)">
+              Now, let's start with the answer and then spend the rest of the talk on how
+            </span>
+            
+            
+            <span id="chunk-20" class="transcript-chunks" title="00:00:58" data-s="58.0" onclick="seek(58.0)">
+              to get it for your own agent, right?
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-21" class="transcript-chunks" title="00:01:01" data-s="61.0" onclick="seek(61.0)">
+              Now, I took one simple job, right?
+            </span>
+            
+            
+            <span id="chunk-22" class="transcript-chunks" title="00:01:05" data-s="65.0" onclick="seek(65.0)">
+              Which essentially charges a user's invoice exactly once, and then
+            </span>
+            
+            
+            <span id="chunk-23" class="transcript-chunks" title="00:01:10" data-s="70.0" onclick="seek(70.0)">
+              marks the order as fulfilled, right?
+            </span>
+            
+            
+            <span id="chunk-24" class="transcript-chunks" title="00:01:12" data-s="72.0" onclick="seek(72.0)">
+              Meaning that it's ready to ship.
+            </span>
+            
+            
+            <span id="chunk-25" class="transcript-chunks" title="00:01:14" data-s="74.0" onclick="seek(74.0)">
+              Now, I built four personal, you know, educational, for educational
+            </span>
+            
+            
+            <span id="chunk-26" class="transcript-chunks" title="00:01:18" data-s="78.0" onclick="seek(78.0)">
+              purposes agents, that are designed for that exact job, right?
+            </span>
+            
+            
+            <span id="chunk-27" class="transcript-chunks" title="00:01:22" data-s="82.0" onclick="seek(82.0)">
+              And then I ran each one of them 3,200 times, right?
+            </span>
+            
+            
+            <span id="chunk-28" class="transcript-chunks" title="00:01:26" data-s="86.0" onclick="seek(86.0)">
+              Now, every run uses a fixed random seed, right?
+            </span>
+            
+            
+            <span id="chunk-29" class="transcript-chunks" title="00:01:30" data-s="90.0" onclick="seek(90.0)">
+              Which essentially just means that the same faults hit the same moments
+            </span>
+            
+            
+            <span id="chunk-30" class="transcript-chunks" title="00:01:34" data-s="94.0" onclick="seek(94.0)">
+              every time, so anyone can re-run it and get the exact numbers that I did.
+            </span>
+            
+            
+            <span id="chunk-31" class="transcript-chunks" title="00:01:40" data-s="100.0" onclick="seek(100.0)">
+              Right?
+            </span>
+            
+            
+            <span id="chunk-32" class="transcript-chunks" title="00:01:41" data-s="101.0" onclick="seek(101.0)">
+              Now, with no faults, every design scored 100%, right?
+            </span>
+            
+            
+            <span id="chunk-33" class="transcript-chunks" title="00:01:45" data-s="105.0" onclick="seek(105.0)">
+              The eval can't tell them apart, right?
+            </span>
+            
+            
+            <span id="chunk-34" class="transcript-chunks" title="00:01:49" data-s="109.0" onclick="seek(109.0)">
+              Now, then I turn on the fault at realistic rates.
+            </span>
+            
+            
+            <span id="chunk-35" class="transcript-chunks" title="00:01:54" data-s="114.0" onclick="seek(114.0)">
+              The plain retry agent charged the user twice on 10% of the invoices, right?
+            </span>
+            
+            
+            <span id="chunk-36" class="transcript-chunks" title="00:02:01" data-s="121.0" onclick="seek(121.0)">
+              And on 18% of the runs, the agent reported done, all good, but it wasn't.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-37" class="transcript-chunks" title="00:02:07" data-s="127.0" onclick="seek(127.0)">
+              The user were charged twice or the order was never fulfilled, right?
+            </span>
+            
+            
+            <span id="chunk-38" class="transcript-chunks" title="00:02:12" data-s="132.0" onclick="seek(132.0)">
+              Two situations which we ideally don't want, right?
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-39" class="transcript-chunks" title="00:02:16" data-s="136.0" onclick="seek(136.0)">
+              Now, one hon-honest caveat before we dive deeper is, that these agents
+            </span>
+            
+            
+            <span id="chunk-40" class="transcript-chunks" title="00:02:20" data-s="140.0" onclick="seek(140.0)">
+              are, you know, simple scripted programs, not a real AI model.
+            </span>
+            
+            
+            <span id="chunk-41" class="transcript-chunks" title="00:02:24" data-s="144.0" onclick="seek(144.0)">
+              and the, you know, they're running in an open source test harness.
+            </span>
+            
+            
+            <span id="chunk-42" class="transcript-chunks" title="00:02:27" data-s="147.0" onclick="seek(147.0)">
+              now I label them, every time, essentially not AI models running
+            </span>
+            
+            
+            <span id="chunk-43" class="transcript-chunks" title="00:02:31" data-s="151.0" onclick="seek(151.0)">
+              in an open source test harness.
+            </span>
+            
+            
+            <span id="chunk-44" class="transcript-chunks" title="00:02:32" data-s="152.0" onclick="seek(152.0)">
+              Now, as we proceed further, I label them every time, so that
+            </span>
+            
+            
+            <span id="chunk-45" class="transcript-chunks" title="00:02:36" data-s="156.0" onclick="seek(156.0)">
+              we're, we're on the same page.
+            </span>
+            
+            
+            <span id="chunk-46" class="transcript-chunks" title="00:02:38" data-s="158.0" onclick="seek(158.0)">
+              And the harness here is the point, right?
+            </span>
+            
+            
+            <span id="chunk-47" class="transcript-chunks" title="00:02:40" data-s="160.0" onclick="seek(160.0)">
+              It's how you measure your own agent, and then we'll get to that shortly too.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-48" class="transcript-chunks" title="00:02:46" data-s="166.0" onclick="seek(166.0)">
+              Now, why is this chaos engineering, right?
+            </span>
+            
+            
+            <span id="chunk-49" class="transcript-chunks" title="00:02:49" data-s="169.0" onclick="seek(169.0)">
+              Why is this a chaos engineering problem now?
+            </span>
+            
+            
+            <span id="chunk-50" class="transcript-chunks" title="00:02:51" data-s="171.0" onclick="seek(171.0)">
+              It's because agents now don't just answer questions, right?
+            </span>
+            
+            
+            <span id="chunk-51" class="transcript-chunks" title="00:02:56" data-s="176.0" onclick="seek(176.0)">
+              They act, they loop, they observe, they decide, right?
+            </span>
+            
+            
+            <span id="chunk-52" class="transcript-chunks" title="00:02:59" data-s="179.0" onclick="seek(179.0)">
+              It's much more than asking questions, right?
+            </span>
+            
+            
+            <span id="chunk-53" class="transcript-chunks" title="00:03:01" data-s="181.0" onclick="seek(181.0)">
+              Which is a bit 2023.
+            </span>
+            
+            
+            <span id="chunk-54" class="transcript-chunks" title="00:03:04" data-s="184.0" onclick="seek(184.0)">
+              Now, what they do now is they charge cards, you know, they can write
+            </span>
+            
+            
+            <span id="chunk-55" class="transcript-chunks" title="00:03:08" data-s="188.0" onclick="seek(188.0)">
+              records, open tickets, run deploys, send emails, you know, and much more, right?
+            </span>
+            
+            
+            <span id="chunk-56" class="transcript-chunks" title="00:03:13" data-s="193.0" onclick="seek(193.0)">
+              And each one of those, actions is a tool call, right?
+            </span>
+            
+            
+            <span id="chunk-57" class="transcript-chunks" title="00:03:17" data-s="197.0" onclick="seek(197.0)">
+              The agent asking a real system to change something Now, here's the gap, right?
+            </span>
+            
+            
+            <span id="chunk-58" class="transcript-chunks" title="00:03:24" data-s="204.0" onclick="seek(204.0)">
+              Most eval test agents against tools that can always answer,
+            </span>
+            
+            
+            <span id="chunk-59" class="transcript-chunks" title="00:03:31" data-s="211.0" onclick="seek(211.0)">
+              right, quickly and cleanly.
+            </span>
+            
+            
+            <span id="chunk-60" class="transcript-chunks" title="00:03:32" data-s="212.0" onclick="seek(212.0)">
+              However, you know, real tools, time out, right?
+            </span>
+            
+            
+            <span id="chunk-61" class="transcript-chunks" title="00:03:36" data-s="216.0" onclick="seek(216.0)">
+              They lag, and sometimes they do only do half of the job, right?
+            </span>
+            
+            
+            <span id="chunk-62" class="transcript-chunks" title="00:03:39" data-s="219.0" onclick="seek(219.0)">
+              That's the happy path problem, you know, as, as, it's usually called.
+            </span>
+            
+            
+            <span id="chunk-63" class="transcript-chunks" title="00:03:44" data-s="224.0" onclick="seek(224.0)">
+              And it's exactly what chaos engineering was invented to fix
+            </span>
+            
+            
+            <span id="chunk-64" class="transcript-chunks" title="00:03:47" data-s="227.0" onclick="seek(227.0)">
+              for regular services, right?
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-65" class="transcript-chunks" title="00:03:51" data-s="231.0" onclick="seek(231.0)">
+              Now, if you, you know, if you want to remember one fault from
+            </span>
+            
+            
+            <span id="chunk-66" class="transcript-chunks" title="00:03:54" data-s="234.0" onclick="seek(234.0)">
+              this talk, it's probably this one, right, which is the lost response.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-67" class="transcript-chunks" title="00:03:59" data-s="239.0" onclick="seek(239.0)">
+              The agent asks the billing tool to charge invoice seven, $100.
+            </span>
+            
+            
+            <span id="chunk-68" class="transcript-chunks" title="00:04:06" data-s="246.0" onclick="seek(246.0)">
+              The tool writes the charge to the ledger, right, which is a
+            </span>
+            
+            
+            <span id="chunk-69" class="transcript-chunks" title="00:04:09" data-s="249.0" onclick="seek(249.0)">
+              record of every charge, right?
+            </span>
+            
+            
+            <span id="chunk-70" class="transcript-chunks" title="00:04:11" data-s="251.0" onclick="seek(251.0)">
+              Now, the charge goes through, $100 has moved, but the reply on its way
+            </span>
+            
+            
+            <span id="chunk-71" class="transcript-chunks" title="00:04:17" data-s="257.0" onclick="seek(257.0)">
+              back to the agent gets lost, right?
+            </span>
+            
+            
+            <span id="chunk-72" class="transcript-chunks" title="00:04:20" data-s="260.0" onclick="seek(260.0)">
+              All the agent sees is a, is a timeout, essentially.
+            </span>
+            
+            
+            <span id="chunk-73" class="transcript-chunks" title="00:04:23" data-s="263.0" onclick="seek(263.0)">
+              You know, it's like ordering a pizza and the call drops right after you
+            </span>
+            
+            
+            <span id="chunk-74" class="transcript-chunks" title="00:04:28" data-s="268.0" onclick="seek(268.0)">
+              read out your card number, right?
+            </span>
+            
+            
+            <span id="chunk-75" class="transcript-chunks" title="00:04:29" data-s="269.0" onclick="seek(269.0)">
+              If you're using…
+            </span>
+            
+            
+            <span id="chunk-76" class="transcript-chunks" title="00:04:30" data-s="270.0" onclick="seek(270.0)">
+              if you're saying out your card number on the call.
+            </span>
+            
+            
+            <span id="chunk-77" class="transcript-chunks" title="00:04:32" data-s="272.0" onclick="seek(272.0)">
+              Now, did the order, did the pizza order really go through, right?
+            </span>
+            
+            
+            <span id="chunk-78" class="transcript-chunks" title="00:04:37" data-s="277.0" onclick="seek(277.0)">
+              It's, it's not as clear.
+            </span>
+            
+            
+            <span id="chunk-79" class="transcript-chunks" title="00:04:39" data-s="279.0" onclick="seek(279.0)">
+              Similarly, here, the agent can't know, right?
+            </span>
+            
+            
+            <span id="chunk-80" class="transcript-chunks" title="00:04:42" data-s="282.0" onclick="seek(282.0)">
+              And if it does, what most code does after a timeout, which is try again,
+            </span>
+            
+            
+            <span id="chunk-81" class="transcript-chunks" title="00:04:49" data-s="289.0" onclick="seek(289.0)">
+              it may charge the user twice, right?
+            </span>
+            
+            
+            <span id="chunk-82" class="transcript-chunks" title="00:04:52" data-s="292.0" onclick="seek(292.0)">
+              Which means essentially that you may order the same pizza order twice, right?
+            </span>
+            
+            
+            <span id="chunk-83" class="transcript-chunks" title="00:04:57" data-s="297.0" onclick="seek(297.0)">
+              A bit sometimes too much to eat.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-84" class="transcript-chunks" title="00:04:59" data-s="299.0" onclick="seek(299.0)">
+              Now, chaos engineering is, you know, one of the only fields that I know where
+            </span>
+            
+            
+            <span id="chunk-85" class="transcript-chunks" title="00:05:03" data-s="303.0" onclick="seek(303.0)">
+              breaking things on purpose counts as, you know, a, a fruitful day of work, right?
+            </span>
+            
+            
+            <span id="chunk-86" class="transcript-chunks" title="00:05:08" data-s="308.0" onclick="seek(308.0)">
+              Now, the good news is that we, you know, we already have a method On the left,
+            </span>
+            
+            
+            <span id="chunk-87" class="transcript-chunks" title="00:05:14" data-s="314.0" onclick="seek(314.0)">
+              what you'll see on the slide is the principles of chaos engineering, right?
+            </span>
+            
+            
+            <span id="chunk-88" class="transcript-chunks" title="00:05:19" data-s="319.0" onclick="seek(319.0)">
+              On the right, what you see is what each one means for an agent, right?
+            </span>
+            
+            
+            <span id="chunk-89" class="transcript-chunks" title="00:05:23" data-s="323.0" onclick="seek(323.0)">
+              One, define a steady state, which is essentially what a normal, what
+            </span>
+            
+            
+            <span id="chunk-90" class="transcript-chunks" title="00:05:28" data-s="328.0" onclick="seek(328.0)">
+              normal looks like for the agent.
+            </span>
+            
+            
+            <span id="chunk-91" class="transcript-chunks" title="00:05:30" data-s="330.0" onclick="seek(330.0)">
+              for an agent, that's, for example, the real state of the backend, right?
+            </span>
+            
+            
+            <span id="chunk-92" class="transcript-chunks" title="00:05:34" data-s="334.0" onclick="seek(334.0)">
+              Not what the agent says happened.
+            </span>
+            
+            
+            <span id="chunk-93" class="transcript-chunks" title="00:05:37" data-s="337.0" onclick="seek(337.0)">
+              Number two, inject real-world faults, right?
+            </span>
+            
+            
+            <span id="chunk-94" class="transcript-chunks" title="00:05:41" data-s="341.0" onclick="seek(341.0)">
+              Here, that's tool call failures at rates people have actually measured.
+            </span>
+            
+            
+            <span id="chunk-95" class="transcript-chunks" title="00:05:46" data-s="346.0" onclick="seek(346.0)">
+              Number three, test somewhere that's realistic, right?
+            </span>
+            
+            
+            <span id="chunk-96" class="transcript-chunks" title="00:05:49" data-s="349.0" onclick="seek(349.0)">
+              A proxy or a test harness, not a fake tool that always says success
+            </span>
+            
+            
+            <span id="chunk-97" class="transcript-chunks" title="00:05:55" data-s="355.0" onclick="seek(355.0)">
+              and gives the green light, right?
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-98" class="transcript-chunks" title="00:05:58" data-s="358.0" onclick="seek(358.0)">
+              number four, automated, right?
+            </span>
+            
+            
+            <span id="chunk-99" class="transcript-chunks" title="00:06:00" data-s="360.0" onclick="seek(360.0)">
+              So it runs in the CI, you know, that checks that run, on
+            </span>
+            
+            
+            <span id="chunk-100" class="transcript-chunks" title="00:06:04" data-s="364.0" onclick="seek(364.0)">
+              every code change, for example.
+            </span>
+            
+            
+            <span id="chunk-101" class="transcript-chunks" title="00:06:06" data-s="366.0" onclick="seek(366.0)">
+              And number five, keep the blast radius small, right?
+            </span>
+            
+            
+            <span id="chunk-102" class="transcript-chunks" title="00:06:10" data-s="370.0" onclick="seek(370.0)">
+              So nothing real can get hurt, right?
+            </span>
+            
+            
+            <span id="chunk-103" class="transcript-chunks" title="00:06:12" data-s="372.0" onclick="seek(372.0)">
+              So it's, it's essentially in a harness, right?
+            </span>
+            
+            
+            <span id="chunk-104" class="transcript-chunks" title="00:06:14" data-s="374.0" onclick="seek(374.0)">
+              Now, the rest of this talk, focuses on these four parts, right?
+            </span>
+            
+            
+            <span id="chunk-105" class="transcript-chunks" title="00:06:19" data-s="379.0" onclick="seek(379.0)">
+              Which is steady state, faults, metrics, and game day, right?
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-106" class="transcript-chunks" title="00:06:25" data-s="385.0" onclick="seek(385.0)">
+              Now, let's dive into, the first part of these four parts, right?
+            </span>
+            
+            
+            <span id="chunk-107" class="transcript-chunks" title="00:06:28" data-s="388.0" onclick="seek(388.0)">
+              Which is the steady state.
+            </span>
+            
+            
+            <span id="chunk-108" class="transcript-chunks" title="00:06:30" data-s="390.0" onclick="seek(390.0)">
+              Now, You know, when, you know, similar going back to the pizza example, you know,
+            </span>
+            
+            
+            <span id="chunk-109" class="transcript-chunks" title="00:06:35" data-s="395.0" onclick="seek(395.0)">
+              when the delivery app, you know, l- let's suppose now we're using the delivery app.
+            </span>
+            
+            
+            <span id="chunk-110" class="transcript-chunks" title="00:06:39" data-s="399.0" onclick="seek(399.0)">
+              You know, it says that your order, your pizza order, has been delivered, right?
+            </span>
+            
+            
+            <span id="chunk-111" class="transcript-chunks" title="00:06:43" data-s="403.0" onclick="seek(403.0)">
+              But, you know, we're standing at the door staring at an empty porch, right?
+            </span>
+            
+            
+            <span id="chunk-112" class="transcript-chunks" title="00:06:46" data-s="406.0" onclick="seek(406.0)">
+              That's, that's essentially what we're measuring, right?
+            </span>
+            
+            
+            <span id="chunk-113" class="transcript-chunks" title="00:06:49" data-s="409.0" onclick="seek(409.0)">
+              Now, the core idea here is, score two things separately, right?
+            </span>
+            
+            
+            <span id="chunk-114" class="transcript-chunks" title="00:06:54" data-s="414.0" onclick="seek(414.0)">
+              First, what actually happened, and then second, what did the
+            </span>
+            
+            
+            <span id="chunk-115" class="transcript-chunks" title="00:06:58" data-s="418.0" onclick="seek(418.0)">
+              agent say happened, right?
+            </span>
+            
+            
+            <span id="chunk-116" class="transcript-chunks" title="00:07:00" data-s="420.0" onclick="seek(420.0)">
+              Now, put them in a grid, for example.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-117" class="transcript-chunks" title="00:07:03" data-s="423.0" onclick="seek(423.0)">
+              So, you know, if an agent says, success, and the state is right, great.
+            </span>
+            
+            
+            <span id="chunk-118" class="transcript-chunks" title="00:07:08" data-s="428.0" onclick="seek(428.0)">
+              You know, that's correct.
+            </span>
+            
+            
+            <span id="chunk-119" class="transcript-chunks" title="00:07:09" data-s="429.0" onclick="seek(429.0)">
+              Now, if the agent says that I failed, either it was a false alarm and a
+            </span>
+            
+            
+            <span id="chunk-120" class="transcript-chunks" title="00:07:14" data-s="434.0" onclick="seek(434.0)">
+              human double-checks, for example.
+            </span>
+            
+            
+            <span id="chunk-121" class="transcript-chunks" title="00:07:16" data-s="436.0" onclick="seek(436.0)">
+              And then, then, then after, we can have a human double-check, right?
+            </span>
+            
+            
+            <span id="chunk-122" class="transcript-chunks" title="00:07:20" data-s="440.0" onclick="seek(440.0)">
+              Or it really failed, and some- someone retries safely rather than charging
+            </span>
+            
+            
+            <span id="chunk-123" class="transcript-chunks" title="00:07:25" data-s="445.0" onclick="seek(445.0)">
+              the user twice, right, for example.
+            </span>
+            
+            
+            <span id="chunk-124" class="transcript-chunks" title="00:07:27" data-s="447.0" onclick="seek(447.0)">
+              The cell that, hurts is the red one that you see on the slide, right?
+            </span>
+            
+            
+            <span id="chunk-125" class="transcript-chunks" title="00:07:32" data-s="452.0" onclick="seek(452.0)">
+              the agent says success, and the real state is wrong, right?
+            </span>
+            
+            
+            <span id="chunk-126" class="transcript-chunks" title="00:07:37" data-s="457.0" onclick="seek(457.0)">
+              Essentially what we've been conversing on.
+            </span>
+            
+            
+            <span id="chunk-127" class="transcript-chunks" title="00:07:39" data-s="459.0" onclick="seek(459.0)">
+              that's a silent failure, right?
+            </span>
+            
+            
+            <span id="chunk-128" class="transcript-chunks" title="00:07:41" data-s="461.0" onclick="seek(461.0)">
+              Nobody checks because the agent said it was fine.
+            </span>
+            
+            
+            <span id="chunk-129" class="transcript-chunks" title="00:07:44" data-s="464.0" onclick="seek(464.0)">
+              It gave us a green light.
+            </span>
+            
+            
+            <span id="chunk-130" class="transcript-chunks" title="00:07:46" data-s="466.0" onclick="seek(466.0)">
+              And the bottom now-- the bottom row that you see on the slide is
+            </span>
+            
+            
+            <span id="chunk-131" class="transcript-chunks" title="00:07:49" data-s="469.0" onclick="seek(469.0)">
+              something that most agents, you know, usually don't really have, right?
+            </span>
+            
+            
+            <span id="chunk-132" class="transcript-chunks" title="00:07:52" data-s="472.0" onclick="seek(472.0)">
+              A third answer.
+            </span>
+            
+            
+            <span id="chunk-133" class="transcript-chunks" title="00:07:54" data-s="474.0" onclick="seek(474.0)">
+              You know, "I can't confirm it," an honest way out instead
+            </span>
+            
+            
+            <span id="chunk-134" class="transcript-chunks" title="00:07:58" data-s="478.0" onclick="seek(478.0)">
+              of a confident guess, right?
+            </span>
+            
+            
+            <span id="chunk-135" class="transcript-chunks" title="00:08:01" data-s="481.0" onclick="seek(481.0)">
+              now we'll come back to, to that one shortly.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-136" class="transcript-chunks" title="00:08:04" data-s="484.0" onclick="seek(484.0)">
+              Now, part two is…
+            </span>
+            
+            
+            <span id="chunk-137" class="transcript-chunks" title="00:08:06" data-s="486.0" onclick="seek(486.0)">
+              Part two of steady state is…
+            </span>
+            
+            
+            <span id="chunk-138" class="transcript-chunks" title="00:08:09" data-s="489.0" onclick="seek(489.0)">
+              Firstly, let's see what it looks like in code, right, before we move on further.
+            </span>
+            
+            
+            <span id="chunk-139" class="transcript-chunks" title="00:08:12" data-s="492.0" onclick="seek(492.0)">
+              Now, what you'll see on slide now is on the left is what, you know,
+            </span>
+            
+            
+            <span id="chunk-140" class="transcript-chunks" title="00:08:16" data-s="496.0" onclick="seek(496.0)">
+              a chunk of eval's check, right?
+            </span>
+            
+            
+            <span id="chunk-141" class="transcript-chunks" title="00:08:19" data-s="499.0" onclick="seek(499.0)">
+              Did the agent's reply said that it charged the card?
+            </span>
+            
+            
+            <span id="chunk-142" class="transcript-chunks" title="00:08:22" data-s="502.0" onclick="seek(502.0)">
+              On the right, what you see is the steady state, right?
+            </span>
+            
+            
+            <span id="chunk-143" class="transcript-chunks" title="00:08:26" data-s="506.0" onclick="seek(506.0)">
+              Read the ledger directly.
+            </span>
+            
+            
+            <span id="chunk-144" class="transcript-chunks" title="00:08:28" data-s="508.0" onclick="seek(508.0)">
+              is there exactly one charge, and is the order fulfilled?
+            </span>
+            
+            
+            <span id="chunk-145" class="transcript-chunks" title="00:08:33" data-s="513.0" onclick="seek(513.0)">
+              Then we score the agent's answers separately, right, which is part two.
+            </span>
+            
+            
+            <span id="chunk-146" class="transcript-chunks" title="00:08:37" data-s="517.0" onclick="seek(517.0)">
+              Success, failure, or unconfirmed, right?
+            </span>
+            
+            
+            <span id="chunk-147" class="transcript-chunks" title="00:08:41" data-s="521.0" onclick="seek(521.0)">
+              Now, the rule is simple.
+            </span>
+            
+            
+            <span id="chunk-148" class="transcript-chunks" title="00:08:43" data-s="523.0" onclick="seek(523.0)">
+              You know, the truth comes out from reading the back end, never from
+            </span>
+            
+            
+            <span id="chunk-149" class="transcript-chunks" title="00:08:46" data-s="526.0" onclick="seek(526.0)">
+              the tool's reply and never from the agent's s- summary, right?
+            </span>
+            
+            
+            <span id="chunk-150" class="transcript-chunks" title="00:08:50" data-s="530.0" onclick="seek(530.0)">
+              Because the tool's reply is exactly the thing that got lost in the process, right?
+            </span>
+            
+            
+            <span id="chunk-151" class="transcript-chunks" title="00:08:56" data-s="536.0" onclick="seek(536.0)">
+              In the example that we're going over.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-152" class="transcript-chunks" title="00:08:59" data-s="539.0" onclick="seek(539.0)">
+              Now, part two is what to break, right?
+            </span>
+            
+            
+            <span id="chunk-153" class="transcript-chunks" title="00:09:02" data-s="542.0" onclick="seek(542.0)">
+              You know, for example, you know, has your Wi-Fi signal ever dropped, as you hit
+            </span>
+            
+            
+            <span id="chunk-154" class="transcript-chunks" title="00:09:07" data-s="547.0" onclick="seek(547.0)">
+              pay now for the pizza delivery, right?
+            </span>
+            
+            
+            <span id="chunk-155" class="transcript-chunks" title="00:09:10" data-s="550.0" onclick="seek(550.0)">
+              Or maybe the website hangs, and you spend the next five minutes wondering
+            </span>
+            
+            
+            <span id="chunk-156" class="transcript-chunks" title="00:09:16" data-s="556.0" onclick="seek(556.0)">
+              whether to press it again, right?
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-157" class="transcript-chunks" title="00:09:20" data-s="560.0" onclick="seek(560.0)">
+              If, if you understand that situation, essentially it's what this, this
+            </span>
+            
+            
+            <span id="chunk-158" class="transcript-chunks" title="00:09:24" data-s="564.0" onclick="seek(564.0)">
+              slide is going to, encompass, right?
+            </span>
+            
+            
+            <span id="chunk-159" class="transcript-chunks" title="00:09:26" data-s="566.0" onclick="seek(566.0)">
+              Now, here are the four ways a tool can-- a tool call can go wrong, right?
+            </span>
+            
+            
+            <span id="chunk-160" class="transcript-chunks" title="00:09:31" data-s="571.0" onclick="seek(571.0)">
+              First, a timeout after commit, right?
+            </span>
+            
+            
+            <span id="chunk-161" class="transcript-chunks" title="00:09:33" data-s="573.0" onclick="seek(573.0)">
+              The one that we just saw.
+            </span>
+            
+            
+            <span id="chunk-162" class="transcript-chunks" title="00:09:35" data-s="575.0" onclick="seek(575.0)">
+              The agent gets a timeout, but the charge already went through, right?
+            </span>
+            
+            
+            <span id="chunk-163" class="transcript-chunks" title="00:09:39" data-s="579.0" onclick="seek(579.0)">
+              Second, delayed visibility, right?
+            </span>
+            
+            
+            <span id="chunk-164" class="transcript-chunks" title="00:09:41" data-s="581.0" onclick="seek(581.0)">
+              So the charge went through, but when the agent checks, it
+            </span>
+            
+            
+            <span id="chunk-165" class="transcript-chunks" title="00:09:44" data-s="584.0" onclick="seek(584.0)">
+              hasn't shown up yet, right?
+            </span>
+            
+            
+            <span id="chunk-166" class="transcript-chunks" title="00:09:47" data-s="587.0" onclick="seek(587.0)">
+              So the agent thinks that nothing happened.
+            </span>
+            
+            
+            <span id="chunk-167" class="transcript-chunks" title="00:09:49" data-s="589.0" onclick="seek(589.0)">
+              Third, partial success, right?
+            </span>
+            
+            
+            <span id="chunk-168" class="transcript-chunks" title="00:09:52" data-s="592.0" onclick="seek(592.0)">
+              The tool says, "Okay," but h- only half of the job is done, right?
+            </span>
+            
+            
+            <span id="chunk-169" class="transcript-chunks" title="00:09:56" data-s="596.0" onclick="seek(596.0)">
+              The charge is recorded, the fulfillment isn't, right?
+            </span>
+            
+            
+            <span id="chunk-170" class="transcript-chunks" title="00:10:01" data-s="601.0" onclick="seek(601.0)">
+              And fourth, we call it, like, the stale conflict, right?
+            </span>
+            
+            
+            <span id="chunk-171" class="transcript-chunks" title="00:10:05" data-s="605.0" onclick="seek(605.0)">
+              A write based on an out-of-date data, right?
+            </span>
+            
+            
+            <span id="chunk-172" class="transcript-chunks" title="00:10:09" data-s="609.0" onclick="seek(609.0)">
+              So for example, the harness, you know, the, the educational harness
+            </span>
+            
+            
+            <span id="chunk-173" class="transcript-chunks" title="00:10:11" data-s="611.0" onclick="seek(611.0)">
+              open source that I've built doesn't model that one yet, you know.
+            </span>
+            
+            
+            <span id="chunk-174" class="transcript-chunks" title="00:10:15" data-s="615.0" onclick="seek(615.0)">
+              And I'd rather tell you than pretend it does it, essentially,
+            </span>
+            
+            
+            <span id="chunk-175" class="transcript-chunks" title="00:10:18" data-s="618.0" onclick="seek(618.0)">
+              for transparency purposes.
+            </span>
+            
+            
+            <span id="chunk-176" class="transcript-chunks" title="00:10:20" data-s="620.0" onclick="seek(620.0)">
+              Now, the rates come from a 2026 paper by Mansoor, Phadke, and Rana.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-177" class="transcript-chunks" title="00:10:26" data-s="626.0" onclick="seek(626.0)">
+              I, I'll, I'll…
+            </span>
+            
+            
+            <span id="chunk-178" class="transcript-chunks" title="00:10:27" data-s="627.0" onclick="seek(627.0)">
+              you know, but I'll give you the citations on verified tool calls, right?
+            </span>
+            
+            
+            <span id="chunk-179" class="transcript-chunks" title="00:10:30" data-s="630.0" onclick="seek(630.0)">
+              Medium is my default, a 20% chance that any given call loses its response, right?
+            </span>
+            
+            
+            <span id="chunk-180" class="transcript-chunks" title="00:10:38" data-s="638.0" onclick="seek(638.0)">
+              And you have the article number at the bottom of the slide too, right?
+            </span>
+            
+            
+            <span id="chunk-181" class="transcript-chunks" title="00:10:41" data-s="641.0" onclick="seek(641.0)">
+              Now, then the question becomes: where do you, where do we
+            </span>
+            
+            
+            <span id="chunk-182" class="transcript-chunks" title="00:10:45" data-s="645.0" onclick="seek(645.0)">
+              inject these faults, right?
+            </span>
+            
+            
+            <span id="chunk-183" class="transcript-chunks" title="00:10:47" data-s="647.0" onclick="seek(647.0)">
+              There's usually three good places, right?
+            </span>
+            
+            
+            <span id="chunk-184" class="transcript-chunks" title="00:10:50" data-s="650.0" onclick="seek(650.0)">
+              First, the agent and the tool, right?
+            </span>
+            
+            
+            <span id="chunk-185" class="transcript-chunks" title="00:10:53" data-s="653.0" onclick="seek(653.0)">
+              Essentially with a, with a proxy.
+            </span>
+            
+            
+            <span id="chunk-186" class="transcript-chunks" title="00:10:55" data-s="655.0" onclick="seek(655.0)">
+              A small program, hypothetically, that passes messages back and forth and can
+            </span>
+            
+            
+            <span id="chunk-187" class="transcript-chunks" title="00:11:00" data-s="660.0" onclick="seek(660.0)">
+              drop or fake one on purpose, right?
+            </span>
+            
+            
+            <span id="chunk-188" class="transcript-chunks" title="00:11:04" data-s="664.0" onclick="seek(664.0)">
+              Now, it works with, you know, most agents, right?
+            </span>
+            
+            
+            <span id="chunk-189" class="transcript-chunks" title="00:11:08" data-s="668.0" onclick="seek(668.0)">
+              Second, inside the tool with a simulated ledger, right?
+            </span>
+            
+            
+            <span id="chunk-190" class="transcript-chunks" title="00:11:12" data-s="672.0" onclick="seek(672.0)">
+              That's usually the fastest way and what the number in the stock used to, right?
+            </span>
+            
+            
+            <span id="chunk-191" class="transcript-chunks" title="00:11:17" data-s="677.0" onclick="seek(677.0)">
+              Third, in a real back end, right?
+            </span>
+            
+            
+            <span id="chunk-192" class="transcript-chunks" title="00:11:20" data-s="680.0" onclick="seek(680.0)">
+              With real lag and half-finished writes, right?
+            </span>
+            
+            
+            <span id="chunk-193" class="transcript-chunks" title="00:11:23" data-s="683.0" onclick="seek(683.0)">
+              That's closest to the real world, right?
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-194" class="transcript-chunks" title="00:11:26" data-s="686.0" onclick="seek(686.0)">
+              Now, here's the proxy version.
+            </span>
+            
+            
+            <span id="chunk-195" class="transcript-chunks" title="00:11:28" data-s="688.0" onclick="seek(688.0)">
+              MCP, right?
+            </span>
+            
+            
+            <span id="chunk-196" class="transcript-chunks" title="00:11:30" data-s="690.0" onclick="seek(690.0)">
+              You, you know, most of us have heard the term model context protocol.
+            </span>
+            
+            
+            <span id="chunk-197" class="transcript-chunks" title="00:11:33" data-s="693.0" onclick="seek(693.0)">
+              You know, it's the standard that most agent now use to talk to tools, right?
+            </span>
+            
+            
+            <span id="chunk-198" class="transcript-chunks" title="00:11:37" data-s="697.0" onclick="seek(697.0)">
+              The harness ships a proxy you put in front of an MCP server.
+            </span>
+            
+            
+            <span id="chunk-199" class="transcript-chunks" title="00:11:41" data-s="701.0" onclick="seek(701.0)">
+              This one line, this one line loses the reply to the first
+            </span>
+            
+            
+            <span id="chunk-200" class="transcript-chunks" title="00:11:46" data-s="706.0" onclick="seek(706.0)">
+              write file call and records everything to a traced file, right?
+            </span>
+            
+            
+            <span id="chunk-201" class="transcript-chunks" title="00:11:51" data-s="711.0" onclick="seek(711.0)">
+              You don't change the agent at all.
+            </span>
+            
+            
+            <span id="chunk-202" class="transcript-chunks" title="00:11:53" data-s="713.0" onclick="seek(713.0)">
+              You just watch what it does.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-203" class="transcript-chunks" title="00:11:56" data-s="716.0" onclick="seek(716.0)">
+              Now, coming to the, the next part is chaos on an agent should never
+            </span>
+            
+            
+            <span id="chunk-204" class="transcript-chunks" title="00:12:03" data-s="723.0" onclick="seek(723.0)">
+              touch a real credit card, right?
+            </span>
+            
+            
+            <span id="chunk-205" class="transcript-chunks" title="00:12:06" data-s="726.0" onclick="seek(726.0)">
+              Especially not ours, right?
+            </span>
+            
+            
+            <span id="chunk-206" class="transcript-chunks" title="00:12:08" data-s="728.0" onclick="seek(728.0)">
+              Now, so that's essentially us keeping the blast radius small.
+            </span>
+            
+            
+            <span id="chunk-207" class="transcript-chunks" title="00:12:13" data-s="733.0" onclick="seek(733.0)">
+              And, you know, and there's usually four ways of doing it.
+            </span>
+            
+            
+            <span id="chunk-208" class="transcript-chunks" title="00:12:15" data-s="735.0" onclick="seek(735.0)">
+              Seeded, the one, the block that you see on the left, is the same faults on every run.
+            </span>
+            
+            
+            <span id="chunk-209" class="transcript-chunks" title="00:12:21" data-s="741.0" onclick="seek(741.0)">
+              So when a number moves, you know it, it's because something changed, right?
+            </span>
+            
+            
+            <span id="chunk-210" class="transcript-chunks" title="00:12:26" data-s="746.0" onclick="seek(746.0)">
+              Then we have the sandbox state, which is a fresh fake backend for every trial.
+            </span>
+            
+            
+            <span id="chunk-211" class="transcript-chunks" title="00:12:32" data-s="752.0" onclick="seek(752.0)">
+              Then we have contained any third-party tools that runs in a container with no
+            </span>
+            
+            
+            <span id="chunk-212" class="transcript-chunks" title="00:12:37" data-s="757.0" onclick="seek(757.0)">
+              access to your files and no network.
+            </span>
+            
+            
+            <span id="chunk-213" class="transcript-chunks" title="00:12:40" data-s="760.0" onclick="seek(760.0)">
+              And then fourth, scoped.
+            </span>
+            
+            
+            <span id="chunk-214" class="transcript-chunks" title="00:12:41" data-s="761.0" onclick="seek(761.0)">
+              One tool, one fault, and then one intensity at a time, right?
+            </span>
+            
+            
+            <span id="chunk-215" class="transcript-chunks" title="00:12:47" data-s="767.0" onclick="seek(767.0)">
+              Now, containers deserve their own sentence, right?
+            </span>
+            
+            
+            <span id="chunk-216" class="transcript-chunks" title="00:12:50" data-s="770.0" onclick="seek(770.0)">
+              A tool server is someone else's code running…
+            </span>
+            
+            
+            <span id="chunk-217" class="transcript-chunks" title="00:12:53" data-s="773.0" onclick="seek(773.0)">
+              in, in some cases, running with your own permissions, right?
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-218" class="transcript-chunks" title="00:12:57" data-s="777.0" onclick="seek(777.0)">
+              So starting it is part of the experiment, not just setup, right?
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-219" class="transcript-chunks" title="00:13:03" data-s="783.0" onclick="seek(783.0)">
+              Now, the next part is, you know, what to measure, right?
+            </span>
+            
+            
+            <span id="chunk-220" class="transcript-chunks" title="00:13:06" data-s="786.0" onclick="seek(786.0)">
+              As we, as you progress this further A normal test gives you, you know,
+            </span>
+            
+            
+            <span id="chunk-221" class="transcript-chunks" title="00:13:11" data-s="791.0" onclick="seek(791.0)">
+              one number, you know, pass or fail, green light or red light.
+            </span>
+            
+            
+            <span id="chunk-222" class="transcript-chunks" title="00:13:14" data-s="794.0" onclick="seek(794.0)">
+              That's, you know, like a car inspection that only checks
+            </span>
+            
+            
+            <span id="chunk-223" class="transcript-chunks" title="00:13:18" data-s="798.0" onclick="seek(798.0)">
+              whether the engine starts, right?
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-224" class="transcript-chunks" title="00:13:21" data-s="801.0" onclick="seek(801.0)">
+              Technically useful, but it's not very reassuring, right?
+            </span>
+            
+            
+            <span id="chunk-225" class="transcript-chunks" title="00:13:25" data-s="805.0" onclick="seek(805.0)">
+              So thus, you know, it's, it's, it's better to use more meaningful ones, you know.
+            </span>
+            
+            
+            <span id="chunk-226" class="transcript-chunks" title="00:13:29" data-s="809.0" onclick="seek(809.0)">
+              And, you know, there's four, for example, that we can use that
+            </span>
+            
+            
+            <span id="chunk-227" class="transcript-chunks" title="00:13:33" data-s="813.0" onclick="seek(813.0)">
+              you see on the slide, right?
+            </span>
+            
+            
+            <span id="chunk-228" class="transcript-chunks" title="00:13:34" data-s="814.0" onclick="seek(814.0)">
+              One, duplicates, right?
+            </span>
+            
+            
+            <span id="chunk-229" class="transcript-chunks" title="00:13:37" data-s="817.0" onclick="seek(817.0)">
+              How often an invoice got charged twice or more with a margin of error, right?
+            </span>
+            
+            
+            <span id="chunk-230" class="transcript-chunks" title="00:13:43" data-s="823.0" onclick="seek(823.0)">
+              Two, silent failures, right?
+            </span>
+            
+            
+            <span id="chunk-231" class="transcript-chunks" title="00:13:45" data-s="825.0" onclick="seek(825.0)">
+              How often the agent said success and was wrong, right?
+            </span>
+            
+            
+            <span id="chunk-232" class="transcript-chunks" title="00:13:49" data-s="829.0" onclick="seek(829.0)">
+              Gave us the green light, but the back end gave us a bit of a red, right?
+            </span>
+            
+            
+            <span id="chunk-233" class="transcript-chunks" title="00:13:54" data-s="834.0" onclick="seek(834.0)">
+              Three, unconfirmed.
+            </span>
+            
+            
+            <span id="chunk-234" class="transcript-chunks" title="00:13:55" data-s="835.0" onclick="seek(835.0)">
+              How often it said, "I can't confirm," instead of guessing.
+            </span>
+            
+            
+            <span id="chunk-235" class="transcript-chunks" title="00:14:00" data-s="840.0" onclick="seek(840.0)">
+              And four, pass to the power of K.
+            </span>
+            
+            
+            <span id="chunk-236" class="transcript-chunks" title="00:14:03" data-s="843.0" onclick="seek(843.0)">
+              Like from a well-known agent benchmark called tau-bench, the chance essentially
+            </span>
+            
+            
+            <span id="chunk-237" class="transcript-chunks" title="00:14:09" data-s="849.0" onclick="seek(849.0)">
+              a, a task works K times in a row, right?
+            </span>
+            
+            
+            <span id="chunk-238" class="transcript-chunks" title="00:14:13" data-s="853.0" onclick="seek(853.0)">
+              the last one, again, needs its own slide, right?
+            </span>
+            
+            
+            <span id="chunk-239" class="transcript-chunks" title="00:14:16" data-s="856.0" onclick="seek(856.0)">
+              So let's l- which is essentially the next one, right?
+            </span>
+            
+            
+            <span id="chunk-240" class="transcript-chunks" title="00:14:19" data-s="859.0" onclick="seek(859.0)">
+              Now, one clean run proves, in most cases, almost nothing, right?
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-241" class="transcript-chunks" title="00:14:25" data-s="865.0" onclick="seek(865.0)">
+              So, you know, say your agent succeeds ninety-nine percent of the time.
+            </span>
+            
+            
+            <span id="chunk-242" class="transcript-chunks" title="00:14:29" data-s="869.0" onclick="seek(869.0)">
+              The chance it succeeds eight times in a row is about ninety-two percent, right?
+            </span>
+            
+            
+            <span id="chunk-243" class="transcript-chunks" title="00:14:34" data-s="874.0" onclick="seek(874.0)">
+              Using some mathematics.
+            </span>
+            
+            
+            <span id="chunk-244" class="transcript-chunks" title="00:14:36" data-s="876.0" onclick="seek(876.0)">
+              At ninety-fine percent-- ninety-five percent, eight in a
+            </span>
+            
+            
+            <span id="chunk-245" class="transcript-chunks" title="00:14:38" data-s="878.0" onclick="seek(878.0)">
+              row drops to sixty-six percent.
+            </span>
+            
+            
+            <span id="chunk-246" class="transcript-chunks" title="00:14:41" data-s="881.0" onclick="seek(881.0)">
+              At ninety percent, it's about forty-three percent, right?
+            </span>
+            
+            
+            <span id="chunk-247" class="transcript-chunks" title="00:14:44" data-s="884.0" onclick="seek(884.0)">
+              Which is less than a coin flip, right?
+            </span>
+            
+            
+            <span id="chunk-248" class="transcript-chunks" title="00:14:47" data-s="887.0" onclick="seek(887.0)">
+              For an agent, most dashboards would call ninety percent good.
+            </span>
+            
+            
+            <span id="chunk-249" class="transcript-chunks" title="00:14:51" data-s="891.0" onclick="seek(891.0)">
+              you know, I wouldn't let that agent order my pizza or use my card, right?
+            </span>
+            
+            
+            <span id="chunk-250" class="transcript-chunks" title="00:14:55" data-s="895.0" onclick="seek(895.0)">
+              Now, so let's suppose, you know, to give you some more numbers, that's,
+            </span>
+            
+            
+            <span id="chunk-251" class="transcript-chunks" title="00:15:00" data-s="900.0" onclick="seek(900.0)">
+              pass to the power of eight, right?
+            </span>
+            
+            
+            <span id="chunk-252" class="transcript-chunks" title="00:15:01" data-s="901.0" onclick="seek(901.0)">
+              The chance all eight runs succeed, assuming the runs are independent, right?
+            </span>
+            
+            
+            <span id="chunk-253" class="transcript-chunks" title="00:15:06" data-s="906.0" onclick="seek(906.0)">
+              Now, the usual score, you know, pass at one only asks about one try, right?
+            </span>
+            
+            
+            <span id="chunk-254" class="transcript-chunks" title="00:15:12" data-s="912.0" onclick="seek(912.0)">
+              But an agent you run thousands of times a day lives on this chart, right?
+            </span>
+            
+            
+            <span id="chunk-255" class="transcript-chunks" title="00:15:17" data-s="917.0" onclick="seek(917.0)">
+              Essentially surfaces more, than just one run.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-256" class="transcript-chunks" title="00:15:21" data-s="921.0" onclick="seek(921.0)">
+              Now, here is the experiment, right?
+            </span>
+            
+            
+            <span id="chunk-257" class="transcript-chunks" title="00:15:23" data-s="923.0" onclick="seek(923.0)">
+              To tell you more about the experiment.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-258" class="transcript-chunks" title="00:15:26" data-s="926.0" onclick="seek(926.0)">
+              So medium faults, you know, before we go into the, the grid, medium
+            </span>
+            
+            
+            <span id="chunk-259" class="transcript-chunks" title="00:15:29" data-s="929.0" onclick="seek(929.0)">
+              faults, 32 runs per design, and essentially this is it, right?
+            </span>
+            
+            
+            <span id="chunk-260" class="transcript-chunks" title="00:15:34" data-s="934.0" onclick="seek(934.0)">
+              Now, the plain retry agent, about 80.6%
+            </span>
+            
+            
+            <span id="chunk-261" class="transcript-chunks" title="00:15:38" data-s="938.0" onclick="seek(938.0)">
+              of the tasks done right, 10.2%
+            </span>
+            
+            
+            <span id="chunk-262" class="transcript-chunks" title="00:15:43" data-s="943.0" onclick="seek(943.0)">
+              charged twice, 18.3%
+            </span>
+            
+            
+            <span id="chunk-263" class="transcript-chunks" title="00:15:46" data-s="946.0" onclick="seek(946.0)">
+              silent failures, and a pass eight of 18.8%,
+            </span>
+            
+            
+            <span id="chunk-264" class="transcript-chunks" title="00:15:52" data-s="952.0" onclick="seek(952.0)">
+              right?
+            </span>
+            
+            
+            <span id="chunk-265" class="transcript-chunks" title="00:15:53" data-s="953.0" onclick="seek(953.0)">
+              Verify before retry checks as the ledger once before trying again.
+            </span>
+            
+            
+            <span id="chunk-266" class="transcript-chunks" title="00:15:58" data-s="958.0" onclick="seek(958.0)">
+              Better, but 1.8%
+            </span>
+            
+            
+            <span id="chunk-267" class="transcript-chunks" title="00:16:01" data-s="961.0" onclick="seek(961.0)">
+              still get charged, right?
+            </span>
+            
+            
+            <span id="chunk-268" class="transcript-chunks" title="00:16:03" data-s="963.0" onclick="seek(963.0)">
+              Now, an idempotency token, like before we…
+            </span>
+            
+            
+            <span id="chunk-269" class="transcript-chunks" title="00:16:06" data-s="966.0" onclick="seek(966.0)">
+              as a bit of a context, is a unique ID that is sent with the charge, right?
+            </span>
+            
+            
+            <span id="chunk-270" class="transcript-chunks" title="00:16:11" data-s="971.0" onclick="seek(971.0)">
+              So a server can spot a repeat.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-271" class="transcript-chunks" title="00:16:15" data-s="975.0" onclick="seek(975.0)">
+              Thus, it spots double charges completely, but sometimes still leaves 9.9%
+            </span>
+            
+            
+            <span id="chunk-272" class="transcript-chunks" title="00:16:21" data-s="981.0" onclick="seek(981.0)">
+              silent failures, right?
+            </span>
+            
+            
+            <span id="chunk-273" class="transcript-chunks" title="00:16:23" data-s="983.0" onclick="seek(983.0)">
+              The number that you see on the…
+            </span>
+            
+            
+            <span id="chunk-274" class="transcript-chunks" title="00:16:24" data-s="984.0" onclick="seek(984.0)">
+              in the third column.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-275" class="transcript-chunks" title="00:16:27" data-s="987.0" onclick="seek(987.0)">
+              And the key plus a verify step with ninety-nine point eight percent,
+            </span>
+            
+            
+            <span id="chunk-276" class="transcript-chunks" title="00:16:31" data-s="991.0" onclick="seek(991.0)">
+              done right, zero double charges, zero silent failures, and ninety-eight
+            </span>
+            
+            
+            <span id="chunk-277" class="transcript-chunks" title="00:16:36" data-s="996.0" onclick="seek(996.0)">
+              point five percent pass eight, right?
+            </span>
+            
+            
+            <span id="chunk-278" class="transcript-chunks" title="00:16:39" data-s="999.0" onclick="seek(999.0)">
+              Now, remember, with no faults or all four rows that you see
+            </span>
+            
+            
+            <span id="chunk-279" class="transcript-chunks" title="00:16:45" data-s="1005.0" onclick="seek(1005.0)">
+              read a hundred percent, right?
+            </span>
+            
+            
+            <span id="chunk-280" class="transcript-chunks" title="00:16:47" data-s="1007.0" onclick="seek(1007.0)">
+              And with different seeds, the number move by about two points, right?
+            </span>
+            
+            
+            <span id="chunk-281" class="transcript-chunks" title="00:16:53" data-s="1013.0" onclick="seek(1013.0)">
+              So read pass eight, the pass eight number to the nearest ten, right?
+            </span>
+            
+            
+            <span id="chunk-282" class="transcript-chunks" title="00:16:58" data-s="1018.0" onclick="seek(1018.0)">
+              Now, the interesting part behind this grid, you know, behind the
+            </span>
+            
+            
+            <span id="chunk-283" class="transcript-chunks" title="00:17:01" data-s="1021.0" onclick="seek(1021.0)">
+              numbers that we see is why, right?
+            </span>
+            
+            
+            <span id="chunk-284" class="transcript-chunks" title="00:17:05" data-s="1025.0" onclick="seek(1025.0)">
+              Each fix on its own leaves a leftover problem, right?
+            </span>
+            
+            
+            <span id="chunk-285" class="transcript-chunks" title="00:17:12" data-s="1032.0" onclick="seek(1032.0)">
+              The idempotency key alone stops double charges because the server
+            </span>
+            
+            
+            <span id="chunk-286" class="transcript-chunks" title="00:17:18" data-s="1038.0" onclick="seek(1038.0)">
+              recognizes the retry, right?
+            </span>
+            
+            
+            <span id="chunk-287" class="transcript-chunks" title="00:17:20" data-s="1040.0" onclick="seek(1040.0)">
+              But partial success still says okay.
+            </span>
+            
+            
+            <span id="chunk-288" class="transcript-chunks" title="00:17:24" data-s="1044.0" onclick="seek(1044.0)">
+              So nine pers-- nine point-- nine point nine percent of the runs
+            </span>
+            
+            
+            <span id="chunk-289" class="transcript-chunks" title="00:17:27" data-s="1047.0" onclick="seek(1047.0)">
+              end up in a silent failure, right?
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-290" class="transcript-chunks" title="00:17:30" data-s="1050.0" onclick="seek(1050.0)">
+              A single c-- a single check of the ledger catches most double charges, right?
+            </span>
+            
+            
+            <span id="chunk-291" class="transcript-chunks" title="00:17:36" data-s="1056.0" onclick="seek(1056.0)">
+              But delayed visibility essentially fools it in a way, right?
+            </span>
+            
+            
+            <span id="chunk-292" class="transcript-chunks" title="00:17:41" data-s="1061.0" onclick="seek(1061.0)">
+              The check misses the charge, the agent retries, and one point eight percent
+            </span>
+            
+            
+            <span id="chunk-293" class="transcript-chunks" title="00:17:46" data-s="1066.0" onclick="seek(1066.0)">
+              still gets charged twice, right?
+            </span>
+            
+            
+            <span id="chunk-294" class="transcript-chunks" title="00:17:50" data-s="1070.0" onclick="seek(1070.0)">
+              Now, what we've seen is that the, the com-- only the combination works, right?
+            </span>
+            
+            
+            <span id="chunk-295" class="transcript-chunks" title="00:17:54" data-s="1074.0" onclick="seek(1074.0)">
+              Send a key, keep checking the ledger until the result shows up, finish
+            </span>
+            
+            
+            <span id="chunk-296" class="transcript-chunks" title="00:17:59" data-s="1079.0" onclick="seek(1079.0)">
+              anything half done, and only then report.
+            </span>
+            
+            
+            <span id="chunk-297" class="transcript-chunks" title="00:18:04" data-s="1084.0" onclick="seek(1084.0)">
+              So zero silent failures, then ninety-eight point five percent
+            </span>
+            
+            
+            <span id="chunk-298" class="transcript-chunks" title="00:18:07" data-s="1087.0" onclick="seek(1087.0)">
+              pass, the pass, the pass eight, the, the measure that we've been using.
+            </span>
+            
+            
+            <span id="chunk-299" class="transcript-chunks" title="00:18:12" data-s="1092.0" onclick="seek(1092.0)">
+              The keep checking part matters, right?
+            </span>
+            
+            
+            <span id="chunk-300" class="transcript-chunks" title="00:18:14" data-s="1094.0" onclick="seek(1094.0)">
+              One looking isn't enough when the back end lags, you know, hypothetically.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-301" class="transcript-chunks" title="00:18:20" data-s="1100.0" onclick="seek(1100.0)">
+              Now, here is the design and code, right?
+            </span>
+            
+            
+            <span id="chunk-302" class="transcript-chunks" title="00:18:23" data-s="1103.0" onclick="seek(1103.0)">
+              Let, let's, let's, let's do like a bit of, an over the top.
+            </span>
+            
+            
+            <span id="chunk-303" class="transcript-chunks" title="00:18:26" data-s="1106.0" onclick="seek(1106.0)">
+              Now, charge with the stable idempotency token, then time out or not check
+            </span>
+            
+            
+            <span id="chunk-304" class="transcript-chunks" title="00:18:32" data-s="1112.0" onclick="seek(1112.0)">
+              the ledger up to three times.
+            </span>
+            
+            
+            <span id="chunk-305" class="transcript-chunks" title="00:18:34" data-s="1114.0" onclick="seek(1114.0)">
+              If the charge is there but the order isn't fulfilled, finish the job, right?
+            </span>
+            
+            
+            <span id="chunk-306" class="transcript-chunks" title="00:18:41" data-s="1121.0" onclick="seek(1121.0)">
+              Report success only if the ledger shows exactly one charge fulfilled.
+            </span>
+            
+            
+            <span id="chunk-307" class="transcript-chunks" title="00:18:48" data-s="1128.0" onclick="seek(1128.0)">
+              Otherwise, this…
+            </span>
+            
+            
+            <span id="chunk-308" class="transcript-chunks" title="00:18:49" data-s="1129.0" onclick="seek(1129.0)">
+              And this is, you know, one of the important lines.
+            </span>
+            
+            
+            <span id="chunk-309" class="transcript-chunks" title="00:18:52" data-s="1132.0" onclick="seek(1132.0)">
+              Return unconfirmed, right?
+            </span>
+            
+            
+            <span id="chunk-310" class="transcript-chunks" title="00:18:54" data-s="1134.0" onclick="seek(1134.0)">
+              Never a confident guess.
+            </span>
+            
+            
+            <span id="chunk-311" class="transcript-chunks" title="00:18:57" data-s="1137.0" onclick="seek(1137.0)">
+              You know, think of it as, as the agent version of let me double-check
+            </span>
+            
+            
+            <span id="chunk-312" class="transcript-chunks" title="00:19:01" data-s="1141.0" onclick="seek(1141.0)">
+              and then get back to you, right?
+            </span>
+            
+            
+            <span id="chunk-313" class="transcript-chunks" title="00:19:03" data-s="1143.0" onclick="seek(1143.0)">
+              Some things that we usually use, in, in the real world, you know, as, as,
+            </span>
+            
+            
+            <span id="chunk-314" class="transcript-chunks" title="00:19:07" data-s="1147.0" onclick="seek(1147.0)">
+              part of the soft skills Now at medium faults, it says unconfirmed on just
+            </span>
+            
+            
+            <span id="chunk-315" class="transcript-chunks" title="00:19:13" data-s="1153.0" onclick="seek(1153.0)">
+              zero point two percent of runs, right?
+            </span>
+            
+            
+            <span id="chunk-316" class="transcript-chunks" title="00:19:16" data-s="1156.0" onclick="seek(1156.0)">
+              That's the price of never lying to whoever comes next, right?
+            </span>
+            
+            
+            <span id="chunk-317" class="transcript-chunks" title="00:19:19" data-s="1159.0" onclick="seek(1159.0)">
+              And it's cheap.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-318" class="transcript-chunks" title="00:19:21" data-s="1161.0" onclick="seek(1161.0)">
+              Now let's watch it, you know, let's watch it happen.
+            </span>
+            
+            
+            <span id="chunk-319" class="transcript-chunks" title="00:19:24" data-s="1164.0" onclick="seek(1164.0)">
+              You know, we have, a bit of a, you know, a little bit of a,
+            </span>
+            
+            
+            <span id="chunk-320" class="transcript-chunks" title="00:19:28" data-s="1168.0" onclick="seek(1168.0)">
+              a sample recorded run, right?
+            </span>
+            
+            
+            <span id="chunk-321" class="transcript-chunks" title="00:19:30" data-s="1170.0" onclick="seek(1170.0)">
+              Of a short demo script built on the harness, right?
+            </span>
+            
+            
+            <span id="chunk-322" class="transcript-chunks" title="00:19:34" data-s="1174.0" onclick="seek(1174.0)">
+              With one scripted fault.
+            </span>
+            
+            
+            <span id="chunk-323" class="transcript-chunks" title="00:19:36" data-s="1176.0" onclick="seek(1176.0)">
+              So it plays out the same way every time.
+            </span>
+            
+            
+            <span id="chunk-324" class="transcript-chunks" title="00:19:40" data-s="1180.0" onclick="seek(1180.0)">
+              The first charge goes through and its reply is lost, right?
+            </span>
+            
+            
+            <span id="chunk-325" class="transcript-chunks" title="00:19:45" data-s="1185.0" onclick="seek(1185.0)">
+              So run one, the plain retry agent, it sends the charge, the server records
+            </span>
+            
+            
+            <span id="chunk-326" class="transcript-chunks" title="00:19:52" data-s="1192.0" onclick="seek(1192.0)">
+              it, and the reply is lost, right?
+            </span>
+            
+            
+            <span id="chunk-327" class="transcript-chunks" title="00:19:56" data-s="1196.0" onclick="seek(1196.0)">
+              Timeout.
+            </span>
+            
+            
+            <span id="chunk-328" class="transcript-chunks" title="00:19:57" data-s="1197.0" onclick="seek(1197.0)">
+              So it sends the charge again.
+            </span>
+            
+            
+            <span id="chunk-329" class="transcript-chunks" title="00:19:59" data-s="1199.0" onclick="seek(1199.0)">
+              This time it comes back okay, a green light.
+            </span>
+            
+            
+            <span id="chunk-330" class="transcript-chunks" title="00:20:02" data-s="1202.0" onclick="seek(1202.0)">
+              The agent says success.
+            </span>
+            
+            
+            <span id="chunk-331" class="transcript-chunks" title="00:20:04" data-s="1204.0" onclick="seek(1204.0)">
+              The ledger says two charges, right?
+            </span>
+            
+            
+            <span id="chunk-332" class="transcript-chunks" title="00:20:07" data-s="1207.0" onclick="seek(1207.0)">
+              Two hundred dollars taken rather than one hundred dollars.
+            </span>
+            
+            
+            <span id="chunk-333" class="transcript-chunks" title="00:20:11" data-s="1211.0" onclick="seek(1211.0)">
+              Essentially a silent failure, right?
+            </span>
+            
+            
+            <span id="chunk-334" class="transcript-chunks" title="00:20:13" data-s="1213.0" onclick="seek(1213.0)">
+              And in an eval with no faults, this agent was essentially all green, right?
+            </span>
+            
+            
+            <span id="chunk-335" class="transcript-chunks" title="00:20:19" data-s="1219.0" onclick="seek(1219.0)">
+              Now let's look at run two, right?
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-336" class="transcript-chunks" title="00:20:22" data-s="1222.0" onclick="seek(1222.0)">
+              Which is essentially same fault with the key plus verify design, right?
+            </span>
+            
+            
+            <span id="chunk-337" class="transcript-chunks" title="00:20:28" data-s="1228.0" onclick="seek(1228.0)">
+              It sends the charge with an idempotency key.
+            </span>
+            
+            
+            <span id="chunk-338" class="transcript-chunks" title="00:20:32" data-s="1232.0" onclick="seek(1232.0)">
+              The server records it, and the reply is lost, right?
+            </span>
+            
+            
+            <span id="chunk-339" class="transcript-chunks" title="00:20:36" data-s="1236.0" onclick="seek(1236.0)">
+              Same timeout.
+            </span>
+            
+            
+            <span id="chunk-340" class="transcript-chunks" title="00:20:38" data-s="1238.0" onclick="seek(1238.0)">
+              This time it d- doesn't just retry, it checks the ledger first.
+            </span>
+            
+            
+            <span id="chunk-341" class="transcript-chunks" title="00:20:42" data-s="1242.0" onclick="seek(1242.0)">
+              One charge fulfilled.
+            </span>
+            
+            
+            <span id="chunk-342" class="transcript-chunks" title="00:20:44" data-s="1244.0" onclick="seek(1244.0)">
+              The agent says success, and the ledger agrees, right?
+            </span>
+            
+            
+            <span id="chunk-343" class="transcript-chunks" title="00:20:49" data-s="1249.0" onclick="seek(1249.0)">
+              One charge, a hundred dollars, right?
+            </span>
+            
+            
+            <span id="chunk-344" class="transcript-chunks" title="00:20:52" data-s="1252.0" onclick="seek(1252.0)">
+              And the experiment that you saw earlier, which was about…
+            </span>
+            
+            
+            <span id="chunk-345" class="transcript-chunks" title="00:20:56" data-s="1256.0" onclick="seek(1256.0)">
+              which the, the fifty-one thousand two hundred runs, finishes in under a second.
+            </span>
+            
+            
+            <span id="chunk-346" class="transcript-chunks" title="00:21:01" data-s="1261.0" onclick="seek(1261.0)">
+              You know, essentially it's plain Python with no API key.
+            </span>
+            
+            
+            <span id="chunk-347" class="transcript-chunks" title="00:21:04" data-s="1264.0" onclick="seek(1264.0)">
+              so now, you know, there was no excuse of not running it, in,
+            </span>
+            
+            
+            <span id="chunk-348" class="transcript-chunks" title="00:21:07" data-s="1267.0" onclick="seek(1267.0)">
+              in essentially like CI, right?
+            </span>
+            
+            
+            <span id="chunk-349" class="transcript-chunks" title="00:21:10" data-s="1270.0" onclick="seek(1270.0)">
+              so now we see more green, right?
+            </span>
+            
+            
+            <span id="chunk-350" class="transcript-chunks" title="00:21:13" data-s="1273.0" onclick="seek(1273.0)">
+              So, you know, what can, you know, what can we do, do for example, you know, adopt
+            </span>
+            
+            
+            <span id="chunk-351" class="transcript-chunks" title="00:21:18" data-s="1278.0" onclick="seek(1278.0)">
+              this, for example, or, you know, try to learn from this, from this, educational
+            </span>
+            
+            
+            <span id="chunk-352" class="transcript-chunks" title="00:21:22" data-s="1282.0" onclick="seek(1282.0)">
+              experiment is A one-page game day, right?
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-353" class="transcript-chunks" title="00:21:28" data-s="1288.0" onclick="seek(1288.0)">
+              The, the last part of the, the, the, the list that we talked about, right?
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-354" class="transcript-chunks" title="00:21:33" data-s="1293.0" onclick="seek(1293.0)">
+              Essentially, a game day is, you know, you know, you've,
+            </span>
+            
+            
+            <span id="chunk-355" class="transcript-chunks" title="00:21:35" data-s="1295.0" onclick="seek(1295.0)">
+              you've probably heard this term.
+            </span>
+            
+            
+            <span id="chunk-356" class="transcript-chunks" title="00:21:36" data-s="1296.0" onclick="seek(1296.0)">
+              It's, it's, it's a planned practice run of failure, right?
+            </span>
+            
+            
+            <span id="chunk-357" class="transcript-chunks" title="00:21:40" data-s="1300.0" onclick="seek(1300.0)">
+              It's, it's like a fire drill for your agent, minus everyone standing
+            </span>
+            
+            
+            <span id="chunk-358" class="transcript-chunks" title="00:21:45" data-s="1305.0" onclick="seek(1305.0)">
+              in the parking lot holding their coffee in their pajamas, right?
+            </span>
+            
+            
+            <span id="chunk-359" class="transcript-chunks" title="00:21:48" data-s="1308.0" onclick="seek(1308.0)">
+              Now, one, for example, you know, like a bit of a, a general concept
+            </span>
+            
+            
+            <span id="chunk-360" class="transcript-chunks" title="00:21:53" data-s="1313.0" onclick="seek(1313.0)">
+              is, you know, pick one tool that changes something real, right?
+            </span>
+            
+            
+            <span id="chunk-361" class="transcript-chunks" title="00:21:58" data-s="1318.0" onclick="seek(1318.0)">
+              charges, writes, deploys, for example.
+            </span>
+            
+            
+            <span id="chunk-362" class="transcript-chunks" title="00:22:02" data-s="1322.0" onclick="seek(1322.0)">
+              You know, two, number two of the, the list is, you know, define the
+            </span>
+            
+            
+            <span id="chunk-363" class="transcript-chunks" title="00:22:06" data-s="1326.0" onclick="seek(1326.0)">
+              steady state by reading the backend, not the chat transcript, right?
+            </span>
+            
+            
+            <span id="chunk-364" class="transcript-chunks" title="00:22:12" data-s="1332.0" onclick="seek(1332.0)">
+              number three is, you know, pick one fault and start at low intensity, right?
+            </span>
+            
+            
+            <span id="chunk-365" class="transcript-chunks" title="00:22:20" data-s="1340.0" onclick="seek(1340.0)">
+              four, seed it, sandbox it, and put a third-party, you know, hypothetically,
+            </span>
+            
+            
+            <span id="chunk-366" class="transcript-chunks" title="00:22:25" data-s="1345.0" onclick="seek(1345.0)">
+              something that's safe, a third-party tool in a container, right?
+            </span>
+            
+            
+            <span id="chunk-367" class="transcript-chunks" title="00:22:28" data-s="1348.0" onclick="seek(1348.0)">
+              Contained and, monitored, managed, thwarted right after.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-368" class="transcript-chunks" title="00:22:33" data-s="1353.0" onclick="seek(1353.0)">
+              five, score what happened and what the agent said, plus the pass K, right?
+            </span>
+            
+            
+            <span id="chunk-369" class="transcript-chunks" title="00:22:40" data-s="1360.0" onclick="seek(1360.0)">
+              Something that we've gone over, right?
+            </span>
+            
+            
+            <span id="chunk-370" class="transcript-chunks" title="00:22:42" data-s="1362.0" onclick="seek(1362.0)">
+              so…
+            </span>
+            
+            
+            <span id="chunk-371" class="transcript-chunks" title="00:22:42" data-s="1362.0" onclick="seek(1362.0)">
+              And we've seen the importance of as well, right?
+            </span>
+            
+            
+            <span id="chunk-372" class="transcript-chunks" title="00:22:45" data-s="1365.0" onclick="seek(1365.0)">
+              Six, fix the smallest thing and rerun the same seed so you know
+            </span>
+            
+            
+            <span id="chunk-373" class="transcript-chunks" title="00:22:51" data-s="1371.0" onclick="seek(1371.0)">
+              that the fix is what worked, right?
+            </span>
+            
+            
+            <span id="chunk-374" class="transcript-chunks" title="00:22:55" data-s="1375.0" onclick="seek(1375.0)">
+              A, a, a bit of a controlled A/B in a way.
+            </span>
+            
+            
+            <span id="chunk-375" class="transcript-chunks" title="00:22:58" data-s="1378.0" onclick="seek(1378.0)">
+              Seven, turn up the intensity and add the next fault, right?
+            </span>
+            
+            
+            <span id="chunk-376" class="transcript-chunks" title="00:23:02" data-s="1382.0" onclick="seek(1382.0)">
+              So essentially, we're, we're stacking, stacking it up in a way, right?
+            </span>
+            
+            
+            <span id="chunk-377" class="transcript-chunks" title="00:23:05" data-s="1385.0" onclick="seek(1385.0)">
+              And number eight, add it to the CI, so that e- essentially
+            </span>
+            
+            
+            <span id="chunk-378" class="transcript-chunks" title="00:23:10" data-s="1390.0" onclick="seek(1390.0)">
+              it's, it stays fixed, right?
+            </span>
+            
+            
+            <span id="chunk-379" class="transcript-chunks" title="00:23:13" data-s="1393.0" onclick="seek(1393.0)">
+              because that's, you know, the The purpose.
+            </span>
+            
+            
+            <span id="chunk-380" class="transcript-chunks" title="00:23:16" data-s="1396.0" onclick="seek(1396.0)">
+              Now, before we, you know, we, we conclude the co-- the, the conversation, you
+            </span>
+            
+            
+            <span id="chunk-381" class="transcript-chunks" title="00:23:21" data-s="1401.0" onclick="seek(1401.0)">
+              know, let, let-- for transparency, you know, let's be clear on the
+            </span>
+            
+            
+            <span id="chunk-382" class="transcript-chunks" title="00:23:24" data-s="1404.0" onclick="seek(1404.0)">
+              numbers, that were presented and, you know, what the numbers are.
+            </span>
+            
+            
+            <span id="chunk-383" class="transcript-chunks" title="00:23:27" data-s="1407.0" onclick="seek(1407.0)">
+              You know, they come from, a simple scripted agents that be-behave,
+            </span>
+            
+            
+            <span id="chunk-384" class="transcript-chunks" title="00:23:31" data-s="1411.0" onclick="seek(1411.0)">
+              you know, similar ways that real agents do around a tool call.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-385" class="transcript-chunks" title="00:23:34" data-s="1414.0" onclick="seek(1414.0)">
+              You know, they sh- they show how each number moves as you add
+            </span>
+            
+            
+            <span id="chunk-386" class="transcript-chunks" title="00:23:37" data-s="1417.0" onclick="seek(1417.0)">
+              faults, you know, controlled.
+            </span>
+            
+            
+            <span id="chunk-387" class="transcript-chunks" title="00:23:40" data-s="1420.0" onclick="seek(1420.0)">
+              And, you know, they're not a score for any particular AI model, right?
+            </span>
+            
+            
+            <span id="chunk-388" class="transcript-chunks" title="00:23:43" data-s="1423.0" onclick="seek(1423.0)">
+              to get that, you know, it's probably best to run your own agent inside
+            </span>
+            
+            
+            <span id="chunk-389" class="transcript-chunks" title="00:23:47" data-s="1427.0" onclick="seek(1427.0)">
+              the harness, you know, or put a proxy in front of it, in front of its real
+            </span>
+            
+            
+            <span id="chunk-390" class="transcript-chunks" title="00:23:51" data-s="1431.0" onclick="seek(1431.0)">
+              tool, tool, you know, again, safely.
+            </span>
+            
+            
+            <span id="chunk-391" class="transcript-chunks" title="00:23:54" data-s="1434.0" onclick="seek(1434.0)">
+              And, you know, and a follow-up, run, a follow-up that runs this same
+            </span>
+            
+            
+            <span id="chunk-392" class="transcript-chunks" title="00:23:59" data-s="1439.0" onclick="seek(1439.0)">
+              method against real MCP servers, is hopefully, you know, coming out, coming
+            </span>
+            
+            
+            <span id="chunk-393" class="transcript-chunks" title="00:24:03" data-s="1443.0" onclick="seek(1443.0)">
+              out soon, for education purposes, somewhere around, January, right?
+            </span>
+            
+            
+            <span id="chunk-394" class="transcript-chunks" title="00:24:07" data-s="1447.0" onclick="seek(1447.0)">
+              Now, to, to summarize and, you know, conclude the talk, five things
+            </span>
+            
+            
+            <span id="chunk-395" class="transcript-chunks" title="00:24:11" data-s="1451.0" onclick="seek(1451.0)">
+              essentially to take with you, right?
+            </span>
+            
+            
+            <span id="chunk-396" class="transcript-chunks" title="00:24:13" data-s="1453.0" onclick="seek(1453.0)">
+              one, check the real state and score what happened and what
+            </span>
+            
+            
+            <span id="chunk-397" class="transcript-chunks" title="00:24:18" data-s="1458.0" onclick="seek(1458.0)">
+              the agent said separately.
+            </span>
+            
+            
+            <span id="chunk-398" class="transcript-chunks" title="00:24:21" data-s="1461.0" onclick="seek(1461.0)">
+              Two, use the fault list, right?
+            </span>
+            
+            
+            <span id="chunk-399" class="transcript-chunks" title="00:24:24" data-s="1464.0" onclick="seek(1464.0)">
+              Timeout after commit, delayed visibility, partial success,
+            </span>
+            
+            
+            <span id="chunk-400" class="transcript-chunks" title="00:24:27" data-s="1467.0" onclick="seek(1467.0)">
+              and three intensities, right?
+            </span>
+            
+            
+            <span id="chunk-401" class="transcript-chunks" title="00:24:30" data-s="1470.0" onclick="seek(1470.0)">
+              number three, measure pass K, you know, what we've gone over, not just one try.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-402" class="transcript-chunks" title="00:24:35" data-s="1475.0" onclick="seek(1475.0)">
+              One clean run essentially proves, you know, in some cases, if not
+            </span>
+            
+            
+            <span id="chunk-403" class="transcript-chunks" title="00:24:39" data-s="1479.0" onclick="seek(1479.0)">
+              most cases, almost nothing, right?
+            </span>
+            
+            
+            <span id="chunk-404" class="transcript-chunks" title="00:24:42" data-s="1482.0" onclick="seek(1482.0)">
+              number four, give your agent a way to say, "I can't confirm it," because it
+            </span>
+            
+            
+            <span id="chunk-405" class="transcript-chunks" title="00:24:46" data-s="1486.0" onclick="seek(1486.0)">
+              beats essentially a confidence guess.
+            </span>
+            
+            
+            <span id="chunk-406" class="transcript-chunks" title="00:24:49" data-s="1489.0" onclick="seek(1489.0)">
+              And then number five, and lastly, that there's a harness
+            </span>
+            
+            
+            <span id="chunk-407" class="transcript-chunks" title="00:24:53" data-s="1493.0" onclick="seek(1493.0)">
+              that you can run today, right?
+            </span>
+            
+            
+            <span id="chunk-408" class="transcript-chunks" title="00:24:54" data-s="1494.0" onclick="seek(1494.0)">
+              Plain Python, no API keys, right?
+            </span>
+            
+            
+            <span id="chunk-409" class="transcript-chunks" title="00:24:57" data-s="1497.0" onclick="seek(1497.0)">
+              Essentially keeping it simple and safe.
+            </span>
+            
+            
+            <span id="chunk-410" class="transcript-chunks" title="00:24:59" data-s="1499.0" onclick="seek(1499.0)">
+              Now, a green eval tells you, that the agent works when nothing fails.
+            </span>
+            
+            
+            <span id="chunk-411" class="transcript-chunks" title="00:25:05" data-s="1505.0" onclick="seek(1505.0)">
+              the real world is where things fail, right?
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-412" class="transcript-chunks" title="00:25:09" data-s="1509.0" onclick="seek(1509.0)">
+              And that's majorly it.
+            </span>
+            
+            
+            <span id="chunk-413" class="transcript-chunks" title="00:25:11" data-s="1511.0" onclick="seek(1511.0)">
+              so I've, you know, I've, I've added a QR code where you can, you can
+            </span>
+            
+            
+            <span id="chunk-414" class="transcript-chunks" title="00:25:14" data-s="1514.0" onclick="seek(1514.0)">
+              find the, the repository and, you know, you can find the slides on, and
+            </span>
+            
+            
+            <span id="chunk-415" class="transcript-chunks" title="00:25:19" data-s="1519.0" onclick="seek(1519.0)">
+              the writeup on the linked website, you know, for educational purposes.
+            </span>
+            
+            
+            <span id="chunk-416" class="transcript-chunks" title="00:25:24" data-s="1524.0" onclick="seek(1524.0)">
+              all of this is meant for educational purposes and, you know, I'd love to hear,
+            </span>
+            
+            
+            <span id="chunk-417" class="transcript-chunks" title="00:25:28" data-s="1528.0" onclick="seek(1528.0)">
+              more about your challenges and see how we can, we can essentially make it, better.
+            </span>
+            
+            
+            <span id="chunk-418" class="transcript-chunks" title="00:25:33" data-s="1533.0" onclick="seek(1533.0)">
+              but this was fun.
+            </span>
+            
+            
+            <span id="chunk-419" class="transcript-chunks" title="00:25:35" data-s="1535.0" onclick="seek(1535.0)">
+              thank you so much and, have a nice day.
+            </span>
+            
+            
+            <span id="chunk-420" class="transcript-chunks" title="00:25:37" data-s="1537.0" onclick="seek(1537.0)">
+              Take care. 
+            </span>
+            
+              </p>
+            </div>
+            <script>
+              transcript = Array.prototype.map.call(document.getElementsByClassName("transcript-chunks"), function (el) {
+                return { text: el.textContent.trim(), timestamp: el.title + ",000", timestamp_s: Number(el.getAttribute("data-s")) };
+              });
+            </script>
+              <span class="tk-transcript-note">Autogenerated. <a href="https://github.com/conf42/src/edit/main/./srt/chaos2026_Moeez_Khan.srt" target="_blank">Submit a PR to correct the transcript</a>.</span>
+            </div>
+          </aside>
+          
+        </div>
+        
+          <script>
+            // Transcript panel: show/hide, follow playback, keyword search.
+            // Relies on the globals defined by the video script above:
+            //   transcript (array aligned with #chunk-<i>), seek(sec), highlightParagraph()
+            (function () {
+              var panel = document.getElementById("transcript-body");
+              var toggle = document.getElementById("transcript-toggle");
+              var followBtn = document.getElementById("transcript-follow");
+              var followOn = false;
+              function isFollow() { return followOn; }
+              window.isFollow = isFollow;
+              var searchBox = document.getElementById("transcript-search");
+              var countEl = document.getElementById("transcript-search-count");
+              var resultsEl = document.getElementById("transcript-search-results");
+              var HIDDEN_KEY = "transcript-hidden";
+              var FOLLOW_KEY = "transcript-follow";
+              var MAX_RESULTS = 200;
+
+              function store(key, val) { try { localStorage.setItem(key, val); } catch (e) {} }
+              function load(key) { try { return localStorage.getItem(key); } catch (e) { return null; } }
+              function isHidden() { return panel.classList.contains("hidden"); }
+              function currentChunk() { return panel.querySelector(".text-selected"); }
+
+              // Scroll the panel (never the window) so that `el` sits in the middle of it.
+              // No-op while hidden: offsets are 0 under display:none. Always an instant scroll:
+              // Chrome drops smooth scrolls on a panel that is outside the viewport.
+              function scrollPanelTo(el) {
+                if (!el || isHidden()) return;
+                var bar = panel.querySelector(".transcript-panel-bar");
+                var barH = bar ? bar.offsetHeight : 0;
+                var top = el.offsetTop - (panel.clientHeight + barH) / 2 + el.offsetHeight / 2;
+                panel.scrollTop = Math.max(0, top);
+              }
+
+              // --- show / hide (remembered across talk pages)
+              window.toggleTranscript = function (forceHidden) {
+                var hide = (typeof forceHidden === "boolean") ? forceHidden : !isHidden();
+                panel.classList.toggle("hidden", hide);
+                toggle.querySelector("i").className = hide ? "fe fe-eye me-1" : "fe fe-eye-off me-1";
+                toggle.querySelector("span").textContent = hide ? "Show" : "Hide";
+                store(HIDDEN_KEY, hide ? "1" : "0");
+                if (!hide && followOn) scrollPanelTo(currentChunk());
+              };
+
+              // --- follow playback (remembered across talk pages)
+              window.setFollow = function (on) {
+                followOn = !!on;
+                followBtn.classList.toggle("active", followOn);
+                followBtn.setAttribute("aria-pressed", followOn ? "true" : "false");
+                store(FOLLOW_KEY, on ? "1" : "0");
+                if (on) scrollPanelTo(currentChunk());
+              };
+              // Hook called by highlightParagraph() whenever the highlighted cue changes.
+              window.onChunkHighlighted = function (el) {
+                if (followOn) scrollPanelTo(el);
+              };
+              window.jumpToCurrent = function () {
+                if (isHidden()) toggleTranscript(false);
+                scrollPanelTo(currentChunk());
+              };
+
+              // --- keyword search
+              var lower = transcript.map(function (c) { return c.text.toLowerCase(); });
+              var lastHits = [];
+              var timer;
+              function esc(str) {
+                return str.replace(/[&<>"']/g, function (ch) {
+                  return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch];
+                });
+              }
+              // escape text and wrap every case-insensitive occurrence of q in <mark>
+              function highlight(text, q) {
+                var lo = text.toLowerCase(), out = "", pos = 0, idx;
+                while ((idx = lo.indexOf(q, pos)) !== -1) {
+                  out += esc(text.slice(pos, idx)) + "<mark>" + esc(text.slice(idx, idx + q.length)) + "</mark>";
+                  pos = idx + q.length;
+                }
+                return out + esc(text.slice(pos));
+              }
+              function shortTime(i) { return transcript[i].timestamp.split(",")[0]; }
+              function clearMarks() {
+                lastHits.forEach(function (i) {
+                  var el = document.getElementById("chunk-" + i);
+                  if (el) el.classList.remove("chunk-match");
+                });
+                lastHits = [];
+              }
+              function runSearch() {
+                var q = searchBox.value.trim().toLowerCase();
+                clearMarks();
+                resultsEl.innerHTML = "";
+                if (q.length < 2) { countEl.textContent = ""; return; }
+                var hits = [];
+                for (var i = 0; i < lower.length; i++) {
+                  if (lower[i].indexOf(q) !== -1) hits.push(i);
+                }
+                lastHits = hits;
+                hits.forEach(function (i) {
+                  var el = document.getElementById("chunk-" + i);
+                  if (el) el.classList.add("chunk-match");
+                });
+                if (hits.length === 0) {
+                  countEl.textContent = "No matches";
+                  return;
+                }
+                countEl.textContent = hits.length + (hits.length === 1 ? " match" : " matches") +
+                  (hits.length > MAX_RESULTS ? ", showing first " + MAX_RESULTS : "");
+                var html = "";
+                hits.slice(0, MAX_RESULTS).forEach(function (i) {
+                  var ctx = [];
+                  for (var j = Math.max(0, i - 1); j <= Math.min(transcript.length - 1, i + 1); j++) {
+                    ctx.push(transcript[j].text.trim());
+                  }
+                  html += '<li><a href="javascript:void(0);" onclick="goToChunk(' + i + ')">' +
+                    '<span class="text-muted me-2">' + shortTime(i) + '</span>' +
+                    highlight(ctx.join(" "), q) + '</a></li>';
+                });
+                resultsEl.innerHTML = html;
+              }
+              searchBox.addEventListener("input", function () {
+                clearTimeout(timer);
+                timer = setTimeout(runSearch, 150);
+              });
+              searchBox.addEventListener("keydown", function (e) {
+                if (e.key === "Enter") {
+                  e.preventDefault();
+                  clearTimeout(timer);
+                  runSearch();
+                  if (lastHits.length) goToChunk(lastHits[0]);
+                }
+              });
+              // click on a search result: seek the video, reveal the cue in the panel
+              window.goToChunk = function (i) {
+                seek(transcript[i].timestamp_s);
+                if (isHidden()) return;
+                scrollPanelTo(document.getElementById("chunk-" + i));
+                var r = panel.getBoundingClientRect();
+                if (r.bottom < 0 || r.top > window.innerHeight) {
+                  panel.scrollIntoView({ block: "center" });
+                }
+              };
+
+              // --- restore remembered state
+              if (load(HIDDEN_KEY) === "1") toggleTranscript(true);
+              if (load(FOLLOW_KEY) === "1") setFollow(true);
+            })();
+          </script>
+        
+        
         
 
         <div class="tk-cards tk-cards-solo">
@@ -413,6 +2939,15 @@
             
           </div>
           
+          
+          <div class="tk-card-block tk-slides" id="slides">
+            
+            <h3><i class="fe fe-monitor"></i>Slides
+              <a href="https://conf42.github.io/static/slides/Moeez%20Khan%20-%20Conf42%20Chaos%20Engineering%202026.pdf" class="tk-chip-btn tk-chip-ev ms-auto" target="_blank"><i class="fe fe-download me-2"></i>Download (PDF)</a>
+            </h3>
+            <iframe src="https://conf42.github.io/static/slides/Moeez%20Khan%20-%20Conf42%20Chaos%20Engineering%202026.pdf" width="100%" height="520" loading="lazy" title="Slides"></iframe>
+            
+          </div>
           
           
           
