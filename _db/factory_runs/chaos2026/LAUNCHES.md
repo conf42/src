@@ -1,5 +1,16 @@
 # Conf42 Chaos Engineering 2026 - factory launches (newest first, written by the factory)
 
+## 2026-11-29 17:06 · cloud (GitHub Actions) · run
+- Drive: 21 files, 3 downloaded (Madhu-ChennaConf42-Chaos-Engineering-2026.pdf, Mostafa Aboelnaga - Conf42 Chaos Engineering 2026.mp4, Moustafa Aboelnaga - Breaking Kubernetes DNS on Purpose.pptx), 10 up to date, 0 newer, 0 new
+- processed: Moeez Khan - done; Mostafa Aboelnaga - done
+- finished before, untouched: 12
+- ship: 2 transcripts, 0 decks
+- problems: youtube: playlist not sorted - could not take out Haim Michael ({
+  "error": {
+    "code": 403,
+    "message": "The request cannot be completed because you have exceeded your \u003ca h)
+- Descript project Conf42 Chaos Engineering 2026: 18 compositions, 18 published
+
 ## 2026-11-29 14:33 · cloud (GitHub Actions) · run
 - Drive: 22 files, 4 downloaded (Madhu-ChennaConf42-Chaos-Engineering-2026.pdf, Mostafa Aboelnaga - Conf42 Chaos Engineering 2026.mp4, Moustafa Aboelnaga - Breaking Kubernetes DNS on Purpose.pptx, Moustafa Aboelnaga chaos demo.mp4), 9 up to date, 0 newer, 2 new
 - processed: Mostafa Aboelnaga - FAILED: health: no sound track - not uploaded; ask the speaker for a new video; Saumya Tyagi - done
