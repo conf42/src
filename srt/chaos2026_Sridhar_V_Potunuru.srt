@@ -1,0 +1,1081 @@
+1
+00:00:00,300 --> 00:00:00,993
+Hi, everyone.
+
+2
+00:00:01,347 --> 00:00:03,896
+Welcome to Conf42
+Chaos Engineering.
+
+3
+00:00:04,460 --> 00:00:08,825
+I'm Venkata Ravi Sridhar Potunuru,
+a principal integration engineer
+
+4
+00:00:09,356 --> 00:00:10,974
+at-- working at Bright Horizons.
+
+5
+00:00:11,524 --> 00:00:16,068
+I spent most of my career at
+infrastructure, hybrid cloud,
+
+6
+00:00:16,553 --> 00:00:20,770
+virtualization, automation, DevOps,
+backup, and disaster recovery.
+
+7
+00:00:21,576 --> 00:00:25,364
+In other words, keeping the
+systems running, getting them
+
+8
+00:00:25,373 --> 00:00:27,596
+back up online if they break.
+
+9
+00:00:28,312 --> 00:00:32,938
+Today, I apply that knowledge to
+data pipelines that feed commission
+
+10
+00:00:33,255 --> 00:00:35,629
+calculations and trade intelligence.
+
+11
+00:00:36,255 --> 00:00:42,081
+In these pipelines, a job that succeeds
+isn't the same answer that you trust.
+
+12
+00:00:42,869 --> 00:00:47,872
+I will cover the architecture, how
+the pipelines can fail, what controls
+
+13
+00:00:47,874 --> 00:00:52,309
+can catch it-- catch these failures,
+and how chaos engineering proves
+
+14
+00:00:52,309 --> 00:00:54,509
+that these controls actually work
+
+15
+00:00:55,509 --> 00:00:56,959
+Why resiliency matter?
+
+16
+00:00:57,948 --> 00:01:00,674
+In most systems, a
+failed job is a problem.
+
+17
+00:01:01,552 --> 00:01:07,571
+In financial pi-pipeline, a bigger danger
+is a job that succeeds with wrong data.
+
+18
+00:01:09,456 --> 00:01:14,069
+Missing or duplicated transactions,
+meaning wrong commission amounts,
+
+19
+00:01:14,510 --> 00:01:19,557
+and these flow directly to, into
+payouts, which leads to late
+
+20
+00:01:19,706 --> 00:01:24,357
+or inconsistent data reporting,
+investigation, and decision-making.
+
+21
+00:01:25,150 --> 00:01:30,280
+And when someone questions a number, you
+need to show exactly how it was produced.
+
+22
+00:01:30,994 --> 00:01:38,122
+So the goal f-for this talk would be
+trustworthy financial outcomes, not simply
+
+23
+00:01:38,138 --> 00:01:42,141
+successful jobs End-to-end data journey.
+
+24
+00:01:42,534 --> 00:01:44,399
+Here is a reference journey.
+
+25
+00:01:44,920 --> 00:01:50,042
+The trade data, meaning orders,
+executions, and adjustments
+
+26
+00:01:50,118 --> 00:01:51,742
+arrive from source systems.
+
+27
+00:01:52,734 --> 00:01:57,644
+It lands in a raw layer as
+immutable source records.
+
+28
+00:01:58,714 --> 00:02:03,725
+It is standardized and validated
+in a refined layer, which is shaped
+
+29
+00:02:03,823 --> 00:02:09,258
+into a commission-ready models in
+a curated layer and then consumed
+
+30
+00:02:09,258 --> 00:02:12,236
+for payouts, reports, and audit.
+
+31
+00:02:13,255 --> 00:02:16,849
+Treat these layers as
+responsibilities, not products.
+
+32
+00:02:17,766 --> 00:02:19,169
+The key is in the bottom.
+
+33
+00:02:20,146 --> 00:02:25,610
+Lineage, reconciliation, monitoring,
+and access governance run across
+
+34
+00:02:25,676 --> 00:02:27,902
+each layer, not just at the end.
+
+35
+00:02:28,353 --> 00:02:33,271
+This is how you catch up a failure
+when it happens instead of finding it
+
+36
+00:02:33,282 --> 00:02:36,856
+out in a payout Common failure modes.
+
+37
+00:02:37,509 --> 00:02:39,415
+So how do these pipelines fail?
+
+38
+00:02:40,326 --> 00:02:45,865
+Some can be like events that are coming up
+late or events that are entered multiple
+
+39
+00:02:45,865 --> 00:02:48,710
+times or some events that are missing.
+
+40
+00:02:50,094 --> 00:02:54,873
+Or reference data for the accounts
+and the instruments are out of sync.
+
+41
+00:02:56,028 --> 00:03:00,376
+Or the next thing can be commission
+rules change and the old logic
+
+42
+00:03:00,822 --> 00:03:03,637
+is still working on the new data.
+
+43
+00:03:05,007 --> 00:03:09,750
+Transformations fail halfway
+and leave partial results.
+
+44
+00:03:10,264 --> 00:03:14,394
+And the most dangerous one can be
+a silent degradation, where you
+
+45
+00:03:14,402 --> 00:03:18,939
+see that the jobs might be running
+successfully, but the quality of the
+
+46
+00:03:18,940 --> 00:03:20,895
+jobs has dropped on the back end.
+
+47
+00:03:21,703 --> 00:03:25,974
+The next one I have added a sixth
+one, which where I have spent most
+
+48
+00:03:25,975 --> 00:03:30,633
+of my career, which is infrastructure
+underneath all the data pipelines.
+
+49
+00:03:31,821 --> 00:03:36,790
+A database failover, a storage
+issue, or a DNS outage can break
+
+50
+00:03:36,790 --> 00:03:39,228
+a perfectly designed pipeline.
+
+51
+00:03:40,135 --> 00:03:42,962
+For all six, this rule is the same thing.
+
+52
+00:03:43,422 --> 00:03:47,948
+Detect early, isolate before
+anything reaches the financial
+
+53
+00:03:47,948 --> 00:03:52,052
+output Layered ETL with Snowflake.
+
+54
+00:03:52,987 --> 00:03:57,763
+The pattern layered ETL,
+extract, layer, and transform.
+
+55
+00:03:57,994 --> 00:04:03,948
+Sorry, extract, load, transform with
+Snowflake as an example platform.
+
+56
+00:04:05,062 --> 00:04:09,211
+Most of our data has to land
+first and that data needs to
+
+57
+00:04:09,211 --> 00:04:10,680
+be transformed in a platform.
+
+58
+00:04:11,761 --> 00:04:17,381
+The raw layer preserves the source with
+enough content to re-play it later.
+
+59
+00:04:17,970 --> 00:04:22,652
+The refined layer enforces the
+shared meaning, like normalizing,
+
+60
+00:04:22,663 --> 00:04:24,624
+deduplication, and validation joins.
+
+61
+00:04:25,396 --> 00:04:29,718
+The curated layer publishes the
+trusted outcomes like g-governed
+
+62
+00:04:29,747 --> 00:04:31,812
+commission logic or the reporting views.
+
+63
+00:04:32,582 --> 00:04:36,711
+From a resiliency view, your
+raw layer is the safety net.
+
+64
+00:04:37,576 --> 00:04:41,631
+When something breaks down, you need
+to fix it and reprocess it, from
+
+65
+00:04:41,631 --> 00:04:46,554
+a faithful copy instead of asking
+every source to resend the data.
+
+66
+00:04:46,852 --> 00:04:52,187
+This is where the raw layer helps us,
+where we have an immutable source record
+
+67
+00:04:53,187 --> 00:04:55,428
+Commission logic is a governed product.
+
+68
+00:04:56,164 --> 00:04:59,177
+It is not like a script hidden
+in any some back-end jobs.
+
+69
+00:04:59,995 --> 00:05:04,738
+These inputs are basically eligible
+trades, account mappings, contract terms,
+
+70
+00:05:04,748 --> 00:05:07,018
+what are the effective dates in it.
+
+71
+00:05:07,846 --> 00:05:09,077
+Next thing is the rules.
+
+72
+00:05:09,194 --> 00:05:13,788
+The hierarchy and the resolution and
+eligibility are versioned because
+
+73
+00:05:13,813 --> 00:05:18,088
+they change, and you need to know
+which version produced which results.
+
+74
+00:05:19,307 --> 00:05:23,450
+The outputs are explainable,
+accurate adjustment and statements.
+
+75
+00:05:24,156 --> 00:05:28,513
+The principle to remember here is
+every amount should trace back to
+
+76
+00:05:28,514 --> 00:05:30,296
+its inputs and the rule version.
+
+77
+00:05:30,954 --> 00:05:35,330
+That is what makes a safe
+replay and audit possible.
+
+78
+00:05:36,330 --> 00:05:38,367
+Validation at every boundary.
+
+79
+00:05:39,321 --> 00:05:43,760
+In layers, we see the first layer is
+a structure where it needs fields,
+
+80
+00:05:43,993 --> 00:05:45,742
+types, and a schema compatibility.
+
+81
+00:05:46,337 --> 00:05:50,801
+The second one, semantic layer,
+where it has validated statuses,
+
+82
+00:05:50,845 --> 00:05:52,620
+currency, dates, and identifiers.
+
+83
+00:05:53,485 --> 00:05:55,104
+Next is the relationship layer.
+
+84
+00:05:55,596 --> 00:05:59,443
+Every trade map to an account
+and every rule to a hierarchy
+
+85
+00:05:59,444 --> 00:06:00,575
+needs to be mapped here.
+
+86
+00:06:01,315 --> 00:06:05,569
+And the last one, the
+financial consistency, totals,
+
+87
+00:06:05,878 --> 00:06:07,284
+eligibility, and the duplicates.
+
+88
+00:06:08,089 --> 00:06:13,071
+One distinct matter is rejecting a record
+isn't same as quarantining a record.
+
+89
+00:06:13,571 --> 00:06:19,162
+Quarantining means keeping the record and
+the reasons so that someone can review
+
+90
+00:06:19,163 --> 00:06:24,874
+it and fix it later, and they base the
+rules on agreed business definitions,
+
+91
+00:06:24,914 --> 00:06:26,791
+not on engineering assumptions.
+
+92
+00:06:26,882 --> 00:06:31,417
+All the rules should be predefined
+based on all the business requirements
+
+93
+00:06:31,691 --> 00:06:36,089
+and should not be assumed as a-- should
+not be assumed as a engineering task
+
+94
+00:06:37,089 --> 00:06:38,835
+Exceptions should be recoverable.
+
+95
+00:06:39,995 --> 00:06:44,142
+So let's say when something
+fails, it should be recoverable.
+
+96
+00:06:45,137 --> 00:06:49,166
+We need to detect the, we need to
+detect the failure, isolate the
+
+97
+00:06:49,167 --> 00:06:54,998
+affected record, excuse me, isolate
+the affected record and quarantine it.
+
+98
+00:06:55,656 --> 00:06:59,302
+Diagnose the reason why
+and why it happened.
+
+99
+00:06:59,484 --> 00:07:06,019
+Resolve the input and the rules,
+and replay to reprocess and verify
+
+100
+00:07:06,055 --> 00:07:08,224
+by reconciling before the release.
+
+101
+00:07:09,095 --> 00:07:15,076
+Replay is where most of the teams
+are getting pressure in or where the
+
+102
+00:07:15,418 --> 00:07:17,528
+teams will have hard time fixing it.
+
+103
+00:07:18,249 --> 00:07:25,657
+It will only work if the processing is
+unchanged, rules are deterministic, and
+
+104
+00:07:25,657 --> 00:07:27,402
+there is a controlled promotion gate.
+
+105
+00:07:28,089 --> 00:07:31,816
+Otherwise, let's say once you've,
+you try to fix one problem, it will
+
+106
+00:07:31,845 --> 00:07:36,010
+create another problem elsewhere, like
+paying a ca- same commission twice.
+
+107
+00:07:37,106 --> 00:07:39,253
+Which brings us to the
+heart of this topic.
+
+108
+00:07:40,066 --> 00:07:43,243
+How do you know this life
+cycle actually works?
+
+109
+00:07:44,243 --> 00:07:46,626
+Proving resiliency by injecting failure.
+
+110
+00:07:47,564 --> 00:07:49,631
+This is where chaos engineering comes in.
+
+111
+00:07:50,326 --> 00:07:52,354
+Everything so far is by design.
+
+112
+00:07:52,854 --> 00:07:57,739
+Chaos engineering proves that design
+works by injecting a failure on
+
+113
+00:07:57,772 --> 00:08:02,924
+purpose in a controlled way and check
+how the system is responding and
+
+114
+00:08:02,925 --> 00:08:04,394
+what are the results based on it.
+
+115
+00:08:05,533 --> 00:08:07,780
+Every experiment starts with a hypothesis.
+
+116
+00:08:09,019 --> 00:08:13,637
+Here, let's say the first, the
+delay in source, meaning is a
+
+117
+00:08:13,639 --> 00:08:18,350
+freshness alert triggered or is
+the data got published too early?
+
+118
+00:08:19,106 --> 00:08:21,861
+Second, replaying the same batch twice.
+
+119
+00:08:22,526 --> 00:08:26,538
+We need to check the deduplication
+holds and the totals have not moved.
+
+120
+00:08:27,703 --> 00:08:30,281
+Third, injecting a malformed trade.
+
+121
+00:08:30,895 --> 00:08:35,075
+This should trigger an alert and
+all-- and quarantine that record,
+
+122
+00:08:35,179 --> 00:08:38,971
+but it should never be published
+or dropped so that this record can
+
+123
+00:08:38,972 --> 00:08:41,776
+later be reviewed for audit purposes.
+
+124
+00:08:42,740 --> 00:08:44,431
+Third one, and the f-- sorry.
+
+125
+00:08:44,901 --> 00:08:46,936
+The fourth one, replication failure.
+
+126
+00:08:47,429 --> 00:08:50,084
+Failing a database replication
+u- in middle of a load.
+
+127
+00:08:50,683 --> 00:08:55,146
+Like ingestion should resume without
+any data loss or any duplicate records.
+
+128
+00:08:56,063 --> 00:09:01,543
+And the fifth one, restoration Restore
+your application or pipelines in an
+
+129
+00:09:01,545 --> 00:09:06,606
+isolated environment so that you can
+compare them against the known totals.
+
+130
+00:09:08,306 --> 00:09:10,031
+So here are some few ground rules.
+
+131
+00:09:10,415 --> 00:09:12,232
+Start in an test environment.
+
+132
+00:09:12,804 --> 00:09:14,441
+Keep the blast radius small.
+
+133
+00:09:15,093 --> 00:09:20,954
+Decide in advance what are your goals
+and when to stop during the experiment.
+
+134
+00:09:21,401 --> 00:09:24,654
+Move towards production only
+once these controls hold.
+
+135
+00:09:25,299 --> 00:09:30,287
+In my career, for a disaster--
+In my career, we typically roll
+
+136
+00:09:30,287 --> 00:09:35,123
+out, we roll out disaster recovery
+tests for an application throughout
+
+137
+00:09:35,156 --> 00:09:38,225
+the year, not just once annually.
+
+138
+00:09:38,615 --> 00:09:43,065
+That steady cadence is what turns these
+experiments into a real confidence
+
+139
+00:09:44,065 --> 00:09:46,334
+Reconciliation closes the trust gap.
+
+140
+00:09:47,670 --> 00:09:50,934
+It's also how you score
+your chaos experiments.
+
+141
+00:09:51,664 --> 00:09:55,929
+Let's say you have the source, what
+type of data it has arrived, what type
+
+142
+00:09:55,929 --> 00:10:00,736
+of data was transformed, like what data
+was changed, what were-- how they were
+
+143
+00:10:00,767 --> 00:10:06,147
+calculated, what were the differences,
+and why these differences came through.
+
+144
+00:10:06,232 --> 00:10:07,224
+Review all these.
+
+145
+00:10:08,455 --> 00:10:12,752
+Reconciliation, both completeness
+and business meaning.
+
+146
+00:10:14,104 --> 00:10:19,761
+A balanced total doesn't prove each
+allocation is right, so pair control
+
+147
+00:10:19,761 --> 00:10:21,862
+totals with key level matching.
+
+148
+00:10:21,926 --> 00:10:27,073
+Send break-in to an exemption queue
+and make sure you have a required
+
+149
+00:10:27,403 --> 00:10:28,919
+sign-off before the release.
+
+150
+00:10:30,145 --> 00:10:36,331
+If an injected failure shows up here,
+your controls has worked as expected.
+
+151
+00:10:36,771 --> 00:10:41,826
+If they don't show up, you have
+found a gap in the trust system where
+
+152
+00:10:41,836 --> 00:10:47,592
+it needs to be revisited and fixed
+Lineage makes results explainable.
+
+153
+00:10:47,960 --> 00:10:51,124
+So you want to have
+three kinds of evidences.
+
+154
+00:10:51,225 --> 00:10:56,924
+The source, when the record came in
+from, and what time it has arrived.
+
+155
+00:10:57,703 --> 00:11:02,079
+Transformation, which mappings
+and logic versions were applied,
+
+156
+00:11:02,107 --> 00:11:05,028
+and what validations were decided.
+
+157
+00:11:06,088 --> 00:11:12,038
+And the output, make sure you have
+a proper auditable output, a result
+
+158
+00:11:12,040 --> 00:11:14,217
+snapshot, and a reconciliation state.
+
+159
+00:11:15,259 --> 00:11:19,977
+With that, you can trace any number
+backward and replay the decision
+
+160
+00:11:19,981 --> 00:11:22,938
+forward even after the rules change.
+
+161
+00:11:23,716 --> 00:11:27,884
+When an auditor questions a figure,
+there is a difference between
+
+162
+00:11:27,884 --> 00:11:33,601
+a confidence answer and going
+through the records for a week.
+
+163
+00:11:35,555 --> 00:11:37,308
+Observability beyond success
+
+164
+00:11:38,308 --> 00:11:40,063
+D-did the job succeed?
+
+165
+00:11:40,208 --> 00:11:41,884
+You need to ask these five questions.
+
+166
+00:11:42,352 --> 00:11:46,977
+Freshness: Has all the data
+feeds ex-- arrived on time?
+
+167
+00:11:48,006 --> 00:11:51,585
+Next, completeness: Is
+every record accounted for?
+
+168
+00:11:52,175 --> 00:11:54,938
+Correctness: Is the quality gates passing?
+
+169
+00:11:55,689 --> 00:11:58,597
+Recoverability: Can we replay it safely?
+
+170
+00:11:59,427 --> 00:12:02,034
+Ownership: Who handles the exceptions?
+
+171
+00:12:03,024 --> 00:12:08,893
+Set targets with the business based on
+when the outputs are needed, and notice
+
+172
+00:12:08,895 --> 00:12:10,686
+that recoverability is on that list.
+
+173
+00:12:11,443 --> 00:12:18,907
+The only way to know it is true is to
+test it Modernizing legacy DataStage ETL.
+
+174
+00:12:19,557 --> 00:12:21,168
+Extract, transform, load.
+
+175
+00:12:22,871 --> 00:12:27,896
+Many teams are modernizing
+legacy ETL such as DataStage.
+
+176
+00:12:28,323 --> 00:12:31,804
+Do it in phases, not in a big change.
+
+177
+00:12:32,222 --> 00:12:38,260
+Discover your current jobs, financial and
+what are the financial logic behind it.
+
+178
+00:12:39,108 --> 00:12:41,629
+Separate the business rules
+from the orchestration.
+
+179
+00:12:42,287 --> 00:12:49,674
+Build, build and verify with
+the ETL and validation gates.
+
+180
+00:12:50,728 --> 00:12:55,571
+Compare your old and new systems
+in parallel against agreed outputs,
+
+181
+00:12:55,775 --> 00:13:00,519
+then transition it or a rollback
+plan and with clear ownership.
+
+182
+00:13:01,778 --> 00:13:06,840
+This mirrors how I typically used to
+run a large application migrations
+
+183
+00:13:06,840 --> 00:13:10,542
+or data center migrations, where
+we never do it in one big switch.
+
+184
+00:13:10,568 --> 00:13:14,240
+We always make sure we run it
+in parallel and always have
+
+185
+00:13:14,242 --> 00:13:15,778
+a rollback plan in picture.
+
+186
+00:13:17,219 --> 00:13:20,426
+A platform doesn't make the
+results accurate by itself.
+
+187
+00:13:21,138 --> 00:13:25,305
+Preserving the meaning,
+business meaning does Scale out
+
+188
+00:13:25,320 --> 00:13:26,874
+without sacrificing control.
+
+189
+00:13:28,373 --> 00:13:32,804
+To scale out without losing
+control, decouple ingestion.
+
+190
+00:13:32,845 --> 00:13:39,266
+So for example, one late entry or a slow
+feed shouldn't stop the entire process.
+
+191
+00:13:40,463 --> 00:13:46,616
+Process incrementally while keeping a
+reprod- reproducible history on track,
+
+192
+00:13:47,862 --> 00:13:50,699
+and publish only reconciled approved data.
+
+193
+00:13:51,808 --> 00:13:57,198
+Scalability is only valuable if accurate
+and auditability survives in it.
+
+194
+00:13:57,969 --> 00:14:05,186
+Decoupling and shrinking the blast
+radius, which also makes the experiment--
+
+195
+00:14:05,326 --> 00:14:10,181
+chaos experiments to-- safer to run
+Resilience starts below the pipeline.
+
+196
+00:14:10,716 --> 00:14:15,833
+Now, most pipeline talks skip, skip
+this, the infrastructure beneath it.
+
+197
+00:14:16,205 --> 00:14:18,548
+This is where I have spent
+most of my career in.
+
+198
+00:14:19,562 --> 00:14:21,613
+And these three things matter.
+
+199
+00:14:21,801 --> 00:14:23,454
+The first one, high availability.
+
+200
+00:14:24,043 --> 00:14:27,077
+Make sure you have your databases
+running in high availability
+
+201
+00:14:27,077 --> 00:14:32,068
+grows-- groups, and ingest and
+report from passive replicas only.
+
+202
+00:14:32,641 --> 00:14:36,918
+In my line of work, we always feed
+our warehouse loads, including
+
+203
+00:14:36,919 --> 00:14:41,045
+Snowflake, from passive database
+nodes, so that the heavier reads
+
+204
+00:14:41,048 --> 00:14:42,826
+never touch the primary loads.
+
+205
+00:14:44,094 --> 00:14:45,353
+Backup and recovery.
+
+206
+00:14:45,499 --> 00:14:51,092
+Always make sure you have immutable
+application-consistent backups and perform
+
+207
+00:14:52,001 --> 00:14:55,676
+regular isolated backup restore testing.
+
+208
+00:14:56,871 --> 00:14:58,024
+Disaster recovery.
+
+209
+00:14:59,348 --> 00:15:04,022
+It alway- always build a repl-- secondary
+site using infrastructure as a code.
+
+210
+00:15:04,548 --> 00:15:10,352
+Tools like Ansible and Terraform helps
+you rebuild an environment within an hour.
+
+211
+00:15:12,099 --> 00:15:17,014
+The bottom line is, a correct supply
+plan, perfectly designed pipeline can
+
+212
+00:15:17,015 --> 00:15:22,632
+still fail if the underlying hardware
+or infrastructure breaks, breaks in
+
+213
+00:15:22,682 --> 00:15:29,134
+like a DNS outage like we had recently,
+or an identity single sign-on issue.
+
+214
+00:15:30,402 --> 00:15:33,118
+So include these layers in
+your chaos experiments too
+
+215
+00:15:34,118 --> 00:15:36,036
+So a practical implementation roadmap.
+
+216
+00:15:36,436 --> 00:15:39,369
+To wrap up, here is a practical sequence.
+
+217
+00:15:39,470 --> 00:15:42,469
+Map your outcomes with their sources.
+
+218
+00:15:42,643 --> 00:15:46,028
+Define data contracts,
+owners, quality gates.
+
+219
+00:15:46,890 --> 00:15:50,498
+Built-in isolation and lineage
+and safe replay should always
+
+220
+00:15:50,528 --> 00:15:51,973
+be considered in your pipelines.
+
+221
+00:15:52,640 --> 00:15:54,519
+Reconcile before you publish.
+
+222
+00:15:55,503 --> 00:15:59,520
+Test recovery continuously with
+a controlled failure experiments,
+
+223
+00:16:00,555 --> 00:16:04,943
+and modernize incrementally with
+finance and compliance in the loop.
+
+224
+00:16:05,752 --> 00:16:07,877
+These aren't purely engineering decisions.
+
+225
+00:16:08,448 --> 00:16:12,086
+Engineering, finance, and
+compliance should agree together on
+
+226
+00:16:12,192 --> 00:16:17,658
+acceptable exceptions and require
+evidence who can sign off on it.
+
+227
+00:16:19,601 --> 00:16:20,879
+And thank you for watching.
+
+228
+00:16:21,164 --> 00:16:25,926
+And if you remember one thing, a resilient
+pipeline isn't the one that never fails.
+
+229
+00:16:26,648 --> 00:16:31,080
+It's the one where failures are
+caught early and are contained
+
+230
+00:16:31,118 --> 00:16:32,626
+and recoverable and provable.
+
+231
+00:16:33,337 --> 00:16:36,999
+And the only way you can earn that
+confidence is by breaking things on
+
+232
+00:16:37,012 --> 00:16:39,773
+purpose before reality does it for you.
+
+233
+00:16:40,665 --> 00:16:41,110
+Thank you.
+
+234
+00:16:41,372 --> 00:16:43,712
+Enjoy your rest of your Conf42.
