@@ -181,6 +181,11 @@ the other one did.
 
 ## Changelog
 
+- **2026-11-29** - **One look for every overlay.** Recordings of the same event came out with slightly different
+  tints: the picture was the same, but browsers label its colours differently (one says "BT.709", the next "sRGB"),
+  and editors and players that read the label show it differently. The factory now gives every recorder file the
+  same label before it goes to Descript. The picture itself is not touched. Talks made before today keep their look.
+
 - **2026-11-29** - **A demo clip inside a talk.** When a speaker sends the demo as its own clip and says where it
   goes, tell Claude *"put <speaker>'s demo in after slide N"*. Claude adds quiet room sound to a silent clip and the
   factory puts it into the finished video after the edit, moves the transcript and the chapters, and flags the talk

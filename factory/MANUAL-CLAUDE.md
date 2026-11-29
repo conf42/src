@@ -72,6 +72,13 @@ on the list.
 
 ## Changelog
 
+- **2026-11-29** - Colour tags: `media.one_look` (BT.709 matrix + primaries, TV range) -> `media.retag` / the `TAG`
+  arguments in `remux` write transfer = bt709 into the H.264 stream (h264_metadata) AND the file (`-color_trc`: with
+  `-c copy` ffprobe reads the file's tag, so both are needed). Called from `remux`, the end of `render`, and intake's
+  sound fix. Two Chaos 2026 recordings had transfer 1 vs 13 with the same pixels (overlay at 20,600 = 42,61,102 in
+  both). NOT verified: that this tag is what made the finished videos look different - no pair of finished videos was
+  compared. If the tint is still there, compare two finals at the same overlay pixel before changing anything else.
+
 - **2026-11-29** - `insert.py`: a clip inside a finished talk. Recipe: (1) find the point in the RECORDING (slide
   change, in a pause) and make the two reference pictures: `python -m factory insert-refs <recording> <seconds>
   _db/factory_runs/<event>/inserts/<Name>` (commit both PNGs); (2) the clip as 1080p H.264 + AAC with sound (a silent
