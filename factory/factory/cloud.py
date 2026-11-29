@@ -175,6 +175,8 @@ def legacy_verdict(run, auto, talk_list, name, size, up, old, here="the old fold
         return True, "%s: deck" % key
     if not mine:
         return None, "%s: new talk" % key
+    if size in [x.get("size") for x in mine.get("extras") or []]:
+        return "ignore", "%s: an extra clip, not the talk - set aside" % key
     same = bool(old and old.get("size") == size and old.get("uploaded") == up) or size in (mine.get("sizes_seen") or [])
     if (mine["steps"].get("upload") or {}).get("status") == "done" or mine.get("finished"):
         return (None, "%s: already in Descript" % key) if same else \

@@ -181,6 +181,14 @@ the other one did.
 
 ## Changelog
 
+- **2026-11-29** - **Two speaker reports, four fixes.** (1) The recorder no longer pauses when the microphone goes
+  quiet: a microphone with a noise gate or noise cancelling is silent between sentences, and every thinking pause
+  stopped the recording. It now pauses only when the microphone is really gone (unplugged, Bluetooth lost); a long
+  silence is a warning. (2) A recording whose only fault is a moment of sound stamped out of order is repaired, not
+  rejected as corrupt. (3) When a speaker sends an extra clip next to the talk (a demo with no sound, a much shorter
+  video), it no longer replaces the talk: it is set aside and the factory page says so. (4) In the recorder, **Screen**
+  can be picked while recording even when nothing was shared before - Chrome's picker opens and the recording goes on.
+
 - **2026-11-19** - **Videos go public at the kick-off**: talks uploaded before the event are private on YouTube and
   publish themselves when the website unlocks them (the kick-off, 17:00 UTC, or the event's own release time). Talks
   uploaded after the kick-off go up public straight away. Older events' videos are never changed.

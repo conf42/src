@@ -487,7 +487,15 @@ function start(m) {
             // being the likeliest to trip
             var i = ABITRATES.indexOf(ac[0].bitrate);
             if (again && ac[1] === 'aac' && i >= 0 && i < ABITRATES.length - 1) ac[0] = Object.assign({}, ac[0], { bitrate: ABITRATES[i + 1] });
-            r.aenc = new AudioEncoder({ output: function (chunk, md) { r.muxer.addAudioChunk(chunk, md); }, error: function (e) { trouble(r, 'audio', e, r.aRebuild); } });
+            // (2026-11-29) never a sound packet stamped before the end of the one already written: after an encoder
+            // restart a new encoder's first packets can start a fraction of a second back, and a file with sound
+            // going back in time is rejected down the line as corrupt (a 26-minute talk, for 0.25 s at 0:02). The
+            // overlap is sound the file already has, so those packets are simply left out
+            r.aenc = new AudioEncoder({ output: function (chunk, md) {
+              if (r.aEnd && chunk.timestamp < r.aEnd - 1000) { r.aBack = (r.aBack || 0) + 1; return; }
+              r.aEnd = chunk.timestamp + (chunk.duration || 0);
+              r.muxer.addAudioChunk(chunk, md);
+            }, error: function (e) { trouble(r, 'audio', e, r.aRebuild); } });
             r.aenc.configure(ac[0]);
           };
           r.aRebuild();

@@ -489,7 +489,12 @@ class Run:
             for path in sorted(glob.glob(os.path.join(self.inp, "*"))):
                 if not path.lower().endswith(VIDEO_EXT):
                     continue
-                if any(t["source"] == os.path.basename(path) for t in self.state["talks"].values()):
+                own = next((t for t in self.state["talks"].values() if t["source"] == os.path.basename(path)), None)
+                if own:
+                    # (a fresh cloud runner: an older version that was uploaded under the talk's own name is not the source)
+                    if own.get("source_size") and os.path.getsize(path) != own["source_size"] and \
+                            os.path.getsize(path) in (own.get("sizes_seen") or []) and not own["steps"]:
+                        os.remove(path)
                     continue
                 t, why = events.match(path, talk_list)
                 if not t:
@@ -500,15 +505,37 @@ class Run:
                     mine = self.state["talks"][key]
                     old = os.path.join(self.inp, mine["source"])
                     seen = set(mine.get("sizes_seen") or []) | ({os.path.getsize(old)} if os.path.exists(old) else set())
-                    if os.path.getsize(path) in seen:
-                        if os.path.exists(old):
-                            os.remove(path)              # a version we already had (a download unzipped again)
-                        else:                            # ... but not on this machine (a fresh cloud runner): it is
-                            canonical = key + os.path.splitext(path)[1].lower()   # the source again, nothing redone
+                    size = os.path.getsize(path)
+                    if size in seen:
+                        # a version we already had (a download unzipped again), an extra clip set aside before, or -
+                        # on a fresh cloud runner - an older version than the one the talk is made from
+                        stale = size in [x.get("size") for x in mine.get("extras") or []] or \
+                            (mine.get("source_size") and size != mine["source_size"])
+                        wrong_old = os.path.exists(old) and mine.get("source_size") and not mine["steps"] and \
+                            size == mine["source_size"] != os.path.getsize(old)   # an older version sits under the talk's name
+                        if (os.path.exists(old) and not wrong_old) or stale:
+                            os.remove(path)
+                        else:                            # not on this machine (a fresh cloud runner): it is the
+                            canonical = key + os.path.splitext(path)[1].lower()   # source again, nothing redone
                             os.replace(path, os.path.join(self.inp, canonical))
                             mine["source"] = canonical
                         continue
-                    mine["sizes_seen"] = sorted(seen | {os.path.getsize(path)})
+                    mine["sizes_seen"] = sorted(seen | {size})
+                    # two videos for one talk are not always two versions: a speaker who could not show a demo while
+                    # recording sends the demo as its own clip (2026-11-29: a silent 5-minute clip replaced the
+                    # 13-minute talk and the talk then failed on "no sound track"). A video with no sound, or one
+                    # much shorter than the talk, never replaces it - it is set aside and said on the factory page
+                    lesser = self.lesser(path, old if os.path.exists(old) else None, mine)
+                    if lesser:
+                        mine.setdefault("extras", []).append({"file": os.path.basename(path), "size": size, "why": lesser, "at": now()})
+                        os.remove(path)                  # our copy only (the speaker's file stays on Drive)
+                        continue
+                    if os.path.exists(old):
+                        was = self.lesser(old, path, {})
+                        if was:                          # the other way round: the clip came first, this is the talk
+                            mine.setdefault("extras", []).append({"file": mine.get("source_name") or mine["source"],
+                                                                  "size": os.path.getsize(old), "why": was, "at": now()})
+                    mine["source_size"], mine["source_name"] = size, os.path.basename(path)
                     # a different video for a talk we already have = the speaker uploaded a new version: it replaces
                     # the old one and the talk is done again from scratch (Marek 2026-10-13)
                     canonical = key + os.path.splitext(path)[1].lower()
@@ -519,12 +546,28 @@ class Run:
                     self.redo(key, "new version of the video (%s)" % os.path.basename(path))
                     continue
                 canonical = key + os.path.splitext(path)[1].lower()
-                if os.path.basename(path) != canonical:
+                name = os.path.basename(path)
+                if name != canonical:
                     os.replace(path, os.path.join(self.inp, canonical))   # rename in place: the Desktop mirrors the site
+                size = os.path.getsize(os.path.join(self.inp, canonical))
                 self.state["talks"][key] = {"speakers": key, "name1": t["name1"], "title": t["title"], "source": canonical,
                                             "matched": why, "matched_at": now(), "steps": {}, "current": None, "error": None,
-                                            "sizes_seen": [os.path.getsize(os.path.join(self.inp, canonical))]}
+                                            "sizes_seen": [size], "source_size": size, "source_name": name}
             self.save()
+
+    @staticmethod
+    def lesser(path, current, mine):
+        """Why `path` must not replace the talk's video (None = it may): it has no sound track, or it is under 60 %
+        of the length of the video the talk has now (`current` on this machine, else the length in the state)."""
+        if not media.has_sound(path):
+            return "no sound track"
+        have = media.probe(current)["duration"] if current else float((mine.get("probe") or {}).get("duration") or 0)
+        got = media.probe(path)["duration"]
+        if current and not media.has_sound(current):
+            return None
+        if have and got and got < 0.6 * have:
+            return "much shorter (%d min against %d min)" % (round(got / 60), round(have / 60))
+        return None
 
     def ship(self):
         """Every finished talk goes to the site by itself (Marek 2026-10-29): its transcript to src/srt/ and its deck

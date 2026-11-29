@@ -66,6 +66,9 @@ def items(slug, state, intake_state, youtube, lines=(), skipped=()):
         if t.get("needs_new_video"):
             why = t["needs_new_video"] if isinstance(t["needs_new_video"], str) else ""
             out.append(item("fail", "%s needs a new video from the speaker%s" % (key, (" - " + why[:160]) if why else "")))
+        for x in t.get("extras") or []:
+            out.append(item("look", "%s also sent `%s` (%s) - not taken as the talk; if it belongs inside it, it has to be put in by hand" % (
+                key, x.get("file"), x.get("why"))))
         yt = (youtube or {}).get(key) or {}
         if t.get("finished") and not yt.get("id"):
             out.append(item("fail", "%s is edited but not on YouTube yet (the daily limit, or the upload failed) - the next pass tries again" % key))
