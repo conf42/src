@@ -6,7 +6,24 @@ Video: https://www.youtube.com/watch?v=m7kohrY4oTM
 
 ## Abstract
 
-Database issues often start at the ingress layer. This talk shows how deterministic routing and DAG-based observability improve cache locality and align with data placement. Results include 41× anomaly detection, 29% lower P95 latency, and 2× throughput in production systems.  Modern database performance issues are often diagnosed at the storage or query layer—but many originate upstream at the ingress layer.  This talk presents a production-proven approach that combines deterministic routing and graph-based observability to improve data locality, cache efficiency, and overall system performance.  By routing the same entity consistently to the same pod (using consistent hashing), we restored cache locality and reduced unnecessary cross-node and cross-region calls. We further aligned routing decisions with database locality (e.g., leaseholder placement in distributed databases like CockroachDB) to minimize latency and improve consistency.  In parallel, we model API ingress pipelines as Directed Acyclic Graphs (DAGs), where each middleware step emits structured telemetry. This enables step-level anomaly attribution, structural drift detection, and deeper visibility into request execution paths.  Production impact:  Cache hit rate improved from 70% to 94%  29% reduction in P95 latency  2× throughput without infrastructure scaling  Detection of 41× anomalies missed by traditional monitoring  The session also covers trade-offs such as hot-key amplification, load imbalance, and fallback strategies when deterministic routing is not ideal.
+Database issues often start at the ingress layer. This talk shows how deterministic routing and DAG-based observability improve cache locality and align with data placement. Results include 41× anomaly detection, 29% lower P95 latency, and 2× throughput in production systems.
+
+Modern database performance issues are often diagnosed at the storage or query layer—but many originate upstream at the ingress layer.
+
+This talk presents a production-proven approach that combines deterministic routing and graph-based observability to improve data locality, cache efficiency, and overall system performance.
+
+By routing the same entity consistently to the same pod (using consistent hashing), we restored cache locality and reduced unnecessary cross-node and cross-region calls. We further aligned routing decisions with database locality (e.g., leaseholder placement in distributed databases like CockroachDB) to minimize latency and improve consistency.
+
+In parallel, we model API ingress pipelines as Directed Acyclic Graphs (DAGs), where each middleware step emits structured telemetry. This enables step-level anomaly attribution, structural drift detection, and deeper visibility into request execution paths.
+
+Production impact:
+
+- Cache hit rate improved from 70% to 94%
+- 29% reduction in P95 latency
+- 2× throughput without infrastructure scaling
+- Detection of 41× anomalies missed by traditional monitoring
+
+The session also covers trade-offs such as hot-key amplification, load imbalance, and fallback strategies when deterministic routing is not ideal.
 
 ## Transcript
 

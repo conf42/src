@@ -6,7 +6,17 @@ Video: https://www.youtube.com/watch?v=r7L5k3L86D0
 
 ## Abstract
 
-Database DevOps is no longer limited to backups, deployments, migrations, monitoring, or performance tuning. As systems move from clusters to constellations, the real risk is often not that teams lack data; it is that critical database signals do not reach the right people in time.  This practical session reframes confidence as a measurable operational communication competency, not a personality trait. Using the VISIBLE™ Framework — Voice, Identity, Spotlight, Inner Work, Belief, Leverage, and Elevation — participants will examine how visibility gaps affect incident response, migration planning, reliability reviews, performance conversations, postmortems, and cross-functional trust.  Attendees will leave with a repeatable framework for surfacing database concerns earlier, translating technical risk into decision-ready language, and strengthening communication between DBAs, SREs, DevOps teams, engineers, product leaders, and business stakeholders. In Database DevOps, visibility is not self-promotion; it is reliability infrastructure.  By the end of this session, participants will be able to: 	1.	Identify three visibility gaps that can affect database reliability, incident response, migration risk, performance tuning, and stakeholder trust. 	2.	Apply the VISIBLE™ Framework to assess how voice, identity, spotlight, inner work, belief, leverage, and elevation influence database operations communication. 	3.	Design a practical communication strategy that helps teams surface database risks, explain tradeoffs, and move operational insight to action earlier.
+Database DevOps is no longer limited to backups, deployments, migrations, monitoring, or performance tuning. As systems move from clusters to constellations, the real risk is often not that teams lack data; it is that critical database signals do not reach the right people in time.
+
+This practical session reframes confidence as a measurable operational communication competency, not a personality trait. Using the VISIBLE™ Framework — Voice, Identity, Spotlight, Inner Work, Belief, Leverage, and Elevation — participants will examine how visibility gaps affect incident response, migration planning, reliability reviews, performance conversations, postmortems, and cross-functional trust.
+
+Attendees will leave with a repeatable framework for surfacing database concerns earlier, translating technical risk into decision-ready language, and strengthening communication between DBAs, SREs, DevOps teams, engineers, product leaders, and business stakeholders. In Database DevOps, visibility is not self-promotion; it is reliability infrastructure.
+
+By the end of this session, participants will be able to:
+
+1. Identify three visibility gaps that can affect database reliability, incident response, migration risk, performance tuning, and stakeholder trust.
+2. Apply the VISIBLE™ Framework to assess how voice, identity, spotlight, inner work, belief, leverage, and elevation influence database operations communication.
+3. Design a practical communication strategy that helps teams surface database risks, explain tradeoffs, and move operational insight to action earlier.
 
 ## Transcript
 

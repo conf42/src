@@ -6,7 +6,11 @@ Video: https://www.youtube.com/watch?v=Q53T6LsIp_Y
 
 ## Abstract
 
-Modern data platforms increasingly depend on multiple query engines to balance performance, scalability, and workload diversity. However, SQL compatibility alone does not guarantee consistent analytical outcomes. Variations in type handling, null semantics, aggregations, and optimizer behavior often introduce subtle inconsistencies, creating challenges for data reliability, testing, and governance in Database DevOps environments.  This session presents a practical, DevOps-oriented framework for enforcing semantic consistency across heterogeneous analytics systems. By introducing analytical intent as a first-class abstraction, we demonstrate how identical queries can produce divergent results across engines such as Spark, Trino, and Snowflake. We propose a canonical semantic layer that decouples logic from execution, enabling deterministic query translation and validation.  Additionally, we outline CI/CD-integrated validation workflows, semantic testing strategies, and observability patterns that help detect and prevent drift. Attendees will learn how to embed semantic guarantees into data pipelines, improving reproducibility, trust, and operational resilience in modern data platforms.
+Modern data platforms increasingly depend on multiple query engines to balance performance, scalability, and workload diversity. However, SQL compatibility alone does not guarantee consistent analytical outcomes. Variations in type handling, null semantics, aggregations, and optimizer behavior often introduce subtle inconsistencies, creating challenges for data reliability, testing, and governance in Database DevOps environments.
+
+This session presents a practical, DevOps-oriented framework for enforcing semantic consistency across heterogeneous analytics systems. By introducing analytical intent as a first-class abstraction, we demonstrate how identical queries can produce divergent results across engines such as Spark, Trino, and Snowflake. We propose a canonical semantic layer that decouples logic from execution, enabling deterministic query translation and validation.
+
+Additionally, we outline CI/CD-integrated validation workflows, semantic testing strategies, and observability patterns that help detect and prevent drift. Attendees will learn how to embed semantic guarantees into data pipelines, improving reproducibility, trust, and operational resilience in modern data platforms.
 
 ## Transcript
 

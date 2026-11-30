@@ -6,7 +6,15 @@ Video: https://www.youtube.com/watch?v=El1S6XSSKLs
 
 ## Abstract
 
-Traditional SAP pricing relies on static rules that struggle to keep up with dynamic market conditions and evolving customer behavior. As organizations adopt modern data platforms and DevOps practices, pricing remains one of the least modernized components in the enterprise stack.  This session explores how to transform pricing into a real time, data driven system using AI and modern integration patterns. We walk through a hybrid architecture where SAP handles transactional processing and financial validation, while an external AI engine fed by continuously updated data pipelines delivers optimized pricing, discount strategies, and risk adjusted recommendations.  Using API based integration and SAP BAdI extensibility, the solution maintains clean core compliance while enabling rapid iteration, model deployment, and observability aligned with Database DevOps and modern data engineering principles.  We discuss how to design real time pricing pipelines using enterprise data sources, integrate AI services with SAP without breaking core systems, and operationalize machine learning models in production with strong DevOps practices. We also address consistency, auditability, and performance at scale.  Based on real enterprise deployments, this approach significantly reduced manual interventions and enabled responsive, market aware pricing decisions. This session provides a practical blueprint for turning static ERP logic into intelligent, continuously evolving decision systems.
+Traditional SAP pricing relies on static rules that struggle to keep up with dynamic market conditions and evolving customer behavior. As organizations adopt modern data platforms and DevOps practices, pricing remains one of the least modernized components in the enterprise stack.
+
+This session explores how to transform pricing into a real time, data driven system using AI and modern integration patterns. We walk through a hybrid architecture where SAP handles transactional processing and financial validation, while an external AI engine fed by continuously updated data pipelines delivers optimized pricing, discount strategies, and risk adjusted recommendations.
+
+Using API based integration and SAP BAdI extensibility, the solution maintains clean core compliance while enabling rapid iteration, model deployment, and observability aligned with Database DevOps and modern data engineering principles.
+
+We discuss how to design real time pricing pipelines using enterprise data sources, integrate AI services with SAP without breaking core systems, and operationalize machine learning models in production with strong DevOps practices. We also address consistency, auditability, and performance at scale.
+
+Based on real enterprise deployments, this approach significantly reduced manual interventions and enabled responsive, market aware pricing decisions. This session provides a practical blueprint for turning static ERP logic into intelligent, continuously evolving decision systems.
 
 ## Transcript
 
