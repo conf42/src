@@ -1,0 +1,843 @@
+1
+00:00:00,300 --> 00:00:02,706
+Hey everyone, I'm Shanmukha Rao Nadella.
+
+2
+00:00:03,046 --> 00:00:04,888
+I'm a lead application
+development engineer.
+
+3
+00:00:05,553 --> 00:00:09,808
+Today, I will discuss a common
+reliability challenge in distributed
+
+4
+00:00:09,836 --> 00:00:16,076
+enterprise systems, that is race
+conditions, where concurrent operations
+
+5
+00:00:16,357 --> 00:00:20,176
+or out-of-sequence messages can
+lead to inconsistent business data.
+
+6
+00:00:21,401 --> 00:00:26,072
+Our goal is to maintain data integrity
+without compromising scalability.
+
+7
+00:00:27,088 --> 00:00:32,029
+I will walk through practical
+deterministic design techniques
+
+8
+00:00:32,380 --> 00:00:37,898
+and explain how we can evolve into
+adaptive processing to handle delays,
+
+9
+00:00:38,050 --> 00:00:44,477
+retries, failures in distributed
+systems Why race conditions matter.
+
+10
+00:00:45,752 --> 00:00:49,077
+Let's consider a context
+here for distributed systems.
+
+11
+00:00:49,529 --> 00:00:52,115
+Let's take insurance industry as example.
+
+12
+00:00:53,205 --> 00:00:57,345
+We have policy administration
+systems, we have customer management
+
+13
+00:00:57,345 --> 00:00:59,723
+systems, billing, claims, and so on.
+
+14
+00:01:00,139 --> 00:01:01,369
+These are sources of data.
+
+15
+00:01:02,471 --> 00:01:07,134
+These systems continuously exchange
+and synchronize shared business data.
+
+16
+00:01:07,788 --> 00:01:10,712
+Let us consider an example
+for this presentation.
+
+17
+00:01:11,174 --> 00:01:15,352
+Imagine a customer updating their
+address through an online portal
+
+18
+00:01:16,107 --> 00:01:19,458
+and later correcting it through a
+customer service representative.
+
+19
+00:01:20,879 --> 00:01:24,884
+The data flows to downstream through
+asyn-asynchronous communication.
+
+20
+00:01:26,440 --> 00:01:31,124
+There could be possibility of network
+delays, failures, and retries.
+
+21
+00:01:31,871 --> 00:01:35,852
+These updates may reach downstream
+application in a different order
+
+22
+00:01:35,975 --> 00:01:37,620
+than they are originally submitted.
+
+23
+00:01:38,799 --> 00:01:43,656
+If the older address arrives after
+the corrected address, it may
+
+24
+00:01:43,656 --> 00:01:47,958
+overwrite the correct information,
+causing data inconsistency.
+
+25
+00:01:48,900 --> 00:01:51,897
+Silent corruption of
+data is occurring here.
+
+26
+00:01:53,877 --> 00:01:56,127
+Let's understand our example a bit detail.
+
+27
+00:01:56,955 --> 00:02:00,798
+Let us consider our customer C one oh one.
+
+28
+00:02:01,953 --> 00:02:07,044
+The initial address update is saved as
+revision forty-one, and the corrected
+
+29
+00:02:07,278 --> 00:02:09,774
+address is saved as revision forty-two.
+
+30
+00:02:10,679 --> 00:02:14,426
+Due to a delay, revision forty-two
+reaches the downstream system
+
+31
+00:02:14,460 --> 00:02:18,463
+first, and the system successfully
+stores the corrected address.
+
+32
+00:02:19,427 --> 00:02:21,227
+Revision forty-one arrives later.
+
+33
+00:02:22,283 --> 00:02:26,052
+Without proper consistency
+controls, the older address
+
+34
+00:02:26,298 --> 00:02:28,039
+overrides the corrected address.
+
+35
+00:02:28,752 --> 00:02:29,933
+What is the business impact?
+
+36
+00:02:30,783 --> 00:02:35,037
+The downstream system now contains
+outdated customer information.
+
+37
+00:02:35,666 --> 00:02:39,864
+This could result in correspondence
+being sent to a wrong address.
+
+38
+00:02:40,866 --> 00:02:44,521
+To prevent this problem, we
+must first establish a clear
+
+39
+00:02:44,539 --> 00:02:48,853
+business rule that protects the
+latest valid customer information
+
+40
+00:02:49,853 --> 00:02:54,773
+Before designing a technical solution,
+we must establish a fundamental rule.
+
+41
+00:02:56,018 --> 00:02:59,260
+An older revision must
+never overwrite a newer one.
+
+42
+00:03:00,663 --> 00:03:03,224
+Here, authoritative
+source is very important.
+
+43
+00:03:03,705 --> 00:03:07,761
+We need to identify the system
+that serves as source of truth
+
+44
+00:03:08,371 --> 00:03:12,963
+for customer information and
+determines the latest valid revision.
+
+45
+00:03:14,702 --> 00:03:19,881
+In our example, once downstream
+system has stored revision
+
+46
+00:03:19,896 --> 00:03:24,983
+forty-two, it, it must never allow
+revision forty-one to overwrite it
+
+47
+00:03:25,983 --> 00:03:31,401
+Address this challenge, let's talk about
+five complementary architectural controls.
+
+48
+00:03:32,315 --> 00:03:33,025
+Sequencing.
+
+49
+00:03:33,749 --> 00:03:38,487
+First, we establish the
+correct order in which related
+
+50
+00:03:38,499 --> 00:03:40,243
+transactions could be processed.
+
+51
+00:03:41,533 --> 00:03:42,107
+Partitioning.
+
+52
+00:03:42,574 --> 00:03:48,955
+We separate independent customer workloads
+so they can be processed in parallel.
+
+53
+00:03:50,006 --> 00:03:50,543
+Versioning.
+
+54
+00:03:50,803 --> 00:03:55,823
+We compare data revisions to
+prevent older updates from
+
+55
+00:03:55,862 --> 00:03:57,359
+overwriting newer information.
+
+56
+00:03:58,796 --> 00:04:00,748
+Latest state reads.
+
+57
+00:04:01,434 --> 00:04:07,469
+Instead of relying on potentially outdated
+messages, we retrieve the current customer
+
+58
+00:04:07,476 --> 00:04:09,504
+information from authoritative source.
+
+59
+00:04:10,552 --> 00:04:11,112
+Recovery.
+
+60
+00:04:11,829 --> 00:04:17,593
+When a synchronization failure occurs, we
+restore the correct customer information
+
+61
+00:04:18,068 --> 00:04:20,420
+without compromising data consistency.
+
+62
+00:04:22,069 --> 00:04:28,591
+Together, these five controls protect
+customer one oh one's corrected address
+
+63
+00:04:28,985 --> 00:04:34,713
+while allowing other customer transactions
+to continue without unnecessary delays
+
+64
+00:04:35,713 --> 00:04:38,221
+Let us understand
+deterministic sequencing.
+
+65
+00:04:39,399 --> 00:04:42,630
+Processing every transaction
+sequentially would slow down the
+
+66
+00:04:42,630 --> 00:04:44,643
+entire system and limit scalability.
+
+67
+00:04:46,592 --> 00:04:49,565
+Let's understand, the examples here.
+
+68
+00:04:50,574 --> 00:04:55,738
+Customer one oh one and customer two oh
+two, they are completely independent.
+
+69
+00:04:57,702 --> 00:05:00,771
+These transactions can
+be processed parallelly.
+
+70
+00:05:02,427 --> 00:05:04,528
+Authoritative revisions
+are very important.
+
+71
+00:05:06,413 --> 00:05:11,538
+to determine the correct order, we
+rely on committed revision numbers
+
+72
+00:05:11,615 --> 00:05:14,706
+rather than message arrival times.
+
+73
+00:05:15,305 --> 00:05:20,341
+This helps us handle delayed
+or duplicate updates safely
+
+74
+00:05:21,341 --> 00:05:22,784
+Let us understand partition.
+
+75
+00:05:23,983 --> 00:05:29,481
+In our example, we use customer ID
+as a routing key to determine where
+
+76
+00:05:29,520 --> 00:05:31,554
+each transaction should be processed.
+
+77
+00:05:32,226 --> 00:05:39,508
+In other domains, it could be account
+ID, order ID, policy number, and so on.
+
+78
+00:05:41,379 --> 00:05:46,389
+If you look at the example here, updates
+for customer one O one, two O two,
+
+79
+00:05:46,444 --> 00:05:50,642
+and three O three are routed to their
+respective logical processing lanes.
+
+80
+00:05:51,916 --> 00:05:57,637
+All updates belonging to the same customer
+follow the same lane where we maintain
+
+81
+00:05:57,720 --> 00:05:59,547
+control, processing, and sequencing.
+
+82
+00:06:01,200 --> 00:06:03,270
+Scalability should not be compromised.
+
+83
+00:06:03,367 --> 00:06:08,836
+We do not need to dedicate
+physical worker for every customer.
+
+84
+00:06:10,066 --> 00:06:13,967
+Multiple independent customer
+workloads can share the
+
+85
+00:06:13,992 --> 00:06:16,162
+available processing resources.
+
+86
+00:06:17,162 --> 00:06:22,099
+Even with sequencing and partitioning
+Delayed messages can still occur.
+
+87
+00:06:22,597 --> 00:06:28,462
+Let us see how versioning provides an
+additional layer of protection Let's see
+
+88
+00:06:28,464 --> 00:06:31,123
+how version check prevents stale writes.
+
+89
+00:06:32,123 --> 00:06:38,373
+Returning to our example, customer
+one oh one, the downstream system has
+
+90
+00:06:38,393 --> 00:06:43,618
+already stored revision forty-two,
+which contains the corrected address.
+
+91
+00:06:44,923 --> 00:06:52,087
+Now, the delayed revision, which is
+incoming revision, has older address.
+
+92
+00:06:53,004 --> 00:06:55,513
+That is revision forty-one
+is having older address.
+
+93
+00:06:56,425 --> 00:07:00,445
+Before applying the update, we compare the
+incoming revision with stored revision.
+
+94
+00:07:01,446 --> 00:07:05,541
+Since forty-one is older than
+forty-two, we reject the update.
+
+95
+00:07:07,088 --> 00:07:12,430
+It's very important to perform the
+version comparison and the data
+
+96
+00:07:12,430 --> 00:07:14,264
+update in a single atomic operation.
+
+97
+00:07:14,967 --> 00:07:19,333
+This prevents another transaction
+to change the data between
+
+98
+00:07:20,020 --> 00:07:21,076
+comparison and the write.
+
+99
+00:07:22,363 --> 00:07:28,612
+If a conflict occurs, we retrieve
+the, current state, compare the
+
+100
+00:07:28,612 --> 00:07:36,505
+revisions again, and proceed only the,
+proceed only if the update is valid
+
+101
+00:07:37,505 --> 00:07:42,373
+Let us understand our fourth control, the
+latest au-authoritative state reading.
+
+102
+00:07:43,639 --> 00:07:49,025
+In our example, when the delayed
+revision forty-one arrives, we
+
+103
+00:07:49,058 --> 00:07:52,603
+treat the event as a notification.
+
+104
+00:07:53,841 --> 00:07:57,352
+Then we retrieve the latest customer
+profile from the authoritative source.
+
+105
+00:07:59,282 --> 00:08:02,253
+Then we version validate before applying.
+
+106
+00:08:03,213 --> 00:08:07,566
+We compare it with stored revision
+and update the record only if the
+
+107
+00:08:07,567 --> 00:08:12,929
+retrieved revision is newer Here,
+the applicability is very important.
+
+108
+00:08:14,537 --> 00:08:20,286
+This approach, this
+authoritative state approach
+
+109
+00:08:21,286 --> 00:08:23,428
+Works well for replaceable data.
+
+110
+00:08:23,634 --> 00:08:27,670
+Example, customer profiles
+and contact information.
+
+111
+00:08:29,660 --> 00:08:38,980
+But for business transactions, we must
+preserve and process individually rather
+
+112
+00:08:39,007 --> 00:08:41,942
+than replace with this ready to stick
+
+113
+00:08:42,942 --> 00:08:48,533
+For example, in insurance billing,
+if a customer makes two premium
+
+114
+00:08:48,534 --> 00:08:55,872
+payments of dollar hundred and dollar
+two hundred, both payments must be
+
+115
+00:08:55,872 --> 00:08:58,166
+processed and recorded individually.
+
+116
+00:08:58,354 --> 00:09:04,460
+We cannot simply process the latest
+payment of dollar two hundred and ignore
+
+117
+00:09:04,707 --> 00:09:07,432
+earlier payment of hundred dollar.
+
+118
+00:09:08,644 --> 00:09:13,870
+In such cases, we preserve each
+transaction and maintain the required
+
+119
+00:09:14,176 --> 00:09:21,175
+processing sequence and use unique
+transaction identifiers and idempotency
+
+120
+00:09:21,197 --> 00:09:28,337
+controls to prevent duplicate processing
+during retries Let us understand
+
+121
+00:09:28,339 --> 00:09:33,495
+our fifth control, recovery In case
+of any synchronization failures,
+
+122
+00:09:34,772 --> 00:09:40,510
+which can happen due to, downstream
+unavailability, temporary unavailability.
+
+123
+00:09:42,429 --> 00:09:45,020
+So then we capture, the metadata.
+
+124
+00:09:45,978 --> 00:09:47,029
+That is we…
+
+125
+00:09:48,089 --> 00:09:54,394
+Example, we can ca- we can have customer
+ID, revision number, and failure details.
+
+126
+00:09:54,596 --> 00:09:57,929
+In our example, the latest
+revision is forty-two, correct?
+
+127
+00:09:58,624 --> 00:10:03,952
+So we stay, we save revision forty-two,
+customer ID, and failure details
+
+128
+00:10:04,952 --> 00:10:09,120
+Let's suppose, in the meanwhile, the
+customer makes another, address change,
+
+129
+00:10:09,127 --> 00:10:15,747
+creating revision 43 in the other data
+source When recovery begins, instead
+
+130
+00:10:15,747 --> 00:10:23,165
+of replaying the failed revision 42,
+we retrieve the latest revision 43 And
+
+131
+00:10:23,168 --> 00:10:30,582
+synchronize it using version validation
+with metadata that we have stored In
+
+132
+00:10:30,582 --> 00:10:37,653
+case if synchronization continues to
+fail beyond the defined, retry limit,
+
+133
+00:10:38,779 --> 00:10:43,589
+we escalate the issue for further
+investigation, and this can be possible
+
+134
+00:10:43,643 --> 00:10:51,303
+through monitoring, alerting, and incident
+creation So this covers our five controls.
+
+135
+00:10:53,110 --> 00:10:56,650
+So far we have established a
+strong deterministic foundation.
+
+136
+00:10:58,128 --> 00:11:02,971
+Let us now explore how these
+controls can evolve into an adaptive
+
+137
+00:11:04,027 --> 00:11:06,721
+framework Why adaptive processing?
+
+138
+00:11:07,649 --> 00:11:11,942
+In our enterprise systems, transaction
+volumes, processing capacities, and,
+
+139
+00:11:11,993 --> 00:11:14,407
+business priorities continuously change.
+
+140
+00:11:15,376 --> 00:11:19,811
+To respond to these changing conditions,
+we need additional capabilities.
+
+141
+00:11:21,574 --> 00:11:24,032
+Autonomous consistency
+management is needed.
+
+142
+00:11:25,663 --> 00:11:28,787
+The system need to
+handle competing updates.
+
+143
+00:11:30,043 --> 00:11:33,770
+Dynamic workload balancing
+need to be incorporated.
+
+144
+00:11:35,756 --> 00:11:39,088
+Intelligent prioritization is needed.
+
+145
+00:11:39,386 --> 00:11:47,166
+For example, in our customer example, the
+address change can be business critical,
+
+146
+00:11:47,352 --> 00:11:53,082
+whereas there could be another change,
+something like a, opt-out preference
+
+147
+00:11:53,085 --> 00:11:55,409
+change, which can be of low priority.
+
+148
+00:11:55,723 --> 00:12:01,360
+Then the system needs to
+prioritize without violating the
+
+149
+00:12:01,392 --> 00:12:03,187
+sequencing and versioning rules.
+
+150
+00:12:04,973 --> 00:12:06,677
+Predictive failure prevention.
+
+151
+00:12:08,540 --> 00:12:17,007
+The system needs to predict the failure
+and anticipate and proactively reduce
+
+152
+00:12:17,013 --> 00:12:21,460
+the number of concurrent requests
+Self-optimizing synchronization.
+
+153
+00:12:22,529 --> 00:12:29,060
+Based on previous outcomes, the system
+needs to recommend improvements to
+
+154
+00:12:29,064 --> 00:12:35,025
+retry policies, workload distribution,
+and processing capacity Organizations
+
+155
+00:12:35,036 --> 00:12:38,456
+may not be ready to implement
+all these capabilities at once.
+
+156
+00:12:38,911 --> 00:12:43,694
+A progressive consistency maturity
+model is proposed in seven levels.
+
+157
+00:12:44,056 --> 00:12:45,829
+Level one, concurrent.
+
+158
+00:12:46,009 --> 00:12:51,597
+At this level, transactions are processed
+in parallel with b-basic retry mechanism.
+
+159
+00:12:52,873 --> 00:12:57,119
+However, information remains
+vulnerable to race conditions.
+
+160
+00:12:57,694 --> 00:12:59,162
+Level two, deterministic.
+
+161
+00:12:59,604 --> 00:13:05,748
+We introduce sequencing, workload,
+partitioning, and version checks.
+
+162
+00:13:06,866 --> 00:13:08,283
+Level three, resilient.
+
+163
+00:13:08,627 --> 00:13:11,377
+We introduce safe recovery mechanisms.
+
+164
+00:13:11,821 --> 00:13:14,414
+Level four, predictive.
+
+165
+00:13:14,923 --> 00:13:19,189
+We begin identifying early
+warnings to anticipate and prevent
+
+166
+00:13:19,288 --> 00:13:21,582
+potential synchronization failures.
+
+167
+00:13:22,409 --> 00:13:24,977
+Level five, adaptive.
+
+168
+00:13:25,862 --> 00:13:30,402
+The system dynamically adjusts workload
+distribution and transaction priorities
+
+169
+00:13:30,447 --> 00:13:32,833
+based on changing operational conditions.
+
+170
+00:13:34,132 --> 00:13:36,118
+Level six, autonomous.
+
+171
+00:13:36,486 --> 00:13:41,410
+The system automatically coordinates
+these consistency controls while
+
+172
+00:13:41,531 --> 00:13:45,984
+operating within established business
+rules and governance boundaries.
+
+173
+00:13:46,710 --> 00:13:49,539
+Level seven, self-optimizing.
+
+174
+00:13:49,775 --> 00:13:55,104
+Finally, the system learns previous
+processing outcomes to continuously
+
+175
+00:13:55,145 --> 00:13:58,935
+improve its synchronization
+and processing strategies.
+
+176
+00:14:00,605 --> 00:14:06,132
+To conclude, race conditions are not
+just programming problems, they are
+
+177
+00:14:06,301 --> 00:14:12,345
+architectural challenges that directly
+affect enterprise data integrity.
+
+178
+00:14:13,510 --> 00:14:18,986
+My final message: protect data
+integrity through deterministic
+
+179
+00:14:19,001 --> 00:14:25,239
+controls and improve operational
+resilience through adaptive processing.
+
+180
+00:14:26,239 --> 00:14:27,066
+Thank you, everyone.
