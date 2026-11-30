@@ -385,6 +385,111 @@ Platform, SRE and security leads who are about to inherit a pilot, and the engin
 
 [Watch the talk on YouTube](https://youtu.be/Y9gZNMTf9TM).
 ",talk,chaos2026,talk:chaos2026/Jaroslav Pantsjoha,,Conf42,,,"ai-agents, agentops, evalops, governance, platform-engineering"
+,"Azure SRE Agent: evidence before action, recovery before closure","Peter De Tender (Microsoft) at Conf42 Chaos Engineering 2026 on Azure SRE Agent as an investigate-act-verify loop, with a live outage demo.",2026-12-01,chaos2026/azure-sre-agent-evidence-boundary-recovery,,"At 3am the hard part is rarely typing the fix. It is knowing which command is justified, finding the evidence, and confirming the service really recovered. At Conf42 Chaos Engineering 2026, Peter De Tender, a senior content developer at Microsoft in Redmond, presents Azure SRE Agent as a teammate that investigates, acts within the permissions you grant, and helps verify the outcome. This is a vendor talk about a Microsoft product, and he is open about its limits.
+
+## What is the agent, architecturally?
+
+Peter calls it a managed loop, not a language model wired to a command line. Input starts or continues a thread, the reasoning runtime picks a tool, the tool runs in a separate sandbox, and the connected estate returns an observation that revises the hypothesis. It can be triggered by a person asking, by an incident matched to a response plan, or by a schedule. In Azure it is a resource of type microsoft.app/agents, with a user-assigned managed identity that you give role assignments, and the target still enforces RBAC.
+
+His security framing is the most useful part. Isolation helps with untrusted code, but not with an authorised action that is simply wrong: a permitted restart can still interrupt a healthy service, and a connector can return misleading evidence. ""A sentence in a prompt is not an authorization to go and check something on the target,"" he says. So permissions decide whether an identity can touch a resource, the run mode decides whether the workflow pauses for approval, and anything that must never happen belongs in the target's permissions or the tool, not in the instructions. His advice is to test one denied and one allowed action.
+
+## What does an incident look like?
+
+His sequence: establish impact and scope, collect evidence and test a hypothesis, propose or run a permitted response, then check the customer-facing signal and escalate if still unhealthy. A restart can succeed while requests keep failing, a rollback can finish while the queue grows, and a ticket update proves nothing to customers. A good handoff says what was checked, what is still uncertain and what the next operator needs. Extensions should be the smallest that does the job (a skill, a custom agent, an MCP connector), because nobody wants to debug an orchestration graph in the middle of an outage.
+
+## What does the demo show?
+
+A sample retail API on Azure (a web app, Application Insights, Cosmos DB) is flagged unhealthy, and browsing products returns nothing. Peter asks the agent to investigate the outage. It picks a built-in web-app-down skill, asks for authorisation per command with a low, medium or high risk label, and queries Azure Monitor with Kusto. It finds that the health, product and order APIs return HTTP 500, narrows it to identity, and concludes the default Azure credential cannot get a token from Cosmos DB. The proposed fix is to enable the web app's system-assigned identity, grant the RBAC permissions and re-check the endpoints, ending at HTTP 200 once approved. He then has it open a GitHub issue with the root cause, and shows an incident response plan that routes Azure Monitor HTTP 5xx alerts to a custom agent.
+
+## Is there evidence it works?
+
+He cites Microsoft's own figures from the March general availability announcement: more than 35,000 incidents mitigated internally and more than 20,000 engineering hours saved. He frames them as reported examples, not promises, and adds that fewer alerts is not the same as fewer missed incidents.
+
+His three takeaways: evidence before action, enforcement outside the large language model, and recovery before closure. ""Azure SRE Agent gives you a managed loop and a practical way to cut investigation toil, but your SRE team still owns the service.""
+
+## Who should watch
+
+SREs on Azure weighing an agentic assistant for on-call, and anyone designing approval and identity boundaries for operations agents. Skip it if you are looking for a vendor-neutral comparison. A self-paced lab is linked at aka.ms/mslearn-devops (Agentic, then SRE Lab).
+
+Related Conf42 talks: [You Build It, You Run It Is Dead](https://www.conf42.com/Chaos_Engineering_2026_Itamar_Knafo_agent_reliability_author) by Itamar Knafo of Dalton AI, [When the Fixer Breaks](https://www.conf42.com/Chaos_Engineering_2026_Madhu_Chenna_agents_autonomous_operations) by Madhu Chenna of Electronic Arts, and [We let AI agents touch production](https://www.conf42.com/Chaos_Engineering_2026_Jose_Escrich_agents_production_platform) by Jose Escrich of WHAWIT.
+
+[Watch Peter De Tender's talk](https://www.conf42.com/Chaos_Engineering_2026_Peter_De_Tender_azure_sre_agent) from [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026).
+",talk,chaos2026,talk:chaos2026/Peter De Tender,,Conf42,,queued,"chaos-engineering, sre, azure, ai-agents, incident-response"
+,Who owns the failover? Chaos-testing HA databases on Kubernetes,Mayank Gupta (Broadcom) at Conf42 Chaos Engineering 2026 on who owns what in an HA database on Kubernetes and which failures to inject.,2026-12-01,chaos2026/ha-database-kubernetes-chaos-testing,,"When a database pod dies on Kubernetes, three different things start reacting: Kubernetes, the database operator and the database engine. At Conf42 Chaos Engineering 2026, Mayank Gupta of Broadcom, who has close to twenty years in software design and development, argues that knowing who owns which part of the recovery is what lets you diagnose a failure quickly, and that the only honest way to learn your numbers is to inject each failure in pre-production and write them down.
+
+His examples come from several HA clusters he deployed for the talk using Percona operators for Postgres, MySQL InnoDB cluster and XtraDB, and the slides show configuration settings you can tune for each. It is a walkthrough more than a single-claim talk, so think of it as a field guide.
+
+## Who owns what in an HA database cluster?
+
+The typical setup is an application talking to a proxy (a router in InnoDB cluster, a proxy or pooler elsewhere) in front of a three-node cluster: one primary, two replicas, each with its own persistent volume. The application sees only the proxy. Mayank splits responsibility three ways:
+
+- **Kubernetes** owns infrastructure: scheduling pods, volumes and mounts, secrets and certificates, and the probes (liveness, readiness). If a check fails it restarts or replaces the pod.
+- **The operator** owns the database lifecycle: bootstrapping a fresh pod with data and schema, scaling to the configured topology, rolling upgrades with replicas first and then a switchover.
+- **The database engine** owns the internals: choosing a new primary from the replicas by replication state, changing roles in metadata, and replicating in the background.
+
+He gives rough failure-detection times: the Percona Postgres operator under 30 seconds, the MySQL operator about 5 to 10 seconds, and XtraDB about 5 seconds. Detection is only the start, since promotion and routing follow. He also notes the trade-off: detect too eagerly and you can lose in-flight data.
+
+## Which failures should you inject?
+
+He walks a list, each with a way to test it:
+
+- **Node dies:** kill the primary or a replica and record how long healing takes.
+- **Stuck volume:** equivalent to the pod being gone; check storage settings so Kubernetes restarts the pod and the operator promotes a replica.
+- **Network partition and overlap:** during a failover, two primaries can briefly accept traffic, and writes to the old one are lost. Make sure the old primary shuts down before the new one bootstraps.
+- **Control plane outage:** the app keeps working, but nobody is there to fix the next failure, so run more than one operator replica and test by killing it during a long-running query.
+- **Probes and resource limits:** inject failing probes, and alert at 70 and 85 percent memory instead of waiting for 100.
+- **Stale routing:** the router is a single pod in front of everything, so give it replicas and probes too.
+- **Planned disruption:** run a long query on the primary and attempt a rolling upgrade; Kubernetes should not take it down mid-work.
+- **Background killers:** expired certificates, a full disk, a full cluster crash.
+
+## What should you take away?
+
+His rule: stop the old primary before promoting a new one in order to avoid the overlap. Keep at least one replica for quorum, since ""there has to be someone available, not only one"". Build a table of failure, how to inject it, who fixes it, your measured time and the exact commands you ran, with plenty of logging at every milestone, so that ""nothing is a surprise"" when production fails. You cannot promise nothing will fail, he says, but you can arrive with a tested fix.
+
+## Who should watch
+
+Teams running Postgres or MySQL on Kubernetes with an operator, or about to. It is introductory to intermediate and configuration-heavy; the value is the checklist. Skip it if you want benchmark results, since the timings are examples to rerun in your environment.
+
+Related Conf42 talks: [Beyond Killing Pods: Chaos Engineering for Kubernetes and Microservices](https://www.conf42.com/Chaos_Engineering_2026_Madhumanti_Majumdar_kubernetes_microservices_pods) by Madhumanti Majumdar of Walmart, [Surviving a 300% Flash Crowd](https://www.conf42.com/Chaos_Engineering_2026_Amit_Singh_Negi_autoscaling_crowd_brain) by Amit Singh Negi of T-Mobile, and [Your Backup Is Not Your Recovery](https://www.conf42.com/Chaos_Engineering_2026_Praveen_Kumar_Gopalakrishnan_backup_api_recovery) by Praveen Kumar Gopalakrishnan of Salesforce.
+
+[Watch Mayank Gupta's talk](https://www.conf42.com/Chaos_Engineering_2026_Mayank_Gupta_kubernetes_database_ha) from [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026).
+",talk,chaos2026,talk:chaos2026/Mayank Gupta,,Conf42,,queued,"chaos-engineering, kubernetes, databases, high-availability, postgres, mysql"
+,"Break your Kubernetes DNS on purpose, and watch five clients fail",Mostafa Aboelnaga (SolarWinds) at Conf42 Chaos Engineering 2026 on DNS chaos experiments and why healthy probes and resolver timeouts mislead.,2026-12-01,chaos2026/kubernetes-dns-break-it-on-purpose,,"Before any HTTP request leaves a pod, a name has to become an address, and almost nobody tests that step. At Conf42 Chaos Engineering 2026, Mostafa Aboelnaga, an engineering manager at SolarWinds, takes a healthy Kubernetes cluster and breaks its DNS while five copies of the same front end, each with a different client strategy, run under identical load. His conclusion: ""healthy is not the same as working"".
+
+## Why does DNS fail in such confusing ways?
+
+He walks the path: the kubelet writes a resolv.conf in each pod pointing at the cluster DNS IP, a virtual address that kube-proxy maps to a CoreDNS pod. The pod resolver (glibc or musl) sends UDP with a five-second timeout and two attempts, so one dropped packet costs five seconds and two cost ten, before connect is even called. None of that shows in your HTTP timeout, because clients start that clock after the socket connects.
+
+It fails in three shapes: silence (packets dropped), a fast failure, and slowness (a throttled CoreDNS or slow upstream) where nothing errors and everything just gets slower. There is also the `ndots:5` detail: a name with fewer than five dots tries the search domains first, so a name like api.stripe.com produces guaranteed NXDOMAINs inside the cluster before the real query leaves, doubled again for A and AAAA records.
+
+## What does the experiment look like?
+
+A deliberately boring shop app: a front end calling catalog and cart services by name. The chaos comes from a roughly 150-line Python UDP proxy that the front end's resolv.conf points at, with knobs for added latency, drop percentage and forced server failure, scoped to one namespace. The five clients: naive (resolves on every request), pooled (only on connect), cached (keeps the last answer when in doubt), resilient (resolves every time but fails fast and retries), and strict (takes itself out of rotation if it cannot resolve a dependency). Each experiment starts with a written hypothesis: CoreDNS gone, DNS slow, DNS lossy, and a rollout in the middle of the outage.
+
+## What did the scoreboard say?
+
+No row and no column was all green. A few findings he calls out:
+
+- **Silence, not errors.** With CoreDNS gone the kernel dropped queries, and every naive request hung for ten seconds before failing.
+- **Healthy was not working.** Four variants stayed ready through the whole outage while failing every request, because their probes asked questions the process could still answer. The strict one asked the right question and got punished: its dependency check in readiness removed all replicas together, and a one-second probe timeout could not tolerate a two-second DNS answer.
+- **The resilient client was the worst in the slow case.** A one-second resolver timeout against two-second DNS turned a slow service into a dead one.
+- **Pooled looked like the hero, but was lucky.** It only resolves on connect, so the outage stays invisible until a reconnect, and rollouts cause reconnects at the worst moment.
+- **Retries fit one failure mode.** They work for lossy DNS (a dropped packet is a coin flip), do nothing for slow DNS, and triple the load on a component that just died.
+
+## What does he recommend?
+
+Make the platform boring first, before making clients clever. That means two or more CoreDNS replicas spread across nodes with a disruption budget and the proportional autoscaler, a node-local DNS cache so most lookups never leave the node (and the rest go over TCP, which sidesteps the conntrack race), fewer queries via short in-namespace names and trailing dots for external ones, and alerts on CoreDNS request duration and response codes. Keep readiness for ""can I take traffic"", prefer degraded mode over removing yourself, never check dependencies in liveness, and rehearse all of it in a quarterly game day. Set resolver timeouts from measurements and make DNS a first-class client metric.
+
+## Who should watch
+
+Platform and SRE engineers on Kubernetes, and anyone whose retries and probes were configured by copy-paste. The talk includes a recorded demo and a public GitHub repo so you can rerun the experiments; he warns your results may differ, which is the point of writing a hypothesis first. Skip it if you want CoreDNS internals beyond the failure behaviour.
+
+Related Conf42 talks: [Beyond Killing Pods: Chaos Engineering for Kubernetes and Microservices](https://www.conf42.com/Chaos_Engineering_2026_Madhumanti_Majumdar_kubernetes_microservices_pods) by Madhumanti Majumdar of Walmart, [Chaos Engineering Is Not Just Killing Pods](https://www.conf42.com/Chaos_Engineering_2026_Akbar_Dizaji_net_pods_resilience) by Akbar Dizaji of Skedda, and [The Queue Is Empty, but Something Is Wrong](https://www.conf42.com/Chaos_Engineering_2026_Muhammad_Panji_Muryandi_queue_health_testing) by Muhammad Panji Muryandi of Muzz.
+
+[Watch Mostafa Aboelnaga's talk](https://www.conf42.com/Chaos_Engineering_2026_Mostafa_Aboelnaga_dns_kubernetes_breaking) from [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026).
+
+[Watch the talk on YouTube](https://youtu.be/654jNLSb40k).
+",talk,chaos2026,talk:chaos2026/Mostafa Aboelnaga,,Conf42,,queued,"chaos-engineering, kubernetes, dns, coredns, retries"
 ,Restoring from backup can restore the breach: rebuilding API trust,Praveen Kumar Gopalakrishnan (Salesforce) at Conf42 Chaos Engineering 2026 on a five-step recovery that rebuilds API trust before traffic returns.,2026-11-30,chaos2026/backup-is-not-recovery-api-trust,,"After a dead server, restoring the last known good state is usually right. After a cyber incident it can bring back the exact weakness the attacker used. At Conf42 Chaos Engineering 2026, Praveen Kumar Gopalakrishnan, a senior technical architect at Salesforce, lays out a five-step way to use the recovery window to rebuild trust in your APIs, and finishes with a chaos experiment that proves the old credential is really dead.
 
 Everything runs through one illustrative payment-platform incident. It is a framework talk built on NIST publications, not a war story, and Praveen presents it as a practical way to connect those documents.
@@ -502,6 +607,119 @@ Pick one critical write path, fill in the matrix, drop one reply somewhere safe,
 
 [Watch the talk on YouTube](https://youtu.be/ycOKiA8TmH0).
 ",talk,chaos2026,talk:chaos2026/Hanif Karimi,,Conf42,,,"chaos-engineering, idempotency, retries, distributed-systems, fault-injection"
+,Your agent passed every eval. Then a tool call timed out.,Moeez Khan (AWS) at Conf42 Chaos Engineering 2026 on a seeded harness where a lost tool reply makes a plain-retry agent double-charge 10% of invoices.,2026-11-30,chaos2026/agent-passed-every-eval-tool-timeout,,"With no faults injected, all four of Moeez Khan's invoice-charging agents scored 100%, so the eval could not tell them apart. Turn on a realistic lost-reply fault and the plain-retry agent charged the customer twice on 10% of invoices. At Conf42 Chaos Engineering 2026, Moeez, who builds AI agents at AWS, shows how to measure that gap with a small open source harness that runs in plain Python, with no API key.
+
+He is upfront about the scope: the four agents are simple scripted programs, not a real AI model, and he says everything in the talk is his own view. What he is selling is the method, not a leaderboard.
+
+## Why is a timed-out tool call a chaos problem?
+
+Agents do not just answer questions any more. They charge cards, write records, open tickets and run deploys, and each of those is a tool call that asks a real system to change something. Most evals run against tools that always answer quickly and cleanly. Real tools time out, lag and sometimes do half the job.
+
+Moeez's example is the one fault to remember: the lost response. The agent asks a billing tool to charge invoice seven for $100. The tool writes the charge to the ledger, the money moves, and the reply gets lost on the way back. The agent sees a timeout. Retrying, as most code does, may charge the user twice. He compares it to a phone call that drops right after you read out your card number to the pizza place.
+
+## What should the steady state be?
+
+Read the back end, not the chat. His rule is that the truth comes from the ledger itself, never from the tool's reply (the very thing that got lost) and never from the agent's summary. Then score two things separately: what actually happened, and what the agent said happened. The cell that hurts is the one where the agent says success and the state is wrong: the silent failure. He also adds a third answer most agents lack, an honest I-can't-confirm-it answer instead of a guess.
+
+## Which faults does he inject?
+
+Four failure shapes: a timeout after commit, delayed visibility (the charge is not yet readable), partial success (charged but not fulfilled), and a stale conflicting write. Moeez notes the harness does not model the last one yet: ""I'd rather tell you than pretend it does it."" Rates come from a 2026 paper on tool-call failures, and his default is a 20% chance that any given call loses its response.
+
+Each run is seeded, sandboxed with a fresh fake backend, and scoped to one tool, one fault and one intensity at a time, so a number moves only when something real changed.
+
+## What did 3,200 runs per design show?
+
+At medium fault levels:
+
+- **Plain retry:** 80.6% of tasks done right, 10.2% double-charged, 18.3% silent failures, and 18.8% on pass^8 (the chance all eight runs of a task succeed).
+- **Verify before retry:** checking the ledger once before retrying still left 1.8% double-charged, because delayed visibility fooled the check.
+- **Idempotency key alone:** no double charges, but 9.9% silent failures from partial success.
+- **Key plus verify and finish:** 99.8% done right, zero double charges, zero silent failures, 98.5% pass^8. It returned ""unconfirmed"" on 0.2% of runs.
+
+That last design sends a stable idempotency token, checks the ledger up to three times, completes anything half done, and reports success only if the ledger shows exactly one charge fulfilled. Otherwise it answers unconfirmed rather than a confident guess.
+
+The pass^k argument is the quiet gem. An agent that succeeds 90% of the time sounds fine on a dashboard, but eight in a row is about 43%, which is worse than a coin flip.
+
+## Who should watch
+
+Anyone whose agent mutates something: payments, tickets, deploys, emails. It is a practical talk, and the closing one-page game day (pick one tool, define steady state from the back end, seed one fault, fix the smallest thing and rerun the same seed, then add it to CI) can be copied onto a whiteboard. Skip it if you want benchmark numbers for a particular model; he says plainly these are not that. His line to end on: ""the real world is where things fail"".
+
+Related Conf42 talks: [A Timeout Is Not a Failed Action](https://www.conf42.com/Chaos_Engineering_2026_Arjun_Garg_timeout_agent_tool) by Arjun Garg of Intuit, [Inject a Lost Response, Then Count the Writes](https://www.conf42.com/Chaos_Engineering_2026_Hanif_Karimi_response_writes_inject) by Hanif Karimi, and [Replay-Safe Architecture](https://www.conf42.com/Chaos_Engineering_2026_Ishan_Shah_replay_event_recovery) by Ishan Shah of PayPal.
+
+[Watch Moeez Khan's talk](https://www.conf42.com/Chaos_Engineering_2026_Moeez_Khan_agent_eval_tool) from [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026).
+
+[Watch the talk on YouTube](https://youtu.be/VkgwEm19f3s).
+",talk,chaos2026,talk:chaos2026/Moeez Khan,,Conf42,,queued,"chaos-engineering, ai-agents, idempotency, evals, mcp"
+,"Zero errors, normal p99, wrong data: why migrations fail silently",Saumya Tyagi (Microsoft AI) at Conf42 Chaos Engineering 2026 on five silent database-migration failures and the chaos tests that expose each one.,2026-11-30,chaos2026/database-migrations-fail-silently,,"A gift-card service migration at Amazon showed zero API errors, a normal p99 and matching row counts, and the data was still wrong. At Conf42 Chaos Engineering 2026, Saumya Tyagi, a principal software engineer at Microsoft AI, uses that story and others from his time at Amazon, Google and Coupang to argue that a zero-downtime migration needs a deep comparison pipeline and deliberate fault injection, not green dashboards. ""Availability is not a correctness guarantee,"" he says.
+
+## What does a migration actually look like?
+
+He frames it as a temporary distributed system: an application, a source database, a change-data-capture pipeline feeding the target, a historical backfill, and read comparison plus reconciliation to catch mismatches. After cutover you stop caring about it, which is exactly why its bugs live undetected.
+
+## Which five failures, and how do you test each?
+
+1. **Partial writes.** A gift-card redemption commits to the source, the write to the target fails, and the client still gets a 200. Test: kill the process right after the source commit and verify replay repairs the target.
+2. **Backfill races.** A backfill reads a balance of $50 at version 7, a live redemption writes version 8 at $0, and the backfill then writes $50 back. Fix: atomic compare-and-update on revision and keep delete tombstones. Test: pause a backfill chunk, update or delete its key, resume, and check the final state.
+3. **Schema drift.** Schema compatibility is not semantic compatibility. A balance of 5,000 with no currency code is a valid integer in both databases, and neither raises an error. Test with mixed-version deployments and be precise about units and precision.
+4. **Delayed events.** ""Arrival order is not a business order."" If V9 arrives before V8, stamp records with a monotonically increasing version and reject the stale one. Test by reordering, duplicating and replaying events and checking the final state does not change.
+5. **Incomplete validation.** Operators match row counts and call it done. Counts are a sanity check; to prove correctness, seed a known bad row in the target and confirm the validator names the exact key.
+
+## How do you run it as chaos engineering?
+
+His loop is hypothesis (every acknowledged mutation is eventually represented correctly), inject (crash a writer, pause a worker, delay a record, deploy a mixed schema), observe (divergences, oldest unresolved mismatch, lag), and recover. A test passes if invariants hold or recover within a defined bound. Shadow reads query both databases and compare the consumer-visible state; read-path sampling catches hot records while reconciliation covers cold ones, so measure coverage, unresolved mismatches and time to converge.
+
+For the rollout, start in staging, widen the blast radius with explicit guardrails, and move reads and writes separately: replicate, shadow-read, canary-read, switch the writer, then retire the source. Once the new store accepts writes, rollback needs reverse replication or an equivalent mechanism, because a routing flag alone is not a way back.
+
+## What are the exit criteria?
+
+Decide on evidence, not on the deadline: all in-scope keys checked at an agreed watermark with zero unexplained critical differences, freshness and lag within budget, shadow and canary checks passing with latency and errors inside SLOs, and write fencing and rollback rehearsed with measured RPO and RTO. Keep reconciliation running after cutover.
+
+## Who should watch
+
+Anyone with a database or datastore migration on the calendar, and anyone who has ever signed off a cutover because row counts matched. It is a checklist talk from experience, not a tool demo. Skip it if you want a specific CDC product walkthrough.
+
+Related Conf42 talks: [Your Backup Is Not Your Recovery](https://www.conf42.com/Chaos_Engineering_2026_Praveen_Kumar_Gopalakrishnan_backup_api_recovery) by Praveen Kumar Gopalakrishnan of Salesforce, [Replay-Safe Architecture](https://www.conf42.com/Chaos_Engineering_2026_Ishan_Shah_replay_event_recovery) by Ishan Shah of PayPal, and [Engineering Resilient Data Pipelines](https://www.conf42.com/Chaos_Engineering_2026_Sridhar_V_Potunuru_pipelines_commissions_data) by Sridhar V Potunuru of Bright Horizons.
+
+[Watch Saumya Tyagi's talk](https://www.conf42.com/Chaos_Engineering_2026_Saumya_Tyagi_database_migration_fail) from [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026).
+",talk,chaos2026,talk:chaos2026/Saumya Tyagi,,Conf42,,queued,"chaos-engineering, database-migration, data-consistency, cutover, reconciliation"
+,A green pipeline run can still pay out the wrong commission,Sridhar V Potunuru (Bright Horizons) at Conf42 Chaos Engineering 2026 on proving financial data pipelines with five injected failures and reconciliation.,2026-11-30,chaos2026/pipelines-succeed-with-wrong-data,,"In a financial pipeline the scary failure is not the job that crashes. It is the job that succeeds with duplicated or missing trades and feeds the wrong number into a payout. At Conf42 Chaos Engineering 2026, Sridhar V Potunuru, a principal integration engineer at Bright Horizons, walks through how to design commission and trade-intelligence pipelines so that bad data is caught early, and how to use chaos experiments to prove the controls actually work.
+
+Sridhar comes to data from the infrastructure side: hybrid cloud, virtualization, backup and disaster recovery. That shows in the talk, which ends in the layers below the pipeline.
+
+## What do the layers have to guarantee?
+
+The reference journey is raw, refined, curated. Trade data (orders, executions, adjustments) lands in a raw layer as immutable source records, gets standardised and validated in a refined layer, and is shaped into commission-ready models in a curated layer. He uses Snowflake as the example platform. Lineage, reconciliation, monitoring and access governance run across all layers rather than only at the end.
+
+The raw layer is the safety net: when something breaks, you fix it and replay from a faithful copy instead of asking every source system to resend. Commission logic is treated as a governed, versioned product, and his principle is that ""every amount should trace back to its inputs and the rule version"".
+
+## Quarantine is not the same as reject
+
+Validation happens at every boundary: structure, semantics (statuses, currencies, dates), relationships (every trade maps to an account), and financial consistency (totals, eligibility, duplicates). Rejecting a record is not the same as quarantining it. Quarantine keeps the record and the reason so someone can review and fix it, and the rules come from agreed business definitions, not engineering assumptions. The recovery path is: detect, isolate, quarantine, diagnose, resolve, replay, and reconcile before release.
+
+## Which five experiments does he run?
+
+Each starts with a hypothesis:
+
+1. **Delay a source feed.** Does a freshness alert fire, or does the data get published too early?
+2. **Replay the same batch twice.** Does deduplication hold, and do the totals stay put?
+3. **Inject a malformed trade.** It should raise an alert and be quarantined, never published and never silently dropped.
+4. **Fail database replication mid-load.** Ingestion should resume with no loss and no duplicates.
+5. **Restore into an isolated environment** and compare against known totals.
+
+The ground rules are the familiar ones: start in a test environment, keep the blast radius small, decide up front when to stop, and move toward production only once the controls hold. Reconciliation is how you score the experiment. An injected failure that shows up in the break queue means the control worked; one that does not is a gap in your trust system. He adds that a balanced total does not prove each allocation is right, so pair control totals with key-level matching.
+
+## What sits underneath the pipeline?
+
+This is the part he says most pipeline talks skip. A well-designed pipeline can still fail on a database failover, a storage problem, a DNS outage or a single sign-on issue. His advice: run databases in high-availability groups and load the warehouse from passive replicas so heavy reads never touch the primary, keep immutable application-consistent backups and test restores in isolation, and build a secondary site with infrastructure as code (Ansible, Terraform) so an environment can be rebuilt within an hour. Include those layers in your chaos experiments too. He also covers modernising legacy DataStage ETL in phases, running old and new in parallel with a rollback plan.
+
+## Who should watch
+
+Data and platform engineers whose pipelines feed money, and anyone who owns reconciliation. It is a design-heavy talk with no live demo, so expect checklists rather than code. Skip it if you want Snowflake tuning details. His closing line: ""It's the one where failures are caught early and are contained and recoverable and provable.""
+
+Related Conf42 talks: [Your Backup Is Not Your Recovery](https://www.conf42.com/Chaos_Engineering_2026_Praveen_Kumar_Gopalakrishnan_backup_api_recovery) by Praveen Kumar Gopalakrishnan of Salesforce, [Replay-Safe Architecture](https://www.conf42.com/Chaos_Engineering_2026_Ishan_Shah_replay_event_recovery) by Ishan Shah of PayPal, and [Why Database Migrations Fail Silently](https://www.conf42.com/Chaos_Engineering_2026_Saumya_Tyagi_database_migration_fail) by Saumya Tyagi of Microsoft AI.
+
+[Watch Sridhar V Potunuru's talk](https://www.conf42.com/Chaos_Engineering_2026_Sridhar_V_Potunuru_pipelines_commissions_data) from [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026).
+",talk,chaos2026,talk:chaos2026/Sridhar V Potunuru,,Conf42,,queued,"chaos-engineering, data-pipelines, reconciliation, snowflake, disaster-recovery"
 ,Your Polly retries add up to 22 seconds: chaos-testing .NET services,Akbar Dizaji (Skedda) at Conf42 Chaos Engineering 2026 on injecting latency with Polly chaos strategies and finding a 22-second retry stack.,2026-11-29,chaos2026/dotnet-polly-chaos-strategies,,"A retry policy with a 2-second timeout and exponential backoff looks sensible on a slide. Run it against a dependency that is just slow, and the user waits 22 seconds. At Conf42 Chaos Engineering 2026, Akbar Dizaji, a senior software engineer at Skedda, shows how to find that out in .NET by injecting latency and faults with Polly's chaos strategies instead of killing pods.
 
 It is a code-first talk built around a live demo of two small APIs, so it suits anyone who already has Polly retries, timeouts and circuit breakers in a codebase and has never seen them fire.
