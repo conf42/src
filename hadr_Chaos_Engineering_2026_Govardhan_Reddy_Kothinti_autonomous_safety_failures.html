@@ -351,6 +351,11 @@
           <div class="ev-actions">
             
             
+            <a class="btn ev-btn ev-btn-glass ev-tint-red lift" data-bigpicture='{"ytSrc": "LS-XmcOfJwc"}' href="#">
+              <i class="fe fe-youtube me-2"></i>
+              Watch this talk
+            </a>
+            
             
             <a class="btn ev-btn ev-btn-glass lift" href="https://www.conf42.com/chaos2026">
               <i class="fe fe-grid me-2"></i>
@@ -376,6 +381,1363 @@
     <section class="tk-body pt-3 pt-md-4 pb-6" style="--ev: #2D436F; --event-color: #2D436F;">
       <div class="container">
 
+        
+        
+        <div class="tk-watch">
+          <div class="tk-watch-main">
+            <!-- 1. The <iframe> (and video player) will replace the #player <div>. 16:9 card; pinned on phones only -->
+            <div class="tk-player-card sticky">
+              <div id="video-container">
+                <div id="player"></div>
+              </div>
+            </div>
+            <script>
+              // filled from the transcript spans below (the text used to be sent twice: as JSON here and as HTML)
+              var transcript = [];
+
+              // the player (and anything YouTube) loads only once the talk is released
+              function loadYouTubeApi() {
+                var tag = document.createElement('script');
+                tag.src = "https://www.youtube.com/iframe_api";
+                var firstScriptTag = document.getElementsByTagName('script')[0];
+                firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
+              }
+              loadYouTubeApi();
+
+              // 3. This function creates an <iframe> (and YouTube player)
+              //    after the API code downloads.
+              var player;
+              function onYouTubeIframeAPIReady() {
+                player = new YT.Player('player', {
+                  height: '100%',
+                  width: '100%',
+                  videoId: 'LS-XmcOfJwc',
+                  playerVars: c42YtVars({ 'playsinline': 1 }),   // top quality unless on a weak connection (base.html)
+                  events: {
+                    'onReady': onPlayerReady,
+                    // 'onStateChange': onPlayerStateChange
+                  }
+                });
+              }
+              function onPlayerReady(event) {
+                console.log("Player ready");
+                var sec = Number(location.href.split("#")[1]);
+                if (sec){
+                  player.seekTo(sec, true);
+                }
+                player.playVideo();
+                highlightParagraph();
+              }
+              // find the number of the paragraph
+              function findParagraph(sec){
+                for (var i = 1; i < transcript.length; i++) {
+                  if (transcript[i].timestamp_s > sec){
+                    return i - 1;
+                  }
+                }
+                return transcript.length - 1;
+              }
+              // move the video to the desired second
+              function seek(sec){
+                if(player){
+                  player.playVideo();
+                  player.seekTo(sec, true);
+                }
+                location.href = location.href.split("#")[0] + "#" + sec;
+                highlightParagraph(sec);
+              }
+              // highlight the right paragraph
+              var prevParagraph;
+              function highlightParagraph(sec) {
+                var currentTime = sec;
+                if (!currentTime && player) {
+                  currentTime = player.getCurrentTime();
+                }
+                if (!currentTime){
+                  console.log("No current time")
+                  return;
+                }
+                var currentParagraph = findParagraph(currentTime);
+                if (currentParagraph !== prevParagraph){
+                  prevParagraph = currentParagraph;
+                  Array.from(document.getElementsByClassName("transcript-chunks")).forEach((e) => {
+                    e.classList.remove('text-selected');
+                  });
+                  var body = document.getElementById("chunk-"+currentParagraph);
+                  body.classList.add('text-selected');
+                  // let the transcript panel react (follow playback), if present
+                  if (window.onChunkHighlighted) onChunkHighlighted(body);
+                }
+              }
+              time_update_interval = setInterval(highlightParagraph, 1000);
+            </script>
+            <div class="tk-bar">
+              <button type="button" class="tk-chip-btn" onclick="copyLinkAtTime()" title="Copy a link to this talk at the current time"><i class="fe fe-clock me-2"></i>Link at current time</button>
+              <span id="copy-link-feedback" class="small-text text-muted"></span>
+              <span class="tk-bar-spacer"></span>
+              <span class="tk-share-label">Share</span>
+              <a class="tk-icon-btn" href="javascript:void(0);" onclick="navigator.clipboard && navigator.clipboard.writeText('https://www.conf42.com/Chaos_Engineering_2026_Govardhan_Reddy_Kothinti_autonomous_safety_failures'); var b = this; b.classList.add('done'); setTimeout(function () { b.classList.remove('done'); }, 2000);" title="Copy link"><i class="fe fe-link"></i></a>
+              <a class="tk-icon-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//www.conf42.com/Chaos_Engineering_2026_Govardhan_Reddy_Kothinti_autonomous_safety_failures" target="_blank" rel="noopener" title="Share on LinkedIn"><i class="fe fe-linkedin"></i></a>
+              
+            </div>
+            <script>
+              // copy "<talk url>#<seconds>" - the existing deep link format handled by onPlayerReady()
+              function copyLinkAtTime() {
+                var sec = (typeof player !== "undefined" && player && player.getCurrentTime) ? Math.floor(player.getCurrentTime()) : 0;
+                var url = location.href.split("#")[0] + "#" + sec;
+                // 610 -> "10m10s", 3725 -> "1h02m05s"
+                var h = Math.floor(sec / 3600), m = Math.floor((sec % 3600) / 60), s = sec % 60;
+                var pad = function (n) { return (n < 10 ? "0" : "") + n; };
+                var human = (h ? h + "h" + pad(m) : m) + "m" + pad(s) + "s";
+                var feedback = document.getElementById("copy-link-feedback");
+                // fallback shows the URL itself (selectable) and keeps it around long enough to copy by hand
+                function show(msg, ms) {
+                  feedback.textContent = msg;
+                  clearTimeout(feedback._timer);
+                  feedback._timer = setTimeout(function () { feedback.textContent = ""; }, ms || 2500);
+                }
+                if (navigator.clipboard && navigator.clipboard.writeText) {
+                  navigator.clipboard.writeText(url).then(function () { show("Copied link at " + human); }, function () { show(url, 15000); });
+                } else {
+                  show(url, 15000);
+                }
+              }
+            </script>
+          </div>
+
+          
+          <aside class="tk-transcript">
+            <div class="tk-transcript-inner">
+              <div class="tk-transcript-head">
+                <h3>Transcript</h3>
+                <a href="javascript:void(0);" id="transcript-toggle" class="small-text" onclick="toggleTranscript()"><i class="fe fe-eye-off me-1"></i><span>Hide</span></a>
+              </div>
+            <!-- Transcript search (full width of the panel) -->
+            <div class="mt-3 mb-2" id="transcript-toolbar">
+              <input type="search" class="form-control form-control-sm" id="transcript-search" placeholder="Search the transcript..." autocomplete="off" aria-label="Search the transcript">
+            </div>
+            <ul class="list-unstyled mb-3" id="transcript-search-results"></ul>
+
+            <div id="transcript-body" class="transcript-panel">
+              <!-- bar pinned to the top of the panel: match count + playback controls -->
+              <div class="transcript-panel-bar">
+                <span class="transcript-panel-status" id="transcript-search-count"></span>
+                <span class="transcript-panel-actions">
+                  <button type="button" class="transcript-btn" id="transcript-follow" onclick="setFollow(!isFollow())" aria-pressed="false" title="Keep the current cue in view while the video plays">
+                    <i class="fe fe-play me-1"></i>Follow playback
+                  </button>
+                  <button type="button" class="transcript-btn" onclick="jumpToCurrent()" title="Scroll to the cue currently playing">
+                    <i class="fe fe-crosshair me-1"></i>Now playing
+                  </button>
+                </span>
+              </div>
+              <p class="transcript-para">
+            
+            
+            <span id="chunk-0" class="transcript-chunks" title="00:00:00" data-s="0.0" onclick="seek(0.0)">
+              Hello, and welcome to the Conf42 Chaos Engineering 2026.
+            </span>
+            
+            
+            <span id="chunk-1" class="transcript-chunks" title="00:00:05" data-s="5.0" onclick="seek(5.0)">
+              I am Govardhan Reddy Kothinti, saf- safety design software architect.
+            </span>
+            
+            
+            <span id="chunk-2" class="transcript-chunks" title="00:00:10" data-s="10.0" onclick="seek(10.0)">
+              My talk is, Chaos at the edge case interaction-only failures in the
+            </span>
+            
+            
+            <span id="chunk-3" class="transcript-chunks" title="00:00:14" data-s="14.0" onclick="seek(14.0)">
+              safety-critical autonomous systems.
+            </span>
+            
+            
+            <span id="chunk-4" class="transcript-chunks" title="00:00:17" data-s="17.0" onclick="seek(17.0)">
+              the central question is simple: What happens when two changes are manageable
+            </span>
+            
+            
+            <span id="chunk-5" class="transcript-chunks" title="00:00:22" data-s="22.0" onclick="seek(22.0)">
+              separately but hazardous together?
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-6" class="transcript-chunks" title="00:00:26" data-s="26.0" onclick="seek(26.0)">
+              I'll show an explicit decision rule, a reproducible automatic braking
+            </span>
+            
+            
+            <span id="chunk-7" class="transcript-chunks" title="00:00:31" data-s="31.0" onclick="seek(31.0)">
+              example, and how the resulting cases can become candidate verification targets.
+            </span>
+            
+            
+            <span id="chunk-8" class="transcript-chunks" title="00:00:37" data-s="37.0" onclick="seek(37.0)">
+              The results are analytical.
+            </span>
+            
+            
+            <span id="chunk-9" class="transcript-chunks" title="00:00:39" data-s="39.0" onclick="seek(39.0)">
+              the controlled experiments I discuss are proposed next steps.
+            </span>
+            
+            
+            <span id="chunk-10" class="transcript-chunks" title="00:00:43" data-s="43.0" onclick="seek(43.0)">
+              Let's begin with the everyday example.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-11" class="transcript-chunks" title="00:00:47" data-s="47.0" onclick="seek(47.0)">
+              Imagine you usually reach the station at 8:50 for a nine o'clock train.
+            </span>
+            
+            
+            <span id="chunk-12" class="transcript-chunks" title="00:00:53" data-s="53.0" onclick="seek(53.0)">
+              You have a 10 minutes buffer.
+            </span>
+            
+            
+            <span id="chunk-13" class="transcript-chunks" title="00:00:55" data-s="55.0" onclick="seek(55.0)">
+              One morning, you leave home six minutes late, but rest of the journey is normal.
+            </span>
+            
+            
+            <span id="chunk-14" class="transcript-chunks" title="00:01:01" data-s="61.0" onclick="seek(61.0)">
+              You arrive at 80-- 8:56 and still catch the train.
+            </span>
+            
+            
+            <span id="chunk-15" class="transcript-chunks" title="00:01:07" data-s="67.0" onclick="seek(67.0)">
+              On another morning, you leave on time, but the traffic adds six minutes.
+            </span>
+            
+            
+            <span id="chunk-16" class="transcript-chunks" title="00:01:12" data-s="72.0" onclick="seek(72.0)">
+              Again, you arrive at, 8:56 and catch it.
+            </span>
+            
+            
+            <span id="chunk-17" class="transcript-chunks" title="00:01:16" data-s="76.0" onclick="seek(76.0)">
+              Now combine both changes.
+            </span>
+            
+            
+            <span id="chunk-18" class="transcript-chunks" title="00:01:18" data-s="78.0" onclick="seek(78.0)">
+              You arrive at 9:02 and misses the train.
+            </span>
+            
+            
+            <span id="chunk-19" class="transcript-chunks" title="00:01:22" data-s="82.0" onclick="seek(82.0)">
+              Each delay fitted inside the buffer of its own.
+            </span>
+            
+            
+            <span id="chunk-20" class="transcript-chunks" title="00:01:26" data-s="86.0" onclick="seek(86.0)">
+              Together, they used more time than you had.
+            </span>
+            
+            
+            <span id="chunk-21" class="transcript-chunks" title="00:01:29" data-s="89.0" onclick="seek(89.0)">
+              Nothing mysterious happened.
+            </span>
+            
+            
+            <span id="chunk-22" class="transcript-chunks" title="00:01:31" data-s="91.0" onclick="seek(91.0)">
+              Two individually manageable changes consumed the same limit budget.
+            </span>
+            
+            
+            <span id="chunk-23" class="transcript-chunks" title="00:01:36" data-s="96.0" onclick="seek(96.0)">
+              This is only an analogy, not a study data.
+            </span>
+            
+            
+            <span id="chunk-24" class="transcript-chunks" title="00:01:40" data-s="100.0" onclick="seek(100.0)">
+              In braking example, the limited budget is distance rather than time.
+            </span>
+            
+            
+            <span id="chunk-25" class="transcript-chunks" title="00:01:45" data-s="105.0" onclick="seek(105.0)">
+              Now let's replace the time buffer with the distance, a vehicle needs to stop.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-26" class="transcript-chunks" title="00:01:51" data-s="111.0" onclick="seek(111.0)">
+              Automatic emergency braking, AEB, has a simple job in this example: stop
+            </span>
+            
+            
+            <span id="chunk-27" class="transcript-chunks" title="00:01:56" data-s="116.0" onclick="seek(116.0)">
+              before reaching a stationary obstacle.
+            </span>
+            
+            
+            <span id="chunk-28" class="transcript-chunks" title="00:01:59" data-s="119.0" onclick="seek(119.0)">
+              The system first needs time to sense and response.
+            </span>
+            
+            
+            <span id="chunk-29" class="transcript-chunks" title="00:02:03" data-s="123.0" onclick="seek(123.0)">
+              During the delay, the vehicle keeps moving.
+            </span>
+            
+            
+            <span id="chunk-30" class="transcript-chunks" title="00:02:06" data-s="126.0" onclick="seek(126.0)">
+              Once braking begins, it needs more distance to slow down and stop.
+            </span>
+            
+            
+            <span id="chunk-31" class="transcript-chunks" title="00:02:11" data-s="131.0" onclick="seek(131.0)">
+              You can read the equation as a distance budget.
+            </span>
+            
+            
+            <span id="chunk-32" class="transcript-chunks" title="00:02:14" data-s="134.0" onclick="seek(134.0)">
+              Start with the space available, d.
+            </span>
+            
+            
+            <span id="chunk-33" class="transcript-chunks" title="00:02:17" data-s="137.0" onclick="seek(137.0)">
+              Subtract the distance traveled during the delay, speed multiplied by delay.
+            </span>
+            
+            
+            <span id="chunk-34" class="transcript-chunks" title="00:02:22" data-s="142.0" onclick="seek(142.0)">
+              Then subtract the braking distance.
+            </span>
+            
+            
+            <span id="chunk-35" class="transcript-chunks" title="00:02:25" data-s="145.0" onclick="seek(145.0)">
+              The braking distance term is speed squared divided by twice
+            </span>
+            
+            
+            <span id="chunk-36" class="transcript-chunks" title="00:02:30" data-s="150.0" onclick="seek(150.0)">
+              the effective deceleration.
+            </span>
+            
+            
+            <span id="chunk-37" class="transcript-chunks" title="00:02:32" data-s="152.0" onclick="seek(152.0)">
+              What remains is M, the stopping margin, or in plain English, the
+            </span>
+            
+            
+            <span id="chunk-38" class="transcript-chunks" title="00:02:37" data-s="157.0" onclick="seek(157.0)">
+              room left for after stopping.
+            </span>
+            
+            
+            <span id="chunk-39" class="transcript-chunks" title="00:02:40" data-s="160.0" onclick="seek(160.0)">
+              A long delay uses more distance before braking starts.
+            </span>
+            
+            
+            <span id="chunk-40" class="transcript-chunks" title="00:02:45" data-s="165.0" onclick="seek(165.0)">
+              lower effective deceleration means the modeled braking capability is weaker,
+            </span>
+            
+            
+            <span id="chunk-41" class="transcript-chunks" title="00:02:51" data-s="171.0" onclick="seek(171.0)">
+              so the stopping takes more distance.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-42" class="transcript-chunks" title="00:02:54" data-s="174.0" onclick="seek(174.0)">
+              Both consume the same available space.
+            </span>
+            
+            
+            <span id="chunk-43" class="transcript-chunks" title="00:02:57" data-s="177.0" onclick="seek(177.0)">
+              If the margin is negative, the model needs more stopping distance than is available.
+            </span>
+            
+            
+            <span id="chunk-44" class="transcript-chunks" title="00:03:03" data-s="183.0" onclick="seek(183.0)">
+              This is transparent screening model, not a production controller
+            </span>
+            
+            
+            <span id="chunk-45" class="transcript-chunks" title="00:03:07" data-s="187.0" onclick="seek(187.0)">
+              or a complete vehicle model.
+            </span>
+            
+            
+            <span id="chunk-46" class="transcript-chunks" title="00:03:09" data-s="189.0" onclick="seek(189.0)">
+              The equations help us ask which combination deserves closer evaluation.
+            </span>
+            
+            
+            <span id="chunk-47" class="transcript-chunks" title="00:03:14" data-s="194.0" onclick="seek(194.0)">
+              With the budget defined, we can state exactly what interaction only means
+            </span>
+            
+            
+            <span id="chunk-48" class="transcript-chunks" title="00:03:22" data-s="202.0" onclick="seek(202.0)">
+              We call a case interaction only when the joint calculation is hazardous,
+            </span>
+            
+            
+            <span id="chunk-49" class="transcript-chunks" title="00:03:27" data-s="207.0" onclick="seek(207.0)">
+              but both corresponding one-factor comparisons are non-hazardous.
+            </span>
+            
+            
+            <span id="chunk-50" class="transcript-chunks" title="00:03:32" data-s="212.0" onclick="seek(212.0)">
+              Keep speed and headway fixed.
+            </span>
+            
+            
+            <span id="chunk-51" class="transcript-chunks" title="00:03:34" data-s="214.0" onclick="seek(214.0)">
+              For delay only, restore braking to, braking to normal.
+            </span>
+            
+            
+            <span id="chunk-52" class="transcript-chunks" title="00:03:38" data-s="218.0" onclick="seek(218.0)">
+              For deceleration only, restore the delay to nominal.
+            </span>
+            
+            
+            <span id="chunk-53" class="transcript-chunks" title="00:03:42" data-s="222.0" onclick="seek(222.0)">
+              The joint margin must be negative.
+            </span>
+            
+            
+            <span id="chunk-54" class="transcript-chunks" title="00:03:45" data-s="225.0" onclick="seek(225.0)">
+              Both comparison margins must be zero or positive.
+            </span>
+            
+            
+            <span id="chunk-55" class="transcript-chunks" title="00:03:49" data-s="229.0" onclick="seek(229.0)">
+              If either individual comparison is already hazardous, the case may still
+            </span>
+            
+            
+            <span id="chunk-56" class="transcript-chunks" title="00:03:54" data-s="234.0" onclick="seek(234.0)">
+              matter, but it is not in the strict class.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-57" class="transcript-chunks" title="00:03:58" data-s="238.0" onclick="seek(238.0)">
+              The contribution is an explicit repla- repeatable classification linked
+            </span>
+            
+            
+            <span id="chunk-58" class="transcript-chunks" title="00:04:04" data-s="244.0" onclick="seek(244.0)">
+              to requirements and verification evidence, not a physical effect.
+            </span>
+            
+            
+            <span id="chunk-59" class="transcript-chunks" title="00:04:08" data-s="248.0" onclick="seek(248.0)">
+              Here is one numerical case that satisfies all the three conditions.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-60" class="transcript-chunks" title="00:04:13" data-s="253.0" onclick="seek(253.0)">
+              Well, call a case interaction only when joint calculation is hazardous,
+            </span>
+            
+            
+            <span id="chunk-61" class="transcript-chunks" title="00:04:18" data-s="258.0" onclick="seek(258.0)">
+              but both corresponding one-factor comparisons are non-hazardous.
+            </span>
+            
+            
+            <span id="chunk-62" class="transcript-chunks" title="00:04:23" data-s="263.0" onclick="seek(263.0)">
+              Keep speed and headway fixed.
+            </span>
+            
+            
+            <span id="chunk-63" class="transcript-chunks" title="00:04:25" data-s="265.0" onclick="seek(265.0)">
+              For delay only, restore braking to normin- nominal.
+            </span>
+            
+            
+            <span id="chunk-64" class="transcript-chunks" title="00:04:30" data-s="270.0" onclick="seek(270.0)">
+              For deceleration only, restore delay to nominal.
+            </span>
+            
+            
+            <span id="chunk-65" class="transcript-chunks" title="00:04:33" data-s="273.0" onclick="seek(273.0)">
+              The joint margin must be negative.
+            </span>
+            
+            
+            <span id="chunk-66" class="transcript-chunks" title="00:04:36" data-s="276.0" onclick="seek(276.0)">
+              Both comparison margins must be zero or positive.
+            </span>
+            
+            
+            <span id="chunk-67" class="transcript-chunks" title="00:04:40" data-s="280.0" onclick="seek(280.0)">
+              If either individual comparisons is already hazardous, the case may still
+            </span>
+            
+            
+            <span id="chunk-68" class="transcript-chunks" title="00:04:46" data-s="286.0" onclick="seek(286.0)">
+              matter, but it is not in the strict class.
+            </span>
+            
+            
+            <span id="chunk-69" class="transcript-chunks" title="00:04:49" data-s="289.0" onclick="seek(289.0)">
+              The contribution is explicit, repeatable classification linked to requirements
+            </span>
+            
+            
+            <span id="chunk-70" class="transcript-chunks" title="00:04:54" data-s="294.0" onclick="seek(294.0)">
+              and verification evidence, not a physical effect Here is one numeral case that
+            </span>
+            
+            
+            <span id="chunk-71" class="transcript-chunks" title="00:05:01" data-s="301.0" onclick="seek(301.0)">
+              satisfies all the three conditions.
+            </span>
+            
+            
+            <span id="chunk-72" class="transcript-chunks" title="00:05:04" data-s="304.0" onclick="seek(304.0)">
+              Here is a concrete example.
+            </span>
+            
+            
+            <span id="chunk-73" class="transcript-chunks" title="00:05:06" data-s="306.0" onclick="seek(306.0)">
+              The vehicle is traveling at 50 kilometers per hour with a stationary
+            </span>
+            
+            
+            <span id="chunk-74" class="transcript-chunks" title="00:05:10" data-s="310.0" onclick="seek(310.0)">
+              object, 35 mete-meters ahead.
+            </span>
+            
+            
+            <span id="chunk-75" class="transcript-chunks" title="00:05:13" data-s="313.0" onclick="seek(313.0)">
+              The selected delay is 0.8
+            </span>
+            
+            
+            <span id="chunk-76" class="transcript-chunks" title="00:05:15" data-s="315.0" onclick="seek(315.0)">
+              seconds and the reduced, reduced effective acceleration is 0.35,
+            </span>
+            
+            
+            <span id="chunk-77" class="transcript-chunks" title="00:05:23" data-s="323.0" onclick="seek(323.0)">
+              G.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-78" class="transcript-chunks" title="00:05:24" data-s="324.0" onclick="seek(324.0)">
+              For the individual comparisons, nominal delay is 0.4
+            </span>
+            
+            
+            <span id="chunk-79" class="transcript-chunks" title="00:05:28" data-s="328.0" onclick="seek(328.0)">
+              seconds and normal braking is 0.7
+            </span>
+            
+            
+            <span id="chunk-80" class="transcript-chunks" title="00:05:32" data-s="332.0" onclick="seek(332.0)">
+              G.
+            </span>
+            
+            
+            <span id="chunk-81" class="transcript-chunks" title="00:05:32" data-s="332.0" onclick="seek(332.0)">
+              first, keep the longer delay, but restore the normal--
+            </span>
+            
+            
+            <span id="chunk-82" class="transcript-chunks" title="00:05:36" data-s="336.0" onclick="seek(336.0)">
+              restore braking to nor-nominal.
+            </span>
+            
+            
+            <span id="chunk-83" class="transcript-chunks" title="00:05:38" data-s="338.0" onclick="seek(338.0)">
+              The delay-only margin is approximately positive 9.84
+            </span>
+            
+            
+            <span id="chunk-84" class="transcript-chunks" title="00:05:43" data-s="343.0" onclick="seek(343.0)">
+              meters.
+            </span>
+            
+            
+            <span id="chunk-85" class="transcript-chunks" title="00:05:44" data-s="344.0" onclick="seek(344.0)">
+              The model stops short of obstacle.
+            </span>
+            
+            
+            <span id="chunk-86" class="transcript-chunks" title="00:05:47" data-s="347.0" onclick="seek(347.0)">
+              Second, keep the reduced braking, but restore delay to nor-nominal.
+            </span>
+            
+            
+            <span id="chunk-87" class="transcript-chunks" title="00:05:52" data-s="352.0" onclick="seek(352.0)">
+              The deceleration-only comparison has a small positive margin of roughly 1.3
+            </span>
+            
+            
+            <span id="chunk-88" class="transcript-chunks" title="00:05:58" data-s="358.0" onclick="seek(358.0)">
+              meters.
+            </span>
+            
+            
+            <span id="chunk-89" class="transcript-chunks" title="00:05:59" data-s="359.0" onclick="seek(359.0)">
+              That comparison is also non-hazardous side of zero.
+            </span>
+            
+            
+            <span id="chunk-90" class="transcript-chunks" title="00:06:03" data-s="363.0" onclick="seek(363.0)">
+              Now keep both the changes.
+            </span>
+            
+            
+            <span id="chunk-91" class="transcript-chunks" title="00:06:05" data-s="365.0" onclick="seek(365.0)">
+              The longer delay and the reduced braking, the joint margin is approximately -4.2
+            </span>
+            
+            
+            <span id="chunk-92" class="transcript-chunks" title="00:06:12" data-s="372.0" onclick="seek(372.0)">
+              meters.
+            </span>
+            
+            
+            <span id="chunk-93" class="transcript-chunks" title="00:06:12" data-s="372.0" onclick="seek(372.0)">
+              The required stopping distance exceeds the availability, 35 meters.
+            </span>
+            
+            
+            <span id="chunk-94" class="transcript-chunks" title="00:06:18" data-s="378.0" onclick="seek(378.0)">
+              The comparison is positive, positive, negative.
+            </span>
+            
+            
+            <span id="chunk-95" class="transcript-chunks" title="00:06:21" data-s="381.0" onclick="seek(381.0)">
+              This is why this case meets the interaction-only definition.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-96" class="transcript-chunks" title="00:06:25" data-s="385.0" onclick="seek(385.0)">
+              Think back to the train analogy.
+            </span>
+            
+            
+            <span id="chunk-97" class="transcript-chunks" title="00:06:27" data-s="387.0" onclick="seek(387.0)">
+              Both the changes consume the same finite buffer.
+            </span>
+            
+            
+            <span id="chunk-98" class="transcript-chunks" title="00:06:31" data-s="391.0" onclick="seek(391.0)">
+              Here, however, we calculate the distance budget with the
+            </span>
+            
+            
+            <span id="chunk-99" class="transcript-chunks" title="00:06:34" data-s="394.0" onclick="seek(394.0)">
+              explicit physical abstraction.
+            </span>
+            
+            
+            <span id="chunk-100" class="transcript-chunks" title="00:06:37" data-s="397.0" onclick="seek(397.0)">
+              These numbers are model outputs, not measured vehicle performance.
+            </span>
+            
+            
+            <span id="chunk-101" class="transcript-chunks" title="00:06:41" data-s="401.0" onclick="seek(401.0)">
+              The purpose is to identify a case worth investigation,
+            </span>
+            
+            
+            <span id="chunk-102" class="transcript-chunks" title="00:06:45" data-s="405.0" onclick="seek(405.0)">
+              not a claimed observed crash.
+            </span>
+            
+            
+            <span id="chunk-103" class="transcript-chunks" title="00:06:47" data-s="407.0" onclick="seek(407.0)">
+              The next step is to apply the same comparison consistently
+            </span>
+            
+            
+            <span id="chunk-104" class="transcript-chunks" title="00:06:51" data-s="411.0" onclick="seek(411.0)">
+              across a defined grid.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-105" class="transcript-chunks" title="00:06:54" data-s="414.0" onclick="seek(414.0)">
+              To make screening repeatable, the baseline defends a full fractional
+            </span>
+            
+            
+            <span id="chunk-106" class="transcript-chunks" title="00:06:58" data-s="418.0" onclick="seek(418.0)">
+              grid, 11 speeds, seven headways, nine delays, and eight acceleration levels.
+            </span>
+            
+            
+            <span id="chunk-107" class="transcript-chunks" title="00:07:04" data-s="424.0" onclick="seek(424.0)">
+              That gives 5,544 scenarios.
+            </span>
+            
+            
+            <span id="chunk-108" class="transcript-chunks" title="00:07:09" data-s="429.0" onclick="seek(429.0)">
+              At each point, calculate the joint margin and both one-factor comparisons.
+            </span>
+            
+            
+            <span id="chunk-109" class="transcript-chunks" title="00:07:14" data-s="434.0" onclick="seek(434.0)">
+              Retain the cases that satisfy three inequalities and preserve boundary
+            </span>
+            
+            
+            <span id="chunk-110" class="transcript-chunks" title="00:07:19" data-s="439.0" onclick="seek(439.0)">
+              case for requirement derivation.
+            </span>
+            
+            
+            <span id="chunk-111" class="transcript-chunks" title="00:07:21" data-s="441.0" onclick="seek(441.0)">
+              Each record keeps the inputs nominal assumptions, all the three
+            </span>
+            
+            
+            <span id="chunk-112" class="transcript-chunks" title="00:07:25" data-s="445.0" onclick="seek(445.0)">
+              margins, and classifications.
+            </span>
+            
+            
+            <span id="chunk-113" class="transcript-chunks" title="00:07:27" data-s="447.0" onclick="seek(447.0)">
+              Another analyst can inspect how a case was selected.
+            </span>
+            
+            
+            <span id="chunk-114" class="transcript-chunks" title="00:07:31" data-s="451.0" onclick="seek(451.0)">
+              This is deterministic enumeration, not a random sampling or
+            </span>
+            
+            
+            <span id="chunk-115" class="transcript-chunks" title="00:07:34" data-s="454.0" onclick="seek(454.0)">
+              vehicle fault injection.
+            </span>
+            
+            
+            <span id="chunk-116" class="transcript-chunks" title="00:07:36" data-s="456.0" onclick="seek(456.0)">
+              The count depends on the grid and the model.
+            </span>
+            
+            
+            <span id="chunk-117" class="transcript-chunks" title="00:07:39" data-s="459.0" onclick="seek(459.0)">
+              They do not establish complete real-world coverage.
+            </span>
+            
+            
+            <span id="chunk-118" class="transcript-chunks" title="00:07:42" data-s="462.0" onclick="seek(462.0)">
+              What does this screening identify?
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-119" class="transcript-chunks" title="00:07:45" data-s="465.0" onclick="seek(465.0)">
+              The baseline grid contains 5,544 scenarios.
+            </span>
+            
+            
+            <span id="chunk-120" class="transcript-chunks" title="00:07:51" data-s="471.0" onclick="seek(471.0)">
+              Of these, 2,562 are jointly hazardous under the model.
+            </span>
+            
+            
+            <span id="chunk-121" class="transcript-chunks" title="00:07:58" data-s="478.0" onclick="seek(478.0)">
+              Within that group, 209 are interaction only.
+            </span>
+            
+            
+            <span id="chunk-122" class="transcript-chunks" title="00:08:02" data-s="482.0" onclick="seek(482.0)">
+              The combination is hazardous, while both individual
+            </span>
+            
+            
+            <span id="chunk-123" class="transcript-chunks" title="00:08:06" data-s="486.0" onclick="seek(486.0)">
+              comparisons remain non-hazardous.
+            </span>
+            
+            
+            <span id="chunk-124" class="transcript-chunks" title="00:08:08" data-s="488.0" onclick="seek(488.0)">
+              That is 3.8%
+            </span>
+            
+            
+            <span id="chunk-125" class="transcript-chunks" title="00:08:12" data-s="492.0" onclick="seek(492.0)">
+              of full grid, not a world-- real-world crash hit.
+            </span>
+            
+            
+            <span id="chunk-126" class="transcript-chunks" title="00:08:15" data-s="495.0" onclick="seek(495.0)">
+              Other hazardous cases still matter.
+            </span>
+            
+            
+            <span id="chunk-127" class="transcript-chunks" title="00:08:18" data-s="498.0" onclick="seek(498.0)">
+              They simply fall outside the strict classification.
+            </span>
+            
+            
+            <span id="chunk-128" class="transcript-chunks" title="00:08:21" data-s="501.0" onclick="seek(501.0)">
+              The result identify, identifies focus candidates for further investigation.
+            </span>
+            
+            
+            <span id="chunk-129" class="transcript-chunks" title="00:08:27" data-s="507.0" onclick="seek(507.0)">
+              Next, we check whether the gradual brake buildup changes the classification.
+            </span>
+            
+            
+            <span id="chunk-130" class="transcript-chunks" title="00:08:32" data-s="512.0" onclick="seek(512.0)">
+              The baseline assumes full braking begins immediately after the delay.
+            </span>
+            
+            
+            <span id="chunk-131" class="transcript-chunks" title="00:08:36" data-s="516.0" onclick="seek(516.0)">
+              Here, the braking builds gradually with time constant of 0.15
+            </span>
+            
+            
+            <span id="chunk-132" class="transcript-chunks" title="00:08:42" data-s="522.0" onclick="seek(522.0)">
+              seconds.
+            </span>
+            
+            
+            <span id="chunk-133" class="transcript-chunks" title="00:08:43" data-s="523.0" onclick="seek(523.0)">
+              We re-evaluate the original 209 cases.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-134" class="transcript-chunks" title="00:08:47" data-s="527.0" onclick="seek(527.0)">
+              All remain jointly hazardous, but only 120 remain strictly interaction only.
+            </span>
+            
+            
+            <span id="chunk-135" class="transcript-chunks" title="00:08:54" data-s="534.0" onclick="seek(534.0)">
+              The other 89 did not come-- become safe.
+            </span>
+            
+            
+            <span id="chunk-136" class="transcript-chunks" title="00:08:58" data-s="538.0" onclick="seek(538.0)">
+              At least one individual comparison also becomes hazardous, so they no
+            </span>
+            
+            
+            <span id="chunk-137" class="transcript-chunks" title="00:09:03" data-s="543.0" onclick="seek(543.0)">
+              longer meet the strict definition.
+            </span>
+            
+            
+            <span id="chunk-138" class="transcript-chunks" title="00:09:06" data-s="546.0" onclick="seek(546.0)">
+              This distinction matter.
+            </span>
+            
+            
+            <span id="chunk-139" class="transcript-chunks" title="00:09:07" data-s="547.0" onclick="seek(547.0)">
+              Retaining the joint hazard is not the same as retaining the interaction only label.
+            </span>
+            
+            
+            <span id="chunk-140" class="transcript-chunks" title="00:09:13" data-s="553.0" onclick="seek(553.0)">
+              This was an analytical re-evaluation, not the hardw-hardware validation
+            </span>
+            
+            
+            <span id="chunk-141" class="transcript-chunks" title="00:09:19" data-s="559.0" onclick="seek(559.0)">
+              or a new search of the world grid For chaos engineering, these
+            </span>
+            
+            
+            <span id="chunk-142" class="transcript-chunks" title="00:09:24" data-s="564.0" onclick="seek(564.0)">
+              cases provide a specific hypothesis.
+            </span>
+            
+            
+            <span id="chunk-143" class="transcript-chunks" title="00:09:26" data-s="566.0" onclick="seek(566.0)">
+              The joint condition crosses the boundary, while each one-factor control does not.
+            </span>
+            
+            
+            <span id="chunk-144" class="transcript-chunks" title="00:09:32" data-s="572.0" onclick="seek(572.0)">
+              A future experiment would begin in simulation, compare all the three
+            </span>
+            
+            
+            <span id="chunk-145" class="transcript-chunks" title="00:09:37" data-s="577.0" onclick="seek(577.0)">
+              conditions, and record the applied false outcome and detection timing and response.
+            </span>
+            
+            
+            <span id="chunk-146" class="transcript-chunks" title="00:09:43" data-s="583.0" onclick="seek(583.0)">
+              Software in the loop and hardware in the loop would follow
+            </span>
+            
+            
+            <span id="chunk-147" class="transcript-chunks" title="00:09:47" data-s="587.0" onclick="seek(587.0)">
+              only through explicit gates.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-148" class="transcript-chunks" title="00:09:49" data-s="589.0" onclick="seek(589.0)">
+              Monitoring stop conditions and recovery must be defined beforehand.
+            </span>
+            
+            
+            <span id="chunk-149" class="transcript-chunks" title="00:09:54" data-s="594.0" onclick="seek(594.0)">
+              Public road and live operational fault injections are excluded.
+            </span>
+            
+            
+            <span id="chunk-150" class="transcript-chunks" title="00:09:59" data-s="599.0" onclick="seek(599.0)">
+              These experiments are proposed, not completed.
+            </span>
+            
+            
+            <span id="chunk-151" class="transcript-chunks" title="00:10:02" data-s="602.0" onclick="seek(602.0)">
+              Their purpose would be to test whether the analytical prediction
+            </span>
+            
+            
+            <span id="chunk-152" class="transcript-chunks" title="00:10:06" data-s="606.0" onclick="seek(606.0)">
+              holds one more realistic platform.
+            </span>
+            
+            
+            <span id="chunk-153" class="transcript-chunks" title="00:10:09" data-s="609.0" onclick="seek(609.0)">
+              Produce a candidate verification experiment, requirement.
+            </span>
+            
+            
+            <span id="chunk-154" class="transcript-chunks" title="00:10:13" data-s="613.0" onclick="seek(613.0)">
+              Rearrange the distance budget to calculate a maximum delay.
+            </span>
+            
+            
+            <span id="chunk-155" class="transcript-chunks" title="00:10:17" data-s="617.0" onclick="seek(617.0)">
+              Subtract braking distance from the available space, then divide by speed.
+            </span>
+            
+            
+            <span id="chunk-156" class="transcript-chunks" title="00:10:22" data-s="622.0" onclick="seek(622.0)">
+              A positive delay allowance exists only when available
+            </span>
+            
+            
+            <span id="chunk-157" class="transcript-chunks" title="00:10:25" data-s="625.0" onclick="seek(625.0)">
+              space exceeds braking distance.
+            </span>
+            
+            
+            <span id="chunk-158" class="transcript-chunks" title="00:10:28" data-s="628.0" onclick="seek(628.0)">
+              If braking alone consumes the space and monitoring delay cannot
+            </span>
+            
+            
+            <span id="chunk-159" class="transcript-chunks" title="00:10:32" data-s="632.0" onclick="seek(632.0)">
+              restore the margin, the practical value of each traceability cannot
+            </span>
+            
+            
+            <span id="chunk-160" class="transcript-chunks" title="00:10:38" data-s="638.0" onclick="seek(638.0)">
+              connect the operating condition, modeled, modeled hazard, candidate
+            </span>
+            
+            
+            <span id="chunk-161" class="transcript-chunks" title="00:10:42" data-s="642.0" onclick="seek(642.0)">
+              requirement, and verification evidence.
+            </span>
+            
+            
+            <span id="chunk-162" class="transcript-chunks" title="00:10:45" data-s="645.0" onclick="seek(645.0)">
+              This is candidate-borne for stated assumptions, not a production safety
+            </span>
+            
+            
+            <span id="chunk-163" class="transcript-chunks" title="00:10:50" data-s="650.0" onclick="seek(650.0)">
+              allocation or vehicle-level validation.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-164" class="transcript-chunks" title="00:10:52" data-s="652.0" onclick="seek(652.0)">
+              The requirement still needs platform-specific
+            </span>
+            
+            
+            <span id="chunk-165" class="transcript-chunks" title="00:10:55" data-s="655.0" onclick="seek(655.0)">
+              justification and testing.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-166" class="transcript-chunks" title="00:10:58" data-s="658.0" onclick="seek(658.0)">
+              The contribution has three parts.
+            </span>
+            
+            
+            <span id="chunk-167" class="transcript-chunks" title="00:11:00" data-s="660.0" onclick="seek(660.0)">
+              Define the class through the explicit joint and individual comparisons.
+            </span>
+            
+            
+            <span id="chunk-168" class="transcript-chunks" title="00:11:05" data-s="665.0" onclick="seek(665.0)">
+              Screen it reproducibly.
+            </span>
+            
+            
+            <span id="chunk-169" class="transcript-chunks" title="00:11:07" data-s="667.0" onclick="seek(667.0)">
+              Preserve assumptions and boundary cases.
+            </span>
+            
+            
+            <span id="chunk-170" class="transcript-chunks" title="00:11:10" data-s="670.0" onclick="seek(670.0)">
+              Then trace each candidate requirement to evidence needed to verify it.
+            </span>
+            
+            
+            <span id="chunk-171" class="transcript-chunks" title="00:11:15" data-s="675.0" onclick="seek(675.0)">
+              The general lesson is simple.
+            </span>
+            
+            
+            <span id="chunk-172" class="transcript-chunks" title="00:11:17" data-s="677.0" onclick="seek(677.0)">
+              Passing isolated checks does not establish the combination passes.
+            </span>
+            
+            
+            <span id="chunk-173" class="transcript-chunks" title="00:11:21" data-s="681.0" onclick="seek(681.0)">
+              Applying this approach elsewhere requires a systematic specific model,
+            </span>
+            
+            
+            <span id="chunk-174" class="transcript-chunks" title="00:11:26" data-s="686.0" onclick="seek(686.0)">
+              not a reuse of automotive thresholds.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-175" class="transcript-chunks" title="00:11:30" data-s="690.0" onclick="seek(690.0)">
+              Independent evidence would show whether this method helps others
+            </span>
+            
+            
+            <span id="chunk-176" class="transcript-chunks" title="00:11:34" data-s="694.0" onclick="seek(694.0)">
+              beyond the original a-analysis.
+            </span>
+            
+            
+            <span id="chunk-177" class="transcript-chunks" title="00:11:37" data-s="697.0" onclick="seek(697.0)">
+              These examples are hypothetical.
+            </span>
+            
+            
+            <span id="chunk-178" class="transcript-chunks" title="00:11:40" data-s="700.0" onclick="seek(700.0)">
+              An external team would-- could reproduce the classification, use
+            </span>
+            
+            
+            <span id="chunk-179" class="transcript-chunks" title="00:11:44" data-s="704.0" onclick="seek(704.0)">
+              the retained cases in verification suite, and document modeled violation
+            </span>
+            
+            
+            <span id="chunk-180" class="transcript-chunks" title="00:11:50" data-s="710.0" onclick="seek(710.0)">
+              missed by one-factor testing.
+            </span>
+            
+            
+            <span id="chunk-181" class="transcript-chunks" title="00:11:53" data-s="713.0" onclick="seek(713.0)">
+              Independent studies, implementation records, and comparative results
+            </span>
+            
+            
+            <span id="chunk-182" class="transcript-chunks" title="00:11:57" data-s="717.0" onclick="seek(717.0)">
+              would demonstrate that value.
+            </span>
+            
+            
+            <span id="chunk-183" class="transcript-chunks" title="00:12:00" data-s="720.0" onclick="seek(720.0)">
+              The potential significance is more targeted, combined degradation
+            </span>
+            
+            
+            <span id="chunk-184" class="transcript-chunks" title="00:12:05" data-s="725.0" onclick="seek(725.0)">
+              testing and clearer requirements.
+            </span>
+            
+            
+            <span id="chunk-185" class="transcript-chunks" title="00:12:08" data-s="728.0" onclick="seek(728.0)">
+              No independent adoption, endorsement, or measured benefit is claimed here
+            </span>
+            
+            
+            <span id="chunk-186" class="transcript-chunks" title="00:12:14" data-s="734.0" onclick="seek(734.0)">
+              To-- thank you everyone.
+            </span>
+            
+            
+            <span id="chunk-187" class="transcript-chunks" title="00:12:16" data-s="736.0" onclick="seek(736.0)">
+              to close, passing isolated checks does not establish that the combination passes.
+            </span>
+            
+            
+            <span id="chunk-188" class="transcript-chunks" title="00:12:23" data-s="743.0" onclick="seek(743.0)">
+              Make the com-- make the combined conditions explicit, keep the
+            </span>
+            
+            
+            <span id="chunk-189" class="transcript-chunks" title="00:12:29" data-s="749.0" onclick="seek(749.0)">
+              assumptions visible, and connect every candidate requirement to
+            </span>
+            
+            
+            <span id="chunk-190" class="transcript-chunks" title="00:12:35" data-s="755.0" onclick="seek(755.0)">
+              the evidence needed to verify it.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-191" class="transcript-chunks" title="00:12:39" data-s="759.0" onclick="seek(759.0)">
+              As you review your own system, consider this question: Which combinations have
+            </span>
+            
+            
+            <span id="chunk-192" class="transcript-chunks" title="00:12:45" data-s="765.0" onclick="seek(765.0)">
+              been only be checked once at a time?
+            </span>
+            
+            
+            <span id="chunk-193" class="transcript-chunks" title="00:12:50" data-s="770.0" onclick="seek(770.0)">
+              so thanks.
+            </span>
+            
+            
+            <span id="chunk-194" class="transcript-chunks" title="00:12:51" data-s="771.0" onclick="seek(771.0)">
+              Thank you for watching.
+            </span>
+            
+            
+            <span id="chunk-195" class="transcript-chunks" title="00:12:53" data-s="773.0" onclick="seek(773.0)">
+              please let me know.
+            </span>
+            
+            
+            <span id="chunk-196" class="transcript-chunks" title="00:12:54" data-s="774.0" onclick="seek(774.0)">
+              You can reach out to my email and contact details are already available.
+            </span>
+            
+            
+            <span id="chunk-197" class="transcript-chunks" title="00:12:59" data-s="779.0" onclick="seek(779.0)">
+              Thank you for watching this one.
+            </span>
+            
+            
+            <span id="chunk-198" class="transcript-chunks" title="00:13:01" data-s="781.0" onclick="seek(781.0)">
+              thank you 
+            </span>
+            
+              </p>
+            </div>
+            <script>
+              transcript = Array.prototype.map.call(document.getElementsByClassName("transcript-chunks"), function (el) {
+                return { text: el.textContent.trim(), timestamp: el.title + ",000", timestamp_s: Number(el.getAttribute("data-s")) };
+              });
+            </script>
+              <span class="tk-transcript-note">Autogenerated. <a href="https://github.com/conf42/src/edit/main/./srt/chaos2026_Govardhan_Reddy_Kothinti.srt" target="_blank">Submit a PR to correct the transcript</a>.</span>
+            </div>
+          </aside>
+          
+        </div>
+        
+          <script>
+            // Transcript panel: show/hide, follow playback, keyword search.
+            // Relies on the globals defined by the video script above:
+            //   transcript (array aligned with #chunk-<i>), seek(sec), highlightParagraph()
+            (function () {
+              var panel = document.getElementById("transcript-body");
+              var toggle = document.getElementById("transcript-toggle");
+              var followBtn = document.getElementById("transcript-follow");
+              var followOn = false;
+              function isFollow() { return followOn; }
+              window.isFollow = isFollow;
+              var searchBox = document.getElementById("transcript-search");
+              var countEl = document.getElementById("transcript-search-count");
+              var resultsEl = document.getElementById("transcript-search-results");
+              var HIDDEN_KEY = "transcript-hidden";
+              var FOLLOW_KEY = "transcript-follow";
+              var MAX_RESULTS = 200;
+
+              function store(key, val) { try { localStorage.setItem(key, val); } catch (e) {} }
+              function load(key) { try { return localStorage.getItem(key); } catch (e) { return null; } }
+              function isHidden() { return panel.classList.contains("hidden"); }
+              function currentChunk() { return panel.querySelector(".text-selected"); }
+
+              // Scroll the panel (never the window) so that `el` sits in the middle of it.
+              // No-op while hidden: offsets are 0 under display:none. Always an instant scroll:
+              // Chrome drops smooth scrolls on a panel that is outside the viewport.
+              function scrollPanelTo(el) {
+                if (!el || isHidden()) return;
+                var bar = panel.querySelector(".transcript-panel-bar");
+                var barH = bar ? bar.offsetHeight : 0;
+                var top = el.offsetTop - (panel.clientHeight + barH) / 2 + el.offsetHeight / 2;
+                panel.scrollTop = Math.max(0, top);
+              }
+
+              // --- show / hide (remembered across talk pages)
+              window.toggleTranscript = function (forceHidden) {
+                var hide = (typeof forceHidden === "boolean") ? forceHidden : !isHidden();
+                panel.classList.toggle("hidden", hide);
+                toggle.querySelector("i").className = hide ? "fe fe-eye me-1" : "fe fe-eye-off me-1";
+                toggle.querySelector("span").textContent = hide ? "Show" : "Hide";
+                store(HIDDEN_KEY, hide ? "1" : "0");
+                if (!hide && followOn) scrollPanelTo(currentChunk());
+              };
+
+              // --- follow playback (remembered across talk pages)
+              window.setFollow = function (on) {
+                followOn = !!on;
+                followBtn.classList.toggle("active", followOn);
+                followBtn.setAttribute("aria-pressed", followOn ? "true" : "false");
+                store(FOLLOW_KEY, on ? "1" : "0");
+                if (on) scrollPanelTo(currentChunk());
+              };
+              // Hook called by highlightParagraph() whenever the highlighted cue changes.
+              window.onChunkHighlighted = function (el) {
+                if (followOn) scrollPanelTo(el);
+              };
+              window.jumpToCurrent = function () {
+                if (isHidden()) toggleTranscript(false);
+                scrollPanelTo(currentChunk());
+              };
+
+              // --- keyword search
+              var lower = transcript.map(function (c) { return c.text.toLowerCase(); });
+              var lastHits = [];
+              var timer;
+              function esc(str) {
+                return str.replace(/[&<>"']/g, function (ch) {
+                  return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch];
+                });
+              }
+              // escape text and wrap every case-insensitive occurrence of q in <mark>
+              function highlight(text, q) {
+                var lo = text.toLowerCase(), out = "", pos = 0, idx;
+                while ((idx = lo.indexOf(q, pos)) !== -1) {
+                  out += esc(text.slice(pos, idx)) + "<mark>" + esc(text.slice(idx, idx + q.length)) + "</mark>";
+                  pos = idx + q.length;
+                }
+                return out + esc(text.slice(pos));
+              }
+              function shortTime(i) { return transcript[i].timestamp.split(",")[0]; }
+              function clearMarks() {
+                lastHits.forEach(function (i) {
+                  var el = document.getElementById("chunk-" + i);
+                  if (el) el.classList.remove("chunk-match");
+                });
+                lastHits = [];
+              }
+              function runSearch() {
+                var q = searchBox.value.trim().toLowerCase();
+                clearMarks();
+                resultsEl.innerHTML = "";
+                if (q.length < 2) { countEl.textContent = ""; return; }
+                var hits = [];
+                for (var i = 0; i < lower.length; i++) {
+                  if (lower[i].indexOf(q) !== -1) hits.push(i);
+                }
+                lastHits = hits;
+                hits.forEach(function (i) {
+                  var el = document.getElementById("chunk-" + i);
+                  if (el) el.classList.add("chunk-match");
+                });
+                if (hits.length === 0) {
+                  countEl.textContent = "No matches";
+                  return;
+                }
+                countEl.textContent = hits.length + (hits.length === 1 ? " match" : " matches") +
+                  (hits.length > MAX_RESULTS ? ", showing first " + MAX_RESULTS : "");
+                var html = "";
+                hits.slice(0, MAX_RESULTS).forEach(function (i) {
+                  var ctx = [];
+                  for (var j = Math.max(0, i - 1); j <= Math.min(transcript.length - 1, i + 1); j++) {
+                    ctx.push(transcript[j].text.trim());
+                  }
+                  html += '<li><a href="javascript:void(0);" onclick="goToChunk(' + i + ')">' +
+                    '<span class="text-muted me-2">' + shortTime(i) + '</span>' +
+                    highlight(ctx.join(" "), q) + '</a></li>';
+                });
+                resultsEl.innerHTML = html;
+              }
+              searchBox.addEventListener("input", function () {
+                clearTimeout(timer);
+                timer = setTimeout(runSearch, 150);
+              });
+              searchBox.addEventListener("keydown", function (e) {
+                if (e.key === "Enter") {
+                  e.preventDefault();
+                  clearTimeout(timer);
+                  runSearch();
+                  if (lastHits.length) goToChunk(lastHits[0]);
+                }
+              });
+              // click on a search result: seek the video, reveal the cue in the panel
+              window.goToChunk = function (i) {
+                seek(transcript[i].timestamp_s);
+                if (isHidden()) return;
+                scrollPanelTo(document.getElementById("chunk-" + i));
+                var r = panel.getBoundingClientRect();
+                if (r.bottom < 0 || r.top > window.innerHeight) {
+                  panel.scrollIntoView({ block: "center" });
+                }
+              };
+
+              // --- restore remembered state
+              if (load(HIDDEN_KEY) === "1") toggleTranscript(true);
+              if (load(FOLLOW_KEY) === "1") setFollow(true);
+            })();
+          </script>
+        
+        
         
 
         <div class="tk-cards tk-cards-solo">
