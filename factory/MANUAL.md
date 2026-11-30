@@ -181,6 +181,12 @@ the other one did.
 
 ## Changelog
 
+- **2026-11-30** - **Conf42 has its own YouTube allowance.** YouTube limits how much each Google Cloud project may
+  do per day. The SREday/LLMday/PLATFORMday factory was signing in with Conf42's project, used the day's allowance
+  up first, and Conf42 videos went up without their thumbnail, captions and playlist place. Conf42 now uploads
+  through its own project (conf42-youtube-uploads) and refuses any other; the in-person brands keep theirs. Missing
+  thumbnails, captions and playlist places are filled in by the next pass, as always.
+
 - **2026-11-29** - **One look for every overlay.** Recordings of the same event came out with slightly different
   tints: the picture was the same, but browsers label its colours differently (one says "BT.709", the next "sRGB"),
   and editors and players that read the label show it differently. The factory now gives every recorder file the

@@ -13,7 +13,7 @@ Per talk, once (the video id lands in _db/factory_runs/<event>/youtube.json; a l
      public: a public playlist would show the unlisted videos).
   5. the link https://youtu.be/<id> into the YouTube column of the event's tab in Excels_for_WWW (Marek 2026-11-13;
      sheet_links below, through the "Conf42 upload" script) - only into an empty cell, never over a typed link.
-Quota (2026-11): uploads have their own bucket (100 a day); thumbnail 50, captions 400, playlist 50 of 10,000 a day.
+Quota (2026-11), per Google Cloud project - Conf42 has its own (PROJECT below), shared with nobody: uploads have their own bucket (100 a day); thumbnail 50, captions 400, playlist 50 of 10,000 a day.
 
 Auth: secret YOUTUBE_OAUTH_JSON = {"client_id", "client_secret", "refresh_token", "channel_id"} made once with
 `python -m factory youtube-login <client_secret.json>` by the account that manages the Conf42 channel. The Google
@@ -36,6 +36,28 @@ API = "https://www.googleapis.com/youtube/v3"
 UPLOAD = "https://www.googleapis.com/upload/youtube/v3"
 SCOPES = "https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.force-ssl"
 REPO_RUNS = os.path.join(events.REPO, "_db", "factory_runs")
+# Conf42's OWN Google Cloud project, conf42-youtube-uploads (Marek 2026-11-30: "disconnect conf42 for a new setup so
+# they don't step on each other's toes ever again"). YouTube's daily allowance is per project: until 2026-11-30 the
+# SREday/LLMday/PLATFORMday factory signed in with this factory's client, used the allowance up first every day and
+# Conf42's thumbnails, captions and playlist items were refused. Every sign-in and every pass refuses any other client.
+PROJECT = "703911616522"
+
+
+class WrongProject(LookupError):
+    """The OAuth client is not from Conf42's own Google Cloud project: nothing is uploaded."""
+
+
+def project_of(c):
+    """A Google OAuth client id starts with its Google Cloud project number."""
+    return str((c or {}).get("client_id") or "").split("-")[0]
+
+
+def guard_project(c):
+    got = project_of(c)
+    if got != PROJECT:
+        raise WrongProject("the YouTube OAuth client is from Google Cloud project %s, not Conf42's own %s "
+                           "(conf42-youtube-uploads) - make the client there and run `python -m factory youtube-login` "
+                           "again; Conf42 never shares its YouTube allowance with the in-person brands" % (got or "?", PROJECT))
 
 
 class YouTube:
@@ -44,6 +66,7 @@ class YouTube:
         if not raw:
             raise LookupError("YOUTUBE_OAUTH_JSON not set")
         self.c = json.loads(raw) if isinstance(raw, str) else raw
+        guard_project(self.c)
         self.token, self.at = None, 0
 
     def auth(self):
@@ -447,6 +470,9 @@ def event(run, cfg):
     secret = nothing happens."""
     try:
         yt = YouTube()
+    except WrongProject as e:
+        yield "youtube: NOT UPLOADING - %s" % e
+        return
     except LookupError:
         yield "youtube: not configured (YOUTUBE_OAUTH_JSON) - skipped"
         return
@@ -833,6 +859,10 @@ def login(client_file, want=None):
     with open(client_file, encoding="utf-8") as f:
         c = json.load(f)
     c = c.get("installed") or c.get("web") or c
+    try:
+        guard_project(c)
+    except WrongProject as e:
+        raise SystemExit(str(e))
     state, got = secrets.token_urlsafe(16), {}
 
     class H(http.server.BaseHTTPRequestHandler):
@@ -868,8 +898,12 @@ def login(client_file, want=None):
         raise SystemExit(str(e) + " - run it again and, on Google's 'Choose an account or brand account' screen, "
                          "pick the Conf42 channel itself (not the personal account).")
     creds["channel_id"] = ch["id"]
-    print("\nSigned in to the channel: %s (%s)\n\nPut this into the GitHub secret YOUTUBE_OAUTH_JSON (conf42/src):\n\n%s\n"
-          % (ch["snippet"]["title"], ch["id"], json.dumps(creds)))
+    out = os.path.join(os.path.expanduser("~"), ".conf42-factory", "youtube_oauth.json")   # outside every repo, never printed
+    os.makedirs(os.path.dirname(out), exist_ok=True)
+    with open(os.open(out, os.O_WRONLY | os.O_CREAT | os.O_TRUNC, 0o600), "w", encoding="utf-8") as f:
+        json.dump(creds, f)
+    print("\nSigned in to the channel: %s (%s), Google Cloud project %s.\nSaved to %s - put it into the GitHub secret:\n\n"
+          "  gh secret set YOUTUBE_OAUTH_JSON --repo conf42/src < %s\n" % (ch["snippet"]["title"], ch["id"], PROJECT, out, out))
 
 
 def _norm(t):
