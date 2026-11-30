@@ -406,9 +406,14 @@
             
             <a href="#register" class="btn ev-btn ev-btn-main lift">
               <i class="fe fe-user-check me-2"></i>
-              Subscribe to watch
+              <span class="c42-before">Subscribe to watch</span><span class="c42-after">Subscribe</span>
             </a>
             
+            
+            <a class="btn ev-btn ev-btn-glass ev-tint-red lift c42-after" data-bigpicture='{"ytSrc": "ntiSg9hhFfE"}' href="#">
+              <i class="fe fe-youtube me-2"></i>
+              Watch this talk
+            </a>
             
             
             <a class="btn ev-btn ev-btn-glass lift" href="https://www.conf42.com/chaos2026">
@@ -435,6 +440,1339 @@
     <section class="tk-body pt-3 pt-md-4 pb-6" style="--ev: #2D436F; --event-color: #2D436F;">
       <div class="container">
 
+        
+        
+        <div class="c42-wall" id="watch">
+          <div class="c42-wall-cover">
+            <span class="c42-lock"><i class="fe fe-lock"></i></span>
+            
+            <span class="c42-wall-title">Video and transcript releasing on <span data-c42-when>Thursday 3 December, 17:00 UTC</span></span>
+            <span class="c42-wall-count" data-c42-countdown></span>
+            <span class="c42-wall-note">Everything unlocks here at the kick-off, no need to reload.</span>
+          </div>
+          <div class="c42-wall-content">
+        
+        <div class="tk-watch">
+          <div class="tk-watch-main">
+            <!-- 1. The <iframe> (and video player) will replace the #player <div>. 16:9 card; pinned on phones only -->
+            <div class="tk-player-card sticky" style="background: url(/chaos2026/conf42-chaos2026-daniel-moya-thumbnail.png) center / cover no-repeat, #0b1220;">
+              <div id="video-container">
+                <div id="player"></div>
+              </div>
+            </div>
+            <script>
+              // filled from the transcript spans below (the text used to be sent twice: as JSON here and as HTML)
+              var transcript = [];
+
+              // the player (and anything YouTube) loads only once the talk is released
+              function loadYouTubeApi() {
+                var tag = document.createElement('script');
+                tag.src = "https://www.youtube.com/iframe_api";
+                var firstScriptTag = document.getElementsByTagName('script')[0];
+                firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
+              }
+              c42OnRelease(loadYouTubeApi);
+
+              // 3. This function creates an <iframe> (and YouTube player)
+              //    after the API code downloads.
+              var player;
+              function onYouTubeIframeAPIReady() {
+                player = new YT.Player('player', {
+                  height: '100%',
+                  width: '100%',
+                  videoId: 'ntiSg9hhFfE',
+                  playerVars: c42YtVars({ 'playsinline': 1 }),   // top quality unless on a weak connection (base.html)
+                  events: {
+                    'onReady': onPlayerReady,
+                    // 'onStateChange': onPlayerStateChange
+                  }
+                });
+              }
+              function onPlayerReady(event) {
+                console.log("Player ready");
+                var sec = Number(location.href.split("#")[1]);
+                if (sec){
+                  player.seekTo(sec, true);
+                }
+                player.playVideo();
+                highlightParagraph();
+              }
+              // find the number of the paragraph
+              function findParagraph(sec){
+                for (var i = 1; i < transcript.length; i++) {
+                  if (transcript[i].timestamp_s > sec){
+                    return i - 1;
+                  }
+                }
+                return transcript.length - 1;
+              }
+              // move the video to the desired second
+              function seek(sec){
+                if(player){
+                  player.playVideo();
+                  player.seekTo(sec, true);
+                }
+                location.href = location.href.split("#")[0] + "#" + sec;
+                highlightParagraph(sec);
+              }
+              // highlight the right paragraph
+              var prevParagraph;
+              function highlightParagraph(sec) {
+                var currentTime = sec;
+                if (!currentTime && player) {
+                  currentTime = player.getCurrentTime();
+                }
+                if (!currentTime){
+                  console.log("No current time")
+                  return;
+                }
+                var currentParagraph = findParagraph(currentTime);
+                if (currentParagraph !== prevParagraph){
+                  prevParagraph = currentParagraph;
+                  Array.from(document.getElementsByClassName("transcript-chunks")).forEach((e) => {
+                    e.classList.remove('text-selected');
+                  });
+                  var body = document.getElementById("chunk-"+currentParagraph);
+                  body.classList.add('text-selected');
+                  // let the transcript panel react (follow playback), if present
+                  if (window.onChunkHighlighted) onChunkHighlighted(body);
+                }
+              }
+              time_update_interval = setInterval(highlightParagraph, 1000);
+            </script>
+            <div class="tk-bar">
+              <button type="button" class="tk-chip-btn" onclick="copyLinkAtTime()" title="Copy a link to this talk at the current time"><i class="fe fe-clock me-2"></i>Link at current time</button>
+              <span id="copy-link-feedback" class="small-text text-muted"></span>
+              <span class="tk-bar-spacer"></span>
+              <span class="tk-share-label">Share</span>
+              <a class="tk-icon-btn" href="javascript:void(0);" onclick="navigator.clipboard && navigator.clipboard.writeText('https://www.conf42.com/Chaos_Engineering_2026_Daniel_Moya_mesh_dimensigon_partition'); var b = this; b.classList.add('done'); setTimeout(function () { b.classList.remove('done'); }, 2000);" title="Copy link"><i class="fe fe-link"></i></a>
+              <a class="tk-icon-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//www.conf42.com/Chaos_Engineering_2026_Daniel_Moya_mesh_dimensigon_partition" target="_blank" rel="noopener" title="Share on LinkedIn"><i class="fe fe-linkedin"></i></a>
+              
+            </div>
+            <script>
+              // copy "<talk url>#<seconds>" - the existing deep link format handled by onPlayerReady()
+              function copyLinkAtTime() {
+                var sec = (typeof player !== "undefined" && player && player.getCurrentTime) ? Math.floor(player.getCurrentTime()) : 0;
+                var url = location.href.split("#")[0] + "#" + sec;
+                // 610 -> "10m10s", 3725 -> "1h02m05s"
+                var h = Math.floor(sec / 3600), m = Math.floor((sec % 3600) / 60), s = sec % 60;
+                var pad = function (n) { return (n < 10 ? "0" : "") + n; };
+                var human = (h ? h + "h" + pad(m) : m) + "m" + pad(s) + "s";
+                var feedback = document.getElementById("copy-link-feedback");
+                // fallback shows the URL itself (selectable) and keeps it around long enough to copy by hand
+                function show(msg, ms) {
+                  feedback.textContent = msg;
+                  clearTimeout(feedback._timer);
+                  feedback._timer = setTimeout(function () { feedback.textContent = ""; }, ms || 2500);
+                }
+                if (navigator.clipboard && navigator.clipboard.writeText) {
+                  navigator.clipboard.writeText(url).then(function () { show("Copied link at " + human); }, function () { show(url, 15000); });
+                } else {
+                  show(url, 15000);
+                }
+              }
+            </script>
+          </div>
+
+          
+          <aside class="tk-transcript">
+            <div class="tk-transcript-inner">
+              <div class="tk-transcript-head">
+                <h3>Transcript</h3>
+                <a href="javascript:void(0);" id="transcript-toggle" class="small-text" onclick="toggleTranscript()"><i class="fe fe-eye-off me-1"></i><span>Hide</span></a>
+              </div>
+            <!-- Transcript search (full width of the panel) -->
+            <div class="mt-3 mb-2" id="transcript-toolbar">
+              <input type="search" class="form-control form-control-sm" id="transcript-search" placeholder="Search the transcript..." autocomplete="off" aria-label="Search the transcript">
+            </div>
+            <ul class="list-unstyled mb-3" id="transcript-search-results"></ul>
+
+            <div id="transcript-body" class="transcript-panel">
+              <!-- bar pinned to the top of the panel: match count + playback controls -->
+              <div class="transcript-panel-bar">
+                <span class="transcript-panel-status" id="transcript-search-count"></span>
+                <span class="transcript-panel-actions">
+                  <button type="button" class="transcript-btn" id="transcript-follow" onclick="setFollow(!isFollow())" aria-pressed="false" title="Keep the current cue in view while the video plays">
+                    <i class="fe fe-play me-1"></i>Follow playback
+                  </button>
+                  <button type="button" class="transcript-btn" onclick="jumpToCurrent()" title="Scroll to the cue currently playing">
+                    <i class="fe fe-crosshair me-1"></i>Now playing
+                  </button>
+                </span>
+              </div>
+              <p class="transcript-para">
+            
+            
+            <span id="chunk-0" class="transcript-chunks" title="00:00:00" data-s="0.0" onclick="seek(0.0)">
+              Who heals the healer?
+            </span>
+            
+            
+            <span id="chunk-1" class="transcript-chunks" title="00:00:01" data-s="1.0" onclick="seek(1.0)">
+              If the orchestrator that is supposed to recover your systems
+            </span>
+            
+            
+            <span id="chunk-2" class="transcript-chunks" title="00:00:04" data-s="4.0" onclick="seek(4.0)">
+              is itself partitioned, automated recovery can collapse with it.
+            </span>
+            
+            
+            <span id="chunk-3" class="transcript-chunks" title="00:00:08" data-s="8.0" onclick="seek(8.0)">
+              This talk is Orchestrating Under Fire: Chaos Experiments and Mesh
+            </span>
+            
+            
+            <span id="chunk-4" class="transcript-chunks" title="00:00:11" data-s="11.0" onclick="seek(11.0)">
+              Partition Survival with Dimensigon.
+            </span>
+            
+            
+            <span id="chunk-5" class="transcript-chunks" title="00:00:14" data-s="14.0" onclick="seek(14.0)">
+              I'm Daniel Moya, and this is for Conf42 Chaos Engineering on the
+            </span>
+            
+            
+            <span id="chunk-6" class="transcript-chunks" title="00:00:18" data-s="18.0" onclick="seek(18.0)">
+              third of December, twenty twenty-six.
+            </span>
+            
+            
+            <span id="chunk-7" class="transcript-chunks" title="00:00:20" data-s="20.0" onclick="seek(20.0)">
+              Dimensigon is an open source peer-to-peer mesh orchestrator.
+            </span>
+            
+            
+            <span id="chunk-8" class="transcript-chunks" title="00:00:24" data-s="24.0" onclick="seek(24.0)">
+              There is no central bastion.
+            </span>
+            
+            
+            <span id="chunk-9" class="transcript-chunks" title="00:00:26" data-s="26.0" onclick="seek(26.0)">
+              Every node is a peer, and every node can route.
+            </span>
+            
+            
+            <span id="chunk-10" class="transcript-chunks" title="00:00:29" data-s="29.0" onclick="seek(29.0)">
+              We are going to test that, not assume it, with three experiments:
+            </span>
+            
+            
+            <span id="chunk-11" class="transcript-chunks" title="00:00:33" data-s="33.0" onclick="seek(33.0)">
+              link latency, packet loss, and a split brain of the vault.
+            </span>
+            
+            
+            <span id="chunk-12" class="transcript-chunks" title="00:00:38" data-s="38.0" onclick="seek(38.0)">
+              Here is the route.
+            </span>
+            
+            
+            <span id="chunk-13" class="transcript-chunks" title="00:00:39" data-s="39.0" onclick="seek(39.0)">
+              First, why chaos belongs on the orchestrator itself.
+            </span>
+            
+            
+            <span id="chunk-14" class="transcript-chunks" title="00:00:42" data-s="42.0" onclick="seek(42.0)">
+              Then a short primer on the mesh and a live five-node lab, including D Shell,
+            </span>
+            
+            
+            <span id="chunk-15" class="transcript-chunks" title="00:00:46" data-s="46.0" onclick="seek(46.0)">
+              the Dimensigon command line tool.
+            </span>
+            
+            
+            <span id="chunk-16" class="transcript-chunks" title="00:00:48" data-s="48.0" onclick="seek(48.0)">
+              We will look at routing and request forwarding, then
+            </span>
+            
+            
+            <span id="chunk-17" class="transcript-chunks" title="00:00:51" data-s="51.0" onclick="seek(51.0)">
+              run the three experiments.
+            </span>
+            
+            
+            <span id="chunk-18" class="transcript-chunks" title="00:00:53" data-s="53.0" onclick="seek(53.0)">
+              We close with what held, what failed, and what to copy.
+            </span>
+            
+            
+            <span id="chunk-19" class="transcript-chunks" title="00:00:56" data-s="56.0" onclick="seek(56.0)">
+              The terminal sessions are typed at a followable pace, and they use D Shell
+            </span>
+            
+            
+            <span id="chunk-20" class="transcript-chunks" title="00:01:00" data-s="60.0" onclick="seek(60.0)">
+              wherever the tool can show status, inventory, routes, ping, and the vault.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-21" class="transcript-chunks" title="00:01:05" data-s="65.0" onclick="seek(65.0)">
+              Curl stays only when we need a raw HTTP status or a precise elapsed
+            </span>
+            
+            
+            <span id="chunk-22" class="transcript-chunks" title="00:01:09" data-s="69.0" onclick="seek(69.0)">
+              time, and I will say so on screen.
+            </span>
+            
+            
+            <span id="chunk-23" class="transcript-chunks" title="00:01:12" data-s="72.0" onclick="seek(72.0)">
+              Failures you will see are the point of the talk, not a mistake.
+            </span>
+            
+            
+            <span id="chunk-24" class="transcript-chunks" title="00:01:15" data-s="75.0" onclick="seek(75.0)">
+              Every timing I give comes from the measured run you are watching on a
+            </span>
+            
+            
+            <span id="chunk-25" class="transcript-chunks" title="00:01:19" data-s="79.0" onclick="seek(79.0)">
+              dedicated lab mesh, not from a slide.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-26" class="transcript-chunks" title="00:01:22" data-s="82.0" onclick="seek(82.0)">
+              Classic chaos engineering kills an application node and the
+            </span>
+            
+            
+            <span id="chunk-27" class="transcript-chunks" title="00:01:25" data-s="85.0" onclick="seek(85.0)">
+              orchestrator heals the app.
+            </span>
+            
+            
+            <span id="chunk-28" class="transcript-chunks" title="00:01:27" data-s="87.0" onclick="seek(87.0)">
+              The less asked question is: What happens when the management plane
+            </span>
+            
+            
+            <span id="chunk-29" class="transcript-chunks" title="00:01:30" data-s="90.0" onclick="seek(90.0)">
+              itself is the thing that breaks?
+            </span>
+            
+            
+            <span id="chunk-30" class="transcript-chunks" title="00:01:32" data-s="92.0" onclick="seek(92.0)">
+              A single control node is a single point of failure for recovery.
+            </span>
+            
+            
+            <span id="chunk-31" class="transcript-chunks" title="00:01:36" data-s="96.0" onclick="seek(96.0)">
+              Dimensigon's answer is a mesh of equals.
+            </span>
+            
+            
+            <span id="chunk-32" class="transcript-chunks" title="00:01:39" data-s="99.0" onclick="seek(99.0)">
+              The public site now describes what the code actually does.
+            </span>
+            
+            
+            <span id="chunk-33" class="transcript-chunks" title="00:01:42" data-s="102.0" onclick="seek(102.0)">
+              TLS on the wire, optional Fernet envelopes on the message path, strict
+            </span>
+            
+            
+            <span id="chunk-34" class="transcript-chunks" title="00:01:46" data-s="106.0" onclick="seek(106.0)">
+              majority quorum locking, lowest hop cost routing, and periodic health checks.
+            </span>
+            
+            
+            <span id="chunk-35" class="transcript-chunks" title="00:01:51" data-s="111.0" onclick="seek(111.0)">
+              What it does not claim, and what I will not claim today, is Fernet
+            </span>
+            
+            
+            <span id="chunk-36" class="transcript-chunks" title="00:01:55" data-s="115.0" onclick="seek(115.0)">
+              encryption of vault data at rest, sub-second failover, hardware security
+            </span>
+            
+            
+            <span id="chunk-37" class="transcript-chunks" title="00:01:59" data-s="119.0" onclick="seek(119.0)">
+              modules, or compliance badges.
+            </span>
+            
+            
+            <span id="chunk-38" class="transcript-chunks" title="00:02:01" data-s="121.0" onclick="seek(121.0)">
+              Hop cost routing is not latency-aware routing.
+            </span>
+            
+            
+            <span id="chunk-39" class="transcript-chunks" title="00:02:04" data-s="124.0" onclick="seek(124.0)">
+              We will show a two hundred millisecond link that is not routed around.
+            </span>
+            
+            
+            <span id="chunk-40" class="transcript-chunks" title="00:02:08" data-s="128.0" onclick="seek(128.0)">
+              The experiments use ordinary Linux tools, traffic control netem for delay
+            </span>
+            
+            
+            <span id="chunk-41" class="transcript-chunks" title="00:02:12" data-s="132.0" onclick="seek(132.0)">
+              and loss, and NFTables for a hard partition, applied only inside the
+            </span>
+            
+            
+            <span id="chunk-42" class="transcript-chunks" title="00:02:17" data-s="137.0" onclick="seek(137.0)">
+              lab container's network namespaces.
+            </span>
+            
+            
+            <span id="chunk-43" class="transcript-chunks" title="00:02:19" data-s="139.0" onclick="seek(139.0)">
+              Those tools are not Dimensigon commands.
+            </span>
+            
+            
+            <span id="chunk-44" class="transcript-chunks" title="00:02:21" data-s="141.0" onclick="seek(141.0)">
+              Enough product context to read the terminals.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-45" class="transcript-chunks" title="00:02:24" data-s="144.0" onclick="seek(144.0)">
+              Dimensigon is a GPLv3 plus Python mesh.
+            </span>
+            
+            
+            <span id="chunk-46" class="transcript-chunks" title="00:02:27" data-s="147.0" onclick="seek(147.0)">
+              Nodes join a dimension, which is the cluster.
+            </span>
+            
+            
+            <span id="chunk-47" class="transcript-chunks" title="00:02:30" data-s="150.0" onclick="seek(150.0)">
+              The demo compose file names one container, dm master, but that is a
+            </span>
+            
+            
+            <span id="chunk-48" class="transcript-chunks" title="00:02:34" data-s="154.0" onclick="seek(154.0)">
+              bootstrap label, not a controller.
+            </span>
+            
+            
+            <span id="chunk-49" class="transcript-chunks" title="00:02:36" data-s="156.0" onclick="seek(156.0)">
+              Workers join as equals.
+            </span>
+            
+            
+            <span id="chunk-50" class="transcript-chunks" title="00:02:38" data-s="158.0" onclick="seek(158.0)">
+              Labels such as web, db, and monitor are granules, not roles in the mesh.
+            </span>
+            
+            
+            <span id="chunk-51" class="transcript-chunks" title="00:02:43" data-s="163.0" onclick="seek(163.0)">
+              A route is either a direct gate with hop cost zero or a proxy through
+            </span>
+            
+            
+            <span id="chunk-52" class="transcript-chunks" title="00:02:47" data-s="167.0" onclick="seek(167.0)">
+              another server with a higher cost.
+            </span>
+            
+            
+            <span id="chunk-53" class="transcript-chunks" title="00:02:50" data-s="170.0" onclick="seek(170.0)">
+              The router picks the lowest hop cost, not the lowest latency.
+            </span>
+            
+            
+            <span id="chunk-54" class="transcript-chunks" title="00:02:53" data-s="173.0" onclick="seek(173.0)">
+              Requests carry a destination header and are either handled locally
+            </span>
+            
+            
+            <span id="chunk-55" class="transcript-chunks" title="00:02:57" data-s="177.0" onclick="seek(177.0)">
+              or forwarded along a known route.
+            </span>
+            
+            
+            <span id="chunk-56" class="transcript-chunks" title="00:02:59" data-s="179.0" onclick="seek(179.0)">
+              The vault is a catalog replica, not a central secret server.
+            </span>
+            
+            
+            <span id="chunk-57" class="transcript-chunks" title="00:03:02" data-s="182.0" onclick="seek(182.0)">
+              Writes take a catalog lock.
+            </span>
+            
+            
+            <span id="chunk-58" class="transcript-chunks" title="00:03:04" data-s="184.0" onclick="seek(184.0)">
+              On the version you will see in the partition experiment, that lock requires
+            </span>
+            
+            
+            <span id="chunk-59" class="transcript-chunks" title="00:03:08" data-s="188.0" onclick="seek(188.0)">
+              a strict majority of the cluster.
+            </span>
+            
+            
+            <span id="chunk-60" class="transcript-chunks" title="00:03:10" data-s="190.0" onclick="seek(190.0)">
+              Dshell is the operator's view of the same API.
+            </span>
+            
+            
+            <span id="chunk-61" class="transcript-chunks" title="00:03:13" data-s="193.0" onclick="seek(193.0)">
+              From a node, you can run status, ping, server list, and server
+            </span>
+            
+            
+            <span id="chunk-62" class="transcript-chunks" title="00:03:17" data-s="197.0" onclick="seek(197.0)">
+              routes, and in the interactive shell, vault list, read, and write.
+            </span>
+            
+            
+            <span id="chunk-63" class="transcript-chunks" title="00:03:22" data-s="202.0" onclick="seek(202.0)">
+              I will use those commands in the lab, and I will reach for curl only when I need an
+            </span>
+            
+            
+            <span id="chunk-64" class="transcript-chunks" title="00:03:26" data-s="206.0" onclick="seek(206.0)">
+              unauthenticated health check or a timed HTTP code that Dshell does not print.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-65" class="transcript-chunks" title="00:03:32" data-s="212.0" onclick="seek(212.0)">
+              This is the official five-node demo topology rebuilt for the talk in
+            </span>
+            
+            
+            <span id="chunk-66" class="transcript-chunks" title="00:03:36" data-s="216.0" onclick="seek(216.0)">
+              its own compose project on version three point zero point three.
+            </span>
+            
+            
+            <span id="chunk-67" class="transcript-chunks" title="00:03:40" data-s="220.0" onclick="seek(220.0)">
+              The API listens on port two zero one nine four inside the containers.
+            </span>
+            
+            
+            <span id="chunk-68" class="transcript-chunks" title="00:03:44" data-s="224.0" onclick="seek(224.0)">
+              On the recording host, we publish them at local host two one one nine four through
+            </span>
+            
+            
+            <span id="chunk-69" class="transcript-chunks" title="00:03:49" data-s="229.0" onclick="seek(229.0)">
+              two one one nine eight, so the playground on the same machine is never touched.
+            </span>
+            
+            
+            <span id="chunk-70" class="transcript-chunks" title="00:03:53" data-s="233.0" onclick="seek(233.0)">
+              You will see a genuine empty volume boot.
+            </span>
+            
+            
+            <span id="chunk-71" class="transcript-chunks" title="00:03:56" data-s="236.0" onclick="seek(236.0)">
+              We take this lab down with its volumes, bring it back up,
+            </span>
+            
+            
+            <span id="chunk-72" class="transcript-chunks" title="00:03:59" data-s="239.0" onclick="seek(239.0)">
+              and watch join with D Shell.
+            </span>
+            
+            
+            <span id="chunk-73" class="transcript-chunks" title="00:04:00" data-s="240.0" onclick="seek(240.0)">
+              We do not post to the routes endpoint.
+            </span>
+            
+            
+            <span id="chunk-74" class="transcript-chunks" title="00:04:03" data-s="243.0" onclick="seek(243.0)">
+              All five nodes were healthy, and every node had four of four direct cost
+            </span>
+            
+            
+            <span id="chunk-75" class="transcript-chunks" title="00:04:07" data-s="247.0" onclick="seek(247.0)">
+              zero roots one hundred and sixty-seven seconds after we issued compose up.
+            </span>
+            
+            
+            <span id="chunk-76" class="transcript-chunks" title="00:04:12" data-s="252.0" onclick="seek(252.0)">
+              Unauthenticated GET health check, which D Shell cannot do because it always
+            </span>
+            
+            
+            <span id="chunk-77" class="transcript-chunks" title="00:04:16" data-s="256.0" onclick="seek(256.0)">
+              logs in, returned plain JSON, cluster, neighbors, now, server, and status in
+            </span>
+            
+            
+            <span id="chunk-78" class="transcript-chunks" title="00:04:22" data-s="262.0" onclick="seek(262.0)">
+              twenty-two to twenty-nine milliseconds, HTTP two hundred on all five nodes.
+            </span>
+            
+            
+            <span id="chunk-79" class="transcript-chunks" title="00:04:27" data-s="267.0" onclick="seek(267.0)">
+              After the mesh is up, I tour D Shell itself.
+            </span>
+            
+            
+            <span id="chunk-80" class="transcript-chunks" title="00:04:30" data-s="270.0" onclick="seek(270.0)">
+              Help, status, server list, the route table, including web one's routes queried from
+            </span>
+            
+            
+            <span id="chunk-81" class="transcript-chunks" title="00:04:36" data-s="276.0" onclick="seek(276.0)">
+              the master, and a ping from master to web two by name with no UUID typed on screen.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-82" class="transcript-chunks" title="00:04:42" data-s="282.0" onclick="seek(282.0)">
+              This section is recorded on three point zero point three with DShell for live
+            </span>
+            
+            
+            <span id="chunk-83" class="transcript-chunks" title="00:04:46" data-s="286.0" onclick="seek(286.0)">
+              status, inventory, routes, and ping, and curl only to time the raw HTTP codes.
+            </span>
+            
+            
+            <span id="chunk-84" class="transcript-chunks" title="00:04:52" data-s="292.0" onclick="seek(292.0)">
+              A forwarded get of the server list aimed at web-2 from the master returns
+            </span>
+            
+            
+            <span id="chunk-85" class="transcript-chunks" title="00:04:57" data-s="297.0" onclick="seek(297.0)">
+              HTTP 200 in forty-four milliseconds.
+            </span>
+            
+            
+            <span id="chunk-86" class="transcript-chunks" title="00:05:00" data-s="300.0" onclick="seek(300.0)">
+              When we compose stop only our web-2, DShell ping reports unreachable
+            </span>
+            
+            
+            <span id="chunk-87" class="transcript-chunks" title="00:05:04" data-s="304.0" onclick="seek(304.0)">
+              destination and the timed curl ping fails with HTTP 503 in twenty-two milliseconds.
+            </span>
+            
+            
+            <span id="chunk-88" class="transcript-chunks" title="00:05:10" data-s="310.0" onclick="seek(310.0)">
+              That is a dead peer with no remaining route.
+            </span>
+            
+            
+            <span id="chunk-89" class="transcript-chunks" title="00:05:13" data-s="313.0" onclick="seek(313.0)">
+              We start web-2 again from its existing volume with no rejoin.
+            </span>
+            
+            
+            <span id="chunk-90" class="transcript-chunks" title="00:05:17" data-s="317.0" onclick="seek(317.0)">
+              As soon as it is healthy, DShell ping succeeds and the timed curl ping is
+            </span>
+            
+            
+            <span id="chunk-91" class="transcript-chunks" title="00:05:21" data-s="321.0" onclick="seek(321.0)">
+              HTTP 200 in forty-nine milliseconds.
+            </span>
+            
+            
+            <span id="chunk-92" class="transcript-chunks" title="00:05:24" data-s="324.0" onclick="seek(324.0)">
+              A blackhole is different.
+            </span>
+            
+            
+            <span id="chunk-93" class="transcript-chunks" title="00:05:26" data-s="326.0" onclick="seek(326.0)">
+              We drop traffic with nftables in the two container namespaces,
+            </span>
+            
+            
+            <span id="chunk-94" class="transcript-chunks" title="00:05:29" data-s="329.0" onclick="seek(329.0)">
+              but the route row is still there.
+            </span>
+            
+            
+            <span id="chunk-95" class="transcript-chunks" title="00:05:31" data-s="331.0" onclick="seek(331.0)">
+              DShell ping then reports a proxy forwarding error.
+            </span>
+            
+            
+            <span id="chunk-96" class="transcript-chunks" title="00:05:34" data-s="334.0" onclick="seek(334.0)">
+              The proxy waits for its five-second connect timeout and curl returns HTTP
+            </span>
+            
+            
+            <span id="chunk-97" class="transcript-chunks" title="00:05:39" data-s="339.0" onclick="seek(339.0)">
+              502 in five point o three seconds.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-98" class="transcript-chunks" title="00:05:42" data-s="342.0" onclick="seek(342.0)">
+              After we heal the nftables rules, ping is HTTP 200 again in one
+            </span>
+            
+            
+            <span id="chunk-99" class="transcript-chunks" title="00:05:46" data-s="346.0" onclick="seek(346.0)">
+              hundred thirty-seven milliseconds.
+            </span>
+            
+            
+            <span id="chunk-100" class="transcript-chunks" title="00:05:48" data-s="348.0" onclick="seek(348.0)">
+              The talk distinction is simple.
+            </span>
+            
+            
+            <span id="chunk-101" class="transcript-chunks" title="00:05:50" data-s="350.0" onclick="seek(350.0)">
+              A stopped node is a fast 503.
+            </span>
+            
+            
+            <span id="chunk-102" class="transcript-chunks" title="00:05:52" data-s="352.0" onclick="seek(352.0)">
+              A blackholed but still routed node is a five-second 502.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-103" class="transcript-chunks" title="00:05:57" data-s="357.0" onclick="seek(357.0)">
+              Still on the same lab, we add two hundred milliseconds of delay, plus
+            </span>
+            
+            
+            <span id="chunk-104" class="transcript-chunks" title="00:06:01" data-s="361.0" onclick="seek(361.0)">
+              or minus twenty milliseconds with Netem only on Web2's interface.
+            </span>
+            
+            
+            <span id="chunk-105" class="transcript-chunks" title="00:06:05" data-s="365.0" onclick="seek(365.0)">
+              Baseline forwarded pings timed with curl are forty-three, one hundred eighteen,
+            </span>
+            
+            
+            <span id="chunk-106" class="transcript-chunks" title="00:06:10" data-s="370.0" onclick="seek(370.0)">
+              and forty-six milliseconds, all HTTP 200.
+            </span>
+            
+            
+            <span id="chunk-107" class="transcript-chunks" title="00:06:14" data-s="374.0" onclick="seek(374.0)">
+              With the delay, they rise to eight hundred forty-nine, six hundred sixty-eight, and
+            </span>
+            
+            
+            <span id="chunk-108" class="transcript-chunks" title="00:06:19" data-s="379.0" onclick="seek(379.0)">
+              six hundred sixty-eight milliseconds.
+            </span>
+            
+            
+            <span id="chunk-109" class="transcript-chunks" title="00:06:21" data-s="381.0" onclick="seek(381.0)">
+              Roughly a round trip plus the delay, as you would expect, and still HTTP 200.
+            </span>
+            
+            
+            <span id="chunk-110" class="transcript-chunks" title="00:06:26" data-s="386.0" onclick="seek(386.0)">
+              D shell ping stays successful on the slow path.
+            </span>
+            
+            
+            <span id="chunk-111" class="transcript-chunks" title="00:06:29" data-s="389.0" onclick="seek(389.0)">
+              Remove the Netem, and the next three samples are two hundred sixty-five,
+            </span>
+            
+            
+            <span id="chunk-112" class="transcript-chunks" title="00:06:33" data-s="393.0" onclick="seek(393.0)">
+              fifty, and one hundred forty milliseconds, all HTTP 200 again.
+            </span>
+            
+            
+            <span id="chunk-113" class="transcript-chunks" title="00:06:38" data-s="398.0" onclick="seek(398.0)">
+              The mesh stays reachable.
+            </span>
+            
+            
+            <span id="chunk-114" class="transcript-chunks" title="00:06:39" data-s="399.0" onclick="seek(399.0)">
+              The router does not avoid the slow link because it is
+            </span>
+            
+            
+            <span id="chunk-115" class="transcript-chunks" title="00:06:42" data-s="402.0" onclick="seek(402.0)">
+              choosing hop count, not latency.
+            </span>
+            
+            
+            <span id="chunk-116" class="transcript-chunks" title="00:06:44" data-s="404.0" onclick="seek(404.0)">
+              The two hundred millisecond path is still the direct cost zero
+            </span>
+            
+            
+            <span id="chunk-117" class="transcript-chunks" title="00:06:47" data-s="407.0" onclick="seek(407.0)">
+              gate, so traffic keeps using it.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-118" class="transcript-chunks" title="00:06:50" data-s="410.0" onclick="seek(410.0)">
+              Same injection point, now with loss instead of delay.
+            </span>
+            
+            
+            <span id="chunk-119" class="transcript-chunks" title="00:06:54" data-s="414.0" onclick="seek(414.0)">
+              At twenty percent loss, eight of eight forwarded pings still return HTTP 200.
+            </span>
+            
+            
+            <span id="chunk-120" class="transcript-chunks" title="00:06:59" data-s="419.0" onclick="seek(419.0)">
+              Some are slower, up to one point one zero seconds as retries and
+            </span>
+            
+            
+            <span id="chunk-121" class="transcript-chunks" title="00:07:03" data-s="423.0" onclick="seek(423.0)">
+              delay pile up, but they get through.
+            </span>
+            
+            
+            <span id="chunk-122" class="transcript-chunks" title="00:07:05" data-s="425.0" onclick="seek(425.0)">
+              At eighty percent loss, this is not a clean partition,
+            </span>
+            
+            
+            <span id="chunk-123" class="transcript-chunks" title="00:07:08" data-s="428.0" onclick="seek(428.0)">
+              but it is close to hostile.
+            </span>
+            
+            
+            <span id="chunk-124" class="transcript-chunks" title="00:07:10" data-s="430.0" onclick="seek(430.0)">
+              In this eight sample series, three of eight still return two
+            </span>
+            
+            
+            <span id="chunk-125" class="transcript-chunks" title="00:07:13" data-s="433.0" onclick="seek(433.0)">
+              hundred in two point five two to six point nine one seconds.
+            </span>
+            
+            
+            <span id="chunk-126" class="transcript-chunks" title="00:07:16" data-s="436.0" onclick="seek(436.0)">
+              Five failed with five hundred and two in five point zero three
+            </span>
+            
+            
+            <span id="chunk-127" class="transcript-chunks" title="00:07:19" data-s="439.0" onclick="seek(439.0)">
+              to nine point nine zero seconds.
+            </span>
+            
+            
+            <span id="chunk-128" class="transcript-chunks" title="00:07:22" data-s="442.0" onclick="seek(442.0)">
+              After we remove the Netem, D shell ping succeeds and the timed curl ping is HTTP
+            </span>
+            
+            
+            <span id="chunk-129" class="transcript-chunks" title="00:07:27" data-s="447.0" onclick="seek(447.0)">
+              200 again in forty-three milliseconds.
+            </span>
+            
+            
+            <span id="chunk-130" class="transcript-chunks" title="00:07:30" data-s="450.0" onclick="seek(450.0)">
+              The five-second proxy timeout is why the hard failures are a clean five
+            </span>
+            
+            
+            <span id="chunk-131" class="transcript-chunks" title="00:07:34" data-s="454.0" onclick="seek(454.0)">
+              hundred and two, not a long hang.
+            </span>
+            
+            
+            <span id="chunk-132" class="transcript-chunks" title="00:07:36" data-s="456.0" onclick="seek(456.0)">
+              High loss is still lossy.
+            </span>
+            
+            
+            <span id="chunk-133" class="transcript-chunks" title="00:07:37" data-s="457.0" onclick="seek(457.0)">
+              Most of the eighty percent samples failed, and the ones that got through were slow.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-134" class="transcript-chunks" title="00:07:42" data-s="462.0" onclick="seek(462.0)">
+              This is the experiment that changed between releases, and the recording
+            </span>
+            
+            
+            <span id="chunk-135" class="transcript-chunks" title="00:07:45" data-s="465.0" onclick="seek(465.0)">
+              is three point zero point three.
+            </span>
+            
+            
+            <span id="chunk-136" class="transcript-chunks" title="00:07:47" data-s="467.0" onclick="seek(467.0)">
+              We write a seed key with DShell on the master before the cut, and DShell
+            </span>
+            
+            
+            <span id="chunk-137" class="transcript-chunks" title="00:07:51" data-s="471.0" onclick="seek(471.0)">
+              vault list shows only that seed.
+            </span>
+            
+            
+            <span id="chunk-138" class="transcript-chunks" title="00:07:53" data-s="473.0" onclick="seek(473.0)">
+              Then we partition the five nodes with nftables.
+            </span>
+            
+            
+            <span id="chunk-139" class="transcript-chunks" title="00:07:56" data-s="476.0" onclick="seek(476.0)">
+              Minority side A is master and web one, two of five.
+            </span>
+            
+            
+            <span id="chunk-140" class="transcript-chunks" title="00:08:00" data-s="480.0" onclick="seek(480.0)">
+              Majority side B is web two, DB one, and monitor, three of five.
+            </span>
+            
+            
+            <span id="chunk-141" class="transcript-chunks" title="00:08:05" data-s="485.0" onclick="seek(485.0)">
+              ICMP across the cut is one hundred percent loss.
+            </span>
+            
+            
+            <span id="chunk-142" class="transcript-chunks" title="00:08:08" data-s="488.0" onclick="seek(488.0)">
+              Same side ping still works.
+            </span>
+            
+            
+            <span id="chunk-143" class="transcript-chunks" title="00:08:10" data-s="490.0" onclick="seek(490.0)">
+              DShell ping and a timed curl ping across the cut both fail.
+            </span>
+            
+            
+            <span id="chunk-144" class="transcript-chunks" title="00:08:14" data-s="494.0" onclick="seek(494.0)">
+              Curl returns HTTP five oh two in five point oh three seconds.
+            </span>
+            
+            
+            <span id="chunk-145" class="transcript-chunks" title="00:08:18" data-s="498.0" onclick="seek(498.0)">
+              I time the vault writes with curl because DShell vault write does not print
+            </span>
+            
+            
+            <span id="chunk-146" class="transcript-chunks" title="00:08:22" data-s="502.0" onclick="seek(502.0)">
+              the HTTP status or the elapsed time.
+            </span>
+            
+            
+            <span id="chunk-147" class="transcript-chunks" title="00:08:25" data-s="505.0" onclick="seek(505.0)">
+              In this take, the majority write on web two did not get a quorum.
+            </span>
+            
+            
+            <span id="chunk-148" class="transcript-chunks" title="00:08:28" data-s="508.0" onclick="seek(508.0)">
+              HTTP five hundred three in one point six eight seconds with quorum not reached.
+            </span>
+            
+            
+            <span id="chunk-149" class="transcript-chunks" title="00:08:33" data-s="513.0" onclick="seek(513.0)">
+              One of five granted, three required.
+            </span>
+            
+            
+            <span id="chunk-150" class="transcript-chunks" title="00:08:36" data-s="516.0" onclick="seek(516.0)">
+              DShell on web two then reports that the new key does not exist.
+            </span>
+            
+            
+            <span id="chunk-151" class="transcript-chunks" title="00:08:40" data-s="520.0" onclick="seek(520.0)">
+              The minority write on the master is also refused.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-152" class="transcript-chunks" title="00:08:42" data-s="522.0" onclick="seek(522.0)">
+              HTTP five hundred three in four point eight zero seconds.
+            </span>
+            
+            
+            <span id="chunk-153" class="transcript-chunks" title="00:08:46" data-s="526.0" onclick="seek(526.0)">
+              Two of five granted, three required.
+            </span>
+            
+            
+            <span id="chunk-154" class="transcript-chunks" title="00:08:49" data-s="529.0" onclick="seek(529.0)">
+              Neither side committed a new key.
+            </span>
+            
+            
+            <span id="chunk-155" class="transcript-chunks" title="00:08:51" data-s="531.0" onclick="seek(531.0)">
+              We heal the nftables rules and poll every three seconds.
+            </span>
+            
+            
+            <span id="chunk-156" class="transcript-chunks" title="00:08:54" data-s="534.0" onclick="seek(534.0)">
+              There is no majority key to converge.
+            </span>
+            
+            
+            <span id="chunk-157" class="transcript-chunks" title="00:08:57" data-s="537.0" onclick="seek(537.0)">
+              The pre-cut seed is already present on four nodes at the first poll, and
+            </span>
+            
+            
+            <span id="chunk-158" class="transcript-chunks" title="00:09:01" data-s="541.0" onclick="seek(541.0)">
+              it appears on web two two hundred and nine seconds after the heal.
+            </span>
+            
+            
+            <span id="chunk-159" class="transcript-chunks" title="00:09:04" data-s="544.0" onclick="seek(544.0)">
+              DShell vault list on all five nodes then shows only that seed.
+            </span>
+            
+            
+            <span id="chunk-160" class="transcript-chunks" title="00:09:08" data-s="548.0" onclick="seek(548.0)">
+              The rejected writes left nothing to merge.
+            </span>
+            
+            
+            <span id="chunk-161" class="transcript-chunks" title="00:09:10" data-s="550.0" onclick="seek(550.0)">
+              A majority of three should, in principle, be enough to take the lock.
+            </span>
+            
+            
+            <span id="chunk-162" class="transcript-chunks" title="00:09:15" data-s="555.0" onclick="seek(555.0)">
+              An earlier instrumented run on this same three point zero point three
+            </span>
+            
+            
+            <span id="chunk-163" class="transcript-chunks" title="00:09:18" data-s="558.0" onclick="seek(558.0)">
+              tag did return HTTP two hundred and four on the majority side.
+            </span>
+            
+            
+            <span id="chunk-164" class="transcript-chunks" title="00:09:22" data-s="562.0" onclick="seek(562.0)">
+              What you are watching is this recording where it did not.
+            </span>
+            
+            
+            <span id="chunk-165" class="transcript-chunks" title="00:09:26" data-s="566.0" onclick="seek(566.0)">
+              That is a result, not a cleanup, and it is why we measure the take you see.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-166" class="transcript-chunks" title="00:09:31" data-s="571.0" onclick="seek(571.0)">
+              Three things held in this recording.
+            </span>
+            
+            
+            <span id="chunk-167" class="transcript-chunks" title="00:09:32" data-s="572.0" onclick="seek(572.0)">
+              The mesh stayed reachable through two hundred milliseconds of delay
+            </span>
+            
+            
+            <span id="chunk-168" class="transcript-chunks" title="00:09:36" data-s="576.0" onclick="seek(576.0)">
+              and through twenty percent loss.
+            </span>
+            
+            
+            <span id="chunk-169" class="transcript-chunks" title="00:09:37" data-s="577.0" onclick="seek(577.0)">
+              Dead peers fail fast when the route is gone, five hundred three in
+            </span>
+            
+            
+            <span id="chunk-170" class="transcript-chunks" title="00:09:41" data-s="581.0" onclick="seek(581.0)">
+              twenty-two milliseconds, and black hole peers fail in five point zero
+            </span>
+            
+            
+            <span id="chunk-171" class="transcript-chunks" title="00:09:44" data-s="584.0" onclick="seek(584.0)">
+              three seconds instead of hanging.
+            </span>
+            
+            
+            <span id="chunk-172" class="transcript-chunks" title="00:09:46" data-s="586.0" onclick="seek(586.0)">
+              And route tables now fill themselves.
+            </span>
+            
+            
+            <span id="chunk-173" class="transcript-chunks" title="00:09:48" data-s="588.0" onclick="seek(588.0)">
+              All five nodes had a full cost zero mesh one hundred and sixty-seven seconds after
+            </span>
+            
+            
+            <span id="chunk-174" class="transcript-chunks" title="00:09:53" data-s="593.0" onclick="seek(593.0)">
+              compose-up with no manual route refresh.
+            </span>
+            
+            
+            <span id="chunk-175" class="transcript-chunks" title="00:09:56" data-s="596.0" onclick="seek(596.0)">
+              Three things to be precise about.
+            </span>
+            
+            
+            <span id="chunk-176" class="transcript-chunks" title="00:09:58" data-s="598.0" onclick="seek(598.0)">
+              Hop-cost routing will not steer around a slow direct link.
+            </span>
+            
+            
+            <span id="chunk-177" class="transcript-chunks" title="00:10:01" data-s="601.0" onclick="seek(601.0)">
+              High loss is still lossy.
+            </span>
+            
+            
+            <span id="chunk-178" class="transcript-chunks" title="00:10:03" data-s="603.0" onclick="seek(603.0)">
+              At eighty percent, five of eight pings failed with five hundred two, and
+            </span>
+            
+            
+            <span id="chunk-179" class="transcript-chunks" title="00:10:07" data-s="607.0" onclick="seek(607.0)">
+              the three that got through were slow.
+            </span>
+            
+            
+            <span id="chunk-180" class="transcript-chunks" title="00:10:09" data-s="609.0" onclick="seek(609.0)">
+              And a majority vault write during a two versus three partition is not automatic.
+            </span>
+            
+            
+            <span id="chunk-181" class="transcript-chunks" title="00:10:14" data-s="614.0" onclick="seek(614.0)">
+              In this take, both sides were refused with five hundred three, the majority
+            </span>
+            
+            
+            <span id="chunk-182" class="transcript-chunks" title="00:10:18" data-s="618.0" onclick="seek(618.0)">
+              in one point six eight seconds with only one of five grants, the minority in four
+            </span>
+            
+            
+            <span id="chunk-183" class="transcript-chunks" title="00:10:22" data-s="622.0" onclick="seek(622.0)">
+              point eight zero seconds with two of five.
+            </span>
+            
+            
+            <span id="chunk-184" class="transcript-chunks" title="00:10:25" data-s="625.0" onclick="seek(625.0)">
+              After the heal, the pre-cut seed reached every node in two
+            </span>
+            
+            
+            <span id="chunk-185" class="transcript-chunks" title="00:10:28" data-s="628.0" onclick="seek(628.0)">
+              hundred and nine seconds, and no rejected key was left to merge.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-186" class="transcript-chunks" title="00:10:32" data-s="632.0" onclick="seek(632.0)">
+              If you take one design idea, treat the orchestrator as a system under test.
+            </span>
+            
+            
+            <span id="chunk-187" class="transcript-chunks" title="00:10:36" data-s="636.0" onclick="seek(636.0)">
+              Give writes a majority quorum.
+            </span>
+            
+            
+            <span id="chunk-188" class="transcript-chunks" title="00:10:38" data-s="638.0" onclick="seek(638.0)">
+              Make timeouts explicit.
+            </span>
+            
+            
+            <span id="chunk-189" class="transcript-chunks" title="00:10:40" data-s="640.0" onclick="seek(640.0)">
+              And measure heal time for the data, not only for the network, including the runs
+            </span>
+            
+            
+            <span id="chunk-190" class="transcript-chunks" title="00:10:44" data-s="644.0" onclick="seek(644.0)">
+              where the write does not go through.
+            </span>
+            
+            
+            <span id="chunk-191" class="transcript-chunks" title="00:10:46" data-s="646.0" onclick="seek(646.0)">
+              Dimensigon is open source at github.com/dimensigon/dimensigon.
+            </span>
+            
+            
+            <span id="chunk-192" class="transcript-chunks" title="00:10:51" data-s="651.0" onclick="seek(651.0)">
+              I am Daniel Moya, and you can find me at danimoya.com.
+            </span>
+            
+            
+            <span id="chunk-193" class="transcript-chunks" title="00:10:55" data-s="655.0" onclick="seek(655.0)">
+              Thank you.
+            </span>
+            
+              </p>
+            </div>
+            <script>
+              transcript = Array.prototype.map.call(document.getElementsByClassName("transcript-chunks"), function (el) {
+                return { text: el.textContent.trim(), timestamp: el.title + ",000", timestamp_s: Number(el.getAttribute("data-s")) };
+              });
+            </script>
+              <span class="tk-transcript-note">Autogenerated. <a href="https://github.com/conf42/src/edit/main/./srt/chaos2026_Daniel_Moya.srt" target="_blank">Submit a PR to correct the transcript</a>.</span>
+            </div>
+          </aside>
+          
+        </div>
+        
+          <script>
+            // Transcript panel: show/hide, follow playback, keyword search.
+            // Relies on the globals defined by the video script above:
+            //   transcript (array aligned with #chunk-<i>), seek(sec), highlightParagraph()
+            (function () {
+              var panel = document.getElementById("transcript-body");
+              var toggle = document.getElementById("transcript-toggle");
+              var followBtn = document.getElementById("transcript-follow");
+              var followOn = false;
+              function isFollow() { return followOn; }
+              window.isFollow = isFollow;
+              var searchBox = document.getElementById("transcript-search");
+              var countEl = document.getElementById("transcript-search-count");
+              var resultsEl = document.getElementById("transcript-search-results");
+              var HIDDEN_KEY = "transcript-hidden";
+              var FOLLOW_KEY = "transcript-follow";
+              var MAX_RESULTS = 200;
+
+              function store(key, val) { try { localStorage.setItem(key, val); } catch (e) {} }
+              function load(key) { try { return localStorage.getItem(key); } catch (e) { return null; } }
+              function isHidden() { return panel.classList.contains("hidden"); }
+              function currentChunk() { return panel.querySelector(".text-selected"); }
+
+              // Scroll the panel (never the window) so that `el` sits in the middle of it.
+              // No-op while hidden: offsets are 0 under display:none. Always an instant scroll:
+              // Chrome drops smooth scrolls on a panel that is outside the viewport.
+              function scrollPanelTo(el) {
+                if (!el || isHidden()) return;
+                var bar = panel.querySelector(".transcript-panel-bar");
+                var barH = bar ? bar.offsetHeight : 0;
+                var top = el.offsetTop - (panel.clientHeight + barH) / 2 + el.offsetHeight / 2;
+                panel.scrollTop = Math.max(0, top);
+              }
+
+              // --- show / hide (remembered across talk pages)
+              window.toggleTranscript = function (forceHidden) {
+                var hide = (typeof forceHidden === "boolean") ? forceHidden : !isHidden();
+                panel.classList.toggle("hidden", hide);
+                toggle.querySelector("i").className = hide ? "fe fe-eye me-1" : "fe fe-eye-off me-1";
+                toggle.querySelector("span").textContent = hide ? "Show" : "Hide";
+                store(HIDDEN_KEY, hide ? "1" : "0");
+                if (!hide && followOn) scrollPanelTo(currentChunk());
+              };
+
+              // --- follow playback (remembered across talk pages)
+              window.setFollow = function (on) {
+                followOn = !!on;
+                followBtn.classList.toggle("active", followOn);
+                followBtn.setAttribute("aria-pressed", followOn ? "true" : "false");
+                store(FOLLOW_KEY, on ? "1" : "0");
+                if (on) scrollPanelTo(currentChunk());
+              };
+              // Hook called by highlightParagraph() whenever the highlighted cue changes.
+              window.onChunkHighlighted = function (el) {
+                if (followOn) scrollPanelTo(el);
+              };
+              window.jumpToCurrent = function () {
+                if (isHidden()) toggleTranscript(false);
+                scrollPanelTo(currentChunk());
+              };
+
+              // --- keyword search
+              var lower = transcript.map(function (c) { return c.text.toLowerCase(); });
+              var lastHits = [];
+              var timer;
+              function esc(str) {
+                return str.replace(/[&<>"']/g, function (ch) {
+                  return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch];
+                });
+              }
+              // escape text and wrap every case-insensitive occurrence of q in <mark>
+              function highlight(text, q) {
+                var lo = text.toLowerCase(), out = "", pos = 0, idx;
+                while ((idx = lo.indexOf(q, pos)) !== -1) {
+                  out += esc(text.slice(pos, idx)) + "<mark>" + esc(text.slice(idx, idx + q.length)) + "</mark>";
+                  pos = idx + q.length;
+                }
+                return out + esc(text.slice(pos));
+              }
+              function shortTime(i) { return transcript[i].timestamp.split(",")[0]; }
+              function clearMarks() {
+                lastHits.forEach(function (i) {
+                  var el = document.getElementById("chunk-" + i);
+                  if (el) el.classList.remove("chunk-match");
+                });
+                lastHits = [];
+              }
+              function runSearch() {
+                var q = searchBox.value.trim().toLowerCase();
+                clearMarks();
+                resultsEl.innerHTML = "";
+                if (q.length < 2) { countEl.textContent = ""; return; }
+                var hits = [];
+                for (var i = 0; i < lower.length; i++) {
+                  if (lower[i].indexOf(q) !== -1) hits.push(i);
+                }
+                lastHits = hits;
+                hits.forEach(function (i) {
+                  var el = document.getElementById("chunk-" + i);
+                  if (el) el.classList.add("chunk-match");
+                });
+                if (hits.length === 0) {
+                  countEl.textContent = "No matches";
+                  return;
+                }
+                countEl.textContent = hits.length + (hits.length === 1 ? " match" : " matches") +
+                  (hits.length > MAX_RESULTS ? ", showing first " + MAX_RESULTS : "");
+                var html = "";
+                hits.slice(0, MAX_RESULTS).forEach(function (i) {
+                  var ctx = [];
+                  for (var j = Math.max(0, i - 1); j <= Math.min(transcript.length - 1, i + 1); j++) {
+                    ctx.push(transcript[j].text.trim());
+                  }
+                  html += '<li><a href="javascript:void(0);" onclick="goToChunk(' + i + ')">' +
+                    '<span class="text-muted me-2">' + shortTime(i) + '</span>' +
+                    highlight(ctx.join(" "), q) + '</a></li>';
+                });
+                resultsEl.innerHTML = html;
+              }
+              searchBox.addEventListener("input", function () {
+                clearTimeout(timer);
+                timer = setTimeout(runSearch, 150);
+              });
+              searchBox.addEventListener("keydown", function (e) {
+                if (e.key === "Enter") {
+                  e.preventDefault();
+                  clearTimeout(timer);
+                  runSearch();
+                  if (lastHits.length) goToChunk(lastHits[0]);
+                }
+              });
+              // click on a search result: seek the video, reveal the cue in the panel
+              window.goToChunk = function (i) {
+                seek(transcript[i].timestamp_s);
+                if (isHidden()) return;
+                scrollPanelTo(document.getElementById("chunk-" + i));
+                var r = panel.getBoundingClientRect();
+                if (r.bottom < 0 || r.top > window.innerHeight) {
+                  panel.scrollIntoView({ block: "center" });
+                }
+              };
+
+              // --- restore remembered state
+              if (load(HIDDEN_KEY) === "1") toggleTranscript(true);
+              if (load(FOLLOW_KEY) === "1") setFollow(true);
+            })();
+          </script>
+        
+        
+          </div>
+        </div>
+        
         
 
         <div class="tk-cards tk-cards-solo">
