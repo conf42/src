@@ -1,0 +1,903 @@
+1
+00:00:00,307 --> 00:00:01,296
+Who heals the healer?
+
+2
+00:00:01,777 --> 00:00:04,274
+If the orchestrator that is
+supposed to recover your systems
+
+3
+00:00:04,276 --> 00:00:07,641
+is itself partitioned, automated
+recovery can collapse with it.
+
+4
+00:00:08,130 --> 00:00:11,939
+This talk is Orchestrating Under
+Fire: Chaos Experiments and Mesh
+
+5
+00:00:11,940 --> 00:00:13,748
+Partition Survival with Dimensigon.
+
+6
+00:00:14,131 --> 00:00:18,204
+I'm Daniel Moya, and this is for Conf42 Chaos Engineering on the
+
+7
+00:00:18,205 --> 00:00:20,230
+third of December, twenty twenty-six.
+
+8
+00:00:20,593 --> 00:00:24,229
+Dimensigon is an open source
+peer-to-peer mesh orchestrator.
+
+9
+00:00:24,583 --> 00:00:26,004
+There is no central bastion.
+
+10
+00:00:26,741 --> 00:00:29,476
+Every node is a peer,
+and every node can route.
+
+11
+00:00:29,938 --> 00:00:33,635
+We are going to test that, not
+assume it, with three experiments:
+
+12
+00:00:33,919 --> 00:00:37,519
+link latency, packet loss, and
+a split brain of the vault.
+
+13
+00:00:38,005 --> 00:00:38,759
+Here is the route.
+
+14
+00:00:39,041 --> 00:00:42,019
+First, why chaos belongs
+on the orchestrator itself.
+
+15
+00:00:42,270 --> 00:00:46,614
+Then a short primer on the mesh and a
+live five-node lab, including D Shell,
+
+16
+00:00:46,818 --> 00:00:48,427
+the Dimensigon command line tool.
+
+17
+00:00:48,877 --> 00:00:51,593
+We will look at routing and
+request forwarding, then
+
+18
+00:00:51,593 --> 00:00:52,766
+run the three experiments.
+
+19
+00:00:53,227 --> 00:00:56,443
+We close with what held, what
+failed, and what to copy.
+
+20
+00:00:56,930 --> 00:01:00,698
+The terminal sessions are typed at a
+followable pace, and they use D Shell
+
+21
+00:01:00,698 --> 00:01:05,425
+wherever the tool can show status,
+inventory, routes, ping, and the vault.
+
+22
+00:01:05,823 --> 00:01:09,906
+Curl stays only when we need a raw
+HTTP status or a precise elapsed
+
+23
+00:01:09,917 --> 00:01:11,649
+time, and I will say so on screen.
+
+24
+00:01:12,153 --> 00:01:15,296
+Failures you will see are the
+point of the talk, not a mistake.
+
+25
+00:01:15,780 --> 00:01:19,363
+Every timing I give comes from the
+measured run you are watching on a
+
+26
+00:01:19,363 --> 00:01:21,612
+dedicated lab mesh, not from a slide.
+
+27
+00:01:22,648 --> 00:01:25,797
+Classic chaos engineering kills
+an application node and the
+
+28
+00:01:25,798 --> 00:01:27,144
+orchestrator heals the app.
+
+29
+00:01:27,540 --> 00:01:30,877
+The less asked question is: What
+happens when the management plane
+
+30
+00:01:30,877 --> 00:01:32,461
+itself is the thing that breaks?
+
+31
+00:01:32,844 --> 00:01:36,116
+A single control node is a single
+point of failure for recovery.
+
+32
+00:01:36,534 --> 00:01:38,879
+Dimensigon's answer is a mesh of equals.
+
+33
+00:01:39,348 --> 00:01:42,065
+The public site now describes
+what the code actually does.
+
+34
+00:01:42,219 --> 00:01:46,572
+TLS on the wire, optional Fernet
+envelopes on the message path, strict
+
+35
+00:01:46,572 --> 00:01:51,075
+majority quorum locking, lowest hop cost
+routing, and periodic health checks.
+
+36
+00:01:51,449 --> 00:01:55,089
+What it does not claim, and what
+I will not claim today, is Fernet
+
+37
+00:01:55,090 --> 00:01:59,540
+encryption of vault data at rest,
+sub-second failover, hardware security
+
+38
+00:01:59,542 --> 00:02:01,449
+modules, or compliance badges.
+
+39
+00:02:01,611 --> 00:02:04,330
+Hop cost routing is not
+latency-aware routing.
+
+40
+00:02:04,799 --> 00:02:08,276
+We will show a two hundred millisecond
+link that is not routed around.
+
+41
+00:02:08,700 --> 00:02:12,897
+The experiments use ordinary Linux
+tools, traffic control netem for delay
+
+42
+00:02:12,897 --> 00:02:17,014
+and loss, and NFTables for a hard
+partition, applied only inside the
+
+43
+00:02:17,016 --> 00:02:18,900
+lab container's network namespaces.
+
+44
+00:02:19,312 --> 00:02:21,457
+Those tools are not Dimensigon commands.
+
+45
+00:02:21,998 --> 00:02:23,992
+Enough product context
+to read the terminals.
+
+46
+00:02:24,328 --> 00:02:27,514
+Dimensigon is a GPLv3 plus Python mesh.
+
+47
+00:02:27,771 --> 00:02:30,024
+Nodes join a dimension,
+which is the cluster.
+
+48
+00:02:30,496 --> 00:02:34,673
+The demo compose file names one
+container, dm master, but that is a
+
+49
+00:02:34,676 --> 00:02:36,492
+bootstrap label, not a controller.
+
+50
+00:02:36,831 --> 00:02:38,111
+Workers join as equals.
+
+51
+00:02:38,500 --> 00:02:43,341
+Labels such as web, db, and monitor
+are granules, not roles in the mesh.
+
+52
+00:02:43,785 --> 00:02:47,858
+A route is either a direct gate with
+hop cost zero or a proxy through
+
+53
+00:02:47,859 --> 00:02:49,691
+another server with a higher cost.
+
+54
+00:02:50,302 --> 00:02:53,522
+The router picks the lowest hop
+cost, not the lowest latency.
+
+55
+00:02:53,998 --> 00:02:57,280
+Requests carry a destination header
+and are either handled locally
+
+56
+00:02:57,294 --> 00:02:58,875
+or forwarded along a known route.
+
+57
+00:02:59,290 --> 00:03:02,492
+The vault is a catalog replica,
+not a central secret server.
+
+58
+00:03:02,727 --> 00:03:04,176
+Writes take a catalog lock.
+
+59
+00:03:04,634 --> 00:03:08,204
+On the version you will see in the
+partition experiment, that lock requires
+
+60
+00:03:08,206 --> 00:03:09,852
+a strict majority of the cluster.
+
+61
+00:03:10,250 --> 00:03:13,004
+Dshell is the operator's
+view of the same API.
+
+62
+00:03:13,416 --> 00:03:17,216
+From a node, you can run status,
+ping, server list, and server
+
+63
+00:03:17,216 --> 00:03:21,942
+routes, and in the interactive
+shell, vault list, read, and write.
+
+64
+00:03:22,370 --> 00:03:26,518
+I will use those commands in the lab, and
+I will reach for curl only when I need an
+
+65
+00:03:26,573 --> 00:03:31,468
+unauthenticated health check or a timed
+HTTP code that Dshell does not print.
+
+66
+00:03:32,667 --> 00:03:36,488
+This is the official five-node demo
+topology rebuilt for the talk in
+
+67
+00:03:36,489 --> 00:03:39,910
+its own compose project on version
+three point zero point three.
+
+68
+00:03:40,353 --> 00:03:44,334
+The API listens on port two zero
+one nine four inside the containers.
+
+69
+00:03:44,784 --> 00:03:49,099
+On the recording host, we publish them at
+local host two one one nine four through
+
+70
+00:03:49,100 --> 00:03:53,243
+two one one nine eight, so the playground
+on the same machine is never touched.
+
+71
+00:03:53,630 --> 00:03:55,801
+You will see a genuine empty volume boot.
+
+72
+00:03:56,101 --> 00:03:58,952
+We take this lab down with
+its volumes, bring it back up,
+
+73
+00:03:59,151 --> 00:04:00,596
+and watch join with D Shell.
+
+74
+00:04:00,948 --> 00:04:02,885
+We do not post to the routes endpoint.
+
+75
+00:04:03,304 --> 00:04:07,841
+All five nodes were healthy, and every
+node had four of four direct cost
+
+76
+00:04:07,841 --> 00:04:11,975
+zero roots one hundred and sixty-seven
+seconds after we issued compose up.
+
+77
+00:04:12,495 --> 00:04:16,344
+Unauthenticated GET health check, which
+D Shell cannot do because it always
+
+78
+00:04:16,344 --> 00:04:22,731
+logs in, returned plain JSON, cluster,
+neighbors, now, server, and status in
+
+79
+00:04:22,741 --> 00:04:27,390
+twenty-two to twenty-nine milliseconds,
+HTTP two hundred on all five nodes.
+
+80
+00:04:27,805 --> 00:04:30,304
+After the mesh is up,
+I tour D Shell itself.
+
+81
+00:04:30,635 --> 00:04:36,070
+Help, status, server list, the route table,
+including web one's routes queried from
+
+82
+00:04:36,070 --> 00:04:41,190
+the master, and a ping from master to web
+two by name with no UUID typed on screen.
+
+83
+00:04:42,190 --> 00:04:46,438
+This section is recorded on three point
+zero point three with DShell for live
+
+84
+00:04:46,438 --> 00:04:52,280
+status, inventory, routes, and ping, and
+curl only to time the raw HTTP codes.
+
+85
+00:04:52,719 --> 00:04:57,024
+A forwarded get of the server list
+aimed at web-2 from the master returns
+
+86
+00:04:57,060 --> 00:04:59,988
+HTTP 200 in forty-four milliseconds.
+
+87
+00:05:00,417 --> 00:05:04,553
+When we compose stop only our web-2,
+DShell ping reports unreachable
+
+88
+00:05:04,554 --> 00:05:10,268
+destination and the timed curl ping fails
+with HTTP 503 in twenty-two milliseconds.
+
+89
+00:05:10,772 --> 00:05:13,013
+That is a dead peer
+with no remaining route.
+
+90
+00:05:13,487 --> 00:05:16,939
+We start web-2 again from its
+existing volume with no rejoin.
+
+91
+00:05:17,248 --> 00:05:21,482
+As soon as it is healthy, DShell ping
+succeeds and the timed curl ping is
+
+92
+00:05:21,513 --> 00:05:24,305
+HTTP 200 in forty-nine milliseconds.
+
+93
+00:05:24,555 --> 00:05:25,725
+A blackhole is different.
+
+94
+00:05:26,121 --> 00:05:29,493
+We drop traffic with nftables
+in the two container namespaces,
+
+95
+00:05:29,746 --> 00:05:31,205
+but the route row is still there.
+
+96
+00:05:31,728 --> 00:05:34,430
+DShell ping then reports
+a proxy forwarding error.
+
+97
+00:05:34,806 --> 00:05:39,364
+The proxy waits for its five-second
+connect timeout and curl returns HTTP
+
+98
+00:05:39,378 --> 00:05:41,739
+502 in five point o three seconds.
+
+99
+00:05:42,262 --> 00:05:46,580
+After we heal the nftables rules,
+ping is HTTP 200 again in one
+
+100
+00:05:46,580 --> 00:05:48,031
+hundred thirty-seven milliseconds.
+
+101
+00:05:48,465 --> 00:05:49,873
+The talk distinction is simple.
+
+102
+00:05:50,277 --> 00:05:52,473
+A stopped node is a fast 503.
+
+103
+00:05:52,854 --> 00:05:56,185
+A blackholed but still routed
+node is a five-second 502.
+
+104
+00:05:57,185 --> 00:06:01,181
+Still on the same lab, we add two
+hundred milliseconds of delay, plus
+
+105
+00:06:01,181 --> 00:06:05,099
+or minus twenty milliseconds with
+Netem only on Web2's interface.
+
+106
+00:06:05,547 --> 00:06:10,499
+Baseline forwarded pings timed with curl
+are forty-three, one hundred eighteen,
+
+107
+00:06:10,657 --> 00:06:14,155
+and forty-six milliseconds, all HTTP 200.
+
+108
+00:06:14,558 --> 00:06:19,258
+With the delay, they rise to eight hundred
+forty-nine, six hundred sixty-eight, and
+
+109
+00:06:19,258 --> 00:06:21,018
+six hundred sixty-eight milliseconds.
+
+110
+00:06:21,229 --> 00:06:26,093
+Roughly a round trip plus the delay, as
+you would expect, and still HTTP 200.
+
+111
+00:06:26,454 --> 00:06:29,039
+D shell ping stays
+successful on the slow path.
+
+112
+00:06:29,282 --> 00:06:32,949
+Remove the Netem, and the next three
+samples are two hundred sixty-five,
+
+113
+00:06:33,132 --> 00:06:37,677
+fifty, and one hundred forty
+milliseconds, all HTTP 200 again.
+
+114
+00:06:38,066 --> 00:06:39,251
+The mesh stays reachable.
+
+115
+00:06:39,698 --> 00:06:42,228
+The router does not avoid
+the slow link because it is
+
+116
+00:06:42,228 --> 00:06:44,148
+choosing hop count, not latency.
+
+117
+00:06:44,657 --> 00:06:47,885
+The two hundred millisecond path
+is still the direct cost zero
+
+118
+00:06:47,887 --> 00:06:49,705
+gate, so traffic keeps using it.
+
+119
+00:06:50,705 --> 00:06:53,675
+Same injection point, now
+with loss instead of delay.
+
+120
+00:06:54,139 --> 00:06:59,109
+At twenty percent loss, eight of eight
+forwarded pings still return HTTP 200.
+
+121
+00:06:59,554 --> 00:07:03,430
+Some are slower, up to one point
+one zero seconds as retries and
+
+122
+00:07:03,431 --> 00:07:05,184
+delay pile up, but they get through.
+
+123
+00:07:05,603 --> 00:07:08,521
+At eighty percent loss, this
+is not a clean partition,
+
+124
+00:07:08,646 --> 00:07:09,917
+but it is close to hostile.
+
+125
+00:07:10,389 --> 00:07:13,380
+In this eight sample series,
+three of eight still return two
+
+126
+00:07:13,382 --> 00:07:16,763
+hundred in two point five two
+to six point nine one seconds.
+
+127
+00:07:16,950 --> 00:07:19,974
+Five failed with five hundred
+and two in five point zero three
+
+128
+00:07:19,974 --> 00:07:21,627
+to nine point nine zero seconds.
+
+129
+00:07:22,064 --> 00:07:27,331
+After we remove the Netem, D shell ping
+succeeds and the timed curl ping is HTTP
+
+130
+00:07:27,331 --> 00:07:29,680
+200 again in forty-three milliseconds.
+
+131
+00:07:30,123 --> 00:07:34,032
+The five-second proxy timeout is why
+the hard failures are a clean five
+
+132
+00:07:34,032 --> 00:07:35,607
+hundred and two, not a long hang.
+
+133
+00:07:36,021 --> 00:07:37,452
+High loss is still lossy.
+
+134
+00:07:37,536 --> 00:07:41,351
+Most of the eighty percent samples failed,
+and the ones that got through were slow.
+
+135
+00:07:42,351 --> 00:07:45,708
+This is the experiment that changed
+between releases, and the recording
+
+136
+00:07:45,709 --> 00:07:47,153
+is three point zero point three.
+
+137
+00:07:47,480 --> 00:07:51,432
+We write a seed key with DShell on
+the master before the cut, and DShell
+
+138
+00:07:51,439 --> 00:07:53,300
+vault list shows only that seed.
+
+139
+00:07:53,685 --> 00:07:56,253
+Then we partition the
+five nodes with nftables.
+
+140
+00:07:56,554 --> 00:07:59,898
+Minority side A is master
+and web one, two of five.
+
+141
+00:08:00,236 --> 00:08:04,975
+Majority side B is web two, DB
+one, and monitor, three of five.
+
+142
+00:08:05,443 --> 00:08:08,266
+ICMP across the cut is
+one hundred percent loss.
+
+143
+00:08:08,662 --> 00:08:10,092
+Same side ping still works.
+
+144
+00:08:10,513 --> 00:08:14,055
+DShell ping and a timed curl
+ping across the cut both fail.
+
+145
+00:08:14,446 --> 00:08:18,168
+Curl returns HTTP five oh two
+in five point oh three seconds.
+
+146
+00:08:18,672 --> 00:08:22,539
+I time the vault writes with curl
+because DShell vault write does not print
+
+147
+00:08:22,542 --> 00:08:24,812
+the HTTP status or the elapsed time.
+
+148
+00:08:25,248 --> 00:08:28,803
+In this take, the majority write
+on web two did not get a quorum.
+
+149
+00:08:28,996 --> 00:08:33,855
+HTTP five hundred three in one point six
+eight seconds with quorum not reached.
+
+150
+00:08:33,930 --> 00:08:36,037
+One of five granted, three required.
+
+151
+00:08:36,394 --> 00:08:39,751
+DShell on web two then reports
+that the new key does not exist.
+
+152
+00:08:40,066 --> 00:08:42,400
+The minority write on the
+master is also refused.
+
+153
+00:08:42,644 --> 00:08:46,293
+HTTP five hundred three in
+four point eight zero seconds.
+
+154
+00:08:46,536 --> 00:08:48,718
+Two of five granted, three required.
+
+155
+00:08:49,094 --> 00:08:50,764
+Neither side committed a new key.
+
+156
+00:08:51,153 --> 00:08:54,473
+We heal the nftables rules
+and poll every three seconds.
+
+157
+00:08:54,781 --> 00:08:56,664
+There is no majority key to converge.
+
+158
+00:08:57,133 --> 00:09:01,007
+The pre-cut seed is already present
+on four nodes at the first poll, and
+
+159
+00:09:01,007 --> 00:09:04,058
+it appears on web two two hundred
+and nine seconds after the heal.
+
+160
+00:09:04,602 --> 00:09:07,955
+DShell vault list on all five
+nodes then shows only that seed.
+
+161
+00:09:08,463 --> 00:09:10,701
+The rejected writes left nothing to merge.
+
+162
+00:09:10,865 --> 00:09:14,730
+A majority of three should, in
+principle, be enough to take the lock.
+
+163
+00:09:15,093 --> 00:09:18,574
+An earlier instrumented run on this
+same three point zero point three
+
+164
+00:09:18,574 --> 00:09:22,283
+tag did return HTTP two hundred
+and four on the majority side.
+
+165
+00:09:22,634 --> 00:09:25,680
+What you are watching is this
+recording where it did not.
+
+166
+00:09:26,105 --> 00:09:30,001
+That is a result, not a cleanup, and
+it is why we measure the take you see.
+
+167
+00:09:31,001 --> 00:09:32,482
+Three things held in this recording.
+
+168
+00:09:32,886 --> 00:09:35,892
+The mesh stayed reachable through
+two hundred milliseconds of delay
+
+169
+00:09:36,076 --> 00:09:37,477
+and through twenty percent loss.
+
+170
+00:09:37,826 --> 00:09:41,240
+Dead peers fail fast when the route
+is gone, five hundred three in
+
+171
+00:09:41,244 --> 00:09:44,843
+twenty-two milliseconds, and black
+hole peers fail in five point zero
+
+172
+00:09:44,844 --> 00:09:46,296
+three seconds instead of hanging.
+
+173
+00:09:46,758 --> 00:09:48,610
+And route tables now fill themselves.
+
+174
+00:09:48,927 --> 00:09:53,360
+All five nodes had a full cost zero mesh
+one hundred and sixty-seven seconds after
+
+175
+00:09:53,362 --> 00:09:55,909
+compose-up with no manual route refresh.
+
+176
+00:09:56,294 --> 00:09:57,783
+Three things to be precise about.
+
+177
+00:09:58,176 --> 00:10:01,290
+Hop-cost routing will not steer
+around a slow direct link.
+
+178
+00:10:01,588 --> 00:10:03,008
+High loss is still lossy.
+
+179
+00:10:03,330 --> 00:10:07,135
+At eighty percent, five of eight pings
+failed with five hundred two, and
+
+180
+00:10:07,135 --> 00:10:08,554
+the three that got through were slow.
+
+181
+00:10:09,013 --> 00:10:13,565
+And a majority vault write during a two
+versus three partition is not automatic.
+
+182
+00:10:14,018 --> 00:10:18,226
+In this take, both sides were refused
+with five hundred three, the majority
+
+183
+00:10:18,226 --> 00:10:22,599
+in one point six eight seconds with only
+one of five grants, the minority in four
+
+184
+00:10:22,599 --> 00:10:24,742
+point eight zero seconds with two of five.
+
+185
+00:10:25,202 --> 00:10:28,727
+After the heal, the pre-cut
+seed reached every node in two
+
+186
+00:10:28,727 --> 00:10:32,032
+hundred and nine seconds, and no
+rejected key was left to merge.
+
+187
+00:10:32,462 --> 00:10:36,695
+If you take one design idea, treat the
+orchestrator as a system under test.
+
+188
+00:10:36,946 --> 00:10:38,513
+Give writes a majority quorum.
+
+189
+00:10:38,932 --> 00:10:40,439
+Make timeouts explicit.
+
+190
+00:10:40,592 --> 00:10:44,648
+And measure heal time for the data, not
+only for the network, including the runs
+
+191
+00:10:44,649 --> 00:10:45,982
+where the write does not go through.
+
+192
+00:10:46,639 --> 00:10:51,442
+Dimensigon is open source at
+github.com/dimensigon/dimensigon.
+
+193
+00:10:51,858 --> 00:10:55,286
+I am Daniel Moya, and you
+can find me at danimoya.com.
+
+194
+00:10:55,546 --> 00:10:55,965
+Thank you.
+
