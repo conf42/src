@@ -5,3 +5,4 @@
 2026-11-25 | SREday Campinas/Chennai/London 2027, LLMday London/Montevideo, PLATFORMday London 2027, Conf42 CHAOS_2026 | fixed 13, sheet-only 0, clean 16, refused 0
 2026-11-26 | sreday 2026-chennai-q4, llmday 2026-london-q4 | fixed 11, sheet-only 0, clean 2, refused 0
 2026-11-29 | sreday 2026-amsterdam-q4/2027-london-q1, llmday 2026-london-q4, conf42 CLOUD_2026 | fixed 8, sheet-only 0, clean 24, refused 0
+2026-11-30 | conf42/DBD_2026 | fixed 22, sheet-only 0, clean 3, refused 0
