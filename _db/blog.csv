@@ -250,6 +250,89 @@ Related Conf42 talks: [A Timeout Is Not a Failed Action: Chaos Testing AI Agent 
 
 [Watch the talk on YouTube](https://youtu.be/zsUMATwnAro).
 ",talk,chaos2026,talk:chaos2026/Fuad Laguda,,Conf42,,,"testing, web, ios, race-conditions, chaos-engineering"
+,"Two safe degradations, one hazardous combination: the AEB edge case","General Motors' Govardhan Reddy Kothinti at Conf42 Chaos Engineering 2026 screens 5,544 braking scenarios: 209 fail only when delay and weak braking combine.",2026-12-02,chaos2026/interaction-only-failures-autonomous-braking,,"Testing one fault at a time can pass every check and still miss the failure. At [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026), Govardhan Reddy Kothinti, Software Design Safety Architect at General Motors, shows a small, reproducible way to find the cases where two individually manageable degradations are hazardous together. His example is automatic emergency braking (AEB), and he is careful about the claim: the results are analytical, from a screening model, not measured vehicle performance or hardware validation.
+
+## The train you still miss
+
+He opens with a commute. You normally reach the station at 8:50 for a nine o'clock train, a 10-minute buffer. Leave six minutes late and you arrive at 8:56; hit six minutes of traffic and you arrive at 8:56. Do both and you arrive at 9:02 and miss it. ""Nothing mysterious happened"": the two delays drew on the same budget.
+
+## A distance budget for braking
+
+In the AEB version the budget is distance. The stopping margin is the available space, minus speed times sensing-and-response delay, minus braking distance (speed squared over twice the effective deceleration). A negative margin means the model needs more room than exists. A case is **interaction-only** when the joint margin is negative but both one-factor comparisons are not: restore normal braking and keep the delay, restore the delay and keep weak braking, and each is non-hazardous.
+
+His worked case: 50 km/h, a stationary obstacle 35 m ahead, a 0.8 s delay and 0.35 g of effective braking, against a nominal 0.4 s and 0.7 g.
+
+- Longer delay only: margin about +9.84 m.
+- Weaker braking only: about +1.3 m.
+- Both: about -4.2 m.
+
+## What the sweep found
+
+The screening is deterministic enumeration, not random sampling: 11 speeds, 7 headways, 9 delays and 8 braking levels make 5,544 scenarios. Of them, 2,562 are jointly hazardous, and 209 (3.8% of the grid) are interaction-only.
+
+He then re-ran those 209 with braking that builds up gradually (time constant 0.15 s). All stayed jointly hazardous, but only 120 stayed strictly interaction-only; the other 89 did not become safe, because at least one single-factor comparison turned hazardous too. The lesson he draws: keeping the joint hazard is not the same as keeping the interaction-only label.
+
+Each retained case records its inputs, assumptions and all three margins, so another analyst can see why it was selected. Rearranging the same equation gives a maximum allowable delay for a given speed and braking, which becomes a candidate requirement traced to the verification evidence it needs.
+
+## What is not claimed
+
+The chaos part is a hypothesis: the joint condition crosses the boundary while each single control does not. The proposed experiments start in simulation, move to software- and hardware-in-the-loop only through explicit gates, and exclude public-road fault injection. They are proposed, not completed. The session abstract also mentions a 200,000-run Monte Carlo campaign and brake-actuator lag; the recorded talk presents the grid sweep and the brake build-up re-evaluation, so watch for what it actually shows. The speaker also says no independent adoption or measured benefit is claimed, and that other domains need their own model, not reused automotive thresholds.
+
+## Who should watch
+
+Anyone who builds fault-injection matrices for systems with a shared budget: latency, memory, error budgets, safety margins. The takeaway fits in a sentence from the close: ""passing isolated checks does not establish that the combination passes."" Skip it if you want field data; this is a method talk.
+
+## Related Conf42 talks
+
+- [Amit Singh Negi on autoscaling through a flash crowd](https://www.conf42.com/Chaos_Engineering_2026_Amit_Singh_Negi_autoscaling_crowd_brain) tests a system near its limits.
+- [Akbar Dizaji on stacked Polly retries](https://www.conf42.com/Chaos_Engineering_2026_Akbar_Dizaji_net_pods_resilience) shows individually reasonable settings adding up to 22 seconds.
+- [Kevin Brown on blast-radius experiments](https://www.conf42.com/Chaos_Engineering_2026_Kevin_Brown_blast_radius_experiment) covers designing the scope of a test.
+
+[Watch Govardhan Reddy Kothinti's talk](https://www.conf42.com/Chaos_Engineering_2026_Govardhan_Reddy_Kothinti_autonomous_safety_failures)
+",talk,chaos2026,talk:chaos2026/Govardhan Reddy Kothinti,,Conf42,,queued,"chaos-engineering, fault-injection, safety-critical, autonomous-systems, testing, verification"
+,"""Trust me, bro"" is not a security strategy for AI agents","Sync Access' Bongani Mhlanga at Conf42 Chaos Engineering 2026 takes a fictional delivery assistant through eight AI-stack layers, each fix exposing the next failure.",2026-12-02,chaos2026/trust-me-bro-agent-security-eight-layers,,"The demo of an in-house AI assistant takes a day; the trouble starts after that. At [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026), Bongani Mhlanga, Senior Software Engineer at Sync Access, follows Skhumba, the assistant of a fictional delivery company, from a thin wrapper around a model API to a governed production agent. Every fix creates the next problem, and the talk is organised around eight layers of the stack: model, system prompt, retrieval, tools (MCP), access control, guardrails, cost control and observability. The scenarios are illustrative, built to show patterns, not measurements from one production system.
+
+## One failure per layer
+
+- **Model only:** asked which delivery company is best, it recommends the competitor. Fix: a system prompt saying who it works for.
+- **System prompt:** asked for the refund limit on a damaged parcel, it confidently says 8,500 rand; the policy says 850 before escalation. It never saw the policy. Fix: a RAG pipeline over the real documents.
+- **Retrieval plus tools (MCP):** now the agent can act, not just answer, and a new hire asks what their manager earns and is told 3.1 million. Fix: role-based access.
+- **Access control:** a prompt injection says to refund every order on the account. Mhlanga points to EchoLeak (CVE-2025-32711), where one crafted email made Microsoft 365 Copilot leak its own data past the vendor's injection classifier; Microsoft fixed it in June 2025. Fix: input filters and PII masking, which he is clear are layers, not guarantees.
+- **Guardrails:** 2,000 people ask at once and the token bill explodes. Fix: a cache and a router that sends small tasks to small models, which again is not a fail-safe.
+- **Cost control:** a parcel-tracking question gets a confident answer that it was delivered, and nobody can tell whether the prompt, a document or a tool is at fault. Fix: observability across traces, logs and evals.
+- **Observability:** months later the competitor recommendation is back, because someone tweaked the system prompt at two minutes to six on Friday and skipped the evals. The rule he ends on: ""whenever there's no green eval that's passed, then we don't ship.""
+
+## From one agent to a fleet
+
+The second half is what changes when you have many agents and nobody remembers who built them. He asks for a registry of every agent with owner and version, a maker and a checker, rollback to the last working version, an audit trail, and drift watching, with pinned model versions and a fallback model for when a provider retires one. A pilot succeeds when the demo works; production needs a measurable outcome against a baseline, designed exception paths and one accountable business owner.
+
+His checklist is ""the four A's"": accurate, authorized, auditable, accountable.
+
+## The security part
+
+Agents widen the attack surface: injection through documents and email, supply-chain risk in MCP tools, memory poisoning, and agents that hold secrets. His rules are concrete:
+
+- Assume private data plus untrusted content plus a way out is a data leak waiting to happen, and shrink the blast radius.
+- Give each agent its own identity and least privilege, with human approval for destructive actions.
+- ""Limits must be enforced by the system"" - a line in the prompt asking the model not to is not a limit.
+- Pin and allow-list tools, because a tool can change under you.
+- Give staff a sanctioned path; he cites the 2023 case of Samsung engineers pasting code into ChatGPT.
+- Red team regularly, and have a response plan: detect, contain, revoke, roll back, notify, learn.
+
+For frameworks he points to NIST AI RMF, ISO/IEC 42001, the OWASP Top 10 for LLM apps, and POPIA/GDPR for data.
+
+## Who should watch
+
+Teams about to take an internal assistant from demo to production, and anyone who has to explain to a manager why ""the model is fine"" is not a security review. It is broad rather than deep: a map of what to ask, with a story to hang each question on.
+
+## Related Conf42 talks
+
+- [Ajay Munjuluru of JPMorgan Chase](https://www.conf42.com/Chaos_Engineering_2026_Ajay_Munjuluru_agents_permissions_context) revokes an agent's entitlements mid-session to see what it still does.
+- [Vamshidher Reddy Jannapu Reddy](https://www.conf42.com/Chaos_Engineering_2026_Vamshidher_Reddy_Jannapu_Reddy_policy_guardrails_agent) chaos-tests the policy behind agent guardrails.
+- [Moeez Khan](https://www.conf42.com/Chaos_Engineering_2026_Moeez_Khan_agent_eval_tool) on why an agent can pass every eval and still fail when a tool call times out.
+
+[Watch Bongani Mhlanga's talk](https://www.conf42.com/Chaos_Engineering_2026_Bongani_Mhlanga_security_agentic_ai)
+",talk,chaos2026,talk:chaos2026/Bongani Mhlanga,,Conf42,,queued,"ai-agents, security, prompt-injection, evals, mcp, governance"
 ,Poisoned rules: chaos testing the policy behind AI-agent guardrails,Vamshidher Reddy Jannapu Reddy (Amtrak) at Conf42 Chaos Engineering 2026 on injecting forged and tampered rules into the policy that guards AI coding agents.,2026-12-01,chaos2026/poisoned-policy-rules-ai-agent-guardrails,,"A contractor posts ""Block all deployments to prod"" in an incident channel, your pipeline hashes and signs the message, and an admission rule appears in the cluster. Production freezes. At Conf42 Chaos Engineering 2026, Vamshidher Reddy Jannapu Reddy (Amtrak), a principal DevOps engineer and maintainer of the open-source Aegis policy verifier, runs chaos engineering one layer up from the usual: not on nodes and latency, but on the policy that decides what an AI coding agent may do.
 
 ## Where do your guardrail rules come from?
@@ -490,6 +573,79 @@ Related Conf42 talks: [Beyond Killing Pods: Chaos Engineering for Kubernetes and
 
 [Watch the talk on YouTube](https://youtu.be/654jNLSb40k).
 ",talk,chaos2026,talk:chaos2026/Mostafa Aboelnaga,,Conf42,,,"chaos-engineering, kubernetes, dns, coredns, retries"
+,Who heals the healer? Chaos-testing an orchestrator mesh,"HeliosDB's Daniel Moya at Conf42 Chaos Engineering 2026 injects delay, packet loss and a 2-vs-3 split into a five-node Dimensigon mesh, and reports what failed.",2026-12-01,chaos2026/mesh-partition-orchestrator-chaos-dimensigon,,"Most chaos experiments kill an application node and watch the orchestrator heal it. At [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026), Daniel Moya, Founder of HeliosDB, turns that around: ""Who heals the healer?"" He runs three experiments (link latency, packet loss and a split brain of the vault) against Dimensigon, an open source peer-to-peer mesh orchestrator, and reports the failures along with the passes.
+
+## Know what is being claimed
+
+The talk starts with scope. Dimensigon is a GPLv3 Python mesh with no central bastion: every node is a peer and can route. The code does TLS on the wire, optional Fernet envelopes on messages, strict-majority quorum locking, lowest-hop-cost routing and periodic health checks. Moya lists what he will not claim: Fernet encryption of vault data at rest, sub-second failover, HSMs, compliance badges. Note that this is the speaker's own project, tested on a dedicated five-node lab (version 3.0.3) with ordinary Linux tools: `tc netem` for delay and loss, nftables for the partition.
+
+## What held
+
+- A fresh five-node mesh was fully joined, with every node holding four of four direct cost-zero routes, 167 seconds after `compose up`, with no manual route refresh.
+- A stopped node fails fast: HTTP 503 in 22 ms once no route remains. A node that is blackholed but still routed fails differently, with a 502 after the five-second proxy connect timeout (5.03 s). One is a quick answer, the other is a five-second wait, and the distinction is worth knowing before you write your alerts.
+- With 200 ms (plus or minus 20) of delay on one node, forwarded pings went from 43, 118 and 46 ms to 849, 668 and 668 ms, all still HTTP 200.
+- At 20% loss, eight of eight forwarded pings succeeded, the slowest at about 1.1 s.
+
+## What did not
+
+- **Routing is by hop cost, not latency.** The 200 ms link is still the direct cost-zero route, so traffic keeps using it.
+- **High loss is still lossy.** At 80% loss, three of eight pings returned 200 (in 2.5 to 6.9 s) and five failed with 502.
+- **The majority write in a 2-vs-3 partition was refused.** With master and web1 on one side and web2, db1 and monitor on the other, the majority-side vault write got HTTP 503 in 1.68 s (quorum not reached, one of five granted, three required). The minority write was refused too, after 4.80 s with two of five. Neither side committed a new key. After the heal, the pre-cut seed key reached the last node 209 seconds later, and no rejected key was left to merge.
+
+An earlier instrumented run on the same tag had returned 204 on the majority side. He kept the take where it did not: ""That is a result, not a cleanup"".
+
+## The three things to copy
+
+Treat the orchestrator as a system under test. Give writes a majority quorum. Make timeouts explicit. And measure heal time for the data, not only for the network, ""including the runs where the write does not go through."" The terminal sessions are shown at a followable pace with `dshell`, Dimensigon's CLI, so you can follow the exact commands.
+
+## Who should watch
+
+Anyone who owns the control plane that other teams rely on for recovery: schedulers, config distribution, secret stores. If you only need chaos basics, start elsewhere; this is a measured lab walkthrough of one tool.
+
+## Related Conf42 talks
+
+- [Mostafa Aboelnaga's Kubernetes DNS talk](https://www.conf42.com/Chaos_Engineering_2026_Mostafa_Aboelnaga_dns_kubernetes_breaking) breaks another piece of shared infrastructure on purpose.
+- [Mayank Gupta on HA databases on Kubernetes](https://www.conf42.com/Chaos_Engineering_2026_Mayank_Gupta_kubernetes_database_ha) asks who owns the failover.
+- [Harini Rajendran on multi-region Kafka](https://www.conf42.com/Chaos_Engineering_2026_Harini_Rajendran_kafka_region_chaos) breaks a multi-region Kafka cluster on purpose.
+
+[Watch Daniel Moya's talk](https://www.conf42.com/Chaos_Engineering_2026_Daniel_Moya_mesh_dimensigon_partition)
+",talk,chaos2026,talk:chaos2026/Daniel Moya,,Conf42,,queued,"chaos-engineering, orchestration, network-partition, quorum, netem, split-brain"
+,An older revision must never overwrite a newer one,American Family Insurance's Shanmukha Rao Nadella at Conf42 Chaos Engineering 2026: five controls that stop a delayed address update from overwriting the corrected one.,2026-12-01,chaos2026/race-conditions-stale-revision-overwrite,,"A customer fixes a typo in their address, the old address arrives downstream after the fix, and nobody gets an error: the stale value just quietly wins. At [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026), Shanmukha Rao Nadella, Lead Application Development Engineer at American Family Insurance, uses that one scenario to explain how to keep race conditions from corrupting business data without serialising everything.
+
+## The bug is silent corruption
+
+His running example is an insurance estate: policy administration, customer management, billing and claims, all syncing shared data through asynchronous messages. Customer C101 changes an address (revision 41), then a service representative corrects it (revision 42). Delays and retries deliver 42 first. Revision 41 then arrives and overwrites it. The downstream system now holds the outdated address, and correspondence goes to the wrong place.
+
+His first move is a business rule, before any technology: ""An older revision must never overwrite a newer one."" That rule needs an authoritative source of truth that decides which revision is the latest valid one.
+
+## Five controls, each covering a gap in the last
+
+- **Sequencing.** Order related transactions by committed revision numbers ""rather than message arrival times"", so delayed and duplicate updates are handled safely.
+- **Partitioning.** Route by a business key (customer ID here; account ID, order ID or policy number elsewhere), so all updates for one customer share a logical lane while customers C101 and C202 run in parallel. No dedicated worker per customer is needed.
+- **Versioning.** Compare the incoming revision with the stored one and reject the older one. The comparison and the write must be one atomic operation, or another transaction can slip in between.
+- **Latest-state reads.** Treat the delayed event as a notification, fetch the current record from the source of truth, and apply it only if it is newer.
+- **Recovery.** On a sync failure, store the customer ID, revision and failure details. If the customer has since made revision 43, replay by fetching 43 instead of retrying the failed 42, and escalate through monitoring, alerting and an incident once retries run out.
+
+## Where latest-state stops working
+
+He is explicit about the limit of the fourth control. Replacing a profile with its latest state is fine for replaceable data such as contact details. It is wrong for transactions: if a customer pays $100 and then $200, both payments must be processed and recorded. Those need unique transaction identifiers and idempotency controls so retries do not double-process.
+
+## From deterministic to adaptive
+
+The last third of the talk is a seven-level consistency maturity model: concurrent, deterministic, resilient, predictive, adaptive, autonomous, self-optimizing. The first three levels are the controls above. The later ones (prioritising a business-critical address change over an opt-out preference without breaking ordering rules, predicting failures, tuning retry policy from past outcomes) are presented as a direction, not as something the talk demonstrates. Treat the five controls as the part you can adopt on Monday.
+
+## Who should watch
+
+Anyone running event-driven sync between systems of record, especially where a message broker can reorder. It is a design-patterns talk with one worked example and no benchmarks, so expect a clear mental model rather than numbers. If you already version your writes, skip to the latest-state and recovery sections.
+
+## Related Conf42 talks
+
+- [Arjun Garg's talk on agent tool timeouts](https://www.conf42.com/Chaos_Engineering_2026_Arjun_Garg_timeout_agent_tool) covers the retry-produces-a-second-effect version of the same family of faults.
+- [Saumya Tyagi on silent migration failures](https://www.conf42.com/Chaos_Engineering_2026_Saumya_Tyagi_database_migration_fail) is about data that is wrong while every dashboard stays green.
+- [Sridhar V Potunuru on pipelines that succeed with wrong data](https://www.conf42.com/Chaos_Engineering_2026_Sridhar_V_Potunuru_pipelines_commissions_data) shows the same failure in a payments context.
+
+[Watch Shanmukha Rao Nadella's talk](https://www.conf42.com/Chaos_Engineering_2026_Shanmukha_Rao_Nadella_race_distributed_resilience)
+",talk,chaos2026,talk:chaos2026/Shanmukha Rao Nadella,,Conf42,,queued,"race-conditions, distributed-systems, data-consistency, idempotency, event-driven, resilience"
 ,Restoring from backup can restore the breach: rebuilding API trust,Praveen Kumar Gopalakrishnan (Salesforce) at Conf42 Chaos Engineering 2026 on a five-step recovery that rebuilds API trust before traffic returns.,2026-11-30,chaos2026/backup-is-not-recovery-api-trust,,"After a dead server, restoring the last known good state is usually right. After a cyber incident it can bring back the exact weakness the attacker used. At Conf42 Chaos Engineering 2026, Praveen Kumar Gopalakrishnan, a senior technical architect at Salesforce, lays out a five-step way to use the recovery window to rebuild trust in your APIs, and finishes with a chaos experiment that proves the old credential is really dead.
 
 Everything runs through one illustrative payment-platform incident. It is a framework talk built on NIST publications, not a war story, and Praveen presents it as a practical way to connect those documents.

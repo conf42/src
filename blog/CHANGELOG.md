@@ -3,6 +3,13 @@
 Newest first. One entry per maintenance run (skill conf42-blog): published / scheduled / orphaned / enriched, and
 what's next.
 
+## 2026-12-01 - Nightly writer
+- 4 posts written from transcripts and queued (Status `queued`, released gradually by blog-rollout):
+  - 4 talk posts, Chaos Engineering 2026 (event 2026-12-03): Shanmukha Rao Nadella (American Family Insurance, race conditions), Daniel Moya (HeliosDB, Dimensigon mesh chaos), Bongani Mhlanga (Sync Access, agent security layers), Govardhan Reddy Kothinti (General Motors, interaction-only AEB failures).
+- Skipped: sponsor:enterprise2021/snyk/Brian Vermeer ("Live hacking: Breaking into your Java web app") - live exploit demo (Struts RCE), still set aside for Marek.
+- Skipped: talk:golang2025/Krishna Rao Vemula - srt/golang2025_Krishna_Rao_Vemula.srt is a Spring Boot tooling talk, not the "Go-Powered Microservice Architecture" talk in the CSV row; wrong srt, needs a fix in the sheet/srt.
+- Not touched by design: 32 `enrich` items, 1 orphaned, talks waiting for a transcript; no roundups or plugs were proposed by the plan. Remaining backfill_talk_events: iot2024, devsecops2023, python2022, oss2020 (1 talk each).
+
 ## 2026-11-30 - Nightly writer
 - 6 posts written from transcripts and queued (Status `queued`, released gradually by blog-rollout):
   - 6 talk posts, Chaos Engineering 2026 (event 2026-12-03, due 2026-11-30 / 2026-12-01): Moeez Khan (AWS, tool-call timeouts and agent evals), Sridhar V Potunuru (Bright Horizons, financial data pipelines), Saumya Tyagi (Microsoft AI, silent database-migration failures), Mayank Gupta (Broadcom, HA databases on Kubernetes), Mostafa Aboelnaga (SolarWinds, Kubernetes DNS chaos), Peter De Tender (Microsoft, Azure SRE Agent).
