@@ -54,8 +54,10 @@ def load_state():
             st = json.load(f)
     else:
         st = {'version': 1, 'seen': {}}
+    st.setdefault('fixed', {})          # per brand: hash of the text before a fix -> hash after (sync direction)
     for b in BRANDS:
         st['seen'].setdefault(b, [])
+        st['fixed'].setdefault(b, {})
     return st
 
 
@@ -67,6 +69,8 @@ def save_state(st):
             disk = json.load(open(STATE, encoding='utf-8'))
             for b, hs in disk.get('seen', {}).items():
                 st['seen'].setdefault(b, []).extend(hs)
+            for b, pairs in disk.get('fixed', {}).items():
+                st.setdefault('fixed', {}).setdefault(b, {}).update({k: v for k, v in pairs.items() if k not in st['fixed'].get(b, {})})
         _write_state(st)
 
 
@@ -317,6 +321,7 @@ def finish_csv(args, pending):
             log.append(f'X  {who}: REFUSED ({why}) - restore the cell from the restore file')
             continue
         seen += [h(old), h(new)] + ([h(so)] if so is not None else [])
+        st['fixed'][p['brand']][h(old)] = h(new)
         if so is not None and norm(so) != norm(old) and guard(old, new):
             # the sheet was really edited since the export (not just proofread earlier): the export brings it
             log.append(f'~  {who}: fixed in the sheet; the CSV holds an older text, left for the next export')
@@ -375,6 +380,7 @@ def cmd_finish(args):
             log.append(f'X  {who}: REFUSED ({why}) - restore the cell from the restore file')
             continue
         seen += [h(old), h(new)]
+        st['fixed'][brand][h(old)] = h(new)
         path = os.path.join(args.root, p['csv'])
         c = files.get(path) or Csv(path)
         files[path] = c
@@ -405,6 +411,8 @@ def cmd_sync(args):
     """Catch the site CSVs up with fixes already made in the sheet (a lost push, a late export).
     Only swaps a CSV abstract for the sheet text when BOTH texts are in state.json (both were proofread)
     and the row matches by name + title: never brings in an unreviewed edit."""
+    if args.apply and not args.events:
+        sys.exit('sync --apply needs the event(s) to write, e.g. sreday/2026-chennai-q4 (run it without --apply first)')
     st, files, n = load_state(), {}, 0
     tabs_of = {}
     for brand, key, hint, path in event_files(args.root):
@@ -415,7 +423,7 @@ def cmd_sync(args):
         tab, rows, _ = sheet_rows(tabs_of[brand], hint)
         if not tab:
             continue
-        seen = set(st['seen'][brand])
+        fixed = st['fixed'][brand]
         c = Csv(path)
         if c.c_abs is None or not c.roundtrip:
             continue
@@ -423,8 +431,8 @@ def cmd_sync(args):
         for r in c.rows[1:]:
             new = sheet.get((norm(c.get(r, c.c_name)), norm(c.get(r, c.c_title))))
             old = c.get(r, c.c_abs)
-            if new is None or norm(new) == norm(old) or h(new) not in seen or h(old) not in seen:
-                continue
+            if new is None or norm(new) == norm(old) or fixed.get(h(old)) != h(new):
+                continue   # only a CSV text that a proofread turned into exactly the sheet's text
             nl = lambda t: norm(t).count('\n')
             print(f'+  {key} | {c.get(r, c.c_name)} | line breaks {nl(old)} -> {nl(new)}'
                   + ('   <- sheet has FEWER breaks: check which side is right' if nl(new) < nl(old) else ''))
