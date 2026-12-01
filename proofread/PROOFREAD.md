@@ -84,5 +84,13 @@ CSVs instead and the sheet is read through the Google Sheets connector. Same rul
      on an earlier run (the CSV catches up) or really edited (the CSV waits for the next export).
    Refused cells: write `value` from the restore file back into `'<tab>'!<cell>`.
 
+## Catching up a CSV after a lost push
+
+If a push failed (for example the routine had no GitHub access to a site repo), the fix is in the sheet but
+not in the CSV, and state.json already counts it as done. `python3 proofread/proofread.py sync` lists every
+CSV abstract that is behind the sheet where both texts were proofread (dry run). Read the line-break column:
+when the sheet has fewer breaks than the CSV, the sheet is usually the stale side, so leave that one. Then
+`sync --apply <event>` for the events that are really behind, and commit the CSVs as in step 5.
+
 Never edit a CSV by hand, never write to the sheet outside the abstract cells listed by `show`, and never
 touch `past/` folders.
