@@ -9,6 +9,9 @@ byte kept). The script only READS the sheets (xlsx export; they are link-readabl
   show [EVENT]                   print the pending abstracts for reading (EVENT = e.g. sreday/2026-nyc-q4)
   finish [FIXES.json]            re-read the sheet: record clean cells, refuse rewrites, patch the CSVs
                                  (connector mode, sheets not downloadable: FIXES.json says what was written)
+  sync [--apply] [EVENT ...]     dry run: list CSV abstracts behind the sheet (both texts proofread);
+                                 --apply writes them. Check the line-break column: a sheet with fewer
+                                 breaks than the CSV is usually the stale side, so leave that one
   baseline [EVENT ...]           record pending cells as seen WITHOUT proofreading
 
 In scope: tabs of events that have a CSV in the repo - top-level <year>-<city>-q<n>/_db/talks.csv in the
@@ -230,14 +233,13 @@ def cmd_scan(args):
         print(f'CONNECTOR MODE: {ex}. Follow "Connector mode" in PROOFREAD.md.')
         pending = scan_csv(args.root, load_state(), only=args.events)
     total = len(pending)
-    if args.limit and total > args.limit:                # whole events, oldest tab order, until the cap
-        keep, n = [], 0
+    if args.limit and total > args.limit:                # oldest tab order, fill up to the cap
+        keep = []                                         # (a big event no longer stops the batch at 2)
         for ev in dict.fromkeys(p['event'] for p in pending):
-            items = [p for p in pending if p['event'] == ev]
-            if keep and n + len(items) > args.limit:
+            room = args.limit - len(keep)
+            if room <= 0:
                 break
-            keep += items[:args.limit]
-            n = len(keep)
+            keep += [p for p in pending if p['event'] == ev][:room]
         pending = keep
     with open(PENDING, 'w', encoding='utf-8') as f:
         json.dump(pending, f, indent=1, ensure_ascii=False)
@@ -399,6 +401,43 @@ def cmd_finish(args):
         print(f'{len(restore)} cell(s) to restore: see {RESTORE}, then run finish again')
 
 
+def cmd_sync(args):
+    """Catch the site CSVs up with fixes already made in the sheet (a lost push, a late export).
+    Only swaps a CSV abstract for the sheet text when BOTH texts are in state.json (both were proofread)
+    and the row matches by name + title: never brings in an unreviewed edit."""
+    st, files, n = load_state(), {}, 0
+    tabs_of = {}
+    for brand, key, hint, path in event_files(args.root):
+        if args.events and key not in args.events:
+            continue
+        if brand not in tabs_of:
+            tabs_of[brand] = xlsx_tabs(fetch_xlsx(brand, fresh=True))
+        tab, rows, _ = sheet_rows(tabs_of[brand], hint)
+        if not tab:
+            continue
+        seen = set(st['seen'][brand])
+        c = Csv(path)
+        if c.c_abs is None or not c.roundtrip:
+            continue
+        sheet = {(norm(nm), norm(t)): a for _, nm, t, a in rows if norm(a)}
+        for r in c.rows[1:]:
+            new = sheet.get((norm(c.get(r, c.c_name)), norm(c.get(r, c.c_title))))
+            old = c.get(r, c.c_abs)
+            if new is None or norm(new) == norm(old) or h(new) not in seen or h(old) not in seen:
+                continue
+            nl = lambda t: norm(t).count('\n')
+            print(f'+  {key} | {c.get(r, c.c_name)} | line breaks {nl(old)} -> {nl(new)}'
+                  + ('   <- sheet has FEWER breaks: check which side is right' if nl(new) < nl(old) else ''))
+            r[c.c_abs] = norm(new)
+            files[path] = c
+            n += 1
+    if args.apply:
+        for c in files.values():
+            c.save()
+    print(f'{n} abstract(s) {"synced" if args.apply else "would be synced (dry run; --apply EVENT to write)"} '
+          f'from the sheet into {len(files)} CSV(s)')
+
+
 def cmd_baseline(args):
     st = load_state()
     n = 0
@@ -496,6 +535,7 @@ def main():
     s = sub.add_parser('scan'); s.add_argument('--limit', type=int, default=0); s.add_argument('events', nargs='*'); s.set_defaults(fn=cmd_scan)
     s = sub.add_parser('show'); s.add_argument('event', nargs='?'); s.set_defaults(fn=cmd_show)
     s = sub.add_parser('finish'); s.add_argument('fixes', nargs='?'); s.set_defaults(fn=cmd_finish)
+    s = sub.add_parser('sync'); s.add_argument('--apply', action='store_true'); s.add_argument('events', nargs='*'); s.set_defaults(fn=cmd_sync)
     s = sub.add_parser('baseline'); s.add_argument('events', nargs='*'); s.set_defaults(fn=cmd_baseline)
     args = ap.parse_args()
     args.fn(args)
