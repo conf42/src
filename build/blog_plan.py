@@ -1,6 +1,6 @@
 """The living blog's planner and linter (skill conf42-blog; never run in CI).
 
-    python -m build.blog_plan plan [--from 2025-01-01] [--today YYYY-MM-DD]   -> JSON on stdout
+    python -m build.blog_plan plan [--from 2020-01-01] [--today YYYY-MM-DD]   -> JSON on stdout
     python -m build.blog_plan lint                                            -> problems, exit 1 if any
     python -m build.blog_plan add <draft.md>...       upsert drafts (front matter + Markdown body) into _db/blog.csv
     python -m build.blog_plan orphan                  set Status=orphaned on every row whose Ref is gone
