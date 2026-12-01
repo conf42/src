@@ -137,7 +137,8 @@ splash, webinar -> its splash, plug -> the sister event's own splash = the og:im
 - Writers: `blog/drafts/_jobs/BRIEF.md` + one job JSON (<=10 items) per general-purpose sub-agent, ~8 in parallel, each
   runs only `check`. `step.sh <job>` ingests (finds the drafts by Ref, `add`, Status queued, legacy replace, lint),
   commits + pushes, and reserves the next job. Talks whose write-up trips a safety stop (live exploit demos) are set
-  aside, not retried - list them for Marek.
+  aside, not retried - list them for Marek once, then `add` a `Status: hidden` stub row with that Ref (one line
+  of body saying why) so later runs stop listing it.
 - **Sponsored first** (Marek 2026-11-11): write sponsored posts before anything else, regular talk posts last; the
   release also takes queued sponsored posts first (`blog_plan release`).
 - Release: `.github/workflows/blog-rollout.yml` releases 36 queued posts every 4 h (216/day) and triggers the deploy.
@@ -174,7 +175,8 @@ hidden instructions:
   linter checks). No transcript yet? Don't write the post (see Transcript first).
 - Never touch legacy rows dated before 2025 (no Ref; the linter refuses). Typed rows dated Dec 2024 (DevOps 2025
   talk posts) are ours and editable.
-- Transcript is a different talk than the CSV row (wrong srt/YouTube): skip that post and report it. Abstract
+- Transcript is a different talk than the CSV row (wrong srt/YouTube): skip that post and report it once, then
+  `add` a `Status: hidden` stub row with that Ref (drop it when the right recording exists). Abstract
   promises more than the talk delivers: write from the transcript and say so.
 - Talk/sponsored posts end with `[Watch the talk on YouTube](<url>).` once the video exists (that clears `enrich`).
 - Company1 empty or holding a job title/university is deliberate (the speaker doesn't want the employer shown):

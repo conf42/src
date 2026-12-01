@@ -1,4 +1,6 @@
 #!/bin/sh
+# LEGACY laptop script: the live rollout is .github/workflows/blog-rollout.yml (36 posts every 4 h, sponsored
+# first). Use this only for a manual release with the workflow paused.
 # Slow, Google-safe rollout of the queued blog posts (Status=queued in _db/blog.csv).
 # Releases a small slice every few hours instead of one big drop; each slice is a commit + push, the deploy
 # puts it live, sitemap/feed grow gradually. Newest posts first. Safe to stop (Ctrl-C) and re-run: it only
