@@ -1,5 +1,12 @@
 # Conf42 Chaos Engineering 2026 - factory launches (newest first, written by the factory)
 
+## 2026-12-01 11:13 · cloud (GitHub Actions) · run
+- Drive: 27 files, 1 downloaded (Madhu-ChennaConf42-Chaos-Engineering-2026.pdf), 13 up to date, 1 newer, 0 new
+- processed: Ajay Munjuluru - done
+- finished before, untouched: 22
+- ship: 1 transcripts, 1 decks
+- Descript project Conf42 Chaos Engineering 2026: 24 compositions, 24 published
+
 ## 2026-11-30 17:21 · cloud (GitHub Actions) · run
 - Drive: 27 files, 4 downloaded (Madhu-ChennaConf42-Chaos-Engineering-2026.pdf, Moustafa Aboelnaga - Breaking Kubernetes DNS on Purpose.pptx, Peter De Tender - Azure SRE Agent.pdf, Chaos_at_the_Edge_Case_CONF42_CE_2026_Govardhan Reddy Kothinti.pptx), 13 up to date, 1 newer, 0 new
 - processed: Govardhan Reddy Kothinti - done (flags: loudness -15.7 LUFS); Mayank Gupta - done; Mostafa Aboelnaga - done (flags: the speaker's clip (5 min) was put in at 6:02 - check the join); Peter De Tender - done; Saumya Tyagi - done; Sridhar V Potunuru - done
