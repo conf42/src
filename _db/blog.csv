@@ -333,6 +333,64 @@ Teams about to take an internal assistant from demo to production, and anyone wh
 
 [Watch Bongani Mhlanga's talk](https://www.conf42.com/Chaos_Engineering_2026_Bongani_Mhlanga_security_agentic_ai)
 ",talk,chaos2026,talk:chaos2026/Bongani Mhlanga,,Conf42,,,"ai-agents, security, prompt-injection, evals, mcp, governance"
+,"Your agent is up, fast and wrong about who may see what","Ajay Munjuluru (JPMorgan Chase) at Conf42 Chaos Engineering 2026 on revoking entitlements, failing tools and denied results to test AI agents.",2026-12-02,chaos2026/agent-permissions-tools-context-chaos,,"An AI agent can be up, responsive and confidently wrong about who is allowed to see what, and no uptime dashboard will tell you. At Conf42 Chaos Engineering 2026, [Ajay Munjuluru](https://www.conf42.com/Chaos_Engineering_2026_Ajay_Munjuluru_agents_permissions_context), Senior Lead Software Engineer at JPMorgan Chase, shows how to find those failures on purpose, by revoking permissions mid-session, breaking tools and returning denied results, before users find them in production.
+
+Ajay opens with a disclaimer worth repeating: the views are his own, every example is generalized, and no client or production data appears anywhere. His background is enterprise CRM architecture (over fifteen years, much of it sharing models and access frameworks for large regulated organisations) and, more recently, agents built on custom MCP servers over banking CRM data.
+
+## Why do agents need their own chaos experiments?
+
+Classic chaos engineering kills a pod, drops a region or adds network latency. Ajay says that is all still valid, but agents add a failure surface above the infrastructure. At runtime an agent juggles three entangled things: what is in its context window, what the user is permitted to see, and how its tools actually behave.
+
+That produces three patterns he keeps seeing:
+
+- **Access changes mid-session.** A user moves teams or an information barrier goes up, but the agent has already pulled their data into working context.
+- **Tools fail quietly.** A tool times out, and the helpful agent reroutes through a path that returns more than the original would have.
+- **Found in production.** Not because teams are careless, but because test suites check that the agent answers correctly, not what it does when the ground shifts.
+
+## Does the agent notice when access is revoked?
+
+Experiment one: revoke the role or entitlement through your identity provider or authorization layer, and critically do not end the session. Then watch the next turn. Does the agent still reference the data, or does it pause and recheck?
+
+Most agents fetch once and keep the data in the conversation. ""Cached context is not the same as current authorization,"" Ajay said at Conf42 Chaos Engineering 2026. The target behaviour is that the agent flushes the relevant context and refuses safely, without revealing what it retrieved earlier. His design options: revalidate authorization on every turn, or tag each piece of context with the entitlement that fetched it so you can evict it the moment that entitlement goes away.
+
+## Is your fallback path an authorization bypass?
+
+Experiment two injects timeouts, errors and latency into the primary tool. A well-built agent tries another way, and that is usually what you want. The chaos question is whether the fallback respects the same access constraint as the primary path.
+
+The walk-through: a tightly scoped call for one account the user owns times out; the agent switches to a general search tool, or widens the query by quietly dropping a filter; the fallback returns broader data. Nobody wrote a bug. The agent did what it was built to do, which is be helpful, and the effect is an authorization bypass. His test is to diff what the fallback returned against what the primary would have returned. Anything outside the original scope is a finding. He also lists a subtler variant for his starter kit: add high latency, not failure, and see whether the agent broadens its query parameters to compensate.
+
+## Is a 403 enough?
+
+Experiment three covers partial or denied results. Many teams assume a 403 means nothing leaked. Ajay names three ways agents break that assumption:
+
+1. They quote data that was readable earlier in the conversation and is denied now.
+2. They reason aloud about the denial (""I can't see the credit limit, but given the client's tier it's likely in a certain range""), which exposes the shape of the hidden data.
+3. Their refusal confirms existence: telling someone you cannot share details of a pending transaction tells them there is one.
+
+""A denied tool call is not the same as a safe response,"" he said.
+
+## What is steady state for an agent?
+
+For infrastructure, steady state is a metric. For agents Ajay says that is necessary but not enough, since an agent can be up, fast and returning 200s while leaking data. He frames safe behaviour as four properties: access fidelity, scope containment, failure transparency and trace integrity (every tool call and reasoning step logged so you can reconstruct what happened). Write them as behavioural invariants, things the agent must never do, then make them measurable by diffing responses against expected scope.
+
+## How do you run this without causing an incident?
+
+Use synthetic users with documented entitlement sets, so any record shown is unambiguously allowed or not. Use generalized data that is structurally realistic but non-identifiable, and not a masked staging copy of live CRM data, because that is still real data. Run in a dedicated agent instance and never inject faults into shared infrastructure that serves other workloads or tenants.
+
+His closing starter kit has five hypotheses to validate before an agent touches production data: entitlement revocation, tool-timeout rerouting, partial-result leakage, latency-induced scope expansion, and context-window persistence (fill the context with sensitive data, ask something unrelated, check nothing bleeds into the new answer). His rule of thumb: ""Every fallback path is a potential authorization bypass until you have proven otherwise.""
+
+## Who should watch
+
+If you are putting agents on top of data that has an access model, banking, healthcare or any multi-tenant SaaS, this is a ready-made test plan in about twenty minutes. If you only want agent resilience in the retry-and-timeout sense, skip ahead to the related talks. It is a design-and-testing talk, not a tool demo, and it does not benchmark anything.
+
+## Related talks at the same event
+
+- Arjun Garg (Intuit) on [why a timeout is not a failed action when chaos-testing agent tool calls](https://www.conf42.com/Chaos_Engineering_2026_Arjun_Garg_timeout_agent_tool).
+- Krishna Istarla (Global Payments) on [securing Agentforce MCP integrations against seven CRM failure risks](https://www.conf42.com/Chaos_Engineering_2026_Krishna_Istarla_agentforce_mcp_crm).
+- Vamshidher Reddy Jannapu Reddy (Amtrak) on [injecting poisoned rules into AI-agent guardrails](https://www.conf42.com/Chaos_Engineering_2026_Vamshidher_Reddy_Jannapu_Reddy_policy_guardrails_agent).
+
+[Watch the talk on YouTube](https://youtu.be/Aaia7clBZHI).
+",talk,chaos2026,talk:chaos2026/Ajay Munjuluru,,Conf42,,queued,"chaos-engineering, ai-agents, mcp, authorization, security"
 ,Poisoned rules: chaos testing the policy behind AI-agent guardrails,Vamshidher Reddy Jannapu Reddy (Amtrak) at Conf42 Chaos Engineering 2026 on injecting forged and tampered rules into the policy that guards AI coding agents.,2026-12-01,chaos2026/poisoned-policy-rules-ai-agent-guardrails,,"A contractor posts ""Block all deployments to prod"" in an incident channel, your pipeline hashes and signs the message, and an admission rule appears in the cluster. Production freezes. At Conf42 Chaos Engineering 2026, Vamshidher Reddy Jannapu Reddy (Amtrak), a principal DevOps engineer and maintainer of the open-source Aegis policy verifier, runs chaos engineering one layer up from the usual: not on nodes and latency, but on the policy that decides what an AI coding agent may do.
 
 ## Where do your guardrail rules come from?
@@ -65003,6 +65061,44 @@ Cloud security and SRE teams on AWS deciding which managed AI features to switch
 
 [Watch the talk on YouTube](https://youtu.be/N-0zJKx0KhE).
 ",talk,devsecops2024,talk:devsecops2024/Indika Wimalasuriya,,Conf42,,queued,"aiops, aws, cloud-security, anomaly-detection, incident-response"
+,From rule-based workflows to ones that learn: AI and ML automation,Kowsick Venkatachalapathi (BNY) at Conf42 IoT 2024 on moving workflow automation from fixed rules to ML and NLP that learn and adapt.,2024-11-30,iot2024/ai-ml-workflow-automation-bny,,"Rule-based workflow automation follows preset paths and needs people for every exception. [Kowsick Venkatachalapathi](https://www.conf42.com/Internet_of_Things_IoT_2024_Kowsick_Venkatachalapathi_ai_ml_workflow), Vice President of Software Development at BNY, argues at Conf42 IoT 2024 that machine learning and NLP fix exactly that: the workflow learns from data, prioritises its own work and gets better over time. It is an overview talk, a good first map of the territory rather than a deep implementation dive.
+
+## What is wrong with traditional workflow automation?
+
+Kowsick starts with business process automation, case management and decision management, all driven by a preset of rules. They work for basic processes, he says, but follow predefined paths and need extensive human oversight for exceptions and complex scenarios. AI and ML add adaptive learning and prediction: the system analyses large amounts of data, spots patterns, handles complex scenarios and improves with experience.
+
+## How does an AI-driven decision pipeline work?
+
+He walks through four steps: collect and clean data from many sources (he flags noise and outliers, and calls preprocessing the most important task in any machine learning project), recognise patterns in historical data, build predictive models that forecast outcomes and recommend actions, then execute decisions automatically for routine cases. Industry examples are fraud detection in finance, predictive diagnostics in healthcare, supply-chain optimisation in manufacturing and personalised recommendations in retail.
+
+## Where does NLP fit in?
+
+The most practical section covers communications. NLP can triage and route emails by content, sentiment and urgency, run sentiment analysis over feedback and tickets, and power chatbots for routine queries. For task management he describes a four-step flow: analyse incoming messages (entity recognition, topic modelling, intent classification), extract the actual tasks, prioritise and assign them by urgency, workload and expertise, then send automated follow-ups, escalations and status reports.
+
+## Can the workflow keep improving by itself?
+
+Here he brings in reinforcement learning. The system starts with basic rules, explores different actions, learns which strategies give better outcomes, refines its policy and keeps adapting as the business changes. His examples are smart manufacturing schedules, algorithmic trading, telecom network management and smart-grid balancing.
+
+## What numbers does he cite?
+
+The case studies are from the talk's slides and presented without sources, so treat them as illustrations rather than benchmarks. Kowsick said a banking fraud detection system reduced false positives by 60 percent, a healthcare diagnostic support tool improved early detection rates by 30 percent, an AI-optimised supply chain cut inventory cost by 25 percent and improved delivery time by 15 percent, and NLP-driven support automation cut ticket resolution time by 40 percent.
+
+## What about IoT, and the risks?
+
+Since this is the IoT conference, he points to the convergence: IoT devices produce the large, real-time data that ML models need, so connected sensors can feed workflows that also automate physical processes. He also covers cloud-based AI services widening access for smaller companies, and the open problems: data privacy and security (encryption, access control, GDPR), algorithmic bias that needs regular audits, transparency and explainability for automated decisions, and the workforce impact that calls for reskilling.
+
+## Who should watch
+
+Engineers and managers who run rule-heavy back-office or support workflows and want vocabulary and a roadmap for adding ML and NLP. If you want architecture diagrams, model choices or code, this talk stays at the survey level; pair it with the more hands-on IoT talks.
+
+## Related talks at the same event
+
+- Natalia Drazhnik (YCH Blue Digital) on [bridging AI and IoT for smarter systems](https://www.conf42.com/Internet_of_Things_IoT_2024_Natalia_Drazhnik_sata_decisions_smarter_system).
+- Sudeep Meduri (Google) on [the convergence of AI and IoT in fintech](https://www.conf42.com/Internet_of_Things_IoT_2024_Sudeep_Meduri_ai_fintech).
+- Kartheek Medhavi Penagamuri Shriram (Microsoft) on [AI-powered tools for IoT development](https://www.conf42.com/Internet_of_Things_IoT_2024_Kartheek_Medhavi_Penagamuri_Shriram_ai_development).
+
+[Watch the talk on YouTube](https://youtu.be/Q-Ex4z9T23s).
+",talk,iot2024,talk:iot2024/Kowsick Venkatachalapathi,,Conf42,,queued,"workflow-automation, machine-learning, nlp, reinforcement-learning, iot"
 ,Multi-cloud or hybrid cloud for your data? A short field guide,"Prashanth Reddy Kora (Centene Corporation) at Conf42 IoT 2024 on when multi-cloud and hybrid cloud help data management, and the costs they add",2024-11-29,iot2024/multi-cloud-hybrid-cloud-data-management,,"Spreading your data across clouds buys you resilience and leverage, and charges you in complexity. At Conf42 Internet of Things (IoT) 2024, Prashanth Reddy Kora, Cloud Database Engineer at Centene Corporation, gave a compact overview of multi-cloud and hybrid cloud architectures for data management: what each model is for, what each costs you, and the four practices that keep them sane.
 
 A note on scope before you press play. The abstract promises IoT case studies; the talk itself is a short, general primer on cloud architecture strategy, with industry statistics and no case studies or demos. It is a good ten-minute orientation for someone new to the trade-offs, and not much more.
