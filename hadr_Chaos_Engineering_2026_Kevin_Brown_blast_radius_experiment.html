@@ -351,6 +351,11 @@
           <div class="ev-actions">
             
             
+            <a class="btn ev-btn ev-btn-glass ev-tint-red lift" data-bigpicture='{"ytSrc": "u_6s67Dt1Gg"}' href="#">
+              <i class="fe fe-youtube me-2"></i>
+              Watch this talk
+            </a>
+            
             
             <a class="btn ev-btn ev-btn-glass lift" href="https://www.conf42.com/chaos2026">
               <i class="fe fe-grid me-2"></i>
@@ -377,6 +382,1115 @@
       <div class="container">
 
         
+        
+        <div class="tk-watch">
+          <div class="tk-watch-main">
+            <!-- 1. The <iframe> (and video player) will replace the #player <div>. 16:9 card; pinned on phones only -->
+            <div class="tk-player-card sticky">
+              <div id="video-container">
+                <div id="player"></div>
+              </div>
+            </div>
+            <script>
+              // filled from the transcript spans below (the text used to be sent twice: as JSON here and as HTML)
+              var transcript = [];
+
+              // the player (and anything YouTube) loads only once the talk is released
+              function loadYouTubeApi() {
+                var tag = document.createElement('script');
+                tag.src = "https://www.youtube.com/iframe_api";
+                var firstScriptTag = document.getElementsByTagName('script')[0];
+                firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
+              }
+              loadYouTubeApi();
+
+              // 3. This function creates an <iframe> (and YouTube player)
+              //    after the API code downloads.
+              var player;
+              function onYouTubeIframeAPIReady() {
+                player = new YT.Player('player', {
+                  height: '100%',
+                  width: '100%',
+                  videoId: 'u_6s67Dt1Gg',
+                  playerVars: c42YtVars({ 'playsinline': 1 }),   // top quality unless on a weak connection (base.html)
+                  events: {
+                    'onReady': onPlayerReady,
+                    // 'onStateChange': onPlayerStateChange
+                  }
+                });
+              }
+              function onPlayerReady(event) {
+                console.log("Player ready");
+                var sec = Number(location.href.split("#")[1]);
+                if (sec){
+                  player.seekTo(sec, true);
+                }
+                player.playVideo();
+                highlightParagraph();
+              }
+              // find the number of the paragraph
+              function findParagraph(sec){
+                for (var i = 1; i < transcript.length; i++) {
+                  if (transcript[i].timestamp_s > sec){
+                    return i - 1;
+                  }
+                }
+                return transcript.length - 1;
+              }
+              // move the video to the desired second
+              function seek(sec){
+                if(player){
+                  player.playVideo();
+                  player.seekTo(sec, true);
+                }
+                location.href = location.href.split("#")[0] + "#" + sec;
+                highlightParagraph(sec);
+              }
+              // highlight the right paragraph
+              var prevParagraph;
+              function highlightParagraph(sec) {
+                var currentTime = sec;
+                if (!currentTime && player) {
+                  currentTime = player.getCurrentTime();
+                }
+                if (!currentTime){
+                  console.log("No current time")
+                  return;
+                }
+                var currentParagraph = findParagraph(currentTime);
+                if (currentParagraph !== prevParagraph){
+                  prevParagraph = currentParagraph;
+                  Array.from(document.getElementsByClassName("transcript-chunks")).forEach((e) => {
+                    e.classList.remove('text-selected');
+                  });
+                  var body = document.getElementById("chunk-"+currentParagraph);
+                  body.classList.add('text-selected');
+                  // let the transcript panel react (follow playback), if present
+                  if (window.onChunkHighlighted) onChunkHighlighted(body);
+                }
+              }
+              time_update_interval = setInterval(highlightParagraph, 1000);
+            </script>
+            <div class="tk-bar">
+              <button type="button" class="tk-chip-btn" onclick="copyLinkAtTime()" title="Copy a link to this talk at the current time"><i class="fe fe-clock me-2"></i>Link at current time</button>
+              <span id="copy-link-feedback" class="small-text text-muted"></span>
+              <span class="tk-bar-spacer"></span>
+              <span class="tk-share-label">Share</span>
+              <a class="tk-icon-btn" href="javascript:void(0);" onclick="navigator.clipboard && navigator.clipboard.writeText('https://www.conf42.com/Chaos_Engineering_2026_Kevin_Brown_blast_radius_experiment'); var b = this; b.classList.add('done'); setTimeout(function () { b.classList.remove('done'); }, 2000);" title="Copy link"><i class="fe fe-link"></i></a>
+              <a class="tk-icon-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//www.conf42.com/Chaos_Engineering_2026_Kevin_Brown_blast_radius_experiment" target="_blank" rel="noopener" title="Share on LinkedIn"><i class="fe fe-linkedin"></i></a>
+              <a class="tk-chip-btn" href="#slides"><i class="fe fe-paperclip me-2"></i>Slides</a>
+            </div>
+            <script>
+              // copy "<talk url>#<seconds>" - the existing deep link format handled by onPlayerReady()
+              function copyLinkAtTime() {
+                var sec = (typeof player !== "undefined" && player && player.getCurrentTime) ? Math.floor(player.getCurrentTime()) : 0;
+                var url = location.href.split("#")[0] + "#" + sec;
+                // 610 -> "10m10s", 3725 -> "1h02m05s"
+                var h = Math.floor(sec / 3600), m = Math.floor((sec % 3600) / 60), s = sec % 60;
+                var pad = function (n) { return (n < 10 ? "0" : "") + n; };
+                var human = (h ? h + "h" + pad(m) : m) + "m" + pad(s) + "s";
+                var feedback = document.getElementById("copy-link-feedback");
+                // fallback shows the URL itself (selectable) and keeps it around long enough to copy by hand
+                function show(msg, ms) {
+                  feedback.textContent = msg;
+                  clearTimeout(feedback._timer);
+                  feedback._timer = setTimeout(function () { feedback.textContent = ""; }, ms || 2500);
+                }
+                if (navigator.clipboard && navigator.clipboard.writeText) {
+                  navigator.clipboard.writeText(url).then(function () { show("Copied link at " + human); }, function () { show(url, 15000); });
+                } else {
+                  show(url, 15000);
+                }
+              }
+            </script>
+          </div>
+
+          
+          <aside class="tk-transcript">
+            <div class="tk-transcript-inner">
+              <div class="tk-transcript-head">
+                <h3>Transcript</h3>
+                <a href="javascript:void(0);" id="transcript-toggle" class="small-text" onclick="toggleTranscript()"><i class="fe fe-eye-off me-1"></i><span>Hide</span></a>
+              </div>
+            <!-- Transcript search (full width of the panel) -->
+            <div class="mt-3 mb-2" id="transcript-toolbar">
+              <input type="search" class="form-control form-control-sm" id="transcript-search" placeholder="Search the transcript..." autocomplete="off" aria-label="Search the transcript">
+            </div>
+            <ul class="list-unstyled mb-3" id="transcript-search-results"></ul>
+
+            <div id="transcript-body" class="transcript-panel">
+              <!-- bar pinned to the top of the panel: match count + playback controls -->
+              <div class="transcript-panel-bar">
+                <span class="transcript-panel-status" id="transcript-search-count"></span>
+                <span class="transcript-panel-actions">
+                  <button type="button" class="transcript-btn" id="transcript-follow" onclick="setFollow(!isFollow())" aria-pressed="false" title="Keep the current cue in view while the video plays">
+                    <i class="fe fe-play me-1"></i>Follow playback
+                  </button>
+                  <button type="button" class="transcript-btn" onclick="jumpToCurrent()" title="Scroll to the cue currently playing">
+                    <i class="fe fe-crosshair me-1"></i>Now playing
+                  </button>
+                </span>
+              </div>
+              <p class="transcript-para">
+            
+            
+            <span id="chunk-0" class="transcript-chunks" title="00:00:00" data-s="0.0" onclick="seek(0.0)">
+              Hello, I'm Kevin Brown, and I'm the founder of Cloud World Model.
+            </span>
+            
+            
+            <span id="chunk-1" class="transcript-chunks" title="00:00:05" data-s="5.0" onclick="seek(5.0)">
+              The purpose of this talk is to tell you how you can use simulation to
+            </span>
+            
+            
+            <span id="chunk-2" class="transcript-chunks" title="00:00:13" data-s="13.0" onclick="seek(13.0)">
+              predict first before spending on a real experiment in the real actual cloud
+            </span>
+            
+            
+            <span id="chunk-3" class="transcript-chunks" title="00:00:22" data-s="22.0" onclick="seek(22.0)">
+              Now, this is about chaos engineering.
+            </span>
+            
+            
+            <span id="chunk-4" class="transcript-chunks" title="00:00:24" data-s="24.0" onclick="seek(24.0)">
+              I believe chaos engineering is extremely important.
+            </span>
+            
+            
+            <span id="chunk-5" class="transcript-chunks" title="00:00:29" data-s="29.0" onclick="seek(29.0)">
+              It allows you to run a controlled experiment.
+            </span>
+            
+            
+            <span id="chunk-6" class="transcript-chunks" title="00:00:34" data-s="34.0" onclick="seek(34.0)">
+              But the fact of the matter is that chaos engineering is actually quite expensive.
+            </span>
+            
+            
+            <span id="chunk-7" class="transcript-chunks" title="00:00:41" data-s="41.0" onclick="seek(41.0)">
+              It takes engineering time, it takes up cloud resources,
+            </span>
+            
+            
+            <span id="chunk-8" class="transcript-chunks" title="00:00:47" data-s="47.0" onclick="seek(47.0)">
+              it uses up infrastructure.
+            </span>
+            
+            
+            <span id="chunk-9" class="transcript-chunks" title="00:00:49" data-s="49.0" onclick="seek(49.0)">
+              There's operational risk in running the experiment in the real cloud.
+            </span>
+            
+            
+            <span id="chunk-10" class="transcript-chunks" title="00:00:55" data-s="55.0" onclick="seek(55.0)">
+              So what I like to do is use simulation using a world model like Cloud
+            </span>
+            
+            
+            <span id="chunk-11" class="transcript-chunks" title="00:01:02" data-s="62.0" onclick="seek(62.0)">
+              World model to allow you to simulate first get the predictions and the
+            </span>
+            
+            
+            <span id="chunk-12" class="transcript-chunks" title="00:01:09" data-s="69.0" onclick="seek(69.0)">
+              results before deciding what you really wanna test in the actual cloud
+            </span>
+            
+            
+            <span id="chunk-13" class="transcript-chunks" title="00:01:16" data-s="76.0" onclick="seek(76.0)">
+              Simulation is cheap, and it's a cheap actually first move.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-14" class="transcript-chunks" title="00:01:23" data-s="83.0" onclick="seek(83.0)">
+              As I mentioned earlier, running a real test in the real actual
+            </span>
+            
+            
+            <span id="chunk-15" class="transcript-chunks" title="00:01:28" data-s="88.0" onclick="seek(88.0)">
+              cloud is quite expensive.
+            </span>
+            
+            
+            <span id="chunk-16" class="transcript-chunks" title="00:01:33" data-s="93.0" onclick="seek(93.0)">
+              So what you can do is actually predict your blast radius before you change
+            </span>
+            
+            
+            <span id="chunk-17" class="transcript-chunks" title="00:01:40" data-s="100.0" onclick="seek(100.0)">
+              anything in the actual real cloud, decide what your prediction results are, and
+            </span>
+            
+            
+            <span id="chunk-18" class="transcript-chunks" title="00:01:49" data-s="109.0" onclick="seek(109.0)">
+              then once you've done that and you've got what you actually want to test based
+            </span>
+            
+            
+            <span id="chunk-19" class="transcript-chunks" title="00:01:54" data-s="114.0" onclick="seek(114.0)">
+              on those predictions, then you spend money in the cloud to run the real test
+            </span>
+            
+            
+            <span id="chunk-20" class="transcript-chunks" title="00:02:02" data-s="122.0" onclick="seek(122.0)">
+              So we're gonna do a very simple example as a part of this talk,
+            </span>
+            
+            
+            <span id="chunk-21" class="transcript-chunks" title="00:02:08" data-s="128.0" onclick="seek(128.0)">
+              and we're gonna use DigitalOcean.
+            </span>
+            
+            
+            <span id="chunk-22" class="transcript-chunks" title="00:02:10" data-s="130.0" onclick="seek(130.0)">
+              there's going to…
+            </span>
+            
+            
+            <span id="chunk-23" class="transcript-chunks" title="00:02:11" data-s="131.0" onclick="seek(131.0)">
+              There's basically a code change.
+            </span>
+            
+            
+            <span id="chunk-24" class="transcript-chunks" title="00:02:13" data-s="133.0" onclick="seek(133.0)">
+              The code change is to make the droplet count go from one VM to essentially two.
+            </span>
+            
+            
+            <span id="chunk-25" class="transcript-chunks" title="00:02:23" data-s="143.0" onclick="seek(143.0)">
+              And so you're gonna s- do a simulated change that says, w- what's the behavior
+            </span>
+            
+            
+            <span id="chunk-26" class="transcript-chunks" title="00:02:33" data-s="153.0" onclick="seek(153.0)">
+              if I had two servers and I lost one of them, and there was an outage?
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-27" class="transcript-chunks" title="00:02:40" data-s="160.0" onclick="seek(160.0)">
+              Now, doing that exact actual test in the real cloud is more expensive than
+            </span>
+            
+            
+            <span id="chunk-28" class="transcript-chunks" title="00:02:48" data-s="168.0" onclick="seek(168.0)">
+              doing it in a simulated environment
+            </span>
+            
+            
+            <span id="chunk-29" class="transcript-chunks" title="00:02:51" data-s="171.0" onclick="seek(171.0)">
+              So you're gonna want to actually establish a baseline, and I did
+            </span>
+            
+            
+            <span id="chunk-30" class="transcript-chunks" title="00:02:57" data-s="177.0" onclick="seek(177.0)">
+              this using Cloud World Model.
+            </span>
+            
+            
+            <span id="chunk-31" class="transcript-chunks" title="00:02:59" data-s="179.0" onclick="seek(179.0)">
+              And using Cloud World Model, I looked at, if I had fifty requests against one
+            </span>
+            
+            
+            <span id="chunk-32" class="transcript-chunks" title="00:03:06" data-s="186.0" onclick="seek(186.0)">
+              droplet and then fifty requests against two droplets, which is what's in the PR.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-33" class="transcript-chunks" title="00:03:14" data-s="194.0" onclick="seek(194.0)">
+              what I found was that at one droplet and at two droplet, at fifty requests,
+            </span>
+            
+            
+            <span id="chunk-34" class="transcript-chunks" title="00:03:21" data-s="201.0" onclick="seek(201.0)">
+              the servers had no errors, right?
+            </span>
+            
+            
+            <span id="chunk-35" class="transcript-chunks" title="00:03:25" data-s="205.0" onclick="seek(205.0)">
+              And P99 latency was about two hundred and eighty-four milliseconds with
+            </span>
+            
+            
+            <span id="chunk-36" class="transcript-chunks" title="00:03:30" data-s="210.0" onclick="seek(210.0)">
+              one droplet and two hundred and fourteen milliseconds with two.
+            </span>
+            
+            
+            <span id="chunk-37" class="transcript-chunks" title="00:03:36" data-s="216.0" onclick="seek(216.0)">
+              And the cost was only about a penny difference per hour.
+            </span>
+            
+            
+            <span id="chunk-38" class="transcript-chunks" title="00:03:41" data-s="221.0" onclick="seek(221.0)">
+              So that's basically my baseline.
+            </span>
+            
+            
+            <span id="chunk-39" class="transcript-chunks" title="00:03:44" data-s="224.0" onclick="seek(224.0)">
+              this is modeled on, Cloud World Model, so it's not a real bill.
+            </span>
+            
+            
+            <span id="chunk-40" class="transcript-chunks" title="00:03:50" data-s="230.0" onclick="seek(230.0)">
+              It's an estimate and a prediction of behavior
+            </span>
+            
+            
+            <span id="chunk-41" class="transcript-chunks" title="00:03:55" data-s="235.0" onclick="seek(235.0)">
+              So once you have your baseline, then using Cloud World Model, you can
+            </span>
+            
+            
+            <span id="chunk-42" class="transcript-chunks" title="00:04:02" data-s="242.0" onclick="seek(242.0)">
+              then actually do your real test.
+            </span>
+            
+            
+            <span id="chunk-43" class="transcript-chunks" title="00:04:07" data-s="247.0" onclick="seek(247.0)">
+              And the test that we're gonna do, i- that we did in Cloud World Model, I'm not gonna
+            </span>
+            
+            
+            <span id="chunk-44" class="transcript-chunks" title="00:04:12" data-s="252.0" onclick="seek(252.0)">
+              actually show it as a part of this talk.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-45" class="transcript-chunks" title="00:04:15" data-s="255.0" onclick="seek(255.0)">
+              If you want to, you could reach out to me and I can show it.
+            </span>
+            
+            
+            <span id="chunk-46" class="transcript-chunks" title="00:04:19" data-s="259.0" onclick="seek(259.0)">
+              But essentially, we're going to have two droplets at 50 requests per seconds and
+            </span>
+            
+            
+            <span id="chunk-47" class="transcript-chunks" title="00:04:26" data-s="266.0" onclick="seek(266.0)">
+              drop one of them out because of an outage.
+            </span>
+            
+            
+            <span id="chunk-48" class="transcript-chunks" title="00:04:30" data-s="270.0" onclick="seek(270.0)">
+              And what we saw when we did that in Cloud World Model was that the one
+            </span>
+            
+            
+            <span id="chunk-49" class="transcript-chunks" title="00:04:35" data-s="275.0" onclick="seek(275.0)">
+              droplet was out 100% of the time for about 330 seconds, which was for about
+            </span>
+            
+            
+            <span id="chunk-50" class="transcript-chunks" title="00:04:44" data-s="284.0" onclick="seek(284.0)">
+              five and a half minutes, and then, 50% for about 45 to 55 seconds, and that was
+            </span>
+            
+            
+            <span id="chunk-51" class="transcript-chunks" title="00:04:53" data-s="293.0" onclick="seek(293.0)">
+              while the load balancer was determining that the first droplet was gone.
+            </span>
+            
+            
+            <span id="chunk-52" class="transcript-chunks" title="00:05:00" data-s="300.0" onclick="seek(300.0)">
+              And so there was about an outage of 45 to 55 seconds, and then
+            </span>
+            
+            
+            <span id="chunk-53" class="transcript-chunks" title="00:05:04" data-s="304.0" onclick="seek(304.0)">
+              after that, there was zero errors.
+            </span>
+            
+            
+            <span id="chunk-54" class="transcript-chunks" title="00:05:08" data-s="308.0" onclick="seek(308.0)">
+              P99 during that point in time after the load balancer determined that everything
+            </span>
+            
+            
+            <span id="chunk-55" class="transcript-chunks" title="00:05:16" data-s="316.0" onclick="seek(316.0)">
+              was okay was about 306 milliseconds, and we had a CPU of about 40, percent.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-56" class="transcript-chunks" title="00:05:25" data-s="325.0" onclick="seek(325.0)">
+              So time to recover in the droplet for it to rejoin was about 20 to 30
+            </span>
+            
+            
+            <span id="chunk-57" class="transcript-chunks" title="00:05:32" data-s="332.0" onclick="seek(332.0)">
+              seconds after it started serving again.
+            </span>
+            
+            
+            <span id="chunk-58" class="transcript-chunks" title="00:05:36" data-s="336.0" onclick="seek(336.0)">
+              And so you can use simulation to determine all of this kind of information all
+            </span>
+            
+            
+            <span id="chunk-59" class="transcript-chunks" title="00:05:42" data-s="342.0" onclick="seek(342.0)">
+              before even running it in the real cloud, and you can do it fairly quickly.
+            </span>
+            
+            
+            <span id="chunk-60" class="transcript-chunks" title="00:05:48" data-s="348.0" onclick="seek(348.0)">
+              like I mentioned, setting all of these kind of tests up in the cloud is expensive
+            </span>
+            
+            
+            <span id="chunk-61" class="transcript-chunks" title="00:05:58" data-s="358.0" onclick="seek(358.0)">
+              So once you've determined what you ha- want to test, you then, determine,
+            </span>
+            
+            
+            <span id="chunk-62" class="transcript-chunks" title="00:06:06" data-s="366.0" onclick="seek(366.0)">
+              like language, like what's declared.
+            </span>
+            
+            
+            <span id="chunk-63" class="transcript-chunks" title="00:06:08" data-s="368.0" onclick="seek(368.0)">
+              So for example, from the code, we know it's going from one droplet to two
+            </span>
+            
+            
+            <span id="chunk-64" class="transcript-chunks" title="00:06:13" data-s="373.0" onclick="seek(373.0)">
+              droplet, and the model, which is our CloudWorld model, is then telling us
+            </span>
+            
+            
+            <span id="chunk-65" class="transcript-chunks" title="00:06:19" data-s="379.0" onclick="seek(379.0)">
+              things like how many errors, what's the P99, recovery response when a
+            </span>
+            
+            
+            <span id="chunk-66" class="transcript-chunks" title="00:06:25" data-s="385.0" onclick="seek(385.0)">
+              droplet is powered off on the load, and that's our actual chaos test.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-67" class="transcript-chunks" title="00:06:30" data-s="390.0" onclick="seek(390.0)">
+              We're chaos testing in a simulated environment essentially, and what we
+            </span>
+            
+            
+            <span id="chunk-68" class="transcript-chunks" title="00:06:36" data-s="396.0" onclick="seek(396.0)">
+              want to get to is a test that we can test in the real cloud based on simulation.
+            </span>
+            
+            
+            <span id="chunk-69" class="transcript-chunks" title="00:06:43" data-s="403.0" onclick="seek(403.0)">
+              So you can actually run multiple different simulations.
+            </span>
+            
+            
+            <span id="chunk-70" class="transcript-chunks" title="00:06:46" data-s="406.0" onclick="seek(406.0)">
+              Whatever your brain can imagine, you can do multiple simulations.
+            </span>
+            
+            
+            <span id="chunk-71" class="transcript-chunks" title="00:06:51" data-s="411.0" onclick="seek(411.0)">
+              In this particular simulation, we had two droplets, took one out,
+            </span>
+            
+            
+            <span id="chunk-72" class="transcript-chunks" title="00:06:57" data-s="417.0" onclick="seek(417.0)">
+              fifty requests per second, and looked at what the behavior is.
+            </span>
+            
+            
+            <span id="chunk-73" class="transcript-chunks" title="00:07:02" data-s="422.0" onclick="seek(422.0)">
+              We're gonna run that exact same test on DigitalOcean, and we've already done that.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-74" class="transcript-chunks" title="00:07:10" data-s="430.0" onclick="seek(430.0)">
+              So once you run CloudWorld model, you will then want to
+            </span>
+            
+            
+            <span id="chunk-75" class="transcript-chunks" title="00:07:17" data-s="437.0" onclick="seek(437.0)">
+              freeze that prediction, right?
+            </span>
+            
+            
+            <span id="chunk-76" class="transcript-chunks" title="00:07:19" data-s="439.0" onclick="seek(439.0)">
+              You want to make it frozen.
+            </span>
+            
+            
+            <span id="chunk-77" class="transcript-chunks" title="00:07:20" data-s="440.0" onclick="seek(440.0)">
+              You want to say, "This is what it predicted."
+            </span>
+            
+            
+            <span id="chunk-78" class="transcript-chunks" title="00:07:24" data-s="444.0" onclick="seek(444.0)">
+              You don't want to change it later based on something else.
+            </span>
+            
+            
+            <span id="chunk-79" class="transcript-chunks" title="00:07:27" data-s="447.0" onclick="seek(447.0)">
+              So you want to say, "Okay, this is what it predicted," and actually
+            </span>
+            
+            
+            <span id="chunk-80" class="transcript-chunks" title="00:07:31" data-s="451.0" onclick="seek(451.0)">
+              write down that prediction.
+            </span>
+            
+            
+            <span id="chunk-81" class="transcript-chunks" title="00:07:33" data-s="453.0" onclick="seek(453.0)">
+              So it's predicting at fifty requests per second, in one droplet,
+            </span>
+            
+            
+            <span id="chunk-82" class="transcript-chunks" title="00:07:39" data-s="459.0" onclick="seek(459.0)">
+              there was failures for three hundred seconds, or five minutes.
+            </span>
+            
+            
+            <span id="chunk-83" class="transcript-chunks" title="00:07:43" data-s="463.0" onclick="seek(463.0)">
+              fifty percent errors for forty-five to fifty-five seconds, and then there
+            </span>
+            
+            
+            <span id="chunk-84" class="transcript-chunks" title="00:07:48" data-s="468.0" onclick="seek(468.0)">
+              was zero, and that's essentially during the time that the load
+            </span>
+            
+            
+            <span id="chunk-85" class="transcript-chunks" title="00:07:52" data-s="472.0" onclick="seek(472.0)">
+              balancer was determining, the failure.
+            </span>
+            
+            
+            <span id="chunk-86" class="transcript-chunks" title="00:07:55" data-s="475.0" onclick="seek(475.0)">
+              And then it rejoined for about twenty to thirty seconds after.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-87" class="transcript-chunks" title="00:08:02" data-s="482.0" onclick="seek(482.0)">
+              So you always want to write down what your prediction is, and then you will run
+            </span>
+            
+            
+            <span id="chunk-88" class="transcript-chunks" title="00:08:08" data-s="488.0" onclick="seek(488.0)">
+              that same real test in the actual cloud, where it's a little bit more expensive
+            </span>
+            
+            
+            <span id="chunk-89" class="transcript-chunks" title="00:08:15" data-s="495.0" onclick="seek(495.0)">
+              than doing it in a simulated environment.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-90" class="transcript-chunks" title="00:08:19" data-s="499.0" onclick="seek(499.0)">
+              So I ran the exact same test in DigitalOcean, and you can't really see
+            </span>
+            
+            
+            <span id="chunk-91" class="transcript-chunks" title="00:08:26" data-s="506.0" onclick="seek(506.0)">
+              it that clear, but, in DigitalOcean, I powered off one node, fifty requests
+            </span>
+            
+            
+            <span id="chunk-92" class="transcript-chunks" title="00:08:33" data-s="513.0" onclick="seek(513.0)">
+              per seconds, and ran that exact same test That we ran in the simulation.
+            </span>
+            
+            
+            <span id="chunk-93" class="transcript-chunks" title="00:08:41" data-s="521.0" onclick="seek(521.0)">
+              So then you can compare what you predicted in the world model versus what really
+            </span>
+            
+            
+            <span id="chunk-94" class="transcript-chunks" title="00:08:50" data-s="530.0" onclick="seek(530.0)">
+              happened in reality, and this is very powerful because remember, reality is more
+            </span>
+            
+            
+            <span id="chunk-95" class="transcript-chunks" title="00:08:57" data-s="537.0" onclick="seek(537.0)">
+              expensive than the simulated world, right?
+            </span>
+            
+            
+            <span id="chunk-96" class="transcript-chunks" title="00:09:02" data-s="542.0" onclick="seek(542.0)">
+              So you can determine what you want to run in simulation, and then run the
+            </span>
+            
+            
+            <span id="chunk-97" class="transcript-chunks" title="00:09:07" data-s="547.0" onclick="seek(547.0)">
+              real thing in reality in the real cloud.
+            </span>
+            
+            
+            <span id="chunk-98" class="transcript-chunks" title="00:09:10" data-s="550.0" onclick="seek(550.0)">
+              In this example, it's, DigitalOcean, and what we saw is that in the predicted
+            </span>
+            
+            
+            <span id="chunk-99" class="transcript-chunks" title="00:09:21" data-s="561.0" onclick="seek(561.0)">
+              version, P ninety-nine was about, two fourteen milliseconds, and then in
+            </span>
+            
+            
+            <span id="chunk-100" class="transcript-chunks" title="00:09:28" data-s="568.0" onclick="seek(568.0)">
+              DigitalOcean it was actually a lot less.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-101" class="transcript-chunks" title="00:09:32" data-s="572.0" onclick="seek(572.0)">
+              But what we did find was that the error predictions was pretty spot on.
+            </span>
+            
+            
+            <span id="chunk-102" class="transcript-chunks" title="00:09:38" data-s="578.0" onclick="seek(578.0)">
+              So in our simulated cloud world model, there was a fifty percent errors for
+            </span>
+            
+            
+            <span id="chunk-103" class="transcript-chunks" title="00:09:44" data-s="584.0" onclick="seek(584.0)">
+              about forty-five to fifty-five seconds.
+            </span>
+            
+            
+            <span id="chunk-104" class="transcript-chunks" title="00:09:48" data-s="588.0" onclick="seek(588.0)">
+              When we ran the test, we ran a load test in DigitalOcean, it was
+            </span>
+            
+            
+            <span id="chunk-105" class="transcript-chunks" title="00:09:53" data-s="593.0" onclick="seek(593.0)">
+              for about, forty-eight point eight percent failures for about forty-seven
+            </span>
+            
+            
+            <span id="chunk-106" class="transcript-chunks" title="00:09:59" data-s="599.0" onclick="seek(599.0)">
+              percent-- for forty-seven seconds.
+            </span>
+            
+            
+            <span id="chunk-107" class="transcript-chunks" title="00:10:01" data-s="601.0" onclick="seek(601.0)">
+              So that passed, right?
+            </span>
+            
+            
+            <span id="chunk-108" class="transcript-chunks" title="00:10:04" data-s="604.0" onclick="seek(604.0)">
+              The load balancer, it behaved a little bit different in real DigitalOcean.
+            </span>
+            
+            
+            <span id="chunk-109" class="transcript-chunks" title="00:10:11" data-s="611.0" onclick="seek(611.0)">
+              However, it was forty-seven seconds and we predicted there would be a
+            </span>
+            
+            
+            <span id="chunk-110" class="transcript-chunks" title="00:10:17" data-s="617.0" onclick="seek(617.0)">
+              time of detection of the failed node for about forty-five to fifty-five
+            </span>
+            
+            
+            <span id="chunk-111" class="transcript-chunks" title="00:10:23" data-s="623.0" onclick="seek(623.0)">
+              seconds, so that was within range.
+            </span>
+            
+            
+            <span id="chunk-112" class="transcript-chunks" title="00:10:26" data-s="626.0" onclick="seek(626.0)">
+              And then the time to rejoin, in our simulated engine, it said it would
+            </span>
+            
+            
+            <span id="chunk-113" class="transcript-chunks" title="00:10:32" data-s="632.0" onclick="seek(632.0)">
+              be about twenty to thirty seconds, and in, DigitalOcean, it actually
+            </span>
+            
+            
+            <span id="chunk-114" class="transcript-chunks" title="00:10:38" data-s="638.0" onclick="seek(638.0)">
+              took about fifty-three seconds.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-115" class="transcript-chunks" title="00:10:40" data-s="640.0" onclick="seek(640.0)">
+              So a little bit longer 'cause it had to boot and all these other things that
+            </span>
+            
+            
+            <span id="chunk-116" class="transcript-chunks" title="00:10:45" data-s="645.0" onclick="seek(645.0)">
+              the simulated version didn't have to do.
+            </span>
+            
+            
+            <span id="chunk-117" class="transcript-chunks" title="00:10:49" data-s="649.0" onclick="seek(649.0)">
+              So you can use simulation to predict before you run the real
+            </span>
+            
+            
+            <span id="chunk-118" class="transcript-chunks" title="00:10:57" data-s="657.0" onclick="seek(657.0)">
+              actual test, 'cause remember, the real test is more expensive So we
+            </span>
+            
+            
+            <span id="chunk-119" class="transcript-chunks" title="00:11:04" data-s="664.0" onclick="seek(664.0)">
+              had a change, there was a diff.
+            </span>
+            
+            
+            <span id="chunk-120" class="transcript-chunks" title="00:11:06" data-s="666.0" onclick="seek(666.0)">
+              We wanted to know should this change be made of going from one server to
+            </span>
+            
+            
+            <span id="chunk-121" class="transcript-chunks" title="00:11:11" data-s="671.0" onclick="seek(671.0)">
+              two servers, and we wanted to test why.
+            </span>
+            
+            
+            <span id="chunk-122" class="transcript-chunks" title="00:11:16" data-s="676.0" onclick="seek(676.0)">
+              And we essentially did that.
+            </span>
+            
+            
+            <span id="chunk-123" class="transcript-chunks" title="00:11:18" data-s="678.0" onclick="seek(678.0)">
+              We took one server out using simulation, and that allowed us to
+            </span>
+            
+            
+            <span id="chunk-124" class="transcript-chunks" title="00:11:24" data-s="684.0" onclick="seek(684.0)">
+              know how it would behave, and then we did that real test in real life.
+            </span>
+            
+            
+            <span id="chunk-125" class="transcript-chunks" title="00:11:30" data-s="690.0" onclick="seek(690.0)">
+              And imagine, you can do multiple different simulations test.
+            </span>
+            
+            
+            <span id="chunk-126" class="transcript-chunks" title="00:11:36" data-s="696.0" onclick="seek(696.0)">
+              You can do two servers, three servers, five servers, 20 servers,
+            </span>
+            
+            
+            <span id="chunk-127" class="transcript-chunks" title="00:11:40" data-s="700.0" onclick="seek(700.0)">
+              all in a simulated fashion, and figure out what you want to test.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-128" class="transcript-chunks" title="00:11:45" data-s="705.0" onclick="seek(705.0)">
+              'Cause testing that same thing in the real cloud is more expensive.
+            </span>
+            
+            
+            <span id="chunk-129" class="transcript-chunks" title="00:11:51" data-s="711.0" onclick="seek(711.0)">
+              So now that you've tested it in the simulated world and in the real world,
+            </span>
+            
+            
+            <span id="chunk-130" class="transcript-chunks" title="00:11:57" data-s="717.0" onclick="seek(717.0)">
+              you can decide, do I want to merge this change based on the results?
+            </span>
+            
+            
+            <span id="chunk-131" class="transcript-chunks" title="00:12:03" data-s="723.0" onclick="seek(723.0)">
+              And then you can say yes or no, or maybe you want to do more simulations,
+            </span>
+            
+            
+            <span id="chunk-132" class="transcript-chunks" title="00:12:08" data-s="728.0" onclick="seek(728.0)">
+              or you're ready to approve it.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-133" class="transcript-chunks" title="00:12:11" data-s="731.0" onclick="seek(731.0)">
+              So my whole point in simulation is that the Cloud World Model didn't necessarily
+            </span>
+            
+            
+            <span id="chunk-134" class="transcript-chunks" title="00:12:22" data-s="742.0" onclick="seek(742.0)">
+              prove that the change was safe to make.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-135" class="transcript-chunks" title="00:12:27" data-s="747.0" onclick="seek(747.0)">
+              But what it did do, in my opinion, and what it does, is help you to decide
+            </span>
+            
+            
+            <span id="chunk-136" class="transcript-chunks" title="00:12:33" data-s="753.0" onclick="seek(753.0)">
+              what you really need to test, right?
+            </span>
+            
+            
+            <span id="chunk-137" class="transcript-chunks" title="00:12:36" data-s="756.0" onclick="seek(756.0)">
+              Because figuring out what you need to test, if you had to test all
+            </span>
+            
+            
+            <span id="chunk-138" class="transcript-chunks" title="00:12:42" data-s="762.0" onclick="seek(762.0)">
+              permutations of something, is expensive.
+            </span>
+            
+            
+            <span id="chunk-139" class="transcript-chunks" title="00:12:46" data-s="766.0" onclick="seek(766.0)">
+              So you run the cheap test in simulation, you get what you want to test, and
+            </span>
+            
+            
+            <span id="chunk-140" class="transcript-chunks" title="00:12:52" data-s="772.0" onclick="seek(772.0)">
+              then you run it in the real cloud, and in this case, it was DigitalOcean.
+            </span>
+            
+            
+            <span id="chunk-141" class="transcript-chunks" title="00:12:58" data-s="778.0" onclick="seek(778.0)">
+              So to close out, try the Cloud World Model GitHub app.
+            </span>
+            
+            
+            <span id="chunk-142" class="transcript-chunks" title="00:13:04" data-s="784.0" onclick="seek(784.0)">
+              Run it on your pull request and tell me what it gets wrong.
+            </span>
+            
+            
+            <span id="chunk-143" class="transcript-chunks" title="00:13:09" data-s="789.0" onclick="seek(789.0)">
+              We also have an MCP server, as well as APIs that you can run more simulations
+            </span>
+            
+            
+            <span id="chunk-144" class="transcript-chunks" title="00:13:18" data-s="798.0" onclick="seek(798.0)">
+              against using your favorite, cloud API, or API tools for AI, like Claude
+            </span>
+            
+            
+            <span id="chunk-145" class="transcript-chunks" title="00:13:25" data-s="805.0" onclick="seek(805.0)">
+              or Groq or whatever you are using.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-146" class="transcript-chunks" title="00:13:29" data-s="809.0" onclick="seek(809.0)">
+              So thank you.
+            </span>
+            
+            
+            <span id="chunk-147" class="transcript-chunks" title="00:13:30" data-s="810.0" onclick="seek(810.0)">
+              I appreciate everyone.
+            </span>
+            
+            
+            <span id="chunk-148" class="transcript-chunks" title="00:13:32" data-s="812.0" onclick="seek(812.0)">
+              Thanks.
+            </span>
+            
+            
+            <span id="chunk-149" class="transcript-chunks" title="00:13:32" data-s="812.0" onclick="seek(812.0)">
+              Bye. 
+            </span>
+            
+              </p>
+            </div>
+            <script>
+              transcript = Array.prototype.map.call(document.getElementsByClassName("transcript-chunks"), function (el) {
+                return { text: el.textContent.trim(), timestamp: el.title + ",000", timestamp_s: Number(el.getAttribute("data-s")) };
+              });
+            </script>
+              <span class="tk-transcript-note">Autogenerated. <a href="https://github.com/conf42/src/edit/main/./srt/chaos2026_Kevin_Brown.srt" target="_blank">Submit a PR to correct the transcript</a>.</span>
+            </div>
+          </aside>
+          
+        </div>
+        
+          <script>
+            // Transcript panel: show/hide, follow playback, keyword search.
+            // Relies on the globals defined by the video script above:
+            //   transcript (array aligned with #chunk-<i>), seek(sec), highlightParagraph()
+            (function () {
+              var panel = document.getElementById("transcript-body");
+              var toggle = document.getElementById("transcript-toggle");
+              var followBtn = document.getElementById("transcript-follow");
+              var followOn = false;
+              function isFollow() { return followOn; }
+              window.isFollow = isFollow;
+              var searchBox = document.getElementById("transcript-search");
+              var countEl = document.getElementById("transcript-search-count");
+              var resultsEl = document.getElementById("transcript-search-results");
+              var HIDDEN_KEY = "transcript-hidden";
+              var FOLLOW_KEY = "transcript-follow";
+              var MAX_RESULTS = 200;
+
+              function store(key, val) { try { localStorage.setItem(key, val); } catch (e) {} }
+              function load(key) { try { return localStorage.getItem(key); } catch (e) { return null; } }
+              function isHidden() { return panel.classList.contains("hidden"); }
+              function currentChunk() { return panel.querySelector(".text-selected"); }
+
+              // Scroll the panel (never the window) so that `el` sits in the middle of it.
+              // No-op while hidden: offsets are 0 under display:none. Always an instant scroll:
+              // Chrome drops smooth scrolls on a panel that is outside the viewport.
+              function scrollPanelTo(el) {
+                if (!el || isHidden()) return;
+                var bar = panel.querySelector(".transcript-panel-bar");
+                var barH = bar ? bar.offsetHeight : 0;
+                var top = el.offsetTop - (panel.clientHeight + barH) / 2 + el.offsetHeight / 2;
+                panel.scrollTop = Math.max(0, top);
+              }
+
+              // --- show / hide (remembered across talk pages)
+              window.toggleTranscript = function (forceHidden) {
+                var hide = (typeof forceHidden === "boolean") ? forceHidden : !isHidden();
+                panel.classList.toggle("hidden", hide);
+                toggle.querySelector("i").className = hide ? "fe fe-eye me-1" : "fe fe-eye-off me-1";
+                toggle.querySelector("span").textContent = hide ? "Show" : "Hide";
+                store(HIDDEN_KEY, hide ? "1" : "0");
+                if (!hide && followOn) scrollPanelTo(currentChunk());
+              };
+
+              // --- follow playback (remembered across talk pages)
+              window.setFollow = function (on) {
+                followOn = !!on;
+                followBtn.classList.toggle("active", followOn);
+                followBtn.setAttribute("aria-pressed", followOn ? "true" : "false");
+                store(FOLLOW_KEY, on ? "1" : "0");
+                if (on) scrollPanelTo(currentChunk());
+              };
+              // Hook called by highlightParagraph() whenever the highlighted cue changes.
+              window.onChunkHighlighted = function (el) {
+                if (followOn) scrollPanelTo(el);
+              };
+              window.jumpToCurrent = function () {
+                if (isHidden()) toggleTranscript(false);
+                scrollPanelTo(currentChunk());
+              };
+
+              // --- keyword search
+              var lower = transcript.map(function (c) { return c.text.toLowerCase(); });
+              var lastHits = [];
+              var timer;
+              function esc(str) {
+                return str.replace(/[&<>"']/g, function (ch) {
+                  return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch];
+                });
+              }
+              // escape text and wrap every case-insensitive occurrence of q in <mark>
+              function highlight(text, q) {
+                var lo = text.toLowerCase(), out = "", pos = 0, idx;
+                while ((idx = lo.indexOf(q, pos)) !== -1) {
+                  out += esc(text.slice(pos, idx)) + "<mark>" + esc(text.slice(idx, idx + q.length)) + "</mark>";
+                  pos = idx + q.length;
+                }
+                return out + esc(text.slice(pos));
+              }
+              function shortTime(i) { return transcript[i].timestamp.split(",")[0]; }
+              function clearMarks() {
+                lastHits.forEach(function (i) {
+                  var el = document.getElementById("chunk-" + i);
+                  if (el) el.classList.remove("chunk-match");
+                });
+                lastHits = [];
+              }
+              function runSearch() {
+                var q = searchBox.value.trim().toLowerCase();
+                clearMarks();
+                resultsEl.innerHTML = "";
+                if (q.length < 2) { countEl.textContent = ""; return; }
+                var hits = [];
+                for (var i = 0; i < lower.length; i++) {
+                  if (lower[i].indexOf(q) !== -1) hits.push(i);
+                }
+                lastHits = hits;
+                hits.forEach(function (i) {
+                  var el = document.getElementById("chunk-" + i);
+                  if (el) el.classList.add("chunk-match");
+                });
+                if (hits.length === 0) {
+                  countEl.textContent = "No matches";
+                  return;
+                }
+                countEl.textContent = hits.length + (hits.length === 1 ? " match" : " matches") +
+                  (hits.length > MAX_RESULTS ? ", showing first " + MAX_RESULTS : "");
+                var html = "";
+                hits.slice(0, MAX_RESULTS).forEach(function (i) {
+                  var ctx = [];
+                  for (var j = Math.max(0, i - 1); j <= Math.min(transcript.length - 1, i + 1); j++) {
+                    ctx.push(transcript[j].text.trim());
+                  }
+                  html += '<li><a href="javascript:void(0);" onclick="goToChunk(' + i + ')">' +
+                    '<span class="text-muted me-2">' + shortTime(i) + '</span>' +
+                    highlight(ctx.join(" "), q) + '</a></li>';
+                });
+                resultsEl.innerHTML = html;
+              }
+              searchBox.addEventListener("input", function () {
+                clearTimeout(timer);
+                timer = setTimeout(runSearch, 150);
+              });
+              searchBox.addEventListener("keydown", function (e) {
+                if (e.key === "Enter") {
+                  e.preventDefault();
+                  clearTimeout(timer);
+                  runSearch();
+                  if (lastHits.length) goToChunk(lastHits[0]);
+                }
+              });
+              // click on a search result: seek the video, reveal the cue in the panel
+              window.goToChunk = function (i) {
+                seek(transcript[i].timestamp_s);
+                if (isHidden()) return;
+                scrollPanelTo(document.getElementById("chunk-" + i));
+                var r = panel.getBoundingClientRect();
+                if (r.bottom < 0 || r.top > window.innerHeight) {
+                  panel.scrollIntoView({ block: "center" });
+                }
+              };
+
+              // --- restore remembered state
+              if (load(HIDDEN_KEY) === "1") toggleTranscript(true);
+              if (load(FOLLOW_KEY) === "1") setFollow(true);
+            })();
+          </script>
+        
+        
+        
 
         <div class="tk-cards tk-cards-solo">
           <div class="tk-card-block tk-abstract">
@@ -393,6 +1507,15 @@
             
           </div>
           
+          
+          <div class="tk-card-block tk-slides" id="slides">
+            
+            <h3><i class="fe fe-monitor"></i>Slides
+              <a href="https://conf42.github.io/static/slides/Kevin%20Brown%20-%20Conf42%20Chaos%20Engineering%202026.pdf" class="tk-chip-btn tk-chip-ev ms-auto" target="_blank"><i class="fe fe-download me-2"></i>Download (PDF)</a>
+            </h3>
+            <iframe src="https://conf42.github.io/static/slides/Kevin%20Brown%20-%20Conf42%20Chaos%20Engineering%202026.pdf" width="100%" height="520" loading="lazy" title="Slides"></iframe>
+            
+          </div>
           
           
           
