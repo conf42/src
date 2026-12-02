@@ -6,7 +6,7 @@ Video: https://www.youtube.com/watch?v=OAwmnmY-IO0
 
 ## Abstract
 
-Agentic Workloads and MCP is at the forefront of every engineering organization in the cloud-native realm. That's why there are two major questions coming up. 1). How can we observe metrics. 2) How can we control posts. In this session, you'll learn how to produce Agentic and MCP traffic
+Agentic Workloads and MCP are at the forefront of every engineering organization in the cloud-native realm. That's why there are two major questions coming up. 1) How can we observe metrics. 2) How can we control costs. In this session, you'll learn how to produce Agentic and MCP traffic
 
 ## Transcript
 

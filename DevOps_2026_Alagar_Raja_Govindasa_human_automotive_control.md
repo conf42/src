@@ -6,7 +6,7 @@ Video: https://www.youtube.com/watch?v=XUo5SdVL4Q0
 
 ## Abstract
 
-Discover how human–AI collaboration transforms embedded automotive control systems. Learn how shared intelligence, multimodal sensing, and real-time decision-making boost safety, reliability, and trust shaping the next generation of adaptive, human-centered mobility.
+Discover how human–AI collaboration transforms embedded automotive control systems. Learn how shared intelligence, multimodal sensing, and real-time decision-making boost safety, reliability, and trust, shaping the next generation of adaptive, human-centered mobility.
 
 ## Transcript
 

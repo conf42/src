@@ -6,7 +6,7 @@ Video: https://www.youtube.com/watch?v=cUCksn66J-k
 
 ## Abstract
 
-Robots need fast, efficient, and reliable AI especially on edge hardware. This talk reveals a practical framework that unifies sensor fusion, lightweight inference, and deterministic actuation to achieve millisecond accuracy and long-duration autonomy.
+Robots need fast, efficient, and reliable AI, especially on edge hardware. This talk reveals a practical framework that unifies sensor fusion, lightweight inference, and deterministic actuation to achieve millisecond accuracy and long-duration autonomy.
 
 ## Transcript
 

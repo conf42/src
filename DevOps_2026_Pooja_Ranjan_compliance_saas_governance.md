@@ -6,7 +6,7 @@ Video: https://www.youtube.com/watch?v=j-JAhJ5I8eQ
 
 ## Abstract
 
-Discover how automation-driven compliance powers resilient, scalable, and energy-efficient SaaS delivery. Learn practical frameworks that boost uptime, cut engineering waste, and turn DevOps compliance into a strategic advantage not a bottleneck.
+Discover how automation-driven compliance powers resilient, scalable, and energy-efficient SaaS delivery. Learn practical frameworks that boost uptime, cut engineering waste, and turn DevOps compliance into a strategic advantage, not a bottleneck.
 
 ## Transcript
 

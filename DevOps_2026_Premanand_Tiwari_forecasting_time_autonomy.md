@@ -6,7 +6,7 @@ Video: https://www.youtube.com/watch?v=3Xx9AH3onCk
 
 ## Abstract
 
-Watch AI completely automate time series forecasting! Live demos: capacity planning, performance monitoring, predictive maintenance - zero ML expertise required. The future of autonomous DevOps operations is here
+Watch AI completely automate time series forecasting! Live demos: capacity planning, performance monitoring, predictive maintenance - zero ML expertise required. The future of autonomous DevOps operations is here.
 
 ## Transcript
 

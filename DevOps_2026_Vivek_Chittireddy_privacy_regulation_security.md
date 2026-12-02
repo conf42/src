@@ -6,7 +6,7 @@ Video: https://www.youtube.com/watch?v=D4G8BW60edk
 
 ## Abstract
 
-Learn how to embed Privacy by Design into DevOps pipelines using real-world techniques differential privacy, anonymization, homomorphic encryption to build scalable, secure, regulation-ready data systems without slowing innovation.
+Learn how to embed Privacy by Design into DevOps pipelines using real-world techniques—differential privacy, anonymization, homomorphic encryption—to build scalable, secure, regulation-ready data systems without slowing innovation.
 
 ## Transcript
 

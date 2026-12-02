@@ -6,7 +6,7 @@ Video: https://www.youtube.com/watch?v=LY48sTwSz1w
 
 ## Abstract
 
-Discover how to architect resilient CI/CD pipelines using Tekton and ArgoCD. This session presents a GitOps-native approach to self-healing deployments combining observability, automation, and AI to drive reliability at scale across modern Kubernetes platforms.
+Discover how to architect resilient CI/CD pipelines using Tekton and ArgoCD. This session presents a GitOps-native approach to self-healing deployments, combining observability, automation, and AI to drive reliability at scale across modern Kubernetes platforms.
 
 ## Transcript
 

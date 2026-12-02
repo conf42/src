@@ -6,7 +6,7 @@ Video: https://www.youtube.com/watch?v=rq_Gxz_qCFk
 
 ## Abstract
 
-Discover how cloud-native compliance systems and analytics-driven DevOps pipelines can transform provider network governance cutting costs, reducing audit risk, and boosting accuracy. Learn actionable strategies to build scalable, resilient health insurance systems.
+Discover how cloud-native compliance systems and analytics-driven DevOps pipelines can transform provider network governance, cutting costs, reducing audit risk, and boosting accuracy. Learn actionable strategies to build scalable, resilient health insurance systems.
 
 ## Transcript
 
