@@ -26,8 +26,19 @@ class Drive:
     def refresh(self):
         if not self.feed:
             raise RuntimeError("no UPLOAD_FEED (the Conf42 upload script's list URL) - see apps-script/conf42-upload.gs")
-        r = requests.get(self.feed, timeout=60)
-        r.raise_for_status()
+        # Apps Script answers slowly now and then (2026-12-02: one 60 s read timeout killed the 22:30 pass): retry.
+        for attempt in range(4):
+            try:
+                r = requests.get(self.feed, timeout=90)
+                if r.status_code in (429, 500, 502, 503, 504) and attempt < 3:
+                    time.sleep(10 * (attempt + 1))
+                    continue
+                r.raise_for_status()
+                break
+            except (requests.ConnectionError, requests.Timeout):
+                if attempt == 3:
+                    raise
+                time.sleep(10 * (attempt + 1))
         d = r.json()
         if not d.get("ok"):
             raise RuntimeError("Conf42 upload script: %s" % d.get("error"))
@@ -36,11 +47,18 @@ class Drive:
         self.tabs = d.get("tabs") or {}                 # v9 of the script: Excels_for_WWW {tab: gid}
 
     def _call(self, method, url, **kw):
+        headers, timeout = kw.pop("headers", None) or {}, kw.pop("timeout", 120)   # outside the loop: retries keep them
         for attempt in range(5):
             if self.feed and time.time() - self.at > 45 * 60:
                 self.refresh()
-            h = dict(kw.pop("headers", {}) or {}, Authorization="Bearer " + self.token)
-            r = requests.request(method, url, headers=h, timeout=kw.pop("timeout", 120), **kw)
+            h = dict(headers, Authorization="Bearer " + self.token)
+            try:
+                r = requests.request(method, url, headers=h, timeout=timeout, **kw)
+            except (requests.ConnectionError, requests.Timeout):
+                if method != "GET" or attempt == 4:     # only reads are safe to repeat blind
+                    raise
+                time.sleep(2 ** attempt * 3)
+                continue
             if r.status_code == 401 and self.feed and attempt == 0:
                 self.refresh()
                 continue
