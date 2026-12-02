@@ -7,3 +7,4 @@
 2026-11-29 | sreday 2026-amsterdam-q4/2027-london-q1, llmday 2026-london-q4, conf42 CLOUD_2026 | fixed 8, sheet-only 0, clean 24, refused 0
 2026-11-30 | conf42/DBD_2026 | fixed 22, sheet-only 0, clean 3, refused 0
 2026-12-01 | sreday/2026-campinas-q4, sreday/2026-chennai-q4 | fixed 1, sheet-only 0, clean 1, refused 0
+2026-12-02 | conf42/DEVOPS_2026 | fixed 8, sheet-only 0, clean 32, refused 0
