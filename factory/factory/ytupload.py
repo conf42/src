@@ -849,9 +849,9 @@ def sheet_links(ev, done, raw, post=None):
             yield from sheetcsv.ship(ev)
 
 
-def login(client_file, want=None):
-    """One-time, on a PC with a browser: sign in as the account that manages the Conf42 channel; prints the JSON for
-    the YOUTUBE_OAUTH_JSON secret. client_file = the OAuth client (type Desktop app) downloaded from Google Cloud."""
+def authorize(client_file, want=None):
+    """The browser sign-in for SCOPES as the account that manages the Conf42 channel -> the checked credentials
+    {client_id, client_secret, refresh_token, channel_id}. Saves nothing (login and ytanalytics.login do)."""
     import http.server
     import secrets
     import threading
@@ -898,12 +898,21 @@ def login(client_file, want=None):
         raise SystemExit(str(e) + " - run it again and, on Google's 'Choose an account or brand account' screen, "
                          "pick the Conf42 channel itself (not the personal account).")
     creds["channel_id"] = ch["id"]
+    creds["channel_title"] = ch["snippet"]["title"]
+    return creds
+
+
+def login(client_file, want=None):
+    """One-time, on a PC with a browser: sign in as the account that manages the Conf42 channel; prints the JSON for
+    the YOUTUBE_OAUTH_JSON secret. client_file = the OAuth client (type Desktop app) downloaded from Google Cloud."""
+    creds = authorize(client_file, want)
+    title = creds.pop("channel_title")
     out = os.path.join(os.path.expanduser("~"), ".conf42-factory", "youtube_oauth.json")   # outside every repo, never printed
     os.makedirs(os.path.dirname(out), exist_ok=True)
     with open(os.open(out, os.O_WRONLY | os.O_CREAT | os.O_TRUNC, 0o600), "w", encoding="utf-8") as f:
         json.dump(creds, f)
     print("\nSigned in to the channel: %s (%s), Google Cloud project %s.\nSaved to %s - put it into the GitHub secret:\n\n"
-          "  gh secret set YOUTUBE_OAUTH_JSON --repo conf42/src < %s\n" % (ch["snippet"]["title"], ch["id"], PROJECT, out, out))
+          "  gh secret set YOUTUBE_OAUTH_JSON --repo conf42/src < %s\n" % (title, creds["channel_id"], PROJECT, out, out))
 
 
 def _norm(t):

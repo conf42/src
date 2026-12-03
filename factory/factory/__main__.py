@@ -29,6 +29,10 @@
                                                           factory + YouTube for the Auto upload events (GitHub Actions)
   python -m factory youtube-login <client_secret.json>   one-time: sign in as the Conf42 channel (settings youtube.channel_id
                                                           only), prints the YOUTUBE_OAUTH_JSON secret for the cloud factory
+  python -m factory analytics-login                      one-time: read-only YouTube Analytics sign-in for the Conf42 channel
+                                                          (its own token; the upload sign-in is not touched)
+  python -m factory analytics-check                      the last 28 days' channel totals, to prove it works
+  python -m factory analytics-pull                       everything /hall-of-fame shows -> _db/youtube_analytics.json (daily in CI)
   python -m factory release <short_url> <folder id> accept|reject ["<speaker(s)>"]   Marek's answer for a held upload
   python -m factory release <short_url> <folder id> test     run a held test upload through the whole loop as the hidden
                                                              "Factory Test" talk (Descript + unlisted YouTube, nothing on the site)
@@ -184,6 +188,15 @@ def main(argv):
     if cmd == "youtube-login":                           # one-time: the YOUTUBE_OAUTH_JSON secret, for the Conf42 channel only
         from . import ytupload
         ytupload.login(argv[1], (pipeline.settings().get("youtube") or {}).get("channel_id"))
+        return
+    if cmd in ("analytics-login", "analytics-check", "analytics-pull"):    # read-only YouTube Analytics, its own sign-in (ytanalytics.py)
+        from . import ytanalytics
+        if cmd == "analytics-login":
+            ytanalytics.login((pipeline.settings().get("youtube") or {}).get("channel_id"))
+        elif cmd == "analytics-pull":
+            ytanalytics.pull()
+        else:
+            ytanalytics.check()
         return
     if cmd == "release":
         from . import intake

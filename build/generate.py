@@ -422,6 +422,8 @@ print("Generating speaker pages")
 from .speakers import extras as speaker_extras, directory as speaker_directory
 _extras = speaker_extras(speakers, topic_hubs)
 context["speaker_dir"] = speaker_directory(speakers, context["speakers_list"], _extras)   # for speakers.html, rendered with the main pages
+from .hall_of_fame import build as build_hall_of_fame
+context["hof"] = build_hall_of_fame(context, speakers, {c["name"]: c for c in context["speaker_dir"]["cards"]})   # hall-of-fame.html
 for speaker, items in speakers.items():
     #print(f"Templating out {speaker}")
     url = generate_speaker_url(speaker)

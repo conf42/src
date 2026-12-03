@@ -1,155 +1,275 @@
 {% extends "base.html" %}
 
+{# Hall of fame (/hall-of-fame), reworked 2026-12-03 (Marek: "provide all relevant analytics to our community",
+   "sexy and interactive"): the Conf42 YouTube channel's numbers, pulled daily (factory ytanalytics.py ->
+   _db/youtube_analytics.json -> build/hall_of_fame.py -> hof). Headline tiles, monthly growth chart, a leaderboard
+   with five rankings + search + track filter, top speakers, top tracks, and where the audience is. Same look as the
+   speaker profile (spk-*, tk-* classes). The page draws charts and the board in the browser from one JSON blob. #}
 {% block content %}
+    <div class="spk hof">
 
-    <!-- WELCOME -->
-    <section class="py-5 py-md-10 bg-dark">
-
-      <!-- Shape -->
+    <!-- TOPBAR -->
+    <section class="spk-hero py-5 py-md-8">
       <div class="shape shape-blur-3 svg-shim text-white">
         <svg viewBox="0 0 1738 487" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 0h1420.92s713.43 457.505 0 485.868C707.502 514.231 0 0 0 0z" fill="url(#paint0_linear)"/><defs><linearGradient id="paint0_linear" x1="0" y1="0" x2="1049.98" y2="912.68" gradientUnits="userSpaceOnUse"><stop stop-color="currentColor" stop-opacity=".075"/><stop offset="1" stop-color="currentColor" stop-opacity="0"/></linearGradient></defs></svg>
       </div>
-
       <div class="container">
-        <div class="row justify-content-center">
-          <div class="col-12 text-center" data-aos="fade-up">
-
-            <!-- Heading -->
-            <h1 class="display-2 fw-bold text-white">
-              Hall of fame
-            </h1>
-
-
-          </div>
-        </div> <!-- / .row -->
-
-      </div> <!-- / .container -->
+        <span class="tk-eyebrow">{% if hof %}Conf42 on YouTube · updated <span id="hof-updated">{{ hof.updated }}</span>{% else %}Conf42 on YouTube{% endif %}</span>
+        <h1 class="display-3 fw-bold text-white mb-0">Hall of fame</h1>
+      </div>
     </section>
 
-    <!-- SHAPE -->
-    <div class="position-relative">
-      <div class="shape shape-bottom shape-fluid-x svg-shim text-light">
-        <svg viewBox="0 0 2880 48" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 48h2880V0h-720C1442.5 52 720 0 720 0H0v48z" fill="currentColor"/></svg>
+    {% if not hof %}
+    <section class="tk-more pt-6 pb-8"><div class="container"><p class="lead">The numbers are being refreshed. Please check back shortly.</p></div></section>
+    {% else %}
+
+    <!-- HEADLINE NUMBERS -->
+    <section class="tk-more pt-6">
+      <div class="container">
+        <div class="hof-kpis">
+          <div class="hof-kpi"><b data-count="{{ hof.kpi.hours }}">{{ "{:,}".format(hof.kpi.hours) }}</b><span>Hours watched</span>{% if hof.last28.estimatedMinutesWatched %}<small>+{{ "{:,}".format((hof.last28.estimatedMinutesWatched / 60) | round | int) }} in the last 28 days</small>{% endif %}</div>
+          <div class="hof-kpi"><b data-count="{{ hof.kpi.views }}">{{ "{:,}".format(hof.kpi.views) }}</b><span>Views</span>{% if hof.last28.views %}<small>+{{ "{:,}".format(hof.last28.views) }} in the last 28 days</small>{% endif %}</div>
+          <div class="hof-kpi"><b data-count="{{ hof.kpi.subs }}">{{ "{:,}".format(hof.kpi.subs) }}</b><span>Subscribers</span>{% if hof.last28.subscribersGained %}<small>+{{ "{:,}".format(hof.last28.subscribersGained) }} new in the last 28 days</small>{% endif %}</div>
+          <div class="hof-kpi"><b data-count="{{ hof.kpi.videos }}">{{ "{:,}".format(hof.kpi.videos) }}</b><span>Videos</span><small>talks, keynotes and premieres</small></div>
+          <div class="hof-kpi"><b data-count="{{ hof.kpi.likes }}">{{ "{:,}".format(hof.kpi.likes) }}</b><span>Likes</span><small>{{ "{:,}".format(hof.kpi.shares) }} shares</small></div>
+          <div class="hof-kpi"><b data-count="{{ hof.kpi.countries }}">{{ hof.kpi.countries }}</b><span>Countries</span><small>watching Conf42</small></div>
+        </div>
       </div>
-    </div>
+    </section>
 
-    <!-- TOP 500 -->
-    <section class="pt-3">
-        <div class="container">
-
-          <div class="row">
-            <div class="col-12">
-              <!-- Heading -->
-              <h2 class="mb-0">
-                Top 500 videos
-              </h2>
-              <!-- Text -->
-              <p class="mb-5 text-muted">
-
-              </p>
-            </div>
-          </div> <!-- / .row -->
-
-          <div class="row">
-
-            <!-- Table -->
-            <div class="table-responsive mb-7 mb-md-9">
-              <table class="table table-hover table-align-middle hof-table">
-                <thead>
-                  <tr>
-                    <th>
-                        <span class="h6 text-uppercase fw-bold">
-                          Position
-                        </span>
-                      </th>
-                    <th>
-                      <span class="h6 text-uppercase fw-bold">
-                        Video
-                      </span>
-                    </th>
-                    <th>
-                      <span class="h6 text-uppercase fw-bold">
-                        Views
-                      </span>
-                    </th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {% for stat in video_stats %}
-                  <tr{% if loop.index > 50 %} class="hidden vis-hof"{% endif %}>
-
-                    <td>
-                        <p class="fs-sm mb-0">
-                            {{ loop.index }}
-                        </p>
-                    </td>
-
-                    {% if stat.talk is defined %}
-                    <td>
-                      <p class="mb-1">
-                        <a href="{{ prefix | default('') }}{{ stat.talk.short_url }}">
-                          {{ stat.talk.Title }}
-                        </a>
-                      </p>
-                      <p class="fs-sm text-muted mb-0">
-                        <a href="./{{ stat.talk.event.short_url }}">
-                            Conf42: {{ stat.talk.event.name }} {{ stat.talk.event.year }}
-                        </a>
-                        - talk by
-                        <a href="{{ stat.talk.Name1 | speaker_url }}">
-                          {{ stat.talk.Name1 }}
-                        </a>
-                        {% if stat.talk.Name2 %}
-                         and <a href="{{ stat.talk.Name2 | speaker_url}}">
-                            {{ stat.talk.Name2 }}
-                          </a>
-                        {% endif %}
-                      </p>
-                    </td>
-                    {% elif stat.event is defined %}
-                    <td>
-                        <p class="mb-1">
-                          <a href="{{ stat.event.url }}">
-                              Premiere - Conf42: {{ stat.event.name }} {{ stat.event.year }}
-                          </a>
-                        </p>
-                    </td>
-                    {% else %}
-                    <td>
-                        <p class="mb-1">
-                        <a href="https://youtu.be/{{ stat.Content }}">
-                            {{ stat["Video title"] }}
-                        </a>
-                        </p>
-                    </td>
-                    {% endif %}
-
-
-                    <td>
-                        <p class="fs-sm mb-0">
-                            {{ "{:,.0f}".format(stat.Views|int) }}
-                        </p>
-                    </td>
-
-                  </tr>
-
-                  {% endfor %}
-                </tbody>
-              </table>
-
-              {% if video_stats|length > 50 %}
-              <div class="text-center">
-                <button type="button" class="btn btn-sm btn-primary lift"
-                        data-more="Show {{ video_stats|length - 50 }} more" data-less="Show less"
-                        onclick="toggleVisiblity('hof'); this.textContent = (this.textContent.trim() === this.dataset.less) ? this.dataset.more : this.dataset.less;">
-                  Show {{ video_stats|length - 50 }} more
-                </button>
-              </div>
-              {% endif %}
-
+    <!-- GROWTH -->
+    <section class="tk-more pt-7">
+      <div class="container">
+        <div class="tk-more-head">
+          <h3 id="hof-chart-title">Hours watched per month</h3>
+          <div class="spk-filters hof-toggles">
+            <a class="tk-chip-btn on" href="javascript:void(0);" data-metric="2">Hours watched</a>
+            <a class="tk-chip-btn" href="javascript:void(0);" data-metric="1">Views</a>
+            <a class="tk-chip-btn" href="javascript:void(0);" data-metric="3">New subscribers</a>
+            <span class="spk-sep"></span>
+            <a class="tk-chip-btn on" href="javascript:void(0);" data-range="0">All time</a>
+            <a class="tk-chip-btn" href="javascript:void(0);" data-range="36">3 years</a>
+            <a class="tk-chip-btn" href="javascript:void(0);" data-range="12">12 months</a>
           </div>
-        </div> <!-- / .container -->
-      </section>
+        </div>
+        <div class="hof-card hof-chart" id="hof-chart"><div class="hof-tip" id="hof-tip" hidden></div></div>
+      </div>
+    </section>
 
+    <!-- LEADERBOARD -->
+    <section class="tk-more pt-7" id="board">
+      <div class="container">
+        <div class="tk-more-head"><h3 id="hof-board-title">Most watched talks</h3></div>
+        <div class="spk-filters">
+          <a class="tk-chip-btn on" href="javascript:void(0);" data-board="h">Most watched</a>
+          <a class="tk-chip-btn" href="javascript:void(0);" data-board="v">Most viewed</a>
+          <a class="tk-chip-btn" href="javascript:void(0);" data-board="r">Trending now</a>
+          <a class="tk-chip-btn" href="javascript:void(0);" data-board="l">Most liked</a>
+          <a class="tk-chip-btn" href="javascript:void(0);" data-board="p">Held attention</a>
+          <select id="hof-track" class="hof-select" aria-label="Filter by track"><option value="">All tracks</option></select>
+          <input type="search" id="hof-search" placeholder="Search talks and speakers" autocomplete="off" aria-label="Search talks and speakers">
+        </div>
+        <p class="hof-note" id="hof-board-note"></p>
+        <div class="hof-podium" id="hof-podium"></div>
+        <div id="hof-list"></div>
+        <div class="spk-empty" id="hof-empty" hidden>No talks match.</div>
+        <div class="text-center mt-4"><button type="button" class="tk-chip-btn" id="hof-more">Show 25 more</button></div>
+      </div>
+    </section>
 
+    <!-- SPEAKERS -->
+    {% if hof.speakers %}
+    <section class="tk-more pt-7">
+      <div class="container">
+        <div class="tk-more-head"><h3>Most watched speakers</h3><a href="https://www.conf42.com/speakers" class="tk-chip-btn">All speakers</a></div>
+        <div class="hof-speakers">
+          {% for p in hof.speakers %}
+          <a class="spk-dc hof-sp" href="{{ p.name | speaker_url }}">
+            {% if p.picture %}<img src="{{ p.picture | webp_sm }}" onerror="this.onerror=null;this.src='{{ p.picture }}'" alt="" loading="lazy" width="56" height="56">{% else %}<span class="spk-dc-ph">{{ p.name[0] | upper }}</span>{% endif %}
+            <span><b>{{ p.name }}</b><small>{{ "{:,}".format(p.h) }} hours · {{ p.n }} talk{{ 's' if p.n != 1 }}</small></span>
+            <i class="hof-rank">{{ loop.index }}</i>
+          </a>
+          {% endfor %}
+        </div>
+      </div>
+    </section>
+    {% endif %}
+
+    <!-- TRACKS + AUDIENCE -->
+    <section class="tk-more pt-7 pb-8">
+      <div class="container">
+        <div class="hof-cols">
+          <div class="hof-card">
+            <h3>Most watched tracks</h3>
+            <p class="hof-note">Hours watched, all editions of a track together.</p>
+            {% set top = hof.tracks[0].h if hof.tracks else 1 %}
+            {% for t in hof.tracks %}
+            <div class="hof-bar" title="{{ t.name }}: {{ '{:,}'.format(t.h) }} hours, {{ '{:,}'.format(t.v) }} views, {{ t.n }} talks">
+              <span class="hof-bar-l">{{ t.name }}</span>
+              <span class="hof-bar-t"><i style="width: {{ (100 * t.h / top) | round(1) }}%; background: {{ t.c or '#335eea' }};"></i></span>
+              <span class="hof-bar-v">{{ "{:,}".format(t.h) }}</span>
+            </div>
+            {% endfor %}
+          </div>
+          <div class="hof-card">
+            <h3>Where the audience is</h3>
+            <p class="hof-note">Hours watched by country, top 12 of {{ hof.kpi.countries }}.</p>
+            <div id="hof-countries"></div>
+          </div>
+          <div class="hof-card">
+            <h3>How people watch</h3>
+            <p class="hof-note">Share of hours watched by device.</p>
+            {% set total = hof.devices | sum(attribute=1) or 1 %}
+            {% for name, h in hof.devices %}{% if 100 * h / total >= 0.5 %}
+            <div class="hof-bar" title="{{ name }}: {{ '{:,}'.format(h) }} hours">
+              <span class="hof-bar-l">{{ name }}</span>
+              <span class="hof-bar-t"><i style="width: {{ (100 * h / total) | round(1) }}%;"></i></span>
+              <span class="hof-bar-v">{{ (100 * h / total) | round | int }}%</span>
+            </div>
+            {% endif %}{% endfor %}
+            <h3 class="mt-5">How people find the talks</h3>
+            <p class="hof-note">Share of hours watched by where the viewer came from.</p>
+            {% set total = hof.sources | sum(attribute=1) or 1 %}
+            {% for name, h in (hof.sources | sort(attribute=1, reverse=True))[:7] %}
+            <div class="hof-bar" title="{{ name }}: {{ '{:,}'.format(h) }} hours">
+              <span class="hof-bar-l">{{ name }}</span>
+              <span class="hof-bar-t"><i style="width: {{ (100 * h / total) | round(1) }}%;"></i></span>
+              <span class="hof-bar-v">{{ (100 * h / total) | round | int }}%</span>
+            </div>
+            {% endfor %}
+          </div>
+        </div>
+        <p class="hof-note mt-5">Numbers come from YouTube Analytics for the Conf42 channel since its first video and refresh once a day. Only public videos are counted. Watch time is the default ranking because it reflects how much of a talk people actually watched.</p>
+      </div>
+    </section>
+    {% endif %}
+
+    </div>
+{% endblock %}
+
+{% block scripts %}
+{% if hof %}
+<script id="hof-data" type="application/json">{{ hof | tojson }}</script>
+<script>
+// base.html puts this block in <head>: wait for the page
+document.addEventListener('DOMContentLoaded', function () {
+  var D = JSON.parse(document.getElementById('hof-data').textContent);
+  var $ = function (id) { return document.getElementById(id); };
+  var nf = new Intl.NumberFormat('en');
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function short(n) { return n >= 1e6 ? (n / 1e6).toFixed(n >= 1e7 ? 0 : 1) + 'M' : n >= 1e4 ? Math.round(n / 1e3) + 'K' : n >= 1e3 ? (n / 1e3).toFixed(1) + 'K' : String(Math.round(n)); }
+  var MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  function chips(sel, attr, fn) {
+    var all = [].slice.call(document.querySelectorAll(sel + ' [data-' + attr + ']'));
+    all.forEach(function (c) { c.addEventListener('click', function () { all.forEach(function (x) { x.classList.toggle('on', x === c); }); fn(c.dataset[attr]); }); });
+  }
+
+  // "December 3 2026"
+  var u = (D.updated || '').split('-');
+  if (u.length === 3) $('hof-updated').textContent = MONTHS[+u[1] - 1] + ' ' + (+u[2]) + ' ' + u[0];
+
+  // headline numbers count up once
+  if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    [].forEach.call(document.querySelectorAll('.hof-kpi b[data-count]'), function (b) {
+      var to = +b.dataset.count, t0 = null;
+      function step(t) { t0 = t0 || t; var k = Math.min(1, (t - t0) / 900); b.textContent = nf.format(Math.round(to * (1 - Math.pow(1 - k, 3)))); if (k < 1) requestAnimationFrame(step); }
+      requestAnimationFrame(step);
+    });
+  }
+
+  // ---- growth chart: one bar per month, hover for the exact number ----
+  var metric = 2, range = 0, NAMES = { 1: 'Views', 2: 'Hours watched', 3: 'New subscribers' };
+  function chart() {
+    var rows = range ? D.months.slice(-range) : D.months, W = 1100, H = 300, L = 46, R = 8, T = 12, B = 28;
+    var max = Math.max.apply(0, rows.map(function (m) { return Math.max(m[metric], 0); })) || 1;
+    var pow = Math.pow(10, Math.floor(Math.log10(max))), top = Math.ceil(max / pow * 2) / 2 * pow;       // a round top line
+    var bw = (W - L - R) / rows.length, gap = Math.min(2, bw * .2), s = '';
+    [0, .5, 1].forEach(function (f) {
+      var y = T + (H - T - B) * (1 - f);
+      s += '<line x1="' + L + '" x2="' + (W - R) + '" y1="' + y + '" y2="' + y + '" stroke="#e6ecf5" stroke-width="1"/>' +
+           '<text x="' + (L - 8) + '" y="' + (y + 4) + '" text-anchor="end" class="hof-ax">' + short(top * f) + '</text>';
+    });
+    rows.forEach(function (m, i) {
+      var v = Math.max(m[metric], 0), h = (H - T - B) * v / top, x = L + i * bw, y = H - B - h, r = Math.min(4, (bw - gap) / 2, h);
+      s += '<path class="hof-b" data-i="' + i + '" d="M' + (x + gap / 2) + ' ' + (H - B) + 'V' + (y + r) + 'q0 ' + (-r) + ' ' + r + ' ' + (-r) + 'h' + (bw - gap - 2 * r) + 'q' + r + ' 0 ' + r + ' ' + r + 'V' + (H - B) + 'z"/>';
+      var ym = m[0].split('-');
+      if (ym[1] === '01' || (rows.length <= 14 && i % 2 === 0)) s += '<text x="' + (x + bw / 2) + '" y="' + (H - 8) + '" text-anchor="middle" class="hof-ax">' + (rows.length <= 14 ? MONTHS[+ym[1] - 1].slice(0, 3) + ' ' + ym[0].slice(2) : ym[0]) + '</text>';
+      s += '<rect class="hof-hit" data-i="' + i + '" x="' + x + '" y="' + T + '" width="' + bw + '" height="' + (H - T - B) + '" fill="transparent"/>';
+    });
+    var box = $('hof-chart'), tip = $('hof-tip');
+    var old = box.querySelector('svg'); if (old) old.remove();
+    box.insertAdjacentHTML('afterbegin', '<svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + NAMES[metric] + ' per month">' + s + '</svg>');
+    $('hof-chart-title').textContent = NAMES[metric] + ' per month';
+    var svg = box.querySelector('svg'), bars = svg.querySelectorAll('.hof-b');
+    function show(e) {
+      var hit = e.target.closest('.hof-hit'); if (!hit) return hide();
+      var i = +hit.dataset.i, m = rows[i], ym = m[0].split('-');
+      [].forEach.call(bars, function (b, k) { b.classList.toggle('on', k === i); });
+      tip.innerHTML = '<b>' + nf.format(m[metric]) + '</b> ' + NAMES[metric].toLowerCase() + '<br><span>' + MONTHS[+ym[1] - 1] + ' ' + ym[0] + '</span>';
+      tip.hidden = false;
+      var bb = box.getBoundingClientRect(), hb = bars[i].getBoundingClientRect(), x = hb.left + hb.width / 2 - bb.left;
+      tip.style.left = Math.max(70, Math.min(bb.width - 70, x)) + 'px';
+      tip.style.top = Math.max(0, hb.top - bb.top - 8) + 'px';
+    }
+    function hide() { tip.hidden = true; [].forEach.call(bars, function (b) { b.classList.remove('on'); }); }
+    svg.addEventListener('pointermove', show); svg.addEventListener('pointerdown', show); svg.addEventListener('pointerleave', hide);
+  }
+  chips('.hof-toggles', 'metric', function (v) { metric = +v; chart(); });
+  chips('.hof-toggles', 'range', function (v) { range = +v; chart(); });
+  chart();
+
+  // ---- leaderboard ----
+  var BOARDS = {
+    h: ['Most watched talks', 'Ranked by total hours watched.', function (r) { return nf.format(Math.round(r.h)) + ' hours'; }],
+    v: ['Most viewed talks', 'Ranked by total views.', function (r) { return nf.format(r.v) + ' views'; }],
+    r: ['Trending now', 'Ranked by views in the last 28 days.', function (r) { return nf.format(r.r) + ' views in 28 days'; }],
+    l: ['Most liked talks', 'Ranked by likes.', function (r) { return nf.format(r.l) + ' likes'; }],
+    p: ['Talks that held attention', 'Ranked by the average share of the talk people watched. Talks of 10+ minutes with 200+ views.', function (r) { return r.p + '% watched on average'; }]
+  };
+  var board = 'h', q = '', track = '', shown = 28;
+  var tracks = {}; D.videos.forEach(function (r) { if (r.k) tracks[r.k] = 1; });
+  Object.keys(tracks).sort().forEach(function (t) { var o = document.createElement('option'); o.value = o.textContent = t; $('hof-track').appendChild(o); });
+  function sub(r) { return esc(r.s ? r.s + ' · Conf42 ' + r.e : 'Conf42 on YouTube'); }
+  function href(r) { return r.u || 'https://youtu.be/' + r.id; }
+  function draw() {
+    var B = BOARDS[board], ql = q.toLowerCase();
+    var rows = D.videos.filter(function (r) {
+      if (board === 'p' && (r.v < 200 || r.m < 10)) return false;
+      if (!r[board]) return false;
+      if (track && r.k !== track) return false;
+      return !ql || (r.t + ' ' + (r.s || '') + ' ' + (r.e || '')).toLowerCase().indexOf(ql) >= 0;
+    }).sort(function (a, b) { return b[board] - a[board]; });
+    $('hof-board-title').textContent = B[0];
+    $('hof-board-note').textContent = B[1] + (rows.length ? '' : '');
+    var max = rows.length ? rows[0][board] : 1, tiers = [4, 3, 2];
+    $('hof-podium').innerHTML = rows.slice(0, 3).map(function (r, i) {
+      return '<a class="hof-pod" href="' + href(r) + '" style="--ev: ' + (r.c || '#335eea') + ';"><span class="spk-thumb"><img src="https://i.ytimg.com/vi/' + r.id + '/mqdefault.jpg" alt="" loading="lazy"></span>' +
+        '<i class="spk-n spk-n-' + tiers[i] + '">' + (i + 1) + '</i><span class="hof-pod-body"><b>' + esc(r.t) + '</b><small>' + sub(r) + '</small><em>' + B[2](r) + '</em></span></a>';
+    }).join('');
+    $('hof-list').innerHTML = rows.slice(3, shown).map(function (r, i) {
+      return '<a class="hof-row" href="' + href(r) + '" style="--ev: ' + (r.c || '#335eea') + ';"><i class="hof-rank">' + (i + 4) + '</i>' +
+        '<img src="https://i.ytimg.com/vi/' + r.id + '/default.jpg" alt="" loading="lazy" width="80" height="45">' +
+        '<span class="hof-row-body"><b>' + esc(r.t) + '</b><small>' + sub(r) + '</small></span>' +
+        '<span class="hof-row-v"><em>' + B[2](r) + '</em><span class="hof-bar-t"><i style="width: ' + (100 * r[board] / max).toFixed(1) + '%;"></i></span></span></a>';
+    }).join('');
+    $('hof-empty').hidden = rows.length > 0;
+    $('hof-more').hidden = rows.length <= shown;
+  }
+  chips('#board', 'board', function (v) { board = v; shown = 28; draw(); });
+  $('hof-track').addEventListener('change', function () { track = this.value; shown = 28; draw(); });
+  var timer; $('hof-search').addEventListener('input', function () { var el = this; clearTimeout(timer); timer = setTimeout(function () { q = el.value.trim(); shown = 28; draw(); }, 100); });
+  $('hof-more').addEventListener('click', function () { shown += 25; draw(); });
+  draw();
+
+  // ---- countries: names from the browser, top 12 by hours ----
+  var names = null; try { names = new Intl.DisplayNames(['en'], { type: 'region' }); } catch (e) {}
+  var cs = D.countries.slice().sort(function (a, b) { return b[2] - a[2]; }).slice(0, 12), cmax = cs.length ? cs[0][2] : 1;
+  $('hof-countries').innerHTML = cs.map(function (c) {
+    var n = c[0]; try { n = names ? names.of(c[0]) : c[0]; } catch (e) {}
+    return '<div class="hof-bar" title="' + esc(n) + ': ' + nf.format(c[2]) + ' hours, ' + nf.format(c[1]) + ' views"><span class="hof-bar-l">' + esc(n) + '</span>' +
+      '<span class="hof-bar-t"><i style="width: ' + (100 * c[2] / cmax).toFixed(1) + '%;"></i></span><span class="hof-bar-v">' + nf.format(c[2]) + '</span></div>';
+  }).join('');
+});
+</script>
+{% endif %}
 {% endblock %}
