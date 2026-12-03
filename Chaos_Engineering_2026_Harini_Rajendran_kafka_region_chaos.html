@@ -42,7 +42,7 @@
     <meta property="og:title" content="When a Region Fails: Chaos Engineering for Multi-Region Kafka | Conf42"/>
     <meta property="og:description" content="Designing a distributed system to survive failures is one thing. Proving that it can continue operating when an entire region becomes unavailable is another.  This talk explores the architecture and failure-testing strategies behind highly available, multi-region Apache Kafka deployments supporting mission-critical workloads. We'll examine how broker placement, replication factors, in-sync replica requirements, and KRaft controller quorums influence availability and durability during regional outages.  Using concrete architectural examples, we'll walk through failure scenarios including regional isolation, broker loss, controller failures, and network degradation. We'll also explore how to validate recovery behavior, maintain write availability without compromising durability, and identify failure modes that traditional monitoring may miss.  Attendees will leave with practical techniques for designing resilience experiments, evaluating failure-domain independence, and building confidence in distributed messaging systems before real incidents occur.  Key takeaways:  - How to design multi-region Kafka replication and controller quorums for regional fault tolerance. - How to conduct controlled failure experiments involving brokers, network partitions, and regional outages. - How Kafka's ISR, acknowledgments, and quorum configurations influence durability and availability. - How to validate recovery, not merely detect failures. - Practical lessons for turning architectural resilience assumptions into testable guarantees."/>
     <meta property="og:url" content="https://www.conf42.com/Chaos_Engineering_2026_Harini_Rajendran_kafka_region_chaos"/>
-    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "actor": [{"@type": "Person", "jobTitle": "Tech Lead", "name": "Harini Rajendran", "sameAs": ["https://www.linkedin.com/in/hrajendran/"], "url": "https://www.conf42.com/speaker_Harini_Rajendran", "worksFor": {"@type": "Organization", "name": "Citadel"}}], "description": "Designing a distributed system to survive failures is one thing. Proving that it can continue operating when an entire region becomes unavailable is another. This talk explores the architecture and failure-testing strategies behind highly available, multi-region Apache Kafka deployments supporting mission-critical workloads. We\u0027ll examine how broker placement, replication factors, in-sync replica requirements, and KRaft controller quorums influence availability and durability during regional outages. Using concrete architectural examples, we\u0027ll walk through failure scenarios including regional isolation, broker loss, controller failures, and network degradation. We\u0027ll also explore how to validate recovery behavior, maintain write availability without compromising durability, and identify failure modes that traditional monitoring may miss. Attendees will leave with practical techniques for designing resilience experiments, evaluating failure-domain independence, and building confidence in distributed messaging systems before real incidents occur. Key takeaways: - How to design multi-region Kafka replication and controller quorums for regional fault tolerance. - How to conduct controlled failure experiments involving brokers, network partitions, and regional outages. - How Kafka\u0027s ISR, acknowledgments, and quorum configurations influence durability and availability. - How to validate recovery, not merely detect failures. - Practical lessons for turning architectural resilience assumptions into testable guarantees.", "embedUrl": "https://www.youtube.com/embed/un5puI2fWv8", "inLanguage": "en", "isPartOf": {"@type": "Event", "name": "Conf42 Chaos Engineering 2026", "url": "https://www.conf42.com/chaos2026"}, "keywords": ["kafka", "region", "chaos"], "name": "When a Region Fails: Chaos Engineering for Multi-Region Kafka", "publisher": {"@id": "https://www.conf42.com/#organization", "@type": "Organization", "name": "Conf42", "url": "https://www.conf42.com/"}, "thumbnailUrl": ["https://i.ytimg.com/vi/un5puI2fWv8/hqdefault.jpg"], "transcript": "Hey, everyone. My name is Harini. I am an engineering leader at one of the big fintech companies, and I manage their messaging infra. In today\u0027s session, I\u0027ll talk about running Apache Kafka for mission-critical Tier Zero workloads, how to design it to survive losing an entire region, and how to prove that it works as expected under such disastrous scenarios by breaking it on purpose, because we don\u0027t want any surprises at the wrong time So let\u0027s define the goal. What\u0027s our goal here? Our goal is to keep the Kafka cluster operational and continue serving traffic as normally as possible, even if an entire region goes down. As you can see in the animation, when region C goes down, traffic still continues to flow through the surviving regions. We can even continue rolling the brokers one at a time because break glass maintenance cannot always wait for an outage to end. Let\u0027s say if we want to apply an emergency patch to handle the outage, we should be able to do it. But defining for this level of resilience raises three important questions. What survives when an entire region goes down? How do we prove the system behaves as, as expected when it actually goes down? And how do we safely recover? These three questions will guide us through the rest of the talk. First, let\u0027s look at how the Kafka cluster is set up. In our design, we have three independent isolated regions with two broker in each. Each broker is assigned a rack value corresponding to its regions A, B, or C. This is important because it allows us to distribute the replicas across failure domains. In our scenario, each failure domain is a region. With replication factor of six, each region holds two replicas of every partition. So if region C goes down, we still have four surviving replicas spread across regions A and B. But having four surviving replicas is only useful if the topic and the client configs allow Kafka to continue accepting reads and writes with four replicas. This brings us to the next design decision of defining when Kafka should continue accepting writes and when it should stop to protect durability Here we have a replication factor of six, but we have configured minimum sync replicas to be three. This is an important design decision. When an entire region goes down, we still have four surviving replicas, allowing Kafka to continue accepting writes. Now, let\u0027s say we need to perform maintenance while that region is still unavailable. Let\u0027s say we need to apply some patch. As we roll the surviving brokers one at a time, the ISR will temporarily drop from three to\u2026 from four to three as each broker goes down and comes back up. Since we still meet the minimum ISR requirement, the writes continue to work. That\u0027s the reason why we chose replication factor of, of six, but set the min ISR to be three, because this gives us the flexibility to do a rolling restart of the cluster even if one region is down. But there is a limit to this availability guarantee. If we lose an entire region and two additional brokers, then we are left with only two replicas. That falls below our configured minimum ISR of three, so Kafka will start rejecting writes over compromising on durability, and that\u0027s intentional. We are designing to tolerate a regional outage plus one additional bro-broker failure or restarts, not unlimited failures. But this is not enough still. We need to have some enforcement on the client side as well to make sure it all works in place. On the client side, all producers writing tier zero data should use acks equal to all. What does that even mean? When a producer sends a write to the partition leader, the data gets replicated to all other in-sync replicas across all the regions. Only after the data has been successfully replicated, the producer receives an acknowledgement back from the server. This is important for maintaining our durability guarantees. So when one region goes down, we are left with four surviving replicas. So the producer receives an ack back when the data has been replicated to all of those four replicas. It doesn\u0027t wait for an ack for all six to be done. As long as there are at least three in-sync replicas, all of them have received the data, the producer can receive the acknowledgement from Kafka So as you see, we have three different layers here, and each one is only useful with the other three. If we remove any one layer or we break any one layer, all of the Tier Zero guarantees break. We need all three of these to work in tandem for our mission-critical Tier Zero workloads Now that we have discussed the brokers and topic configurations, there\u0027s another layer we need to consider, which is the controller quorum. Kafka 3.9 and above supports dynamic quorums, whereas older versions only support static quorums. So we need to approach this differently depending on the versions. With static quorum, to achieve our availability goal, we need three controllers in each region. That gives us nine controllers in total. If one region goes down, we would still have six out of nine controllers available, allowing us to roll them one at a time without losing the majority. Because in that case, the majority will be five out of nine, rolling one controller at a time when one region is down would satisfy that guarantee. If you\u0027re running on Kafka 3.9 or above and have configured the cluster to use dynamic quorum, we can achieve the same with just five controllers, two each in two regions and just one in the third region. We don\u0027t need nine controllers when we have dynamic quorum enabled. So let\u0027s say when a region goes down, that would leave us with three available controllers. Note that there is a manual step involved here. We\u0027ll have to go and manually remove the two unavailable controllers from the voters list, which would bring down the total number of voters from five to three. Now, to reach majority, we just need two. That gives us the flexibility to still roll the controllers one at a time when one region is down, because we can still have a majority of two with three controllers rolling one at a time Now that we have covered the architecture and the cluster configurations, let\u0027s move on to the actual tests themselves. Here we have identified six different failure scenarios that I\u0027ll walk through one by one. Actually, before we get into the test details, let\u0027s look at how we can simulate some of these failures. Simulating a region failure is pretty straightforward. We can simply shut down all the nodes in that region. To simulate regional isolation, where the brokers are still running, but the regions can\u0027t communicate with each other, we can just introduce firewall rules that blocks traffics between regions For WAN degradation, we can intentionally introduce network latency and packet loss between regions to see how the cluster behaves under degraded network conditions. And finally, to test the cluster under load, we can use load generating clients on both the produce and consumer sides. These clients should have ways to ramp traffic up or down in a controlled manner while running these failure tests The first test is the most basic one. What happens when an entire region goes down? We can simulate this by shutting down all brokers running in one region, let\u0027s say region C, for example. But remember, our goal is not just to keep the cluster operational when one region goes down. We also want to be able to roll the surviving brokers one at a time. So we\u0027ll test that scenario as well. Throughout the test, the cluster should continue serving traffic. The producer should be able to write and receive acknowledgments. The in-sync replicas count should remain at three or more all the time, and no acknowledged writes should be lost. We can build a simple test suite that tracks all successfully acknowledged writes during the test and verifies that every one of those records can be read back from Kafka. While the test is running, we should monitor producer error rates. As partition leaders move to surviving brokers, clients may temporarily disconnect and reconnect to the new leaders. So we might see a brief spike at the beginning of the test in client errors, but things should stabilize when the transition is complete. So this wraps up the first test, proving that Kafka works when one region is down with the ability to still roll the brokers one at a time if needed. Let\u0027s go to the second test. The second test is about regional isolation. So here we see that all three regions are still up and running, but we are going to simulate a scenario where region C is completely isolated from regions A and B. So when you cut that connection or when you add those firewall rules to block any communication between regions A and B and C, you would see that the clients connected to regions A and B, would still continue to work. We may see that there would be some leader elections, and as a result of that, some clients would get disconnected and reelected, reconnected, but then they should still continue to work because of the surviving replicas in region f- A and B. so once the cluster stabilizes, everything continues to work as normal, and there\u0027s no issues. But there\u0027s one important exception here. If a client is running in region C and can only communicate with brokers in that region, it won\u0027t be successfully able to read or write because region C no longer has enough in-sync replicas to satisfy our requirements, and that\u0027s the expected behavior. Once we remove the network isolation, the firewall rules, and the connectivity between the regions are restored, we should see that the replicas are catching up and the cluster should return to normal operations in some time The next test is to make sure producer acks behave as expected. We start with all six replicas available, and the producer should be able to write without any issues. This is a no-brainer. When we bring one region down, we are left with four in-sync replicas, which is still above our configured minimum value of three, so writes should continue to succeed still. If we bring down one more broker, we still have three min in-sync replicas, which is three in-sync replicas, which is still equal to the minimum number that is required. So all good so far. But the moment we bring down a fourth broker, we are left with only two in-sync replicas. Since that falls below our configured min in-sync replicas of three, producers should start receiving write errors. No write should succeed. They won\u0027t receive the ack back from the server. This is an important test to validate that our clients are configured correctly and that Kafka continues accepting writes when it\u0027s safe to do so, but most importantly, it rejects them when the minimum durability requirements can no longer be met. This test also involves working with your clients because we are going to be breaking them and inducing errors. The next test is to validate the controller quorum. Let\u0027s focus specifically on the dynamic controller quorum setup. We start by bringing down one region, leaving us with three available controllers. We can then manually remove two unavailable voters from the quorum configuration, bringing down the total voters from five to three. At this point, we only need a majority of two controllers to maintain quorum. Now, we can try lo- rolling the surviving controllers one at a time. Since we still maintain a majority during each restart, the controller quorum should maintain working should and be re-- and be available throughout the process. This test helps us validate that the controller quorum can tolerate a regional failure while still allowing us to perform maintenance if needed. So we have tested the brokers, we have tested the controllers. Now let\u0027s test the WAN So far, we have been testing complete regional failovers or complete network isolation. Now let\u0027s look at what happens when the WAN is degraded rather than completely unavailable. When everything is healthy, client latency stays within our expected SLOs. We can start by deliberately introducing latencies between regions, gradually increasing it to simules- simulate network degradation. As we do this, we should start seeing an increase in client latency. Next, we can introduce packet loss between regions. As packet loss increases, client latency can raise significantly. If the degradation becomes severe enough, replicas may start falling out of the ISR, and once the ISR drops below the configured minimum ISR value, Kafka will stop accepting writes. How far we push this depends on how aggressively we want to test the system. Now, there\u0027s an interesting scenario. While the WAN is degraded and the clients are expecting, the clients are experiencing high latency, what happens if we just completely cut the connection to the affected region? This will trigger read-- leader reelections, but once it, it stabilizes, you would be surprised to see that the client latencies would go back to normal. The biggest takeaway for me was that degraded WAN can be much, much more dangerous than a completely unavailable one. This is why having a disaster recovery policy for w- WAN degradation is very important. If the cluster can safely tolerate losing a region, deliberately isolating it may be better than continued, continuing to operate with severely degraded connectivity between regions. So that\u0027s one of the things that we came up with first as a part of our disaster recovery policy. So far, we have looked at different failure scenarios where we deliberately brought brokers down, isolated the regions, and degraded the network connections. Now, let\u0027s look at what happens when things come back online. Here we are comparing two recovery scenarios after a regional outage. In the first scenario, recovery, is not throttled, whereas in the second, we apply throttling to the replication traffic. As you can see, without throttling, when the returning replicas have a significant amount of data to catch up on, the surviving regions can experience additional resource pressure in terms of CPU, disk IO, and network egress. This can severely impact client latency, especially when there\u0027s a large replication backlog. With appropriate throttling, we can control how aggressively these replicas catch up and reduce the impact on live client traffic. The trade-off here is longer recovery of the region. The key takeaway is that planning for failure alone is not enough. We should also deliberately plan for recovery. The goal is to bring the failed regions back online without significantly impacting the traffic that\u0027s already being served to the clients. We have now walked through six different tests. Each test validates a different aspect of availability and durability guarantees. It\u0027s not enough to run these tests just once. We need to keep testing, learning from the results, and fine-tuning our configurations until we achieve the desired behavior. Even then, testing shouldn\u0027t stop. We should repeat these tests whenever we make significant changes to the cluster architecture, configuration, infrastructure, or if we see new client traffic patterns. We even do DR routines once every few months just to make sure that everything works as expected. Ultimately, running Kafka across multiple regions doesn\u0027t automatically make it tier zero. What matters is understanding its failure boundaries and proving that the system behaves as expected when things go wrong. I\u0027ll leave you all with one final thought. When it comes to mission-critical infrastructure, we can\u0027t just assume that a system will survive a failure because we have designed it to do so. We need to deliberately test those failures, understand how the system behaves, and validate that our availability and durability guarantees actually hold when it happens. Don\u0027t just hope it survives. Break it and know it. Thank you.", "uploadDate": "2026-12-03T17:00:00Z", "url": "https://www.conf42.com/Chaos_Engineering_2026_Harini_Rajendran_kafka_region_chaos"}</script>
     
 
     <link rel="shortcut icon" href="./assets/favicon/favicon.ico" type="image/x-icon" />
@@ -69,61 +69,7 @@
   </head>
   
   
-  <body data-c42-release="2026-12-03T17:00:00Z" data-c42-event="chaos2026">
-    
-    <script>
-      (function () {
-        var body = document.body, at = new Date(body.getAttribute("data-c42-release")).getTime();
-        var key = "c42-show:" + body.getAttribute("data-c42-event"), done = false, queue = [], preview = false;
-        try { preview = localStorage.getItem(key) === "1"; } catch (e) {}
-        // talk pages queue what may only start at release (the YouTube player)
-        window.c42OnRelease = function (fn) { if (done) fn(); else queue.push(fn); };
-        function each(sel, fn) { Array.prototype.forEach.call(document.querySelectorAll(sel), fn); }
-        function release() {
-          if (done) return;
-          done = true;
-          body.classList.add("c42-released");
-          each("[data-c42-src]", function (el) { el.setAttribute("src", el.getAttribute("data-c42-src")); });
-          while (queue.length) { try { queue.shift()(); } catch (e) {} }
-        }
-        // "Thursday 1 October at 18:00 your time", in the visitor's language and zone
-        function when() {
-          try {
-            return new Intl.DateTimeFormat(undefined, {weekday: "long", day: "numeric", month: "long", hour: "numeric", minute: "2-digit"}).format(new Date(at)) + " your time";
-          } catch (e) { return new Date(at).toString(); }
-        }
-        function left(ms) {
-          var s = Math.max(0, Math.floor(ms / 1000)), d = Math.floor(s / 86400), h = Math.floor(s % 86400 / 3600), m = Math.floor(s % 3600 / 60), x = s % 60;
-          var p = function (n) { return (n < 10 ? "0" : "") + n; };
-          return d ? d + "d " + h + "h " + p(m) + "m" : h ? h + "h " + p(m) + "m " + p(x) + "s" : m + "m " + p(x) + "s";
-        }
-        function paint() {
-          var ms = at - Date.now();
-          each("[data-c42-countdown]", function (el) { el.textContent = left(ms); });
-          if (ms <= 0) release();
-        }
-        function previewBar() {
-          var bar = document.createElement("div");
-          bar.className = "c42-preview-bar";
-          bar.innerHTML = '<i class="fe fe-eye"></i><span>Preview: shown before its release on <b></b></span><a href="#">Leave preview</a>';
-          bar.querySelector("b").textContent = when();
-          bar.querySelector("a").onclick = function (e) {
-            e.preventDefault();
-            try { localStorage.removeItem(key); } catch (err) {}
-            location.reload();
-          };
-          body.appendChild(bar);
-        }
-        document.addEventListener("DOMContentLoaded", function () {
-          each("[data-c42-when]", function (el) { el.textContent = when(); });
-          if (preview) { release(); previewBar(); return; }
-          paint();
-          if (!done) {
-            var timer = setInterval(function () { paint(); if (done) clearInterval(timer); }, 1000);
-          }
-        });
-      })();
-    </script>
+  <body>
     
 
     <!-- NAVBAR -->
@@ -406,11 +352,11 @@
             
             <a href="#register" class="btn ev-btn ev-btn-main lift">
               <i class="fe fe-user-check me-2"></i>
-              <span class="c42-before">Subscribe to watch</span><span class="c42-after">Subscribe</span>
+              Subscribe
             </a>
             
             
-            <a class="btn ev-btn ev-btn-glass ev-tint-red lift c42-after" data-bigpicture='{"ytSrc": "un5puI2fWv8"}' href="#">
+            <a class="btn ev-btn ev-btn-glass ev-tint-red lift" data-bigpicture='{"ytSrc": "un5puI2fWv8"}' href="#">
               <i class="fe fe-youtube me-2"></i>
               Watch this talk
             </a>
@@ -442,20 +388,10 @@
 
         
         
-        <div class="c42-wall" id="watch">
-          <div class="c42-wall-cover">
-            <span class="c42-lock"><i class="fe fe-lock"></i></span>
-            
-            <span class="c42-wall-title">Video, transcript and slides releasing on <span data-c42-when>Thursday 3 December, 17:00 UTC</span></span>
-            <span class="c42-wall-count" data-c42-countdown></span>
-            <span class="c42-wall-note">Everything unlocks here at the kick-off, no need to reload.</span>
-          </div>
-          <div class="c42-wall-content">
-        
         <div class="tk-watch">
           <div class="tk-watch-main">
             <!-- 1. The <iframe> (and video player) will replace the #player <div>. 16:9 card; pinned on phones only -->
-            <div class="tk-player-card sticky" style="background: url(/chaos2026/conf42-chaos2026-harini-rajendran-thumbnail.png) center / cover no-repeat, #0b1220;">
+            <div class="tk-player-card sticky">
               <div id="video-container">
                 <div id="player"></div>
               </div>
@@ -471,7 +407,7 @@
                 var firstScriptTag = document.getElementsByTagName('script')[0];
                 firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
               }
-              c42OnRelease(loadYouTubeApi);
+              loadYouTubeApi();
 
               // 3. This function creates an <iframe> (and YouTube player)
               //    after the API code downloads.
@@ -2275,9 +2211,6 @@
           </script>
         
         
-          </div>
-        </div>
-        
         
 
         <div class="tk-cards tk-cards-solo">
@@ -2300,25 +2233,21 @@
             
             
             
+            <p class="mt-3 mb-0"><a href="https://www.conf42.com/blog/chaos2026/kafka-region-failure-break-it" class="tk-chip-btn">Read the write-up on the Conf42 blog</a></p>
+            
             
             <p class="mt-3 mb-0 small text-muted">More Conf42 talks on <a href="https://www.conf42.com/topics/streaming">Streaming and real-time data</a>, <a href="https://www.conf42.com/topics/chaos-engineering">Chaos engineering</a></p>
             
           </div>
           
           
-          <div class="tk-card-block tk-slides c42-wall c42-wall-card" id="slides">
-            
-            <div class="c42-wall-cover">
-              <span class="c42-lock"><i class="fe fe-lock"></i></span>
-              <span class="c42-wall-title">Slides unlock with the video</span>
-            </div>
-            <div class="c42-wall-content">
+          <div class="tk-card-block tk-slides" id="slides">
             
             <h3><i class="fe fe-monitor"></i>Slides
               <a href="https://conf42.github.io/static/slides/Harini%20Rajendran%20-%20Conf42%20Chaos%20Engineering%202026.pdf" class="tk-chip-btn tk-chip-ev ms-auto" target="_blank"><i class="fe fe-download me-2"></i>Download (PDF)</a>
             </h3>
-            <iframe data-c42-src="https://conf42.github.io/static/slides/Harini%20Rajendran%20-%20Conf42%20Chaos%20Engineering%202026.pdf" width="100%" height="520" loading="lazy" title="Slides"></iframe>
-            </div>
+            <iframe src="https://conf42.github.io/static/slides/Harini%20Rajendran%20-%20Conf42%20Chaos%20Engineering%202026.pdf" width="100%" height="520" loading="lazy" title="Slides"></iframe>
+            
           </div>
           
           

@@ -42,7 +42,7 @@
     <meta property="og:title" content="Why Database Migrations Fail Silently | Conf42"/>
     <meta property="og:description" content="A database migration can look successful on launch day and still leave behind problems that surface weeks later. The new database is running, traffic has moved, and the dashboards look healthy. Yet some records may already be inconsistent.  Having worked on large-scale database migrations, I've seen how difficult it can be to catch these problems before they affect customers.  In this talk, I'll cover five failure modes that are easy to miss during zero-downtime migrations, including dual-write inconsistencies, backfill races, schema drift, delayed events, and incomplete validation. I'll explain why common checks fail to catch them and how teams can use fault injection, record-level reconciliation, shadow reads, and controlled rollouts to uncover problems earlier.  The goal is to give engineers practical ways to test migration safety, detect silent failures, and know when it's safe to cut over."/>
     <meta property="og:url" content="https://www.conf42.com/Chaos_Engineering_2026_Saumya_Tyagi_database_migration_fail"/>
-    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "actor": [{"@type": "Person", "jobTitle": "Principal Software Engineer", "name": "Saumya Tyagi", "sameAs": ["https://www.linkedin.com/in/saumya-tyagi-65096060/"], "url": "https://www.conf42.com/speaker_Saumya_Tyagi", "worksFor": {"@type": "Organization", "name": "Microsoft AI"}}], "description": "A database migration can look successful on launch day and still leave behind problems that surface weeks later. The new database is running, traffic has moved, and the dashboards look healthy. Yet some records may already be inconsistent. Having worked on large-scale database migrations, I\u0027ve seen how difficult it can be to catch these problems before they affect customers. In this talk, I\u0027ll cover five failure modes that are easy to miss during zero-downtime migrations, including dual-write inconsistencies, backfill races, schema drift, delayed events, and incomplete validation. I\u0027ll explain why common checks fail to catch them and how teams can use fault injection, record-level reconciliation, shadow reads, and controlled rollouts to uncover problems earlier. The goal is to give engineers practical ways to test migration safety, detect silent failures, and know when it\u0027s safe to cut over.", "embedUrl": "https://www.youtube.com/embed/eGYxCnJmT7Q", "inLanguage": "en", "isPartOf": {"@type": "Event", "name": "Conf42 Chaos Engineering 2026", "url": "https://www.conf42.com/chaos2026"}, "keywords": ["database", "migration", "fail"], "name": "Why Database Migrations Fail Silently", "publisher": {"@id": "https://www.conf42.com/#organization", "@type": "Organization", "name": "Conf42", "url": "https://www.conf42.com/"}, "thumbnailUrl": ["https://i.ytimg.com/vi/eGYxCnJmT7Q/hqdefault.jpg"], "transcript": "Hello, guys. my name is Saumya Tyagi. I\u0027m a principal software engineer at Microsoft AI, and I\u0027m excited to talk in, Conf42 Chaos Engineering 2026. what we are going to talk about today is, why database migrations fail silently. so I have some case studies prepared from my side, from my personal experiences that I have actually, had during my time in, companies like Amazon, Google, and Coupang. So let\u0027s get right into it Okay. So, we are going to go, and talk about them problem by problem. So, first problem that we see generally when we are actually doing these migrations is, suppose I migrated things, everything looked green, but the data was wrong, right? that happens quite frequently. suppose basically, from my personal experience, we were migrating a gift card service at Amazon, which was basically a zero downtime migration. We noticed API errors were exactly zero. P99 latency actually looked normal, but when we did the row count matches, they also actually matched, right? But, when you see, data, into depth, what you would notice is there is some, error over there where the records are not matching. So availability, what I\u0027m trying to convey over here is that availability is not a correctness guarantee. so you need to make sure that, when you are doing migration, you have a, deep comparison pipeline ready that you could utilize, so that you could actually measure what you have migrated and what it looks like in the end system. so let\u0027s talk about the setup over here. So the migration, if you think about it, it\u0027s basically a temporary database distributed system, right? you perform the migration and after that, basically you don\u0027t care about it. You\u0027re basically mainly using the new system that you have built. So your application is going to be there. Then you have your source DB, which is going to be the database that you are trying to migrate away. So general, flow over there looks like that you have a, change data capture pipeline built in from where, the changes are being propagated to a target database. And before that, you also have to do a historical backfill to the target database, right? And, in the setup, you basically compare your reads and reconci- you reconcile records as well in case of mismatches. So that\u0027s how the, setup looks like so in this scenario, the failure that we see, failure number one could be partial writes. So, even if you have a successful request, it could basically hide a, failed write. Like if you look into it, because application needs to write to two independent stores, right? In our case. So what would happen, suppose a client is actually redeeming a gift card, what we would do, we would basically commit to the source database. But what happens when our write actually fails to the target database? And in this particular case, we are actually, since we performed a write to the source DB, but we, successfully, we returned a 200 back to the client. Now what happens, right? because the target DB, write actually failed. So how do we make sure that this write actually eventually gets, propagated to the target DB? So, for this particular thing, the test that we need to run is basically that we, we kill the process after the source commit in our test pipeline, and we verify that, our replay actually repaired the target, right? Because somehow you need to convey this particular write that failed to be written in the target DB to be over there. Now let\u0027s talk about the failure number two. So failure number two is, backfill race conditions. So when you\u0027re doing a backfill, it could actually undo a live update, right? Suppose, that snapshot that you actually read, it was correct when it was actually read, but, by the time you actually wrote it, it became stale because database writes were happening over there, right? So over here, if you see the timeline, so at 10:00 a.m., your backfill actually read like $50 at V7. live redeem was like V8 where we redeem it and it become dollar zero. But your backfill ends up writing, dollar 50 at V7, so you overwrote the update. So for that, generally, used fixes basically we perform a atomically compare and update of the revision, and we actually retain the delete tombstones, right? And how do we verify it? in my past companies, how did we test it during, our migration process? We actually paused a backfill chunk, and we-- after that, we updated or deleted its key, and then we try to resume it and see, what\u0027s the final state is afterwards, right? Now let\u0027s talk about the schema num-- sorry, failure number three. Failure number three could be schema drift. So now we have two databases. they both have, their own schemas, which ideally be the same because, I mean, the target database is going to replace the source database eventually, right? So, one thing that we need to keep in mind, which is important, is that schema compatibility is not the same as semantic compatibility, right? So suppose the source contract that we have, where we have, balance as 5,000 USD, target contract over there, we have balance as 5,000, but we don\u0027t have a currency code over there, right? So it could be interpreted as, like 50, dollars could be interpreted as $5,000, for an example, because both values are valid integers. But, so neither, database would actually raise an error as well, right? So in this case, what generally the test that I recommend, doing it, we actually perform-- we do a mixed version deployment and, during those deployments, the value types that we have, new enum values, we start with null units and, be, be very precise with the precision over here, right? Okay. let\u0027s talk about failure number four, which is very common in distributed system, which is going to be the delayed events, right? so what I mean by it is that, one thing we need to keep in mind is that arri-arrival order is not a business order. what do I mean by it? so when we are performing mutations, right? a retry can happen afterwards. So suppose your source commit order was V8 at dollar zero, V9 is dollar 20. So, on the target side, the arrival order that you see is, you receive V9 first and afterwards you see V8, right? So in this case, what we need to do, ideally, we need to reject the V8, right? So, because, V9 was already there, so we, reject the V8. So how do we achieve this? Generally, what we do is we, somehow try to order, the transaction, records by using, by stamping some sort of, like monotonically increasing ID to it, version number to it. and during, the processing, if we see that we are seeing something where, the version number is lesser than what we have right now, we actually reject those updates, right? And for testing it, what we do, we actually reorder, duplicate or replay the events, and we need to see the final state is, unchanged in our target database Next thing is, incle-incomplete validation. I mean, it sounds quite obvious, but, you would be surprised how many times we see it happening in production where, the operators are actually just matching the row counts, rather than actually doing a deep comparison, which is really important in this case. So two data sets basically have the same size, but the business state could be really different, right? So suppose you have a source where you have, suppose, gift cards as A17, B42, C19. They have different balances and they are, they are at different regions as well. So in the target database, you could have, state of the second gift card, which is basically older state, right? So when you perform a, row match, it\u0027s going to look exactly the same, right? But, m-the emphasis should be on, doing a deep comparison as well. Row count is fine. It\u0027s basically just a sanity check, right? Quick sanity check. But to give you the correctness guarantee, there needs to be a deep check, and for this, the test is really simple. What you would do, you would basically, seed a known bad row in the target database, and your validator must be able to find the exact key where the wrong diff is Okay. now so we talked about the five common types of failures that we generally observe during migrations, right? now let\u0027s talk about another thing. the shift that is happening now. the chaos engineering actually needs a data envir-en-environment. you, you sh- you need to do more than just asking whether the service is running fine or not, because, the service could be in a state where it\u0027s running, but it\u0027s actually not working as per the business requirements. For an example, it could be put into four buckets. One of them is hypothesis. So when you have a bounded fault, every acknowledged mutation is eventually represented correctly, we need to make sure. Inject, what we need to do is basically we crash writer, pause a worker, delay a record, and deploy a mixed schema and see everything is working fine. Observe, we track the divergences, oldest unresolved mismatches. We see lag in business invariant. And recover, how do we re- recover from inconsistent state if safety limits are crossed or not? That\u0027s also we check, right? A passing test means that invariants are right or recovered within its defined bound, right? Okay. So, Well, so now we are going to talk about the approaches that we generally do. one of them is called shadow write, where what we do, we compare both, so s-shadow read, sorry. So, when we are serving the read to user from a read request, what we do, the nut-- idea in a nutshell over here is that we query both source database and target database, and we make sure that, the consumer visible state in this case is actually the same. Both return the same response Over here, with, practice two that we have is basically we compare at a common logical point, right? read path sampling catches hot records, reconciliation covers cold records too, right? So that\u0027s something we need to keep in mind. we need to always measure the coverage, unresolved mismatches, and time to converge. So we need to have metrics in places that basically make sure that we capture all of these, and these fall into fall-- four buckets, like aligning, comparing, classifying, and then repairing and now let\u0027s talk about the cutover. Cutover, when we are doing the cutover, the five tests I would recommend before running a cutover, would be-- and also first we would basically start this in staging, and then we will basically expand the blast radius with explicit guide-- guardrails, right? So these are the five f- tests that I would definitely perform, which is basically partial write as we talked initially. backfill race condition. then we are going to have schema drift that we need to see. deployed-- delayed event and bad validation, right? In this case, the expected results that are going to be is basically the replay stores targets-- restore target. There should not be any state regression in case of backfill. There should not be, silent semantic change, no loss or double effect, and exact key should be detected, right? And we should ha- also have a recovery deadline set and, and abort threshold for every experiment that we are doing over here And, during rollout as well, what we need to do is, treat reads and writes differently. Move reads and writes separately, right? Keep a proven route back while the old system is still compatible, so that in case you need to perform a rollback, right, you have-- it\u0027s, it\u0027s-- you have a, way to recover, right? So it\u0027s basically, now we are-- so the stage one would be basically we replicate the state, then we perform shadow reads, then we basically start doing canary reads, and after that, we switch the writer when the reads look just fine, right? And then after that, we retire the source. After write cutover, rollback needs reverse replication or an equivalent recovery mechanism because you need to keep the source database, in sync with the write, data store as well. so a rou-routing fla-flag is not a, ro-rollback strategy once the new store accepts the write Okay. Now let\u0027s talk about the exit criteria We should make the decision on the cutover on the basis of evidence, not on basis of the deadline, right? So these are the four decisions I would like you to go and make. First would be on the basis of data, like all in-scope keys should be checked at the agreed watermark. Zero unexplained critical differences. Freshness, replication log lag, and unresolved mismatch is within agreed budget. Behavior, shadow and canary checks and business invariant should pass. Latency and errors within-- should be within our SLOs. Recovery, we have write fencing and rollback rehearsed. Again, keep in mind, it\u0027s really, really important that when write fencing and rollback should be rehearsed in case we need-- we don\u0027t want to be in a situation where we are performing it for the, for the first time when we actually need it, right? And we need to m- have a measured RPO and RTO within our tolerance. Okay? keep reconciliation running after the cut, cutover. A quiet b- week is actually not proof, right? So keep it running for some time Also, so the takeaways from my talks, my talk, this talk would be that don\u0027t wait for your tr-traffic to prove you wrong. Explicitly define what does correctness mean for your system During your test, try to break the migration deliberately and cut over only when you feel that the evidence actually hold. Okay, so this is what I wanted to cover. I\u0027m open to any question that you, guys have. You could actually reach out to me over LinkedIn, and there are other places as well that are actually, mentioned on the conference\u0027s, speaker page. So feel free to reach out to me in case you guys have any question. happy to help you out. Bye-bye.", "uploadDate": "2026-12-03T17:00:00Z", "url": "https://www.conf42.com/Chaos_Engineering_2026_Saumya_Tyagi_database_migration_fail"}</script>
     
 
     <link rel="shortcut icon" href="./assets/favicon/favicon.ico" type="image/x-icon" />
@@ -69,61 +69,7 @@
   </head>
   
   
-  <body data-c42-release="2026-12-03T17:00:00Z" data-c42-event="chaos2026">
-    
-    <script>
-      (function () {
-        var body = document.body, at = new Date(body.getAttribute("data-c42-release")).getTime();
-        var key = "c42-show:" + body.getAttribute("data-c42-event"), done = false, queue = [], preview = false;
-        try { preview = localStorage.getItem(key) === "1"; } catch (e) {}
-        // talk pages queue what may only start at release (the YouTube player)
-        window.c42OnRelease = function (fn) { if (done) fn(); else queue.push(fn); };
-        function each(sel, fn) { Array.prototype.forEach.call(document.querySelectorAll(sel), fn); }
-        function release() {
-          if (done) return;
-          done = true;
-          body.classList.add("c42-released");
-          each("[data-c42-src]", function (el) { el.setAttribute("src", el.getAttribute("data-c42-src")); });
-          while (queue.length) { try { queue.shift()(); } catch (e) {} }
-        }
-        // "Thursday 1 October at 18:00 your time", in the visitor's language and zone
-        function when() {
-          try {
-            return new Intl.DateTimeFormat(undefined, {weekday: "long", day: "numeric", month: "long", hour: "numeric", minute: "2-digit"}).format(new Date(at)) + " your time";
-          } catch (e) { return new Date(at).toString(); }
-        }
-        function left(ms) {
-          var s = Math.max(0, Math.floor(ms / 1000)), d = Math.floor(s / 86400), h = Math.floor(s % 86400 / 3600), m = Math.floor(s % 3600 / 60), x = s % 60;
-          var p = function (n) { return (n < 10 ? "0" : "") + n; };
-          return d ? d + "d " + h + "h " + p(m) + "m" : h ? h + "h " + p(m) + "m " + p(x) + "s" : m + "m " + p(x) + "s";
-        }
-        function paint() {
-          var ms = at - Date.now();
-          each("[data-c42-countdown]", function (el) { el.textContent = left(ms); });
-          if (ms <= 0) release();
-        }
-        function previewBar() {
-          var bar = document.createElement("div");
-          bar.className = "c42-preview-bar";
-          bar.innerHTML = '<i class="fe fe-eye"></i><span>Preview: shown before its release on <b></b></span><a href="#">Leave preview</a>';
-          bar.querySelector("b").textContent = when();
-          bar.querySelector("a").onclick = function (e) {
-            e.preventDefault();
-            try { localStorage.removeItem(key); } catch (err) {}
-            location.reload();
-          };
-          body.appendChild(bar);
-        }
-        document.addEventListener("DOMContentLoaded", function () {
-          each("[data-c42-when]", function (el) { el.textContent = when(); });
-          if (preview) { release(); previewBar(); return; }
-          paint();
-          if (!done) {
-            var timer = setInterval(function () { paint(); if (done) clearInterval(timer); }, 1000);
-          }
-        });
-      })();
-    </script>
+  <body>
     
 
     <!-- NAVBAR -->
@@ -406,11 +352,11 @@
             
             <a href="#register" class="btn ev-btn ev-btn-main lift">
               <i class="fe fe-user-check me-2"></i>
-              <span class="c42-before">Subscribe to watch</span><span class="c42-after">Subscribe</span>
+              Subscribe
             </a>
             
             
-            <a class="btn ev-btn ev-btn-glass ev-tint-red lift c42-after" data-bigpicture='{"ytSrc": "eGYxCnJmT7Q"}' href="#">
+            <a class="btn ev-btn ev-btn-glass ev-tint-red lift" data-bigpicture='{"ytSrc": "eGYxCnJmT7Q"}' href="#">
               <i class="fe fe-youtube me-2"></i>
               Watch this talk
             </a>
@@ -442,20 +388,10 @@
 
         
         
-        <div class="c42-wall" id="watch">
-          <div class="c42-wall-cover">
-            <span class="c42-lock"><i class="fe fe-lock"></i></span>
-            
-            <span class="c42-wall-title">Video, transcript and slides releasing on <span data-c42-when>Thursday 3 December, 17:00 UTC</span></span>
-            <span class="c42-wall-count" data-c42-countdown></span>
-            <span class="c42-wall-note">Everything unlocks here at the kick-off, no need to reload.</span>
-          </div>
-          <div class="c42-wall-content">
-        
         <div class="tk-watch">
           <div class="tk-watch-main">
             <!-- 1. The <iframe> (and video player) will replace the #player <div>. 16:9 card; pinned on phones only -->
-            <div class="tk-player-card sticky" style="background: url(/chaos2026/conf42-chaos2026-saumya-tyagi-thumbnail.png) center / cover no-repeat, #0b1220;">
+            <div class="tk-player-card sticky">
               <div id="video-container">
                 <div id="player"></div>
               </div>
@@ -471,7 +407,7 @@
                 var firstScriptTag = document.getElementsByTagName('script')[0];
                 firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
               }
-              c42OnRelease(loadYouTubeApi);
+              loadYouTubeApi();
 
               // 3. This function creates an <iframe> (and YouTube player)
               //    after the API code downloads.
@@ -2048,9 +1984,6 @@
           </script>
         
         
-          </div>
-        </div>
-        
         
 
         <div class="tk-cards tk-cards-solo">
@@ -2076,25 +2009,21 @@ detect silent failures, and know when it&rsquo;s safe to cut over.</p>
             
             
             
+            <p class="mt-3 mb-0"><a href="https://www.conf42.com/blog/chaos2026/database-migrations-fail-silently" class="tk-chip-btn">Read the write-up on the Conf42 blog</a></p>
+            
             
             <p class="mt-3 mb-0 small text-muted">More Conf42 talks on <a href="https://www.conf42.com/topics/databases">Databases</a></p>
             
           </div>
           
           
-          <div class="tk-card-block tk-slides c42-wall c42-wall-card" id="slides">
-            
-            <div class="c42-wall-cover">
-              <span class="c42-lock"><i class="fe fe-lock"></i></span>
-              <span class="c42-wall-title">Slides unlock with the video</span>
-            </div>
-            <div class="c42-wall-content">
+          <div class="tk-card-block tk-slides" id="slides">
             
             <h3><i class="fe fe-monitor"></i>Slides
               <a href="https://conf42.github.io/static/slides/Saumya%20Tyagi%20-%20Conf42%20Chaos%20Engineering%202026.pdf" class="tk-chip-btn tk-chip-ev ms-auto" target="_blank"><i class="fe fe-download me-2"></i>Download (PDF)</a>
             </h3>
-            <iframe data-c42-src="https://conf42.github.io/static/slides/Saumya%20Tyagi%20-%20Conf42%20Chaos%20Engineering%202026.pdf" width="100%" height="520" loading="lazy" title="Slides"></iframe>
-            </div>
+            <iframe src="https://conf42.github.io/static/slides/Saumya%20Tyagi%20-%20Conf42%20Chaos%20Engineering%202026.pdf" width="100%" height="520" loading="lazy" title="Slides"></iframe>
+            
           </div>
           
           

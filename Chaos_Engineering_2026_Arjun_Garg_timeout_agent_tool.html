@@ -42,7 +42,7 @@
     <meta property="og:title" content="A Timeout Is Not a Failed Action: Chaos Testing AI Agent Tool Calls | Conf42"/>
     <meta property="og:description" content="Chaos engineering is most valuable when it tests assumptions that ordinary success-path metrics cannot reveal. This session injects a deterministic lost response after an AI agent's mutating tool has committed an external effect. The agent observes a timeout, retries with a fresh request ID, and produces two effects for one logical operation. Using a public MCP reproduction and independent third-party replication, the session distinguishes transport request identity, logical-operation identity, and durable effect state. It compares caller-supplied idempotency keys, server-local ledgers, downstream cooperation, and reconciliation through independent read-back. Each defense has limitations: reserving a key does not establish that an external effect completed, and missing read-back does not necessarily establish non-execution. Attendees leave with a fault-injection matrix, positive and negative controls, and a recovery decision tree for safe retry, reconciliation, and explicitly unknown outcomes."/>
     <meta property="og:url" content="https://www.conf42.com/Chaos_Engineering_2026_Arjun_Garg_timeout_agent_tool"/>
-    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "actor": [{"@type": "Person", "jobTitle": "Senior Engineering Manager", "name": "Arjun Garg", "sameAs": ["https://linkedin.com/in/arjun-garg-5b331923"], "url": "https://www.conf42.com/speaker_Arjun_Garg", "worksFor": {"@type": "Organization", "name": "Intuit"}}], "description": "Chaos engineering is most valuable when it tests assumptions that ordinary success-path metrics cannot reveal. This session injects a deterministic lost response after an AI agent\u0027s mutating tool has committed an external effect. The agent observes a timeout, retries with a fresh request ID, and produces two effects for one logical operation. Using a public MCP reproduction and independent third-party replication, the session distinguishes transport request identity, logical-operation identity, and durable effect state. It compares caller-supplied idempotency keys, server-local ledgers, downstream cooperation, and reconciliation through independent read-back. Each defense has limitations: reserving a key does not establish that an external effect completed, and missing read-back does not necessarily establish non-execution. Attendees leave with a fault-injection matrix, positive and negative controls, and a recovery decision tree for safe retry, reconciliation, and explicitly unknown outcomes.", "embedUrl": "https://www.youtube.com/embed/xfzPswIwSsA", "inLanguage": "en", "isPartOf": {"@type": "Event", "name": "Conf42 Chaos Engineering 2026", "url": "https://www.conf42.com/chaos2026"}, "keywords": ["timeout", "agent", "tool"], "name": "A Timeout Is Not a Failed Action: Chaos Testing AI Agent Tool Calls", "publisher": {"@id": "https://www.conf42.com/#organization", "@type": "Organization", "name": "Conf42", "url": "https://www.conf42.com/"}, "thumbnailUrl": ["https://i.ytimg.com/vi/xfzPswIwSsA/hqdefault.jpg"], "transcript": "Imagine an agent places an order. The service creates it, but the response disappears. The agent sees a timeout and tries again. The engineering question is whether that second attempt recovers the first order or creates another one. Today, I will make that distinction observable with a small public MCP experiment, then extend it into a practical chaos test plan. The experiment uses synthetic effects. It is an illustration of a familiar distributed systems boundary, not evidence of an incident at an employer or a deployed vendor. I\u0027m speaking in my personal capacity. The useful outcome is a recovery policy that follows evidence about effects, even when the caller has very little evidence about the reply. Keep the two perspectives separate. The service knows it appended a record. The caller knows that a response did not arrive before a deadline. Neither observation cancels the other. A system that turns every timeout into a new business operation makes a consequential policy choice using incomplete evidence. This is why increasing the timeout, improving the prompt, or telling the model to be careful cannot close this failure boundary Those changes may alter its frequency. They do not establish what happened during a particular ambiguous attempt. Keep one question in mind. What one new evidence would make the next mutation justified? That question will lead us to operational identity, authoritative read back, and bounded recovery Follow the order across the two lifelines. Attempt A reaches the service, and the handler records effect E1. At that point, the order exists in the experiment\u0027s ledger. The reply then disappears before the caller receives it. The caller reaches its timeout while E1 rema-remains recorded. Now, the application sends attempt B. Without duplicate suppression, the service can append E2. The failure in the evidence path has become an additional business effect. In this experiment, we can establish the ordering because the relay drops the reply after the handler returns. A real caller may have much less visibility. That is why its recovery policy must resolve the possibility that the original operation already completed These details constrain the claim. The reproduction uses a real SDK client and server over in-memory streams. A relay observes the first tool response and deliberately drops it. The client\u0027s configured read timeout raises an MCP error. The script then performs exactly one application retry. The application chooses the end retry. The SDK does not retry automatically in this example. The synthetic tool appends a row to an in-memory ledger, which is authoritative for this experiment\u0027s effect count. It is not a model of a remote payment processor. The original pinned commit is listed here and in the references, so someone can inspect the same scripts. I\u0027m using the published fixture and outputs at that pinned commit The fault location matters more than adding random packet loss. If the request never reached a tool, a retry has a different risk profile. Here, the response becomes available to the relay only after the handler return, and the handler appends the effect before returning. That ordering establishes the preconditions we care about. There are no timing sleeps used to coordinate the fault. The timeout still occurs through the SDK\u0027s read timeout. The simplified sequence on this slide is explanatory pseudocode, not a verbatim code listing. In your own system, use a fault hook or execution barrier close to the relevant boundary so the test can establish exactly which side of commit it interrupted. Both cases lose the first response and make two tool call attempts. The baseline records two effects. The positive control carries a logical operation ID and returns the earlier effect identifier on the repeated operation. The important control is that we preserve the fault while changing the duplicate suppression. This isolates the property being demonstrated. MCP itself did not absorb the retry. The application\u0027s effect layer did. The control is an in-memory sequential illustration. It does not establish durability across process restart, concurrent exclusion, parameter binding, or safe integration with a separate downstream service. Those are additional tests, and I will keep them separate. Avoid reading the number one as claim of general exactly once execution An RPC identifier solves message correlation. An attempt identifier helps explain a dispatch. A logical operation identifier expresses the caller\u0027s intent to continue the same operation. An effect reference points to what actually happened. These values may appear together in a trace, but they carry different meanings. In the pinned scripts, the business item and quantity stay the same, while the attempt metadata changes. A hash of the entire argument object would therefore be especially misleading. Even a hash of only the business arguments cannot distinguish retrying one order from intentionally buying the same items again. The caller or trusted workflow needs to establish that distinction. The receiver then needs a scope and contract for preserving it The sequential control answers one question. Can this application recognize the repeated operation while the ledger remains available in the same process? It does. The next tests need to challenge stronger promises. Start two workers at the same time and see whether both can cross the effect boundary. Restart the process and verify which operation records survive. Reuse the key with different quantity and check the receiver rejects the mismatch. Finally, replace the in-process effect with a remote provider and interrupt the received path. Each test changes an assumption that made the small control simple. Keep its measured results separate from those additional integration requirements Suppose a gateway reserves an operation key, calls an external service, and then stores the returned receipt. A crash after the external commit, but before the receipt write leaves an intent record with no completion evidence. Reserving first can stop a second worker from immediately doing the same work, but it can leave the operation unresolved. Writing only afterward creates the opposite risk. A crash can leave no local record, even though the external effect happened. A local transaction cannot atomically include an arbitrary remote API. Recovery needs cooperation at a boundary, such as provider idempotency, lookup by operation reference, or a documented reconciliation procedure. The diagram shows the additional integration boundary we need to test. Consider the recovery record after the crash. It says dispatch began and contains the original key, but has no receipt. The record supports investigation. It cannot by itself establish either remote completion or remote non-execution This matrix is the practical extension of the reproduction. Each row changes the fault location, and therefore changes the knowledge available after recovery. Before dispatch, be careful about claiming non-execution. An old worker may still send unless you have fenced it out. After reservation, exactly one owner should dispatch, hold dispatch authority. After a remote commit, the local record may remain unresolved. After receipt persistence, recovery should return the original operation result, subject to access policy. After retention expiry, a missing row ex-- says very little about historical execution. The write assertion is not always a successful retry. Sometimes the correct result is a bounded unresolved state with an owner and a reconciliation route. A useful harness records that barrier it reached before injecting the fault. For the remote commit row, first establish that the provider created that effect, then interrupt receipt persistence. Restart the gateway and inspect both its reported outcome and the provided ledger. That makes a successful leap-looking retry insufficient to pass the test An effect count assertion catches duplication, but it can miss a workflow that is permanently stuck. A result integrity assertion catches a system that returns a convenient success level without recovering the actual result. A progress assertion checks whether someone can resolve unfinished work. A freshness assertion catches the old worker that wakes up after a new worker has taken over. These properties are related but not interchangeable. For a refund or example, the system can prevent a second refund and still leave support unable to tell whether the first one happened. The service needs a truthful outcome and an accountable recovery route. That distinction helps teams avoid a false trade-off between silent retries and silent hangs. Set a recovery expectation alongside the safety assertion. For example, unresolved work must enter an investigation queue with its own- with its original key and a scheduled follow-up. Otherwise, a test can pass its duplicate check while abandoning the customer Define what the key means before passing it through every layer. Its namespace needs to prevent a collision across tenants or unrelated operations. Bind it to the parameters that change the business effect and reject incompatible reuse. Decide whether a repeated call returns an original result, an in-progress status, or a conflict. Specify the retention period and how late requests behave after that period. The retention period must align with the retry policy, or an old retry can silently become a new work. Finally, identify the effect boundary at which the key is enforced. A gateway key that the provider never sees may correlate attempts without preventing duplicate provider actions. A practical mismatch test sends the same key first for quantity one and later for quantity two. The recover-- the receiver should apply its documented conflict rule before creating another effect. Keep attempt-only metadata outside that business comparison This is the recovery guide I would put next to a mutating agent tool First, look for evidence of completion. If you can recover the original result, do that rather than dispatching the mutation again. If there is reliable proof of non-execution and stale workers cannot send, a new dispatch may be appropriate after checking authority. When the provider supports idempotent retry with the same key, use that documented contract even if the first outcome is ambiguous. Otherwise, preserve the ambiguity and reconcile. A human can help investigate, but approving another click does not establish that the first effect never happened. The central rule is that another network attempt and another business operation are distinct decisions. Proof of non-dispatch also has a lifecycle. If an older worker can wake up and send after the check, the conclusion is already stale. Fence that worker before treating its missing send record as authority for a replacement dispatch Cancellation and backoff are useful, but they answer different questions. MCP cancellation allows the recipient to ignore a notification when processing already completed or the request cannot be canceled. A cancellation signal therefore does not provide rollback. Backoff changes the rate at which attempts arrive. It can protect a dependency during recovery, but waiting longer does not tell us whether the first order exists. Keep those mechanisms in the design and keep their claims narrow. For an effectful workflow, cancellation may itself become a separate business operation with its own authority and outcome. The original mutation still needs reconciliation. That-- this matters when the timeout handler sends cancellation and immediately treats the operation as failed These assertions test an integration that promises duplicate suppression. That independent oracle is crucial. A response that says deduped is weaker evidence than the actual downstream effect count. Preserve the original effect reference so recovery can prove that it found the same result. Exercise incompatible key reuse and an unresolved outcome. You should also run a positive control without the fault and a deliberately unprotected case that demonstrates the oracle can detect duplication. If every test always report one effect, including the broken baseline, the harness may be measuring its own status field. These tests should challenge the promise made by your integration contract. The deliberately broken case is part of validating the harness. Remove the duplicate suppression, keep the response loss fault, and verify the oracle observes the second effect. Only then does the protected result provide a meaningful comparison A trace that contains only a request identifier is difficult to use during recovery. Tie attempts to an operation and tie the operation to attributable effect evidence. The digest here represents a defined canonical form of business parameters, not an arbitrary JSON serialization. Record the worker epoch or equivalent fencing information when the ownership can change. For unresolved work, include a responsible owner and a next check time, so unknown does not become a forgotten terminal bucket. The effective evidence should identify its source and observation time. A provider\u0027s pending acknowledgment may justify pending, not settled, not refunded. These application records connect what the caller attempted with what the effect owner observed. During an incident, those links let an operator distinguish two attempts at O seven four two from two intentionally separate orders. Without the relationship, counting requests logs can overstate work or hide a real duplicate The gateway reserved 0742. Send the provider request and restart it before stopping a completion receipt. The provider offered lookups and documented idempotency contract for that operation. Which next step would you choose? A fresh key, a failure response, or recovery using the original reference? Use the original operation reference to investigate or retry with the same provider key when the documented contract permits it. A fresh key could create an unrelated second order. A failure response would claim knowledge we do not h- yet have. Lookup still needs the appropriate read permission. If the recovery call might execute the operation, check its current execution authority too. The provider contract determines what evidence and behavior we can safely expect A read-only lookup and an idempotent retry can have different authority requirements. The latter may still execute an operation that never reached the provider. Choose the recovery call accordingly to both its effect semantics and the current policy Now remove both provider capabilities. There is no lookup by operation and no safe same key retry contract. What changes? The absence of a local receipt still cannot establish that the order never happened, but the easy recovery path has gone. Preserve the unresolved state and give an operator the original identifiers, dispatch evidence, and next investigation step. A deliberate second operation can be a business decision if the remaining duplication risk is understood. It must not arise silently from a generic timeout handler. This is the operational meaning of unknown. The system knows why evidence is missing, who owns the investigation, and which fresh mutations remain constrained Choose one mutating tool and one effect you can observe in a controlled environment. Pick an effect with an oracle you can inspect safely in a test environment. Write down the promise about repeat calls and the period for which it holds. Run the clean path, then the after-commit reply loss. Add a worker restart and a stale worker case only when the basic harness is trustworthy. Evaluate both the downstream effect and the caller-visible recovery state. If the provider cannot support safe resolution, a truthful unresolved result is a successful assertion of the limitation. Even though the integration may need further work before autonomous use, the test should expose exactly which promise the system cannot keep Retain the injected fault location, operation key, effect evidence, and the final caller status together. Another engineer should be able to explain the result from that evidence without relying on a successful lookup chat transcript Return to the opening order. The timeout tells us that the caller lacks a response. It does not tell us that the service lacks an order. A safe recovery path keeps the logical operation stable, checks the effect boundary, and returns the strongest truthful outcome supported by evidence. When the evidence is incomplete, unknown is a valid state with a constrained next action. The public repository gives you a small baseline and a positive control to inspect. The larger matrix gives you the next experiments to run against your own contract. If you leave with one change for tomorrow, make the retry policy for mutating tool answer what evidence permits another effect. Thank you.", "uploadDate": "2026-12-03T17:00:00Z", "url": "https://www.conf42.com/Chaos_Engineering_2026_Arjun_Garg_timeout_agent_tool"}</script>
     
 
     <link rel="shortcut icon" href="./assets/favicon/favicon.ico" type="image/x-icon" />
@@ -69,61 +69,7 @@
   </head>
   
   
-  <body data-c42-release="2026-12-03T17:00:00Z" data-c42-event="chaos2026">
-    
-    <script>
-      (function () {
-        var body = document.body, at = new Date(body.getAttribute("data-c42-release")).getTime();
-        var key = "c42-show:" + body.getAttribute("data-c42-event"), done = false, queue = [], preview = false;
-        try { preview = localStorage.getItem(key) === "1"; } catch (e) {}
-        // talk pages queue what may only start at release (the YouTube player)
-        window.c42OnRelease = function (fn) { if (done) fn(); else queue.push(fn); };
-        function each(sel, fn) { Array.prototype.forEach.call(document.querySelectorAll(sel), fn); }
-        function release() {
-          if (done) return;
-          done = true;
-          body.classList.add("c42-released");
-          each("[data-c42-src]", function (el) { el.setAttribute("src", el.getAttribute("data-c42-src")); });
-          while (queue.length) { try { queue.shift()(); } catch (e) {} }
-        }
-        // "Thursday 1 October at 18:00 your time", in the visitor's language and zone
-        function when() {
-          try {
-            return new Intl.DateTimeFormat(undefined, {weekday: "long", day: "numeric", month: "long", hour: "numeric", minute: "2-digit"}).format(new Date(at)) + " your time";
-          } catch (e) { return new Date(at).toString(); }
-        }
-        function left(ms) {
-          var s = Math.max(0, Math.floor(ms / 1000)), d = Math.floor(s / 86400), h = Math.floor(s % 86400 / 3600), m = Math.floor(s % 3600 / 60), x = s % 60;
-          var p = function (n) { return (n < 10 ? "0" : "") + n; };
-          return d ? d + "d " + h + "h " + p(m) + "m" : h ? h + "h " + p(m) + "m " + p(x) + "s" : m + "m " + p(x) + "s";
-        }
-        function paint() {
-          var ms = at - Date.now();
-          each("[data-c42-countdown]", function (el) { el.textContent = left(ms); });
-          if (ms <= 0) release();
-        }
-        function previewBar() {
-          var bar = document.createElement("div");
-          bar.className = "c42-preview-bar";
-          bar.innerHTML = '<i class="fe fe-eye"></i><span>Preview: shown before its release on <b></b></span><a href="#">Leave preview</a>';
-          bar.querySelector("b").textContent = when();
-          bar.querySelector("a").onclick = function (e) {
-            e.preventDefault();
-            try { localStorage.removeItem(key); } catch (err) {}
-            location.reload();
-          };
-          body.appendChild(bar);
-        }
-        document.addEventListener("DOMContentLoaded", function () {
-          each("[data-c42-when]", function (el) { el.textContent = when(); });
-          if (preview) { release(); previewBar(); return; }
-          paint();
-          if (!done) {
-            var timer = setInterval(function () { paint(); if (done) clearInterval(timer); }, 1000);
-          }
-        });
-      })();
-    </script>
+  <body>
     
 
     <!-- NAVBAR -->
@@ -406,11 +352,11 @@
             
             <a href="#register" class="btn ev-btn ev-btn-main lift">
               <i class="fe fe-user-check me-2"></i>
-              <span class="c42-before">Subscribe to watch</span><span class="c42-after">Subscribe</span>
+              Subscribe
             </a>
             
             
-            <a class="btn ev-btn ev-btn-glass ev-tint-red lift c42-after" data-bigpicture='{"ytSrc": "xfzPswIwSsA"}' href="#">
+            <a class="btn ev-btn ev-btn-glass ev-tint-red lift" data-bigpicture='{"ytSrc": "xfzPswIwSsA"}' href="#">
               <i class="fe fe-youtube me-2"></i>
               Watch this talk
             </a>
@@ -442,20 +388,10 @@
 
         
         
-        <div class="c42-wall" id="watch">
-          <div class="c42-wall-cover">
-            <span class="c42-lock"><i class="fe fe-lock"></i></span>
-            
-            <span class="c42-wall-title">Video, transcript and slides releasing on <span data-c42-when>Thursday 3 December, 17:00 UTC</span></span>
-            <span class="c42-wall-count" data-c42-countdown></span>
-            <span class="c42-wall-note">Everything unlocks here at the kick-off, no need to reload.</span>
-          </div>
-          <div class="c42-wall-content">
-        
         <div class="tk-watch">
           <div class="tk-watch-main">
             <!-- 1. The <iframe> (and video player) will replace the #player <div>. 16:9 card; pinned on phones only -->
-            <div class="tk-player-card sticky" style="background: url(/chaos2026/conf42-chaos2026-arjun-garg-thumbnail.png) center / cover no-repeat, #0b1220;">
+            <div class="tk-player-card sticky">
               <div id="video-container">
                 <div id="player"></div>
               </div>
@@ -471,7 +407,7 @@
                 var firstScriptTag = document.getElementsByTagName('script')[0];
                 firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
               }
-              c42OnRelease(loadYouTubeApi);
+              loadYouTubeApi();
 
               // 3. This function creates an <iframe> (and YouTube player)
               //    after the API code downloads.
@@ -2397,9 +2333,6 @@
           </script>
         
         
-          </div>
-        </div>
-        
         
 
         <div class="tk-cards tk-cards-solo">
@@ -2411,25 +2344,21 @@
             
             
             
+            <p class="mt-3 mb-0"><a href="https://www.conf42.com/blog/chaos2026/agent-timeout-is-not-a-failed-action" class="tk-chip-btn">Read the write-up on the Conf42 blog</a></p>
+            
             
             <p class="mt-3 mb-0 small text-muted">More Conf42 talks on <a href="https://www.conf42.com/topics/testing">Testing</a>, <a href="https://www.conf42.com/topics/ai-agents">AI agents</a></p>
             
           </div>
           
           
-          <div class="tk-card-block tk-slides c42-wall c42-wall-card" id="slides">
-            
-            <div class="c42-wall-cover">
-              <span class="c42-lock"><i class="fe fe-lock"></i></span>
-              <span class="c42-wall-title">Slides unlock with the video</span>
-            </div>
-            <div class="c42-wall-content">
+          <div class="tk-card-block tk-slides" id="slides">
             
             <h3><i class="fe fe-monitor"></i>Slides
               <a href="https://conf42.github.io/static/slides/Arjun%20Garg%20-%20Conf42%20Chaos%20Engineering%202026.pdf" class="tk-chip-btn tk-chip-ev ms-auto" target="_blank"><i class="fe fe-download me-2"></i>Download (PDF)</a>
             </h3>
-            <iframe data-c42-src="https://conf42.github.io/static/slides/Arjun%20Garg%20-%20Conf42%20Chaos%20Engineering%202026.pdf" width="100%" height="520" loading="lazy" title="Slides"></iframe>
-            </div>
+            <iframe src="https://conf42.github.io/static/slides/Arjun%20Garg%20-%20Conf42%20Chaos%20Engineering%202026.pdf" width="100%" height="520" loading="lazy" title="Slides"></iframe>
+            
           </div>
           
           

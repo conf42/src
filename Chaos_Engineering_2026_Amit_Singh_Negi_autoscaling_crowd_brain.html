@@ -42,7 +42,7 @@
     <meta property="og:title" content="Surviving a 300% Flash Crowd: State-Safe Autoscaling With Zero Split-Brain Events | Conf42"/>
     <meta property="og:description" content="Flash crowds expose a weak point in Kubernetes. The default autoscaler reacts only after thresholds break, and new pods take 30 to 90 seconds to become ready. During a simulated 300% surge on a stateful telemetry workload, P99 latency hit 4,200ms, and the baseline cluster recorded 14 split-brain events.  This talk walks through replacing the HPA loop with a Proximal Policy Optimization (PPO) reinforcement-learning agent. Its reward function penalizes state-synchronization faults alongside SLA violations. Before any pod is killed, it runs a four-step handoff: drain, flush, reassign, terminate. The system was tested in a one-month A/B experiment across 50 bare-metal nodes, with surges from 10,000 to 40,000 RPS in under 5 seconds.  Split-brain events fell from 14 to zero, P99 latency dropped to 1.2ms, and cold starts went from 45 seconds to zero.  Attendees will learn how surge experiments expose state-safety failures, plus a scaling pattern that stays consistent under stress."/>
     <meta property="og:url" content="https://www.conf42.com/Chaos_Engineering_2026_Amit_Singh_Negi_autoscaling_crowd_brain"/>
-    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "actor": [{"@type": "Person", "jobTitle": "Software \u0026 Systems Architect", "name": "Amit Singh Negi", "sameAs": ["https://www.linkedin.com/in/amit-singh-negi-a30b76165/"], "url": "https://www.conf42.com/speaker_Amit_Singh_Negi", "worksFor": {"@type": "Organization", "name": "T-Mobile"}}], "description": "Flash crowds expose a weak point in Kubernetes. The default autoscaler reacts only after thresholds break, and new pods take 30 to 90 seconds to become ready. During a simulated 300% surge on a stateful telemetry workload, P99 latency hit 4,200ms, and the baseline cluster recorded 14 split-brain events. This talk walks through replacing the HPA loop with a Proximal Policy Optimization (PPO) reinforcement-learning agent. Its reward function penalizes state-synchronization faults alongside SLA violations. Before any pod is killed, it runs a four-step handoff: drain, flush, reassign, terminate. The system was tested in a one-month A/B experiment across 50 bare-metal nodes, with surges from 10,000 to 40,000 RPS in under 5 seconds. Split-brain events fell from 14 to zero, P99 latency dropped to 1.2ms, and cold starts went from 45 seconds to zero. Attendees will learn how surge experiments expose state-safety failures, plus a scaling pattern that stays consistent under stress.", "embedUrl": "https://www.youtube.com/embed/HMBON8LS_M4", "inLanguage": "en", "isPartOf": {"@type": "Event", "name": "Conf42 Chaos Engineering 2026", "url": "https://www.conf42.com/chaos2026"}, "keywords": ["autoscaling", "crowd", "brain"], "name": "Surviving a 300% Flash Crowd: State-Safe Autoscaling With Zero Split-Brain Events", "publisher": {"@id": "https://www.conf42.com/#organization", "@type": "Organization", "name": "Conf42", "url": "https://www.conf42.com/"}, "thumbnailUrl": ["https://i.ytimg.com/vi/HMBON8LS_M4/hqdefault.jpg"], "transcript": "Hi, everyone, and welcome to Conf42 Chaos Engineering two thousand twenty-six. My name is Amit Singh Negi, and I\u0027m a software and system architect with over fifteen year of experience designing ultra-low latency distribution system and cloud-native infrastructure Today we are going to tackle a problem that almost every platform team runs into when operating a stateful microservice at scale. How do you survive a sudden, violent three hundred percent flash crowd traffic surge without crashing with tail latency, and more importantly, without causing a single split-brain state corruption event? The problem with the cl- the problem with the flash crowd. Let\u0027s start with why flash crowd breaks standard Kubernetes clusters. By default, Kubernetes Horizontal Pod Autoscaler, or HPA, is a reactive system. It waits for the CPU or memory threshold to break before it, and before it even start acting. And by the time the HPA fires, the damage is already done. In our baseline chaos experiment, when a sudden flash crowd hit the cl- cluster, we saw three painful number right away. First, a thirty to ninety second pod readiness lag while new containers pulled image and warmed up. Second, P99 lat- late latency spiked to forty to one hundred milliseconds over four seconds as ingress queue, as ingress, queues backed up. And third, across our test windows, the baseline cluster suffered fourteen split-brain events. What will be split-brain events? Why do we care so much about split-brain events? Because of a latency spike. It\u0027s temporary, but stateful corruption lasts long hours. Sorry. But the stateful corruption lasts long after the traffic surge is over. When a stateful pod, says a service holding a partition Kafka streams, WebSocket sessions, or in-memory shared, state is killed before the state is safely handed off, two nodes briefly believe they own the same exact shard at the same time. In high, in a high-throughput telemetry workload, that causes the duplicate writes, duplicate events, corrupt aggregation. First of all- These are silent feature. Nothing crashes loudly in Kubernetes, and you often don\u0027t realize your data is corrupted until downstream consumer notice inconsistency hours later The experiment setup. To study systematically rather than guessing, we built a dedicated chaos experiment testbed. We set up a fifty bare-metal work- worker node across two side-by-side cluster variant, running a stateful high throughput telemetry workload with a shared, assignment. Instead of using a gentle gradual load test ramp, we injected violent flash crowd surge, jumping from ten thousand requests per second to forty thousand requests per second in under five seconds, followed by a shared drop-off continuously over, thirty days AB experiment. Cluster A ran a stock. Kubernetes HPA is our baseline, and Cluster B ran our proximal proximal policy optimization or PPO reinforcement learning agents Why the default HPA fails stateful workload. When we analyze the baseline failure, three structural blind spot the default HPA stood out. First is metric lag. CPU and memory metrics are typically scraped on a fifteen-second interval. When a flash surge hit, full four X amplitude in under five second, the cluster is already under water before the first metric even scrap, uh, arrives. Second is zero state awareness. The default HPA treat every pod like a stateful web server, and it has no concept of shared, ownership, write-ahead log, or in-flight synchronization. Any traffic drops, it terminates pod based on the simple cool down timer, not on whether a state is safe. And third, and the third is a cold start blindness. As soon as a new pod passes a basic health check, the traffic gets routed to it before even a local cache and shared state is warm, causing a immediate tail latency spike Introducing a PPO agent. To fix the reactive delay, we replace a fixed CPU threshold with proximal policy optimization, or PPO, an actor-critic deep reinforcement learning algorithm. Why PPO? Because a infrastructure control, you want an algorithm that learns to spot early leading indicators like subtle shift in ingress, request velocity, and network IO gradients milliseconds before the CPU spikes, while mathematically capping how aggressively the policy can be changed so it never des- never destabilize the cluster. We exported the trained PPO policy to ONNX and ran it inside the lightweight C++ inference runtime paired with a custom Go Kubernetes, operator, allowing scaling decision to execute this under half a millisecond without Python garbage collection pauses The reward function. What, what is the agent optimization for? Now, an AI autoscaler is only as safe as its rewards function. Early reinforcement learning autoscaler is a academic literature-only rewarded low latency and low po-- low pod cost, which actually teaches the agent to scale down too aggressively and causes even more split-brain fault. In our architecture, the reward function is the control surface. At every decision step, the agent jointly minimize SLA latency penalties, idle over-provisioning waste, and an explicit state synchronization pod penalty. Crucially, a state synchronization pod are weighted three times higher than SLA violation, teaching a policy a strict engineering rule, correctness comes before speed The four-step handoff protocol Of course, a smart reward function alone is not enough. We also need a hard deterministic guardrails at the platform layer. So every, so whenever the PPO agent decides to scale down a pod, it cannot just send a raw, sigterm to walk away instead of custom Kubernetes operator enforces a automatic four-step handoff protocol, drain, flush, reassign, terminate. No step can be even skipped, even the, even in the middle of the extreme load isolations. Sorry, oscillations Drain, flush, reassign, terminate. Here, here is what happens inside each of those four steps. Step one is the drain. Connection draining immediately removes the pod from new ingress routing while allowing in-flight requests to finish cleanly. Step two is a flush. The pod flushes all the uncommitted in-memory state buffer into our durable Redis backing store and wait for explicit, writing acknowledgement. Step three is a reassign. Sh-shared ownership token and Kafka consumer partitions are explicitly transferred and confirmed by a surviving peer node, eliminating the thirty to sixty-second TCP timeout window where split-brain normally happens. And finally, step four is terminate. The pod receive SIGTERM only after all three prior steps are, return confirmed and completion AB result baseline versus PPO agent. Let\u0027s look into the thirty days AB results comparing the stock HPA baseline in dark blue against the stateful-aware PPO agent in, in live, in light blue. Every single of them three failure mode was solved simultaneously without trading one of the against other. The ninety-ninety latency during the three hundred percent flash surge dropped by ninety-nine point nine percent from forty to hundred milliseconds under reactive HPA, down to one point two millisecond before the PPO agents were pre-provisioned capacity ahead of the spike. Split-brain stateful fault dropped by hundred percent from fourteen split-brain event down to zero. And forty-five second pod cold start stall were a hundred percent eliminated while also reducing the compute overprovisioning by over forty percent The zero split-brain event across thirty days. The zero is the number that matters most for chaos engineering. Across thirty days and hundreds of violent surge injections, including nasty back-to-back traffic spikes with zero recovering window in between, where ports were scaling up and scaling down back to back and four-step handoff protocol had a hundred percent of the time without single split-brain event There is an important chaos engineering lesson Here, sorry. There is important chaos engineering lesson here about how we test autoscaler. Standard QA load test usually ramp traffic generally over five to 10 seconds. Gentle ramp completely hides state safe, safety bug. Why? Because when we inject an approx five-second surge followed by a sudden oscillation, you force the autoscaler into a race condition where it is trying to evict unutilized, sorry, underutilized pod from previous wave to the exact same moment when pods are, cold starting from the ex- from the next wave. That\u0027s simultaneously eviction the cold starting window where the split-brain bugs lie. And unless you inject a sharp flash surge deliberately into, into the chaos testing, you won\u0027t discover until a real production incident The scaling pattern at a glance. If you want to apply this to\u2026 If you, if you want to apply this state safe scaling blueprint in your infrastructure, you can break it down into four practical steps. One, instrument your state boundaries. Map out every shared assignment, write-ahead log, and in-memory buffer that you must be flushed, before the pod dies. Two, move, mo-move from the static, threshold to a predictive policy, whether you use a PPO, reinforcement learning agent or predictive leading indicators, optimization for safety. sorry, optimization for state safety alongside latency never, never latency alone. Three, gate pod termination at the perform\u2026 Sorry. Third, the, sorry. Three, gate pod termination at the platform layer enforces drain, flush, reassign, and terminate through an operator lifecycle hook so the pod dies under in-flight timer. And four, pilot the abrupt surge injection, not gentle ramp test Key takeaway. To wrap up with our four quick takeaway. First, Kubernetes HPA is reactive by design for stateful workload, facing flash crowd. Waiting for the CPU threshold to break, it\u0027s simply too late. Second, your reward function encodes the real prioritize. Sorry. second, your reward function encodes your real priorities. If you use AI or ML infrastructure control, penalize state, sync fault heavily because data correction is a non-negotiable. Third, state, state handoff must be atomic protocol, not a best effort, a sleep timer. Drain, flush, reassign, and terminate belongs to the platform layer. And fourth, make violent flash surge experiment a standard part of your chaos engineering su- suite, so you, so race condition surfaces testing instead of production And finally Thank you. Thank you for all, thank you for so much for tuning in into this session at Conf42 Chaos Engineering two thousand twenty-six. If you are working on stateful Kubernetes orchestration, chaos testing, or AI-driven autoscaling, I would like to\u2026 I would love to connect and chat. Feel free to reach out to me on LinkedIn. Enjoy the rest of your conference. Thank you.", "uploadDate": "2026-12-03T17:00:00Z", "url": "https://www.conf42.com/Chaos_Engineering_2026_Amit_Singh_Negi_autoscaling_crowd_brain"}</script>
     
 
     <link rel="shortcut icon" href="./assets/favicon/favicon.ico" type="image/x-icon" />
@@ -69,61 +69,7 @@
   </head>
   
   
-  <body data-c42-release="2026-12-03T17:00:00Z" data-c42-event="chaos2026">
-    
-    <script>
-      (function () {
-        var body = document.body, at = new Date(body.getAttribute("data-c42-release")).getTime();
-        var key = "c42-show:" + body.getAttribute("data-c42-event"), done = false, queue = [], preview = false;
-        try { preview = localStorage.getItem(key) === "1"; } catch (e) {}
-        // talk pages queue what may only start at release (the YouTube player)
-        window.c42OnRelease = function (fn) { if (done) fn(); else queue.push(fn); };
-        function each(sel, fn) { Array.prototype.forEach.call(document.querySelectorAll(sel), fn); }
-        function release() {
-          if (done) return;
-          done = true;
-          body.classList.add("c42-released");
-          each("[data-c42-src]", function (el) { el.setAttribute("src", el.getAttribute("data-c42-src")); });
-          while (queue.length) { try { queue.shift()(); } catch (e) {} }
-        }
-        // "Thursday 1 October at 18:00 your time", in the visitor's language and zone
-        function when() {
-          try {
-            return new Intl.DateTimeFormat(undefined, {weekday: "long", day: "numeric", month: "long", hour: "numeric", minute: "2-digit"}).format(new Date(at)) + " your time";
-          } catch (e) { return new Date(at).toString(); }
-        }
-        function left(ms) {
-          var s = Math.max(0, Math.floor(ms / 1000)), d = Math.floor(s / 86400), h = Math.floor(s % 86400 / 3600), m = Math.floor(s % 3600 / 60), x = s % 60;
-          var p = function (n) { return (n < 10 ? "0" : "") + n; };
-          return d ? d + "d " + h + "h " + p(m) + "m" : h ? h + "h " + p(m) + "m " + p(x) + "s" : m + "m " + p(x) + "s";
-        }
-        function paint() {
-          var ms = at - Date.now();
-          each("[data-c42-countdown]", function (el) { el.textContent = left(ms); });
-          if (ms <= 0) release();
-        }
-        function previewBar() {
-          var bar = document.createElement("div");
-          bar.className = "c42-preview-bar";
-          bar.innerHTML = '<i class="fe fe-eye"></i><span>Preview: shown before its release on <b></b></span><a href="#">Leave preview</a>';
-          bar.querySelector("b").textContent = when();
-          bar.querySelector("a").onclick = function (e) {
-            e.preventDefault();
-            try { localStorage.removeItem(key); } catch (err) {}
-            location.reload();
-          };
-          body.appendChild(bar);
-        }
-        document.addEventListener("DOMContentLoaded", function () {
-          each("[data-c42-when]", function (el) { el.textContent = when(); });
-          if (preview) { release(); previewBar(); return; }
-          paint();
-          if (!done) {
-            var timer = setInterval(function () { paint(); if (done) clearInterval(timer); }, 1000);
-          }
-        });
-      })();
-    </script>
+  <body>
     
 
     <!-- NAVBAR -->
@@ -406,11 +352,11 @@
             
             <a href="#register" class="btn ev-btn ev-btn-main lift">
               <i class="fe fe-user-check me-2"></i>
-              <span class="c42-before">Subscribe to watch</span><span class="c42-after">Subscribe</span>
+              Subscribe
             </a>
             
             
-            <a class="btn ev-btn ev-btn-glass ev-tint-red lift c42-after" data-bigpicture='{"ytSrc": "HMBON8LS_M4"}' href="#">
+            <a class="btn ev-btn ev-btn-glass ev-tint-red lift" data-bigpicture='{"ytSrc": "HMBON8LS_M4"}' href="#">
               <i class="fe fe-youtube me-2"></i>
               Watch this talk
             </a>
@@ -442,20 +388,10 @@
 
         
         
-        <div class="c42-wall" id="watch">
-          <div class="c42-wall-cover">
-            <span class="c42-lock"><i class="fe fe-lock"></i></span>
-            
-            <span class="c42-wall-title">Video, transcript and slides releasing on <span data-c42-when>Thursday 3 December, 17:00 UTC</span></span>
-            <span class="c42-wall-count" data-c42-countdown></span>
-            <span class="c42-wall-note">Everything unlocks here at the kick-off, no need to reload.</span>
-          </div>
-          <div class="c42-wall-content">
-        
         <div class="tk-watch">
           <div class="tk-watch-main">
             <!-- 1. The <iframe> (and video player) will replace the #player <div>. 16:9 card; pinned on phones only -->
-            <div class="tk-player-card sticky" style="background: url(/chaos2026/conf42-chaos2026-amit-singh-negi-thumbnail.png) center / cover no-repeat, #0b1220;">
+            <div class="tk-player-card sticky">
               <div id="video-container">
                 <div id="player"></div>
               </div>
@@ -471,7 +407,7 @@
                 var firstScriptTag = document.getElementsByTagName('script')[0];
                 firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
               }
-              c42OnRelease(loadYouTubeApi);
+              loadYouTubeApi();
 
               // 3. This function creates an <iframe> (and YouTube player)
               //    after the API code downloads.
@@ -1796,9 +1732,6 @@
           </script>
         
         
-          </div>
-        </div>
-        
         
 
         <div class="tk-cards tk-cards-solo">
@@ -1813,23 +1746,19 @@
             
             
             
+            <p class="mt-3 mb-0"><a href="https://www.conf42.com/blog/chaos2026/state-safe-autoscaling-flash-crowd" class="tk-chip-btn">Read the write-up on the Conf42 blog</a></p>
+            
             
           </div>
           
           
-          <div class="tk-card-block tk-slides c42-wall c42-wall-card" id="slides">
-            
-            <div class="c42-wall-cover">
-              <span class="c42-lock"><i class="fe fe-lock"></i></span>
-              <span class="c42-wall-title">Slides unlock with the video</span>
-            </div>
-            <div class="c42-wall-content">
+          <div class="tk-card-block tk-slides" id="slides">
             
             <h3><i class="fe fe-monitor"></i>Slides
               <a href="https://conf42.github.io/static/slides/Amit%20Singh%20Negi%20-%20Conf42%20Chaos%20Engineering%202026.pdf" class="tk-chip-btn tk-chip-ev ms-auto" target="_blank"><i class="fe fe-download me-2"></i>Download (PDF)</a>
             </h3>
-            <iframe data-c42-src="https://conf42.github.io/static/slides/Amit%20Singh%20Negi%20-%20Conf42%20Chaos%20Engineering%202026.pdf" width="100%" height="520" loading="lazy" title="Slides"></iframe>
-            </div>
+            <iframe src="https://conf42.github.io/static/slides/Amit%20Singh%20Negi%20-%20Conf42%20Chaos%20Engineering%202026.pdf" width="100%" height="520" loading="lazy" title="Slides"></iframe>
+            
           </div>
           
           

@@ -42,7 +42,7 @@
     <meta property="og:title" content="Engineering Race-Condition Resilience in Distributed Systems | Conf42"/>
     <meta property="og:description" content="Race conditions are a critical reliability challenge in distributed systems, where concurrent transactions, delayed events, and unpredictable execution sequences can produce inconsistent data, duplicate updates, lost transactions, and operational failures. These problems become particularly difficult to diagnose and recover from in cloud-native, event-driven architectures.  This session presents a practical architectural framework for reducing race conditions and improving system resilience under concurrent workloads and failure scenarios. The approach combines five capabilities: deterministic sequencing, intelligent workload partitioning, data versioning, latest-state processing, and self-healing recovery.  Attendees will explore how partitioning transactions by business identifiers enables parallel execution while ensuring controlled processing of updates affecting shared records. Version-aware processing helps identify stale updates and prevents outdated information from overwriting newer data. Latest-state synchronization further improves resilience by retrieving authoritative business data instead of relying on potentially delayed intermediate events.  The session also examines recovery mechanisms that preserve failed transaction metadata, evaluate retry conditions, retrieve current record states, and isolate persistent failures for investigation.  Attendees will leave with practical design patterns for handling concurrency failures, strengthening data consistency, improving recovery reliability, and building distributed systems that remain predictable under challenging operating conditions."/>
     <meta property="og:url" content="https://www.conf42.com/Chaos_Engineering_2026_Shanmukha_Rao_Nadella_race_distributed_resilience"/>
-    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "actor": [{"@type": "Person", "jobTitle": "Lead Application Development Engineer", "name": "Shanmukha Rao Nadella", "sameAs": ["https://www.linkedin.com/in/shanmukha-rao-nadella-136970b0"], "url": "https://www.conf42.com/speaker_Shanmukha_Rao_Nadella", "worksFor": {"@type": "Organization", "name": "American Family Insurance"}}], "description": "Race conditions are a critical reliability challenge in distributed systems, where concurrent transactions, delayed events, and unpredictable execution sequences can produce inconsistent data, duplicate updates, lost transactions, and operational failures. These problems become particularly difficult to diagnose and recover from in cloud-native, event-driven architectures. This session presents a practical architectural framework for reducing race conditions and improving system resilience under concurrent workloads and failure scenarios. The approach combines five capabilities: deterministic sequencing, intelligent workload partitioning, data versioning, latest-state processing, and self-healing recovery. Attendees will explore how partitioning transactions by business identifiers enables parallel execution while ensuring controlled processing of updates affecting shared records. Version-aware processing helps identify stale updates and prevents outdated information from overwriting newer data. Latest-state synchronization further improves resilience by retrieving authoritative business data instead of relying on potentially delayed intermediate events. The session also examines recovery mechanisms that preserve failed transaction metadata, evaluate retry conditions, retrieve current record states, and isolate persistent failures for investigation. Attendees will leave with practical design patterns for handling concurrency failures, strengthening data consistency, improving recovery reliability, and building distributed systems that remain predictable under challenging operating conditions.", "embedUrl": "https://www.youtube.com/embed/g7decs-dKoI", "inLanguage": "en", "isPartOf": {"@type": "Event", "name": "Conf42 Chaos Engineering 2026", "url": "https://www.conf42.com/chaos2026"}, "keywords": ["race", "distributed", "resilience"], "name": "Engineering Race-Condition Resilience in Distributed Systems", "publisher": {"@id": "https://www.conf42.com/#organization", "@type": "Organization", "name": "Conf42", "url": "https://www.conf42.com/"}, "thumbnailUrl": ["https://i.ytimg.com/vi/g7decs-dKoI/hqdefault.jpg"], "transcript": "Hey everyone, I\u0027m Shanmukha Rao Nadella. I\u0027m a lead application development engineer. Today, I will discuss a common reliability challenge in distributed enterprise systems, that is race conditions, where concurrent operations or out-of-sequence messages can lead to inconsistent business data. Our goal is to maintain data integrity without compromising scalability. I will walk through practical deterministic design techniques and explain how we can evolve into adaptive processing to handle delays, retries, failures in distributed systems Why race conditions matter. Let\u0027s consider a context here for distributed systems. Let\u0027s take insurance industry as example. We have policy administration systems, we have customer management systems, billing, claims, and so on. These are sources of data. These systems continuously exchange and synchronize shared business data. Let us consider an example for this presentation. Imagine a customer updating their address through an online portal and later correcting it through a customer service representative. The data flows to downstream through asyn-asynchronous communication. There could be possibility of network delays, failures, and retries. These updates may reach downstream application in a different order than they are originally submitted. If the older address arrives after the corrected address, it may overwrite the correct information, causing data inconsistency. Silent corruption of data is occurring here. Let\u0027s understand our example a bit detail. Let us consider our customer C one oh one. The initial address update is saved as revision forty-one, and the corrected address is saved as revision forty-two. Due to a delay, revision forty-two reaches the downstream system first, and the system successfully stores the corrected address. Revision forty-one arrives later. Without proper consistency controls, the older address overrides the corrected address. What is the business impact? The downstream system now contains outdated customer information. This could result in correspondence being sent to a wrong address. To prevent this problem, we must first establish a clear business rule that protects the latest valid customer information Before designing a technical solution, we must establish a fundamental rule. An older revision must never overwrite a newer one. Here, authoritative source is very important. We need to identify the system that serves as source of truth for customer information and determines the latest valid revision. In our example, once downstream system has stored revision forty-two, it, it must never allow revision forty-one to overwrite it Address this challenge, let\u0027s talk about five complementary architectural controls. Sequencing. First, we establish the correct order in which related transactions could be processed. Partitioning. We separate independent customer workloads so they can be processed in parallel. Versioning. We compare data revisions to prevent older updates from overwriting newer information. Latest state reads. Instead of relying on potentially outdated messages, we retrieve the current customer information from authoritative source. Recovery. When a synchronization failure occurs, we restore the correct customer information without compromising data consistency. Together, these five controls protect customer one oh one\u0027s corrected address while allowing other customer transactions to continue without unnecessary delays Let us understand deterministic sequencing. Processing every transaction sequentially would slow down the entire system and limit scalability. Let\u0027s understand, the examples here. Customer one oh one and customer two oh two, they are completely independent. These transactions can be processed parallelly. Authoritative revisions are very important. to determine the correct order, we rely on committed revision numbers rather than message arrival times. This helps us handle delayed or duplicate updates safely Let us understand partition. In our example, we use customer ID as a routing key to determine where each transaction should be processed. In other domains, it could be account ID, order ID, policy number, and so on. If you look at the example here, updates for customer one O one, two O two, and three O three are routed to their respective logical processing lanes. All updates belonging to the same customer follow the same lane where we maintain control, processing, and sequencing. Scalability should not be compromised. We do not need to dedicate physical worker for every customer. Multiple independent customer workloads can share the available processing resources. Even with sequencing and partitioning Delayed messages can still occur. Let us see how versioning provides an additional layer of protection Let\u0027s see how version check prevents stale writes. Returning to our example, customer one oh one, the downstream system has already stored revision forty-two, which contains the corrected address. Now, the delayed revision, which is incoming revision, has older address. That is revision forty-one is having older address. Before applying the update, we compare the incoming revision with stored revision. Since forty-one is older than forty-two, we reject the update. It\u0027s very important to perform the version comparison and the data update in a single atomic operation. This prevents another transaction to change the data between comparison and the write. If a conflict occurs, we retrieve the, current state, compare the revisions again, and proceed only the, proceed only if the update is valid Let us understand our fourth control, the latest au-authoritative state reading. In our example, when the delayed revision forty-one arrives, we treat the event as a notification. Then we retrieve the latest customer profile from the authoritative source. Then we version validate before applying. We compare it with stored revision and update the record only if the retrieved revision is newer Here, the applicability is very important. This approach, this authoritative state approach Works well for replaceable data. Example, customer profiles and contact information. But for business transactions, we must preserve and process individually rather than replace with this ready to stick For example, in insurance billing, if a customer makes two premium payments of dollar hundred and dollar two hundred, both payments must be processed and recorded individually. We cannot simply process the latest payment of dollar two hundred and ignore earlier payment of hundred dollar. In such cases, we preserve each transaction and maintain the required processing sequence and use unique transaction identifiers and idempotency controls to prevent duplicate processing during retries Let us understand our fifth control, recovery In case of any synchronization failures, which can happen due to, downstream unavailability, temporary unavailability. So then we capture, the metadata. That is we\u2026 Example, we can ca- we can have customer ID, revision number, and failure details. In our example, the latest revision is forty-two, correct? So we stay, we save revision forty-two, customer ID, and failure details Let\u0027s suppose, in the meanwhile, the customer makes another, address change, creating revision 43 in the other data source When recovery begins, instead of replaying the failed revision 42, we retrieve the latest revision 43 And synchronize it using version validation with metadata that we have stored In case if synchronization continues to fail beyond the defined, retry limit, we escalate the issue for further investigation, and this can be possible through monitoring, alerting, and incident creation So this covers our five controls. So far we have established a strong deterministic foundation. Let us now explore how these controls can evolve into an adaptive framework Why adaptive processing? In our enterprise systems, transaction volumes, processing capacities, and, business priorities continuously change. To respond to these changing conditions, we need additional capabilities. Autonomous consistency management is needed. The system need to handle competing updates. Dynamic workload balancing need to be incorporated. Intelligent prioritization is needed. For example, in our customer example, the address change can be business critical, whereas there could be another change, something like a, opt-out preference change, which can be of low priority. Then the system needs to prioritize without violating the sequencing and versioning rules. Predictive failure prevention. The system needs to predict the failure and anticipate and proactively reduce the number of concurrent requests Self-optimizing synchronization. Based on previous outcomes, the system needs to recommend improvements to retry policies, workload distribution, and processing capacity Organizations may not be ready to implement all these capabilities at once. A progressive consistency maturity model is proposed in seven levels. Level one, concurrent. At this level, transactions are processed in parallel with b-basic retry mechanism. However, information remains vulnerable to race conditions. Level two, deterministic. We introduce sequencing, workload, partitioning, and version checks. Level three, resilient. We introduce safe recovery mechanisms. Level four, predictive. We begin identifying early warnings to anticipate and prevent potential synchronization failures. Level five, adaptive. The system dynamically adjusts workload distribution and transaction priorities based on changing operational conditions. Level six, autonomous. The system automatically coordinates these consistency controls while operating within established business rules and governance boundaries. Level seven, self-optimizing. Finally, the system learns previous processing outcomes to continuously improve its synchronization and processing strategies. To conclude, race conditions are not just programming problems, they are architectural challenges that directly affect enterprise data integrity. My final message: protect data integrity through deterministic controls and improve operational resilience through adaptive processing. Thank you, everyone.", "uploadDate": "2026-12-03T17:00:00Z", "url": "https://www.conf42.com/Chaos_Engineering_2026_Shanmukha_Rao_Nadella_race_distributed_resilience"}</script>
     
 
     <link rel="shortcut icon" href="./assets/favicon/favicon.ico" type="image/x-icon" />
@@ -69,61 +69,7 @@
   </head>
   
   
-  <body data-c42-release="2026-12-03T17:00:00Z" data-c42-event="chaos2026">
-    
-    <script>
-      (function () {
-        var body = document.body, at = new Date(body.getAttribute("data-c42-release")).getTime();
-        var key = "c42-show:" + body.getAttribute("data-c42-event"), done = false, queue = [], preview = false;
-        try { preview = localStorage.getItem(key) === "1"; } catch (e) {}
-        // talk pages queue what may only start at release (the YouTube player)
-        window.c42OnRelease = function (fn) { if (done) fn(); else queue.push(fn); };
-        function each(sel, fn) { Array.prototype.forEach.call(document.querySelectorAll(sel), fn); }
-        function release() {
-          if (done) return;
-          done = true;
-          body.classList.add("c42-released");
-          each("[data-c42-src]", function (el) { el.setAttribute("src", el.getAttribute("data-c42-src")); });
-          while (queue.length) { try { queue.shift()(); } catch (e) {} }
-        }
-        // "Thursday 1 October at 18:00 your time", in the visitor's language and zone
-        function when() {
-          try {
-            return new Intl.DateTimeFormat(undefined, {weekday: "long", day: "numeric", month: "long", hour: "numeric", minute: "2-digit"}).format(new Date(at)) + " your time";
-          } catch (e) { return new Date(at).toString(); }
-        }
-        function left(ms) {
-          var s = Math.max(0, Math.floor(ms / 1000)), d = Math.floor(s / 86400), h = Math.floor(s % 86400 / 3600), m = Math.floor(s % 3600 / 60), x = s % 60;
-          var p = function (n) { return (n < 10 ? "0" : "") + n; };
-          return d ? d + "d " + h + "h " + p(m) + "m" : h ? h + "h " + p(m) + "m " + p(x) + "s" : m + "m " + p(x) + "s";
-        }
-        function paint() {
-          var ms = at - Date.now();
-          each("[data-c42-countdown]", function (el) { el.textContent = left(ms); });
-          if (ms <= 0) release();
-        }
-        function previewBar() {
-          var bar = document.createElement("div");
-          bar.className = "c42-preview-bar";
-          bar.innerHTML = '<i class="fe fe-eye"></i><span>Preview: shown before its release on <b></b></span><a href="#">Leave preview</a>';
-          bar.querySelector("b").textContent = when();
-          bar.querySelector("a").onclick = function (e) {
-            e.preventDefault();
-            try { localStorage.removeItem(key); } catch (err) {}
-            location.reload();
-          };
-          body.appendChild(bar);
-        }
-        document.addEventListener("DOMContentLoaded", function () {
-          each("[data-c42-when]", function (el) { el.textContent = when(); });
-          if (preview) { release(); previewBar(); return; }
-          paint();
-          if (!done) {
-            var timer = setInterval(function () { paint(); if (done) clearInterval(timer); }, 1000);
-          }
-        });
-      })();
-    </script>
+  <body>
     
 
     <!-- NAVBAR -->
@@ -406,11 +352,11 @@
             
             <a href="#register" class="btn ev-btn ev-btn-main lift">
               <i class="fe fe-user-check me-2"></i>
-              <span class="c42-before">Subscribe to watch</span><span class="c42-after">Subscribe</span>
+              Subscribe
             </a>
             
             
-            <a class="btn ev-btn ev-btn-glass ev-tint-red lift c42-after" data-bigpicture='{"ytSrc": "g7decs-dKoI"}' href="#">
+            <a class="btn ev-btn ev-btn-glass ev-tint-red lift" data-bigpicture='{"ytSrc": "g7decs-dKoI"}' href="#">
               <i class="fe fe-youtube me-2"></i>
               Watch this talk
             </a>
@@ -442,20 +388,10 @@
 
         
         
-        <div class="c42-wall" id="watch">
-          <div class="c42-wall-cover">
-            <span class="c42-lock"><i class="fe fe-lock"></i></span>
-            
-            <span class="c42-wall-title">Video, transcript and slides releasing on <span data-c42-when>Thursday 3 December, 17:00 UTC</span></span>
-            <span class="c42-wall-count" data-c42-countdown></span>
-            <span class="c42-wall-note">Everything unlocks here at the kick-off, no need to reload.</span>
-          </div>
-          <div class="c42-wall-content">
-        
         <div class="tk-watch">
           <div class="tk-watch-main">
             <!-- 1. The <iframe> (and video player) will replace the #player <div>. 16:9 card; pinned on phones only -->
-            <div class="tk-player-card sticky" style="background: url(/chaos2026/conf42-chaos2026-shanmukha-rao-nadella-thumbnail.png) center / cover no-repeat, #0b1220;">
+            <div class="tk-player-card sticky">
               <div id="video-container">
                 <div id="player"></div>
               </div>
@@ -471,7 +407,7 @@
                 var firstScriptTag = document.getElementsByTagName('script')[0];
                 firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
               }
-              c42OnRelease(loadYouTubeApi);
+              loadYouTubeApi();
 
               // 3. This function creates an <iframe> (and YouTube player)
               //    after the API code downloads.
@@ -1841,9 +1777,6 @@
           </script>
         
         
-          </div>
-        </div>
-        
         
 
         <div class="tk-cards tk-cards-solo">
@@ -1859,23 +1792,19 @@
             
             
             
+            <p class="mt-3 mb-0"><a href="https://www.conf42.com/blog/chaos2026/race-conditions-stale-revision-overwrite" class="tk-chip-btn">Read the write-up on the Conf42 blog</a></p>
+            
             
           </div>
           
           
-          <div class="tk-card-block tk-slides c42-wall c42-wall-card" id="slides">
-            
-            <div class="c42-wall-cover">
-              <span class="c42-lock"><i class="fe fe-lock"></i></span>
-              <span class="c42-wall-title">Slides unlock with the video</span>
-            </div>
-            <div class="c42-wall-content">
+          <div class="tk-card-block tk-slides" id="slides">
             
             <h3><i class="fe fe-monitor"></i>Slides
               <a href="https://conf42.github.io/static/slides/Shanmukha%20Rao%20Nadella%20-%20Conf42%20Chaos%20Engineering%202026.pdf" class="tk-chip-btn tk-chip-ev ms-auto" target="_blank"><i class="fe fe-download me-2"></i>Download (PDF)</a>
             </h3>
-            <iframe data-c42-src="https://conf42.github.io/static/slides/Shanmukha%20Rao%20Nadella%20-%20Conf42%20Chaos%20Engineering%202026.pdf" width="100%" height="520" loading="lazy" title="Slides"></iframe>
-            </div>
+            <iframe src="https://conf42.github.io/static/slides/Shanmukha%20Rao%20Nadella%20-%20Conf42%20Chaos%20Engineering%202026.pdf" width="100%" height="520" loading="lazy" title="Slides"></iframe>
+            
           </div>
           
           

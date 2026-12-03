@@ -42,7 +42,7 @@
     <meta property="og:title" content="Engineering Self-Healing Retail Systems with Agentic AI and Failure Recovery | Conf42"/>
     <meta property="og:description" content="Distributed retail platforms depend on interconnected services for ordering, payments, inventory, loyalty programs, and delivery. When failures occur, traditional monitoring often generates alerts without coordinating remediation or validating recovery. This session explores how Agentic AI can strengthen operational resilience through intelligent failure detection, policy-driven remediation, and controlled service restoration.  The session presents a proposed Autonomous Retail Operations Agent built around five stages: detecting abnormal service behavior, recommending corrective actions, executing policy-approved temporary store disablement, enabling human-initiated recovery, and validating system health before reopening.  Using a representative scenario involving sustained transaction failures, attendees will explore how event streaming, AI-assisted diagnosis, deterministic policy checks, and automated notifications can coordinate incident response. The architecture addresses challenges such as distinguishing isolated errors from persistent failures, reducing alert fatigue, preventing transactions during disruptions, and avoiding premature recovery.  The discussion also examines how health validation, role-based permissions, and auditable recovery policies support safer automation in distributed environments. Attendees will gain practical architectural insights into designing bounded AI agents for resilient retail operations, with future considerations including predictive failure detection, cross-store correlation, and digital twins."/>
     <meta property="og:url" content="https://www.conf42.com/Chaos_Engineering_2026_Kishore_Chandra_Rajapudi_retail_agentic_recovery"/>
-    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "actor": [{"@type": "Person", "jobTitle": "Senior Software Engineer", "name": "Kishore Chandra Rajapudi", "sameAs": ["https://www.linkedin.com/in/kishore-chandra-rajapudi/"], "url": "https://www.conf42.com/speaker_Kishore_Chandra_Rajapudi", "worksFor": {"@type": "Organization", "name": "7-Eleven"}}], "description": "Distributed retail platforms depend on interconnected services for ordering, payments, inventory, loyalty programs, and delivery. When failures occur, traditional monitoring often generates alerts without coordinating remediation or validating recovery. This session explores how Agentic AI can strengthen operational resilience through intelligent failure detection, policy-driven remediation, and controlled service restoration. The session presents a proposed Autonomous Retail Operations Agent built around five stages: detecting abnormal service behavior, recommending corrective actions, executing policy-approved temporary store disablement, enabling human-initiated recovery, and validating system health before reopening. Using a representative scenario involving sustained transaction failures, attendees will explore how event streaming, AI-assisted diagnosis, deterministic policy checks, and automated notifications can coordinate incident response. The architecture addresses challenges such as distinguishing isolated errors from persistent failures, reducing alert fatigue, preventing transactions during disruptions, and avoiding premature recovery. The discussion also examines how health validation, role-based permissions, and auditable recovery policies support safer automation in distributed environments. Attendees will gain practical architectural insights into designing bounded AI agents for resilient retail operations, with future considerations including predictive failure detection, cross-store correlation, and digital twins.", "embedUrl": "https://www.youtube.com/embed/zWEah11Tf_E", "inLanguage": "en", "isPartOf": {"@type": "Event", "name": "Conf42 Chaos Engineering 2026", "url": "https://www.conf42.com/chaos2026"}, "keywords": ["retail", "agentic", "recovery"], "name": "Engineering Self-Healing Retail Systems with Agentic AI and Failure Recovery", "publisher": {"@id": "https://www.conf42.com/#organization", "@type": "Organization", "name": "Conf42", "url": "https://www.conf42.com/"}, "thumbnailUrl": ["https://i.ytimg.com/vi/zWEah11Tf_E/hqdefault.jpg"], "transcript": "Hello everyone, I\u0027m Kishore Chandra Rajapudi. Thank you for joining me at Conf42 Chaos Engineering twenty twenty-six. Imagine a customer placing an order through a retail app. The payment request times out, the order is still pending, and the customer tries again. Several services may still appear healthy while the customer has no clear answer about what happened. Today, I\u0027ll walk through a proposed architecture for handling situations like this using agentic AI and controlled recovery workflow. The agent helps interpret evidence and recommend a response. A separate policy layer controls which actions are allowed. An au-authorized person initiates reopening, and the system validates the transaction journey before accepting new business. I\u0027ll cover the architecture, walk through an example incident, and explain how I would test its behavior under failure. Let\u0027s begin with why retail incidents need this broader view A retail transaction crosses several systems. Ordering depends on payment, inventory, and often loyalty and delivery. The customer experiences all of these as one journey. That creates the first challenge. A failure in one dependency can prevent the business outcome even when other services are running normally. The second challenge is fragmented evidence. One dashboard shows timeouts, another shows delayed events, and the support ticket says customer cannot complete checkout. Operations needs to connect those observations to the affected transactions and stores. The third challenge is the recovery gap. An alert might clear because traffic has dropped or a store has dropped accepting orders. That does not demonstrate that checkout works again. Our operational goal is to protect the complete transaction journey. We need to understand the customer impact, limit further exposure, and gather evidence that normal business can safely resume. That goal shapes the definition of self-healing on the next slide What self-healing should mean. In this design, self-healing has four responsibilities. First, detect and interpret. We connect transaction outcomes with service and dependency signals, so we can describe what is failing and who is affected. Second, contain safely. Deterministic rules decide whether a specific protective action is permitted. For example, an affected store might temporarily stop accepting new digital orders while the team investigates. Third, recover with ownership. An authorized operator reviews the situation and initiates the reopening process. That makes responsibility for the recovery decision explicit. Fourth, verify outcomes. The workflow checks dependency path, the transaction path, and relevant business state before the store reopens. These responsibilities define the limits of automation. The system can collect evidence, coordinate work, and perform approved containment. Reopening follow human initiation and successful validation. Now, let\u0027s map those responsibilities onto the architecture The proposed autonomous retail operations agent. Starting on the left, retail services produce signals about orders, payments, and inventory. The telemetry and events layer brings together transaction outcomes and dependency behavior with enough context to identify the affected store and incident. The agent uses that evidence to develop a possible explanation and suggest a response. Its output should include the observations behind the recommendation and uncertainty. That recommendation then passes to the policy engine that is separate enforcement component. It checks permissions, the allowed scope, and the conditions required for an action. The operations workflow carries out the approved steps such as disabling new order acceptance, notifying the pos- responsible team, and coordinating validation. Underneath these components is a durable incident record. It preserves the evidence, decisions and actions, outcomes, so the workflow can be reviewed and resumed after interruption. The word autonomous here refers to the work the system can perform without those boundaries. The model has no general authority to change retail systems. Next, let\u0027s look at how an incident moves through this architecture A controlled incident lifecycle. The lifecycle begins with detection of a persistent failure pattern. We gather enough evidence to establish that the problem needs attention. The agent then recommends a response. It explains a candidate cause, identifies the affected scope, and gives supporting observations. Containment follows only if the policy allows it. In this example, that could mean temporarily disabling new orders for the affected store. After the underlying problem has been addressed, an author-- an authorized person initiates recovery. The workflow runs the required checks and permits reopening only when those checks pass. These stages should have explicit states and recorded outcomes. A failed check keeps the incident open for the work. A repeated request must not skip a stage or repeat an action that has already completed. The sentence at the bottom captures the responsibility split. AI advises. Policy authorizes. Human controlled reopening. Let\u0027s examine detection first, because every latter decision depends on the quality of that evidence Detecting persistent failures, not isolated noise. A single timeout can have several explanations. Before taking a disruptive action, the design needs evidence of sustained degradation and its business impact. Signal fusion means looking at transaction failures alongside timeouts, dependency health, event stream status, and store context. We also need the time window and transaction volume. A failure count has limited meaning without knowing how much traffic occurred. Context helps identify the scope. If one store is affected while comparable stores are healthy, we investigate local dependencies. If failures appear across stores using the same integration, that suggests a dependency deserves attention. These are hypotheses that the evidence must support. Freshness also matters. Delayed events should not be treated as current failures without checking their timestamps and the present incident state. I would define persistence thresholds and observation window as explicit configuration, then validate them against representative traffic. The raw evidence remains available for review. With that foundation, the agent can help interpret the incident AI-assisted diagnosis with bounded authority. The agent receives recent failures, dependency changes, affected stores, and a relevant incident history. Its job is to turn those observations into a useful assessment. For example, it might say payment times out, incre-increased for the store after a dependency change, while inventory checks remain healthy. A payment integration issue is a candidate cause, but the evidence does not yet confirm the root cause. A useful recommendation identifies the supporting observation, missing information, and a suggested action. An interpre-- An operator should be able to trace that explanation back to actual events. The guardrail is enforced outside the model. The agent does not receive unrestricted credential to modify payments, inventory, or store status. Any proposed action goes through the policy engine and a constrained workflow. A confident explanation still needs evidence and authorization. If the assessment is incomplete or inconsistent, the system should request review. That brings us to the conditions for safe containment Policy-driven temporary store disablement. In this example, store disablement means temporarily stopping the affected store from accepting the new digital orders. The actions has a defined business scope. Before applying it, the policy checks that the incident is active and the evidence is correct. It verifies that both the store and the requested action are explicitly permitted. The workflow also checks for duplicate requests. If the same incident event arrives again, it should not trigger another independent disablement action. Customer-facing availability must stay consistent with the actual order acceptance state. If one update succeeds and another fails, the workflow needs to record that partial result, reconcile it, and alert the operator. Finally, the action and its rationale must be recorded durably. We need to know what was requested, what was allowed, and what actually happened. Existing transactions still require attention. Disabling new orders does not resolve a depending pay-- a pending payment or an inventory reservation. It limits new exposure while investigation and remediation continue. Recovery therefore needs its own decision and validation process Recovery remains human-initiated. An authorized operator initiates the recovery process after reviewing the incident, the remediation status, and the scope proposed for reopening. That decision is enforced through role-based access and explicit approval linked to the incident. The workflow records who initiated it and which stores the request covers. Repeated clicks, re-retried requests, or old events must not create a sec-second recovery process or bypass an incomplete validation step. The system checks the current workflow state before accepting a transition. There is a practical reason for this human checkpoint. Once new orders stop, transaction failures may not stop appearing as well. A quiet dashboard can simply mean there is no traffic left to fail. The operator initiates recovery, and the system enforces the validation requirements. If a check fails, the store remains contained, and the operator receives the result. The next slide defines the evidence required for reopening Validate before reopening. The recovery gate checks four areas. First is a dependency health. The integrations required by the affected transaction path must respond as expected. A basic process health check alone cannot establish that. Second is the transaction path. We need a representative flow that describes the relevant steps, including the expected downstream result. Any test that touches business system needs an approved method and controlled side effects. Third is state consistency. Pending and failed work must be reconciled. For example, a payment timeout does not tell us whether the provider processed the payment. We need to establish the actual outcome before deciding what happens to the order or attempting another payment. Fourth is an observation window. A brief successful response may not demonstrate sustained stability. The required duration and success criteria should be defined for the workflow and the incident. Reopening is permitted only after the required checks pass. If evidence is missing, a dependency fails again, or reconciliation is incomplete, the workflow reports that result and keeps the store contained. Let\u0027s apply this process to one illustrative incident Representative incident transaction failures. Consider a store that is accepting digital orders normally. We then observe a sustained cluster of checkout failures associated with payment timeouts. The detection layer correlates those failures with dependency signals and identifies the affected store. The agent reviews the evidence and proposes a payment dependency issue as a likely explanation. It also states what remained uncertain. The policy engine checks the current incident, permitted scope, and containment conditions. If those checks pass, the workflow temporarily disables new order acceptance for that store, updates availability, and notifies the responsible team. The team investigates and addresses the dependency problem. An authorized operator then initiates the recovery. The workflow checks the integration, runs an approved representative transaction, and reconciles orders whose payment outcomes were uncertain. After the configured observation window passes with the required checks successful, the store can reopen. If a check fails, containment continues, the operator sees why. This example illustrates the intended behavior of the design. Each step produces evidence for the next decision. An incomplete step remains visible. Supporting that behavior requires durable coordination, which is the focus of the next slide Event streaming and durable coordination. The event backbone carries transaction outcomes, incident transactions, action requests, and validation results. These events need enough identity and context to connect them to right store, transaction, and incident. The workflow pushes its current state, action status, retries, and checkpoints. If a worker restarts, it should be able to determine which steps completed and which still need attention. Imagine that a disablement request succeeds, but its response is lost. The workflow may retry because it cannot confirm the outcome. An idempotent command allow that retry without creating an additional business effect. It can recognize the same request and return or reconcile the existing result. Partial failures also need explicit handling. The store state might change while the customer-facing update fails. We must retain both outcomes and reconcile them. Durable coordination makes the recovery process itself resilient to interruptions. It also gives operators a trustworthy view of progress. Those records and actions need clear security boundaries Security, governance, and auditability. The first boundary is least privilege. Observation, recommendation, containment, and reopening have separate permissions. Access to incident evidence should not automatically grant the ability to change store status. The second boundary is deterministic policy. The system evaluates action scope and approval outside the model. Instructions in a prompt are not a substitute for authorized checks at the point where an action executes. The third requirement is traceability. The incident record should connect the evidence, the recommendation, the policy decision, the operator identity when applicable, and the actual action outcome. Finally, the design needs defined behavior when information is missing or conflicting. If the system cannot establish that a state-changing action is authorized, it should preserve the current state and escalate for review. Uncertainty alone should not trigger a broad shutdown or an unverified reopening. These controls need to hold during failures as well as normal operation. That is where deliberate failure testing becomes essential Testing the design and planning what comes next. For a chaos engineering experiment, I would begin with an explicit hypothesis. For example, a sustained dependency failure affecting one test store should trigger only the permitted containment. New order acceptance must remain disabled until an authorized operator initiates recovery and every required validation passes. I would define the steady-state transaction behavior, limit the experiment scope, and set stop conditions before injecting failures. Initial experiments should run in a controlled environment. Then I would exercise the cases on the slide. A transient error should not meet a policy that requires sustained failures. Duplicate events should not repeat business actions. Stale signals should not override the current incident state. Permission denial should prevent execution. I would also interrupt disablement partway through, restart the workflow, and attempt reopening while a dependency or reconciliation check is still failing. We need to observe whether partial results remain visible and whether the workflow resumes correctly. I would measure unnecessary containment, time to contain duplicate side effects, incomplete recovery checks, and audit completeness. For this proposed architecture, those measures would esta-- help establish whether the control work as intended. Predictive detection, cross-store correlation, and digital twins are possible future extensions. I would consider them after the core controls demonstrate reliable behavior under failure Thank you. The central idea is that retail recovery needs evidence about the complete transaction journey. Agentic AI can help interpret that evidence and recommend a response. Accruise policy limits containment. An authorized person initiates reopening, and the validation establishes whether the business flow is ready to resume. Chaos engineering gives us a way to test those responsibilities when dependencies fail, events repeat, and workflows are interrupted. As the closing slide says, engineering resilience means recovering with evidence, policy, and control. Thank you for watching. I\u0027m Kishore Chandra Rajapudi, and I look forward to your questions and discussion", "uploadDate": "2026-12-03T17:00:00Z", "url": "https://www.conf42.com/Chaos_Engineering_2026_Kishore_Chandra_Rajapudi_retail_agentic_recovery"}</script>
     
 
     <link rel="shortcut icon" href="./assets/favicon/favicon.ico" type="image/x-icon" />
@@ -69,61 +69,7 @@
   </head>
   
   
-  <body data-c42-release="2026-12-03T17:00:00Z" data-c42-event="chaos2026">
-    
-    <script>
-      (function () {
-        var body = document.body, at = new Date(body.getAttribute("data-c42-release")).getTime();
-        var key = "c42-show:" + body.getAttribute("data-c42-event"), done = false, queue = [], preview = false;
-        try { preview = localStorage.getItem(key) === "1"; } catch (e) {}
-        // talk pages queue what may only start at release (the YouTube player)
-        window.c42OnRelease = function (fn) { if (done) fn(); else queue.push(fn); };
-        function each(sel, fn) { Array.prototype.forEach.call(document.querySelectorAll(sel), fn); }
-        function release() {
-          if (done) return;
-          done = true;
-          body.classList.add("c42-released");
-          each("[data-c42-src]", function (el) { el.setAttribute("src", el.getAttribute("data-c42-src")); });
-          while (queue.length) { try { queue.shift()(); } catch (e) {} }
-        }
-        // "Thursday 1 October at 18:00 your time", in the visitor's language and zone
-        function when() {
-          try {
-            return new Intl.DateTimeFormat(undefined, {weekday: "long", day: "numeric", month: "long", hour: "numeric", minute: "2-digit"}).format(new Date(at)) + " your time";
-          } catch (e) { return new Date(at).toString(); }
-        }
-        function left(ms) {
-          var s = Math.max(0, Math.floor(ms / 1000)), d = Math.floor(s / 86400), h = Math.floor(s % 86400 / 3600), m = Math.floor(s % 3600 / 60), x = s % 60;
-          var p = function (n) { return (n < 10 ? "0" : "") + n; };
-          return d ? d + "d " + h + "h " + p(m) + "m" : h ? h + "h " + p(m) + "m " + p(x) + "s" : m + "m " + p(x) + "s";
-        }
-        function paint() {
-          var ms = at - Date.now();
-          each("[data-c42-countdown]", function (el) { el.textContent = left(ms); });
-          if (ms <= 0) release();
-        }
-        function previewBar() {
-          var bar = document.createElement("div");
-          bar.className = "c42-preview-bar";
-          bar.innerHTML = '<i class="fe fe-eye"></i><span>Preview: shown before its release on <b></b></span><a href="#">Leave preview</a>';
-          bar.querySelector("b").textContent = when();
-          bar.querySelector("a").onclick = function (e) {
-            e.preventDefault();
-            try { localStorage.removeItem(key); } catch (err) {}
-            location.reload();
-          };
-          body.appendChild(bar);
-        }
-        document.addEventListener("DOMContentLoaded", function () {
-          each("[data-c42-when]", function (el) { el.textContent = when(); });
-          if (preview) { release(); previewBar(); return; }
-          paint();
-          if (!done) {
-            var timer = setInterval(function () { paint(); if (done) clearInterval(timer); }, 1000);
-          }
-        });
-      })();
-    </script>
+  <body>
     
 
     <!-- NAVBAR -->
@@ -406,11 +352,11 @@
             
             <a href="#register" class="btn ev-btn ev-btn-main lift">
               <i class="fe fe-user-check me-2"></i>
-              <span class="c42-before">Subscribe to watch</span><span class="c42-after">Subscribe</span>
+              Subscribe
             </a>
             
             
-            <a class="btn ev-btn ev-btn-glass ev-tint-red lift c42-after" data-bigpicture='{"ytSrc": "zWEah11Tf_E"}' href="#">
+            <a class="btn ev-btn ev-btn-glass ev-tint-red lift" data-bigpicture='{"ytSrc": "zWEah11Tf_E"}' href="#">
               <i class="fe fe-youtube me-2"></i>
               Watch this talk
             </a>
@@ -442,20 +388,10 @@
 
         
         
-        <div class="c42-wall" id="watch">
-          <div class="c42-wall-cover">
-            <span class="c42-lock"><i class="fe fe-lock"></i></span>
-            
-            <span class="c42-wall-title">Video, transcript and slides releasing on <span data-c42-when>Thursday 3 December, 17:00 UTC</span></span>
-            <span class="c42-wall-count" data-c42-countdown></span>
-            <span class="c42-wall-note">Everything unlocks here at the kick-off, no need to reload.</span>
-          </div>
-          <div class="c42-wall-content">
-        
         <div class="tk-watch">
           <div class="tk-watch-main">
             <!-- 1. The <iframe> (and video player) will replace the #player <div>. 16:9 card; pinned on phones only -->
-            <div class="tk-player-card sticky" style="background: url(/chaos2026/conf42-chaos2026-kishore-chandra-rajapudi-thumbnail.png) center / cover no-repeat, #0b1220;">
+            <div class="tk-player-card sticky">
               <div id="video-container">
                 <div id="player"></div>
               </div>
@@ -471,7 +407,7 @@
                 var firstScriptTag = document.getElementsByTagName('script')[0];
                 firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
               }
-              c42OnRelease(loadYouTubeApi);
+              loadYouTubeApi();
 
               // 3. This function creates an <iframe> (and YouTube player)
               //    after the API code downloads.
@@ -2341,9 +2277,6 @@
           </script>
         
         
-          </div>
-        </div>
-        
         
 
         <div class="tk-cards tk-cards-solo">
@@ -2358,25 +2291,21 @@
             
             
             
+            <p class="mt-3 mb-0"><a href="https://www.conf42.com/blog/chaos2026/agentic-self-healing-retail-reopen-gate" class="tk-chip-btn">Read the write-up on the Conf42 blog</a></p>
+            
             
             <p class="mt-3 mb-0 small text-muted">More Conf42 talks on <a href="https://www.conf42.com/topics/ai-agents">AI agents</a></p>
             
           </div>
           
           
-          <div class="tk-card-block tk-slides c42-wall c42-wall-card" id="slides">
-            
-            <div class="c42-wall-cover">
-              <span class="c42-lock"><i class="fe fe-lock"></i></span>
-              <span class="c42-wall-title">Slides unlock with the video</span>
-            </div>
-            <div class="c42-wall-content">
+          <div class="tk-card-block tk-slides" id="slides">
             
             <h3><i class="fe fe-monitor"></i>Slides
               <a href="https://conf42.github.io/static/slides/Kishore%20Chandra%20Rajapudi%20-%20Conf42%20Chaos%20Engineering%202026.pdf" class="tk-chip-btn tk-chip-ev ms-auto" target="_blank"><i class="fe fe-download me-2"></i>Download (PDF)</a>
             </h3>
-            <iframe data-c42-src="https://conf42.github.io/static/slides/Kishore%20Chandra%20Rajapudi%20-%20Conf42%20Chaos%20Engineering%202026.pdf" width="100%" height="520" loading="lazy" title="Slides"></iframe>
-            </div>
+            <iframe src="https://conf42.github.io/static/slides/Kishore%20Chandra%20Rajapudi%20-%20Conf42%20Chaos%20Engineering%202026.pdf" width="100%" height="520" loading="lazy" title="Slides"></iframe>
+            
           </div>
           
           

@@ -42,7 +42,7 @@
     <meta property="og:title" content="Zero-Latency UX with JSON Mirrors: Rethinking Data Access Beyond the Backend | Conf42"/>
     <meta property="og:description" content="Modern web applications often accept a fundamental assumption: every meaningful user interaction requires a round trip to the backend. This talk challenges that assumption through a concrete, production-grade case study, building nana.events, a blazing-fast event discovery platform powered by a PHP server and a relational database.  Despite relying on a traditional stack, the system achieves near zero-latency user experience by restructuring how data is delivered and consumed. Instead of treating the backend as the primary query engine at runtime, the server continuously produces two static JSON artifacts: a comprehensive dataset and a smaller, lightweight subset. These files act as precomputed, optimized views over relational data.  At runtime, the browser becomes the execution engine. All filtering, searching, and navigation occur client-side, eliminating repeated network calls and dramatically reducing latency. The large JSON file enables full functionality under normal conditions, while the smaller file serves as a resilient fallback under constrained or unstable network conditions.  This session walks through the architectural decisions behind this approach, including data shaping strategies, trade-offs between freshness and performance, memory considerations in the browser, and techniques for maintaining consistency between relational and static representations. We will also discuss when this model breaks down and how to measure its effectiveness.  Rather than introducing new infrastructure or exotic technologies, this talk demonstrates how rethinking data flow, shifting computation to the edge, and precomputing aggressively can unlock significant performance gains even in conventional environments."/>
     <meta property="og:url" content="https://www.conf42.com/Chaos_Engineering_2026_Haim_Michael_json_latency_ux"/>
-    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "actor": [{"@type": "Person", "jobTitle": "Founder \u0026 CEO", "name": "Haim Michael", "sameAs": ["https://linkedin.com/in/lifemichael"], "url": "https://www.conf42.com/speaker_Haim_Michael", "worksFor": {"@type": "Organization", "name": "Zindell Technologies"}}], "description": "Modern web applications often accept a fundamental assumption: every meaningful user interaction requires a round trip to the backend. This talk challenges that assumption through a concrete, production-grade case study, building nana.events, a blazing-fast event discovery platform powered by a PHP server and a relational database. Despite relying on a traditional stack, the system achieves near zero-latency user experience by restructuring how data is delivered and consumed. Instead of treating the backend as the primary query engine at runtime, the server continuously produces two static JSON artifacts: a comprehensive dataset and a smaller, lightweight subset. These files act as precomputed, optimized views over relational data. At runtime, the browser becomes the execution engine. All filtering, searching, and navigation occur client-side, eliminating repeated network calls and dramatically reducing latency. The large JSON file enables full functionality under normal conditions, while the smaller file serves as a resilient fallback under constrained or unstable network conditions. This session walks through the architectural decisions behind this approach, including data shaping strategies, trade-offs between freshness and performance, memory considerations in the browser, and techniques for maintaining consistency between relational and static representations. We will also discuss when this model breaks down and how to measure its effectiveness. Rather than introducing new infrastructure or exotic technologies, this talk demonstrates how rethinking data flow, shifting computation to the edge, and precomputing aggressively can unlock significant performance gains even in conventional environments.", "embedUrl": "https://www.youtube.com/embed/Sem8hEPWi1M", "inLanguage": "en", "isPartOf": {"@type": "Event", "name": "Conf42 Chaos Engineering 2026", "url": "https://www.conf42.com/chaos2026"}, "keywords": ["json", "latency", "ux"], "name": "Zero-Latency UX with JSON Mirrors: Rethinking Data Access Beyond the Backend", "publisher": {"@id": "https://www.conf42.com/#organization", "@type": "Organization", "name": "Conf42", "url": "https://www.conf42.com/"}, "thumbnailUrl": ["https://i.ytimg.com/vi/Sem8hEPWi1M/hqdefault.jpg"], "transcript": "Hello everyone, and welcome to my talk about how to improve the user experience by achieving zero latency by using JSON documents My name is Haim Michael. I\u0027m from Tel Aviv. I\u0027m into software development for many years, since I was a kid, actually. I\u0027m into lots of programming languages, platforms, framework, and so on. I\u0027m a lecturer in the university. During the last twenty-five years, I deliver advanced, courses in computer science, usually elective courses the students take in their last year. Before that, I was a lecturer for courses in microeconomics in the Open University. I wrote, books. I developed courses. You can find many of my courses on Udemy. And I build communities. I have, four online conferences I produce every year. I have a meetup group with, nearly five thousand members, where we meet at least once a month, and I have thousands of video clips on YouTube for learning, nearly any programming language you have in mind. I\u0027m also an AWS community builder, Curio ambassador, and Oracle Ace. Now, I also have the passion to build, and actually, during the years two thousand and one, two thousand and eight, in my company, we develop hundreds of games and applications for mobile telephones. We worked with, so many companies from all over the world. At some point, when iOS came out, I took a decision to step down and getting back to my true passion, learning and teaching, and especially in software development. So gradually, the operation of developing games and application, for mobile telephones came to its end, and I found myself back teaching, esp-- mainly teaching, learning, teaching, mainly corporate training and usually advanced topics in computer science. Now, when AI came out, the passion to build returned. So in my companies, in Zindell Technologies, we build AI-aligned companies, and we do that, during the last, year or month, you can say. And on the bottom, you can find some of the ventures we, develop. And when I said we, I meant me and the AI agents. AI agents that actually take the place of the software developers, That used to work in my company twenty years ago. But that is another story. The story for today is how to improve the UX, using JSON documents. So let\u0027s talk about the interaction tax. in most web applications, when the user interact, do something, press a button, mark a checkbox, then there is an HTTP request sent to the server. And then on the server, there is some sort of interaction with the database, and eventually a reply is returned back to the client, and the client render the result of that interaction. So what we actually get is repeatedly a request response between the client and the server whenever the user want to filter data, navigate, query, and so on. And this is a tax most users on most web applications pay. So the question is: Do we have an alternative? Can we do it a bit different? And the answer is yes We can use data that arrives to the web browser and perform the query, the filtering, and so on, on that data. So this way, we avoid the back-and-forward interaction with the server. Now, what I\u0027m going to introduce and explain is not an architecture you should take and apply in full, on the entire web application. you should use your judgment, and if you find this architecture suitable, then do it carefully and implement it when it fits. It can be a small part of the entire, web application you develop. It doesn\u0027t have to be the entire web application. So So this technique, of course, fits when dealing with reading data, not writing data, of course. So moving the reading to the web browser, we still need to remember that we should have on the server side, in most cases, a database that is actually the source of the, the data, the source, the only source of truth. And then, the server side can generate a JSON document with that data that we want the web browser to hold so that, the query will be performed using that data. So we can have a server side that return, JSON with all data, and that data will be in the web browser, which will allow the web browser to, query and filter and do everything the user wants, or most of the operations, without, interacting with the server. Do it all locally. So we won\u0027t need the server round trip for every local read So I want to introduce you with, one of the ventures I\u0027m working on, which is a ca- the case study for implementing this architecture because it fits. And I\u0027m talking about Nana.Events. Now, if you visit Nana.Events website, this is what you get. It\u0027s a platform that, fetch data from various resources and eventually, present you with information about, conferences in tech and business. And, you can perform various queries, and when you do that, you can see that, the reaction is immediate. You don\u0027t need to wait till, the server will complete a query, and return back, data, and so on. Everything is very fast. Now, you can even click here on World Map and get, map that allows you to see the conferences, in various, countries, and you can specify the duration that you find interesting, and you can easily change that, and that will affect, of course, on the data we get. And you can press and get information. And everything happens local in the web browser without back and forward interaction with the server side. Now, this case study fits very well to this architecture because we\u0027re not dealing with huge amount of data. As you can see, I show how many events, currently, we can expect, looking into the future. and this number, of course, goes down and goes up because time pass and, events take place, so then they take\u2026 are taken away from this, counter. So In that specific platform, you can see that most of the operations are reading operation, getting data, not writing data. the user can submit, a new event. There is a button, Add Event, over here on the bottom, and it can add new events, that he wants to be-- to add to this platform. but that platform also works without users doing that because as I said, there are legit resources from where data is retrieved, such as python.org that list all the upcoming conferences in Python. there is a crawler that takes that data and add it to this platform Now, in addition to the fact that the amount of data is not too big, That data is not, data that if it is not the most accurate data, then it means a disaster. if there is a user that use this platform and for some reason, he gets to use, he find himself using, an older version of that JSON document with old data, it\u0027s not a disaster. So this is also a characteristic of those cases where this architecture fits. So bottom line, when you visit Nana.Events, most of the reading operations are performed, on the front end, on the, in the web browser, or it can also be a, an mobile application for mobile telephone and so on, because you can easily take every website and wrap it as an application. And the user experience is great. Now, let\u0027s talk a bit more about the specific architecture of Nana.Events. So on the server side, we have RESTful web services implemented in PHP and MySQL for holding the data. And then the client side. The client side is a single page application, SPA, implemented in vanilla JavaScript. I chose vanilla JavaScript because I prefer, the smallest amount of code possible, on the front end so that the user experience will be better. I didn\u0027t want, big files. there are techniques to achieve that and still use those libraries we are familiar with, but this specific case is so simple. So I picked the, the vanilla JavaScript approach and avoided the complexity involved when tech-- implementing various techniques, server side rendering, and so on to keep it simple. It is important because we have, the long run where we need to maintain the platform. It\u0027s not just about developing it. And it\u0027s more about the features that are added continuously and the bugs that are-- we need to fix. So what we get specifically with Nana.Events is that the data is acquired, using humans that submit events and using crawler that get the data from legit resources, such as python.org, that list the events. And then, every, submitted event, whether it was by the crawler or the human, there is, a process of validating that this is a legit event, and there is an AI agent doing that work on the server side, and then the data is added to the database, which is the single source of truth of this platform. And then whenever the user visit the website there is, JSON waiting for him with, the up-to-date data. Now that JSON is updated whenever the database is updated. So bottom line, what the user gets is a JSON document that travel to the web browser with all data. Now remember, we\u0027re not dealing with a huge amount of data, so for that reason, this architecture fits great So in order to improve the user experience, I started thinking about cases in which the user doesn\u0027t have, fast internet connection. Maybe he\u0027s using a w-- a mobile telephone and the internet connection is not good. So for that reason, I decided to have two JSON documents. There is the tiny.json document that includes just the information needed, to show it on screen when user visit the website for the first time. so when user visit the website for the first time, first, there is the tiny.json that travels to the client with the data that is required to show something. By the time the user understand how to use, the website, what are the possibilities, the events.json, the big JSON file, arrives, and then we have all data inside the web browser. Now, to improve the performance, you can imagine that the front end, the code in JavaScript we have inside the web browser, also takes the data and store it in the local storage so that next time it will be available for fast rendering without waiting Now, when we talk about zero latency, we should pay attention to the fact that what we have here is not absolutely zero. It\u0027s almost, but not zero latency. when dealing with the network round trip for every, filtering, querying the data, then we have zero latency when it comes\u2026 Because we don\u0027t have network round trips whenever the user filter or query the data. But we still have some latency, with, downloading the file, executing the code in JavaScript. everything is on the main thread. And of sco- of course, when user adds an event, then this is another story. We do have network latency in that case. But the bottom line, if you think about the entire picture, the user experience, and I have just demonstrated, i- is amazing. It can filter data, get what you want. you can say, just online events and, or just, hybrid events and just events in, let\u0027s say in the Go. Oh, so Go, there is nothing, with the limitations we gave. Let\u0027s say, not Go, but, Java. Okay, we have something. And we can always, of course, go to world map, and then I can just, specify the duration and get to see the events, according to this time limits. And I can just, press and get more information, specifically for that event. And this is very convenient because, for me, when I travel to speak in a conference, I can always check whether there is another conference I can attend at the same time and, having\u2026 and eventually have more than one conference in this using the same trip Now, the trade-off, between, using this architecture and avoiding it. So it fits, mainly when we deal with, public datasets, not too big, and when most of the, interaction of the user is about reading data, filtering data, and so on. And also when the accuracy of the data, is not that important, so we can tolerate, data that is not the most up-to-date data. but if we\u0027re dealing with a huge amount of data or data that, is not public and has private i-i\u2026 data items, or when there is a need that all clients will see the exact same data, then this architecture, won\u0027t fit, or let\u0027s say poor fit. And you should think about those, characteristics when you consider implementing the architecture I introduced. So the takeaway, if you find this architecture, fits for your case, do it intentionally, do it on purpose. Think about it in advance and, think about how to allow the user interface getting, the data that is going to query and explore on the client side, bundled together, in a simple way, such as a big JSON document. Don\u0027t make it difficult for the client side. The second thing is think about cases where the internet connection is not strong enough, so maybe we want to give good experience for those that don\u0027t have internet, strong internet, fast internet connection. So a smaller version of the JSON document that arrives first and allows the client side to render something just to keep the user happy. And the third thing is, Don\u0027t forget that there are still, lots of, activities on the web browser, JavaScript running in order to allow the filtering, querying, and so on. And for that, we need computing resources. So depends on what you develop. Maybe the price is too big, and for that reason, the architecture I introduced doesn\u0027t fit. So you should also take that into consideration. the computing resource\u2026 the computing resources needed i-in the web browser for rendering, filtering, querying, and so on. in the case of Nana.Events, as you can see, that is a very, lightweight website, so I don\u0027t see that a problem. And indeed, the computing resources needed are very small. the architecture fits. So this is why I chose to implement it Thank you for attending my talk. I would be very glad to be, connected on LinkedIn. This is the q-- QR code for my LinkedIn account. join my meetup group so you can enjoy professional online free meetups. And of course, there are those four, newsletters I produce every month. So I invite you to, subscribe. It is free. very concise, bottom line. I, curate news items from all over. I am doing the work, reading the newsletters coming from others, cross-information received from different resources, use my judgment, and eventually, create that list of the most important updates. And this is the case with each and every newsletter I produce. I also want you to-- I also want to invite you to visit my blog, blog.lifemechel.com, where you can find, all my slides and video from all talks, from all conferences. I can show you that. just visit blog.lifemechel.com, and then on top you can find talks and, for every talk, you will find the link for the video, a link for the slides, and then of course, a post where I summarize my experience in that specific conference. Okay then. So thank you very much, and I wish you all the best. And don\u0027t forget, send me a friend request on LinkedIn. I would be very glad to be connected. Goodbye.", "uploadDate": "2026-12-03T17:00:00Z", "url": "https://www.conf42.com/Chaos_Engineering_2026_Haim_Michael_json_latency_ux"}</script>
     
 
     <link rel="shortcut icon" href="./assets/favicon/favicon.ico" type="image/x-icon" />
@@ -69,61 +69,7 @@
   </head>
   
   
-  <body data-c42-release="2026-12-03T17:00:00Z" data-c42-event="chaos2026">
-    
-    <script>
-      (function () {
-        var body = document.body, at = new Date(body.getAttribute("data-c42-release")).getTime();
-        var key = "c42-show:" + body.getAttribute("data-c42-event"), done = false, queue = [], preview = false;
-        try { preview = localStorage.getItem(key) === "1"; } catch (e) {}
-        // talk pages queue what may only start at release (the YouTube player)
-        window.c42OnRelease = function (fn) { if (done) fn(); else queue.push(fn); };
-        function each(sel, fn) { Array.prototype.forEach.call(document.querySelectorAll(sel), fn); }
-        function release() {
-          if (done) return;
-          done = true;
-          body.classList.add("c42-released");
-          each("[data-c42-src]", function (el) { el.setAttribute("src", el.getAttribute("data-c42-src")); });
-          while (queue.length) { try { queue.shift()(); } catch (e) {} }
-        }
-        // "Thursday 1 October at 18:00 your time", in the visitor's language and zone
-        function when() {
-          try {
-            return new Intl.DateTimeFormat(undefined, {weekday: "long", day: "numeric", month: "long", hour: "numeric", minute: "2-digit"}).format(new Date(at)) + " your time";
-          } catch (e) { return new Date(at).toString(); }
-        }
-        function left(ms) {
-          var s = Math.max(0, Math.floor(ms / 1000)), d = Math.floor(s / 86400), h = Math.floor(s % 86400 / 3600), m = Math.floor(s % 3600 / 60), x = s % 60;
-          var p = function (n) { return (n < 10 ? "0" : "") + n; };
-          return d ? d + "d " + h + "h " + p(m) + "m" : h ? h + "h " + p(m) + "m " + p(x) + "s" : m + "m " + p(x) + "s";
-        }
-        function paint() {
-          var ms = at - Date.now();
-          each("[data-c42-countdown]", function (el) { el.textContent = left(ms); });
-          if (ms <= 0) release();
-        }
-        function previewBar() {
-          var bar = document.createElement("div");
-          bar.className = "c42-preview-bar";
-          bar.innerHTML = '<i class="fe fe-eye"></i><span>Preview: shown before its release on <b></b></span><a href="#">Leave preview</a>';
-          bar.querySelector("b").textContent = when();
-          bar.querySelector("a").onclick = function (e) {
-            e.preventDefault();
-            try { localStorage.removeItem(key); } catch (err) {}
-            location.reload();
-          };
-          body.appendChild(bar);
-        }
-        document.addEventListener("DOMContentLoaded", function () {
-          each("[data-c42-when]", function (el) { el.textContent = when(); });
-          if (preview) { release(); previewBar(); return; }
-          paint();
-          if (!done) {
-            var timer = setInterval(function () { paint(); if (done) clearInterval(timer); }, 1000);
-          }
-        });
-      })();
-    </script>
+  <body>
     
 
     <!-- NAVBAR -->
@@ -406,11 +352,11 @@
             
             <a href="#register" class="btn ev-btn ev-btn-main lift">
               <i class="fe fe-user-check me-2"></i>
-              <span class="c42-before">Subscribe to watch</span><span class="c42-after">Subscribe</span>
+              Subscribe
             </a>
             
             
-            <a class="btn ev-btn ev-btn-glass ev-tint-red lift c42-after" data-bigpicture='{"ytSrc": "Sem8hEPWi1M"}' href="#">
+            <a class="btn ev-btn ev-btn-glass ev-tint-red lift" data-bigpicture='{"ytSrc": "Sem8hEPWi1M"}' href="#">
               <i class="fe fe-youtube me-2"></i>
               Watch this talk
             </a>
@@ -442,20 +388,10 @@
 
         
         
-        <div class="c42-wall" id="watch">
-          <div class="c42-wall-cover">
-            <span class="c42-lock"><i class="fe fe-lock"></i></span>
-            
-            <span class="c42-wall-title">Video, transcript and slides releasing on <span data-c42-when>Thursday 3 December, 17:00 UTC</span></span>
-            <span class="c42-wall-count" data-c42-countdown></span>
-            <span class="c42-wall-note">Everything unlocks here at the kick-off, no need to reload.</span>
-          </div>
-          <div class="c42-wall-content">
-        
         <div class="tk-watch">
           <div class="tk-watch-main">
             <!-- 1. The <iframe> (and video player) will replace the #player <div>. 16:9 card; pinned on phones only -->
-            <div class="tk-player-card sticky" style="background: url(/chaos2026/conf42-chaos2026-haim-michael-thumbnail.png) center / cover no-repeat, #0b1220;">
+            <div class="tk-player-card sticky">
               <div id="video-container">
                 <div id="player"></div>
               </div>
@@ -471,7 +407,7 @@
                 var firstScriptTag = document.getElementsByTagName('script')[0];
                 firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
               }
-              c42OnRelease(loadYouTubeApi);
+              loadYouTubeApi();
 
               // 3. This function creates an <iframe> (and YouTube player)
               //    after the API code downloads.
@@ -2162,9 +2098,6 @@
           </script>
         
         
-          </div>
-        </div>
-        
         
 
         <div class="tk-cards tk-cards-solo">
@@ -2180,23 +2113,19 @@
             
             
             
+            <p class="mt-3 mb-0"><a href="https://www.conf42.com/blog/chaos2026/json-mirrors-near-zero-latency" class="tk-chip-btn">Read the write-up on the Conf42 blog</a></p>
+            
             
           </div>
           
           
-          <div class="tk-card-block tk-slides c42-wall c42-wall-card" id="slides">
-            
-            <div class="c42-wall-cover">
-              <span class="c42-lock"><i class="fe fe-lock"></i></span>
-              <span class="c42-wall-title">Slides unlock with the video</span>
-            </div>
-            <div class="c42-wall-content">
+          <div class="tk-card-block tk-slides" id="slides">
             
             <h3><i class="fe fe-monitor"></i>Slides
               <a href="https://conf42.github.io/static/slides/Haim%20Michael%20-%20Conf42%20Chaos%20Engineering%202026.pdf" class="tk-chip-btn tk-chip-ev ms-auto" target="_blank"><i class="fe fe-download me-2"></i>Download (PDF)</a>
             </h3>
-            <iframe data-c42-src="https://conf42.github.io/static/slides/Haim%20Michael%20-%20Conf42%20Chaos%20Engineering%202026.pdf" width="100%" height="520" loading="lazy" title="Slides"></iframe>
-            </div>
+            <iframe src="https://conf42.github.io/static/slides/Haim%20Michael%20-%20Conf42%20Chaos%20Engineering%202026.pdf" width="100%" height="520" loading="lazy" title="Slides"></iframe>
+            
           </div>
           
           

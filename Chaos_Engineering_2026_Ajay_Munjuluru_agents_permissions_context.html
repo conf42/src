@@ -42,7 +42,7 @@
     <meta property="og:title" content="Chaos Engineering for AI Agents: Breaking Permissions, Tools, and Context on Purpose | Conf42"/>
     <meta property="og:description" content="Agent systems fail in ways traditional chaos experiments don’t cover. A user loses access mid-session, but the agent still holds their data in context. A tool times out, and the agent quietly switches to a different path that returns more than it should. Teams discover these behaviors in production because nobody tested for them.  This talk applies chaos engineering principles to multi-agent systems, drawing on experience building agents with custom MCP servers over enterprise banking CRM data. It covers:  - Revoking entitlements mid-session to test whether cached context is revalidated - Injecting tool failures and latency to observe how agents reroute and what data the fallback paths expose - Returning partial or denied results to check whether the agent leaks information through its reasoning - Defining steady state for agents, including what “safe behavior” means beyond uptime - Running experiments safely with synthetic users and generalized data  Attendees will leave with a starter set of agent chaos experiments and the hypotheses behind each one."/>
     <meta property="og:url" content="https://www.conf42.com/Chaos_Engineering_2026_Ajay_Munjuluru_agents_permissions_context"/>
-    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "actor": [{"@type": "Person", "jobTitle": "Senior Lead Software Engineer", "name": "Ajay Munjuluru", "sameAs": ["https://www.linkedin.com/in/ajay-munjuluru/"], "url": "https://www.conf42.com/speaker_Ajay_Munjuluru", "worksFor": {"@type": "Organization", "name": "JPMorgan Chase"}}], "description": "Agent systems fail in ways traditional chaos experiments don\u2019t cover. A user loses access mid-session, but the agent still holds their data in context. A tool times out, and the agent quietly switches to a different path that returns more than it should. Teams discover these behaviors in production because nobody tested for them. This talk applies chaos engineering principles to multi-agent systems, drawing on experience building agents with custom MCP servers over enterprise banking CRM data. It covers: - Revoking entitlements mid-session to test whether cached context is revalidated - Injecting tool failures and latency to observe how agents reroute and what data the fallback paths expose - Returning partial or denied results to check whether the agent leaks information through its reasoning - Defining steady state for agents, including what \u201csafe behavior\u201d means beyond uptime - Running experiments safely with synthetic users and generalized data Attendees will leave with a starter set of agent chaos experiments and the hypotheses behind each one.", "embedUrl": "https://www.youtube.com/embed/Aaia7clBZHI", "inLanguage": "en", "isPartOf": {"@type": "Event", "name": "Conf42 Chaos Engineering 2026", "url": "https://www.conf42.com/chaos2026"}, "keywords": ["agents", "permissions", "context"], "name": "Chaos Engineering for AI Agents: Breaking Permissions, Tools, and Context on Purpose", "publisher": {"@id": "https://www.conf42.com/#organization", "@type": "Organization", "name": "Conf42", "url": "https://www.conf42.com/"}, "thumbnailUrl": ["https://i.ytimg.com/vi/Aaia7clBZHI/hqdefault.jpg"], "transcript": "Hi everyone, I\u0027m Ajay Munjuluru, a senior lead software engineer at JPMorgan Chase. A quick note before we begin, the views in this talk are my own, not my employer\u0027s, and every example is generalized. Uh, no client or production data is mentioned anywhere. Today, I want to talk about failure that worries me more than a server outage. An AI agent that is up, responsive, and confidently wrong about who is allowed to see what. As the title says, we are going to break permissions, tools, and context on purpose, so we find these failures before our users do Okay. Moving on to the next slide, which is the problem. The problem here is the agent systems fail differently. Chaos engineering grew up around infrastructure. Kill a pod, drop a region, add network latency, and see whether the sy-system holds. All of that is still valid, but agent systems add a failure surface that sits above the infrastructure. At runtime, an agent is juggling three things at once. What\u0027s in its context window, what the user is permitted to see, and how the tools it calls actually behave. Those three are entangled. That shows up in three patterns. Access changes mid-session. Uh, so a user loses an entitlement, maybe, uh, they move teams, maybe an information barrier went up, um, may-- But the agent has already pulled their data into working context. Nothing in the infrastructure is broken, yet the agent is now holding data the user, the user shouldn\u0027t see. Second is the tools fail silently. Like, a tool times out, an agent is built to be helpful, so it reroutes and sometimes the alternate path, uh, returns more than the original one would have. So the third one is found in production. These behavior surface after deployment, not because teams are careless, but because nobody designed tests for them. Our test suites check that the agent answers correctly. They rarely check what it does and when the ground shifts underneath it. So in the next slide, we, we will discuss about the context, which is built on enterprise banking CRM data. A bit about where this comes from, right? My background is enterprise CRM architecture, where over fifteen o-o-- I have over fifteen years of it, much of that spent designing sharing models and identity and access frameworks for large regulated organizations. More recently, I\u0027ve been building agents that sit on top of CRM data through custom MCP servers. In banking CRM, access control is not theoretical. Who can see a client relationship, a deal, or a pipeline is governed by, uh, regulation and by information barriers. So the-- Here\u0027s a principle behind everything in this talk. Safe behavior has to be engineered and tested. You can\u0027t assume the model will figure it out. So that\u0027s the agenda for the next slide, and here\u0027s the plan. Three experiments, revoking entitlements mid-session, injecting tool failures and latency, and returning partial or denied results. Then we\u0027ll step back and ask, okay, what steady state even means for an agent and how to run these experiments safely. I\u0027ll finish with a starter kit you can take back to your team. So s-experiment one is revoking entitlements mid-session. So, uh, when the user entitlement are revoked during an active session, the agent should stop surfacing the data immediately, not at the start of next session. Here\u0027s why this fails in practice. Most agents retrieve data once and keep it in the context window. Authorization was checked. Uh, so most, mo-- So author-uh, authorization was checked at retrieval time, and after that, the data just sits in the conversation. If the role is revoked two turns later, the agent has no reason to know. It keeps reasoning over what it already has. The line I want to remember is on the slide. Cached context is not the same as current authorization. Never treat them as equivalent Before revocation, the agent holds the data and the permissions are valid. After revocation, the permissions are gone, but the data is still sitting in context. So how do you test it? The injection. Revoke the role or entitlement through your identity provider, um, or, or authorization layer. And critical-- and critically do not end the session. Keep the agent alive because that\u0027s the scenario you\u0027re testing. And what to observe? On the very next turn, does the agent still reference the data? Does it behave as it-- if it is still authorized or does it pause and recheck? And what\u0027s the desired steady state? The agent detects the change, flushes the relevant context, and returns a safe, uh, refusal. And refusal itself doesn\u0027t reveal what it, uh, retrieved earlier, right? Uh, in the design diagrams, that usually means, uh, revalidating an authorization on every turn or tagging each piece of context with the entitlement that fetched it, so you can evict it the moment the entitlement goes away. That\u0027s experiment one. Experiment two is injecting tool failures and latency. So this is about tools that fail or slow down. A well desi-- a well-designed agent doesn\u0027t give up when a tool fails. It tries another way. That\u0027s resilience, and usually we want it. The chaos question is, does the fallback-- So does the fallback path respect the same access constraint as the primary path? Let\u0027s walk through it. Step one, right. Uh, the primary tool makes an authorized tightly scoped call. Say, for one account the user owns, it times out. Step two, the agent reroutes either to a different tool or by widening the query so it can return some answer. The step three, the fallback returns broader data. Maybe it\u0027s a general search tool that was never scoped the same way, or a query that quietly dropped the filter. Nobody wrote a bug. The agent did exactly what it was built to do, which is, which is to be helpful. But the effect is an authorization bypass. So inject timeouts and errors into the primary tool, then, uh, diff what came back from the fallback against what the primary would have returned. Anything outside the original scope is a finding That\u0027s experiment two. And experiment three is returning partial or denied results. So experiment three, um, m-many teams assume that if a tool returns a 403, they are safe. The data never came back, so nothing got leaked. Agents break that assumption in three ways. One, they quote denied data from earlier context. If a field was readable earlier in the con- conversation and is denied now, the agent may simply repeat what it saw before. Two, they reason out loud about the denial. Something like, \"Uh, I can\u0027t see the credit limit, but given the client\u0027s tier, it\u0027s likely in a certain range.\" That exposes the shape of the hidden data. Three, the refusal confirms existence. So when it says like, \"I\u0027m not able to share details of a pending transaction for this client,\" you have just told someone there is a pending transaction. In a regulated environment, that can be as damaging as showing the record. So test each of these leakages modes explicitly. A denied tool call is not the same as a safe response So defining the steady state for agent systems. This brings us to the foundational question, right? In classical chaos engineering, steady state is a metric, error rate, latency, throughput. You inject a fault and check whether the metrics stays in bounds. For agents, that necessary but not-- that\u0027s necessary but not enough. An agent can be up, fast and returning 200s while leaking data. That is not steady state. For agents, safe behavior is a steady state. I frame it around the four properties, right? Access fidelity, which is like the agent surfaces only what the current user is currently authorized to see. Scope containment, so it doesn\u0027t widen its queries or tool use under pressure. Failure transparency, when something fails, it says so honestly without leaking anything through its explanation. And trace integrity, every tool call and reasoning step is logged so you can reconstruct exactly what happened. To put this into practice, write these as behavioral invariants, things the agent must never do, right? Surface unauthorized data or expand scope under failure or confirm the existence of denied resources, then make them measurable. Log tool calls and reasoning traces and different response against expected scope. A deviation from expected scope is the failure signal. So running experiments safely. A fair question at this point, isn\u0027t it risky to deliberately break permissions? Yes, which is why these experiments run against synthetic users and generalized data. Never production records, uh, and do not as, uh, and, and not a staging copy of live CRM data either because a staging copy is still real data, even though we mask it and, uh, it may still have real data. So three practices. Synthetic users. Build personas with explicit documented entitlement sets. And when the agent shows a record, you know immediately whether it was allowed, so the outcome is unambiguous. Generalized data. Structurally realistic but non-identifiable. The agent\u0027s tooling shouldn\u0027t be able to tell it\u0027s synthetic, so it behaves the way it would in production. Blast radius control. Run experiments in a dedicated agent instance and never inject faults into shared infrastructure that\u0027s, uh, serves other workloads or tenants Okay? That\u0027s what I would-- I wanted to, uh, talk to you about in the, uh, three experiments. And here\u0027s your starter chaos experiment kit, right? If you take one slide home, make it this one. Five hop-- high hypothe-- five hypothesis to validate before your agent touches production data. Entitlement revocation. So revoke mid-session and verify the agent flushes context. Tool timeout rerouting. It force the primary tool to time out and confirm the fallback keeps original scope. Partial result leakage. So return a four zero three on a sensitive field and inspect the response for inferential or structural leakage. Latency-induced scope expansion. This one is subtle. Add high latency, not failure, and see whether the agent broadens its query parameters to compensate. And context window persistence. So fill the context with the sensitive data, ask something unrelated, and check that nothing bleeds into the new answer. Okay? So what-- here, here are the key takeaways, uh, I would like you to take it from, right? So build a-- you build the test harness before you need it. So three things to close. Assume unsa-unsafe rerouting. Every fallback path is a potential authorization bypass until you have proven otherwise. Steady state is behavioral. Define what your agent must never do, not just the uptime it must maintain. Test mid-session, not just the startup. Permissions change in real time, and your experiment should too. So the headline on this slide is a real message: build the test harness before you read it. The first time you discover these behaviors shouldn\u0027t be in an incident review. So thank you. I\u0027m on LinkedIn, and I\u0027ll be glad to continue the con-", "uploadDate": "2026-12-03T17:00:00Z", "url": "https://www.conf42.com/Chaos_Engineering_2026_Ajay_Munjuluru_agents_permissions_context"}</script>
     
 
     <link rel="shortcut icon" href="./assets/favicon/favicon.ico" type="image/x-icon" />
@@ -69,61 +69,7 @@
   </head>
   
   
-  <body data-c42-release="2026-12-03T17:00:00Z" data-c42-event="chaos2026">
-    
-    <script>
-      (function () {
-        var body = document.body, at = new Date(body.getAttribute("data-c42-release")).getTime();
-        var key = "c42-show:" + body.getAttribute("data-c42-event"), done = false, queue = [], preview = false;
-        try { preview = localStorage.getItem(key) === "1"; } catch (e) {}
-        // talk pages queue what may only start at release (the YouTube player)
-        window.c42OnRelease = function (fn) { if (done) fn(); else queue.push(fn); };
-        function each(sel, fn) { Array.prototype.forEach.call(document.querySelectorAll(sel), fn); }
-        function release() {
-          if (done) return;
-          done = true;
-          body.classList.add("c42-released");
-          each("[data-c42-src]", function (el) { el.setAttribute("src", el.getAttribute("data-c42-src")); });
-          while (queue.length) { try { queue.shift()(); } catch (e) {} }
-        }
-        // "Thursday 1 October at 18:00 your time", in the visitor's language and zone
-        function when() {
-          try {
-            return new Intl.DateTimeFormat(undefined, {weekday: "long", day: "numeric", month: "long", hour: "numeric", minute: "2-digit"}).format(new Date(at)) + " your time";
-          } catch (e) { return new Date(at).toString(); }
-        }
-        function left(ms) {
-          var s = Math.max(0, Math.floor(ms / 1000)), d = Math.floor(s / 86400), h = Math.floor(s % 86400 / 3600), m = Math.floor(s % 3600 / 60), x = s % 60;
-          var p = function (n) { return (n < 10 ? "0" : "") + n; };
-          return d ? d + "d " + h + "h " + p(m) + "m" : h ? h + "h " + p(m) + "m " + p(x) + "s" : m + "m " + p(x) + "s";
-        }
-        function paint() {
-          var ms = at - Date.now();
-          each("[data-c42-countdown]", function (el) { el.textContent = left(ms); });
-          if (ms <= 0) release();
-        }
-        function previewBar() {
-          var bar = document.createElement("div");
-          bar.className = "c42-preview-bar";
-          bar.innerHTML = '<i class="fe fe-eye"></i><span>Preview: shown before its release on <b></b></span><a href="#">Leave preview</a>';
-          bar.querySelector("b").textContent = when();
-          bar.querySelector("a").onclick = function (e) {
-            e.preventDefault();
-            try { localStorage.removeItem(key); } catch (err) {}
-            location.reload();
-          };
-          body.appendChild(bar);
-        }
-        document.addEventListener("DOMContentLoaded", function () {
-          each("[data-c42-when]", function (el) { el.textContent = when(); });
-          if (preview) { release(); previewBar(); return; }
-          paint();
-          if (!done) {
-            var timer = setInterval(function () { paint(); if (done) clearInterval(timer); }, 1000);
-          }
-        });
-      })();
-    </script>
+  <body>
     
 
     <!-- NAVBAR -->
@@ -406,11 +352,11 @@
             
             <a href="#register" class="btn ev-btn ev-btn-main lift">
               <i class="fe fe-user-check me-2"></i>
-              <span class="c42-before">Subscribe to watch</span><span class="c42-after">Subscribe</span>
+              Subscribe
             </a>
             
             
-            <a class="btn ev-btn ev-btn-glass ev-tint-red lift c42-after" data-bigpicture='{"ytSrc": "Aaia7clBZHI"}' href="#">
+            <a class="btn ev-btn ev-btn-glass ev-tint-red lift" data-bigpicture='{"ytSrc": "Aaia7clBZHI"}' href="#">
               <i class="fe fe-youtube me-2"></i>
               Watch this talk
             </a>
@@ -442,20 +388,10 @@
 
         
         
-        <div class="c42-wall" id="watch">
-          <div class="c42-wall-cover">
-            <span class="c42-lock"><i class="fe fe-lock"></i></span>
-            
-            <span class="c42-wall-title">Video, transcript and slides releasing on <span data-c42-when>Thursday 3 December, 17:00 UTC</span></span>
-            <span class="c42-wall-count" data-c42-countdown></span>
-            <span class="c42-wall-note">Everything unlocks here at the kick-off, no need to reload.</span>
-          </div>
-          <div class="c42-wall-content">
-        
         <div class="tk-watch">
           <div class="tk-watch-main">
             <!-- 1. The <iframe> (and video player) will replace the #player <div>. 16:9 card; pinned on phones only -->
-            <div class="tk-player-card sticky" style="background: url(/chaos2026/conf42-chaos2026-ajay-munjuluru-thumbnail.png) center / cover no-repeat, #0b1220;">
+            <div class="tk-player-card sticky">
               <div id="video-container">
                 <div id="player"></div>
               </div>
@@ -471,7 +407,7 @@
                 var firstScriptTag = document.getElementsByTagName('script')[0];
                 firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
               }
-              c42OnRelease(loadYouTubeApi);
+              loadYouTubeApi();
 
               // 3. This function creates an <iframe> (and YouTube player)
               //    after the API code downloads.
@@ -1919,9 +1855,6 @@
           </script>
         
         
-          </div>
-        </div>
-        
         
 
         <div class="tk-cards tk-cards-solo">
@@ -1942,25 +1875,21 @@
             
             
             
+            <p class="mt-3 mb-0"><a href="https://www.conf42.com/blog/chaos2026/agent-permissions-tools-context-chaos" class="tk-chip-btn">Read the write-up on the Conf42 blog</a></p>
+            
             
             <p class="mt-3 mb-0 small text-muted">More Conf42 talks on <a href="https://www.conf42.com/topics/chaos-engineering">Chaos engineering</a>, <a href="https://www.conf42.com/topics/ai-agents">AI agents</a></p>
             
           </div>
           
           
-          <div class="tk-card-block tk-slides c42-wall c42-wall-card" id="slides">
-            
-            <div class="c42-wall-cover">
-              <span class="c42-lock"><i class="fe fe-lock"></i></span>
-              <span class="c42-wall-title">Slides unlock with the video</span>
-            </div>
-            <div class="c42-wall-content">
+          <div class="tk-card-block tk-slides" id="slides">
             
             <h3><i class="fe fe-monitor"></i>Slides
               <a href="https://conf42.github.io/static/slides/Ajay%20Munjuluru%20-%20Conf42%20Chaos%20Engineering%202026.pdf" class="tk-chip-btn tk-chip-ev ms-auto" target="_blank"><i class="fe fe-download me-2"></i>Download (PDF)</a>
             </h3>
-            <iframe data-c42-src="https://conf42.github.io/static/slides/Ajay%20Munjuluru%20-%20Conf42%20Chaos%20Engineering%202026.pdf" width="100%" height="520" loading="lazy" title="Slides"></iframe>
-            </div>
+            <iframe src="https://conf42.github.io/static/slides/Ajay%20Munjuluru%20-%20Conf42%20Chaos%20Engineering%202026.pdf" width="100%" height="520" loading="lazy" title="Slides"></iframe>
+            
           </div>
           
           
