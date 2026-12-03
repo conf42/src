@@ -23,19 +23,27 @@ def _track(event):
 def _person(name, items):
     """Role, company and photo from the newest talk row that has them."""
     out = {"name": name, "n": len(items), "job": "", "company": "", "picture": ""}
+    shared = ""
     for item in items:
         talk = item["talk"]
         second = (talk.get("Name2") or "").strip() == name and (talk.get("Name1") or "").strip() != name
         sfx = "2" if second else "1"
         out["job"] = out["job"] or (talk.get("JobTitle" + sfx) or "").strip()
         out["company"] = out["company"] or (talk.get("Company" + sfx) or "").strip()
-        out["picture"] = out["picture"] or (talk.get("Picture") or "").strip()
+        # a talk given with someone else has both people in its picture: take the newest solo one, and a shared
+        # picture only when there is no other (Marek 2026-12-03)
+        pic = (talk.get("Picture") or "").strip()
+        if (talk.get("Name2") or "").strip():
+            shared = shared or pic
+        else:
+            out["picture"] = out["picture"] or pic
+    out["picture"] = out["picture"] or shared
     return out
 
 
 def extras(speakers, hubs):
     """speakers = name -> [{date, event, talk}] newest first; hubs from topics.assign.
-    -> name -> {"expert": [{name, url}], "peers": [{name, n, job, company, picture}]}"""
+    -> name -> {"expert": [{name, url}], "peers": [{name, n, job, company, picture}], "picture": their own photo}"""
     total = sum(len(v) for v in speakers.values()) or 1
     vec = defaultdict(Counter)
     for hub in hubs:
@@ -78,7 +86,9 @@ def extras(speakers, hubs):
                 peers.append(people[other])
             if len(peers) == PEER_POOL:
                 break
-        out[name] = {"expert": expert, "peers": peers if len(peers) >= MIN_PEERS else []}
+        if name not in people:
+            people[name] = _person(name, items)
+        out[name] = {"expert": expert, "peers": peers if len(peers) >= MIN_PEERS else [], "picture": people[name]["picture"]}
     return out
 
 

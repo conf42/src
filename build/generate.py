@@ -429,7 +429,8 @@ for speaker, items in speakers.items():
         template = env.get_template("speaker.html")
         f.write(template.render(speaker=speaker, canonical=get_canonical_url(url), items=items,
                                 speaker_ld=speaker_jsonld(speaker, items, get_canonical_url(url)),
-                                expert_in=_extras[speaker]["expert"], peers=_extras[speaker]["peers"], **context))
+                                expert_in=_extras[speaker]["expert"], peers=_extras[speaker]["peers"],
+                                photo=_extras[speaker]["picture"], **context))
         register_url(url, lastmod=max((d for d in (released_on(i["event"]) for i in items) if d), default=None))
 
 
