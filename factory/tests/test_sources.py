@@ -123,6 +123,17 @@ def main():
     check("title: an old upload script is said, the pass goes on", "needs v11" in out[0])
     lineups["chaos2027"].remove(purged)
 
+    # a yes to "newer video on Drive - redo it?" takes exactly that upload
+    r2 = pipeline.Run("mlops2027")
+    r2.state["talks"]["Grace Hopper"] = {"steps": {"upload": {"status": "done"}}, "finished": "2026-11-01T00:00:00", "sizes_seen": [5],
+                                         "source": "Grace Hopper.mp4"}
+    v, why = cloud.legacy_verdict(r2, {}, lineups["mlops2027"], "Grace Hopper.mp4", 1000, "2026-11-02T10:00:00Z", None)
+    check("redo: a new version of a finished talk waits for a yes", v is False and "NEW VERSION" in why)
+    r2.state["talks"]["Grace Hopper"]["redo_newer"] = "2026-11-02T10:00:00Z"
+    v, why = cloud.legacy_verdict(r2, {}, lineups["mlops2027"], "Grace Hopper.mp4", 1000, "2026-11-02T10:00:00Z", None)
+    v2, _ = cloud.legacy_verdict(r2, {}, lineups["mlops2027"], "Grace Hopper.mp4", 900, "2026-11-01T09:00:00Z", None)
+    check("redo: with the yes, that upload is taken - and only that one", v is True and "redo asked for" in why and v2 is False)
+
     # who owns a talk
     owned = {"Alan Turing": {"source": "conf42.com/record", "deck": False}}
     owned = cloud.with_manual(owned, {"Grace Hopper": {"video": True, "deck": True}, "Alan Turing": {"video": True, "deck": True},

@@ -274,7 +274,7 @@ class Run:
                 os.remove(leftover)                     # intermediate files of the old video
         if t.get("composition_id"):
             t.setdefault("broken_compositions", []).append(t["composition_id"])
-        for k in ("probe", "resolution", "composition_id", "finished", "trim", "drive_newer", "error", "retry", "current",
+        for k in ("probe", "resolution", "composition_id", "finished", "trim", "drive_newer", "redo_newer", "error", "retry", "current",
                   "needs_new_video", "highlights", "reslide"):
             t.pop(k, None)
         t["steps"] = {}

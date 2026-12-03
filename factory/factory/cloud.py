@@ -286,12 +286,29 @@ def legacy_verdict(run, auto, talk_list, name, size, up, old, here="the old fold
     if size in [x.get("size") for x in mine.get("extras") or []]:
         return "ignore", "%s: an extra clip, not the talk - set aside" % key
     same = bool(old and old.get("size") == size and old.get("uploaded") == up) or size in (mine.get("sizes_seen") or [])
+    if mine.get("redo_newer") and mine["redo_newer"] == up:   # Marek said yes to this very upload (redo_newer())
+        return True, "%s: new version - redo asked for" % key
     if (mine["steps"].get("upload") or {}).get("status") == "done" or mine.get("finished"):
         return (None, "%s: already in Descript" % key) if same else \
                (False, "%s: NEW VERSION of a talk that is already in Descript - not redone by itself" % key)
     if os.path.isfile(os.path.join(run.inp, mine.get("source") or "-")):
         return None, "%s: source already here" % key
     return True, "%s: not in Descript yet - source fetched%s" % (key, " again" if same else "")
+
+
+def redo_newer(slug, key):
+    """Marek's yes to "a newer video is on Drive - redo it?" for a talk from the Manual upload folder or an old
+    folder: the next pass takes that upload (the one flagged, by its upload time) and does the talk again. The yes
+    is used up by the redo. `python -c "from factory import cloud; print(cloud.redo_newer('chaos2026', 'Name'))"`,
+    then commit _db/factory_runs/<event>/state.json."""
+    run = pipeline.Run(slug)
+    t = run.state["talks"][key]
+    newer = t.get("drive_newer") or {}
+    if not newer.get("uploaded"):
+        return "%s has no newer video on Drive" % key
+    t["redo_newer"] = newer["uploaded"]
+    run.save()
+    return "%s: the upload of %s is taken next pass" % (key, newer["uploaded"][:16])
 
 
 def legacy_plan(run, fid, auto, here="the old folder", mine=None, api=None):
