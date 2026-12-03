@@ -3,7 +3,7 @@
 
 {# Speaker profile (/speaker_<Name>), timeline design (Marek 2026-12-02, mockup C): compact navy band, the profile card
    pinned on the left (photo, role and company from the newest talk, talk-count badge, numbers), the talks on the right
-   grouped by year, newest first, with the role the speaker had at the time. Round 2 (2026-12-03): square headshot
+   grouped by year, newest first, with the role the speaker had at the time. Round 2 (2026-12-03): horizontal
    previews with a play button (talk) and a document button (blog write-up, if any), rainbow for Remix; "Expert in"
    topics instead of the numbers; a strip of people in the same field at the bottom.
    items = [{date, event, talk}], newest first (generate.py). Filter chips need 2+ event tracks, the search box 6+ talks. #}
@@ -99,7 +99,14 @@
               {% set rainbow = ' sp-rainbow-bg' if ev.name == 'Remix' else '' %}
               <div class="spk-row" style="--ev: {{ ev.color }};" data-track="{{ ev.name | replace(' (SRE)', '') }}">
                 <span class="spk-thumb">
-                  {% if t.Picture %}<a href="{{ href }}" tabindex="-1" aria-hidden="true"><img src="{{ t.Picture | webp_sm }}" onerror="this.onerror=null;this.src='{{ t.Picture }}'" alt="" loading="lazy"></a>{% endif %}
+                  {# horizontal preview, always: the talk's Conf42 thumbnail from the teasers page (its 14 KB .webp, not the 600 KB .png; 2026 on; Remix has
+                     them for keynotes only), else the video's YouTube thumbnail, else the headshot cropped wide.
+                     onerror walks down that list. #}
+                  {% set shots = [] %}
+                  {% if ev.year | int >= 2026 %}{% set shots = shots + [(t | talk_thumbnail(ev)) | replace('-thumbnail.png', '-thumbnail.webp')] %}{% endif %}
+                  {% if video %}{% set shots = shots + ['https://i.ytimg.com/vi/' ~ t.YouTubeId ~ '/mqdefault.jpg'] %}{% endif %}
+                  {% if t.Picture %}{% set shots = shots + [t.Picture | webp_sm, t.Picture] %}{% endif %}
+                  {% if shots %}<a href="{{ href }}" tabindex="-1" aria-hidden="true"><img src="{{ shots[0] }}" data-fb="{{ shots[1:] | join('|') }}" onerror="var f=this.dataset.fb?this.dataset.fb.split('|'):[];var n=f.shift();this.dataset.fb=f.join('|');if(n){this.src=n}else{this.onerror=null}" alt="" loading="lazy"></a>{% endif %}
                   {% if post %}<a class="spk-btn spk-btn-doc{{ rainbow }}" href="{{ post.canonical }}" title="Read the write-up" aria-label="Read the write-up of {{ t.Title }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3.5h7l4 4V20a.5.5 0 0 1-.5.5h-10.5A.5.5 0 0 1 6.5 20V4a.5.5 0 0 1 .5-.5z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/><path d="M9.5 12h5M9.5 15.5h5" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg></a>{% endif %}
                   {% if video %}<a class="spk-btn spk-btn-play{{ rainbow }}" href="{{ href }}" title="Watch the talk" aria-label="Watch {{ t.Title }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 7v10l8-5z" fill="#fff"/></svg></a>{% endif %}
                 </span>
