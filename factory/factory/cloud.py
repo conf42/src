@@ -263,7 +263,25 @@ def auto_talks(slug):
         return {r.get("talk") for r in json.load(f).get("items", {}).values() if r.get("outcome") == "accept" and r.get("talk")}
 
 
-def legacy_verdict(run, auto, talk_list, name, size, up, old, here="the old folder"):
+def newest_uploads(run, fid, mine=None, api=None):
+    """{talk: upload time of its newest video in the folder} - a talk uploaded several times is made from the last."""
+    talk_list, out = events.talks(run.ev), {}
+    for f in pipeline.drive_files(fid, api):
+        name = f["title"]
+        if not name.lower().endswith(pipeline.VIDEO_EXT) or (mine and not mine(name)):
+            continue
+        t, _ = events.match(name, talk_list)
+        if not t:
+            continue
+        try:
+            up = pipeline.drive_size(f, api)[1]
+        except Exception:                                # noqa: BLE001 - a file Drive won't describe counts for nothing
+            continue
+        out[t["speakers"]] = max(out.get(t["speakers"], ""), up or "")
+    return out
+
+
+def legacy_verdict(run, auto, talk_list, name, size, up, old, here="the old folder", newest=None):
     """What the cloud does with one file of an old upload folder or the Manual upload folder: (True / False /
     "ignore" / None for drive_fetch, why). The runner starts empty, so "fetched before" only counts once the talk is
     in Descript. auto = the talks a higher source owns: a set, or {talk: {"source": its name, "deck": it has one}}."""
@@ -288,9 +306,14 @@ def legacy_verdict(run, auto, talk_list, name, size, up, old, here="the old fold
     same = bool(old and old.get("size") == size and old.get("uploaded") == up) or size in (mine.get("sizes_seen") or [])
     if mine.get("redo_newer") and mine["redo_newer"] == up:   # Marek said yes to this very upload (redo_newer())
         return True, "%s: new version - redo asked for" % key
+    # a talk uploaded again (Marek 2026-12-03: "if it's not the exact same file uploaded twice, then always ship the
+    # new version"): the same file changes nothing, a different one is made again - from the newest upload only
     if (mine["steps"].get("upload") or {}).get("status") == "done" or mine.get("finished"):
-        return (None, "%s: already in Descript" % key) if same else \
-               (False, "%s: NEW VERSION of a talk that is already in Descript - not redone by itself" % key)
+        if same:
+            return None, "%s: already in Descript" % key
+        if newest and newest.get(key) and up < newest[key]:
+            return "ignore", "%s: an older upload of this talk is ignored - the newest one counts" % key
+        return True, "%s: NEW VERSION of a talk that is already made - made again from it" % key
     if os.path.isfile(os.path.join(run.inp, mine.get("source") or "-")):
         return None, "%s: source already here" % key
     return True, "%s: not in Descript yet - source fetched%s" % (key, " again" if same else "")
@@ -315,6 +338,7 @@ def legacy_plan(run, fid, auto, here="the old folder", mine=None, api=None):
     """Dry run of an old folder (or the Manual upload folder: mine(name) = this event's file?): one line per file,
     nothing downloaded."""
     talk_list, fetched, out = events.talks(run.ev), run.state.get("drive_fetched", {}), []
+    newest = newest_uploads(run, fid, mine, api)
     for f in pipeline.drive_files(fid, api):
         name = f["title"]
         if not name.lower().endswith(pipeline.VIDEO_EXT + pipeline.SLIDE_EXT) or (mine and not mine(name)):
@@ -325,7 +349,7 @@ def legacy_plan(run, fid, auto, here="the old folder", mine=None, api=None):
             out.append("- %s: skipped (%s)" % (name, str(e)[:80]))
             continue
         old = fetched.get(f["id"])
-        verdict, why = legacy_verdict(run, auto, talk_list, name, size, up, old, here)
+        verdict, why = legacy_verdict(run, auto, talk_list, name, size, up, old, here, newest)
         get = verdict is True or (verdict is None and not (old and old.get("size") == size and old.get("uploaded") == up))
         out.append("- %s `%s` (%.0f MB, %s) - %s" % ("**TAKE**" if get else "leave", name, size / 1e6, up[:16], why))
     return out
@@ -336,11 +360,15 @@ def legacy_fetch(run, fid, auto, here="the old folder", mine=None, api=None):
     event's file?) into the factory's input. Returns the lines for the pass summary (files taken, files left alone
     and why)."""
     talk_list, left = events.talks(run.ev), []
+    try:
+        newest = newest_uploads(run, fid, mine, api)
+    except Exception:                                    # noqa: BLE001 - not known = every new version counts
+        newest = {}
 
     def want(name, size, up, old):
         if mine and not mine(name):
             return "ignore"                              # another event's file
-        verdict, why = legacy_verdict(run, auto, talk_list, name, size, up, old, here)
+        verdict, why = legacy_verdict(run, auto, talk_list, name, size, up, old, here, newest)
         if verdict is False or verdict == "ignore":
             left.append("- left: `%s` - %s" % (name, why))
         return verdict

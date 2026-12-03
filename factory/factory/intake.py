@@ -668,7 +668,8 @@ class Intake:
             if seen.get("done"):
                 continue
             # a hold waits for Marek - only the ones a lineup change can settle (unmatched) are looked at again
-            if seen.get("outcome") == "hold" and not seen.get("override") and not str(seen.get("reason", "")).startswith("unmatched"):
+            # (and the old "new version ... redo it?" holds: a new version ships by itself since 2026-12-03)
+            if seen.get("outcome") == "hold" and not seen.get("override") and not str(seen.get("reason", "")).startswith(("unmatched", "new version of a talk")):
                 continue
             try:
                 info = json.loads(self.d.text(files["talk.json"]["id"]))
@@ -720,12 +721,6 @@ class Intake:
                 rec.update(talk=key)
                 self.finish(slug, st, up, rec, "hold", "several uploads of this talk and the newest is much shorter - rehearsal or the real one?", [], [], keep=True)
                 continue
-            # a new version of a talk Descript already has: re-doing it spends credits (and YouTube may have the old
-            # one), so it waits for Marek's OK - before the upload to Descript it simply replaces the old file
-            if key and run and key in run.state["talks"] and override != "accept" and                     (run.state["talks"][key]["steps"].get("upload") or {}).get("status") == "done":
-                rec.update(talk=key)
-                self.finish(slug, st, up, rec, "hold", "new version of a talk that is already in Descript - redo it?", [], [], keep=True)
-                continue
             vf = (info.get("files") or {}).get("video") or {}
             sf = (info.get("files") or {}).get("slides") or {}
             video_meta = files.get(vf.get("name")) if vf else None
@@ -735,6 +730,17 @@ class Intake:
             if vf.get("md5_browser") and video_meta.get("md5Checksum") and vf["md5_browser"] != video_meta["md5Checksum"]:
                 self.finish(slug, st, up, rec, "reject", "corrupt-transfer", [], [])
                 continue
+            # a talk uploaded again (Marek 2026-12-03: "if it's not the exact same file uploaded twice, then always
+            # ship the new version"): the very file the talk was made from changes nothing, any other one is made again
+            if key and run and key in run.state["talks"] and override != "accept" and \
+                    (run.state["talks"][key]["steps"].get("upload") or {}).get("status") == "done":
+                made = {r.get("video_md5") for i, r in st["items"].items()
+                        if i != up["id"] and r.get("talk") == key and r.get("outcome") == "accept" and r.get("video_md5")}
+                if video_meta.get("md5Checksum") and video_meta["md5Checksum"] in made:
+                    rec.update(talk=key)
+                    self.finish(slug, st, up, rec, "superseded", "the same file as the one this talk was made from", [], [])
+                    continue
+                self.log("intake: %s / %s - a new version of a talk that is already made: made again" % (slug, up["name"]))
             if key and key in decided_for:
                 win = decided_for[key]
                 if video_meta.get("md5Checksum") and video_meta.get("md5Checksum") == win.get("md5"):

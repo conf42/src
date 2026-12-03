@@ -72,6 +72,10 @@ on the list.
 
 ## Changelog
 
+- **2026-12-03** - **A talk uploaded again ships by itself.** Before, a new version of a talk that was already made
+  waited for a yes. Now the factory compares it with the file the talk was made from: the exact same file
+  changes nothing, any other file is made again (from the newest upload when there are several) and replaces the
+  video on YouTube. A redo spends Descript credits.
 - **2026-12-03** - **PowerPoint decks are converted in the cloud** (LibreOffice Impress is installed in each pass), so a
   `.pptx` deck reaches the site as a PDF like on a PC. **A newer video of a finished talk** from the Manual upload
   folder can be accepted: tell Claude "ship <speaker>'s new version" (`cloud.redo_newer`), the next pass takes
