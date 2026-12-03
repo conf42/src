@@ -144,6 +144,18 @@ def _norm(s):
     return re.sub(r"[^a-z]+", " ", s).strip()
 
 
+def title_run(stem, title):
+    """The longest run of consecutive words the (normalised) file name and a talk's title share."""
+    a, b, best = stem.split(), _norm(title).split(), 0
+    for i in range(len(a)):
+        for j in range(len(b)):
+            n = 0
+            while i + n < len(a) and j + n < len(b) and a[i + n] == b[j + n]:
+                n += 1
+            best = max(best, n)
+    return best
+
+
 def match(filename, talk_list):
     """Map a video file name to one talk, or return (None, reason). Never guesses between close candidates."""
     stem = _norm(os.path.splitext(os.path.basename(filename))[0])
@@ -171,6 +183,20 @@ def match(filename, talk_list):
     named = [t for t in talk_list if words & set(names(t))]
     if len(named) == 1 and len(_norm(named[0]["name1"]).split()) >= 2 and len(_norm(named[0]["name1"]).split()[-1]) >= 5             and _norm(named[0]["name1"]).split()[-1] in words:
         return named[0], "surname in file name (the only speaker with it)"
+    # a duo named by first names only, e.g. "Nishant_Aishwarya_Chaos2026-Conf42" -> "Nishant Kumar Thakur & Aishwarya
+    # Mathuria" (Chaos Engineering 2026: the talk sat in the Manual upload folder for four days): both first names in
+    # the file name, and no other talk of the lineup has that pair
+    duo = [t for t in talk_list if t["name2"] and _norm(t["name1"]) and _norm(t["name2"])
+           and {_norm(t["name1"]).split()[0], _norm(t["name2"]).split()[0]} <= words
+           and _norm(t["name1"]).split()[0] != _norm(t["name2"]).split()[0]]
+    if len(duo) == 1:
+        return duo[0], "both speakers' first names in file name"
+    # no name at all, but the file is called like the talk, e.g. "Trust Me Bro?.pdf": the whole file name (3+ words)
+    # is a run of words of exactly one talk's title
+    if len(words) >= 3:
+        titled = [t for t in talk_list if title_run(stem, t.get("title", "")) >= len(stem.split())]
+        if len(titled) == 1:
+            return titled[0], "file is named like the talk's title"
     scored = sorted(((max(difflib.SequenceMatcher(None, stem, _norm(t["speakers"])).ratio(),
                           difflib.SequenceMatcher(None, stem, _norm(t["name1"])).ratio()), t) for t in talk_list),
                     key=lambda x: -x[0])

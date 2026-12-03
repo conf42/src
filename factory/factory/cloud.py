@@ -37,6 +37,7 @@ The lock is the same as on the PCs (_db/factory.json, one machine per event); th
 import datetime
 import json
 import os
+import re
 import shutil
 import tempfile
 import threading
@@ -100,6 +101,16 @@ def sheet_first(active, slugs=None, today=None):
     return out
 
 
+def _tagged(name, ev):
+    """Does a file name carry the event's short tag - its short_url ("chaos2026") or the first word of its name with
+    the year ("Chaos-2026", "Chaos 2026")?"""
+    raw = re.sub(r"[^a-z0-9]+", " ", name.lower())
+    year = str(ev.get("year") or str(ev.get("date", ""))[:4])
+    first = (events._norm(ev.get("name", "")).split() or [""])[0]
+    tags = {str(ev.get("short_url", "")).lower()} | ({first + year, first + " " + year} if first and year else set())
+    return any(t and re.search(r"(^| )%s( |$)" % re.escape(t), raw) for t in tags)
+
+
 def manual_claims(files, active):
     """Which event each file of the Manual upload folder belongs to. files: [{title, ...}] (linkdrive.list_folder),
     active: {slug: event}. Returns ({slug: {talk key: {"video": bool, "deck": bool}}}, {title: slug},
@@ -118,6 +129,11 @@ def manual_claims(files, active):
         fits = {s: t for s, t in fits.items() if t and t["speakers"] != events.TEST_TALK}
         if len(fits) > 1:
             named = [s for s in fits if " %s " % events._norm(active[s]["name"]) in stem]
+            if len(named) != 1:                          # "Chaos-2026", "Chaos2026", "chaos2026": the short name + year
+                named = [s for s in fits if _tagged(name, active[s])]
+            if len(named) != 1:                          # the file carries one of the talks' titles (4+ words in a row)
+                runs = {s: events.title_run(stem.strip(), t.get("title", "")) for s, t in fits.items()}
+                named = [s for s, n in runs.items() if n >= 4 and n == max(runs.values())]
             if len(named) != 1:
                 left.append("- left: `%s` - the speaker is on %s and the file names no single conference" % (name, " and ".join(sorted(fits))))
                 continue

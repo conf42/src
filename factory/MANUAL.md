@@ -181,6 +181,13 @@ the other one did.
 
 ## Changelog
 
+- **2026-12-03** - Manual upload folder: more file names find their talk. A duo named by first names only
+  (`Nishant_Aishwarya_Chaos2026-Conf42.mp4`), a short conference tag (`Chaos-2026`, `Chaos2026`, `chaos2026`), a
+  speaker on two lineups whose file carries the talk's title (4+ words in a row), and a deck called like its talk
+  (`Trust Me Bro?.pdf`). Before, these were only listed as "left" on the status page: three Chaos Engineering 2026
+  talks and four decks sat in the folder past the event day. `events.match` / `events.title_run`,
+  `cloud.manual_claims` / `cloud._tagged`; tests in `tests/test_sources.py`. Still left for a person: a file that
+  names nobody and no talk (`Conf42_December_2026_Slides.pdf`).
 - **2026-11-30** - **Conf42 has its own YouTube allowance.** YouTube limits how much each Google Cloud project may
   do per day. The SREday/LLMday/PLATFORMday factory was signing in with Conf42's project, used the day's allowance
   up first, and Conf42 videos went up without their thumbnail, captions and playlist place. Conf42 now uploads
