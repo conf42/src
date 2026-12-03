@@ -62,14 +62,15 @@ def session():
 def report(yt, **params):
     """One Analytics report for the channel -> list of dict rows."""
     params.setdefault("ids", "channel==MINE")
-    for attempt in range(4):                     # a dropped connection is tried again, a refusal is not
+    for attempt in range(5):                     # a dropped connection or a 5xx is tried again, a refusal is not
         try:
             r = requests.get(REPORTS, params=params, headers={"Authorization": "Bearer " + yt.auth()}, timeout=60)
-            break
+            if r.status_code < 500 or attempt == 4:
+                break
         except requests.exceptions.ConnectionError:
-            if attempt == 3:
+            if attempt == 4:
                 raise
-            time.sleep(3 * (attempt + 1))
+        time.sleep(5 * (attempt + 1))
     if r.status_code != 200:
         raise RuntimeError("YouTube Analytics said %s: %s" % (r.status_code, r.text[:400]))
     d = r.json()
