@@ -1,56 +1,143 @@
 {% extends "base.html" %}
+{% from "_talk_badge.html" import talk_badge %}
 
+{# Speaker profile (/speaker_<Name>), timeline design (Marek 2026-12-02, mockup C): compact navy band, the profile card
+   pinned on the left (photo, role and company from the newest talk, talk-count badge, numbers), the talks on the right
+   grouped by year, newest first, each in its event colour with the role the speaker had at the time.
+   items = [{date, event, talk}], newest first (generate.py). Filter chips need 2+ event tracks, the search box 6+ talks. #}
 {% block content %}
+    {% set first = speaker.split(' ')[0] %}
+    {% set newest = items[0].talk %}
+    {% set second = newest.Name2 and newest.Name2.strip() == speaker and newest.Name1.strip() != speaker %}
+    {% set job = newest.JobTitle2 if second else newest.JobTitle1 %}
+    {% set company = newest.Company2 if second else newest.Company1 %}
+    {% set linkedin = newest.LinkedIn2 if second else newest.LinkedIn1 %}
+    {% set twitter = newest.Twitter2 if second else newest.Twitter1 %}
+    {% set n = items | length %}
+    {# "Site Reliability Engineering (SRE)" and "Site Reliability Engineering" are one track #}
+    {% set tracks = items | map(attribute='event.name') | map('replace', ' (SRE)', '') | unique | list %}
+    {% set n_events = items | map(attribute='event.short_url') | unique | list | length %}
+    {% set year_new = items[0].event.year %}
+    {% set year_old = items[-1].event.year %}
+
+    <div class="spk">
 
     <!-- TOPBAR -->
-    <section class="py-5 py-md-10" style="background-color: #010023;">
-
-        <!-- Shape -->
-        <div class="shape shape-blur-3 svg-shim text-white">
-          <svg viewBox="0 0 1738 487" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 0h1420.92s713.43 457.505 0 485.868C707.502 514.231 0 0 0 0z" fill="url(#paint0_linear)"/><defs><linearGradient id="paint0_linear" x1="0" y1="0" x2="1049.98" y2="912.68" gradientUnits="userSpaceOnUse"><stop stop-color="currentColor" stop-opacity=".075"/><stop offset="1" stop-color="currentColor" stop-opacity="0"/></linearGradient></defs></svg>
-        </div>
-
-        <div class="container">
-          <div class="row justify-content-center">
-            <div class="col-12 text-center" data-aos="fade-up">
-
-              <!-- Heading -->
-              <h1 class="display-2 fw-bold text-white">
-                {{ speaker }}
-              </h1>
-              <h3 class="text-white">Conf42 Speaker profile</h3>
-
-            </div>
-          </div> <!-- / .row -->
-        </div> <!-- / .container -->
-      </section>
-
-      <!-- SHAPE -->
-      <div class="position-relative">
-        <div class="shape shape-bottom shape-fluid-x svg-shim text-light">
-          <svg viewBox="0 0 2880 48" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 48h2880V0h-720C1442.5 52 720 0 720 0H0v48z" fill="currentColor"/></svg>
-        </div>
+    <section class="spk-hero py-5 py-md-8">
+      <div class="shape shape-blur-3 svg-shim text-white">
+        <svg viewBox="0 0 1738 487" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 0h1420.92s713.43 457.505 0 485.868C707.502 514.231 0 0 0 0z" fill="url(#paint0_linear)"/><defs><linearGradient id="paint0_linear" x1="0" y1="0" x2="1049.98" y2="912.68" gradientUnits="userSpaceOnUse"><stop stop-color="currentColor" stop-opacity=".075"/><stop offset="1" stop-color="currentColor" stop-opacity="0"/></linearGradient></defs></svg>
       </div>
-
-    <!-- FEATURED TALKS -->
-    <section class="pt-3">
       <div class="container">
+        <span class="tk-eyebrow">Conf42 speaker</span>
+        <h1>{{ speaker }}</h1>
+      </div>
+    </section>
 
-        <div class="row">
-        {% for item in items %}
-        {% for talk in [item.talk] %}
-          <div class="col-12 col-md-6 d-flex">
-            {% with show_abstract=True %}
-            {% with extra_heading="Conf42: " + item.event.name + " " + item.event.year %}
-            {% include "_talk_card.html" %}
-            {% endwith %}
-            {% endwith %}
+    <section class="tk-more pt-6 pb-8">
+      <div class="container">
+        <div class="spk-cols">
+
+          <!-- PROFILE -->
+          <aside class="spk-side">
+            {% if newest.Picture %}<img class="spk-photo" src="{{ newest.Picture | webp }}" onerror="this.onerror=null;this.src='{{ newest.Picture }}'" alt="{{ speaker }}">{% endif %}
+            <h2>{{ speaker }}</h2>
+            {% if job or company %}<div class="spk-role">{{ job }}{% if company %}<b>{{ company }}</b>{% endif %}</div>{% endif %}
+            <span class="tk-badge-row spk-badge-row">
+              {{ talk_badge(n) }}
+              <span><b>Talk{{ 's' if n > 1 }} at Conf42</b><span class="tk-badge-sub">{% if year_new == year_old %}{{ year_new }}{% else %}{{ year_old }} to {{ year_new }}{% endif %}</span></span>
+            </span>
+            {% if n > 1 %}
+            <ul class="spk-stats">
+              <li><b>{{ n }}</b><span>Talks</span></li>
+              <li><b>{{ n_events }}</b><span>Events</span></li>
+              <li><b>{{ tracks | length }}</b><span>Track{{ 's' if tracks | length > 1 }}</span></li>
+            </ul>
+            {% endif %}
+            <div class="spk-actions">
+              {% if linkedin %}<a href="{{ linkedin }}" target="_blank" rel="noopener"><img src="./assets/img/icons/social/linkedin.svg" class="list-social-icon" alt="{{ speaker }}'s LinkedIn account" /></a>{% endif %}
+              {% if twitter %}<a href="https://twitter.com/{{ twitter }}" target="_blank" rel="noopener"><img src="./assets/img/icons/social/twitter.svg" class="list-social-icon" alt="{{ speaker }}'s twitter account" /></a>{% endif %}
+              <button type="button" class="tk-chip-btn" id="spk-copy">Copy profile link</button>
+            </div>
+          </aside>
+
+          <!-- TALKS -->
+          <div>
+            {% if tracks | length > 1 or n >= 6 %}
+            <div class="spk-filters">
+              {% if tracks | length > 1 %}
+              <a class="tk-chip-btn on" href="javascript:void(0);" data-track="">All {{ n }}</a>
+              {% for tr in tracks %}
+              <a class="tk-chip-btn" href="javascript:void(0);" data-track="{{ tr }}">{{ tr }} · {{ items | map(attribute='event.name') | map('replace', ' (SRE)', '') | select('equalto', tr) | list | length }}</a>
+              {% endfor %}
+              {% endif %}
+              {% if n >= 6 %}<input type="search" id="spk-search" placeholder="Search {{ first }}'s talks" aria-label="Search talks">{% endif %}
+            </div>
+            {% endif %}
+
+            {% for year, group in items | groupby('event.year') | reverse %}
+            <div class="spk-year-block">
+              <div class="spk-year">{{ year }}</div>
+              {% for item in group | sort(attribute='date', reverse=True) %}
+              {% set t = item.talk %}
+              {% set ev = item.event %}
+              {% set as2 = t.Name2 and t.Name2.strip() == speaker and t.Name1.strip() != speaker %}
+              {% set t_job = t.JobTitle2 if as2 else t.JobTitle1 %}
+              {% set t_co = t.Company2 if as2 else t.Company1 %}
+              {% set video = t.YouTubeId and ev.released %}
+              <a class="spk-row" href="{{ t.short_url | replace('.html', '') }}" style="--ev: {{ ev.color }};" data-track="{{ ev.name | replace(' (SRE)', '') }}">
+                <span class="spk-thumb{% if video %} spk-video{% endif %}">
+                  {% if video %}<img src="https://i.ytimg.com/vi/{{ t.YouTubeId }}/hqdefault.jpg" alt="" loading="lazy">
+                  {% elif t.Picture %}<img src="{{ t.Picture | webp_sm }}" onerror="this.onerror=null;this.src='{{ t.Picture }}'" alt="" loading="lazy">{% endif %}
+                </span>
+                <span>
+                  <span class="spk-ev">Conf42 {{ ev.name }} {{ ev.year }}{% if not ev.released %} · Coming up{% endif %}</span>
+                  <b>{{ t.Title }}</b>
+                  {% if t.Abstract_m %}<p>{{ t.Abstract_m | markdown | striptags }}</p>{% endif %}
+                  {% if t_job or t_co %}<span class="spk-as">As {{ [t_job, t_co] | select | join(', ') }}{% if t.Name2 %} · with {{ t.Name1 if as2 else t.Name2 }}{% endif %}</span>{% endif %}
+                </span>
+              </a>
+              {% endfor %}
+            </div>
+            {% endfor %}
+            <div class="spk-empty" id="spk-empty" hidden>No talks match.</div>
           </div>
-          {% endfor %}
-          {% endfor %}
-        </div>
 
+        </div>
       </div> <!-- / .container -->
     </section>
 
+    </div>
+
+{% endblock %}
+
+{% block scripts %}
+<script>
+  // speaker profile: track chips + search hide the rows that do not match, and a year with no rows left
+  (function () {
+    var rows = [].slice.call(document.querySelectorAll('.spk-row')), track = '', q = '';
+    function run() {
+      var shown = 0;
+      rows.forEach(function (r) {
+        var ok = (!track || r.dataset.track === track) && (!q || r.textContent.toLowerCase().indexOf(q) >= 0);
+        r.hidden = !ok; if (ok) shown++;
+      });
+      [].forEach.call(document.querySelectorAll('.spk-year-block'), function (b) { b.hidden = !b.querySelector('.spk-row:not([hidden])'); });
+      document.getElementById('spk-empty').hidden = shown > 0;
+    }
+    [].forEach.call(document.querySelectorAll('.spk-filters [data-track]'), function (c) {
+      c.addEventListener('click', function () {
+        track = c.dataset.track;
+        [].forEach.call(document.querySelectorAll('.spk-filters [data-track]'), function (x) { x.classList.toggle('on', x === c); });
+        run();
+      });
+    });
+    var s = document.getElementById('spk-search');
+    if (s) s.addEventListener('input', function () { q = s.value.trim().toLowerCase(); run(); });
+    var copy = document.getElementById('spk-copy');
+    copy.addEventListener('click', function () {
+      if (navigator.clipboard) navigator.clipboard.writeText(location.href.split('#')[0]);
+      copy.textContent = 'Link copied'; setTimeout(function () { copy.textContent = 'Copy profile link'; }, 1400);
+    });
+  })();
+</script>
 {% endblock %}
