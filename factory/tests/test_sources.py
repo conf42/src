@@ -94,6 +94,47 @@ def main():
     events.ALIASES.clear()
     del cloud.SCANNED[:]
 
+    # a deck is opened once: the next pass remembers what it said (same file, same lineups)
+    cloud.READS.clear()
+    opened = []
+
+    def counting(f):
+        opened.append(f["title"])
+        return slides.get(f["title"], ("", ""))
+    cloud.manual_claims(docs, active, counting)
+    first_pass = len(opened)
+    events.ALIASES.clear()                               # the next pass is a new runner: nothing in memory
+    del cloud.SCANNED[:]
+    c4, o4, l4 = cloud.manual_claims(docs, active, counting)
+    check("content: decks read on one pass are not opened again on the next - same answer",
+          first_pass == 3 and len(opened) == 3 and o4 == o3 and sum(1 for x in l4 if x.startswith("- by its content:")) == 3)
+    check("content: a remembered deck is not sent for a title check again", not cloud.SCANNED)
+    lineups["chaos2027"][0]["title"] += " Again"
+    events.ALIASES.clear()
+    cloud.manual_claims(docs, active, counting)
+    check("content: a changed lineup has the decks read afresh", len(opened) == 6)
+    lineups["chaos2027"][0]["title"] = "Breaking the Difference Engine With Fault Injection"
+    check("content: nothing of the file is kept, only a hash and the speaker",
+          all(set(v) <= {"lineup", "talk", "slug", "why", "seen"} for v in cloud.READS.values()))
+    cloud.READS.clear()
+    events.ALIASES.clear()
+
+    # an old upload folder: a deck naming nobody is opened too, and the video called like it goes with it
+    class OldRun:
+        ev = active["chaos2027"]
+    keep_files, keep_reader = pipeline.drive_files, cloud.manual_reader
+    pipeline.drive_files = lambda fid, api=None: docs + [{"title": "Edsger Dijkstra.mp4", "id": "named"}]
+    cloud.manual_reader = lambda api=None: counting
+    said = cloud.legacy_content(OldRun, "folder", lineups["chaos2027"])
+    check("old folder: a deck naming nobody is matched by its first slide, its video with it",
+          events.match("Conf42_December_2027_Slides.pdf", lineups["chaos2027"])[0] is purged
+          and events.match("Conf42_December_2027_Slides.mp4", lineups["chaos2027"])[0] is purged and len(said) == 3)
+    check("old folder: a deck of another planet stays unmatched", not events.match("holiday_pics.pdf", lineups["chaos2027"])[0])
+    pipeline.drive_files, cloud.manual_reader = keep_files, keep_reader
+    cloud.READS.clear()
+    events.ALIASES.clear()
+    del cloud.SCANNED[:]
+
     # a slip of the mouse in the recorder: the deck says whose talk it is
     tl = lineups["chaos2027"]
     ada = next(t for t in tl if t["speakers"] == "Ada Lovelace")

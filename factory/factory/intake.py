@@ -723,6 +723,7 @@ class Intake:
             if problem == "talk no longer in the lineup":
                 rec["purged"] = True
             pre_flags = []                               # doubts that used to hold the upload: it ships, they are said
+            was_len = 0                                  # length of the video a re-uploaded talk was made from
             if key in unsure and key not in decided_for:
                 pre_flags.append("several uploads of this talk and the newest is much shorter - the newest was taken, check it is not a rehearsal")
             vf = (info.get("files") or {}).get("video") or {}
@@ -745,6 +746,7 @@ class Intake:
                     self.finish(slug, st, up, rec, "superseded", "the same file as the one this talk was made from", [], [])
                     continue
                 self.log("intake: %s / %s - a new version of a talk that is already made: made again" % (slug, up["name"]))
+                was_len = float((run.state["talks"][key].get("probe") or {}).get("duration") or 0)
             if key and key in decided_for:
                 win = decided_for[key]
                 if video_meta.get("md5Checksum") and video_meta.get("md5Checksum") == win.get("md5"):
@@ -852,6 +854,10 @@ class Intake:
                             run.state["talks"][key]["source"] = key + ".mp4"
                             run.save()
                     accepted.append(key)
+                now_len = float((rep["numbers"].get("probe") or {}).get("duration") or 0)
+                if was_len and now_len and now_len < 0.6 * was_len:      # shipped all the same (always ship) - but said
+                    pre_flags.append("the new version is much shorter than the one it replaces (%d min against %d min) - check it is not a rehearsal"
+                                     % (round(now_len / 60), round(was_len / 60)))
                 self.finish(slug, st, up, rec, rep["outcome"], rep["reason"], rep["flags"] + pre_flags + slide_flags, rep["fixes"],
                             keep=rep["outcome"] == "hold")
             except Exception as e:                       # noqa: BLE001 - one upload must not stop the pass
