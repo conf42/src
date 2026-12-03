@@ -1,0 +1,67 @@
+name: YouTube analytics
+# The Conf42 channel's numbers for /hall-of-fame (Marek 2026-12-03), once a day: factory ytanalytics.py pulls them
+# with its own READ-ONLY sign-in (secret YOUTUBE_ANALYTICS_OAUTH_JSON; the upload sign-in is a different secret and is
+# not used here), writes _db/youtube_analytics.json (public videos only), commits it and starts the deploy.
+# Costs nothing: a public repo's Actions minutes are free, the Analytics API is free with its own allowance, and the
+# video list uses about 130 of the 10,000 YouTube units a day. Without the secret the job does nothing.
+# Pause: disable this workflow in the Actions tab.
+on:
+  schedule:
+    - cron: "40 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    concurrency:
+      group: youtube-analytics
+      cancel-in-progress: false
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Pip cache
+        uses: actions/cache@v6
+        with:
+          path: ~/.cache/pip
+          key: pip-factory-${{ hashFiles('factory/requirements.txt') }}
+
+      - name: Install
+        run: pip install -q -r factory/requirements.txt
+
+      - name: Pull
+        id: pull
+        env:
+          YOUTUBE_ANALYTICS_OAUTH_JSON: ${{ secrets.YOUTUBE_ANALYTICS_OAUTH_JSON }}
+        run: |
+          if [ -z "$YOUTUBE_ANALYTICS_OAUTH_JSON" ]; then
+            echo "no YOUTUBE_ANALYTICS_OAUTH_JSON secret yet - nothing pulled"
+            echo "changed=0" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          cd factory && python -m factory analytics-pull && cd ..
+          if [ -z "$(git status --porcelain _db/youtube_analytics.json)" ]; then
+            echo "changed=0" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add _db/youtube_analytics.json
+          git commit -qm "YouTube analytics: daily numbers for the hall of fame"
+          # the checkout is shallow (a plain pull --rebase hangs on it): push, and if main moved meanwhile, rebase
+          # onto a shallow fetch of it and try again
+          for i in 1 2 3 4 5; do
+            git push -q origin HEAD:main && break
+            git fetch -q --depth=20 origin main && git rebase -q origin/main
+          done
+          echo "changed=1" >> "$GITHUB_OUTPUT"
+
+      - name: Deploy
+        if: steps.pull.outputs.changed == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run static-build.yml --ref main
