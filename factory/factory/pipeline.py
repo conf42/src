@@ -185,6 +185,7 @@ class Run:
         self.up_cv, self.up_order, self.up_settled = threading.Condition(), [], set()
         self.state = self._load()
         self.render_futures, self.render_locks = {}, {}
+        self.frame_locks = {}
         self.launch = {}                              # how this launch started, for LAUNCHES.md (cmd, sources, drive)
         self.skipped = []                             # files Drive would not hand out this run (for the pages' problems)
         self.on_finished = None                       # called with the talk's key right after it finishes (the cloud
@@ -269,13 +270,14 @@ class Run:
             os.makedirs(os.path.join(self.out, "replaced"), exist_ok=True)
             shutil.move(old_final, os.path.join(self.out, "replaced", "%s %s" % (now().replace(":", "-"), os.path.basename(old_final))))
         for leftover in (os.path.join(self.dir, "mp4", key + ".mp4"), os.path.join(self.dir, "mp4", key + ".health.mp4"),
+                         os.path.join(self.dir, "mp4", key + ".framed.mp4"),
                          os.path.join(self.out, "_descript", key + ".mp4")):
             if os.path.exists(leftover):
                 os.remove(leftover)                     # intermediate files of the old video
         if t.get("composition_id"):
             t.setdefault("broken_compositions", []).append(t["composition_id"])
         for k in ("probe", "resolution", "composition_id", "finished", "trim", "drive_newer", "redo_newer", "error", "retry", "current",
-                  "needs_new_video", "highlights", "reslide"):
+                  "needs_new_video", "highlights", "reslide", "framing"):
             t.pop(k, None)
         t["steps"] = {}
         t.setdefault("redone", []).append({"at": now(), "why": why})
@@ -642,6 +644,41 @@ class Run:
                                                          else " (commit made, push failed: %s)" % r.stderr[-200:]))
         return out
 
+    # ---- the picture put right before the edit: zoom in to the slide, the overlay added (framing.py, 2026-12-03) --
+    def framed(self, key):
+        return os.path.join(self.dir, "mp4", key + ".framed.mp4")
+
+    def src(self, key):
+        """The video the talk is made from: its original in in/, or that with the picture put right (framing.py)."""
+        f = self.framed(key)
+        return f if os.path.exists(f) else os.path.join(self.inp, self.talk(key)["source"])
+
+    def frame_step(self, key):
+        """Once per talk, before the render and the upload. Never fails the talk; what was done or why not is in
+        t["framing"]. On a new runner (the file is gone, the talk not uploaded yet) it is simply done again."""
+        from . import framing, highlights
+        t = self.talk(key)
+        with self.frame_locks.setdefault(key, threading.Lock()):
+            was = t.get("framing") or {}
+            if key == events.TEST_TALK or str(self.cfg.get("framing", True)).lower() in ("false", "0", "no") \
+                    or not highlights.since(self.cfg, self.ev):
+                return
+            if was and not was.get("retry") and (not was.get("done") or os.path.exists(self.framed(key))):
+                return
+            video = os.path.join(self.inp, t.get("source") or "-")
+            if not os.path.isfile(video):
+                return
+            with self.lock:
+                t["current"] = "picture"
+                self.save()
+            os.makedirs(os.path.dirname(self.framed(key)), exist_ok=True)
+            rep = framing.make(video, self.ev["short_url"], self.framed(key), self.cfg, lambda m: self.note("%s: %s" % (key, m)))
+            with self.lock:
+                t["framing"] = rep
+                self.save()
+            if rep.get("retry"):
+                self.note("%s: picture not put right this time - %s" % (key, rep.get("none")))
+
     # ---- slides put back into a talk whose screen never moved (reslide.py, Marek 2026-11-16) -------------------
     def reslide_step(self, key, raw, srt_path):
         """Once per talk, on Descript's export with its own transcript. Never fails the talk; what was decided is in
@@ -732,7 +769,9 @@ class Run:
     def process(self, key):
         t, cfg, d = self.talk(key), self.cfg, Descript()
         done = lambda s: (t["steps"].get(s) or {}).get("status") == "done"
-        src = os.path.join(self.inp, t["source"])
+        if not done("upload"):
+            self.frame_step(key)                         # zoom in to the slide / the overlay added, before anything is rendered
+        src = self.src(key)
         final = os.path.join(self.final_dir, "%s - %s.mp4" % (key, self.ev["title"]))
         raw = os.path.join(self.out, "_descript", key + ".mp4")      # Descript's download, before the loudness pass
         srt_path = os.path.join(self.srt_dir, ("%s_%s.srt" % (self.ev["short_url"], t["name1"])).replace(" ", "_"))
@@ -1137,7 +1176,8 @@ class Run:
         with self.render_locks.setdefault(key, threading.Lock()):
             if (t["steps"].get("render") or {}).get("status") == "done":
                 return
-            src = os.path.join(self.inp, t["source"])
+            self.frame_step(key)
+            src = self.src(key)
             self.set(key, "render", "running", label="rendering to mp4", percent=0)
             lean = os.path.join(self.dir, "mp4", key + ".mp4")
             os.makedirs(os.path.dirname(lean), exist_ok=True)

@@ -172,6 +172,12 @@ def main(argv):
         from . import insert
         print("\n".join(insert.refs(argv[1], float(argv[2]), argv[3])))
         return 0
+    if cmd == "zoom":                                    # a deck rebuilt from a shared window, cut to the slides
+        from . import zoom
+        return zoom.main(argv[1:])
+    if cmd == "framing":                                 # one video: zoom in to the slide / the overlay added, to look at it
+        from . import framing
+        return framing.main(argv[1:])
     if cmd == "reslide":                               # put a deck back into one video, to look at it
         from . import reslide
         return reslide.main(argv[1:])

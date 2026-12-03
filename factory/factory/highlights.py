@@ -383,11 +383,11 @@ def save_pdf(pages, dest, title, inches):
 
 def deck(images, ctx, dest):
     """A deck rebuilt from the screen: every slide a page of its own, nothing added. Pages are 16:9 at 1920 px wide
-    (a slide of another shape sits centred on white)."""
+    (a slide of another shape sits centred on its own corner's colour, so a near-16:9 slide shows no white stripes)."""
     from PIL import Image
     out = []
     for im in images:
-        page = Image.new("RGB", (1920, 1080), "#ffffff")
+        page = Image.new("RGB", (1920, 1080), im.convert("RGB").getpixel((2, 2)))
         k = min(1920 / im.size[0], 1080 / im.size[1])
         im2 = im.resize((max(1, int(round(im.size[0] * k))), max(1, int(round(im.size[1] * k)))), Image.LANCZOS)
         page.paste(im2, ((1920 - im2.size[0]) // 2, (1080 - im2.size[1]) // 2))
@@ -406,7 +406,7 @@ def make(run, key, log=print):
             return {"none": "the test talk"}
         if has_deck(run, key):
             return {"none": "the talk has slides"}
-        video = os.path.join(run.inp, t.get("source") or "-")
+        video = run.src(key) if hasattr(run, "src") and t.get("source") else os.path.join(run.inp, t.get("source") or "-")
         with tempfile.TemporaryDirectory() as tmp:
             box = kind = None
             cands = stills(stills_zip(run, key), tmp) if os.path.exists(stills_zip(run, key)) else []
@@ -444,15 +444,22 @@ def make(run, key, log=print):
                     l, tp, r, b = p["crop"]
                     im = im.crop((int(l * im.size[0]), int(tp * im.size[1]), int(r * im.size[0]), int(b * im.size[1])))
                 pages.append((im, p["caption"], c["t"]))
+            zoomed = None
             if what == "slides":                         # the shared screen was a deck: the talk gets its slides back
                 dest = os.path.join(run.dir, "highlights", deck_name(key, run.ev))
-                deck([im for im, _, _ in pages], ctx, dest)
+                images = [im for im, _, _ in pages]
+                try:                                     # a browser tab or a window was shared: each slide cut to the slide
+                    from . import framing
+                    images, zoomed = framing.cut_deck(images, cfg, {i for i, p in enumerate(picks) if p.get("crop")})
+                except Exception as e:                   # noqa: BLE001 - the deck as it was is better than none
+                    log("%s: slides not zoomed in (%s)" % (key, str(e)[:120]))
+                deck(images, ctx, dest)
             else:
                 dest = os.path.join(run.dir, "highlights", name_for(key, run.ev))
                 pdf(pages, ctx, dest)
         log("%s: %s - %d of %d screens from %s (%.1f MB)" % (key, "slides rebuilt from the shared screen" if what == "slides" else "Talk Highlights",
                                                             len(picks), len(cands), source, os.path.getsize(dest) / 1e6))
-        return {"file": os.path.basename(dest), "kind": what, "count": len(picks), "looked_at": len(cands), "from": source, "layout": kind,
+        return {"file": os.path.basename(dest), "kind": what, "count": len(picks), "looked_at": len(cands), "from": source, "layout": kind, "zoomed": [round(v, 4) for v in zoomed] if zoomed else None,
                 "picked": [{"t": by_n[p["n"]]["t"], "caption": p["caption"], "cropped": bool(p.get("crop"))} for p in picks],
                 "at": datetime.datetime.now().isoformat(timespec="seconds")}
     except Exception as e:                               # noqa: BLE001 - highlights never fail a talk
