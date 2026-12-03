@@ -68,6 +68,14 @@ def main():
         run.save()
         return run
 
+    # a PowerPoint deck on a pass without a converter is left for a pass that has one
+    from factory import machine
+    keep = machine.pptx_converters
+    machine.pptx_converters = lambda: []
+    v = cloud.legacy_verdict(pipeline.Run("test2027"), set(), events.talks(events.event("test2027")), "Ada Lovelace slides.pptx", 10, "2026-11-03T10:00", None)
+    check("a PPTX deck with no converter is not fetched (and so not forgotten)", v[0] is False and "no converter" in v[1])
+    machine.pptx_converters = keep
+
     # 1. first pass
     run = pipeline.Run("test2027")
     plan = "\n".join(cloud.legacy_plan(run, "abcdefghijklmnop", auto))

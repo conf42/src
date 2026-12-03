@@ -181,6 +181,10 @@ the other one did.
 
 ## Changelog
 
+- **2026-12-03** - Found while checking the day's changes: the cloud's setup sat for half an hour when the
+  LibreOffice download was slow, and held the queue. The install now gives up after 6 minutes and the pass goes
+  on. On such a pass a PowerPoint deck is left in its folder (not fetched and forgotten) and the next pass with
+  a converter takes it.
 - **2026-12-03** - **Every video ships.** Marek: "always ship all videos, ask for forgiveness not permission". A doubt
   no longer makes an upload wait: rehearsal or the real take (the newest is taken), which conference (it ships
   where it was recorded), whose talk the deck is, Claude unsure - all ship, each with a flag on the factory
