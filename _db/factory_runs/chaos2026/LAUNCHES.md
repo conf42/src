@@ -1,5 +1,12 @@
 # Conf42 Chaos Engineering 2026 - factory launches (newest first, written by the factory)
 
+## 2026-12-03 14:35 · cloud (GitHub Actions) · run
+- Drive: 38 files, 3 downloaded (Madhu-ChennaConf42-Chaos-Engineering-2026.pdf, Conf42_December_2026_Slides.pdf, Daniel Moya - Orchestrating Under Fire - Conf42 Chaos Engineering 2026.mp4), 17 up to date, 1 newer, 0 new
+- processed: Daniel Moya - done; Govardhan Reddy Kothinti - done (flags: loudness -15.2 LUFS)
+- finished before, untouched: 28
+- ship: 2 transcripts, 1 decks
+- Descript project Conf42 Chaos Engineering 2026: 33 compositions, 33 published
+
 ## 2026-12-03 14:00 · cloud (GitHub Actions) · run
 - Drive: 38 files, 1 downloaded (Madhu-ChennaConf42-Chaos-Engineering-2026.pdf), 17 up to date, 1 newer, 0 new
 - processed: Kaan Ozdogru - done
