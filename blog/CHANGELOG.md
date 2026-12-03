@@ -3,6 +3,13 @@
 Newest first. One entry per maintenance run (skill conf42-blog): published / scheduled / orphaned / enriched, and
 what's next.
 
+## 2026-12-03 - Nightly writer
+- 3 posts written from transcripts and queued (Status `queued`, released gradually by blog-rollout):
+  - 1 sponsored post, Chaos Engineering 2026 (event 2026-12-03): Uma Mukkara, Harness (predict, prove, gate for agentic developers).
+  - 2 talk posts, Chaos Engineering 2026: Anwar Khan (John Deere, behavioural regression testing for LLM systems), Kevin Brown (Cloud World Model, predicting blast radius before the experiment).
+- Skipped: devsecops2023 Brian Contos (talk:devsecops2023/Brian Contos), a live hacking demo (industrial robot hack) that can't be summarised safely; added a `hidden` stub row so later runs stop listing it.
+- Nothing else was due: no roundups or plugs pending; backfill leftovers python2022 and oss2020 (one talk each) not picked up this run. Sister repos were missing a `website` folder, so a symlink to the sreday checkout was used.
+
 ## 2026-12-02 - Nightly writer
 - 2 posts written from transcripts and queued (Status `queued`, released gradually by blog-rollout):
   - 1 talk post, Chaos Engineering 2026 (event 2026-12-03, due 2026-12-02): Ajay Munjuluru (JPMorgan Chase, chaos experiments for agent permissions, tools and context).
