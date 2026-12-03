@@ -296,6 +296,13 @@ def legacy_verdict(run, auto, talk_list, name, size, up, old, here="the old fold
             return "ignore", "%s came through %s - %s is ignored" % (key, own.get("source"), here)
     mine = run.state["talks"].get(key)
     if not video:
+        # a PowerPoint deck on a pass with no converter (the LibreOffice install is slow or fails some days) is left
+        # where it is, not fetched and forgotten: the next pass that can convert it takes it (2026-12-03: three decks
+        # fetched without a converter never reached the site)
+        if name.lower().endswith((".pptx", ".ppt")) and not old:
+            from . import machine
+            if not machine.pptx_converters():
+                return False, "%s: PowerPoint deck - no converter this pass, taken by the next pass that has one" % key
         if mine and mine.get("finished"):
             return None, "%s: deck (talk finished - only a changed deck is taken)" % key
         return True, "%s: deck" % key
