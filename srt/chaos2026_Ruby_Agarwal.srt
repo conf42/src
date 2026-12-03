@@ -1,0 +1,1193 @@
+1
+00:00:00,119 --> 00:00:01,036
+Hello, everyone.
+
+2
+00:00:02,100 --> 00:00:08,317
+Today, we're going to talk about chaos
+engineering, where your system is
+
+3
+00:00:08,383 --> 00:00:15,293
+resilient, but is your organization
+actually resilient to be able to
+
+4
+00:00:15,363 --> 00:00:19,151
+take actions when it is needed?
+
+5
+00:00:19,663 --> 00:00:23,594
+My name's Ruby Agarwal, and thank
+you for joining this session.
+
+6
+00:00:23,641 --> 00:00:30,986
+I want to start with a slightly
+uncomfortable proposition If you've
+
+7
+00:00:31,063 --> 00:00:36,494
+ever been in incident, you would
+recognize that some of our very
+
+8
+00:00:36,542 --> 00:00:44,147
+expensive incidents, they do not begin
+with a component slightly failing.
+
+9
+00:00:44,983 --> 00:00:51,525
+They begin with a component telling
+us quite clearly that it's struggling,
+
+10
+00:00:51,992 --> 00:00:58,758
+and with an organization that's not
+ready to decide or cannot decide
+
+11
+00:00:59,162 --> 00:01:05,788
+what to do with that information
+The Uptime Institute's Annual Outage
+
+12
+00:01:05,822 --> 00:01:10,099
+Analysis 2024 found a related pattern.
+
+13
+00:01:10,943 --> 00:01:18,764
+Four in five operators said that their
+most recent serious outage could have been
+
+14
+00:01:18,801 --> 00:01:24,556
+prevented with better management, better
+processes, and better configuration.
+
+15
+00:01:24,866 --> 00:01:32,368
+And 54% said that the outage
+cost more than $100,000.
+
+16
+00:01:32,440 --> 00:01:35,162
+Think about your last production incident.
+
+17
+00:01:35,672 --> 00:01:43,489
+There's often a point in the timeline
+before the customer visible outage, before
+
+18
+00:01:44,339 --> 00:01:50,515
+your customer reported the issue, when the
+signals were present, but inconclusive.
+
+19
+00:01:50,604 --> 00:01:56,508
+Latency rose, retries multiplied,
+maybe a dependency started to
+
+20
+00:01:56,511 --> 00:01:59,744
+saturate, and your engineers noticed.
+
+21
+00:02:00,586 --> 00:02:07,460
+But yet the organization kept running
+because nothing had crossed that line
+
+22
+00:02:07,893 --> 00:02:12,659
+that made an action obviously justified.
+
+23
+00:02:13,148 --> 00:02:17,433
+So today, I want to explore
+that narrow interval.
+
+24
+00:02:18,222 --> 00:02:22,474
+We will not go through a diagram
+of redundant services as you
+
+25
+00:02:22,474 --> 00:02:26,993
+would normally see in a chaos
+engineering presentation or a topic.
+
+26
+00:02:27,376 --> 00:02:32,700
+But here we're going to talk about
+resilience as an ability to make a timely,
+
+27
+00:02:32,765 --> 00:02:36,107
+accountable decision under uncertainty.
+
+28
+00:02:36,660 --> 00:02:43,582
+And I want to show how chaos engineering
+can test that organizational ability
+
+29
+00:02:44,111 --> 00:02:46,452
+in addition to the technology.
+
+30
+00:02:46,503 --> 00:02:51,027
+We tend to describe
+incidents in binary terms.
+
+31
+00:02:51,909 --> 00:02:56,971
+Your availability charts show
+a percentage, up or down, green
+
+32
+00:02:56,972 --> 00:02:59,779
+or red, healthy or unhealthy.
+
+33
+00:02:59,934 --> 00:03:03,787
+The reality is usually less binary.
+
+34
+00:03:04,056 --> 00:03:09,004
+The system does spend time in a gray zone.
+
+35
+00:03:09,891 --> 00:03:14,444
+The customer experience
+degrades, but not uniformly.
+
+36
+00:03:14,662 --> 00:03:19,142
+A few requests are slow, then
+a few more become slower.
+
+37
+00:03:19,775 --> 00:03:23,845
+there may be a retry that
+may mask an initial problem.
+
+38
+00:03:24,765 --> 00:03:25,904
+Queues may grow.
+
+39
+00:03:25,975 --> 00:03:31,183
+Dashboards may still show green, but
+they are against the official threshold.
+
+40
+00:03:32,183 --> 00:03:37,521
+That gray zone is where the options
+of recovery are the cheapest.
+
+41
+00:03:37,885 --> 00:03:43,350
+We may still be able to shed load, we
+may be able to disable a non-critical
+
+42
+00:03:43,373 --> 00:03:50,208
+feature, shift traffic, slow rollout,
+whatever the recovery path may be.
+
+43
+00:03:51,397 --> 00:03:56,443
+Once the service is fully down,
+those same actions become more
+
+44
+00:03:56,443 --> 00:03:58,786
+disruptive and more urgent.
+
+45
+00:03:59,330 --> 00:04:05,071
+And here's the paradox, the earlier
+we act, the less evidence we
+
+46
+00:04:05,072 --> 00:04:07,798
+have that an evidence will occur.
+
+47
+00:04:08,421 --> 00:04:12,521
+The longer we wait for proof,
+the fewer options remain.
+
+48
+00:04:13,260 --> 00:04:17,468
+This whole thing is not
+just about detection.
+
+49
+00:04:17,742 --> 00:04:20,935
+It's not about detecting early.
+
+50
+00:04:21,329 --> 00:04:27,837
+It's about the ability for the
+organization to make the decision
+
+51
+00:04:27,891 --> 00:04:30,842
+early to act or not to act.
+
+52
+00:04:31,765 --> 00:04:36,984
+Let's make this concrete
+with a hypothetical scenario.
+
+53
+00:04:37,797 --> 00:04:41,192
+It's 11:42 on a normal business day.
+
+54
+00:04:41,502 --> 00:04:44,454
+A critical customer
+journey starts slowing.
+
+55
+00:04:45,093 --> 00:04:52,388
+At 11:46, your retries, I'm hoping most
+systems have retries, so your retries are
+
+56
+00:04:52,483 --> 00:04:55,041
+more than, let's say, double the normal.
+
+57
+00:04:55,555 --> 00:04:59,434
+the success rate of these
+retries is excellent.
+
+58
+00:04:59,848 --> 00:05:06,588
+It's doing its job, but the very success
+of retries is hiding the amount of extra
+
+59
+00:05:06,588 --> 00:05:09,424
+load that it's generating on your system.
+
+60
+00:05:09,996 --> 00:05:12,547
+Maybe your queue depth starts climbing.
+
+61
+00:05:13,102 --> 00:05:20,912
+11:51 Auto scaling will eventually
+respond, but the added capacity may
+
+62
+00:05:20,958 --> 00:05:24,111
+arrive after your peak has reached.
+
+63
+00:05:24,610 --> 00:05:30,769
+11:57, your customer starts
+experiencing the issue, but still no
+
+64
+00:05:30,784 --> 00:05:33,458
+formal incident has been declared.
+
+65
+00:05:34,439 --> 00:05:39,149
+And the reality is that there's
+no negligent person in this story.
+
+66
+00:05:39,429 --> 00:05:44,935
+Your engineers have built the signals, and
+the signals are being seen maybe by your
+
+67
+00:05:44,939 --> 00:05:50,062
+SRE team, maybe by your engineers directly
+because the alerts are coming through.
+
+68
+00:05:50,816 --> 00:05:58,594
+The question is whether anyone can
+interrupt these ordinary alerts before
+
+69
+00:05:58,667 --> 00:06:01,858
+a dashboard declares an emergency.
+
+70
+00:06:02,647 --> 00:06:04,043
+Let's break this down.
+
+71
+00:06:05,146 --> 00:06:11,005
+I find it useful to separate the
+failure path into four different steps.
+
+72
+00:06:11,771 --> 00:06:13,934
+The first step is observe.
+
+73
+00:06:14,389 --> 00:06:16,613
+Somebody identified a change.
+
+74
+00:06:17,351 --> 00:06:19,323
+The next step is interpret.
+
+75
+00:06:19,582 --> 00:06:24,302
+Somebody needs to decide
+whether that matters.
+
+76
+00:06:25,264 --> 00:06:26,751
+The third is authorize.
+
+77
+00:06:27,588 --> 00:06:33,584
+If somebody decided it matters, somebody
+has the permission to choose a response.
+
+78
+00:06:34,024 --> 00:06:36,271
+And the fourth, execute.
+
+79
+00:06:36,820 --> 00:06:42,596
+A person or somebody has the
+means to do the action that…
+
+80
+00:06:42,633 --> 00:06:45,968
+or a response that was selected safely.
+
+81
+00:06:47,075 --> 00:06:53,173
+Now, most organizations do invest very
+heavily in the first box, observe.
+
+82
+00:06:53,771 --> 00:06:59,827
+Better telemetry, better alerts, better
+synthetic monitoring, anomaly detection,
+
+83
+00:07:00,070 --> 00:07:02,578
+correlations, all good investments.
+
+84
+00:07:03,585 --> 00:07:10,090
+But as this signal moves towards action,
+our certainty often falls and the
+
+85
+00:07:10,090 --> 00:07:13,443
+number of people involved increases.
+
+86
+00:07:15,162 --> 00:07:20,750
+An engineer may know the safe next
+step, but he or she may lack the
+
+87
+00:07:20,751 --> 00:07:23,286
+opportunity to take the a- action.
+
+88
+00:07:24,387 --> 00:07:30,793
+Your incident commander can coordinate
+but does not have clear authority
+
+89
+00:07:30,801 --> 00:07:33,105
+to change a release or a feature.
+
+90
+00:07:34,645 --> 00:07:40,319
+A product owner actually may know what
+the impact to the customer is, what is
+
+91
+00:07:40,322 --> 00:07:45,338
+the trade-off if you, let's say, disable a
+new feature that was deployed, but they're
+
+92
+00:07:45,340 --> 00:07:47,882
+normally not in the escalation path.
+
+93
+00:07:48,875 --> 00:07:54,405
+And by the time all the relevant people
+are brought together and agree, that
+
+94
+00:07:54,466 --> 00:08:02,232
+intervention period has narrowed The
+problem is not that these roles exist or
+
+95
+00:08:02,261 --> 00:08:05,695
+that these boundaries of duties exist.
+
+96
+00:08:05,876 --> 00:08:09,133
+Separation of duties actually protects us.
+
+97
+00:08:10,026 --> 00:08:16,442
+The failure is when we have not specified
+the decision boundary in advance.
+
+98
+00:08:17,635 --> 00:08:21,487
+Monitoring normally
+answers what's happening.
+
+99
+00:08:22,887 --> 00:08:28,957
+In ca-- in resilience or chaos
+engineering, we also need to answer
+
+100
+00:08:29,356 --> 00:08:36,327
+what can we do, who has the authority
+to decide, and on what evidence?
+
+101
+00:08:37,697 --> 00:08:40,863
+Normally, alerts are
+associated with a runbook.
+
+102
+00:08:41,451 --> 00:08:48,454
+A runbook often tells a responder how to
+perform a mitigation, but does it tell
+
+103
+00:08:48,455 --> 00:08:51,106
+them when they are allowed to perform it?
+
+104
+00:08:51,694 --> 00:08:53,409
+Those are different questions.
+
+105
+00:08:54,931 --> 00:08:57,713
+A useful starting point has three pieces.
+
+106
+00:08:58,209 --> 00:08:59,940
+First, a signal.
+
+107
+00:09:00,379 --> 00:09:05,035
+What combination of evidence
+should prompt the consideration?
+
+108
+00:09:06,601 --> 00:09:08,444
+Second, authority.
+
+109
+00:09:08,668 --> 00:09:13,042
+Which bounded actions can an
+operator take immediately, and
+
+110
+00:09:13,043 --> 00:09:15,531
+which require explicit approval?
+
+111
+00:09:15,907 --> 00:09:19,702
+More often than not, a runbook
+will have a list of steps, but
+
+112
+00:09:19,702 --> 00:09:24,723
+they don't specify who's got the
+authority to actually execute them.
+
+113
+00:09:25,604 --> 00:09:27,081
+Third, guardrails.
+
+114
+00:09:27,348 --> 00:09:32,106
+Under what conditions does
+the authorization expire?
+
+115
+00:09:32,419 --> 00:09:37,008
+What evidence must be captured,
+and how is the change reversed?
+
+116
+00:09:38,901 --> 00:09:43,026
+In our particular scenario, a
+responder might have advanced
+
+117
+00:09:43,053 --> 00:09:47,958
+permission to take a small set of
+reversible steps for a limited window.
+
+118
+00:09:49,589 --> 00:09:54,249
+That permission should be
+engineered and tested during your
+
+119
+00:09:54,251 --> 00:09:56,276
+chaos and performance testing.
+
+120
+00:09:56,650 --> 00:10:01,643
+It should not be inferred in
+the moment when the customer
+
+121
+00:10:01,766 --> 00:10:03,961
+is experiencing an issue.
+
+122
+00:10:04,961 --> 00:10:10,241
+When we talk about permission to execute
+and moving faster, our goal is not to
+
+123
+00:10:10,242 --> 00:10:13,479
+let anyone and everyone push any button.
+
+124
+00:10:14,323 --> 00:10:20,637
+It is to make the safe and reversible
+actions fast while keeping high
+
+125
+00:10:20,667 --> 00:10:23,195
+consequence choices accountable.
+
+126
+00:10:24,478 --> 00:10:27,561
+We cannot replace judgment with a runbook.
+
+127
+00:10:27,765 --> 00:10:31,919
+This is where chaos engineering
+gets more interesting.
+
+128
+00:10:33,165 --> 00:10:39,473
+Traditionally, we ask whether the system
+survives the loss of a node, a zone.
+
+129
+00:10:39,481 --> 00:10:45,264
+Most of our DR test cases or scenarios
+are about, hey, a node went away, a zone
+
+130
+00:10:45,276 --> 00:10:50,867
+went away, or a dependency is gone, or
+let's block a network path and figure out.
+
+131
+00:10:51,247 --> 00:10:55,084
+And we need to continue
+to keep doing that.
+
+132
+00:10:55,749 --> 00:11:00,793
+But many of the incidents we dread
+are not these kind of binary failures.
+
+133
+00:11:01,974 --> 00:11:07,026
+So as part of your chaos engineering,
+also design an experiment that
+
+134
+00:11:07,038 --> 00:11:12,281
+degrades a customer journey rather
+than simply knocking something over.
+
+135
+00:11:13,281 --> 00:11:18,855
+Imagine we introduce modest additional
+latency into a non-production or
+
+136
+00:11:18,903 --> 00:11:23,380
+carefully controlled environment
+with representative traffic.
+
+137
+00:11:24,527 --> 00:11:28,718
+Same scenario, your retries rise,
+your queue depth changes, the
+
+138
+00:11:28,719 --> 00:11:31,397
+service remains normally available.
+
+139
+00:11:32,134 --> 00:11:36,672
+Then observe the operating
+system around the technology.
+
+140
+00:11:37,110 --> 00:11:38,123
+Who noticed?
+
+141
+00:11:39,226 --> 00:11:42,113
+Did the right customer
+journey signal appear?
+
+142
+00:11:42,829 --> 00:11:47,763
+When did someone recognize a trend
+rather than an isolated alert?
+
+143
+00:11:48,403 --> 00:11:50,155
+Who asked for a mitigation?
+
+144
+00:11:51,300 --> 00:11:53,001
+Did they know they could act?
+
+145
+00:11:53,502 --> 00:11:56,952
+If approval was needed, was
+that approval reachable?
+
+146
+00:11:57,891 --> 00:12:00,231
+Did the team understand the rollback?
+
+147
+00:12:00,816 --> 00:12:05,832
+I think these are the scenarios that
+we should test in our war rooms.
+
+148
+00:12:05,863 --> 00:12:10,939
+When we are doing war games, when
+we are trying to simulate an outage,
+
+149
+00:12:11,437 --> 00:12:15,036
+this is the kind of things that
+we should be paying attention to.
+
+150
+00:12:16,039 --> 00:12:20,040
+Are people waiting for instructions?
+
+151
+00:12:20,454 --> 00:12:22,434
+Is there an incident commander?
+
+152
+00:12:23,833 --> 00:12:28,081
+The point is not to surprise
+people or stage a gotcha.
+
+153
+00:12:28,674 --> 00:12:34,179
+The experiment should have a clear
+hypothesis, safe blast radius,
+
+154
+00:12:34,656 --> 00:12:40,917
+informed stakeholders, termination
+controls, and a learning-focused
+
+155
+00:12:41,032 --> 00:12:48,994
+debrief Meta's outage on October 4th,
+2021 shows the access side of this.
+
+156
+00:12:49,673 --> 00:12:53,985
+A routine maintenance command
+took down the backbone.
+
+157
+00:12:54,479 --> 00:13:01,368
+That backbone connected its data centers,
+and that outage lasted about six hours.
+
+158
+00:13:02,193 --> 00:13:06,417
+Engineers could not access the
+data centers through normal means.
+
+159
+00:13:07,128 --> 00:13:11,418
+The loss of DNS broke many internal tools.
+
+160
+00:13:12,438 --> 00:13:17,720
+Those tools are the ones used
+to investigate the outage.
+
+161
+00:13:18,136 --> 00:13:20,631
+These engineers had to go on site.
+
+162
+00:13:21,266 --> 00:13:25,748
+There, secure access protocols added time.
+
+163
+00:13:26,060 --> 00:13:30,212
+The people who could fix it
+could not reach the system.
+
+164
+00:13:31,276 --> 00:13:35,932
+The recovery of the system
+had to wait on access.
+
+165
+00:13:36,651 --> 00:13:39,056
+It did not wait on diagnosis.
+
+166
+00:13:39,283 --> 00:13:44,524
+It did not wait on people not knowing
+what to do to fix it or the action.
+
+167
+00:13:44,776 --> 00:13:47,327
+It literally waited on access.
+
+168
+00:13:48,021 --> 00:13:53,433
+So here, we're not just checking whether
+technology holds, we're measuring
+
+169
+00:13:53,433 --> 00:13:58,845
+whether the organization can respond
+while the technology is still holding.
+
+170
+00:13:59,084 --> 00:14:02,591
+Now, we need measures, not
+just mean time to recovery.
+
+171
+00:14:03,943 --> 00:14:08,619
+Break that timeline apart using
+the same path we walked earlier.
+
+172
+00:14:09,334 --> 00:14:13,466
+How long did it take to
+recognize that a trend mattered?
+
+173
+00:14:14,620 --> 00:14:21,350
+Once recognized, how long before
+the team made an explicit choice?
+
+174
+00:14:22,350 --> 00:14:26,198
+How long to initiate the
+authorized mitigation?
+
+175
+00:14:27,525 --> 00:14:31,565
+How long to prove that the
+customer journey improved?
+
+176
+00:14:33,117 --> 00:14:37,054
+This separation is valuable
+because it shows where your
+
+177
+00:14:37,104 --> 00:14:40,171
+organizational de-delay lives.
+
+178
+00:14:41,101 --> 00:14:45,361
+A brilliant monitoring system
+cannot compensate for a
+
+179
+00:14:45,405 --> 00:14:48,361
+25-minute authorization gap.
+
+180
+00:14:48,952 --> 00:14:54,529
+Conversely, a fast decision may
+be ineffective if the mitigation
+
+181
+00:14:54,544 --> 00:14:57,627
+procedure is brittle or untested.
+
+182
+00:14:59,425 --> 00:15:01,788
+Capture a few qualitative facts, too.
+
+183
+00:15:02,440 --> 00:15:04,501
+Who thought they owned the decision?
+
+184
+00:15:05,213 --> 00:15:07,293
+How many approvals were requested?
+
+185
+00:15:08,070 --> 00:15:09,866
+Which signals were missing?
+
+186
+00:15:10,137 --> 00:15:14,394
+Was the impact to a customer
+journey understood or inferred?
+
+187
+00:15:15,857 --> 00:15:20,733
+Reliability is often described
+as a shared responsibility,
+
+188
+00:15:21,778 --> 00:15:23,951
+and culturally, that is right.
+
+189
+00:15:24,751 --> 00:15:29,852
+Operationally, though, shared
+responsibility without clear decision
+
+190
+00:15:29,852 --> 00:15:32,576
+rights can create hesitation.
+
+191
+00:15:33,611 --> 00:15:38,701
+Everyone feels responsible for the
+outcome, but no one is sure who's
+
+192
+00:15:38,743 --> 00:15:44,157
+permitted to make the trade-off Notice
+the difference between saying, "We
+
+193
+00:15:44,158 --> 00:15:49,335
+should escalate," and saying, "I have
+the authority to pause this rollout for
+
+194
+00:15:49,336 --> 00:15:54,674
+15 minutes under these conditions, and
+I am notifying the incident commander."
+
+195
+00:15:55,283 --> 00:16:00,261
+That second statement, it has
+a bounded action, an owner, and
+
+196
+00:16:00,261 --> 00:16:06,060
+a clock Decision rights do not
+and should not be centralized.
+
+197
+00:16:06,216 --> 00:16:11,446
+In fact, for reversible and
+well-understood actions, the two-way
+
+198
+00:16:11,446 --> 00:16:16,948
+door, if you may, centralizing
+them can create unnecessary delay.
+
+199
+00:16:18,538 --> 00:16:23,334
+But they do need to be explicit for
+actions that carry broad customer
+
+200
+00:16:23,394 --> 00:16:26,975
+impact or irreversible consequences.
+
+201
+00:16:27,299 --> 00:16:33,932
+Esc-escalation should also be explicit
+Here's a compact design pattern
+
+202
+00:16:33,944 --> 00:16:36,355
+that teams can take back to work.
+
+203
+00:16:36,679 --> 00:16:39,635
+Put it in practice, try
+it out, and let me know.
+
+204
+00:16:40,752 --> 00:16:43,083
+A degradation decision contract.
+
+205
+00:16:44,094 --> 00:16:48,145
+Write down a trigger, not
+necessarily the number that pages
+
+206
+00:16:48,153 --> 00:16:53,515
+someone, but the customer journey
+trend and supporting signals that
+
+207
+00:16:53,532 --> 00:16:55,592
+warrant an intervention decision.
+
+208
+00:16:56,786 --> 00:16:59,313
+Name a decision owner and a backup.
+
+209
+00:16:59,590 --> 00:17:06,635
+Specify which mitigation is allowed
+without a new committee meeting, bounded
+
+210
+00:17:06,654 --> 00:17:12,372
+by scope, duration, blast radius, and
+an automatic or manual stop condition.
+
+211
+00:17:13,989 --> 00:17:16,127
+Finally, define proof.
+
+212
+00:17:16,693 --> 00:17:21,509
+What will tell you that the action
+helped, and what will be captured
+
+213
+00:17:21,510 --> 00:17:23,300
+in the des- decision record?
+
+214
+00:17:24,262 --> 00:17:30,845
+The critical part is that the
+organization has discussed the process
+
+215
+00:17:30,845 --> 00:17:33,843
+and the workflow under calm conditions.
+
+216
+00:17:34,438 --> 00:17:40,802
+Chaos exercises then test whether
+the contract is understood,
+
+217
+00:17:41,263 --> 00:17:44,292
+accessible, and actually usable.
+
+218
+00:17:45,292 --> 00:17:50,500
+You really don't need a grand
+organizational transformation to start.
+
+219
+00:17:50,748 --> 00:17:52,609
+Just run three exercises.
+
+220
+00:17:53,299 --> 00:17:55,530
+First, a tabletop.
+
+221
+00:17:55,962 --> 00:17:59,504
+Put a possible set of mixed
+signals in front of people
+
+222
+00:17:59,903 --> 00:18:01,546
+who would actually respond.
+
+223
+00:18:02,140 --> 00:18:06,984
+Ask them to decide whether to
+act, what they would do, and what
+
+224
+00:18:07,040 --> 00:18:09,235
+authorization they believe they have.
+
+225
+00:18:10,096 --> 00:18:14,955
+The first discovery is often that
+two teams have different answers.
+
+226
+00:18:15,374 --> 00:18:20,504
+Second, introduce a controlled
+degradation in a safe environment
+
+227
+00:18:20,517 --> 00:18:22,757
+with clear abort criteria.
+
+228
+00:18:23,418 --> 00:18:27,493
+Measure the time between detection
+and an authorized action.
+
+229
+00:18:28,905 --> 00:18:34,225
+The objective here is not really
+a dramatic outage demonstration.
+
+230
+00:18:34,255 --> 00:18:38,431
+It's to find the point where
+the operating process sticks.
+
+231
+00:18:40,280 --> 00:18:42,586
+Third, make it cross-functional.
+
+232
+00:18:42,958 --> 00:18:44,397
+Introduce a trade-off.
+
+233
+00:18:45,381 --> 00:18:51,210
+Continuing a re- continuing a release
+risks service quality, but stopping it
+
+234
+00:18:51,241 --> 00:18:53,542
+delays an important customer commitment.
+
+235
+00:18:54,406 --> 00:18:55,886
+Who makes that choice?
+
+236
+00:18:56,337 --> 00:18:58,168
+What information do they need?
+
+237
+00:18:59,311 --> 00:19:05,655
+After each experiment, change one
+operational control and test it again
+
+238
+00:19:07,609 --> 00:19:12,525
+A new dashboard is useful only if it
+changes what someone knows or does.
+
+239
+00:19:12,795 --> 00:19:17,601
+A new policy only if it
+changes a decision in time.
+
+240
+00:19:19,188 --> 00:19:21,279
+I want to leave you with a distinction.
+
+241
+00:19:22,584 --> 00:19:28,630
+Technical resilience is the ability of
+a system to absorb a disturbance and
+
+242
+00:19:28,678 --> 00:19:31,710
+continue deli-delivering an outcome.
+
+243
+00:19:32,710 --> 00:19:38,312
+Organizational resilience is the
+ability of people, authority, and
+
+244
+00:19:38,430 --> 00:19:45,333
+process to make an informed move
+before that disturbance compounds.
+
+245
+00:19:46,662 --> 00:19:53,599
+A mature organization does not pretend
+every early signal is an emergency.
+
+246
+00:19:53,836 --> 00:19:58,882
+It knows the difference between
+observation, decision, and action.
+
+247
+00:19:59,886 --> 00:20:07,037
+It has practiced, it has rehearsed
+who can act under uncertainty.
+
+248
+00:20:07,703 --> 00:20:13,327
+It has built guardrails around
+reversible interventions and escalation
+
+249
+00:20:13,422 --> 00:20:19,405
+around consequential choices, and it
+measures the time it takes to turn
+
+250
+00:20:19,579 --> 00:20:22,919
+evidence into an accountable response.
+
+251
+00:20:24,866 --> 00:20:31,294
+The next time you run a chaos experiment,
+don't stop when the service recovers.
+
+252
+00:20:31,842 --> 00:20:36,382
+Ask what the organization did
+while the service was degrading.
+
+253
+00:20:37,296 --> 00:20:38,291
+Who decided?
+
+254
+00:20:38,908 --> 00:20:40,365
+How long did it take?
+
+255
+00:20:40,967 --> 00:20:42,821
+And what got in their way?
+
+256
+00:20:43,025 --> 00:20:49,735
+Because the strongest resilience test
+may be this: Can your organization
+
+257
+00:20:49,857 --> 00:20:52,521
+act before the graph turns red?
+
+258
+00:20:53,593 --> 00:20:54,016
+Thank you.
+

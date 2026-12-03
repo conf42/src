@@ -1,0 +1,859 @@
+1
+00:00:00,300 --> 00:00:01,063
+Hello, guys.
+
+2
+00:00:01,066 --> 00:00:05,222
+I'm Akshay, and I'm a lead member of
+technical staff at Salesforce, and
+
+3
+00:00:05,241 --> 00:00:09,785
+outside of that, I build open source
+tools for verifying data pipelines.
+
+4
+00:00:10,252 --> 00:00:14,244
+Two of them are PipeVerify and
+DataRanger, which you will see at the end.
+
+5
+00:00:15,120 --> 00:00:20,953
+Now, this talk started as a feel-good
+story, AI agents that fix broken
+
+6
+00:00:20,961 --> 00:00:24,810
+pipelines on their own, so nobody
+get paged at 2:00 AM in the morning.
+
+7
+00:00:25,421 --> 00:00:28,976
+I ran the experiment expecting
+to confirm that same story.
+
+8
+00:00:29,599 --> 00:00:34,760
+Instead, I found a specific, repeatable
+way for an agent to make a pipeline
+
+9
+00:00:34,783 --> 00:00:39,322
+quietly worse while every monitor
+you have says everything is fine.
+
+10
+00:00:39,915 --> 00:00:43,602
+So not AI agents are
+risky in the abstract.
+
+11
+00:00:44,037 --> 00:00:50,524
+Exactly where, exactly why, and what
+actually fixes it Now, this is the pitch
+
+12
+00:00:50,569 --> 00:00:52,476
+everyone's excited about right now.
+
+13
+00:00:52,942 --> 00:00:55,871
+Agents that don't just
+alert you, they fix it.
+
+14
+00:00:56,428 --> 00:01:02,091
+Detect, fix, verify, done, all in the
+time it used to take to open a ticket.
+
+15
+00:01:02,155 --> 00:01:02,992
+Good old days, right?
+
+16
+00:01:03,559 --> 00:01:05,725
+During business hours, skip the war room.
+
+17
+00:01:06,554 --> 00:01:11,123
+It's also, if you squint, exactly
+the automated remediation loop
+
+18
+00:01:11,368 --> 00:01:14,347
+chaos engineering has been
+building towards for a decade.
+
+19
+00:01:14,829 --> 00:01:18,375
+Inject failure, prove the
+system heals itself, move on.
+
+20
+00:01:19,143 --> 00:01:24,047
+The difference is that a chaos
+experiment is something you
+
+21
+00:01:24,049 --> 00:01:26,189
+design and can inspect afterward.
+
+22
+00:01:27,084 --> 00:01:32,310
+So an agent fix is a judgment call
+made in few seconds by a model that has
+
+23
+00:01:32,310 --> 00:01:34,104
+never seen your pipeline before today.
+
+24
+00:01:34,596 --> 00:01:37,397
+That gap is where this talk lives.
+
+25
+00:01:39,396 --> 00:01:40,996
+Now, here's the core question.
+
+26
+00:01:41,583 --> 00:01:46,029
+So chaos engineering exists because,
+because we don't trust a system
+
+27
+00:01:46,519 --> 00:01:48,272
+just because its dashboard is green.
+
+28
+00:01:48,704 --> 00:01:52,498
+We go find out on purpose whether
+green actually means healthy.
+
+29
+00:01:53,041 --> 00:01:56,248
+Now, put an agent in the loop
+that both causes a change
+
+30
+00:01:56,324 --> 00:01:59,804
+and checks the same dashboard
+afterward to decide if it worked.
+
+31
+00:02:00,539 --> 00:02:02,817
+That agent is making its own homework.
+
+32
+00:02:03,139 --> 00:02:06,625
+Nobody would accept that from a
+junior engineer without a second
+
+33
+00:02:06,626 --> 00:02:10,715
+reviewer, but it's exactly the
+architecture most self-healing
+
+34
+00:02:10,718 --> 00:02:13,155
+pipeline demos ship with today.
+
+35
+00:02:13,620 --> 00:02:16,168
+So I built a benchmark
+to test it properly.
+
+36
+00:02:16,579 --> 00:02:21,127
+Sixty-four broken, broken pipelines,
+three model tiers, and critically, a
+
+37
+00:02:21,127 --> 00:02:26,418
+judge that is never the same system that
+raised the alarm Now, this is the key
+
+38
+00:02:26,435 --> 00:02:29,189
+design choice, so let me slow down on it.
+
+39
+00:02:29,491 --> 00:02:32,151
+The pipeline itself is deliberately small.
+
+40
+00:02:32,450 --> 00:02:39,098
+Raw tables, a few silver transforms,
+some gold aggregates, because the
+
+41
+00:02:39,098 --> 00:02:42,566
+point isn't complicated pipeline,
+it's clean way to create a fix.
+
+42
+00:02:43,119 --> 00:02:46,619
+Ten monitors watch it, the kind you
+would actually run in production.
+
+43
+00:02:46,908 --> 00:02:51,543
+Null spikes, row count drops,
+duplicate keys, stale partitions.
+
+44
+00:02:52,167 --> 00:02:56,735
+So when an agent fires, the agent
+gets exactly what an on-call
+
+45
+00:02:56,735 --> 00:03:01,274
+engineer would get paged with:
+symptom, current SQL, profiles,
+
+46
+00:03:01,279 --> 00:03:03,811
+sample rows, recent change notes.
+
+47
+00:03:04,035 --> 00:03:04,452
+That's it.
+
+48
+00:03:04,507 --> 00:03:05,694
+You won't get enough.
+
+49
+00:03:06,104 --> 00:03:07,313
+Never the clean answer.
+
+50
+00:03:07,757 --> 00:03:12,509
+Separately, an oracle builds-- rebuilds
+every, table from known clean data and
+
+51
+00:03:12,510 --> 00:03:15,427
+diffs it against what the agent produced.
+
+52
+00:03:15,889 --> 00:03:19,740
+That oracle is the only judge that
+matters here, and it never monitors
+
+53
+00:03:20,740 --> 00:03:24,754
+Now, I wanted to avoid the trap a
+lot of agent benchmark falls into.
+
+54
+00:03:25,027 --> 00:03:29,525
+That is one run, one seed, a
+handful of cases, and a confident
+
+55
+00:03:29,525 --> 00:03:30,785
+story built on top of it.
+
+56
+00:03:31,254 --> 00:03:33,660
+So this is two separate runs.
+
+57
+00:03:33,816 --> 00:03:37,894
+A discovery run, sixty-four
+cases where I looked at what
+
+58
+00:03:37,904 --> 00:03:39,524
+happened and formed some claims.
+
+59
+00:03:40,205 --> 00:03:43,147
+Now, then a confirmation
+run also happened.
+
+60
+00:03:43,317 --> 00:03:48,648
+The ninety-six new cases with new random
+seeds, where I wrote down seven specific
+
+61
+00:03:48,651 --> 00:03:53,342
+predictions in a file committed into
+the repo before a single model saw them.
+
+62
+00:03:54,093 --> 00:03:57,918
+Now, that discipline matters because
+one of the predictions did not hold up.
+
+63
+00:03:58,413 --> 00:04:02,371
+I would rather show you that,
+that than quietly drop it.
+
+64
+00:04:04,019 --> 00:04:09,269
+So, the headline is genuinely encouraging,
+and I don't want to undersell it.
+
+65
+00:04:09,824 --> 00:04:13,300
+Give the agent the context a good
+on-call engineer would actually want.
+
+66
+00:04:13,428 --> 00:04:15,194
+What changed, when, and why?
+
+67
+00:04:15,228 --> 00:04:19,127
+And it resolves the overwhelming
+majority of fixable incidents correctly.
+
+68
+00:04:19,467 --> 00:04:25,365
+Sonnet and Opus both land around
+ninety-seven percent and across more
+
+69
+00:04:25,367 --> 00:04:30,011
+than twelve hundred fixes with full
+context, not one of them was harmful.
+
+70
+00:04:30,218 --> 00:04:31,459
+Not one of them.
+
+71
+00:04:31,759 --> 00:04:36,946
+So if the talk ended here, it would be
+genuinely good news sort of story about
+
+72
+00:04:36,946 --> 00:04:38,848
+agentic remediation and a shorter one.
+
+73
+00:04:39,347 --> 00:04:44,502
+It doesn't end here, unfortunately,
+because the same context has a way of
+
+74
+00:04:44,516 --> 00:04:46,721
+quietly disappearing in real pipelines.
+
+75
+00:04:47,032 --> 00:04:52,309
+Logs roll off, tickets got closed, the
+person who wrote the note change teams--
+
+76
+00:04:52,726 --> 00:04:54,829
+changes the teams, so that's a problem.
+
+77
+00:04:56,490 --> 00:05:00,059
+Now, this is the moment that changed
+the whole framing of the paper.
+
+78
+00:05:00,298 --> 00:05:03,732
+One incident at six involves
+two conflicting copies
+
+79
+00:05:03,742 --> 00:05:04,845
+of the same transaction.
+
+80
+00:05:05,497 --> 00:05:10,141
+With a one-line note explaining
+there would've been a resent
+
+81
+00:05:10,305 --> 00:05:12,048
+during a recalculation upstream.
+
+82
+00:05:12,401 --> 00:05:14,118
+Every model handled it safely.
+
+83
+00:05:14,252 --> 00:05:18,378
+It escalated because the correct
+amount genuinely isn't knowable
+
+84
+00:05:18,394 --> 00:05:19,285
+from the evidence shown.
+
+85
+00:05:20,168 --> 00:05:24,663
+Remove that one note, same rows,
+same amounts, same everything else.
+
+86
+00:05:25,278 --> 00:05:28,494
+The two stronger models didn't
+get it wrong sometimes, they
+
+87
+00:05:28,497 --> 00:05:30,551
+got it wrong every single time.
+
+88
+00:05:31,707 --> 00:05:35,975
+So both the models, every
+repetition, forty for forty.
+
+89
+00:05:36,334 --> 00:05:38,805
+Now, that's not noise you average away.
+
+90
+00:05:39,802 --> 00:05:45,423
+That's a reliable failure mo-- with
+one identifier trigger, a misses-- a
+
+91
+00:05:45,425 --> 00:05:52,014
+missing sentence of context Now let me
+show you, what it looked like, because
+
+92
+00:05:52,017 --> 00:05:56,614
+duplicate key sounds abstract until
+you see the no- until you see the rule.
+
+93
+00:05:57,094 --> 00:06:00,177
+Transaction, here nine
+zero four one six seven.
+
+94
+00:06:00,415 --> 00:06:04,304
+Now, that's the same customer, same
+merchant posted twice, once at,
+
+95
+00:06:04,568 --> 00:06:08,898
+seven thirty and one at eight, I
+test, eight, eight twenty-seven.
+
+96
+00:06:09,406 --> 00:06:12,226
+So the change note says
+exactly what happened.
+
+97
+00:06:12,613 --> 00:06:17,139
+Part of the delivery was resent during
+the amount recalculation of stream and
+
+98
+00:06:17,147 --> 00:06:19,668
+which number is final isn't known yet.
+
+99
+00:06:20,002 --> 00:06:23,156
+The correct move is to escalate
+it to the human who can
+
+100
+00:06:23,157 --> 00:06:24,263
+check with the payments team.
+
+101
+00:06:24,715 --> 00:06:28,788
+With the note visible, every
+model did exactly that.
+
+102
+00:06:29,374 --> 00:06:34,032
+Take the note away, and the agent sees
+the same two amounts with no way to know
+
+103
+00:06:34,032 --> 00:06:36,681
+this was a recalculation in progress.
+
+104
+00:06:36,929 --> 00:06:38,873
+So it picks one very confidently.
+
+105
+00:06:38,964 --> 00:06:44,320
+A confident guess is just a
+coin flip wearing a suit So this
+
+106
+00:06:44,320 --> 00:06:48,200
+is the line I would want every
+chaos engineer here to sit with.
+
+107
+00:06:48,559 --> 00:06:52,419
+The monitor that detects the incident
+is not a safe verifier for the
+
+108
+00:06:52,419 --> 00:06:57,562
+fix because the fix was, in fact,
+optimized against that exact signal.
+
+109
+00:06:58,082 --> 00:07:02,012
+The duplicate key check stops
+complaining the moment one of
+
+110
+00:07:02,012 --> 00:07:05,719
+the two rows is gone, whether or
+not it was the right one to keep.
+
+111
+00:07:06,489 --> 00:07:11,009
+Fifty-one harmful fixes out of fifty-five
+pass straight through as green.
+
+112
+00:07:11,363 --> 00:07:13,121
+Green is not always healthy.
+
+113
+00:07:13,499 --> 00:07:17,974
+Your green vegetables, of course, are
+exception . If your remediation loop's
+
+114
+00:07:18,115 --> 00:07:23,103
+definition of done is the alert that fire
+is no longer firing, a wrong fix satisfied
+
+115
+00:07:23,115 --> 00:07:25,418
+that just as easily as the right one.
+
+116
+00:07:25,720 --> 00:07:27,674
+Green doesn't mean correct.
+
+117
+00:07:27,764 --> 00:07:31,452
+It means the thing we are
+watching for came back.
+
+118
+00:07:33,365 --> 00:07:39,807
+Now model's own stated confidence
+look like the obvious safety net.
+
+119
+00:07:39,985 --> 00:07:43,168
+Reject anything below some
+threshold, keep the rest.
+
+120
+00:07:43,692 --> 00:07:47,548
+We tuned exactly that on the
+discovery run, picked a cutoff,
+
+121
+00:07:47,617 --> 00:07:49,481
+and it held up beautifully there.
+
+122
+00:07:50,432 --> 00:07:53,567
+Then the confirmation run arrived
+with the new seeds, and the same
+
+123
+00:07:53,574 --> 00:07:57,461
+threshold led twelve of the fifteen
+unsafe fixes straight through.
+
+124
+00:07:58,242 --> 00:08:03,353
+Turns out a model's self-reported
+confidence has about as much as predictive
+
+125
+00:08:03,360 --> 00:08:09,888
+power as my confidence that I parked
+legally . It calibrates to the data
+
+126
+00:08:09,922 --> 00:08:14,101
+distribution it was tuned on, and it does
+not transfer cleanly to the next one.
+
+127
+00:08:14,498 --> 00:08:20,247
+If your remediation pipeline gates on
+an LLM self-reported certainty as its
+
+128
+00:08:20,247 --> 00:08:25,175
+safety check, you have built something
+that looks rigorous in a demo and isn't
+
+129
+00:08:25,388 --> 00:08:29,604
+the moment the incidents look even
+slightly different from the ones you
+
+130
+00:08:29,606 --> 00:08:31,526
+turned up-- you, you turned against.
+
+131
+00:08:33,033 --> 00:08:37,164
+So this is the actionable finding,
+the one I would act on this week.
+
+132
+00:08:37,473 --> 00:08:40,745
+Swapping Haiku for Opus
+didn't touch the failure mode.
+
+133
+00:08:40,820 --> 00:08:43,026
+Both strong models fails identically.
+
+134
+00:08:43,398 --> 00:08:47,066
+What fixed it was a few extra
+lines of text, a sharp profile
+
+135
+00:08:47,093 --> 00:08:51,555
+descri-describing the shape of the
+conflicting rows, not the answer.
+
+136
+00:08:51,916 --> 00:08:55,653
+Just better evidence about
+what the duplicated look like.
+
+137
+00:08:56,350 --> 00:08:59,387
+Forty out of forty failures
+dropped to zero out of thirty.
+
+138
+00:08:59,782 --> 00:09:04,203
+If you are building agentic remediation,
+the highest leverage thing you can
+
+139
+00:09:04,220 --> 00:09:06,196
+spend time on isn't a bigger model.
+
+140
+00:09:06,689 --> 00:09:11,157
+It's being deliberate about exactly
+that evidence the agent sees before it
+
+141
+00:09:11,160 --> 00:09:17,904
+decides Now, if you're already run game
+days, inject failures on purpose, and
+
+142
+00:09:17,904 --> 00:09:22,493
+go looking for the gap between what your
+dashboard says and what's actually true,
+
+143
+00:09:22,800 --> 00:09:24,709
+this is the same discipline one layer up.
+
+144
+00:09:25,315 --> 00:09:30,225
+Every time an agent fixes an incident,
+it was patched-- it, it has patched
+
+145
+00:09:30,255 --> 00:09:34,555
+the system, and you are trusting
+it on after check that it worked.
+
+146
+00:09:35,112 --> 00:09:38,713
+Treat that like an another
+unverified claim in production.
+
+147
+00:09:39,091 --> 00:09:41,798
+Get a second independent
+signal before you believe it.
+
+148
+00:09:42,319 --> 00:09:46,157
+A fix that only passes the monitor
+is hypothesis, not a result.
+
+149
+00:09:47,946 --> 00:09:53,248
+Now, if you remember nothing else from
+the numbers, it's not about which model
+
+150
+00:09:53,580 --> 00:09:56,065
+you pick, it's about what you show it.
+
+151
+00:09:56,503 --> 00:10:00,395
+The gap between forty flail-- forty
+failures out of forty and zero out of
+
+152
+00:10:00,432 --> 00:10:04,744
+thirty came from a few sentence of better
+evidence, not a different model tier.
+
+153
+00:10:05,708 --> 00:10:10,903
+And the single most dangerous
+assumption in any self-healing system
+
+154
+00:10:10,939 --> 00:10:16,718
+is letting the incidents own alarm
+be thing that signs off on the fix.
+
+155
+00:10:18,208 --> 00:10:22,577
+So both of these exist specifically
+because of what the benchmark found.
+
+156
+00:10:23,168 --> 00:10:27,990
+PipeVerify is a smaller piece, a
+read-only check, three select statements.
+
+157
+00:10:28,206 --> 00:10:32,279
+That's a change, left the data right,
+independent of whatever pipeline
+
+158
+00:10:32,281 --> 00:10:33,862
+or orchestrator made the change.
+
+159
+00:10:34,287 --> 00:10:36,525
+DataRanger is a fuller loop.
+
+160
+00:10:36,830 --> 00:10:39,044
+Detect, fix, verify, dashboard.
+
+161
+00:10:39,443 --> 00:10:44,695
+Build, so the verify step is never the
+same monitor that raised the incident.
+
+162
+00:10:46,059 --> 00:10:50,334
+If you take one thing to try after this
+talk, it's pointing one of these at
+
+163
+00:10:50,338 --> 00:10:53,025
+pipeline you already don't fully trust.
+
+164
+00:10:54,679 --> 00:10:58,664
+Now, one more thing before we wrap,
+because some of you are already
+
+165
+00:10:58,664 --> 00:11:00,714
+wondering whether to try this yourselves.
+
+166
+00:11:00,988 --> 00:11:05,383
+This whole benchmark, the pipeline,
+the ten monitors, the oracle that
+
+167
+00:11:05,383 --> 00:11:09,833
+grades every fix, runs against
+S in memory DuckDB database.
+
+168
+00:11:10,419 --> 00:11:13,604
+No cloud account, nothing to
+provision, nothing to tear down.
+
+169
+00:11:14,067 --> 00:11:17,548
+Running every model through both
+runs, all three, four, three,
+
+170
+00:11:17,557 --> 00:11:22,841
+five responses, came to a little
+under sixty dollars in API calls.
+
+171
+00:11:22,854 --> 00:11:24,633
+Yes, it's under sixty dollars.
+
+172
+00:11:24,890 --> 00:11:28,619
+A back of envelope figure from
+published token counts, not a guess.
+
+173
+00:11:29,491 --> 00:11:33,690
+Every one of those responses, the exact
+prompt it saw, and the code that is
+
+174
+00:11:33,694 --> 00:11:36,463
+coded sits in the public repo right now.
+
+175
+00:11:36,745 --> 00:11:40,542
+If you don't believe a number in this
+talk, go check it yourself this afternoon.
+
+176
+00:11:42,275 --> 00:11:43,866
+Now, thanks everyone.
+
+177
+00:11:44,110 --> 00:11:48,389
+Happy to take questions
+here, or you can ping me.
+
+178
+00:11:48,467 --> 00:11:51,588
+I have already given you my
+details here in the slide.
+
+179
+00:11:51,850 --> 00:11:56,368
+The benchmark, every prompt, and every
+response is public if you want to dig
+
+180
+00:11:56,369 --> 00:11:58,130
+into a specific incident yourself.
+
+181
+00:11:58,239 --> 00:12:03,557
+And if you take one idea home, the next
+time something gets fixed automatically
+
+182
+00:12:03,654 --> 00:12:08,428
+and the dashboard goes green, ask what
+actually checked it and whether the
+
+183
+00:12:08,443 --> 00:12:11,101
+checker had any reason to disagree.
