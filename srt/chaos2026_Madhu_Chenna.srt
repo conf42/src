@@ -1,0 +1,820 @@
+1
+00:00:00,330 --> 00:00:01,484
+Thank you for being here.
+
+2
+00:00:01,960 --> 00:00:05,545
+My name is Madhu Chenna, and I am
+the senior manager at a premier
+
+3
+00:00:05,571 --> 00:00:07,202
+gaming and entertainment company.
+
+4
+00:00:08,873 --> 00:00:13,891
+In platform engineering, we talk, we talk
+a lot about building self-healing systems.
+
+5
+00:00:14,414 --> 00:00:19,003
+We design complex architectures
+where AI agents monitor, predict,
+
+6
+00:00:19,262 --> 00:00:20,847
+and auto-remediate failures.
+
+7
+00:00:21,511 --> 00:00:26,845
+But today, I want to ask a different,
+slightly un-uncomfortable question: What
+
+8
+00:00:26,854 --> 00:00:29,727
+happens when the fixer itself breaks?
+
+9
+00:00:31,147 --> 00:00:35,803
+As chaos engineers, we know that any
+system we build will eventually fail.
+
+10
+00:00:36,544 --> 00:00:41,422
+When we grant autonomous agents the power
+to execute changes on our infrastructure,
+
+11
+00:00:41,835 --> 00:00:44,549
+we introduce a massive new attack surface.
+
+12
+00:00:45,189 --> 00:00:49,178
+Today, we are going to apply failure
+mode thinking directly to our
+
+13
+00:00:49,207 --> 00:00:51,240
+autonomous operations pipelines.
+
+14
+00:00:52,240 --> 00:00:56,482
+Let's look at the double-edged sword
+of agentic AI in IT operations.
+
+15
+00:00:57,343 --> 00:00:58,761
+The promise is clear.
+
+16
+00:00:59,264 --> 00:01:03,764
+We shift from reactive firefighting
+to a world where smart agents predict
+
+17
+00:01:03,901 --> 00:01:08,098
+and fix problems before a single
+developer experiences slowness.
+
+18
+00:01:08,830 --> 00:01:10,824
+But the risk is equally massive.
+
+19
+00:01:11,541 --> 00:01:17,113
+If an AI agent has the authority and API
+credentials to remediate an endpoint,
+
+20
+00:01:17,530 --> 00:01:23,112
+say by restarting a server or wiping
+a cache, deploying a patch, it has the
+
+21
+00:01:23,122 --> 00:01:25,847
+power to do that to a wrong endpoint.
+
+22
+00:01:26,529 --> 00:01:32,047
+If we are, if we are not careful,
+a misbehaving agent can cause a
+
+23
+00:01:32,094 --> 00:01:34,577
+cascade of failures at machine speed.
+
+24
+00:01:35,476 --> 00:01:40,037
+Therefore, resilience must cover
+the auton-automation itself,
+
+25
+00:01:40,082 --> 00:01:42,088
+not just the systems it manages.
+
+26
+00:01:42,839 --> 00:01:48,585
+We have to treat our AI agents as
+untrusted actors until proven otherwise
+
+27
+00:01:49,585 --> 00:01:53,796
+To address this risk, we are going to
+walk through four critical areas today.
+
+28
+00:01:54,520 --> 00:01:55,736
+Failure scenarios.
+
+29
+00:01:56,100 --> 00:02:00,461
+We'll dive into three specific
+high likely failure modes, s- that
+
+30
+00:02:00,504 --> 00:02:04,856
+is stale telemetry, outdated RAG
+retrieval, and prediction drift.
+
+31
+00:02:05,747 --> 00:02:07,723
+Confidence as a safety boundary.
+
+32
+00:02:08,143 --> 00:02:13,193
+We will look at how composite confidence
+scores act as a dynamic brake system
+
+33
+00:02:13,296 --> 00:02:15,149
+to prevent runaway automation.
+
+34
+00:02:16,044 --> 00:02:17,424
+Graceful degradation.
+
+35
+00:02:17,842 --> 00:02:21,948
+We'll discuss why an agent's
+confidence must dynamically decline
+
+36
+00:02:22,061 --> 00:02:26,123
+when its inputs degrade rather
+than stubbornly remaining certain.
+
+37
+00:02:27,116 --> 00:02:29,819
+And the last is a maturity-gated autonomy.
+
+38
+00:02:30,545 --> 00:02:35,179
+We'll outline how a structured
+five-level maturity model protects your
+
+39
+00:02:35,188 --> 00:02:40,555
+infrastructure's blast radius as your
+agents learn To set the stage, let's
+
+40
+00:02:40,556 --> 00:02:42,431
+look at the framework we are analyzing.
+
+41
+00:02:42,620 --> 00:02:46,688
+The autonomous digital operations
+framework, also called as ADOF.
+
+42
+00:02:47,720 --> 00:02:53,170
+ADOF is a six-layer architecture designed
+to ingest telemetry, pass it through a
+
+43
+00:02:53,171 --> 00:02:57,850
+retrieval-augmented generation knowledge
+layer, and distribute the workloads
+
+44
+00:02:57,877 --> 00:03:03,187
+across specialized domain-specific
+agents like incident prediction, asset
+
+45
+00:03:03,190 --> 00:03:05,288
+health, and procurement intelligence.
+
+46
+00:03:06,290 --> 00:03:11,851
+While this separation of concerns is great
+for software design, as engineers, we look
+
+47
+00:03:11,855 --> 00:03:17,579
+at this modularity and see one thing: a
+series of joints where things can break.
+
+48
+00:03:18,218 --> 00:03:20,163
+Let's look at how this stack fails
+
+49
+00:03:21,163 --> 00:03:26,492
+At a high level, we can break ADOF
+down into three main operational zones.
+
+50
+00:03:27,660 --> 00:03:32,744
+The core agent reasoning, which handles
+LLM inference and decision-making.
+
+51
+00:03:33,583 --> 00:03:38,138
+The middle is a composite scoring,
+which calculates risk and confidence.
+
+52
+00:03:38,735 --> 00:03:43,333
+And the outer layer is the execution and
+escalation, which actually talks to the
+
+53
+00:03:43,350 --> 00:03:46,326
+APIs or hands off to an human operator.
+
+54
+00:03:47,122 --> 00:03:50,566
+Each of these layers introduces
+distinct failure modes.
+
+55
+00:03:51,386 --> 00:03:56,985
+If your agent is reasoning on bad data, or
+if your composite scoring layer is using
+
+56
+00:03:56,986 --> 00:04:02,968
+stale variables, the execution layer will
+make catastrophic, catastrophic mistakes.
+
+57
+00:04:03,791 --> 00:04:07,407
+Understanding these layers is
+our starting point for writing
+
+58
+00:04:07,469 --> 00:04:09,459
+targeted chaos experiments.
+
+59
+00:04:10,459 --> 00:04:16,825
+Let's look at three failure modes
+worth testing Our first major failure
+
+60
+00:04:16,826 --> 00:04:19,353
+mode is stale or missing telemetry.
+
+61
+00:04:20,189 --> 00:04:24,998
+An AI agent's reasoning is only as
+good as its real-time observation.
+
+62
+00:04:26,005 --> 00:04:31,069
+If a sensor on a server silently
+crashes, or if a network partition
+
+63
+00:04:31,095 --> 00:04:35,661
+isolates a cluster, the pipeline
+might stop receiving updates.
+
+64
+00:04:36,477 --> 00:04:40,723
+The danger here is that missing
+data is often misread as a
+
+65
+00:04:40,728 --> 00:04:43,170
+healthy stale-- healthy state.
+
+66
+00:04:43,941 --> 00:04:47,941
+As a real-world example, imagine
+a memory leak on an endpoint.
+
+67
+00:04:48,915 --> 00:04:51,343
+A sensor crashes and stops reporting.
+
+68
+00:04:52,111 --> 00:04:56,496
+The agent queries the database,
+sees the last known CPU and memory
+
+69
+00:04:56,497 --> 00:05:00,882
+utilization from an hour ago, and
+concludes everything is healthy.
+
+70
+00:05:01,739 --> 00:05:04,907
+Meanwhile, the endpoint
+is actively crashing.
+
+71
+00:05:05,798 --> 00:05:11,964
+As a rule, agents must treat data
+age as a first-class input signal.
+
+72
+00:05:12,683 --> 00:05:17,985
+If telemetry is older than a specified
+threshold, the agent must treat the system
+
+73
+00:05:17,991 --> 00:05:24,447
+state as unknown and not healthy The
+second failure mode lies in our knowledge
+
+74
+00:05:24,470 --> 00:05:27,179
+retrieval loop, outdated RAG context.
+
+75
+00:05:27,944 --> 00:05:33,170
+RAG-backed agents search a vector
+database of runbooks and postmortems to
+
+76
+00:05:33,171 --> 00:05:35,750
+determine how to fix a detected issue.
+
+77
+00:05:36,556 --> 00:05:40,028
+But infrastructure changes
+faster than documentation.
+
+78
+00:05:41,008 --> 00:05:46,780
+If, if your platform engineering team
+deprecates a specific CLI command or
+
+79
+00:05:46,787 --> 00:05:51,524
+migration script, but the corresponding
+runbook is your vector database hasn't
+
+80
+00:05:51,537 --> 00:05:57,259
+been updated or re-indexed, the agent
+will query it, retrieve the outdated
+
+81
+00:05:57,263 --> 00:06:01,808
+instructions, and execute it with
+absolute model-driven confidence.
+
+82
+00:06:03,152 --> 00:06:06,847
+In a real-world example, let's
+assume an engineer updates a
+
+83
+00:06:06,848 --> 00:06:10,320
+services API deprecating version one.
+
+84
+00:06:11,060 --> 00:06:13,884
+They update the code base, but
+the general troubleshooting
+
+85
+00:06:13,902 --> 00:06:16,129
+wiki references version one.
+
+86
+00:06:17,097 --> 00:06:21,400
+The agent detects an issue, pulls the
+outdated version one runbook from the
+
+87
+00:06:21,400 --> 00:06:26,254
+RAG pipeline, and attempts to run a
+payload that breaks the database schema.
+
+88
+00:06:27,121 --> 00:06:32,602
+This is why strict versioning,
+time-to-live metadata, and active
+
+89
+00:06:32,613 --> 00:06:36,333
+pruning of vector databases
+are critical safety measures
+
+90
+00:06:37,333 --> 00:06:41,028
+The third failure mode involves
+prediction failures and drift.
+
+91
+00:06:41,889 --> 00:06:46,381
+Prediction agents rely on historical
+patterns, but in production,
+
+92
+00:06:46,488 --> 00:06:48,671
+the only constant is change.
+
+93
+00:06:49,336 --> 00:06:54,615
+This leads to three distinct
+issues: false positives, false
+
+94
+00:06:54,615 --> 00:06:56,734
+negatives, and confidence drift.
+
+95
+00:06:57,592 --> 00:07:03,403
+On false positives, the agent
+thinks a normal traffic spike, is
+
+96
+00:07:03,403 --> 00:07:09,087
+an ano-anomaly or a DDoS attack and
+triggers an aggressive automated rate
+
+97
+00:07:09,160 --> 00:07:11,850
+limit, shutting out legitimate users.
+
+98
+00:07:13,523 --> 00:07:19,085
+Under false negatives, the agent misses
+a real novel degradation pattern because
+
+99
+00:07:19,093 --> 00:07:24,108
+it doesn't match historical baselines,
+allowing a P1 issue to develop silently.
+
+100
+00:07:25,669 --> 00:07:30,390
+Under confidence drift is-- this,
+this is the most dangerous one.
+
+101
+00:07:30,837 --> 00:07:34,925
+The model's internal confidence
+score remains exceptionally high even
+
+102
+00:07:34,929 --> 00:07:39,797
+though its actual real-world accuracy
+has dropped off a cliff due to a
+
+103
+00:07:39,798 --> 00:07:42,103
+code update or distribution shift.
+
+104
+00:07:43,103 --> 00:07:47,664
+To protect ourselves against these
+failure modes, ADOF implements
+
+105
+00:07:47,681 --> 00:07:50,265
+composite scores as action gates.
+
+106
+00:07:51,020 --> 00:07:55,329
+Before an agent runs a script,
+it calculates scores across three
+
+107
+00:07:55,330 --> 00:08:00,439
+dimensions: enterprise health, business
+impact, and automation confidence.
+
+108
+00:08:01,222 --> 00:08:04,816
+If the composite score is
+eighty-five percent or higher,
+
+109
+00:08:05,286 --> 00:08:07,352
+the agent can act autonomously.
+
+110
+00:08:08,280 --> 00:08:13,026
+Between sixty percent and eighty-four
+percent, the action must be monitored,
+
+111
+00:08:13,230 --> 00:08:18,115
+logged, and surfaced to an operator
+for a quick yes or no approval.
+
+112
+00:08:19,210 --> 00:08:25,088
+If it falls below sixty percent, the agent
+must instantly drop its tools and escalate
+
+113
+00:08:25,115 --> 00:08:27,517
+the entire ticket to a human operator.
+
+114
+00:08:29,459 --> 00:08:32,820
+This hard boundary ensures
+that when uncertainty creeps
+
+115
+00:08:32,820 --> 00:08:35,194
+in, the agent steps back.
+
+116
+00:08:36,194 --> 00:08:37,247
+But here is a catch.
+
+117
+00:08:38,420 --> 00:08:41,662
+A confidence model must
+be pessimistic by default.
+
+118
+00:08:42,095 --> 00:08:45,758
+If the quality of the incoming
+data de-degrades, the confidence
+
+119
+00:08:45,760 --> 00:08:47,451
+score must degrade with it.
+
+120
+00:08:48,748 --> 00:08:50,698
+Degrade the signal, degrade the score.
+
+121
+00:08:51,754 --> 00:08:56,791
+If telemetry is stale by even sixty
+seconds, or if the RAG search returns
+
+122
+00:08:56,827 --> 00:09:01,976
+documents with low similarity scores,
+that uncertainty must directly
+
+123
+00:09:01,978 --> 00:09:04,112
+penalize the final confidence metric.
+
+124
+00:09:05,855 --> 00:09:08,212
+No data is not good data.
+
+125
+00:09:08,531 --> 00:09:11,643
+If a server stops sending
+telemetry, the agent shouldn't
+
+126
+00:09:11,659 --> 00:09:13,729
+assume no news is good news.
+
+127
+00:09:14,285 --> 00:09:17,979
+It must register a complete
+drop in confidence.
+
+128
+00:09:19,321 --> 00:09:21,261
+Alert on confidence collapse.
+
+129
+00:09:21,422 --> 00:09:25,113
+If you suddenly see your agent's
+confidence scores plummeting
+
+130
+00:09:25,147 --> 00:09:29,145
+across the fleet, don't just
+look at the systems they manage.
+
+131
+00:09:29,651 --> 00:09:34,442
+Treat that confidence drop as a primary
+diagnostic signal that your telemetry
+
+132
+00:09:34,442 --> 00:09:36,885
+pipeline or RAG database is broken
+
+133
+00:09:37,885 --> 00:09:39,503
+How do we roll this out safely?
+
+134
+00:09:40,042 --> 00:09:44,133
+We use the five-level autonomous
+maturity model to limit the blast
+
+135
+00:09:44,134 --> 00:09:46,339
+radius of early-stage agent errors.
+
+136
+00:09:47,279 --> 00:09:50,802
+At level one, observe,
+agents are read-only.
+
+137
+00:09:51,561 --> 00:09:55,031
+We are testing their reasoning
+without letting them touch anything.
+
+138
+00:09:55,732 --> 00:10:00,973
+At level two, it's called recommend, they
+suggest fixes, allowing us to measure
+
+139
+00:10:00,982 --> 00:10:03,869
+their accuracy against real human actions.
+
+140
+00:10:04,650 --> 00:10:10,639
+At level three, as assisted action, we
+allow them to automatically execute only
+
+141
+00:10:11,072 --> 00:10:14,373
+highly restricted low-risk playbooks.
+
+142
+00:10:15,855 --> 00:10:20,330
+By level four, supervised autonomy,
+they have broad authority, but
+
+143
+00:10:20,330 --> 00:10:24,467
+with mandatory human override
+capabilities and strict audit trails.
+
+144
+00:10:25,663 --> 00:10:31,004
+Only at level five, fully autonomy, do we
+allow continuous closed-loop self-healing.
+
+145
+00:10:31,980 --> 00:10:35,670
+By gating autonomy, you ensure
+that an agent's learning curve
+
+146
+00:10:35,688 --> 00:10:37,453
+doesn't cost you an outage
+
+147
+00:10:38,453 --> 00:10:43,037
+Before you grant any AI agent
+operational authority in a staging
+
+148
+00:10:43,037 --> 00:10:46,448
+or production environment, you
+need to actively attack it.
+
+149
+00:10:47,105 --> 00:10:50,674
+I put together this pre-authorization
+failure mode checklist to
+
+150
+00:10:50,676 --> 00:10:52,069
+guide you chaos testing.
+
+151
+00:10:53,273 --> 00:10:57,617
+On the data and retrieval side,
+have you pulled the plug on the
+
+152
+00:10:57,622 --> 00:11:02,083
+telemetry feed to see if an agent
+confidently tries to fix a ghost state?
+
+153
+00:11:02,632 --> 00:11:06,531
+Have you deliberately injected
+stale deprecated runbooks into
+
+154
+00:11:06,531 --> 00:11:10,568
+your RAG pipeline to verify if the
+model catches the age mismatch?
+
+155
+00:11:11,528 --> 00:11:16,914
+Are you sure that the data age metadata is
+actually degrading your confidence scores?
+
+156
+00:11:17,814 --> 00:11:21,456
+And on the prediction and action
+side, are you simulating false
+
+157
+00:11:21,474 --> 00:11:23,861
+positives under heavy mock user loads?
+
+158
+00:11:24,588 --> 00:11:29,062
+Have you verified that once
+confidence drops below sixty percent,
+
+159
+00:11:29,118 --> 00:11:33,313
+the agent's API credentials are
+temporarily restricted and the issue
+
+160
+00:11:33,350 --> 00:11:35,317
+escalates to a human immediately?
+
+161
+00:11:36,158 --> 00:11:39,225
+Is your maturity model
+successfully restricting what
+
+162
+00:11:39,228 --> 00:11:40,702
+the agent is allowed to do?
+
+163
+00:11:41,702 --> 00:11:45,348
+To wrap up, let's leave with three
+key principles of failure first
+
+164
+00:11:45,348 --> 00:11:47,171
+engineering for AI operations.
+
+165
+00:11:48,500 --> 00:11:49,623
+Failure first thinking.
+
+166
+00:11:49,773 --> 00:11:54,230
+Design and test your autonomous agents
+under the assumption that telemetry will
+
+167
+00:11:54,249 --> 00:11:59,043
+go stale, RAG pipelines will drift,
+and your predictions will be wrong.
+
+168
+00:12:00,128 --> 00:12:02,107
+Confidence as a safety signal.
+
+169
+00:12:02,300 --> 00:12:06,737
+Ensure your confidence scores are
+pessimistic, dynamically degrading
+
+170
+00:12:06,755 --> 00:12:09,287
+alongside your data quality.
+
+171
+00:12:10,651 --> 00:12:12,903
+Maturity gates product blast radius.
+
+172
+00:12:13,451 --> 00:12:15,410
+Earn autonomy level by level.
+
+173
+00:12:15,586 --> 00:12:20,840
+Do not jump straight to closed loop
+remediation without establishing a track
+
+174
+00:12:20,840 --> 00:12:27,017
+record of safe recommendations With that,
+I'd like to thank you for your time today.
+
+175
+00:12:27,168 --> 00:12:30,764
+I hope this has provided you with a
+valuable framework for thinking about
+
+176
+00:12:30,857 --> 00:12:33,337
+the future of your IT operations
+
