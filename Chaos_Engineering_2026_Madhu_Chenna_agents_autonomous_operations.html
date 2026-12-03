@@ -406,9 +406,14 @@
             
             <a href="#register" class="btn ev-btn ev-btn-main lift">
               <i class="fe fe-user-check me-2"></i>
-              Subscribe to watch
+              <span class="c42-before">Subscribe to watch</span><span class="c42-after">Subscribe</span>
             </a>
             
+            
+            <a class="btn ev-btn ev-btn-glass ev-tint-red lift c42-after" data-bigpicture='{"ytSrc": "xwi3fZvN5GA"}' href="#">
+              <i class="fe fe-youtube me-2"></i>
+              Watch this talk
+            </a>
             
             
             <a class="btn ev-btn ev-btn-glass lift" href="https://www.conf42.com/chaos2026">
@@ -436,6 +441,1300 @@
       <div class="container">
 
         
+        
+        <div class="c42-wall" id="watch">
+          <div class="c42-wall-cover">
+            <span class="c42-lock"><i class="fe fe-lock"></i></span>
+            
+            <span class="c42-wall-title">Video, transcript and slides releasing on <span data-c42-when>Thursday 3 December, 17:00 UTC</span></span>
+            <span class="c42-wall-count" data-c42-countdown></span>
+            <span class="c42-wall-note">Everything unlocks here at the kick-off, no need to reload.</span>
+          </div>
+          <div class="c42-wall-content">
+        
+        <div class="tk-watch">
+          <div class="tk-watch-main">
+            <!-- 1. The <iframe> (and video player) will replace the #player <div>. 16:9 card; pinned on phones only -->
+            <div class="tk-player-card sticky" style="background: url(/chaos2026/conf42-chaos2026-madhu-chenna-thumbnail.png) center / cover no-repeat, #0b1220;">
+              <div id="video-container">
+                <div id="player"></div>
+              </div>
+            </div>
+            <script>
+              // filled from the transcript spans below (the text used to be sent twice: as JSON here and as HTML)
+              var transcript = [];
+
+              // the player (and anything YouTube) loads only once the talk is released
+              function loadYouTubeApi() {
+                var tag = document.createElement('script');
+                tag.src = "https://www.youtube.com/iframe_api";
+                var firstScriptTag = document.getElementsByTagName('script')[0];
+                firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
+              }
+              c42OnRelease(loadYouTubeApi);
+
+              // 3. This function creates an <iframe> (and YouTube player)
+              //    after the API code downloads.
+              var player;
+              function onYouTubeIframeAPIReady() {
+                player = new YT.Player('player', {
+                  height: '100%',
+                  width: '100%',
+                  videoId: 'xwi3fZvN5GA',
+                  playerVars: c42YtVars({ 'playsinline': 1 }),   // top quality unless on a weak connection (base.html)
+                  events: {
+                    'onReady': onPlayerReady,
+                    // 'onStateChange': onPlayerStateChange
+                  }
+                });
+              }
+              function onPlayerReady(event) {
+                console.log("Player ready");
+                var sec = Number(location.href.split("#")[1]);
+                if (sec){
+                  player.seekTo(sec, true);
+                }
+                player.playVideo();
+                highlightParagraph();
+              }
+              // find the number of the paragraph
+              function findParagraph(sec){
+                for (var i = 1; i < transcript.length; i++) {
+                  if (transcript[i].timestamp_s > sec){
+                    return i - 1;
+                  }
+                }
+                return transcript.length - 1;
+              }
+              // move the video to the desired second
+              function seek(sec){
+                if(player){
+                  player.playVideo();
+                  player.seekTo(sec, true);
+                }
+                location.href = location.href.split("#")[0] + "#" + sec;
+                highlightParagraph(sec);
+              }
+              // highlight the right paragraph
+              var prevParagraph;
+              function highlightParagraph(sec) {
+                var currentTime = sec;
+                if (!currentTime && player) {
+                  currentTime = player.getCurrentTime();
+                }
+                if (!currentTime){
+                  console.log("No current time")
+                  return;
+                }
+                var currentParagraph = findParagraph(currentTime);
+                if (currentParagraph !== prevParagraph){
+                  prevParagraph = currentParagraph;
+                  Array.from(document.getElementsByClassName("transcript-chunks")).forEach((e) => {
+                    e.classList.remove('text-selected');
+                  });
+                  var body = document.getElementById("chunk-"+currentParagraph);
+                  body.classList.add('text-selected');
+                  // let the transcript panel react (follow playback), if present
+                  if (window.onChunkHighlighted) onChunkHighlighted(body);
+                }
+              }
+              time_update_interval = setInterval(highlightParagraph, 1000);
+            </script>
+            <div class="tk-bar">
+              <button type="button" class="tk-chip-btn" onclick="copyLinkAtTime()" title="Copy a link to this talk at the current time"><i class="fe fe-clock me-2"></i>Link at current time</button>
+              <span id="copy-link-feedback" class="small-text text-muted"></span>
+              <span class="tk-bar-spacer"></span>
+              <span class="tk-share-label">Share</span>
+              <a class="tk-icon-btn" href="javascript:void(0);" onclick="navigator.clipboard && navigator.clipboard.writeText('https://www.conf42.com/Chaos_Engineering_2026_Madhu_Chenna_agents_autonomous_operations'); var b = this; b.classList.add('done'); setTimeout(function () { b.classList.remove('done'); }, 2000);" title="Copy link"><i class="fe fe-link"></i></a>
+              <a class="tk-icon-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//www.conf42.com/Chaos_Engineering_2026_Madhu_Chenna_agents_autonomous_operations" target="_blank" rel="noopener" title="Share on LinkedIn"><i class="fe fe-linkedin"></i></a>
+              <a class="tk-chip-btn" href="#slides"><i class="fe fe-paperclip me-2"></i>Slides</a>
+            </div>
+            <script>
+              // copy "<talk url>#<seconds>" - the existing deep link format handled by onPlayerReady()
+              function copyLinkAtTime() {
+                var sec = (typeof player !== "undefined" && player && player.getCurrentTime) ? Math.floor(player.getCurrentTime()) : 0;
+                var url = location.href.split("#")[0] + "#" + sec;
+                // 610 -> "10m10s", 3725 -> "1h02m05s"
+                var h = Math.floor(sec / 3600), m = Math.floor((sec % 3600) / 60), s = sec % 60;
+                var pad = function (n) { return (n < 10 ? "0" : "") + n; };
+                var human = (h ? h + "h" + pad(m) : m) + "m" + pad(s) + "s";
+                var feedback = document.getElementById("copy-link-feedback");
+                // fallback shows the URL itself (selectable) and keeps it around long enough to copy by hand
+                function show(msg, ms) {
+                  feedback.textContent = msg;
+                  clearTimeout(feedback._timer);
+                  feedback._timer = setTimeout(function () { feedback.textContent = ""; }, ms || 2500);
+                }
+                if (navigator.clipboard && navigator.clipboard.writeText) {
+                  navigator.clipboard.writeText(url).then(function () { show("Copied link at " + human); }, function () { show(url, 15000); });
+                } else {
+                  show(url, 15000);
+                }
+              }
+            </script>
+          </div>
+
+          
+          <aside class="tk-transcript">
+            <div class="tk-transcript-inner">
+              <div class="tk-transcript-head">
+                <h3>Transcript</h3>
+                <a href="javascript:void(0);" id="transcript-toggle" class="small-text" onclick="toggleTranscript()"><i class="fe fe-eye-off me-1"></i><span>Hide</span></a>
+              </div>
+            <!-- Transcript search (full width of the panel) -->
+            <div class="mt-3 mb-2" id="transcript-toolbar">
+              <input type="search" class="form-control form-control-sm" id="transcript-search" placeholder="Search the transcript..." autocomplete="off" aria-label="Search the transcript">
+            </div>
+            <ul class="list-unstyled mb-3" id="transcript-search-results"></ul>
+
+            <div id="transcript-body" class="transcript-panel">
+              <!-- bar pinned to the top of the panel: match count + playback controls -->
+              <div class="transcript-panel-bar">
+                <span class="transcript-panel-status" id="transcript-search-count"></span>
+                <span class="transcript-panel-actions">
+                  <button type="button" class="transcript-btn" id="transcript-follow" onclick="setFollow(!isFollow())" aria-pressed="false" title="Keep the current cue in view while the video plays">
+                    <i class="fe fe-play me-1"></i>Follow playback
+                  </button>
+                  <button type="button" class="transcript-btn" onclick="jumpToCurrent()" title="Scroll to the cue currently playing">
+                    <i class="fe fe-crosshair me-1"></i>Now playing
+                  </button>
+                </span>
+              </div>
+              <p class="transcript-para">
+            
+            
+            <span id="chunk-0" class="transcript-chunks" title="00:00:00" data-s="0.0" onclick="seek(0.0)">
+              Thank you for being here.
+            </span>
+            
+            
+            <span id="chunk-1" class="transcript-chunks" title="00:00:01" data-s="1.0" onclick="seek(1.0)">
+              My name is Madhu Chenna, and I am the senior manager at a premier
+            </span>
+            
+            
+            <span id="chunk-2" class="transcript-chunks" title="00:00:05" data-s="5.0" onclick="seek(5.0)">
+              gaming and entertainment company.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-3" class="transcript-chunks" title="00:00:08" data-s="8.0" onclick="seek(8.0)">
+              In platform engineering, we talk, we talk a lot about building self-healing systems.
+            </span>
+            
+            
+            <span id="chunk-4" class="transcript-chunks" title="00:00:14" data-s="14.0" onclick="seek(14.0)">
+              We design complex architectures where AI agents monitor, predict,
+            </span>
+            
+            
+            <span id="chunk-5" class="transcript-chunks" title="00:00:19" data-s="19.0" onclick="seek(19.0)">
+              and auto-remediate failures.
+            </span>
+            
+            
+            <span id="chunk-6" class="transcript-chunks" title="00:00:21" data-s="21.0" onclick="seek(21.0)">
+              But today, I want to ask a different, slightly un-uncomfortable question: What
+            </span>
+            
+            
+            <span id="chunk-7" class="transcript-chunks" title="00:00:26" data-s="26.0" onclick="seek(26.0)">
+              happens when the fixer itself breaks?
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-8" class="transcript-chunks" title="00:00:31" data-s="31.0" onclick="seek(31.0)">
+              As chaos engineers, we know that any system we build will eventually fail.
+            </span>
+            
+            
+            <span id="chunk-9" class="transcript-chunks" title="00:00:36" data-s="36.0" onclick="seek(36.0)">
+              When we grant autonomous agents the power to execute changes on our infrastructure,
+            </span>
+            
+            
+            <span id="chunk-10" class="transcript-chunks" title="00:00:41" data-s="41.0" onclick="seek(41.0)">
+              we introduce a massive new attack surface.
+            </span>
+            
+            
+            <span id="chunk-11" class="transcript-chunks" title="00:00:45" data-s="45.0" onclick="seek(45.0)">
+              Today, we are going to apply failure mode thinking directly to our
+            </span>
+            
+            
+            <span id="chunk-12" class="transcript-chunks" title="00:00:49" data-s="49.0" onclick="seek(49.0)">
+              autonomous operations pipelines.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-13" class="transcript-chunks" title="00:00:52" data-s="52.0" onclick="seek(52.0)">
+              Let's look at the double-edged sword of agentic AI in IT operations.
+            </span>
+            
+            
+            <span id="chunk-14" class="transcript-chunks" title="00:00:57" data-s="57.0" onclick="seek(57.0)">
+              The promise is clear.
+            </span>
+            
+            
+            <span id="chunk-15" class="transcript-chunks" title="00:00:59" data-s="59.0" onclick="seek(59.0)">
+              We shift from reactive firefighting to a world where smart agents predict
+            </span>
+            
+            
+            <span id="chunk-16" class="transcript-chunks" title="00:01:03" data-s="63.0" onclick="seek(63.0)">
+              and fix problems before a single developer experiences slowness.
+            </span>
+            
+            
+            <span id="chunk-17" class="transcript-chunks" title="00:01:08" data-s="68.0" onclick="seek(68.0)">
+              But the risk is equally massive.
+            </span>
+            
+            
+            <span id="chunk-18" class="transcript-chunks" title="00:01:11" data-s="71.0" onclick="seek(71.0)">
+              If an AI agent has the authority and API credentials to remediate an endpoint,
+            </span>
+            
+            
+            <span id="chunk-19" class="transcript-chunks" title="00:01:17" data-s="77.0" onclick="seek(77.0)">
+              say by restarting a server or wiping a cache, deploying a patch, it has the
+            </span>
+            
+            
+            <span id="chunk-20" class="transcript-chunks" title="00:01:23" data-s="83.0" onclick="seek(83.0)">
+              power to do that to a wrong endpoint.
+            </span>
+            
+            
+            <span id="chunk-21" class="transcript-chunks" title="00:01:26" data-s="86.0" onclick="seek(86.0)">
+              If we are, if we are not careful, a misbehaving agent can cause a
+            </span>
+            
+            
+            <span id="chunk-22" class="transcript-chunks" title="00:01:32" data-s="92.0" onclick="seek(92.0)">
+              cascade of failures at machine speed.
+            </span>
+            
+            
+            <span id="chunk-23" class="transcript-chunks" title="00:01:35" data-s="95.0" onclick="seek(95.0)">
+              Therefore, resilience must cover the auton-automation itself,
+            </span>
+            
+            
+            <span id="chunk-24" class="transcript-chunks" title="00:01:40" data-s="100.0" onclick="seek(100.0)">
+              not just the systems it manages.
+            </span>
+            
+            
+            <span id="chunk-25" class="transcript-chunks" title="00:01:42" data-s="102.0" onclick="seek(102.0)">
+              We have to treat our AI agents as untrusted actors until proven otherwise
+            </span>
+            
+            
+            <span id="chunk-26" class="transcript-chunks" title="00:01:49" data-s="109.0" onclick="seek(109.0)">
+              To address this risk, we are going to walk through four critical areas today.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-27" class="transcript-chunks" title="00:01:54" data-s="114.0" onclick="seek(114.0)">
+              Failure scenarios.
+            </span>
+            
+            
+            <span id="chunk-28" class="transcript-chunks" title="00:01:56" data-s="116.0" onclick="seek(116.0)">
+              We'll dive into three specific high likely failure modes, s- that
+            </span>
+            
+            
+            <span id="chunk-29" class="transcript-chunks" title="00:02:00" data-s="120.0" onclick="seek(120.0)">
+              is stale telemetry, outdated RAG retrieval, and prediction drift.
+            </span>
+            
+            
+            <span id="chunk-30" class="transcript-chunks" title="00:02:05" data-s="125.0" onclick="seek(125.0)">
+              Confidence as a safety boundary.
+            </span>
+            
+            
+            <span id="chunk-31" class="transcript-chunks" title="00:02:08" data-s="128.0" onclick="seek(128.0)">
+              We will look at how composite confidence scores act as a dynamic brake system
+            </span>
+            
+            
+            <span id="chunk-32" class="transcript-chunks" title="00:02:13" data-s="133.0" onclick="seek(133.0)">
+              to prevent runaway automation.
+            </span>
+            
+            
+            <span id="chunk-33" class="transcript-chunks" title="00:02:16" data-s="136.0" onclick="seek(136.0)">
+              Graceful degradation.
+            </span>
+            
+            
+            <span id="chunk-34" class="transcript-chunks" title="00:02:17" data-s="137.0" onclick="seek(137.0)">
+              We'll discuss why an agent's confidence must dynamically decline
+            </span>
+            
+            
+            <span id="chunk-35" class="transcript-chunks" title="00:02:22" data-s="142.0" onclick="seek(142.0)">
+              when its inputs degrade rather than stubbornly remaining certain.
+            </span>
+            
+            
+            <span id="chunk-36" class="transcript-chunks" title="00:02:27" data-s="147.0" onclick="seek(147.0)">
+              And the last is a maturity-gated autonomy.
+            </span>
+            
+            
+            <span id="chunk-37" class="transcript-chunks" title="00:02:30" data-s="150.0" onclick="seek(150.0)">
+              We'll outline how a structured five-level maturity model protects your
+            </span>
+            
+            
+            <span id="chunk-38" class="transcript-chunks" title="00:02:35" data-s="155.0" onclick="seek(155.0)">
+              infrastructure's blast radius as your agents learn To set the stage, let's
+            </span>
+            
+            
+            <span id="chunk-39" class="transcript-chunks" title="00:02:40" data-s="160.0" onclick="seek(160.0)">
+              look at the framework we are analyzing.
+            </span>
+            
+            
+            <span id="chunk-40" class="transcript-chunks" title="00:02:42" data-s="162.0" onclick="seek(162.0)">
+              The autonomous digital operations framework, also called as ADOF.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-41" class="transcript-chunks" title="00:02:47" data-s="167.0" onclick="seek(167.0)">
+              ADOF is a six-layer architecture designed to ingest telemetry, pass it through a
+            </span>
+            
+            
+            <span id="chunk-42" class="transcript-chunks" title="00:02:53" data-s="173.0" onclick="seek(173.0)">
+              retrieval-augmented generation knowledge layer, and distribute the workloads
+            </span>
+            
+            
+            <span id="chunk-43" class="transcript-chunks" title="00:02:57" data-s="177.0" onclick="seek(177.0)">
+              across specialized domain-specific agents like incident prediction, asset
+            </span>
+            
+            
+            <span id="chunk-44" class="transcript-chunks" title="00:03:03" data-s="183.0" onclick="seek(183.0)">
+              health, and procurement intelligence.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-45" class="transcript-chunks" title="00:03:06" data-s="186.0" onclick="seek(186.0)">
+              While this separation of concerns is great for software design, as engineers, we look
+            </span>
+            
+            
+            <span id="chunk-46" class="transcript-chunks" title="00:03:11" data-s="191.0" onclick="seek(191.0)">
+              at this modularity and see one thing: a series of joints where things can break.
+            </span>
+            
+            
+            <span id="chunk-47" class="transcript-chunks" title="00:03:18" data-s="198.0" onclick="seek(198.0)">
+              Let's look at how this stack fails
+            </span>
+            
+            
+            <span id="chunk-48" class="transcript-chunks" title="00:03:21" data-s="201.0" onclick="seek(201.0)">
+              At a high level, we can break ADOF down into three main operational zones.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-49" class="transcript-chunks" title="00:03:27" data-s="207.0" onclick="seek(207.0)">
+              The core agent reasoning, which handles LLM inference and decision-making.
+            </span>
+            
+            
+            <span id="chunk-50" class="transcript-chunks" title="00:03:33" data-s="213.0" onclick="seek(213.0)">
+              The middle is a composite scoring, which calculates risk and confidence.
+            </span>
+            
+            
+            <span id="chunk-51" class="transcript-chunks" title="00:03:38" data-s="218.0" onclick="seek(218.0)">
+              And the outer layer is the execution and escalation, which actually talks to the
+            </span>
+            
+            
+            <span id="chunk-52" class="transcript-chunks" title="00:03:43" data-s="223.0" onclick="seek(223.0)">
+              APIs or hands off to an human operator.
+            </span>
+            
+            
+            <span id="chunk-53" class="transcript-chunks" title="00:03:47" data-s="227.0" onclick="seek(227.0)">
+              Each of these layers introduces distinct failure modes.
+            </span>
+            
+            
+            <span id="chunk-54" class="transcript-chunks" title="00:03:51" data-s="231.0" onclick="seek(231.0)">
+              If your agent is reasoning on bad data, or if your composite scoring layer is using
+            </span>
+            
+            
+            <span id="chunk-55" class="transcript-chunks" title="00:03:56" data-s="236.0" onclick="seek(236.0)">
+              stale variables, the execution layer will make catastrophic, catastrophic mistakes.
+            </span>
+            
+            
+            <span id="chunk-56" class="transcript-chunks" title="00:04:03" data-s="243.0" onclick="seek(243.0)">
+              Understanding these layers is our starting point for writing
+            </span>
+            
+            
+            <span id="chunk-57" class="transcript-chunks" title="00:04:07" data-s="247.0" onclick="seek(247.0)">
+              targeted chaos experiments.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-58" class="transcript-chunks" title="00:04:10" data-s="250.0" onclick="seek(250.0)">
+              Let's look at three failure modes worth testing Our first major failure
+            </span>
+            
+            
+            <span id="chunk-59" class="transcript-chunks" title="00:04:16" data-s="256.0" onclick="seek(256.0)">
+              mode is stale or missing telemetry.
+            </span>
+            
+            
+            <span id="chunk-60" class="transcript-chunks" title="00:04:20" data-s="260.0" onclick="seek(260.0)">
+              An AI agent's reasoning is only as good as its real-time observation.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-61" class="transcript-chunks" title="00:04:26" data-s="266.0" onclick="seek(266.0)">
+              If a sensor on a server silently crashes, or if a network partition
+            </span>
+            
+            
+            <span id="chunk-62" class="transcript-chunks" title="00:04:31" data-s="271.0" onclick="seek(271.0)">
+              isolates a cluster, the pipeline might stop receiving updates.
+            </span>
+            
+            
+            <span id="chunk-63" class="transcript-chunks" title="00:04:36" data-s="276.0" onclick="seek(276.0)">
+              The danger here is that missing data is often misread as a
+            </span>
+            
+            
+            <span id="chunk-64" class="transcript-chunks" title="00:04:40" data-s="280.0" onclick="seek(280.0)">
+              healthy stale-- healthy state.
+            </span>
+            
+            
+            <span id="chunk-65" class="transcript-chunks" title="00:04:43" data-s="283.0" onclick="seek(283.0)">
+              As a real-world example, imagine a memory leak on an endpoint.
+            </span>
+            
+            
+            <span id="chunk-66" class="transcript-chunks" title="00:04:48" data-s="288.0" onclick="seek(288.0)">
+              A sensor crashes and stops reporting.
+            </span>
+            
+            
+            <span id="chunk-67" class="transcript-chunks" title="00:04:52" data-s="292.0" onclick="seek(292.0)">
+              The agent queries the database, sees the last known CPU and memory
+            </span>
+            
+            
+            <span id="chunk-68" class="transcript-chunks" title="00:04:56" data-s="296.0" onclick="seek(296.0)">
+              utilization from an hour ago, and concludes everything is healthy.
+            </span>
+            
+            
+            <span id="chunk-69" class="transcript-chunks" title="00:05:01" data-s="301.0" onclick="seek(301.0)">
+              Meanwhile, the endpoint is actively crashing.
+            </span>
+            
+            
+            <span id="chunk-70" class="transcript-chunks" title="00:05:05" data-s="305.0" onclick="seek(305.0)">
+              As a rule, agents must treat data age as a first-class input signal.
+            </span>
+            
+            
+            <span id="chunk-71" class="transcript-chunks" title="00:05:12" data-s="312.0" onclick="seek(312.0)">
+              If telemetry is older than a specified threshold, the agent must treat the system
+            </span>
+            
+            
+            <span id="chunk-72" class="transcript-chunks" title="00:05:17" data-s="317.0" onclick="seek(317.0)">
+              state as unknown and not healthy The second failure mode lies in our knowledge
+            </span>
+            
+            
+            <span id="chunk-73" class="transcript-chunks" title="00:05:24" data-s="324.0" onclick="seek(324.0)">
+              retrieval loop, outdated RAG context.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-74" class="transcript-chunks" title="00:05:27" data-s="327.0" onclick="seek(327.0)">
+              RAG-backed agents search a vector database of runbooks and postmortems to
+            </span>
+            
+            
+            <span id="chunk-75" class="transcript-chunks" title="00:05:33" data-s="333.0" onclick="seek(333.0)">
+              determine how to fix a detected issue.
+            </span>
+            
+            
+            <span id="chunk-76" class="transcript-chunks" title="00:05:36" data-s="336.0" onclick="seek(336.0)">
+              But infrastructure changes faster than documentation.
+            </span>
+            
+            
+            <span id="chunk-77" class="transcript-chunks" title="00:05:41" data-s="341.0" onclick="seek(341.0)">
+              If, if your platform engineering team deprecates a specific CLI command or
+            </span>
+            
+            
+            <span id="chunk-78" class="transcript-chunks" title="00:05:46" data-s="346.0" onclick="seek(346.0)">
+              migration script, but the corresponding runbook is your vector database hasn't
+            </span>
+            
+            
+            <span id="chunk-79" class="transcript-chunks" title="00:05:51" data-s="351.0" onclick="seek(351.0)">
+              been updated or re-indexed, the agent will query it, retrieve the outdated
+            </span>
+            
+            
+            <span id="chunk-80" class="transcript-chunks" title="00:05:57" data-s="357.0" onclick="seek(357.0)">
+              instructions, and execute it with absolute model-driven confidence.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-81" class="transcript-chunks" title="00:06:03" data-s="363.0" onclick="seek(363.0)">
+              In a real-world example, let's assume an engineer updates a
+            </span>
+            
+            
+            <span id="chunk-82" class="transcript-chunks" title="00:06:06" data-s="366.0" onclick="seek(366.0)">
+              services API deprecating version one.
+            </span>
+            
+            
+            <span id="chunk-83" class="transcript-chunks" title="00:06:11" data-s="371.0" onclick="seek(371.0)">
+              They update the code base, but the general troubleshooting
+            </span>
+            
+            
+            <span id="chunk-84" class="transcript-chunks" title="00:06:13" data-s="373.0" onclick="seek(373.0)">
+              wiki references version one.
+            </span>
+            
+            
+            <span id="chunk-85" class="transcript-chunks" title="00:06:17" data-s="377.0" onclick="seek(377.0)">
+              The agent detects an issue, pulls the outdated version one runbook from the
+            </span>
+            
+            
+            <span id="chunk-86" class="transcript-chunks" title="00:06:21" data-s="381.0" onclick="seek(381.0)">
+              RAG pipeline, and attempts to run a payload that breaks the database schema.
+            </span>
+            
+            
+            <span id="chunk-87" class="transcript-chunks" title="00:06:27" data-s="387.0" onclick="seek(387.0)">
+              This is why strict versioning, time-to-live metadata, and active
+            </span>
+            
+            
+            <span id="chunk-88" class="transcript-chunks" title="00:06:32" data-s="392.0" onclick="seek(392.0)">
+              pruning of vector databases are critical safety measures
+            </span>
+            
+            
+            <span id="chunk-89" class="transcript-chunks" title="00:06:37" data-s="397.0" onclick="seek(397.0)">
+              The third failure mode involves prediction failures and drift.
+            </span>
+            
+            
+            <span id="chunk-90" class="transcript-chunks" title="00:06:41" data-s="401.0" onclick="seek(401.0)">
+              Prediction agents rely on historical patterns, but in production,
+            </span>
+            
+            
+            <span id="chunk-91" class="transcript-chunks" title="00:06:46" data-s="406.0" onclick="seek(406.0)">
+              the only constant is change.
+            </span>
+            
+            
+            <span id="chunk-92" class="transcript-chunks" title="00:06:49" data-s="409.0" onclick="seek(409.0)">
+              This leads to three distinct issues: false positives, false
+            </span>
+            
+            
+            <span id="chunk-93" class="transcript-chunks" title="00:06:54" data-s="414.0" onclick="seek(414.0)">
+              negatives, and confidence drift.
+            </span>
+            
+            
+            <span id="chunk-94" class="transcript-chunks" title="00:06:57" data-s="417.0" onclick="seek(417.0)">
+              On false positives, the agent thinks a normal traffic spike, is
+            </span>
+            
+            
+            <span id="chunk-95" class="transcript-chunks" title="00:07:03" data-s="423.0" onclick="seek(423.0)">
+              an ano-anomaly or a DDoS attack and triggers an aggressive automated rate
+            </span>
+            
+            
+            <span id="chunk-96" class="transcript-chunks" title="00:07:09" data-s="429.0" onclick="seek(429.0)">
+              limit, shutting out legitimate users.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-97" class="transcript-chunks" title="00:07:13" data-s="433.0" onclick="seek(433.0)">
+              Under false negatives, the agent misses a real novel degradation pattern because
+            </span>
+            
+            
+            <span id="chunk-98" class="transcript-chunks" title="00:07:19" data-s="439.0" onclick="seek(439.0)">
+              it doesn't match historical baselines, allowing a P1 issue to develop silently.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-99" class="transcript-chunks" title="00:07:25" data-s="445.0" onclick="seek(445.0)">
+              Under confidence drift is-- this, this is the most dangerous one.
+            </span>
+            
+            
+            <span id="chunk-100" class="transcript-chunks" title="00:07:30" data-s="450.0" onclick="seek(450.0)">
+              The model's internal confidence score remains exceptionally high even
+            </span>
+            
+            
+            <span id="chunk-101" class="transcript-chunks" title="00:07:34" data-s="454.0" onclick="seek(454.0)">
+              though its actual real-world accuracy has dropped off a cliff due to a
+            </span>
+            
+            
+            <span id="chunk-102" class="transcript-chunks" title="00:07:39" data-s="459.0" onclick="seek(459.0)">
+              code update or distribution shift.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-103" class="transcript-chunks" title="00:07:43" data-s="463.0" onclick="seek(463.0)">
+              To protect ourselves against these failure modes, ADOF implements
+            </span>
+            
+            
+            <span id="chunk-104" class="transcript-chunks" title="00:07:47" data-s="467.0" onclick="seek(467.0)">
+              composite scores as action gates.
+            </span>
+            
+            
+            <span id="chunk-105" class="transcript-chunks" title="00:07:51" data-s="471.0" onclick="seek(471.0)">
+              Before an agent runs a script, it calculates scores across three
+            </span>
+            
+            
+            <span id="chunk-106" class="transcript-chunks" title="00:07:55" data-s="475.0" onclick="seek(475.0)">
+              dimensions: enterprise health, business impact, and automation confidence.
+            </span>
+            
+            
+            <span id="chunk-107" class="transcript-chunks" title="00:08:01" data-s="481.0" onclick="seek(481.0)">
+              If the composite score is eighty-five percent or higher,
+            </span>
+            
+            
+            <span id="chunk-108" class="transcript-chunks" title="00:08:05" data-s="485.0" onclick="seek(485.0)">
+              the agent can act autonomously.
+            </span>
+            
+            
+            <span id="chunk-109" class="transcript-chunks" title="00:08:08" data-s="488.0" onclick="seek(488.0)">
+              Between sixty percent and eighty-four percent, the action must be monitored,
+            </span>
+            
+            
+            <span id="chunk-110" class="transcript-chunks" title="00:08:13" data-s="493.0" onclick="seek(493.0)">
+              logged, and surfaced to an operator for a quick yes or no approval.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-111" class="transcript-chunks" title="00:08:19" data-s="499.0" onclick="seek(499.0)">
+              If it falls below sixty percent, the agent must instantly drop its tools and escalate
+            </span>
+            
+            
+            <span id="chunk-112" class="transcript-chunks" title="00:08:25" data-s="505.0" onclick="seek(505.0)">
+              the entire ticket to a human operator.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-113" class="transcript-chunks" title="00:08:29" data-s="509.0" onclick="seek(509.0)">
+              This hard boundary ensures that when uncertainty creeps
+            </span>
+            
+            
+            <span id="chunk-114" class="transcript-chunks" title="00:08:32" data-s="512.0" onclick="seek(512.0)">
+              in, the agent steps back.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-115" class="transcript-chunks" title="00:08:36" data-s="516.0" onclick="seek(516.0)">
+              But here is a catch.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-116" class="transcript-chunks" title="00:08:38" data-s="518.0" onclick="seek(518.0)">
+              A confidence model must be pessimistic by default.
+            </span>
+            
+            
+            <span id="chunk-117" class="transcript-chunks" title="00:08:42" data-s="522.0" onclick="seek(522.0)">
+              If the quality of the incoming data de-degrades, the confidence
+            </span>
+            
+            
+            <span id="chunk-118" class="transcript-chunks" title="00:08:45" data-s="525.0" onclick="seek(525.0)">
+              score must degrade with it.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-119" class="transcript-chunks" title="00:08:48" data-s="528.0" onclick="seek(528.0)">
+              Degrade the signal, degrade the score.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-120" class="transcript-chunks" title="00:08:51" data-s="531.0" onclick="seek(531.0)">
+              If telemetry is stale by even sixty seconds, or if the RAG search returns
+            </span>
+            
+            
+            <span id="chunk-121" class="transcript-chunks" title="00:08:56" data-s="536.0" onclick="seek(536.0)">
+              documents with low similarity scores, that uncertainty must directly
+            </span>
+            
+            
+            <span id="chunk-122" class="transcript-chunks" title="00:09:01" data-s="541.0" onclick="seek(541.0)">
+              penalize the final confidence metric.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-123" class="transcript-chunks" title="00:09:05" data-s="545.0" onclick="seek(545.0)">
+              No data is not good data.
+            </span>
+            
+            
+            <span id="chunk-124" class="transcript-chunks" title="00:09:08" data-s="548.0" onclick="seek(548.0)">
+              If a server stops sending telemetry, the agent shouldn't
+            </span>
+            
+            
+            <span id="chunk-125" class="transcript-chunks" title="00:09:11" data-s="551.0" onclick="seek(551.0)">
+              assume no news is good news.
+            </span>
+            
+            
+            <span id="chunk-126" class="transcript-chunks" title="00:09:14" data-s="554.0" onclick="seek(554.0)">
+              It must register a complete drop in confidence.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-127" class="transcript-chunks" title="00:09:19" data-s="559.0" onclick="seek(559.0)">
+              Alert on confidence collapse.
+            </span>
+            
+            
+            <span id="chunk-128" class="transcript-chunks" title="00:09:21" data-s="561.0" onclick="seek(561.0)">
+              If you suddenly see your agent's confidence scores plummeting
+            </span>
+            
+            
+            <span id="chunk-129" class="transcript-chunks" title="00:09:25" data-s="565.0" onclick="seek(565.0)">
+              across the fleet, don't just look at the systems they manage.
+            </span>
+            
+            
+            <span id="chunk-130" class="transcript-chunks" title="00:09:29" data-s="569.0" onclick="seek(569.0)">
+              Treat that confidence drop as a primary diagnostic signal that your telemetry
+            </span>
+            
+            
+            <span id="chunk-131" class="transcript-chunks" title="00:09:34" data-s="574.0" onclick="seek(574.0)">
+              pipeline or RAG database is broken
+            </span>
+            
+            
+            <span id="chunk-132" class="transcript-chunks" title="00:09:37" data-s="577.0" onclick="seek(577.0)">
+              How do we roll this out safely?
+            </span>
+            
+            
+            <span id="chunk-133" class="transcript-chunks" title="00:09:40" data-s="580.0" onclick="seek(580.0)">
+              We use the five-level autonomous maturity model to limit the blast
+            </span>
+            
+            
+            <span id="chunk-134" class="transcript-chunks" title="00:09:44" data-s="584.0" onclick="seek(584.0)">
+              radius of early-stage agent errors.
+            </span>
+            
+            
+            <span id="chunk-135" class="transcript-chunks" title="00:09:47" data-s="587.0" onclick="seek(587.0)">
+              At level one, observe, agents are read-only.
+            </span>
+            
+            
+            <span id="chunk-136" class="transcript-chunks" title="00:09:51" data-s="591.0" onclick="seek(591.0)">
+              We are testing their reasoning without letting them touch anything.
+            </span>
+            
+            
+            <span id="chunk-137" class="transcript-chunks" title="00:09:55" data-s="595.0" onclick="seek(595.0)">
+              At level two, it's called recommend, they suggest fixes, allowing us to measure
+            </span>
+            
+            
+            <span id="chunk-138" class="transcript-chunks" title="00:10:00" data-s="600.0" onclick="seek(600.0)">
+              their accuracy against real human actions.
+            </span>
+            
+            
+            <span id="chunk-139" class="transcript-chunks" title="00:10:04" data-s="604.0" onclick="seek(604.0)">
+              At level three, as assisted action, we allow them to automatically execute only
+            </span>
+            
+            
+            <span id="chunk-140" class="transcript-chunks" title="00:10:11" data-s="611.0" onclick="seek(611.0)">
+              highly restricted low-risk playbooks.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-141" class="transcript-chunks" title="00:10:15" data-s="615.0" onclick="seek(615.0)">
+              By level four, supervised autonomy, they have broad authority, but
+            </span>
+            
+            
+            <span id="chunk-142" class="transcript-chunks" title="00:10:20" data-s="620.0" onclick="seek(620.0)">
+              with mandatory human override capabilities and strict audit trails.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-143" class="transcript-chunks" title="00:10:25" data-s="625.0" onclick="seek(625.0)">
+              Only at level five, fully autonomy, do we allow continuous closed-loop self-healing.
+            </span>
+            
+            
+            <span id="chunk-144" class="transcript-chunks" title="00:10:31" data-s="631.0" onclick="seek(631.0)">
+              By gating autonomy, you ensure that an agent's learning curve
+            </span>
+            
+            
+            <span id="chunk-145" class="transcript-chunks" title="00:10:35" data-s="635.0" onclick="seek(635.0)">
+              doesn't cost you an outage
+            </span>
+            
+            
+            <span id="chunk-146" class="transcript-chunks" title="00:10:38" data-s="638.0" onclick="seek(638.0)">
+              Before you grant any AI agent operational authority in a staging
+            </span>
+            
+            
+            <span id="chunk-147" class="transcript-chunks" title="00:10:43" data-s="643.0" onclick="seek(643.0)">
+              or production environment, you need to actively attack it.
+            </span>
+            
+            
+            <span id="chunk-148" class="transcript-chunks" title="00:10:47" data-s="647.0" onclick="seek(647.0)">
+              I put together this pre-authorization failure mode checklist to
+            </span>
+            
+            
+            <span id="chunk-149" class="transcript-chunks" title="00:10:50" data-s="650.0" onclick="seek(650.0)">
+              guide you chaos testing.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-150" class="transcript-chunks" title="00:10:53" data-s="653.0" onclick="seek(653.0)">
+              On the data and retrieval side, have you pulled the plug on the
+            </span>
+            
+            
+            <span id="chunk-151" class="transcript-chunks" title="00:10:57" data-s="657.0" onclick="seek(657.0)">
+              telemetry feed to see if an agent confidently tries to fix a ghost state?
+            </span>
+            
+            
+            <span id="chunk-152" class="transcript-chunks" title="00:11:02" data-s="662.0" onclick="seek(662.0)">
+              Have you deliberately injected stale deprecated runbooks into
+            </span>
+            
+            
+            <span id="chunk-153" class="transcript-chunks" title="00:11:06" data-s="666.0" onclick="seek(666.0)">
+              your RAG pipeline to verify if the model catches the age mismatch?
+            </span>
+            
+            
+            <span id="chunk-154" class="transcript-chunks" title="00:11:11" data-s="671.0" onclick="seek(671.0)">
+              Are you sure that the data age metadata is actually degrading your confidence scores?
+            </span>
+            
+            
+            <span id="chunk-155" class="transcript-chunks" title="00:11:17" data-s="677.0" onclick="seek(677.0)">
+              And on the prediction and action side, are you simulating false
+            </span>
+            
+            
+            <span id="chunk-156" class="transcript-chunks" title="00:11:21" data-s="681.0" onclick="seek(681.0)">
+              positives under heavy mock user loads?
+            </span>
+            
+            
+            <span id="chunk-157" class="transcript-chunks" title="00:11:24" data-s="684.0" onclick="seek(684.0)">
+              Have you verified that once confidence drops below sixty percent,
+            </span>
+            
+            
+            <span id="chunk-158" class="transcript-chunks" title="00:11:29" data-s="689.0" onclick="seek(689.0)">
+              the agent's API credentials are temporarily restricted and the issue
+            </span>
+            
+            
+            <span id="chunk-159" class="transcript-chunks" title="00:11:33" data-s="693.0" onclick="seek(693.0)">
+              escalates to a human immediately?
+            </span>
+            
+            
+            <span id="chunk-160" class="transcript-chunks" title="00:11:36" data-s="696.0" onclick="seek(696.0)">
+              Is your maturity model successfully restricting what
+            </span>
+            
+            
+            <span id="chunk-161" class="transcript-chunks" title="00:11:39" data-s="699.0" onclick="seek(699.0)">
+              the agent is allowed to do?
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-162" class="transcript-chunks" title="00:11:41" data-s="701.0" onclick="seek(701.0)">
+              To wrap up, let's leave with three key principles of failure first
+            </span>
+            
+            
+            <span id="chunk-163" class="transcript-chunks" title="00:11:45" data-s="705.0" onclick="seek(705.0)">
+              engineering for AI operations.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-164" class="transcript-chunks" title="00:11:48" data-s="708.0" onclick="seek(708.0)">
+              Failure first thinking.
+            </span>
+            
+            
+            <span id="chunk-165" class="transcript-chunks" title="00:11:49" data-s="709.0" onclick="seek(709.0)">
+              Design and test your autonomous agents under the assumption that telemetry will
+            </span>
+            
+            
+            <span id="chunk-166" class="transcript-chunks" title="00:11:54" data-s="714.0" onclick="seek(714.0)">
+              go stale, RAG pipelines will drift, and your predictions will be wrong.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-167" class="transcript-chunks" title="00:12:00" data-s="720.0" onclick="seek(720.0)">
+              Confidence as a safety signal.
+            </span>
+            
+            
+            <span id="chunk-168" class="transcript-chunks" title="00:12:02" data-s="722.0" onclick="seek(722.0)">
+              Ensure your confidence scores are pessimistic, dynamically degrading
+            </span>
+            
+            
+            <span id="chunk-169" class="transcript-chunks" title="00:12:06" data-s="726.0" onclick="seek(726.0)">
+              alongside your data quality.
+            </span>
+            
+            
+              </p>
+              <p class="transcript-para">
+            
+            <span id="chunk-170" class="transcript-chunks" title="00:12:10" data-s="730.0" onclick="seek(730.0)">
+              Maturity gates product blast radius.
+            </span>
+            
+            
+            <span id="chunk-171" class="transcript-chunks" title="00:12:13" data-s="733.0" onclick="seek(733.0)">
+              Earn autonomy level by level.
+            </span>
+            
+            
+            <span id="chunk-172" class="transcript-chunks" title="00:12:15" data-s="735.0" onclick="seek(735.0)">
+              Do not jump straight to closed loop remediation without establishing a track
+            </span>
+            
+            
+            <span id="chunk-173" class="transcript-chunks" title="00:12:20" data-s="740.0" onclick="seek(740.0)">
+              record of safe recommendations With that, I'd like to thank you for your time today.
+            </span>
+            
+            
+            <span id="chunk-174" class="transcript-chunks" title="00:12:27" data-s="747.0" onclick="seek(747.0)">
+              I hope this has provided you with a valuable framework for thinking about
+            </span>
+            
+            
+            <span id="chunk-175" class="transcript-chunks" title="00:12:30" data-s="750.0" onclick="seek(750.0)">
+              the future of your IT operations
+            </span>
+            
+              </p>
+            </div>
+            <script>
+              transcript = Array.prototype.map.call(document.getElementsByClassName("transcript-chunks"), function (el) {
+                return { text: el.textContent.trim(), timestamp: el.title + ",000", timestamp_s: Number(el.getAttribute("data-s")) };
+              });
+            </script>
+              <span class="tk-transcript-note">Autogenerated. <a href="https://github.com/conf42/src/edit/main/./srt/chaos2026_Madhu_Chenna.srt" target="_blank">Submit a PR to correct the transcript</a>.</span>
+            </div>
+          </aside>
+          
+        </div>
+        
+          <script>
+            // Transcript panel: show/hide, follow playback, keyword search.
+            // Relies on the globals defined by the video script above:
+            //   transcript (array aligned with #chunk-<i>), seek(sec), highlightParagraph()
+            (function () {
+              var panel = document.getElementById("transcript-body");
+              var toggle = document.getElementById("transcript-toggle");
+              var followBtn = document.getElementById("transcript-follow");
+              var followOn = false;
+              function isFollow() { return followOn; }
+              window.isFollow = isFollow;
+              var searchBox = document.getElementById("transcript-search");
+              var countEl = document.getElementById("transcript-search-count");
+              var resultsEl = document.getElementById("transcript-search-results");
+              var HIDDEN_KEY = "transcript-hidden";
+              var FOLLOW_KEY = "transcript-follow";
+              var MAX_RESULTS = 200;
+
+              function store(key, val) { try { localStorage.setItem(key, val); } catch (e) {} }
+              function load(key) { try { return localStorage.getItem(key); } catch (e) { return null; } }
+              function isHidden() { return panel.classList.contains("hidden"); }
+              function currentChunk() { return panel.querySelector(".text-selected"); }
+
+              // Scroll the panel (never the window) so that `el` sits in the middle of it.
+              // No-op while hidden: offsets are 0 under display:none. Always an instant scroll:
+              // Chrome drops smooth scrolls on a panel that is outside the viewport.
+              function scrollPanelTo(el) {
+                if (!el || isHidden()) return;
+                var bar = panel.querySelector(".transcript-panel-bar");
+                var barH = bar ? bar.offsetHeight : 0;
+                var top = el.offsetTop - (panel.clientHeight + barH) / 2 + el.offsetHeight / 2;
+                panel.scrollTop = Math.max(0, top);
+              }
+
+              // --- show / hide (remembered across talk pages)
+              window.toggleTranscript = function (forceHidden) {
+                var hide = (typeof forceHidden === "boolean") ? forceHidden : !isHidden();
+                panel.classList.toggle("hidden", hide);
+                toggle.querySelector("i").className = hide ? "fe fe-eye me-1" : "fe fe-eye-off me-1";
+                toggle.querySelector("span").textContent = hide ? "Show" : "Hide";
+                store(HIDDEN_KEY, hide ? "1" : "0");
+                if (!hide && followOn) scrollPanelTo(currentChunk());
+              };
+
+              // --- follow playback (remembered across talk pages)
+              window.setFollow = function (on) {
+                followOn = !!on;
+                followBtn.classList.toggle("active", followOn);
+                followBtn.setAttribute("aria-pressed", followOn ? "true" : "false");
+                store(FOLLOW_KEY, on ? "1" : "0");
+                if (on) scrollPanelTo(currentChunk());
+              };
+              // Hook called by highlightParagraph() whenever the highlighted cue changes.
+              window.onChunkHighlighted = function (el) {
+                if (followOn) scrollPanelTo(el);
+              };
+              window.jumpToCurrent = function () {
+                if (isHidden()) toggleTranscript(false);
+                scrollPanelTo(currentChunk());
+              };
+
+              // --- keyword search
+              var lower = transcript.map(function (c) { return c.text.toLowerCase(); });
+              var lastHits = [];
+              var timer;
+              function esc(str) {
+                return str.replace(/[&<>"']/g, function (ch) {
+                  return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch];
+                });
+              }
+              // escape text and wrap every case-insensitive occurrence of q in <mark>
+              function highlight(text, q) {
+                var lo = text.toLowerCase(), out = "", pos = 0, idx;
+                while ((idx = lo.indexOf(q, pos)) !== -1) {
+                  out += esc(text.slice(pos, idx)) + "<mark>" + esc(text.slice(idx, idx + q.length)) + "</mark>";
+                  pos = idx + q.length;
+                }
+                return out + esc(text.slice(pos));
+              }
+              function shortTime(i) { return transcript[i].timestamp.split(",")[0]; }
+              function clearMarks() {
+                lastHits.forEach(function (i) {
+                  var el = document.getElementById("chunk-" + i);
+                  if (el) el.classList.remove("chunk-match");
+                });
+                lastHits = [];
+              }
+              function runSearch() {
+                var q = searchBox.value.trim().toLowerCase();
+                clearMarks();
+                resultsEl.innerHTML = "";
+                if (q.length < 2) { countEl.textContent = ""; return; }
+                var hits = [];
+                for (var i = 0; i < lower.length; i++) {
+                  if (lower[i].indexOf(q) !== -1) hits.push(i);
+                }
+                lastHits = hits;
+                hits.forEach(function (i) {
+                  var el = document.getElementById("chunk-" + i);
+                  if (el) el.classList.add("chunk-match");
+                });
+                if (hits.length === 0) {
+                  countEl.textContent = "No matches";
+                  return;
+                }
+                countEl.textContent = hits.length + (hits.length === 1 ? " match" : " matches") +
+                  (hits.length > MAX_RESULTS ? ", showing first " + MAX_RESULTS : "");
+                var html = "";
+                hits.slice(0, MAX_RESULTS).forEach(function (i) {
+                  var ctx = [];
+                  for (var j = Math.max(0, i - 1); j <= Math.min(transcript.length - 1, i + 1); j++) {
+                    ctx.push(transcript[j].text.trim());
+                  }
+                  html += '<li><a href="javascript:void(0);" onclick="goToChunk(' + i + ')">' +
+                    '<span class="text-muted me-2">' + shortTime(i) + '</span>' +
+                    highlight(ctx.join(" "), q) + '</a></li>';
+                });
+                resultsEl.innerHTML = html;
+              }
+              searchBox.addEventListener("input", function () {
+                clearTimeout(timer);
+                timer = setTimeout(runSearch, 150);
+              });
+              searchBox.addEventListener("keydown", function (e) {
+                if (e.key === "Enter") {
+                  e.preventDefault();
+                  clearTimeout(timer);
+                  runSearch();
+                  if (lastHits.length) goToChunk(lastHits[0]);
+                }
+              });
+              // click on a search result: seek the video, reveal the cue in the panel
+              window.goToChunk = function (i) {
+                seek(transcript[i].timestamp_s);
+                if (isHidden()) return;
+                scrollPanelTo(document.getElementById("chunk-" + i));
+                var r = panel.getBoundingClientRect();
+                if (r.bottom < 0 || r.top > window.innerHeight) {
+                  panel.scrollIntoView({ block: "center" });
+                }
+              };
+
+              // --- restore remembered state
+              if (load(HIDDEN_KEY) === "1") toggleTranscript(true);
+              if (load(FOLLOW_KEY) === "1") setFollow(true);
+            })();
+          </script>
+        
+        
+          </div>
+        </div>
+        
+        
 
         <div class="tk-cards tk-cards-solo">
           <div class="tk-card-block tk-abstract">
@@ -459,6 +1758,21 @@
             
           </div>
           
+          
+          <div class="tk-card-block tk-slides c42-wall c42-wall-card" id="slides">
+            
+            <div class="c42-wall-cover">
+              <span class="c42-lock"><i class="fe fe-lock"></i></span>
+              <span class="c42-wall-title">Slides unlock with the video</span>
+            </div>
+            <div class="c42-wall-content">
+            
+            <h3><i class="fe fe-monitor"></i>Slides
+              <a href="https://conf42.github.io/static/slides/Madhu%20Chenna%20-%20Conf42%20Chaos%20Engineering%202026.pdf" class="tk-chip-btn tk-chip-ev ms-auto" target="_blank"><i class="fe fe-download me-2"></i>Download (PDF)</a>
+            </h3>
+            <iframe data-c42-src="https://conf42.github.io/static/slides/Madhu%20Chenna%20-%20Conf42%20Chaos%20Engineering%202026.pdf" width="100%" height="520" loading="lazy" title="Slides"></iframe>
+            </div>
+          </div>
           
           
           
