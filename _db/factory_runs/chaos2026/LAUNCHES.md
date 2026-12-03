@@ -1,5 +1,16 @@
 # Conf42 Chaos Engineering 2026 - factory launches (newest first, written by the factory)
 
+## 2026-12-03 21:49 · cloud (GitHub Actions) · run
+- Drive: 39 files, 1 downloaded (Ajaykrishna istarla - Conf42 Chaos Engineering 2026 (1).mp4), 18 up to date, 0 newer, 1 new
+- processed: Krishna Istarla - done
+- finished before, untouched: 31
+- ship: 1 transcripts, 0 decks
+- problems: youtube: playlist not sorted - could not take out Ajay Munjuluru ({
+  "error": {
+    "code": 403,
+    "message": "The request cannot be completed because you have exceeded your \u003ca h)
+- Descript project Conf42 Chaos Engineering 2026: 35 compositions, 35 published
+
 ## 2026-12-03 15:46 · cloud (GitHub Actions) · run
 - Drive: 38 files, 1 downloaded (Madhu-ChennaConf42-Chaos-Engineering-2026.pdf), 18 up to date, 0 newer, 0 new
 - processed: Madhu Chenna - done
