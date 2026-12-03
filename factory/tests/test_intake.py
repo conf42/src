@@ -52,7 +52,7 @@ def main():
         check("silent (muted mic)", intake.assess(clip(p("silent.mp4"), 240, audio="anullsrc=r=48000:cl=mono"), info(240), ROW, None, CFG), "reject", "silent")
         check("black picture", intake.assess(clip(p("black.mp4"), 240, video="color=c=black:s=320x180:r=10"), info(240), ROW, None, CFG), "reject", "no-picture")
         check("frozen picture -> unclear", intake.assess(clip(p("frozen.mp4"), 240, video="color=c=gray:s=320x180:r=10"), info(240), ROW, None, CFG), "accept", "never changes")
-        check("frozen + no Claude -> hold", intake.decide(p("frozen.mp4"), info(240), ROW, None, CFG, use_claude=False), "hold", "unclear")
+        check("frozen + no Claude -> ships with a flag (always ship, 2026-12-03)", intake.decide(p("frozen.mp4"), info(240), ROW, None, CFG, use_claude=False), "accept", "shipped with a doubt")
         opus = clip(p("opus.mp4"), 240, acodec="libopus")
         check("Opus sound", intake.assess(opus, info(240), ROW, None, CFG), "accept", "re-encoded to AAC")
         loud = clip(p("clip.mp4"), 240, audio=r"aevalsrc=clip(4*sin(2*PI*440*t)\,-1\,1):s=48000")
