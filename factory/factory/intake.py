@@ -6,8 +6,10 @@ Every upload sits in its own Drive folder (apps-script/conf42-upload.gs):
 For each new, complete folder: download, check (the catalogue in the plan, section 3b), and give it ONE outcome
     accept  -> the video (rewrapped / fixed) + the slides go into the event's factory folders, named after the talk,
                and the normal pipeline (pipeline.Run) takes it from there
-    hold    -> waits for Marek (unmatched speaker, a rehearsal-or-real question, two halves, Claude unsure): nothing
-               is spent, it shows on conf42.com/<event>/factory (Marek 2026-11-13: no emails)
+    hold    -> waits for Marek - since 2026-12-03 ("always ship all videos, ask for forgiveness not permission") only
+               when there is nowhere to ship to: a speaker on no lineup at all, or a wrong overlay that could not be
+               swapped. Every other doubt (rehearsal or real, which conference, whose talk, Claude unsure) ships
+               with a flag on conf42.com/<event>/factory (Marek 2026-11-13: no emails)
     reject  -> the folder moves to Auto upload/_factory/Rejected/<reason>/ (never deleted by the factory)
     superseded -> an older upload of the same talk: Auto upload/_factory/Superseded/
 plus flags (carry on, but say it) and fixes (done automatically). Incomplete folders (no finish yet) wait; after
@@ -25,7 +27,7 @@ its file name against the talk titles) and the greeting (the first words) with e
     two signs for the other conference, none for this one -> re-filed: the upload folder moves to the other event,
         talk.json is rewritten (the original kept under "refiled"), and that event's intake takes it - with the right
         conference's overlay laid over the video before anything else (overlay.py)
-    one sign, or signs for both -> hold: "which conference?"
+    one sign, or signs for both -> shipped where it was recorded, with a flag (was a hold until 2026-12-03)
 All of it before the upload to Descript, so a wrong one costs no credits.
 
 State: _db/factory_runs/<event>/intake.json (public on purpose: talks go public anyway, Marek 2026-11-13).
@@ -553,7 +555,8 @@ def ask_claude(video, info, row, rep, cfg):
 
 
 def decide(video, info, row, problem, cfg, use_claude=True):
-    """assess() + Claude for the unclear ones. Claude can only turn accept into hold/reject, never the other way."""
+    """assess() + Claude for the unclear ones. Claude can only turn accept into reject, never the other way; when it
+    is unsure (or not around) the talk ships with a flag."""
     rep = assess(video, info, row, problem, cfg)
     if rep["outcome"] == "accept" and rep["unclear"]:
         try:
@@ -562,12 +565,14 @@ def decide(video, info, row, problem, cfg, use_claude=True):
             print("intake: Claude not asked (%s: %s)" % (type(e).__name__, str(e)[:160]), flush=True)
             c = None
         rep["claude"] = c
+        # every video ships (Marek 2026-12-03: "always ship all videos, ask for forgiveness not permission"): a doubt
+        # is a flag on a talk that goes out, never a talk that waits
         if c is None:
-            rep["outcome"], rep["reason"] = "hold", "unclear: " + "; ".join(rep["unclear"])
+            rep["flags"].append("shipped with a doubt nobody looked at: " + "; ".join(rep["unclear"]))
         elif c["verdict"] == "reject":
             rep["outcome"], rep["reason"] = "reject", "claude: " + c["reason"]
         elif c["verdict"] == "ask":
-            rep["outcome"], rep["reason"] = "hold", "claude unsure: " + c["reason"]
+            rep["flags"].append("shipped with a doubt: " + c["reason"])
     return rep
 
 
@@ -717,10 +722,9 @@ class Intake:
                 continue
             if problem == "talk no longer in the lineup":
                 rec["purged"] = True
-            if key in unsure:
-                rec.update(talk=key)
-                self.finish(slug, st, up, rec, "hold", "several uploads of this talk and the newest is much shorter - rehearsal or the real one?", [], [], keep=True)
-                continue
+            pre_flags = []                               # doubts that used to hold the upload: it ships, they are said
+            if key in unsure and key not in decided_for:
+                pre_flags.append("several uploads of this talk and the newest is much shorter - the newest was taken, check it is not a rehearsal")
             vf = (info.get("files") or {}).get("video") or {}
             sf = (info.get("files") or {}).get("slides") or {}
             video_meta = files.get(vf.get("name")) if vf else None
@@ -773,13 +777,17 @@ class Intake:
                         nkey = other["speakers"]
                         busy = nkey in decided_for or bool(run and nkey in run.state["talks"] and (
                             run.state["talks"][nkey]["steps"].get("upload") or {}).get("status") == "done")
-                        if not nrow or busy:
-                            rec.update(talk=key)
-                            self.finish(slug, st, up, rec, "hold", "uploaded as %s, but the deck is %s's talk (%s)%s - whose is it?"
-                                        % (key, nkey, note, ", which is already done" if busy else ""), [], [], keep=True)
+                        if nrow and nkey in decided_for:     # that talk already got a newer upload this pass
+                            rec.update(talk=nkey, uploaded_as=key)
+                            self.finish(slug, st, up, rec, "superseded", "uploaded as %s, but it is %s's talk (%s), which has a newer upload" % (key, nkey, note), [], [])
                             continue
+                        if not nrow:                         # nowhere to move it: it ships as uploaded, and says so
+                            other = None
+                            slide_flags.append("uploaded as %s, but the deck looks like %s's talk (%s) - shipped as uploaded, check" % (key, nkey, note))
+                            note = ""
+                    if other:
                         self.log("intake: %s / %s - uploaded as %s, but it is %s's talk (%s): moved" % (slug, up["name"], key, nkey, note))
-                        slide_flags.append("uploaded as %s, moved to %s by the deck (%s) - check" % (key, nkey, note))
+                        slide_flags.append("uploaded as %s, moved to %s by the deck (%s)%s - check" % (key, nkey, note, ", made again from it" if busy else ""))
                         rec["uploaded_as"] = key
                         row, key, how, problem = nrow, nkey, "by what is in the deck", ("talk no longer in the lineup" if nrow.get("banished") else None)
                         if nrow.get("banished"):
@@ -797,13 +805,11 @@ class Intake:
                 if override != "accept" and not info.get("refiled"):
                     verdict, other, why = self.conference_check(slug, row, vpath, spath, sf)
                     if verdict == "refile":
-                        self.refile(slug, st, up, files, info, rec, other, why)
-                        continue
-                    if verdict == "hold":
-                        rec.update(talk=key)
-                        self.finish(slug, st, up, rec, "hold", "which conference? recorded for %s, but %s (%s) - accept it here, or move it"
-                                    % (ev["title"], why, other), [], [], keep=True)
-                        continue
+                        if self.refile(slug, st, up, files, info, rec, other, why) is not False:
+                            continue
+                        pre_flags.append("the signs say %s (%s), but the talk is not on that lineup - shipped here, check" % (other, why))
+                    if verdict == "hold":                    # not sure which conference: it ships where it was recorded
+                        pre_flags.append("recorded for %s, but %s (%s) - shipped here, check" % (ev["title"], why, other))
                 if info.get("refiled"):
                     rec["refiled_from"] = (info["refiled"] or {}).get("from")
                 rep = decide(vpath, info, row, problem, self.cfg, self.use_claude and override != "accept")
@@ -846,7 +852,7 @@ class Intake:
                             run.state["talks"][key]["source"] = key + ".mp4"
                             run.save()
                     accepted.append(key)
-                self.finish(slug, st, up, rec, rep["outcome"], rep["reason"], rep["flags"] + slide_flags, rep["fixes"],
+                self.finish(slug, st, up, rec, rep["outcome"], rep["reason"], rep["flags"] + pre_flags + slide_flags, rep["fixes"],
                             keep=rep["outcome"] == "hold")
             except Exception as e:                       # noqa: BLE001 - one upload must not stop the pass
                 rec["error"] = "%s: %s" % (type(e).__name__, str(e)[:300])
@@ -915,13 +921,13 @@ class Intake:
         t, _ = events.match(" & ".join((info.get("talk") or {}).get("names") or []) or info.get("typed") or "",
                             [x for x in talk_list2 if not x.get("banished")])
         key2 = next((k for k, r in by_key2.items() if t and r["speakers"] == t["speakers"]), None)
+        if not key2:                                     # no such talk there: the caller ships it here, with a flag
+            return False
         rec.update(talk=None, refiled_to=other)
         rec.update(outcome="refiled", reason="recorded for %s, but it is the %s talk: %s" % (slug, other, why), flags=[], fixes=[],
                    decided=now(), done=True)
         self.log("intake: %s / %s -> RE-FILED to %s (%s)" % (slug, up["name"], other, why))
-        if self.dry_run or not key2:
-            if not key2:
-                rec.update(outcome="hold", done=False, reason="belongs to %s (%s), but the talk was not found there" % (other, why))
+        if self.dry_run:
             return
         new = dict(info, event={"slug": other, "label": ev2["title"]},
                    talk=dict(info.get("talk") or {}, k=key2, title=t.get("title") or ""),

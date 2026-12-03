@@ -72,6 +72,13 @@ on the list.
 
 ## Changelog
 
+- **2026-12-03** - **Every video ships.** Marek: "always ship all videos, ask for forgiveness not permission". A doubt
+  no longer makes an upload wait: rehearsal or the real take (the newest is taken), which conference (it ships
+  where it was recorded), whose talk the deck is, Claude unsure - all ship, each with a flag on the factory
+  page to check afterwards. Only two things still wait, because there is nowhere to ship them: a speaker who
+  is on no lineup at all, and a recording whose wrong conference overlay could not be swapped. After a talk is
+  made again, the old YouTube video gets a plain video frame as its thumbnail (in Studio, by hand - the API
+  cannot take a thumbnail off), so the one to delete is easy to spot.
 - **2026-12-03** - Three fixes from the Chaos Engineering 2026 day. **Clips on slides:** a PowerPoint deck with videos
   on its slides is converted without them (a 189 MB deck became a 181 MB PDF that the site's repo refused, and
   the pass's other decks with it; now 0.4 MB, every page kept). **A deck over 95 MB** is left out with a note and
