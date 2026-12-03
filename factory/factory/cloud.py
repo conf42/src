@@ -111,15 +111,109 @@ def _tagged(name, ev):
     return any(t and re.search(r"(^| )%s( |$)" % re.escape(t), raw) for t in tags)
 
 
-def manual_claims(files, active):
+def deck_pages(path):
+    """(first slide's text, the first pages' text) of a PDF or PPTX deck; ("", "") when it cannot be read."""
+    try:
+        if path.lower().endswith(".pdf"):
+            from pypdf import PdfReader
+            pages = [(p.extract_text() or "") for p in PdfReader(path).pages[:5]]
+        elif path.lower().endswith(".pptx"):
+            import html
+            import zipfile
+            with zipfile.ZipFile(path) as z:
+                pages = []
+                for i in range(1, 6):
+                    try:
+                        xml = z.read("ppt/slides/slide%d.xml" % i).decode("utf-8", "ignore")
+                    except KeyError:
+                        break
+                    pages.append(html.unescape(" ".join(re.findall(r"<a:t>([^<]*)</a:t>", xml))))
+        else:
+            return "", ""
+    except Exception:                                    # noqa: BLE001 - a deck that won't open says nothing
+        return "", ""
+    first = pages[0] if pages else ""
+    if len(events.telling(first)) < 3 and len(pages) > 1:    # a cover that is one picture: the next page counts too
+        first = " ".join(pages[:2])
+    return first, " ".join(pages)
+
+
+SCANNED = []                                             # (slug, talk, first slide) of the decks opened this pass
+MANUAL_READ_MAX = 120 * 1024 * 1024                      # decks above this are not opened to see whose they are
+
+
+def manual_reader(api=None):
+    """read(file) -> (first slide, first pages) for the Manual upload folder's decks: the file is fetched to a
+    throw-away folder, read, and gone."""
+    def read(f):
+        ext = os.path.splitext(f["title"])[1].lower()
+        if ext not in (".pdf", ".pptx"):
+            return "", ""
+        try:
+            size = int(f.get("size") or f.get("fileSize") or 0)
+        except (TypeError, ValueError):
+            size = 0
+        if size > MANUAL_READ_MAX:
+            return "", ""
+        tmp = tempfile.mkdtemp(prefix="manual-read-")
+        try:
+            dest = os.path.join(tmp, "deck" + ext)
+            (api.download if api else linkdrive.download)(f["id"], dest, size)
+            return deck_pages(dest)
+        except Exception:                                # noqa: BLE001 - not read = left for Marek, as before
+            return "", ""
+        finally:
+            shutil.rmtree(tmp, ignore_errors=True)
+    return read
+
+
+def manual_claims(files, active, read=None):
     """Which event each file of the Manual upload folder belongs to. files: [{title, ...}] (linkdrive.list_folder),
     active: {slug: event}. Returns ({slug: {talk key: {"video": bool, "deck": bool}}}, {title: slug},
     [lines about the files nobody takes]). A file goes to an event when a speaker of its lineup is in the file name;
-    when the name fits several events, the conference named in the file name decides - and with none named the file
-    is left for Marek (never guessed)."""
+    when the name fits several events, the conference named in the file name decides. A file the name does not
+    settle is opened (read(file) -> (first slide, first pages), decks only): its first slide is compared with the
+    titles and abstracts of the lineups' talks, the purged ones too, and a video called like that deck goes with it.
+    What is still unclear is left for Marek (never guessed)."""
     lineups = {s: events.talks(ev) for s, ev in active.items()}
     claims, owner, left = {}, {}, []
+    doubt = []                                           # (file, {slug: talk} the name fits - or {} for nobody)
+
+    def take(name, slug, t, video):
+        owner[name] = slug
+        c = claims.setdefault(slug, {}).setdefault(t["speakers"], {"video": False, "deck": False})
+        c["video" if video else "deck"] = True
+
+    def base(name):
+        return re.sub(r"[^a-z0-9]+", " ", os.path.splitext(name)[0].lower()).strip()
+    names = [f["title"] for f in files]
+    files = list(files) + [None]                         # None: the name pass is over, the doubtful ones are opened
     for f in files:
+        if f is None:
+            settled = {}                                 # {base name: (slug, talk)} - for the video beside a deck
+            for g, fits in doubt:
+                if not read or g["title"].lower().endswith(pipeline.VIDEO_EXT):
+                    continue
+                first, more = read(g)
+                pool = [(s, t) for s, t in fits.items()] or \
+                       [(s, t) for s, tl in lineups.items() for t in tl if t["speakers"] != events.TEST_TALK]
+                t, why = events.by_content(first, more, [dict(t, _slug=s) for s, t in pool])
+                if t:
+                    settled[base(g["title"])] = (t["_slug"], t, why)
+                    SCANNED.append((t["_slug"], t, first))
+            for g, fits in doubt:
+                name = g["title"]
+                hit = settled.get(base(name))
+                if hit:
+                    slug, t, why = hit
+                    events.alias(name, t["speakers"])
+                    take(name, slug, t, name.lower().endswith(pipeline.VIDEO_EXT))
+                    left.append("- by its content: `%s` is %s (%s): %s" % (name, t["speakers"], slug, why))
+                elif fits:
+                    left.append("- left: `%s` - the speaker is on %s and the file names no single conference" % (name, " and ".join(sorted(fits))))
+                else:
+                    left.append("- left: `%s` - no speaker of an upcoming or recent lineup in the file name" % name)
+            break
         name = f["title"]
         video = name.lower().endswith(pipeline.VIDEO_EXT)
         if not video and not name.lower().endswith(pipeline.SLIDE_EXT):
@@ -135,16 +229,14 @@ def manual_claims(files, active):
                 runs = {s: events.title_run(stem.strip(), t.get("title", "")) for s, t in fits.items()}
                 named = [s for s, n in runs.items() if n >= 4 and n == max(runs.values())]
             if len(named) != 1:
-                left.append("- left: `%s` - the speaker is on %s and the file names no single conference" % (name, " and ".join(sorted(fits))))
+                doubt.append((f, fits))
                 continue
             fits = {named[0]: fits[named[0]]}
         if not fits:
-            left.append("- left: `%s` - no speaker of an upcoming or recent lineup in the file name" % name)
+            doubt.append((f, {}))
             continue
         (slug, t), = fits.items()
-        owner[name] = slug
-        c = claims.setdefault(slug, {}).setdefault(t["speakers"], {"video": False, "deck": False})
-        c["video" if video else "deck"] = True
+        take(name, slug, t, video)
     return claims, owner, left
 
 
@@ -376,13 +468,34 @@ def main(argv):
     if manual["id"]:
         try:
             active = active_events(cfg, set(intake_events(slugs)) | set(legacy))
+            if not dry:                                  # titles read off first slides go into the sheet first
+                for slug, changes in sorted(sorter.titles.items()):
+                    if slug in active:
+                        lines += ["- " + l for l in intake.post_titles(active[slug], changes)]
             if not dry:                                  # a talk added to the sheet late (a sponsor, Marek 2026-11-19)
                 for slug, ev in sheet_first(active, slugs).items():   # must be in the lineup before files are matched
                     lines += ["- " + l for l in sheetcsv.ship(ev, drive)]
                     ev.update(events.event(slug))
-            manual["claims"], manual["owner"], unclaimed = manual_claims(pipeline.drive_files(manual["id"], drive), active)
+            manual["claims"], manual["owner"], unclaimed = manual_claims(pipeline.drive_files(manual["id"], drive), active, manual_reader(drive))
             if slugs:
                 manual["claims"] = {s: c for s, c in manual["claims"].items() if s in slugs}
+            if not dry and SCANNED:                      # decks opened to see whose they are: their titles too
+                todo = {}
+                for slug, t, first in SCANNED:
+                    new_title = intake.slide_title(first, t, cfg) if use_claude and not t.get("banished") else None
+                    if new_title:
+                        todo.setdefault(slug, []).append({"key": t["speakers"], "name1": t["name1"], "name2": t.get("name2") or "",
+                                                          "was": t.get("title") or "", "title": new_title})
+                del SCANNED[:]
+                for slug, changes in sorted(todo.items()):
+                    wrote = list(intake.post_titles(active[slug], changes))
+                    lines += ["- " + l for l in wrote]
+                    if any("is now" in l for l in wrote):
+                        lines += ["- " + l for l in sheetcsv.ship(active[slug], drive)]
+            by_content = [l for l in unclaimed if l.startswith("- by its content:")]
+            unclaimed = [l for l in unclaimed if not l.startswith("- by its content:")]
+            if by_content:
+                lines += ["\n### Manual upload folder - matched by what is in the file"] + by_content
             if unclaimed:
                 lines += ["\n### Manual upload folder - not taken"] + unclaimed
         except Exception as e:                           # noqa: BLE001 - Drive trouble must not stop the other sources

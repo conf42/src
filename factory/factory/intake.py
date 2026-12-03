@@ -333,6 +333,113 @@ def deck_text(path, pages=2):
         return ""
 
 
+# ---- whose talk is it really, and what is it called now (Marek 2026-12-03) --------------------------------------------
+
+def really(row, first, more, talk_list):
+    """A recorder upload against the deck that came with it: people pick the wrong name in the list. Returns
+    (talk or None, note): the talk the deck clearly is when it is NOT the picked one and has nothing of the picked
+    one ("another planet": no name, no title words, no abstract words); (None, note) when the deck just does not look
+    like the picked talk and no other talk stands out; (None, "") when all is well. A drifted title is normal."""
+    mine = next((t for t in talk_list if t["speakers"] == row["speakers"]), None)
+    if not mine or len(events.telling(first)) < 3:
+        return None, ""
+    if not events.other_planet(events.content_score(first, more, mine)):
+        return None, ""
+    t, why = events.by_content(first, more, [x for x in talk_list if x["speakers"] not in (mine["speakers"], events.TEST_TALK)])
+    if t:
+        return t, why
+    return None, "the deck does not look like this talk (no name, title or abstract words on it) - check whose it is"
+
+
+TITLE_SCHEMA = {"type": "object", "properties": {"title": {"type": "string"}, "found": {"type": "boolean"}},
+                "required": ["title", "found"]}
+
+TITLE_PROMPT = """Below is the text of the first slide of a conference talk's deck, as a PDF reader gives it (line \
+breaks and order can be off). Give the talk's title as it is printed on the slide.
+
+Rules:
+- Use the slide's own words and spelling. Do not add, drop, translate or improve words.
+- A title and a subtitle become "Title: Subtitle".
+- Leave out the conference's name, dates, the speaker's name, job and company, page numbers and footers.
+- Capital letters as on the slide; a title printed in ALL CAPITALS becomes Title Case.
+- If the slide has no clear talk title, answer found = false and title = "".
+
+The title in the lineup today (the slide may say the same, a newer wording, or something else): {current}
+Speaker(s): {speakers}
+
+The first slide:
+\"\"\"{slide}\"\"\"
+"""
+
+
+def slide_title(first, talk, cfg=None):
+    """The title on the deck's first slide when it is a newer wording of the lineup's title, else None. Claude reads
+    the slide (no Claude = no change); the code then lets through only a title whose words are all on the slide, that
+    still has something of the talk (drift, not another planet) and is not the lineup's title in other typography."""
+    cur = (talk.get("title") or "").strip()
+    exe = shutil.which("claude")
+    if not exe or len(events.telling(first)) < 3 or not cur:
+        return None
+    if squash(cur) in squash(first):                     # the lineup's title is on the slide word for word
+        return None
+    cmd = [exe, "-p", "--tools", "Read", "--allowedTools", "Read", "--strict-mcp-config", "--no-session-persistence",
+           "--output-format", "json", "--json-schema", json.dumps(TITLE_SCHEMA)]
+    if (cfg or {}).get("intake_model"):
+        cmd += ["--model", str(cfg["intake_model"])]
+    try:
+        r = subprocess.run(cmd, input=TITLE_PROMPT.format(current=cur, speakers=talk.get("speakers", ""), slide=first[:1500]),
+                           capture_output=True, text=True, encoding="utf-8", timeout=300)
+        so = (json.loads(r.stdout) or {}).get("structured_output") or {}
+    except (ValueError, subprocess.TimeoutExpired, OSError, AttributeError):
+        return None
+    return checked_title(str(so.get("title") or "") if so.get("found") else "", first, talk)
+
+
+def checked_title(new, first, talk):
+    """The guard behind slide_title(): the new title, or None when it must not replace the lineup's."""
+    new, cur = " ".join((new or "").split()).strip(" -:|"), (talk.get("title") or "").strip()
+    if not new or squash(new) == squash(cur) or not (3 <= len(new.split()) <= 24) or len(new) > 160:
+        return None
+    slide = squash(first)
+    if any(squash(w) not in slide for w in re.findall(r"[A-Za-z0-9]{3,}", new)):
+        return None                                      # a word that is not on the slide: made up
+    names = events._norm(talk.get("speakers", "").replace("&", " ")).split()
+    if names and set(events._norm(new).split()) <= set(names):
+        return None                                      # the "title" is the speaker's name
+    words = events.telling(new)
+    kept = words & (events.telling(cur) | events.telling(talk.get("abstract"), 4))
+    if not kept:                                         # nothing of the old title or the abstract: another talk
+        return None
+    return new
+
+
+def post_titles(ev, changes, post=None):
+    """Write new titles into the event's tab of Excels_for_WWW (the "Conf42 upload" script, action "titles": only a
+    cell that still holds the old title). changes: [{key, name1, name2, was, title}]. Yields log lines; never fails
+    the pass. The CSV follows with the next sheet -> CSV."""
+    from . import ytupload
+    tab = os.path.splitext(os.path.basename(ev.get("db_path") or ""))[0]
+    if not changes or not tab:
+        return
+    try:
+        d = (post or ytupload.sheet_post)({"action": "titles", "tab": tab, "rows": changes})
+    except LookupError:
+        return
+    except Exception as e:                               # noqa: BLE001
+        yield "sheet: titles not written (%s)" % str(e)[:200]
+        return
+    if not d.get("ok"):
+        yield "sheet: titles not written (%s)%s" % (d.get("error"), " - the Conf42 upload script needs v11"
+                                                    if d.get("error") == "bad action" else "")
+        return
+    for c in changes:
+        what = (d.get("results") or {}).get(c["key"]) or "no answer"
+        if what == "written":
+            yield "sheet: title of %s is now \"%s\" (the deck's first slide; was \"%s\")" % (c["key"], c["title"], c["was"])
+        elif what != "same":
+            yield "sheet: title of %s not changed (%s)" % (c["key"], what)
+
+
 def prepare_upload(video, rec, slug, dest, log=print):
     """prepare() for an accepted upload, with the overlay swapped first when the talk was recorded under another
     conference (rec["refiled_from"]). Used by the intake and by the cloud's re-fetch of a source."""
@@ -504,6 +611,7 @@ class Intake:
         self.refiled = []                                # events an upload was moved to this pass
         self.states = {}                                 # {slug: intake state as this pass left it}
         self.failed = []                                 # uploads (or whole events) that broke this pass
+        self.titles = {}                                 # {slug: [{key, name1, name2, was, title}]} read off first slides
 
     def state_path(self, slug):
         return os.path.join(REPO_RUNS, slug, "intake.json")
@@ -648,6 +756,36 @@ class Intake:
                         spath = None
                 elif not sf:
                     slide_flags = ["no slides came with the recording"]
+                # the wrong NAME picked in the recorder (a slip of the mouse)? The deck says whose talk it is - a
+                # drifted title is normal, a deck from another planet is not (not asked once Marek picked the talk)
+                if spath and not orow:
+                    from .cloud import deck_pages
+                    first, more = deck_pages(spath)
+                    other, note = really(row, first, more, talk_list)
+                    if other:
+                        nrow = next((r for r in by_key.values() if r["speakers"] == other["speakers"]), None)
+                        nkey = other["speakers"]
+                        busy = nkey in decided_for or bool(run and nkey in run.state["talks"] and (
+                            run.state["talks"][nkey]["steps"].get("upload") or {}).get("status") == "done")
+                        if not nrow or busy:
+                            rec.update(talk=key)
+                            self.finish(slug, st, up, rec, "hold", "uploaded as %s, but the deck is %s's talk (%s)%s - whose is it?"
+                                        % (key, nkey, note, ", which is already done" if busy else ""), [], [], keep=True)
+                            continue
+                        self.log("intake: %s / %s - uploaded as %s, but it is %s's talk (%s): moved" % (slug, up["name"], key, nkey, note))
+                        slide_flags.append("uploaded as %s, moved to %s by the deck (%s) - check" % (key, nkey, note))
+                        rec["uploaded_as"] = key
+                        row, key, how, problem = nrow, nkey, "by what is in the deck", ("talk no longer in the lineup" if nrow.get("banished") else None)
+                        if nrow.get("banished"):
+                            rec["purged"] = True
+                    elif note:
+                        slide_flags.append(note)
+                    mine = next((t for t in talk_list if t["speakers"] == key), None)
+                    if mine and not mine.get("banished") and not (note and not other) and not self.dry_run:
+                        new_title = slide_title(first, mine, self.cfg) if self.use_claude else None
+                        if new_title:
+                            self.titles.setdefault(slug, []).append({"key": key, "name1": mine["name1"], "name2": mine.get("name2") or "",
+                                                                     "was": mine.get("title") or "", "title": new_title})
                 # the wrong conference picked in the recorder? (not asked again once Marek accepted it, or once
                 # it was re-filed here: what was decided stays)
                 if override != "accept" and not info.get("refiled"):

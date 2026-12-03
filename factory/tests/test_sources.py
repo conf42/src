@@ -7,7 +7,7 @@ import sys
 import tempfile
 
 sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
-from factory import cloud, events, pipeline  # noqa: E402
+from factory import cloud, events, intake, pipeline  # noqa: E402
 
 
 def talks(*names):
@@ -69,6 +69,59 @@ def main():
     for extra in (duo, bro):
         lineups["chaos2027"].remove(extra)
     del lineups["chaos2027"][-1]
+
+    # in doubt, the deck's first slide decides (Marek 2026-12-03) - against titles and abstracts, purged talks too
+    purged = dict(talks("Kurt Goedel")[0], title="Incompleteness in Production: What Your Tests Cannot Prove", banished=True,
+                  abstract="Every test suite leaves statements it cannot decide. We look at undecidable failures in distributed "
+                           "consensus, why formal proofs stop short, and how incompleteness shows up as flaky deployments.")
+    lineups["chaos2027"].append(purged)
+    lineups["mlops2027"][0]["title"] = "Notes on the Analytical Engine for Feature Stores"
+    lineups["chaos2027"][0]["title"] = "Breaking the Difference Engine With Fault Injection"
+    slides = {"Conf42_December_2027_Slides.pdf": ("Conf42 Chaos Engineering 2027\nIncompleteness in Production\nWhat your tests cannot prove\nKurt Goedel", ""),
+              "final_v3.pdf": ("Breaking the Difference Engine\nwith fault injection\nAda Lovelace", ""),
+              "holiday_pics.pdf": ("Summer 2027\nBeach and mountains", "")}
+    docs = [{"title": t, "id": t} for t in ("Conf42_December_2027_Slides.pdf", "Conf42_December_2027_Slides.mp4", "final_v3.pdf",
+                                            "holiday_pics.pdf", "lonely.mp4")]
+    c3, o3, l3 = cloud.manual_claims(docs, active, lambda f: slides.get(f["title"], ("", "")))
+    check("content: a deck naming nobody is matched by its first slide - to a purged talk too",
+          o3.get("Conf42_December_2027_Slides.pdf") == "chaos2027" and c3["chaos2027"].get("Kurt Goedel", {}).get("deck"))
+    check("content: the video called like that deck goes with it", o3.get("Conf42_December_2027_Slides.mp4") == "chaos2027"
+          and c3["chaos2027"]["Kurt Goedel"]["video"] and events.match("Conf42_December_2027_Slides.mp4", lineups["chaos2027"])[0] is purged)
+    check("content: a speaker on two lineups - the title on the slide picks the conference", o3.get("final_v3.pdf") == "chaos2027")
+    check("content: a deck of another planet and a lone video stay left", "holiday_pics.pdf" not in o3 and "lonely.mp4" not in o3
+          and sum(1 for x in l3 if x.startswith("- left:")) == 2)
+    check("content: what was matched by content is said", sum(1 for x in l3 if x.startswith("- by its content:")) == 3)
+    events.ALIASES.clear()
+    del cloud.SCANNED[:]
+
+    # a slip of the mouse in the recorder: the deck says whose talk it is
+    tl = lineups["chaos2027"]
+    ada = next(t for t in tl if t["speakers"] == "Ada Lovelace")
+    t, note = intake.really({"speakers": "Ada Lovelace"}, slides["Conf42_December_2027_Slides.pdf"][0], "", tl)
+    check("misclick: a deck that is clearly another speaker's talk moves the upload", t is purged)
+    t, note = intake.really({"speakers": "Ada Lovelace"}, "Breaking Engines: Notes From a Year of Fault Injection\nAda Lovelace", "", tl)
+    check("misclick: a drifted title is normal", t is None and note == "")
+    t, note = intake.really({"speakers": "Ada Lovelace"}, slides["holiday_pics.pdf"][0], "", tl)
+    check("misclick: another planet with no other talk in sight is flagged, not moved", t is None and "does not look like" in note)
+    t, note = intake.really({"speakers": "Ada Lovelace"}, "", "", tl)
+    check("misclick: a first slide without text says nothing", t is None and note == "")
+
+    # the title on the first slide replaces the lineup's - guarded
+    first = "Conf42 Chaos Engineering 2027\nBreaking Engines\nNotes From a Year of Fault Injection\nAda Lovelace\nCountess"
+    check("title: a newer wording from the slide is taken", intake.checked_title("Breaking Engines: Notes From a Year of Fault Injection", first, ada)
+          == "Breaking Engines: Notes From a Year of Fault Injection")
+    check("title: the same title in other typography changes nothing", intake.checked_title("BREAKING THE DIFFERENCE ENGINE - WITH FAULT INJECTION", first, ada) is None)
+    check("title: a word that is not on the slide is refused", intake.checked_title("Breaking Engines: Notes From a Decade of Fault Injection", first, ada) is None)
+    check("title: the speaker's name is not a title", intake.checked_title("Ada Lovelace Countess", first + " Countess", ada) is None)
+    check("title: a title from another planet is refused", intake.checked_title("Summer Beach and Mountains", "Summer Beach and Mountains 2027", ada) is None)
+    posted = []
+    out = list(intake.post_titles({"db_path": "x/CHAOS_2027.csv"}, [{"key": "Ada Lovelace", "name1": "Ada Lovelace", "name2": "", "was": "a", "title": "b"}],
+                                  post=lambda b: posted.append(b) or {"ok": True, "results": {"Ada Lovelace": "written"}}))
+    check("title: the new title goes to the event's tab", posted and posted[0]["tab"] == "CHAOS_2027" and posted[0]["action"] == "titles" and "is now" in out[0])
+    out = list(intake.post_titles({"db_path": "x/CHAOS_2027.csv"}, [{"key": "Ada Lovelace", "name1": "Ada Lovelace", "name2": "", "was": "a", "title": "b"}],
+                                  post=lambda b: {"ok": False, "error": "bad action"}))
+    check("title: an old upload script is said, the pass goes on", "needs v11" in out[0])
+    lineups["chaos2027"].remove(purged)
 
     # who owns a talk
     owned = {"Alan Turing": {"source": "conf42.com/record", "deck": False}}

@@ -156,8 +156,84 @@ def title_run(stem, title):
     return best
 
 
+# ---- what is IN a file (Marek 2026-12-03: "if in doubt, compare the first slide of the pdf against existing or purged
+# talk titles and abstracts"; "title drift is normal, but not completely different planet") ---------------------------
+
+ALIASES = {}                                             # {file name: speakers} - settled by content, for this pass
+_COMMON = set("""about above after again against along also among another around because become before behind being
+below between beyond both could during each every first from have having here into itself just like many more most
+much must only other over same should since some such than that their them then there these they this those through
+under until using very what when where which while will with within without would your yours talk session
+presentation slides conference engineering system systems building build learn""".split())
+
+
+def alias(filename, speakers):
+    """This file is that talk, whatever its name says (decided by its content): match() answers so from now on."""
+    ALIASES[os.path.basename(filename)] = speakers
+
+
+def telling(text, least=4):
+    """The telling words of a title, an abstract or a slide: 4+ letters, plural s dropped, everyday words left out."""
+    out = set()
+    for w in re.findall(r"[a-z]{%d,}" % least, plain(text or "").lower()):
+        w = w[:-1] if w.endswith("s") and len(w) > least else w
+        if w not in _COMMON:
+            out.add(w)
+    return out
+
+
+def content_score(first, more, t):
+    """How much a deck looks like one talk: (speaker named on the first slides, share of the title's words there,
+    share of the abstract's words in the first pages). first = the first slide(s), more = a few pages."""
+    flat = " %s " % _norm(first)
+    named = False
+    for n in (t.get("name1"), t.get("name2")):
+        w = _norm(n or "").split()
+        if len(w) >= 2 and re.search(r" %s (\w+ ){0,2}%s " % (re.escape(w[0]), re.escape(w[-1])), flat):
+            named = True
+    have, tw, aw = telling(first), telling(t.get("title")), telling(t.get("abstract"), 5)
+    title = len(tw & have) / float(len(tw)) if len(tw) >= 2 else 0.0
+    abstract = len(aw & telling(more or first, 5)) / float(len(aw)) if len(aw) >= 8 else 0.0
+    return named, title, abstract
+
+
+def _points(sc):
+    named, title, abstract = sc
+    return (1.0 if named else 0.0) + title + 0.5 * min(1.0, abstract * 2)
+
+
+def other_planet(sc):
+    """A deck that has nothing of the talk: no speaker's name, hardly a word of the title or the abstract. A drifted
+    title is normal and is NOT this - the name, a few title words or the abstract's subject still show."""
+    named, title, abstract = sc
+    return not named and title < 0.2 and abstract < 0.1
+
+
+def by_content(first, more, talk_list):
+    """(talk, why) - the one talk of talk_list a deck clearly is, or (None, why not). Clear = the speaker's name is on
+    the first slide or 60% of the title's words are, and no other talk comes near. Never guesses."""
+    if len(telling(first)) < 3:
+        return None, "the first slide has no text to go by"
+    scored = sorted(((content_score(first, more, t), t) for t in talk_list if not t.get("test")), key=lambda x: -_points(x[0]))
+    if not scored:
+        return None, "no talks to compare with"
+    (named, title, abstract), t = scored[0]
+    gap = _points(scored[0][0]) - (_points(scored[1][0]) if len(scored) > 1 else 0.0)
+    if (named or title >= 0.6) and gap >= 0.3:
+        why = [x for x in ("the speaker's name is on the first slide" if named else "",
+                           "%d%% of the title's words are on the first slide" % round(title * 100) if title >= 0.34 else "",
+                           "%d%% of the abstract's words are in the deck" % round(abstract * 100) if abstract >= 0.2 else "") if x]
+        return t, "; ".join(why)
+    return None, "no talk stands out (closest: %s)" % ", ".join("%s %.1f" % (x[1]["speakers"], _points(x[0])) for x in scored[:2])
+
+
 def match(filename, talk_list):
     """Map a video file name to one talk, or return (None, reason). Never guesses between close candidates."""
+    settled = ALIASES.get(os.path.basename(filename))
+    if settled:
+        hit = [t for t in talk_list if t["speakers"] == settled]
+        if hit:
+            return hit[0], "by what is in the file"
     stem = _norm(os.path.splitext(os.path.basename(filename))[0])
     exact = [t for t in talk_list if stem in (_norm(t["speakers"]), _norm(t["name1"]))
              or (t["name2"] and stem in (_norm(t["name2"] + " " + t["name1"]), _norm(t["name2"])))]
