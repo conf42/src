@@ -181,6 +181,11 @@ the other one did.
 
 ## Changelog
 
+- **2026-12-03** - Three fixes from the Chaos Engineering 2026 day. **Clips on slides:** a PowerPoint deck with videos
+  on its slides is converted without them (a 189 MB deck became a 181 MB PDF that the site's repo refused, and
+  the pass's other decks with it; now 0.4 MB, every page kept). **A deck over 95 MB** is left out with a note and
+  the other decks still ship. **Thumbnails** that were not drawn yet when a video went up (a talk added on the
+  day) are looked for again every pass; before, only a thumbnail YouTube had refused was tried again.
 - **2026-12-03** - **A talk uploaded again ships by itself.** Before, a new version of a talk that was already made
   waited for a yes. Now the factory compares it with the file the talk was made from: the exact same file
   changes nothing, any other file is made again (from the newest upload when there are several) and replaces the
