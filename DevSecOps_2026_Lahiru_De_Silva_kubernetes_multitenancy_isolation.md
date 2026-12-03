@@ -6,7 +6,18 @@ Video: https://www.youtube.com/watch?v=anb_J0bEsVg
 
 ## Abstract
 
-Namespaces and NetworkPolicies are usually where multi-tenant Kubernetes isolation stops, that's good enough to stop accidents, not good enough to stop a determined neighbor. This talk walks through the cell-based architecture we built into OpenChoreo, an open-source Internal Developer Platform and a CNCF Sandbox project, where every tenant's environment gets its own cell: a namespace bound to a Cilium (eBPF) network policy boundary and its own observability scope, with traffic entering and leaving only through explicitly directional gateways.  We'll break down the four traffic directions: northbound (public ingress), westbound (org-internal ingress), southbound (egress to external services), and eastbound (org-internal egress) and show how each is enforced with Cilium and an Envoy-based Kubernetes Gateway API implementation.  You'll leave with a concrete pattern for reasoning about tenant blast radius on Kubernetes: what a cell boundary actually stops, what it doesn't, where RBAC/ABAC needs to pick up where network isolation ends, and the tradeoffs we hit running this in production across single-cluster and multi-cluster topologies.  Key takeaways:  - A practical model (cells + directional gateways) for reasoning about tenant blast radius on Kubernetes, beyond "namespace + NetworkPolicy" - How to enforce egress-side controls (credential injection, circuit breaking, quotas) as a first-class part of tenant isolation, not an afterthought - Where network-layer isolation stops and RBAC/ABAC needs to take over - Real tradeoffs from running this across single-cluster and multi-cluster deployment topologies
+Namespaces and NetworkPolicies are usually where multi-tenant Kubernetes isolation stops, that's good enough to stop accidents, not good enough to stop a determined neighbor. This talk walks through the cell-based architecture we built into OpenChoreo, an open-source Internal Developer Platform and a CNCF Sandbox project, where every tenant's environment gets its own cell: a namespace bound to a Cilium (eBPF) network policy boundary and its own observability scope, with traffic entering and leaving only through explicitly directional gateways.
+
+We'll break down the four traffic directions: northbound (public ingress), westbound (org-internal ingress), southbound (egress to external services), and eastbound (org-internal egress) and show how each is enforced with Cilium and an Envoy-based Kubernetes Gateway API implementation.
+
+You'll leave with a concrete pattern for reasoning about tenant blast radius on Kubernetes: what a cell boundary actually stops, what it doesn't, where RBAC/ABAC needs to pick up where network isolation ends, and the tradeoffs we hit running this in production across single-cluster and multi-cluster topologies.
+
+Key takeaways:
+
+- A practical model (cells + directional gateways) for reasoning about tenant blast radius on Kubernetes, beyond "namespace + NetworkPolicy"
+- How to enforce egress-side controls (credential injection, circuit breaking, quotas) as a first-class part of tenant isolation, not an afterthought
+- Where network-layer isolation stops and RBAC/ABAC needs to take over
+- Real tradeoffs from running this across single-cluster and multi-cluster deployment topologies
 
 ## Transcript
 
