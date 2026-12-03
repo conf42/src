@@ -181,6 +181,12 @@ the other one did.
 
 ## Changelog
 
+- **2026-12-03** - Three loose ends from the day's review. A deck the factory has to open to see whose it is
+  is now opened once: what it said is remembered (`_db/factory_runs/deck_reads.json`, no file names in it) until
+  the file or the lineup changes, instead of being downloaded again on every pass. The old per-event upload
+  folders get the same first-slide matching as the Manual upload folder: a deck that names no speaker is opened,
+  and the video called like it goes with it. A talk uploaded again through conf42.com/record whose new video is
+  under 60 % of the old one's length still ships, with a flag ("much shorter than the one it replaces").
 - **2026-12-03** - Found while checking the day's changes: the cloud's setup sat for half an hour when the
   LibreOffice download was slow, and held the queue. The install now gives up after 6 minutes and the pass goes
   on. On such a pass a PowerPoint deck is left in its folder (not fetched and forgotten) and the next pass with

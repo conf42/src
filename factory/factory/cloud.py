@@ -20,8 +20,9 @@ folder ("Talks - your talk video recording" + "Slides - your deck in .pdf", free
 settings.yml `cloud_drive_folders`. Each pass reads it after the intake, like `python -m factory drive` on a PC:
 files are matched to the lineup by the speaker's name in the file name, new ones are downloaded and go through the
 same pipeline. A talk that came through Auto upload ignores the old folder (the new way wins); a new version of a
-talk that is already in Descript is never redone by itself (flagged "newer video on Drive - redo"); a file that
-names no speaker is listed in the pass summary and left alone. Nothing in that folder is ever moved or deleted.
+talk that is already in Descript is never redone by itself (flagged "newer video on Drive - redo"); a deck that
+names no speaker is opened and matched by its first slide (legacy_content - the video called like it goes with it);
+what still names nobody is listed in the pass summary and left alone. Nothing in that folder is ever moved or deleted.
 
 The same talk in several places (Marek 2026-11-15): speakers upload twice to be safe - through conf42.com/record
 AND by hand, or into the old folder as well. That is normal, not a problem. One source owns a talk, in this order:
@@ -35,6 +36,7 @@ A lower source's video of an owned talk is ignored without a flag; its deck is o
 The lock is the same as on the PCs (_db/factory.json, one machine per event); the cloud's machine id is "cloud".
 """
 import datetime
+import hashlib
 import json
 import os
 import re
@@ -140,6 +142,60 @@ def deck_pages(path):
 
 SCANNED = []                                             # (slug, talk, first slide) of the decks opened this pass
 MANUAL_READ_MAX = 120 * 1024 * 1024                      # decks above this are not opened to see whose they are
+READS = {}                                               # what opening a deck said last time (deck_reads.json)
+READS_PATH = os.path.join(intake.REPO_RUNS, "deck_reads.json")
+READS_KEEP_DAYS = 120
+
+
+def reads_load():
+    """The decks already opened on earlier passes: a deck is fetched and read once, not on every pass. Kept in the
+    repo without file names or Drive ids (a hash of them), only the lineup's own speaker name."""
+    try:
+        with open(READS_PATH, encoding="utf-8") as f:
+            READS.update(json.load(f))
+    except (OSError, ValueError):
+        pass
+
+
+def reads_save():
+    today = datetime.date.today()
+    for k in [k for k, v in READS.items()
+              if (today - datetime.date.fromisoformat(v.get("seen", "2000-01-01"))).days > READS_KEEP_DAYS]:
+        del READS[k]
+    try:
+        old = open(READS_PATH, encoding="utf-8").read()
+    except OSError:
+        old = ""
+    new = json.dumps(READS, indent=1, sort_keys=True) + "\n"
+    if READS and {k: dict(v, seen="") for k, v in READS.items()} != \
+            {k: dict(v, seen="") for k, v in (json.loads(old) if old.strip() else {}).items()}:
+        with open(READS_PATH, "w", encoding="utf-8") as f:
+            f.write(new)
+
+
+def whose(f, pool, read, cache=None):
+    """(talk, why, first slide) - the talk of pool a deck is, by its content. pool: talks, each with _slug. The answer
+    is remembered for this very file and this very list of talks, so the deck is not fetched again next pass; a
+    changed lineup or a changed file is read afresh. A deck that could not be read is not remembered."""
+    cache = READS if cache is None else cache
+    sig = "|".join(str(f.get(k) or "") for k in ("id", "size", "fileSize", "modifiedDate", "modifiedTime", "md5Checksum"))
+    key = hashlib.sha1(sig.encode()).hexdigest()[:20]
+    lineup = hashlib.sha1(json.dumps(sorted((t.get("_slug") or "", t["speakers"], t.get("title") or "", t.get("abstract") or "")
+                                            for t in pool)).encode()).hexdigest()[:20]
+    today = datetime.date.today().isoformat()
+    hit = cache.get(key)
+    if hit and hit.get("lineup") == lineup:
+        t = next((t for t in pool if t["speakers"] == hit.get("talk") and (t.get("_slug") or "") == hit.get("slug", "")), None)
+        if t or not hit.get("talk"):
+            hit["seen"] = today
+            return t, hit.get("why") or "read on an earlier pass: no talk it clearly is", ""
+    first, more = read(f)
+    t, why = events.by_content(first, more, pool)
+    if t:
+        cache[key] = {"lineup": lineup, "talk": t["speakers"], "slug": t.get("_slug") or "", "why": why, "seen": today}
+    elif first.strip() or more.strip():
+        cache[key] = {"lineup": lineup, "seen": today}
+    return t, why, first
 
 
 def manual_reader(api=None):
@@ -194,13 +250,13 @@ def manual_claims(files, active, read=None):
             for g, fits in doubt:
                 if not read or g["title"].lower().endswith(pipeline.VIDEO_EXT):
                     continue
-                first, more = read(g)
                 pool = [(s, t) for s, t in fits.items()] or \
                        [(s, t) for s, tl in lineups.items() for t in tl if t["speakers"] != events.TEST_TALK]
-                t, why = events.by_content(first, more, [dict(t, _slug=s) for s, t in pool])
+                t, why, first = whose(g, [dict(t, _slug=s) for s, t in pool], read)
                 if t:
                     settled[base(g["title"])] = (t["_slug"], t, why)
-                    SCANNED.append((t["_slug"], t, first))
+                    if first:                            # read this pass (not remembered): its title is looked at too
+                        SCANNED.append((t["_slug"], t, first))
             for g, fits in doubt:
                 name = g["title"]
                 hit = settled.get(base(name))
@@ -341,10 +397,39 @@ def redo_newer(slug, key):
     return "%s: the upload of %s is taken next pass" % (key, newer["uploaded"][:16])
 
 
+def legacy_content(run, fid, talk_list, api=None):
+    """An old upload folder's decks that name no speaker of the lineup are opened like the Manual upload folder's
+    (Marek 2026-12-03): the first slide says whose talk it is, and a video called like that deck goes with it.
+    Returns the lines saying so; match() answers with that talk from then on."""
+    files = [f for f in pipeline.drive_files(fid, api) if f["title"].lower().endswith(pipeline.VIDEO_EXT + pipeline.SLIDE_EXT)
+             and not events.match(f["title"], talk_list)[0]]
+    if not files:
+        return []
+
+    def base(name):
+        return re.sub(r"[^a-z0-9]+", " ", os.path.splitext(name)[0].lower()).strip()
+    slug, read, settled, out = run.ev["short_url"], manual_reader(api), {}, []
+    pool = [dict(t, _slug=slug) for t in talk_list if t["speakers"] != events.TEST_TALK]
+    for f in files:
+        if f["title"].lower().endswith(pipeline.VIDEO_EXT):
+            continue
+        t, why, _ = whose(f, pool, read)
+        if t:
+            settled[base(f["title"])] = (t, why)
+    for f in files:
+        hit = settled.get(base(f["title"]))
+        if hit:
+            events.alias(f["title"], hit[0]["speakers"])
+            out.append("- by its content: `%s` is %s: %s" % (f["title"], hit[0]["speakers"], hit[1]))
+    return out
+
+
 def legacy_plan(run, fid, auto, here="the old folder", mine=None, api=None):
     """Dry run of an old folder (or the Manual upload folder: mine(name) = this event's file?): one line per file,
     nothing downloaded."""
     talk_list, fetched, out = events.talks(run.ev), run.state.get("drive_fetched", {}), []
+    if not mine:
+        out += legacy_content(run, fid, talk_list, api)
     newest = newest_uploads(run, fid, mine, api)
     for f in pipeline.drive_files(fid, api):
         name = f["title"]
@@ -367,6 +452,12 @@ def legacy_fetch(run, fid, auto, here="the old folder", mine=None, api=None):
     event's file?) into the factory's input. Returns the lines for the pass summary (files taken, files left alone
     and why)."""
     talk_list, left = events.talks(run.ev), []
+    if not mine:                                         # an old folder: decks that name nobody are opened
+        try:
+            left += legacy_content(run, fid, talk_list, api)
+            reads_save()
+        except Exception as e:                           # noqa: BLE001 - not read = left alone, as before
+            run.note("cloud: old folder decks not opened (%s)" % str(e)[:120])
     try:
         newest = newest_uploads(run, fid, mine, api)
     except Exception:                                    # noqa: BLE001 - not known = every new version counts
@@ -515,6 +606,7 @@ def main(argv):
     if not dry:
         print("intake state:", commit_intake("factory intake: conf42.com/record uploads sorted (cloud)"))
     legacy = legacy_folders(cfg, slugs)
+    reads_load()
     manual = {"id": manual_folder(cfg), "claims": {}, "owner": {}}
     unclaimed, report = [], {}                           # Manual upload files nobody takes; {slug: problems}
     if manual["id"]:
@@ -529,6 +621,8 @@ def main(argv):
                     lines += ["- " + l for l in sheetcsv.ship(ev, drive)]
                     ev.update(events.event(slug))
             manual["claims"], manual["owner"], unclaimed = manual_claims(pipeline.drive_files(manual["id"], drive), active, manual_reader(drive))
+            if not dry:
+                reads_save()
             if slugs:
                 manual["claims"] = {s: c for s, c in manual["claims"].items() if s in slugs}
             if not dry and SCANNED:                      # decks opened to see whose they are: their titles too
