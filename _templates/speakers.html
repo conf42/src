@@ -1,136 +1,123 @@
 {% extends "base.html" %}
+{% from "_talk_badge.html" import talk_badge %}
 
+{# Speaker directory (/speakers), in the speaker profile's style (Marek 2026-12-03): compact navy band, the five people
+   with the most talks, then every speaker as a card (photo, name, company, talk-count badge) under A-Z headings.
+   Search covers name, company and the "expert in" topics; chips keep 2+/5+/10+ talks; "Most talks" re-sorts.
+   speaker_dir = build/speakers.py directory(). The small badge is a CSS background per colour (spk-n-<tier>), not
+   the inline SVG: 2,300 of those would triple the page. #}
 {% block content %}
+    {% set letters = "ABCDEFGHIJKLMNOPQRSTUVWXYZ" %}
+    <div class="spk spk-dir">
 
-    <!-- WELCOME -->
-    <section class="py-5 py-md-10 bg-dark">
-
-      <!-- Shape -->
+    <!-- TOPBAR -->
+    <section class="spk-hero py-5 py-md-8">
       <div class="shape shape-blur-3 svg-shim text-white">
         <svg viewBox="0 0 1738 487" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 0h1420.92s713.43 457.505 0 485.868C707.502 514.231 0 0 0 0z" fill="url(#paint0_linear)"/><defs><linearGradient id="paint0_linear" x1="0" y1="0" x2="1049.98" y2="912.68" gradientUnits="userSpaceOnUse"><stop stop-color="currentColor" stop-opacity=".075"/><stop offset="1" stop-color="currentColor" stop-opacity="0"/></linearGradient></defs></svg>
       </div>
-
       <div class="container">
-        <div class="row justify-content-center">
-          <div class="col-12 text-center" data-aos="fade-up">
+        <span class="tk-eyebrow">{{ "{:,}".format(speaker_dir.cards | length) }} people · {{ "{:,}".format(speaker_dir.talks) }} talks</span>
+        <h1 class="display-3 fw-bold text-white mb-0">Conf42 speakers</h1>
+      </div>
+    </section>
 
-            <!-- Heading -->
-            <h1 class="display-2 fw-bold text-white">
-              Conf42 speakers
-            </h1>
+    <!-- MOST TALKS -->
+    {% if speaker_dir.top | length >= 3 %}
+    <section class="tk-more pt-6">
+      <div class="container">
+        <div class="tk-more-head"><h3>Most talks at Conf42</h3></div>
+        <div class="spk-peer-grid">
+          {% for p in speaker_dir.top %}
+          <a class="spk-peer" href="{{ p.name | speaker_url }}">
+            <img src="{{ p.picture | webp_sm }}" onerror="this.onerror=null;this.src='{{ p.picture }}'" alt="{{ p.name }}" loading="lazy">
+            {{ talk_badge(p.n, 't' ~ loop.index) }}
+            <b>{{ p.name }}</b>
+            <small>{{ [p.job, p.company] | select | join(', ') }}</small>
+          </a>
+          {% endfor %}
+        </div>
+      </div>
+    </section>
+    {% endif %}
 
-            <h3 class="text-white">{{ speakers|length }} Speaker profiles</h3>
-
-
+    <!-- EVERYONE -->
+    <section class="tk-more pt-6 pb-8">
+      <div class="container">
+        <div class="spk-tools" id="speaker-tools">
+          <div class="spk-filters">
+            <a class="tk-chip-btn on" href="javascript:void(0);" data-min="1">Everyone</a>
+            <a class="tk-chip-btn" href="javascript:void(0);" data-min="2">2+ talks</a>
+            <a class="tk-chip-btn" href="javascript:void(0);" data-min="5">5+ talks</a>
+            <a class="tk-chip-btn" href="javascript:void(0);" data-min="10">10+ talks</a>
+            <span class="spk-sep"></span>
+            <a class="tk-chip-btn on" href="javascript:void(0);" data-sort="az">A to Z</a>
+            <a class="tk-chip-btn" href="javascript:void(0);" data-sort="n">Most talks</a>
+            <input type="search" id="speaker-filter" placeholder="Search by name, company or topic" autocomplete="off" aria-label="Search speakers">
           </div>
-        </div> <!-- / .row -->
+          <div class="speaker-letters spk-letters" aria-label="Jump to letter">
+            {% for letter in letters %}<a href="#letter-{{ letter }}" class="speaker-letter">{{ letter }}</a>{% endfor %}<a href="#letter-other" class="speaker-letter">#</a>
+          </div>
+          <div class="spk-count" id="speaker-count"></div>
+        </div>
 
+        <div class="spk-dir-grid" id="speaker-grid">
+          {% set ns = namespace(last="") %}
+          {% for c in speaker_dir.cards %}
+          {% set initial = c.name[0]|upper if c.name[0]|upper in letters else "other" %}
+          {% if initial != ns.last %}{% set ns.last = initial %}<div class="spk-year spk-letter" id="letter-{{ initial }}" data-l="{{ initial }}">{{ '#' if initial == 'other' else initial }}</div>{% endif %}
+          {% set tier = 15 if c.n >= 15 else 10 if c.n >= 10 else 6 if c.n >= 6 else 4 if c.n >= 4 else c.n %}
+          <a class="spk-dc" href="{{ c.name | speaker_url }}" data-n="{{ c.n }}" data-l="{{ initial }}" data-q="{{ (c.name ~ ' ' ~ c.company ~ ' ' ~ c.job ~ ' ' ~ c.topics | join(' ')) | lower | e }}">
+            {% if c.picture %}<img src="{{ c.picture | webp_sm }}" onerror="this.onerror=null;this.src='{{ c.picture }}'" alt="" loading="lazy" width="56" height="56">{% else %}<span class="spk-dc-ph">{{ c.name[0] | upper }}</span>{% endif %}
+            <span><b>{{ c.name }}</b><small>{{ c.company or c.job }}</small></span>
+            <i class="spk-n spk-n-{{ tier }}">{{ c.n }}</i>
+          </a>
+          {% endfor %}
+        </div>
+        <div class="spk-empty" id="speaker-empty" hidden>Nobody matches. Try a shorter search.</div>
       </div> <!-- / .container -->
     </section>
 
-    <!-- SHAPE -->
-    <div class="position-relative">
-      <div class="shape shape-bottom shape-fluid-x svg-shim text-light">
-        <svg viewBox="0 0 2880 48" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 48h2880V0h-720C1442.5 52 720 0 720 0H0v48z" fill="currentColor"/></svg>
-      </div>
     </div>
 
-    <!-- SPEAKERS -->
-    {% set letters = "ABCDEFGHIJKLMNOPQRSTUVWXYZ" %}
-    <section class="pt-3">
-        <div class="container">
-
-          <!-- Filter + A-Z jump -->
-          <div class="row align-items-center gy-3 mb-4" id="speaker-tools">
-            <div class="col-12 col-md-5">
-              <input type="search" class="form-control" id="speaker-filter" placeholder="Filter by name..." autocomplete="off" aria-label="Filter speakers by name">
-            </div>
-            <div class="col-12 col-md-7">
-              <div class="speaker-letters" aria-label="Jump to letter">
-                {% for letter in letters %}<a href="#letter-{{ letter }}" class="speaker-letter">{{ letter }}</a>{% endfor %}<a href="#letter-other" class="speaker-letter">#</a>
-              </div>
-            </div>
-            <div class="col-12 small-text text-muted" id="speaker-count"></div>
-          </div>
-
-          <div class="row">
-
-            <!-- Table -->
-            <div class="table-responsive mb-7 mb-md-9">
-              <table class="table table-align-middle" id="speaker-table">
-                <thead>
-                  <tr>
-                    <th>
-                      <span class="h6 text-uppercase fw-bold">
-                        Speaker
-                      </span>
-                    </th>
-                    <th>
-                      <span class="h6 text-uppercase fw-bold">
-                        Talks
-                      </span>
-                    </th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {% set ns = namespace(last="") %}
-                  {% for speaker in speakers_list %}
-                  {% set initial = speaker[0]|upper if speaker[0]|upper in letters else "other" %}
-
-                  <tr data-name="{{ speaker|lower|e }}"{% if initial != ns.last %} id="letter-{{ initial }}"{% set ns.last = initial %}{% endif %}>
-                    <td>
-                      <p class="mb-1">
-                        <a href="{{ speaker | speaker_url }}">
-                            {{ speaker }}
-                        </a>
-                      </p>
-                    </td>
-
-                    <td>
-                      <p class="fs-sm mb-0">
-                        {{ speakers[speaker] | length }}
-                      </p>
-                    </td>
-                  </tr>
-
-                  {% endfor %}
-                </tbody>
-              </table>
-
-          </div>
-        </div> <!-- / .container -->
-      </section>
-
     <script>
-      // Speakers: instant name filter + A-Z jump (rows are hidden, never removed)
+      // Speaker directory: search + talk-count chips + sort. Cards are hidden, never removed.
       (function () {
-        var input = document.getElementById("speaker-filter");
-        var countEl = document.getElementById("speaker-count");
-        var rows = Array.prototype.slice.call(document.querySelectorAll("#speaker-table tbody tr"));
-        var total = rows.length;
-        var timer;
+        var input = document.getElementById("speaker-filter"), countEl = document.getElementById("speaker-count"), grid = document.getElementById("speaker-grid");
+        var cards = [].slice.call(grid.querySelectorAll(".spk-dc")), heads = [].slice.call(grid.querySelectorAll(".spk-letter"));
+        var total = cards.length, min = 1, sort = "az", timer;
         function apply() {
-          var q = input.value.trim().toLowerCase();
-          var shown = 0;
-          rows.forEach(function (row) {
-            var hit = !q || row.getAttribute("data-name").indexOf(q) !== -1;
-            row.classList.toggle("hidden", !hit);
-            if (hit) shown++;
+          var q = input.value.trim().toLowerCase(), shown = 0, seen = {};
+          cards.forEach(function (c) {
+            var hit = +c.dataset.n >= min && (!q || c.dataset.q.indexOf(q) !== -1);
+            c.hidden = !hit;
+            if (hit) { shown++; seen[c.dataset.l] = 1; }
           });
-          countEl.textContent = q ? "Showing " + shown + " of " + total + " speakers" : "";
+          heads.forEach(function (h) { h.hidden = sort !== "az" || !seen[h.dataset.l]; });
+          countEl.textContent = shown === total ? "" : "Showing " + shown.toLocaleString("en") + " of " + total.toLocaleString("en") + " speakers";
+          document.getElementById("speaker-empty").hidden = shown > 0;
         }
-        input.addEventListener("input", function () {
-          clearTimeout(timer);
-          timer = setTimeout(apply, 100);
+        function chips(attr, fn) {
+          var all = [].slice.call(document.querySelectorAll(".spk-tools [data-" + attr + "]"));
+          all.forEach(function (c) {
+            c.addEventListener("click", function () { all.forEach(function (x) { x.classList.toggle("on", x === c); }); fn(c.dataset[attr]); apply(); });
+          });
+        }
+        chips("min", function (v) { min = +v; });
+        chips("sort", function (v) {
+          sort = v;
+          cards.forEach(function (c) { c.style.order = v === "n" ? -c.dataset.n : ""; });
+          grid.classList.toggle("spk-by-n", v === "n");
         });
-        Array.prototype.forEach.call(document.querySelectorAll(".speaker-letter"), function (a) {
-          if (!document.getElementById(a.getAttribute("href").slice(1))) {
-            a.classList.add("disabled");
-            a.setAttribute("aria-disabled", "true");
-            return;
-          }
+        input.addEventListener("input", function () { clearTimeout(timer); timer = setTimeout(apply, 100); });
+        [].forEach.call(document.querySelectorAll(".speaker-letter"), function (a) {
+          if (!document.getElementById(a.getAttribute("href").slice(1))) { a.classList.add("disabled"); a.setAttribute("aria-disabled", "true"); return; }
           a.addEventListener("click", function () {
-            if (input.value) { input.value = ""; apply(); }
+            // a letter only makes sense on the full A-Z list
+            if (input.value || min > 1 || sort !== "az") {
+              input.value = "";
+              document.querySelector('.spk-tools [data-min="1"]').click();
+              document.querySelector('.spk-tools [data-sort="az"]').click();
+            }
           });
         });
       })();

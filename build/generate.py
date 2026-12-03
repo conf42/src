@@ -419,8 +419,9 @@ for event in context.get("events"):
 # SPEAKER PAGES
 print(DIVIDER)
 print("Generating speaker pages")
-from .speakers import extras as speaker_extras
+from .speakers import extras as speaker_extras, directory as speaker_directory
 _extras = speaker_extras(speakers, topic_hubs)
+context["speaker_dir"] = speaker_directory(speakers, context["speakers_list"], _extras)   # for speakers.html, rendered with the main pages
 for speaker, items in speakers.items():
     #print(f"Templating out {speaker}")
     url = generate_speaker_url(speaker)

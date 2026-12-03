@@ -80,3 +80,15 @@ def extras(speakers, hubs):
                 break
         out[name] = {"expert": expert, "peers": peers if len(peers) >= MIN_PEERS else []}
     return out
+
+
+def directory(speakers, order, extra):
+    """Cards for /speakers: every speaker in `order` with role, company, photo, talk count and their "expert in" topics
+    (searchable), plus the ten with the most talks for the strip on top."""
+    cards = []
+    for name in order:
+        card = _person(name, speakers[name])
+        card["topics"] = [e["name"] for e in (extra.get(name) or {}).get("expert") or []]
+        cards.append(card)
+    top = sorted(cards, key=lambda c: (-c["n"], c["name"]))
+    return {"cards": cards, "top": [c for c in top if c["picture"]][:5], "talks": sum(len(v) for v in speakers.values())}
