@@ -72,6 +72,13 @@ on the list.
 
 ## Changelog
 
+- **2026-12-03** - Manual upload folder: more file names find their talk. A duo named by first names only
+  (`Nishant_Aishwarya_Chaos2026-Conf42.mp4`), a short conference tag (`Chaos-2026`, `Chaos2026`, `chaos2026`), a
+  speaker on two lineups whose file carries the talk's title (4+ words in a row), and a deck called like its talk
+  (`Trust Me Bro?.pdf`). Before, these were only listed as "left" on the status page: three Chaos Engineering 2026
+  talks and four decks sat in the folder past the event day. `events.match` / `events.title_run`,
+  `cloud.manual_claims` / `cloud._tagged`; tests in `tests/test_sources.py`. Still left for a person: a file that
+  names nobody and no talk (`Conf42_December_2026_Slides.pdf`).
 - **2026-11-29** - Colour tags: `media.one_look` (BT.709 matrix + primaries, TV range) -> `media.retag` / the `TAG`
   arguments in `remux` write transfer = bt709 into the H.264 stream (h264_metadata) AND the file (`-color_trc`: with
   `-c copy` ffprobe reads the file's tag, so both are needed). Called from `remux`, the end of `render`, and intake's

@@ -48,6 +48,28 @@ def main():
     check("manual: a deck alone is claimed as a deck", claims["chaos2027"]["Edsger Dijkstra"] == {"video": False, "deck": True})
     check("manual: a file naming nobody is listed, other file types are not", any("holiday.mp4" in x for x in left) and not any("notes.txt" in x for x in left))
 
+    # Chaos Engineering 2026: ten files sat in the Manual upload folder - a duo named by first names, a short
+    # conference tag, a talk title instead of the conference, a deck called like its talk
+    lineups["chaos2027"] += talks("Alan Turing")
+    lineups["chaos2027"][-1]["title"] = "Breaking the Enigma Machine on Purpose"
+    lineups["mlops2027"][2]["title"] = "Can Machines Think About Gradients"
+    duo = dict(talks("Nishant Kumar Thakur")[0], name2="Aishwarya Mathuria", speakers="Nishant Kumar Thakur & Aishwarya Mathuria")
+    bro = dict(talks("Bongani Mhlanga")[0], title="Trust me, bro? Is not a security strategy")
+    lineups["chaos2027"] += [duo, bro]
+    active["chaos2027"]["year"] = "2027"
+    more = [{"title": t} for t in ("Nishant_Aishwarya_Chaos2027-Conf42.mp4", "Ada-Lovelace-Conf42-Chaos-2027-slides.pdf",
+                                   "Alan Turing - Breaking the Enigma Machine.mp4", "Trust Me Bro?.pdf", "Conf42_December_2027_Slides.pdf")]
+    c2, o2, l2 = cloud.manual_claims(more, active)
+    check("manual: a duo named by both first names is matched", o2.get("Nishant_Aishwarya_Chaos2027-Conf42.mp4") == "chaos2027"
+          and c2["chaos2027"].get(duo["speakers"]) == {"video": True, "deck": False})
+    check("manual: the short conference tag (Chaos-2027) decides", o2.get("Ada-Lovelace-Conf42-Chaos-2027-slides.pdf") == "chaos2027")
+    check("manual: on two lineups, the talk title in the file name decides", o2.get("Alan Turing - Breaking the Enigma Machine.mp4") == "chaos2027")
+    check("manual: a deck named like its talk's title is matched", o2.get("Trust Me Bro?.pdf") == "chaos2027" and "Bongani Mhlanga" in c2["chaos2027"])
+    check("manual: a file naming nobody and no talk is still left", any("Conf42_December_2027_Slides.pdf" in x for x in l2))
+    for extra in (duo, bro):
+        lineups["chaos2027"].remove(extra)
+    del lineups["chaos2027"][-1]
+
     # who owns a talk
     owned = {"Alan Turing": {"source": "conf42.com/record", "deck": False}}
     owned = cloud.with_manual(owned, {"Grace Hopper": {"video": True, "deck": True}, "Alan Turing": {"video": True, "deck": True},
