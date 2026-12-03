@@ -1,6 +1,6 @@
 # The Experience Gap: Teaching AI to Act in a World It Has Never Seen
 
-A talk at [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026) by [Kaan Ozdogru](https://www.conf42.com/speaker_Kaan_Ozdogru). Page: https://www.conf42.com/Chaos_Engineering_2026_Kaan_Ozdogru_agents_experience_imagination
+A talk at [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026) by [Kaan Ozdogru](https://www.conf42.com/speaker_Kaan_Ozdogru) (ML @ Wayve). Page: https://www.conf42.com/Chaos_Engineering_2026_Kaan_Ozdogru_agents_experience_imagination
 
 ## Abstract
 
