@@ -746,15 +746,20 @@ def repair(yt, run, cfg, done, rows):
             continue
         got = []
         try:
-            if rec.get("thumbnail") is False and not rec.get("thumbnail_note"):     # there was one, YouTube refused it
-                thumb, _ = thumbnail_for(ev, row)
+            # False = YouTube refused it, or it was not drawn yet when the video went up (a talk added on the day:
+            # 2026-12-03, four Chaos Engineering talks stayed without one) - looked for again every pass
+            if rec.get("thumbnail") is False:
+                thumb, why = thumbnail_for(ev, row)
                 if thumb:
                     ok, msg = yt.thumbnail(rec["id"], *thumb)
                     if not ok and limit(msg):
                         break
                     if ok:
                         rec["thumbnail"] = True
+                        rec.pop("thumbnail_note", None)
                         got.append("thumbnail")
+                elif why and rec.get("thumbnail_note") != why:
+                    rec["thumbnail_note"], changed = why, True
             # captions False (refused) or None (no transcript yet at upload time). A later cloud pass has no work folder
             # copy of the transcript, so the shipped one in the repo's srt/ counts too (2026-11-18: Arpita Sheth +
             # Phoebe Wang, mlops2026, stayed without captions for two days)

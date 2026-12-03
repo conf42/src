@@ -617,6 +617,9 @@ class Run:
             for f in files:
                 if not os.path.exists(f):
                     continue
+                if os.path.getsize(f) > 95 * 1024 * 1024:    # GitHub refuses 100 MB, and the whole push with it
+                    self.note("%s not shipped: %s is %d MB - over what the site's repo takes" % (label, os.path.basename(f), os.path.getsize(f) >> 20))
+                    continue
                 to = os.path.join(dest, os.path.basename(f))
                 if os.path.exists(to) and filecmp.cmp(f, to, shallow=False):
                     if os.path.basename(to) in pending:

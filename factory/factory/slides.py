@@ -45,12 +45,75 @@ def convert(src, out_dir):
                 os.remove(pdf)
             fn(os.path.abspath(src), os.path.abspath(pdf))
             if os.path.exists(pdf) and os.path.getsize(pdf) > 0:
+                try:
+                    strip_media(pdf)                     # clips on the slides do not belong in the site's PDF
+                except Exception:                        # noqa: BLE001 - the deck as converted is still a deck
+                    pass
                 return pdf, name
             errors.append("%s: no PDF came out" % name)
         except Exception as ex:
             errors.append("%s: %s" % (name, str(ex)[-160:]))
     raise RuntimeError("could not convert %s to PDF (%s)" % (os.path.basename(src), "; ".join(errors) or
                        "no converter on this machine - install LibreOffice"))
+
+
+def strip_media(path):
+    """Take embedded videos and sounds out of a PDF, in place: a PowerPoint deck with a clip on its slides becomes a
+    PDF that carries every clip (2026-12-03: a 189 MB deck -> a 181 MB PDF, which GitHub refused, and the pass's
+    other decks with it). The slides' pictures stay - each clip keeps its poster frame. Returns (before, after) in MB,
+    or None when there was nothing to take out or the result lost pages."""
+    from pypdf import PdfReader, PdfWriter
+    from pypdf.generic import ArrayObject, NameObject
+    size = os.path.getsize(path)
+    reader = PdfReader(path)
+    writer = PdfWriter(clone_from=reader)
+    gone = 0
+    for page in writer.pages:
+        annots = page.get("/Annots")
+        if not annots:
+            continue
+        keep = ArrayObject()
+        for a in annots.get_object() if hasattr(annots, "get_object") else annots:
+            try:
+                sub = a.get_object().get("/Subtype")
+            except Exception:                            # noqa: BLE001 - an annotation that cannot be read stays
+                keep.append(a)
+                continue
+            if sub in ("/Screen", "/RichMedia", "/Movie", "/Sound", "/FileAttachment", "/3D"):
+                gone += 1
+            else:
+                keep.append(a)
+        page[NameObject("/Annots")] = keep
+    try:
+        names = writer._root_object.get("/Names")
+        if names and "/EmbeddedFiles" in names.get_object():
+            del names.get_object()["/EmbeddedFiles"]
+            gone += 1
+    except Exception:                                    # noqa: BLE001
+        pass
+    if not gone:
+        return None
+    # the clips themselves: other parts of the PDF (its tag tree) still point at them, so "unreferenced" does not
+    # catch them - every embedded file's stream is emptied
+    for obj in list(writer._objects):
+        try:
+            o = obj.get_object() if obj is not None else None
+            if o is not None and hasattr(o, "set_data") and o.get("/Type") == "/EmbeddedFile":
+                for k in ("/Filter", "/DecodeParms"):
+                    if k in o:
+                        del o[k]
+                o.set_data(b"")
+        except Exception:                                # noqa: BLE001
+            continue
+    writer.compress_identical_objects(remove_duplicates=True, remove_unreferenced=True)
+    buf = io.BytesIO()
+    writer.write(buf)
+    data = buf.getvalue()
+    if len(data) >= size or len(PdfReader(io.BytesIO(data)).pages) != len(reader.pages):
+        return None
+    with open(path, "wb") as f:
+        f.write(data)
+    return (size / 1e6, len(data) / 1e6)
 
 
 def _shrink(path, quality, max_px):
