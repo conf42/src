@@ -1,0 +1,1737 @@
+1
+00:00:00,300 --> 00:00:00,677
+Hello.
+
+2
+00:00:01,453 --> 00:00:06,334
+my name is Kaan, and I work on machine
+learning, at Wayve, a London-based
+
+3
+00:00:06,360 --> 00:00:07,471
+autonomous driving company.
+
+4
+00:00:08,183 --> 00:00:11,672
+And today, I wanna talk about a problem
+that I think extends far beyond driving.
+
+5
+00:00:12,951 --> 00:00:15,729
+How do we teach an AI system to act
+in a world it has never seen before?
+
+6
+00:00:16,733 --> 00:00:20,015
+And the same expectation is
+emerging for digital agents.
+
+7
+00:00:20,586 --> 00:00:25,731
+We want them to operate independently,
+use tools, adapt to unexpected situations,
+
+8
+00:00:25,816 --> 00:00:27,381
+and recover when something goes wrong.
+
+9
+00:00:28,165 --> 00:00:29,842
+But there's a fundamental asymmetry here.
+
+10
+00:00:30,553 --> 00:00:35,628
+The experience available to train an agent
+is finite, but the space of situations
+
+11
+00:00:35,629 --> 00:00:39,160
+it might encounter is enormous, and
+I'll call this the experience gap.
+
+12
+00:00:39,810 --> 00:00:43,222
+I wanna explore why it exists,
+why some of our familiar training
+
+13
+00:00:43,223 --> 00:00:46,515
+methods struggle with it, and how
+world models might help us bridge it.
+
+14
+00:00:47,000 --> 00:00:50,737
+So let's start what-- with what
+it looks like on road So this is
+
+15
+00:00:50,738 --> 00:00:54,660
+central London, a road like thousands
+of others in the training data.
+
+16
+00:00:55,113 --> 00:01:00,220
+You have your traffic lights, cyclists,
+tourists, on the pavement, and then a line
+
+17
+00:01:00,220 --> 00:01:02,052
+of horses crosses the front of the car.
+
+18
+00:01:02,922 --> 00:01:04,392
+so the…
+
+19
+00:01:04,392 --> 00:01:08,549
+What's unusual is the combination of, you
+know, large animals with riders moving
+
+20
+00:01:08,549 --> 00:01:13,547
+across a city junction, behaving partly
+like traffic and partly like pedestrians.
+
+21
+00:01:14,200 --> 00:01:18,881
+A model can have seen thousands of city
+roads, but never this exact particular
+
+22
+00:01:18,882 --> 00:01:22,792
+mix now a snowy residential road in Japan.
+
+23
+00:01:23,110 --> 00:01:26,212
+There are, deer standing near the
+road, and the car is moving slowly
+
+24
+00:01:27,212 --> 00:01:31,252
+And one more example, a flock
+of sheep crossing the road with
+
+25
+00:01:31,253 --> 00:01:32,593
+a shepherd walking alongside.
+
+26
+00:01:33,569 --> 00:01:36,914
+And these scenes are ordinary for
+the people who live there, but for a
+
+27
+00:01:36,914 --> 00:01:40,208
+driving model, each one is a corner
+of the world it may barely have seen.
+
+28
+00:01:40,722 --> 00:01:43,324
+And that is the experience
+gap, the difference between the
+
+29
+00:01:43,324 --> 00:01:46,625
+experience available for learning
+and, and the situations an
+
+30
+00:01:46,625 --> 00:01:47,917
+autonomous system has to handle.
+
+31
+00:01:48,796 --> 00:01:51,451
+And in the rest of this talk,
+I wanna ask three questions.
+
+32
+00:01:52,107 --> 00:01:53,556
+Why does this gap exist?
+
+33
+00:01:53,922 --> 00:01:56,449
+And why is imitation alone not enough?
+
+34
+00:01:56,781 --> 00:02:00,359
+And how might imagined
+experience help us narrow this?
+
+35
+00:02:01,359 --> 00:02:04,850
+So I find it useful to separate the
+experience gap into two, questions.
+
+36
+00:02:05,675 --> 00:02:06,994
+The first is about coverage.
+
+37
+00:02:07,925 --> 00:02:10,941
+Has the agent experienced
+anything sufficiently similar
+
+38
+00:02:10,942 --> 00:02:12,319
+to the situation it is facing?
+
+39
+00:02:13,239 --> 00:02:16,406
+This doesn't mean it needs to
+have seen the exact same scene.
+
+40
+00:02:17,081 --> 00:02:20,797
+Generalization is precisely the ability
+to transfer knowledge between situations.
+
+41
+00:02:21,816 --> 00:02:23,840
+And the second question
+is about consequences.
+
+42
+00:02:24,581 --> 00:02:29,018
+Even if the agent understands the current
+situation, does it understand how its
+
+43
+00:02:29,030 --> 00:02:31,167
+own actions might change that situation?
+
+44
+00:02:32,155 --> 00:02:34,626
+So a system can be good at
+the first question and still
+
+45
+00:02:34,627 --> 00:02:35,598
+struggle with the second.
+
+46
+00:02:36,268 --> 00:02:40,124
+And once we move from passive prediction
+to autonomous action, the second
+
+47
+00:02:40,124 --> 00:02:42,247
+question, becomes particularly important.
+
+48
+00:02:43,081 --> 00:02:44,461
+So let's start with coverage first
+
+49
+00:02:45,461 --> 00:02:49,488
+So in machine learning, we usually train
+and evaluate on samples from distributions
+
+50
+00:02:49,493 --> 00:02:51,124
+that we can construct or observe.
+
+51
+00:02:52,009 --> 00:02:55,205
+Deployment introduces a distribution
+that is much less under our control.
+
+52
+00:02:55,736 --> 00:03:00,569
+For driving, our recorded journeys contain
+particular roads, weather conditions,
+
+53
+00:03:00,741 --> 00:03:02,705
+traffic patterns, and human decisions.
+
+54
+00:03:03,529 --> 00:03:08,096
+The de- de- the deployed agent encounters
+new combinations of these factors.
+
+55
+00:03:08,913 --> 00:03:11,119
+A similar distinction
+exists for language models.
+
+56
+00:03:11,834 --> 00:03:16,370
+A benchmark might contain well-defined
+tasks, while a real user provides co-
+
+57
+00:03:16,419 --> 00:03:20,377
+incomplete instructions or changes
+their mind halfway through a workflow.
+
+58
+00:03:21,040 --> 00:03:23,040
+And there's another important
+difference for agents.
+
+59
+00:03:23,737 --> 00:03:26,809
+Their deployment distribution is
+particularly determined by their
+
+60
+00:03:26,912 --> 00:03:31,947
+own behavior, and if a driving model
+makes a slightly unusual turn, it
+
+61
+00:03:31,947 --> 00:03:35,074
+may end up in a position that a
+human expert would rarely occupy.
+
+62
+00:03:35,866 --> 00:03:41,025
+And if a digital agent makes an incorrect
+tool call, its next observation may
+
+63
+00:03:41,036 --> 00:03:44,628
+be an error state that wasn't present,
+present in its demonstrations.
+
+64
+00:03:45,138 --> 00:03:50,653
+So that is an interesting paradox wi-
+with collecting, good, expert data.
+
+65
+00:03:50,937 --> 00:03:55,595
+You're trying to get the best of the
+data with minimal mistakes, but your
+
+66
+00:03:55,706 --> 00:03:58,771
+model regardless will make, mistakes.
+
+67
+00:03:58,799 --> 00:04:04,298
+but you're kind of removing the
+error states from the dataset.
+
+68
+00:04:04,825 --> 00:04:06,861
+So we're not just dealing
+with a different dataset here.
+
+69
+00:04:07,509 --> 00:04:09,886
+We're dealing with a system that
+helps create the distribution
+
+70
+00:04:09,963 --> 00:04:11,264
+it must subsequently handle
+
+71
+00:04:12,264 --> 00:04:17,603
+So the obvious response to
+kind of solve this is, kind of
+
+72
+00:04:18,018 --> 00:04:20,529
+more and more diverse, data.
+
+73
+00:04:20,775 --> 00:04:23,706
+A high quality and diverse
+data absolutely helps.
+
+74
+00:04:24,447 --> 00:04:28,479
+But I think it is worth asking what
+additional data, actually buys us.
+
+75
+00:04:29,615 --> 00:04:33,260
+If we collect another million
+examples of ordinary driving, we may
+
+76
+00:04:33,261 --> 00:04:37,718
+improve our understanding of ordinary
+driving, and we might still have
+
+77
+00:04:37,719 --> 00:04:41,710
+a little, very little ev-evidence
+about a particular rare interaction.
+
+78
+00:04:42,689 --> 00:04:46,815
+And there is also a combinatorial
+problem as we combine road geometry,
+
+79
+00:04:47,105 --> 00:04:51,438
+weather, visibility, other intentions,
+of other users, and the number of
+
+80
+00:04:51,440 --> 00:04:53,077
+possible scenarios just grow rapidly.
+
+81
+00:04:54,231 --> 00:04:56,725
+And again, as I mentioned,
+the expert demonstration
+
+82
+00:04:56,725 --> 00:04:58,114
+introduce a further limitation.
+
+83
+00:04:58,658 --> 00:05:02,484
+Good drivers tend to avoid mistakes,
+and that means their trajectories
+
+84
+00:05:02,488 --> 00:05:06,534
+can contain relatively very few
+examples on how to recover from,
+
+85
+00:05:07,099 --> 00:05:09,442
+from, bad states and mistakes.
+
+86
+00:05:10,505 --> 00:05:14,521
+And a recorded journey only tells us
+what happened after the action that was
+
+87
+00:05:14,521 --> 00:05:18,697
+actually taken, but it does not directly
+tell us what would have happened if the
+
+88
+00:05:18,697 --> 00:05:20,243
+driver had chosen a different action.
+
+89
+00:05:22,117 --> 00:05:24,202
+And these are different
+kinds of missing experience.
+
+90
+00:05:24,837 --> 00:05:28,608
+Scaling data collection helps, but it
+does not automatically resolve all of them
+
+91
+00:05:29,608 --> 00:05:35,655
+So to discuss a bit about, m-more
+about, recovery, consider the
+
+92
+00:05:35,670 --> 00:05:39,152
+difference between open-loop prediction
+and close, closed-loop control.
+
+93
+00:05:39,945 --> 00:05:43,296
+In an open-loop evaluation, we
+can show a model an observation
+
+94
+00:05:43,304 --> 00:05:46,824
+from a recorded journey and ask it
+to predict expert's next action.
+
+95
+00:05:47,567 --> 00:05:50,635
+We can repeat this process using
+the next recorded observation,
+
+96
+00:05:51,092 --> 00:05:52,836
+regardless of what the model predicted.
+
+97
+00:05:54,146 --> 00:05:57,630
+In a closed-loop system, the model's
+action actually changes the environment.
+
+98
+00:05:58,135 --> 00:06:00,124
+Its next observation
+depends on that action.
+
+99
+00:06:00,782 --> 00:06:03,763
+And imagine a vehicle that is
+constantly a little too far to the left.
+
+100
+00:06:04,097 --> 00:06:08,067
+On a recorded dataset, each prediction
+might look almost correct, and on
+
+101
+00:06:08,067 --> 00:06:11,021
+the road, those small deviations
+can accumulate until the vehicle is
+
+102
+00:06:11,022 --> 00:06:12,520
+in a very different sta- position.
+
+103
+00:06:13,211 --> 00:06:16,132
+And at that point, the model
+needs to recover from a situation
+
+104
+00:06:16,141 --> 00:06:17,624
+that its own behavior created.
+
+105
+00:06:18,735 --> 00:06:21,977
+And this is a central,
+ch-challenge in autonomous systems.
+
+106
+00:06:22,574 --> 00:06:27,863
+We cannot infer long-horizon competence
+simply, by measuring the accuracy of
+
+107
+00:06:27,895 --> 00:06:29,785
+individual decisions in isolation.
+
+108
+00:06:31,120 --> 00:06:34,618
+We need to evaluate the trajectories
+that those decisions produce.
+
+109
+00:06:35,947 --> 00:06:37,650
+And there is also the, a deeper problem.
+
+110
+00:06:38,219 --> 00:06:42,076
+Even on recorded data, a
+model can drive its loss down
+
+111
+00:06:42,088 --> 00:06:43,436
+without learning what we hoped.
+
+112
+00:06:44,364 --> 00:06:48,117
+A neural network finds whatever
+correlations to reduce its err-error.
+
+113
+00:06:48,895 --> 00:06:53,794
+And again, it's very good at
+finding those, correlations and
+
+114
+00:06:53,905 --> 00:06:58,072
+finding, any shortcomings in
+your logic and your, objectives.
+
+115
+00:06:58,904 --> 00:07:02,838
+And let me show you how two ways,
+that goes wrong, and starting
+
+116
+00:07:02,839 --> 00:07:06,387
+with a particularly intuitive
+one from imitation learning.
+
+117
+00:07:07,387 --> 00:07:09,077
+So the first is called
+the copycat problem.
+
+118
+00:07:09,905 --> 00:07:12,939
+In driving, consecutive actions
+are strongly correlated.
+
+119
+00:07:13,430 --> 00:07:17,144
+If a vehicle is traveling straight at
+a constant speed, its next action is
+
+120
+00:07:17,145 --> 00:07:18,817
+likely to resemble its previous one.
+
+121
+00:07:19,594 --> 00:07:26,450
+And, you know, ninety-nine percent of
+driving data is uneventful and unchanging.
+
+122
+00:07:27,076 --> 00:07:33,710
+Only one percent or a very small amount of
+driving data is, where the model actually
+
+123
+00:07:33,710 --> 00:07:36,453
+needs to predict something different
+what it's been predicting before.
+
+124
+00:07:37,972 --> 00:07:41,238
+A model with access to the recent
+actions can exploit that correlation
+
+125
+00:07:41,432 --> 00:07:42,694
+to reduce its prediction error.
+
+126
+00:07:43,620 --> 00:07:46,829
+On most of the recorded examples,
+copying the previous action works
+
+127
+00:07:46,829 --> 00:07:49,055
+surprisingly well for, reducing the loss.
+
+128
+00:07:50,221 --> 00:07:59,612
+so basically, the model will have a
+very, low prediction loss if it just goes
+
+129
+00:07:59,612 --> 00:08:05,560
+around and learns to kind of cheat its
+way out of, the, these hard examples.
+
+130
+00:08:05,951 --> 00:08:10,027
+And instead of reacting the world
+and learning to react to the
+
+131
+00:08:10,029 --> 00:08:12,809
+world, it just learns to kind of…
+
+132
+00:08:12,831 --> 00:08:16,115
+it can, it, it learns that it
+can reduce its loss by copying
+
+133
+00:08:16,115 --> 00:08:17,066
+what it's been doing before.
+
+134
+00:08:18,935 --> 00:08:21,086
+so it's the same trap as another example.
+
+135
+00:08:21,422 --> 00:08:25,922
+so another, example that I can talk
+about in general, we can call this
+
+136
+00:08:26,455 --> 00:08:30,197
+some, causal confusions, meaning
+that's, some unrelated correlations.
+
+137
+00:08:30,236 --> 00:08:33,476
+The model believes that because of
+the strong correlation in the data,
+
+138
+00:08:33,915 --> 00:08:39,631
+it can believe that it's the cause
+of some of the, some of the, results
+
+139
+00:08:39,659 --> 00:08:41,226
+and not just some correlation.
+
+140
+00:08:41,888 --> 00:08:46,950
+A-another example that I wanna talk
+about is, models believing that the
+
+141
+00:08:46,961 --> 00:08:51,565
+indicate-- brake light indicators are
+the reason for bra-- driving, braking.
+
+142
+00:08:51,920 --> 00:08:56,058
+So for instance, in, in recorded driving
+data, the brake light is actually
+
+143
+00:08:56,083 --> 00:08:57,924
+o-on when the vehicle is stopping.
+
+144
+00:08:58,670 --> 00:09:03,202
+And a policy can learn to brake when
+it sees that brake light instead of
+
+145
+00:09:03,230 --> 00:09:07,092
+braking for the obstacle or traffic,
+traffic signal that made the driver stop.
+
+146
+00:09:07,980 --> 00:09:11,271
+And on expert data, both explanations
+predict the action equally well.
+
+147
+00:09:11,829 --> 00:09:15,014
+But when the policy is in
+control, waiting for the brake
+
+148
+00:09:15,014 --> 00:09:17,143
+light before braking is useless.
+
+149
+00:09:17,845 --> 00:09:22,265
+And the general name f-for this is
+causal confusion, as I mentioned.
+
+150
+00:09:22,865 --> 00:09:26,730
+And the model is basically learning these,
+shortcuts to predict the expert's action
+
+151
+00:09:26,848 --> 00:09:28,223
+instead of the thing that it caused.
+
+152
+00:09:28,933 --> 00:09:33,304
+action history isn't a bad input,
+and neither is the, is the dashboard,
+
+153
+00:09:33,670 --> 00:09:35,390
+but the problem is the shortcut.
+
+154
+00:09:36,763 --> 00:09:40,260
+So how c- how could we tell the
+difference and kind of learn
+
+155
+00:09:40,261 --> 00:09:42,000
+this, learn the right behaviors?
+
+156
+00:09:42,822 --> 00:09:47,291
+what we need to do is we vary the
+factors independently, change the scene,
+
+157
+00:09:47,472 --> 00:09:51,109
+keep the previous action the same,
+and see whether the policy reacts.
+
+158
+00:09:51,646 --> 00:09:55,683
+That is a counterfactual question, and
+ordinary recorded data can't answer it.
+
+159
+00:09:56,512 --> 00:09:59,650
+It tells us what happened, but,
+not what ha- would have happened.
+
+160
+00:10:00,259 --> 00:10:04,049
+And this dis-distinction between
+observation and inter-intervention
+
+161
+00:10:04,066 --> 00:10:06,963
+will become important when
+we discuss world models
+
+162
+00:10:07,963 --> 00:10:12,856
+So instead of only asking what an expert
+would do, imagine asking what could happen
+
+163
+00:10:12,857 --> 00:10:14,908
+if the agent took a particular action.
+
+164
+00:10:15,972 --> 00:10:17,977
+Take any of the clips we've opened with.
+
+165
+00:10:18,243 --> 00:10:22,932
+The car could proceed, slow down,
+or wait, and the action leads to a
+
+166
+00:10:22,933 --> 00:10:24,735
+different set of possible futures.
+
+167
+00:10:26,003 --> 00:10:30,871
+Other road users might yield, hesitate,
+or react to the car itself, and this
+
+168
+00:10:30,871 --> 00:10:34,007
+is the intuition behind using world
+models for autonomous intelligence.
+
+169
+00:10:34,688 --> 00:10:39,548
+A world model can help represent how
+an environment evolves, including how
+
+170
+00:10:39,549 --> 00:10:41,416
+it may respond to an agent's actions.
+
+171
+00:10:42,424 --> 00:10:46,818
+That means we can generate additional
+experience both to train a policy
+
+172
+00:10:46,857 --> 00:10:51,471
+and to test it in situations it
+might not otherwise encounter or
+
+173
+00:10:51,472 --> 00:10:53,015
+may be too dangerous to encounter.
+
+174
+00:10:54,418 --> 00:10:56,914
+none of this requires us to
+abandon imitation learning.
+
+175
+00:10:57,560 --> 00:11:00,325
+Demonstrations remain an incredibly
+valuable source of knowledge.
+
+176
+00:11:01,169 --> 00:11:04,915
+The idea is to complement them with
+information about alternatives.
+
+177
+00:11:05,885 --> 00:11:09,218
+So let's look more closely at
+what a world model actually does.
+
+178
+00:11:11,202 --> 00:11:15,512
+At its simplest, at least, the
+version we're talking about, in this
+
+179
+00:11:15,517 --> 00:11:19,873
+presentation, an action-conditioned
+world model takes a representation of
+
+180
+00:11:19,873 --> 00:11:24,594
+the current state and the proposed action
+and predicts a possible next state.
+
+181
+00:11:25,439 --> 00:11:29,983
+And in a particular-- a partially,
+observable environment, that
+
+182
+00:11:29,983 --> 00:11:33,525
+representation may incorporate
+a history of observations rather
+
+183
+00:11:33,526 --> 00:11:35,003
+than just the latest image.
+
+184
+00:11:36,873 --> 00:11:40,857
+The output could be pixels, a latent
+representation, or a distribution
+
+185
+00:11:40,879 --> 00:11:42,513
+over possible future states.
+
+186
+00:11:43,258 --> 00:11:45,742
+And different architectures
+make different choices about
+
+187
+00:11:45,756 --> 00:11:47,071
+what information to preserve.
+
+188
+00:11:48,073 --> 00:11:53,797
+If we take this prediction, feeding the
+predicted state into the next step, along
+
+189
+00:11:53,799 --> 00:11:58,776
+with another action back to the policy,
+we obtain a rollout, a hypothetical
+
+190
+00:11:58,801 --> 00:12:02,611
+trajectory through the environment so
+that we could clo-create this closed
+
+191
+00:12:02,654 --> 00:12:10,458
+loop, system where you-- the, the policy
+predicts actions, those actions, fed
+
+192
+00:12:10,458 --> 00:12:12,924
+into the model, the, the world model.
+
+193
+00:12:12,969 --> 00:12:15,273
+The world model predicts
+the next state so that…
+
+194
+00:12:15,789 --> 00:12:19,584
+And, and then the, the s- the next
+state is fed back into the policy and
+
+195
+00:12:19,585 --> 00:12:24,000
+that this loop goes on, so that actions
+affect the environment, the environment
+
+196
+00:12:24,039 --> 00:12:25,725
+affects the policy, and vice versa.
+
+197
+00:12:27,515 --> 00:12:30,232
+So starting with the observation,
+we could generate features under
+
+198
+00:12:30,233 --> 00:12:31,457
+different candidate actions.
+
+199
+00:12:32,204 --> 00:12:35,574
+Because the road users are not
+deterministic, there may be
+
+200
+00:12:35,578 --> 00:12:38,382
+multiple plausible outcomes,
+even for the same action.
+
+201
+00:12:39,202 --> 00:12:42,909
+And a useful world model must capture
+the as-aspects of the environment
+
+202
+00:12:43,240 --> 00:12:44,665
+that matter for the decision.
+
+203
+00:12:45,562 --> 00:12:48,734
+Photorealism als- can also be
+helpful, but it is not sufficient.
+
+204
+00:12:49,440 --> 00:12:52,483
+We need to predi-- We need
+predictions that preserve relevant
+
+205
+00:12:52,707 --> 00:12:54,765
+dynamics and un-uncertainty.
+
+206
+00:12:55,754 --> 00:12:58,649
+So the next question is how we can
+use those predictions to expand the
+
+207
+00:12:58,650 --> 00:13:01,852
+experiences available to an agent.
+
+208
+00:13:02,852 --> 00:13:06,918
+So consider a recorded drive in
+which a pedestrian waits at the
+
+209
+00:13:06,919 --> 00:13:09,343
+curb and the vehicle passes safely.
+
+210
+00:13:09,791 --> 00:13:12,120
+That is the observed
+outcome, the recorded one.
+
+211
+00:13:13,520 --> 00:13:15,146
+Now generate a matched pair.
+
+212
+00:13:15,588 --> 00:13:18,911
+Keep everything about our vehicle the
+same, including its previous action.
+
+213
+00:13:19,704 --> 00:13:21,210
+It has been maintaining speed.
+
+214
+00:13:21,929 --> 00:13:23,890
+In case A, the pedestrian waits.
+
+215
+00:13:24,201 --> 00:13:26,261
+In case B, the pedestrian steps out.
+
+216
+00:13:26,912 --> 00:13:31,309
+And if the policy hold its speed in
+both, even though the second case
+
+217
+00:13:31,447 --> 00:13:35,440
+calls for slowing, we've caught the
+copycat behavior from the earlier.
+
+218
+00:13:36,491 --> 00:13:40,194
+And now we have a failure we
+can investigate and train on
+
+219
+00:13:41,194 --> 00:13:43,311
+We can also intervene on the
+agent instead of the scene.
+
+220
+00:13:43,827 --> 00:13:45,473
+What if our vehicle slows down earlier?
+
+221
+00:13:46,023 --> 00:13:47,381
+How does the interaction evolve?
+
+222
+00:13:48,527 --> 00:13:52,448
+One interaction changes the scenario,
+the other changes the agent's actions,
+
+223
+00:13:53,209 --> 00:13:56,786
+and a suitable simulator or world
+model may help us explore both.
+
+224
+00:13:58,232 --> 00:14:00,996
+And we should be careful with
+the world, word counterfactual.
+
+225
+00:14:01,777 --> 00:14:04,962
+A generated alternative is
+not automatically correct,
+
+226
+00:14:05,132 --> 00:14:06,683
+a causal counterfactual.
+
+227
+00:14:07,361 --> 00:14:11,521
+Its usefulness depends on the assumptions
+and the fidelity of the world model.
+
+228
+00:14:12,395 --> 00:14:15,482
+But even with that, caveat, the
+targeted scenario generation
+
+229
+00:14:15,484 --> 00:14:16,799
+can be extremely valuable.
+
+230
+00:14:17,327 --> 00:14:21,223
+Instead of waiting for rare combinations
+to appear in, in collected data,
+
+231
+00:14:21,230 --> 00:14:24,589
+we can deliberately investigate
+situations that challenge agents'
+
+232
+00:14:24,590 --> 00:14:26,721
+current capabilities safely.
+
+233
+00:14:27,727 --> 00:14:30,718
+So how do we actually learn
+from that kind of experience?
+
+234
+00:14:31,718 --> 00:14:35,486
+So imagine starting from a
+real or generated scenario,
+
+235
+00:14:35,755 --> 00:14:37,375
+say, the flock of sheep.
+
+236
+00:14:37,833 --> 00:14:41,435
+We allow the policy to choose an
+action, and the learned environment
+
+237
+00:14:41,501 --> 00:14:42,751
+predicts what happens next.
+
+238
+00:14:43,585 --> 00:14:47,407
+The policy, receives the next
+observation, chooses another
+
+239
+00:14:47,408 --> 00:14:50,214
+action, and the process repeats.
+
+240
+00:14:50,758 --> 00:14:55,667
+In imagination, the policy can try going
+too early and find out what that does to
+
+241
+00:14:55,683 --> 00:15:01,198
+the flock and, and the shepherd without
+any real, sheep or people at risk.
+
+242
+00:15:02,451 --> 00:15:04,172
+And this is an imagined
+closed-loop rollout.
+
+243
+00:15:04,813 --> 00:15:08,853
+Unlike a recorded demonstration,
+it can expose the policy to states
+
+244
+00:15:08,855 --> 00:15:10,363
+created by its own behavior.
+
+245
+00:15:10,835 --> 00:15:14,021
+And all of this happens before the
+deployment because the world model
+
+246
+00:15:14,023 --> 00:15:15,463
+doesn't need to run in the car anyway.
+
+247
+00:15:16,607 --> 00:15:19,543
+in model-based reinforcement
+learning, we can use imagined
+
+248
+00:15:19,557 --> 00:15:24,307
+transitions to improve a policy or
+value function using reward signals.
+
+249
+00:15:24,477 --> 00:15:28,651
+We might also use generated failures
+to construct targeted evaluation sets
+
+250
+00:15:28,829 --> 00:15:30,669
+or collect additional supervision.
+
+251
+00:15:32,195 --> 00:15:36,302
+The important point is that the policy
+can encounter a consequence of its own
+
+252
+00:15:36,303 --> 00:15:41,627
+mistake and potentially learn how to
+recover, and that kind of experience may
+
+253
+00:15:41,627 --> 00:15:45,733
+be, very scarce in expert demonstrations
+that we, as we discussed earlier.
+
+254
+00:15:46,661 --> 00:15:52,399
+And remember the obstacle from earlier,
+imitation loss rewarded the average path.
+
+255
+00:15:53,769 --> 00:15:57,185
+ultimately, we should compare
+the improved policy against
+
+256
+00:15:57,220 --> 00:15:58,894
+independent real-world experience.
+
+257
+00:15:59,207 --> 00:16:03,094
+Does it response, respond to
+better to unfamiliar situations?
+
+258
+00:16:03,820 --> 00:16:05,695
+Does it recover more reliably?
+
+259
+00:16:06,048 --> 00:16:07,738
+And so does this actually work?
+
+260
+00:16:08,738 --> 00:16:15,920
+So let's look at two public, examples
+on how world models are used to improve,
+
+261
+00:16:16,220 --> 00:16:18,461
+evaluation and actual training, safely.
+
+262
+00:16:19,301 --> 00:16:25,198
+At Wayve, we've observed that using our
+own in-house world model that predicts,
+
+263
+00:16:25,520 --> 00:16:30,934
+driving scenarios, GAIA-3, we can
+use to perturb the model to c-create
+
+264
+00:16:30,982 --> 00:16:33,171
+our own counterfactual scenarios.
+
+265
+00:16:33,540 --> 00:16:40,454
+We can create scenarios where,
+we can kind of create virtual,
+
+266
+00:16:40,877 --> 00:16:43,354
+kind of dangerous situations.
+
+267
+00:16:43,557 --> 00:16:47,802
+You can p- you know, put, you know,
+pedestrians on the road, maybe, other,
+
+268
+00:16:47,833 --> 00:16:52,280
+other safety critical scenarios and
+test two models in, in this world model.
+
+269
+00:16:52,467 --> 00:16:56,597
+And we have observed that the safety
+critical observations and interventions
+
+270
+00:16:56,598 --> 00:17:00,335
+and the performance of these two
+models actually translate to the
+
+271
+00:17:00,337 --> 00:17:04,463
+actual performance and the real
+comparison of the models on the road.
+
+272
+00:17:04,463 --> 00:17:07,141
+So we can reliably use world
+models to evaluate dangerous
+
+273
+00:17:07,143 --> 00:17:09,350
+situations in s- in simulation.
+
+274
+00:17:10,108 --> 00:17:15,694
+And in the robotics world, we
+have, strong, proofs that models
+
+275
+00:17:15,906 --> 00:17:20,111
+trained or ki-kind of fine-tuned
+in with reinforcement learning
+
+276
+00:17:20,128 --> 00:17:23,606
+in imagination actually, kind--
+o-outperform, other models that was
+
+277
+00:17:23,606 --> 00:17:25,132
+only trained with, behavioral cloning.
+
+278
+00:17:26,382 --> 00:17:27,679
+You know, these are different claims.
+
+279
+00:17:28,073 --> 00:17:32,684
+This-- The first is about whether
+synthetic test tracks a real comparison,
+
+280
+00:17:32,909 --> 00:17:35,942
+and the second is about whether
+a policy improved inside a model
+
+281
+00:17:36,536 --> 00:17:38,524
+performs better, on a real system.
+
+282
+00:17:39,851 --> 00:17:42,811
+And the world model in, in
+that work was itself trained on
+
+283
+00:17:42,884 --> 00:17:44,274
+real robot experience as well.
+
+284
+00:17:45,066 --> 00:17:49,852
+And this is two tasks at a small
+scale, but so it's evidence of
+
+285
+00:17:49,865 --> 00:17:53,589
+transfer of, for these tasks,
+maybe not a general guarantee.
+
+286
+00:17:54,154 --> 00:17:58,085
+And maybe, that brings us to the biggest
+limitation of imagined experience.
+
+287
+00:17:58,682 --> 00:18:03,490
+The world model itself is learned from
+finite experience, just like the policy
+
+288
+00:18:04,490 --> 00:18:09,104
+So maybe talking, we should talk
+a bit about limits of, imagination
+
+289
+00:18:09,147 --> 00:18:13,148
+and world models, meaning
+that there's a major caveat to
+
+290
+00:18:13,148 --> 00:18:14,689
+everything I have just described.
+
+291
+00:18:15,454 --> 00:18:17,793
+A learned world model is not the world.
+
+292
+00:18:18,694 --> 00:18:23,532
+videos can look visually convincing
+while getting the physics or, or the
+
+293
+00:18:23,532 --> 00:18:25,782
+behavior of another road user wrong.
+
+294
+00:18:26,713 --> 00:18:30,117
+For an autonomous agent, the
+difference can be much more important
+
+295
+00:18:30,117 --> 00:18:31,981
+than the visual realism as well.
+
+296
+00:18:32,742 --> 00:18:36,755
+also prediction errors can also
+accumulate over long rollouts,
+
+297
+00:18:36,795 --> 00:18:40,892
+not just for the policy, but for
+the world model itself as well.
+
+298
+00:18:41,726 --> 00:18:45,963
+A small error in the predicted state
+becomes part of the, input to the
+
+299
+00:18:45,963 --> 00:18:49,985
+next prediction, and the generated
+trajectory can gradually drift
+
+300
+00:18:50,131 --> 00:18:52,256
+away from pl- plausible, reality.
+
+301
+00:18:53,203 --> 00:18:57,722
+So how real the model needs to be
+also depends on what you u-use it for.
+
+302
+00:18:58,049 --> 00:19:03,184
+To test whether a policy, notices a
+pedestrian, a realistic, realistic
+
+303
+00:19:03,237 --> 00:19:06,717
+variation of, you know, of part
+of the scene may be enough.
+
+304
+00:19:08,014 --> 00:19:11,064
+To train a policy to recover
+the model has to get the
+
+305
+00:19:11,076 --> 00:19:12,878
+action-dependent dynamics right.
+
+306
+00:19:13,715 --> 00:19:19,146
+What actually happens when the vehicle,
+brakes late or maybe even doesn't.
+
+307
+00:19:20,308 --> 00:19:24,009
+for a digital agent, a sandbox
+running the, the real application may
+
+308
+00:19:24,017 --> 00:19:25,857
+already give you those, transitions.
+
+309
+00:19:27,525 --> 00:19:29,947
+Then there is the optimization
+problem we discussed earlier.
+
+310
+00:19:30,782 --> 00:19:34,508
+If a policy is trained to maximize
+the reward inside an imperfect
+
+311
+00:19:34,522 --> 00:19:38,949
+simulator, it may learn to exploit
+inaccuracies in that simulator as well.
+
+312
+00:19:39,498 --> 00:19:44,151
+The excellent simulated performance might
+not still transfer to the real world.
+
+313
+00:19:45,572 --> 00:19:49,683
+So this is why uns- uncertainty,
+independent evaluation, and
+
+314
+00:19:49,733 --> 00:19:51,406
+real-world validation are essential.
+
+315
+00:19:52,277 --> 00:19:56,603
+We need to understand where a model
+is reliable, where it is uncertain,
+
+316
+00:19:56,652 --> 00:20:00,908
+and which generated experiences
+are actually, improving behavior.
+
+317
+00:20:01,806 --> 00:20:06,538
+We can use held-out real scenarios
+to evaluate tran- evaluate transfer,
+
+318
+00:20:07,018 --> 00:20:12,024
+and we can compare policies trained
+with and par- without particular
+
+319
+00:20:12,025 --> 00:20:13,667
+forms of, synthetic experience.
+
+320
+00:20:14,959 --> 00:20:18,139
+World models are promising precisely
+because they offer a new source of
+
+321
+00:20:18,140 --> 00:20:22,062
+experience, but they cannot provide,
+an unlimited source of ground truth.
+
+322
+00:20:22,873 --> 00:20:26,389
+The objective is not to replace,
+real- the real experience.
+
+323
+00:20:27,041 --> 00:20:30,988
+We-- It is, it is to make
+better use of the limited acce-
+
+324
+00:20:31,044 --> 00:20:32,270
+limited access we have to it.
+
+325
+00:20:33,270 --> 00:20:37,006
+So although I've used autonomous
+driving as the main example, I
+
+326
+00:20:37,030 --> 00:20:42,050
+think the same ideas are relevant
+to the broader agentic AI ecosystem.
+
+327
+00:20:42,955 --> 00:20:46,312
+consider a digital agent asked
+to arrange a business trip.
+
+328
+00:20:46,492 --> 00:20:51,151
+It may need to use a calendar, search
+for flights, interact with a booking
+
+329
+00:20:51,152 --> 00:20:52,975
+system, and resolve conflicts.
+
+330
+00:20:53,746 --> 00:20:56,982
+And each action ch- changes
+what the agent observes next.
+
+331
+00:20:57,416 --> 00:21:00,199
+Perhaps an API returns
+an unexpected error.
+
+332
+00:21:00,643 --> 00:21:03,584
+Perhaps a flight disappears
+before the booking is complete.
+
+333
+00:21:03,955 --> 00:21:07,090
+Perhaps the user's
+preferences are ambiguous.
+
+334
+00:21:07,937 --> 00:21:11,084
+And a model that has seen many
+successful demonstration might
+
+335
+00:21:11,085 --> 00:21:14,724
+still struggle to recover from
+these, these kind of situations.
+
+336
+00:21:15,275 --> 00:21:19,447
+For digital agents, the relevant world
+model may not be a video generator at all.
+
+337
+00:21:20,051 --> 00:21:24,647
+It could be a learned model
+of tool responses, application
+
+338
+00:21:24,648 --> 00:21:27,811
+states, or the consequences of
+actions in a software environment.
+
+339
+00:21:29,049 --> 00:21:34,281
+In some cases, a real sandbox or a
+conventional simulator may be more
+
+340
+00:21:34,594 --> 00:21:36,243
+appropriate than a learned model.
+
+341
+00:21:37,090 --> 00:21:38,570
+But the principle is similar.
+
+342
+00:21:39,156 --> 00:21:42,981
+Give the agent opportunities to explore
+alternative actions, observe their
+
+343
+00:21:42,994 --> 00:21:48,106
+consequences, you know, allow it to
+make mistakes, and learn how to recover.
+
+344
+00:21:49,097 --> 00:21:51,386
+And evaluate the entire trajectory.
+
+345
+00:21:51,726 --> 00:21:53,580
+Did the agent achieve the user's goal?
+
+346
+00:21:53,928 --> 00:21:55,349
+Did it respect constraints?
+
+347
+00:21:55,859 --> 00:21:58,326
+Did it avoid, irreversible mistakes?
+
+348
+00:21:58,544 --> 00:22:00,701
+Did it recover when something
+unexpected happened?
+
+349
+00:22:01,955 --> 00:22:06,339
+And I think autonomous driving offers a
+useful perspec- perspective here because
+
+350
+00:22:06,349 --> 00:22:10,111
+the- these closed loop challenges have
+been central to the field for a long time.
+
+351
+00:22:11,045 --> 00:22:16,066
+So let me put it all together for
+cars and, digital agents or any
+
+352
+00:22:16,092 --> 00:22:18,790
+autonomous, agent models, AI models.
+
+353
+00:22:19,790 --> 00:22:24,256
+So I want to finish with the question
+we started with, how do we teach AI to
+
+354
+00:22:24,261 --> 00:22:26,110
+act in a world it has never seen before?
+
+355
+00:22:27,451 --> 00:22:30,915
+I don't think the answer is simply
+to collect every possible experience.
+
+356
+00:22:31,749 --> 00:22:37,083
+The space of, possible, situation is too
+large, and the actions of an autonomous
+
+357
+00:22:37,112 --> 00:22:39,942
+agent continually create new situations.
+
+358
+00:22:40,968 --> 00:22:44,779
+Learning from demonstrations is incredibly
+powerful, but demonstrations alone
+
+359
+00:22:45,039 --> 00:22:49,362
+do not tell us everything about the
+consequences of, alternative actions.
+
+360
+00:22:50,419 --> 00:22:54,817
+World models offer a promising way to
+explore some of these alternatives.
+
+361
+00:22:55,344 --> 00:22:58,998
+They allow us to ask what might
+happen, generate additional
+
+362
+00:22:58,998 --> 00:23:03,672
+experience, and investigate behavior
+before exposing the agent to the
+
+363
+00:23:03,709 --> 00:23:05,579
+corresponding real-world situation.
+
+364
+00:23:07,414 --> 00:23:09,832
+But imagination needs to
+be grounded in evidence.
+
+365
+00:23:10,384 --> 00:23:14,787
+The quality of the model, the quality of
+our objectives, and the strength of our
+
+366
+00:23:14,879 --> 00:23:17,359
+real-world feedback loops all matter.
+
+367
+00:23:18,476 --> 00:23:21,912
+So perhaps the next f-- frontier of
+autonomous intelligence is not only
+
+368
+00:23:21,913 --> 00:23:27,389
+about how much experience a machine has
+acc-accumulat-accumulated, it is also
+
+369
+00:23:27,389 --> 00:23:31,925
+about how effectively it can learn from
+experiences it has never had Thank you
