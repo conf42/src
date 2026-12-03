@@ -109,10 +109,10 @@ def main():
     run = fresh_runner(run)
     lines = cloud.legacy_fetch(run, "abcdefghijklmnop", auto)
     run.match()
-    check("pass 4: new versions are not taken", os.listdir(run.inp) == ["Nicolo Brandizzi.mp4"]
-          and sum("NEW VERSION" in l for l in lines) == 2)
-    check("pass 4: nothing redone", not any(t.get("redone") for t in run.state["talks"].values()))
-    check("pass 4: the finished talk is flagged for Marek", bool(run.state["talks"]["Grace Hopper"].get("drive_newer")))
+    # (Marek 2026-12-03: "if it's not the exact same file uploaded twice, then always ship the new version")
+    g = run.state["talks"]["Grace Hopper"]
+    check("pass 4: a new version of a talk in Descript is taken (the fake file has no sound, so it is set aside as a clip)",
+          "- taken: `Grace Hopper v2.mp4`" in lines and (bool(g.get("redone")) or any(x.get("size") == 2222 for x in g.get("extras") or [])))
 
     # 5. files the public view hides or won't hand out (the owner's company blocks link sharing: Scarlett Attensil
     #    2026-11-03, Phoebe Wang 2026-11-15) come through the upload script's Drive access - when there is one

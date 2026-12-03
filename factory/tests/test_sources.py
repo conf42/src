@@ -128,11 +128,13 @@ def main():
     r2.state["talks"]["Grace Hopper"] = {"steps": {"upload": {"status": "done"}}, "finished": "2026-11-01T00:00:00", "sizes_seen": [5],
                                          "source": "Grace Hopper.mp4"}
     v, why = cloud.legacy_verdict(r2, {}, lineups["mlops2027"], "Grace Hopper.mp4", 1000, "2026-11-02T10:00:00Z", None)
-    check("redo: a new version of a finished talk waits for a yes", v is False and "NEW VERSION" in why)
-    r2.state["talks"]["Grace Hopper"]["redo_newer"] = "2026-11-02T10:00:00Z"
-    v, why = cloud.legacy_verdict(r2, {}, lineups["mlops2027"], "Grace Hopper.mp4", 1000, "2026-11-02T10:00:00Z", None)
-    v2, _ = cloud.legacy_verdict(r2, {}, lineups["mlops2027"], "Grace Hopper.mp4", 900, "2026-11-01T09:00:00Z", None)
-    check("redo: with the yes, that upload is taken - and only that one", v is True and "redo asked for" in why and v2 is False)
+    check("reupload: a different file of a finished talk is made again", v is True and "NEW VERSION" in why)
+    v, why = cloud.legacy_verdict(r2, {}, lineups["mlops2027"], "Grace Hopper.mp4", 5, "2026-11-02T10:00:00Z", None)
+    check("reupload: the exact same file changes nothing", v is None and "already in Descript" in why)
+    newest = {"Grace Hopper": "2026-11-03T10:00:00Z"}
+    v, why = cloud.legacy_verdict(r2, {}, lineups["mlops2027"], "Grace Hopper.mp4", 900, "2026-11-02T09:00:00Z", None, newest=newest)
+    v2, _ = cloud.legacy_verdict(r2, {}, lineups["mlops2027"], "Grace Hopper.mp4", 1000, "2026-11-03T10:00:00Z", None, newest=newest)
+    check("reupload: of several new files only the newest is taken", v == "ignore" and "is ignored" in why and v2 is True)
 
     # who owns a talk
     owned = {"Alan Turing": {"source": "conf42.com/record", "deck": False}}
