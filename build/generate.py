@@ -419,13 +419,16 @@ for event in context.get("events"):
 # SPEAKER PAGES
 print(DIVIDER)
 print("Generating speaker pages")
+from .speakers import extras as speaker_extras
+_extras = speaker_extras(speakers, topic_hubs)
 for speaker, items in speakers.items():
     #print(f"Templating out {speaker}")
     url = generate_speaker_url(speaker)
     with open(BASE_FOLDER + "/" + url  + ".html", "w") as f:
         template = env.get_template("speaker.html")
         f.write(template.render(speaker=speaker, canonical=get_canonical_url(url), items=items,
-                                speaker_ld=speaker_jsonld(speaker, items, get_canonical_url(url)), **context))
+                                speaker_ld=speaker_jsonld(speaker, items, get_canonical_url(url)),
+                                expert_in=_extras[speaker]["expert"], peers=_extras[speaker]["peers"], **context))
         register_url(url, lastmod=max((d for d in (released_on(i["event"]) for i in items) if d), default=None))
 
 

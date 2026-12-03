@@ -3,7 +3,9 @@
 
 {# Speaker profile (/speaker_<Name>), timeline design (Marek 2026-12-02, mockup C): compact navy band, the profile card
    pinned on the left (photo, role and company from the newest talk, talk-count badge, numbers), the talks on the right
-   grouped by year, newest first, each in its event colour with the role the speaker had at the time.
+   grouped by year, newest first, with the role the speaker had at the time. Round 2 (2026-12-03): square headshot
+   previews with a play button (talk) and a document button (blog write-up, if any), rainbow for Remix; "Expert in"
+   topics instead of the numbers; a strip of people in the same field at the bottom.
    items = [{date, event, talk}], newest first (generate.py). Filter chips need 2+ event tracks, the search box 6+ talks. #}
 {% block content %}
     {% set first = speaker.split(' ')[0] %}
@@ -16,7 +18,6 @@
     {% set n = items | length %}
     {# "Site Reliability Engineering (SRE)" and "Site Reliability Engineering" are one track #}
     {% set tracks = items | map(attribute='event.name') | map('replace', ' (SRE)', '') | unique | list %}
-    {% set n_events = items | map(attribute='event.short_url') | unique | list | length %}
     {% set year_new = items[0].event.year %}
     {% set year_old = items[-1].event.year %}
 
@@ -29,7 +30,7 @@
       </div>
       <div class="container">
         <span class="tk-eyebrow">Conf42 speaker</span>
-        <h1>{{ speaker }}</h1>
+        <h1 class="display-3 fw-bold text-white mb-0">{{ speaker }}</h1>
       </div>
     </section>
 
@@ -46,12 +47,14 @@
               {{ talk_badge(n) }}
               <span><b>Talk{{ 's' if n > 1 }} at Conf42</b><span class="tk-badge-sub">{% if year_new == year_old %}{{ year_new }}{% else %}{{ year_old }} to {{ year_new }}{% endif %}</span></span>
             </span>
-            {% if n > 1 %}
-            <ul class="spk-stats">
-              <li><b>{{ n }}</b><span>Talks</span></li>
-              <li><b>{{ n_events }}</b><span>Events</span></li>
-              <li><b>{{ tracks | length }}</b><span>Track{{ 's' if tracks | length > 1 }}</span></li>
-            </ul>
+            {% if expert_in %}
+            <div class="spk-expert">
+              <span class="tk-eyebrow">Expert in</span>
+              <div>
+                {% for e in expert_in %}{% if e.url %}<a class="tk-chip-btn" href="{{ e.url }}">{{ e.name }}</a>{% else %}<span class="tk-chip-btn">{{ e.name }}</span>{% endif %}
+                {% endfor %}
+              </div>
+            </div>
             {% endif %}
             <div class="spk-actions">
               {% if linkedin %}<a href="{{ linkedin }}" target="_blank" rel="noopener"><img src="./assets/img/icons/social/linkedin.svg" class="list-social-icon" alt="{{ speaker }}'s LinkedIn account" /></a>{% endif %}
@@ -84,18 +87,22 @@
               {% set t_job = t.JobTitle2 if as2 else t.JobTitle1 %}
               {% set t_co = t.Company2 if as2 else t.Company1 %}
               {% set video = t.YouTubeId and ev.released %}
-              <a class="spk-row" href="{{ t.short_url | replace('.html', '') }}" style="--ev: {{ ev.color }};" data-track="{{ ev.name | replace(' (SRE)', '') }}">
-                <span class="spk-thumb{% if video %} spk-video{% endif %}">
-                  {% if video %}<img src="https://i.ytimg.com/vi/{{ t.YouTubeId }}/hqdefault.jpg" alt="" loading="lazy">
-                  {% elif t.Picture %}<img src="{{ t.Picture | webp_sm }}" onerror="this.onerror=null;this.src='{{ t.Picture }}'" alt="" loading="lazy">{% endif %}
+              {% set post = (post_of_talk or {}).get(t.short_url) %}
+              {% set href = t.short_url | replace('.html', '') %}
+              {% set rainbow = ' sp-rainbow-bg' if ev.name == 'Remix' else '' %}
+              <div class="spk-row" style="--ev: {{ ev.color }};" data-track="{{ ev.name | replace(' (SRE)', '') }}">
+                <span class="spk-thumb">
+                  {% if t.Picture %}<a href="{{ href }}" tabindex="-1" aria-hidden="true"><img src="{{ t.Picture | webp_sm }}" onerror="this.onerror=null;this.src='{{ t.Picture }}'" alt="" loading="lazy"></a>{% endif %}
+                  {% if post %}<a class="spk-btn spk-btn-doc{{ rainbow }}" href="{{ post.canonical }}" title="Read the write-up" aria-label="Read the write-up of {{ t.Title }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3.5h7l4 4V20a.5.5 0 0 1-.5.5h-10.5A.5.5 0 0 1 6.5 20V4a.5.5 0 0 1 .5-.5z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/><path d="M9.5 12h5M9.5 15.5h5" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg></a>{% endif %}
+                  {% if video %}<a class="spk-btn spk-btn-play{{ rainbow }}" href="{{ href }}" title="Watch the talk" aria-label="Watch {{ t.Title }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 7v10l8-5z" fill="#fff"/></svg></a>{% endif %}
                 </span>
-                <span>
+                <a class="spk-row-body" href="{{ href }}">
                   <span class="spk-ev">Conf42 {{ ev.name }} {{ ev.year }}{% if not ev.released %} · Coming up{% endif %}</span>
                   <b>{{ t.Title }}</b>
                   {% if t.Abstract_m %}<p>{{ t.Abstract_m | markdown | striptags }}</p>{% endif %}
                   {% if t_job or t_co %}<span class="spk-as">As {{ [t_job, t_co] | select | join(', ') }}{% if t.Name2 %} · with {{ t.Name1 if as2 else t.Name2 }}{% endif %}</span>{% endif %}
-                </span>
-              </a>
+                </a>
+              </div>
               {% endfor %}
             </div>
             {% endfor %}
@@ -105,6 +112,26 @@
         </div>
       </div> <!-- / .container -->
     </section>
+
+    {# "More people in X's field": the closest speakers with 2+ talks (build/speakers.py); 5 of the pool are drawn at
+       random in the browser on each visit, the first 5 show without JS. No strip under 3 people. #}
+    {% if peers %}
+    <section class="tk-more spk-peers pb-8">
+      <div class="container">
+        <div class="tk-more-head"><h3>More people in {{ first }}'s field</h3><a href="https://www.conf42.com/speakers" class="tk-chip-btn">All speakers</a></div>
+        <div class="spk-peer-grid">
+          {% for p in peers %}
+          <a class="spk-peer" href="{{ p.name | speaker_url }}"{% if loop.index > 5 %} hidden{% endif %}>
+            <img src="{{ p.picture | webp_sm }}" onerror="this.onerror=null;this.src='{{ p.picture }}'" alt="{{ p.name }}" loading="lazy">
+            {{ talk_badge(p.n, 'p' ~ loop.index) }}
+            <b>{{ p.name }}</b>
+            <small>{{ [p.job, p.company] | select | join(', ') }}</small>
+          </a>
+          {% endfor %}
+        </div>
+      </div>
+    </section>
+    {% endif %}
 
     </div>
 
@@ -133,6 +160,12 @@
     });
     var s = document.getElementById('spk-search');
     if (s) s.addEventListener('input', function () { q = s.value.trim().toLowerCase(); run(); });
+    // peers: draw 5 of the pool at random
+    var peers = [].slice.call(document.querySelectorAll('.spk-peer'));
+    if (peers.length > 5) {
+      for (var i = peers.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), x = peers[i]; peers[i] = peers[j]; peers[j] = x; }
+      peers.forEach(function (p, k) { p.hidden = k >= 5; p.style.order = k; });
+    }
     var copy = document.getElementById('spk-copy');
     copy.addEventListener('click', function () {
       if (navigator.clipboard) navigator.clipboard.writeText(location.href.split('#')[0]);
