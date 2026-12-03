@@ -181,6 +181,19 @@ the other one did.
 
 ## Changelog
 
+- **2026-12-03** - Zoom in, and branding in post (`factory/zoom.py`, `factory/framing.py`). A speaker who shares a
+  browser tab or a window instead of the slideshow used to get tabs, the address bar and dark pillars on every
+  slide. Now, for a deck rebuilt from the shared screen, each slide is cut to the slide itself; and before a talk
+  goes to Descript its video gets the same: the overlay's window is cut to the slide, enlarged to fill it, and the
+  overlay laid back on top (camera and sound untouched). A recording with no overlay at all (a plain Zoom or
+  screen recording) is made a little smaller and set into the event's "No facecam or no slides" overlay, bars cut
+  off first. The cut comes from the pictures (what never changes around the slides, up to the straight lines), it
+  must hold for nearly the whole talk, and Claude confirms on a contact sheet that what falls outside is furniture
+  and not part of the deck's design; a recording with a frame of its own is left alone. The original video is
+  never touched (the new picture is `mp4/<talk>.framed.mp4`); what was done is in the talk's state (`framing`).
+  Off with settings `framing: false`. By hand: `python -m factory zoom <deck.pdf>` and
+  `python -m factory framing <video> <short_url>`. Uma Mukkara's Chaos 2026 deck was fixed this way (deck only -
+  his video is already out).
 - **2026-12-03** - Three loose ends from the day's review. A deck the factory has to open to see whose it is
   is now opened once: what it said is remembered (`_db/factory_runs/deck_reads.json`, no file names in it) until
   the file or the lineup changes, instead of being downloaded again on every pass. The old per-event upload
