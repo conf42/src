@@ -181,6 +181,10 @@ the other one did.
 
 ## Changelog
 
+- **2026-12-03** - **PowerPoint decks are converted in the cloud** (LibreOffice Impress is installed in each pass), so a
+  `.pptx` deck reaches the site as a PDF like on a PC. **A newer video of a finished talk** from the Manual upload
+  folder can be accepted: tell Claude "ship <speaker>'s new version" (`cloud.redo_newer`), the next pass takes
+  exactly that upload and does the talk again.
 - **2026-12-03** - **The factory now reads the deck when a name is not enough.**
   - *Manual upload folder:* a file whose name does not say whose it is gets opened. The first slide is compared
     with the titles and abstracts of every talk, the purged ones too. A video called like that deck goes with it.
