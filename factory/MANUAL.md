@@ -181,6 +181,15 @@ the other one did.
 
 ## Changelog
 
+- **2026-12-03** - **The factory now reads the deck when a name is not enough.**
+  - *Manual upload folder:* a file whose name does not say whose it is gets opened. The first slide is compared
+    with the titles and abstracts of every talk, the purged ones too. A video called like that deck goes with it.
+    What it matched this way is listed on the status page under "matched by what is in the file".
+  - *Wrong name picked in the recorder:* if the deck is clearly another speaker's talk, the upload is moved to
+    that talk and flagged for a look. A title that drifted is normal and changes nothing.
+  - *Titles follow the deck:* when the first slide carries a newer wording of the title, the Title cell in
+    Excels_for_WWW is updated (the old title stays in the cell's note) and the site follows. A cell somebody
+    edited meanwhile is left alone. Needs version 11 of the Conf42 upload script.
 - **2026-12-03** - Manual upload folder: more file names find their talk. A duo named by first names only
   (`Nishant_Aishwarya_Chaos2026-Conf42.mp4`), a short conference tag (`Chaos-2026`, `Chaos2026`, `chaos2026`), a
   speaker on two lineups whose file carries the talk's title (4+ words in a row), and a deck called like its talk

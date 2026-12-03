@@ -30,6 +30,8 @@
  *   POST {action:"dispatch", token, event, ...}         "Run now" on conf42.com/factory -> GitHub workflow_dispatch
  *   POST {action:"credits", token, event, talk, top_up}  the factory's ONE email (Marek 2026-11-13): "Need more Descript
  *        credits" to NOTIFY_TO (default: this account), at most once every 12 hours
+ *   POST {action:"titles", token, tab, rows:[{key, name1, name2, was, title}]}   v11 (Marek 2026-12-03): the title on
+ *        the deck's first slide into the Title cell - only when the cell still holds `was`. Old title kept in a cell note.
  *   POST {action:"sheet", token, tab, rows:[{key, name1, name2, title, url, was}]}   v7 (Marek 2026-11-13): the
  *        factory writes each uploaded talk's https://youtu.be/<id> into the YouTube column of the event's tab in
  *        Excels_for_WWW (SHEET_ID). Row = Name1 (+ Name2 / Title when a speaker has two talks), columns found by
@@ -51,7 +53,7 @@
  *   Re-deploy after editing: Deploy -> Manage deployments -> edit -> New version (the URL stays the same).
  */
 
-var VERSION = 10;   // v10: action "feedback" (the recorder's Feedback form: a note, screenshots and its log, mailed to the script's owner - NOTIFY_TO if set);v9: ?list also answers `tabs` {tab title: gid} of Excels_for_WWW (the factory's sheet -> CSV; its token's project has no Sheets API); v8: a talk's "screen stills.zip" for its Talk Highlights (start with only `stills` + folder_id; never part of "complete"); v7: action "sheet" (YouTube links into Excels_for_WWW); v2: finish returns Drive's own size + MD5 per file; v3: recorded pings + ?status (no mails)
+var VERSION = 11;   // v11: action "titles" (a talk's Title cell in Excels_for_WWW follows the title on the deck's first slide - only when the cell still holds the title the factory read);v10: action "feedback" (the recorder's Feedback form: a note, screenshots and its log, mailed to the script's owner - NOTIFY_TO if set);v9: ?list also answers `tabs` {tab title: gid} of Excels_for_WWW (the factory's sheet -> CSV; its token's project has no Sheets API); v8: a talk's "screen stills.zip" for its Talk Highlights (start with only `stills` + folder_id; never part of "complete"); v7: action "sheet" (YouTube links into Excels_for_WWW); v2: finish returns Drive's own size + MD5 per file; v3: recorded pings + ?status (no mails)
 var WORKSPACE_ID = '1BBrIvD-vIxdPoDj9jUG5cjPnlD3YWNib';   // "Conf42 Speaker Workspace/Auto upload" (owner mark@sreday.com)
 var MANUAL_ID = '1vM_-_JZ8lgWUUyTmWxgOPxExw-FESPRG';    // "Conf42 Speaker Workspace/Manual upload": speakers drop files by hand
 var ORIGINS = ['https://www.conf42.com', 'https://conf42.com'];
@@ -99,6 +101,7 @@ function doPost(e) {
     if (data.action === 'dispatch') return respond(dispatch(data));
     if (data.action === 'credits') return respond(credits(data));
     if (data.action === 'sheet') return respond(sheet(data));
+    if (data.action === 'titles') return respond(titles(data));
     if (data.action === 'feedback') return respond(feedback(data));
   } catch (err) {
     Logger.log(data.action + ': ' + err + '\n' + (err.stack || ''));
@@ -471,6 +474,50 @@ function sheet(data) {
 }
 
 // "Run now" on conf42.com/factory: the page knows no GitHub token, this script holds a narrow one
+// v11: a talk's Title cell follows the deck's first slide. Only the one row that matches the speaker(s), and only while
+// the cell still holds the title the factory read (`was`) - a title somebody typed meanwhile is kept. The old title
+// goes into the cell's note, so it can be put back by hand.
+function titles(data) {
+  if (!tokenOk(data.token)) return { ok: false, error: 'forbidden' };
+  var tab = String(data.tab || '');
+  if (!/^[A-Za-z0-9_]{3,40}$/.test(tab)) return { ok: false, error: 'bad tab' };
+  var rows = (data.rows || []).slice(0, 100), results = {};
+  var lock = LockService.getScriptLock();
+  lock.waitLock(30000);
+  try {
+    var sh = SpreadsheetApp.openById(SHEET_ID).getSheetByName(tab);
+    if (!sh) return { ok: false, error: 'no tab ' + tab };
+    var values = sh.getDataRange().getValues(), head = values[0].map(function (h) { return String(h).trim(); });
+    var cN1 = head.indexOf('Name1'), cN2 = head.indexOf('Name2'), cT = head.indexOf('Title');
+    if (cN1 < 0 || cT < 0) return { ok: false, error: 'no Name1 / Title column in ' + tab };
+    var norm = function (s) { return String(s == null ? '' : s).toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim(); };
+    rows.forEach(function (r) {
+      var key = clean(r.key || r.name1, 200), title = clean(r.title, 200);
+      if (title.length < 8) { results[key] = 'bad title'; return; }
+      var hits = [];
+      for (var i = 1; i < values.length; i++) if (norm(values[i][cN1]) && norm(values[i][cN1]) === norm(r.name1)) hits.push(i);
+      if (hits.length > 1 && cN2 >= 0) {
+        var h2 = hits.filter(function (i) { return norm(values[i][cN2]) === norm(r.name2); });
+        if (h2.length) hits = h2;
+      }
+      if (hits.length > 1) hits = hits.filter(function (i) { return norm(values[i][cT]) === norm(r.was); });
+      if (hits.length !== 1) { results[key] = hits.length ? 'several rows match' : 'no row'; return; }
+      var have = String(values[hits[0]][cT]).trim();
+      if (have === title) { results[key] = 'same'; return; }
+      if (norm(have) !== norm(r.was)) { results[key] = 'kept: ' + have.slice(0, 80); return; }
+      var cell = sh.getRange(hits[0] + 1, cT + 1);
+      cell.setValue(title);
+      cell.setNote('Title before the deck: ' + have + ' (factory, ' + new Date().toISOString().slice(0, 10) + ')');
+      values[hits[0]][cT] = title;
+      results[key] = 'written';
+    });
+    SpreadsheetApp.flush();
+  } finally {
+    lock.releaseLock();
+  }
+  return { ok: true, tab: tab, results: results };
+}
+
 function dispatch(data) {
   if (!tokenOk(data.token)) return { ok: false, error: 'forbidden' };
   var pat = props().getProperty('GITHUB_PAT');
