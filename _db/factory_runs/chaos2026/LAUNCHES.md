@@ -1,5 +1,12 @@
 # Conf42 Chaos Engineering 2026 - factory launches (newest first, written by the factory)
 
+## 2026-12-03 14:00 · cloud (GitHub Actions) · run
+- Drive: 38 files, 1 downloaded (Madhu-ChennaConf42-Chaos-Engineering-2026.pdf), 17 up to date, 1 newer, 0 new
+- processed: Kaan Ozdogru - done
+- finished before, untouched: 29
+- ship: 1 transcripts, 1 decks
+- Descript project Conf42 Chaos Engineering 2026: 31 compositions, 31 published
+
 ## 2026-12-03 13:07 · cloud (GitHub Actions) · run
 - Drive: 38 files, 10 downloaded (Madhu-ChennaConf42-Chaos-Engineering-2026.pdf, Akshay Sharma - Your Monitors Approved Every Bad Fix.mp4, Akshay Sharma - Your Monitors Approved Every Bad Fix.pptx, Anwar-Khan-Conf42-Chaos-2026-slides.pdf, Arjun Garg - Conf42 Chaos Engineering 2026.pdf, Mayank_Gupta_Surviving_Kubernetes_Failures_HA_DB_Conf42_2026.pptx, Nishant_Aishwarya_Chaos2026-Conf42.mp4, Nishant_Aishwarya_Chaos2026-Conf42.pdf, RubyAgarwal - Your_system_is_resilient_Is_Your_Organization.mp4, RubyAgarwal - Your_system_is_resilient_Is_Your_Organization.pdf), 14 up to date, 1 newer, 3 new
 - processed: Akshay Sharma - done; Nishant Kumar Thakur & Aishwarya Mathuria - done; Ruby Agarwal - done
