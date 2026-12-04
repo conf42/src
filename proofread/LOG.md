@@ -9,3 +9,4 @@
 2026-12-01 | sreday/2026-campinas-q4, sreday/2026-chennai-q4 | fixed 1, sheet-only 0, clean 1, refused 0
 2026-12-02 | conf42/DEVOPS_2026 | fixed 8, sheet-only 0, clean 32, refused 0
 2026-12-03 | sreday/2027-warsaw-q1, conf42/DEVOPS_2026, conf42/DEVSECOPS_2026, conf42/FEATUREFLAGS_2026 | fixed 26, sheet-only 0, clean 14, refused 0
+2026-12-04 | sreday/2027-warsaw-q1, conf42/CHAOS_2026, conf42/FEATUREFLAGS_2026, conf42/GOLANG_2026, conf42/LLM_2026 | fixed 31, sheet-only 0, clean 9, refused 0
