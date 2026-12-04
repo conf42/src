@@ -6,7 +6,13 @@ Video: https://www.youtube.com/watch?v=iAmEsR7l0q8
 
 ## Abstract
 
-Feature flags are often viewed as simple on-and-off switches, but in modern software delivery they have become powerful tools for reducing deployment risk and improving release strategies. When used effectively, feature flags help teams separate deployment from release, experiment safely, and gain greater control over system behavior.  In this session, I’ll explore how feature flags can be integrated into modern cloud and DevOps workflows to support safer deployments and operational flexibility. We’ll discuss progressive rollouts, canary releases, controlled experimentation, rollback strategies, and practical implementation considerations.  The talk will also cover common mistakes teams make when managing feature flags, including technical debt, complexity growth, and governance challenges. Attendees will leave with practical guidance on using feature flags as part of reliable and scalable software delivery practices.  Whether you are introducing feature flags for the first time or refining an existing approach, this session provides practical lessons that can be applied immediately.
+Feature flags are often viewed as simple on-and-off switches, but in modern software delivery they have become powerful tools for reducing deployment risk and improving release strategies. When used effectively, feature flags help teams separate deployment from release, experiment safely, and gain greater control over system behavior.
+
+In this session, I’ll explore how feature flags can be integrated into modern cloud and DevOps workflows to support safer deployments and operational flexibility. We’ll discuss progressive rollouts, canary releases, controlled experimentation, rollback strategies, and practical implementation considerations.
+
+The talk will also cover common mistakes teams make when managing feature flags, including technical debt, complexity growth, and governance challenges. Attendees will leave with practical guidance on using feature flags as part of reliable and scalable software delivery practices.
+
+Whether you are introducing feature flags for the first time or refining an existing approach, this session provides practical lessons that can be applied immediately.
 
 ## Transcript
 

@@ -6,7 +6,15 @@ Video: https://www.youtube.com/watch?v=YMtSrnLA9XU
 
 ## Abstract
 
-Payer organizations are facing increasing claim complexity, rising administrative burden, and the need for high-throughput, reliable processing systems. This session explores how modern backend architectures can support AI-driven claims processing using machine learning, automation, and intelligent EDI pipelines.  Attendees will learn how machine learning models enhance claim classification and enable advanced anomaly detection beyond traditional rule-based systems. The session highlights how these models identify coding inconsistencies, routing issues, and high-risk scenarios earlier in the workflow, reducing reliance on manual reviews.  The discussion focuses on designing scalable systems that automate high-volume tasks such as data validation, eligibility checks, and claim routing. It also covers how EDI platforms process large-scale X12 transactions through parsing, enrichment, mapping, and compliance validation, supporting efficient data flow across services.  Emphasis is placed on building high-performance, concurrent processing pipelines that integrate AI models with existing systems. Real-world examples will illustrate how these architectures improve throughput, reduce errors, and maintain consistency under heavy workloads.  Participants will gain a practical blueprint for designing scalable, efficient backend systems that support AI-driven workflows, along with key considerations for integration, performance, and operational reliability.
+Payer organizations are facing increasing claim complexity, rising administrative burden, and the need for high-throughput, reliable processing systems. This session explores how modern backend architectures can support AI-driven claims processing using machine learning, automation, and intelligent EDI pipelines.
+
+Attendees will learn how machine learning models enhance claim classification and enable advanced anomaly detection beyond traditional rule-based systems. The session highlights how these models identify coding inconsistencies, routing issues, and high-risk scenarios earlier in the workflow, reducing reliance on manual reviews.
+
+The discussion focuses on designing scalable systems that automate high-volume tasks such as data validation, eligibility checks, and claim routing. It also covers how EDI platforms process large-scale X12 transactions through parsing, enrichment, mapping, and compliance validation, supporting efficient data flow across services.
+
+Emphasis is placed on building high-performance, concurrent processing pipelines that integrate AI models with existing systems. Real-world examples will illustrate how these architectures improve throughput, reduce errors, and maintain consistency under heavy workloads.
+
+Participants will gain a practical blueprint for designing scalable, efficient backend systems that support AI-driven workflows, along with key considerations for integration, performance, and operational reliability.
 
 ## Transcript
 

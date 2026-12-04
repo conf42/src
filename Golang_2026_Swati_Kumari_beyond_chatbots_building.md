@@ -6,7 +6,13 @@ Video: https://www.youtube.com/watch?v=LGE4CZcwB0w
 
 ## Abstract
 
-AI chatbots have become ubiquitous in customer-facing applications, yet many fail to deliver meaningful outcomes. The issue isn’t the language model—it’s the lack of deep backend integration. Without real-time connectivity to systems like CRM, order management, and billing platforms, chatbots remain conversational interfaces that cannot execute actions, leading to poor resolution rates and increased escalations.  This talk explores how to transform chatbots from passive responders into fully actionable systems using robust backend architectures. Focusing on Go-based services, we’ll dive into integration patterns that enable bots to perform end-to-end operations such as order cancellations, delivery tracking, and billing resolution.  You’ll learn practical approaches including API orchestration, event-driven design, caching strategies, and real-time data pipelines that ensure performance at scale. We’ll also cover security considerations for handling sensitive data in automated workflows.  Through real-world examples from e-commerce and service platforms, this session provides a blueprint for building AI systems that don’t just converse—but act.
+AI chatbots have become ubiquitous in customer-facing applications, yet many fail to deliver meaningful outcomes. The issue isn’t the language model—it’s the lack of deep backend integration. Without real-time connectivity to systems like CRM, order management, and billing platforms, chatbots remain conversational interfaces that cannot execute actions, leading to poor resolution rates and increased escalations.
+
+This talk explores how to transform chatbots from passive responders into fully actionable systems using robust backend architectures. Focusing on Go-based services, we’ll dive into integration patterns that enable bots to perform end-to-end operations such as order cancellations, delivery tracking, and billing resolution.
+
+You’ll learn practical approaches including API orchestration, event-driven design, caching strategies, and real-time data pipelines that ensure performance at scale. We’ll also cover security considerations for handling sensitive data in automated workflows.
+
+Through real-world examples from e-commerce and service platforms, this session provides a blueprint for building AI systems that don’t just converse—but act.
 
 ## Transcript
 
