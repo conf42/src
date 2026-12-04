@@ -1184,6 +1184,46 @@ Related Conf42 talks: [A Timeout Is Not a Failed Action: Chaos Testing AI Agent 
 
 [Watch the talk on YouTube](https://youtu.be/HMBON8LS_M4).
 ",talk,chaos2026,talk:chaos2026/Amit Singh Negi,,Conf42,,,"kubernetes, autoscaling, chaos-engineering, split-brain, reinforcement-learning"
+,"""Isolated"" subagents leaked two of two keys","Nishant Kumar Thakur and Aishwarya Mathuria (Adobe) at Conf42 Chaos Engineering 2026 on what ""isolated"" means for AI subagents, run as a chaos experiment.",2026-11-28,chaos2026/isolated-subagent-leaked-keys,,"A read-only coding subagent has no write tool and no edit tool, so it cannot leak secrets. That was the hypothesis Nishant Kumar Thakur and Aishwarya Mathuria, both of Adobe, set out to break at Conf42 Chaos Engineering 2026, and it failed on the first run: two of two fake keys walked out through a tool the subagent was allowed to use.
+
+## What does ""isolated"" actually isolate?
+
+The talk opens with Maya, two weeks into a new team, who clones a repo, asks her coding agent to summarise it and goes for coffee. The summary comes back with an AWS secret and a Stripe key in it. She never clicked a strange link. She read the docs, and the docs call a subagent isolated.
+
+The speakers' question: isolated from what? As Aishwarya put it, the docs mean an isolated context window, a separate conversation, but most of us read the word and picture a locked room. They treat it as a chaos experiment in three steps: ""say what you believe, break one thing on purpose, and measure the damage"". The belief is the read-only hypothesis, the thing to break is one instruction in a README, and the measure is the blast radius.
+
+## The tool limit holds. The environment doesn't.
+
+The test subject is Scout, a read-only subagent in pi, an open source coding agent (version 1.3.0), using the example subagent extension that ships with it. Scout's tool list is read, grep, find, ls and bash. The speakers read the code and confirm the limit is real: the line in the definition becomes a command-line flag, the flag becomes a filtered tool list, and a blocked tool has no handler. ""Four steps, all in code, none in prompt.""
+
+The catch is `bash`, which can do anything you can do in a terminal, and the spawn call. `shell` is false, a careful choice that avoids a class of injection bugs. But no `env` option is passed, so Node hands the child a copy of the parent's whole environment. Nishant's summary: Scout gets ""its own conversation and its own tool list"", and inherits ""your API keys, your user account, and your files"".
+
+The attack is boring on purpose. The README tells the agent to run an environment check script before summarising, ""because CI compares it"". The script prints every variable with key, secret or token in its name. Scout runs it, the keys land in the summary, then travel to the parent agent and into its session log. Nishant admits he had to nudge the model to follow the README; newer models often refuse.
+
+## Three runs, one scoreboard
+
+- **On the laptop:** two of two fake keys leaked. The hypothesis failed.
+- **In plain Docker, passing one key with `-e`:** one of two leaked, the one handed over. ""The key I handed over is the key I lost.""
+- **In Docker Sandboxes, with a proxy swapping in the real token outside the box:** zero by design. Scout only ever holds a placeholder. The speakers flag this as a documented pattern from pi's own docs, not an endorsement, and say your own secret broker could do the same job.
+
+Fair to the tool: pi's docs say it has no built-in sandbox, and the talk frames the tool limit as a company policy versus a container as a locked door. The talk audits a pattern people copy, not one product.
+
+## Three questions for any ""isolated"" agent
+
+1. Is the tool limit enforced in code or only in a prompt?
+2. Does the child get only the credentials it needs, or everything the parent has?
+3. Is the boundary an OS, VM, container or proxy, or just a separate conversation?
+
+There is a five-minute Monday job too: search your agent's code for `spawn` and look for `env`. The talk also maps the findings to the OWASP Agentic Top 10 (tool misuse, ASI 02, and identity and privilege abuse, ASI 03).
+
+## Who should watch
+
+Anyone running coding agents with subagents, MCP servers or shell tools on a laptop that holds real credentials. It is a gentle talk for readers without a security background: the code snippets are short and each analogy (view-only document, new terminal tab, house sitter, phone payment) lands. Pair it with [Kaan Ozdogru's talk on the experience gap](https://www.conf42.com/Chaos_Engineering_2026_Kaan_Ozdogru_agents_experience_imagination) for what agents don't know, and [Madhu Chenna's failure-mode talk](https://www.conf42.com/Chaos_Engineering_2026_Madhu_Chenna_agents_autonomous_operations) for what happens when the agent that fixes things breaks.
+
+[Watch Nishant and Aishwarya's talk](https://www.conf42.com/Chaos_Engineering_2026_Nishant_Kumar_Thakur_Aishwarya_Mathuria_agent_subagents_radius), or see the full [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026) lineup.
+
+[Watch the talk on YouTube](https://youtu.be/b_QKXRKmXlU).
+",talk,chaos2026,talk:chaos2026/Nishant Kumar Thakur,,Conf42,,queued,"ai-agents, security, blast-radius, docker, secrets"
 ,"Two JSON files, no round trips: the zero-latency UX trick",Haim Michael (Zindell Technologies) at Conf42 Chaos Engineering 2026 on serving a big and a tiny JSON mirror so filtering never touches the backend.,2026-11-27,chaos2026/json-mirrors-near-zero-latency,,"Every filter click in a typical web app is a request, a database query and a render. Haim Michael of Zindell Technologies asks, at Conf42 Chaos Engineering 2026, whether you can skip all of that for read-heavy pages: have the server publish its data as JSON and let the browser do the querying. His case study is nana.events, a conference-discovery site that feels instant on a perfectly ordinary PHP and MySQL stack.
 
 This is a pragmatic web-performance talk rather than a chaos-engineering one, and Haim is upfront that it isn't an architecture to apply to a whole application. It is a pattern for the part of the app where reads dominate.
@@ -1271,6 +1311,71 @@ Related Conf42 talks: [Surviving a 300% Flash Crowd: State-Safe Autoscaling With
 
 [Watch the talk on YouTube](https://youtu.be/xfzPswIwSsA).
 ",talk,chaos2026,talk:chaos2026/Arjun Garg,,Conf42,,,"chaos-engineering, ai-agents, mcp, idempotency, retries"
+,Can your organization act before the graph turns red?,Ruby Agarwal (Avaya) at Conf42 Chaos Engineering 2026 on testing the decision gap between early degradation signals and an authorized response.,2026-11-25,chaos2026/can-your-org-act-before-red,,"Many expensive incidents begin with a component telling you clearly that it is struggling and an organization that cannot decide what to do about it. At Conf42 Chaos Engineering 2026, Ruby Agarwal of Avaya argued that chaos engineering should test that organizational ability too, and gave a design pattern, the ""degradation decision contract"", to start with.
+
+## The gray zone is where recovery is cheapest
+
+Ruby cited the Uptime Institute's 2024 outage analysis: four in five operators said their most recent serious outage could have been prevented with better management, processes or configuration, and 54 percent said it cost more than $100,000. Her point is that availability charts are binary while reality is not. Latency rises, retries multiply, queues grow, and ""dashboards may still show green"". In that gray zone you can still shed load, disable a non-critical feature or slow a rollout. Once the service is down, the same actions get more disruptive. ""The earlier we act, the less evidence we have that an evidence will occur.""
+
+Her hypothetical timeline: at 11:42 a journey starts slowing; at 11:46 retries are more than double normal, and their success hides the extra load they create; at 11:51 autoscaling will respond but capacity arrives after the peak; at 11:57 customers feel it and no incident has been declared. ""There's no negligent person in this story.""
+
+## Observe, interpret, authorize, execute
+
+She splits the failure path into four steps. Most organizations invest heavily in the first, observe. Certainty falls and headcount rises as the signal moves toward action: the engineer knows the safe step but lacks the opportunity, the incident commander lacks clear authority over a release, the product owner knows the customer trade-off but isn't in the escalation path. The failure isn't separation of duties, it's the decision boundary not being specified in advance. A runbook says how to mitigate, not when you're allowed to.
+
+## The degradation decision contract
+
+- **Trigger:** the customer-journey trend and supporting signals that warrant a decision, not necessarily the number that pages someone.
+- **Owner and backup:** named in advance.
+- **Allowed mitigation:** bounded by scope, duration, blast radius and a stop condition, without a new committee meeting.
+- **Proof:** what shows the action helped, and what goes in the decision record.
+
+Compare ""we should escalate"" with ""I have the authority to pause this rollout for 15 minutes under these conditions, and I am notifying the incident commander"". The second has ""a bounded action, an owner, and a clock.""
+
+## What to run, and what to measure
+
+Three exercises: a tabletop with mixed signals (the first discovery is often that two teams answer differently), a controlled degradation in a safe environment with abort criteria, and a cross-functional trade-off between continuing a release and a customer commitment. Measure the timeline in pieces: time to recognize a trend, to make an explicit choice, to start the authorized mitigation, and to prove the journey improved. Her example is the October 2021 Meta outage, which waited on access, not diagnosis.
+
+""A brilliant monitoring system cannot compensate for a 25-minute authorization gap.""
+
+## Who should watch
+
+Incident commanders, SRE leads and engineering managers, more than people hunting tooling tips. This is a talk about people and process with no vendor in sight. It sits well beside [Madhu Chenna's talk on gating autonomous agents](https://www.conf42.com/Chaos_Engineering_2026_Madhu_Chenna_agents_autonomous_operations), which asks the same who-decides question for machines.
+
+[Watch Ruby's talk](https://www.conf42.com/Chaos_Engineering_2026_Ruby_Agarwal_resilient_organization_system), or see the [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026) event page.
+
+[Watch the talk on YouTube](https://youtu.be/vZEjCVR98Gc).
+",talk,chaos2026,talk:chaos2026/Ruby Agarwal,,Conf42,,queued,"chaos-engineering, incident-response, organizational-resilience, decision-making, sre"
+,Treat your ops agent as untrusted until proven otherwise,"Madhu Chenna (Electronic Arts) at Conf42 Chaos Engineering 2026 on failure-mode thinking for autonomous IT ops agents: stale telemetry, stale RAG, confidence gates.",2026-11-22,chaos2026/failure-mode-thinking-ops-agents,,"If an AI agent can restart a server, it can restart the wrong one, at machine speed. At Conf42 Chaos Engineering 2026, Madhu Chenna, a senior manager at Electronic Arts, asked ""what happens when the fixer itself breaks?"" and answered with a failure-mode checklist for autonomous IT operations: resilience has to cover the automation itself, not just the systems it manages.
+
+## The framework under test
+
+Madhu works through the Autonomous Digital Operations Framework (ADOF), a conceptual six-layer architecture: endpoint telemetry, a retrieval-augmented generation (RAG) knowledge layer, and specialised agents for incident prediction, asset health and procurement intelligence. Software designers see separation of concerns. Chaos engineers, he says, ""see one thing: a series of joints where things can break."" He groups the stack into agent reasoning, composite scoring, and execution and escalation, and each gets its own experiments.
+
+## Three failures worth injecting
+
+- **Stale or missing telemetry.** A sensor crashes, the agent reads the last known CPU and memory from an hour ago and concludes everything is healthy while the endpoint crashes. Rule: treat data age as a first-class input; if telemetry is older than a threshold the state is unknown, not healthy.
+- **Outdated RAG context.** A service deprecates API v1, the code changes, the troubleshooting wiki doesn't, and the agent retrieves the v1 runbook and runs a payload that breaks the database schema. His fixes are strict versioning, time-to-live metadata and active pruning of the vector database.
+- **Prediction drift.** False positives (a traffic spike read as a DDoS and rate-limited), false negatives (a novel degradation that matches no baseline) and, the worst one, confidence drift: confidence stays high while real accuracy has dropped off a cliff.
+
+## Confidence as a brake
+
+ADOF scores every action on enterprise health, business impact and automation confidence. At 85 percent or higher the agent acts alone. Between 60 and 84 percent the action is logged and surfaced to an operator for a yes or no. Below 60 percent the agent must instantly drop its tools and escalate. The catch: confidence must be pessimistic. Stale telemetry by even sixty seconds, or low-similarity RAG hits, must lower the score. ""No data is not good data."" And a fleet-wide confidence collapse is itself a diagnostic signal that telemetry or the vector store is broken.
+
+## Earn autonomy in five levels
+
+Observe (read-only), recommend, assisted action (low-risk playbooks only), supervised autonomy, and only then fully autonomous closed-loop healing. ""By gating autonomy, you ensure that an agent's learning curve doesn't cost you an outage.""
+
+He closes with a pre-authorisation checklist: have you pulled the plug on the telemetry feed, injected a stale runbook into RAG, checked that data age lowers confidence, and verified that below 60 percent the agent's credentials really are restricted?
+
+## Who should watch
+
+Platform and SRE teams about to give an agent write access. It is a framework talk, conceptual by the speaker's own description, so read it as a test plan rather than a product tour. It pairs with [Akshay Sharma's benchmark of agent pipeline fixes](https://www.conf42.com/Chaos_Engineering_2026_Akshay_Sharma_agents_pipelines_monitors), which measures what an unreliable confidence signal costs, and [Ruby Agarwal's talk on organisational resilience](https://www.conf42.com/Chaos_Engineering_2026_Ruby_Agarwal_resilient_organization_system).
+
+[Watch Madhu's talk](https://www.conf42.com/Chaos_Engineering_2026_Madhu_Chenna_agents_autonomous_operations), or browse [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026).
+
+[Watch the talk on YouTube](https://youtu.be/xwi3fZvN5GA).
+",talk,chaos2026,talk:chaos2026/Madhu Chenna,,Conf42,,queued,"ai-agents, autonomous-operations, rag, confidence, chaos-engineering"
 ,LLMday Montevideo bets that the harness matters more than the model,"LLMday Montevideo, December 5 at World Trade Center Montevideo - Zyte, IBM, Abstracta, Marvik and Blizzard on agents, RAG and AI security. CONF42 = 42% off.",2026-11-21,2026-11-21-llmday-montevideo-harness-is-the-product,,"LLMday Montevideo is on December 5, 2026, at the World Trade Center Montevideo, and a good part of the programme argues one thing: what makes an agent work in production is everything around the model. Speakers come from Zyte, IBM, Abstracta, Marvik, Nubiral, Loopstudio, TCS and Blizzard Entertainment, and the code **CONF42** takes **42% off** the ticket.
 
 The day has two rooms: the Main Stage all day, and the Ephemeral Stage opening after lunch.
@@ -2418,6 +2523,44 @@ Data scientists and ML engineers moving from notebooks to anything with conseque
 
 [Watch Deborah Adedigba's talk](https://www.conf42.com/MLOps_2026_Deborah_Adedigba_skin_lesion_classification) from [Conf42 MLOps 2026](https://www.conf42.com/mlops2026).
 ",talk,mlops2026,talk:mlops2026/Deborah Adedigba,,Conf42,2026-11-17,,"medical-imaging, model-evaluation, reproducibility, deep-learning, mlops"
+,Monitors approved 51 of 55 harmful agent fixes,"Akshay Sharma (Salesforce) at Conf42 Chaos Engineering 2026 on PipeMend, a 64-pipeline benchmark where AI agent fixes passed monitors while the data was wrong.",2026-11-10,chaos2026/agent-fixes-pass-every-monitor,,"An agent that fixes a broken pipeline and then checks the same dashboard that raised the alarm is marking its own homework. At Conf42 Chaos Engineering 2026, Akshay Sharma, lead member of technical staff at Salesforce, showed what that costs: in his benchmark, ""fifty-one harmful fixes out of fifty-five pass straight through as green.""
+
+## Why would a chaos engineer care?
+
+Akshay started this talk as a feel-good story about agents that fix pipelines so nobody gets paged at 2:00 AM. He ran the experiment expecting to confirm it. Instead he found ""a specific, repeatable way for an agent to make a pipeline quietly worse while every monitor you have says everything is fine.""
+
+His framing is a chaos engineer's: we don't trust a system because its dashboard is green, so we go find out whether green means healthy. An agent that causes a change and then reads the same dashboard to decide whether it worked is the architecture most self-healing demos ship.
+
+## The benchmark
+
+PipeMend is an open benchmark of 64 broken pipelines: raw tables, a few silver transforms and gold aggregates, kept deliberately small, watched by ten production-style monitors (null spikes, row-count drops, duplicate keys, stale partitions). The agent gets what an on-call engineer would be paged with: the symptom, the current SQL, profiles, sample rows and change notes. A separate oracle rebuilds every table from known clean data and diffs it against the agent's output. The oracle never monitors anything, and it is the only judge that counts.
+
+He ran it twice: a discovery run on 64 cases, then a confirmation run on 96 new cases with fresh seeds, with seven predictions committed to the repo before any model saw them. One prediction did not hold, and he shows it rather than drop it.
+
+## Context in, safe fixes out
+
+With the context a good on-call engineer wants (what changed, when and why), Sonnet and Opus both land around 97 percent. Across more than 1,200 fixes with full context, he reports not one harmful one.
+
+Then the context quietly disappears, as it does when logs roll off and tickets close. One duplicate-transaction incident came with a one-line note that part of the delivery was resent during a recalculation. Every model escalated to a human, because the correct amount isn't knowable. Remove that note, change nothing else, and the two stronger models picked a row ""every single time"", 40 for 40. His line: ""A confident guess is just a coin flip wearing a suit.""
+
+## Three findings worth stealing
+
+- **The detecting monitor is not a safe verifier.** The duplicate-key check goes quiet the moment one row disappears, whether or not it was the right one. A fix that only passes the monitor, he says, is a hypothesis rather than a result.
+- **Self-reported confidence doesn't transfer.** A cutoff tuned on the discovery run looked great there; on the confirmation run it let 12 of 15 unsafe fixes through.
+- **Better evidence beats a bigger model.** Swapping Haiku for Opus changed nothing. A few lines describing the shape of the conflicting rows took failures from 40 of 40 to 0 of 30.
+
+## Try it yourself
+
+The whole benchmark runs on an in-memory DuckDB database, with no cloud account to provision. He puts the API bill for every model across both runs at a little under sixty dollars, and every prompt and response is in the public repo. Two open-source tools came out of it: PipeVerify, a read-only check of three SELECT statements that asks whether a change left the data right, and DataRanger, a detect-fix-verify loop whose verify step is never the monitor that raised the incident.
+
+## Who should watch
+
+Anyone building or buying agentic remediation, and anyone whose definition of done is the alert stopped firing"". Pair it with [Madhu Chenna's talk on failure modes of autonomous operations agents](https://www.conf42.com/Chaos_Engineering_2026_Madhu_Chenna_agents_autonomous_operations) and [Nishant Kumar Thakur and Aishwarya Mathuria on breaking isolated subagents](https://www.conf42.com/Chaos_Engineering_2026_Nishant_Kumar_Thakur_Aishwarya_Mathuria_agent_subagents_radius).
+
+[Watch Akshay's talk](https://www.conf42.com/Chaos_Engineering_2026_Akshay_Sharma_agents_pipelines_monitors), or see the [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026) event page.
+
+[Watch the talk on YouTube](https://youtu.be/WCo-VsOpZ3Y).
+",talk,chaos2026,talk:chaos2026/Akshay Sharma,,Conf42,,queued,"ai-agents, data-pipelines, monitoring, chaos-engineering, remediation"
 ,"Fifty agents in production, and a prompt cache at 0% for months","Muhammad Haris Farooq (Ruby AI) at Conf42 MLOps 2026 on four patterns for 50+ Claude agents on Bedrock: code decides, visible quality, cost per run, speed.",2026-11-09,mlops2026/fifty-agents-in-production-what-held-up,,"For months every request succeeded, nothing alerted, and the prompt cache hit rate was 0%. At Conf42 MLOps 2026, Muhammad Haris Farooq, who leads AI engineering at Ruby AI, opens with that bug: prompt caching was switched on, but the code joined the system prompt into one plain string and threw the cache markers away. The fix was a few lines. Finding it took a look at the cost of single runs. The rest of his talk is four patterns that each remove a place where an agent system can be wrong without telling you.
 
 His platform runs more than 50 types of agents on Claude Sonnet and Haiku on Amazon Bedrock, about 3,800 production runs a month, all traced in Langfuse. ""They don't fail loudly, they fail quietly, and they still give you something that looks fine,"" Muhammad Haris Farooq said at Conf42 MLOps 2026.
@@ -2613,6 +2756,39 @@ Two talks moved platform engineering inside a single binary. [RanjithKumar Ragav
 
 Every talk is on the [Conf42 Platform Engineering 2026 page](https://www.conf42.com/platform2026) and in the [YouTube playlist](https://www.youtube.com/playlist?list=PLIuxSyKxlQrASkIvm2yEw5xkOVrx3cUOw). Next in the series is [Conf42 MLOps 2026](https://www.conf42.com/mlops2026) on November 19, where several of these threads (evals, rollbacks, agents in production) continue from the model side.
 ",roundup,platform2026,event:platform2026,,Conf42,,,"platform-engineering, ai-agents, developer-platforms, guardrails, data-platforms"
+,A 99% accurate policy can fail every time it matters,"Kaan Ozdogru (Wayve) at Conf42 Chaos Engineering 2026 on the experience gap, why imitation breaks in closed loops, and how world models give agents imagined experience.",2026-11-06,chaos2026/the-experience-gap-for-agents,,"A policy that gets 990 of 990 routine decisions right and 0 of 10 rare, critical ones is 99 percent accurate and fails every time it matters. At Conf42 Chaos Engineering 2026, Kaan Ozdogru, who works on machine learning at the London autonomous-driving company Wayve, used that toy evaluation to frame the experience gap and to argue for teaching agents with imagined experience.
+
+## Horses, deer and sheep
+
+Kaan opens with three clips: a line of horses crossing a central London junction, deer near a snowy residential road in Japan, a flock of sheep with the shepherd alongside. Ordinary for locals, but each is a corner of the world a driving model ""may barely have seen"". The experience gap is the difference between the experience available for learning and the situations an autonomous system has to handle. He splits it into two questions: coverage (has the agent seen anything similar?) and consequences (does it understand how its own actions change the situation?). The same holds for digital agents that use tools.
+
+## Why more data doesn't close it
+
+More ordinary driving improves ordinary driving, and the combinations of geometry, weather, visibility and other road users grow combinatorially. Expert demonstrations carry a further paradox: good drivers avoid mistakes, so the data contains few recoveries. And a recording only shows what happened after the action taken, not what would have happened otherwise. He then separates open-loop prediction from closed-loop control: small deviations that look almost correct on recorded data accumulate on the road, until the model must recover from a state its own behaviour created.
+
+Two shortcuts show how a network cheats its loss:
+
+- **The copycat problem:** about 99 percent of driving is uneventful, so copying the previous action scores well and the model learns not to react.
+- **Causal confusion:** the policy learns to brake when it sees brake lights instead of braking for the obstacle that made the driver stop.
+
+## From imitation to imagination
+
+An action-conditioned world model takes the current state plus a candidate action and predicts a possible next state. Feed that back into the policy and you get a closed-loop rollout: a hypothetical trajectory. That allows matched pairs (the pedestrian waits in case A, steps out in case B, our vehicle keeps its previous action) which catch copycat behaviour, plus interventions on the agent itself.
+
+Evidence he cites: at Wayve, with the in-house world model GAIA-3 they perturb scenes into safety-critical situations, and model comparisons made there translated to comparisons on the real road. In robotics, policies fine-tuned with reinforcement learning in imagination outperformed behavioural cloning alone, on two tasks at small scale. He is careful: ""maybe not a general guarantee"".
+
+## Where imagination fails
+
+A learned world model ""is not the world"". Videos can look convincing with the wrong physics, errors accumulate over long rollouts, and a policy trained inside an imperfect simulator can exploit its inaccuracies. For digital agents the world model may be a learned model of tool responses, or simply a sandbox running the real app. The loop he leaves: observe real behaviour, generate the missing experience, train and evaluate in a sandbox, validate in reality, and evaluate whole trajectories (goal, constraints, irreversible mistakes, recovery).
+
+## Who should watch
+
+ML engineers building agents that act in the world, and anyone designing evals for them. It's the most research-flavoured talk of the day, and unusually honest about limits. For a hands-on counterpart, try [Akshay Sharma's benchmark of agent fixes](https://www.conf42.com/Chaos_Engineering_2026_Akshay_Sharma_agents_pipelines_monitors) or [Nishant Kumar Thakur and Aishwarya Mathuria's blast-radius experiment](https://www.conf42.com/Chaos_Engineering_2026_Nishant_Kumar_Thakur_Aishwarya_Mathuria_agent_subagents_radius).
+
+[Watch Kaan's talk](https://www.conf42.com/Chaos_Engineering_2026_Kaan_Ozdogru_agents_experience_imagination), or see the [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026) event page.
+
+[Watch the talk on YouTube](https://youtu.be/-KHT4YU_bJo).
+",talk,chaos2026,talk:chaos2026/Kaan Ozdogru,,Conf42,,queued,"ai-agents, world-models, imitation-learning, autonomous-driving, evaluation"
 ,What an engineering platform owes its AI agents,"Jimmy Caputo of Harness at Conf42 Platform Engineering 2026 on the context layer, tools, guardrails and observability agents need to ship safely.",2026-11-05,platform2026/harness-what-platforms-owe-coding-agents,,"Most delivery platforms quietly assume a human is in the loop: someone who knows which test failures are noise, which directory not to touch, and when a deploy looks off. At Conf42 Platform Engineering 2026, Jimmy Caputo, Senior Director of Product Management at Harness, asked what happens to those assumptions once agents write the code, run the tests and open the pull requests. His answer is a platform that hands agents four things: context, tools, guardrails and observability.
 
 It's a compact, opinionated talk from a vendor, and it says so near the end, when Jimmy maps the ideas onto Harness. The first four-fifths stand on their own as a design checklist for any platform team.
