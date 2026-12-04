@@ -3,6 +3,10 @@
 Newest first. One entry per maintenance run (skill conf42-blog): published / scheduled / orphaned / enriched, and
 what's next.
 
+## 2026-12-04 - Nightly writer
+- 5 talk posts written from transcripts and queued (Status `queued`), all Chaos Engineering 2026 (event 2026-12-03): Nishant Kumar Thakur and Aishwarya Mathuria (Adobe, "isolated" subagents and leaked keys), Akshay Sharma (Salesforce, PipeMend agent-fix benchmark), Madhu Chenna (Electronic Arts, failure modes of ops agents), Ruby Agarwal (Avaya, organizational resilience), Kaan Ozdogru (Wayve, the experience gap).
+- Skipped: none from the plan. Not done on purpose: `enrich` (36), orphan sweep. Backfill leftovers python2022 and oss2020 (one talk each, not ready) and 23 talks still waiting for a transcript. The `website` sibling symlink points to the sreday checkout.
+
 ## 2026-12-03 - Nightly writer
 - 3 posts written from transcripts and queued (Status `queued`, released gradually by blog-rollout):
   - 1 sponsored post, Chaos Engineering 2026 (event 2026-12-03): Uma Mukkara, Harness (predict, prove, gate for agentic developers).
