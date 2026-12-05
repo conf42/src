@@ -421,8 +421,13 @@ def thumbnail_for(ev, row):
             hit = t
             break
     if not hit or not hit.get("file"):
-        return None, "no thumbnail for %s yet" % row["speakers"]
+        # a speaker cut from the lineup is not on the page, but the thumbnail drawn before the cut is still online
+        # (2026-12-04, Krishna Istarla). Same name as build/teasers.py gives it.
+        name = re.sub(r"[^a-z0-9]+", "-", events.plain(row["speakers"]).lower()).strip("-")
+        hit = {"file": "conf42-%s-%s-thumbnail.png" % (ev["short_url"], name), "guess": True}
     r = requests.get(base + urllib.parse.quote(hit["file"]), timeout=60)
+    if r.status_code != 200 and hit.get("guess"):
+        return None, "no thumbnail for %s yet" % row["speakers"]
     if r.status_code != 200:
         return None, "thumbnail not drawn yet (%d)" % r.status_code
     data = r.content
