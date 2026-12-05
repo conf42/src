@@ -135,11 +135,17 @@ def title_for(ev, cfg, row, written=None):
     return t + suffix(ev, cfg, row["speakers"])
 
 
+def abstract_line(ev, cfg, row):
+    """The description's first line, to the talk page. Left out while the talk is off the lineup (no page)."""
+    base = str((cfg.get("youtube") or {}).get("site") or "https://www.conf42.com/").rstrip("/") + "/"
+    return "Read the abstract ➤ " + base + talk_page(ev, row)
+
+
 def block(ev, cfg, row, chapters, written=None):
     yt = cfg.get("youtube") or {}
     base = str(yt.get("site") or "https://www.conf42.com/").rstrip("/") + "/"
     title = title_for(ev, cfg, row, written)
-    lines = [title, ""] + ([] if row.get("banished") else ["Read the abstract ➤ " + base + talk_page(ev, row)]) + [
+    lines = [title, ""] + ([] if row.get("banished") else [abstract_line(ev, cfg, row)]) + [
              "Other sessions at this event ➤ " + base + ev["short_url"],
              "Apply to speak ➤ " + str(yt.get("apply_url") or "https://cfp.ninja/?q=conf42&status=open"),
              "Join Discord ➤ " + str(yt.get("discord_url") or "https://discord.gg/yQneDJdJGV"),

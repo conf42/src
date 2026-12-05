@@ -250,6 +250,23 @@ class YouTube:
         r = self.call("DELETE", API + "/playlistItems", params={"id": item_id})
         return r.status_code in (200, 204), r.text[:200]
 
+    def add_abstract(self, video_id, line):
+        """Put the "Read the abstract" line on top of the live description (any hand edits kept). 1 + 50 units."""
+        r = self.call("GET", API + "/videos", params={"part": "snippet", "id": video_id})
+        if r.status_code != 200:
+            return False, r.text[:200]
+        items = r.json().get("items") or []
+        if not items:
+            return False, "video not found"
+        sn = items[0]["snippet"]
+        desc = sn.get("description") or ""
+        if "Read the abstract" in desc:
+            return True, "there"
+        keep = {k: sn[k] for k in ("title", "categoryId", "tags", "defaultLanguage", "defaultAudioLanguage") if k in sn}
+        keep["description"] = clean_text(line + "\n" + desc, 4900)
+        r = self.call("PUT", API + "/videos", params={"part": "snippet"}, json={"id": video_id, "snippet": keep})
+        return r.status_code == 200, r.text[:200]
+
     def status(self, video_id):
         r = self.call("GET", API + "/videos", params={"part": "status,processingDetails", "id": video_id})
         items = r.json().get("items") or [] if r.status_code == 200 else []
@@ -524,6 +541,8 @@ def event(run, cfg):
             rec["publish_at"] = body["status"]["publishAt"]
         if is_test:
             rec["test"] = True
+        if row.get("banished"):                           # off the lineup: no talk page to link yet (repair adds it)
+            rec["abstract"] = False
         old = done.get(key) or {}
         if old.get("id"):                                 # a redone talk: the new video replaces the old one
             rec["replaces"] = (old.get("replaces") or []) + [old["id"]]
@@ -782,6 +801,15 @@ def repair(yt, run, cfg, done, rows):
                     rec["captions"] = True
                     rec.pop("captions_note", None)
                     got.append("captions")
+            # a video that went up while its speaker was off the lineup has no "Read the abstract" line; once the
+            # speaker is back (restore_rows, or by hand) it goes on top of the description (2026-12-05: Krishna Istarla)
+            if rec.get("abstract") is False and not row.get("banished"):
+                ok, msg = yt.add_abstract(rec["id"], youtube.abstract_line(ev, cfg, row))
+                if not ok and limit(msg):
+                    break
+                if ok:
+                    rec.pop("abstract", None)
+                    got.append("abstract link")
             if rec.get("playlist") is False and "test talk" not in str(rec.get("playlist_note") or ""):
                 try:
                     if playlist_id is None:
