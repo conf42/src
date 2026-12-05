@@ -130,6 +130,13 @@ def match_talk(info, ev, by_key, talk_list):
     if t:
         row = next((r for r in by_key.values() if r["speakers"] == t["speakers"]), None)
         return row, why, None
+    # a speaker cut from the lineup who uploads late (Marek 2026-12-04, Krishna Istarla: the recorder no longer lists
+    # them, they type their name and sat "unmatched"). Matched against everybody, so a doubt is still a refusal.
+    t, how = events.match(names, [x for x in talk_list if not x.get("test")])
+    if t and t.get("banished"):
+        row = next((r for r in by_key.values() if r["speakers"] == t["speakers"]), None)
+        if row:
+            return row, how, "talk no longer in the lineup"
     return None, "", why
 
 
@@ -741,6 +748,15 @@ class Intake:
                     (run.state["talks"][key]["steps"].get("upload") or {}).get("status") == "done":
                 made = {r.get("video_md5") for i, r in st["items"].items()
                         if i != up["id"] and r.get("talk") == key and r.get("outcome") == "accept" and r.get("video_md5")}
+                # the same file can also have come by hand (Manual upload / old folder): its own Drive MD5 counts too
+                # (2026-12-04, Krishna Istarla sent one video both ways)
+                by_hand = (run.state["talks"][key].get("drive") or {}).get("id")
+                if by_hand:
+                    try:
+                        made.add(self.d.get(by_hand).get("md5Checksum"))
+                    except RuntimeError:                 # deleted since: the exact size still tells
+                        if int(video_meta.get("size") or 0) == int(run.state["talks"][key].get("source_size") or -1):
+                            made.add(video_meta.get("md5Checksum"))
                 if video_meta.get("md5Checksum") and video_meta["md5Checksum"] in made:
                     rec.update(talk=key)
                     self.finish(slug, st, up, rec, "superseded", "the same file as the one this talk was made from", [], [])

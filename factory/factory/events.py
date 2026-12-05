@@ -125,6 +125,27 @@ def banished(ev, current):
     return out
 
 
+def old_row(ev, speakers):
+    """The newest CSV row ({column: value}) a banished talk had, or None."""
+    for rows in _csv_history(ev["db_path"]):
+        for r in rows:
+            if (r.get("Name1") or "").strip() and _row(r)["speakers"] == speakers:
+                return {k: v or "" for k, v in r.items() if k}
+    return None
+
+
+def track_order(talk, current):
+    """The tracks of the lineup a returning talk could join, best first: its old one, then by shared words (keywords
+    and title), the smaller track first in a tie."""
+    words = lambda t: set(_norm("%s %s" % ((t.get("keywords") or "").replace(",", " "), t.get("title") or "")).split()) - _COMMON
+    mine, tracks = words(talk), {}
+    for t in current:
+        if t.get("track") and not (t.get("featured") or t.get("panel") or t.get("banished") or t.get("test")):
+            tracks.setdefault(t["track"], []).append(t)
+    return sorted(tracks, key=lambda k: (k != talk.get("track"), -sum(len(mine & words(t)) for t in tracks[k]) / len(tracks[k]),
+                                         len(tracks[k]), k))
+
+
 # letters NFKD does not take apart (Marek 2026-11-19: accents understood, never pushed to the website)
 _FOLD = str.maketrans({"ł": "l", "Ł": "L", "ø": "o", "Ø": "O", "ß": "ss", "đ": "d", "Đ": "D", "æ": "ae", "Æ": "AE",
                        "œ": "oe", "Œ": "OE", "þ": "th", "Þ": "Th", "ð": "d", "Ð": "D", "ı": "i", "ħ": "h", "Ħ": "H"})

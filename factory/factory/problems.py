@@ -88,6 +88,8 @@ def items(slug, state, intake_state, youtube, lines=(), skipped=()):
             out.append(item("look", "%s: Talk Highlights were not made (%s) - tried again when the talk is next processed" % (key, hl.get("none"))))
         if yt.get("id") and yt.get("thumbnail") is False and not yt.get("thumbnail_note"):
             out.append(item("look", "%s: the thumbnail did not go up (youtu.be/%s) - tried again every pass" % (key, yt["id"])))
+        if yt.get("id") and yt.get("lineup_note"):
+            out.append(item("look", "%s is on YouTube but not back in the lineup (%s)" % (key, str(yt["lineup_note"])[:160])))
         if yt.get("id") and yt.get("playlist") is False and "test talk" not in str(yt.get("playlist_note") or ""):
             out.append(item("look", "%s: not in the event's playlist yet (youtu.be/%s) - tried again every pass" % (key, yt["id"])))
         if yt.get("id") and yt.get("captions") is False:

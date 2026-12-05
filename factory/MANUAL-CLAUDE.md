@@ -72,6 +72,12 @@ on the list.
 
 ## Changelog
 
+- **2026-12-04** - **A late video brings the speaker back.** A speaker who was cut from the lineup and then uploads
+  gets their row in Excels_for_WWW back with the YouTube link, and the talk page returns to the site. The talk joins
+  its old track, or the closest one when that is gone or full: a track never goes over 6 talks and no track is
+  started for one talk. When every track is full, the factory page says so instead. A talk that was cut after its
+  video was already out stays cut. A cut speaker who types their name in the recorder is now recognised, and the same
+  video sent twice (recorder and Manual upload) is not made twice. Needs version 12 of the Conf42 upload script.
 - **2026-12-03** - Zoom in, and branding in post (`factory/zoom.py`, `factory/framing.py`). A speaker who shares a
   browser tab or a window instead of the slideshow used to get tabs, the address bar and dark pillars on every
   slide. Now, for a deck rebuilt from the shared screen, each slide is cut to the slide itself; and before a talk

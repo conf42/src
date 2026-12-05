@@ -487,6 +487,7 @@ def event(run, cfg):
     yield from schedule_sweep(yt, ev, cfg, done)
     if not todo:
         yield from playlist_order(yt, ev, cfg, done, run)
+        yield from restore_rows(ev, done, raw)
         yield from sheet_links(ev, done, raw)             # links of earlier passes that are not in the sheet yet
         return
     yt.check_channel((cfg.get("youtube") or {}).get("channel_id"))
@@ -567,6 +568,7 @@ def event(run, cfg):
             yield ("youtube: %s was redone - this is the new video. The old one is still on YouTube and in the playlist: "
                    "delete it at https://studio.youtube.com/video/%s/edit" % (key, rec["replaces"][-1]))
     yield from playlist_order(yt, ev, cfg, done, run)
+    yield from restore_rows(ev, done, raw)
     yield from sheet_links(ev, done, raw)
 
 
@@ -806,6 +808,59 @@ def sheet_post(body):
     r = requests.post(urllib.parse.urlunparse(u._replace(query="")), data=json.dumps(dict(body, token=token)), timeout=120)
     r.raise_for_status()
     return r.json()
+
+
+# a track holds 3 to 6 talks; a returning talk only joins an existing one, so it never makes a track of its own
+TRACK_MAX = 6
+# uploads from here on bring a cut speaker back; older ones were settled by hand
+RESTORE_FROM = "2026-12-04"
+
+
+def restore_rows(ev, done, raw, post=None):
+    """A speaker cut from the lineup whose video went up after the cut comes back (Marek 2026-12-04: "late uploads like
+    this should bring the speaker back in, while respecting the rules about the number of sessions per track"). The
+    "Conf42 upload" script (action "restore", v12) copies the row from the tab's backup copy, or writes the one the CSV
+    had, at the end of the first track in `tracks` that has room. A talk whose link was in the sheet before it was cut
+    is left out: that cut was made knowing the video. Yields log lines; never fails the pass."""
+    tab = os.path.splitext(os.path.basename(ev.get("db_path") or ""))[0]
+    current = [t for t in raw.values() if not t.get("banished")]
+    rows = []
+    for key, rec in sorted(done.items()):
+        t = raw.get(key)
+        if not t or not t.get("banished") or t.get("test") or rec.get("test") or not rec.get("id") or rec.get("sheet") \
+                or str(rec.get("uploaded_at") or "") < RESTORE_FROM:
+            continue
+        rows.append({"key": key, "name1": t["name1"], "name2": t.get("name2") or "", "title": t.get("title") or "",
+                     "url": "https://youtu.be/%s" % rec["id"], "featured": bool(t.get("featured")),
+                     "tracks": events.track_order(t, current), "row": events.old_row(ev, key) or {}})
+    if not rows or not tab:
+        return
+    try:
+        d = (post or sheet_post)({"action": "restore", "tab": tab, "max": TRACK_MAX, "rows": rows})
+    except LookupError:
+        return
+    except Exception as e:                               # noqa: BLE001
+        d = {"error": str(e)[:200]}
+    back = []
+    for r in rows:
+        what, rec = (d.get("results") or {}).get(r["key"]) or d.get("error") or "no answer", done[r["key"]]
+        if what.startswith("restored"):
+            rec["sheet"] = r["url"]
+            rec.pop("sheet_note", None)
+            rec.pop("lineup_note", None)
+            back.append(r["key"])
+            yield "sheet: %s is back in the lineup (%s)" % (r["key"], what)
+        elif what == "there":                            # put back by hand meanwhile: sheet_links writes the link
+            rec.pop("lineup_note", None)
+        else:
+            if what == "bad action":
+                what = "the Conf42 upload script needs v12"
+            rec["lineup_note"] = what
+            yield "sheet: %s is on YouTube but not back in the lineup (%s)" % (r["key"], what)
+    save(ev["short_url"], done)
+    if back and post is None:
+        from . import sheetcsv
+        yield from sheetcsv.ship(ev)
 
 
 def sheet_links(ev, done, raw, post=None):
