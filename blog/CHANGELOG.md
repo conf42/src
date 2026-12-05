@@ -3,6 +3,11 @@
 Newest first. One entry per maintenance run (skill conf42-blog): published / scheduled / orphaned / enriched, and
 what's next.
 
+## 2026-12-05 - Nightly writer
+- 0 posts queued. Nothing was due; no roundups or plugs were ready.
+- Skipped: python2022 / Filipi Pires (Conf42 Python 2022), "Malware hunting - Using python as an attack weapon". The talk is a live demo of downloading real malware and getting a reverse shell past endpoint products, so it was not summarised. A `Status: hidden` stub row was added so later runs stop listing it.
+- Not done on purpose: `enrich` (36), orphan sweep (1 orphaned: obs2026 Ravi Chandra), oss2020 backfill (not ready), 23 talks still waiting for a transcript.
+
 ## 2026-12-04 - Nightly writer
 - 5 talk posts written from transcripts and queued (Status `queued`), all Chaos Engineering 2026 (event 2026-12-03): Nishant Kumar Thakur and Aishwarya Mathuria (Adobe, "isolated" subagents and leaked keys), Akshay Sharma (Salesforce, PipeMend agent-fix benchmark), Madhu Chenna (Electronic Arts, failure modes of ops agents), Ruby Agarwal (Avaya, organizational resilience), Kaan Ozdogru (Wayve, the experience gap).
 - Skipped: none from the plan. Not done on purpose: `enrich` (36), orphan sweep. Backfill leftovers python2022 and oss2020 (one talk each, not ready) and 23 talks still waiting for a transcript. The `website` sibling symlink points to the sreday checkout.
