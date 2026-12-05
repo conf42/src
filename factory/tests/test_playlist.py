@@ -254,6 +254,36 @@ def main():
         py2 = PY()
         list(ytupload.schedule_sweep(py2, ev, {}, {"S": {"id": "vs", "privacy": "unlisted"}}, kick + dt.timedelta(days=4)))
         check("... never days later (older events untouched)", py2.pub == [])
+
+        # a video that went up while its speaker was off the lineup gets the abstract link once they are back
+        class AY:
+            def __init__(self, ok=True, msg=""):
+                self.got, self.ok, self.msg = [], ok, msg
+
+            def add_abstract(self, vid, line):
+                self.got.append((vid, line))
+                return self.ok, self.msg
+
+        class Run:
+            ev = {"short_url": "chaos2026", "title": "Conf42 Chaos Engineering 2026"}
+            state = {"talks": {"K": {"finished": True}, "B": {"finished": True}}}
+
+            def srt_path(self, t):
+                return "/nonexistent.srt"
+        real_line = ytupload.youtube.abstract_line
+        ytupload.youtube.abstract_line = lambda ev, cfg, r: "Read the abstract ➤ page-" + r["speakers"]
+        try:
+            recs = {"K": {"id": "vk", "abstract": False, "thumbnail": True, "captions": True, "playlist": True},
+                    "B": {"id": "vb", "abstract": False, "thumbnail": True, "captions": True, "playlist": True}}
+            ay = AY()
+            list(ytupload.repair(ay, Run(), {}, recs, {"K": row("K"), "B": row("B", banished=True)}))
+            check("abstract link added once back, not while still off the lineup",
+                  ay.got == [("vk", "Read the abstract ➤ page-K")] and "abstract" not in recs["K"] and recs["B"]["abstract"] is False)
+            recs = {"K": {"id": "vk", "abstract": False, "thumbnail": True, "captions": True, "playlist": True}}
+            list(ytupload.repair(AY(False, "quotaExceeded"), Run(), {}, recs, {"K": row("K")}))
+            check("abstract link refused for the limit: tried again next pass", recs["K"]["abstract"] is False)
+        finally:
+            ytupload.youtube.abstract_line = real_line
     finally:
         ytupload.save = real_save
     print("\nALL PASSED" if not fails else "\n%d FAILED" % len(fails))

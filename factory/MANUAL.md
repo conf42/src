@@ -181,6 +181,9 @@ the other one did.
 
 ## Changelog
 
+- **2026-12-05** - **A returning speaker's video gets its abstract link.** A video that went up while its speaker was
+  off the lineup has no "Read the abstract" line, because there was no talk page to link to yet. Once the speaker is
+  back, the factory puts that line at the top of the video's description by itself, keeping anything edited by hand.
 - **2026-12-04** - **A late video brings the speaker back.** A speaker who was cut from the lineup and then uploads
   gets their row in Excels_for_WWW back with the YouTube link, and the talk page returns to the site. The talk joins
   its old track, or the closest one when that is gone or full: a track never goes over 6 talks and no track is
