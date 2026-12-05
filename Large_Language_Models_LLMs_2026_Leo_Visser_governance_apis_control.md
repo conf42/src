@@ -6,7 +6,11 @@ Video: https://www.youtube.com/watch?v=eTT9MCGOKwU
 
 ## Abstract
 
-Everyone uses AI to improve their organization, but if you are not careful, youll drain your budget, increase energy usage, or create risks you never intended. Do you keep a leash on your AI?  In this session I will demonstrate how to bring solid governance and sustainability into your AI landscape using Azure API Management and Azure AI Foundry. You will learn about practical controls such as content filtering, token-aware throttling, and caching. I will show you when and how to implement these controls to create safer and more sustainable AI systems.  If you want your organization to waste less energy on AI systems while making them safer to use, this talk is for you!
+Everyone uses AI to improve their organization, but if you are not careful, you’ll drain your budget, increase energy usage, or create risks you never intended. Do you keep a leash on your AI?
+
+In this session I will demonstrate how to bring solid governance and sustainability into your AI landscape using Azure API Management and Azure AI Foundry. You will learn about practical controls such as content filtering, token-aware throttling, and caching. I will show you when and how to implement these controls to create safer and more sustainable AI systems.
+
+If you want your organization to waste less energy on AI systems while making them safer to use, this talk is for you!
 
 ## Transcript
 

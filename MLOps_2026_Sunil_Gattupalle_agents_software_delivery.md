@@ -12,9 +12,7 @@ Before a coding agent changes a service, it helps to know who owns it, where it 
 
 We’ll show how Harness models those relationships in a software delivery knowledge graph and makes them available to agents through the Model Context Protocol (MCP). We’ll follow a plain-language question from prompt to answer, showing how the graph checks that the requested relationships exist and returns only the records the user has permission to see.
 
-
 In the demo, we’ll ask a coding agent the same question with and without the graph. You’ll see which details it can establish from the repository alone and what it can verify once it can follow a change into production.
-
 
 Thanks!
 

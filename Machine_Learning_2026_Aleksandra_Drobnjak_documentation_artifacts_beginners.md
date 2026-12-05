@@ -6,7 +6,7 @@ Video: https://www.youtube.com/watch?v=ecd60IxMPU4
 
 ## Abstract
 
-Experimenting with LLMs is fun until someone asks: who approved this, mwhat changed, what data was used, and can we explain it? Let's demystify "Minimum Viable AIMS": ISO 42001 documentation artifacts that make your organization’s AI management system audit-ready.
+Experimenting with LLMs is fun until someone asks: who approved this, what changed, what data was used, and can we explain it? Let's demystify "Minimum Viable AIMS": ISO 42001 documentation artifacts that make your organization’s AI management system audit-ready.
 
 ## Transcript
 

@@ -16,7 +16,6 @@ Information Extraction Agent - identifies key clinical entities such as symptoms
 
 Summarization Agent - generates structured SOAP notes and validates internal consistency through a self-reflective loop.
 
-
 Attendees will see how LangGraph enables state-aware orchestration and real-time coordination between these agents, how to integrate retrieval grounding using clinical ontologies (ICD-10, SNOMED), and how to measure performance with F1, ROUGE-L, and readability metrics.
 
 By the end, participants will deploy a lightweight, production-ready prototype that demonstrates how agentic workflows can automate time-consuming documentation tasks, while remaining transparent, auditable, and compliant.
