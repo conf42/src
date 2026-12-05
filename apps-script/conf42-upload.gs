@@ -30,6 +30,10 @@
  *   POST {action:"dispatch", token, event, ...}         "Run now" on conf42.com/factory -> GitHub workflow_dispatch
  *   POST {action:"credits", token, event, talk, top_up}  the factory's ONE email (Marek 2026-11-13): "Need more Descript
  *        credits" to NOTIFY_TO (default: this account), at most once every 12 hours
+ *   POST {action:"restore", token, tab, max, rows:[{key, name1, name2, title, url, featured, tracks, row}]}   v12 (Marek
+ *        2026-12-04): a speaker cut from the lineup whose video came late gets the row back, at the end of the first of
+ *        `tracks` with fewer than `max` talks. Copied from the tab's backup copy ("Kopia arkusza <tab>", with its
+ *        formulas, colours and email), else written from `row`. Adds rows only, never changes or removes one.
  *   POST {action:"titles", token, tab, rows:[{key, name1, name2, was, title}]}   v11 (Marek 2026-12-03): the title on
  *        the deck's first slide into the Title cell - only when the cell still holds `was`. Old title kept in a cell note.
  *   POST {action:"sheet", token, tab, rows:[{key, name1, name2, title, url, was}]}   v7 (Marek 2026-11-13): the
@@ -53,7 +57,7 @@
  *   Re-deploy after editing: Deploy -> Manage deployments -> edit -> New version (the URL stays the same).
  */
 
-var VERSION = 11;   // v11: action "titles" (a talk's Title cell in Excels_for_WWW follows the title on the deck's first slide - only when the cell still holds the title the factory read);v10: action "feedback" (the recorder's Feedback form: a note, screenshots and its log, mailed to the script's owner - NOTIFY_TO if set);v9: ?list also answers `tabs` {tab title: gid} of Excels_for_WWW (the factory's sheet -> CSV; its token's project has no Sheets API); v8: a talk's "screen stills.zip" for its Talk Highlights (start with only `stills` + folder_id; never part of "complete"); v7: action "sheet" (YouTube links into Excels_for_WWW); v2: finish returns Drive's own size + MD5 per file; v3: recorded pings + ?status (no mails)
+var VERSION = 12;   // v12: action "restore" (a speaker cut from the lineup whose video came late gets the row back);v11: action "titles" (a talk's Title cell in Excels_for_WWW follows the title on the deck's first slide - only when the cell still holds the title the factory read);v10: action "feedback" (the recorder's Feedback form: a note, screenshots and its log, mailed to the script's owner - NOTIFY_TO if set);v9: ?list also answers `tabs` {tab title: gid} of Excels_for_WWW (the factory's sheet -> CSV; its token's project has no Sheets API); v8: a talk's "screen stills.zip" for its Talk Highlights (start with only `stills` + folder_id; never part of "complete"); v7: action "sheet" (YouTube links into Excels_for_WWW); v2: finish returns Drive's own size + MD5 per file; v3: recorded pings + ?status (no mails)
 var WORKSPACE_ID = '1BBrIvD-vIxdPoDj9jUG5cjPnlD3YWNib';   // "Conf42 Speaker Workspace/Auto upload" (owner mark@sreday.com)
 var MANUAL_ID = '1vM_-_JZ8lgWUUyTmWxgOPxExw-FESPRG';    // "Conf42 Speaker Workspace/Manual upload": speakers drop files by hand
 var ORIGINS = ['https://www.conf42.com', 'https://conf42.com'];
@@ -102,6 +106,7 @@ function doPost(e) {
     if (data.action === 'credits') return respond(credits(data));
     if (data.action === 'sheet') return respond(sheet(data));
     if (data.action === 'titles') return respond(titles(data));
+    if (data.action === 'restore') return respond(restore(data));
     if (data.action === 'feedback') return respond(feedback(data));
   } catch (err) {
     Logger.log(data.action + ': ' + err + '\n' + (err.stack || ''));
@@ -467,6 +472,72 @@ function sheet(data) {
       results[key] = 'written';
     });
     SpreadsheetApp.flush();
+  } finally {
+    lock.releaseLock();
+  }
+  return { ok: true, tab: tab, results: results };
+}
+
+// v12: a speaker cut from the lineup whose video came late gets the row back (see the header)
+function restore(data) {
+  if (!tokenOk(data.token)) return { ok: false, error: 'forbidden' };
+  var tab = String(data.tab || '');
+  if (!/^[A-Za-z0-9_]{3,40}$/.test(tab)) return { ok: false, error: 'bad tab' };
+  var rows = (data.rows || []).slice(0, 20), results = {}, max = Math.min(Number(data.max) || 6, 12);
+  var norm = function (s) { return String(s == null ? '' : s).toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim(); };
+  var lock = LockService.getScriptLock();
+  lock.waitLock(30000);
+  try {
+    var book = SpreadsheetApp.openById(SHEET_ID), sh = book.getSheetByName(tab);
+    if (!sh) return { ok: false, error: 'no tab ' + tab };
+    var backup = book.getSheetByName('Kopia arkusza ' + tab) || book.getSheetByName('Copy of ' + tab);
+    rows.forEach(function (r) {
+      var key = clean(r.key || r.name1, 200), url = String(r.url || '');
+      if (!/^https:\/\/youtu\.be\/[\w-]{11}$/.test(url)) { results[key] = 'bad link'; return; }
+      var values = sh.getDataRange().getValues(), head = values[0].map(function (h) { return String(h).trim(); });
+      var cF = head.indexOf('Featured'), cTr = head.indexOf('Track'), cN1 = head.indexOf('Name1'), cY = head.indexOf('YouTube');
+      if (cF < 0 || cTr < 0 || cN1 < 0 || cY < 0) { results[key] = 'no Featured / Track / Name1 / YouTube column'; return; }
+      var cN2 = head.indexOf('Name2'), count = {}, last = {}, keynote = 0;
+      for (var i = 1; i < values.length; i++) {
+        if (!norm(values[i][cN1])) continue;
+        if (norm(values[i][cN1]) === norm(r.name1) && (cN2 < 0 || norm(values[i][cN2]) === norm(r.name2))) { results[key] = 'there'; return; }
+        if (norm(values[i][cF]) === 'yes') { keynote = i; continue; }
+        var t = String(values[i][cTr]).trim();
+        count[t] = (count[t] || 0) + 1;
+        last[t] = i;
+      }
+      var track = '', after = keynote;                   // 0-based row the new one goes under
+      if (!r.featured && !Object.keys(count).some(function (t) { return t; })) {
+        after = last[''] || keynote;                     // a lineup without tracks yet: at the end
+      } else if (!r.featured) {
+        var room = (r.tracks || []).filter(function (t) { return t && count[t] && count[t] < max; });
+        if (!room.length) { results[key] = 'every track is full (' + max + ' talks)'; return; }
+        track = String(room[0]);
+        after = last[track];
+      }
+      var from = 0;                                      // 1-based row in the backup tab, same columns only
+      if (backup) {
+        var old = backup.getDataRange().getValues();
+        if (old[0].map(function (h) { return String(h).trim(); }).join('|') === head.join('|')) {
+          for (var j = 1; j < old.length; j++) if (norm(old[j][cN1]) === norm(r.name1) && (cN2 < 0 || norm(old[j][cN2]) === norm(r.name2))) from = j + 1;
+        }
+      }
+      if (!from && !(r.row && r.row.Name1)) { results[key] = 'no old row found'; return; }
+      sh.insertRowAfter(after + 1);
+      var dest = sh.getRange(after + 2, 1, 1, head.length);
+      if (from) {
+        backup.getRange(from, 1, 1, head.length).copyTo(dest);
+      } else {
+        dest.setValues([head.map(function (h) {
+          var v = h && r.row[h] != null ? String(r.row[h]) : '';
+          return /^[=+]/.test(v) ? "'" + v : v;          // a speaker's text is never a formula
+        })]);
+      }
+      sh.getRange(after + 2, cTr + 1).setValue(track);
+      sh.getRange(after + 2, cY + 1).setValue(url);
+      SpreadsheetApp.flush();
+      results[key] = 'restored' + (track ? ', track ' + track + ' now has ' + (count[track] + 1) : ', keynotes');
+    });
   } finally {
     lock.releaseLock();
   }

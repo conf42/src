@@ -5,7 +5,7 @@ import sys
 import tempfile
 
 sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
-from factory import ytupload  # noqa: E402
+from factory import events, ytupload  # noqa: E402
 
 
 def main():
@@ -51,10 +51,33 @@ def main():
     list(ytupload.sheet_links(ev, done, raw, lambda b: asked.append(b) or {"ok": True, "results": {"Ada Lovelace": "written"}}))
     ada = next(r for r in asked[0]["rows"] if r["key"] == "Ada Lovelace")
     redone(check)
+    restored(check)
     check("a new video replaces the factory's own earlier link", ada["was"] == "https://youtu.be/aaaaaaaaaaa"
           and done["Ada Lovelace"]["sheet"] == "https://youtu.be/ccccccccccc")
     print("\n%s" % ("ALL PASSED" if not fails else "%d FAILED: %s" % (len(fails), "; ".join(fails))))
     return len(fails)
+
+
+def restored(check):
+    """A speaker cut from the lineup whose video came late gets the row back (Marek 2026-12-04)."""
+    T = lambda n, track, kw, **k: dict({"name1": n, "name2": "", "speakers": n, "title": "Talk", "keywords": kw, "track": track}, **k)
+    raw = {t["speakers"]: t for t in [T("A", "security", "agents,secrets"), T("B", "data", "kafka"), T("Late", "security", "kafka", banished=True),
+                                      T("Moved", "culture", "kafka", banished=True), T("Cut", "data", "x", banished=True),
+                                      T("Old", "data", "x", banished=True), T("Factory Test", "", "", banished=True, test=True)]}
+    up = lambda i, **k: dict({"id": i * 11, "uploaded_at": "2026-12-05T10:00:00Z"}, **k)
+    done = {"A": up("a"), "Late": up("l"), "Moved": up("m"), "Cut": up("c", sheet="https://youtu.be/" + "c" * 11),
+            "Old": up("o", uploaded_at="2026-10-01T10:00:00Z"), "Factory Test": up("t")}
+    ev, asked, keep = {"short_url": "test2027", "db_path": os.path.join("x", "_db", "TEST_2027.csv")}, [], events.old_row
+    events.old_row = lambda ev, k: {"Name1": k}
+    try:
+        log = list(ytupload.restore_rows(ev, done, raw, lambda b: asked.append(b) or {"ok": True, "results": {
+            "Late": "restored, track security now has 4", "Moved": "every track is full (6 talks)"}}))
+    finally:
+        events.old_row = keep
+    rows = {r["key"]: r for r in asked[0]["rows"]}
+    check("only late uploads of cut speakers come back", sorted(rows) == ["Late", "Moved"])
+    check("the old track first, else the closest", rows["Late"]["tracks"][0] == "security" and rows["Moved"]["tracks"][0] == "data")
+    check("restored = link in the sheet; full = said", done["Late"].get("sheet") and done["Moved"].get("lineup_note") and len(log) == 2)
 
 
 def redone(check):
