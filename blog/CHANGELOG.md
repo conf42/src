@@ -3,6 +3,11 @@
 Newest first. One entry per maintenance run (skill conf42-blog): published / scheduled / orphaned / enriched, and
 what's next.
 
+## 2026-12-06 - Nightly writer
+- 1 talk post written from its transcript and queued (Status `queued`, released gradually by blog-rollout): Chaos Engineering 2026 (event 2026-12-03), Krishna Istarla (Global Payments, Agentforce MCP integrations and seven CRM failure risks).
+- Skipped: none from the plan. Nothing else was due; no roundups or plugs were proposed.
+- Not done on purpose: `enrich` (36), orphan sweep (1 orphaned: obs2026 Ravi Chandra), oss2020 backfill (not ready), 23 talks still waiting for a transcript.
+
 ## 2026-12-05 - Nightly writer
 - 0 posts queued. Nothing was due; no roundups or plugs were ready.
 - Skipped: python2022 / Filipi Pires (Conf42 Python 2022), "Malware hunting - Using python as an attack weapon". The talk is a live demo of downloading real malware and getting a reverse shell past endpoint products, so it was not summarised. A `Status: hidden` stub row was added so later runs stop listing it.
