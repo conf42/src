@@ -391,6 +391,8 @@ function credits(data) {
           'Top up: ' + link + NL + '(profile photo, top right > Settings > Usage > Top up)' + NL + NL +
           'Then start the factory again (GitHub Actions > factory cloud > Run workflow) - it carries on where it stopped.' });
   p.setProperty('credits_mail_at', String(Date.now()));
+  snapLog('conf42-credits', 'sent', { source: 'conf42-upload', brand: 'conf42', event: clean(data.event, 100), recipients: 1,
+                                      subject: 'Need more Descript credits' });
   return { ok: true };
 }
 
@@ -435,6 +437,8 @@ function feedback(data) {
   };
   if (reply) mail.replyTo = reply;
   MailApp.sendEmail(mail);
+  snapLog('conf42-feedback', 'sent', { source: 'conf42-upload', brand: 'conf42', event: clean(ev.label, 100), recipients: 1,
+                                       subject: mail.subject, note: files.length + ' attachment(s)' });
   return { ok: true };
 }
 
@@ -670,4 +674,32 @@ function selftest() {
   if (!props().getProperty('UPLOAD_TOKEN')) Logger.log('WARNING: set the UPLOAD_TOKEN script property');
   var ss = SpreadsheetApp.openById(SHEET_ID);   // v7: asks for the spreadsheet permission, proves the sheet opens
   Logger.log('ok: %s opens with %s tabs', ss.getName(), ss.getSheets().length);
+}
+
+// ---- Snap's mail log (Marek 2026-12-05) -----------------------------------------------------------
+// "tie all automated emails to the Snap tool, so it appears in its logs and is debuggable": every send (and every
+// failed one) is reported to scan.sreday.com/snap (Log menu, "Automated mail"). Script Property SNAP_MAIL_KEY =
+// Snap's DATA_DIR/snap/mailkey (never in this file: the repo is public); without it nothing is reported. The report
+// never stops or slows a send by more than a moment, and never throws. Same helper in every form script.
+function snapLog(flow, outcome, f) {
+  try {
+    var key = PropertiesService.getScriptProperties().getProperty('SNAP_MAIL_KEY');
+    if (!key) return;
+    f = f || {};
+    var body = { flow: flow, outcome: outcome, source: f.source || 'apps-script', brand: f.brand || '', event: f.event || '',
+                 recipients: f.recipients || 0, subject: f.subject || '', reason: f.reason ? String(f.reason) : '',
+                 note: f.note || '', thread: f.thread || '', every: f.every || 0 };
+    UrlFetchApp.fetch('https://scan.sreday.com/snap/api/mail', { method: 'post', contentType: 'application/json',
+      headers: { Authorization: 'Bearer ' + key }, payload: JSON.stringify(body), muteHttpExceptions: true });
+  } catch (err) {
+    Logger.log('Snap mail log: report not taken: ' + err);
+  }
+}
+function threadOf(message) {
+  try { return message.getThread().getId(); } catch (err) { return ''; }
+}
+// Editor test: run once after pasting SNAP_MAIL_KEY (it also grants "connect to an external service"). Sends no
+// email; Snap's Log menu then lists this flow as "last heard from" just now.
+function testSnapLog() {
+  snapLog('conf42-feedback', 'checked', { source: 'conf42-upload' });
 }
