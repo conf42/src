@@ -6,7 +6,15 @@ Video: https://www.youtube.com/watch?v=3kp5FpqwTv0
 
 ## Abstract
 
-Your monitoring is green. Your app returns a healthy 200 for every check you configured. And your customers can't pay you, because Stripe is degraded and your checkout flow silently died twenty minutes ago. This is what most outages actually look like now. The thing that broke isn't the thing you built. It's the payment provider, the identity provider, the CDN, the LLM API you added last quarter. Your app is fine. Your app is also useless. I work on monitoring, and this talk is about the gap between "is my service responding" and "does my service actually work." I'll go through what dependency-driven failure looks like in practice, why the usual response of adding more checks doesn't fix it, and how you find out what your app depends on in the first place, including the fact that most teams genuinely don't know. I'll also make an argument I'm happy to defend: you can't trust a platform to report its own outage. The party with the incentive to under-report is the same party doing the reporting, which is why an outside observer still matters no matter how good your internal telemetry gets. Practical takeaways for anyone who owns an on-call rotation and has ever watched a dashboard stay green through an incident.
+Your monitoring is green. Your app returns a healthy 200 for every check you configured. And your customers can't pay you, because Stripe is degraded and your checkout flow silently died twenty minutes ago.
+
+This is what most outages actually look like now. The thing that broke isn't the thing you built. It's the payment provider, the identity provider, the CDN, the LLM API you added last quarter. Your app is fine. Your app is also useless.
+
+I work on monitoring, and this talk is about the gap between "is my service responding" and "does my service actually work." I'll go through what dependency-driven failure looks like in practice, why the usual response of adding more checks doesn't fix it, and how you find out what your app depends on in the first place, including the fact that most teams genuinely don't know.
+
+I'll also make an argument I'm happy to defend: you can't trust a platform to report its own outage. The party with the incentive to under-report is the same party doing the reporting, which is why an outside observer still matters no matter how good your internal telemetry gets.
+
+Practical takeaways for anyone who owns an on-call rotation and has ever watched a dashboard stay green through an incident.
 
 ## Transcript
 

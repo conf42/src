@@ -6,7 +6,7 @@ Video: https://www.youtube.com/watch?v=Y-HCcRIr8Vg
 
 ## Abstract
 
-What if IT support could fix issues before users report them? Learn how machine learning, conversational AI, and automation enable a Zero Service Desk eliminating tickets, predicting incidents, and delivering autonomous, self-service IT at scale.
+What if IT support could fix issues before users report them? Learn how machine learning, conversational AI, and automation enable a Zero Service Desk, eliminating tickets, predicting incidents, and delivering autonomous, self-service IT at scale.
 
 ## Transcript
 

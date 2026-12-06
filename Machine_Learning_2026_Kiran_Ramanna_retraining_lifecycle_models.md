@@ -6,7 +6,7 @@ Video: https://www.youtube.com/watch?v=XOd4qr4TwHo
 
 ## Abstract
 
-Why do most ML pilots fail to scale? It’s not the models it’s readiness. Learn a practical blueprint to stop pilot sprawl, align teams, and build the data, governance, and infrastructure foundations required to move machine learning into production with confidence.
+Why do most ML pilots fail to scale? It’s not the models, it’s readiness. Learn a practical blueprint to stop pilot sprawl, align teams, and build the data, governance, and infrastructure foundations required to move machine learning into production with confidence.
 
 ## Transcript
 

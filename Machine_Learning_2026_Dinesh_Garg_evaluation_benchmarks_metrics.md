@@ -6,7 +6,7 @@ Video: https://www.youtube.com/watch?v=v6am64xyEeA
 
 ## Abstract
 
-Discover how to deploy production ML models that turn messy IoT warehouse data into real-time intelligence. Learn the MLOps, feature engineering, and deployment strategies that actually work at scale
+Discover how to deploy production ML models that turn messy IoT warehouse data into real-time intelligence. Learn the MLOps, feature engineering, and deployment strategies that actually work at scale.
 
 ## Transcript
 

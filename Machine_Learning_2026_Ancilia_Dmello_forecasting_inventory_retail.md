@@ -6,7 +6,7 @@ Video: https://www.youtube.com/watch?v=F6Okuh3Eqtg
 
 ## Abstract
 
-Shipping ML is harder than training it. Learn how to move models from notebooks to reliable production with a scalable, observable MLOps framework on Google Cloud covering real-time, batch, and streaming inference, drift detection, CI/CD, and retraining.
+Shipping ML is harder than training it. Learn how to move models from notebooks to reliable production with a scalable, observable MLOps framework on Google Cloud, covering real-time, batch, and streaming inference, drift detection, CI/CD, and retraining.
 
 ## Transcript
 

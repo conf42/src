@@ -6,7 +6,7 @@ Video: https://www.youtube.com/watch?v=8pQx3Wqj4cs
 
 ## Abstract
 
-Static compliance policies can’t keep up with Zero Trust. Learn how machine learning enables real-time, adaptive compliance by continuously learning from user behavior, endpoint telemetry, and threat intelligence turning compliance into an intelligent security control.
+Static compliance policies can’t keep up with Zero Trust. Learn how machine learning enables real-time, adaptive compliance by continuously learning from user behavior, endpoint telemetry, and threat intelligence, turning compliance into an intelligent security control.
 
 ## Transcript
 
