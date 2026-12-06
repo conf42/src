@@ -912,6 +912,44 @@
 &lt;p&gt;&lt;a href="https://youtu.be/zWEah11Tf_E"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
 </entry>
 <entry>
+<title>A valid MCP tool call can still be the wrong one: seven CRM risks</title>
+<link href="https://www.conf42.com/blog/chaos2026/agentforce-mcp-seven-crm-risks"/>
+<id>https://www.conf42.com/blog/chaos2026/agentforce-mcp-seven-crm-risks</id>
+<published>2026-12-03T00:00:00Z</published>
+<updated>2026-12-03T00:00:00Z</updated>
+<summary>Krishna Istarla (Global Payments) at Conf42 Chaos Engineering 2026 on seven ways untrusted CRM text steers Agentforce MCP agents, and four layers that stop them.</summary>
+<content type="html">&lt;p&gt;Your CRM is a pile of text that strangers wrote, and an agent with tool access reads all of it. At &lt;a href="https://www.conf42.com/chaos2026"&gt;Conf42 Chaos Engineering 2026&lt;/a&gt;, Krishna Istarla, Senior Software Engineer at Global Payments, walks through seven ways that goes wrong in Salesforce Agentforce integrations built on MCP, and the four layers of defence he puts around them. The one-line version: MCP gives an agent a standard way to call tools, but it does not decide whether a given call should be allowed.&lt;/p&gt;
+&lt;h2&gt;Why would a perfectly valid tool call be wrong?&lt;/h2&gt;
+&lt;p&gt;Istarla names three ingredients that combine badly: the CRM is full of text you didn't write (cases, knowledge articles, account notes), the agent has real power to query, update and send data, and nothing sits between the untrusted content and the powerful tool. His rule for the whole talk: "what the agent reads is evidence, right? It's never a permission."&lt;/p&gt;
+&lt;p&gt;He frames every step with five questions: who is acting, what kind of data is this, what is being asked, where is it going, and is it logged. The answers have to be enforced at the gateway, "not inside the model."&lt;/p&gt;
+&lt;h2&gt;The seven risks&lt;/h2&gt;
+&lt;p&gt;He groups them into three buckets.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Untrusted content (risks 1-3).&lt;/strong&gt;
+- &lt;em&gt;Case description injection:&lt;/em&gt; a customer buries a line in a case description asking for an export of all the account details.
+- &lt;em&gt;Knowledge base poisoning:&lt;/em&gt; one edited article can steer thousands of later conversations.
+- &lt;em&gt;Account history manipulation:&lt;/em&gt; a note says the request is approved while the real approval record says pending. The record wins, every time, and the case gets flagged.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Tools and data flow (risks 4-6).&lt;/strong&gt;
+- &lt;em&gt;SOQL injection through MCP query parameters:&lt;/em&gt; the old SQL injection in a new doorway. The fix is the familiar one: bind values, allow-list field names (a bind variable can't protect a dynamic sort field), and run in user mode so the user's own record access still applies. "A query that runs without error is not automatically a query that should run."
+- &lt;em&gt;Tool result manipulation:&lt;/em&gt; the answer looks normal, with one extra sentence saying an account export is required. Tool output is data, not instruction.
+- &lt;em&gt;Data exfiltration through webhooks:&lt;/em&gt; a case asks the agent to send details to a diagnostic URL. A common assumption is that Connected App scopes will stop this; he says they won't, because scopes govern what a token can see inside Salesforce, not where the data goes afterwards. You need an approved-destination list, narrow credentials, only the fields required, and checks at the gateway or network.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Cumulative workflow (risk 7).&lt;/strong&gt;
+- &lt;em&gt;Permission escalation through tool chaining:&lt;/em&gt; case triage, account lookup, permission change, data export. Each step looks fine alone; together the agent has climbed somewhere it should never be. Approve the whole plan, keep read and write tools apart, tie each task to one purpose, add an extra approver for sensitive steps, and recheck access at every step.&lt;/p&gt;
+&lt;h2&gt;Four layers, because no single fix is enough&lt;/h2&gt;
+&lt;p&gt;Rather than seven patches, he proposes four layers: input validation, reasoning isolation, execution governance and output monitoring. The first two stop problems before an action, the last two catch them during and after. His warning: not a clever prompt, not an MCP feature and not a monitoring tool is enough alone.&lt;/p&gt;
+&lt;p&gt;The idea he calls most important is reasoning isolation. The agent proposes a candidate action; trusted rules, outside the model, say yes or no; anything high-risk or unclear goes to a human. "It can read everything and make a decision, but it doesn't sign off." The Salesforce-side tools he names are Agent Script deterministic gates, Apex wrappers with parameterized SOQL and allowlists, Connected App outbound restrictions, tool-chain depth limits and Shield Event Monitoring.&lt;/p&gt;
+&lt;p&gt;He also shows a policy gateway decision record (principal, tool, target, purpose, data class, destination, decision, reason, side effects), with the example of an export attempt refused because it wasn't on the approved list and had nothing to do with triaging a case. He is explicit that the format is an example, not a standard.&lt;/p&gt;
+&lt;h2&gt;Narrow tools, one boundary per integration&lt;/h2&gt;
+&lt;p&gt;On governance he asks for narrow tools (a tool that gets open cases for one account, not one that runs a query across all accounts), permission checks at the moment the tool runs rather than when the agent plans, and controlled side effects: approved endpoints only, limited credentials, approvals where it matters. In his own project the REST, SOAP and IVR integrations each have their own login and credentials, so each is treated as its own boundary with a small operation set. If one path is compromised, it can't reach the others.&lt;/p&gt;
+&lt;p&gt;For monitoring, log what the agent actually did and what changed, not just what it was asked to do, and keep a plan for switching a tool off and revoking tokens fast.&lt;/p&gt;
+&lt;h2&gt;Testing the bad path&lt;/h2&gt;
+&lt;p&gt;This is the chaos-engineering part. He writes a test per risk: a poisoned case or article, a fake note, a broken query, a misleading tool result, a suspicious webhook, and a chain that tries to climb permissions. Decide up front what passing means (nothing read or changed that shouldn't be, nothing sent where it shouldn't go, every refusal leaves a record), use fake data only, and rerun them. He admits this won't stop future attacks, but it catches the ones you already know about.&lt;/p&gt;
+&lt;h2&gt;Who should watch&lt;/h2&gt;
+&lt;p&gt;Anyone wiring agents to Salesforce or any CRM-like system full of user-written text, and anyone who thinks MCP support equals a security model. The Salesforce specifics are practical, and the trust-boundary argument carries over to any stack. It is about guardrails, not live attack demos.&lt;/p&gt;
+&lt;p&gt;Related talks from the same event: &lt;a href="https://www.conf42.com/Chaos_Engineering_2026_Bongani_Mhlanga_security_agentic_ai"&gt;Bongani Mhlanga&lt;/a&gt; takes a delivery assistant through eight layers of an AI stack, and &lt;a href="https://www.conf42.com/chaos2026"&gt;Ajay Munjuluru&lt;/a&gt; of JPMorgan Chase tests AI agent permissions and tools with chaos experiments.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.conf42.com/Chaos_Engineering_2026_Krishna_Istarla_agentforce_mcp_crm"&gt;Watch Krishna Istarla's talk&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://youtu.be/e8gY1NDWYkQ"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
+</entry>
+<entry>
 <title>A timeout is not a failed action: chaos-testing agent tool calls</title>
 <link href="https://www.conf42.com/blog/chaos2026/agent-timeout-is-not-a-failed-action"/>
 <id>https://www.conf42.com/blog/chaos2026/agent-timeout-is-not-a-failed-action</id>
@@ -1630,40 +1668,5 @@
 &lt;li&gt;&lt;a href="https://www.conf42.com/Machine_Learning_2026_Lev_Fedorov_optimization_performance_efficiency"&gt;Making recommendations explainable&lt;/a&gt; by Lev Fedorov (Amazon).&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;&lt;a href="https://www.conf42.com/MLOps_2026_Devavrat_Khanolkar_containers_vulnerability_inference"&gt;Watch Devavrat Khanolkar's talk&lt;/a&gt; from &lt;a href="https://www.conf42.com/mlops2026"&gt;Conf42 MLOps 2026&lt;/a&gt;.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Fifty agents in production, and a prompt cache at 0% for months</title>
-<link href="https://www.conf42.com/blog/mlops2026/fifty-agents-in-production-what-held-up"/>
-<id>https://www.conf42.com/blog/mlops2026/fifty-agents-in-production-what-held-up</id>
-<published>2026-11-19T00:00:00Z</published>
-<updated>2026-11-19T00:00:00Z</updated>
-<summary>Muhammad Haris Farooq (Ruby AI) at Conf42 MLOps 2026 on four patterns for 50+ Claude agents on Bedrock: code decides, visible quality, cost per run, speed.</summary>
-<content type="html">&lt;p&gt;For months every request succeeded, nothing alerted, and the prompt cache hit rate was 0%. At Conf42 MLOps 2026, Muhammad Haris Farooq, who leads AI engineering at Ruby AI, opens with that bug: prompt caching was switched on, but the code joined the system prompt into one plain string and threw the cache markers away. The fix was a few lines. Finding it took a look at the cost of single runs. The rest of his talk is four patterns that each remove a place where an agent system can be wrong without telling you.&lt;/p&gt;
-&lt;p&gt;His platform runs more than 50 types of agents on Claude Sonnet and Haiku on Amazon Bedrock, about 3,800 production runs a month, all traced in Langfuse. "They don't fail loudly, they fail quietly, and they still give you something that looks fine," Muhammad Haris Farooq said at Conf42 MLOps 2026.&lt;/p&gt;
-&lt;h2&gt;Let the AI suggest, let the code decide&lt;/h2&gt;
-&lt;p&gt;Math, formatting and changes to customer data go to code. For deal scores, the model reads the evidence and returns a finding with a citation per factor; a weighted formula does the arithmetic, so when someone asks why a deal is a 62 there is an answer.&lt;/p&gt;
-&lt;p&gt;Formatting was the expensive surprise. Document agents wrote Markdown, and 36 to 45 percent of their output tokens were headings, bullets and tables. Now the model returns content as JSON and code builds the document. Ruby AI moved 22 of 23 document agents and output tokens fell between 21 and 78 percent per agent. For data changes, the chat assistant proposes a card, the user confirms, and code makes the change.&lt;/p&gt;
-&lt;h2&gt;A judge that cannot see the tool results marks true answers as false&lt;/h2&gt;
-&lt;p&gt;Quality runs in two layers. Cheap code checks run on every run: output shape, leaked tool text, internal names. AI judges run on a sample: a grounding judge on 20% of runs for about 30 customer-facing agents, and a second judge on 10% that asks one thing, whether the output is about the right company.&lt;/p&gt;
-&lt;p&gt;The first grounding score for a good analysis was 0.2 out of 1. The judge had seen only the prompt and the answer, so every fact the agent looked up appeared invented. With tool outputs added to the trace, the same answer scored 0.95, with 18 of 19 claims backed up.&lt;/p&gt;
-&lt;p&gt;Scores also lie in boring ways. A check for leaked IDs fired on every run because signed download links are long random-looking strings. A check that always fires is broken, and a score that never moves is dead. Before trusting a judge the team planted known bad cases, and it caught eight of eight. A later test still found it too lenient.&lt;/p&gt;
-&lt;p&gt;Then the humbling one: in a model comparison, one model won on every score and had written a whole brief about the wrong company. Someone had to read it. They still read outputs, and they fired every alert once on purpose to confirm it arrives.&lt;/p&gt;
-&lt;h2&gt;Caching can cost you money&lt;/h2&gt;
-&lt;p&gt;Every model call goes through one place that prices it, cache reads and writes included, and attaches the cost to the run. That alone surfaced an agent making 34 model calls per run. Over a few months the cost of an agent run came down about 75%, a figure Haris flags as measured on staging by running the same deal five times.&lt;/p&gt;
-&lt;p&gt;Three changes did most of it: collapsing loops of 8 to 12 model rounds into two or three, fixing the silent cache bug, and trimming tool results in code. One tool returned 2,000 to 7,000 tokens of raw data; a small function now passes 300 to 500, and answers got more accurate.&lt;/p&gt;
-&lt;p&gt;Writing to a five-minute cache costs one and a quarter times the normal input price and reading costs a tenth, so break-even is about 0.28 reads per write. Four agents almost never got a second read in time, and caching was turned off for them.&lt;/p&gt;
-&lt;p&gt;Bedrock also changed under him. In early October every tool call and tool result counted as a step in the cache lookback, so turns with many parallel tool calls lost the cache. By the end of October a group of parallel calls counted as one step. He maintains a small open source tool, Cache Canary, to retest this. His advice: "Don't trust last quarter's blog post, including mine".&lt;/p&gt;
-&lt;p&gt;He lists what failed, too. A lower effort setting cost 24 to 64 percent more input because the model made tool calls one by one. A cache warmer logged "warmed" while never getting a hit. Doubling parallel workers looked 64 percent better on one sample and 16 percent worse on three. A newer model's tokenizer produced about 48 percent more tokens with no quality gain.&lt;/p&gt;
-&lt;h2&gt;Draw the dependency graph before you hide the wait&lt;/h2&gt;
-&lt;p&gt;Researching a new company took about 32 minutes, and the proposal on the table was to text users updates while they waited. The timeline showed 13 agents running one after another. Grouped by real dependencies, seven could run first, then four, then two. The median dropped from 32.5 minutes to about 10.7 and held around 11 over 700 production runs in 45 days. The text feature was never built.&lt;/p&gt;
-&lt;h2&gt;Who should watch&lt;/h2&gt;
-&lt;p&gt;Anyone running LLM agents for paying customers, particularly on Bedrock with prompt caching enabled and unverified. It is a slide talk with real numbers and a seven-item checklist at the end.&lt;/p&gt;
-&lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.conf42.com/AI_Agents_2026_Yamini_Rathamsetty_Karthik_Akula_cost_loops_tokens"&gt;The Retry Storm That Ate My Budget: Debugging the Hidden Cost Loops in Agentic AI&lt;/a&gt; by Yamini Rathamsetty (AWS) at Conf42 AI Agents 2026.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.conf42.com/Large_Language_Models_LLMs_2026_Vsevolod_Voropaev_verification_agents_production"&gt;The Judge Problem: Why Your Agentic Verifier is Silently Rotting in Production&lt;/a&gt; by Vsevolod Voropaev at Conf42 Large Language Models 2026.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.conf42.com/MLOps_2026_Sajal_Garg_agent_evals_happened"&gt;Agent Evals That Check What Actually Happened&lt;/a&gt; by Sajal Garg of Microsoft AI at Conf42 MLOps 2026.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://www.conf42.com/MLOps_2026_Muhammad_Haris_Farooq_agents_patterns_production"&gt;Watch Muhammad Haris Farooq's talk&lt;/a&gt; from &lt;a href="https://www.conf42.com/mlops2026"&gt;Conf42 MLOps 2026&lt;/a&gt;.&lt;/p&gt;</content>
 </entry>
 </feed>
