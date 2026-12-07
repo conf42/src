@@ -157,7 +157,7 @@ on the list.
   one gets a quiet room-tone bed, about -53 dB mean), uploaded with `gdrive.Drive().upload` to
   `intake.Intake(d).bin("Inserts", <event>)`; (3) in state.json `talks.<k>.insert = {id, name, before, after, title}`,
   the steps publish / download / srt / proofread / loudness / qa and `trim` + `finished` removed, one entry added to
-  `redone` (the new video then replaces the old one on YouTube; delete the old one in Studio); (4) start a pass.
+  `redone` (the new video then replaces the old one on YouTube; the old one gets the golden bin thumbnail by itself (`ytupload.bin_old`), delete it in Studio); (4) start a pass.
   `insert_step` runs after the loudness pass, on the final file: `locate` (picture match, the edit moved all times),
   `splice` (one libx264 encode), `shift_srt`, `shift_chapters` (the clip is its own chapter). No match = the talk fails.
 
