@@ -415,6 +415,31 @@ def video_body(ev, cfg, row, chapters, written=None, keywords="", length=None):
     return body, note
 
 
+BIN = os.path.join(os.path.dirname(os.path.abspath(__file__)), "golden-bin.jpg")
+
+
+def bin_old(yt, rec):
+    """The golden bin as the thumbnail of every old video a redone talk replaced (rec["replaces"]): Marek 2026-12-07,
+    "put this thumbnail to all videos that are no longer needed and need removing" - easy to spot and delete in
+    Studio. Same picture in the LIVE factory (website/live-factory/live_factory/golden-bin.jpg). Done ids go into
+    rec["binned"]; one already deleted counts as done. Returns (ids binned now, the refusal for the day's quota or
+    None)."""
+    todo = [v for v in rec.get("replaces") or [] if v not in (rec.get("binned") or [])]
+    if not todo:
+        return [], None
+    with open(BIN, "rb") as f:
+        data = f.read()
+    got = []
+    for vid in todo:
+        ok, msg = yt.thumbnail(vid, data, "image/jpeg")
+        if not ok and "quota" in str(msg).lower():
+            return got, msg
+        if ok or "videonotfound" in str(msg).lower().replace("_", "") or "not found" in str(msg).lower():
+            rec["binned"] = (rec.get("binned") or []) + [vid]
+            got.append(vid)
+    return got, None
+
+
 def thumbnail_for(ev, row):
     """(bytes, mime) of the talk's thumbnail from the live teasers page, or (None, why)."""
     base = "https://www.conf42.com/%s/" % ev["short_url"]
@@ -589,8 +614,12 @@ def event(run, cfg):
         yield "youtube: %s -> %s (%s)%s" % (key, rec["studio"], rec["privacy"],
                                             "" if rec.get("thumbnail") else " - no thumbnail: " + rec.get("thumbnail_note", "refused"))
         if rec.get("replaces"):
-            yield ("youtube: %s was redone - this is the new video. The old one is still on YouTube and in the playlist: "
-                   "delete it at https://studio.youtube.com/video/%s/edit" % (key, rec["replaces"][-1]))
+            binned, _ = bin_old(yt, rec)
+            if binned:
+                save(slug, done)
+            yield ("youtube: %s was redone - this is the new video. The old one is still on YouTube and in the playlist%s: "
+                   "delete it at https://studio.youtube.com/video/%s/edit" % (
+                       key, " (golden bin thumbnail)" if binned else "", rec["replaces"][-1]))
     yield from playlist_order(yt, ev, cfg, done, run)
     yield from restore_rows(ev, done, raw)
     yield from sheet_links(ev, done, raw)
@@ -772,6 +801,12 @@ def repair(yt, run, cfg, done, rows):
             continue
         got = []
         try:
+            # the old videos a redo replaced get the golden bin first, so they are easy to spot and delete
+            binned, refused = bin_old(yt, rec)
+            if binned:
+                got.append("golden bin on the old video %s" % ", ".join(binned))
+            if refused:
+                break
             # False = YouTube refused it, or it was not drawn yet when the video went up (a talk added on the day:
             # 2026-12-03, four Chaos Engineering talks stayed without one) - looked for again every pass
             if rec.get("thumbnail") is False:

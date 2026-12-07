@@ -181,6 +181,9 @@ the other one did.
 
 ## Changelog
 
+- **2026-12-07** - **Old videos get a golden bin.** When a redone talk goes up as a new video, the old one (still on
+  YouTube until you delete it in Studio) gets a golden bin as its thumbnail, so every video to remove is easy to spot.
+  The pass log names it; videos already redone got the bin too. Same in the LIVE factory.
 - **2026-12-05** - **A returning speaker's video gets its abstract link.** A video that went up while its speaker was
   off the lineup has no "Read the abstract" line, because there was no talk page to link to yet. Once the speaker is
   back, the factory puts that line at the top of the video's description by itself, keeping anything edited by hand.
