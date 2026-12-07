@@ -3,6 +3,11 @@
 Newest first. One entry per maintenance run (skill conf42-blog): published / scheduled / orphaned / enriched, and
 what's next.
 
+## 2026-12-07 - Nightly writer
+- 2 plug posts written and added with Status `hidden` (not queued): PLATFORMday NYC (2027-02-25, Harness HQ; due 2027-02-11) and SREday NYC (2027-02-26, Harness HQ; due 2027-02-12). Both are paid events whose Luma event does not exist yet (empty `luma_evt`), so the CONF42 coupon can't be verified; lineups are empty too (CFP open), so the posts name no speakers. Flip Status to empty once the Luma event and the calendar-level CONF42 coupon exist (and the lineup is worth adding).
+- Skipped: none otherwise. No sponsored posts, roundups or ready talk posts were due.
+- Not done on purpose: `enrich` (36), orphan sweep (1 orphaned: obs2026 Ravi Chandra), oss2020 backfill (Josh Stella, deliberate skip as in earlier runs), 23 talks still waiting for a transcript.
+
 ## 2026-12-06 - Nightly writer
 - 1 talk post written from its transcript and queued (Status `queued`, released gradually by blog-rollout): Chaos Engineering 2026 (event 2026-12-03), Krishna Istarla (Global Payments, Agentforce MCP integrations and seven CRM failure risks).
 - Skipped: none from the plan. Nothing else was due; no roundups or plugs were proposed.
