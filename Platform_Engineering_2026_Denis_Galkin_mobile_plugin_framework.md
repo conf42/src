@@ -6,7 +6,11 @@ Video: https://www.youtube.com/watch?v=pptgG5RPpgg
 
 ## Abstract
 
-As mobile products scale, internal developer tools multiply rapidly—feature toggles, environment switchers, mock push generators, diagnostic screens, and dynamic API endpoints. Initially built ad-hoc, these utilities become scattered across debug menus and hidden gestures, causing friction for developers, QA engineers, and analysts across projects. In this talk, Denis Galkin presents the architecture of a unified, plugin-based Dev Mode framework designed as an internal platform product. Drawing from real-world fintech application infrastructure, Denis breaks down the separation of concerns between framework and product code: the core framework handles activation UI, routing (via Navigation 3), and plugin registration contracts, while individual feature teams retain full autonomy over plugin business logic. Listeners will learn how standardizing internal tooling as a reusable SDK improves cross-application consistency, accelerates QA workflows, and reduces developer friction.
+As mobile products scale, internal developer tools multiply rapidly—feature toggles, environment switchers, mock push generators, diagnostic screens, and dynamic API endpoints. Initially built ad-hoc, these utilities become scattered across debug menus and hidden gestures, causing friction for developers, QA engineers, and analysts across projects.
+
+In this talk, Denis Galkin presents the architecture of a unified, plugin-based Dev Mode framework designed as an internal platform product. Drawing from real-world fintech application infrastructure, Denis breaks down the separation of concerns between framework and product code: the core framework handles activation UI, routing (via Navigation 3), and plugin registration contracts, while individual feature teams retain full autonomy over plugin business logic.
+
+Listeners will learn how standardizing internal tooling as a reusable SDK improves cross-application consistency, accelerates QA workflows, and reduces developer friction.
 
 ## Transcript
 

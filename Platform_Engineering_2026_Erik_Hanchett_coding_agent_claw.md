@@ -6,7 +6,11 @@ Video: https://www.youtube.com/watch?v=eGsJBIwkcN4
 
 ## Abstract
 
-Like a Roomba for your code, AI agents can coordinate to clean things up, fix bugs, and add new features. They can also keep working 24/7 while you're focused on something else. In this session, we'll look at what AI agents can actually do today and how a "Claw" turns them into a persistent workspace that can use tools, remember context, and run scheduled tasks. We'll go beyond coding to see how the same setup can help with research, planning, reminders, and other personal-assistant work. Along the way, we'll cover the current landscape, where these systems still fall short, and the approvals and guardrails that keep them useful. You'll leave with practical and fun ways to start using one without having to build everything from scratch.
+Like a Roomba for your code, AI agents can coordinate to clean things up, fix bugs, and add new features. They can also keep working 24/7 while you're focused on something else.
+
+In this session, we'll look at what AI agents can actually do today and how a "Claw" turns them into a persistent workspace that can use tools, remember context, and run scheduled tasks. We'll go beyond coding to see how the same setup can help with research, planning, reminders, and other personal-assistant work. Along the way, we'll cover the current landscape, where these systems still fall short, and the approvals and guardrails that keep them useful.
+
+You'll leave with practical and fun ways to start using one without having to build everything from scratch.
 
 ## Transcript
 
