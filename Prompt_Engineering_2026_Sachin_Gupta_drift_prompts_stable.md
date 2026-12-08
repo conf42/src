@@ -6,7 +6,11 @@ Video: https://www.youtube.com/watch?v=c-ms45Ab_vs
 
 ## Abstract
 
-Most prompt engineering guidance is intuition, but production teams need prompts that behave like software artifacts: versioned, testable, and resistant to drift. A small prompt edit or model change can break output structure, increase hallucinations, or blow up token budgets, and you only notice after users complain. This talk presents prompt contracts: a method that turns prompts into enforceable specifications using structured outputs, explicit invariants, and automated tests. We will define contract clauses such as required fields, banned claims, citation rules, and token ceilings, then enforce them with JSON schema validation plus a small suite of golden tests and fuzz tests. I will demo a real regression caused by a harmless prompt tweak, show how CI catches it, and fix it by tightening the contract and examples. The implementation uses Java for the application path and a lightweight Python harness for test execution, so teams can adopt it without changing their stack.
+Most prompt engineering guidance is intuition, but production teams need prompts that behave like software artifacts: versioned, testable, and resistant to drift. A small prompt edit or model change can break output structure, increase hallucinations, or blow up token budgets, and you only notice after users complain.
+
+This talk presents prompt contracts: a method that turns prompts into enforceable specifications using structured outputs, explicit invariants, and automated tests. We will define contract clauses such as required fields, banned claims, citation rules, and token ceilings, then enforce them with JSON schema validation plus a small suite of golden tests and fuzz tests.
+
+I will demo a real regression caused by a harmless prompt tweak, show how CI catches it, and fix it by tightening the contract and examples. The implementation uses Java for the application path and a lightweight Python harness for test execution, so teams can adopt it without changing their stack.
 
 ## Transcript
 

@@ -6,7 +6,7 @@ Video: https://www.youtube.com/watch?v=GnMB8RUR640
 
 ## Abstract
 
-Discover how AI, edge, and serverless technologies are revolutionizing incident response in insurance slashing downtime, boosting agility, and transforming claims handling. Learn strategies to modernize, automate, and secure cloud-first operations at scale.
+Discover how AI, edge, and serverless technologies are revolutionizing incident response in insurance, slashing downtime, boosting agility, and transforming claims handling. Learn strategies to modernize, automate, and secure cloud-first operations at scale.
 
 ## Transcript
 

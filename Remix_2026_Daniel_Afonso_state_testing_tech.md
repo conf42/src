@@ -6,7 +6,7 @@ Video: https://www.youtube.com/watch?v=CRzEAv1GzSI
 
 ## Abstract
 
-This talk will go over what changed it the past decade regarding testing Web applications. We will focus on practices, patterns, and library changes and learn what the future holds for us around test runners, testing libraries, mocking, production practices, and AI-based tools.
+This talk will go over what changed in the past decade regarding testing Web applications. We will focus on practices, patterns, and library changes and learn what the future holds for us around test runners, testing libraries, mocking, production practices, and AI-based tools.
 
 ## Transcript
 

@@ -6,7 +6,15 @@ Video: https://www.youtube.com/watch?v=tgmh_ecPkh0
 
 ## Abstract
 
-Prompt engineering is often presented as writing clever instructions for AI systems, but production environments introduce challenges that go far beyond prompt wording. Reliability, consistency, evaluation, security, context management, and workflow design become critical when AI systems move from experimentation into real applications.  In this session, I’ll explore prompt engineering from a practical systems perspective. We’ll discuss techniques for building reliable prompt workflows, structuring context, reducing inconsistent outputs, managing prompt evolution, and improving response quality through iterative design approaches.  The talk will also cover common mistakes teams make when deploying prompt-driven applications, including prompt drift, poor evaluation strategies, and over-reliance on manual experimentation.  Attendees will gain practical guidance on moving beyond isolated prompts and designing prompt engineering workflows that support scalable and maintainable AI applications.  Whether you're experimenting with generative AI or deploying LLM-powered systems in production, this session provides practical lessons and architectural insights that can be applied immediately.
+Prompt engineering is often presented as writing clever instructions for AI systems, but production environments introduce challenges that go far beyond prompt wording. Reliability, consistency, evaluation, security, context management, and workflow design become critical when AI systems move from experimentation into real applications.
+
+In this session, I’ll explore prompt engineering from a practical systems perspective. We’ll discuss techniques for building reliable prompt workflows, structuring context, reducing inconsistent outputs, managing prompt evolution, and improving response quality through iterative design approaches.
+
+The talk will also cover common mistakes teams make when deploying prompt-driven applications, including prompt drift, poor evaluation strategies, and over-reliance on manual experimentation.
+
+Attendees will gain practical guidance on moving beyond isolated prompts and designing prompt engineering workflows that support scalable and maintainable AI applications.
+
+Whether you're experimenting with generative AI or deploying LLM-powered systems in production, this session provides practical lessons and architectural insights that can be applied immediately.
 
 ## Transcript
 

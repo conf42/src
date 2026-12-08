@@ -6,7 +6,7 @@ Video: https://www.youtube.com/watch?v=KqEQGHFoxXI
 
 ## Abstract
 
-We improved complex document retrieval by using an LLM-driven pairwise ranking approach, prompting the model to judge which document better answers a question. This method outperformed traditional retrievers, boosting recall@k in sspecial retrieval scenarios.
+We improved complex document retrieval by using an LLM-driven pairwise ranking approach, prompting the model to judge which document better answers a question. This method outperformed traditional retrievers, boosting recall@k in special retrieval scenarios.
 
 ## Transcript
 
