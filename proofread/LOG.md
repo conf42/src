@@ -13,3 +13,4 @@
 2026-12-05 | sreday/2027-warsaw-q1, conf42/LLM_2026, conf42/MLOPS_2026, conf42/ML_2026 | fixed 26, sheet-only 0, clean 14, refused 0
 2026-12-06 | conf42/ML_2026, conf42/OBSER_2026 | fixed 18, sheet-only 1, clean 21, refused 0
 2026-12-07 | conf42/OBSER_2026, conf42/PLATFORM_2026, conf42/PROMPT_2026 | fixed 35, sheet-only 0, clean 5, refused 0
+2026-12-08 | conf42/PROMPT_2026, conf42/REMIX_2026 | fixed 10, sheet-only 0, clean 30, refused 0
