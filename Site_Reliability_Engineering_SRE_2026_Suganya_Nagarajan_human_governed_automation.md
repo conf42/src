@@ -6,16 +6,22 @@ Video: https://www.youtube.com/watch?v=rT-XNpxYvlc
 
 ## Abstract
 
-Modern AI-driven systems operate at extreme scale, executing decisions across millions of requests while meeting strict SRE requirements for latency, availability, and fault isolation. In domains such as real time experimentation, personalization, and automated decisioning, automation is no longer optional it is a prerequisite for operating at scale. Yet as autonomy increases, failures propagate faster, affect larger blast radii, and become harder to contain, especially in always-on distributed systems where objectives evolve and feedback is delayed or incomplete.
-This talk introduces Human-Governed Automation Loops (HGAL), a systems-level architecture designed to address a critical reliability gap in large-scale AI platforms: the lack of runtime governance. Existing approaches—such as human-in-the-loop learning, governance frameworks, and policy-based controls typically operate offline, asynchronously, or at system boundaries. They do not map cleanly to high-throughput environments where decisions are continuous, interdependent, and time-sensitive, and where errors can impact production systems before humans can intervene.
+Modern AI-driven systems operate at extreme scale, executing decisions across millions of requests while meeting strict SRE requirements for latency, availability, and fault isolation. In domains such as real time experimentation, personalization, and automated decisioning, automation is no longer optional; it is a prerequisite for operating at scale. Yet as autonomy increases, failures propagate faster, affect larger blast radii, and become harder to contain, especially in always-on distributed systems where objectives evolve and feedback is delayed or incomplete.
+
+This talk introduces Human-Governed Automation Loops (HGAL), a systems-level architecture designed to address a critical reliability gap in large-scale AI platforms: the lack of runtime governance. Existing approaches—such as human-in-the-loop learning, governance frameworks, and policy-based controls—typically operate offline, asynchronously, or at system boundaries. They do not map cleanly to high-throughput environments where decisions are continuous, interdependent, and time-sensitive, and where errors can impact production systems before humans can intervene.
+
 HGAL reframes automation by explicitly separating decision generation from decision authorization. AI components continuously propose actions at scale, while governance mechanisms defined, observed, and evolved by humans determine whether those actions are allowed to execute. This allows systems to remain fully online without blocking decision flow, while still enforcing human authority when uncertainty, impact radius, or reliability risk is high.
+
 A core concept in HGAL is decision delegation boundaries, which define when automation may act independently and when escalation, constraint, or rollback is required. These boundaries operate across dimensions such as confidence, historical reliability, impact scope, and contextual constraints, allowing autonomy to expand gradually and safely rather than uniformly across all decisions.
+
 By embedding governance directly into the automation control plane, HGAL turns human oversight into a scalable, programmable, and observable reliability mechanism. The result is an architecture that enables high-throughput AI systems to scale without sacrificing control, accountability, or resilience.
+
 Attendees will learn how to:
-Design delegation boundaries that limit blast radius in automated systems
-Embed governance into control planes without blocking execution
-Apply HGAL to real-world platforms such as experimentation, recommendations, and notifications
-Scale AI automation while preserving reliability, trust, and operational resilience
+
+- Design delegation boundaries that limit blast radius in automated systems
+- Embed governance into control planes without blocking execution
+- Apply HGAL to real-world platforms such as experimentation, recommendations, and notifications
+- Scale AI automation while preserving reliability, trust, and operational resilience
 
 ## Transcript
 

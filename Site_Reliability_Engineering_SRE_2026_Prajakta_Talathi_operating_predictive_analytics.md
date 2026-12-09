@@ -8,7 +8,7 @@ Video: https://www.youtube.com/watch?v=Rqr37iSZtc4
 
 As education finance platforms become increasingly dependent on predictive analytics, reliability and operational resilience become just as critical as model accuracy. Institutions now run forecasting, risk assessment, and decision systems that must remain highly available, observable, and trustworthy under variable data quality, changing demand, and regulatory constraints.
 
-This session examines how Site Reliability Engineering (SRE) principles can be applied to operate predictive analytics systems reliably in education finance environments. Using real-world implementations, the talk explores how financial and student performance data pipelines are designed for fault tolerance, scalability, and graceful degradation ensuring predictive services continue to support planning and decision-making even under system stress.
+This session examines how Site Reliability Engineering (SRE) principles can be applied to operate predictive analytics systems reliably in education finance environments. Using real-world implementations, the talk explores how financial and student performance data pipelines are designed for fault tolerance, scalability, and graceful degradation, ensuring predictive services continue to support planning and decision-making even under system stress.
 
 A central focus is the operationalization of predictive models for risk assessment and resource allocation. The presentation covers reliability challenges such as data drift, model degradation, pipeline failures, and automation errors, and shows how SRE practices, including SLIs/SLOs, monitoring, alerting, and automated remediation, help maintain system stability and confidence in predictions.
 

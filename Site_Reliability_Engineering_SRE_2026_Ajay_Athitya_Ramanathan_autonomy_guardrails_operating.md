@@ -6,7 +6,7 @@ Video: https://www.youtube.com/watch?v=iUXbQsRt5SQ
 
 ## Abstract
 
-Agentic automation is increasingly deployed into production workflows with real financial, operational, and compliance impact. In these environments, failures don’t look like model errors they surface as exception backlogs, reconciliation effort, repeated overrides, and on-call escalations. For SRE teams, agentic systems introduce a new class of reliability risk: probabilistic decision-making embedded directly into critical workflows.
+Agentic automation is increasingly deployed into production workflows with real financial, operational, and compliance impact. In these environments, failures don’t look like model errors; they surface as exception backlogs, reconciliation effort, repeated overrides, and on-call escalations. For SRE teams, agentic systems introduce a new class of reliability risk: probabilistic decision-making embedded directly into critical workflows.
 
 This session examines agentic automation through a site reliability engineering lens, focusing on how autonomy must be deliberately constrained, observed, and operated in high-stakes systems. We begin by analyzing real-world operational signals that indicate automation is failing silently rather than fast, including rising manual intervention rates, inconsistent downstream behavior, and escalation fatigue. These signals illustrate why agentic systems designed for low-risk or exploratory use cases often break when exposed to regulated or financially sensitive processes.
 
@@ -14,7 +14,7 @@ The core of the talk presents reliability-oriented design patterns for agentic w
 
 The session also explores human-in-the-loop controls as reliability mechanisms, not process overhead. Escalation thresholds, review queues, and approval checkpoints are discussed as tools for limiting impact and enabling safe recovery under uncertainty. Finally, the talk emphasizes traceability and auditability as SRE fundamentals, highlighting decision provenance, structured logging, and reproducible reasoning paths as essential for incident investigation, postmortems, and continuous improvement.
 
-Attendees will leave with a pragmatic framework for operating agentic automation in high-stakes environments equipped with concrete patterns that help SRE teams balance autonomy with control, contain failure modes, and build systems that can be trusted under real production pressure.
+Attendees will leave with a pragmatic framework for operating agentic automation in high-stakes environments, equipped with concrete patterns that help SRE teams balance autonomy with control, contain failure modes, and build systems that can be trusted under real production pressure.
 
 ## Transcript
 

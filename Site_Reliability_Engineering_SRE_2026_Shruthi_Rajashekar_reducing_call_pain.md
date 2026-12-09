@@ -6,7 +6,7 @@ Video: https://www.youtube.com/watch?v=Vv8bHcqVXKU
 
 ## Abstract
 
-SRE teams are often responsible for platforms that run a mix of containerized services and long-lived virtual machines each with different failure modes, tooling, and operational runbooks. This fragmentation increases operational risk, complicates incident response, and makes it harder to meet SLOs.
+SRE teams are often responsible for platforms that run a mix of containerized services and long-lived virtual machines, each with different failure modes, tooling, and operational runbooks. This fragmentation increases operational risk, complicates incident response, and makes it harder to meet SLOs.
 
 This talk explores how treating virtual machines as first-class resources in Kubernetes, via VM Service, can simplify reliability and operations for hybrid platforms. We’ll examine how a unified, declarative control plane reduces cognitive load, standardizes lifecycle management, and improves consistency across alerts, remediation, and capacity planning.
 

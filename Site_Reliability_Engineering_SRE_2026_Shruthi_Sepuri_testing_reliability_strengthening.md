@@ -12,15 +12,11 @@ This session explores how principles from Site Reliability Engineering (SRE) can
 
 The presentation outlines practical methods to:
 
-Connect pre-release testing outcomes to production reliability goals
-
-Identify and monitor failures that carry regulatory or business impact
-
-Prevent silent defects in rule-driven or automated workflows
-
-Improve incident response readiness in compliance-critical environments
-
-Establish feedback loops between testing, monitoring, and operational support
+- Connect pre-release testing outcomes to production reliability goals
+- Identify and monitor failures that carry regulatory or business impact
+- Prevent silent defects in rule-driven or automated workflows
+- Improve incident response readiness in compliance-critical environments
+- Establish feedback loops between testing, monitoring, and operational support
 
 Using real-world enterprise scenarios, this talk provides a structured yet accessible approach for engineers and QA professionals seeking to extend testing practices into sustained production reliability. Attendees will gain a foundational understanding of how reliability engineering can enhance governance, reduce compliance exposure, and support resilient operations in regulated systems.
 

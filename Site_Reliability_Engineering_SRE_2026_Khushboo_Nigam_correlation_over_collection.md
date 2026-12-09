@@ -11,12 +11,15 @@ In modern cloud-native systems, we don’t have a data problem; we have a clarit
 This session presents a Layered Observability Framework that organizes telemetry by decision value rather than volume. Instead of "monitoring everything," the framework enables SREs to observe intentionally, structuring signals around the questions that matter most during incidents.
 
 Using a retail microservices application running on managed Kubernetes, the talk walks through three complementary layers:
-• Application traces that reveal user impact and request flow, pinpointing where failures occur within a transaction
-• Kubernetes metrics and events that reveal platform health and pod states, helping separate infrastructure instability from application faults
-• CI/CD telemetry that records deployment events, version changes, and pipeline outcomes, providing critical change context during incident analysis
 
-This session demonstrates how structuring telemetry across these three layers creates a clearer investigation path during incidents. By defining how to pivot systematically across these layers—linking application versions to platform events and deployment logs—the session shows how raw telemetry becomes a structured hierarchy of evidence. 
+- Application traces that reveal user impact and request flow, pinpointing where failures occur within a transaction
+- Kubernetes metrics and events that reveal platform health and pod states, helping separate infrastructure instability from application faults
+- CI/CD telemetry that records deployment events, version changes, and pipeline outcomes, providing critical change context during incident analysis
+
+This session demonstrates how structuring telemetry across these three layers creates a clearer investigation path during incidents. By defining how to pivot systematically across these layers—linking application versions to platform events and deployment logs—the session shows how raw telemetry becomes a structured hierarchy of evidence.
+
 The session also clarifies the shared responsibility model in managed Kubernetes—helping SRE teams understand what they can fix directly versus when to escalate to the platform provider.
+
 Attendees will leave with a reusable platform-agnostic three-layer framework for structuring observability data so alerts support understanding, not confusion, during incidents.
 
 ## Transcript

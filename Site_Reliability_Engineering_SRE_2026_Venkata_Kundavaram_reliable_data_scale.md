@@ -7,9 +7,12 @@ Video: https://www.youtube.com/watch?v=-MhyxxJeIjE
 ## Abstract
 
 As data systems grow in scale and complexity, Site Reliability Engineering (SRE) teams face increasing pressure to ensure reliability, scalability, and low-latency performance across data pipelines. This session presents a comparative analysis of traditional ETL tools and unified data platforms through the lens of reliability engineering and operational resilience.
+
 Drawing on structured research across peer-reviewed literature and industry reports, the session evaluates three dimensions critical to SRE practice: scalability under load, data handling flexibility, and operational cost efficiency. Traditional ETL tools perform well in stable, structured, batch-oriented environments, offering predictable transformations and lower upfront costs. However, batch processing models introduce latency and transformation bottlenecks that can impact system availability and real-time reliability objectives.
+
 In contrast, unified data platforms built on distributed, horizontally scalable architectures better support continuous ingestion, real-time analytics, and diverse data types. Their integrated approach enhances observability, governance, and fault tolerance, though often with greater operational complexity and investment.
-The session concludes with practical decision frameworks based on scale, reliability targets, integration needs, and total cost of ownership equipping SRE leaders to align data architecture choices with service reliability and long-term growth objectives.
+
+The session concludes with practical decision frameworks based on scale, reliability targets, integration needs, and total cost of ownership, equipping SRE leaders to align data architecture choices with service reliability and long-term growth objectives.
 
 ## Transcript
 
