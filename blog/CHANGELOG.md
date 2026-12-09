@@ -3,6 +3,11 @@
 Newest first. One entry per maintenance run (skill conf42-blog): published / scheduled / orphaned / enriched, and
 what's next.
 
+## 2026-12-09 - Nightly writer
+- 0 posts queued. Nothing was due; no sponsored posts, roundups or plugs were proposed.
+- Skipped: oss2020 / Josh Stella (Fugue), "Chaos Engineering For Cloud Security: Think like a hacker" (second talk of the speaker at the event, YouTube AtqFi-f9r54). A live cloud-breach demo (simulated bank breach via IAM and S3), so it was not summarised. A `Status: hidden` stub row was added so later runs stop listing it.
+- Not done on purpose: `enrich` (36), orphan sweep (1 orphaned: obs2026 Ravi Chandra), 23 talks still waiting for a transcript.
+
 ## 2026-12-08 - Nightly writer
 - 2 plug posts written and added with Status `hidden` (not queued): PLATFORMday San Francisco (2027-04-15, Harness HQ; due 2027-04-01) and SREday San Francisco (2027-04-16, Harness HQ; due 2027-04-02). Both are paid events whose Luma event does not exist yet (empty `luma_evt`), so the CONF42 coupon can't be verified; lineups are empty too (CFP open), so the posts name no speakers. Flip Status to empty once the Luma event and coupon exist.
 - Skipped: none otherwise. No sponsored posts, roundups or ready talk posts were due.
