@@ -643,9 +643,10 @@ Name: Certified FYI (certified.fyi as the address). Website: https://certified.f
 
 | Colour | HEX | RGB | CMYK |
 |---|---|---|---|
-| Green | `#158C0F` | 21 140 15 | 85 0 89 45 |
-| Ink | `#151515` | 21 21 21 | 0 0 0 92 |
+| Oxblood | `#713749` | 113 55 73 | 0 51 35 56 |
 | White | `#FFFFFF` | 255 255 255 | 0 0 0 0 |
+
+One ink for lettering and outline, interior open. Full badge at 96 px or wider; below that the FYI mini (the avatars).
 
 ### Logos
 

@@ -10,7 +10,7 @@ LOGOS = {
  'llmday':      dict(src=DB + '/_misc/LLMDAY LOGO.png', mono='alpha', label='Logo'),
  'platformday': dict(src=DB + '/_misc/PLATFORMday LOGO.png', mono='alpha', label='Logo'),
  'pec':         dict(src=DB + '/_misc/PEC logo.png', mono='alpha-light', label='Logo'),
- 'certifiedfyi':dict(src=DB + '/_misc/certified fyi.png', mono='alpha-light', label='Logo'),
+ # certifiedfyi: badge system since 2026-12-10, vectors in masters/certifiedfyi (made by certifiedfyi.py, not traced here)
  'badger':      dict(src=GH + '/badger/snout/assets/badger-logo.webp', mono='alpha', label='Logo'),
  'snout':       dict(src=GH + '/badger/snout/assets/snout-logo.png', mono='alpha', label='Logo'),
  'dnd':         dict(src=GH + '/website/home/assets/sister dnd.png', mono=None, label='Logo'),
