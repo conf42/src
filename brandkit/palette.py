@@ -25,7 +25,7 @@ PALETTES = {
                  ('Peach', '#f49463', 'website highlights'), ('Ink', '#181b19', 'website text'), ('Sage', '#e4e9e3', 'website background')],
  'cfpninja': [('Bandana red', '#a21e1e', 'the ninja\'s bandana'), ('Frog green', '#96ba4e', 'the frog'), ('Moss', '#728a36', 'frog shading'),
               ('Laptop', '#4d5454', 'the laptop'), ('Cream', '#f6f5dd', 'eyes and highlights'), ('Ink', '#000000', 'outlines')],
- 'certifiedfyi': [('Green', '#158c0f', 'the shield and ".fyi"'), ('Ink', '#151515', 'the word "certified"'), ('White', '#ffffff', 'the tick')],
+ 'certifiedfyi': [('Oxblood', '#713749', 'lettering and outline, one ink'), ('White', '#ffffff', 'reverse lettering and backgrounds')],
  'badger': [('Orange', '#ea722a', 'the scanner brackets'), ('Ink', '#151515', 'the badger and the wordmark'), ('White', '#ffffff', 'the badger\'s stripes')],
 }
 
