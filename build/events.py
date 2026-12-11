@@ -81,7 +81,9 @@ def get_enriched_metadata(base_folder):
     for event in events:
         # sort sponsors
         for sponsor_type in event.get("sponsors", {}).keys():
-            event["sponsors"][sponsor_type].sort()
+            # open-source partners keep metadata.yml order: CFP Ninja + Certified FYI last (Marek 2026-12-11)
+            if sponsor_type != "opensource":
+                event["sponsors"][sponsor_type].sort()
             if sponsor_type in ["platinum", "diamond"]:
                 for sponsor in event["sponsors"][sponsor_type]:
                     featured_sponsors.add(sponsor)
