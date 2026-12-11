@@ -1,6 +1,6 @@
 # Conf42 blog
 
-> Write-ups of talks from Conf42's free online tech conferences, conference roundups, sponsor keynotes and webinar recaps. Every post has a Markdown twin (markdown); every talk page too. Machine-readable: https://www.conf42.com/blog.json
+> Write-ups of talks from Conf42's free online tech events, conference roundups, sponsor keynotes and webinar recaps. Every post has a Markdown twin (markdown); every talk page too. Machine-readable: https://www.conf42.com/blog.json
 
 
 ## December 2026
