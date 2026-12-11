@@ -3,6 +3,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      rebuild_pages:
+        description: "Test the Pages landed check: ask GitHub for one more Pages build after this one"
+        type: boolean
+        default: false
   # half an hour after the 17:00 UTC kick-off: a released event's pages are rebuilt without the timed-release
   # wall (for search engines and visitors without JavaScript; with it, the wall already lifted in the browser)
   schedule:
@@ -127,6 +132,63 @@ jobs:
       - name: Disk left
         run: |
           df -h /
+
+  # Did the deploy land? GitHub's own "pages-build-deployment" publishes gh-pages after the push above, and now and
+  # then it hangs in "syncing_files" until its 10 minute limit ("Timeout reached, aborting!"): the build is marked
+  # errored and conf42.com stays on the previous version until the next deploy, which can be hours away (2026-12-10:
+  # three in a row, 12 hours stale). The same files publish fine on the next try, so this job waits for the Pages
+  # build of the commit just pushed and, when it errored, asks GitHub for one more build (at most twice).
+  # Not part of the "pages" group: the next deploy never waits for it, and a newer deploy's check replaces this one.
+  pages-landed:
+    needs: build-and-deploy
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    permissions:
+      contents: read
+      pages: write   # read the Pages builds, request one more
+    concurrency:
+      group: pages-landed
+      cancel-in-progress: true
+    steps:
+      - name: Wait for the Pages build, ask again if it errored
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TEST_REBUILD: ${{ inputs.rebuild_pages || 'false' }}
+        run: |
+          api="repos/$GITHUB_REPOSITORY"
+          sha=$(gh api "$api/commits/gh-pages" --jq .sha)
+          echo "gh-pages is at $sha"
+          retries=0; handled=""; deadline=$(( $(date +%s) + 45*60 ))
+          while [ "$(date +%s)" -lt "$deadline" ]; do
+            sleep 30
+            head=$(gh api "$api/commits/gh-pages" --jq .sha || echo "")
+            if [ -n "$head" ] && [ "$head" != "$sha" ]; then
+              echo "A newer deploy pushed $head: its own check takes over."; exit 0
+            fi
+            latest=$(gh api "$api/pages/builds/latest" --jq '[.status, .commit, .url] | @tsv' || echo "")
+            status=$(echo "$latest" | cut -f1); commit=$(echo "$latest" | cut -f2); url=$(echo "$latest" | cut -f3)
+            if [ "$commit" != "$sha" ] || [ "$url" = "$handled" ]; then
+              echo "waiting for the Pages build of this commit"; continue
+            fi
+            echo "Pages build: $status"
+            if [ "$status" = "built" ] && [ "$TEST_REBUILD" = "true" ] && [ "$retries" -eq 0 ]; then
+              echo "Test: asking for one more Pages build."
+              gh api -X POST "$api/pages/builds" --jq .status
+              retries=1; handled="$url"; continue
+            fi
+            if [ "$status" = "built" ]; then
+              echo "Pages published $sha (extra builds asked for: $retries)." >> "$GITHUB_STEP_SUMMARY"; exit 0
+            fi
+            if [ "$status" = "errored" ]; then
+              if [ "$retries" -ge 2 ]; then
+                echo "::error::Pages build errored three times for $sha: conf42.com is still on the previous version."; exit 1
+              fi
+              retries=$((retries + 1)); handled="$url"
+              echo "::warning::Pages build errored for $sha: asking for one more (retry $retries of 2)."
+              gh api -X POST "$api/pages/builds" --jq .status
+            fi
+          done
+          echo "::error::No finished Pages build for $sha after 45 minutes."; exit 1
 
   # the teaser pictures, after the deploy (as on the sister sites): real Chrome draws the new or changed cards only,
   # saves them to the cache and queues one more deploy to publish them; when it drew nothing it stops there
