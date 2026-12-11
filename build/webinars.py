@@ -28,6 +28,9 @@ def load_webinars(base_folder, path=WEBINARS_CSV):
         w["start"], w["end"] = start, end
         w["start_iso"] = start.astimezone(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
         w["thumbnail_path"] = pick_picture_file(base_folder + "/", SPLASH_FOLDER + w["Splash"]) if w.get("Splash") else ""
+        # optional silent loop next to the splash: <splash name>_loop.mp4 (Marek 2026-12-11); the splash stays as its poster
+        loop = SPLASH_FOLDER + os.path.splitext(w["Splash"])[0] + "_loop.mp4" if w.get("Splash") else ""
+        w["loop_path"] = loop if loop and os.path.isfile(base_folder + "/" + loop) else ""
         w["picture"] = make_remote_address("headshots", w["Picture1"]) if w.get("Picture1") else ""
         # the presenters (a second one optional since 2026-10-13): name, job title, company, LinkedIn, headshot (static/headshots)
         w["hosts"] = [dict(name=w["Name%d" % k].strip(), title=(w.get("JobTitle%d" % k) or "").strip(),
