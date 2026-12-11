@@ -111,6 +111,23 @@ jobs:
         run: |
           touch docs/.nojekyll
 
+      # GitHub Pages publishes reliably only under 1 GB; above it the publish step times out now and then
+      # (2026-12-10: conf42.com 12 hours stale). Report only: the size goes to the run summary, with a warning
+      # from 900 MB, so growth is seen before the limit is.
+      - name: Site size
+        continue-on-error: true
+        run: |
+          mb=$(du -sm docs | cut -f1); files=$(find docs -type f | wc -l)
+          {
+            echo "### Site size: ${mb} MB in ${files} files (GitHub Pages limit: 1,000 MB)"
+            echo '```'
+            for e in html png webp jpg md pdf gif js; do
+              printf '%6s MB  .%s\n' "$(find docs -type f -name "*.$e" -print0 | du -cm --files0-from=- 2>/dev/null | tail -n 1 | cut -f1)" "$e"
+            done
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+          if [ "$mb" -gt 900 ]; then echo "::warning::The published site is ${mb} MB; GitHub Pages' limit is 1,000 MB"; fi
+
       - name: Deploy 🚀
         uses: JamesIves/github-pages-deploy-action@v4.9.0
         with:
