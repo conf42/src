@@ -43,7 +43,7 @@
             <div class="img-fluid">
 
             <!-- Image -->
-              <video id="hero-video" class="img-fluid mb-6 mb-md-0 d-block" autoplay muted loop playsinline aria-label="Animation of people joining an online conference"></video>
+              <video id="hero-video" class="img-fluid mb-6 mb-md-0 d-block" autoplay muted loop playsinline aria-label="Animation of people joining an online event"></video>
               <script>
                 (function () {
                   // VP9 alpha WebM (transparent background) for Chrome/Edge/Firefox; Safari cannot do VP9 alpha, it gets the colour-matched MP4
@@ -72,7 +72,7 @@
               </div>
               <div class="col-12 col-lg-auto">
                 <button class="btn w-100 btn-secondary shadow lift"  id="searchButton">
-                  Find talks
+                  Find talks on YouTube
                 </button>
               </div>
               <script>
@@ -310,32 +310,33 @@
               Past events
             </h1>
 
-            <!-- Text -->
-            <p class="fs-lg text-muted mb-7 mb-md-9">
+            <!-- Text: "Show X more" swaps it for the two sort buttons (Marek 2026-12-11) -->
+            <p class="fs-lg text-muted mb-7 mb-md-9" id="past-sub">
               All videos are available on demand
             </p>
+            <div class="mb-7 mb-md-9 hidden" id="past-sort" role="group" aria-label="Sort past events">
+              <button type="button" class="btn btn-primary mb-2 mx-1" data-sort="date" aria-pressed="true">Sort by date</button>
+              <button type="button" class="btn btn-primary-soft mb-2 mx-1" data-sort="topic" aria-pressed="false">Sort by topic</button>
+            </div>
 
           </div>
         </div> <!-- / .row -->
-        <div class="row">
+        <div class="row" id="past-grid">
 
-
+        {# on open: the 2 latest + a "Show X more" card; "topic" = the series name, A-Z, newest edition first #}
         {% for event in past_events %}
-          {% if loop.index >= 9 %}
-            {% set extra_class="hidden vis-events-past" %}
-          {% endif %}
+          {% set extra_class = ("hidden vis-events-past " if loop.index >= 3 else "") ~ "past-card" %}
           {% include "_event_element_small.html" %}
         {% endfor %}
-
 
           <div class="col-12 col-md-6 col-lg-4 d-flex vis-events-past">
 
             <div class="card mb-6 mb-lg-0 shadow-light-lg lift lift-lg c42-more">
-              <a class="c42-more-art" href="" onclick="event.preventDefault(); toggleVisiblity('events-past')" aria-hidden="true" tabindex="-1">
-                {% for event in past_events[8:12] %}<img src="{{ event.thumbnail_path | default(picture_placeholder, True) }}" alt="" loading="lazy">{% endfor %}
+              <a class="c42-more-art" href="" onclick="event.preventDefault(); pastExpand()" aria-hidden="true" tabindex="-1">
+                {% for event in past_events[2:6] %}<img src="{{ event.thumbnail_path | default(picture_placeholder, True) }}" alt="" loading="lazy">{% endfor %}
               </a>
-              <a class="card-body px-3 text-center" href="" onclick="event.preventDefault(); toggleVisiblity('events-past')">
-                <h3>Show {{ past_events[3:]|length - 8 }} more</h3>
+              <a class="card-body px-3 text-center" href="" onclick="event.preventDefault(); pastExpand()">
+                <h3>Show {{ past_events|length - 2 }} more</h3>
               </a>
 
             </div>
@@ -344,6 +345,31 @@
         </div> <!-- / .row -->
       </div> <!-- / .container -->
     </section>
+    <script>
+      function pastExpand() {
+        toggleVisiblity('events-past');
+        document.getElementById('past-sub').classList.add('hidden');
+        document.getElementById('past-sort').classList.remove('hidden');
+      }
+      (function () {
+        var grid = document.getElementById('past-grid'), box = document.getElementById('past-sort');
+        var cards = [].slice.call(grid.querySelectorAll('.past-card'));
+        var byDate = cards.slice();
+        var byTopic = cards.slice().sort(function (a, b) {
+          return a.dataset.topic.localeCompare(b.dataset.topic) || byDate.indexOf(a) - byDate.indexOf(b);
+        });
+        box.addEventListener('click', function (e) {
+          var btn = e.target.closest('button[data-sort]'); if (!btn) return;
+          [].forEach.call(box.querySelectorAll('button'), function (b) {
+            var on = b === btn;
+            b.classList.toggle('btn-primary', on); b.classList.toggle('btn-primary-soft', !on);
+            b.setAttribute('aria-pressed', on ? 'true' : 'false');
+          });
+          (btn.dataset.sort === 'topic' ? byTopic : byDate).forEach(function (c) { grid.appendChild(c); });
+          btn.blur();
+        });
+      })();
+    </script>
 
 
     <!-- BLOG -->
@@ -448,7 +474,11 @@
 
         <div class="row justify-content-center">
 
-          {% for sponsor in featured_sponsors %}
+          {# our own brands and open-source tools close the grid as one row of four (Marek 2026-12-11) #}
+          {% set home_partners = [("llmday", "LLMday", "https://llmday.com/"), ("sreday", "SREday", "https://www.sreday.com/"),
+                                  ("cfpninja", "CFP Ninja", "https://cfp.ninja/"), ("certifiedfyi", "Certified FYI", "https://certified.fyi/")] %}
+          {% set partner_ids = home_partners | map("first") | list %}
+          {% for sponsor in featured_sponsors if sponsor not in partner_ids %}
           <div class="col-6 col-md-3 lift mb-4">
             <div class="img-fluid img-fluid text-center ">
               {% if sponsor in sponsor_subpages_by_id %}
@@ -459,6 +489,18 @@
               <a href="#" class="img-fluid img-fluid">
               {% endif %}
                 <img src="{{ sponsors_path }}/{{ sponsor }}.png" alt="{{ sponsors_by_id[sponsor].name if sponsor in sponsors_by_id else sponsor }}" loading="lazy" />
+              </a>
+            </div>
+          </div>
+          {% endfor %}
+        </div> <!-- / .row -->
+
+        <div class="row justify-content-center home-partners">
+          {% for pid, pname, purl in home_partners %}
+          <div class="col-3 lift mb-4">
+            <div class="img-fluid img-fluid text-center">
+              <a href="{{ purl }}" target="_blank" rel="noopener" class="img-fluid img-fluid">
+                <img src="{{ sponsors_path }}/{{ pid }}.png" alt="{{ pname }}" />
               </a>
             </div>
           </div>
