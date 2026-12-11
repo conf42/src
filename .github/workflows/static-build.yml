@@ -167,7 +167,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 50
     permissions:
-      contents: read
+      contents: write   # the second retry publishes the same files as a new gh-pages commit
       pages: write   # read the Pages builds, request one more
     concurrency:
       group: pages-landed
@@ -207,8 +207,19 @@ jobs:
                 echo "::error::Pages build errored three times for $sha: conf42.com is still on the previous version."; exit 1
               fi
               retries=$((retries + 1)); handled="$url"
-              echo "::warning::Pages build errored for $sha: asking for one more (retry $retries of 2)."
-              gh api -X POST "$api/pages/builds" --jq .status
+              if [ "$retries" -eq 1 ]; then
+                echo "::warning::Pages build errored for $sha: asking for one more (retry 1 of 2)."
+                gh api -X POST "$api/pages/builds" --jq .status
+              else
+                # 2026-12-11: four builds of one commit hung with an empty status, and the next commit published
+                # at once. GitHub names a deployment after the commit, so the second retry publishes the same
+                # files under a new commit (same tree, nothing else changes) instead of asking for that one again.
+                echo "::warning::Pages build errored again for $sha: publishing the same files as a new commit (retry 2 of 2)."
+                tree=$(gh api "$api/git/commits/$sha" --jq .tree.sha)
+                new=$(gh api -X POST "$api/git/commits" -f message="Publish again: Pages build errored twice for ${sha:0:7}" -f tree="$tree" -f "parents[]=$sha" --jq .sha)
+                gh api -X PATCH "$api/git/refs/heads/gh-pages" -f sha="$new" --jq .object.sha
+                sha="$new"; handled=""
+              fi
             fi
           done
           echo "::error::No finished Pages build for $sha after 45 minutes."; exit 1
