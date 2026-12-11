@@ -105,6 +105,12 @@ jobs:
       - name: Teaser previews
         run: python -m build.teaser_previews   # a 720 px WebP beside each PNG: what the page shows instead of the live card
 
+      # Teaser cards, thumbnails and splash pictures as smaller PNGs at the same addresses (build/shrink_png.py):
+      # the deploy only swaps in what the render job below has already shrunk, so it never waits for it.
+      - name: Smaller PNGs from the cache
+        continue-on-error: true
+        run: python -m build.shrink_png --cached-only
+
       # Pages serves the files as they are, without a Jekyll pass: nothing
       # here uses front matter or _-prefixed paths.
       - name: Skip Jekyll
@@ -264,15 +270,23 @@ jobs:
         if: always()
         run: python -m build.teaser_previews --prune   # cached with the pictures, so the deploy only copies them
 
+      - name: Shrink the new PNGs
+        id: shrink
+        if: always()
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq pngquant || true
+          sudo apt-get install -y -qq oxipng || true   # lossless pass on top; skipped when the package is missing
+          python -m build.shrink_png --jobs 4 --prune   # never fails: a picture that cannot be shrunk stays as it is
+
       - name: Save teaser cache
-        if: always() && ((steps.render.outputs.rendered != '0' && steps.render.outputs.rendered != '') || (steps.thumbs.outputs.rendered != '0' && steps.thumbs.outputs.rendered != '') || (steps.previews.outputs.made != '0' && steps.previews.outputs.made != ''))
+        if: always() && ((steps.shrink.outputs.made != '0' && steps.shrink.outputs.made != '') || (steps.render.outputs.rendered != '0' && steps.render.outputs.rendered != '') || (steps.thumbs.outputs.rendered != '0' && steps.thumbs.outputs.rendered != '') || (steps.previews.outputs.made != '0' && steps.previews.outputs.made != ''))
         uses: actions/cache/save@v6
         with:
           path: .cache
           key: teaser-cache-render-${{ github.run_id }}
 
       - name: Publish the new pictures
-        if: always() && ((steps.render.outputs.rendered != '0' && steps.render.outputs.rendered != '') || (steps.thumbs.outputs.rendered != '0' && steps.thumbs.outputs.rendered != ''))
+        if: always() && ((steps.shrink.outputs.made != '0' && steps.shrink.outputs.made != '') || (steps.render.outputs.rendered != '0' && steps.render.outputs.rendered != '') || (steps.thumbs.outputs.rendered != '0' && steps.thumbs.outputs.rendered != ''))
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run static-build.yml --ref ${{ github.ref_name }}
