@@ -193,7 +193,7 @@ for event in context.get("events"):
     url = "https://conf42.com/{}".format(event.get("short_url").replace(".html",""))
     event["google_calendar_url"] = "https://www.google.com/calendar/render?action=TEMPLATE&text={text}&details={details}&location={location}&dates={begin}%2F{end}".format(
         text=urllib.parse.quote_plus(name),
-        details=urllib.parse.quote_plus("Online tech conference"),
+        details=urllib.parse.quote_plus("Online tech event"),
         location=urllib.parse.quote_plus(url),
         begin='{}T170000Z'.format(event.get("date").strftime('%Y%m%d')),
         end='{}T220000Z'.format(event.get("date").strftime('%Y%m%d')),

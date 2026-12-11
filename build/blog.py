@@ -54,7 +54,7 @@ def site_jsonld():
     """Organization + WebSite (with the blog search as its SearchAction), on every page."""
     org = dict(ORG_REF, **{"@context": "https://schema.org", "alternateName": "Conf42.com",
                            "logo": {"@type": "ImageObject", "url": SITE + "assets/conf42/CONF42.QR.png"},
-                           "description": "Conf42 runs free online tech conferences: SRE, DevOps, DevSecOps, Cloud Native, "
+                           "description": "Conf42 runs free online tech events: SRE, DevOps, DevSecOps, Cloud Native, "
                                           "Platform Engineering, Observability, LLMs, AI agents, MLOps, Golang, Python, "
                                           "Rust, JavaScript and more.",
                            "sameAs": ORG_SAME_AS})
@@ -578,7 +578,7 @@ def write_feed(posts, base_folder, now):
     out = ['<?xml version="1.0" encoding="utf-8"?>',
            '<feed xmlns="http://www.w3.org/2005/Atom">',
            '<title>Conf42 Blog</title>',
-           '<subtitle>Talks, speakers and sponsors of Conf42 online tech conferences</subtitle>',
+           '<subtitle>Talks, speakers and sponsors of Conf42 online tech events</subtitle>',
            '<link href="%s%s" rel="self"/>' % (SITE, FEED_FILE),
            '<link href="%sblog"/>' % SITE,
            '<id>%sblog</id>' % SITE,
@@ -612,7 +612,7 @@ AI_TRAINING_BOTS = ("GPTBot", "ClaudeBot", "Google-Extended", "Applebot-Extended
 def write_robots(base_folder):
     """robots.txt: everyone welcome, every AI crawler named. Cloudflare's managed robots.txt (ai-train=no) must stay off
     in the dashboard, or it prepends a block that disallows the training bots."""
-    lines = ["# Conf42: free online tech conferences. AI crawlers welcome. Index for AI: %sllms.txt" % SITE, "",
+    lines = ["# Conf42: free online tech events. AI crawlers welcome. Index for AI: %sllms.txt" % SITE, "",
              "User-agent: *", "Allow: /", ""]
     for bot in AI_SEARCH_BOTS + AI_TRAINING_BOTS:
         lines += ["User-agent: " + bot, "Allow: /", ""]
@@ -635,7 +635,7 @@ def write_llms(context, posts, base_folder):
                                                 ", %d talks" % n if n else "")
 
     lines = ["# Conf42", "",
-             "> Conf42 runs free online tech conferences (SRE, DevOps, DevSecOps, Cloud Native, Kubernetes, Platform "
+             "> Conf42 runs free online tech events (SRE, DevOps, DevSecOps, Cloud Native, Kubernetes, Platform "
              "Engineering, Observability, LLMs, AI agents, MLOps, Golang, Python, Rust, JavaScript and more). Every talk "
              "has its own page with the video, abstract, speaker bio and transcript.", "",
              "## Upcoming events"] + [ev(e) for e in upcoming] + ["", "## Recent events"] + [ev(e) for e in recent]
@@ -760,7 +760,7 @@ def write_blog_index(context, posts, base_folder):
         out.append(item)
     hubs = sorted(context.get("topic_hubs") or [], key=lambda h: h["name"].lower())
     data = {"name": "Conf42 blog", "url": SITE + "blog", "count": len(out),
-            "about": "Write-ups of talks from Conf42's free online tech conferences, conference roundups, sponsor keynotes "
+            "about": "Write-ups of talks from Conf42's free online tech events, conference roundups, sponsor keynotes "
                      "and webinar recaps. Every post has a Markdown twin (markdown); every talk page too.",
             "topics": [{"slug": h["slug"], "name": h["name"], "url": h["url"], "talks": len(h["talks"])} for h in hubs],
             "posts": out}
