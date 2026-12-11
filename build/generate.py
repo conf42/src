@@ -12,6 +12,7 @@ import markdown
 
 from collections import defaultdict
 from jinja2 import Environment, FileSystemLoader
+from .slim import SlimTemplate, redirect_page
 from jinja_markdown import MarkdownExtension
 import dateutil.parser
 from ics import Calendar, Event
@@ -70,6 +71,9 @@ print("Asset version:", context["asset_version"])
 # init the jinja stuff
 file_loader = FileSystemLoader("_templates")
 env = Environment(loader=file_loader)
+# Every rendered .html page goes out without its indentation and blank lines (build/slim.py): about a third of
+# each page was whitespace, and the published site has to stay well under GitHub Pages' 1 GB.
+env.template_class = SlimTemplate
 env.add_extension(MarkdownExtension)
 def format_sponsors(value, items):
     if items is not None and len(items) == 1:
@@ -197,11 +201,14 @@ for event in context.get("events"):
     # create an ics file
     event["ics_location"] = event.get("short_url").replace(".html","") + ".ics"
     c = Calendar()
+    # a fixed uid: the library's random one changed ~130 .ics files on every build, so every deploy published
+    # the whole site again even when nothing had changed
     e = Event(
         name=name,
         begin=begin,
         end=end,
-        url=url
+        url=url,
+        uid=event.get("short_url").replace(".html","") + "@conf42.com"
     )
     c.events.add(e)
     with open(BASE_FOLDER + "/" + event.get("short_url").replace(".html","") + ".ics", 'w') as f:
@@ -391,7 +398,12 @@ for event in context.get("events"):
                                     talk_video=video_jsonld(talk, event, get_canonical_url(talk.get("short_url"))) if event.get("released") else None, **context))
             register_url(talk.get("short_url").replace(".html",""), lastmod=released_on(event))
         # template the secret talk subpage
-        if event.get("secret_url"):
+        # once the event is released the public page shows everything the secret one did, so the secret
+        # address only forwards to it (a full second copy of every talk page was ~550 MB of the site)
+        if event.get("secret_url") and event.get("released"):
+            with open(BASE_FOLDER + "/" + event.get("secret_url") + "_" + talk.get("short_url").replace(".html","")  + ".html", "w") as f:
+                f.write(redirect_page(get_canonical_url(talk.get("short_url"))))
+        elif event.get("secret_url"):
             with open(BASE_FOLDER + "/" + event.get("secret_url") + "_" + talk.get("short_url").replace(".html","")  + ".html", "w") as f:
                 template = env.get_template("talk.html")
                 f.write(template.render(event=event, canonical=get_canonical_url(talk.get("short_url")), talk=talk, prev_talk=prev_talk, next_talk=next_talk, secret_mode=True, **context))
@@ -411,7 +423,10 @@ for event in context.get("events"):
         with open(BASE_FOLDER + "/" + _old + ".ics", "w") as f:
             f.write(str(c))
     # template the secret event page
-    if event.get("secret_url"):
+    if event.get("secret_url") and event.get("released"):
+        with open(BASE_FOLDER + "/" + event.get("secret_url") + ".html", "w") as f:
+            f.write(redirect_page(get_canonical_url(event.get("short_url"))))
+    elif event.get("secret_url"):
         with open(BASE_FOLDER + "/" + event.get("secret_url") + ".html", "w") as f:
             template = env.get_template("event.html")
             f.write(template.render(event=event, canonical=get_canonical_url(talk.get("short_url")), secret_mode=True, prefix=event.get("secret_url")+"_", **context))
