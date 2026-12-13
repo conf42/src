@@ -66,12 +66,9 @@ def read_transcript(yt_id):
     except:
         return None
 
-    # preprocess the summary
-    transcript["summary"] = [
-        li
-        for li in transcript["metadata"]["summary"].split("- ")
-        if li
-    ]
+    # the 2020-2024 AssemblyAI summary bullets are no longer shown (Marek 2026-12-13: replaced by the written key
+    # takeaways in _db/takeaways/, build/takeaways.py); talks without written takeaways show no takeaways card
+    transcript["summary"] = []
 
     # read the srt, if present, and parse for easy usage
     path = get_transcript_path(yt_id, extension=".srt")
