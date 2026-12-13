@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=c8umhENDV6g
 
 The software documentation is a key communication medium regarding the decisions on the project, and this includes the experiments with Chaos Engineering. Since CE is still a new discipline, there are not a framework about how we should document the discipline. In this talk I am goin to present one.
 
+## Key takeaways
+
+- A fictional game day where automated recovery reconnected an isolated region shows why missing playbooks and unknown recovery scripts turn a controlled experiment into a customer-facing incident.
+- Organize chaos engineering documents by stage: team charters, production readiness reviews and technical designs in general; chaos policies, SLOs and SLAs and on-call policies before the exercise.
+- During the exercise use a chaos design document recording hypothesis, domain, duration, load, results and observability strategy, plus playbooks and incident management documents.
+- Playbooks with verification, troubleshooting and escalation steps for each alert cut the time to mitigate an incident from hours of searching to minutes.
+- After the chaos, write postmortems to learn why failures happened and reliability reports that communicate KPIs, targets and thresholds to management.
+
 ## How to cite this talk
 
 Yury Nino, "Why Chaos Engineering Documents Matter?", Conf42 Chaos Engineering 2023, February 16 2023. https://www.conf42.com/Chaos_Engineering_2023_Yury_Nino_documents_matter

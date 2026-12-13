@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=I7-0TI938SI
 
 Unlock the secrets to securing complex multi-cloud ecosystems with cutting-edge DevSecOps strategies! Learn how to embed security into CI/CD pipelines, reduce compliance risks by 40%, and boost deployment speed by 30%. Join us to transform your cloud security and lead with confidence!
 
+## Key takeaways
+
+- Shift security left by scanning code during development instead of just before release, when there is too little time left to fix vulnerabilities.
+- Policy as code turns security requirements into executable checks that enforce the same standards across AWS, Azure and Google Cloud without manual errors.
+- Embed SAST, DAST and container scanning as pipeline stages that run before any deployment; adopters report around 40 percent fewer compliance violations.
+- Counter multi-cloud challenges with platform-independent architectures and standard APIs against lock-in, a unified security framework across providers, and governance that enforces GDPR and HIPAA automatically.
+- Core tooling is cloud security posture management for misconfiguration detection, a SIEM to correlate events across clouds, and runtime protection for Docker and Kubernetes workloads.
+
 ## How to cite this talk
 
 Vamsi Anumolu, "Transforming Multi-Cloud Security: DevSecOps Strategies for Resilient and Compliant Operations", Conf42 Chaos Engineering 2025, February 20 2025. https://www.conf42.com/Chaos_Engineering_2025_Vamsi_Anumolu_security_devsecops_operations

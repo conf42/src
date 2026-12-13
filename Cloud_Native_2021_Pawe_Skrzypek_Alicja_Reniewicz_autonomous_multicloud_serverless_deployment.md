@@ -12,6 +12,14 @@ This presentation describes how to implement Multi-Cloud native strategies using
 
 All stages of the cloud deployment planning and designing process will be shown. Also, the key execution steps will be provided.
 
+## Key takeaways
+
+- The open source Melodic platform deploys one cloud-agnostic application model automatically to AWS, Azure, Google Cloud or OpenStack, covering VMs, containers, serverless functions and Spark.
+- Applications are modeled once in CAMEL, a TOSCA-like language that also captures requirements, constraints and a utility function used as the optimization goal.
+- Optimizing on cost alone would mean deploying nothing, so the utility function should express business metrics such as response time or job completion time from custom sensors.
+- When a monitored metric crosses a threshold, Melodic re-runs its reasoning and reconfigures the running deployment by adding, removing or replacing resources instead of redeploying.
+- In the demo, a Spark genome analysis job with a 60-minute target started with one worker, and Melodic added workers automatically when the estimated finish time exceeded the time left.
+
 ## How to cite this talk
 
 Paweł Skrzypek and Alicja Reniewicz, "Autonomous Multi-Cloud serverless deployment and optimized management", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Pawe_Skrzypek_Alicja_Reniewicz_autonomous_multicloud_serverless_deployment

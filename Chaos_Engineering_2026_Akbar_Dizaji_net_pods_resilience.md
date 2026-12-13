@@ -14,6 +14,14 @@ The talk will cover the difference between stability and resilience, why failure
 
 The goal is to help developers move beyond assuming their systems are resilient and start validating resilience through safe, controlled experiments.
 
+## Key takeaways
+
+- Chaos engineering also works at the application level: Polly chaos strategies such as AddChaosFault, AddChaosLatency and AddChaosBehavior inject exceptions, delays and fake results inside .NET code.
+- Three retries with 2, 4 and 8 second exponential backoff plus a 2 second per-call timeout looked sensible but made users wait 22 seconds for an error once 5 seconds of latency was injected.
+- Wrapping the pipeline in a 5 second total timeout and shortening retry intervals to 500 ms, 1 s and 2 s brought the worst-case response down to 5 seconds.
+- A circuit breaker that opens after repeated failures fails fast and relieves the struggling dependency, while a half-open state lets one probe request through after 15 seconds to detect recovery.
+- Since Polly 8.3 the former Simmy monkey policies are chaos strategies in the resilience pipeline; drive the injection rate from configuration and run experiments in dev or sandbox environments first.
+
 ## How to cite this talk
 
 Akbar Dizaji, "Chaos Engineering Is Not Just Killing Pods: Testing Resilience in .NET Services", Conf42 Chaos Engineering 2026, December 3 2026. https://www.conf42.com/Chaos_Engineering_2026_Akbar_Dizaji_net_pods_resilience

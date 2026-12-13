@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=-0J5-_pCUs0
 
 With the Cloud becoming ubiquitous, it's time to assert whether our traditional application stack is up to it.
 
+## Key takeaways
+
+- Good reasons to move to the cloud are cost visibility, elastic capacity instead of sizing for peak load, and low entry cost for small teams; expecting to save money is usually a wrong assumption.
+- Lift and shift often runs but wastes CPU and memory, because a traditional JVM web app breaks several twelve-factor principles: undeclared dependencies, server-side configuration, slow startup and file-based logs.
+- A full rewrite costs budget without business advantage, chases a moving legacy target, adds new bugs and splits the team, so it is rarely the right path.
+- The middle path reuses existing code and annotations such as JAX-RS but runs them on a cloud native framework like Quarkus, which can compile to a native executable with GraalVM.
+- GraalVM native images start fast and use less memory than the JVM, at the cost of reflection configuration, platform-specific builds and no JIT adaptation to the workload.
+
 ## How to cite this talk
 
 Nicolas Frankel, "Pragmatic App Migration to the Cloud: Quarkus, Kotlin, Hazelcast and GraalVM in action", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Nicolas_Frankel_app_migration_cloud_quarkus_kotlin_hazelcast_graalvm

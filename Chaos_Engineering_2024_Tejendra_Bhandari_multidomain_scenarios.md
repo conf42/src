@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Re9sA6aW5iE
 
 Multi-domain impacts of chaos theory and its implementation are currently the real challenge among SREs. We tend to apply the same theory in different contexts but fail to understand the business gains. I will emphasize benchmarking chaos tools and gauging the business importance of chaos cases.
 
+## Key takeaways
+
+- Drive chaos experiments from business requirements and start with the organization's most painful area, found through teams that work across many services.
+- Convert findings into revenue terms, for example showing that 30% of transactions are rejected during a high-availability failover and pricing the lost sales and engineer days.
+- Publish impact artifacts across the organization repeatedly so teams on the same platform, such as AWS, learn about risks they did not know they faced.
+- Package generic, easy-to-run experiments into CI/CD pipelines so teams run them without editing them, which reduces friction and grows adoption.
+- Chain experiments in depth, hitting infrastructure, then the network layer, then the API and application layer, to get an end-to-end view of resilience.
+
 ## How to cite this talk
 
 Tejendra Bhandari, "Chaos multi-domain scenarios and its business impacts", Conf42 Chaos Engineering 2024, February 15 2024. https://www.conf42.com/Chaos_Engineering_2024_Tejendra_Bhandari_multidomain_scenarios

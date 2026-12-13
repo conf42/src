@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=v7LMAKTNXik
 The Saga Pattern is a powerful technique for ensuring data consistency in a distributed system with multiple microservices. By breaking down a large transaction into smaller sub-transactions, each of which can be independently committed or rolled back, the Saga Pattern allows for more granular control over the transaction process.
 In my talk, I want to review Saga Pattern’s benefits, drawbacks, and when it’s applicable to use.
 
+## Key takeaways
+
+- ACID transactions are easy within a monolith's single database, but once services are split, a failure in one step can leave stocks transferred while currency balances never changed.
+- A saga is a sequence of local transactions where each step publishes an event triggering the next, and a failure runs compensating transactions that undo the earlier steps.
+- Choreography lets participants exchange events without a central controller, which suits simple workflows but risks cyclic dependencies and hard-to-track flows as steps grow.
+- Orchestration uses a central coordinator that tells each participant what to do, fitting complex workflows at the cost of extra design work and another point of failure.
+- Saga implementations must handle transient failures, make operations idempotent, and add observability from the start because sagas are hard to debug.
+
 ## How to cite this talk
 
 Dmitry Khorev, "An Introduction to Saga Pattern for Distributed Transactions", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Dmitry_Khorev_saga_pattern_distributed_transactions

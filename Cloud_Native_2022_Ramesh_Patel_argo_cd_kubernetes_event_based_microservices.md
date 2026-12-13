@@ -10,6 +10,12 @@ As a small firm starting up we relied heavily on aws resources at first to get o
 
 We would like to walk you through the hurdles we faced and what our current design looks like using Argo CD and kubernetes.
 
+## Key takeaways
+
+- A growing monolithic API on AWS Fargate caused long builds, slow releases and hard onboarding, which pushed the team to split it into microservices using domain-driven design.
+- The new setup replaces Fargate with an EKS cluster and deploys microservices with Argo CD following GitOps principles, using Kustomize overlays per environment.
+- A two-stage Jenkins pipeline builds the Docker image and then calls the Argo CD CLI with the new image tag, taking a change from commit to running in Kubernetes in about 30 seconds.
+
 ## How to cite this talk
 
 Ramesh Patel, "Argo CD and Kubernetes from event based to microservices", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Ramesh_Patel_argo_cd_kubernetes_event_based_microservices

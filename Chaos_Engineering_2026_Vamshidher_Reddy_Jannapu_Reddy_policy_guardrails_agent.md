@@ -16,6 +16,14 @@ I built a fault-injection benchmark to find out: **500 Kubernetes and Terraform 
 
 You will leave with a repeatable way to run policy-poisoning experiments against your own hooks and admission controllers, the blast-radius patterns we saw, and the open-source corpus and harness to do it.
 
+## Key takeaways
+
+- Provenance and authority are separate checks: a hash proves a rule was not edited since ingestion, but only an ownership map proves its author was allowed to assert that class of rule.
+- Compiling every rule naively put 27 poisoned policies into a kind cluster that denied 56 of 93 agent requests, including 30 routine actions no legitimate rule covered.
+- Signing the policy bundle removed only the tampered rule, because forged and unauthorized rules were validly signed, leaving 21 poisoned policies that denied 49 requests.
+- A verified snapshot that rechecks integrity, refetches the cited source and looks the author up in the ownership map excluded all 50 poisoned rules while the cluster admin was never denied.
+- To run the experiment, plant three kinds of bad rules in a copy of your policy repo, use server-side dry runs with a named break-glass identity, and keep the fault set in CI.
+
 ## How to cite this talk
 
 Vamshidher Reddy Jannapu Reddy, "Chaos Engineering for Policy: Injecting Poisoned Rules Into AI-Agent Guardrails", Conf42 Chaos Engineering 2026, December 3 2026. https://www.conf42.com/Chaos_Engineering_2026_Vamshidher_Reddy_Jannapu_Reddy_policy_guardrails_agent

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=kZh1gIM_6Sc
 
 Explore how the integration of chaos engineering and feature flags is transforming software development. Learn to proactively manage incidents, enhance system resilience, and enable agile feature deployment, while aligning closely with user needs and adapting to evolving industry trends.
 
+## Key takeaways
+
+- Run a tabletop incident exercise on a whiteboard before any chaos experiment to map every step a team takes to get back to the happy path.
+- Separate deploy from release with feature flags, so a single bad feature is switched off instead of forcing a full rollback of a deployment holding many features.
+- Cloud infrastructure spending rose 23% in 2023, and incidents drive it up further as teams over-provision servers to recover.
+- Use chaos engineering to answer concrete questions: where the single points of failure are, what happens when a Kubernetes pod restarts, and whether dashboards and paging work.
+- Open source CNCF tools LitmusChaos and OpenFeature let teams combine chaos experiments and feature flags in one release workflow.
+
 ## How to cite this talk
 
 Matthew Schillerstrom, "Revolutionizing Software Development: Integrating Chaos Engineering and Feature Flags for Enhanced Reliability and Agile Response", Conf42 Chaos Engineering 2024, February 15 2024. https://www.conf42.com/Chaos_Engineering_2024_Matthew_Schillerstrom_feature_flags_reliability_agile_response

@@ -16,6 +16,14 @@ We will examine and demonstrate the fundamentals of such a system that’s built
 * Stateful vs Stateless - while stateless apps are easier to implement, the bulk of the apps in production are stateful which involve a higher level of complexity and risk, especially when data would need to travel across multiple machine and network boundaries
 * Deployment – how about containerization and orchestration using Kubernetes?
 
+## Key takeaways
+
+- Stateless services are simpler to scale and recover, but most production applications need state, such as keeping a user authenticated across requests in a session.
+- The Twelve-Factor App asks for stateless processes and fast disposability, so state in cloud native systems is pushed to caches, databases, tokens like JWT, or infrastructure.
+- Kubernetes offers StatefulSets, persistent volumes and cookie affinity to keep state across replicas, taking that burden off application code.
+- Instead of two-phase commit, use the saga pattern for transactions spanning microservices, coordinated by choreography with events or by an orchestrator, with compensation on failure.
+- Open Liberty can persist HTTP session data with JCache and Hazelcast, MicroProfile LRA implements long running actions with a compensator model, and liberty:dev mode hot-deploys changes.
+
 ## How to cite this talk
 
 Mary Grygleski, "Exploring Stateful Microservices built with Open Liberty in Kubernetes", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Mary_Grygleski_stateful_microservices_open_liberty_kubernetes

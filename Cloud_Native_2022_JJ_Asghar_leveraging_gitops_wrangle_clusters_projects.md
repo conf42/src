@@ -10,6 +10,14 @@ You’ve moved to the cloud-native space. You now have multiple Kubernetes and/o
 
 In this talk, I’ll be walking through (a strong possibility of your situation) why GitOps has become the de facto way to maintain your cluster(s), advantages and struggles going down this path, and strong suggestions on “fastest time to dopamine” paths. You should know that you can take bits and pieces from this talk and build this up piecemeal, but the sooner you leverage this, the sooner you can start focusing on what makes your business win instead of losing time with administration.
 
+## Key takeaways
+
+- CI is now standard, but continuous delivery is less mature; GitOps provides the CD half by applying the normal git workflow to Kubernetes and OpenShift cluster configuration and applications.
+- GitOps works best all-in: a simple model where feature and bugfix branches merge into an always-deployable main branch is enough to start.
+- GitOps is pull-based: an agent in each cluster polls the git repository for changes, which suits air-gapped clusters pulling from a security-scanned cache and lets changes roll in at a controlled rate.
+- The main tools are Flux CD (lightweight and CLI based), Jenkins X (prescriptive, natural for Jenkins users) and Argo CD, which installs with two commands and can stay off the internet behind a port forward.
+- With automatic sync and self-heal in Argo CD, a single commit such as a console menu link change propagates to every cluster, keeping a whole fleet consistent and auditable.
+
 ## How to cite this talk
 
 JJ Asghar, "Taking a step back and leveraging GitOps to wrangle your clusters and projects", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_JJ_Asghar_leveraging_gitops_wrangle_clusters_projects

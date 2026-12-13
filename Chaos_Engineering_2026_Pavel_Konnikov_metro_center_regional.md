@@ -20,6 +20,14 @@ Autonomous Pre-emptive Failover: Exploring AI agents that monitor external telem
 
 Attendees will walk away with concrete patterns for structuring regional GameDays and transforming recovery assumptions into validated, production-ready chaos experiments.
 
+## Key takeaways
+
+- Recent regional losses were sequential: in the UAE a second AWS zone failed about 17 hours after the first, and Yandex Cloud lost three data centers in roughly 75 hours.
+- Common-cause failures dominate the math: zone loss is P cubed plus beta times P, so losing a whole region moves from one in a million to roughly once in 30 years.
+- Simulate a broken control plane from your side by using a service control policy or IAM policy to deny creating instances, changing DNS or load balancers during a game day.
+- Climb a six-level game day ladder from a tabletop through second-zone loss, no control plane and outside-provider restore to a human-decided region evacuation.
+- Measure time to detect, time to decide, real RTO, real RPO, steps run from the plan and hidden dependencies found, since time to decide is often the longest part.
+
 ## How to cite this talk
 
 Pavel Konnikov, "The Probabilities Have Flipped: Chaos Engineering for Metro-Wide and Regional Data Center Loss", Conf42 Chaos Engineering 2026, December 3 2026. https://www.conf42.com/Chaos_Engineering_2026_Pavel_Konnikov_metro_center_regional

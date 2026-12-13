@@ -12,6 +12,14 @@ We will be walking through the Google Cloud open source Bank of Anthos applicati
 
 Attendees will learn practical tips that you can put into action focused on resource consumption, capacity planning, region failover, decoupling services and deployment pain.
 
+## Key takeaways
+
+- Accelerate measures tempo with deployment frequency and change lead time, and stability with mean time to recover and change failure rate; chaos engineering and GameDays improve both.
+- Pick a key performance metric tied to customer success, such as orders per minute, and halt a chaos experiment immediately if it moves.
+- Black-holing the balance reader in the Bank of Anthos demo showed a single pod, no failover and an engineer-facing error, while scaling the transaction history service to two replicas let a 50% black hole fail over invisibly.
+- Run GameDays of 30 to 60 minutes with two or more teams, two or three planned use cases, assigned roles such as commander and scribe, and documented results shared widely.
+- Codify chaos experiments under version control and add them to the CI/CD pipeline as production readiness checks, for example before a multi-cloud move.
+
 ## How to cite this talk
 
 Julie Gunderson, "The Road to Reliability", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_Julie_Gunderson_the_road_to_reliability

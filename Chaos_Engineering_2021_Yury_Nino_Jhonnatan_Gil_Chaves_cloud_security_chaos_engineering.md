@@ -18,6 +18,14 @@ Methodology:
 * Show how democratizing security between software developers has shown us the benefits from the distributed, immutable and ephemeral, or DIE, model.
 * Show some of the experiments that we are trying in ADL for promoting a culture based on security using SCE."
 
+## Key takeaways
+
+- The AWS, Azure and GCP well-architected guidance converges on least privilege, traceability, security at every layer, encryption in transit and at rest, and automated security tasks.
+- A survey of 130 ADL engineers found about 14% had no interest in security, 23% had no security steps in their pipelines, and only 3 used Black Duck and 2 used Snyk versus 49 using Sonar.
+- Security chaos engineering proactively tests whether security controls fail, and gamified chaos game days with before, during and postmortem phases engage developers better than classroom training.
+- Example game day experiments include adding latency to security controls, disclosing a secret in clear text, disabling logging or MFA, creating permission collisions, and creating an unencrypted S3 bucket.
+- Practical controls: no clear-text data in logs, MFA on critical actions, short-lived document links, rootless container images, hash checks on artifacts, and blocking users after repeated failed logins.
+
 ## How to cite this talk
 
 Yury Nino and Jhonnatan Gil Chaves, "Securing the Cloud: Empowering Developers to practice Security Chaos Engineering", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Yury_Nino_Jhonnatan_Gil_Chaves_cloud_security_chaos_engineering

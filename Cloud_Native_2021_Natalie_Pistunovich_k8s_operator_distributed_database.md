@@ -24,6 +24,14 @@ Due to its stateful nature and the type of workloads that are usually handled, c
 
 In this talk we’ll cover the steps we took to plan and execute and the challenges we faced and share the best practices.
 
+## Key takeaways
+
+- A Kubernetes operator is a controller for a custom resource that continuously moves the cluster toward its desired state, automating repetitive tasks so humans make fewer mistakes.
+- Databases belong in StatefulSets, whose pods keep their identity and storage across restarts, unlike the interchangeable pods of a Deployment.
+- The Aerospike operator wipes new storage in an init container and writes a flag, so restarted pods recognize existing data and never wipe it twice.
+- To allow aborting a rolling upgrade midway, the operator requeues the reconciliation after every node, and asks for a delay while a migration runs so it acts on the latest desired state.
+- At very large scale, shared cloud hardware, I/O and noisy-neighbor networking hurt a distributed database, so big users move to private hosts with spare capacity and keep communication local.
+
 ## How to cite this talk
 
 Natalie Pistunovich, "Building a K8s Operator for a Distributed Database", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Natalie_Pistunovich_k8s_operator_distributed_database

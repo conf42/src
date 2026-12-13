@@ -12,6 +12,14 @@ This talk will demonstrate how these experiments eventually led to key discoveri
 
 My goal is to help provide another answer to the question "why chaos engineering?". Incident response is always in need of constant improvement and refinement, and chaos engineering is a tool that can most certainly help us.
 
+## Key takeaways
+
+- Unit and integration tests show how code is supposed to respond, while chaos experiments show how an application actually responds to failures such as a lost file share or deleted tables.
+- A first experiment can be small: in a non-production Kubernetes cluster, terminate child pods, the parent orchestrator pod and the underlying node during scheduled jobs and record what happens.
+- The experiment surfaced drift between the client-facing log page and the actual pod logs, plus small bugs and failure modes that later became fixes and feature requests.
+- Write down every command and outcome from a chaos experiment: weeks later the document held the safe command to delete a failed parent pod without killing running child pods, cutting MTTR in a real incident.
+- Treat non-production as a place to inject failures safely, then move experiments into production once confidence has been built.
+
 ## How to cite this talk
 
 Paul Marsicovetere, "Optimizing incident response thanks to Chaos Engineering", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_Paul_Marsicovetere_optimizing_incident_response

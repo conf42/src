@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=QSGLWNBv5Rs
 
 This talk introduces two symbiotic open source projects, cnquery and cnspec, that bring a cloud native approach to security posture management across all parts of your infrastructure.
 
+## Key takeaways
+
+- Compliance is about doing what you say you do, so outdated or irrelevant procedures should be rewritten rather than worked around, with auditors treated as allies.
+- Configuration management runs only periodically and lets drift return between runs, so posture needs continuous, Kubernetes-style checking of desired versus actual state.
+- Most security issues come from outdated software and misconfiguration, such as an open RDP port, which is one of the most common ways ransomware attacks begin.
+- cnquery offers a GraphQL-style query language across operating systems, clouds like GCP, AWS and Azure, Kubernetes and GitHub, and can run one query against a whole fleet.
+- cnspec uses the same queries to write assertions, for example verifying offboarded users never reappear or that GitHub two-factor enforcement is enabled.
+
 ## How to cite this talk
 
 Ben Rockwood, "Cloud Native Posture Management for All", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Ben_Rockwood_posture_management

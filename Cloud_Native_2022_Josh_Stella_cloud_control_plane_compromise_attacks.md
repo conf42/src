@@ -18,6 +18,14 @@ You’ll walk away from this session with an understanding of:
 - What questions you should be asking about the security of your cloud environment
 - Why cloud security is a design problem, and what secure cloud design looks like
 
+## Key takeaways
+
+- Breaches blamed on a misconfigured server, like Twitch and Capital One, were really caused by poorly designed identity and access permissions that let attackers move from a foothold to bulk data.
+- Control plane compromise attacks use stolen API keys against the cloud provider's APIs, so the exfiltration is invisible to traditional packet-watching network defenses.
+- Modern attackers scan public endpoints with automation for any known vulnerability first, then pick a target and do a fast smash-and-grab of storage such as S3 buckets.
+- Risk comes from combinations: an internet-facing compute instance holding credentials with S3 list permissions is far more dangerous than either setting on its own.
+- Express security as policy as code, check Terraform and CloudFormation templates in the CI/CD pipeline before deploy, and measure risk by the blast radius of the data at stake.
+
 ## How to cite this talk
 
 Josh Stella, "Understanding Cloud Control Plane Compromise Attacks", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Josh_Stella_cloud_control_plane_compromise_attacks

@@ -14,6 +14,14 @@ Designed for engineering teams building beyond prototypes, this talk provides a 
 
 **[Create a free Harness AI Account](https://app.harness.io/auth/#/signup?utm_campaign=conf42&utm_source=youtube)**
 
+## Key takeaways
+
+- Production AI rests on four pillars: context engineering, evals, memory for personalization, and security and governance; prompt engineering alone does not get a demo to enterprise scale.
+- Keep the context window healthy by compacting conversations, writing large tool outputs such as Jira results or stack traces to files the agent reads in parts, pruning failed attempts, and loading skills only when needed.
+- Build a knowledge graph of entities like services, users, PRs, releases and incidents so an agent can answer questions such as which PR caused last week's incident without guessing relationships across silos.
+- Treat evals as a benchmark that should not pass 100 percent, run them as a regression gate in CI/CD, and turn every production failure, such as a frustrated user signal, into a new eval case.
+- Govern agents at runtime: expose only the tools they need, redact PII, respect data residency such as keeping EU data in the EU, and keep full audit trails of actions, model versions and tool calls.
+
 ## How to cite this talk
 
 Shubham Jindal, "AI Demos Are Easy. Enterprise AI Is Not", Conf42 AI Agents 2026, September 24 2026. https://www.conf42.com/AI_Agents_2026_Shubham_Jindal_ai_demo_enterprise

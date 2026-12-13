@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=u4Laz2caiYQ
 
 Discover how chaos engineering is transforming cloud security! Learn to build resilient systems by breaking them in controlled ways. Through real case studies, explore how companies reduced breaches by 60% using chaos principles in security testing.
 
+## Key takeaways
+
+- Perimeter-based security no longer holds in the cloud; zero trust verifies every user, device and application continuously, and adopters report around a 60 percent drop in security incidents.
+- Strong multi-factor authentication combining biometrics, hardware tokens or time-based codes is linked to 99 percent fewer account compromises.
+- Granular IAM with role-based permissions, just-in-time access and automated privilege management builds a tight perimeter around critical assets.
+- Microsegmentation applies security policies at the workload level, shrinking the attack surface and cutting off lateral movement after a breach.
+- AI-driven behaviour analytics can detect threats far faster than manual review and reduce false positives by about 76 percent, letting teams focus on genuine attacks.
+
 ## How to cite this talk
 
 Sandeep Batchu, "Chaos-Driven Cloud Security: Building Resilient Defense Systems Through Controlled Failure", Conf42 Chaos Engineering 2025, February 20 2025. https://www.conf42.com/Chaos_Engineering_2025_Sandeep_Batchu_security_cloud_defense

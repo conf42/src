@@ -14,6 +14,14 @@ There are multiple challenges in proactively discovering failure modes during th
 
 Another challenge in prognosis and diagnosis is determining causality and connections between events. Often, with huge amount of observability data, the causal connections between various connected events are not very clear. We propose to use knowledge representation and graph databases to automate discovery of such causal connections
 
+## Key takeaways
+
+- Observability should serve two goals: diagnosis, inferring causes from effects, and prognosis, giving early warning of an impending failure from current behaviour.
+- More logs and dashboards often mean less insight, since a low signal-to-noise ratio across interacting systems creates data deluge and decision dilemmas.
+- Failure prediction carries a timing trade-off: early alerts bring false alarms and alert fatigue, while late alerts are often too late to act on, and longer causal chains add more uncertainty.
+- Failures usually come from a network of conditions rather than one chain, so data analysis alone cannot establish causality without separating correlation, confounders and coincidence.
+- Modelling observability data in space and time with Bayesian networks, Markov models and a knowledge graph built from logs can recommend likely fault pathways, complementing human experts rather than replacing them.
+
 ## How to cite this talk
 
 Mahesh Venkataraman, "Taming the spatio-temporal-causal uncertainty in Chaos Engineering and Observability", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Mahesh_Venkataraman_spatio_temporal_causal_uncertainty_observability

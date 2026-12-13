@@ -10,6 +10,14 @@ Security is… well… complex. When it comes to accessing cloud resources, VPN�
 
 Speaker bio: Nicholas currently works as a solutions engineer at Teleport, helping companies solve their access management questions for cloud infrastructure. Nicholas also has experience managing various network hardening and information security projects for the United States Army, where he continues to serve.
 
+## Key takeaways
+
+- Perimeter security trusts everything already inside the walls, yet Forrester found more than half of surveyed breaches involved insiders, so zero trust verifies every person, bot, service and device on each request.
+- Traditional VPNs were never built for continuous remote use, add latency by hauling cloud traffic through corporate networks, lack authentication, authorization and audit, and are blind to content-level attacks.
+- Enforce least privilege with SSO, a strong identity provider, MFA and role-based access, and grant elevated rights just in time for a limited period only.
+- Replace shared secrets, passwords and key vaults with short-lived certificates tied to strong identities, so stolen credentials expire quickly and lateral movement is limited.
+- Route access to servers, databases, Kubernetes and apps through one identity-aware proxy or access plane so even generic root or admin logins are attributed to real users in the audit log.
+
 ## How to cite this talk
 
 Nick Bergam, "Trust by verify - how to provide secure access to your team", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Nick_Bergam_trust_by_verify_provide_secure_access

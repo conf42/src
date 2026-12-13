@@ -10,6 +10,14 @@ There’s no better way to understand container security than seeing some live h
 
 This session further provides the audience with security best practices when building docker container images, and each successful hack will help you better understand the mistakes you can make, their implications, and how you can avoid them.
 
+## Key takeaways
+
+- Prefer a minimal base image: all ten of the most popular free Docker Hub images had known vulnerabilities, and slim or Alpine variants remove many of them.
+- Containers run as root by default, so create a system user with no shell or home directory, give it only the app folder, and switch to it with USER, or use an existing user like node.
+- About 44% of Docker image vulnerabilities can be fixed with a newer base image and 20% just by rebuilding, so rebuild regularly with no cache even when the app has not changed.
+- An outdated ImageMagick binary in the image allowed remote code execution through a crafted JPEG, showing that binaries shipped with the base image are part of your attack surface.
+- Multistage builds keep Maven, the full JDK and registry tokens in the build stage, shrinking a Java image from over 600 MB to about 100 MB and keeping secrets out of production.
+
 ## How to cite this talk
 
 Brian Vermeer, "Securing Containers by Breaking In", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Brian_Vermeer_containers_breaking_in

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=3ZjD6yiBVpA
 
 This talk will discuss code-to-cloud aspects of the everyday developers using the [Ballerina](https://ballerina.io/) programming Langauge. It is a fully open-source language with community support. This talk will be done with a real-time demo of language usage.
 
+## Key takeaways
+
+- Ballerina is a data-oriented language built for integration: JSON and XML are built-in types, and SQL-like query expressions filter and transform data received over the network.
+- Responses from network clients bind directly to application-defined record types, removing the casting and conversion boilerplate common in general-purpose languages.
+- Services are first-class: attaching an HTTP, gRPC or GraphQL listener sets the protocol, and the developer writes only resource functions like get and post.
+- Every Ballerina program has an editable sequence diagram kept in sync with the code in the VS Code plugin, which also offers architecture views and drag-and-drop data mapping.
+- Running bal build with the cloud option generates Dockerfiles and Kubernetes manifests from the code, tunable through a Cloud.toml file, and programs are observable through OpenTelemetry out of the box.
+
 ## How to cite this talk
 
 Anupama Pathirage, "Ballerina - A Cloud Native Programming Language", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Anupama_Pathirage_ballerina_programming_language

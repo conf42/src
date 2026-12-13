@@ -22,6 +22,14 @@ A demo on how to setup a multi-cloud cluster will also be shown.
 
 The audience will leave with a more confident understanding of real-world, multi-cloud use cases and see how to create their own!
 
+## Key takeaways
+
+- No cloud is spared from outages: Google Cloud in June 2019, an AWS cooling-control failure and the November 2020 AWS Kinesis outage all show a single provider is a single point of failure.
+- An emergency services app bound to Canadian data residency rules added GCP Montreal and two Azure Canada regions alongside AWS Montreal to survive a provider or whole-city outage.
+- Running an analytics node on GCP inside a MongoDB Atlas multi-cloud cluster let a team feed Google AutoML with live data while production workloads on AWS stayed untouched.
+- A cross-cloud migration from AWS to Azure can be done by changing the highest priority provider: Atlas moves secondaries first, elects a new primary, and keeps the same connection string.
+- Use an odd number of electable nodes, such as a 2-2-1 distribution across three providers, so elections cannot split and read and write availability is preserved.
+
 ## How to cite this talk
 
 Adrienne Tacke, "Multi-Cloud Magic: Leveraging Multi-Cloud Clusters in Real-World Scenarios", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Adrienne_Tacke_multicloud_magic_clusters

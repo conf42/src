@@ -14,6 +14,14 @@ I'll show it on a real infrastructure change rather than a diagram: what a model
 
 The useful position is neither. Predict what you can, mark what you can't, and let the experiment pay for itself by answering the one question the model couldn't.
 
+## Key takeaways
+
+- Real chaos experiments cost engineering time, cloud resources and operational risk, so simulate the change first and spend the real experiment only on what the model could not settle.
+- The worked example was a pull request scaling a DigitalOcean setup from one droplet to two, with a simulated power-off of one droplet at 50 requests per second behind a load balancer.
+- Freeze and write down the prediction before running the real test, so the result cannot be reinterpreted afterwards to fit what happened.
+- The model predicted 50 percent errors for 45 to 55 seconds while the load balancer detected the failure; the real test showed 48.8 percent errors for 47 seconds, inside the predicted range.
+- Rejoin time was underestimated, 20 to 30 seconds predicted versus 53 seconds measured because of boot time, which shows simulation narrows what to test rather than proving a change safe.
+
 ## How to cite this talk
 
 Kevin Brown, "Predicting the Blast Radius, Then Spending Your One Experiment", Conf42 Chaos Engineering 2026, December 3 2026. https://www.conf42.com/Chaos_Engineering_2026_Kevin_Brown_blast_radius_experiment

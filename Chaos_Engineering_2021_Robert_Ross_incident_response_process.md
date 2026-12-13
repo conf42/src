@@ -16,6 +16,14 @@ This talk will share how to leverage best practices to break, mitigate, resolve,
 2. How you communicate an incident - internally and externally
 3. When and if you should escalate an incident to your stakeholders
 
+## Key takeaways
+
+- Run chaos experiments on process, not just systems: a surprise request to update the status page revealed in 30 seconds that only one person held the credentials.
+- Teach incident response as individual techniques, like finding logs, purging a cache or rolling back a deploy, that combine like Lego bricks, instead of prescribing one runbook path.
+- Have a small secret group break staging at a scheduled time without hints, then watch how the team finds and mitigates the problem to expose missing access, runbooks and capabilities.
+- Mine postmortems for the techniques people used, then record a new teammate on a call rolling back a benign production change or querying logs for 500 errors to find gaps and better methods.
+- Practice boring individual techniques regularly, as marching bands drill single steps, because logging systems and metric labels keep changing.
+
 ## How to cite this talk
 
 Robert Ross, "Incident Ready: How to Chaos Engineer Your Incident Response Process", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Robert_Ross_incident_response_process

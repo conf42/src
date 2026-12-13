@@ -8,6 +8,13 @@ Video: https://www.youtube.com/watch?v=WdpWdyGtLdY
 
 This topic will cover Citi's journey to adopting Chaos Engineering and the benefits and challenges encountered. Additionally, a very lightweight guideline model touching on industry tools versus Citi’s in-house products and the value proposition factoring costs, compliance, SDLC, support, etc.
 
+## Key takeaways
+
+- Citi runs a monthly production game day that uses Ansible playbooks for a one-touch failover and serves the whole day from a single data center to find the ecosystem's real threshold.
+- Wheels of misfortune gather incident management, problem management, product, SRE and performance teams to role-play major outages, with one recorded exercise per quarter.
+- In lower environments Gremlin attacks such as high CPU are injected partway through a steady load test, for example 100 transactions per second over 30 minutes, to compare response times.
+- Cover resource attacks (CPU, memory, I/O), state attacks (process kill, time travel) and network attacks (latency, packet loss, black hole), and check what end users see when a core database goes down.
+
 ## How to cite this talk
 
 Charles Akl, "Chaos Engineering at Citi Bank", Conf42 Chaos Engineering 2024, February 15 2024. https://www.conf42.com/Chaos_Engineering_2024_Charles_Akl_citi_bank

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=qwXpqlq40iE
 
 Test estimation is often perceived as some sort of fun fact. But it is a core activity for understanding QA. You don't know why and how to estimate, and even when you do, no one cares? Test estimation not only can be done, it has to be done if we would like to be professional in what we do.
 
+## Key takeaways
+
+- Test estimation is a core QA activity: it helps managers share testing capacity across projects, gives the business a clear finish date and builds the tester's professional standing.
+- A total estimate is not one test's time multiplied by the run count; it must add setup and teardown, writing and tracing test cases, bug reporting, test reports and a buffer for the unpredictable.
+- Factor in the context at estimation time, such as environment and application stability and team availability, and let engaged, experienced testers who know the product do the estimating.
+- Communicate the estimate, monitor progress against it and update it as the cone of uncertainty narrows; asking for two extra days two weeks before release is far better than one day before.
+- When asked to cut the estimate, point to the project's size and risks, ask which priorities to focus on and record that choice in the test report, or rely on your track record of accurate estimates.
+
 ## How to cite this talk
 
 Grzegorz Niczyporuk, "Test estimation - how did I become a fortune-teller", Conf42 Chaos Engineering 2023, February 16 2023. https://www.conf42.com/Chaos_Engineering_2023_Grzegorz_Niczyporuk_test_estimation_fortuneteller

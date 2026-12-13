@@ -14,6 +14,14 @@ Dealing with a crowd is never easy. We need to make our systems resilient agains
 * application of machine learning 
 * and more.
 
+## Key takeaways
+
+- Crowdsourcing lets a small organization scale data collection and analysis far beyond its own resources, as long as contributors are given a real incentive to take part.
+- Blockchain suits crowdsourcing because it rewards contributors with tokens and records the order of submissions, so the first person to provide a piece of data can be proven and paid.
+- Blockchains are poor at storing large amounts of data or changing it, so most projects pair them with storage chains such as Filecoin or with centralized systems.
+- The blockchain trilemma means a chain can only pick two of decentralized, scalable and secure, which explains the trade-offs between Ethereum, Binance Smart Chain, Solana and Cardano.
+- Chainlink oracles let smart contracts pull data from the offline or centralized world, such as a database query or a price from a web API.
+
 ## How to cite this talk
 
 Ignas Galvelis, "Application for Blockchain in Crowdsourcing Data", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_Ignas_Galvelis_application_for_blockchain_in_crowdsourcing_data

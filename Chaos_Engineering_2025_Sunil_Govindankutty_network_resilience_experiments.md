@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=L7tAN8bGqRo
 
 Amazon ECS now supports network fault injection experiments for Fargate workloads through AWS FIS. Teams can simulate network latency, packet loss, and blackhole conditions. In this session, learn how to implement network fault testing patterns for resilient containerized applications.
 
+## Key takeaways
+
+- AWS FIS can inject network latency, black hole and packet loss faults into ECS tasks on Fargate; each task needs an SSM agent sidecar container as a prerequisite.
+- An FIS experiment template combines actions, targets such as the ECS cluster and service name, an IAM role, and CloudWatch alarms as stop conditions that halt and roll back the experiment.
+- Before any experiment, put observability and synthetic load in place (the demo used Artillery), record the steady state from both the system and end-user views, and fix known errors first.
+- Adding 200 ms of latency between ECS and RDS roughly doubled end-user P90 latency to about 262 ms with no errors, leaving stakeholders to decide whether that stays within the agreed threshold.
+- A black hole on the database port produced API Gateway 500 errors and client timeouts instead of the friendly error the hypothesis expected, exposing missing timeout handling in the application.
+
 ## How to cite this talk
 
 Sunil Govindankutty, "Testing Network Resilience in Amazon ECS: Fault Injection Experiments on Fargate", Conf42 Chaos Engineering 2025, February 20 2025. https://www.conf42.com/Chaos_Engineering_2025_Sunil_Govindankutty_network_resilience_experiments

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=8bUiFaPqRj8
 
 Chaos Engineering has been helping SREs in improving resilience for a while. The adoption has been growing so much that we are now seeing more patterns of usage of Chaos Engineering and one of them is use of chaos experiments across the board in the software delivery process. In this talk, I introduce the details and best practices of the pattern of developing and using chaos experiments in CD pipelines and Production by both developers and SREs through a collaborative that gives rise to a new concept in DevOps called Continuous Resilience. With the continuous resilience pattern in place, there is an opportunity to resolve the traditional issues in the implementation of chaos engineering such as low chaos coverage, dependency on developers by SREs etc.
 
+## Key takeaways
+
+- More than half of developers spend under 3 hours a day writing code, and fixing a bug in production costs over ten times more than catching it in QA, so earlier resilience testing frees real money.
+- Cloud native teams ship fast and often skip dependency testing, so they should test their services against faults in APIs, databases, message queues, the network and Kubernetes infrastructure.
+- Continuous resilience means automated chaos testing across dev, QA, pre-prod and production, involving all personas instead of only SREs running occasional game days.
+- Track a resilience score, the average success of steady-state probe checks, and resilience coverage, the share of possible chaos tests actually run, similar to code coverage.
+- In Harness Chaos Engineering a pipeline step can run a chaos experiment with an expected resilience score and roll the deployment back when a probe, such as front-end latency, fails.
+
 ## How to cite this talk
 
 Uma Mukkara, "Continuous Resilience with Chaos Engineering", Conf42 Chaos Engineering 2023, February 16 2023. https://www.conf42.com/Chaos_Engineering_2023_Uma_Mukkara_continuous_resilience

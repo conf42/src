@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=cGftcKbG6lc
 
 Beyond Traditional Testing: Cloud infrastructure adds an additional layer for testing in our traditional application landscape. We will demonstrate how to run Chaos Experiments at the Cloud Infrastructure Layer, using the AWS Fault Injection Simulator (Demo). Audience: engineers/architects.
 
+## Key takeaways
+
+- In-process and agent-based chaos tools test application code well, but cloud-level experiments also reveal service limits, scaling failure points and whether disaster recovery to another region works.
+- Availability zones have independent power and networking, so spreading load balancer targets and a primary and standby database across zones makes an app resilient to a single zone failure.
+- AWS Fault Injection Simulator added cross-region connectivity disruption and availability zone power interruption scenarios for testing multi-region and zonal resilience.
+- In the demo a single EKS pod failed completely when its zone's subnets were cut off; two replicas with an anti-affinity rule across zones limited the outage to a few seconds of load balancer health checks.
+- Start with single-action templates, test in an environment architected like production, and limit blast radius with least-privilege IAM and alarm-based stop conditions.
+
 ## How to cite this talk
 
 Bent Krause and Oliver Steenbuck, "Chaos in the cloud", Conf42 Chaos Engineering 2024, February 15 2024. https://www.conf42.com/Chaos_Engineering_2024_Bent_Krause_Oliver_Steenbuck_chaos_cloud

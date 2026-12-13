@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=-zQpPTSu6nA
 
 Discover how Azure Site Recovery transforms disaster recovery with lightning-fast RTOs, AI-driven failover, and up to 60% cost savings. Learn real-world strategies to cut downtime by 76%, boost resilience, and proof your operations. Join us to unlock seamless business continuity in the cloud era!
 
+## Key takeaways
+
+- Azure Site Recovery continuously replicates workloads from a primary site to a secondary location, fails over during an outage and fails back once the primary is restored, removing the need for a second data center.
+- RPO is the maximum acceptable data loss and RTO the maximum tolerable downtime; continuous replication with ASR can bring critical workloads back in as little as 15 minutes.
+- Azure-to-Azure protection needs a Recovery Services vault, a replication policy that sets RPO and recovery point retention, a target region with a mirrored VNet and subnets, and managed disks.
+- Recovery plans orchestrate failover order for multi-tier apps, bringing Active Directory up first, then databases, then the web tier, with optional Azure Automation runbooks for custom steps.
+- Run the Deployment Planner for about a week before VMware or Hyper-V rollout, then schedule regular failover drills and quarterly full-scale recovery simulations; physical servers cannot fail back to physical hardware.
+
 ## How to cite this talk
 
 Somaning Turwale, "Enhancing Resilience with Azure Site Recovery: A Modern Approach to Cloud-Based Disaster Recovery", Conf42 Chaos Engineering 2025, February 20 2025. https://www.conf42.com/Chaos_Engineering_2025_Somaning_Turwale_resilience_recovery_disaster

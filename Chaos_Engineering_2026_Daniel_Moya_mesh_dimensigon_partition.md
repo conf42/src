@@ -10,6 +10,14 @@ Chaos engineering traditionally tests application resilience against infrastruct
 
 This session shares chaos engineering experiments executed on Dimensigon mesh networks. We will inject simulated link latency, random packet loss, and split-brain network partitions to evaluate message routing resilience, `forward_or_dispatch` recovery, and distributed vault secret access. Attendees will walk away with concrete architectures for building fault-tolerant automation platforms capable of executing amidst severe network degradation.
 
+## Key takeaways
+
+- Treat the orchestrator itself as a system under test: if recovery depends on one control node, a partition or timeout on that node takes automated recovery down with it.
+- A stopped Dimensigon peer with no route fails fast with HTTP 503 in about 25 ms, while a black-holed peer whose route still exists waits out the 5 second proxy connect timeout and returns 502.
+- Hop-cost routing is not latency-aware: a direct link with 200 ms of injected netem delay stayed in use, slowing forwarded pings to around 0.7 to 1.1 seconds without failing them.
+- At 20 percent packet loss all 8 forwarded pings succeeded, but at 80 percent the route was dropped entirely and the full mesh took 188 seconds to rebuild after the fault was removed.
+- In a 4 versus 3 nftables partition the majority vault write succeeded and the minority write was refused for lack of quorum, but the data took 125 seconds to converge on all nodes after the network healed.
+
 ## How to cite this talk
 
 Daniel Moya, "Orchestrating Under Fire: Chaos Experiments and Mesh Partition Survival with Dimensigon", Conf42 Chaos Engineering 2026, December 3 2026. https://www.conf42.com/Chaos_Engineering_2026_Daniel_Moya_mesh_dimensigon_partition

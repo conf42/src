@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=5V9dcIAVAA4
 
 Discover how to revolutionize financial workflows with automation! Learn to integrate Salesforce Billing, Avalara, and NetSuite for 98% tax accuracy, 99.99% uptime, and lightning-fast reconciliation. Unlock strategies to scale, reduce manual effort by 50%, and drive growth in multi-cloud ecosystems!
 
+## Key takeaways
+
+- Sync tax rates, product categories and exemptions in real time between Salesforce, NetSuite and Avalara through an iPaaS layer instead of entering them by hand.
+- An ETL pipeline that loads Salesforce and NetSuite data into a central warehouse and compares it with SQL and Python resolved thousands of invoice mismatches in two hours instead of 10 to 15 days.
+- In an API-led flow, an invoice created in Salesforce triggers one call to NetSuite to update the financials and another to Avalara to calculate the right tax.
+- Spreading workloads across cloud providers with API-led failover keeps financial workflows running when one provider has an outage.
+- Automation cut manual effort by 50%, reached 98% tax accuracy and sped up revenue recognition by 30%, following a 90-day plan of audit, real-time tax sync, then multi-cloud resilience.
+
 ## How to cite this talk
 
 Naveen Gowda, "Transforming Financial Workflows: Harnessing Automation in Multi-Cloud Ecosystems", Conf42 Chaos Engineering 2025, February 20 2025. https://www.conf42.com/Chaos_Engineering_2025_Naveen_Gowda_financial_automation_ecosystems

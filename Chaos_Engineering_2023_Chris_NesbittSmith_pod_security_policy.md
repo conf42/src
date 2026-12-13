@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=bpj5bRAJ2J0
 
 What are Pod Security Policies? What do you mean, they are deprecated? What am I going to do?!
 
+## Key takeaways
+
+- Pod Security Policies never left beta; they were deprecated in Kubernetes 1.21 and removed in 1.25, so clusters relying on them need a replacement.
+- Leaving a single control open, such as a hostPath volume mount, lets one pod reach the host, reuse the kubelet's credentials, impersonate a node, drain other nodes and take over the cluster.
+- PSPs were hard to use because policy follows the identity creating the pod, usually a controller's service account, some fields mutate pods silently, and changes only hit pods when they are rescheduled.
+- Pod Security Standards offer three fixed levels, privileged, baseline and restricted, but apply per namespace through a label with no fine-grained exemptions.
+- Existing PSPs can be converted to Kyverno, Kubewarden or Gatekeeper policies, but cluster-enforced policy alone does not stop host-level exploits such as Dirty Pipe or PwnKit.
+
 ## How to cite this talk
 
 Chris Nesbitt-Smith, "Pod Security Policy is Dead, Long Live...?", Conf42 Chaos Engineering 2023, February 16 2023. https://www.conf42.com/Chaos_Engineering_2023_Chris_NesbittSmith_pod_security_policy

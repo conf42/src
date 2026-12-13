@@ -26,6 +26,14 @@ The talk ends with three questions to ask about any "isolated" agent:
 
 We also map the tool limit to the OWASP Agentic AI Top 10. It partly covers ASI02 (tool misuse) and does nothing for ASI03 (identity and privilege abuse).
 
+## Key takeaways
+
+- A read-only subagent can still leak secrets: in the pi experiment the tool limit held in code, but an allowed bash tool ran a README script that printed both decoy keys.
+- When a child process is spawned without an env option, Node copies the parent's whole environment, so subagents inherit API keys, the user account and files.
+- Leaked keys travel beyond the screen: they flow from the subagent output into the parent agent context and its session log.
+- Running the agent in plain Docker with a single -e flag cut the leak to exactly that one key, so count the -e flags in your run scripts.
+- Docker Sandboxes give the agent a placeholder token while a proxy swaps in the real one on egress, so a compromised subagent has nothing real to steal.
+
 ## How to cite this talk
 
 Nishant Kumar Thakur and Aishwarya Mathuria, "Break Your Own Agent: A Blast-Radius Experiment on 'Isolated' AI Subagents", Conf42 Chaos Engineering 2026, December 3 2026. https://www.conf42.com/Chaos_Engineering_2026_Nishant_Kumar_Thakur_Aishwarya_Mathuria_agent_subagents_radius

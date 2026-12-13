@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ViJi1MYViP8
 
 Learn how the Kubernetes ecosystem evolved to manage the traffic of increasingly complex applications. We will discuss how Kubernetes Gateway API is becoming the new standard interface for defining application networking in Kubernetes, sharing all the lessons learned from ingress and service mesh.
 
+## Key takeaways
+
+- Inside a cluster, pods talk through a CNI such as Amazon VPC CNI, Cilium or Calico, while an ingress controller turns Ingress objects into load balancers for client traffic.
+- The sidecar proxy pattern decouples networking from application code, so a front end can follow a new back-end version without code changes and logs look the same across languages.
+- A service mesh adds a control plane over sidecars to provide traffic routing, retries, circuit breaking, rate limiting, mutual TLS and tracing, with Istio and Envoy as common choices.
+- Meshes still require running sidecars at scale, cover only container workloads, and need VPC-to-VPC networking set up first.
+- The Kubernetes Gateway API defines role-oriented GatewayClass, Gateway and HTTPRoute objects, and with Amazon VPC Lattice it enables cross-cluster traffic without sidecars or Transit Gateway.
+
 ## How to cite this talk
 
 Federica Ciuffo, "Application Networking on Kubernetes, where are we now?", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Federica_Ciuffo_application_networking_kubernetes

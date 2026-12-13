@@ -10,6 +10,14 @@ Everyone wants to use observability because it can reduce time between a problem
 
 In this talk, Narmatha will share her experiences in instilling Observability best practices with engineers who use best utilize observability in applications versus engineers that think they do. She will cover why actionable failures are a good thing in system design, how to best define Service Level Agreements and Objectives (SLAs, SLOs), and where monitoring fits into the process. This talk is best suited for intermediate practitioners who want to improve their chaos testing by improving their observability practices.
 
+## Key takeaways
+
+- Define normal through three views together, service health, resource health such as CPU, memory and disk IO, and business KPIs such as logins per second, and give each stakeholder like the SRE team its own dashboard.
+- Watch the four golden signals during chaos tests, for example how raising traffic from 200 to 500 requests per second moves latency, timeout errors and saturation.
+- An actionable failure keeps time to recovery short, so logs must carry context and be correlated across components instead of being isolated atomic entries.
+- SLAs set the promise, SLOs set what the team must hit, and a 99.99% SLA leaves an error budget of about 52 minutes a year that tells you when chaos testing is safe to run.
+- Use chaos tests to find missing alarms, alerts that track symptoms instead of causes, thresholds so low they cause alert fatigue, and alerts routed to the wrong team.
+
 ## How to cite this talk
 
 Narmatha Bala, "Confidence in Chaos - How properly applied observability practices can take the ‘chaos’ out of chaos testing", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_Narmatha_Bala_observability_confidence_observability_practices

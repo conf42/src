@@ -18,6 +18,14 @@ These lessons include:
 4. Cleanup first - avoid migrating unused topics or topics with too many unnecessary partitions
 5. Adapt to Confluent Cloud APIs - e.g. lag monitoring
 
+## Key takeaways
+
+- Wix split overloaded single Kafka clusters per data center into multiple Confluent Cloud clusters grouped by SLA to shrink the blast radius, with developers choosing a logical cluster name in the Greyhound client.
+- Migrating with live traffic instead of draining a data center worked because a replicator service copied messages and saved offset mappings, so consumers resumed on Confluent Cloud with no loss or duplicates.
+- Automate the migration script to check state itself and stop and alert on anything unexpected rather than auto-heal, with a one-step rollback always ready.
+- Rehearse first on test topics fed with relayed real production traffic, and build a dedicated migration dashboard that shows success at a single glance.
+- A Kafka bug in some versions resets every topic's log config to defaults when a dynamic broker setting is changed twice; Wix sharded the replicator into more consumer groups instead of tuning config again.
+
 ## How to cite this talk
 
 Natan Silnitsky, "Migrating to Multi Cluster Managed Kafka with 0 Downtime", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Natan_Silnitsky_migrating_multi_cluster_managed_kafka_0_downtime

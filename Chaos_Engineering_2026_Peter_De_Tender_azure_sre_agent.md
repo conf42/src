@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=5yC1oAt-P3A
 
 We had Agile, Scrum and DevOps to optimize how to run our datacenters both on-premises and in public cloud. Are you ready for the next step, where it is not just about deploying and migrating workloads to cloud, but also running them in an efficient and healthy way? To do that, you need to have reliable tools and provide observability capabilities to your teams. Good news is that Azure offers all of that, and more. Learn in this session from Peter De Tender - Senior Content Developer for DevOps Solutions - about the fundamentals of Site Resiliency Engineering, and how Azure SRE Agent should be part of your toolbelt as Chaos Engineer.
 
+## Key takeaways
+
+- Azure SRE Agent runs as a managed loop: it reasons, runs a tool in a sandboxed micro VM, reads the observation and revises its hypothesis rather than giving a one-shot answer.
+- Permissions and run mode are separate gates: RBAC on a user-assigned managed identity decides what can be touched, while the run mode decides whether the workflow waits for approval.
+- Enforce any operation that must never happen at the target permissions or the tool itself, never only in chat instructions, and test one denied and one allowed action.
+- In the live demo the agent traced HTTP 500 errors to a web app that could not get a token for Cosmos DB, then created a managed identity, assigned RBAC and confirmed HTTP 200.
+- Close incidents on recovery, not on commands: a restart or rollback can succeed while requests keep failing, so define a customer-facing signal that means done.
+
 ## How to cite this talk
 
 Peter De Tender, "How Azure SRE Agent supports your Chaos Engineering streams", Conf42 Chaos Engineering 2026, December 3 2026. https://www.conf42.com/Chaos_Engineering_2026_Peter_De_Tender_azure_sre_agent

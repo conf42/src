@@ -16,6 +16,14 @@ The architecture is built on portable, open technologies: LangGraph for agent or
 
 This is a live demo talk. You'll watch the system handle ambiguous prompts, recover from MCP server failures, and validate outputs through structured tool schemas — then walk away with an architecture pattern you can implement Monday morning.
 
+## Key takeaways
+
+- Connecting to an MCP server is not enough: a profiling workflow makes real sample calls, clusters tools by use case and writes a usage guide, saving latency and tokens on later queries.
+- A LangGraph workflow with seven single-purpose nodes (router, conversation agent, clarifier, planner, fetcher, builder, saver) separates simple questions from dashboard creation and edits.
+- Keep the planner's context small by storing tool schemas as files in a Redis-backed virtual file system that a discoverer agent searches with tree, grep, cat and select.
+- Edits feed the current canvas into context so the agent fetches only the delta, such as one new US West chart, instead of regenerating the whole dashboard.
+- Trust comes from profiling actual values, confirming joins by value overlap between sources, binding reasoning to expert-written domain templates, and saving each chart's tool calls and reasoning for explainability.
+
 ## How to cite this talk
 
 Rohit Deshpande and Scott Young, "From Prompt to Production Dashboard: Agentic AI with MCP Servers and Live Data", Conf42 AI Agents 2026, September 24 2026. https://www.conf42.com/AI_Agents_2026_Rohit_Deshpande_Scott_Young_mcp_dashboards_live

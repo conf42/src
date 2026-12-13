@@ -11,6 +11,14 @@ One way this is manifested through the notion of self-healing systems, that is, 
 
 Through the use of intelligent error monitoring and feature flags, we can start to see applications that can do just that.
 
+## Key takeaways
+
+- A self-healing system detects that it is not working and returns itself to a known good state without outside help, for example by turning off a feature flag or rolling back a release.
+- Self-healing needs three things: an application that is always up, monitoring that sees the problem, and a restoration mechanism that can repair or roll back.
+- Treat servers as cattle, not pets, deploy without downtime through blue-green deployments, scale on hardware demand, and pre-provision for known peaks such as every Monday morning at 9:00.
+- Error tracking works like a circuit breaker: grouping errors by fingerprint separates critical errors from noise so a webhook can trigger an automatic rollback or feature flag change.
+- Automating the response to trusted critical errors spares engineers a 2 a.m. phone call, since someone can investigate in the morning after the system has already recovered.
+
 ## How to cite this talk
 
 Nick Hodges, "Self Healing Systems", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_Nick_Hodges_self_healing_systems

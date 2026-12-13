@@ -12,6 +12,14 @@ Open Policy Agent has become a very popular project in the Kubernetes ecosystem 
 
 In this talk we will focus on four critical security controls that will be integrated as part of the CI/CD pipeline: static application security (SAST), dependency check (SCA), infrastructure as code (IaC) and dynamic application security (DAST).  Anything from your Terraform deletes to code vulnerabilities, infrastructure misconfigurations and more can be operationalized and enforced through OPA and ArgoCD.  Code examples will be showcased as part of this session.
 
+## Key takeaways
+
+- Open Policy Agent unifies policy enforcement across API gateways, Kubernetes admission control and CI/CD by letting services offload decisions to policies written in the declarative Rego language.
+- OPA evaluates input, data and policy together: a salaries service passes the calling user, OPA maps that user to a role and denies anyone who is not an admin.
+- Security tool output in JSON can be gated with Rego, for example failing a pull request when Bandit reports any medium or high severity finding.
+- A GitHub Actions workflow can run Bandit, Gitleaks, OWASP Dependency-Check and OWASP ZAP as parallel jobs, upload their reports as artifacts and then evaluate them with Conftest, which runs OPA.
+- Keep Rego policies in a central repository so every project shares one language and one decision point, with rules tuned per context such as failing only on AWS access tokens for a noisy secrets scanner.
+
 ## How to cite this talk
 
 David Melamed, "Open Policy Agent as a Control Engine", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_David_Melamed_open_policy_agent_control_engine

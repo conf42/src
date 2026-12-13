@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=u24KSshT2js
 Incidents are expensive to the business, especially if customers leave us if we are perceived as unreliable. But failures will happen, it's not an issue of IF, but a question of when. So how can we reduce the impact on our users?
 In this talk, I will review the production incident cycle, the time that we are not reliable and our users are not happy which includes the time to detect, time to repair and time between failures.  I'll share a few methods to tackle each one of those parts in order to minimize incident impact both from technical and people aspects, expending on incident response and postmortems to know what is the most important thing for us, and we want to be data driven in those decisions.
 
+## Key takeaways
+
+- Incident impact is the sum of time to detect, time to repair and time between failures, so reduce detection and mitigation time and increase the gap between incidents.
+- Google found that once a human is involved an outage lasts at least 20 to 30 minutes, which makes automation and self-healing systems a strong strategy.
+- Cut time to detect by aligning SLIs with user expectations, tying alerts to SLOs, and paging only on actionable issues, sending the rest to tickets or dashboards.
+- Time to repair ends at mitigation, such as shifting traffic to another region, and shrinks with on-call training, Wheel of Misfortune drills, simple playbooks and a clear incident command structure.
+- Lengthen time between failures with canary and progressive rollouts, automatic rollbacks, redundancy, chaos engineering, and blameless postmortems mined for patterns.
+
 ## How to cite this talk
 
 Ayelet Sachto, "Maintaining Reliable systems: How to minimize Incident's impact?", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_Ayelet_Sachto_reliable_systems_minimize_incidents_impact

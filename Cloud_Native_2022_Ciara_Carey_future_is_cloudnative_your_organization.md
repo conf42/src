@@ -14,6 +14,14 @@ In 2022, your entire tech stack is likely in the Cloud - so why aren’t your so
 - How being cloud native helps Cloudsmith succeed and can help you succeed too!
 - Getting started: A look at the cloud native ecosystem and what to consider when setting up your pipeline
 
+## Key takeaways
+
+- Moving to cloud native is an executive decision with real upfront costs: re-architecting monoliths, new tooling and contracts, retraining staff and inheriting provider outages such as the AWS us-east outage.
+- The payoff comes from lower total cost, elastic performance, multi-region availability for distributed teams, faster releases and security accreditations such as ISO 27001 and SOC 2 that are easier to reach on cloud infrastructure.
+- Cloud native artifacts are growing fast: on Cloudsmith, new Helm packages rose 271% and new Docker packages 236% from 2020 to 2021.
+- Banks reached a tipping point during the pandemic as cloud compliance services matured, regulators opened up, fintechs raised competition and legacy core-system skills became scarce; Capital One closed all its data centers.
+- When choosing cloud native tools, look for instant sign-up, good documentation, robust APIs and webhooks for automation, and fast, responsive support.
+
 ## How to cite this talk
 
 Ciara Carey, "The Future is Cloud-native and Your Organization Should Be Too", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Ciara_Carey_future_is_cloudnative_your_organization

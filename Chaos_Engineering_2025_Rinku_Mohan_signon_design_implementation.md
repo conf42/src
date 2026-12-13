@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=cJBVLUoesVM
 
 Learn to design secure and efficient SSO solutions, tackle integration challenges, and optimize for modern enterprise systems.
 
+## Key takeaways
+
+- Use OAuth 2.0 for token-based access in cloud, mobile and microservice apps, and SAML for enterprise single sign-on to legacy apps through an identity provider such as Okta or Azure.
+- A compromised identity provider exposes every connected app, so protect it with strong access controls, multi-factor authentication and continuous monitoring.
+- Issue short-lived access tokens with refresh tokens and scope each token to least privilege, so a stolen token is useless quickly and limited in what it can do.
+- Speed up SSO by caching valid tokens, load balancing identity providers and validating tokens asynchronously so requests are not blocked.
+- Bring legacy apps into SSO through gateways that translate OAuth 2.0 or SAML, phasing it in gradually and testing backward compatibility before a full rollout.
+
 ## How to cite this talk
 
 Rinku Mohan, "Mastering Seamless Single Sign-On: Design, Challenges, and Implementation", Conf42 Chaos Engineering 2025, February 20 2025. https://www.conf42.com/Chaos_Engineering_2025_Rinku_Mohan_signon_design_implementation

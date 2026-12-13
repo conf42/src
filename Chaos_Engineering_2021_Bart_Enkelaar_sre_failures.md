@@ -16,6 +16,14 @@ bol.com is the largest online retailing platform in the Netherlands and Belgium.
 
 This is the story of a scrappy team of Site Reliability Engineers trying to shift a large enterprise (about 3000 employees) to think SRE.  Our successes, but far more interestingly, our failures and learnings.
 
+## Key takeaways
+
+- SRE as a part-time role failed at bol.com: five engineers with 40% of their time saw backlog pressure always outcompete reliability work, leading to a dedicated full-time team.
+- Developers asking for DevOps often just want better CI/CD and ops teams want infrastructure as code; SRE is valuable because it joins both so developers still learn from production.
+- A central SRE team that enables product teams instead of taking run responsibility keeps operations and development close, though it must keep re-explaining concepts team by team.
+- A product catalog value chain yielded 45 candidate SLIs trimmed to five high-level ones, but with six teams involved nobody owned them, so error budgets were never really used.
+- Pair high-level product SLIs with lower-level team SLIs and a clear link between them, and secure buy-in from management for the error budget policy.
+
 ## How to cite this talk
 
 Bart Enkelaar, "One year of SRE failures", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Bart_Enkelaar_sre_failures

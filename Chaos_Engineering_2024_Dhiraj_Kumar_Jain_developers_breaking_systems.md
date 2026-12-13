@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=v_jSTMcoWvU
 
 This talk explores developer techniques to run controlled experiments that build confidence. It will discuss why chaos engineering is not just an SRE thing and how developers should incorporate chaos into software development, making it a practice in their day-to-day work.
 
+## Key takeaways
+
+- Chaos testing only injects failures; chaos engineering adds observability, hypotheses and fixes, and a Gremlin survey links it to 45% lower MTTR and 41% lower MTTD.
+- Developers should think chaos while designing and coding small modules, injecting failures early so resilience compounds into more nines for the whole system.
+- Run a controlled experiment in five steps: set the boundary and scope, build a failure model of dependencies, list external and internal dependency failures, inject failures, then monitor and evaluate.
+- For a CRUD microservice, replicate the database across zones and regions, add a cache to serve stale data during outages, and run at least three instances across three zones to survive an AZ plus one failure.
+- Add randomness to fault injection, such as intermittent outages that spread like a data center fire, and run a post-incident analysis after every experiment.
+
 ## How to cite this talk
 
 Dhiraj Kumar Jain, "Chaos Engineering for Developers: Breaking Systems for Resilience", Conf42 Chaos Engineering 2024, February 15 2024. https://www.conf42.com/Chaos_Engineering_2024_Dhiraj_Kumar_Jain_developers_breaking_systems

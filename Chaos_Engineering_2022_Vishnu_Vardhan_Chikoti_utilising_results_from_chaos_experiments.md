@@ -12,6 +12,14 @@ During a Chaos experiments, the system might withstand the injected failure cond
 - Best practices to handle the identified weakness
 - Knowledge sharing with the results from the Chaos experiments
 
+## Key takeaways
+
+- Choosing a chaos tool for a whole organization means handling different runtimes, architectures and application maturity, plus infrastructure, security, change and incident policies.
+- Pick the tool by ecosystem: Chaos Monkey for Spring Boot for Java services, ChaosBlade for JVM faults, Pumba for Docker, Chaos Mesh or Litmus for Kubernetes, Monarch for Cloud Foundry and Mangle for VMware.
+- Common weaknesses found are failed database reconnects, poor timeout handling, crashes, broken master election or split brain, autoscaling and HA that do not kick in, and UIs that leave users unsure if a transaction went through.
+- Also verify the supporting chain: errors are logged, monitors exist, alerts reach the right channel, errors count against the error budget, and auto recovery actually brings the instance back.
+- Inject one failure at a time, prioritize fixes by the impact the weakness would have at full scale, and share results across the organization since the same patterns repeat elsewhere.
+
 ## How to cite this talk
 
 Vishnu Vardhan Chikoti, "Learnings from Chaos experiments", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_Vishnu_Vardhan_Chikoti_utilising_results_from_chaos_experiments

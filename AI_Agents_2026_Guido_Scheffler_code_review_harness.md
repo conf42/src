@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=otS6L-AAnEo
 
 How do you turn brittle AI prompts into a reliable review process for many software projects? This experience report shows the evolution from prompt-based AI reviews to a deterministic review harness with an agent runner, MCP server, managed checklists, enforced completeness, persisted intermediate results, automated reports, and an interactive result UI.
 
+## Key takeaways
+
+- A prompt-based review in OpenCode with checklists and a report template skipped files and checklist items, once reading 11 files of a 700-file project and reporting on all of it.
+- Move review steps into a deterministic harness built with the Strands Agents SDK: scripts handle checklists and reports, agents get only the tools for their step, and each step must pass validation.
+- LLM behaviour can shift between model versions, as when Claude Sonnet 4.6 began ignoring parts of repositories, so evaluate outputs continuously.
+- Developers ignored long markdown reports and an MCP server, but actively used an interactive visualization of findings inside the quality dashboard.
+- Reviews dropped from two to three days of manual work to one to two hours plus about 20 euros in tokens at roughly 90 percent of expert quality, with Sonnet the cost-benefit sweet spot over Haiku and Opus.
+
 ## How to cite this talk
 
 Guido Scheffler, "From Prompts to Review Harnesses: Scaling AI Code Reviews Across 70+ Software Projects", Conf42 AI Agents 2026, September 24 2026. https://www.conf42.com/AI_Agents_2026_Guido_Scheffler_code_review_harness

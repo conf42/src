@@ -10,6 +10,14 @@ When getting started with network automation, Ansible is a super useful tool to 
 
 Ansible was originally designed for compute and cloud engineers, so this session is focused on how to learn it from a network engineer’s perspective, assuming no previous knowledge
 
+## Key takeaways
+
+- Ansible is an agentless, stateless command line tool for runbook-style automation that loads inventory and variables at runtime and can talk to many network devices in parallel.
+- Its building blocks are an inventory file in INI or YAML, playbooks made of tasks that call modules (over 750 exist), and an ansible.cfg file for defaults such as the inventory path.
+- Jinja2 templates fed by per-device YAML variable files turn repeated configuration such as loopback interfaces into rendered config, and a rerun reports changed=false when the lines are already present.
+- Gathered Ansible facts expose hostname, model, OS version, serial number and interfaces as variables that can be rendered into a report file with a template.
+- A pre and post check playbook can save show command output before and after a change into timestamped folders and diff them, making change windows faster and verifiable.
+
 ## How to cite this talk
 
 Jason Belk, "Introduction to Ansible for Network Engineers", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Jason_Belk_ansible_network_engineers

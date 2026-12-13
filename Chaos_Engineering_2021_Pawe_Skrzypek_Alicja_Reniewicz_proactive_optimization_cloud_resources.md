@@ -10,6 +10,14 @@ Novel concept of advanced adaptation of cloud resource using predicted demand fo
 
 The presentation, with the practical examples of the novel approach to proactive optimization of cloud resources based on dynamical and anticipated use of resources. The prediction of application workload is provided as input to the advanced, machine learning based solvers which calculate the optimal deployment plan for the application to anticipate the future needs. The latest state of the art methods are used for forecasting, like ES-Hybrid and advanced Monte Carlo Tree Search based solvers are used to find the optimal solution.
 
+## Key takeaways
+
+- Melodic, an open source platform under the Mozilla Public License 2.0, deploys virtual machines, containers, serverless and big data workloads across multiple clouds from one model.
+- Applications are modelled in CAMEL, which is turned into a constraint programming problem and solved against a utility function that trades off cost, performance and availability.
+- When metrics breach a threshold (an SLO violation), Melodic recalculates the optimal deployment and reconfigures the application automatically, without hand-written scaling rules.
+- AI Investments bursts model training from on-premises to cloud workers only when the deadline is at risk, saving an estimated 175,000 US dollars over three years.
+- The successor Morphemic project adds proactive adaptation, forecasting workload so resources are ready before demand rises, plus polymorphic architecture changes to serverless, GPU or FPGA.
+
 ## How to cite this talk
 
 Paweł Skrzypek and Alicja Reniewicz, "Forecasting based proactive optimization of cloud resources", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Pawe_Skrzypek_Alicja_Reniewicz_proactive_optimization_cloud_resources

@@ -10,6 +10,14 @@ Businesses are increasingly shifting their applications to microservice based ar
 
 Similarly too, when it comes to security, it's not enough to secure an interconnection, but also containers, pods, clusters and even APIs. This requires security to be embedded early and pervasively into the entire CI/CD pipeline, and not simply as an after-the-fact consideration. In this session we’ll lay out some of the key problem areas, industry best practices and demonstrate solutions to meet these new and complex requirements.
 
+## Key takeaways
+
+- Splitting a monolith into microservices creates many new internal connections that must be authenticated, encrypted, observed and load managed, which is the problem a service mesh such as Istio addresses.
+- Under immutable infrastructure, a mesh upgrade means standing up a new mesh beside the old one and gradually shifting workloads, and with roughly three-month releases and two supported versions this repeats for every cluster.
+- Canary deployments de-risk releases by sending a small share of traffic, such as 10 or 20%, to the new version and raising it as confidence grows, while circuit breakers cut off unhealthy services.
+- Agentless container security can enforce policy through Kubernetes admission control with a single pod per cluster instead of agents on every worker node.
+- Shift security left by giving developers a curated list of APIs ranked by security posture and enforcing compliance rules at runtime, such as flagging endpoints that still use deprecated TLS versions.
+
 ## How to cite this talk
 
 Tim Szigeti, "Reimagining Application Networking and Security", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Tim_Szigeti_application_networking_security

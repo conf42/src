@@ -15,6 +15,14 @@ I will cover the most vital aspects of software production support and include s
 >>>> Trust your team: Code reviews, quality assurance and best practice are your friends
 >>>>> Take downtime: Ensure you recover
 
+## Key takeaways
+
+- During a call-out, split roles early: one person monitors and diagnoses while another handles all incoming communication from chat, email and calls.
+- Ask questions such as could it be this component, what are users seeing, how many unique users are affected and how will we know it is fixed, rather than pushing your own agenda.
+- Keep runbooks per feature with the owning team, emergency contacts, a status report link, an architecture diagram and the repository, and never let one person hold the only production access.
+- Do not bypass code review under pressure: a woken-up reviewer once caught an error in a 3 a.m. hotfix that would have caused a massive crash.
+- Run a wash-up after every incident, keep release notes for each release, and use a primary and secondary on-call buddy rota with agreed time off in writing.
+
 ## How to cite this talk
 
 Quintin Balsdon, "Sleeping with one eye open: Experiences with production support", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Quintin_Balsdon_production_support_experiences

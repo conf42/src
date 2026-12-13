@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Ed6g6yFUE5E
 
 In this session, you will learn how to build a resilience model to create valuable hypotheses that enable you to maximize the value of your chaos engineering experiments.
 
+## Key takeaways
+
+- A resilience model documents the scenarios that could impact a system and the controls guarding against them, and AWS customers estimate it would have avoided over 65 incidents if built before go-live.
+- Model the whole system, not just the architecture diagram: include automation like autoscaling and circuit breakers, CI/CD, monitoring and the human operators who can change the stack.
+- Focus on critical user journeys and write failure modes from the business view using five templates: no function, over function, under function, intermittent function and unintentional function.
+- Map each failure scenario to detective, preventive, corrective and testing controls; gaps such as a missing recovery procedure, as in the 2012 ELB control plane event, become visible.
+- Turn scenario plus control into a testable if-then hypothesis, for example: if the cache evicts recent user sessions, operators are notified and the cache is right-sized.
+
 ## How to cite this talk
 
 Gunnar Grosch, "Enhancing Hypothesis Development Through Resilience Modeling", Conf42 Chaos Engineering 2024, February 15 2024. https://www.conf42.com/Chaos_Engineering_2024_Gunnar_Grosch_hypothesis_development_resilience_modeling

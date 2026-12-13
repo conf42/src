@@ -17,6 +17,14 @@ In this session you'll see:
 - Pros and Cons of each solution
 - The future of caching in container-based environments
 
+## Key takeaways
+
+- Never use a plain concurrent hash map as a cache: it lacks eviction, size limits, expiration and statistics, so use a library such as Guava or Ehcache, and change Spring's default cache manager.
+- Separate embedded caches behind a load balancer duplicate work, so an embedded distributed cache like Hazelcast, which auto-discovers peers through the Kubernetes API, forms one consistent cluster.
+- Client-server and cloud caching decouple scaling and are language agnostic, but add latency, so keep the cache in the same local network or use VPC peering in the same region.
+- Sidecar caching puts a cache server on localhost in every pod, giving low latency and language independence while still scaling together with the application.
+- Reverse proxy caching with Nginx or an Envoy-based sidecar adds caching declaratively without code changes, but cache invalidation is then limited to HTTP mechanisms like timeouts and ETags.
+
 ## How to cite this talk
 
 Rafal Leszko, "Architectural Caching Patterns for Kubernetes", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Rafal_Leszko_architectural_caching_patterns_kubernetes

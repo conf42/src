@@ -16,6 +16,14 @@ Join us to learn the rules you should understand with your approach to observabi
 - The innate drive for seamless workflow integration, from alerts to resolution
 - Why drift and skew could lead to erroneous conclusions
 
+## Key takeaways
+
+- Monitoring watches for known failures, while observability supplies the metrics, traces and logs needed to investigate unknown failures in complex, ephemeral cloud native systems.
+- Use all of your data to avoid blind spots: keeping only 5 of 100 traces gives a 95% chance of missing an outlier, and unsampled data revealed a 29-second request that sampled data hid.
+- Aggregation can hide alerts: a 10-second average of 13.9 requests per second never showed the single reading above the alert threshold of 30.
+- Operate at the speed and resolution of your app and infrastructure, keep raw data points so views can be rebuilt, and match native collection resolution to chart resolution.
+- Watch for clock drift and skew across virtual infrastructure, and use the median rather than the mean for historical baselines in predictive alerting, accepting some false positives and negatives.
+
 ## How to cite this talk
 
 Dave McAllister, "Rules of Observability: The Data Edition", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Dave_McAllister_observability_data_edition

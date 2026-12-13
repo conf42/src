@@ -12,6 +12,14 @@ With most tools for Infrastructure as Code, we describe our infrastructure in a 
 
 This talk gives an overview of this alternative approach to IaC and answers some of the most burning questions: Can we finally get rid of tons and tons of YAML and JSON files? What are the pros and cons of coding instead of configuring? What tools can we use, what are their differences? And most importantly, do they help us to build infrastructure like a boss without 30 years of experience?
 
+## Key takeaways
+
+- A simple load balancer plus auto scaling group plus VPC took over 300 lines of CloudFormation YAML, but under 30 lines of AWS CDK code thanks to built-in defaults.
+- The AWS CDK lets you model infrastructure in TypeScript, JavaScript, Python, Java, C# or Go, then synthesizes a CloudFormation template that the CloudFormation service deploys.
+- CDK constructs come in three levels: L1 maps one-to-one to CloudFormation resources, L2 adds sane defaults and best practices, and L3 patterns encapsulate whole architectures.
+- A single L2 Vpc construct creates public and private subnets, routing and internet connectivity across two availability zones, and helpers like addListener and addTargets make the code read like the architecture.
+- CDK is not AWS-only: cdk8s targets Kubernetes and CDK for Terraform writes Terraform in code, and teams can mix CDK with existing CloudFormation or Terraform.
+
 ## How to cite this talk
 
 Robert Hoffmann, "Stop configuring infrastructure, start coding it!", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Robert_Hoffmann_configuring_infrastructure_coding

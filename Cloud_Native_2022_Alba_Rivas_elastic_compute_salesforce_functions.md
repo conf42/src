@@ -14,6 +14,14 @@ Salesforce Functions (https://developer.salesforce.com/docs/platform/functions/o
 
 Everything from a practical approach showing code / running demos.
 
+## Key takeaways
+
+- Salesforce Functions are short-lived, serverless and elastic executables that run inside the Salesforce trust boundary, so records can be read and written without data leaving Salesforce.
+- Functions can be written in JavaScript or Java, alongside Apex and Lightning Web Components, which makes them a good fit for compute-intensive work such as finding the closest schools by latitude and longitude.
+- The platform is built on open source pieces: Kubernetes for orchestration, Cloud Native Buildpacks to turn source into containers, and the CloudEvents specification for event data.
+- A function receives an event with the payload, a context for querying Salesforce data and a logger, and is invoked from Apex either synchronously or asynchronously with a callback.
+- Deploy with the Salesforce CLI by linking a scratch org to a compute environment and running sf deploy functions, which uses changes tracked in git; functions can also run locally for testing.
+
 ## How to cite this talk
 
 Alba Rivas, "Elastic Compute with Salesforce Functions", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Alba_Rivas_elastic_compute_salesforce_functions

@@ -12,6 +12,14 @@ Enter Chaos Engineering, but now also for security. Instead of a focus on resili
 
 The speed, scale, and complex operations within modern systems make them tremendously difficult for humans to mentally model their behavior. Security Chaos Engineering is an emerging practice that is helping engineers and security professionals realign the actual state of operational security and build confidence that it works the way it was intended to.
 
+## Key takeaways
+
+- Security chaos engineering deliberately introduces conditions like a misconfigured port or downgraded S3 encryption to verify that controls detect, block, log and alert as intended.
+- ChaoSlinger's PortSlinger experiment at UnitedHealth Group found firewalls caught unauthorized security group changes only about 60% of the time, due to drift between environments.
+- The same experiment showed alerts reached the SOC without account or instance metadata, which could have cost hours of IP tracing during a real incident.
+- Start small with non-destructive tests such as living-off-the-land binaries and PowerShell against critical alerts that have not fired lately, then automate them daily as a baseline.
+- Running attacks on a fixed schedule builds historical alert uptime metrics, exposes false negatives from over-tuning, and provides continuous evidence for audits.
+
 ## How to cite this talk
 
 Aaron Rinehart and David Lavezzo, "Cyber Chaos Engineering: How to Implement Security without a Blindfold", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Aaron_Rinehart_David_Lavezzo_cyber_chaos_engineering

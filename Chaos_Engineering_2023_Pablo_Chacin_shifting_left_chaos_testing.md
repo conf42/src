@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Lxtr9h0Xkqc
 
 We all agree reliability is one of the most important features of any application. Then, why are we not routinely including reliability as part of the testing process? Why have we “shifted it to the right” relying (maybe too much) in chaos testing in production? Can we shift it back to the left?
 
+## Key takeaways
+
+- Chaos engineering in production sets a high bar: many teams lack battle-tested procedures, experiment results are hard to predict, and the tools often require deep infrastructure knowledge.
+- A study of real-world distributed systems found 92% of catastrophic failures came from incorrect handling of non-fatal errors, and 58% could have been caught by simple testing of error handling code.
+- Chaos testing shifts left by verifying known faults during development, guided by incremental adoption, application-centric faults such as latency and error rates, chaos as code, and controlled, repeatable tests.
+- With k6 and the xk6-disruptor extension, a load test against the Sock Shop front end injected 100 ms of latency and 10% HTTP 500 errors into the catalog service from the test code itself.
+- The front end's error rate rose to almost 12%, showing it did not retry failed catalog requests, and the same test can then validate fixes such as retries without causing retry storms.
+
 ## How to cite this talk
 
 Pablo Chacin, "Shifting left chaos testing", Conf42 Chaos Engineering 2023, February 16 2023. https://www.conf42.com/Chaos_Engineering_2023_Pablo_Chacin_shifting_left_chaos_testing

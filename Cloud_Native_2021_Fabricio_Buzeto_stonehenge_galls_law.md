@@ -10,6 +10,14 @@ Gall’s Law states that all complex systems that work, evolved from simpler sys
 
 Sharing how we identified the hints for improvement, the techniques to support it, and the tools that aided through this path. Both cases going from tiny experiments to millions of transactions processed per hour.
 
+## Key takeaways
+
+- Gall's law says a complex system that works evolved from a simple system that worked, while a complex system designed from scratch never works and cannot be patched into working.
+- Stretch the simplest architecture until it hurts, then migrate incrementally: a social TV analytics app moved to Apache Storm one metric at a time over six months and reached over a million tweets a day.
+- Monoliths are simple to develop, test, deploy and use, and moving slow external calls to asynchronous Sidekiq jobs let a Rails monolith with 15-plus integrations scale quickly.
+- Do not trust yourself, trust the machine: automate tests, code quality checks, security scans, deployments and monitoring so every change is verified.
+- The Stonehenge pattern splits new contexts into self-sufficient, context-focused applications that can integrate with each other but do not need each other to work.
+
 ## How to cite this talk
 
 Fabricio Buzeto, "Building the Stonehenge using Gall’s law", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Fabricio_Buzeto_stonehenge_galls_law

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=4M5rn29gDAA
 
 AI coding does not fail because models are weak. It fails because the system around them trusts the wrong evidence. I will show the harness I use to turn agent output into something shippable: short specs, isolated git worktrees, model routing by role, browser-based verification, screenshot gates, regression hunters, and cost controls. The same operating style powers Ralph Starter, my portfolio build pipeline, and the benchmark loops behind public #1 results. The point is not use more agents. The point is that builders should not grade their own work, a passing build is not proof of a good UI, and every keep decision needs a ruler. Attendees will leave with a practical blueprint for building agent loops that stop on evidence instead of confidence.
 
+## Key takeaways
+
+- Type checks, builds and code review all check form, which model output always gets right, so a temporal dead zone bug passed every gate and broke the play button in production.
+- Make illegal states unrepresentable: model steps and tool results are discriminated unions, and every tool argument is validated with a Zod schema so bad input becomes a typed observation, not a crash.
+- Fail closed: mutating tools are denied by default until a human or eval case sets the policy, with a loop cap and per-step timeouts so a confused model cannot spin forever.
+- An eval gate needs a golden dataset, deterministic scorers that read the trace rather than the model's prose, and a non-zero exit, plus a deliberate mutant to prove each check can fail.
+- Use LLM-as-judge as a canary, not the gate, until it is aligned with human labels, and pin prompt versions and rerun the suite on every model change.
+
 ## How to cite this talk
 
 Ruben Marcus Luz Paschoarelli, "The Harness Decides What to Trust: Running AI Coding Loops Without Shipping Fiction", Conf42 AI Agents 2026, September 24 2026. https://www.conf42.com/AI_Agents_2026_Ruben_Marcus_Luz_Paschoarelli_coding_harness_evidence

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=4gDWlMCo11A
 
 In my previous role as Technical Trainer at Microsoft, I had to build and deploy a new Azure scenario daily to make my workshops more engaging and reflective of real-customer scenarios. This turned into an Open Source project in 2025, with +75 scenarios to reuse. Building those scenarios was time-intensive, error-prone and just no fun. That's why I flipped it into a full agentic solution. That is still Open-Source for you to reuse and contribute to. If you manage Azure, or you just want to learn more about the platform with actual scenarios to deploy, but you don't want to build them manually, this session is for you!
 
+## Key takeaways
+
+- Deploying infrastructure is not a demo: a useful Azure scenario also needs sample data, a sample application and a demo guide, which is what the open source Trainer Demo Deploy catalog of about 80 scenarios provides.
+- Each scenario deploys with the Azure Developer CLI in a few steps: azd init clones the repo, azd up runs the Bicep templates, and azd down with purge removes soft-deleted resources so it can be redeployed right away.
+- Eight GitHub Copilot agents in VS Code, driven by one conductor agent, turn a prompt such as an App Service with Cosmos DB into a full new scenario without any Foundry or Azure backend.
+- The agents validate the architecture against the Well-Architected Framework, generate modular Bicep with Azure Verified Modules and an industry-specific app, test-deploy with automatic rollback and fixes, and write the demo guide using Playwright screenshots.
+- Instructions baked into the agents add security and high availability by default, such as managed identity instead of keys, private endpoints, deployment slots and Application Insights monitoring.
+
 ## How to cite this talk
 
 Peter De Tender, "What if you could deploy Azure end-to-end scenarios while sleeping?", Conf42 AI Agents 2026, September 24 2026. https://www.conf42.com/AI_Agents_2026_Peter_De_Tender_azure_deployment_automation

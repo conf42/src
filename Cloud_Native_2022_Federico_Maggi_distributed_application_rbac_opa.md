@@ -10,6 +10,14 @@ Sooner or later, every business needs to design their data and API authorization
 
 In this talk we will present our journey of discovery for an efficient distributed solution leveraging OpenPolicy Agent, Go and other technologies, with everything running in the Kubernetes ecosystem.
 
+## Key takeaways
+
+- Role-based access control groups API permissions into job-function roles such as owner, developer and guest, which simplifies auditing and permission updates compared with per-user rules.
+- The RBAC design had three requirements: allow or deny a request, filter data before it is fetched from the database, and strip restricted fields from the response body.
+- Embedding RBAC code or libraries in every microservice causes duplication across languages and disrupts the code base, while a central service becomes a single point of failure.
+- A Go sidecar container next to each service that owns a resource intercepts every request, runs the authorization checks and proxies only allowed calls, with very low added latency.
+- The Open Policy Agent Go SDK runs Rego policies in the sidecar, using partial evaluation of unknowns to generate database query filters and list comprehensions to drop fields such as a sales forecast.
+
 ## How to cite this talk
 
 Federico Maggi, "Distributed application level RBAC with OPA", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Federico_Maggi_distributed_application_rbac_opa

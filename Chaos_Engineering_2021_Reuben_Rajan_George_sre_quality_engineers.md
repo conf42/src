@@ -12,6 +12,14 @@ This talk would cover the following points:
  - Applying observability in testing processes (functional testing, performance testing etc.)
  - Automating resilience (chaos) tests along with performance tests
 
+## Key takeaways
+
+- Modern quality engineers bring a curious, adaptable and exploratory mindset, and their habit of building what-if scenarios is the basis of hypothesis-driven chaos testing.
+- Validate CloudFormation and Terraform templates by creating the full stack through the SDK in a test and failing the deployment if stack outputs do not match expectations.
+- Add APM-based observability to lower test environments to catch performance regressions between builds, such as extra database or API calls, during functional testing.
+- Continuous performance optimization combines load tools like JMeter with Ansible, scripting and dashboards as code to tune runtime, database and cloud settings automatically.
+- Quality engineers can automate checks of resilience patterns like circuit breaking, rate limiting, bulkheads and timeouts, use FMEA to find single points of failure, and inject failures in test and production.
+
 ## How to cite this talk
 
 Reuben Rajan George, "Role of Quality Engineers in SRE", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Reuben_Rajan_George_sre_quality_engineers

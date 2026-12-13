@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=zdkSsOeuelE
 
 In this session you will learn more about the native container services available in AWS. The session will be a guided tour of an imaginary company that is just starting out and how they used App Runner to kickstart their online presence. Of course they were a huge success and as their business continues to grow, they continue to expand and use Amazon ECS and AWS Fargate to help them succeed.
 
+## Key takeaways
+
+- AWS App Runner takes a source repo or an ECR image to a public HTTPS URL, handling the build pipeline, load balancer and request-based autoscaling for you.
+- App Runner fits stateless, long-running web apps and REST APIs that keep state in an external store such as DynamoDB or RDS.
+- App Runner autoscaling is set by the number of concurrent requests per container, and new versions roll out blue/green only after health checks pass, so updates cause no downtime.
+- App Runner VPC support lets a public front end reach private databases without exposing them to the internet.
+- As needs grow, Amazon ECS with AWS Fargate runs tasks and services without managing AMIs or hosts, and Fargate Spot plus savings plans cut costs further.
+
 ## How to cite this talk
 
 Maish Saidel-Keesing, "Grow Your Company with AWS Container Services", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Maish_SaidelKeesing_grow_aws_container_services

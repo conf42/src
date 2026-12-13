@@ -22,6 +22,14 @@ Episode one pays. Episode two is free. On a 100-task suite: **100% success, 100%
 
 Then the result I didn't expect. Swap the simulated backend for a real local Llama 3.2 and run the same benchmark: the tree-search baseline collapses from 87% to under 1%, ReAct falls to 36%, and GATS doesn't move, because GATS wasn't calling the model at plan time to begin with. Planning quality stopped being a function of model quality.
 
+## Key takeaways
+
+- Asking the LLM for every next step makes cost scale with plan depth, never amortizes across runs, and leaves no reproducible record of how a plan was chosen.
+- GATS runs UCB1 tree search over a persistent state-transition graph, so the LLM never picks an action and identical starting conditions give an identical plan.
+- Use an escalation ladder: symbolic preconditions and effects first, then learned transition statistics from past runs, and only then the LLM, whose answer is cached under a canonical state key.
+- On masked PlanBench domains GATS solved 148 of 150 tasks against 65 for a breadth-first control, and persisting the graph cut model queries by 83 percent.
+- The ablation showed the graph only cuts cost (about 3.5 times fewer queries) while the heuristic decides success, so an agent failing hard tasks needs a better priority function, not a bigger cache.
+
 ## How to cite this talk
 
 Maureese Williams, "Your Agent Doesn't Need an LLM to Plan", Conf42 AI Agents 2026, September 24 2026. https://www.conf42.com/AI_Agents_2026_Maureese_Williams_planning_search_graph

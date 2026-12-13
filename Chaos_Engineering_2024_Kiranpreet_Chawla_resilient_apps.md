@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=nkEIsHJuWmo
 
 Well-architected applications are built to be secure, high-performing, and resilient. In this session, you will learn how to apply chaos engineering using AWS Fault Injection Simulator, stress your application, simulate disruptive events, and observe the system response.
 
+## Key takeaways
+
+- The reliability pillar of the AWS Well-Architected Framework recommends regularly injecting failures into pre-production and production environments, which is chaos engineering.
+- After each experiment ask what happened, what the customer impact was, whether notifications held enough detail, and what could cut time to detect or remediate by 50%.
+- Even a single EC2 instance benefits from an application load balancer and an Auto Scaling group, which add health checks and automatic replacement and make scaling out easier later.
+- Stopping the only instance with AWS Fault Injection Simulator exposed both a full outage and missing alarms, fixed by adding a CloudWatch Synthetics canary and multiple instances behind the load balancer.
+- Rerun the same experiment after each improvement to confirm the fix, then continue with multi-AZ deployment, better RDS availability and CI/CD.
+
 ## How to cite this talk
 
 Kiranpreet Chawla, "Resilient and well-architected apps with chaos engineering", Conf42 Chaos Engineering 2024, February 15 2024. https://www.conf42.com/Chaos_Engineering_2024_Kiranpreet_Chawla_resilient_apps

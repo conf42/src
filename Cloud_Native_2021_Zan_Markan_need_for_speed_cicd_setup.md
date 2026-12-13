@@ -17,6 +17,14 @@ In this talk we will look at a tale of creating and taming a monster of an all d
  
 This talk will cover tips, tricks, and tools that help you speed up builds - from adding resources to test splitting to bringing a hatchet to your test suite.
 
+## Key takeaways
+
+- Before optimising a slow build, measure it: pipeline duration, per-job time, how often builds go red and how long they stay red, down to the slowest or flakiest test suites.
+- If a build runs in minutes on a developer laptop but takes 20 minutes in CI, the CI machine is likely underpowered; a bigger resource class is the easiest speed-up.
+- Run independent jobs in parallel and split large test suites across parallel containers, ideally by recorded test timings so each chunk finishes at roughly the same time.
+- Cache dependencies keyed on the lock file, bake extra tools into a custom Docker image, and enable Docker layer caching to avoid repeating work on every build.
+- Reduce scope: run only the most valuable tests on feature-branch commits, a larger set on merges to main and the full suite on release tags.
+
 ## How to cite this talk
 
 Zan Markan, "The Need for Speed (in your CI/CD setup)", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Zan_Markan_need_for_speed_cicd_setup

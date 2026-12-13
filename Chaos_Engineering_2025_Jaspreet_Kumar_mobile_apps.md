@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Z67_HlXjEEE
 
 Want to break your mobile app... before your users do? Discover how chaos engineering can transform your app's reliability through controlled failure experiments. Learn battle-tested strategies from real-world case studies that reduced outages by 40% and slashed recovery times
 
+## Key takeaways
+
+- 53% of users abandon apps that take over 3 seconds to load, and every 100 ms of extra load time can cut conversion rates by 7%.
+- Shrink app size by compressing assets, optimizing images and splitting code, which can make initial downloads 40 to 60% faster.
+- Client-side caching with service workers and local storage reduces API calls, enables offline use and can cut server load by up to 70%.
+- Track cold and warm launch times, API latency, frame rates and crash frequency with APM tools such as Firebase Performance Monitoring or New Relic.
+- Run A/B tests on two or three variations at a time, measuring load time and memory use, so each optimization cycle compounds measurable gains.
+
 ## How to cite this talk
 
 Jaspreet Kumar, "Chaos Engineering in Mobile Apps: Building Resilient Systems Through Controlled Failure", Conf42 Chaos Engineering 2025, February 20 2025. https://www.conf42.com/Chaos_Engineering_2025_Jaspreet_Kumar_mobile_apps

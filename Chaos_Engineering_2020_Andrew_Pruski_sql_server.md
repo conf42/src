@@ -12,6 +12,14 @@ We’ll explore SQL Server’s built-in high availability features and take a lo
 
 We’ll also have some fun by looking at KubeInvaders, a chaos engineering tool for Kubernetes…using Space Invaders!
 
+## Key takeaways
+
+- Choose experiments from past incident analysis and a likelihood-impact map, and ask sysadmins, developers and end users for failure modes your own team has not considered.
+- Verified backups are not enough: regularly restore random databases to a test server, for example automated with the dbatools PowerShell module, using the same settings you would use in a real emergency.
+- A T-SQL manual failover is a sanitized test; stopping the database engine service on the primary node is a more realistic check that the availability group listener stays online.
+- The experiment exposed the default cluster role setting of one failure per six hours, which left the availability group in a failed state on a second failover, a setting worth checking in production.
+- SQL Server on Kubernetes recovers by recreating pods to match the desired state, and KubeInvaders makes killing pods a playful way to test that high availability.
+
 ## How to cite this talk
 
 Andrew Pruski, "Chaos Engineering for SQL Server", Conf42 Chaos Engineering 2020, January 23 2020. https://www.conf42.com/Chaos_Engineering_2020_Andrew_Pruski_sql_server

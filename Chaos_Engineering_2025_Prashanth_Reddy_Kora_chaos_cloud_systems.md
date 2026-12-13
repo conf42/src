@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=l_GiRFT_aD0
 
 Discover how chaos engineering can supercharge cloud database systems! Learn to build scalable and secure solutions by simulating failures and stress testing in real-time. Uncover key strategies for optimizing performance, reducing downtime, and mastering cloud DBMS resilience for the future.
 
+## Key takeaways
+
+- Cloud databases scale from gigabytes to petabytes without downtime, so teams no longer need to over-provision for peak load.
+- Multi-tenant cloud databases cut infrastructure costs by 40 to 60% versus on-premises, with about 62% total savings over three years once hardware and operations are included.
+- 60% of organizations hit data integrity, downtime or schema compatibility problems when migrating, so migrations need careful planning and testing.
+- To limit vendor lock-in, a concern for 62% of enterprises, use portable architectures and keep a clear exit strategy.
+- Pilot the migration with 10 to 15% of the data and run old and new systems in parallel before the full cutover to minimize downtime.
+
 ## How to cite this talk
 
 Prashanth Reddy Kora, "Harnessing Chaos Engineering for Scalable, Cost-Efficient, and Secure Cloud Database Systems", Conf42 Chaos Engineering 2025, February 20 2025. https://www.conf42.com/Chaos_Engineering_2025_Prashanth_Reddy_Kora_chaos_cloud_systems

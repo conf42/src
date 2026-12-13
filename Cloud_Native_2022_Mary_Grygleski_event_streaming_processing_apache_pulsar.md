@@ -12,6 +12,14 @@ In this presentation, we’ll first get an introduction and some clarifications 
 
 We’ll then take a look at Apache Pulsar which offers a very unique capability in modern, cloud-native applications and architecture, in which its platform supports both Pub-Sub and Message Queues, and extends into streams processing as well as performs message mediation & transformation.  We will look at how it relies on Apache Bookkeeper for its durable, scalable, and performant storage of log streams, and leverages on Apache Zookeeper.  We will also see how Pulsar is meant to bring the best of other systems, such as how it fills the gaps that Kafka has and extends its streaming capability in the complex cloud world.
 
+## Key takeaways
+
+- Event-driven messaging lets senders publish without knowing who listens, while message-driven messaging needs sender and receiver to know each other's address in advance.
+- Apache Pulsar supports both pub-sub streaming and message queueing in one platform, with exclusive, failover, shared and key-shared subscription modes.
+- Pulsar separates compute from storage: stateless brokers serve clients, Apache BookKeeper stores segment-based ledgers, and Apache ZooKeeper keeps cluster metadata, so scaling and rebalancing stay cheap.
+- Pulsar Functions provide a lightweight serverless framework for transforming and routing messages inside the cluster, and tiered storage offloads aging data to cold storage.
+- Consider Pulsar over Kafka when you need queues and streams together, built-in geo-replication, multi-tenancy with per-team isolation, or long message retention without repartitioning.
+
 ## How to cite this talk
 
 Mary Grygleski, "Event Streaming and Processing with Apache Pulsar", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Mary_Grygleski_event_streaming_processing_apache_pulsar

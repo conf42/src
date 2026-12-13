@@ -16,6 +16,14 @@ For this session, we have prepared and analyzed several use cases, followed main
 
 Above all, we are SRE Engineers. As such, during this session, we will stay close to the SRE principles and best practices that we used to achieve our goals, e.g. reduce organizational silos, measure everything, learn from failures, analyze changes holistically, etc... As we proceed with our talk, the audience will be able to identify how these are related to AIOps, as well as CE, and finally, how it all ties together.
 
+## Key takeaways
+
+- AIOps applies machine learning to logs, metrics and traces to detect anomalies, find root causes and cut alert noise, shifting operations from reacting to failures to preventing them.
+- Observability is where AIOps and chaos engineering meet: the same telemetry that defines the steady state lets the AIOps model notice an experiment's impact.
+- The demo injected 4000 ms of network latency into the cart service of the Online Boutique with LitmusChaos, under Locust load, and Splunk Observability raised a critical alert for latency more than three deviations above the norm.
+- Alert conditions can use sudden change or historical anomaly detection, and attaching a runbook to the alert lets the platform take remediation actions such as resetting a failing node.
+- Enable cleanup in LitmusChaos so the environment is restored after an experiment, and start with simple experiments before scaling up.
+
 ## How to cite this talk
 
 Michele Dodic, "Chaos Experiments under the lens of AIOps", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_Michele_Dodic_chaos_experiments_under_the_lens_of_aiops

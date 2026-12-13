@@ -10,6 +10,14 @@ As infrastructure increases in complexity and monitoring increases in granularit
 
 The ability to monitor infrastructure has been exploding with new tools on the market and new integrations, so the tools can speak to one another, leading to even more tools, and to a hypothetically very loud monitoring environment with various members of the engineering team finding themselves muting channels, individual alerts, or even alert sources so they can focus long enough to complete other tasks. There has to be a better way - a way to configure comprehensive alerts that send out notifications with the appropriate level of urgency to the appropriate persons at the appropriate time. And in fact there is: during this talk I’ll be walking through different alert patterns and discussing: what we need to know, who needs to know it, as well as how soon and how often do they need to know.
 
+## Key takeaways
+
+- Even a quick interruption such as dismissing a notification costs about 25 minutes of refocus time, and research cited shows noise lowers test scores and triples error rates on simple tasks.
+- Muting Slack or alert sources creates an artificial silence that can hide critical alerts, so fix noise at the source instead of tuning it out.
+- For every alert decide what needs to be known, who needs to know it, how soon and how, routing tier 0 and tier 1 services to pages and lower tiers to email or chat.
+- Low-priority alerts still need a backup route, such as email when a chat platform has an outage, so silence can be trusted to mean nothing is wrong.
+- Run regular sprint cleaning: for each alert ask if it was needed, urgent, resolved, automatable or permanently fixed, and alert on failed self-healing rather than the failure itself.
+
 ## How to cite this talk
 
 Quintessence Anx, "Sensory Friendly Monitoring: Keeping the Noise Down", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Quintessence_Anx_monitoring_sensory_friendly

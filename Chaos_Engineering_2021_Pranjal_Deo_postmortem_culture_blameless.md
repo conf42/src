@@ -32,6 +32,14 @@ These two practices seem to contradict each other, but is there a way to achieve
 * Going above and beyond just writing some documents.
 * Making things run like a clockwork, while self sustaining!
 
+## Key takeaways
+
+- A postmortem template covers an executive summary, background, impact, root cause and trigger, lessons learned including where we got lucky, measurable action items with owners, and a glossary.
+- Define postmortem criteria before incidents happen, such as users affected, revenue lost, canary regressions or risky changes during a freeze, and group similar small incidents into one.
+- Blameless postmortems assume good intent and focus on what went wrong instead of who did wrong, because blame makes people hide facts and firing someone does not fix the system.
+- Rewrite blameful, dramatic root causes as objective facts with metrics, for example a storage cluster ran out of space unnoticed due to missing alerting, plus an owned action item.
+- Leaders build the culture by writing and sharing postmortems themselves, running Wheel of Misfortune exercises, rewarding closed action items, and reviewing action items for recurring themes.
+
 ## How to cite this talk
 
 Pranjal Deo, "Blameless Postmortem Culture", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Pranjal_Deo_postmortem_culture_blameless

@@ -14,6 +14,14 @@ Come and learn how to design geo-distributed applications that achieve low laten
 *   Serving user requests with microservices closest to the user location.
 *   Using a combination of synch and async communication channels to replicate data and exchange events between cloud regions of different proximity.
 
+## Key takeaways
+
+- Cross-region latency varies widely: from Oregon on Google Cloud a round trip is about 60 ms to North Virginia, 130 ms to London, 90 ms to Tokyo and 220 ms to Mumbai, while zones within a region are under 5 ms apart.
+- Single-zone applications fail with their zone, struggle to meet data residency rules such as GDPR when expanding, and give distant users poor latency; multi-zone survives zone outages, multi-region survives region outages.
+- For mission-critical messaging and profile data, one geo-partitioned YugabyteDB cluster can pin rows to regional node groups by a country column, keeping European data in Europe with low local latency.
+- Use a primary cluster with read replicas for read-heavy, write-light services like reminders, and standalone regional clusters with asynchronous replication where a few seconds of staleness is fine, such as user status.
+- Co-locate microservice instances with local database nodes and front them with a global cloud load balancer whose anycast IP routes users to the nearest healthy region and fails over automatically.
+
 ## How to cite this talk
 
 Denis Magda, "How Geo-Distributed Apps Use Global Cloud Infra for Speed and Compliance", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Denis_Magda_geodistributed_apps_global_cloud_infra_speed_compliance

@@ -16,6 +16,14 @@ We will discuss Functions, Sinks, Sources, Pulsar SQL, Flink SQL and Spark SQL i
 
 After this session you will be able to build simple real-time streaming and messaging applications with your chosen language or tool of your choice.
 
+## Key takeaways
+
+- Apache Pulsar separates cheap stateless brokers from Apache BookKeeper storage, with a pluggable metadata store such as ZooKeeper, RocksDB or etcd, and tiers old data to S3 or HDFS.
+- The consumer picks the messaging style through its subscription: exclusive or failover for ordered Kafka-style streaming, shared for work queues, and key-shared for per-key ordering such as CDC per table.
+- In Python, defining a schema is just a class with typed fields passed as JSON or Avro schema to the producer, and topics live under tenant and namespace for multi-tenant isolation.
+- Pulsar Functions in Java, Python or Go react to topic events like database triggers, can run in Kubernetes with Function Mesh, and power demos like WebSocket-fed sentiment analysis.
+- Protocol handlers for MQTT, Kafka and AMQP plus Pulsar SQL on Presto/Trino and continuous Flink SQL let existing clients and query engines use the same topic data without code changes.
+
 ## How to cite this talk
 
 Tim Spann, "Cloud Native Apache Pulsar Development 101 with Python", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Tim_Spann_apache_pulsar_development_101_python

@@ -10,6 +10,14 @@ During the talk, I will introduce the main research work we did recently on chao
 
 For example, ChaosMachine provides unique and actionable analysis on exception-handling capabilities in production, at the level of try-catch blocks. TripleAgent combines monitoring, perturbation, and failure-obliviousness for automated resilience improvement, at the level of methods.
 
+## Key takeaways
+
+- Research suggests close to 90% of failures relate to exception handling, so try-catch blocks with weak or empty recovery logic are a prime target for chaos experiments.
+- ChaosMachine uses a Java agent to instrument bytecode at runtime and throw an exception at the start of a try block, testing catch blocks in production without source access.
+- Four hypotheses classify each try-catch block: resilience, observability (user-visible effect), debug (enough logged information) and silence (failure with no useful signal).
+- TripleAgent combines monitoring, exception injection and failure-oblivious computing, sorting injection points into fragile, sensitive and immunized ones and suggesting better handling.
+- Swapping a Dockerfile base image such as OpenJDK 8 for an augmented one adds monitoring and fault injection to dockerized Java apps without changing the application.
+
 ## How to cite this talk
 
 Long Zhang, "Application-Level Chaos Engineering in JVM", Conf42 Chaos Engineering 2020, January 23 2020. https://www.conf42.com/Chaos_Engineering_2020_Long_Zhang_jvm

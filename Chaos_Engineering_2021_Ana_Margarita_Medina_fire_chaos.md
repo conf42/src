@@ -11,6 +11,14 @@ Learn by fire! Chaos and Learning!
 How do you ensure your food tastes good? Or maybe you don't and everyone hates your cooking. How do you learn to avoid burning or cutting yourself while cooking? Is the kitchen on fire or is the smoke alarm just complaining that it needs a new battery? =
 What does all of this have to do with the cloud? Chaos and Learning!  She will talk about her favorite ingredient for shipping resilient cloud-native applications.
 
+## Key takeaways
+
+- Downtime costs the average company around $300,000 per hour, plus unquantifiable costs like brand damage and engineer attrition from constant firefighting.
+- Keep chaos experiments thoughtful and planned with three safeguards: blast radius (how much is targeted), magnitude (how intense), and abort conditions (when to stop).
+- Follow the scientific method: observe the system, baseline metrics with SLOs and SLIs, form a hypothesis, run the experiment, analyze, then expand or fix and rerun.
+- Test autoscaling by raising CPU to around 60% across hosts and measuring how long a new node takes to join and report to monitoring, aborting on HTTP errors.
+- Inject latency into dependencies that diagrams treat as minor, such as a Redis cache, to check whether the user experience survives and to find hidden single points of failure.
+
 ## How to cite this talk
 
 Ana Margarita Medina, "In the kitchen: A sprinkle of fire and chaos", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Ana_Margarita_Medina_fire_chaos

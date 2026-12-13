@@ -20,6 +20,14 @@ You will learn to:
 
 This talk is all about code! A couple of slides in the deck to give a brief intro of GitOps and the two projects we'll be using, and then it's all live code!
 
+## Key takeaways
+
+- GitOps rests on four principles: declarative desired state, immutable versioned state, continuous automated reconciliation, and no way to change the system except by committing new state.
+- Bootstrap a cluster with the flux bootstrap command against a GitHub repository; Flux commits its own manifests so the repo and the cluster start from a consistent state.
+- Install Crossplane without running helm install by committing Flux HelmRepository and HelmRelease manifests, keeping every change in Git.
+- Crossplane providers plus ProviderConfigs holding cloud credentials let you declare an AWS RDS instance and a GCP Cloud SQL instance as Kubernetes manifests and create them with a git push.
+- The writeConnectionSecretToRef field makes Crossplane store database endpoints and credentials as Kubernetes secrets, and deleting a manifest from the repo destroys the cloud resource.
+
 ## How to cite this talk
 
 Leonardo Murillo, "Doing GitOps for multi-cloud resource management using Crossplane and Flux2", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Leonardo_Murillo_gitops_multicloud_crossplane_flux2

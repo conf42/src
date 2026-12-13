@@ -12,6 +12,14 @@ If you are thinking about or already started with Kubernetes for your production
 
 In this talk we will discuss some best practices for Kubernetes security. From container image to secret management, we will try to cover it all. And after this talk hopefully we will all be in a better position to harden and secure our Kubernetes cluster.
 
+## Key takeaways
+
+- Security is a spectrum, not a yes or no state: the aim is to stack enough layers that breaking in is no longer worth an attacker's time.
+- Pin container base images by digest SHA rather than the latest tag, prefer small bases like Alpine or scratch for compiled binaries, and run as a non-root user.
+- By default any pod can reach any other pod, so use NetworkPolicy to allow only required traffic, such as frontend to backend.
+- Use RBAC roles and role bindings for least privilege, set resource quotas and limits to contain compromised pods, encrypt etcd at rest, and keep secrets in a manager like Vault since Kubernetes secrets are only base64 encoded.
+- Fail CI builds on findings from image scanners such as Trivy and Dockle and manifest checkers such as kubeaudit and Kubesec, and enforce policy at deploy time with admission webhooks or Open Policy Agent.
+
 ## How to cite this talk
 
 Mofizur Rahman, "Kubernetes Security Jumpstart", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Mofizur_Rahman_kubernetes_security_jumpstart

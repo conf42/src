@@ -10,6 +10,14 @@ Currently, we see several cases of security breaches that caused a loss of milli
 Betting on information security guarantees quality and helps prevent these headaches, in addition to avoiding scandals that could make a software project unfeasible.
 The company and its team are aware of the importance of safety and prevention; it is necessary to develop a DevSecOps culture. In this talk, you will learn more about this working model and how to prevent you or someone on your team from being responsible for the next security disaster.
 
+## Key takeaways
+
+- The goal of moving to the cloud is faster innovation without hurting stability, and each layer from IaaS to PaaS to SaaS trades more cost for less risk and less operational work.
+- Cloud native has no agreed definition; a workable one is a set of practices to optimize an application in the cloud through containers, orchestration and automation.
+- Treat cloud adoption like a flight plan with a maturity model: start with a small MVP, prepare, go to production, expand, optimize with automation and finally become self-sustaining.
+- Infrastructure as code plus GitOps makes changes observable and reversible: upgrading from Java 11 to Java 17 becomes a pull request through CI, and a git revert rolls it back.
+- Use managed services when the team lacks deep expertise, keep things simple, and do not adopt microservices just because Netflix or Amazon did, since a monolith is often the right choice.
+
 ## How to cite this talk
 
 Otavio Santana, "Survival Guide for Java Architect in the Cloud Era", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Otavio_Santana_responsible_security_disaster

@@ -10,6 +10,14 @@ We can improve the reliability of services by decoupling dependencies, using hea
 
 We’ll take some lessons learnt from the AWS Well-Architected framework and from the Amazon Builder’s Library, showing some of how Amazon builds and operates it’s software.
 
+## Key takeaways
+
+- A shallow health check that just returns HTTP 200 only proves the app is running; a deeper check that calls the dependency returns 503 when it fails so the load balancer stops routing there.
+- Load balancers fail closed for a single unhealthy instance but fail open when every target is unhealthy, which protects against all instances flapping out of service at once.
+- Turn hard dependencies into soft ones: wrap the external recommendation call in a try block and serve a predetermined static response when it fails, so the application still works.
+- Spread instances and NAT gateways across multiple availability zones and use an Auto Scaling group so failed instances are replaced automatically.
+- Use rate-limited thresholds or circuit breakers on fleet-wide automation so humans are brought into the decision before automation removes every server.
+
 ## How to cite this talk
 
 Andrew Robinson, "Improving reliability using health checks and dependency management", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Andrew_Robinson_improving_reliability_health_check_dependency_management

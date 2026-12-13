@@ -13,6 +13,14 @@ In this session, we plan to first illustrate some less-known facts about Kuberne
 We then demonstrate how a new approach leveraging ML techniques makes it possible to automatically tune both pod and runtime configurations to ensure any specified optimization goal, such as minimizing Kubernetes cost or maximizing application throughput, while respecting any SLOs, such as max response time and error rates. 
 Results of real-world cases will be used to document how much this new approach can be effective to deliver higher operational efficiency tangible benefits.
 
+## Key takeaways
+
+- Kubernetes resource requests are never overcommitted and drive cluster capacity, so inflated requests can fill a cluster that shows only 10% CPU utilization.
+- Hitting a CPU limit throttles a container while hitting a memory limit kills it, and lab tests showed CPU throttling starting at as little as 30% of the limit.
+- The Vertical Pod Autoscaler sizes pods on resource usage alone; in one test it halved CPU requests and the service latency broke its SLO.
+- Autoscaling thresholds are relative to requests, so a JVM max heap above the memory request kept a KEDA-scaled service from ever scaling down and inflated the cloud bill.
+- ML-driven tuning of nine Kubernetes and JVM parameters together found a configuration in about 19 hours that roughly halved cost, using larger pods, a max heap inside the memory request and no latency spikes.
+
 ## How to cite this talk
 
 Giovanni Paolo Gibilisco, "Cheap or Fast? How we got both by leveraging ML to automatically tune K8s apps", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Giovanni_Paolo_Gibilisco_ml_automatically_tune_k8s_apps

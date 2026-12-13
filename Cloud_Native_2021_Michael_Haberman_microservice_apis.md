@@ -12,6 +12,14 @@ In this talk, we will introduce a new method to collect and analyze microservice
 
 By relying on production behavior we can automatically generate tests that are more efficient, catch dependencies that are about to break in real-life and to have our developers more product & product oriented.
 
+## Key takeaways
+
+- As the number of microservices grows, so does the risk of production issues, because developers must track who calls whom, how, and with which contract.
+- Moving from HTTP to asynchronous messaging such as Kafka prevents data loss when a service is down, but hides who produces and consumes each topic and makes local debugging harder.
+- OpenTelemetry propagates a trace ID header between services so each span links into one trace, and Jaeger visualizes the full request flow across services, Lambdas and DynamoDB calls.
+- Always log the trace ID with every log line, so an exception found in logs can be pasted into Jaeger to see the whole request that caused it.
+- Store spans via the OpenTelemetry Collector in a database such as Elasticsearch and reuse them to generate realistic test mocks, API documentation and endpoint-level dependency maps.
+
 ## How to cite this talk
 
 Michael Haberman, "Hundreds of Microservices without breaking your APIs", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Michael_Haberman_microservice_apis

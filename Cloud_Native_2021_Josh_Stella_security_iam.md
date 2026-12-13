@@ -16,6 +16,14 @@ You’ll understand how to identify AWS IAM misconfiguration vulnerabilities you
 
 In this talk, Fugue co-founder and CEO,  Josh Stella digs into how AWS IAM works to help you think more critically about the security for your AWS use cases. You’ll understand how to identify AWS IAM misconfiguration vulnerabilities you may have missed before—and how malicious actors exploit them.
 
+## Key takeaways
+
+- Most cloud breaches come from misconfigured cloud resources rather than servers or apps, and automated scanners probe newly deployed resources within minutes, not hours.
+- Think of IAM as a network: principals perform actions on resources, every request is denied by default, and each allow pokes a hole through those walls of denial.
+- Avoid wildcard actions such as all EC2 write actions in policies, because actions AWS adds later are inherited silently and can include dangerous ones like changing an instance's IAM profile.
+- Grant permissions through roles such as a developer role instead of inline user policies, and keep the number of custom policies small enough to track.
+- Attribute-based access control with tags scales better than listing resources, but write access to tags then becomes part of the security boundary, and S3 bucket policies tied to VPC endpoints add another layer of denial.
+
 ## How to cite this talk
 
 Josh Stella, "Locking Down the Security of IAM", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Josh_Stella_security_iam

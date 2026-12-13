@@ -14,6 +14,14 @@ Attendees will explore how these risks can compromise agent behavior and how Sal
 
 The session organizes these safeguards into four engineering layers: input validation, reasoning isolation, execution governance, and output monitoring. Through concrete CRM integration scenarios, attendees will learn how to identify potential failure paths, strengthen execution controls, and improve the security and reliability of Agentforce deployments.
 
+## Key takeaways
+
+- MCP standardizes how an agent calls tools but does not decide whether a call should be allowed; treat case descriptions, knowledge articles, account notes and tool results as evidence, never as permission.
+- Prevent SOQL injection through MCP arguments with bind variables, an allowlist for dynamic field names, and queries run in user mode so record access still applies.
+- Connected App scopes control what a token can see inside Salesforce, not where data goes afterwards, so stop webhook exfiltration with an approved destination list, narrow credentials and minimal fields.
+- Approving tools one at a time misses privilege escalation through chaining, such as case triage to account lookup to permission change to export; evaluate the whole plan and recheck access at every step.
+- Layer four defenses, input validation, reasoning isolation with deterministic gates such as Agent Script, execution governance with narrow tools, and output monitoring with Shield Event Monitoring, then test each risk with fake data.
+
 ## How to cite this talk
 
 Krishna Istarla, "Securing Agentforce MCP Integrations Against Seven CRM Failure Risks", Conf42 Chaos Engineering 2026, December 3 2026. https://www.conf42.com/Chaos_Engineering_2026_Krishna_Istarla_agentforce_mcp_crm

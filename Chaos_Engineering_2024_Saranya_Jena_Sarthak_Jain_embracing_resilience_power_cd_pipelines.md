@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=E7olMKjETFY
 
 Unlock resilience in your CD pipeline! Join our talk on Chaos Engineering—proactively injecting controlled failures to fortify systems, identify vulnerabilities, and foster a culture of continuous resilience. Elevate your software delivery game with chaos.
 
+## Key takeaways
+
+- Downtime costs about $5,600 per minute on average according to Gartner, and 39% of customers avoid a product after a bad experience.
+- A chaos step in the CD pipeline gives continuous validation; running chaos once or twice is like going to the gym on New Year's Day and expecting to stay fit all year.
+- Set an expected resilience score on the chaos step, chosen from the scores of earlier experiment runs, so the step fails when the actual score falls short.
+- Configure a failure strategy on the chaos step: in production roll back to the last healthy deployment, while in QA it can be ignored, retried or marked as success.
+- The pipeline can be triggered automatically by a webhook on deployment changes, and the chaos step can also run from GitLab through the available APIs.
+
 ## How to cite this talk
 
 Saranya Jena and Sarthak Jain, "Embracing Resilience: Unleashing the Power of Chaos Engineering in CD Pipelines", Conf42 Chaos Engineering 2024, February 15 2024. https://www.conf42.com/Chaos_Engineering_2024_Saranya_Jena_Sarthak_Jain_embracing_resilience_power_cd_pipelines

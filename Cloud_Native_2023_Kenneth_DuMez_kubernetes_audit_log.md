@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=lpkjrdSqgSQ
 
 Keeping an eye on all of the activity in your Kubernetes cluster is crucial to modern cloud computing. With just one cluster, and a handful of engineers this can be done ad-hoc and often the Kubernetes native logging is adequate. At scale however, with multiple clusters, regions, clouds, and tens or hundreds of engineers, Kubernetes audit logging can become a nightmare. Learn how to do it the easy, and secure way with open-source tools.This talk will run you through the best practices of making sure your cluster is secure, and how to keep a bird’s eye view on everything going on in your cluster, making achieving compliance standards like SOC2 and FedRAMP a breeze. This talk will focus on various open source tooling such as Teleport, OpenRaven, and Elastic.
 
+## Key takeaways
+
+- The Kubernetes audit policy given to the API server controls what is logged, using rules with omitStages, level, resources, verbs, users and namespaces to keep the signal-to-noise ratio high.
+- The audit profile for Google's Container-Optimized OS is a good starting point to tailor, rather than copying an example policy unchanged.
+- Audit logs should go to dedicated storage such as S3 and be aggregated across clusters, which makes analysis easier and gives auditors one central place to check.
+- Audit logs only prevent attacks if actively monitored, so tools like Falco, OpenRaven and the Elastic stack with Kibana help detect anomalies and compliance issues automatically.
+- Tying every kubectl command to an identity with short-lived certificates, as Teleport does, removes long-lived secrets and records sessions as JSON for SIEM tools.
+
 ## How to cite this talk
 
 Kenneth DuMez, "Kubernetes audit log best practices", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Kenneth_DuMez_kubernetes_audit_log

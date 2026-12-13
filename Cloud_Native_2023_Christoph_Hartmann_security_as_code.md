@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=KkbWQKzc2Xw
 
 The talk will discuss the implementation of Security as Code in a large-scale DevOps environment, covering benefits of automating security testing and its challenges for larger teams.
 
+## Key takeaways
+
+- Published CVEs grow about 20% a year, with over 25,000 last year, and most exploitable ones get working exploits within about 30 days while fixes take 246 days on average to roll out.
+- Unpatched known vulnerabilities and avoidable misconfigurations enable the large majority of ransomware attacks, so closing those two gaps shrinks the attack surface most.
+- Security tools that only scan cloud consoles force teams to deploy vulnerable infrastructure before getting feedback, while developers need checks on Terraform and Kubernetes manifests in the IDE and pipeline.
+- Checks are needed at every stage from local development to git, CI and production, because supply chain attacks can alter what was verified earlier.
+- One policy-as-code rule, such as no public storage buckets, should have variants for Terraform and AWS so security and platform teams share one rule set, as shown with cnspec.
+
 ## How to cite this talk
 
 Christoph Hartmann, "How to implement Security as Code?", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Christoph_Hartmann_security_as_code

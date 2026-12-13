@@ -13,6 +13,14 @@ But that does not mean that Kubernetes is a one-size-fits-all solution. Especial
 When is an organisation ripe for cloud transformation? How can we make sure we are addressing the problems at their root? 
 Kubernetes alone won’t save you, but with the right mindset, it might be just what you needed to save yourself.
 
+## Key takeaways
+
+- Cloud native transformations fail more often from culture and attitude than from technology, so adopting Kubernetes alone does not fix systemic organizational problems.
+- A maturity matrix covering culture, architecture, provisioning and other axes shows that microservices in a waterfall culture will not deliver the speed and flexibility of cloud native.
+- Form follows function: pick technology to solve the customer's problem, and beware the sunk cost fallacy of keeping a cloud native platform after the use case changes.
+- Teams learn best with both high psychological safety and high accountability; high accountability without safety leads to anxiety and burnout.
+- Team Topologies defines collaboration, facilitation and X-as-a-service interaction modes, and a self-service platform API is the fastest way for platform and development teams to work together.
+
 ## How to cite this talk
 
 Lian Li, "Kubernetes won't save you", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Lian_Li_kubernetes_wont_save_you

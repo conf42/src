@@ -12,6 +12,14 @@ This demo app uses Go, Java, NodeJS, .Net, and Python all communicating in a dis
 
 Michael will talk about the challenges he faced to get everything to connect and show up in a single OpenTelemetry Trace.
 
+## Key takeaways
+
+- OpenTelemetry, the merger of OpenCensus and OpenTracing, lets you instrument once and send data to one or several vendors, avoiding lock-in to proprietary agents.
+- Existing OpenCensus instrumentation maps closely to OpenTelemetry, for example putAttribute becomes setAttribute and addAnnotation becomes addEvent.
+- Each language differs: Go uses library wrappers such as the Gorilla mux and gRPC middleware, Java hooks into the JVM with an agent, Node.js loads a tracing file at startup, and .NET configures tracing in its startup file.
+- Trace context only propagated across the Google microservices demo once gRPC instrumentation was added on every service, and Go, Node.js, .NET and Python needed explicit SSL credentials for secure OTLP endpoints.
+- Auto-instrumentation gets you started, but manual span attributes such as session ID, email or zip code, plus baggage to propagate them downstream, are what let you ask real questions.
+
 ## How to cite this talk
 
 Michael Sickles, "Using OpenTelemetry in a polyglot environment", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Michael_Sickles_telemetry_polyglot_environment

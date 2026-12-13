@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=JtLrlDNdJzg
 
 Practicing Chaos Engineering and reproducing outages have taught us that the culture of postmortems must be open and blameless. That is difficult, in part, due to the social stigma associated with publicly acknowledging the contributions of persons to outages.
 
+## Key takeaways
+
+- A survey of 45 engineers in Colombia found 60% do not practice postmortems, mostly from not knowing what they are or seeing them as an ops-only activity.
+- The five whys technique tends to drift toward asking who rather than why, producing root causes that tag and blame a human instead of fixing the system.
+- Chaos game days teach postmortem culture with three roles: a master of disaster who secretly picks the failure, a first on-call person who triages, and the team that writes the postmortem.
+- Planning a game day covers agenda and roles, communications, experiment design, provisioning chaos agents like Gremlin or Chaos Toolkit, and an observability tool.
+- Automating game day logistics with Terraform for infrastructure, Slack for reminders, and Jira or Confluence for postmortem actions cuts the long planning effort.
+
 ## How to cite this talk
 
 Yury Nino, "Postmortem Culture: Learning from Failure", Conf42 Chaos Engineering 2020, January 23 2020. https://www.conf42.com/Chaos_Engineering_2020_Yury_Nino_postmortem_culture

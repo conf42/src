@@ -12,6 +12,14 @@ In this session, I cover how to modernize a monolithic application into a micros
 
 The session is targeted for cloud teams who are looking to modernize their monolithic application stacks rehosted on AWS including those in regulated industries where security and reliability are critical such as Financial Services and Healthcare.
 
+## Key takeaways
+
+- Refactor a monolith iteratively and only where it brings business value, such as faster delivery or independent scaling, never as a big bang rewrite.
+- The strangler fig pattern puts a reverse proxy in front of the monolith so routes can move to new microservices one at a time while the existing REST service contract stays intact.
+- AWS Migration Hub Refactor Spaces creates the API Gateway, VPC link, Network Load Balancer and Transit Gateway for you, so teams focus on the new services instead of plumbing.
+- A good first extraction is a critical, spiky function like the shopping cart, rebuilt on Lambda and DynamoDB and routed by URI path plus HTTP verb.
+- Put each microservice in its own AWS account to shrink the blast radius, separate security and data profiles, and give every workload its own resource quotas.
+
 ## How to cite this talk
 
 Lerna Ekmekcioglu, "Journey from monolith to microservices on AWS", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Lerna_Ekmekcioglu_monolith_microservices_aws

@@ -15,6 +15,14 @@ This talk will cover:
 - How to become a part of OpenTelemetry
 - Pitfalls to avoid when using OpenTelemetry (and open source in general)
 
+## Key takeaways
+
+- Customers refused closed-source tracing SDKs inside their code, so Epsagon open sourced its auto-instrumentation libraries to let users inspect and fix them.
+- Decide early which part of a product must stay closed for defensibility, since the instrumentation layer turned out to be the wrong place for it.
+- Building an open source community from scratch takes far more energy than joining an existing one such as OpenTelemetry.
+- Forking OpenTelemetry libraries let Epsagon ship quickly but created growing tech debt, because keeping forks in sync with a fast-moving community is a constant burden.
+- Building on OpenTelemetry as a distribution with extensions, instead of a fork, keeps the standard trace structure and makes agents far easier to maintain.
+
 ## How to cite this talk
 
 Yosef Arbiv, "OpenTelemetry and Epsagon - A Love Story In Three Acts", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Yosef_Arbiv_opentelemetry_epsagon

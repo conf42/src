@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=l0qOZv6rz54
 
 Discover how cutting-edge neural ranking systems power real-time personalization at scale! From blazing-fast L1 indexing to adaptive L2 refinement, learn the secrets behind sub-50ms latency, seamless orchestration, and skyrocketing conversions.
 
+## Key takeaways
+
+- A two-tier ranking architecture separates fast L1 candidate generation from precise L2 re-ranking, so speed and personalization can be optimized independently.
+- L1 projects users and items into a shared embedding space and uses approximate nearest neighbour search to retrieve candidates from over a million items in under 10 milliseconds.
+- L2 re-ranks with sequence models such as LSTMs or transformers, using attention to weight recent clicks above older history, which can lift click-through rates by about 20 percent.
+- Optimized inference with asynchronous processing and caching can bring end-to-end latency from around 70 ms down to 45 ms, inside a sub-50 ms budget.
+- Kafka and Apache Flink feed live clicks into dynamic features, while scheduled retraining counters model drift and canary, blue-green and A/B rollouts ship model updates without downtime.
+
 ## How to cite this talk
 
 Vedant Agarwal, "Real-Time Personalization at Scale: Neural Ranking Systems and Operational Breakthroughs", Conf42 Chaos Engineering 2025, February 20 2025. https://www.conf42.com/Chaos_Engineering_2025_Vedant_Agarwal_personalization_ranking_systems

@@ -10,6 +10,14 @@ Video: https://www.youtube.com/watch?v=8H7fI7RF-3M
 
 Using Chaos Engineering to improve system resilience, Gremlin’s “Failure as a Service” makes it easy to find weaknesses in a system while CockroachDB is the SQL database for building global, scalable cloud services that survive disasters. While chaos engineering is about collecting, designing, implementing, orchestrating and scaling the faults in systems, CockroachDB is famously known to “survive anywhere”. This talk explores a series of Gremlin experiments to help CockroachDB evolve.
 
+## Key takeaways
+
+- People come to chaos engineering either out of curiosity about the tools or after a catastrophic production event, and the curious path allows slower, messier learning.
+- CockroachDB Serverless hides sharding, scaling and replication, but that also means there is no administrator access to install the Gremlin agent and its team keys, so a self-hosted CockroachDB was needed.
+- Running CockroachDB and Gremlin in separate Docker containers on a Mac made it hard to get them to see each other, and one CockroachDB node kept failing until the setup moved to minikube.
+- When the plan does not work, change the plan, not the goal: the experiment moved from Serverless to Docker to minikube to AWS instead of being dropped.
+- Next steps include trying other chaos tools such as Chaos Toolkit, Jepsen and Litmus, and hosting a simple app on a familiar platform to test it.
+
 ## How to cite this talk
 
 Rain Leander, "When Gremlins Play with Cockroaches: A Chaos Experiment", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_Rain_Leander_when_gremlins_play_with_cockroaches_a_chaos_experiment

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=susRzj7wwYE
 
 Hundreds of AWS accounts, tens of thousands of containers. How did Salesforce shift left to empower service owners to take charge of their chaos at scale? And where do Game Days fit in? A platform-driven approach increases speed and accuracy for Service Owners and central "Game Day"/SRE Teams alike.
 
+## Key takeaways
+
+- Moving to Hyperforce removed shell access and made service owners responsible for end-to-end health, so Salesforce shifted chaos engineering left to a self-service platform for service owners.
+- With the core CRM product spread across about 80 AWS accounts and multi-tenant Kubernetes clusters, the platform must run attacks across many accounts, namespaces and clusters at once without owners needing cluster internals.
+- Use SSO, RBAC and a consistent tagging scheme so service owners can only attack resources they own, keeping shared services and worker nodes out of the blast radius.
+- Integrate the chaos platform with change and incident management to refuse attacks during incidents or maintenance, and measure experiments with the same SLOs and monitors used in production.
+- Central game day teams still add value with organizational chaos, such as making the first person paged unavailable or taking the runbook wiki offline, and by helping owners scope attacks.
+
 ## How to cite this talk
 
 Jay Hankins, "Chaos Engineering and Service Ownership at Enterprise Scale", Conf42 Chaos Engineering 2024, February 15 2024. https://www.conf42.com/Chaos_Engineering_2024_Jay_Hankins_service_ownership_enterprise

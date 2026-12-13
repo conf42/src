@@ -13,6 +13,14 @@ This session demonstrates:
 *   how to debug the source code and provide a solution.
 Attendees will leave this session ready to leverage sidecars for authorization (i.e. OAuth2) use-cases and to use Gefyra for debugging and developing Kubernetes-based applications in local Docker containers.
 
+## Key takeaways
+
+- Running OAuth2-Proxy as a sidecar in the same pod means every request is authorized before reaching the app, so the backend needs no custom login code and both scale together.
+- Code that branches on whether an access token is present hides bugs that only appear in Kubernetes, like a KeyError from reading Email instead of the lowercase email claim in the JWT.
+- Gefyra runs a local Docker container inside the context of a Kubernetes namespace over a VPN sidecar, keeping IDE, hot reload, mounted source and debuggers available.
+- The Gefyra workflow is up, run with the deployed image and your working tree mounted, bridge to intercept traffic for an existing container, then down to tear it all down.
+- Starting the app under debugpy lets VS Code attach remotely, set a breakpoint and inspect the decoded token on live requests routed from the cluster.
+
 ## How to cite this talk
 
 Michael Schilonka, "Debugging a container with a sidecar in Kubernetes using Gefyra", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Michael_Schilonka_debugging_container_sidecar_kubernetes_gefyra

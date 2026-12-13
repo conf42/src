@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=I4ONmOzUMD4
 
 Modern businesses depend on the stability and reliability of their systems. Downtime is costly, and outages are inevitable—what matters is how we prepare for and respond to them. With the complexity of today’s microservice architectures, understanding and assessing risk at any given moment is critical. Engineering teams must strike a balance between delivering new features and maintaining system resilience. But systems are more than just technology—they are a dynamic interplay of multiple elements: infrastructure, teams, people, and processes. Are these components perfectly aligned? Does everyone know what to do when things go wrong? In this session, we will put the system to the test. Through live experiments, we’ll uncover hidden risks and explore strategies to build resilience at every level. You'll walk away with actionable insights to strengthen both your technology and your teams, ensuring reliable service delivery even in unpredictable conditions.
 
+## Key takeaways
+
+- Treat a system as socio-technical: software, infrastructure, pipelines, people and processes, since failures also come from misconfigurations and misaligned team processes.
+- Uncover risk from configuration data before running experiments, for example coloring Kubernetes deployments by zone to spot a service running in only one of two zones.
+- Guard every experiment with a pre-check that the system is healthy, then verify recovery, such as a deleted pod returning within 60 seconds.
+- Test the organization too: inject latency in one service plus a gateway outage and expect a Datadog alert within 90 seconds, a PagerDuty incident acknowledged within three minutes, and resolution within four.
+- Organizational chaos experiments measure how well the organization detects and fixes faults, never how fast an individual responds, so they avoid finger pointing.
+
 ## How to cite this talk
 
 Benjamin Wilms, "How to Build a Reliable System Under Unpredictable Conditions", Conf42 Chaos Engineering 2025, February 20 2025. https://www.conf42.com/Chaos_Engineering_2025_Benjamin_Wilms_reliable_system_unpredictable

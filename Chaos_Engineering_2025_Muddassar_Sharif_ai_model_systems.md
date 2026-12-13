@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=6nGzSs1lxYY
 
 By simulating failures and stress-testing alert systems, let's find out how Chaos Engineering can enhance the reliability of AI model monitoring.
 
+## Key takeaways
+
+- Model monitoring starts by defining the KPIs a system must meet in production, such as the share of fraudulent card transactions a bank model fails to flag.
+- Track two buckets: data drift in what goes into the model, such as new countries or new ticket types, and model drift in what comes out.
+- Concept drift happens when the real-world relationship the model learned changes, for example sales shifting from seasonal patterns to campaign-driven demand.
+- For LLM systems, watch input token counts and ticket sentiment, and on the output side hallucinations, missing citations and sudden jumps such as answers growing from 500 to 1,000 tokens.
+- Set drift thresholds per use case: a retailer that overstocks can tolerate 10% drift, while a bank or healthcare model may need alerts at 1%.
+
 ## How to cite this talk
 
 Muddassar Sharif, "AI Model Monitoring: Building Reliable Alert Systems", Conf42 Chaos Engineering 2025, February 20 2025. https://www.conf42.com/Chaos_Engineering_2025_Muddassar_Sharif_ai_model_systems

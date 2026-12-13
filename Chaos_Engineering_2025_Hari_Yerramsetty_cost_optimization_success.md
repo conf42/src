@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=MhKm9XSnymc
 
 Unlock the secrets to cloud cost mastery! Discover how to cut cloud expenses by up to 35% with advanced strategies like right-sizing, auto-scaling, and FinOps. Learn real-world tips to optimize compute, storage, and serverless—maximizing efficiency without sacrificing performance. Don’t miss out!
 
+## Key takeaways
+
+- Use reserved instances for steady workloads such as an always-on Kafka cluster, and spot instances for transient, lower-priority scheduled jobs.
+- Enforce tagging and cost allocation policies automatically, for example with AWS service control policies, Cloud Custodian or Terraform, so every resource maps to a team or project.
+- A product team that right-sized over-provisioned VMs and an oversized database and held regular FinOps reviews cut its costs by 30%.
+- FinOps works when finance, operations and engineering set joint cost targets and review spend together instead of each team provisioning on its own.
+- Roll out cost optimization in four steps: audit spend for a baseline, set goals and KPIs with a cross-functional team, implement right-sizing and automation, then monitor and iterate.
+
 ## How to cite this talk
 
 Hari Yerramsetty, "Mastering Cloud Cost Efficiency: Strategic Optimization for Cloud-Native Success", Conf42 Chaos Engineering 2025, February 20 2025. https://www.conf42.com/Chaos_Engineering_2025_Hari_Yerramsetty_cost_optimization_success

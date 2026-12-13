@@ -17,6 +17,14 @@ In such a scenario, gaining end-to-end visibility of the complete container envi
 
 [Try out Site 24x7](https://www.site24x7.com/promo-signup.html?pack=1006&utm_source=conf42_2022). Your first six months is on us!
 
+## Key takeaways
+
+- Applications evolved from client-server monoliths to microservices and now serverless functions, so outages can originate in any layer from the end user's ISP to the database connection.
+- In a VMware survey, organizations running Kubernetes in production grew from 59% in 2020 to 65% in 2021, and 58% reported better resource utilization, yet lack of expertise remains the top challenge.
+- Do not containerize everything because others do: scaling cost, deployment complexity, security, compliance and a sense of lost control are real costs to weigh against the benefits.
+- Monitor Kubernetes through all three pillars of observability: availability and performance metrics, traces down to the line of code, and centralized, structured logs.
+- Automate remediation by tying scripts to thresholds, for example restarting a pod after repeated failed checks or cleaning up processes when node CPU passes 90%.
+
 ## How to cite this talk
 
 Rajalakshmi Srinivasan, "Optimizing operations and container lifecycle management", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Rajalakshmi_Srinivasan_operations_container_lifecycle

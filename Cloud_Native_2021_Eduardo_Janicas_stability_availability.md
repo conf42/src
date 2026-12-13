@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=dlIYKB8GUuA
 
 In this session, we’ll define a pattern that we use called static stability to achieve extremely high HA targets. We’ll show you how we apply this concept to Availability Zones, a key infrastructure building block in AWS and therefore a bedrock dependency on which all of our services are built.
 
+## Key takeaways
+
+- A statically stable service keeps working through an availability zone impairment without launching new instances, instead of reacting by scaling up in the other zones.
+- Separate the control plane from the data plane: the data plane keeps its last known state and continues working even if the more complex control plane is impaired.
+- Over-provision stateless fleets across three availability zones by 50%, so each zone runs at only 66% of its load-tested capacity and the loss of one zone needs no action.
+- For stateful systems like Amazon RDS, keep a warm standby in another availability zone and fail over by promoting it rather than provisioning a replacement just in time.
+- Chaining N regional services gives a (2/3)^N chance of avoiding an impaired zone versus a constant 2/3 for zonal services, which is why EC2 NAT gateways are zonal.
+
 ## How to cite this talk
 
 Eduardo Janicas, "Static stability using availability zones", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Eduardo_Janicas_stability_availability

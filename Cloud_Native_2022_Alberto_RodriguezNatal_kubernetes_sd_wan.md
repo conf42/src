@@ -12,6 +12,14 @@ The ability to influence the SD-WAN based on microservice metadata adds even gre
 
 This talk will show how an SD-WAN controller, using Kubernetes configuration and state, can adapt the network for optimal application performance. The talk will provide a few use-cases showing what is possible today via custom tooling, as well as, go through possible future approaches.
 
+## Key takeaways
+
+- SD-WAN builds wide area networks in a software-defined way, connecting branches, clouds and remote workers over any available transport such as internet or MPLS.
+- SD-WAN and Kubernetes usually run side by side without knowing about each other, so traffic to a microservices app is treated as one flow instead of per-service flows.
+- The open source Cloud Native SD-WAN project uses an operator to harvest labels and annotations from exposed Kubernetes services into a service registry, and a vendor-specific adapter maps them to SD-WAN policies.
+- Per-microservice policies let a video conferencing app get low latency and no drops for voice and video while file transfer gets high bandwidth.
+- With connectivity providers that expose underlay APIs, Kubernetes replica counts can drive bandwidth auto scaling up and down, which also cuts network cost.
+
 ## How to cite this talk
 
 Alberto Rodriguez-Natal, "Kubernetes drives SD-WAN", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Alberto_RodriguezNatal_kubernetes_sd_wan

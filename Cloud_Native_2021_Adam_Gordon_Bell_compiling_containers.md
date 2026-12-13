@@ -12,6 +12,14 @@ The answer is BuildKit. BuildKit is an OCI image builder and it is behind every 
 
 In this talk, I will explain how BuildKit works. We will learn it is a compiler and like many compilers, it has a frontend, a backend, and an internal representation (IR). As we will learn about this hidden gem we will also learn a little bit about compilers and containerization.
 
+## Key takeaways
+
+- An image relates to a container the way an executable relates to a process: images are immutable, and many containers can run from one image.
+- BuildKit is a compiler behind every docker build, with frontends, backends and an intermediate representation called LLB, just as LLVM uses LLVM IR.
+- LLB is a protobuf sent over gRPC to buildkitd, so you can generate it programmatically, for example with the Go client library, instead of writing a Dockerfile.
+- A custom frontend packaged as a container can be referenced with the Dockerfile syntax directive, so docker build uses it without anyone installing anything.
+- BuildKit is more than a classic compiler: it caches aggressively like an incremental compiler, runs independent steps in parallel, and can distribute work across workers and architectures.
+
 ## How to cite this talk
 
 Adam Gordon Bell, "Compiling Containers", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Adam_Gordon_Bell_compiling_containers

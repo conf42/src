@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=HpdBZhmVuqQ
 
 When considering both technologies, it would be explained why magnum was chosen in the first place, what advantages and disadvantages it has, and which of these we can no longer tolerate. After considering the alternatives, we have decided to move forward with the Cluster API as it offers a more comprehensive and efficient solution for our managed Kubernetes clusters. There will be provided a detailed overview of our implementation of the Cluster API, including the features and benefits that we and our users have gained from this new solution. We have been able to achieve a more secure, flexible, and cost-effective solution for our managed Kubernetes clusters with the Cluster API, and we are confident that our users will be pleased with the results.
 
+## Key takeaways
+
+- OpenStack Magnum gave users full admin access to the control plane, and a failed create or update left clusters in an error state fixable only by editing the production MariaDB.
+- OpenStack Magnum lagged about two Kubernetes versions behind upstream, with the Yoga release topping out at Kubernetes 1.23, which pushed Gcore toward Cluster API.
+- Cluster API manages cluster lifecycle declaratively through Kubernetes controllers and custom resources, with a swappable infrastructure provider for each cloud.
+- Running each customer's control plane as pods in a shared service cluster removed control plane VMs entirely, with OpenVPN giving the API server reverse access to kubelets and webhooks.
+- Cluster API's reconciliation loop retries failed operations automatically, and kubectl get cluster, machinedeployment and machine give instant fleet-wide observability.
+
 ## How to cite this talk
 
 Andrei Novoselov, "Managing k8s: moving from the Openstack Magnum to the Cluster API", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Andrei_Novoselov_managing_k8s_openstack_magnum_cluster_api

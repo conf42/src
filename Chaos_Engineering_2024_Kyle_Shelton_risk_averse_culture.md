@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Y4REVW5Zw6Y
 
 This presentation delves into the art of advocating for Chaos Engineering in environments where conservative leadership prevails. It is tailored to address the challenges of introducing progressive tech practices in risk-averse settings. Attendees will learn effective communication strategies to convey the significance and benefits of Chaos Engineering, overcoming misconceptions and resistance from traditional management structures. The talk will include actionable insights, real-world case studies, and a guide to navigating the cultural and organizational hurdles in advocating for innovative tech solutions.
 
+## Key takeaways
+
+- Define and observe a steady state before any chaos work; without a solid observability foundation to score the system, experiments will not succeed.
+- Use published AWS and Google service events as a starting list of real-world failures to test, then automate experiments and keep the blast radius small.
+- Recognize the conservative mindset: bottom-line-first leadership, teams worn out by constant paging, and slow change boards with weeks-long maintenance windows.
+- Sell chaos engineering through total cost of ownership and business language, and ask for a small pilot in a sandbox to show controlled, early wins before bigger experiments.
+- At Splunk, a $5 million duplicate environment with 4 PB of data let a team rehearse and break a migration of the largest customer, which then went flawlessly and returned about a 10x margin on Graviton instances.
+
 ## How to cite this talk
 
 Kyle Shelton, "Implementing Chaos Engineering in a Risk Averse Culture", Conf42 Chaos Engineering 2024, February 15 2024. https://www.conf42.com/Chaos_Engineering_2024_Kyle_Shelton_risk_averse_culture

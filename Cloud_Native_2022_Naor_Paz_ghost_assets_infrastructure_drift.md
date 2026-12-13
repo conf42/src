@@ -10,6 +10,14 @@ There's a lot of confusion in the infrastructure operations world regarding emer
 
 We'll wrap up with some real code examples of what ghost assets looks like, when you should be concerned - from the cost to the security implications, as well as how to fix them and prevent any ghosts in your closet in the future. Boooo!
 
+## Key takeaways
+
+- A ghost asset is a resource created with Terraform that was deleted manually or via API but still lives in the code and state file, so the next apply may silently recreate it.
+- Across more than 100 AWS production accounts, the top five ghost asset types were EC2 instances, IAM policies, SQS queues, CloudWatch metric alarms and security groups.
+- A deleted IAM policy can do double damage: production loses needed permissions, and removed explicit deny statements stop acting as guardrails against excessive access.
+- Fix a ghost either by reviving it with terraform apply -target on that resource or by removing its resource block from the code in a pull request so it never returns.
+- The strongest prevention is locking the console to read-only so only infrastructure as code makes changes, while CloudTrail-based ClickOps detection or driftctl can catch ghosts as they appear.
+
 ## How to cite this talk
 
 Naor Paz, "From Ghost Assets to Infrastructure Drift - Don't Get Spooked", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Naor_Paz_ghost_assets_infrastructure_drift

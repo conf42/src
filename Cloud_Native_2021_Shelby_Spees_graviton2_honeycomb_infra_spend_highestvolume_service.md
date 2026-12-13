@@ -10,6 +10,14 @@ How did Honeycomb have the confidence to migrate to a more efficient processor a
 
 In this talk, Shelby Spees explores how Honeycomb’s platform engineering measured the risk and ROI of moving their high-traffic ingest workloads to the new ARM-based Graviton2 processor architecture. Learn how high-cardinality observability data supported performing side-by-side comparisons of the same workloads on different processor architectures, and how to gain similar insights into your own infrastructure.
 
+## Key takeaways
+
+- Start a big migration with a measurable goal and a baseline: Honeycomb used SLOs, error budgets and burn-rate alerts to judge whether Graviton2 helped without hurting reliability.
+- Pick a safe first candidate: the stateless, CPU-scaled ingest service was moved first, and for Go it only took adding an arm64 compilation target to the CI build.
+- Running Graviton2 instances side by side in a dogfood environment showed about 10% faster median latency, less tail latency, and CPU utilization near 85% versus about 60% before.
+- The query engine gained roughly triple the performance by paying a bit more for double the cores, holding P99 latency steady while traffic nearly tripled.
+- Change one variable at a time: combining Kafka tiered storage, a new CPU architecture and Nitro in one move caused an incident and had to be reverted.
+
 ## How to cite this talk
 
 Shelby Spees, "Graviton2: How Honeycomb Reduced Infra Spend by 40% on Its Highest-Volume Service", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Shelby_Spees_graviton2_honeycomb_infra_spend_highestvolume_service

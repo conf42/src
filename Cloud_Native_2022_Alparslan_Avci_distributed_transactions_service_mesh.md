@@ -10,6 +10,14 @@ As we go deeper into cloud-native applications, microservices are becoming a par
 
 In this talk, we will discuss distributed transaction methodologies, talk about real-life scenarios, and provide a hands-on resolution in the Istio service mesh using the Hazelcast application platform. The attendees will easily understand the distributed saga pattern, backend architecture, and the topology of the solutions with live demonstrations.
 
+## Key takeaways
+
+- Microservices with separate databases face the dual write problem: when one service in a purchase fails, updates already made by the others leave stock and user credits inconsistent.
+- Two-phase commit gives strong consistency and read-write isolation, but it blocks, needs XA-compatible data sources and makes the coordinator a scalability limit and single point of failure.
+- Distributed sagas let each service run its own local transaction and call compensating actions on failure, trading strong consistency for asynchronous, scalable operation with eventual consistency.
+- Sagas come in orchestration and choreography flavours, and each service needs its own compensation logic plus handling for failed compensations.
+- In Istio, an Envoy Lua filter can read a transaction id from request headers, store it in a Hazelcast cluster and trigger compensations on HTTP 500 responses without redeploying the applications.
+
 ## How to cite this talk
 
 Alparslan Avci, "Distributed Transactions in Service Mesh", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Alparslan_Avci_distributed_transactions_service_mesh

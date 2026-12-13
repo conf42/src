@@ -10,6 +10,14 @@ If you’re thinking of starting a chaos program, you might be wondering which j
 
 This talk will look across a number of companies to determine who historically initiates chaos programs, as well as reveal new trends in this space.
 
+## Key takeaways
+
+- Whoever gets paged usually has the strongest incentive to start chaos engineering, which is why SRE and ops teams have pioneered most chaos programs.
+- Chaos engineering shifts the focus from the postmortem to the pre-mortem, proactively hunting for weaknesses before they cause incidents.
+- Testing in production gives the most accurate picture of an attack's consequences, but regulated sectors like finance and healthcare often cannot do it.
+- A new pattern is emerging where SREs design chaos experiments and testers then run and automate them, bringing resilience earlier in the delivery lifecycle.
+- Starting a chaos program takes insight into vulnerabilities, access to roll back, and organizational pull, and you should expect not to get it right on the first try.
+
 ## How to cite this talk
 
 Joyce Lin, "Who is responsible for Chaos?", Conf42 Chaos Engineering 2020, January 23 2020. https://www.conf42.com/Chaos_Engineering_2020_Joyce_Lin_who_is_responsible_for_chaos

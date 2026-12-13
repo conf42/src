@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=o7lsPRXzPII
 
 This session provides users with an understanding of what chaos engineering is and what it isn't, where it provides value, and how they can create their own chaos engineering program to verify the resilience of your distributed mission-critical systems on AWS.
 
+## Key takeaways
+
+- Under the shared responsibility model for resilience, AWS runs resilient facilities, while customers decide where workloads and data live and how they fail over, which is what chaos experiments verify.
+- Do not run an experiment you already expect to fail or that will trigger a known bug; fix the issue first, since every experiment should be tolerable and fail-safe.
+- Four prerequisites come first: monitoring and observability across metrics, logs and traces, organizational awareness with executive sponsorship, real-world fault scenarios, and a commitment to fix what is found.
+- Write a hypothesis tied to a steady state metric, such as 300 transactions per second with 99% of requests under 100 ms even when 40% of EKS nodes fail, and nodes back within five minutes.
+- Use AWS Fault Injection Simulator with CloudWatch alarms as stop conditions, start on a non-critical workload with control and experiment groups, then move to production with a small canary share of real traffic.
+
 ## How to cite this talk
 
 Narender Gakka, "Building confidence through chaos engineering on AWS", Conf42 Chaos Engineering 2023, February 16 2023. https://www.conf42.com/Chaos_Engineering_2023_Narender_Gakka_building_confidence_aws

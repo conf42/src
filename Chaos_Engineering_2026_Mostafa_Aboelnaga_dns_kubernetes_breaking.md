@@ -14,6 +14,14 @@ Using a live demo with a small microservices application, we'll inject DNS resol
 
 We'll then experiment with different recovery strategies and compare their effectiveness under failure.
 
+## Key takeaways
+
+- DNS fails in three shapes, silence, fast failure and slowness, and no single client strategy survived all three; with CoreDNS gone, dropped queries made naive requests hang about 10 seconds before failing.
+- With ndots:5 any name with fewer than five dots tries the search domains first, so an external name like an API subdomain generates several guaranteed NXDOMAIN queries; use trailing dots for external names.
+- HTTP client timeouts usually start after the socket connects, so glibc's 5 second resolver timeout per dropped packet is invisible; set resolver timeouts from measurements, since a 1 second timeout turned 2 second DNS into an outage.
+- Healthy is not working: pods stayed ready while failing every request, and checking dependencies in readiness pulled all replicas at once, so never check dependencies in liveness and base health on real request SLOs.
+- Make the platform boring first: at least two CoreDNS replicas spread across nodes with a disruption budget and autoscaler, NodeLocal DNSCache, alerts on CoreDNS metrics, and retries only with a budget and jitter.
+
 ## How to cite this talk
 
 Mostafa Aboelnaga, "What Happens When DNS Stops Working? Breaking Kubernetes on Purpose.", Conf42 Chaos Engineering 2026, December 3 2026. https://www.conf42.com/Chaos_Engineering_2026_Mostafa_Aboelnaga_dns_kubernetes_breaking

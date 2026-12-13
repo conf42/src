@@ -10,6 +10,14 @@ Chaos Engineering is a powerful tool to test your resilience when the unexpected
 
 In this talk, Leonid Belkind, StackPulse CTO and Co-Founder, discusses how to use Chaos Engineering together with generic mitigations to deliver resilience that can't be accomplished with either alone. He'll share examples of how to fit these practices together, what's needed to get started, and how to use both together to begin building out self-healing systems.
 
+## Key takeaways
+
+- Each extra step of resilience costs more than the last, so the right target lies between the minimum service level customers accept and the cost they are willing to pay.
+- Resilience proficiency means delivering the same service level for less cost, which usually comes from combining several tools and methods rather than one strategy.
+- Generic mitigations restore service during triage, before root cause analysis, saving at least the roughly 15 minutes a good pipeline needs to ship a fix, without replacing the real fix.
+- Common generic mitigations include multi-component rollback, scaling up or down, draining traffic to another region, quarantining an instance, block lists and throttling noisy neighbours.
+- Run mitigations from infrastructure separate from production, and use chaos experiments to verify they work and to find where the next resilience investment should go.
+
 ## How to cite this talk
 
 Leonid Belkind, "Chaos Engineering + Generic Mitigations: The Path to Self-Healing Systems", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Leonid_Belkind_generic_mitigations_self_healing_systems

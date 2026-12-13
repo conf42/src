@@ -10,6 +10,14 @@ The talk aims to teach attendees Android & iOS application security from basic l
 ​
 I will cover architecture, file system, security model, application components, OWASP mobile top 10, Mitigation, toolset, frameworks, techniques used to identify, analyse and exploit vulnerabilities.
 
+## Key takeaways
+
+- Android sandboxes apps by giving each one a unique Linux user ID, so one app cannot read another app's data directory.
+- A practical Android pen testing lab needs an emulator such as Genymotion on VirtualBox plus ADB to push and pull files and open a root shell on the device.
+- Static testing starts by decompiling the APK with apktool and reading AndroidManifest.xml for permissions, exported components and flags like allowBackup and debuggable.
+- Converting the DEX to a JAR with dex2jar and searching it in JD-GUI for words like password, key or token quickly surfaces hard-coded credentials and API keys.
+- Dynamic testing hooks the running app with Frida, whose server and client versions must match, and intercepts traffic in Burp Suite to find access control, token and WebView flaws.
+
 ## How to cite this talk
 
 Romansh Yadav, "Attacking/Defending Mobile Apps Training", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Romansh_Yadav_mobile_apps_attack_defend

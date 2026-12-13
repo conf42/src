@@ -27,6 +27,14 @@ What the talk covers, pre-recorded, about 30 minutes:
 
 Takeaways: an eventually-correct value passes every test that waits. Gate on the event, not the clock. When a report and the real thing disagree, the real thing is the evidence. Measure the window before you argue about the delay.
 
+## Key takeaways
+
+- On iOS Safari a getUserMedia camera track reports the sensor's landscape size, 1920 by 1080, for the first 112 to 139 ms, then corrects to portrait at the first painted frame.
+- A value that is eventually right passes every test that waits for things to settle, so test by reading the value the moment it exists and on every frame for the first second, and fail if it ever changes.
+- A fixed sleep is a race, not a fix: LiveKit's 10 ms wait carried this bug for over a year, and any constant either loses on slower devices or taxes every user who did not need it.
+- Gate on the event that makes the value true, such as requestVideoFrameCallback or video readyState reaching 2, or measure the real frame directly with a tiny canvas probe instead of trusting the reported size.
+- A bug report that works is an experiment: exact device and version, requested versus received values as numbers, a bare test page, five-second repro steps and what was ruled out, with no suggested fix.
+
 ## How to cite this talk
 
 Fuad Laguda, "The value that is eventually right: a tenth-of-a-second window on iOS, and why every test that waits cannot see it", Conf42 Chaos Engineering 2026, December 3 2026. https://www.conf42.com/Chaos_Engineering_2026_Fuad_Laguda_ios_test_window

@@ -14,6 +14,14 @@ Even though worldwide spending on cybersecurity is predicted to reach $1 trillio
 
 Join us for this talk so we can explore why a collaborative approach to security could contribute to solving the problem and how we could make the Internet safer together."
 
+## Key takeaways
+
+- CrowdSec, open source under the MIT license, works like Fail2ban: it parses logs from sources such as web servers or AWS CloudTrail, normalizes them and matches them against attack scenarios.
+- Detection and reaction are separated: bouncers decide the response per environment, such as banning an IP at the firewall or Nginx, showing a captcha, or enforcing multifactor authentication.
+- Users share only the blocked IP, the triggering scenario and a timestamp, never logs, and the curated signals feed a crowdsourced reputation list back to everyone.
+- Poisoning and false positives are fought with a trust rank based on persistence and consistency, whitelists of known-good bots, honeypots, and expiry of IPs not seen attacking for 72 hours.
+- Scenarios can be replayed against old logs to check for false positives before going live, and metrics are exposed to Prometheus with Metabase dashboards for visualization.
+
 ## How to cite this talk
 
 Thibault Koechlin, "Leveraging the crowd power to regain faith in Internet’s zero trust architecture", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Thibault_Koechlin_crowd_power_internets_zero_trust_architecture

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=OWcOrD6JFRE
 
 Andrew has focused over a decade of his career selling software the keeps the internet highly available, 3 years in Chaos.   He'll share how he's seen initiative leaders get buy-in for the spend and internal resources they need, including overcoming internal political battles and building ROI documents.
 
+## Key takeaways
+
+- Enterprise software purchases are now election-like processes with many stakeholders, so map each persona and focus on the mobilizers: go-getters, teachers and skeptics.
+- Do not avoid the skeptic: skeptics who feel skirted around can delay a deal at the last minute, while persuading them with data often wins over the whole group.
+- Pitch measurable business outcomes such as higher availability or lower mean time to resolution, and avoid the loaded word chaos, which delayed one company's funding by six months.
+- Attach fault injection to initiatives that already have budget and visibility, such as cloud migrations, observability spend, disaster recovery testing and engineer education.
+- Build a conservative ROI case, for example using $5,000 per hour of downtime against an enterprise average near $9,000, plus an implementation plan with starting apps, success metrics and resources.
+
 ## How to cite this talk
 
 Andrew Benoit, "Selling your Company on Chaos Engineering", Conf42 Chaos Engineering 2024, February 15 2024. https://www.conf42.com/Chaos_Engineering_2024_Andrew_Benoit_selling_company

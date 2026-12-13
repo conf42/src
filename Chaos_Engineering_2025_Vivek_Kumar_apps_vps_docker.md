@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=I_NX6O4pDOM
 
 In this talk, I'll compare traditional VPS hosting with Docker’s container-based approach, focusing on key factors like deployment, team productivity, resource efficiency, application management, and scalability. I’ll share how migrating to Docker cut AWS costs by 20% for the Swoo App and explore orchestration tools like Kubernetes for managing containers efficiently. This session will offer practical insights into how Docker can transform your hosting strategy and optimize performance
 
+## Key takeaways
+
+- A VPS gives each server a full operating system and stronger isolation, while Docker containers share the host kernel, making them lighter, faster to boot and portable from dev to production.
+- The Swoo App moved from 85 dedicated EC2 instances to 67 on Docker and Kubernetes with the same performance, cutting its AWS bill by 20 percent.
+- A VPS is enough for a simple application with stable traffic, but dynamic scaling and microservice architectures favour containers with an orchestrator such as Kubernetes.
+- On a VPS, use configuration management such as Ansible or Puppet; with Docker, use multi-stage builds to shrink images and update images regularly for security patches.
+- Migrate gradually: refactor services for containers, build a small prototype, test multi-container setups with Docker Compose, add CI/CD and monitoring, and run a hybrid period.
+
 ## How to cite this talk
 
 Vivek Kumar, "Hosting Applications on VPS vs Docker: Key Differences and Best Practices", Conf42 Chaos Engineering 2025, February 20 2025. https://www.conf42.com/Chaos_Engineering_2025_Vivek_Kumar_apps_vps_docker

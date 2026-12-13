@@ -12,6 +12,14 @@ In this talk we will focus on five critical security controls that will be integ
 
 Code examples & demos will be showcased as part of this session.
 
+## Key takeaways
+
+- Rank open source security tools by true positive rate, low false positives, ease of CI integration, community activity, backing company, GitHub stars and a permissive license such as MIT or Apache.
+- For dependency scanning, OWASP Dependency-Check was picked over Retire.js and npm audit for its high detection rate and ease of use; it flagged adm-zip with three critical CVEs.
+- Gitleaks finds hard-coded passwords, API keys and tokens with regular expressions and entropy checks, and reports the file and line where a secret appears.
+- KICS was chosen for infrastructure as code scanning over Checkov and tfsec because of its detection rate and severity ratings, which help DevOps engineers prioritise fixes such as unencrypted EBS volumes.
+- OWASP ZAP covers runtime and API scanning in authenticated and unauthenticated modes, Trivy scans container images, and all five scanners can run as parallel GitHub Actions jobs on every push.
+
 ## How to cite this talk
 
 Aviram Shmueli, "5 Open Source Cloud Native Security Tools All Devs Should Know About", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Aviram_Shmueli_5_open_source_security_tools

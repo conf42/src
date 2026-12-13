@@ -10,6 +10,14 @@ Are you curious what is the secret source of DevOps? Would you like to know how 
 
 We all know that Software Development Lifecycle can be a complicated process. We are usually good at identifying bottlenecks and we have tools like Value Stream Mapping to visualize them. We are often able to remove some of the berries by adjusting the process itself. There are also some impediments that can only be removed by building trust across teams. During my talk, I will shine the light on how to build trust between these teams, break the silos and accelerate the delivery of our product.
 
+## Key takeaways
+
+- Trust combines competence, the cognitive side shown through skills and results, with character, the emotional side shown through openness, honesty and clear intentions.
+- DevOps transformation changes team structure, processes and tools, and each change meets less resistance when the people driving it show both knowledge and openness.
+- Breaking silos between developers, QA and operations ends the blame game of works on my machine and supports a you build it, you run it model with shared goals.
+- Teams earn autonomy, such as deploying without a manual approval click, by repeatedly showing results and good intentions to the people who hold the green light.
+- DORA metrics like deployment frequency and mean time to recover are easy to game with tiny stories or hidden feature flags, so honest numbers depend on trust within the team.
+
 ## How to cite this talk
 
 Tomasz Manugiewicz, "Trust Driven Development - DevOps transformation in practice", Conf42 Chaos Engineering 2023, February 16 2023. https://www.conf42.com/Chaos_Engineering_2023_Tomasz_Manugiewicz_trust_driven_development_devops_transformation_practice

@@ -10,6 +10,14 @@ The cloud native approach has taken the DevOps world by a pleasant surprise by t
 
 In Cloud Native Chaos engineering, the developers develop chaos tests as an extension of the development process. These tests are developed using standard Kubernetes Custom Resources or CRs so that they are easier to manipulate according to the environment. These chaos experiments are groomed in CI pipelines and finally published in the Chaos Hub so that they are available to SREs using the Cloud-Native applications in production. SREs use such chaos experiments of various microservices to schedule chaos in a random fashion to find weaknesses in their deployments, which leads to increased reliability.
 
+## Key takeaways
+
+- Your own code is often about 1% of a cloud native stack, and Kubernetes plus surrounding microservices upgrade far more often than Linux, so the whole stack needs continuous verification.
+- Cloud native chaos engineering means declaring chaos intent in a YAML manifest kept in Git and applied with kubectl, the same GitOps way applications are deployed.
+- Litmus defines chaos through Kubernetes custom resources: ChaosExperiment for the smallest fault, ChaosEngine to bind experiments to an app, and ChaosResult for metrics.
+- Chaos logic is pluggable: any fault packaged as a Docker image, such as Pumba or PowerfulSeal, can be wrapped as a new Litmus experiment.
+- Developers can publish application-specific experiments with built-in pre and post checks to the Chaos Hub, so SREs can run them in production without knowing app internals.
+
 ## How to cite this talk
 
 Uma Mukkara, "Cloud Native Chaos Engineering", Conf42 Chaos Engineering 2020, January 23 2020. https://www.conf42.com/Chaos_Engineering_2020_Uma_Mukkara_cloud_native

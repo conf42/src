@@ -16,6 +16,14 @@ Salesforce runs a very large footprint of HBase and HDFS clusters in our data ce
 
  This talk will go over how we overcame these challenges and the benefits we are beginning to see from these efforts.
 
+## Key takeaways
+
+- Immutable containers fix the drift of in-place deployments on thousands of hosts, where failed installs and hand-edited configs left servers inconsistent for long periods.
+- StatefulSets give each HBase and HDFS pod a stable hostname bound to its persistent volume claim, but the pod's IP address still changes when it moves to another host.
+- A custom controller working with the OnDelete update strategy enabled batch upgrades, replaced unhealthy pods first to respect the pod disruption budget, and updated the leader last.
+- Because HBase and HDFS cached resolved IP addresses forever, a Kubernetes service with a static IP was put in front of each metadata server while the bugs were fixed.
+- external-dns copies CoreDNS records to global DNS for clients outside the cluster, and HDFS rack topology mapped to three availability zones keeps replicas alive through a zone loss.
+
 ## How to cite this talk
 
 Dhiraj Hegde, "Containing an Elephant: How we took HBase and HDFS from private data centers into Kubernetes and Public Cloud", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Dhiraj_Hegde_hbase_hdfs_kubernetes_public_cloud

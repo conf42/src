@@ -22,6 +22,14 @@ Key Takeaways:
 * How to implement LLM-as-judge at scale with Promptfoo and Helicone, including practical scoring thresholds and golden dataset design
 * How to wire all three layers into a CI/CD gate that blocks on AI quality regressions, not just unit test failures
 
+## Key takeaways
+
+- Word-overlap metrics like BLEU and ROUGE fail generated code because a correct function with different variable names scores badly, so judge meaning instead.
+- Make an LLM judge reliable by asking for labels like pass, partial and fail instead of 1 to 10 scores, anchoring it with a golden reference, and never letting a model family grade its own output.
+- Correct for judge biases: swap answer order to expose position bias, watch for verbosity and self-enhancement bias, and log scores over time to catch model drift.
+- Trust the judge through meta-evaluation: run it over a human-labeled golden set, measure agreement, and read every miss to tighten unclear instructions.
+- Gate every pull request that touches the agent with three layers: compile against the real API, an LLM judge scoring meaning with Promptfoo and Helicone, and Garak red-team probes for prompt injection.
+
 ## How to cite this talk
 
 Liran Yushinsky, "Who Judges the AI Agent? LLM-as-Judge for Testing Non-Deterministic Code Generation", Conf42 AI Agents 2026, September 24 2026. https://www.conf42.com/AI_Agents_2026_Liran_Yushinsky_testing_judge_codegen

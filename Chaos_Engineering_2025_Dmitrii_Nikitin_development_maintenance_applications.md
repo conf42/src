@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=W7IGcIBB02Y
 
 Discover how to efficiently develop Android white-label apps, from modularizing changes and building design systems to automating tests and streamlining release cycles. I'll share my experience how to publish apps quickly and independently, ensuring flexibility and scalability for diverse use cases
 
+## Key takeaways
+
+- A multi-module Android project with a unified module entry point, such as Decompose or Uber's RIBs, lets brands swap features independently, even at runtime.
+- Build the color system from context tokens for surfaces, text, icons and borders, adjusting only HSL lightness so themes switch and whole apps recolor with proper contrast.
+- Use trunk-based development with tagged releases, branch on-demand brand releases from a tested tag, and always land fixes in trunk first.
+- Fully test only the first brand in a release and run a smaller brand scope for the rest: app identity, social login, push notifications and terms and conditions.
+- Avoid enabling Google Play internal or beta tracks you will not keep using, because Google may keep demanding policy updates for them even when paused.
+
 ## How to cite this talk
 
 Dmitrii Nikitin, "Development, Customization, and Maintenance of White-Label Android Applications", Conf42 Chaos Engineering 2025, February 20 2025. https://www.conf42.com/Chaos_Engineering_2025_Dmitrii_Nikitin_development_maintenance_applications

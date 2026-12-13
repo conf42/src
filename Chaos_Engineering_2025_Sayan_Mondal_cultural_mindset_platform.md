@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=6dOWiZqjy2g
 
 What if your IDP could test resilience too? Discover how Chaos Engineering fits into the platform engineering toolbox, enhancing CI/CD, stress-testing services, and fortifying reliability. Make your IDP the ultimate single source of truth for building systems that never back down!
 
+## Key takeaways
+
+- A chaos-first mindset treats failure as a given rather than an anomaly, injecting faults early and often so resilience becomes part of the platform engineering process.
+- Internal developer platforms work well when everything is healthy, so adding chaos testing to the IDP lets teams address cascading failures before they reach users.
+- The adoption path has four pillars: define and run experiments manually, offer chaos as a self-service capability, automate experiments in CI/CD for every release, and evaluate results through observability.
+- The LitmusChaos plugin for Backstage needs a Litmus URL and API token in the app config plus a project ID annotation in the entity YAML, after which experiments, ChaosHub faults and run status appear inside Backstage.
+- Next steps for the field include a chaos engineering maturity model and chaos budgets with guardrails that define acceptable disruption per component.
+
 ## How to cite this talk
 
 Sayan Mondal, "Cultural Shifts: Fostering a Chaos First Mindset in Platform Engineering", Conf42 Chaos Engineering 2025, February 20 2025. https://www.conf42.com/Chaos_Engineering_2025_Sayan_Mondal_cultural_mindset_platform

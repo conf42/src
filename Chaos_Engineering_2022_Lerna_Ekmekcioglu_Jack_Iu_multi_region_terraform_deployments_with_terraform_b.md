@@ -12,6 +12,14 @@ In this session, we do a deep dive into how to deploy infrastructure using Terra
 
 The session is targeted for cloud teams who provision resources using Terraform in AWS including those in regulated industries where security and reliability are critical such as Financial Services and Healthcare.
 
+## Key takeaways
+
+- A git tag convention of environment, deployment scope, team and version, such as dev, eu-central-1, research and a version number, tells the pipeline which account, region and resources to deploy.
+- The pipeline lints Terraform with TFLint first, then runs a Checkov security scan that stops changes such as a public S3 bucket or an open security group before they reach any account.
+- Terraform plan output goes to a manual approval step for a DevOps lead before terraform apply makes changes in the target workload account.
+- Applying cell architecture, like ship bulkheads, means separate accounts per business unit and environment, a pipeline per environment and per region, and a separate Terraform state file per account and region.
+- Make the pipeline the only authority for deployments by giving it IAM roles in target accounts while denying engineers direct changes, which keeps every region consistent.
+
 ## How to cite this talk
 
 Lerna Ekmekcioglu and Jack Iu, "Multi Region Terraform Deployments with Terraform Built CI/CD on AWS", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_Lerna_Ekmekcioglu_Jack_Iu_multi_region_terraform_deployments_with_terraform_b

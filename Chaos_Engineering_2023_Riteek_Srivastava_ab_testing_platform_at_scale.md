@@ -13,6 +13,14 @@ Learning for audiences:
 * Design high throughput reliable systems
 * Scaling CPU-intensive applications
 
+## Key takeaways
+
+- An experimentation service sits in the request path of every flow it branches, so it needs low latency, high availability and high throughput, while eventual consistency of experiment changes is acceptable.
+- Gojek's Litmus platform sees six to seven times more reads than writes, so splitting read and write clusters, with reads served from a Postgres replica, lets each scale and deploy independently.
+- The split architecture topped out around 500k RPM, because Postgres connection limits blocked horizontal scaling and all clients shared CPU for rule parsing.
+- Moving evaluation into a sidecar next to each client, which syncs experiments from the write servers every few seconds into BadgerDB, spreads the CPU cost so heavy users no longer slow down light ones.
+- With the sidecar design the platform served about 1.6 million RPM at a 99th percentile latency of about 9.5 ms, with central monitoring of every sidecar in New Relic and Grafana.
+
 ## How to cite this talk
 
 Riteek Srivastava, "A/B testing platform at scale", Conf42 Chaos Engineering 2023, February 16 2023. https://www.conf42.com/Chaos_Engineering_2023_Riteek_Srivastava_ab_testing_platform_at_scale

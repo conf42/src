@@ -16,6 +16,14 @@ That’s the bit we’ll focus on in this talk: how do you
 (b) Help your API consumers to build integrations that are resilient to these kinds of changes
 (c) Release potentially breaking changes as safely as possible
 
+## Key takeaways
+
+- Even improvements can break integrators: halving an endpoint's latency let a customer's webhook handler hammer its own database, and fixing an untranslated error broke code that relied on English.
+- Integrators lock onto observed behaviour such as header casing, batch timings or latency; an HAProxy upgrade that lowercased HTTP headers caused a major outage for key integrators.
+- Document behaviour that might change instead of hiding it, put edge cases in examples (like a registration number starting with zero), and enforce documented limits such as events per webhook in code.
+- Treat breaking changes as a probability, not a yes or no, and measure reliance with observability, such as the spike in payment creation just before the daily payment run.
+- Roll out risky changes incrementally or in the sandbox first, target communications only at affected integrators, keep marketing out of them, and keep a kill switch ready.
+
 ## How to cite this talk
 
 Lisa Karlin Curtis, "How to avoid breaking other people's things", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Lisa_Karlin_Curtis_breaking_things

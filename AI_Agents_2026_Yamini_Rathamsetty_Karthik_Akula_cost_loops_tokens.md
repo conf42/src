@@ -14,6 +14,14 @@ Key Takeaways:
 - Circuit-breaker and token budgeting patterns that prevent runaway agent costs without killing autonomy
 - A cost-aware orchestration design that routes between agent complexity levels based on task economics
 
+## Key takeaways
+
+- Three reasonable retry layers (AWS SDK, application wrapper, and agent re-reasoning) multiply rather than add, so a dependency failing one call in five turned one request into about 4,000 downstream calls and daily spend into 20 times normal.
+- Retries that eventually succeed hide inside healthy error and latency metrics, so count volume instead: agent turns, tool calls and spawns per request.
+- Give every request a budget for total turns, tool calls and spawns, cap fan-out depth centrally, and fail fast and loud when the ceiling is reached.
+- Let exactly one layer own retries, add circuit breakers with half-open recovery on external dependencies, and make repeated work idempotent so a retry returns a cached result.
+- Treat cost as a first-class signal: emit tokens and tool calls per request next to latency, trace the full agent tree in one span, and page on volume, not just failures.
+
 ## How to cite this talk
 
 Yamini Rathamsetty and Karthik Akula, "The Retry Storm That Ate My Budget: Debugging the Hidden Cost Loops in Agentic AI", Conf42 AI Agents 2026, September 24 2026. https://www.conf42.com/AI_Agents_2026_Yamini_Rathamsetty_Karthik_Akula_cost_loops_tokens

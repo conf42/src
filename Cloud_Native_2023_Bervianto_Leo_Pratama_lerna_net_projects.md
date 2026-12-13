@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=x50kgLSLAYI
 
 Leo loves to build open-source tools, applications, etc. He doesn't have enough time to build complex applications or projects. He decides to move his old project from Lerna to .NET projects. He selects .NET because it has more support for Cloud and Containers. It's easy to integrate with CI.
 
+## Key takeaways
+
+- A side project with little maintenance time should use the stack you work with daily, since switching between Vue.js, Node.js and .NET contexts slowed progress.
+- A Lerna monorepo with separate front-end and back-end packages left deployment and CI/CD unsolved for about a year because multiple projects were too hard to manage alone.
+- Moving to a monolithic two-tier .NET web app kept the monorepo pattern of several projects in one repository while making it manageable for one person.
+- The migrated app is containerized with Docker, built in Azure DevOps pipelines, pushed to Amazon ECR and hosted on AWS App Runner.
+- Rescoping is fine: start with a monolith, apply clean architecture to separate business logic from infrastructure, and move to microservices step by step only if needed.
+
 ## How to cite this talk
 
 Bervianto Leo Pratama, "Why I'm moving Lerna projects to .NET projects?", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Bervianto_Leo_Pratama_lerna_net_projects

@@ -11,6 +11,14 @@ Service Ownership can mean a lot of things in a growing engineering organization
 Before you begin failure injection or chaos engineering, it's important to have clear Service Ownership defined within your organization ... else an even greater level of chaos can ensue in your infrastructure and between your teams.  In this talk, Joey Parsons from effx will share recipes for defining Service Ownership within your engineering organization and why it's critically important for chaos engineering and your overall engineering success.
 With stories from his new startup effx, and previous companies Airbnb, Flipboard, and others, he'll share strategies and stories from what's worked well and what hasn't.
 
+## Key takeaways
+
+- Service ownership covers far more than on call and deploys: observability, performance tuning, bug tracking, capacity and cost, and running game days for failure injection.
+- Clear ownership must come before chaos engineering, since a game day that takes down a shared database stalls if nobody knows which teams to coordinate with.
+- Never allow unowned services, and give each service exactly one owning team, because when two teams own a service nobody really does.
+- Make contact details intuitive and consistent, and tie on-call rotations to the user directory such as LDAP or Active Directory so people who left are never still paged.
+- Every reorg should reassign every microservice along with the people, and operational readiness like runbooks and dashboards should be tracked continuously, not just at launch.
+
 ## How to cite this talk
 
 Joey Parsons, "Organizational Chaos and recipes for Service Ownership", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Joey_Parsons_service_ownership_organizational_chaos

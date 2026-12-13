@@ -10,6 +10,14 @@ In the ideal development practice, we secure, shape, and observe traffic between
 
 In this session, you dive into why and how a service mesh can alleviate the management complexity of shaping, securing, and observing traffic across multiple platforms and environments. First, I'll provide a short introduction to the session's setup, which uses HashiCorp Consul and Envoy proxy on Kubernetes. Then, you will learn how to implement and debug traffic shaping and certificate management in the mesh. Finally, you will configure tracing and metrics collection for your service mesh application and examine the telemetry in Prometheus and Jaeger. We'll compare the experience of using a service mesh to various programming language implementations and discuss how to extend the mesh across different workloads.
 
+## Key takeaways
+
+- A service mesh is a sidecar proxy such as Envoy next to every service instance plus a control plane that pushes configuration, moving discovery, load balancing, security, traffic management and telemetry out of application code.
+- Mesh features help most with heterogeneous stacks: a Consul service splitter can send 50% of traffic to a Java version and 50% to a .NET version through one declarative config.
+- Mesh mTLS encrypts traffic between proxies only, not between a proxy and its local app, and Consul intentions compile into Envoy filters that restrict which API paths and methods a service may call.
+- In Envoy, the circuit breaker pattern combines connection limits with outlier detection, which ejects an instance after a threshold of errors such as more than three HTTP 500s.
+- A mesh does not give telemetry for free: apps still need instrumentation to propagate traces, trace formats like Zipkin must match the proxy tracer, and app metrics should be merged into the proxy's Prometheus endpoint.
+
 ## How to cite this talk
 
 Rosemary Wang, "A Developer’s Introduction to Service Mesh", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Rosemary_Wang_introduction_service_mesh

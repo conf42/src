@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=NmpjMg62wuw
 AI is omnipresent in our every day; Embedded AI is embraced in almost all types of the business fabric. At this juncture, we are setting our course on the value frontier by reimagining how we operate and putting AI at the heart of everything we do. At the same time, the Adversarial Machine Learning evasions and poison attacks are introducing the complexities and new challenges in Model testing strategies. As we all see how chaos engineering has become a no-brainer testing approach, Adversarial ML techniques raises the unique question if ML Models Testing still benefits from Chaos Engineering; how do we adapt the chaos engineering strategies.
 This session will guide you through building an approach of Chaos Engineering at the age of AI and ML.
 
+## Key takeaways
+
+- ML systems are stochastic rather than deterministic, so chaos engineering for them has no fixed steady state and verification means inspecting performance metrics and plots, not pass or fail tests.
+- A projected gradient descent attack adds noise invisible to the eye that makes a model misread a starfish image, or a German 80 km/h speed limit sign as a stop sign.
+- t-SNE embeddings show adversarial and normal samples look identical in the input and early layers, but separate clearly in the penultimate layer of a ResNet-18.
+- Adversarial inputs can be detected with a two-sample maximum mean discrepancy test comparing deep layer activations captured during validation with those captured during inference.
+- SageMaker Debugger captures layer tensors at training and inference, and a custom SageMaker Model Monitor job runs the MMD test hourly and publishes a detection rate to CloudWatch to reveal when an attacker was active.
+
 ## How to cite this talk
 
 Soumen Chatterjee and Nathalie Rauschmayr, "Chaos Engineering: At the age of AI and ML", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_Soumen_Chatterjee_Nathalie_Rauschmayr_at_the_age_of_ai_and_ml

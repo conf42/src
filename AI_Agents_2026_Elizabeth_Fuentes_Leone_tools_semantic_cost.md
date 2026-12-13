@@ -14,6 +14,14 @@ This talk walks you through building TWO versions of the same travel agent to pr
 
 You'll leave with working Python code and production patterns you can deploy immediately.
 
+## Key takeaways
+
+- Every agent call serializes all tool descriptions into the context, so a travel agent with 29 tools pays for all of them even on a simple question, and similar tools increase wrong-tool picks.
+- Semantic tool selection embeds tool names and descriptions in a vector store such as FAISS and passes only the top three matching tools to the LLM, cutting tokens by roughly 85 percent.
+- Creating a new agent per query loses conversation history, so swap tools in the Strands Agents tool registry each turn while keeping one agent and its memory.
+- Measure tool accuracy against a ground truth of expected tools per query rather than by eye, and write rich tool descriptions so the vector search can find the right ones.
+- In production, Amazon Bedrock AgentCore Gateway provides managed semantic tool search over Lambda functions and MCP servers, so there is no index or embedding model to maintain.
+
 ## How to cite this talk
 
 Elizabeth Fuentes Leone, "Reduce AI Agents Costs and Mistakes with Semantic tool Selection", Conf42 AI Agents 2026, September 24 2026. https://www.conf42.com/AI_Agents_2026_Elizabeth_Fuentes_Leone_tools_semantic_cost

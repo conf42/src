@@ -14,6 +14,14 @@ Kubernetes provides a native Role based access control (RBAC) authorization sche
 
 In this talk we will demo Gatekeeper for Kubernetes environments. You’ll learn how to adopt policy-as-code techniques and how you can integrate Gatekeeper with your existing tools.
 
+## Key takeaways
+
+- RBAC only covers who can do which verb on which resource, so rules like trusted registries, mandatory labels or resource limits need a policy engine such as OPA.
+- OPA decouples policy decisions from enforcement: it takes a JSON query, evaluates rules written in Rego plus optional data, and returns a JSON decision.
+- Gatekeeper enforces OPA decisions through the validating admission webhook and is Kubernetes-native, with ConstraintTemplates defining parameterized policies and Constraints instantiating them.
+- The Gatekeeper library ships tested templates with sample constraints, so teams can enforce common rules such as required labels without writing Rego.
+- The Gatekeeper audit pod reports violations by existing objects instead of deleting them, and a sync config lets policies like unique ingress hosts compare against objects already in the cluster.
+
 ## How to cite this talk
 
 Ara Pulido, "Embracing change: Policy-as-code for Kubernetes with OPA and Gatekeeper", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Ara_Pulido_poilcyascode_kubernetes_opa_gatekeeper

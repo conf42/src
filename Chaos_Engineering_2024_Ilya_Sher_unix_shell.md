@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=J4_DGkKGWIo
 
 Unix shell is powerful, but it's stuck in the telegraph style communication paradigm. We can do better now. Actually, we could have done better since the 70s. This talk is about how we got here, what's wrong, and how to fix it.
 
+## Key takeaways
+
+- The Unix shell has two separate problems: an outdated programming language with arcane syntax, weak error handling and no structured data, and a user interface still built on the telegraph's text-in, text-out paradigm.
+- Terminals moved from teleprinters to video displays without rethinking the model; the VT52's cursor movement around 1975 inspired full-screen editing, but the shell still treats the screen like paper.
+- An interactive shell could render outputs as semantic objects, like links on the web, where plugins supply context menus and default actions for types such as an AWS CodePipeline pipeline.
+- Interactions should be recorded at the highest semantic level, like the pipeline with status failed instead of a specific instance ID, so replays still work tomorrow.
+- Understanding command output is feasible: shells already interpret exit codes, and command line completion needed per-program semantic plugins of similar scale.
+
 ## How to cite this talk
 
 Ilya Sher, "Unix shell - We can do better now", Conf42 Chaos Engineering 2024, February 15 2024. https://www.conf42.com/Chaos_Engineering_2024_Ilya_Sher_unix_shell

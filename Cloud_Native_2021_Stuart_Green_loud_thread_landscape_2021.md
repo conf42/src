@@ -10,6 +10,14 @@ This session reveals Check Point Research (CPR) latest Cloud related findings. F
 
 The session will also include global threat intelligence stats related to COVID-19 and public cloud.
 
+## Key takeaways
+
+- Cloud threats depend on maturity: reluctant newcomers mostly suffer misconfigurations, lift-and-shift teams hit architecture and missing-control gaps, and cloud-native teams resist any control that slows changes.
+- In the cloud, developers own code, deployment and much of security, and serverless leaves no place for a traditional firewall, so old perimeter controls no longer cover workloads.
+- Misconfiguration, especially of storage, networks and databases, is the biggest risk; Gartner predicts that through 2025, 99% of cloud security failures will be the customer's fault.
+- Weak IAM lets attackers who exploit one vulnerability move laterally; assign permissions through groups, limit blast radius, and use AWS permissions boundaries so users cannot exceed set limits.
+- Start with visibility: turn on network, API and user logs and free native checks such as AWS Trusted Advisor, and automate configuration but test that automation before rolling it out.
+
 ## How to cite this talk
 
 Stuart Green, "Cloud Threat Landscape - 2021", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Stuart_Green_loud_thread_landscape_2021

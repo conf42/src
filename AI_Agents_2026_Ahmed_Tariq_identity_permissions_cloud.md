@@ -20,6 +20,14 @@ These patterns come from securing privileged automation in real cloud environmen
 
 Cloud operations agents should not receive an unrestricted shell and a powerful service account. This talk covers typed tools, split read and execute identities, short-lived credentials, plan-first actions, policy-enforced approvals, safe retries, complete auditing, and defences against prompt injection through logs and tickets.
 
+## Key takeaways
+
+- Replace a generic run-shell tool with narrow typed tools such as get pod logs or restart deployment, each with validated arguments, an allow list, a declared effect, a timeout and an audit record.
+- Safety rules that live only in a prompt are guidance, not enforcement: put IAM, tool validation, default-deny policy checks (OPA, Cedar or a cloud policy service) and approval gates outside the model.
+- Split the agent into a read-only observer identity and a small executor identity that is only unlocked by a time-limited human approval tied to one specific plan.
+- Keep no static cloud keys in the agent: use workload identity federation (AWS STS, Azure federated credentials, GCP workload identity) for short-lived sessions.
+- Treat logs, tickets, alerts and commit messages as untrusted data, and record every tool call, including denials, with the agent identity, approver, run ID and plan reference.
+
 ## How to cite this talk
 
 Ahmed Tariq, "Don't Give the Agent a Shell: Tool and Identity Boundaries for AI Agents in Cloud Operations", Conf42 AI Agents 2026, September 24 2026. https://www.conf42.com/AI_Agents_2026_Ahmed_Tariq_identity_permissions_cloud

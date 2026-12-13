@@ -10,6 +10,14 @@ Everyone agrees that infrastructure as code is vital to managing cloud resources
 
 Jim will cover git repository structure and layout, as well as when it makes sense to split configuration into multiple repositories. Once the structure is created, Jim will go over how to best test and apply the configuration changes from development to production.
 
+## Key takeaways
+
+- The Terraform Kubernetes provider lets teams already comfortable with Terraform manage deployments, StatefulSets and services as code, and the same workflow works for any service with a Terraform provider.
+- One tfvars file per environment, promoted from dev to prod with a Drone promotion pipeline, suits a small set of tightly coupled resources where every environment runs continuously.
+- One directory per environment allows pull request plans for each environment and lets you tear down dev resources to save money when they are not needed.
+- Deleting a YAML manifest gives a plain CD pipeline nothing to run kubectl delete on, but removing a Terraform file simply makes the next apply destroy the resource.
+- OpenGitOps defines four principles: declarative, versioned and immutable, pulled automatically, and continuously reconciled; push-based pipelines meet only the first two, which raises whether GitOps needs Argo or Flux.
+
 ## How to cite this talk
 
 Jim Sheldon, "Terraform, GitOps and Kubernetes: How to manage your infrastructure and applications as code", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Jim_Sheldon_terraform_gitops_kubernetes_manage_infrastructure_aac

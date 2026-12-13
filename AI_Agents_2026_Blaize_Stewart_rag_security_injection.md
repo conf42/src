@@ -10,6 +10,14 @@ Retrieval-augmented generation makes AI applications more useful, but it also cr
 
 Then we will rebuild the app with practical mitigations: identity-aware retrieval, document provenance, ingestion scanning, prompt isolation, source attribution, output validation, scoped tools, human approval for sensitive actions, and automated adversarial tests. The goal is not to scare people away from RAG, but to show how to design RAG apps as real enterprise systems with trust boundaries, policy enforcement, and observable controls.
 
+## Key takeaways
+
+- A RAG pipeline has two attack surfaces, ingestion (chunking, embedding, vector store) and search (query, reranker, LLM), and each needs its own controls.
+- Scan documents for prompt injection such as ignore all previous instructions during ingestion and reject poisoned content before it ever reaches the vector store.
+- Counter keyword stuffing by combining the reranker with keyword density scores, and flag too-good-to-be-true claims as unverified rather than trusting them.
+- Stop confidentiality leaks by keeping sensitive notes out of the vector store, filtering retrieval by identity and running DLP on the output.
+- Fight grounding failures with a second LLM pass that asks for evidence and citations from the source documents, and wrap retrieved content clearly as data, separate from instructions.
+
 ## How to cite this talk
 
 Blaize Stewart, "RAGged and Compromised: Hacking Retrieval-Augmented Generation Systems", Conf42 AI Agents 2026, September 24 2026. https://www.conf42.com/AI_Agents_2026_Blaize_Stewart_rag_security_injection

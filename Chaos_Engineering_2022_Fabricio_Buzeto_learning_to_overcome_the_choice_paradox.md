@@ -18,6 +18,14 @@ The focus of this talk resides in helping to diminish the anxiety of those worki
 
 The most crucial point here is to allow the audience to have a healthy discussion about the uncertainty of results. I'll cover how our brain works, lay down the basic frameworks that enable us to not freeze in front of the choices ahead of us. And so, move forward, adapting and learning with the outcomes we face.
 
+## Key takeaways
+
+- Every engineering decision opens more choices, such as payment gateway, then messaging system like Kafka or SQS, then language, so more options often bring analysis paralysis rather than freedom.
+- Constraints help people decide and create, as Twitter's original 140-character limit showed, while buyer's remorse and fear of missing out drive overthinking.
+- Help your brain feel safe by storing information outside it, writing notes you will understand later, reviewing them regularly, and deliberately delaying decisions.
+- Delay small coding decisions without breaking flow: give a variable an obviously temporary name, finish the feature, then rename it, or isolate legacy code and refactor once the pattern is clear.
+- For big choices, break the problem into chunks, ask people with similar experience, and score options against weighted criteria in an AHP-style matrix, where defining the criteria models the problem.
+
 ## How to cite this talk
 
 Fabricio Buzeto, "Learning to overcome the choice paradox", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_Fabricio_Buzeto_learning_to_overcome_the_choice_paradox

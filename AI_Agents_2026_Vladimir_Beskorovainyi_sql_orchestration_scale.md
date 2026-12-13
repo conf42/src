@@ -12,6 +12,14 @@ We'll cover the three parts of the agentic architecture that decided whether it 
 
 Target audience: data engineers, platform engineers, and anyone moving an LLM agent from demo to dependable enterprise infrastructure.
 
+## Key takeaways
+
+- On the BIRD dev set of 1,534 questions, model family and age mattered more than size: Qwen2.5-Coder 7B beat CodeLlama 7B by 18 points, while going from 14B to 32B added only 3.
+- A single self-correction pass, where the model reviews and fixes its own SQL, improved every family by up to 3.7 points, never made results worse, and raised cost only from 12 to 22 cents per thousand queries.
+- Schema linking hurt on small schemas, by up to 3.7 points on Llama 3.3 70B, but with 500 data marts retrieval and routing are required because the schema does not fit in context.
+- Self-consistency voting over five answers gave no significant gain while costing five times the tokens and stretching slow queries from 10 to 50 seconds.
+- Production guardrails enforce read-only access, an object whitelist and a row limit, but a valid query can still answer the wrong question, so a person checks numbers before they drive decisions.
+
 ## How to cite this talk
 
 Vladimir Beskorovainyi, "Agentic Text-to-SQL in Production: What 500+ Data Marts and 30M Users Taught Us About LLM Orchestration", Conf42 AI Agents 2026, September 24 2026. https://www.conf42.com/AI_Agents_2026_Vladimir_Beskorovainyi_sql_orchestration_scale

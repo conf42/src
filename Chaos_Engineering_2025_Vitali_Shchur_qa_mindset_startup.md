@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=iLyV2-fsMyk
 How to become a valuable QA and help a startup succeed?
 You need to be not only a QA but also kind of a business analyst, a usability expert, and have a broad outlook on the industry. Additionally, it's important to know ethical ways to become indispensable and gain the trust of your colleagues.
 
+## Key takeaways
+
+- QA ownership makes quality a shared responsibility across the team rather than a final check by one role; under deadline, developers can help run full regression from existing test cases.
+- QA should review requirements before development like a business analyst, flagging ambiguous words such as fast or secure, conflicting goals, missing edge cases and wrong business logic.
+- Useful requirement techniques are asking what if, mapping user journeys to spot inconsistencies, benchmarking against industry standards, and validating logic with developers and product managers.
+- Automate API and UI tests with tools such as Postman, Selenium, Cypress or Playwright and run them at every CI/CD stage, but do not try to automate everything.
+- Measure QA with defect leakage to production, coverage of critical scenarios and deployment stability, and learn from postmortems.
+
 ## How to cite this talk
 
 Vitali Shchur, "The QA Ownership Mindset: Driving Startup Success", Conf42 Chaos Engineering 2025, February 20 2025. https://www.conf42.com/Chaos_Engineering_2025_Vitali_Shchur_qa_mindset_startup

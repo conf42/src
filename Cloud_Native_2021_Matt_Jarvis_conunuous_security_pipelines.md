@@ -12,6 +12,14 @@ To ensure our apps and platforms are secure, we need to integrate security at al
 
 I will talk through the problem space, look at the kinds of security issues we need to consider, and look at where the integration points are to build in security as part of our CI/CD process.
 
+## Key takeaways
+
+- Over 70% of security vulnerabilities typically sit in indirect dependencies, the dependencies of dependencies, which teams control least and often do not know about.
+- Over 40% of Docker image vulnerabilities can be fixed by upgrading the base image and around 20% just by rebuilding, so images in production need ongoing rescanning.
+- Kubernetes is insecure by default: no resource limits, containers may run as root with writable file systems and full kernel capabilities, so teams must set these guardrails themselves.
+- Shift security left with checks at every stage: local CLI and IDE scans, secure Git practices with two-factor auth and pre-commit hooks, pull request and registry scans, CI/CD scans, and admission control such as Open Policy Agent.
+- Security teams should act as advisors and toolsmiths rather than gatekeepers, giving developers severity, exploitability and remediation advice instead of raw CVE lists.
+
 ## How to cite this talk
 
 Matt Jarvis, "Continuous Security - Building Security into your Pipelines", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Matt_Jarvis_conunuous_security_pipelines

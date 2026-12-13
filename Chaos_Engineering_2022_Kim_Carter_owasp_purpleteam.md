@@ -35,6 +35,14 @@ Let's walk through the different ways PurpleTeam can be run and utilised, such a
 * Running purpleteam from within your pipelines as a spawned sub process (headless: without UI)
 * Running all of the PurpleTeam components, including debugging each and every one of them if and when the need arises
 
+## Key takeaways
+
+- A late two-week red team engagement on a six-month project costs about $40,000, and fixing only its five critical bugs costs about $24,000 because each bug now costs 15 times more than when it was introduced.
+- OWASP PurpleTeam runs security regression tests against web apps and APIs from the build pipeline, so defects are found close to when they are written instead of weeks later.
+- Test runs are configured with a job file rather than written tests, with test sessions per user role and routes, and the CLI can run headless in pipelines or with a terminal UI.
+- Alert thresholds in the job file decide when a test session fails, which lets brownfield projects with existing defects still pass while catching new ones.
+- The backend orchestrator spins up ZAP and Selenium containers per test session plus a TLS tester, then returns HTML, Markdown, CSV and JSON reports that show how to reproduce and fix each defect.
+
 ## How to cite this talk
 
 Kim Carter, "Purple Teaming with OWASP PurpleTeam", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_Kim_Carter_owasp_purpleteam

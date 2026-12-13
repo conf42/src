@@ -16,6 +16,14 @@ A key focus is chaos engineering through controlled failure testing and gameday 
 
 Participants will gain a practical framework for strengthening database resilience, improving recovery readiness, and maintaining reliable Kubernetes database operations.
 
+## Key takeaways
+
+- Split ownership when diagnosing an HA database on Kubernetes: Kubernetes handles pods, volumes, probes and scheduling, the operator handles bootstrap, topology and upgrades, and the database engine handles elections and replication.
+- Kubernetes never touches database internals; it reschedules pods in minutes, while the operator detects failures in seconds, roughly under 30 s for the Percona Operator for PostgreSQL and about 5 s for XtraDB.
+- Always stop the old primary before promoting a new one, because an overlap during a network partition or switchover lets writes reach both primaries and lose data.
+- Run the control plane, operator and router with replicas too, since an operator outage leaves nobody to fail over and a dead router takes the application down even when the database is healthy.
+- Chaos-test each failure, node death, stuck volume, partition, control plane outage, failing probes, resource limits, stale routing and planned upgrades, and record timings and commands in a runbook.
+
 ## How to cite this talk
 
 Mayank Gupta, "Surviving Kubernetes Failures: HA Database Design and Chaos Testing", Conf42 Chaos Engineering 2026, December 3 2026. https://www.conf42.com/Chaos_Engineering_2026_Mayank_Gupta_kubernetes_database_ha

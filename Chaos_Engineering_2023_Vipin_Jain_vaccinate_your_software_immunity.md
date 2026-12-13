@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=QtpeVicQy1Y
 
 Testing on Production is always considered a challenge, and mostly it's a No. It is hard to convince bosses and the risk is Huge. Chaos testing is a highly specialized testing type to test large distributed systems & in my talk I'll showcase how it can unearth bugs that couldn't be found in Staging.
 
+## Key takeaways
+
+- Chaos engineering works like a vaccine: injecting small, controlled harm such as latency, CPU failure or a network black hole builds a system's immunity before real outages hit.
+- Follow five principles: hypothesize around steady-state behavior, vary real-world events, run experiments in production, automate them continuously, and minimize the blast radius.
+- Pick experiment variables for their learning value and the user's experience, not because they are easy to run or because every possible variable can be thrown in.
+- A known/unknown matrix applied to a replicated database, from a single replica failing up to a whole region failing over, turns gaps in understanding into a prioritized experiment plan.
+- The eight fallacies of distributed computing, such as a reliable network and zero latency, are a good source of packet loss and latency experiments.
+
 ## How to cite this talk
 
 Vipin Jain, "Vaccinate your Software, Build its Immunity", Conf42 Chaos Engineering 2023, February 16 2023. https://www.conf42.com/Chaos_Engineering_2023_Vipin_Jain_vaccinate_your_software_immunity

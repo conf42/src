@@ -11,6 +11,14 @@ I've been developing software for the past 20 years and managing teams for over 
 Postmortems are a well-established way to document the history of a project, especially when things break or don't go as planned. Most teams have a hard time keeping up with it. Among those who do, to get value out of it is also another challenge.
 Let me share how my team brought postmortems as part of our process. By not only making it a must-have when handling emergencies but also celebrating it we transformed it as a tool for team bonding. Also, bringing postmortems as an onboarding tool to newcomers. To finish, I'll share two occasions where our postmortems helped us avoid issues and paid themselves.
 
+## Key takeaways
+
+- Postmortems are the raw material for good pre-mortems: learning from past failures is how a team foresees and mitigates the risks of future projects.
+- Beyond closure reports and root cause analyses, a detective postmortem retells step by step in the first person how an issue was handled, so others can learn the reasoning.
+- An open problem postmortem documents an unsolved issue or pain point, inviting others to help investigate and giving a head start if it comes back later.
+- Celebration postmortems record why an achievement mattered to each person, recognizing that teammates see successes from different perspectives.
+- To build the habit, schedule time to write, agree on one place to store postmortems, collect feedback, and share them again when something similar happens.
+
 ## How to cite this talk
 
 Fabricio Buzeto, "Día de los Muertos - Postmortems that saves lives", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Fabricio_Buzeto_dia_de_los_muertos_postmortems

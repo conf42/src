@@ -18,6 +18,14 @@ We'll walk through a reference architecture that combines these layers, and you'
 
 You should have basic familiarity with LLMs and AI agents. You'll leave with architecture patterns you can adapt and a clearer picture of what can go wrong and how to address common issues with AI agent trust and reliability.
 
+## Key takeaways
+
+- Trust is built into the harness around the model, not given to the agent: a system prompt is only a suggestion, so layer deterministic controls on top of it.
+- Amazon Bedrock Guardrails filters both input and output, blocking off-topic requests such as coding help before they reach the model and masking sensitive data on the way out.
+- Strands Agents hooks run deterministic checks before tool calls, and a steering agent with its own context and rubric can cancel off-policy responses and send feedback for another try.
+- Take sensitive parameters like customer and order IDs from the authenticated token via an MCP interceptor, not from the model, which can hallucinate the wrong order number.
+- Enforce rules like refunds over 500 dollars needing human approval with AgentCore Policy outside the model, and alert on spikes in tool call rate or token consumption.
+
 ## How to cite this talk
 
 Morgan Willis, "I Don't Trust AI Agents (And Neither Should You): Building Production-Ready Architectures", Conf42 AI Agents 2026, September 24 2026. https://www.conf42.com/AI_Agents_2026_Morgan_Willis_production_guardrails_trust

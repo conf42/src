@@ -14,6 +14,14 @@ This session maps the run phase as an operating model. Choose the route first: a
 
 For reliability teams, the focus is on agreeing access and action boundaries, support and rollback before live use, and deciding when a change to a model, tool or context requires fresh evaluation. You'll leave with a practical checklist for the team that owns the run.
 
+## Key takeaways
+
+- Building an agent demo is the easy part; moving from idea to production still takes around twelve months, mostly because of trust, governance and ownership rather than the model itself.
+- Non-deterministic agentic workflows can produce surprise token bills when usage grows or users apply them to unintended tasks, so plan budgets, circuit breakers and value attribution before going live.
+- Live operation needs a business engineer who defines what good looks like and runs continuous EvalOps, because the people operating the platform rarely know the business logic.
+- A shared agent platform needs a named owner for each layer: workload identity such as SPIFFE, an agent gateway for guardrails and tracing, an agent registry of approved tools and skills, orchestration, secrets and governed context.
+- Give autonomous agents their own short-lived identities so every action is traceable, keep a human in the loop for high-risk decisions, bring cyber and platform teams in early and run game days before handover.
+
 ## How to cite this talk
 
 Jaroslav Pantsjoha, "Solving the Run Phase: The Next Bottleneck for AI Agents", Conf42 Chaos Engineering 2026, December 3 2026. https://www.conf42.com/Chaos_Engineering_2026_Jaroslav_Pantsjoha_agents_ai_run

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Dxt1SjUtCDk
 
 Now that stakeholder approval for something as outrageous sounding as "chaos engineering" has been granted, a new challenge arises. This talk is a high-level guide on how to prepare and what to expect from the first months of (deliberate) chaos in your organisation. In other words, the “before, during and after” of making chaos successful.
 
+## Key takeaways
+
+- Legacy systems benefit from chaos engineering too, since downtime averages around $100,000 an hour and outsourced third-party dependencies are hard to predict on any platform.
+- Monitoring is the prerequisite: track resource use, state and performance plus SLOs, and measure mean time to detect, mean time to recovery and mean time between failures.
+- Building a sophisticated fault injection platform takes several engineers roughly 14 to 18 months, while buying gives support and wider stack compatibility from day one.
+- Start with a small, precisely defined part of the system in dev or test, state a hypothesis, use a magnitude far below expected failure, fix what you find, then rerun to confirm.
+- After onboarding, run regular game days, automate experiments in CI/CD pipelines, and spread the practice through centers of excellence or departmental champions.
+
 ## How to cite this talk
 
 Karolina Rachwał, "Onboarding Chaos Engineering", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Karolina_Rachwa_onboarding_chaos_engineering

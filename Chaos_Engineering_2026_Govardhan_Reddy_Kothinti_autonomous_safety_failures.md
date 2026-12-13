@@ -12,6 +12,14 @@ We ran this experiment on an autonomous emergency braking (AEB) system. A sensin
 
 This talk covers how we defined, located, and prioritized these "interaction-only" failures: a deterministic parameter sweep, a 200,000-run Monte Carlo campaign, and a margin-based boundary analysis simple enough to run against your own failure-mode matrix. We'll also cover the concrete next step — targeted high-fidelity simulation of the worst boundary cases — for teams who need to close the gap between "found in chaos testing" and "validated for production."
 
+## Key takeaways
+
+- Treat automatic emergency braking as a distance budget: available headway minus distance travelled during sensing delay minus braking distance leaves a stopping margin, and a negative margin is a hazard.
+- A case is interaction-only when the joint margin is negative while the delay-only and deceleration-only projections both stay non-negative, so single-fault tests pass and the combination fails.
+- A deterministic sweep of 5,544 scenarios found 2,562 jointly hazardous points, of which 209, or 3.8 percent of the grid, were interaction-only; sensitivity checks kept the rate between 2.4 and 3.8 percent.
+- Adding a 0.15 second first-order brake lag kept all 209 cases hazardous, but only 120 stayed interaction-only because the rest started failing a single-factor check too.
+- Turn each case into a traceable requirement, such as a maximum allowed delay derived from headway minus braking distance divided by speed, linked to fault handling and verification evidence.
+
 ## How to cite this talk
 
 Govardhan Reddy Kothinti, "Chaos at the Edge Case: Interaction-Only Failures in Safety-Critical Autonomous Systems", Conf42 Chaos Engineering 2026, December 3 2026. https://www.conf42.com/Chaos_Engineering_2026_Govardhan_Reddy_Kothinti_autonomous_safety_failures

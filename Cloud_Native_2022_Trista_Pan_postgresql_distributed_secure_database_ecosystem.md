@@ -19,6 +19,14 @@ To link databases and applications, it uses traffic and data rendering and parsi
 
 ShardingSphere uses a pluggable kernel architecture for Database Plus. That means there's modularity, which provides flexibility for the user. Demos and notable use cases in production environments that are from the Asia equivalents of FAANG (Facebook, Amazon etc.) will be used to introduce the use and implementation of these functions for PostgreSQL databases.
 
+## Key takeaways
+
+- Apache ShardingSphere turns existing PostgreSQL instances into a distributed database by adding a computing layer that parses SQL and routes it to the right storage node.
+- ShardingSphere-Proxy is deployed as a standalone server that speaks the PostgreSQL protocol, while ShardingSphere-JDBC is a lightweight driver embedded in the application.
+- Features such as sharding, data encryption and the database gateway are independent plugins that can be combined, for example sharding plus encryption for a secure cluster.
+- Data encryption lets a column like a phone number be stored as ciphertext in PostgreSQL while the proxy decrypts it transparently for the application.
+- DistSQL, ShardingSphere's own SQL dialect, is used to register storage nodes, create sharding and encryption rules, and inspect the status of cluster nodes.
+
 ## How to cite this talk
 
 Trista Pan, "PostgreSQL Distributed & Secure Database Ecosystem Building", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Trista_Pan_postgresql_distributed_secure_database_ecosystem

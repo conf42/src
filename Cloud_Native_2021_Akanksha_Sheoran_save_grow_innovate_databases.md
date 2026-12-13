@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=TbVJD1qUtQk
 
 In this session, you will learn how AWS databases help you save cost, increase agility and innovate faster. We will also look into our NO-SQL database portfolio and Managed open source DB's
 
+## Key takeaways
+
+- Self-managed databases force over-provisioned capacity planning, while managed services handle patching, backups, failover and storage scaling on a pay-as-you-go model.
+- Self-managed MySQL and PostgreSQL can be lifted and shifted to Amazon RDS or Amazon Aurora without re-architecting, with Aurora cited at three to five times better throughput.
+- Amazon Aurora replicates each 10 GB storage segment six ways across availability zones, keeping writes through the loss of two copies and reads through the loss of three.
+- Pick purpose-built engines instead of one database for everything: key-value, document, in-memory, graph, time series and ledger databases each fit specific access patterns.
+- AWS Database Migration Service moves data between homogeneous or heterogeneous engines, and the Schema Conversion Tool converts schemas, stored procedures and embedded SQL.
+
 ## How to cite this talk
 
 Akanksha Sheoran, "Save, Grow and Innovate using AWS Databases", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Akanksha_Sheoran_save_grow_innovate_databases

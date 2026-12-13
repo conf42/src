@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=m4CLl-LD4g0
 
 Discover how Event-Driven Architecture supports resilient, fault-tolerant systems. Muhammad Rizwan shares insights from real-world use cases, exploring failure isolation and self-healing through tools like Azure Event Grid. Strengthen your systems for chaos and uncertainty in complex tech landscape.
 
+## Key takeaways
+
+- Event-driven architecture has three parts: producers that emit events, brokers such as Kafka or Azure Event Grid that route them, and consumers that act on them.
+- Loose coupling isolates failures: in an airline booking system users can still browse flights and fill a cart while the payment service is down.
+- Handle eventual consistency with idempotent event handlers, event sourcing, compensating transactions and the saga pattern.
+- Trace asynchronous event flows across services with distributed tracing tools such as OpenTelemetry or Jaeger.
+- Cut cost by batching events that do not need real-time handling, auto-scaling consumers with serverless functions, and filtering unneeded events at the broker.
+
 ## How to cite this talk
 
 Muhammad Rizwan, "Mastering Event-Driven Architecture for Resilient and Fault-Tolerant Systems", Conf42 Chaos Engineering 2025, February 20 2025. https://www.conf42.com/Chaos_Engineering_2025_Muhammad_Rizwan_architecture_systems_event

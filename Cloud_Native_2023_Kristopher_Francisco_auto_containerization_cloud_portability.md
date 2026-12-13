@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=7Mqs9Jin4TA
 
 AI Meets Containerization. This talk presents a cloud-native framework leveraging infrastructure data science to move software across any cloud architecture and/or to containers in minutes.
 
+## Key takeaways
+
+- The BCD framework sorts every part of a software artifact into binary, configuration or data, which makes it portable across clouds, VMs and containers.
+- Automated containerization needs only a reference to the software, such as a binary, package or file, then analyzes source and destination to produce a lightweight image, as shown with a GlassFish app moved from a VM.
+- K-means clustering separates what belongs inside an application from its external dependencies, and decision trees choose among roughly 3,100 deterministic migration paths.
+- Separating configuration from the application lets one container manifest serve several environments, for example pointing customer data to Azure SQL at deploy time.
+- Networking and security are usually the biggest migration blockers, so map how each OSI layer behaves in the source and destination and treat operating systems as interfaces rather than black boxes.
+
 ## How to cite this talk
 
 Kristopher Francisco, "AI-Based Containerization: A Framework For Cloud Portability", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Kristopher_Francisco_auto_containerization_cloud_portability

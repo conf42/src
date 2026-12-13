@@ -15,6 +15,14 @@ The session will include:
 - Overview of the AI-based tools and landscape at Uber
 - Best practices for integrated agentic workflows
 
+## Key takeaways
+
+- An automated Git worktree skill gives each coding agent its own directory, so parallel tasks run without stashing, branch switching or lost context.
+- A branch-to-diff skill reads the Git changes, pulls context from Jira, checks unit test coverage and formats the summary to the team template, so diffs pass CI format checks on the first try.
+- Agents are only as good as their context, so a sync skill keeps internal wiki docs aligned with the code base, and a Jira REST API rule moves tickets through their states automatically.
+- A test account agent built on Uber's agent builder and MCP gateway turns a natural language prompt into one of over 50,000 onboarding states, cutting setup from 5 to 10 minutes to under 30 seconds with a 95 percent success rate.
+- Let the LLM map intent to parameters but hand state changes to deterministic workflows, benchmark tool calls instead of vibe checks, and enforce safety in code or at the gateway, not in prompts.
+
 ## How to cite this talk
 
 Kemet Dugue, "Integrating Agentic Workflows: Scaling Engineering Productivity for Uber's Driver Onboarding Team", Conf42 AI Agents 2026, September 24 2026. https://www.conf42.com/AI_Agents_2026_Kemet_Dugue_workflows_productivity_onboarding

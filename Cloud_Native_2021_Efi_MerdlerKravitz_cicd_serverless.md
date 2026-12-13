@@ -17,6 +17,14 @@ We will discuss:
 
 Let's discuss good serverless practices.
 
+## Key takeaways
+
+- Give every developer their own AWS account under AWS Organizations, and treat code as not ready until it has run on a real AWS environment.
+- Run integration tests against real AWS services rather than mocks, because mocks of services like SQS, SNS and Kinesis lag the real APIs and can hide or invent bugs.
+- Deploying to three parallel integration environments cut test time from about 90 to 40 minutes at almost no extra cost, since serverless resources bill per use except Kinesis shards.
+- Tagging each CloudFormation stack with the repo's latest commit hash lets the deploy tool skip unchanged services, reducing redeployment from about 30 to 5 minutes.
+- Feed test results into Elasticsearch and look at which tests fail across many branches, since those usually point to a flaky test rather than a real bug.
+
 ## How to cite this talk
 
 Efi Merdler-Kravitz, "CI/CD in the serverless era", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Efi_MerdlerKravitz_cicd_serverless

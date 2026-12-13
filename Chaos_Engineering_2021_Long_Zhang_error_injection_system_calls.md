@@ -12,6 +12,14 @@ During the talk, I would like to share our research work on chaos engineering fo
 
 The corresponding research paper could be found here: https://arxiv.org/abs/2006.04444
 
+## Key takeaways
+
+- Linux has more than 300 system calls and over 100 error codes, so blindly combining them wastes limited experiment time on errors that never occur in production.
+- Even healthy applications see system call errors naturally, such as EAGAIN on futex or ENOENT on execve, which Phoebe observes in production to build realistic error models.
+- Phoebe amplifies natural error rates by category: sporadic errors get a fixed injected rate, fluctuating ones use the observed maximum, and steady ones multiply the maximum by a factor.
+- Experiments on an email server and the TTorrent client showed some injected errors crashed the app or corrupted state even after injection stopped, while others were tolerated.
+- Using eBPF to monitor and rewrite system call return codes keeps overhead low enough for production, with only small increases in response time, CPU load and memory use.
+
 ## How to cite this talk
 
 Long Zhang, "Maximizing Error Injection Realism for Chaos Engineering with System Calls", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Long_Zhang_error_injection_system_calls

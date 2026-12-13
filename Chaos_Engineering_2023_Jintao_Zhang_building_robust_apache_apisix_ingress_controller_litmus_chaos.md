@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=EstawZAVaVo
 
 Both Litmus and APISIX Ingress are very active open-source projects. Combining these two projects, we have completed many exciting Chaos experiments and built a more robust project.
 
+## Key takeaways
+
+- An Ingress controller translates Kubernetes Ingress rules into proxy configuration, and APISIX Ingress accepts three formats: standard Ingress, the Gateway API and its own custom resources.
+- APISIX Ingress separates the control plane from the data plane, so all client traffic goes through APISIX and a control plane failure should not interrupt traffic, with a retry module resyncing routes after recovery.
+- Skip experiments whose outcome is certain, such as an API server or data plane outage, and focus on the uncertain case: whether traffic still flows when the Ingress controller hits DNS errors, network loss or pod kills.
+- Design experiments in five steps: define the system under test, choose an experiment that mimics real scenarios, state a hypothesis, run it in a controlled environment, and evaluate the results.
+- LitmusChaos probes act as pluggable checks that decide an experiment's verdict, and the experiments found a bug where repeated controller pod kills caused configuration failures.
+
 ## How to cite this talk
 
 Jintao Zhang, "Building a more robust Apache APISIX Ingress controller with Litmus Chaos", Conf42 Chaos Engineering 2023, February 16 2023. https://www.conf42.com/Chaos_Engineering_2023_Jintao_Zhang_building_robust_apache_apisix_ingress_controller_litmus_chaos

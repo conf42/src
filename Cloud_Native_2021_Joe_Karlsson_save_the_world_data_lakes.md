@@ -12,6 +12,14 @@ In this live coding session, I will show you how to archive your cold MongoDB da
 
 You walk away from this session with a clear understanding of data lakes, their features and capabilities. Join this session and be equipped to save the world.
 
+## Key takeaways
+
+- Data growth compounds with scaling strategies: every sharded MongoDB database is usually backed by two replicas, so storing stale data multiplies cost and power use.
+- Separate hot data from cold data: IoT time series readings lose value as they age and can move from expensive database storage to cheap blob storage.
+- MongoDB Atlas Data Lake queries archived JSON files in AWS S3 with standard MongoDB queries and drivers, trading some query speed for much cheaper storage.
+- A scheduled serverless Realm function can find documents older than a date threshold and move them to S3; the demo archived 240 of 24,000 IoT documents.
+- Atlas Online Archive configures the same age-based archiving rules through the UI, so no custom archiving code is needed.
+
 ## How to cite this talk
 
 Joe Karlsson, "Save The World And Money with MongoDB Data Lakes", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Joe_Karlsson_save_the_world_data_lakes

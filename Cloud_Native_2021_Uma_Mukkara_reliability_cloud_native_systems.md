@@ -10,6 +10,14 @@ Reliability is key to adoption and scale of cloud native systems. Chaos Engineer
 
 This session describes the importance of Chaos Engineering and best practices around them specifically to Cloud Native environments.
 
+## Key takeaways
+
+- Reliability in cloud native means more than no outages: SLOs such as latency must hold during traffic peaks and during frequent production upgrades.
+- Cloud native raises the stakes because applications split into many microservices that change weekly instead of every quarter, so reliability has to be verified continuously.
+- Start chaos engineering in staging with simple experiments for about a quarter, move to pre-production next, and only reach production after a couple of quarters of proven stability.
+- Developers can add chaos to CI pipelines to test how their code reacts when dependent microservices or the underlying platform fail.
+- Litmus Chaos, a CNCF project, installs as a Helm chart, offers experiments in a public ChaosHub and integrates with GitOps tools such as Argo CD to trigger chaos on application changes.
+
 ## How to cite this talk
 
 Uma Mukkara, "Chaos Engineering for Cloud Native", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Uma_Mukkara_reliability_cloud_native_systems

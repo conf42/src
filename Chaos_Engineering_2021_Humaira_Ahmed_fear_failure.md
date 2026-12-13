@@ -18,6 +18,14 @@ Top three themes to be covered in this presentation include:
 >> The Power of Mentorship
 >>> Bootstrapping My Tech Startup
 
+## Key takeaways
+
+- Fear of failure, rejection and not being good enough holds people back, while fear of regret is worth listening to because it pushes you to act.
+- When something does not feel right, it probably is not: listening to your gut and body can be the first step out of a situation you never chose.
+- Commit to yourself with concrete action, such as earning a place at a top engineering school, which gives far more leverage than objecting alone.
+- Only about 5% of tech CEOs are women and most startups fail early, yet asking what if you were one of the few successes is a reason to try rather than to stop.
+- Challenge the status quo when it is the right thing to do, persevere, and sometimes put yourself first instead of always giving more than you take.
+
 ## How to cite this talk
 
 Humaira Ahmed, "Embracing the Fear of Failure", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Humaira_Ahmed_fear_failure

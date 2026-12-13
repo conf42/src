@@ -17,6 +17,14 @@ Methods to efficiently troubleshoot serverless based applications
 
 Join the session and start enjoying the great benefits of serverless computing.
 
+## Key takeaways
+
+- Kubernetes monitoring has to cover five layers: the infrastructure, the cluster, the pods, overall pod availability and the application logs.
+- For Kubernetes, Prometheus with Alertmanager and Grafana covers metrics and alerts, the ELK stack aggregates application logs, and a service mesh like Istio gives a central point for traffic metrics.
+- Serverless is ephemeral with no servers to install agents on, so monitoring must rely on APIs and code libraries instead of agent-based tools.
+- Containers cost per resource while serverless costs per request, and in serverless only the application layer is your responsibility to monitor.
+- Serverless monitoring needs automatic distributed tracing across managed services such as DynamoDB, EventBridge and third-party APIs, because you still own monitoring.
+
 ## How to cite this talk
 
 Erez Berkner, "Monitoring Kubernetes VS Serverless-based applications", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Erez_Berkner_monitoring_kubernetes_serverless_based_applications

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=BVtSM68B6Vk
 
 The multi-cloud is the new standard of the cloud. You will learn how to do comprehensive and simple management of multi-cloud workloads. I will teach you how to choose and provision one or more cloud providers in a few clicks, using the best cloud providers (AWS, GCP, Azure, OVH…), and multiple regions. How to manage all your suppliers from a single console, compare costs, and integrate dynamic failover. This will allow you to de-risk your cloud resources, monitor your architecture, improve performance, scale or downgrade quickly, and free yourself from the cloud locked-in.
 
+## Key takeaways
+
+- Choose where a workload runs by several criteria: hardware performance, cost, provider-specific managed services, certification requirements such as medical data hosting, latency and carbon footprint.
+- Containers suit multi-cloud because components can be reused, patched individually and moved, and a failing component degrades the application instead of taking it down.
+- With ScaleDynamics, a resource on AWS, GCP, Azure or OVH is provisioned by picking provider, region and configuration, and the Warp SDK builds a Docker image from source and deploys it with DNS and certificates.
+- Hot migration moves a running container to a bigger, smaller or different cloud resource while the platform redirects traffic, so you scale up near 80% CPU and down near 10% to pay only for what is needed.
+- Carbon footprint can be estimated per resource from machine type, RAM, CPU, disk, real CPU load and data transferred, making it another criterion for moving a workload to a different region.
+
 ## How to cite this talk
 
 Gilbert Cabillic, "Instant provisioning and hot migration in a multi-cloud environment", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Gilbert_Cabillic_instant_provisioning_hot_migration_multicloud_environment

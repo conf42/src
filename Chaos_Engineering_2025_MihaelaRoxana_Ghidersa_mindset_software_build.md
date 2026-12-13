@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=iLLHVimdXFA
 
 In this talk, we'll explore how your reasoning patterns can revolutionize your approach to software design and decision-making, strategies for making more intelligent decisions, designing more resilient systems, and driving personal and professional growth.
 
+## Key takeaways
+
+- Use the circle of competence to map what you know deeply, what you know you lack, and your blind spots, and take projects just outside the circle to grow.
+- Identify as a developer who uses .NET or Java rather than as a .NET or Java developer, so a technology label does not block learning new stacks.
+- The map is not the territory: specifications and diagrams always miss real-world behavior, so test edge cases against the running system.
+- Apply second-order thinking: beyond search and checkout in an e-commerce app, ask what happens under traffic spikes, payment failures and future feature changes.
+- Use inversion and Occam's razor: list the mistakes that made you miss past deadlines and avoid them, and start from the simplest solution instead of over-engineering.
+
 ## How to cite this talk
 
 Mihaela-Roxana Ghidersa, "Mindset by Design: Transforming How You Build Software", Conf42 Chaos Engineering 2025, February 20 2025. https://www.conf42.com/Chaos_Engineering_2025_MihaelaRoxana_Ghidersa_mindset_software_build

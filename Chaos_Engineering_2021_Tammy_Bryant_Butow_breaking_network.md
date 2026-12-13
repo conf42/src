@@ -12,6 +12,14 @@ Tammy Butow leads a walkthrough of network chaos engineering, covering the tools
 
 This talk will share how you can accelerate your understanding of how your network can break (packet loss, blackhole attacks, latency injection, and packet corruption) and impact your services.
 
+## Key takeaways
+
+- Start chaos engineering with your company's top five critical services, such as observability, caches like Redis, payments and databases, rather than low-hanging fruit.
+- Mean time to detection matters most: if detecting an incident takes a week and fixing it five minutes, the customer still waited a week and five minutes.
+- Whiteboard the architecture and separate the critical path from non-critical services, then test whether failing a non-critical service hurts critical ones.
+- In the e-commerce demo, black-holing the ad service degraded gracefully, but black-holing recommended products took the whole site down, revealing a hard-coded dependency.
+- Packet loss on the cart service made the site unusable and exposed logs on a 500 error page, though no cart items were lost, so check detection, mitigation and data loss after each run.
+
 ## How to cite this talk
 
 Tammy Bryant (Butow), "Chaos Engineering: When The Network Breaks", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Tammy_Bryant_Butow_breaking_network

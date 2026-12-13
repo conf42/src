@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=QIhW-O8Q9OU
 
 Discover how cloud-driven reconciliation is revolutionizing investment banking! Learn to eliminate data errors, cut costs by 40%, and automate processes for unmatched efficiency. Unveil real-world strategies to boost accuracy, ensure compliance, and transform financial operations. Don’t miss out!
 
+## Key takeaways
+
+- Legacy reconciliation suffers from manual spreadsheet work, disjointed vendor systems and batch-only updates, which delay period close and make audits slow.
+- Cloud reconciliation ingests trade confirmations, settlements and market feeds through APIs with buffering, so peak volumes are queued instead of breaking the system.
+- Let rules and machine learning handle routine matches and escalate only true exceptions to people, with a detailed audit trail of who changed what and when.
+- One investment bank cut reconciliation time from 44 hours to under 45 minutes within six months, reducing manual errors by 70% and related operating costs by 40%.
+- A $50 billion asset manager shortened its daily regulatory reporting cycle from six hours to 90 minutes and raised accuracy from 96% to 99.8%.
+
 ## How to cite this talk
 
 Jaya Krishna Vemuri, "Revolutionizing Investment Banking: Cloud-Driven Reconciliation for Financial Accuracy and Efficiency", Conf42 Chaos Engineering 2025, February 20 2025. https://www.conf42.com/Chaos_Engineering_2025_Jaya_Krishna_Vemuri_investment_banking_accuracy

@@ -10,6 +10,14 @@ Even with high availability, things can fail. Migrating legacy services running 
 
 What steps must we take to get to a real 99.99% uptime?
 
+## Key takeaways
+
+- High availability spreads instances across availability zones in one region and can still lose a whole region, while fault tolerance aims for zero interruption at higher cost and complexity.
+- Replicate security across regions first: IAM is global, Secrets Manager can replicate secrets, KMS multi-region keys simplify encryption, and logs belong in an S3 bucket with cross-region replication.
+- For multi-region networking on AWS, combine VPC peering or Transit Gateway inter-region peering with Route 53, CloudFront origin failover and Global Accelerator, which can shift traffic weights within seconds.
+- Consistency is the hardest part of the CAP theorem across regions; use DynamoDB global tables, ElastiCache for Redis global datastore, or Aurora with cross-region read replicas and write forwarding.
+- Deploy both regions from one CI/CD pipeline with per-region variable files in Terraform or CloudFormation, and use EventBridge cross-region routing plus a multi-region operations dashboard.
+
 ## How to cite this talk
 
 Ana Van Straaten, "Preparing for disaster: going Multi-Region", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Ana_Van_Straaten_going_multi_region

@@ -25,6 +25,14 @@ The real ambition was to prevent *similar* such Incidents from repeating. I will
 
 In this section, I will showcase some of the in-house frameworks and technologies (easy to replicate) built to turn the prevention/alert section of RCAs into lines of code rather than lines of the blurb of text. This section aims to advertise and advocate the need to build/adopt toolchains that promise early-detection and not just faster-resolution.
 
+## Key takeaways
+
+- After every outage ask three questions: how do we mitigate it now, where else is it breaking, and how do we stop this whole class of failure from happening again.
+- A manually edited security group that dropped port 443 took everything down unnoticed by monitoring; the real fix is a culture of no manual changes, with all cloud state in Terraform or Pulumi.
+- A database shard that missed one Ansible fix lost data on reboot and cost ten engineers 20 hours; a startup osquery check for configuration drift would have caught the class of error.
+- An etcd lock failing with key not found led to a week-long migration to Consul, but the real cause was clock drift longer than the lock TTL, which a basic NTP check would have revealed.
+- Ask how a system was working before it broke: most root causes are skipped first principles and checklists, not missing monitoring, alerting or anomaly detection tools.
+
 ## How to cite this talk
 
 Piyush Verma, "Software won't make a noise when it breaks", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Piyush_Verma_breaking_software

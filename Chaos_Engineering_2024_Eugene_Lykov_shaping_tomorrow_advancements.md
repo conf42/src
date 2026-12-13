@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=aDTeOh-1n-M
 
 Open the future of industrial resilience! Join me at the Chaos Engineering event for a mind-bending journey into shaping tomorrow with cutting-edge Industrial Equipment Modeling. From oil & gas processes to remote control systems, we'll explore advancements, challenges, and the persistent impacts.
 
+## Key takeaways
+
+- Rotary equipment such as compressors and pumps is hard to simulate because each machine has unique performance curves that shift with rotation speed, impeller design and parallel or series operation.
+- Most process simulation software is proprietary and closed, oversimplifies rotary equipment, and leaves companies waiting years for vendor changes or building their own models.
+- A custom Python model of 16 MW gas-turbine-driven compressors approximated performance curves to calculate precise fuel gas consumption across the whole operating range.
+- The model was plugged into the existing Petroleum Experts modeling stack through its OpenServer interface, which had originally been used only to extract reports.
+- Deducting a fixed percentage for own fuel use over a 20-year oil and gas production profile can cost up to hundreds of millions of dollars a year and can miss the right moment to abandon production.
+
 ## How to cite this talk
 
 Eugene Lykov, "Shaping Tomorrow: Exploring the Advancements and Persistent Effects of Industrial Equipment Modeling", Conf42 Chaos Engineering 2024, February 15 2024. https://www.conf42.com/Chaos_Engineering_2024_Eugene_Lykov_shaping_tomorrow_advancements

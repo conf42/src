@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=y_Ve7jiHDFA
 
 Due to the rapid increase of ransomware attacks in the last year, 2021 was tagged the  "Golden Era of Ransomware".  Most ransomware countermeasures recommend backups and runbooks. However, these techniques are seldom verified to ascertain the level of technical efficiency they provide. Furthermore, the human operators who use these ransomware countermeasures rarely have the opportunity to understand how to react to ransomware scenarios. A more effective way is by leveraging security chaos engineering to overcome the aforementioned shortcomings. By conducting planned experiments, ransomware countermeasures can be crafted as a hypothesis and proven. This approach enables security incident response teams to gain confidence in their technical and organizational skills as well as practice how to operate the ransomware countermeasures.
 
+## Key takeaways
+
+- Ransomware is the last step of a long chain such as RDP brute force, reconnaissance, disabling security controls, lateral movement, credential theft and backdoors, so each step is a chance to detect it.
+- The cloud is not immune to ransomware: under the shared responsibility model customers secure their own S3 buckets and identities, and misconfigurations give attackers the access they need.
+- Defend in layers with training and awareness, preventive controls such as IAM and firewalls, detective controls such as SIEM, and recovery controls such as backups and incident response.
+- Turn a ransomware scenario into a security chaos experiment, such as a rogue user reaching an EKS pod and an S3 bucket, and check whether AWS Config, GuardDuty, Security Hub and Access Analyzer raise alerts at each step.
+- Verify that backups are accessible and uncorrupted and that runbooks match the current, constantly changing cloud infrastructure, using security GameDays that include the incident response team.
+
 ## How to cite this talk
 
 Kennedy Torkura, "Defeating Ransomware Attacks with Security Chaos Engineering", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_Kennedy_Torkura_defeating_ransomware_attacks

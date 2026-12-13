@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=GLISEYuOwmI
 
 How do we fix a broken industry? We talk about 'traditional approaches aren't enough' while delivering established (traditional) best practices. We fix it by going offensive. Security Chaos Engineering proactively validates our assumptions of how something truly works and provides insights to improve.
 
+## Key takeaways
+
+- The Verizon DBIR repeatedly shows misconfigurations, not vulnerabilities, as the leading cause of breaches, so validate that security tools actually work instead of assuming a purchase covers the gap.
+- Do not measure detection through real incidents or blame users for clicking links; build systems resilient enough that one click or one untrusted macro cannot bring down the environment.
+- Build experiments from threat intel such as The DFIR Report using safe stand-ins like EICAR or Mimikatz, never real malware, and score which layers of defense produced telemetry.
+- A blocked payload at the endpoint still means every earlier layer failed; use MITRE ATT&CK and D3FEND to map coverage, then automate experiments to baseline and detect drift.
+- Security chaos results help hunt, architecture, operations and product teams, and make compliance a byproduct: compliant because you are secure, not secure because you are compliant.
+
 ## How to cite this talk
 
 David Lavezzo, "Security Chaos Engineering: How to Fix Things (you didn't know were broken) and Make Friends While Doing It", Conf42 Chaos Engineering 2024, February 15 2024. https://www.conf42.com/Chaos_Engineering_2024_David_Lavezzo_security_fix_things

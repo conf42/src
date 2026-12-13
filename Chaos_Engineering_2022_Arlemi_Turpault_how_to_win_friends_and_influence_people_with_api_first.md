@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=LI8ZBjGT0YA
 
 Ever got into a (virtual) fist fight with your development team? Unclear requirements, repeated rework, and other miscommunications can really tax your working relationships. Learn how an API-first development approach can salvage your working relationships and increase the velocity of your development process. API-first design and development is an industry standard, and in this presentation, we will review tactics for using mock servers in designing, integrating, and sharing your applications.
 
+## Key takeaways
+
+- Code first, where an API is added on top of finished backend logic, creates bottlenecks and late rework, as Etsy found when it had to rebuild website code as APIs for its iOS and Android apps.
+- Teams that call themselves fully API first mostly define it as designing the API and its schemas before any development begins.
+- From one API definition in a format like OpenAPI you can generate documentation, tests, mock servers and even server code, so frontend, test and docs work can run in parallel.
+- Point the frontend at a mock server generated from the definition while the backend is built, then swap the URL to the real service once it is ready.
+- Consumer-driven contract testing runs consumers' tests against the provider's API definition in the provider's pipeline, stopping a deployment that would break a client.
+
 ## How to cite this talk
 
 Arlemi Turpault, "How to Win Friends and Influence People with API First", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_Arlemi_Turpault_how_to_win_friends_and_influence_people_with_api_first

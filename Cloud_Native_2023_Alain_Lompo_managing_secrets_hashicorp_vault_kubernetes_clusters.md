@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=K1IDN5J-qsM
 
 Securely manage secrets in Kubernetes with Hashicorp Vault. Learn best practices, real-world use cases, and hands-on demonstrations to simplify secret management, improve security, and achieve compliance. Empower your infrastructure with Vault's centralized and secure secret management solution.
 
+## Key takeaways
+
+- Kubernetes Secrets are only base64 encoded, not encrypted, so anyone who can read them can decode them, which is why a dedicated store like HashiCorp Vault helps.
+- Vault encrypts everything before writing to its untrusted storage backend and starts sealed, requiring a quorum of Shamir secret sharing key shards to unseal.
+- Vault denies access by default, granting it only through named ACL policies attached to client tokens, which can carry leases that must be renewed.
+- The Vault Agent Injector adds a sidecar to annotated pods, so even legacy applications receive secrets without knowing Vault exists.
+- The Kubernetes auth method binds a Vault role to a service account and namespace, removing manual token distribution, as shown with a KV v2 engine and a read-only policy.
+
 ## How to cite this talk
 
 Alain Lompo, "Managing Secrets with Confidence: A Comprehensive Guide to Using Hashicorp Vault in Kubernetes Clusters", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Alain_Lompo_managing_secrets_hashicorp_vault_kubernetes_clusters

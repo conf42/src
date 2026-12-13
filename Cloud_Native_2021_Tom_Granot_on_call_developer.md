@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=hbfBvjzPyus
 
 A walk through a close-to-real life incident from the perspective of the on-call developers. We will discuss practical and technical steps developers can take to increase observability while on-call (even when a serious, hard to debug issue arises).
 
+## Key takeaways
+
+- Observability means understanding how a system works on the inside without shipping new code, which separates it from simply monitoring logs, metrics and traces.
+- Logs, infrastructure metrics, service-level metrics, distributed tracers like Zipkin and Jaeger, profilers and error monitoring each cover a layer, but none reveal incorrect application state or logic.
+- Common blind spots are swallowed exceptions, data structures growing until an out-of-memory error, odd external API behavior, unexpected user flows and race conditions that only appear under load.
+- In the demo, logs showed a transaction completing normally while an empty catch block in the fraud service had silently swallowed an exception, found only by reading the code.
+- Prepare for on-call by documenting every incident in searchable form, keeping emergency debugging scripts at hand, writing postmortems with input from all teams, and asking DevOps for help on infrastructure.
+
 ## How to cite this talk
 
 Tom Granot, "Getting back to sleep as soon as possible for the on-call developer", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Tom_Granot_on_call_developer

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=lpm2IK0N1nQ
 
 In this session, I will introduce you to What, Why and How of Chaos Engineering. I will dive deep into the principles behind Chaos Engineering and how to keep your micro services architectures up and running. How to apply these principles in the context of cloud applications using AWS Services.
 
+## Key takeaways
+
+- The reliability pillar of the AWS Well-Architected Framework recommends testing systems through failure injection, which is the practice known as chaos engineering.
+- Chaos engineering runs in five phases: understand the steady state, form a hypothesis, run an experiment with fault injection, verify the results, and learn to improve the system.
+- With AWS Fault Injection Simulator, a CPU stress experiment uses a prebuilt Systems Manager action, and its impact is watched on the ECS or a custom CloudWatch dashboard.
+- Terminating 50% of EC2 instances behind an Auto Scaling group tests self-healing, and a CloudWatch Synthetics canary shows how users experience the recovery.
+- Run experiments regularly and in CI/CD, because assumptions such as replication times stop holding as data grows, and use game days with people new to the system.
+
 ## How to cite this talk
 
 Shirisha Vivekanand, "Building Resilience through Chaos Engineering", Conf42 Chaos Engineering 2023, February 16 2023. https://www.conf42.com/Chaos_Engineering_2023_Shirisha_Vivekanand_building_resilience

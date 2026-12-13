@@ -20,6 +20,14 @@ The main operational questions, when things go bad:
 
 Getting a good night's sleep is within arm’s reach...
 
+## Key takeaways
+
+- Managed services such as DynamoDB, S3, EventBridge, Stripe or Twilio give no agent or server access, so troubleshooting them depends on distributed tracing that connects them to the rest of the application.
+- Tracing upstream from a failure shows whether a customer-facing, business-critical API is affected, which decides whether a 2:32 AM page needs action now or can wait.
+- Logging inputs, outputs and exceptions to CloudWatch works for dev and early production, but at millions of invocations logs can no longer be correlated by timestamp.
+- OpenTelemetry with Jaeger or Zipkin gives a vendor-neutral, cross-cloud tracing base, but correlation IDs still have to be carried manually across managed services like DynamoDB, S3, EventBridge and Kinesis.
+- Aim for a virtual stack trace: for each service on the request path see the triggering event, environment variables, logs and exceptions, which in the demo revealed an empty id already missing upstream in EventBridge.
+
 ## How to cite this talk
 
 Erez Berkner, "What happens when DynamoDB explodes? A practical guide for developers", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Erez_Berkner_dynamodb_explodes_guide

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=nApPLgPfPYM
 
 Everyone loves features, right? Product loves features. Management loves features. The board loves features. Features are what make the users use and the investors invest, right? They certainly make the media pay attention.
 
+## Key takeaways
+
+- Unaddressed tech debt breeds more tech debt: once a codebase becomes the bad neighbourhood, engineers contribute lower quality work and new hires learn the bad habits.
+- Track every known problem as a ticket in a dedicated backlog and chip away at it in spare minutes, the approach one team called Monsters Under the Bed.
+- Rebuild infrastructure incrementally and in code: the Jenkins server and roughly 80 servers were recreated with Ansible, and build jobs defined in code used inheritance.
+- Split a monolithic repository one team at a time with history preserved, so changes deploy only the affected project and commit-to-live drops from hours to seconds.
+- Rename tech debt to sustainability work and give each team a regular time budget for it, letting engineers choose what to fix instead of negotiating debt sprints.
+
 ## How to cite this talk
 
 Luka Kladaric, "Shipping Quality Software in Hostile Environments", Conf42 Chaos Engineering 2020, January 23 2020. https://www.conf42.com/Chaos_Engineering_2020_Luka_Kladaric_quality_software_hostile_environments

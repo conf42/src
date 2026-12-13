@@ -17,6 +17,14 @@ This talk uses the Autonomous Digital Operations Framework (ADOF), a conceptual 
 
 ADOF is proposed for future validation. Viewers will leave with a practical checklist of failure modes to test before giving AI agents operational authority.
 
+## Key takeaways
+
+- An agent with credentials to remediate an endpoint can remediate the wrong one at machine speed, so resilience must cover the automation itself and agents should be treated as untrusted until proven.
+- Treat telemetry age as a first-class input: when a sensor stops reporting, the last known values look healthy, so data older than a threshold must mark the state as unknown, not healthy.
+- Outdated runbooks in a RAG index can make an agent execute deprecated commands with full confidence; use strict versioning, time-to-live metadata and active pruning of the vector database.
+- Gate actions on composite confidence: act autonomously at 85 percent or above, ask an operator to approve between 60 and 84 percent, and escalate to a human below 60, with confidence degrading as input quality drops.
+- Earn autonomy through five levels, observe, recommend, assisted action, supervised autonomy, then full closed-loop self-healing, and chaos-test stale telemetry and stale runbooks before granting authority.
+
 ## How to cite this talk
 
 Madhu Chenna, "When the Fixer Breaks: Failure-Mode Thinking for Autonomous IT Operations Agents", Conf42 Chaos Engineering 2026, December 3 2026. https://www.conf42.com/Chaos_Engineering_2026_Madhu_Chenna_agents_autonomous_operations

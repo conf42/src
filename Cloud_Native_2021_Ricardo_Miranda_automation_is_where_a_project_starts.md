@@ -10,6 +10,14 @@ Cloud native is all about speed, time from merging a PR to have this feature in 
 
 This strategy as the side effect of incrementally hardening the automation layer, testing in prod the automation layer.
 
+## Key takeaways
+
+- Monoliths scale up on bigger machines, which is slow and costly, while services scale out and in independently, so only the services under load get more instances.
+- Moving to services shifts complexity to coordination: contracts, discoverability, secure communication and deployment, so the automation code can outgrow the functional code.
+- A typical toolset is one Git repo per service, an automation server like Jenkins, an artifact repository such as Artifactory, and infrastructure as code with Terraform.
+- Every merge to main should publish a new artifact version, and deployment should be a script that places a chosen version in an environment, with humans acting only as gatekeepers.
+- Build automation iteratively from day one, like test-driven development, so nothing is left behind and the automation layer gets hardened by real use before production.
+
 ## How to cite this talk
 
 Ricardo Miranda, "Automation is where a project starts", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Ricardo_Miranda_automation_is_where_a_project_starts

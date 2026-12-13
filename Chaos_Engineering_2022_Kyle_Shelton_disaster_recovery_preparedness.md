@@ -14,6 +14,14 @@ How to use chaos engineering to help with DR Planning
 How to identify critical asset and create RPO/RTO
 Fire drills and DR plan Confidence
 
+## Key takeaways
+
+- High availability removes single points of failure, while disaster recovery is the practiced set of plans that restores workloads; backups alone are not a disaster recovery plan.
+- Pick a disaster recovery strategy from your RTO and RPO: backup and restore for hours, pilot light for minutes, warm standby with a reduced always-on fleet, or active-active across regions for seconds.
+- Start chaos experiments small, such as stopping instances, and only then move to availability zone and regional failures, always with a rollback plan and away from customers.
+- Measure how long detection, notification and auto recovery take; an auto recovery of 20 minutes against a 10 minute recovery objective sends the design back to the drawing board.
+- Run recurring fault injection experiments in the later stages of the CI/CD pipeline, with the pipeline, infrastructure and experiment templates versioned together in one repository.
+
 ## How to cite this talk
 
 Kyle Shelton, "Disaster Recovery preparedness using Chaos Engineering", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_Kyle_Shelton_disaster_recovery_preparedness

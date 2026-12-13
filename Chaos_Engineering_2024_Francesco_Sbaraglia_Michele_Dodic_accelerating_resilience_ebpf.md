@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=VcTYEkCL8aE
 The rapidly growing complexity of distributed services and continuously evolving micro-service architectures currently affect individuals and organizations on every level. These phenomena, in turn, result in an ever-increasing amount of time-to-detect and time-to-resolve potential issues. Despite continuous and increasing investments in automation and security, the challenge remains with SRE and DevSecOps teams struggling to uncover and patch weak spots. While traditional, infrastructure-based chaos experiments only begin to scratch the surface of this challenge, Chaos Engineering powered by AI digs deeper.
 In this session, we will provide a detailed walkthrough on how to ideate, plan, implement, and run chaos experiments. To achieve better context-awareness on a more cloud-native level, we will apply an evolving piece of technology called eBPF, which makes the kernel programmable. On top of that, we will demonstrate how the integration of GenAI can help us evaluate the magnitude of the impact of the chaos experiment. All of that will be exemplified in a live demo, featuring a CI/CD DevSecOps deployment pipeline instrumented with eBPF, as well as integrated with OpenAI and observability tooling.
 
+## Key takeaways
+
+- eBPF makes the Linux kernel programmable without kernel changes, reboots or crashes, so every system call on a node can be observed, including inside containers and during chaos experiments.
+- System calls captured by eBPF during a real production incident can be replayed to build chaos experiments that reproduce the incident far more accurately.
+- Cilium network policies and eBPF programs can inject network isolation, I/O and pod resource exhaustion faults without killing pods or deploying extra tools, and the same signals can drive the big red stop button.
+- Tetragon tracing policies for loaded libraries, capabilities, processes and TCP connections expose privilege escalation attempts and unexpected lateral connections during security chaos experiments.
+- A generative AI chaos copilot fed with postmortems, incident history, eBPF data and live observability can draft hypotheses and experiment steps, which should always be validated with a dry run first.
+
 ## How to cite this talk
 
 Francesco Sbaraglia and Michele Dodic, "Chaos Engineering in the Fast Lane: Accelerating Resilience with AI and eBPF", Conf42 Chaos Engineering 2024, February 15 2024. https://www.conf42.com/Chaos_Engineering_2024_Francesco_Sbaraglia_Michele_Dodic_accelerating_resilience_ebpf

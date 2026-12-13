@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=yoS71NGEgZU
 This talk is designed for both seasoned developers seeking to deepen their understanding of modern frontend architectures with MightyMeld.
 This talk promises to demystify the core components, offering a glimpse into a transformative approach that empowers developers to build web applications.
 
+## Key takeaways
+
+- MightyMeld is a visual development tool for React apps where components are dragged, dropped and edited while the source code is updated locally.
+- The architecture has three parts: the Studio visual environment, the Scribe that generates and updates code, and the lightweight Envoy that launches and manages the app.
+- Scribe and Envoy communicate over HTTPS and secure sockets, and the Studio sends edit requests to Scribe, which applies them to the local codebase.
+- The MightyMeld plugin attaches to the Envoy, exposes the browser API, and works with build setups such as SWC, Remix and Next.js.
+- MightyMeld works with any CSS library, such as Chakra UI or Tailwind, but users still need a solid understanding of JavaScript and React.
+
 ## How to cite this talk
 
 Opemipo Disu, "MightyMeld Architecture 101: Crafting the Future of Frontend Development", Conf42 Chaos Engineering 2024, February 15 2024. https://www.conf42.com/Chaos_Engineering_2024_Opemipo_Disu_mightymeld_architecture_frontend

@@ -10,6 +10,14 @@ Kubernetes, Docker, LXC, Virtual Machines, Micro-services… And what if all the
 
 We power a PaaS platform, but we don't choose to rely on fancy containers technologies to run isolation. Instead, we intensively rely on permissions and cgroups. Here's an explanation of our architecture, how we use it in production, and why we made those choices that we support for a while now. A proper introduction to isolation in production, for a lightweight environment, far away from Docker, Kubernetes, and others trendy stuff.
 
+## Key takeaways
+
+- Microservices only pay off with real scaling needs, splittable teams, DevOps skills and a strong observability culture; most applications do not need them.
+- A multi-language component architecture, choosing Rust, Python or Node.js per component, keeps much of the flexibility of microservices without heavy orchestration.
+- Isolation does not require containers: Linux cgroups, the kernel feature underneath Docker and containerd, can isolate processes directly.
+- Adding a process to a cgroup is as simple as writing its PID into the cgroup.procs file, and writing a value such as 4 GB into memory.max caps its memory.
+- A PaaS can run one cgroup per process per user, attach SSH sessions to the user's cgroup through PAM, and hide other users' processes, all without namespaces or container images.
+
 ## How to cite this talk
 
 M4dz, "Cgroups for the best: Using container technologies as a PaaS provider", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_M4dz_cgroups_container_technologies_paas_provider

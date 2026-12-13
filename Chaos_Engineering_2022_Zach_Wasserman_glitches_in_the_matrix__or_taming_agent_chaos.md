@@ -16,6 +16,14 @@ Questions posed and answered from Fleet's experience include:
 * How do we collect information about the infrastructure dependencies (MySQL & Redis) to understand the entire system beyond the code we control?
 * How can we ensure osquery agents don't bring down the endpoints they are deployed to protect?
 
+## Key takeaways
+
+- Rank risks before engineering for resilience: for an agent on hundreds of thousands of hosts, production availability comes first, then data integrity, then cost, since a small per-host increase multiplies across the fleet.
+- The osquery watchdog watches the worker's CPU and memory and blocks an offending query for 24 hours, with cgroups on Linux as a final backstop that protects production workloads.
+- Agents buffer data locally and clear it only after the Fleet server acknowledges receipt, a back pressure approach that protects data integrity because servers are vastly outnumbered by clients.
+- Push self-hosted users toward a reference architecture defined in infrastructure as code, down to MySQL versions and task memory, because varied MySQL, MariaDB, Aurora and Redis setups multiply edge cases.
+- Track experiments run per week and build custom load tools, such as Go simulations of tens of thousands of osquery agents on one VM, then capture profiles in one go with fleetctl debug archive.
+
 ## How to cite this talk
 
 Zach Wasserman, "Glitches in the Matrix, or Taming Agent Chaos", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_Zach_Wasserman_glitches_in_the_matrix__or_taming_agent_chaos

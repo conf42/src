@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=1HapyDruZeU
 
 The contemporary distributed ecosystem, characterized by speed, scale, and complexity, has surpassed the capacity of human mental modeling. Generative AI is now offering a solution to this intricate problem by enabling the implementation of Smart Chaos, reducing the dependency on human involvement.
 
+## Key takeaways
+
+- Outages at Facebook, Fastly and Datadog show that heavy testing still misses failures, because QA teams test what they know and distributed systems fail in unknown ways.
+- Measure everything during chaos experiments: observability, SLOs and the four golden signals of latency, traffic, errors and saturation, ideally in a production-identical environment.
+- Using AWS PartyRock, a generative AI model given only an EV charging system's architecture diagram produced dependencies, steady-state definitions, hypotheses, experiments and blast radius estimates.
+- Feeding live service maps such as CloudWatch X-Ray alongside architecture diagrams improves AI answers, since diagrams are often outdated, and picking a stronger model gives clearer output.
+- An autonomous smart chaos workflow in CI/CD combines AI-generated hypotheses with a library of small experiment templates, starts with a small blast radius and keeps humans in the loop.
+
 ## How to cite this talk
 
 Indika Wimalasuriya, "Smart Chaos : Leveraging Generative AI in Chaos Engineering", Conf42 Chaos Engineering 2024, February 15 2024. https://www.conf42.com/Chaos_Engineering_2024_Indika_Wimalasuriya_smart_chaos_generative_AI

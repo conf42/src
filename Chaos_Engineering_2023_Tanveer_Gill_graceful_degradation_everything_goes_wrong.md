@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=nm62d2gYqNk
 
 Graceful degradation has been a buzzword in the reliability space for many years. In this talk, you'll learn practical techniques for graceful degradation through workload prioritization, enabling you to serve high quality experiences to customers even in the face of application failures.
 
+## Key takeaways
+
+- Little's law (requests in flight equal throughput times response time) shows that past a service's concurrency limit requests queue up, and once median latency reaches the timeout availability falls to 50%.
+- Autoscaling alone is not load management: it reacts slowly, is capped by shared compute quotas, and can amplify load onto dependencies, as in Pokemon Go's migration to Google Cloud Load Balancer.
+- A concurrency limit that sheds excess requests keeps availability near 100% under overload, but a static limit goes stale with every deployment, scaling event and new dependency.
+- Aperture adjusts concurrency limits dynamically by comparing response times from Prometheus with their moving average and feeding an AIMD controller inspired by TCP congestion control.
+- Prioritized load shedding with weighted fair queuing lets critical paths like checkout or subscribed users win; in the demo subscribers got about four times the acceptance rate of guests.
+
 ## How to cite this talk
 
 Tanveer Gill, "Graceful Degradation: Keeping The Lights On When Everything Goes Wrong", Conf42 Chaos Engineering 2023, February 16 2023. https://www.conf42.com/Chaos_Engineering_2023_Tanveer_Gill_graceful_degradation_everything_goes_wrong

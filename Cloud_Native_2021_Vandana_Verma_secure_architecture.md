@@ -14,6 +14,14 @@ This talk will cover the following aspects around Cloud Services.
 3. How is it useful?
 5. What the developers or admins have to keep in mind
 
+## Key takeaways
+
+- A regular pen test does not cover the overall architecture design, so a secure architecture review is needed to find weaknesses such as open buckets and credentials committed to public code.
+- Under the shared responsibility model the cloud provider secures the platform, but your data, identities, application code and configuration always remain your responsibility.
+- Start an architecture review with data flow diagrams and trust boundaries, then threat model the cloud environment with a method such as STRIDE, followed by a risk-based plan and gap analysis.
+- Require multifactor authentication for everyone, apply least privilege, never let developers use root credentials, and protect internal applications as carefully as external ones.
+- Plan logging, audit retention, encryption at rest and in transit, incident response and exit options for vendor lock-in, and consider a cloud access security broker for multi-cloud visibility.
+
 ## How to cite this talk
 
 Vandana Verma, "Journey towards Secure Architecture in the Cloud", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Vandana_Verma_secure_architecture

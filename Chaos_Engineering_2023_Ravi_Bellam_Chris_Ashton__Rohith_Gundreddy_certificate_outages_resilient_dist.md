@@ -10,6 +10,14 @@ Outages leads to degradation or unavailability of service or entire distributed 
 
 Reach out to [Ravi Bellam](https://www.linkedin.com/in/ravi-teja-71819946), [Chris Ashton](https://www.linkedin.com/in/chris-ashton-3336bb4/) & [Rohith Gundreddy](https://www.linkedin.com/in/rohith-gundreddy-61586a74/)
 
+## Key takeaways
+
+- Azure Chaos Studio offers agent-based faults such as CPU, memory and disk pressure on VMs, service-direct faults such as Cosmos DB failover, Chaos Mesh faults for AKS, and NSG rules that use service tags to block a service in one region.
+- Split chaos scenarios into nominal ones, such as resource pressure and dependency disruption that run quickly in CI/CD as build qualification, and disaster ones, such as Azure AD, DNS or zone outages, run in controlled environments.
+- Microsoft's security organization onboarded 55 services with 65 more in progress, uncovering 60 previously undetected bugs and preventing 22 critical issues.
+- Experiments caught real defects: operation failures under 99% CPU pressure, and services that crashed and failed to recover when network packets to storage were slowed under heavy load.
+- An Azure DevOps extension runs load tests and nominal chaos scenarios on every official build in pre-production, with automatic biweekly disaster scenarios.
+
 ## How to cite this talk
 
 Ravi Bellam, Chris Ashton & Rohith Gundreddy, "How Microsoft Shift left using Chaos Engineering practices to prevent outages and improve services quality?", Conf42 Chaos Engineering 2023, February 16 2023. https://www.conf42.com/Chaos_Engineering_2023_Ravi_Bellam_Chris_Ashton__Rohith_Gundreddy_certificate_outages_resilient_dist

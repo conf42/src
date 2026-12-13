@@ -10,6 +10,14 @@ Chaos engineering has come a long way from its early days at Netflix. Its import
  
 In this talk, we talk about the challenges that we encountered at Walmart and the techniques used to break through them.
 
+## Key takeaways
+
+- Treat every outage as an unintentional chaos exercise and calculate a per-incident cost, aiming to resolve issues at initial on-call triage rather than via escalation.
+- A good observability test is whether an on-call engineer can find and fix an issue within the P1 resolution SLA, beyond just having Splunk or Kibana dashboards.
+- Each service should list its critical and non-critical dependencies, with a continuously tested playbook or automated fallback for every critical dependency failure.
+- A five-level resilience maturity model at Walmart cut support costs from five-digit dollar figures per minute at level one to a few hundred dollars at level five.
+- Avoid vanity roles like a single designated chaos practitioner; involve dependent teams, verify claims about observability, and let each team set its own resilience goals.
+
 ## How to cite this talk
 
 Vilas Veeraraghavan, "Journey To Resilience: Building the Ramp to accelerate The Adoption of Chaos Engineering Practices", Conf42 Chaos Engineering 2020, January 23 2020. https://www.conf42.com/Chaos_Engineering_2020_Vilas_Veeraraghavan_resilience_adoption

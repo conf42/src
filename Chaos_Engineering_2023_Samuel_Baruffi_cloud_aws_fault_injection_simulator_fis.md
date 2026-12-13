@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=R23q51wkvY4
 
 AWS Fault Injection Simulator (FIS) is a fully managed service for running fault injection experiments to improve an application’s performance, observability, and resiliency. Learn how you can use it to improve resiliency and availability of your workloads.
 
+## Key takeaways
+
+- Keep unit and integration tests, but add chaos experiments for unknowns they cannot cover, such as network errors, cloud provider limits, infrastructure drift and full disks.
+- AWS Fault Injection Simulator builds experiments from actions, targets, stop conditions and an IAM role, stored as JSON or YAML templates that can be version controlled and shared.
+- Targets can be filtered by tag, availability zone, VPC and instance state, with a selection mode such as a fixed count or a percentage, to keep the blast radius small.
+- Always attach CloudWatch alarms as stop conditions and restrict who can run experiments with fine-grained IAM and tag policies, because FIS injects real faults.
+- Start with one-off experiments and game days, then move to scheduled, event-triggered and CI/CD pipeline experiments once safeguards are in place.
+
 ## How to cite this talk
 
 Samuel Baruffi, "Cloud Chaos Engineering with AWS Fault Injection Simulator (FIS)", Conf42 Chaos Engineering 2023, February 16 2023. https://www.conf42.com/Chaos_Engineering_2023_Samuel_Baruffi_cloud_aws_fault_injection_simulator_fis

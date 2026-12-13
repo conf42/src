@@ -12,6 +12,14 @@ It seems common sense. Today, you pay for a server with a full stack. Tomorrow, 
 
 By stepping through IT's history of sprawl and consolidation cycles and weaving 'Jevon's Paradox' into the lessons learnt, this session prepares you for the surprise Cloud Native microservices appearing in your cloud invoices. Learn what to prepare for and which will not work in the microservice ecology.
 
+## Key takeaways
+
+- Jevons paradox applies to cloud native: when demand is elastic, the efficiency and agility of microservices drive usage up faster than the per-unit savings, so total spend grows.
+- Every IT cycle has produced sprawl, from mainframe partitions to physical servers, VMs and containers, and microservice sprawl is next; 67% of IT directors in one study did not know how many they ran.
+- Ephemeral microservices cannot be found by counting boxes or image files, so discovery means inspecting orchestrators and correlating executions back to their triggers.
+- A buggy caller can create a thundering herd of invocations that costs money and hits provider execution caps, crowding out legitimate customer calls.
+- Control microservice sprawl with naming conventions that reveal owner and purpose, performance monitoring, and a service mesh such as Istio or Linkerd for layer 7 visibility and control.
+
 ## How to cite this talk
 
 Marco Coulter, "Get ready to spend more on Cloud Native than you expect and be happy about it", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Marco_Coulter_spend_more_on_cloud_native

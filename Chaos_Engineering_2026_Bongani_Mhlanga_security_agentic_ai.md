@@ -20,6 +20,14 @@ What attendees take away
 2. How to test prompt and model changes before they ship, and why the change that skips the evals is the one that brings old bugs back.
 3. How to trace failures across model, retrieval, tools and cost - investigating inputs, tool calls and failures - and who owns the system when it acts badly.
 
+## Key takeaways
+
+- A production agent needs eight layers: model, system prompt, retrieval over company policy, MCP tools, role-based access, guardrails, a cache and model router for cost, and observability to trace why an answer was wrong.
+- Input filters and injection classifiers reduce but do not stop prompt injection, so give each agent its own identity, least privilege and human approval for destructive actions such as refunds.
+- Enforce limits in the system, not in the prompt: a rule written as please don't in the system prompt is a request, while a permission check is a control.
+- Gate every prompt or model change on passing evals; a Friday prompt tweak that skipped the evals brought back the original bug of recommending a competitor.
+- For a fleet of agents, keep a registry with owner and version, a maker and checker for changes, an audit trail and rollback, and start with a 30-day plan: inventory, least privilege, eval gates, then red teaming.
+
 ## How to cite this talk
 
 Bongani Mhlanga, "Trust me, bro? Is not a security stratergy in an agentic ai framework.", Conf42 Chaos Engineering 2026, December 3 2026. https://www.conf42.com/Chaos_Engineering_2026_Bongani_Mhlanga_security_agentic_ai

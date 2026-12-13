@@ -10,6 +10,14 @@ When adopting serverless technology, we eliminate the need to develop a server t
 
 The OWASP Serverless Top 10 project recently launched. In this talk, I will examine how the original Top 10 stack up for serverless apps. In particular, we’ll examine the differences in attack vectors, security weaknesses, and the business impact of successful attacks on applications in the serverless world, and, most importantly, how to prevent them. As we will see, attack vectors and prevention techniques are completely different from the traditional application world.
 
+## Key takeaways
+
+- Serverless removes the network perimeter, so injection can arrive through any event source, such as S3 files, emails, IoT messages or voice commands, and each function must validate its own input with allowlists.
+- The damage of any flaw depends on the function's permissions, and nearly all functions are over-privileged; scope IAM policies to the exact action and resource, such as GetObject on one bucket.
+- A demo showed command injection through a malicious file name in an emailed attachment, letting the attacker make the S3 bucket of all submissions public and send phishing emails from the function.
+- Delete files from /tmp after each run because warm runtimes are reused between invocations, and encrypt environment variables with KMS or use a secrets manager instead of hard-coding secrets.
+- Unthrottled functions risk both denial of service, given the default limit of 1,000 concurrent Lambda executions per account, and denial of wallet, since every invocation is billed.
+
 ## How to cite this talk
 
 Tal Melamed, "Serverless Security Top 10", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Tal_Melamed_serverless_security

@@ -12,6 +12,14 @@ In this session we will explore how to deploy and configure Kubernetes-style app
 
 ####[Sign-up for free Microsoft Azure learning resources](https://aka.ms/AAjvb78)
 
+## Key takeaways
+
+- Azure Container Apps is an application-focused abstraction on top of Kubernetes with no API server access, paying for what you consume, while AKS gives full cluster control and per-node billing.
+- A Container Apps environment is a boundary around a group of apps, similar to a Kubernetes namespace, where Dapr, Azure Files, certificates and Log Analytics are set up once.
+- Revisions are immutable snapshots of an app, and multiple revision mode can split traffic by percentage, such as 50/50, for blue-green deployments or A/B tests.
+- Scale rules such as concurrent HTTP requests scale replicas between a set minimum and maximum, including down to zero, without configuring KEDA yourself.
+- Connection strings belong in Container Apps secrets referenced by environment variables, and a Dapr state store lets the app swap storage backends without rebuilding the container.
+
 ## How to cite this talk
 
 Bojan Vrhovnik, "Azure Container Apps – serverless container apps in action", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Bojan_Vrhovnik_azure_serverless_container_apps

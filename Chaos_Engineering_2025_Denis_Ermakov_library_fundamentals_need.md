@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=jDtQbir6LEg
 
 Explore why sticking to core libraries often leads to better performance, simpler code, and easier maintenance over time.
 
+## Key takeaways
+
+- Before adopting a library, separate sunk costs, the code you must write anyway, from the true cost of building the alternative yourself.
+- NextAuth.js weighs about 800 KB across some 500 files, yet credential-based login and background access token refresh still had to be written by hand.
+- A custom Next.js auth layer with JWT session functions, a context provider and middleware came to about 9.5 KB in three files.
+- Reach for an external library only when time is short, the problem is truly complex such as WebRTC, or building it is far more expensive, and count update and breaking-change costs too.
+- Once a month, pick one library in the project, estimate the cost of replacing it, and remove it if the alternative is cheap, as was done by swapping Axios for a small fetch wrapper.
+
 ## How to cite this talk
 
 Denis Ermakov, "Why You Don’t Need That New Library: Sticking to Fundamentals", Conf42 Chaos Engineering 2025, February 20 2025. https://www.conf42.com/Chaos_Engineering_2025_Denis_Ermakov_library_fundamentals_need

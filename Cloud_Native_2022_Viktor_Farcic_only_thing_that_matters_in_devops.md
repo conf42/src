@@ -12,6 +12,14 @@ This session will explore the architecture and the critical ingredients needed f
 
 We'll combine tools like Backstage, Argo CD, Crossplane, and quite a few others into a platform that everyone can use, no matter their experience level.
 
+## Key takeaways
+
+- DevOps is about self-sufficient application teams, and since no developer can master Kubernetes, cloud, CI/CD and security, ops should expose those as consumable services.
+- An Internal Developer Platform is a layer on top of existing tools that replaces tickets and emails with self-service forms or manifests for clusters and applications.
+- The Kubernetes API is the best candidate for a platform's universal API, with custom resource definitions describing what a cluster or an application means in your company.
+- Crossplane composite resource definitions and compositions can reduce hundreds of lines of AWS and Kubernetes config to about 30 lines of YAML, such as a medium-size EKS cluster with three nodes.
+- In a GitOps flow, developers push a short manifest to git, Argo CD syncs it to the cluster, and Crossplane expands it into an RDS database, VPC, subnets and deployments.
+
 ## How to cite this talk
 
 Viktor Farcic, "The Only Thing That Matters In DevOps Is...", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Viktor_Farcic_only_thing_that_matters_in_devops

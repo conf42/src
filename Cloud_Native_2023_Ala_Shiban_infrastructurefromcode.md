@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Yx4eM9Sh-fY
 
 This talk will explore Infrastructure-from-Code (IfC), a method of creating and managing cloud infrastructure from application code, and its effect on developer-operator productivity in 2023. We'll look at the tools, approaches and how it might reshape the devops movement altogether.
 
+## Key takeaways
+
+- Infrastructure-from-Code tools analyze application code to infer and provision the cloud resources it needs, unlike Infrastructure as Code where Terraform or Pulumi templates describe them by hand.
+- From a plain Python app using FastAPI and the Redis SDK, an IfC tool can generate an API gateway, a Lambda, an ElastiCache instance, VPCs and policies.
+- Research cited in the talk found only 63% of engineering capacity in midsized companies goes to feature development, the rest to infrastructure and enabling work.
+- The four main IfC approaches are a custom SDK, a new cloud-centric programming language, code annotations, and hybrids, each trading predictability against learning cost and ecosystem reuse.
+- Because IfC tools understand the dependency graph statically, many can generate least-privilege IAM policies automatically while platform teams still enforce standards through IaC.
+
 ## How to cite this talk
 
 Ala Shiban, "The State of Infrastructure-From-Code 2023", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Ala_Shiban_infrastructurefromcode

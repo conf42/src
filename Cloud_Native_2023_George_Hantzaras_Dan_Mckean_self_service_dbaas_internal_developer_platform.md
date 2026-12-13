@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=i46WnADIn6c
 
 Learn all there is to know about the difficulties of running a DBaaS at scale and how cloud-native tools can help build a reliable and scalable DBaaS offering within your platform, by leveraging MongoDB, Kubernetes Operators, and ArgoCD
 
+## Key takeaways
+
+- About 95% of internal developer platforms are built on Kubernetes, largely because operators and custom resources make it extensible.
+- Kubernetes operators can manage resources outside the cluster by mapping custom resources to an external service's API, so remote databases use the same tooling and permissions as local workloads.
+- A database-as-a-service is often the most critical IDP component, and many companies limit choices to predefined templates such as T-shirt sizes rather than exposing every setting.
+- Loose permissions in pre-production and tight restrictions in production balance developer self-service with central oversight.
+- A GitOps DBaaS lets developers push an AtlasDeployment YAML with name, instance size, provider and region to a repo, Argo CD syncs it, and the Atlas Kubernetes Operator calls the Atlas API.
+
 ## How to cite this talk
 
 George Hantzaras and Dan Mckean, "Building a self service DBaaS for your Internal Developer Platform", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_George_Hantzaras_Dan_Mckean_self_service_dbaas_internal_developer_platform

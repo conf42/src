@@ -14,6 +14,14 @@ When you choose cloud-agnostics, there are costs involved for the orchestration 
 
 It’s true, nothing in the world of technology is perfect or might even meet your particular needs. As with anything, there are some downsides to cloud-agnostics. After this talk we are confident that you’ll discover the benefits of cloud-agnostic technologies far outweigh the drawbacks for most organizations.
 
+## Key takeaways
+
+- Key one: pick technologies you control and avoid vendor-only services such as proprietary databases; start with your own distributed open source database that can span clouds.
+- Key two: hide cloud-specific services behind abstraction libraries, such as ORMs like Prisma, SQLAlchemy or Entity Framework, and one interface over Google Pub/Sub, AWS SQS and Redis.
+- Key three: design distributed, replaceable microservices and keep asking whether the same code or API could run on another cloud before it goes to production.
+- Key four: keep a migration plan to a target cloud and rehearse it about once a month, building on Kubernetes, MongoDB and MinIO for portable compute, data and storage.
+- Multi-cloud needs zero trust security with HTTPS everywhere via cert-manager and Let's Encrypt, cloud-neutral monitoring like Prometheus and Grafana, and budgeting for extra complexity, upfront cost and data transfer.
+
 ## How to cite this talk
 
 Handoyo Sutanto, "The Power of Freedom & Flexibility: 4 Keys To Going Cloud Agnostic", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Handoyo_Sutanto_freedom_flexibility_going_cloud_agnostic

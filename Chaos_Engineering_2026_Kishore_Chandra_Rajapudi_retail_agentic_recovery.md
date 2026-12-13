@@ -14,6 +14,14 @@ Using a representative scenario involving sustained transaction failures, attend
 
 The discussion also examines how health validation, role-based permissions, and auditable recovery policies support safer automation in distributed environments. Attendees will gain practical architectural insights into designing bounded AI agents for resilient retail operations, with future considerations including predictive failure detection, cross-store correlation, and digital twins.
 
+## Key takeaways
+
+- Split responsibilities in a self-healing retail system: the AI agent advises, a separate deterministic policy engine authorizes containment, and an authorized human initiates reopening.
+- Act only on persistent failures by fusing transaction failures with timeouts, dependency health, event freshness, traffic volume and store context, using explicit thresholds and observation windows.
+- A cleared alert does not prove recovery, since a store that stopped taking orders has no traffic left to fail; validate dependency health, a representative transaction, reconciled state and a stability window before reopening.
+- Make containment and recovery commands idempotent and keep a durable incident record, so retries, duplicate events and worker restarts never repeat a business action or skip a stage.
+- Chaos-test the controls themselves: transient errors, duplicate and stale events, permission denials, interrupted disablement and reopening attempts while reconciliation is still failing.
+
 ## How to cite this talk
 
 Kishore Chandra Rajapudi, "Engineering Self-Healing Retail Systems with Agentic AI and Failure Recovery", Conf42 Chaos Engineering 2026, December 3 2026. https://www.conf42.com/Chaos_Engineering_2026_Kishore_Chandra_Rajapudi_retail_agentic_recovery

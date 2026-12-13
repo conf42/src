@@ -10,6 +10,14 @@ Companies of all sizes and industries perform chaos experiments on instance- and
 
 This session looks at forming hypotheses to fit serverless, what the experiments can achieve, and how to perform them safely using AWS Fault Injection Simulator and open-source libraries.
 
+## Key takeaways
+
+- Common serverless weaknesses to probe are error handling and dead letter queues, Lambda timeout values under latency, event and message queuing, and fallbacks when a third party is down.
+- Without access to the environment, serverless fault injection relies on configuration manipulation such as throttling or IAM denials, network manipulation, and code manipulation.
+- AWS Fault Injection Simulator can run an SSM Automation document that sets a Lambda function's reserved concurrency to zero, then rolls it back automatically when the experiment ends.
+- The failure-lambda npm package wraps a Node.js Lambda handler and, driven by a Parameter Store setting, injects latency, error status codes on a chosen share of calls, exceptions, disk faults or denied URLs.
+- Attach a CloudWatch alarm as a stop condition so FIS halts the experiment and restores the original configuration the moment the alarm fires.
+
 ## How to cite this talk
 
 Gunnar Grosch, "Chaos engineering for serverless with AWS Fault Injection Simulator", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_Gunnar_Grosch_serverless_aws_fault_injection_simulator

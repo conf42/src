@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=EJsnToUeP2c
 
 Unlock the secrets to a chaos-resilient SAP SRM migration that delivers 30% performance gains! Learn how advanced optimization techniques, in-memory HANA tech, and seamless upgrades transform responsiveness, scalability, and uptime—all in under 4 hours of downtime. Future-proof your SAP system today
 
+## Key takeaways
+
+- A homogeneous SAP SRM migration using HANA backup and restore with full snapshots and incremental backups kept downtime to about 3.5 hours.
+- Using SAP Software Provisioning Manager (SWPM) 1.0 with automated validation cut deployment time by 35% with zero critical incidents.
+- HANA column storage and parallel processing made complex queries run 5x faster while compression reduced storage needs by 60%.
+- IIS thread tuning, caching and HTTP compression cut average page load time from 2.8 to 0.9 seconds and bandwidth use by 45%.
+- Automated checksums verified over 2 million records during the migration, keeping a full audit trail and complete data accuracy.
+
 ## How to cite this talk
 
 Gopikrishna Yeturi, "Revolutionizing SAP SRM Performance: A Chaos-Resilient Migration Framework", Conf42 Chaos Engineering 2025, February 20 2025. https://www.conf42.com/Chaos_Engineering_2025_Gopikrishna_Yeturi_performance_migration_framework

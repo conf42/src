@@ -13,6 +13,14 @@ As modern applications move toward microservices based architectures the importa
 
 This session will feature an introduction to the technology and also give a demo showcasing key capabilities a service mesh platform brings to connect, secure, and observe microservice based applications.
 
+## Key takeaways
+
+- Microservices multiply network calls and expose the fallacies of distributed computing, and bundling libraries like Netflix Eureka and Zuul into every service in every language reduces agility.
+- A service mesh moves that work into the platform: Envoy sidecar proxies form the data plane and a control plane pushes policy to all proxies without code changes or redeploys.
+- Kiali, Grafana and distributed tracing quickly pinpointed a profile service v2 taking about 20 seconds against 3 to 5 ms for v1, and a virtual service rule shifted all traffic back to v1.
+- New versions can be canaried with weighted routing, such as 90% to the known-good version and 10% to v3, and circuit breaking via outlier detection ejects failing pods from the pool.
+- Enabling mutual TLS with a peer authentication policy blocks calls from workloads outside the mesh, and request authentication and authorization policies add JWT verification and access rules.
+
 ## How to cite this talk
 
 Jason Dudash, "An Introduction to Service Mesh in Action", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Jason_Dudash_service_mesh_in_action

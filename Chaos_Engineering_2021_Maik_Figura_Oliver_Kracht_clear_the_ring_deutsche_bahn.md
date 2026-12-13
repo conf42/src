@@ -13,6 +13,14 @@ As software developers, we have much more in common with circus trainers than we
 In this session you will learn about our top 5 excuses not to do Chaos Engineering and how even the most hostile environment can be used to do Chaos Engineering.
 Whatever your role is, product owner or developer, we will share our experience in establishing a chaos engineering centered culture at DB Vertrieb for future ringmasters to withstand turbulent conditions in production and ultimately to satisfy your customer's expectations.
 
+## Key takeaways
+
+- Deploying Chaos Monkey for Kubernetes without a plan, prepared services or observability failed, because nobody could even detect the errors it caused.
+- The first DB Vertrieb game day, a rolling update under load, produced a 100% error rate for 15 minutes, exposing a gap where ops only ever tested updates without traffic.
+- Game days that put developers, ops, architecture, QA and business in one room find unknown technical debt and build the cross-team communication that reduces friction.
+- Counter excuses such as crunch time or a product owner who does not prioritize it by folding experiments into the test plan and running one small-scope game day to show value.
+- After more than 80 game days and about 120 production-relevant weaknesses fixed, the team only started automating experiments after roughly 50 manual game days.
+
 ## How to cite this talk
 
 Maik Figura and Oliver Kracht, "Clear the ring for Chaos Engineering at Vertrieb Deutsche Bahn! One year sensations and attractions!", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Maik_Figura_Oliver_Kracht_clear_the_ring_deutsche_bahn

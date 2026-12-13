@@ -17,6 +17,14 @@ Questions that predate the cloud era but that have been exacerbated by the cloud
 
 In this session we would like to introduce you with a Cloud-Native pattern called “Configuration layer”. Through theory and practice, we would like to demonstrate the elegance of the approach in a Cloud-Native environment to industrialize your configuration management.
 
+## Key takeaways
+
+- With hundreds of ephemeral instances acting as one logical entity, every instance of an application version must start with exactly the same configuration version, automatically.
+- Embedding configuration values in the artifact ties it to one environment and breaks traceability, while reading environment variables everywhere scatters configuration across the code.
+- The configuration layer pattern ships a single artifact with the configuration model but no values, and a dedicated layer fetches values from the environment and exposes them to the app.
+- In a PHP case study, a Kubernetes init container rendered configuration templates with values from Spring Cloud Config into a volume before the application started.
+- Lightbend Config can implement three layers: reference.conf defaults, an application file shipped in the jar for version-bound values, and a runtime file from a mounted volume for environment values.
+
 ## How to cite this talk
 
 Ismael Hommani and Joachim Rousseau, "The Cloud: Application and Configuration", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Ismael_Hommani_Joachim_Rousseau_cloud_application_configuration

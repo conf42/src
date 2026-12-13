@@ -10,6 +10,14 @@ Being wrong is often seen as the WORST THING THAT CAN HAPPEN(tm), especially whe
 ​
 But the increased velocity of modern software development, plus the increased need for our systems to be resilient, reliable, and RIGHT has increased the pressure on developers exponentially. Never before have software owners had such an opportunity, or the power, to BE WRONG!
 
+## Key takeaways
+
+- Fire drills are a poor model for chaos engineering because routine practice breeds complacency; treat each exercise as real and watch for people going through the motions.
+- Call outages surprises rather than incidents: in complex, fast-changing sociotechnical systems some failures cannot be predicted and do not imply someone did something wrong.
+- Dark debt is the unknown weakness hiding in any complex system that cannot be designed out or measured upfront, only surfaced through experiments and real failures.
+- Blame is a shortcut to the wrong fix: an operator who wiped a grid cluster was one character away from the right command, a trap the system itself had built.
+- Frame chaos experiments as verification of a measurable business objective, such as 99% availability, so results can be tied to impact and turned into prioritized improvements.
+
 ## How to cite this talk
 
 Russ Miles, "How to be WRONG", Conf42 Chaos Engineering 2020, January 23 2020. https://www.conf42.com/Chaos_Engineering_2020_Russ_Miles_how_to_be_wrong

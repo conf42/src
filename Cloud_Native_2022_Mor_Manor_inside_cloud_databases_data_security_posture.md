@@ -21,6 +21,14 @@ The research leverages a minor users’ misconfiguration on one of the leading p
 
 We will present how we automate the process, what insights we accomplished from the research and reflect on our responsive disclosure process to the vendor.
 
+## Key takeaways
+
+- Gartner predicts that through 2025 more than 99% of cloud breaches will stem from preventable customer misconfigurations, so visibility into database posture is the first defense.
+- Imperva Snapshot scans an AWS RDS or Aurora database without credentials by restoring its snapshot into an isolated VPC with no internet gateway and resetting the snapshot's master password.
+- The tool runs via public CloudFormation templates and three Lambdas, a sandbox, a scanner and a reporter, which assess, classify data, email a PDF report and then delete every resource they created.
+- Scans repeatedly found the same trio of mistakes: excessive permissions, unencrypted databases and publicly shared snapshots, often alongside hundreds of known vulnerabilities and millions of sensitive records.
+- Correlate misconfigurations with the sensitive data each database holds to prioritize fixes, make shared snapshots private right away, encrypt data, and enable security group event subscriptions.
+
 ## How to cite this talk
 
 Mor Manor, "Inside your cloud databases – the truth about your data security posture", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Mor_Manor_inside_cloud_databases_data_security_posture

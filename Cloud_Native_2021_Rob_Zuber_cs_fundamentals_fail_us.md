@@ -10,6 +10,14 @@ At the core of most software incidents is a misalignment of data and algorithms,
 
 Join CircleCI’s CTO, Rob Zuber as he uncovers a few instances when CS fundamentals didn’t pan out as they do in textbooks, and how to avoid them.
 
+## Key takeaways
+
+- Schemaless databases always have a schema somewhere, and storing field names in every MongoDB document makes records larger and forces full-document scans to find a field.
+- MongoDB's addToSet locks the document and scans the whole array, so 100 parallel builders writing 30,000 artifacts to one build document slowed builds badly; switching to push was the quick fix.
+- Moving MongoDB to EBS made snapshots consistent and restores of multi-terabyte volumes take minutes, but restored blocks load lazily, so random reads stay slow until warming queries pull in recent data.
+- Cloud and tool providers solve the general 80/20 case, so check whether your workload is the one they designed for, or adapt your approach to fit.
+- Distributed systems are concurrency problems: a separate dispatcher and builder sent GitHub statuses out of order, leaving pull requests stuck until sequencing was coordinated across services.
+
 ## How to cite this talk
 
 Rob Zuber, "Low-Level Computing in a Cloud Native World", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Rob_Zuber_cs_fundamentals_fail_us

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=2TH9LebnNOA
 
 Discover how Software-Defined Networking (SDN) revolutionizes IoT and 5G! From enabling smart cities to powering ultra-fast, low-latency 5G, this talk unveils SDN's role in scalability  and intelligence. Learn actionable strategies to build the backbone of a hyper-connected, intelligent future.
 
+## Key takeaways
+
+- Software-defined networking separates the control plane, which decides how traffic is routed, from the data plane that forwards it, so a central controller can manage and automate the whole network.
+- 5G network slicing with SDN carves out virtual networks per use case: ultra-reliable low-latency links for autonomous vehicles, enhanced broadband for 4K video, and massive IoT slices for smart meters.
+- SDN-driven traffic management in smart cities can cut congestion by up to 30 percent, and predictive maintenance in industrial IoT can roughly halve equipment downtime.
+- Large SDN deployments need distributed controllers and a hierarchical architecture to scale, plus compatibility strategies for integrating legacy hardware networks.
+- Edge computing, open protocols such as OpenFlow, and security embedded into the SDN layer are the three main levers for a resilient, interoperable deployment.
+
 ## How to cite this talk
 
 Sai Charan Madugula, "Empowering IoT and 5G with Software-Defined Networking: A Blueprint for Agility, Scalability, and Intelligence", Conf42 Chaos Engineering 2025, February 20 2025. https://www.conf42.com/Chaos_Engineering_2025_Sai_Charan_Madugula_iot_networking_agility

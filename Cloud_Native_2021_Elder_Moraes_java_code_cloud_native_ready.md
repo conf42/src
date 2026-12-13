@@ -14,6 +14,14 @@ How can your code be ready? Can the Java ecosystem help you?
 You bet! With the new Java release train, the latest MicroProfile updates, the orchestration of Kubernetes, and the modernity of Quarkus, you can turn your code cloud-native right now.
 This is the best time ever for cloud-native with Java! And this 100% practical session will help you to get ready to apply all those technologies to your code today.
 
+## Key takeaways
+
+- A service mesh lets you shift traffic between blue, green and canary versions, or route users by browser or device, by changing YAML routes with no downtime.
+- Quarkus dev mode hot-deploys every code change in about a second, which keeps the feedback loop fast even for Java applications.
+- Adding the Quarkus Kubernetes and container image extensions lets a single Maven package command build the image, push it and deploy the app to a Kubernetes cluster.
+- Orchestrators need separate liveness and readiness probes: liveness decides whether to restart the app, readiness whether to send it traffic, and SmallRye Health adds both.
+- Quarkus covers further cloud-native needs with a REST client for remote services, Micrometer metrics via annotations like Counted, and reactive endpoints with Mutiny and Kafka.
+
 ## How to cite this talk
 
 Elder Moraes, "Your Java code Cloud Native ready: a live experience", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Elder_Moraes_java_code_cloud_native_ready

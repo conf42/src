@@ -14,6 +14,14 @@ Split-brain events fell from 14 to zero, P99 latency dropped to 1.2ms, and cold 
 
 Attendees will learn how surge experiments expose state-safety failures, plus a scaling pattern that stays consistent under stress.
 
+## Key takeaways
+
+- The default Kubernetes HPA is reactive: 15 second metric scrapes, no awareness of shard ownership and 30 to 90 second pod readiness mean a flash crowd swamps the cluster before scaling helps.
+- Killing a stateful pod before its state is handed off lets two nodes own the same shard, causing silent duplicate writes and corrupted aggregates; the baseline cluster logged 14 such split-brain events.
+- A PPO reinforcement learning autoscaler, exported to ONNX and run in a C++ runtime with a Go operator, weights state-sync faults three times higher than SLA violations so correctness wins over speed.
+- Scale-down goes through a strict four-step handoff, drain, flush state to Redis, reassign shard tokens and Kafka partitions, then terminate, which brought split-brain events to zero over a 30-day A/B test.
+- Test autoscalers with violent surges, such as 10,000 to 40,000 RPS in under 5 seconds with oscillation, because gentle ramps hide the race between evictions and cold starts.
+
 ## How to cite this talk
 
 Amit Singh Negi, "Surviving a 300% Flash Crowd: State-Safe Autoscaling With Zero Split-Brain Events", Conf42 Chaos Engineering 2026, December 3 2026. https://www.conf42.com/Chaos_Engineering_2026_Amit_Singh_Negi_autoscaling_crowd_brain

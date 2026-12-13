@@ -18,6 +18,14 @@ I'll draw the parallels - where we broke through, where classic approaches still
 
 Last year I automated my hands. This year, my judgment.
 
+## Key takeaways
+
+- The v1 pipeline (camera FTP to AWS Transfer Family, S3, SQS, Step Functions, LibRaw Lambdas, Rekognition and one Claude call) cut 8,000 photos to 1,249 in about 40 minutes, but failed silently outside conference scenes.
+- Keep the cheap deterministic serverless path as an express line that drops obvious technical failures, and send only the doubtful frames to agents that reason about them.
+- Existing Lambdas were wrapped as MCP tools through the Bedrock AgentCore gateway, and Strands Agents run five specialists that share one skeleton and differ only in model, skill and tool set.
+- A blind critic agent that sees the final image and rubric but never the other agents' reasoning catches silent failures, and every rejection becomes a logged motive instead of a bare threshold.
+- Going agentic raised per-stage latency from about a second to 20 to 50 seconds and lost determinism, but lifted selection accuracy from roughly 80 to 90 percent to over 95 percent for about 50 dollars per event.
+
 ## How to cite this talk
 
 Dmytro Hlotenko, "My Step Functions DAG Was a Lie: Going Agentic on 8,000 Photos", Conf42 AI Agents 2026, September 24 2026. https://www.conf42.com/AI_Agents_2026_Dmytro_Hlotenko_serverless_photos_aws

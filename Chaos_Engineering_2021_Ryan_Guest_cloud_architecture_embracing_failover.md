@@ -14,6 +14,14 @@ Early in my career, I envied those who answered calls at 2am to jump in and hero
 
 I'll dig into an architecture where we are able to artificially inject chaos as part of the normal running of the system and discuss tradeoffs of where an approach like this  makes sense.
 
+## Key takeaways
+
+- Design systems so failures surface at 2 p.m. with the full team on hand rather than at 2 a.m., and reward engineers who build reliable systems, not only the firefighters.
+- A University of Toronto study of systems like Cassandra, Hadoop and Redis found most catastrophic failures could have been prevented by simple testing of error handling code.
+- Instead of try-primary-then-secondary logic, route requests across a pool of servers all the time so the happy path and the failover path never diverge.
+- Choosing a server becomes a probability function, for example 90% to the local pool and a few percent each to another cloud, another region and an on-premises substrate, so failover paths are always exercised.
+- Always-on failover suits read-mostly data and cases where reliability beats latency, but not write-heavy databases, chatty protocols or requests that must be fast or fail.
+
 ## How to cite this talk
 
 Ryan Guest, "Normalizing Chaos: A Cloud Architecture for Embracing Failover", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Ryan_Guest_cloud_architecture_embracing_failover

@@ -12,6 +12,14 @@ Since you are working with Terraform, you probably went through its documentatio
 
 In this talk, I’ll cover the good, the bad, and the ugly when it comes to Terraform. I will show best practices for working with Terraform that were put together with a lot of blood, sweat, and tears, so you’ll ultimately have a go-to approach and a paved way of working with Terraform, whether it’s an existing codebase or a new functionality altogether.
 
+## Key takeaways
+
+- Lock Terraform, provider and module versions with constraints that block breaking changes, set default tags such as managed-by at the provider level, and fail pull requests that miss tags.
+- Keep state in a remote, secured backend such as S3 with versioning enabled and state locking on every write, since state often holds secrets.
+- Prefer official community modules; if you write your own, keep them generic and stateless, give every module variable a default or validation, and keep the live layer free of logic.
+- Structure code so states stay small, for example team, project, cloud provider and region as at Wix, because huge states create surprise dependencies in plans; use workspaces carefully, not to isolate staging from production.
+- Run Terraform remotely from a saved plan file with a sensible timeout, never Ctrl-C a running apply, and enforce linting and formatting in CI, using Atlantis so the main branch always matches the real environment.
+
 ## How to cite this talk
 
 Hila Fish, "Terraform Practices - The Good, the Bad and the Ugly", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Hila_Fish_terraform_practices

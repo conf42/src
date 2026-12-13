@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=IqKFTe4U-u0
 
 Embark on a journey through the serverless frontier! Join my talk to uncover the power of serverless web development, exploring resilience, fault tolerance, and Chaos Engineering. Discover best practices for building robust applications in this paradigm shift.
 
+## Key takeaways
+
+- Deliberately inject failures into the frontend, such as a backend that returns no data or a request that times out, to see how the user-facing app responds.
+- Adding features does not make an app more resilient; each new feature adds interactions that can break what users already rely on.
+- Map which services each part of the app depends on, so a down authentication service still lets users stream and browse recommendations.
+- Hide UI elements that make no sense without their data, such as a follow button when the profile name and picture failed to load.
+- When the core data a page depends on, like the main user profile, cannot be fetched, fail the whole page gracefully instead of showing confusing partial sections.
+
 ## How to cite this talk
 
 Olumide Akinremi, "Building Resilient Systems with Serverless Web Development", Conf42 Chaos Engineering 2024, February 15 2024. https://www.conf42.com/Chaos_Engineering_2024_Olumide_Akinremi_resilient_systems_serverless_web_development

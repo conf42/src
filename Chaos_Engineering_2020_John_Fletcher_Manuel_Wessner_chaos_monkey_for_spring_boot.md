@@ -17,6 +17,14 @@ Featuring:
 - A sneak peek into the next release.
 The talk consists primarily of live coding.
 
+## Key takeaways
+
+- Chaos Monkey for Spring Boot is enabled by adding one dependency, activating the chaos-monkey Spring profile and setting chaos.monkey.enabled, with no extra tools or server permissions needed.
+- Watchers pick which Spring beans get attacked (controllers, rest controllers, services, repositories, components), and the assault level sets roughly one in N requests to hit.
+- Exposing the Spring Boot Actuator chaos endpoint lets you switch assaults like latency or exceptions on and off at runtime instead of restarting the application.
+- Chaos Toolkit experiments can define a steady state (HTTP 200 in under a second), enable the monkey, throw a ConnectException on repositories, and roll back automatically at the end.
+- Runtime assaults such as killing the app on a cron schedule or filling memory to 95% test behaviour outside the request path, though memory assaults vary across JVM versions.
+
 ## How to cite this talk
 
 John Fletcher and Manuel Wessner, "Chaos Monkey for Spring Boot", Conf42 Chaos Engineering 2020, January 23 2020. https://www.conf42.com/Chaos_Engineering_2020_John_Fletcher_Manuel_Wessner_chaos_monkey_for_spring_boot

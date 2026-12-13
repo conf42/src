@@ -10,6 +10,14 @@ Resilience of cloud applications requires collaboration between the cloud provid
 
 In this session, we’ll discuss how Chaos Studio is being used by both Microsoft cloud service teams and Azure customers to improve resilience and share some key learnings from putting chaos engineering into action at enterprise scale.
 
+## Key takeaways
+
+- Resilience is a shared responsibility: a perfectly available cloud provider cannot save an app built without resilience practices, and a well-built app still suffers if the platform fails.
+- Run chaos experiments with the scientific method: define steady state with an SLI and SLO, state a hypothesis, inject a failure, and repeat the cycle as platform upgrades change the system.
+- Build experiments around failure scenarios such as an availability zone down, a region failure, or a DNS or Azure Active Directory outage, rather than around individual faults.
+- Chaos Studio found real issues at Microsoft, such as a misconfigured autoscale rule in the Azure Key Vault team that stopped a virtual machine scale set from scaling under stress in pre-production.
+- Mature observability, backups, troubleshooting guides and mitigations first, then pick experiments by putting a monetary cost on past outages and targeting high blast radius or high frequency ones.
+
 ## How to cite this talk
 
 John Engel-Kemnetz, "Chaos engineering at Microsoft with Azure Chaos Studio", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_John_EngelKemnetz_azure_chaos_studio

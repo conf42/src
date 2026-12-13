@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=1ZX9LYptI_0
 
 Chaos Engineering is the art of proactively breaking things to build resilient systems; my talk will show you how to design microservices that thrive under failure, not crumble.
 
+## Key takeaways
+
+- Test a shared authentication service early, since its failure often takes down most of the services that depend on it.
+- Cover seven failure types in microservices: service crashes, network latency and partitions, dependency failures, load and scaling, data consistency, misconfiguration and cascading failures.
+- Define a steady state from latency, error rate and throughput baselines, form a hypothesis, inject controlled chaos, measure recovery, then automate it in CI/CD.
+- Choose tools by need: Chaos Monkey terminates instances, Chaos Mesh targets Kubernetes with a web UI, Gremlin offers a commercial attack library, and Toxiproxy simulates network conditions.
+- Start with non-critical services, control experiments with feature flags and a rollback path, and monitor them with Prometheus, Grafana or the ELK stack.
+
 ## How to cite this talk
 
 Muhammad Ahmad Saeed, "Chaos Engineering for Resilient Microservices", Conf42 Chaos Engineering 2025, February 20 2025. https://www.conf42.com/Chaos_Engineering_2025_Muhammad_Ahmad_Saeed_chaos_microservices_engineering

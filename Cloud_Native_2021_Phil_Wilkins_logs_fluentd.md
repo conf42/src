@@ -12,6 +12,14 @@ Fluentd presents us with a means to simplify the monitoring landscape, address c
 
 In this session, we’ll explore the challenges of modern log management.  We’ll look at how Fluentd works and what it can bring to making both development and ops activities easier.  To do this we’ll explore and demos some examples of Fluentd and how it makes life easier & more efficient.
 
+## Key takeaways
+
+- Logs can be preemptive rather than only searched after an incident: an innocent-looking message can be a known precursor to failure and should trigger an alert before the system breaks.
+- Fluentd is a pluggable log unification layer that ingests from many sources, parses, filters, transforms and buffers events, and routes them to several destinations such as Elasticsearch, Prometheus, Splunk or Slack at once.
+- Replacing Logstash with Fluentd turns the ELK stack into EFK, with a smaller footprint, a much larger plugin ecosystem and ready-made Docker and Kubernetes integration.
+- Fluentd tracks file positions and handles log rotation, so a restarted node resumes where it left off, and a record transformer can normalize differently structured payloads from separate apps.
+- In Kubernetes, run Fluentd as a DaemonSet or Fluent Bit as a sidecar, and use one unification layer instead of several agents per server for different teams' tools.
+
 ## How to cite this talk
 
 Phil Wilkins, "Making Logs Work for you with Fluentd", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Phil_Wilkins_logs_fluentd

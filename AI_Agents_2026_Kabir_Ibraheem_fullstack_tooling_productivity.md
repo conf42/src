@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=yKjWTlMAdYM
 
 We will be taking a walk through the various tools and techniques for full-stack engineers to leverage the various AI tools to improve efficiency and stay ahead of the curve in the fast paced, growing labyrinth of AI tools and techniques available. The talk will also take a short look at integrating with some of the more popular AI powered coding tools like cloud ai, GitHub Copilot and Cursor. We will explore how this tool can help developers write and ship maintainable and well tested code faster and easier with real world simple examples. We will also explore some of the intricacies of making client side (frontend) development easier using code generation tools from Figma on a minimal level.
 
+## Key takeaways
+
+- Define the problem, design, API architecture and acceptance criteria before opening an AI coding tool, or the time saved on writing code is lost to hours of debugging its output.
+- Transfer the workload, not the judgment: delegate explaining unfamiliar code, proposing implementations and finding edge cases, but own the requirements, architecture fit and safety checks.
+- Pick the tool by workflow, for example Cursor for turning designs into UI, Claude for backend changes across files, and GitHub Copilot for in-editor autocomplete.
+- Use a CLAUDE.md file to tell the agent to follow existing route patterns, reuse UI components, ask before adding dependencies, keep changes small, and run tests and type checks.
+- Replace vague prompts like build a task API with instructions to inspect existing routes and validations, plan first, list files and tests, and wait for approval before changing code.
+
 ## How to cite this talk
 
 Kabir Ibraheem, "Riding the AI wave as a fullstack engineer", Conf42 AI Agents 2026, September 24 2026. https://www.conf42.com/AI_Agents_2026_Kabir_Ibraheem_fullstack_tooling_productivity

@@ -12,6 +12,14 @@ Cloud providers offer numerous services that abstract away common problems from 
 
 Cloud Sidecar solves the problem of vendor lock-in by converting requests from one cloud's API to another cloud's API.  So if your applications use Amazon Web Services' S3 and SQS, you can easily deploy Cloud Sidecar next to your application and now it automatically uses Google Cloud's GCS and Pubsub.  Learn about Cloud Sidecar, how it works, how easy it is to modify your software to use it, and how you can deploy it.
 
+## Key takeaways
+
+- Rewriting software for another cloud means building wrappers for every language times every service, which becomes unmanageable across many languages and hundreds of microservices.
+- Cloud Sidecar runs next to an application in the sidecar pattern and translates cloud API calls, so code using boto against S3 and SQS can transparently use Google Cloud Storage and Pub/Sub.
+- Cloud Sidecar is written in Go for a small memory and CPU footprint, and supports plugins and middleware for logging, metrics or encryption without recompiling.
+- Service gaps need emulation: S3 multipart upload is mimicked with the GCS combine operation, and Redshift SQL is rewritten to BigQuery behind a Postgres-compatible interface.
+- ActionIQ used Cloud Sidecar to run its customer data platform on both AWS and Google Cloud with very little code change and shipped multi-cloud ahead of its deadline.
+
 ## How to cite this talk
 
 Lawrence Finn, "Enabling multi-cloud and breaking vendor lock-in with Cloud Sidecar", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Lawrence_Finn_multicloud_breaking_cloud_sidecar

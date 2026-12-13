@@ -25,6 +25,14 @@ provided by CloudStrike. Therefore, we opine that our approaches are suitable fo
 cloud security issues.
 "
 
+## Key takeaways
+
+- Security chaos engineering verifies that preventive, detective and corrective controls such as firewalls, intrusion detection and incident response actually work, exposing security blind spots.
+- Misconfiguration drives most cloud attacks, caused by knowledge gaps and weak tooling, such as large AWS IAM policies that people still edit by hand.
+- Cloud native security tools for code, containers, clusters and cloud each work in isolation, and security chaos engineering can act as the layer that tests them together.
+- Risk-driven fault injection runs a feedback loop adapted from MAPE-K: execute with a clear hypothesis and rollback plan, monitor, analyze with OWASP risk rating, plan, and store results in a knowledge base.
+- CloudStrike chains attacks into scenarios, such as creating a user, attaching a malicious policy and granting S3 bucket access, at 30%, 60% or 90% intensity to see whether CloudTrail or CSPM tools detect it.
+
 ## How to cite this talk
 
 Kennedy Torkura, "Risk-Driven Fault Injection: Security Chaos Engineering for the Fast & Furious", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Kennedy_Torkura_fault_injection

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=i5gjmRuBcgQ
 
 Join us in this talk to learn the practical art of stress testing streaming platforms, such as Kafka, Pulsar, NATs, or RabbitMQ, and discover how to optimize performance and scalability for your real-time data needs.
 
+## Key takeaways
+
+- Vendor benchmarks are marketing; run your own on the same machine types, cluster size and JVM as production, because message size, traffic pattern and client configs change results completely.
+- Benchmark against your peak traffic plus a buffer, ideally with N-1 nodes, and define SLOs such as acceptable end-to-end latency and what counts as downtime before you start.
+- Use Brendan Gregg's USE method, checking utilization, saturation and errors for CPU, memory, disk and network, to find the limiting factor quickly.
+- The Linux Foundation's OpenMessaging Benchmark runs the same portable workloads against Kafka, Pulsar, RabbitMQ or NATS, with a driver assigning tasks to scalable worker pods deployed by Helm chart.
+- Stress tests also validate that Grafana or Datadog dashboards survive extreme load, show how much adding brokers helps, and let you tune settings like linger.ms and batch size for latency.
+
 ## How to cite this talk
 
 Elad Leev, "Pushing Your Streaming Platform to the Limit", Conf42 Chaos Engineering 2024, February 15 2024. https://www.conf42.com/Chaos_Engineering_2024_Elad_Leev_pushing_streaming_platform

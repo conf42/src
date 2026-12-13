@@ -14,6 +14,14 @@ In this talk, Mikolaj Pawlikowski, the author of "Chaos Engineering: Site reliab
 
 Oh, and we'll see whether sharks are really more dangerous than hamburgers.
 
+## Key takeaways
+
+- Scale, cloud, the cloud native ecosystem around Kubernetes and the complexity they add are the trends that make chaos engineering necessary today.
+- A chaos experiment follows four steps: ensure observability, measure the steady state, form a hypothesis, and run the experiment, and either outcome is a win.
+- In a LinkedIn poll, difficulty generating buy-in (50%) and inadequate training (27%) blocked chaos engineering far more than missing tools (11%).
+- Chaos engineering is not only Chaos Monkey or production testing: it spans random failure to tailored experiments and can be applied even to a single legacy process.
+- To win buy-in, tell on-call engineers it means fewer night pages, and show managers numbers on controlled blast radius, since people misjudge risk like sharks versus hamburgers.
+
 ## How to cite this talk
 
 Mikolaj Pawlikowski, "Chaos Engineering in 2021", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Mikolaj_Pawlikowski_chaos_engineering_2021

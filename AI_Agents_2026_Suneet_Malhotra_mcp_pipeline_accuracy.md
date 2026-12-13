@@ -16,6 +16,14 @@ The takeaway: ~80% of generated automation runs the intended scenario without po
 
 Attendees leave with: a reference architecture for production agent orchestration, MCP integration patterns, a failure-mode catalog, and a 30/60/90-day adoption plan.
 
+## Key takeaways
+
+- An 80 percent accurate agent is useful but not a release decision: you still need to know what the agent saw, what context it had, which tools it called and what changed.
+- Govern the whole chain of specify, plan, build, verify and operate rather than the code file, because a passing test can still hide a wrong locator or vague acceptance criteria.
+- MCP servers for Confluence, Jira, TestRail and GitHub let Claude Code turn requirements into tickets, test cases and code, while logs of inputs, model, tool versions, permissions and human approvals keep decisions reconstructable.
+- Keep humans in the loop for high-risk changes such as payments, authentication and production configuration, review medium-risk regression changes, and let unit tests cover low-risk ones.
+- Measure rework instead of output volume: rollback frequency, defect escape rate, unsafe tool call rate and audit trail completeness, and grant agents more autonomy only as that data supports it.
+
 ## How to cite this talk
 
 Suneet Malhotra, "Less Theater, More Engineering: A Production Claude Code + MCP Agent Pipeline at 80% Accuracy", Conf42 AI Agents 2026, September 24 2026. https://www.conf42.com/AI_Agents_2026_Suneet_Malhotra_mcp_pipeline_accuracy

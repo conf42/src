@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=BdgYKCJg2gQ
 
 Unlock the power of SAP on Microsoft Azure! Learn how to slash costs by 60%, boost performance by 75%, and achieve 99.99% uptime for mission-critical workloads. Gain proven strategies, real-world insights, and best practices to transform your SAP infrastructure, drive enterprise innovation at scale!
 
+## Key takeaways
+
+- Azure M-series virtual machines are built for memory-intensive workloads such as SAP HANA.
+- Consumption-based pricing with automated scaling covers month-end and year-end peaks that need extra CPU and memory without permanent over-provisioning.
+- Azure Hybrid Benefit and consolidated billing can save 30 to 40% on software licensing for SAP landscapes.
+- Microsoft Entra ID gives single sign-on and centralized identity governance across the SAP ecosystem, while Azure Integration Services connects SAP to other enterprise apps.
+- Plan the move with a tailored cloud roadmap and a migration timeline that includes milestones, risk mitigation, testing protocols and business continuity measures.
+
 ## How to cite this talk
 
 Lurduma Reddy Thirumala Reddy, "Transforming Enterprise Operations: Optimizing Mission-Critical SAP Workloads on Microsoft Azure for Scalability and Efficiency", Conf42 Chaos Engineering 2025, February 20 2025. https://www.conf42.com/Chaos_Engineering_2025_Lurduma_Reddy_Thirumala_Reddy_operations_workloads_scalability

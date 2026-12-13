@@ -10,6 +10,14 @@ Karpenter is a cluster autoscaling solution for Kubernetes cluster. Karpenter us
 
 In this talk, I will discuss how to use Karpenter to scale up and down Kubernetes clusters.
 
+## Key takeaways
+
+- Cluster Autoscaler grows node groups by adding nodes identical to the existing ones and relies on Auto Scaling groups, so a missing instance type or multiple matching groups slows scaling.
+- Karpenter is groupless: it watches for unschedulable pods and calls the EC2 Fleet API directly, picking the best-fitting instance type, for example one m5.xlarge instead of several t3.medium nodes.
+- Karpenter removes nodes after ttlSecondsAfterEmpty, and setting ttlSecondsUntilExpired gives a simple rolling node upgrade path to the latest AMI.
+- When a provisioner allows both Spot and On-Demand capacity, Karpenter prefers Spot and falls back to On-Demand, cutting cost for interruption-tolerant workloads.
+- One provisioner suits most clusters; if you use several, for example CPU vs GPU or per team, keep them mutually exclusive, and spread pods across zones with topology spread constraints.
+
 ## How to cite this talk
 
 Raja Ganesan, "Why should you bother about cluster autoscaling using Karpenter", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Raja_Ganesan_cluster_autoscaling_karpenter

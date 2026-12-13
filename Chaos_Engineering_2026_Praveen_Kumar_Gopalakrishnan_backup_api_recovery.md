@@ -14,6 +14,14 @@ Instead of a binary allow or deny, which turns every policy decision into a pote
 
 Attendees will leave with a recovery approach that treats every incident as a chance to remove hidden failure paths.
 
+## Key takeaways
+
+- After a cyber incident a straight restore can bring back the long-lived credentials, broad permissions and network-based trust the attacker used, so a restore is not a recovery.
+- Map each API dependency across seven attributes, including privilege, business criticality, authentication, data touched and closeness to the compromised environment, before restoring.
+- Containment is a sequence: stop new credentials, invalidate sessions, handle already-issued tokens with introspection or deny lists, and confirm every gateway and cache rejects them.
+- Replace allow-or-deny with six graded outcomes: allow, restricted, read-only, step-up authentication, quarantine and deny, so a ledger write can be blocked while status reads keep working.
+- Validate with a chaos experiment that replays a token issued before revocation and passes only if it is rejected everywhere, no route bypasses the gateway and safe reads still work.
+
 ## How to cite this talk
 
 Praveen Kumar Gopalakrishnan, "Your Backup Is Not Your Recovery: Rebuilding API Trust Without Rebuilding the Breach", Conf42 Chaos Engineering 2026, December 3 2026. https://www.conf42.com/Chaos_Engineering_2026_Praveen_Kumar_Gopalakrishnan_backup_api_recovery

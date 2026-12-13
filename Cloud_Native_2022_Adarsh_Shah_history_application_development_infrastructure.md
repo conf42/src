@@ -12,6 +12,14 @@ As improvements to the craft of Software Engineering gained momentum, the way in
 
 In this presentation, we will talk about how the history of Software Engineering has and will continue to shape the improvement of infrastructure practices. Then we will introduce newer concepts like Environment as Code that will help further the craft of managing Infrastructure, beyond IaC.
 
+## Key takeaways
+
+- Infrastructure lagged behind application code but now follows the same path: version control, deployment pipelines and microservices all have direct equivalents in Infrastructure as Code.
+- An IaC pipeline should run static analysis and unit tests, then provision temporary environments for compliance, integration, security and smoke tests before deploying to production.
+- Splitting one monolithic Terraform state into loosely coupled components such as networking, Kubernetes cluster, database and add-ons makes changes faster and easier to maintain.
+- Hand-rolled pipelines that order many IaC components are not declarative or idempotent and need custom logic for dependencies, teardown and failures, which gets costly at scale.
+- Environment as Code declares a whole environment with component dependencies and uses a Kubernetes-style control plane for drift detection and reconciliation, with a plan approval step before destructive changes.
+
 ## How to cite this talk
 
 Adarsh Shah, "History of Software Engineering & how it applies to Infrastructure", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Adarsh_Shah_history_application_development_infrastructure

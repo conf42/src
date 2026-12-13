@@ -10,6 +10,14 @@ Architectures are growing increasingly distributed and hard to understand. As a 
 
 Whilst interest is growing, few have managed to build sustainable chaos engineering practices. In this talk, I will review the state of chaos engineering, the issues customers are facing, based on my learning as an AWS Solution Architect and Technologist focusing on Chaos Engineering and explain why I started to build tools to help with failure injection.
 
+## Key takeaways
+
+- Do not pitch it to leadership as chaos engineering, since the word chaos loses their trust; present it as engineering that builds confidence.
+- Good intentions do not work, mechanisms do: like Toyota's andon cord, a mechanism needs a tool, an adoption framework that makes use automatic, and auditing.
+- Analyze past postmortems for patterns instead of relying on gut feeling, look at culture, process and tools for contributing factors, and give every corrective action a due date that leadership reviews.
+- Start with a middle-performing team rather than the best or worst, and track mean time to recovery (MTTR) as the single first metric because it reflects the team's confidence during outages.
+- Before running any experiment, have everyone write down independently what they expect to happen; the divergent answers expose stale specs, wrong assumptions and single points of knowledge.
+
 ## How to cite this talk
 
 Adrian Hornsby, "Chaos Engineering: Getting out of the Starting Blocks", Conf42 Chaos Engineering 2020, January 23 2020. https://www.conf42.com/Chaos_Engineering_2020_Adrian_Hornsby_getting_out_of_the_starting_blocks

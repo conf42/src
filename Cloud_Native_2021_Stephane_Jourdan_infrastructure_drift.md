@@ -12,6 +12,14 @@ Developers track unit tests coverage to track how well unit tests match applicat
 
 In this talk, we will show how minor infrastructure drift can cause issues. We will then introduce various ways to track IaC coverage, and how we can use them to bring visibility into the state of infrastructure and anticipate common drift issues. We will also show how measuring IaC codebase also benefits IaC adoption.
 
+## Key takeaways
+
+- Infrastructure drift is the gap between the real cloud account and what Terraform manages, caused by console changes, unmanaged scripts and Lambdas, other teams' tools, or services the provider plugin does not cover yet.
+- Terraform only sees changes within its own scope, so a manually attached admin policy or a new access key on an IAM user goes unnoticed by terraform apply.
+- A security group rule opening all traffic, added in the console, is a separate object that Terraform will not report, which can leave the group open for months.
+- Terraform refresh silently writes out-of-band changes such as enabled S3 versioning into the state, and that unnoticed change can drive up the bill.
+- driftctl compares the cloud account with the Terraform state and reports unmanaged resources and IaC coverage, with JSON output, JMESPath filters and a .driftignore file, and can run in CI before or after terraform apply.
+
 ## How to cite this talk
 
 Stephane Jourdan, "Why you should take care of infrastructure drift", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Stephane_Jourdan_infrastructure_drift

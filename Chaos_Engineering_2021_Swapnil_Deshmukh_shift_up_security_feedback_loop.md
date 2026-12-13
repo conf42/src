@@ -10,6 +10,13 @@ DevOps engineering culture demands deploying code at lightning speeds. And speed
 
 This talk is an introduction to shift up paradigm, think of it as an extension of shift left but a culture that only strives in production. Shift up enables an organization identify, and remediate insecure code and address any security gaps within infrastructural stack in seal-healing and iterative manner. To achieve this end state an organization needs to perform defensive dynamic security testing and test configuration, and system failures against A/B units. These exercises helps validate effectiveness of production's layered protection, which is responsible to protect application code and most importantly customer's data. And last but not the least, building capabilities to identify external-facing assets in continuous manner and monitor it through out its existence. Enabling an organization with a feedback loop between *AST tools (SAST, DAST, IAST, MAST) and layered defenses in production. Further arming them with a protective shield against ever-evolving attacks and ultimately gaining IT utopia!
 
+## Key takeaways
+
+- Shift-left tooling and red team, MITRE ATT&CK or chaos exercises are point-in-time checks, so code pushed after a test can reintroduce issues that were already found.
+- Shift up means a continuous feedback loop where new policies learned in production flow into non-production testing, and application-level learnings flow back into production defenses.
+- Start the integration manually to gather historical data on policies and controls before automating their sync between environments.
+- Mirror production layered defenses in non-production, for example run SQL injection tests both with and without the WAF, and keep WAF rules synced in both environments.
+
 ## How to cite this talk
 
 Swapnil Deshmukh, "Shift up: Continous Security and feedback loop in production", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Swapnil_Deshmukh_shift_up_security_feedback_loop

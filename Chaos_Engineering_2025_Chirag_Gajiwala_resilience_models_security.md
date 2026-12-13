@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=jnGKSVE97nU
 
 Discover how AI is revolutionizing chaos engineering! Learn to harness reinforcement learning for adaptive resilience, use GANs to simulate vulnerabilities, and apply Graph Neural Networks for advanced threat detection. Get actionable insights to build robust, secure, and future-proof systems!
 
+## Key takeaways
+
+- Reinforcement learning improves a model through rewards and trial and error, which suits adaptive systems that must learn from failures.
+- Transformers process sequences in parallel through multi-head attention in an encoder and decoder, which uses GPUs efficiently and scales better than CNNs or RNNs.
+- TimeGPT from Nixtla is a pretrained transformer for time series forecasting that needs only a client, an API key and a data frame to produce forecasts.
+- Variational autoencoders and recurrent neural networks help detect security anomalies, but their results should be compared against existing SIEM tools such as Splunk before relying on them.
+- Before deploying AI models in security, work with compliance and data governance teams to make sure the models do not touch customer data or change the environment.
+
 ## How to cite this talk
 
 Chirag Gajiwala, "Chaos Engineering Meets AI: Exploring Resilience, Generative Models, and Security in a Rapidly Evolving Landscape", Conf42 Chaos Engineering 2025, February 20 2025. https://www.conf42.com/Chaos_Engineering_2025_Chirag_Gajiwala_resilience_models_security

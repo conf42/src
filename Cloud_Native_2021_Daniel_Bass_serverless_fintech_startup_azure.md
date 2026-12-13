@@ -10,6 +10,14 @@ Hear from the CTO of Zeti about how he is building an entire FinTech startup com
 
 Zeti is a pay-per-mile green vehicle financing platform, accelerating the move to zero emission transport. We have a network of Internet of Things devices in vehicles tracking their usage. We monitor and retrieve the data from these devices using a serverless system built on Azure. You'll hear about how we designed and built that system, and the key challenges it solves - particularly those brought about by rolling lockdowns. You'll also hear about how Serverless benefits the environment compared to other techniques, and how it's excellent security profile makes it a good fit for Financial organizations.
 
+## Key takeaways
+
+- Serverless is more than functions: any utility-like service you pay for per use, that scales and needs no management, such as CDNs or pay-per-transaction databases, counts.
+- Pay-per-use billing suits startups because costs stay small while revenue is small; the whole Zeti platform runs for less than 100 pounds a month.
+- With fully managed services the only security surface left is your own code, with no servers to patch, power or physically protect.
+- Zeti ingests vehicle events with Azure Functions, normalizes them across vehicle makes, publishes them to Event Grid and pushes them to browsers with SignalR, with Cosmos DB in serverless mode for data.
+- Static web apps remove the last bucketed-usage component and separate the frontend from the backend, while Azure AD B2C handles customer login so no credentials are stored.
+
 ## How to cite this talk
 
 Daniel Bass, "Building a Serverless FinTech Startup on Azure", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Daniel_Bass_serverless_fintech_startup_azure

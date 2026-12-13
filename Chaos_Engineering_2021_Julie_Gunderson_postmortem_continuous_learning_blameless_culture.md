@@ -13,6 +13,14 @@ So you’ve had an incident. Restoring service is just the first step—your tea
 * Learn how to run a postmortem meeting effectively
 * Understand the difference between “blame” and “accountability”
 
+## Key takeaways
+
+- PagerDuty completes postmortems within three business days for a SEV-1 and five for a SEV-2, with one named owner to avoid the bystander effect, who is never the person who caused it.
+- Counter blame-prone biases by asking what and how questions instead of why, starting the timeline before the incident and working forward, and bringing in an outsider to question assumptions.
+- Ground every timeline entry in a data source such as a monitoring graph or log search, and quantify impact with a product-specific business metric.
+- Write action items that are actionable, specific and bounded, such as adding alerting when a service returns more than 1% errors, with SEV-1 fixes due in 15 days and SEV-2 in 30.
+- Share postmortems widely through an open postmortem calendar and a reports mailing list, and use a dedicated facilitator who keeps the meeting on track without adding opinions.
+
 ## How to cite this talk
 
 Julie Gunderson, "Postmortems, Continuous Learning and Enabling Blameless Culture", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Julie_Gunderson_postmortem_continuous_learning_blameless_culture

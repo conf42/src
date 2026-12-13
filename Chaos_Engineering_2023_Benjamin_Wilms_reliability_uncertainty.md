@@ -10,6 +10,14 @@ Today's success of businesses depends on their systems' stability and reliabilit
 
 Waiting and hoping an outage will not occur is not a strategy. Benjamin how to deal with todays conditions in a proactive manner to improve your reliability and keep your customers happy.
 
+## Key takeaways
+
+- A system is reliable when it is consistently good in quality and performance from the end user's point of view, and that consistency is what builds customer trust.
+- An analysis of about 50,000 incidents found even small organizations handle around ten incidents a month, with about 24 hours on average from opening to closing each one.
+- Treat past failures as test cases: monitoring showed inventory service spikes from 25 ms to 500 ms, so an experiment injected 500 ms latency during a load test and proved the system could cope.
+- Replaying a past incident, latency for the hot deals service in two zones followed by a Kubernetes DNS outage, made the experiment fail and exposed a weakness to fix before it returned.
+- Run experiments as end-to-end integration tests after each pre-production deployment, triggered through an API or a GitHub Action, so failed experiments flag risk before release.
+
 ## How to cite this talk
 
 Benjamin Wilms, "Reliability in the Face of Uncertainty", Conf42 Chaos Engineering 2023, February 16 2023. https://www.conf42.com/Chaos_Engineering_2023_Benjamin_Wilms_reliability_uncertainty

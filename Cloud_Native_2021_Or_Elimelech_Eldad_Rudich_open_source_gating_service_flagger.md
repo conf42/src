@@ -13,6 +13,14 @@ In this session, we’ll discuss why and how we built Puerta and dig into three 
 - How to empower developers so they can quickly deploy their code securely 
 - How we dedicated time and resources to developing this internal CD service
 
+## Key takeaways
+
+- A fully automated path from merge to production can combine GitHub, CircleCI, FluxCD watching the container registry, and Flagger running canary deployments on staging and then production.
+- During rollout, Flagger queries Prometheus for success rate and latency tuned to each service's SLOs, and rolls traffic back to the primary when the canary drifts.
+- Puerta uses Flagger's confirm-rollout webhook to hold releases until working hours and queue weekend changes, so nobody gets paged by a midnight merge.
+- A pre-rollout webhook runs end-to-end UI and API tests with Playwright and generated gRPC clients against each canary before it gets any traffic, failing the canary on errors.
+- Verbose deployment events go to a central channel for audit and incident correlation, while each developer gets a direct message about where their own commit stands.
+
 ## How to cite this talk
 
 Or Elimelech and Eldad Rudich, "How we used Open-Source tools to create Puerta, a gating service for Flagger", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Or_Elimelech_Eldad_Rudich_open_source_gating_service_flagger

@@ -18,6 +18,14 @@ In this session we will discuss:
 
 Let’s have an async observability discussion, to be continued on Discord.
 
+## Key takeaways
+
+- Serverless means more than functions: managed services like DynamoDB and S3 and third-party APIs are part of the application and must be observed too.
+- Asynchrony is often implicit: a Lambda writing to a DynamoDB table with a stream triggers a second Lambda, so a failure's root cause may sit several services upstream.
+- CloudWatch and X-Ray work out of the box on AWS but are hard to query, offer only partial asynchronous support and rarely show the business impact of a failure.
+- A homebrewed approach generates a correlation ID at the first Lambda, propagates it through Kinesis, SQS, SNS and DynamoDB streams, and writes it into every log line.
+- Homebrewed tracing with Lambda Powertools or OpenTelemetry is tailor-fit but high touch, since every new function and team member must keep adding it.
+
 ## How to cite this talk
 
 Aviad Mor, "Observability across serverless asynchronous managed services", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Aviad_Mor_observability_serverless_asynchronous_managed_services

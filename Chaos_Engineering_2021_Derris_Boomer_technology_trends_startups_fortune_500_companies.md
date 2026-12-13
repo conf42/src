@@ -10,6 +10,14 @@ Talk will review hot jobs and skills to acquire. Lastly talk will cover how star
 
 Technology such as Artificial Intelligence (AI), Internet of Things(IoT), Machine Learning, Software-as-a-Service(SAAS) and Big Data. Talk will review hot jobs and skills to acquire. Lastly talk will cover how start-ups and corporate workers can use these technologies.
 
+## Key takeaways
+
+- A late-2020 survey of job openings ranked software development first, cloud second and security third, with AI, machine learning and NLP growing fast.
+- IoT sensors on assembly lines let manufacturers track output per line across plants worldwide and schedule maintenance proactively, for example during local holidays.
+- Machine learning spots behavioural trends, such as a weekly gym or fuel stop, and turns them into proactive suggestions, the same pattern businesses use for virtual agents and speech recognition.
+- SaaS subscriptions like Microsoft 365, Salesforce and Slack keep growing in both consumer and business markets, creating steady demand for SaaS developers and support engineers.
+- Large consulting firms such as Deloitte, PwC, EY, KPMG and Accenture offer junior engineers on-the-job training and exposure to many clients in these technologies.
+
 ## How to cite this talk
 
 Derris Boomer, "5-Technology Trends and Opportunities for Start-ups & Fortune 500 Companies", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Derris_Boomer_technology_trends_startups_fortune_500_companies

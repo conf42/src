@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=_nvpNdvqfvk
 
 Observability is crucial in Chaos Engineering. Beyond injecting faults, measuring impact, and ensuring SLA compliance are vital. Resilience Probes in Harness Chaos Engineering streamline chaos impact measurement and integrate with various data sources and observability platforms for SLA validation.
 
+## Key takeaways
+
+- Resilience probes are reusable checks written once and attached to any number of chaos faults, so validation logic is not rebuilt for every experiment.
+- Probe modes control timing: SOT runs before chaos, EOT after it, Edge both before and after, On Chaos during the fault, and Continuous throughout the whole run.
+- Kubernetes probes include HTTP, CMD, Kubernetes, Prometheus, Datadog, Dynatrace and SLO types, the last one able to validate an error budget during chaos.
+- In a pod-delete demo on the cart service of the Online Boutique app, a Prometheus probe expecting at least 90% success read 88.33% and failed, giving a resilience score of 75.
+- Developers should start chaos experiments early in development while SREs make them scale through CI/CD pipelines into staging and production.
+
 ## How to cite this talk
 
 Neelanjan Manna and Sayan Mondal, "Chaos Validation Made Easy: Plug & Play with Resilience Probes", Conf42 Chaos Engineering 2024, February 15 2024. https://www.conf42.com/Chaos_Engineering_2024_Neelanjan_Manna_Sayan_Mondal_chaos_validation_resilience_probes

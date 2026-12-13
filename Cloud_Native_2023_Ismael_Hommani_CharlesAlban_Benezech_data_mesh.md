@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=mB631adSjK4
 
 Data Mesh is the new black in analytics domain. But hold on, what is a Data Mesh? A lot have been written about the theory but not so much in term of implementation. During this talk we will see with concrete Cloud Services how to implement such a mesh and share our field feedbacks.
 
+## Key takeaways
+
+- Central ETL pipelines into one data warehouse couple analytics to operational schemas, and dumping raw data into a data lake without domain structure turns it into a data swamp.
+- The real bottleneck is organizational: separate data engineering, DBA and data science teams talking through tickets create delays and shadow IT with multiple sources of truth.
+- Data mesh, coined by Zhamak Dehghani in 2019, applies domain-driven design to analytics, with one accountable team per data domain, just like one team per bounded context.
+- Data mesh rests on four pillars: domain ownership, data as a product, a self-serve platform, and federated computational governance, and no product makes you data mesh ready out of the box.
+- An AWS data domain can combine a catalog of data products, an orchestrator, Spark on EMR for transforms, and S3, Redshift or Aurora PostgreSQL chosen by data volume and query concurrency.
+
 ## How to cite this talk
 
 Ismael Hommani and Charles-Alban Benezech, "What is a Data mesh for god's sake !?", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Ismael_Hommani_CharlesAlban_Benezech_data_mesh

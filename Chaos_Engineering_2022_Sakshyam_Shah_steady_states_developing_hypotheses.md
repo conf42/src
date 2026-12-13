@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=cYx5gVYj97Q
 
 This talk explores how teams can use existing security frameworks and benchmarks to define a Steady State and develop hypotheses for Security Chaos Engineering.
 
+## Key takeaways
+
+- Security controls are hard to measure like throughput, since a WAF cannot be called 90% secure, so existing benchmarks and frameworks are the practical way to define a steady state and hypotheses.
+- CIS benchmarks, cloud provider best practices and compliance controls such as PCI DSS give testable assumptions, for example checking whether a new app without MFA for admin access gets detected.
+- MITRE ATT&CK tactics become experiments: switch authentication from SAML to OAuth while the log server is down for 20 minutes, then check with the SOC whether the change was still alerted.
+- Security chaos testing fills a gap left by vulnerability scans and pen tests, for example asking whether a crashed just-in-time access system falls back to a weaker process that bypasses policy.
+- Security chaos experiments work best late in the security maturity model, once basic hardening and benchmarks exist, because they validate known controls rather than replace them.
+
 ## How to cite this talk
 
 Sakshyam Shah, "Defining Steady States and Developing Hypotheses for Security Chaos Engineering", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_Sakshyam_Shah_steady_states_developing_hypotheses

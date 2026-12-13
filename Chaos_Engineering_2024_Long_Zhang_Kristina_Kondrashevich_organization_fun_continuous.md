@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=_fc0ww_dVE8
 
 In your organization's journey to adopting chaos engineering, do you face challenges such as developers' lack of understanding about the infrastructure, limited usage of observability tools, and their unfamiliarity with Chaos Engineering? Come and listen to the story of how we address them!
 
+## Key takeaways
+
+- Electrolux first consolidated teams using different monitoring tools across AWS, Azure, IBM and Google Cloud into one observability platform, Datadog, for end-to-end tracing from appliance to mobile app.
+- A capture-the-flag chaos game day in staging used injected log lines, metrics or exception methods as flags, with failures reported from the end user's view and hints that lower the score.
+- The first game day involved 41 developers from 12 teams in four countries, seven experiments and 181 submissions, and even surfaced resilience issues nobody had injected.
+- After the game day teams added real user monitoring, monitors and alerts on their own, and incidents dropped by 33%, helped also by better incident management.
+- To make chaos continuous, experiments became a feature of the Backstage internal developer platform, using the Litmus Chaos Backstage plugin with LitmusChaos 3 for multi-tenant fault injection.
+
 ## How to cite this talk
 
 Long Zhang and Kristina Kondrashevich, "Bring Chaos Engineering to Your Organization in a Fun and Continuous Way", Conf42 Chaos Engineering 2024, February 15 2024. https://www.conf42.com/Chaos_Engineering_2024_Long_Zhang_Kristina_Kondrashevich_organization_fun_continuous

@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=2pqv9UG0STM
 Automation: We know it'll save time in the long run.. but sometimes there just isn't enough time to create the automation.
 This is a recipe for burnout. In this talk, we'll introduce an automation library, and create new automations using an AI chatbot.
 
+## Key takeaways
+
+- Runbooks are internal documentation that speed up incident resolution, ease escalation and onboarding, and only stay useful if they are kept current and shared with the team.
+- Do-nothing scripting lets you write every runbook step out first, then automate individual steps as time allows until the runbook is fully automated.
+- Ops and SRE teams can spend up to 55% of their time on manual toil, which automated runbooks in Jupyter notebooks with Python actions can steadily reduce.
+- ChatGPT produced a working boto3 script to tag an EC2 instance after one correction for the missing region, showing chatbots can draft automation code that still needs testing.
+- Scheduled runbooks can check Kubernetes pod logs for warnings and post to Slack, flag public Google Cloud VMs, or alert on daily cloud spend increases.
+
 ## How to cite this talk
 
 Doug Sillars, "Pairing with a ChatBot: Building DevOps Automations with a little help", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Doug_Sillars_pairing_chatbot_building_devops_automations

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=GLoYj_Htm-A
 
 Join me for a deep dive into API testing! I'll cover the importance of testing APIs for software quality and reliability, different types of API testing, tips for writing effective test cases and data mocks. Don't miss this opportunity to learn more about this crucial aspect of software development.
 
+## Key takeaways
+
+- Recording production traffic and replaying it in a test environment gives high coverage with little code and surfaces real user flows developers never planned for.
+- Classic record and replay needs expensive snapshot databases and makes failures hard to debug, so it suits load testing better than functional testing.
+- Capturing database queries and responses alongside each API call as mocks keeps test state consistent without replicating the whole database.
+- Keploy turns recorded API calls into test cases with dependency mocks, and its denoise option ignores fields like timestamps and random numbers that change on every call.
+- With recorded mocks, Keploy tests run even with the Postgres instance stopped and still catch regressions such as a renamed query field returning null.
+
 ## How to cite this talk
 
 Barkatul Mujauddin, "API Testing Made Easy", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Barkatul_Mujauddin_api_testing

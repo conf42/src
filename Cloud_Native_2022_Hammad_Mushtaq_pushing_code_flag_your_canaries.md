@@ -16,6 +16,14 @@ In this talk you'll learn:
 
 Your reliability plan should comprise these parts. Learn the agile way.
 
+## Key takeaways
+
+- Reliability matters most where users feel it: track latency, traffic, saturation and errors along key journeys like login, search and add to cart, and set SLOs over a time window rather than single calls.
+- Canary releases roll a feature out to subsets of users, for example 25% per sprint, so problems hit fewer customers, feedback arrives early and incidents shrink in scope.
+- Wrap each feature in its own flag so a problem in one rollout can be paused while others continue, avoiding risky git reverts and merge wrangling.
+- Feature flag events on monitoring dashboards show exactly when a change went live, such as a memory spike right after a flag was enabled, and the flag can be switched off immediately.
+- Assign a clear owner for enabling each flag, remove stale flag checks once a feature is fully rolled out, and pick canary users who already use that product area or asked for the feature.
+
 ## How to cite this talk
 
 Hammad Mushtaq, "Pushing Code: Don't Forget to Flag Your Canaries?", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Hammad_Mushtaq_pushing_code_flag_your_canaries

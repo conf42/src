@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=sVLGhZWDZ-k
 
 TL;DR; Scaling nodes in a Kubernetes cluster could take several minutes with the default settings. Learn how to size your cluster nodes and proactively create nodes for quicker scaling.
 
+## Key takeaways
+
+- Every container should define requests and limits, because without them the scheduler is blind and nodes end up oversubscribed.
+- Not all node memory is usable by pods: the OS, the kubelet and the eviction threshold all reserve resources, so an AWS m5.large fits fewer pods than its raw size suggests.
+- Scaling to a new node takes several minutes end to end: about 90 seconds for the HPA, 30 seconds for the cluster autoscaler, three to four minutes to boot, plus joining and image pulls.
+- A low-priority placeholder pod sized to fill a whole node keeps a spare node warm, cutting a new pod's wait from nearly four minutes to about seven seconds in the demo.
+- To offset the cost of spare capacity, fill it with low-priority interruptible work such as analytics, housekeeping or machine learning jobs instead of an idle placeholder.
+
 ## How to cite this talk
 
 Chris Nesbitt-Smith, "Proactive cluster autoscaling in Kubernetes", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Chris_NesbittSmith_proactive_cluster_autoscaling_kubernetes

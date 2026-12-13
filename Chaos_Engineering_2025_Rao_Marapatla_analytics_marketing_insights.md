@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=NjXvMA9qAF4
 
 Discover how a cutting-edge API ecosystem revolutionized nonprofit marketing analytics! Learn to integrate data from top media platforms, automate workflows, and deliver real-time insights. Empower your organization with actionable strategies to boost efficiency, decision-making in a digital world!
 
+## Key takeaways
+
+- Replace yearly third-party connector subscriptions with your own C# or Node.js scripts that pull social and ad platform data through their APIs into CSV files and then the database.
+- Check each platform's API documentation first to confirm every needed KPI is supported, and raise a support ticket with the platform when one is missing.
+- Test each endpoint in Postman and compare the numbers with the source platform before writing the extraction script, and handle pagination correctly.
+- Most social platforms refresh their data after about 9 AM Eastern, so scheduling pulls earlier can load stale numbers.
+- Schedule the scripts with Windows Task Scheduler or AWS Lambda, create the target table with matching data types and column order, and do a few small test runs first.
+
 ## How to cite this talk
 
 Rao Marapatla, "Revolutionizing Nonprofit Marketing Analytics with a Unified API Ecosystem for Real-Time Insights", Conf42 Chaos Engineering 2025, February 20 2025. https://www.conf42.com/Chaos_Engineering_2025_Rao_Marapatla_analytics_marketing_insights

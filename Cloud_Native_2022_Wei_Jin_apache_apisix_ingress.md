@@ -18,6 +18,14 @@ The outline of this sharing is as follows:
 - Combine the case to illustrate the benefits of architectural flexibility
 - Outlook
 
+## Key takeaways
+
+- Apache APISIX Ingress controller watches Kubernetes resources such as Ingress, Secrets, Endpoints and APISIX CRDs, then syncs the result to the APISIX cluster through its Admin API.
+- Every APISIX configuration change takes effect dynamically, so routes and plugins update without reloading the proxy.
+- A weighted traffic split can be declared in a single custom resource with a match section for routing rules and a backend section for upstream weights.
+- Features like CORS or URI rewriting are added by attaching plugins in the declarative config, with more than 70 official plugins available.
+- Because controller and proxy are separate, one APISIX cluster deployed outside Kubernetes can route traffic for multiple clusters and save a forwarding hop.
+
 ## How to cite this talk
 
 Wei Jin, "Simpler and more flexible Kubernetes Ingress: Apache APISIX Ingress", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Wei_Jin_apache_apisix_ingress

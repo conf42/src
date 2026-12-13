@@ -12,6 +12,14 @@ This presentation walks through our experiences in building a scalable system th
 
 This talk will look at the tradeoffs of these different tools and the iterations that led us to where we are today. We will dive into how conference attendees can think about implementing these tools in their own environments to help engineers develop locally.
 
+## Key takeaways
+
+- Giving each microservice repo its own Docker Compose file with reserved ports, then merging the dependency files with a start script, lets developers bring up every service they need locally.
+- When laptops ran out of memory, Kompose converted the same Compose files into Kubernetes manifests deployed to a per-user namespace, reached through kubectl port-forward.
+- Offloading dependency services to Kubernetes while keeping the target service in the local IDE preserved local debugging and profiling and freed laptop resources.
+- A growing Bash function library became hard to maintain and depended on many version-sensitive CLI tools, so StackHawk rewrote it as a Kotlin CLI calling cloud APIs directly.
+- Writing build tooling as Gradle plugins in Kotlin, the team's own language, made it testable and let it handle chores like creating missing ECR repos and snapshotting dev databases to S3.
+
 ## How to cite this talk
 
 Zachary Conger, "Local Microservice Development with Remote Kubernetes Assist", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Zachary_Conger_local_microservice_development_remote_kubernetes_assist

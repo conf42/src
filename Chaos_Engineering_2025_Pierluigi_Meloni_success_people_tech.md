@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=GKOMgNMl8g0
 
 70% of tech projects are unsuccessful due to human factors, not tech. It’s a people business—solutions are built by, with and for people, with tech serving only as a tool. Especially in the AI era, coding skills alone aren't enough. This talk dives into Skills Beyond Code and shares expert hacks.
 
+## Key takeaways
+
+- When pitching a technical change to management, know their KPIs, use analogies from their domain, and explain the problem and the benefits instead of the solution details.
+- Give critical feedback with the COIN framework: context, observation, impact and next steps, turning an angry code review remark into a productive proposal.
+- The CHAOS report has found for about 25 years that only around 30% of IT projects finish on time and on budget, with people and communication as the main causes.
+- Engineers own the how of implementation and should guard it, while getting into the what and why early, before requirements pass the point of no return.
+- Soft skills are learnable behaviors, not personality traits, and 94% of tech recruiters say stronger soft skills beat extra years of experience for promotion.
+
 ## How to cite this talk
 
 Pierluigi Meloni, "Why People, Not Yet Another Tool, Hold the Key to Tech Success", Conf42 Chaos Engineering 2025, February 20 2025. https://www.conf42.com/Chaos_Engineering_2025_Pierluigi_Meloni_success_people_tech

@@ -12,6 +12,14 @@ In this session we are going to focus on protecting stateful workloads in your c
 
 If we have time, we can also touch on the ability to add this to your continuous deployment process to ensure that your data service is also protected before any code change.
 
+## Key takeaways
+
+- High availability and fault tolerance in Kubernetes or the cloud do not protect against accidental deletion, ransomware or malicious activity, so backup and disaster recovery remain your job.
+- Protect the whole application, not just a persistent volume: services, deployments, config maps, secrets, ingress and the database together, so it can be restored consistently as one unit.
+- CSI drivers and volume snapshot classes give fast, efficient recovery points, but snapshots should also be exported to separate object storage such as S3.
+- Kasten K10 restore policies can move a whole app between clusters, for example from GKE to EKS, transforming storage classes and load balancers along the way for migration, DR or cloning.
+- Data services outside the cluster, such as an Amazon RDS Postgres database reached via config maps and secrets, can be protected with the same app-centric backup policy.
+
 ## How to cite this talk
 
 Michael Cade, "It's all about the Data", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Michael_Cade_all_about_the_data

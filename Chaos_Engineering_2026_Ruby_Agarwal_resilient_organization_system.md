@@ -18,6 +18,14 @@ Chaos engineering is designed to expose assumptions before production does.
 
 One of the most important assumptions to test is whether the organization can act while there is still time.
 
+## Key takeaways
+
+- The Uptime Institute 2024 outage analysis found four in five operators believed their last serious outage was preventable with better management, and 54% said it cost over $100,000.
+- Split the response path into observe, interpret, authorize and execute, because most teams invest only in observing while delays pile up in the later steps.
+- A runbook says how to mitigate but rarely when a responder is allowed to, so pre-authorize a small set of reversible actions for a bounded window and test that permission in chaos exercises.
+- Design chaos experiments that degrade a customer journey with modest added latency, then measure time to recognize, time to decide, time to act and time to prove recovery.
+- Write a degradation decision contract: a customer-journey trigger, a named decision owner and backup, allowed mitigations with scope, duration and stop conditions, and proof that it helped.
+
 ## How to cite this talk
 
 Ruby Agarwal, "Your System Is Resilient. Is Your Organization?", Conf42 Chaos Engineering 2026, December 3 2026. https://www.conf42.com/Chaos_Engineering_2026_Ruby_Agarwal_resilient_organization_system

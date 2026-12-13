@@ -18,6 +18,14 @@ Takeaways: A CI-enforced behavioral regression suite. A catalog of injectable fa
 
 Audience: SREs, ML and AI engineers, platform teams. Level: Intermediate to advanced.
 
+## Key takeaways
+
+- LLM app behaviour can change with no deploy on your side: a moved model alias, a prompt edit, a re-index, a tool schema change or a provider-side update, so test the behaviour, not only your code.
+- Temperature zero does not guarantee identical answers; a bug that fails 3 times in 10 passes a single run 70 percent of the time but slips past 8 required passes only about 6 percent of the time.
+- Keep a golden suite of about 20 hard cases from real support tickets as YAML in Git, covering must-say-no answers, questions to refuse, forbidden tool calls and paraphrases, checking key facts rather than wording.
+- Grade in layers: free must-include, must-not-include and forbidden-tool checks on every pull request, a pinned LLM judge from a different model family nightly, and weekly human review of disagreements.
+- For RAG, a high faithfulness score can hide retrieval that missed the rule, so alert on per-question context recall from RAGAS rather than suite averages.
+
 ## How to cite this talk
 
 Anwar Khan, "Behavioral Regression Testing for LLM Systems: Chaos Engineering for a Dependency You Do Not Control", Conf42 Chaos Engineering 2026, December 3 2026. https://www.conf42.com/Chaos_Engineering_2026_Anwar_Khan_llm_regression_testing

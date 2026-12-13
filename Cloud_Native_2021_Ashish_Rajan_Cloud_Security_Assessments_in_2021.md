@@ -12,6 +12,14 @@ I share Real world Assessment stories and how it differs from documentation and 
 
 If you are a seasoned Cloud Security Assessment running person or If you are looking at starting to do Cloud Security Assessment in Cloud, you will get a glimpse of what that world really looks like. You might not like me if you are CSPM but the truth has to come out.
 
+## Key takeaways
+
+- Start a cloud assessment from a baseline such as NIST CSF or ISO 27001, then layer the requirements of the specific cloud provider and the data you hold on top.
+- Few organizations actually follow the AWS, Azure or Google Cloud well-architected frameworks, so first learn how they adopted the cloud and what stage of migration they are at.
+- Most initial-access threats fall into three buckets: exploited public-facing applications, stolen staff or machine credentials, and poorly managed third parties with access to your cloud.
+- CSPM tools are API-driven checklists without architectural context, which produces walls of red alerts and false positives, so pair them with point-in-time expert assessments.
+- A successful compliance certification does not mean you are secure; it only means an auditor was convinced the boxes were ticked.
+
 ## How to cite this talk
 
 Ashish Rajan, "Truth about running Cloud Security Assessments in 2021", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Ashish_Rajan_Cloud_Security_Assessments_in_2021

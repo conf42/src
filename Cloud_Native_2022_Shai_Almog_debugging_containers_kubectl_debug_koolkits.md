@@ -20,6 +20,14 @@ We’ll finish the talk by delving into how to get better at debugging on a real
 
 This session will go back and forth between explanation slides and demonstration of the topic at hand.
 
+## Key takeaways
+
+- Installing packages into a live production pod with kubectl exec breaks the rule that a pod's state should be described by its manifest; kubectl debug instead attaches an ephemeral container that vanishes with the pod.
+- kubectl debug works on crashed pods and bare-bones images, sharing the target container's file system and process namespace while bringing its own image and tools.
+- KoolKits provides opinionated Ubuntu-based debug images for Go, JVM, Node and Python with tools like Delve, jmxterm, IPython, vim, htop, network utilities and database clients preinstalled.
+- Attaching a classic debugger such as JDWP in production is risky, since a breakpoint can halt the service and opens a security hole, while the needed detail is often missing from logs.
+- Developer observability agents let you add logs, non-breaking snapshots, conditional snapshots for one user ID, and line counters or method duration metrics from the IDE, applied to tagged groups of pods.
+
 ## How to cite this talk
 
 Shai Almog, "Debugging at Scale in Production - Deep into your Containers with kubectl debug, KoolKits and Continuous Observability", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Shai_Almog_debugging_containers_kubectl_debug_koolkits

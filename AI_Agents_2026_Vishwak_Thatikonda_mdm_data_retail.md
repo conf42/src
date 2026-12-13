@@ -16,6 +16,14 @@ The session will also cover idempotent workflow design, versioned data contracts
 
 Designed for enterprise architects, data leaders, AI platform teams, and technology decision-makers, this session provides a practical blueprint for re-architecting MDM for action-oriented AI environments where data quality, entity resolution, and real-time routing directly shape operational outcomes.
 
+## Key takeaways
+
+- When agents act instead of advise, bad data becomes a bad action: an address normalization tweak split one store into two golden records and a replenishment agent placed 9,400 duplicate orders worth about 41,000 dollars.
+- Action-grade master data rests on four principles: immutable append-only records, versioned data contracts, real-time identity resolution, and event-driven execution.
+- Real-time resolution under 200 milliseconds relies on deterministic keys and blocking to shrink candidate sets, then returns a confidence band: auto-merge, keep separate, or route to a human.
+- Enforce exactly-once actions with deterministic request IDs, DynamoDB conditional writes and deduplication windows on EventBridge, and fan out changes through the bus with a dead letter queue for replay.
+- Make drift visible with thresholds on match confidence, completeness and record age, and limit blast radius with circuit breakers, kill switches and rate or spend caps; when in doubt, do not merge.
+
 ## How to cite this talk
 
 Vishwak Thatikonda, "From Analytics to Action: Re-Architecting MDM for Agentic Enterprise AI", Conf42 AI Agents 2026, September 24 2026. https://www.conf42.com/AI_Agents_2026_Vishwak_Thatikonda_mdm_data_retail

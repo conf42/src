@@ -16,6 +16,14 @@ New requirements need to be considered when choosing a monitoring solution for t
 In this talk Horovits will look at the characteristics of modern systems and what to look for in a good monitoring system. He will also discuss the common open source tools, from the days of Graphite and StatsD to the currently dominant Prometheus.
 This talk will put you on the right track for choosing the right monitoring solution for your needs.
 
+## Key takeaways
+
+- The StatsD and Graphite stack used a dot-notation hierarchy that breaks down when microservices and Kubernetes add high-cardinality dimensions like pod, node and version.
+- Prefer a labeling model like PromQL over hierarchies: each metric carries key-value labels, so you can filter and aggregate ad hoc on any combination of dimensions.
+- Pull beats push in dynamic systems: Prometheus auto-discovers targets through Kubernetes and cloud service discovery and scrapes their metrics endpoints.
+- OpenMetrics, based on the Prometheus format, is exposed out of the box by tools such as Kafka, RabbitMQ, MongoDB, MySQL and NGINX, which makes third-party monitoring practical.
+- Prometheus is a single-node design, so scale it with federation or by remote writing to long-term storage such as Thanos or Cortex.
+
 ## How to cite this talk
 
 Dotan Horovits, "Monitoring Microservices The Right Way", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Dotan_Horovits_monitoring_microservices

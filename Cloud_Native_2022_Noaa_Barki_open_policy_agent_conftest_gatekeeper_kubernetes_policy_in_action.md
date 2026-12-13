@@ -14,6 +14,14 @@ In this session, we will do a deep-dive session into: Open Policy Agent, Conftes
 
 This talk will show real-life use cases of how to use those technologies in production in order to configure and enforce a centralized policy for Kubernetes, both from the developer and operations (DevOps) perspectives.
 
+## Key takeaways
+
+- Real outages came from small Kubernetes misconfigurations: a CronJob with concurrencyPolicy set to Allow spawned thousands of restarting pods, and missing memory limits let containers exhaust node memory.
+- Open Policy Agent decouples policy decisions from enforcement: services query it as a library or daemon with JSON input, and policies are written in Rego.
+- Conftest runs Rego policies against any structured file, including Kubernetes YAML and Dockerfiles, works as a local test and in CI, and can pull shared policies from a Docker registry.
+- Gatekeeper is a validating admission webhook that checks every create, update or delete in the cluster against ConstraintTemplate and Constraint CRDs, blocking manual kubectl apply mistakes.
+- With Argo CD pulling from a separate GitOps config repo and policy checks in that repo's CI, Git becomes the single source of truth and drifted manual changes are overwritten.
+
 ## How to cite this talk
 
 Noaa Barki, "Deep-dive into Open Policy Agent + Conftest + GateKeeper: Kubernetes Policy in Action", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Noaa_Barki_open_policy_agent_conftest_gatekeeper_kubernetes_policy_in_action

@@ -12,6 +12,14 @@ In this session, you will learn how to improve customer experience on your globa
 
 See how to use path-based traffic routing to allow for gradual migrations of legacy API operations, how to route requests based on network latency, how to separate reads from writes with CQRS, how to use a Lake House to support multiple data-access patterns while keeping them in sync between regions, and how to simplify the complexity of deploying and maintaining a global active-active architecture by using serverless orchestration across regions.
 
+## Key takeaways
+
+- Amazon has reported a 1% drop in sales for each extra 100 milliseconds of load time, which is why latency-sensitive APIs benefit from running in several regions close to users.
+- Combine Amazon CloudFront with Route 53 latency-based routing to send users to the nearest regional API while keeping one URL, and use Transit Gateway peering to connect regions privately.
+- Asynchronous cross-region replication survives regional outages, while synchronous replication couples every region to the others, so one failure takes them all down.
+- Use CQRS for read-heavy workloads: write to a normalized relational store such as Aurora, and serve reads from denormalized DynamoDB Global Tables via API Gateway or AppSync.
+- A read local, write global pattern forwards mutations to the primary region to avoid cross-region write conflicts, while Step Functions implement the saga pattern for multi-service transactions.
+
 ## How to cite this talk
 
 Jorge Fonseca, "Global Active-Active Serverless", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Jorge_Fonseca_global_activeactive_serverless

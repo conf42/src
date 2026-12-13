@@ -10,6 +10,14 @@ This talk is about all of the benefits of resource tagging. There are so many us
 
 We will break down a lot of the uses, some tools to help make the job easier, and answer any questions you may have.
 
+## Key takeaways
+
+- A tag is a small piece of metadata attached to a cloud resource that works as a filter; it changes nothing about the deployment but makes resources easy to find and report on.
+- Consistent tagging lets finance break down cost by team, application or service, and lets security see what each resource is, what it runs and which network it is connected to.
+- Stop the backlog from growing by tagging every new resource from today, after agreeing on a tagging structure first.
+- Work through existing resources in baby steps: tag everything with an environment key such as prod, dev or QA first, then add function tags like web server or database.
+- Automate tagging with infrastructure as code, for example Terraform default tags for AWS, tools like Terratag or Yor, Pulumi, PowerShell on Azure, or PowerCLI on VMware.
+
 ## How to cite this talk
 
 Tim Davis, "Tag! You're it!", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Tim_Davis_tag

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=4FqrMgPTA1s
 
 How does one serve telemetry metrics at cloud scale? At Confluent, raw telemetry is flowing in at 5 million metrics per second. This session will showcase how we tackled these challenges with Kafka Streams and Apache Druid.
 
+## Key takeaways
+
+- Telemetry is the foundation of chaos engineering: client and broker metrics are what let SREs answer questions like what happens if a region goes down.
+- Time series OLAP stores such as Apache Druid give faster diagnostics than a plain data store, but repetitive queries on hot entities get expensive as raw telemetry reaches millions of metrics per second.
+- Confluent publishes predefined aggregations asynchronously with Kafka Streams, triggered when Druid segments fill up, so internal and external consumers share one definition of each metric.
+- When aggregating telemetry in a stream processor, keep the partitioning strategy aligned with the aggregation keys, or data gets replicated across processing steps at high cost.
+- Offline roll-ups such as Apache Pinot star-tree indexes or Druid custom roll-up tasks are alternatives; the more data is compressed, the narrower the set of use cases it can serve.
+
 ## How to cite this talk
 
 Shay Lin, "Streaming Aggregation on Cloud Scale Telemetry", Conf42 Chaos Engineering 2023, February 16 2023. https://www.conf42.com/Chaos_Engineering_2023_Shay_Lin_streaming_aggregation_cloud_scale_telemetry

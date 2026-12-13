@@ -10,6 +10,14 @@ As engineers we expect our systems and applications to be reliable. And we often
 
 One of the ways we can go about this is by implementing solutions like CNCF's sandbox project Keptn. Keptn allows us to leverage the tooling we already use and implement pipelines where we execute chaos engineering experiments and performance testing while implementing SLOs. Ana will share how you can start simplifying cloud-native application delivery and operations with Keptn to ensure you deploy reliable applications to production.
 
+## Key takeaways
+
+- Continuous reliability rests on three SRE pillars: automation, standardization, and experimentation such as chaos engineering, feature flags and canary deployments.
+- An SLI measures something like request latency, an SLO sets a target such as 95% of requests under 500 ms over a rolling month, and an SLA adds consequences if it is missed.
+- Keptn, a CNCF sandbox project, turns SLOs defined in YAML into quality gates that block promotion from development to staging to production when a release breaches them.
+- In the demo, version two of the carts service was stopped in staging because its 95th percentile response time hit 1052 ms, while a fixed version three passed every gate.
+- Add chaos experiments to the pipeline in every stage or as a final gate before production, often alongside load testing, and let SLO results decide whether to ship.
+
 ## How to cite this talk
 
 Ana Margarita Medina, "Continuous Reliability. How?", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_Ana_Margarita_Medina_continuous_reliability

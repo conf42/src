@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ipwX39e6xMc
 
 I will share my vast experience, from over a decade of fighting production incidents/fires to provide several ways to prevent fires/production incidents. Yes, in this talk will use "production incidents" and "fires" interchangeably.
 
+## Key takeaways
+
+- Many production fires are set by the developers who later fight them, and constant firefighting leads to burnout, so prevention deserves as much effort as response.
+- Monitoring dashboards and push-based alerts should show enough but not too much, since too many false alerts cause fatigue and make real ones easier to ignore.
+- A premortem before critical changes imagines the change has already failed, lists the likely causes and their impact, and plans mitigations in advance.
+- Critical changes need a rollback plan with clear criteria for when to revert, not just a gradual rollout plan.
+- During an incident, a communication plan with assigned roles, regular updates and plain language for non-technical stakeholders keeps everyone aligned.
+
 ## How to cite this talk
 
 Einat Mahat, "The Legend of the Arsonist Firefighter", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Einat_Mahat_legend_arsonist_firefighter

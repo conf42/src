@@ -10,6 +10,14 @@ Chaos Engineering, failure injection, and similar practices have verified benefi
 
 Using case studies from organizations where chaos engineering has been implemented, we will explore the changes in attitude that these practices create. This talk will include a brief overview of chaos engineering practices for unfamiliar members of the audience, but the main focus will be on human elements. I will discuss successful implementations, as well as challenges faced in teams where chaos was a “success” from a technical perspective, but contained negative impact for the people involved.
 
+## Key takeaways
+
+- Words shape how people think about a practice: saying contributing factors instead of root cause avoids implying a single cause that complex systems rarely have.
+- Risk-focused colleagues may hear chaos engineering as adding risk, so pick framing that gets you into the conversation with a CFO rather than the most technically accurate term.
+- PagerDuty runs Failure Fridays during business hours as real incidents, and new incident commanders must run one before going on call to practice under low stress.
+- Chaos experiments should not be used to stress-test people or simulate on-call pressure; never surprise anyone, and keep everything transparent.
+- Define abort conditions on key business metrics such as average cart size rather than server stats, remembering that 0.1% of users can still mean thousands of people.
+
 ## How to cite this talk
 
 Matty Stratton, "Psychology of Chaos Engineering", Conf42 Chaos Engineering 2020, January 23 2020. https://www.conf42.com/Chaos_Engineering_2020_Matty_Stratton_psychology

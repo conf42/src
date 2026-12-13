@@ -10,6 +10,14 @@ SREs main task is to keep the operations up and running. An SRE dealing with Kub
 
 The number of micro services in a Kubernetes environment can grow into hundreds easily. Continuous upgrade of these micro services and the Kubernetes platform itself will need a system to measure resilience of the deployment. SREs need to practice chaos engineering in a cloud native way in such a way that it is easily manageable, reuses as many as chaos experiments and workflows. This talk is intended for those SREs that would like to practice or are already practising chaos engineering in their environments. In this talk, we will introduce chaos hub for SRE and discuss how to construct complex chaos workflows using Litmus and Argo projects. A live demo will take the audience through the construction of a end-to-end chaos workflow involving Kubernetes node failure, a CPU hog, a network slowness in a ecommerce application and how resilience is measured and monitored during this process.
 
+## Key takeaways
+
+- Cloud native systems need a different approach to chaos engineering because microservices change weekly and developers provision infrastructure themselves through declarative APIs.
+- Cloud native chaos engineering principles: open source tooling, community-shared experiments, versioned experiments with open APIs, GitOps automation, and open observability.
+- Litmus installs with a Helm chart and a central portal that pulls experiments from public or private chaos hubs and runs them against many Kubernetes clusters or non-Kubernetes targets.
+- A Litmus chaos workflow is an Argo Workflow of experiments in sequence or parallel, with steady-state hypotheses defined as probes and results exported to Prometheus.
+- Chaos stages plug into CI pipelines through a Litmus library for GitLab, GitHub Actions, Spinnaker and Keptn, and cloud resources like EC2 or EBS can be targeted through their APIs.
+
 ## How to cite this talk
 
 Uma Mukkara, "Increasing Kubernetes Resilience for an SRE", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Uma_Mukkara_cloud_native_at_scale

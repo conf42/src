@@ -14,6 +14,14 @@ The presentation focuses on architectural patterns rather than products, coverin
 
 Attendees will gain practical insights into designing reliable AI agent systems, integrating them with enterprise operations, and balancing automation with governance. The session concludes with implementation lessons, operational trade-offs, and reusable architectural patterns that engineering teams can adopt to build intelligent, scalable, and trustworthy AI-powered operational platforms.
 
+## Key takeaways
+
+- SAP Cloud ALM detects problems well but does not say what to do, so qualifying alerts trigger agents on demand instead of agents polling or running continuously.
+- Split the work into five narrow agents on SAP Business Technology Platform: triage, context correlation, knowledge and root cause, resolution coordination, and remediation with validation, sharing one incident context and correlation ID.
+- Ground every recommendation in Cloud ALM events, logs, runbooks and past incidents retrieved through SAP AI Core and the HANA Cloud vector engine, never in the model's memory.
+- Deliver a decision-ready briefing in Microsoft Teams, and let remediation run only as allowlisted parameterized workflows after an authorized human approves, with a full audit trail.
+- Roll out in four trust-building phases from notify-only to governed resolution, and track override and rejection rates as the earliest sign that grounding is slipping.
+
 ## How to cite this talk
 
 Pon Murugesh Devendren, "Building Event-Driven AI Agents for Proactive SAP Incident Management", Conf42 AI Agents 2026, September 24 2026. https://www.conf42.com/AI_Agents_2026_Pon_Murugesh_Devendren_sap_incidents_events

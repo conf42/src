@@ -10,6 +10,14 @@ Today, Chaos Engineering is becoming more and more prevalent, aiming for stronge
 The questions about its implementation, integration and automation are numerous and arouse the interest of all!
 In this conference, i am  going to show you how to integrate chaos engineering using Litmus 2 within jenkins pipeline and test process in order to promote a resilient  built application image to production and get notified by its chaos results via slack.
 
+## Key takeaways
+
+- QA tests only check known behavior, so developers should be able to inject chaos into their pipeline on every push or pull request to surface the unknowns before production.
+- A Litmus chaos workflow chains experiments in parallel or in sequence, for example CPU hog and memory hog together followed by network latency, and can be built in Chaos Center and exported as YAML.
+- The Jenkins pipeline builds and pushes a dev image, runs QA tests, updates the deployment, applies the chaos workflow, and only tags and promotes the image to production if the experiment passes.
+- Each run cleans up the workflow and ChaosResult resources and posts the verdict and resilience score to Slack, so teams know when chaos starts and how it ended.
+- Communication before injecting chaos, solid alerting and monitoring with Prometheus and Grafana, and steady automation are prerequisites for chaos engineering in CI.
+
 ## How to cite this talk
 
 Akram Riahi, "Chaos Engineering alongside Litmus and Jenkins", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_Akram_Riahi_chaos_engineering_alongside_litmus_and_jenkins

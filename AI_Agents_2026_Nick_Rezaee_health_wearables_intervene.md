@@ -20,6 +20,14 @@ The goal is not to build an AI doctor. The goal is to show how an agent can move
 
 Attendees will leave with a practical architecture they can adapt to their own projects, whether they are working on health, productivity, behavior change, or another setting where an agent can learn from the consequences of its own actions.
 
+## Key takeaways
+
+- Uploading Fitbit exports to a chatbot only yields analysis, while an agent that acts on the data can send personalized nudges such as walk reminders at the times you are usually inactive.
+- Run the agent on an always-on home Linux server, since laptops sleep, and let it combine wearable, phone and smart home data to find patterns like lower activity while on the phone.
+- Wiring many devices together with a swarm of AI agents proved hard, so use Home Assistant to pull every source into one SQL database and send phone notifications.
+- A daily skill file drives the agent: which data streams to prioritize, how to word messages, and how to check past notifications to judge whether they worked and improve them.
+- Goals such as sleep, meditation or diet can be changed by editing the plain-text skill file, with no new software to write.
+
 ## How to cite this talk
 
 Nick Rezaee, "From Health Data to Action: Building AI Agents That Observe, Reason, and Intervene", Conf42 AI Agents 2026, September 24 2026. https://www.conf42.com/AI_Agents_2026_Nick_Rezaee_health_wearables_intervene

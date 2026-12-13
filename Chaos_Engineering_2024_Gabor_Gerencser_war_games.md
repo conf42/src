@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=cN5n-D7XKjw
 
 Chaos engineering war games is a potent tool to drive resiliency goals. We conducted several war games to prepare for the unexpected. This presentation serves as an introduction to chaos engineering war games, offering a collection of lessons learned to assist organizations in jump-starting their war gaming initiatives.
 
+## Key takeaways
+
+- Chaos engineering war games are fire drills for software organizations, and Vodafone UK runs them as tabletop exercises and as environment-based games lasting up to 6 hours.
+- Tabletop exercises are a cheap way to start: one to two hours, no environment needed, ideally under 30 people, with a scribe instead of a recording so participants speak openly.
+- Do not war-game known issues or move to production too early: fix known problems first, use a test environment until incidents are rare, and never let people without domain knowledge play in production.
+- Keep scenarios simple, such as a slow API response that leads to adding a circuit breaker, using Chaos Toolkit or manual console changes, plus primary and backup participants from each team.
+- Gamification like timed contests, chance cards that break the CI/CD pipeline or chat tool, and leaderboards keeps people engaged, while reports, tracked fixes and retests turn findings into lasting improvements.
+
 ## How to cite this talk
 
 Gabor Gerencser, "Chaos engineering war games – prepare for the unexpected", Conf42 Chaos Engineering 2024, February 15 2024. https://www.conf42.com/Chaos_Engineering_2024_Gabor_Gerencser_war_games
