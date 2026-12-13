@@ -519,7 +519,10 @@ for _p in posts:
     _e = (_p.get("linked") or {}).get("event")
     if _e:
         _posts_by_event.setdefault(id(_e), []).append(_p)
-for post in posts:
+# Every file this section writes, in the order it always wrote them (a later write of the same path wins): redirect
+# stubs are written here, the post pages themselves by all CPUs at once (_render_blog_posts, ~4x faster on the runner)
+_blog_writes = {}
+for _i, post in enumerate(posts):
     # just for dev experience - 2s vs 12s
     if "quick" in sys.argv:
         continue
@@ -541,17 +544,44 @@ for post in posts:
                     _olds += ["blog/%s/%s" % (_o, _ps), "%s/%s" % (_o, _ps)]
     for _old in _olds:
         os.makedirs(os.path.dirname(BASE_FOLDER + "/" + _old), exist_ok=True)
-        with open(BASE_FOLDER + "/" + _old + ".html", "w") as f:
+        _blog_writes.pop(BASE_FOLDER + "/" + _old + ".html", None)
+        _blog_writes[BASE_FOLDER + "/" + _old + ".html"] = ("stub", _i)
+    _blog_writes.pop(BASE_FOLDER + "/" + post["path"] + ".html", None)
+    _blog_writes[BASE_FOLDER + "/" + post["path"] + ".html"] = ("post", _i)
+    register_url(post["path"], lastmod=post["updated_iso"])
+
+
+def _render_blog_post(job):
+    path, i = job
+    post = posts[i]
+    template = env.get_template("blog_post.html")
+    # "More from <event>" under the post: the 3 newest other posts of its event (else the 3 newest posts)
+    _ev = (post.get("linked") or {}).get("event")
+    _related = [p for p in (_posts_by_event.get(id(_ev), []) if _ev else posts) if p is not post and not p.get("ExternalURL")][:3]
+    with open(path, "w") as f:
+        f.write(template.render(post=post, related=_related, canonical=post["canonical"], markdown_alt=post["canonical"] + ".md", **context))
+
+
+def _render_blog_posts(jobs):
+    import multiprocessing
+    workers = min(os.cpu_count() or 1, 8)
+    if workers > 1 and len(jobs) > 50 and "fork" in multiprocessing.get_all_start_methods():
+        sys.stdout.flush()
+        sys.stderr.flush()
+        with multiprocessing.get_context("fork").Pool(workers) as pool:   # forked: the workers share everything loaded so far
+            pool.map(_render_blog_post, jobs, chunksize=8)
+    else:
+        for job in jobs:
+            _render_blog_post(job)
+
+
+for _path, (_kind, _i) in _blog_writes.items():
+    if _kind == "stub":
+        with open(_path, "w") as f:
             f.write('<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex">'
                     '<meta http-equiv="refresh" content="0; url=%(to)s"><link rel="canonical" href="%(to)s"><a href="%(to)s">Moved</a>'
-                    % {"to": post["canonical"]})
-    with open(BASE_FOLDER + "/" + post["path"] + ".html", "w") as f:
-        template = env.get_template("blog_post.html")
-        # "More from <event>" under the post: the 3 newest other posts of its event (else the 3 newest posts)
-        _ev = (post.get("linked") or {}).get("event")
-        _related = [p for p in (_posts_by_event.get(id(_ev), []) if _ev else posts) if p is not post and not p.get("ExternalURL")][:3]
-        f.write(template.render(post=post, related=_related, canonical=post["canonical"], markdown_alt=post["canonical"] + ".md", **context))
-        register_url(post["path"], lastmod=post["updated_iso"])
+                    % {"to": posts[_i]["canonical"]})
+_render_blog_posts([(_path, _i) for _path, (_kind, _i) in _blog_writes.items() if _kind == "post"])
 
 # replaced posts (Status replaced:<ShortURL>, Marek 2026-11-09): the old URL redirects to the post that superseded it
 _live = {p.get("ShortURL"): p for p in posts}
