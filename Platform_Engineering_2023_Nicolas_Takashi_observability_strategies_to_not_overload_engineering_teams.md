@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=PJDT_GzeWXg
 
 Revolutionize your engineering team's approach to observability with game-changing strategies that won't overload them. Learn how to streamline observability with Proxy, OpenTelemetry, and eBPF approaches. Build better products by empowering your engineers to focus on what really matters!
 
+## Key takeaways
+
+- Platform teams should offer observability as a service, so standard HTTP, gRPC and Kafka metrics and basic traces arrive without code changes and engineers only instrument what matters to the product.
+- The proxy strategy uses ingress and egress NGINX proxies to emit traces to Jaeger and turn access logs into Prometheus metrics, giving the same telemetry for every service whatever its language.
+- Once access log data such as status codes and paths is available as metrics, dropping successful 200 log lines saves storage and network costs.
+- OpenTelemetry auto-instrumentation patches code at runtime to create spans and propagate context, and the collector's spanmetrics connector turns traces into request rate and p99 latency metrics.
+- eBPF tools such as Cilium with Hubble collect L7 HTTP metrics and network flows between Kubernetes workloads at the kernel level, and combining proxy, OpenTelemetry and eBPF gives views at every layer.
+
 ## How to cite this talk
 
 Nicolas Takashi, "Observability strategies to not overload engineering teams", Conf42 Platform Engineering 2023, September 7 2023. https://www.conf42.com/Platform_Engineering_2023_Nicolas_Takashi_observability_strategies_to_not_overload_engineering_teams

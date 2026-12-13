@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=0xpgLo4-cX4
 
 Dive into the quantum realm of LLMs! Join me as we unravel the superposition in LLM feature representations, exploring the intersection of finance, technology, and AI interpretability. Unearth insights from my journey at Bloomberg, Palantir, and my pursuit of mechanistic interpretability.
 
+## Key takeaways
+
+- Mechanistic interpretability hypothesizes that LLM representations are linearly decomposable into features, supported by word-vector arithmetic such as aunt minus uncle plus man giving woman.
+- Lossless linear encoding needs as many orthogonal directions as features, yet GPT-2 has only a few hundred thousand neurons while plausibly encoding far more features of language.
+- Superposition resolves the puzzle: because features are sparse and rarely active together, a network packs extra features into nearly orthogonal directions and lets nonlinearities filter the small interference.
+- Under superposition, models prioritize more important features, so with no sparsity a network represents only as many features as it has dimensions.
+- Anthropic trained sparse overcomplete autoencoders on a one-layer transformer's 512-neuron MLP layer, expanding up to about 131k units and extracting far more than 512 interpretable features, such as Arabic script or DNA sequences.
+
 ## How to cite this talk
 
 Boluwatife Ben-Adeola, "Superposition in LLM Feature Representations", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Boluwatife_BenAdeola_superposition_feature_representations

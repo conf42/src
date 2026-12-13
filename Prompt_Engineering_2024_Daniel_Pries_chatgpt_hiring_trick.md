@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=pBtC1pL7fk8
 
 I had my company hire "Chet Gupta," aka ChatGPT—a model software engineer with a fantastic resume and perfect answers that doesn’t exist. In this talk, we will walk through the circumstances that allowed this to happen.
 
+## Key takeaways
+
+- After ChatGPT 3.5 launched, running the company's automated coding assessment questions through it showed many could be solved easily, so those questions had to be retired.
+- On a Java ConcurrentHashMap question, the ChatGPT answer was closer to correct than the interview rubric itself, showing generated answers can outperform the gatekeepers.
+- Competency-based interview questions in the STAR format can be answered convincingly with light prompting, so a well-structured answer is no proof of real experience.
+- Watch for interview fraud such as lips not matching audio or keyboard sounds while the candidate supposedly speaks, and scrutinize sourcing vendors that send fraudulent candidates.
+- Add live social checks, like asking a candidate to read and respond to a handwritten note on camera, because automated tests and adaptive screens alone are now one prompt away from being beaten.
+
 ## How to cite this talk
 
 Daniel Pries, "How you can trick your company into hiring ChatGPT", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Daniel_Pries_chatgpt_hiring_trick

@@ -12,6 +12,14 @@ In this talk, we’ll explore recent advances in object detection, comparing the
 
 This is aimed at a general audience familiar with Python. Knowledge of Computer Vision is a plus but not a requirement as we’ll introduce the necessary concepts. We’ll ground the presented model architectures and libraries on the task of object detection applied to aerial datasets and demonstrate that state-of-the-art methods are within everyone’s reach.
 
+## Key takeaways
+
+- Drone imagery is harder than natural images because of varying altitude, object scale, weather, lighting, motion blur and occlusion; the VisDrone dataset has about 6,000 training images used here to detect cars.
+- Two-stage detectors such as Faster R-CNN use a region proposal network to cut candidate regions, while one-stage RetinaNet samples densely and uses focal loss to down-weight easy background examples.
+- With Detectron2, a ResNet-50 backbone and feature pyramid networks, Faster R-CNN and RetinaNet reached similar COCO average precision, with RetinaNet better on large cars and worse on small ones.
+- The Detection Transformer from Hugging Face flattens CNN feature maps into a sequence, predicts objects in parallel from learned object queries and uses Hungarian bipartite matching loss.
+- DETR performed well on large objects but poorly on small and medium ones in aerial images, so CNN detectors remain strong baselines until multi-scale ideas similar to FPN are applied to transformers.
+
 ## How to cite this talk
 
 Eduardo Dixo, "Object Detection using Transformers and CNNs - A Drone Case Study", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Eduardo_Dixo_Object_Detection_Transformers_CNNs_Drone_Case_Study

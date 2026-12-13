@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=O10ZtBsAMtA
 
 In this talk, we will learn about the advantages of Apache Arrow and Arrow Flight as a data format and framework for transporting large datasets. Then, we'll explore how to leverage the Arrow Flight Python Client to build an InfluxDB Python Client, work with Pandas and InfluxDB, and create a CLI.
 
+## Key takeaways
+
+- InfluxDB 3 is built on the FDAP stack: Arrow Flight for transport, DataFusion for SQL and InfluxQL queries, Apache Arrow in memory and Parquet on disk.
+- Columnar storage lets a max query scan one column instead of every row, and neighbouring same-type values compress cheaply, which suits high-volume time series.
+- A benchmark of InfluxDB 3 at a dimensionality of 160,000 ingested around 329 million rows per hour, roughly 4 million values per second.
+- The plain Arrow Flight client gives database-agnostic boilerplate where only the query JSON changes, while Flight SQL returns streams that differ between languages.
+- The InfluxDB v3 Python client wraps Arrow Flight and can return query results directly as Pandas or Polars data frames for forecasting and anomaly detection.
+
 ## How to cite this talk
 
 Anais Dotis-Georgiou, "Leveraging the Apache Flight Python Client and InfluxDB", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Anais_DotisGeorgiou_apache_flight_influxdb

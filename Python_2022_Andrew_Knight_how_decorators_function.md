@@ -18,6 +18,14 @@ In this talk, we'll learn all about decorators:
 
 We'll walk through plenty of example code together. We'll also touch lightly on Functional Programming (FP) and Aspect-Oriented Programming (AOP) concepts to build a firm understanding about how decorators work. After this talk, you should be able to use decorators effectively in your own Python projects!
 
+## Key takeaways
+
+- A decorator is a function that takes a function, defines an inner wrapper around it and returns that wrapper, which works because Python functions are first-class objects.
+- Put functools.wraps on the wrapper so the decorated function keeps its own name and help, and pass all positional and keyword arguments and the return value through.
+- Nested decorators apply from the one closest to the function outward, and a decorator with parameters needs an extra outer function that returns the real decorator.
+- Test decorators separately by applying them to simple fake functions, covering parameters, arguments, return values, name and help, and saved state such as call counts.
+- Use decorators for cross-cutting aspects such as logging, profiling, input validation, retries and registries, and keep core behaviour and heavy conditionals in the function itself.
+
 ## How to cite this talk
 
 Andrew Knight, "How Decorators Function", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_Andrew_Knight_how_decorators_function

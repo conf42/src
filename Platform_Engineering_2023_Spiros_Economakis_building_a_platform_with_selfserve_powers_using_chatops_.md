@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=FsUQor3PbKI
 
 We will go through how we built Mattermost Cloud with the mindset Platform as a Product and utilise common services for the IDP.  In parallel we will present how we empowered the Platform with self-serve capabilities for all - not only devs - using ChatOps and Github bots.
 
+## Key takeaways
+
+- Mattermost Cloud runs a command-and-control Kubernetes cluster with a provisioner that tells an operator in worker clusters to create workspaces, while a fleet controller hibernates and deletes inactive ones.
+- Instead of building separate test infrastructure, the same SaaS platform serves internal users such as developers, sales, support and DevRel as early adopters, which dogfoods every change.
+- The Spinwick GitHub bot watches pull request labels to spin up a test workspace, comments back the link and status, and destroys it when the label is removed or the pull request closes.
+- The Mattermod bot handles slash commands in pull requests for CLA checks, branch updates, cherry-picks to release branches and end-to-end test runs, and labels stale pull requests.
+- A ChatOps cloud bot lets non-engineers create configurable test workspaces with slash commands from any channel, using tools they already work in daily instead of a new portal.
+
 ## How to cite this talk
 
 Spiros Economakis, "Building a Platform with self-serve powers using ChatOps and Github Bots", Conf42 Platform Engineering 2023, September 7 2023. https://www.conf42.com/Platform_Engineering_2023_Spiros_Economakis_building_a_platform_with_selfserve_powers_using_chatops_

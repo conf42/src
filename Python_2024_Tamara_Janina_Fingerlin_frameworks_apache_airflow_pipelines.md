@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=NHq8gUS5Kb4
 
 You test all your apps; your data engineering and machine learning pipelines should be rigorously tested too! This talk will show you best practices and options to test Apache Airflow pipelines using common Python testing frameworks that can be integrated into a CI/CD pipeline.
 
+## Key takeaways
+
+- Airflow pipelines are plain Python code, so the same software engineering practices apply: unit tests, version control and CI/CD before anything reaches production.
+- The Astro CLI adds local checks on top of the Airflow CLI: astro dev parse catches import errors, duplicate task IDs and cycles, and astro dev pytest runs everything in the tests folder.
+- Adding dag.test() under an if __name__ == '__main__' block lets you step through a DAG in VS Code or PyCharm with a debugger, with injected dates, connections, variables and config.
+- DAG validation tests can enforce team rules such as catchup set to false, approved schedules, required tags or an allowlist of operators.
+- astro dev upgrade-test checks your DAGs against a newer Airflow runtime and produces a report of every package version that changes before you upgrade.
+
 ## How to cite this talk
 
 Tamara Janina Fingerlin, "How to use common Python frameworks to test Apache Airflow data pipelines", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Tamara_Janina_Fingerlin_frameworks_apache_airflow_pipelines

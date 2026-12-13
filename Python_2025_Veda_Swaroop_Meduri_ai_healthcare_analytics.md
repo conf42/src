@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=rCzRdzcyA4E
 
 Discover how AI is transforming healthcare! From cutting-edge diagnostics with 98.3% sensitivity to predictive analytics reducing readmissions by 28%, our talk unveils strategies to process 1.5PB of data, boost efficiency by 78%, and tackle challenges like data breaches and ethical disparities.
 
+## Key takeaways
+
+- AI diagnostic systems were cited at 87 to 98.3 percent sensitivity across specialties, and CNNs analyzing 400,000 medical images reached 95.8 percent diagnostic accuracy.
+- Predictive models that flag high-risk patients with close to 90 percent accuracy enabled targeted, preemptive care and cut hospital readmissions by 28 percent.
+- Gradient boosting ensembles combining varied patient data predicted clinical outcomes with up to 93.4 percent precision, supporting personalized treatment plans.
+- AI accuracy can vary by up to 34 percent across demographic groups, so models must be checked for bias before clinical use.
+- Only 38 percent of providers feel able to explain AI-driven decisions, which makes interpretable models, strong security frameworks and patient education prerequisites for adoption.
+
 ## How to cite this talk
 
 Veda Swaroop Meduri, "AI in Healthcare: Predictive Analytics Transforming Patient Care with 37.5% CAGR Growth by 2030", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Veda_Swaroop_Meduri_ai_healthcare_analytics

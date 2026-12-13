@@ -12,6 +12,14 @@ We will talk about how to use Python with different tools and services to perfor
 
 While discussing these concepts, tools, frameworks, and techniques, we will provide several examples and recipes on how these ML workflows and systems solve different business requirements (e.g., finance, digital transformation, automation, sales).
 
+## Key takeaways
+
+- Team coding rules make reviews easier: split any function over 20 lines into smaller ones, follow PEP 8, write testable code, and avoid try-except blocks that silently swallow errors and lose records.
+- Learning an ML platform such as Amazon SageMaker takes days, while building the same flexible training and deployment stack from scratch can take months and still lack debugging and model monitoring.
+- For an endpoint called only a few times a day, deploying the model in AWS Lambda behind API Gateway costs almost nothing compared with an always-on instance.
+- Deployed models degrade over time, so monitor for model drift and use production variants, such as an 80/20 traffic split, to compare a new model before replacing the old one.
+- Automated hyperparameter tuning runs many short training jobs in parallel in the cloud, and transient training instances keep costs down when fine-tuning large models such as BERT.
+
 ## How to cite this talk
 
 Joshua Arvin Lat, "Machine Learning Engineering Done Right: Designing and Building Complex Intelligent Systems and Workflows with Python", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Joshua_Arvin_Lat_machine_learning_ai__engineering__metaprogramming__deep_learning_data_s

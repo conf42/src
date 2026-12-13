@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ATKLVC9FncM
 
 Discover how cutting-edge neural ranking architectures are transforming real-time personalization! From embedding-based indexing to attention-driven insights, this talk unveils strategies to boost accuracy, cut latency, and skyrocket conversions—giving your business the edge it needs to thrive!
 
+## Key takeaways
+
+- Split personalization into a multi-tower setup: one tower retrieves a broad candidate set, such as 100 products, and a second ranks them using user history and context.
+- Semantic search with embeddings and transformer models like BERT or T5 matches intent rather than keywords, and lighter models like DistilBERT with pruning and quantization keep it fast.
+- Vector databases such as Pinecone with HNSW indexing provide approximate nearest neighbor retrieval that stays fast across millions of items, feeding a ranking model afterward.
+- Layered caching of embeddings, user profiles and popular results, with smart invalidation and edge delivery, cuts latency during traffic spikes like flash sales.
+- Stream clicks and views through Kafka or Kinesis, transform them with Flink or Spark Streaming using time decay, and serve updated features to models on TensorFlow Serving or Triton in real time.
+
 ## How to cite this talk
 
 Vedant Agarwal, "Mastering Real-Time Personalization: Innovations in Neural Ranking Architectures", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Vedant_Agarwal_personalization_neural_ranking

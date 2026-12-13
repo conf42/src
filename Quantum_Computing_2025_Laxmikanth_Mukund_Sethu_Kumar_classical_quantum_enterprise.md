@@ -12,6 +12,14 @@ Rather than diving deep into quantum mechanics, this talk focuses on what real-w
 
 Ideal for system architects, engineering leads, and technology strategists looking for a grounded, enterprise lens on the quantum shift.
 
+## Key takeaways
+
+- Treat quantum as augmentation of classical systems rather than a replacement: classical keeps reliability and security, quantum takes combinatorial optimization, ML acceleration and molecular simulation.
+- Today's DevOps stacks lack quantum job orchestration, state isolation and latency tolerance, so put a middleware layer in front that handles session management, job queuing, retries and result normalization.
+- Decouple quantum logic from orchestration logic, for example with Kafka events triggering serverless functions such as AWS Lambda that submit jobs to Amazon Braket.
+- Use vendor-neutral formats such as QIR and OpenQASM for interoperability, zero-trust authentication across classical and quantum, and Prometheus and OpenTelemetry for quantum job telemetry.
+- Follow a five-step roadmap: identify quantum-suitable problems, build an emulator sandbox, integrate with message buses, pilot a hybrid service off the critical path, then promote to production.
+
 ## How to cite this talk
 
 Laxmikanth Mukund Sethu Kumar, "Bridging Classical and Quantum: Preparing Enterprise Architecture for the Quantum Era", Conf42 Quantum Computing 2025, June 19 2025. https://www.conf42.com/Quantum_Computing_2025_Laxmikanth_Mukund_Sethu_Kumar_classical_quantum_enterprise

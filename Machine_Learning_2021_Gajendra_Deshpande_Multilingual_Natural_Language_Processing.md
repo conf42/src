@@ -19,6 +19,14 @@ Outline
 6. code walkthrough for multi-source and multilingual summary generation (10 Minutes)
 7. Conclusion and Questions (05 Minutes)
 
+## Key takeaways
+
+- A multi-source, multilingual summary pipeline extracts text from every format, detects the language, translates everything into one common language, processes it, then translates the result into the target language.
+- Transliteration writes language A in the script of language B, while translation converts meaning between languages, and translation must follow context rather than word-for-word mapping.
+- SpeechRecognition extracts text from audio with offline engines such as CMU Sphinx or cloud APIs, pytesseract reads text from images, and Beautiful Soup scrapes text from web pages.
+- The unofficial googletrans package detects and translates languages but is unstable and capped at 15,000 characters per request, so production use calls for the official translation API.
+- Library coverage is uneven: Stanza supports 66 languages but lacked named entity recognition for Hindi, and iNLTK, Indic NLP Library and Polyglot each cover different feature sets, so some features must be hard-coded.
+
 ## How to cite this talk
 
 Gajendra Deshpande, "Multilingual Natural Language Processing using Python", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Gajendra_Deshpande_Multilingual_Natural_Language_Processing

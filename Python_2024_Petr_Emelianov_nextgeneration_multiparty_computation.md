@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=_h4IhB6KCHs
 
 Dive into the future of privacy-enhancing technologies! Join me on a thrilling exploration of Next-Gen PeT, unveiling the Python-powered innovations shaping the evolution of Multi-Party Computation. A must-attend for Python devs eyeing the forefront of privacy tech!
 
+## Key takeaways
+
+- Security stops thieves, but privacy also limits well-meaning parties like banks and retailers, and leaked biometrics are hardest to fix because you cannot change your face.
+- Secure multi-party computation rests on secret sharing: a number is split into random shares that reveal nothing alone, yet parties can add their shares to compute a sum privately.
+- Replicated sharing across three non-colluding servers enables private multiplication, and chaining additions and multiplications lets models like linear regression run on secret data.
+- Two banks can feed client data into a credit-scoring regression held by a model owner without either side revealing its data or the model weights.
+- MPC needs cryptographic randomness rather than Python's standard random module, modular arithmetic, protection against malicious and colluding parties, and accepts network overhead.
+
 ## How to cite this talk
 
 Petr Emelianov, "Next-Generation PeT: Exploring the Future of Multi-Party Computation Software", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Petr_Emelianov_nextgeneration_multiparty_computation

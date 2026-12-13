@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=SVsdcUDziwI
 
 Unlock the power of Enterprise Application Integration (EAI) to boost customer engagement and retention! Discover how strategic EAI implementation enhances personalized offer management, increases conversion rates, and reduces costs.
 
+## Key takeaways
+
+- Offer management depends on integration: when purchase history, inventory, payments and CRM data stay siloed, marketing works from outdated segments and cannot personalize offers in real time.
+- Enterprise application integration comes in four forms: presentation integration at the UI level, now outdated; business process integration; data integration; and communication integration through APIs and microservices.
+- Point-to-point integrations do not scale; hub and spoke, bus and middleware approaches centralize logic, while microservices are the most widely used today because they are lightweight and deployable anywhere.
+- Sephora used integration to recognize app users in its stores and consolidate regional affiliates, and Shell unified data from several loyalty programs so pricing analysts could make station-level decisions.
+- An EAI rollout runs through planning, modeling, implementation and maintenance, and integrated data enables next-best-action offers, with reported gains such as a 29 percent rise in email open rates.
+
 ## How to cite this talk
 
 Vamsi Srivangipuram, "Optimizing Offer Management Through Enterprise Application Integration (EAI): A Data-Driven Approach", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Vamsi_Srivangipuram_management_integration_datadriven

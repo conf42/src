@@ -12,6 +12,14 @@ So I will put the levers on screen, context by context, and then walk a single r
 
 Then the part platform engineers came for. There are two boundary lines here, and most designs only draw one. The context line asks what a thing governs. The ownership line asks who gets paged when it is wrong. Both lines agree at the charter, which belongs to development, and both agree at the factory, which belongs to platform. They cross inside the harness, which is where your org-design arguments have been living all along. You leave with that split named component by component, and with the rule that makes shared ownership survivable.
 
+## Key takeaways
+
+- Split agent setup into three layers: the charter says what the repository is about, the harness decides how a turn happens, and the factory decides how work ships.
+- Dependencies point one way, factory to harness to charter: a harness that cannot run a turn with the factory switched off has its arrow pointing the wrong way.
+- A gate can sit on six rungs that alternate inference and determinism: charter rule and hook, harness judge and predicate, factory review and stage gate.
+- In the harness, platform sets the policy floor and development may only tighten it; a repository that can loosen the floor has only a default, so legitimate loosening gets a named escape hatch.
+- For any new rule ask what it governs (a project, a turn or a delivery), who gets paged when it is wrong, and whether the governed entity can edit it.
+
 ## How to cite this talk
 
 Ian Johnson, "Whose gate is it?", Conf42 Prompt Engineering 2026, October 29 2026. https://www.conf42.com/Prompt_Engineering_2026_Ian_Johnson_gate_whose_it

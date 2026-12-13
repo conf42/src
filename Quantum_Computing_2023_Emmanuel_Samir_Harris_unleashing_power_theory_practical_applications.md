@@ -12,6 +12,14 @@ This talk aims to provide a comprehensive overview of quantum computing, coverin
 
 Finally, we will showcase real-world use of cases and success stories, illustrating how quantum computing transforms industries and opens up new frontiers of innovation. Join us on this journey into the quantum realm and discover the immense potential of this game-changing technology.
 
+## Key takeaways
+
+- Shor's algorithm factors large numbers efficiently and threatens RSA, while Grover's algorithm searches an unsorted database in about the square root of N steps instead of N.
+- Superconducting qubits are popular for scalability but struggle with stability and noise, while trapped-ion qubits offer longer coherence times; topological and photonic qubits are also being explored.
+- Qiskit from IBM offers a high-level, open-source toolkit for building and running circuits on hardware or simulators, while Cirq from Google gives fine-grained, gate-level control.
+- Quantum error correction codes such as the surface code encode information redundantly on a 2D qubit grid so errors can be detected and corrected without measuring the fragile state directly.
+- Practical targets include molecular simulation for drug discovery, route and supply chain optimization, portfolio and risk modeling, and quantum-resistant cryptography.
+
 ## How to cite this talk
 
 Emmanuel Samir Harris, "Unleashing the Power of Quantum Computing: From Theory to Practical Applications", Conf42 Quantum Computing 2023, June 29 2023. https://www.conf42.com/Quantum_Computing_2023_Emmanuel_Samir_Harris_unleashing_power_theory_practical_applications

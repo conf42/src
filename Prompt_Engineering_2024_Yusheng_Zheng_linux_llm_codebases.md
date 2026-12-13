@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=mW0c_3KRAoQ
 
 Feel lost in massive codebases like the kernel? RAG and fine-tuning fall short on some questions. Since development is a social event, what if we could survey every developer about each commit? With Code-Survey, we treat AI as survey participants, turning unstructured data into actionable insights.
 
+## Key takeaways
+
+- In-context learning, RAG and fine-tuning struggle with high-level questions about huge codebases like the Linux kernel, because of context limits, retrieval precision and cost.
+- Code-Survey treats LLMs as survey participants: each commit, email or discussion is answered against a designed questionnaire, turning unstructured history into a structured dataset.
+- Applied to the eBPF subsystem, the survey showed new eBPF instructions coincide with more verifier bugs, and new helpers or kfuncs usually require verifier changes.
+- Predefined answer categories, an explicit 'not sure' option, agent self-review and consistency checks reduce hallucinated or contradictory survey answers.
+- Human experts are still needed to design survey questions and validate results, with LLVM and Kubernetes planned as next targets.
+
 ## How to cite this talk
 
 Yusheng Zheng, "Can LLMs Understand the Linux Kernel? An LLM-Powered Approach to Understanding Large Codebases", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Yusheng_Zheng_linux_llm_codebases

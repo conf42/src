@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=NuSkiZr_FCc
 
 Discover how Python is revolutionizing algorithmic trading with cutting-edge AI. From reinforcement learning to sentiment analysis, learn how these technologies boost returns and enhance decision-making. Get ahead with practical insights into the future of trading!
 
+## Key takeaways
+
+- Reinforcement learning suits trading because it keeps testing strategies and adapting to shifting market conditions, where static models break down.
+- LSTM networks capture long-term dependencies in historical price data and were cited as improving predictive accuracy by about 15 percent over standard techniques.
+- Sentiment analysis of news, earnings reports and social media was linked to a 10 percent gain in intraday performance, especially for small cap stocks.
+- AI trading faces data overload, biased training data, regulatory compliance and black-box explainability, so models must be built transparently and responsibly.
+- Effective AI trading needs high performance computing and millisecond, low-latency execution, and developers need financial and risk knowledge as much as ML skills.
+
 ## How to cite this talk
 
 Sunny Guntuka, "Algorithmic Trading with Python: AI-Driven Techniques in Financial Markets", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Sunny_Guntuka_trading_algorithmic_python

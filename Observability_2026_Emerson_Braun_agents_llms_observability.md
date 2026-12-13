@@ -25,6 +25,14 @@ We will also discuss privacy-aware telemetry: what to record, what to redact, an
 
 The session closes with practical metrics and debugging patterns for production agents: task success rate, tool error rate, retry loops, escalation rate, cost per successful task, and time to diagnose a failed execution. Attendees will leave with a concrete checklist for instrumenting agent workflows and answering the question every production team eventually faces: did the agent fail, did a tool fail, or did we give the system the wrong context in the first place?
 
+## Key takeaways
+
+- A confident agent answer is a claim, not evidence; observe the execution by recording the context used, the decision made, the action taken and the verified real-world outcome.
+- Version prompts, context and policies in every trace, so you can prove which refund policy an agent applied when a 30-day rule was replaced by a 40-day one.
+- Model agent workflows as state machines with idempotency keys, record every step in an append-only ledger, and automate recovery decisions such as retry, reroute, compensate or escalate rather than blind retries.
+- Match autonomy to risk: read and search run autonomously, reversible actions run within limits and budgets, and high-impact actions always need a human approval bound to the exact action.
+- Redact credentials and personal data before telemetry export, keep only versions, routes, statuses and outcomes, and count tool calls, retry loops and recovery waits in the real cost of a task.
+
 ## How to cite this talk
 
 Emerson Braun, "Make Agents Observable: Tracing Decisions, Tool Calls and Recovery", Conf42 Observability 2026, September 10 2026. https://www.conf42.com/Observability_2026_Emerson_Braun_agents_llms_observability

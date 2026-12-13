@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=AIg1cvT9ahs
 
 Unlock business potential with LLMs! Learn strategic use case selection, navigate proprietary vs. external models, build a dynamic PoC team, deploy, refine with customer feedback, and scale success across cases. Embrace an agile, iterative development approach for impactful results.
 
+## Key takeaways
+
+- Opening a business bank account takes about seven days and over 400 pounds per customer, mostly due to back-and-forth document clarifications and reading long contracts.
+- A hard-coded dialogue scenario that gives the LLM small, single tasks keeps a document-collecting chatbot stable, while a separate OCR service, LLM-based extraction and register APIs produce the compliance report.
+- With the AI-prepared compliance report listing discrepancies and customer communication, a compliance officer can decide on an account in about ten minutes.
+- An iframe chat and email-delivered reports enable a bank proof of concept in about a week, avoiding slow deep integration, and Salesforce integration eases later adoption.
+- Answer bank concerns up front: show that OpenAI's corporate API does not train on client data, limit answers to a vetted internal database, and let banks test on their own documents.
+
 ## How to cite this talk
 
 Denis Skokov, "Implementing GenAI in a banking context: A hands-on approach", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Denis_Skokov_genai_banking_implementing

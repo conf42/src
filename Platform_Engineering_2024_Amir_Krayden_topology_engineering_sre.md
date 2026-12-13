@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=c4r9d8RLOXg
 
 Discover how real-time topology graphs can enhance platform engineering by creating a shared framework between SRE and engineering teams, improving reliability and providing crucial runtime context for internal developer platforms – plus what cybersecurity teaches us about closing the loop.
 
+## Key takeaways
+
+- Internal developer portals capture the intended configuration, but miss runtime context such as real resource use, API interactions, third-party dependencies and misconfigurations made outside the portal.
+- Cybersecurity closed the same gap by tying static catalogs of vulnerabilities to runtime facts like deployment and internet exposure, so teams prioritize real risk instead of fixing everything.
+- Feeding a real-time topology graph back into the portal gives SRE and platform teams a common language and lets guardrails for CPU, memory and latency come from production data rather than intuition.
+- Matching the service catalog against the runtime topology speeds root cause analysis, for example by showing whether a degrading service is affected by a third-party dependency.
+- A static topology snapshot goes stale, so use continuous auto-discovery, often eBPF-based, start with hotspot services as quick wins, and expand step by step.
+
 ## How to cite this talk
 
 Amir Krayden, "Bridging the Gap: Real-Time Topology as the Connective Tissue Between Platform Engineering and SRE", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Amir_Krayden_topology_engineering_sre

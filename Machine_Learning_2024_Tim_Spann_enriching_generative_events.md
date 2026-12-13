@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ktVVdJB306U
 
 Let's build streaming pipelines that convert streaming events into prompts and call LLMs and process the results.
 
+## Key takeaways
+
+- Load existing documents into the vector store once as a carefully checked batch, then stream new content such as articles or Slack messages in real time.
+- Apache NiFi 2.0 makes Python a first-class citizen, so custom Python processors like address-to-latitude-longitude lookup can run across the whole cluster, provided you use Python 3.10 or newer.
+- A NiFi flow can read a Medium RSS feed, convert it to JSON, chunk the HTML, store vectors in Milvus, push text to Kafka and notify a Slack channel automatically.
+- Before calling LLMs, filter incoming prompts by channel and bot origin, clean them with a safety model, and route questions like stock prices or weather to real data sources instead.
+- Use a semantic cache such as GPTCache to skip LLM calls for questions already answered, saving money, time and bandwidth, and send prompts to several models like Mistral 7B, Phi-3 and Llama 3 in parallel.
+
 ## How to cite this talk
 
 Tim Spann, "Enriching Generative AI as Events in Real-Time Streaming Pipelines", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Tim_Spann_enriching_generative_events

@@ -14,6 +14,14 @@ These steps include establishing a quantum computing office, partnering with maj
 
 By the end of this talk, attendees will gain valuable insights into how consultancy and governance solutions can aid sectors in preparing for the quantum computing revolution and thriving in the quantum era.
 
+## Key takeaways
+
+- Sectors should prepare for quantum computing proactively, building a foundational understanding of its risks and applications before it disrupts their markets.
+- Quantum readiness brings competitiveness through informed decisions and cost reductions, better security through risk assessments and governance, and data structured for quantum algorithms.
+- There are three routes to readiness: set up an in-house quantum computing office, contract with established quantum computing companies, or engage with bodies like the US National Quantum Coordination Office or the European Quantum Flagship.
+- Government standards for the quantum field would reduce duplicated effort between organizations and encourage knowledge exchange.
+- A proposed international Quantum Computing Standards organization, modeled on ISO, would publish standards, give guidance and certify sectors following responsible research and innovation principles.
+
 ## How to cite this talk
 
 Abdullah Alsalman, "Empowering Sector Readiness with Quantum Solutions", Conf42 Quantum Computing 2023, June 29 2023. https://www.conf42.com/Quantum_Computing_2023_Abdullah_Alsalman_empowering_sector_readiness

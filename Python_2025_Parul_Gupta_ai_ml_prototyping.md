@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=GqIgy_wVNfA
 How you wondered how tech giants are able to deliver the AI models fast? Do you want to know the ideas behind an accelerated prototyping experience?
 Let's take a inspiration from these efficient tooling improvements, gain a futuristic perspective and discuss them to grow together.
 
+## Key takeaways
+
+- The AI lifecycle is a loop with constant back and forth, and its ML prototyping phase of data engineering plus model development is where speedups pay off most.
+- Bento, Meta's internal Jupyter distribution, schedules notebooks to rerun reports at any cadence on any server with privacy-aware permissions, inspired by Papermill.
+- Persistent sessions and notebook recovery keep long-running computations alive when the laptop sleeps or Wi-Fi drops, so users resume later with results intact.
+- One-click debugging between VS Code and notebooks, with notebooks inside the IDE, lets engineers move code in and out of exploration without rebuilding dependencies.
+- Conda environments give researchers per-project dependency versions inside a single-version monorepo, and running Conda as a Jupyter kernel brings research and production closer.
+
 ## How to cite this talk
 
 Parul Gupta, "Accelerating AI Lifecycle: Meta's Fast ML Prototyping Insights", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Parul_Gupta_ai_ml_prototyping

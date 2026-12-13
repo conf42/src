@@ -18,6 +18,14 @@ The core design decision is a confidence gate. Composite scores for enterprise h
 
 ADOF is proposed for future validation, with illustrative targets such as up to a 40% reduction in repetitive Level-1 requests. Viewers will leave with a reference architecture and practical design patterns for building proactive, governed automation into their own platforms.
 
+## Key takeaways
+
+- Unify before you automate: correlating endpoint telemetry, ITSM tickets and asset metadata turns isolated crashes into a visible systemic issue, and up to 40% of level one requests could be anticipated this way.
+- RAG grounds operations agents in enterprise runbooks, KB articles, postmortems and vendor docs, with continuous ingestion so new resolutions are available immediately.
+- Use specialized agents for incident prediction, asset health, auto-remediation, procurement, user experience and compliance, rather than one general-purpose AI.
+- Gate every action on a composite score of enterprise health, business impact and historical automation success: above 85% runs autonomously, 60 to 85% becomes a one-click recommendation, below 60% goes to manual review.
+- Capture every outcome and human override as a training signal, detect drift when proven fixes start failing, and expand autonomy through five levels from observe to full autonomy.
+
 ## How to cite this talk
 
 Madhu Chenna, "Designing a Self-Healing Ops Platform: Telemetry, RAG, and Confidence-Gated AI Agents", Conf42 Platform Engineering 2026, November 5 2026. https://www.conf42.com/Platform_Engineering_2026_Madhu_Chenna_healing_rag_telemetry

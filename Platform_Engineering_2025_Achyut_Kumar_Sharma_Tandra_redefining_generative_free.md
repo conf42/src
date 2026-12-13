@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=e7lLh7kfmYI
 
 Unlock the future of data integration! Discover how Generative AI is revolutionizing ETL—eliminating code, accelerating pipelines, and empowering anyone to build data workflows with plain English. Say goodbye to bottlenecks and hello to agile, AI-powered data engineering.
 
+## Key takeaways
+
+- Traditional ETL is limited by engineer headcount: every pipeline needs specialist hand coding and constant upkeep, which keeps teams stuck building and maintaining instead of innovating.
+- A generative AI ETL system chains a natural language interface, a semantic parser that maps intent to data entities and transformations, a planner and a runtime engine that emits Spark jobs or SQL.
+- The platform needs a metadata catalog so the AI knows what data exists, credential management that keeps zero trust, intelligent caching and built-in governance.
+- At a financial services firm with over 300 data sources, 85 percent of common integration tasks needed no code, the data engineering backlog fell 40 percent and marketing built over 75 pipelines alone.
+- Across 12 enterprise implementations, pipeline creation time dropped by about 96 percent; start with a focused pilot, then scale with governance and a center of excellence.
+
 ## How to cite this talk
 
 Achyut Kumar Sharma Tandra, "Scalable, Code-Free ETL: How Generative AI is Redefining Data Integration", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Achyut_Kumar_Sharma_Tandra_redefining_generative_free

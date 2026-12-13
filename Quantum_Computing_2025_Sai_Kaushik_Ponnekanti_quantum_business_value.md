@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=TsX2D5U1iiY
 
 Quantum advantage isn't coming—it's here! Discover how today's noisy quantum computers are delivering 20-30% business gains across finance, pharma, and logistics. Get actionable implementation strategies your competitors don't have yet.
 
+## Key takeaways
+
+- NISQ-era value comes from scoped problems that fit tens of qubits and shallow circuits, such as small portfolio optimization, simplified molecules or regional routing sub-problems.
+- Error mitigation such as zero-noise extrapolation, running the same circuit at amplified noise levels and extrapolating back to zero, brings results much closer to classical benchmarks than raw readings.
+- Hybrid workflows work best: classical preprocessing narrows the candidate set, quantum subroutines refine a short list, and classical post-processing interprets the output.
+- Pilots reported modest but real gains, such as a retailer cutting overstock by 10% and stockouts by 8%, and a few basis points of Sharpe ratio improvement on a 30 to 40 asset portfolio.
+- Prototype on noisy simulators before paying for hardware shots, log device, calibration and circuit version metadata for every run, and set clear success criteria against classical baselines.
+
 ## How to cite this talk
 
 Sai Kaushik Ponnekanti, "Quantum Advantage: Unlocking Business Value from Quantum Computing in the NISQ Era", Conf42 Quantum Computing 2025, June 19 2025. https://www.conf42.com/Quantum_Computing_2025_Sai_Kaushik_Ponnekanti_quantum_business_value

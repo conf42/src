@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=VxTS8dnDh3Q
 
 Join our workshop on the future of intelligent chatbot development! Seamlessly integrate Azure Cosmos DB for vectorization, leverage Hugging Face, and craft Prompt Flows within React. This workshop is designed for all audiences looking to learn chatbot development skills and AI development.
 
+## Key takeaways
+
+- An Azure AI Hub holds shared networking, IAM and connected resources such as Key Vault, storage, a container registry and AI Search, with separate projects created underneath it.
+- Uploading PDFs through Azure AI Studio builds a vector index automatically: documents are cracked, chunked, embedded with an Azure OpenAI embeddings deployment and stored in Azure AI Search.
+- Cloning the Q&A on your data Prompt Flow template and pointing its lookup step at the registered index gives a working retrieval chatbot with citations without writing code.
+- Prompt Flow variants let you test up to three different system messages or flavors of the same flow side by side before choosing one to deploy.
+- A deployed flow becomes a key-authenticated REST endpoint whose consume snippet can be pasted into a Flask app, keeping the API key and endpoint in App Service environment variables.
+
 ## How to cite this talk
 
 Konstantinos Passadis, "Azure AI Prompt Flow, Vectors & Embeddings: End-to-End Chatbot Web App with Your Own Data", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Konstantinos_Passadis_azure_promptflow_chatbot

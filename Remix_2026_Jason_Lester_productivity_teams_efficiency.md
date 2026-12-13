@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=fWx5r87dHcA
 
 All the major Cloud vendors provide customers with a rich api based capability to manage your environment. In many cases these apis provide more functionality than is available through the Web console, but less easy to use. By extracting api output and loading into a database this allows you to perform complex analysis on that data, and build applications to enhance your Cloud experience
 
+## Key takeaways
+
+- Cloud consoles sit on top of APIs that expose more metadata, performance and cost data than the web interface shows, and they can be chained like building blocks.
+- The vendor CLI, such as oci compute instance list, handles token-based authentication from a saved config and returns JSON, which is far easier than calling raw REST APIs.
+- Try API work in a lower-security environment first, because without a visual view it is easy to cause damage such as deleting production by mistake.
+- Loading regularly scraped IAM data into a database lets you join groups and policies to see a user's effective privileges and answer who had access last month.
+- An Oracle APEX app over that metadata lets developers start non-production environments on demand with manager approval and ordered start and stop groups.
+
 ## How to cite this talk
 
 Jason Lester, "Doing more with Cloud API's", Conf42 Remix 2026, August 20 2026. https://www.conf42.com/Remix_2026_Jason_Lester_productivity_teams_efficiency

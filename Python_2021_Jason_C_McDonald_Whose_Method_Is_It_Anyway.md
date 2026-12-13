@@ -12,6 +12,14 @@ Python does a shockingly good job at handling multiple inheritance. In this emoj
 
 In the second half of this talk, you'll learn how to actually USE multiple inheritance, in the form of mixins, to make your code easier to maintain.
 
+## Key takeaways
+
+- Python resolves multiple inheritance with the C3 method resolution order, building a superclass linearization and taking the first class in it that defines the method.
+- C3 merges parent linearizations left to right and only brings in a head that appears in no other tail, so a class inheriting from Pizza and Sandwich resolves to Calzone, Pizza, Sandwich, Food, object.
+- When two classes inherit the same parents in opposite orders, C3 raises TypeError: cannot create a consistent method resolution order; aligning the inheritance order fixes it.
+- To force a specific parent's method, call it on the class and pass self explicitly, such as BaristaMixin.brew(self, order, customer).
+- Mixins are composition through inheritance: name them with a Mixin suffix, document the attributes they expect from the host class, and order them carefully since the first match wins.
+
 ## How to cite this talk
 
 Jason C. McDonald, "Whose Method Is It Anyway?", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Jason_C_McDonald_Whose_Method_Is_It_Anyway

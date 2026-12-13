@@ -20,6 +20,14 @@ In this talk, we'll cover three things:
 
 This is a talk for engineers who've felt the weight of their observability stack and wondered if there's a better way. Spoiler: There is! And you can run it tonight.
 
+## Key takeaways
+
+- Even a single Grafana UI usually hides four separate backends for metrics, logs, traces and profiles, so engineers still spend around 15 minutes correlating signals by hand during an incident.
+- Observability forces a trade-off triangle between complete coverage, low cost and operational simplicity, and cutting signals to save money leaves teams blind in the incident that needed the data.
+- Gigapipe is an open source, AGPLv3, single-binary backend that ingests Prometheus, Loki, Tempo, Pyroscope, OpenTelemetry, Datadog and Elastic formats natively, so existing agents and Grafana dashboards keep working.
+- ClickHouse suits telemetry because columnar reads touch only needed columns, labels are plain columns so high cardinality is safe, and LZ4 compression of repetitive data reaches roughly 7-10x.
+- Adopt a unified backend incrementally: point one signal such as logs at it in staging, verify dashboards, then migrate the next signal, with each step only a config change.
+
 ## How to cite this talk
 
 Rita Lopes, "404: Observability Without Trade-offs Not Found - Until We Built Gigapipe", Conf42 Observability 2026, September 10 2026. https://www.conf42.com/Observability_2026_Rita_Lopes_metrics_logging_tracing

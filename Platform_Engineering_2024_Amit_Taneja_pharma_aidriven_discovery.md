@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=fhU-skCt8FE
 
 Dive into how AI-driven platform engineering is transforming pharma! Discover how leveraging AI slashes drug development costs by 70% and speeds up market entry, revolutionizing treatment delivery and response to health crises. Join us for a glimpse into the future of healthcare.
 
+## Key takeaways
+
+- Traditional drug development costs over 2.6 billion dollars and takes more than 12 years per approved drug, largely because experimental screening is slow and manual.
+- AI methods used in drug discovery include deep learning on bioactivity data, virtual screening of chemical libraries, molecular docking simulations and generative models that design new molecules.
+- Exscientia and Sumitomo Dainippon Pharma used AI to produce an immuno-oncology molecule in about eight months, versus the typical four to five years before clinical trials.
+- AI screening of about 6,000 compounds found halicin, an antibiotic effective against drug-resistant bacteria, helped by a data-oriented architecture with centralized pipelines.
+- Platform engineering supports AI drug discovery with automated pipelines, CI/CD for models, autoscaling cloud compute and observability, while AI predictions still need experimental validation.
+
 ## How to cite this talk
 
 Amit Taneja, "Engineering the Future of Pharma: AI-Driven Platforms for Drug Discovery", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Amit_Taneja_pharma_aidriven_discovery

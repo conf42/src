@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=7yZ8KVknLZw
 
 One of the ongoing challenges in the data engineering world remains the local and distributed cloud native storage. In this talk we’ll show hands-on examples of working with fsspec with some of the most popular data tools in the Python community: Pandas, Tensorflow and PyArrow.
 
+## Key takeaways
+
+- Manually syncing data between local disks and the cloud with the AWS CLI or boto3 works but becomes error prone and hard to maintain as projects grow.
+- Library-specific cloud connectors in Pandas or TensorFlow duplicate effort, skip less common object stores and configure things inconsistently.
+- fsspec gives local and remote file systems one interface with caching, transactions and concurrency built in, so Pandas reads S3 through s3fs exactly like a local file.
+- A new storage backend for fsspec only needs to subclass AbstractFileSystem, with AsyncFileSystem for async support, and register through setuptools entry points.
+- The lakeFS fsspec implementation runs each transaction on an ephemeral branch, commits the changes there and merges them into main in one atomic step.
+
 ## How to cite this talk
 
 Guy Hardonag, "Distributed File Systems Made Easy with Python's fsspec", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Guy_Hardonag_file_systems_python

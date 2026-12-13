@@ -10,6 +10,14 @@ Prompt engineering for single turn prompts has a tight feedback loop: change the
 
 I authored the plan operation for agent planning spans in the OpenTelemetry GenAI semantic conventions (open-telemetry/semantic-conventions-genai#97), accepted upstream in May 2026. It makes the reasoning step a first class, portable span, so you can watch a prompting strategy plan, not just its final output. This talk shows how to instrument the planning step, how to tell a planning failure apart from a tool failure, and how to turn that signal into a measurement loop for prompt iteration. I will walk a demo, built for this talk, that catches a planning fault a final answer check would miss.
 
+## Key takeaways
+
+- A correct final answer can hide a wrong plan: a release helper that trusted yesterday's summary said ready and passed the answer check until a failing check appeared.
+- Wrap the planning step in an OpenTelemetry span with the GenAI plan operation, record a small list of chosen tools, and give each tool call its own execute_tool span.
+- Run a plan check next to the answer check, and treat a missing plan span as unknown, never a pass, because instrumentation must be fixed first.
+- Use the trace to choose the fix: a wrong plan points to the prompt or context, a right plan with a failed tool points to timeouts or retries, not the prompt.
+- Test prompt changes like experiments: same model, tools and cases, many runs, separate answer and plan scores, and keep every failure as a permanent test case.
+
 ## How to cite this talk
 
 Krishna Chaitanya Balusu, "You Cannot Fix a Prompt You Cannot See Fail: Debugging the Plan, Not Just the Answer", Conf42 Prompt Engineering 2026, October 29 2026. https://www.conf42.com/Prompt_Engineering_2026_Krishna_Chaitanya_Balusu_debugging_plan_fail

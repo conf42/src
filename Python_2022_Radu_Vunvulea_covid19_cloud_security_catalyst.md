@@ -10,6 +10,14 @@ This session aims to identify the tools that help us build secure applications a
 
 It’s a hands-on session, limited to 10 slides and a lot of demos.
 
+## Key takeaways
+
+- The pandemic pushed 48% of organisations to accelerate cloud migration, often rushing skills and cloud centre of excellence work, so now is the time to review and consolidate security.
+- Use only generally available cloud services in production with sensitive data, since private and public previews carry no SLA, as a Cosmos DB issue in a preview integration showed.
+- Avoid master credentials such as Azure storage account keys; use managed identities, shared access signatures, IP firewall rules and secret scanning that can block commits and rotate leaked keys.
+- Azure RBAC assigns a role to a security principal at a scope such as subscription, resource group or resource, so grant least privilege to groups and remove stale project access.
+- Put a WAF on Azure Application Gateway for OWASP protection, keep default security features on, and use Azure Security Center scores, Azure Advisor and activity logs to track changes.
+
 ## How to cite this talk
 
 Radu Vunvulea, "COVID-19 is a cloud security catalyst", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_Radu_Vunvulea_covid19_cloud_security_catalyst

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=8j58lEQoRLM
 
 Unlock seamless automation across legacy and modern systems: Discover how integrating RPA with Salesforce empowers platform engineers to bridge API gaps, streamline operations, and build resilient, end-to-end workflows that drive digital transformation at scale.
 
+## Key takeaways
+
+- Salesforce Flows, Apex, REST and SOAP APIs, the Bulk API and platform events fall short with legacy systems lacking APIs, file-based processes, external portals and cross-system orchestration.
+- RPA works at the user interface level, driving browsers, desktop apps, terminal emulators and Citrix, and combined with OCR it can extract data from scanned invoices and documents into Salesforce records.
+- Typical integrations include a bot that picks up new Salesforce orders, enters them into SAP and writes back the confirmation number, flagging exceptions for human review as Salesforce cases.
+- Choose between bot-initiated patterns, where bots call Salesforce REST APIs or publish platform events, and Salesforce-initiated ones using outbound messages, platform events or Apex callouts.
+- Start with process discovery and ROI, design bots for resilience with fallback paths, keep human oversight on exceptions, and update bots whenever the target website or screen changes.
+
 ## How to cite this talk
 
 Uday Bheemarpu, "Bridging Legacy and Modern Systems: RPA-Driven Automation in Salesforce Ecosystems", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Uday_Bheemarpu_salesforce_rpa_ecosystems

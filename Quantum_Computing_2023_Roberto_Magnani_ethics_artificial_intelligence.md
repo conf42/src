@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=wKJv3TEljZ0
 
 Different organisations (private, public and international) are starting to develop AI and Quantum computing codes of ethics, through a policy statement that formally defines the role of AI /QC as it applies to the continued development of the human race.
 
+## Key takeaways
+
+- Shor's algorithm breaks today's public key cryptography, while Grover's algorithm weakens symmetric ciphers; AES with 256-bit keys is considered quantum safe but Triple DES is not.
+- NIST selected CRYSTALS-Kyber for general encryption and CRYSTALS-Dilithium, Falcon and SPHINCS+ for digital signatures, with SPHINCS+ kept as a hash-based backup to the lattice schemes.
+- Prepare for quantum-safe migration by classifying data, building a crypto inventory of algorithms and key lengths, and adopting crypto agility with hybrid classical and post-quantum algorithms.
+- Quantum machine learning inherits classical bias from sample, labeling and historical data, so use diverse teams, fairness metrics, bias detection and external audits.
+- Organizations can appoint a digital ethics officer to identify ethical risks in AI and quantum projects, set an ethical strategy and lead governance across the whole organization.
+
 ## How to cite this talk
 
 Roberto Magnani, "Ethics for Quantum Computing and Artificial Intelligence", Conf42 Quantum Computing 2023, June 29 2023. https://www.conf42.com/Quantum_Computing_2023_Roberto_Magnani_ethics_artificial_intelligence

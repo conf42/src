@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Dj3KOknfWbk
 
 Discover how Python is transforming financial data warehousing, enabling 60% faster analytics at major banks. Get hands-on with scalable architectures, optimization techniques for billion-row datasets, and cloud integration patterns that cut costs by 35%. Real code, real performance, real impact.
 
+## Key takeaways
+
+- Financial data warehouses evolved from 1990s batch repositories for regulatory reports to BI-driven risk modeling in the 2000s and today's cloud and hybrid platforms with real-time analytics.
+- A typical architecture feeds transactional systems, market data and regulatory platforms into a staging area for validation and cleansing before loading a core warehouse modeled as star or snowflake schemas.
+- End-to-end data lineage gives auditors a transparent trail and lets teams trace discrepancies quickly, while role-based access, encryption and audits enforce governance.
+- Schema design should cover fact and dimension tables, slowly changing dimensions and clear hierarchies, with indexing and partitioning to keep queries fast at high volume.
+- Well-built warehouses can speed up reporting by 40 to 60% and cut reconciliation effort by about 30%, but initial costs range from 5 to 50 million dollars.
+
 ## How to cite this talk
 
 Bharath Gaddam, "Python-Powered Data Warehousing: Building High-Performance Financial Analytics at Scale", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Bharath_Gaddam_data_warehousing_scale

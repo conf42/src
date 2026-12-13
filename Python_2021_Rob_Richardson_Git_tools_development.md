@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ADvD-DfSTSU
 
 What's in the .git folder? How are commits stored? How do branches work? We'll dive deep into the objects folder, unpack commits, look at the types of DAG nodes, examine object content, and build a complete visualization of the stored content. We'll also quickly look through Git hooks, Git config, and ref logs. Come experience the zen of git.
 
+## Key takeaways
+
+- Everything in the .git/objects folder is zlib-compressed and comes in three types, commits, trees and blobs, which git cat-file -t and -p can show; unchanged files are reused across commits rather than copied.
+- git add already creates the blob in objects, and git commit adds the tree and commit nodes that point to it.
+- Amending a commit does not remove the old one: a secret committed and then amended away stays in the repository until garbage collection, so treat it as exposed.
+- Branches and tags are just files under refs holding a commit hash, and HEAD points at a branch or, in a detached HEAD state, straight at a commit; git update-ref moves a ref without merging.
+- Commits no branch points to can be recovered with git reflog and checked out onto a new branch, as long as git gc has not yet pruned them.
+
 ## How to cite this talk
 
 Rob Richardson, "The Definitive Deep Dive into the .git Folder", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Rob_Richardson_Git_tools_development

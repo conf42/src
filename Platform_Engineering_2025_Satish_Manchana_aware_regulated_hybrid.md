@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=TllEZtvROpk
 
 This talk explores the current regulatory challenges in the Fintech industry and how platform engineering framework is extended to implement policy-driven provisioning, automate compliance gates in CI/CD, and deliver scalable IaaS frameworks in hybrid cloud environments with real world use cases.
 
+## Key takeaways
+
+- Regulations like MiFID II turn into technical requirements, such as millisecond-accurate transaction timestamps with logged NTP drift checks, which only automated evidence collection can prove at scale.
+- Route every resource through infrastructure as code and a policy engine that rejects requests, for example disabled encryption at rest or a public IP on a regulated subnet, before anything is built.
+- Keep the policy engine in its own repository, separate from Terraform modules, so controls can be updated globally when regulators change rules without rewriting infrastructure code.
+- Golden images start from a vendor ISO, apply CIS Level 1 hardening and agents, pass vulnerability scans, are signed, and are rebuilt every two weeks so workloads are replaced rather than patched.
+- Consolidating six regional ways of building the same server into one golden image pipeline and central policy engine cut provisioning from days to under an hour and reduced audit findings.
+
 ## How to cite this talk
 
 Satish Manchana, "Compliance-Aware Platform Engineering: Scaling Hybrid Cloud Automation in Regulated Financial Environments", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Satish_Manchana_aware_regulated_hybrid

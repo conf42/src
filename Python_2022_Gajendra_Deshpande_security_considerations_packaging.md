@@ -18,6 +18,14 @@ Outline
 5. General guidelines for secure coding practices in Python (5 Minutes)
 6. Summary and Questions (3 Minutes)
 
+## Key takeaways
+
+- Python's popularity makes PyPI a target for dependency confusion and malicious packages, and most vulnerabilities come from third-party packages rather than the language itself.
+- Bandit parses each file into an abstract syntax tree and runs plugin groups B1 to B7, catching issues such as Flask debug=True, shell=True subprocess calls, weak keys and raw SQL.
+- A Bandit baseline report in JSON lets known non-issues, like clear-text passwords in unit tests, be ignored while new findings still fail the scan.
+- safety check -r requirements.txt, or piping pip freeze into it, compares installed versions against the Safety DB and tells you which version to upgrade to.
+- Semgrep adds community rules for the OWASP Top Ten across 17+ languages, and packages should be signed with GPG, uploaded with Twine and installed only from trusted sources.
+
 ## How to cite this talk
 
 Gajendra Deshpande, "Security considerations in Python Packaging", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_Gajendra_Deshpande_security_considerations_packaging

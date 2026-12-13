@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=u0HmjJZe8jk
 
 Introducing an open-source library in Python: Quix Streams. It solves all the complexities of stream processing in a cloud-native package with a familiar Pandas DataFrame API interface and lets you work with streaming data similarly to static data in your Jupyter Notebook.
 
+## Key takeaways
+
+- Stream processing pays off when data volume is high or you must react within seconds, for example filtering and downsampling before landing data in storage.
+- Plain Kafka client libraries work well for stateless message-by-message processing, but stateful processing that survives hardware failures is hard to build yourself.
+- Flink and Spark add a heavy Java dependency, jar file chains and Python functions called over sockets, which hurts performance and makes breakpoint debugging impossible.
+- Quix Streams runs pure Python on Kafka and Kubernetes, keeping state on persistent volumes backed by a changelog topic, with a Pandas-like DataFrame API.
+- A crash detection demo computes the absolute accelerometer value and sums it in a 2-second hopping window emitted every 250 ms to ignore short bumps.
+
 ## How to cite this talk
 
 Tomas Neubauer, "Streaming DataFrames: A New Way to Process Streaming Data in Python", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Tomas_Neubauer_dataframes_process_streaming_data

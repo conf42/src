@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=GW0xKU6NUwk
 
 Discover how Partner & Field Automation turned pandemic disruptions into resilience. Learn practical frameworks to streamline supply chains, boost agility, and future-proof operations with digital maturity in an era of global uncertainty.
 
+## Key takeaways
+
+- The pandemic exposed paper-based order processing, spreadsheet tracking, field work needing physical presence, poor inventory visibility and single points of failure in networks.
+- Automating order capture through partner APIs, middleware validation of inventory and routing, and automated fulfillment cut order handling from days to hours.
+- Shipping equipment directly to partner locations with GPS and IoT tracking and milestone notifications replaced the central warehouse step and sped up delivery.
+- Remote configuration templates and on-demand virtual training with automated assessments removed costly site visits and became permanent savings after lockdowns.
+- Organizations with mature automation recovered about 15 times faster than manual peers, and real-time inventory visibility reduced stockouts by around 60 percent.
+
 ## How to cite this talk
 
 Kunal Dixit, "Supply Chain Resilience with Partner & Field Automation: Post-COVID Lessons", Conf42 Prompt Engineering 2025, November 6 2025. https://www.conf42.com/Prompt_Engineering_2025_Kunal_Dixit_supplychain_automation_resilience

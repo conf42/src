@@ -14,6 +14,14 @@ I have been shipping AI-generated code to production since I was fourteen. This 
 
 Tool-agnostic, no live demo. If your team is starting to let agents write the changes you are on call for, this is the failure mode I wish someone had described to me first.
 
+## Key takeaways
+
+- A fabricating LLM output is invisible to classic monitoring: the model call succeeded, Slack returned 200 and uptime was 100% while the stand-up digest invented seven people and a blocker.
+- A prompt is an instruction, not a guarantee; the prompt already said to use only roster names, so every generated output that reaches a human is now checked deterministically in code.
+- A roughly 20-line guard compares names in the digest against the real roster, retries once with a blunter instruction, then falls back to a plain code-built digest that announces itself.
+- Guards must not punish honesty: a presence detector that flagged denials would train the model toward evasiveness, so sentences containing a denial are skipped.
+- Gate output before it reaches people rather than alerting afterwards, and make sure existing tests actually run in CI; 17 unwired test suites let a missing import crash every message for days.
+
 ## How to cite this talk
 
 Artemis Leonardou, "Three Hours Debugging Code I Never Wrote", Conf42 Observability 2026, September 10 2026. https://www.conf42.com/Observability_2026_Artemis_Leonardou_debugging_agents_codegeneration

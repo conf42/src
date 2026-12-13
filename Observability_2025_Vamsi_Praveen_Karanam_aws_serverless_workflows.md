@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=7wmZsEkiYII
 
 When a Step Functions fan-out unleashes thousands of Lambdas, cost spikes, latency cliffs, and tracing gaps follow. By streaming telemetry into a SageMaker-hosted graph neural network, you can pinpoint hot branches in real time and let AI auto-tune chunk sizes to keep SLOs and budgets safe.
 
+## Key takeaways
+
+- Step Functions map-state fan-outs suffer latency cliffs, tracing gaps and cost spikes because the native execution history only shows coarse events, so add an OpenTelemetry span per branch carrying the chunk ID.
+- CloudWatch Embedded Metric Format adds structured counters such as payload bytes, retry count and cold start time inside Lambda logs without agents, at about 2 ms of overhead per invocation.
+- A compact two-layer graph neural network on SageMaker Serverless, about 1.2 million parameters, predicts an ideal chunk size every 60 seconds and a Lambda callback patches the running map state.
+- Guardrails keep the automation safe: chunk changes are capped at 25% within five minutes, concurrency stays below the account quota minus a buffer, and p95 latency plus errors rising for two windows triggers a rollback.
+- On a skewed 10 TB workload adaptive chunking cut throttle errors from 47 to 5 versus static batching, and publishing dollar deltas next to trace IDs won trust from finance.
+
 ## How to cite this talk
 
 Vamsi Praveen Karanam, "AI-Driven Observability for Massive AWS Serverless Workflows", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Vamsi_Praveen_Karanam_aws_serverless_workflows

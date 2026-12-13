@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=kFgh5HI0NKA
 
 Built a healthcare platform serving 700M+ seniors globally? 12M daily API calls, 99.97% uptime, 200ms response times for LIFE-OR-DEATH alerts. From 6-hour deployments to 12 minutes. Kubernetes, chaos engineering, blockchain compliance—see how we solved impossible scale. Lives depend on it!
 
+## Key takeaways
+
+- An event-driven microservices platform handled 12 million API calls a day at 99.97% uptime, processing data from over 50,000 concurrent wearables with sub-200 ms latency for critical health alerts.
+- Custom Kubernetes operators prioritize latency-sensitive work like real-time anomaly detection over batch data ingestion, while autoscaling absorbs travel-season surges of up to 10x.
+- Region-aware data handling with compliance built into infrastructure and application layers lets one platform meet HIPAA, GDPR and local data residency laws at the same time.
+- Chaos engineering for life-critical systems covers network partitions, database failover, 10x load surges and wearables reconnecting with a backlog of data.
+- GitOps pipelines cut deployment time from six hours to 12 minutes, with automated tests that simulate real patient scenarios before release.
+
 ## How to cite this talk
 
 Raphael Shobi A T, "Building Resilient Healthcare Platforms at Scale: Engineering AI-Powered Solutions for 700M+ Global Senior Travelers", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Raphael_Shobi_A_T_solutions_senior_travelers

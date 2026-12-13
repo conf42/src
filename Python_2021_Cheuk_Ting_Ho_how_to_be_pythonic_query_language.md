@@ -19,6 +19,14 @@ In the second part of the talk, we want to stimulate a discussion of what is a g
 
 This talk is for Pythonista at all levels who are interested in starting to design a package in Python, no matter if the audience has published a python library or not. By attending this talk, audiences will learn about how to design a Python package that will be useful to Pythonistas and hopefully encourage more people to publish open-source packages online.
 
+## Key takeaways
+
+- Pythonic code also pays off in speed: pandas aggregations and joins run on optimized NumPy C code and beat looping over a DataFrame row by row.
+- Data such as a family tree is more natural in a graph database like TerminusDB, where one WOQL query finds a mother and maternal grandmother without chains of SQL joins.
+- WOQLpy lets Python users build TerminusDB schemas and queries in Python instead of writing the native JSON-LD by hand, and can return results as pandas DataFrames.
+- Python keywords such as and, or and not cannot be method names, so WOQLpy overloads operators like + and the pipe or falls back to a woql_ prefix.
+- A class-based schema builder that uses type annotations for properties and docstrings for descriptions feels more natural to Python users than chained method calls.
+
 ## How to cite this talk
 
 Cheuk Ting Ho, "How to be Pythonic? Design a Query Language in Python", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Cheuk_Ting_Ho_how_to_be_pythonic_query_language

@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=bddiQ21qrKY
 Taking a model from Jupyter to a production application is not a trivial task.
 In this short talk, we cover the whole process, starting from a Jupyter Notebook and finishing on a deployed model on HuggingFace.co. We'll be using open-source and free services only.
 
+## Key takeaways
+
+- Notebooks are great for experiments but not for deployment, so move the training code into plain Python scripts that a CI pipeline can run.
+- DVC tracks large datasets in git through small hash pointer files and a local cache, keeping the 800 MB image archive out of the repository while recording exactly which data trained each model.
+- DVC pipelines in dvc.yaml act like makefiles for ML: dvc repro reruns only stages whose inputs changed and restores deleted outputs from the cache, with plots and metrics comparable across runs.
+- A DVC remote such as an S3 bucket gives the team a shared cache, so the workflow is git pull, dvc pull, dvc repro, commit, then dvc push.
+- Semaphore CI runs the train and test stages, builds a Docker image, and deploys a Streamlit app with the fine-tuned ResNet-34 cat and dog classifier to Hugging Face Spaces for free.
+
 ## How to cite this talk
 
 Tomas Fernandez, "MLOps: From Jupyter to Production", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Tomas_Fernandez_mlops_jupyter_production

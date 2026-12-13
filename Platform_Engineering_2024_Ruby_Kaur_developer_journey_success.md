@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ranMsqzaD58
 
 Don’t miss this conference session for practical insights into crafting your developer roadmap. We’ll start by discussing pain points and exploring challenges developers encounter. Learn valuable strategies to work backward and propel your technical product forward.
 
+## Key takeaways
+
+- Anchor a developer roadmap in company strategy: a goal like 20 percent revenue growth should translate into prioritizing features such as cross-sell, upsell and renewals.
+- Frame the problem as a How Might We statement with a measurable vision, for example delivering an email communication to customers in under an hour.
+- Interview each persona with the Jobs to be Done framework, then map pain points across requirements, development, UAT, deployment and monitoring and vote on their severity.
+- Plot pain points on an impact versus effort quadrant to separate quick wins and major wins from fill-ins and money pits, which many backlogs are full of.
+- Turn high-impact pain points into epics with clear acceptance criteria, present the roadmap as Now, Next and Later, and start with an MVP before writing requirement documents.
+
 ## How to cite this talk
 
 Ruby Kaur, "Navigating the Developer's Journey: Crafting an Effective Roadmap for Success", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Ruby_Kaur_developer_journey_success

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=WvzGfNAnSys
 
 Learn how AI and prompt engineering can cut Agile delivery overruns, improve estimation accuracy, and detect risks before they derail projects while keeping your teams human-centric, ethical, and high-performing.
 
+## Key takeaways
+
+- Enterprise Agile teams commonly suffer sprint overruns, inaccurate estimates, late-surfacing dependencies and poor resource allocation, which AI planning can target.
+- Capacity models built on historical velocity, skill alignment and seasonal productivity patterns make sprint commitments more realistic than gut-feel planning.
+- Graph-based backlog analysis maps relations between user stories to expose hidden cross-team dependencies and technical debt before they derail later sprints.
+- NLP on standup notes and comments can flag sentiment shifts, collaboration issues and overloaded team members at risk of burnout.
+- Keep AI as decision support: document how recommendations are made, set privacy guardrails on team monitoring, and leave final decisions with humans.
+
 ## How to cite this talk
 
 Hema Yalamancheli, "AI as Your Agile Copilot: Predictable, Risk-Aware, and Human-Centric Delivery in the Age of Prompt Engineering", Conf42 Prompt Engineering 2025, November 6 2025. https://www.conf42.com/Prompt_Engineering_2025_Hema_Yalamancheli_agile_delivery_prompt

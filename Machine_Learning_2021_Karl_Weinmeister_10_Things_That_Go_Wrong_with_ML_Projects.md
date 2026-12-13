@@ -12,6 +12,14 @@ This session will cover what to watch out for in terms of building a model; mode
 
 The good news is that there are solutions. Attendees will hear about best practices and tools that will help address these issues.
 
+## Key takeaways
+
+- Align the model with a business goal and measure it against a baseline of the existing manual, rule-based or earlier ML approach, so you know how much it actually improves.
+- Start with a quick prototype in BigQuery ML or AutoML to uncover data access issues and baseline accuracy early, then iterate rather than jumping straight into full model development.
+- For imbalanced data such as fraud detection, use class weighting, oversampling, undersampling or synthetic data like SMOTE, or optimize AutoML for area under the precision-recall curve.
+- When accuracy stalls, domain expertise and extra data usually beat algorithm tweaks: joining weather data helped flight delay predictions, but late-arriving aircraft is the bigger cause to model.
+- Slice performance with the What-If Tool and TensorFlow Model Analysis, document models with model cards, and use continuous evaluation, continuous training and drift monitoring to catch accuracy decay.
+
 ## How to cite this talk
 
 Karl Weinmeister, "10 Things That Can Go Wrong with ML Projects (and what you can do about it)", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Karl_Weinmeister_10_Things_That_Go_Wrong_with_ML_Projects

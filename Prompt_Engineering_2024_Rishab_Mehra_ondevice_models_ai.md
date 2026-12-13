@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=PIqfZwQHjB8
 
 Discover the game-changing potential of on-device large language models! Learn how innovations from Apple, Mistral AI, and Google Gemma 2B are reshaping AI, optimizing performance, reducing costs, and enhancing privacy. Imagine a world with human-like conversations—right on your device!
 
+## Key takeaways
+
+- Running LLMs on device removes the privacy risk of sending personal data to a provider and any intermediary, and the smaller models needed also cut the carbon footprint.
+- Today's laptops comfortably run models of about 7 to 10 billion parameters with Ollama, such as Llama 3.1 8B, while the 70B model would not fit in memory.
+- Task-specific models win on device: the 7B CodeQwen scored 78 on a coding benchmark versus about 73 for Llama 3.1 8B and produced a nearly working Minesweeper game.
+- Apple Intelligence already runs style transfer, dictation, notification summaries and downloaded-language translation in airplane mode, while full summarization still needed the internet.
+- Reaching GPT-4o quality on device likely needs hardware for around 30 billion parameters, more specialized models, LoRA adapters and better compression.
+
 ## How to cite this talk
 
 Rishab Mehra, "The Disruptive Potential of On-Device Large Language Models", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Rishab_Mehra_ondevice_models_ai

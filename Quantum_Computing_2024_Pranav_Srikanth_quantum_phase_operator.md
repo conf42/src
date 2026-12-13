@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=x2s0THeqm38
 
 The elusive phase operator for oscillators has puzzled scientists since quantum inception. This talk explores the latest breakthroughs, tracing back to Dirac’s phase operator dilemma. Discover how phase and angle operators intertwine and the cutting-edge formulations shaping our understanding today.
 
+## Key takeaways
+
+- Dirac's 1927 phase operator, which splits the annihilation operator into an exponential phase term and the square root of the number operator, fails because that exponential term is not unitary.
+- Louisell in 1963 introduced cosine and sine phase operators with commutation relations against the number operator, but still did not obtain a Hermitian phase operator.
+- The Susskind-Glogower cosine and sine operators do not commute; Carruthers and Nieto showed their commutator equals a term proportional to the vacuum projector.
+- Pegg and Barnett defined the phase operator on a finite-dimensional subspace of the Hilbert space, which is consistent until the dimension is taken to infinity.
+- A valid phase operator must be Hermitian, satisfy cos squared plus sin squared equal to the identity, and evolve linearly in time with the oscillator frequency.
+
 ## How to cite this talk
 
 Pranav Srikanth, "The Elusive Phase Operator: Unraveling Quantum Mysteries", Conf42 Quantum Computing 2024, June 27 2024. https://www.conf42.com/Quantum_Computing_2024_Pranav_Srikanth_quantum_phase_operator

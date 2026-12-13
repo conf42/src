@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=5CZr9hIbrWY
 
 Discover how scalable cloud architectures and advanced APIs are transforming industries! Learn to handle massive workloads, cut costs by 30%, and enable real-time innovation. From e-commerce to streaming, gain actionable insights to optimize efficiency, boost performance
 
+## Key takeaways
+
+- Distributed computing spreads load across many servers so no single machine becomes a bottleneck, the approach Netflix uses to serve over 200 million users through release-day peaks.
+- Elastic scaling adds servers during surges such as flash sales and removes them in quiet hours, so teams stop over-provisioning for peaks and pay only for what they use.
+- gRPC cuts latency for service-to-service calls in microservices, while GraphQL lets clients fetch exactly the fields they need and nothing more.
+- REST still underpins over 80% of enterprise integrations thanks to its simplicity, so newer API styles complement it rather than replace it.
+- Page speed is revenue: a one second delay in page load can cut conversions by up to 7%, which is why platforms aim for 99.9% uptime during peak events.
+
 ## How to cite this talk
 
 Himaja Sabbineni, "Maximizing Performance: Convergence of Cloud Architecture and API Integration in Modern Enterprises", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Himaja_Sabbineni_performance_cloud_architecture

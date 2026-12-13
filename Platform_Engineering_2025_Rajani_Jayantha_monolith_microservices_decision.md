@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=dx0kQ4c8dp8
 
 Learn a proven framework for choosing between microservices and monolith architectures that platform engineers use to build scalable, reliable infrastructure. Real case studies + practical decision criteria = better platform decisions.
 
+## Key takeaways
+
+- Microservices bring independent scaling and deployments five to ten times more frequent, but each network call adds latency and they require service discovery, circuit breakers, Saga-style consistency and distributed tracing.
+- Monoliths suit teams under 20 developers, MVPs, predictable workloads and strong consistency needs, since in-process calls are about a hundred times faster than network calls.
+- Assess organizational readiness before technology: microservices fit larger teams with advanced CI/CD, distributed ownership and an experimental culture, plus a cloud platform ready for container orchestration.
+- Treat architecture as evolutionary: start with a modular monolith, find service boundaries with domain-driven design, and extract services incrementally with the strangler fig pattern.
+- Decoupling a monolithic routing application into microservices, with recorded architecture decisions, made deployments three times faster and cut mean time to recovery in half.
+
 ## How to cite this talk
 
 Rajani Jayantha, "Platform Engineering Decision Framework: Microservices vs. Monolith for Scalable Cloud Infrastructure", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Rajani_Jayantha_monolith_microservices_decision

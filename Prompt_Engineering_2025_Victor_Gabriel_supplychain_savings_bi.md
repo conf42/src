@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=jy1NU0WH6XM
 
 Discover how Kellogg’s unlocked $30M in supply chain savings by combining Power BI analytics with prompt engineering. Learn how AI-driven insights transform data into action, delivering efficiency, agility, and massive ROI in global manufacturing.
 
+## Key takeaways
+
+- Pair Power BI dashboards for structured, real-time facts with a Microsoft Copilot prompt layer so analysts can ask questions like why scrap rates rose in Q3 and get visual answers.
+- An integration engine that joins manufacturing systems, supplier portals and finance data into one source of truth is the foundation the prompt layer depends on.
+- Prompt-driven analysis showed scrap rates 15% above industry benchmarks; standardizing recipes, renegotiating supplier contracts and live alerts reached best-in-class levels within 18 months.
+- Start with the business question rather than the tool, fix data quality early and let AI support human judgment instead of replacing it.
+- To replicate it, pick three to five high-impact areas, build a simple Power BI dashboard, add Copilot gradually, track insights into actions, then scale and standardize.
+
 ## How to cite this talk
 
 Victor Gabriel, "Power BI & Prompt Engineering: Driving $30M in Supply Chain Savings at Kellogg’s", Conf42 Prompt Engineering 2025, November 6 2025. https://www.conf42.com/Prompt_Engineering_2025_Victor_Gabriel_supplychain_savings_bi

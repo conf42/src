@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=Z3dZ-LzS8Gc
 Rust is great at low-level zero-overhead abstractions. Python is great for quick prototyping.
 With PyO3, get the best of both worlds. Migrate code to Rust when you need to without changing its external interface and without violating DRY.
 
+## Key takeaways
+
+- Rust combines zero-cost abstractions with memory safety, making it ideal for performance-critical code that handles untrusted data, such as byte-by-byte parsing of a new format.
+- PyO3 wraps Rust purely with inline annotations like pyclass and pymethods, so no separate Python glue code is needed and bindings change together with the Rust code.
+- Exposing a Rust enum to Python requires deriving Clone and Copy, and a struct needs a constructor marked new under pymethods before Python code can create it.
+- maturin develop installs the extension into the current virtual environment like an editable pip install, and maturin build produces CPU-specific manylinux wheels ready for PyPI.
+- Prototype in Python for fast iteration, then move performance bottlenecks to Rust, accepting its learning curve of mutable references, borrow checking and lifetimes.
+
 ## How to cite this talk
 
 Moshe Zadka, "PyO3: Rust <3 Python", Conf42 Python 2023, March 9 2023. https://www.conf42.com/Python_2023_Moshe_Zadka_pyo3_rust

@@ -17,6 +17,14 @@ I will talk about:
 3. Designing an internal platform compatible with legacy third-party contracts, enabling seamless automated fallback.
 4. Business Impact: How moving to an in-house telemetry platform scaled to 5M+ views and quadrupled user conversion from 8.4% to 31.2%.
 
+## Key takeaways
+
+- Dota 2 Game State Integration sends the client's state as JSON to any endpoint set in a config file, so an operator's computer watching the match became a live data source that beat a provider lagging up to five minutes.
+- Each snapshot repeats all earlier picks and bans, so the Go service keeps per-game state in memory, infers the first team from filled slots, and merges snapshots idempotently into one ordered draft.
+- Captain's Mode and Captain's Draft use different action orders, so the draft type became an operator-selected config option instead of one hardcoded rule set.
+- A signed JWT in the operator config carrying the event and config IDs linked game traffic to the right website event before any Dota game ID existed, and one config covered a whole series.
+- Testing with game replays verified the full path before each match, and keeping the platform's existing partner-data contract let the new source plug in; its widget converted at 31.2% versus 8.4% for the partner widget.
+
 ## How to cite this talk
 
 Egor Kolovertnykh, "Building an In-House Real-Time Telemetry Platform: From Raw Game State Integration to 31% Conversion Gains", Conf42 Platform Engineering 2026, November 5 2026. https://www.conf42.com/Platform_Engineering_2026_Egor_Kolovertnykh_telemetry_game_conversion

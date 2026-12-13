@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=O0TRkjrDh78
 
 Fast and Portable Llama2 Inference on the Heterogeneous Edge: An alternative to Python. Compared with Python, Rust+Wasm apps could be 1/100 of the size, 100 times the speed, and, most importantly, securely run everywhere at full hardware acceleration without any change to the binary code.
 
+## Key takeaways
+
+- LlamaEdge runs any of thousands of Hugging Face models locally with a single install command, and Gemma 2B generated over 60 tokens per second on a Mac while recording.
+- Hosted providers use their largest model even for small tasks, which wastes money, makes fine-tuning harder, and gives up privacy and control, so smaller self-hosted models often fit better.
+- The WasmEdge runtime plus a LlamaEdge app weighs under 30 MB, compared with a 4 GB PyTorch Docker image, and needs no Python dependencies.
+- A Rust app compiled to Wasm on a Mac with Metal ran unchanged on a Linux Azure VM with an NVIDIA GPU and CUDA 12, separating developers who write once from ops who install the right runtime per device.
+- GaiaNet packages a RAG server, with a Qdrant vector database, chat and embedding models and a vectorized knowledge base, into one install command and an OpenAI-compatible API.
+
 ## How to cite this talk
 
 Michael Yuan, "Self-hosted LLMs across all your devices and GPUs", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Michael_Yuan_Selfhost_LLMs_on_Macacross_devices_Fast_and_Efficient

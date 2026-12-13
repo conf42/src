@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ykY4S6PjbHw
 
 Transform your ML analytics with Kubernetes! Learn to deploy scalable, containerized customer segmentation pipelines that automatically scale, reduce costs, and handle enterprise workloads. Real-world microservices patterns for production ML systems.
 
+## Key takeaways
+
+- Splitting the ML pipeline into separate ingestion, feature engineering, training and inference microservices lets each stage scale on its own, so a training spike adds pods only to training.
+- Helm charts with environment-specific overrides keep dozens of ML services on one versioned configuration pattern and make rollbacks instant.
+- Event-driven retraining triggered by detected data drift keeps segmentation models current without manual work or downtime.
+- A container-based feature store with Redis caching and feature versioning gives training and inference identical inputs, sub-millisecond lookups and easy A/B tests or rollbacks.
+- GPU scheduling policies and memory tuning reached 85% GPU utilization, while containerization and autoscaling cut costs by 60% with 99.9% uptime and 40% faster processing.
+
 ## How to cite this talk
 
 Ujjwala Modepalli, "Container-Native ML: Scaling Predictive Customer Segmentation on Kubernetes", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Ujjwala_Modepalli_ml_segmentation_customers

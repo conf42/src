@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=jXR47dubRW8
 
 In a multi-product company it is not uncommon to encounter difficulties managing users. At OwnBackup, we addressed these problems by developing a platform product that improved security, increased developer efficiency and enhanced customer experience. Additionally,it created new revenue streams.
 
+## Key takeaways
+
+- Data residency rules led to isolated regional stacks with separate databases and URLs, forcing customers to sign up and manage users again for every region and product.
+- A central identity provider such as Okta gives each user one identity across regions and products, handling authentication, passwords, MFA and single sign-on in one place.
+- Login uses OpenID Connect on top of OAuth 2.0: the app exchanges an authorization code plus client ID and secret for a JWT, which the regional service validates before starting a session.
+- Traffic between regional services and the global cluster is secured with mutual TLS, where both sides verify certificates, plus machine-to-machine JWTs scoped to the requested permission.
+- The global user service runs as FastAPI with Gunicorn in Docker on managed Kubernetes for scaling and self-healing, and FastAPI's generated OpenAPI docs streamline integration with other teams.
+
 ## How to cite this talk
 
 Hila Israeli, "One Platform Product for All: A Revolution for Customers, Developers, and Sales", Conf42 Python 2023, March 9 2023. https://www.conf42.com/Python_2023_Hila_Israeli_one_platform_product_revolution_customers_developers_sales

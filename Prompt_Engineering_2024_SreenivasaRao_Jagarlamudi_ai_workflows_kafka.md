@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=zYndNpm5558
 
 Unlock the full potential of prompt engineering with real-time AI workflows powered by Apache Kafka! Discover how to process millions of prompts per second, ensure top-tier security with zero-trust architecture, and optimize your AI pipelines.
 
+## Key takeaways
+
+- Batch processing cannot serve AI that must act instantly, such as fraud detection, while Apache Kafka streams events from many sources with latencies below 10 milliseconds.
+- The Kafka Streams API handles joins, aggregations and transformations for tasks like anomaly detection, and ksqlDB lets you filter and join live data with plain SQL.
+- Kafka Connect moves data between Kafka and databases, data lakes and cloud warehouses through pre-built or custom connectors, feeding ML models without manual data movement.
+- Secure proxies in front of AI data pipelines enforce policies, monitor traffic and hide system details, helping meet GDPR and CCPA without significant added latency.
+- Zero trust with Kafka means every access request is authenticated and encrypted, combined with tuned partitioning and replication plus continuous monitoring and alerting.
+
 ## How to cite this talk
 
 SreenivasaRao Jagarlamudi, "Optimizing AI Workflows with Kafka, Secure Proxies, and Modern Architectures in Prompt Engineering", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_SreenivasaRao_Jagarlamudi_ai_workflows_kafka

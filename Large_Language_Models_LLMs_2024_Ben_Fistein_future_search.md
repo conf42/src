@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=lDUMDr4gL_U
 
 Vector databases and semantic search have been around for a while, but the rise of LLMs opened up new horizons in the field of search. In this talk, we'll explore a project codenamed SeSeDB, which allows searching through databases, text, and documents using human language (any language and even images).
 
+## Key takeaways
+
+- Semantic search stores data as vectors, compares them with cosine, Euclidean or Jaccard distance, and returns nearest neighbors to the vector of the user's query.
+- For truly multilingual search, use a language-agnostic embedding model, because GPT-4 effectively translates to English and results can shift with the query language.
+- Embedding 1.5 million records with GPT-4 would have taken years and cost hundreds of thousands of dollars, so use cheaper models for embedding and search and keep the strongest for generation.
+- Complex queries with hard parameters like size ranges or a garage work best as hybrid search, sending filters to keyword or SQL search and the fuzzy intent to semantic search.
+- Beyond product and knowledge-base search, embeddings power ticket categorization and routing, similar-image search, meaning-based recommendations, anomaly detection and long-text matching.
+
 ## How to cite this talk
 
 Ben Fistein, "The future of search", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Ben_Fistein_future_search

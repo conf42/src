@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=acHtXBDoS_o
 
 Unlock the power of microfrontends. This session reveals how breaking down web apps into smaller, deployable units boosts scalability and reliability. Learn how this approach streamlines development, supports incremental migration, and enhances operational efficiency for complex applications.
 
+## Key takeaways
+
+- Monolithic web apps couple UI, integration and service layers, so a small UI change needs full regression testing, a bug in one module can cascade, and teams block each other in shared pipelines.
+- Microfrontends split the app into independently built and deployed units, such as separate cart, search and payment experiences, so one failing part does not take down the whole site.
+- Vertical splitting, where one team owns both the frontend and backend for a feature, is more common than horizontal splitting by layer, and is used at companies like Spotify and IKEA.
+- Define clear API contracts between microfrontends and avoid shared state coupling, since components no longer talk to each other inside one application.
+- A shared design system with enforced UI and UX guidelines keeps the experience consistent, and a unified strategy for authentication, authorization and secure communication keeps every team on the same security standard.
+
 ## How to cite this talk
 
 Venkata Sai Manoj Pasupuleti, "Harnessing Microfrontends: Building Scalable, Reliable, and Secure Platforms for Complex Web Applications", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Venkata_Sai_Manoj_Pasupuleti_microfrontends_platforms_applications

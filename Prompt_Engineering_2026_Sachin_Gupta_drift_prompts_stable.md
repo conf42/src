@@ -12,6 +12,14 @@ This talk presents prompt contracts: a method that turns prompts into enforceabl
 
 I will demo a real regression caused by a harmless prompt tweak, show how CI catches it, and fix it by tightening the contract and examples. The implementation uses Java for the application path and a lightweight Python harness for test execution, so teams can adopt it without changing their stack.
 
+## Key takeaways
+
+- A stable prompt does not mean identical wording: paraphrases are fine as long as required facts, such as a 14-day log retention period, survive every change you test.
+- Name the boundary when adding style: a warmer tone may acknowledge the user's concern but must never promise that an incident will be resolved.
+- Turn prompt clauses into a contract with checks: JSON schema validation, exact source quotes, forbidden-phrase detection and a separate check that the claim matches the trusted policy.
+- Forbidden-phrase checks alone miss meaning changes: a single word turning retained into not retained slipped through until a bounded policy check was added.
+- Check tool calls as well as text, including permitted tools, versions and order, and run the fixtures in CI with the model and generation settings fixed for comparisons.
+
 ## How to cite this talk
 
 Sachin Gupta, "Prompt Drift Kills: How to Make Prompts Stable", Conf42 Prompt Engineering 2026, October 29 2026. https://www.conf42.com/Prompt_Engineering_2026_Sachin_Gupta_drift_prompts_stable

@@ -10,6 +10,14 @@ I am part of a squad that is responsible for taking the AI engine insights and d
 
 In this talk I will share how we improved our visibility in our products and also our quality by monitoring the output of our ML pipelines. This was an iterative process which was performed by me and the Algo team in which we added metrics, dashboards and alerts.
 
+## Key takeaways
+
+- Augury's machine health platform layers a high-recall, semi-supervised anomaly detector with a per-machine baseline on top of fault-specific detectors, each emitting detections with a confidence score.
+- A detection management layer filters 99.87 percent of detections by confidence and machine state before they reach customers or analysts, which makes it a critical single point to monitor.
+- A hybrid of white-box and black-box monitoring tracks the detection lifecycle: arrivals per detector, filtered by confidence, filtered by state, and propagated to users, visualized with Graphite and Grafana.
+- Grafana alerts on too many or too few detections per detector caught a security configuration change that silently stopped two detectors; absolute thresholds were noisy at first and are moving to percentage change.
+- Grafana deployment annotations carrying the git hash, service and person who deployed let teams link a drop in detections to the exact change and contact its owner quickly.
+
 ## How to cite this talk
 
 Hila Fox, "Monitoring AI Pipelines Output As Product", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Hila_Fox_Monitoring_AI_Pipelines_Output_As_Product

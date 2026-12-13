@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=z81O_iZQBQs
 Experience the fusion of code & creativity with MusicAgent! 
 Discover how with Gen AI, Python, and Sonic Pi we seamlessly compose, arrange & produce music live. From concept to recording, including album art, I'll show you how to create programmable songs effortlessly. Let's make electronical music!
 
+## Key takeaways
+
+- MusicAgent is an open source Python multi-agent system that uses LangChain with OpenAI or Anthropic models to turn a short prompt into Sonic Pi song code, a recording, album art and a lyrics booklet.
+- Song creation splits into design, creation, mastering and publishing phases, each handled by agents with one focused mission, mirroring the stages of the software development life cycle.
+- Three config files drive the pipeline: the artist and its assistants, the phases with their prompts and outputs, and the chain that sets the order and how many review iterations run.
+- A coder agent writes Sonic Pi code that reviewer agents critique over several cycles, and Open Sound Control lets a human listen to playback and add feedback before the WAV is recorded.
+- Results vary run to run, so more detailed prompts, more iterations and human review produce better songs, and people must keep directing the AI rather than accept its first output.
+
 ## How to cite this talk
 
 Jan Van Wassenhove, "Harmonizing Code and Melody: Making Electronic Music Creatively", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Jan_Van_Wassenhove_code_music_electronic

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=aWZxmQ5RFPE
 
 Discover how to scale identity for global SASE deployments with Keycloak. Learn a Regional Hub strategy that slashes latency, boosts resilience, and ensures Zero Trust while simplifying multi-cloud, multi-tenant environments. Build secure, high-performance IAM at global scale.
 
+## Key takeaways
+
+- A user in Singapore authenticating against a US-based identity provider can face 200 to 300 ms of delay per request, and a single central IdP outage locks out users worldwide.
+- The regional hub model runs autonomous Keycloak clusters in major regions such as the Americas, EMEA and APAC, authenticating users locally while synchronizing policies and user data globally.
+- Keycloak suits this design because it is open source and Kubernetes native, separates tenants through realms, supports OIDC, OAuth2, SAML and WebAuthn, and extends through SPIs.
+- Place hubs by user traffic, existing SASE points of presence, regulatory zones and real latency tests, starting with three or four hubs.
+- Manage hubs with GitOps for configuration, the Keycloak Operator for deployment, canary rollouts, Infinispan for distributed sessions and health-aware global load balancers for failover.
+
 ## How to cite this talk
 
 Vivek Koodakkara Shanmughan, "Scaling Identity for Global SASE with Keycloak: The Regional Hub Deployment Model", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Vivek_Koodakkara_Shanmughan_identity_keycloak_deployment

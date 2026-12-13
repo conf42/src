@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=sZlDzAXI5Mg
 
 As cloud computing spending soars to $1.3 trillion by 2025, securing cloud environments is crucial. Discover cutting-edge cloud security strategies, multilayered protection, and advanced threat detection. Learn from real-world case studies and proactive measures to safeguard data and reduce breach times.
 
+## Key takeaways
+
+- Multi-layered cloud protection stacks network security, application security, data encryption, identity and access management and endpoint security, so a breach of one layer still leaves the others intact.
+- AES-256 is the most widely used encryption for cloud data at rest, with TLS protecting data in transit.
+- Signature-based intrusion detection catches known threats but misses novel ones, anomaly-based detection finds new threats with more false positives, and hybrid active IDS combines both with automated response.
+- Feed intrusion detection into a threat intelligence platform, a SIEM and SOAR tooling so collected threat data turns into actionable intelligence and automated incident response.
+- The 2019 Capital One breach traced back to a misconfigured web application firewall and weak access controls and cost an 80 million dollar fine, showing why configuration audits and least privilege matter.
+
 ## How to cite this talk
 
 Venukumar Chirlawar, "Enhancing Cloud Computing Security with Multi-Layered Protection and Advanced Threat Detection", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Venukumar_Chirlawar_cloud_security_protection

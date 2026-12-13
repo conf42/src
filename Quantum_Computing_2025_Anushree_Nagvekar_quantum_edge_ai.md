@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=nFdfCbQORrs
 
 Discover how quantum computing is supercharging edge AI! Learn how our breakthrough hybrid architecture slashes processing time by 78%, handles 3.2x larger neural networks, and cuts power usage by 67%. Join this session to master quantum-enhanced edge technology before your
 
+## Key takeaways
+
+- With about 75 billion IoT devices projected by 2027, edge data volumes outgrow classical processing limits on latency, power and scalability.
+- In a hybrid design, quantum algorithms take optimization-heavy, high-dimensional tasks like routing, scheduling and model training, while classical systems handle I/O and simple control loops.
+- The hybrid architecture reported 78% faster optimization, 67% lower power use and latency cut from 120 ms to 30 ms, supporting 3.2x larger neural networks versus a 1.4x classical plateau.
+- Reported deployments include 82% better anomaly detection with 43% fewer false alarms in manufacturing and 91% accurate real-time medical imaging diagnostics within HIPAA compliance.
+- Adopt gradually: assess infrastructure, test quantum-inspired algorithms on classical hardware first, then integrate hybrid workflows and scale with monitoring feedback loops.
+
 ## How to cite this talk
 
 Anushree Nagvekar, "Quantum-Enhanced Edge AI: Revolutionizing Embedded Systems Through Hybrid Quantum-Classical Processing", Conf42 Quantum Computing 2025, June 19 2025. https://www.conf42.com/Quantum_Computing_2025_Anushree_Nagvekar_quantum_edge_ai

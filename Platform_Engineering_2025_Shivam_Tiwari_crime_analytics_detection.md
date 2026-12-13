@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=y-QRB0dKkIg
 
 Build the infrastructure that stops financial crime! Learn platform engineering patterns for real-time analytics systems processing millions of transactions with sub-second detection. High-stakes engineering at scale!
 
+## Key takeaways
+
+- Event-driven architectures decouple transaction ingestion from analytics, with exactly-once stream processing, event sourcing for audits and model replay, and back-pressure management against traffic spikes.
+- Network analysis for fraud needs polyglot persistence: graph databases for relationships, time series databases for how networks change, behind a unified query interface.
+- Containerized model deployment relies on multi-stage builds, semantic versioning with immutable artifacts, and quality of service policies so high-priority detection models never compete for resources.
+- Circuit breakers, bulkheads that give fraud models dedicated resources, idempotent retries and multi-region replication keep detection running through failures.
+- Choose Lambda architecture for separate batch and streaming paths or Kappa to stream everything, and track data lineage end to end for regulatory compliance.
+
 ## How to cite this talk
 
 Shivam Tiwari, "Building Real-Time Analytics Platforms for Financial Crime Detection", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Shivam_Tiwari_crime_analytics_detection

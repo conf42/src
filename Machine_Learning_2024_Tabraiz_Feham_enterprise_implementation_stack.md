@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ZrL09g2-BjA
 
 Begin your AI journey! Join my Enterprise AI Implementation session for an in-depth look at the technology stack, real-world use cases, and success stories. Improve your grasp of AI deployment in organizations!
 
+## Key takeaways
+
+- AI-generated customer mission briefs combining data from multiple sources, built with Coda and Copy.ai, cut the sales cycle by 30% across more than 500 briefs.
+- A lead scoring app that matches leads against the ideal customer profile and syncs with Salesforce scores over 5,000 leads a month and raised conversion by 25%.
+- A support chatbot integrated with Intercom and Zendesk automates 80% of common inquiries, cut response time by 60% and halved support tickets by routing complex issues to the right tier.
+- Rolling out GitHub Copilot in Visual Studio Code alongside the CI/CD pipeline increased development speed by about 50%.
+- An AI presentation platform that automates slides and brand compliance reduced presentation preparation time by 70%.
+
 ## How to cite this talk
 
 Tabraiz Feham, "Enterprise AI Implementation - Tech Stack, Use-cases and Success", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Tabraiz_Feham_enterprise_implementation_stack

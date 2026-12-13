@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=cB03JhntZVc
 Being on-call is stressful. Stress impacts our brain and the way we think, making decision-making harder, but resolving incidents relies on making good decisions quickly!
 This talk looks at a more scientific-based approach to incident decision making using Karl Popper’s theory of falsifiability.
 
+## Key takeaways
+
+- Relying only on dashboards and runbooks causes the watermelon effect, green on the surface and red underneath, and stops responders from building troubleshooting skills and mental models.
+- Post-incident reviews should record the context of each decision and avoid normative language, human error explanations and single root causes, since incidents come from many contributing factors.
+- Following Karl Popper's falsifiability, form the most likely hypothesis and run experiments to disprove it rather than prove it, which cuts confirmation bias and time lost on wrong leads.
+- Writing down each hypothesis and how it will be disproved gives psychological safety during incidents and leaves a factual trail that reduces hindsight bias in later reviews.
+- To generate hypotheses, look for recent changes first, then go wide rather than deep by asking each team for one or two high-level ideas, and remember Occam's razor.
+
 ## How to cite this talk
 
 Ivan Merrill, "Incident Response? Let's do science instead", Conf42 Platform Engineering 2023, September 7 2023. https://www.conf42.com/Platform_Engineering_2023_Ivan_Merrill_incident_response_lets_do_science_instead

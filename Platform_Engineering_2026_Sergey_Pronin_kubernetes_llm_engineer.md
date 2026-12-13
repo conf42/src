@@ -12,6 +12,14 @@ This talk is about what it actually takes to build Model-as-a-Service on top of 
 
 If you're a platform engineer who's been handed "we need to run LLMs on our cluster" and told to figure it out, this is the talk we wish we'd had.
 
+## Key takeaways
+
+- Size GPU memory with parameters times two bytes: a 14B model needs about 30 GB, so a 70B model does not fit even on an 80 GB H100, and free memory after weights becomes KV cache that limits concurrent users.
+- Use KServe as the operator for vLLM on Kubernetes so model flags, restarts and rollouts live in one declarative object instead of copied deployment YAML.
+- Put an AI gateway such as Envoy AI Gateway in front of models to route by the request's model field, issue one API key per app, and enforce per-key token quotas stored in Redis or Valkey.
+- When a model does not fit one GPU, split its layers across nodes with pipeline parallelism using Leader Worker Set, knowing the pod group restarts together and each replica adds a whole group.
+- Autoscale inference on GPU signals and KV cache queue depth, not CPU, and keep weights on an in-cluster volume because new replicas take minutes to load tens of gigabytes.
+
 ## How to cite this talk
 
 Sergey Pronin, "Kubernetes, LLM and Platform Engineer walk into a bar", Conf42 Platform Engineering 2026, November 5 2026. https://www.conf42.com/Platform_Engineering_2026_Sergey_Pronin_kubernetes_llm_engineer

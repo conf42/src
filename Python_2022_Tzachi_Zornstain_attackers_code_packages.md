@@ -32,6 +32,14 @@ In this spirit, some thoughts of where we should be heading:
 •	TTP’s 
 •	Bonus – contributors' reputation
 
+## Key takeaways
+
+- Dependency confusion works by registering a guessed internal package name on a public registry with a very high version number, so artifact servers resolving latest pull the attacker's package.
+- Unusually high version numbers on a package are a common signal of a dependency confusion attempt and can even reveal which organization is targeted.
+- The ua-parser-js, coa and rc compromises came from npm account takeovers: new versions were published to npm with no matching code or tags in the GitHub repository.
+- ChainAlert monitors new package releases and opens an issue for maintainers whenever a release has no corresponding GitHub activity, an early warning for account takeover.
+- Malicious packages are attackers, not vulnerabilities: hunting by metadata and indicators of compromise found live packages across Python, npm and Ruby years after the first was removed.
+
 ## How to cite this talk
 
 Tzachi Zornstain, "Why attackers in Code packages are getting a Pass", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_Tzachi_Zornstain_attackers_code_packages

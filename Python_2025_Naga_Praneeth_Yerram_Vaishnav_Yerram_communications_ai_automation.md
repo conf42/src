@@ -8,6 +8,13 @@ Video: https://www.youtube.com/watch?v=oNaudm_RH4M
 
 Unlock the power of Python in Unified Communications! Discover how Python-driven AI is transforming UC with predictive call routing, real-time transcription, and automation of routine tasks. Learn the future of intelligent, user-focused communication
 
+## Key takeaways
+
+- Predictive call routing uses historical call patterns, agent performance and customer interactions to match each call with the right expert, cutting transfers and raising resolution rates.
+- AI speech recognition reaches up to 95% accuracy even with noise or several speakers, turning calls into searchable transcripts that help compliance and remove manual note taking.
+- AI virtual assistants that handle scheduling, email and calendars are credited with 30 to 40% productivity gains by freeing staff for strategic work.
+- Roll out AI in communications by auditing current systems, picking use cases with over 30% efficiency gains, proving them in a 90-day pilot with clear KPIs, then scaling in phases.
+
 ## How to cite this talk
 
 Naga Praneeth Yerram and Vaishnav Yerram, "Unified Communications with AI: Python's Role in Intelligent Automation", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Naga_Praneeth_Yerram_Vaishnav_Yerram_communications_ai_automation

@@ -10,6 +10,14 @@ Cloud security is a software engineering problem⁠ - not a traditional security
 
 The cloud changed the way hackers operate: Rather than targeting an organization and then searching for vulnerabilities to exploit, they now use automation to scan the internet looking for cloud misconfigurations to exploit, and then use IAM like a network to move laterally, find data, and extract it. We’ve graduated from simple misconfiguration mistakes to techniques bad actors are using today to breach data out from under the most advanced cloud security teams⁠—often without detection.
 
+## Key takeaways
+
+- Attackers no longer pick a target first: automation scans every IP and DNS record around the clock and finds misconfigured cloud resources within minutes, often around seven, of deployment.
+- Misconfigured IAM is the top cloud risk because IAM works like a network that decides which resources can reach each other, so read-only list and describe permissions still give attackers the discovery they need.
+- The simulated Capital One style breach used an unpatched EC2 instance, IAM policy listing and ReplaceIamInstanceProfileAssociation to swap in an S3 read-write role, then aws s3 sync to copy a bucket out.
+- S3-to-S3 data theft never crosses your network boundary, so firewalls and intrusion detection see nothing and only API logs of list and get calls remain.
+- Never use wildcards in IAM, remove S3 list and IAM list permissions in production, block EC2 roles that allow role assumption, clean up unused resources, and use policy as code with automated remediation.
+
 ## How to cite this talk
 
 Josh Stella, "Chaos Engineering For Cloud Security: Think like a hacker", Conf42 Open Source Showcase 2020, June 25 2020. https://www.conf42.com/Open_Source_Showcase_2020_Josh_Stella_activitypup_xwiki

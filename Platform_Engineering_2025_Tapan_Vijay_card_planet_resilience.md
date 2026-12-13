@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=vIxzY2LSj6Q
 
 Discover the distributed systems, real-time ML, and zero-downtime strategies that power global payment platforms. Learn battle-tested patterns for building planet-scale infrastructure that processes money at light speed.
 
+## Key takeaways
+
+- A single card swipe must clear authorization, gateway routing, several fraud checks and issuer approval in roughly 100 to 200 milliseconds, so the fraud check itself gets only 10 to 20 milliseconds.
+- Payment platforms scale horizontally, isolate critical components in a service-oriented architecture and distribute geographically, since downtime can cost about $31,000 per second.
+- Unlike most systems, a payment must either complete or fail clearly within a time bound, so transaction state such as authorized, captured, batched and settled has to stay consistent across every partner.
+- Hierarchical key management keeps a master key in a hardware security module that encrypts data keys stored with the data, so rotation only re-encrypts key encryption keys rather than all the data.
+- Move from batch reconciliation to continuous reconciliation, and monitor business metrics such as authorization rate, settlement success and fraud accuracy alongside CPU and memory.
+
 ## How to cite this talk
 
 Tapan Vijay, "Building Planet-Scale Payment Platforms: Engineering Resilience in Global Card Processing Infrastructure", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Tapan_Vijay_card_planet_resilience

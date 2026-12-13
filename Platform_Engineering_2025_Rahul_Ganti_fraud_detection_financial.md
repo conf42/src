@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=bC_CVJOvmpE
 
 Build AI platforms that catch fraudsters in milliseconds! Learn how we engineered systems processing millions of transactions daily with 85% better fraud detection. From federated learning to multi-cloud orchestration—real patterns for high-stakes AI at scale.
 
+## Key takeaways
+
+- Five core layers make up the fraud platform: data ingestion, stream processing with Apache Kafka and Apache Flink, a feature store, a model registry, and a decision engine that mixes model scores with business rules.
+- A feature store with offline and online components keeps the same feature logic for training and serving, which prevents training-serving skew from silently degrading models.
+- Graph features that model customers, accounts and devices as nodes exposed a ring of 47 connected accounts across 12 institutions, preventing an estimated 2.3 million dollars in losses.
+- Event sourcing gives regulators an immutable audit trail, and the Saga pattern with compensating transactions keeps distributed state consistent without blocking two-phase commits.
+- The platform reached 47 ms P50 and 89 ms P99 latency within a 100 ms SLA, at 99.99% availability, with a first-year ROI of 340%.
+
 ## How to cite this talk
 
 Rahul Ganti, "Building Resilient AI Platforms: Engineering Financial Fraud Detection at Scale", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Rahul_Ganti_fraud_detection_financial

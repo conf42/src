@@ -10,6 +10,14 @@ Financial crime compliance workflows are increasingly incorporating large langua
 
 Drawing on patterns from large-scale financial data modernization, the talk explores how structured prompts, retrieval context, schema-aware instructions, validation layers, and reusable prompt templates can connect curated transactional data with downstream compliance applications. It examines techniques for grounding responses in approved data products, separating factual extraction from interpretive reasoning, controlling output formats, and designing prompts that fail safely when evidence is insufficient. The session also covers testing, observability, prompt versioning, and audit logging for production environments. Attendees will leave with practical design patterns for turning prompt engineering into a governed engineering discipline that improves consistency, reduces manual effort, and supports defensible financial crime operations.
 
+## Key takeaways
+
+- In AML a prompt is a compliance control: instead of asking why a transaction is suspicious, ask the model to summarize evidence, cite record IDs, flag gaps and not infer criminal intent.
+- Keep three kinds of statements apart: verified facts from source systems, observed indicators that warrant review, and investigative assessments that only an analyst makes.
+- Require schema-validated JSON where every indicator carries evidence IDs and the status starts as pending analyst review, then reject any output citing records that were never retrieved.
+- Design for safe failure: missing evidence triggers a request, conflicting records get flagged, low confidence forces human review, and retrieved documents are treated as data, never instructions.
+- Roll out in phases, starting with bounded tasks like transaction summarization, with versioned prompts, approval gates and audit trails, and never allow autonomous regulatory submissions.
+
 ## How to cite this talk
 
 Pratik Patel, "Prompt Engineering for AML: Building Reliable Compliance Workflows at Scale", Conf42 Prompt Engineering 2026, October 29 2026. https://www.conf42.com/Prompt_Engineering_2026_Pratik_Patel_aml_compliance_workflows

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=CBn_Cqno8BA
 
 You may have seen reports of AI models suggesting eating rocks or putting glue on pizza. RAG (retrieval-augmented generation) is an architecture designed to prevent these kinds of hallucinations. RAG contains two elements: a “retriever” (vector database) to obtain contextual information, and a generator (LLM) to produce the final response. It sounds simple, but implementing and deploying RAG in production has its own challenges. In this talk, you’ll learn about some of these challenges, as well as techniques to mitigate or eliminate them.
 
+## Key takeaways
+
+- RAG has two phases: an ETL pipeline that ingests documents, chunks them and stores vector embeddings, and a retrieval and generation phase that finds the closest chunks and adds them to the LLM prompt.
+- Pick a chunking strategy per document type: fixed size with overlap, recursive splitting from pages to paragraphs to sentences, sentence-based, token-based for cost, or semantic chunking by an LLM at extra latency and cost.
+- Use keyword search for identifiers without semantic meaning, vector search for meaning, and hybrid search merged with reciprocal rank fusion, then apply cross-encoder re-ranking to send the LLM fewer, more relevant chunks.
+- Adding a separate vector database or extension brings new licensing, operations and maintenance risk, such as pgvector having a bus factor of one, while MariaDB supports vectors and vector indexes natively.
+- Package RAG as a reusable modular service with ingestion, chunking, retrieval and generation modules behind a REST API, handling async ingestion, retries, citations, streaming, auth and multiple LLM providers.
+
 ## How to cite this talk
 
 Alejandro Duarte, "RAG in production: challenges, techniques and solutions", Conf42 Remix 2026, August 20 2026. https://www.conf42.com/Remix_2026_Alejandro_Duarte_llm_vectors_semantic

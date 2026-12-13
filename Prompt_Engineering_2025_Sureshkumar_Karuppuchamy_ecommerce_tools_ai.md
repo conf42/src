@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=qEPNReNZRhM
 
 Learn proven prompt engineering strategies that transform e-commerce AI tools. Discover frameworks for personalization, inventory, content, and conversational commerce that deliver measurable ROI and competitive advantage.
 
+## Key takeaways
+
+- The CoStar checklist covers the parts of a good prompt: context, objective, style, tone, audience and response format.
+- Put constraints such as word limits or banned content directly in the prompt, then iterate on it after reviewing the output.
+- Give the model a role, the shopper's context and a specific task, for example recent purchases plus a request for three products with a one-line rationale each.
+- AI-driven demand forecasting can lift accuracy from about 60% to 80% and cut stockouts by up to 65% by adding signals like social media and weather.
+- Generative product listings cut one seller's creation time from 60 to 15 minutes per item, and AI chatbots can resolve about 70% of routine customer inquiries.
+
 ## How to cite this talk
 
 Sureshkumar Karuppuchamy, "Prompt Engineering for E-commerce AI: Transforming Seller Tools by 2030", Conf42 Prompt Engineering 2025, November 6 2025. https://www.conf42.com/Prompt_Engineering_2025_Sureshkumar_Karuppuchamy_ecommerce_tools_ai

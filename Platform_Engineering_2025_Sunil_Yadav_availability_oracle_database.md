@@ -8,6 +8,12 @@ Video: https://www.youtube.com/watch?v=uMhtdke-w9c
 
 Database failures cost $9,375/minute. I'll show you the battle-tested framework that achieved 99.98% uptime across 750+ enterprises—including sub-3-second failovers, predictive monitoring that prevents 83% of outages, and cost cuts of 60%. Real engineering, real results
 
+## Key takeaways
+
+- Database downtime costs over 9,000 dollars per minute, so ML-based anomaly detection that spots issues early and triggers preventive action pays off quickly.
+- Deep learning models learn normal performance patterns and evaluate database metrics at five-second intervals, feeding a continuous monitor, learn, optimize and validate cycle for Oracle clusters.
+- Neural network tuning of Oracle Data Guard synchronous replication keeps performance impact low and failover within seconds, with a reported 287% ROI and an eight-month payback at 99.98% availability.
+
 ## How to cite this talk
 
 Sunil Yadav, "Building Bulletproof Database Platforms: Engineering 99.98% Availability in Oracle Cloud", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Sunil_Yadav_availability_oracle_database

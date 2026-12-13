@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=vmWAqw5Fw7U
 
 Discover how Generative AI is transforming cybersecurity in our talk on its integration into Governance, Risk Management, and Compliance (GRC). Learn how AI-driven automation enhances security efficiency by 40%, predicts threats 30% better, and reduces compliance violations by 25%. Join us.
 
+## Key takeaways
+
+- Data poisoning attacks corrupt training data to skew a model, so validate data before training, use only trusted sources and run anomaly detection during training.
+- Model inversion attacks reconstruct private training data through crafted queries; limit how much information model outputs reveal and apply privacy techniques to obscure training data.
+- Defend against adversarial inputs with adversarial training and input validation, and against backdoor triggers with rigorous training data inspection and continuous monitoring of model behavior.
+- AI voice cloning used to impersonate a CEO and order a funds transfer shows why voice alone must never authorize payments; require multi-factor checks such as biometrics or hardware keys.
+- In compliance, generative AI can track regulatory changes and enforce rules such as HIPAA data handling automatically, while GDPR, CCPA, BIPA and the EU AI Act constrain how AI systems use personal data.
+
 ## How to cite this talk
 
 Akshay Sekar, "Security Risks in GenAI from Revolutionizing Cybersecurity: The Role of Gen AI in Governance, Risk and Compliance", Conf42 Quantum Computing 2024, June 27 2024. https://www.conf42.com/Quantum_Computing_2024_Akshay_Sekar_revolutionizing_cybersecurity_ai

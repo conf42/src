@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=FD16_oZ65Ug
 
 In this talk, we'll discuss how to use Apache NiFi, Apache Kafka, RisingWave, and Apache Iceberg to process and analyze stock data. We demonstrated the ingestion, processing, and analysis of stock data. Additionally, we illustrated how to use an LLM to generate predictions from the analyzed data.
 
+## Key takeaways
+
+- Stream processing ingests events as they happen and transforms them in flight, using queries for filtering, aggregation, stream joins, windowing, pattern recognition and stateful sessions.
+- RisingWave is an open-source, Postgres-compatible SQL stream processing database written in Rust, with separate storage and compute and incrementally updated materialized views.
+- Real-time analytics go beyond dashboards: actionable insights, such as seeing who viewed your profile, let users act the moment something happens.
+- A Python script can pull stock prices with the Yahoo Finance library, send each record to Kafka with a producer, and append batches of 1,000 to an Iceberg table with PyIceberg and a SQLite catalog.
+- Apache NiFi adds Python processors and provenance to pipelines, for example reading a Slack question, extracting the company with Python, looking up the ticker and pushing quotes to Kafka.
+
 ## How to cite this talk
 
 Karin Wolok and Tim Spann, "Using Apache NiFi, Apache Kafka, RisingWave, and Apache Iceberg with Stock Data and LLM", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Karin_Wolok_Tim_Spann_nifi__kafka_risingwave_iceberg_llm

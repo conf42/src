@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=H_6IDsng6Xw
 
 Unlock platform engineering secrets from Fortune 500 cloud transformations! 40% faster deployments, 60% less overhead, 3x developer satisfaction. Battle-tested blueprints you implement immediately. Stop cloud chaos, start platform excellence
 
+## Key takeaways
+
+- Self-service infrastructure and golden paths close the gap between what developers want to build and what they must know, letting them provision resources without ticketing while central governance enforces least privilege.
+- A hub-and-spoke model centralizes authorization, monitoring and governance for multi-cloud estates, with service meshes like Istio on Kubernetes handling inter-service communication.
+- Canary deployments that automatically roll back to the last healthy build let pipelines self-heal and give developers confidence to ship faster.
+- Infrastructure as code should use modular template libraries, GitOps workflows for an audit trail of changes and rollbacks, and automated container scanning for known library vulnerabilities.
+- Measure platform success with deployment lead time, mean time to recover and change failure rate, plus business metrics like time to market and developer satisfaction surveys.
+
 ## How to cite this talk
 
 Srikanth Vissarapu, "Platform-First Cloud Transformation: Engineering Scalable Infrastructure for Enterprise Success", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Srikanth_Vissarapu_success_transformation_enterprise

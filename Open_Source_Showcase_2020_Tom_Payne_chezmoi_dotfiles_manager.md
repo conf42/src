@@ -10,6 +10,14 @@ Another dotfile manager? chezmoi aims to solve the dotfile management problem On
 
 In just 10 minutes, we'll quickly justify the problem that chezmoi tries to solve, and then dive in to a fast demonstration of its key features to help you decide if chezmoi is useful to you. We'll do a quick comparison with other dotfile managers, and spend one slide on chezmoi's technical choices, before leaving you with clear next steps to get started with chezmoi yourself.
 
+## Key takeaways
+
+- A dotfiles manager gives your personal configs for Git, shells and editors a backup, version history and rollbacks, and gets a new machine set up quickly.
+- chezmoi stores file attributes such as private permissions or templating in the source file names, so there is a one-to-one mapping to your home directory and no extra config file.
+- Templates with variables like email, operating system and architecture let one dotfiles repo handle the differences between home and work machines.
+- Secrets stay out of the dotfiles repo: template functions pull them from password managers such as 1Password, LastPass, Keychain or gopass, or decrypt them with GPG, only when files are written.
+- chezmoi is a single statically linked Go binary that writes real files instead of symlinks and updates them atomically, so an interrupted update never leaves a partial file.
+
 ## How to cite this talk
 
 Tom Payne, "chezmoi: Manage your dotfiles across multiple machines, securely", Conf42 Open Source Showcase 2020, June 25 2020. https://www.conf42.com/Open_Source_Showcase_2020_Tom_Payne_chezmoi_dotfiles_manager

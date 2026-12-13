@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=g84JA7Czshs
 
 Everything is going well until a prompt that usually works suddenly goes off the rails. Sound familiar? Prompts can be tricky, and models are non-deterministic, but with a few prompt engineering basics, you can regain control, improve consistency, and achieve more reliable outputs with AI.
 
+## Key takeaways
+
+- Use the system message for high-level role, context, behavior and format rules, and the user prompt for the specific task and contextual details.
+- Best practices do not transfer across models: chain-of-thought prompting reduced PaLM 2's performance, and self-optimized prompts differed even within the Llama 2 family, so test per model.
+- Few-shot prompting gets most of its gains from one or two examples; start with two to five diverse, randomly ordered examples in a common format, since more can degrade results.
+- Persona prompting helps with tone and style but not accuracy: in a 2,000-prompt MMLU test, telling the model it was a genius scored worst.
+- Structure prompts with headers and delimiters, give the model room to think, and use meta prompting with the model to draft and refine prompts.
+
 ## How to cite this talk
 
 Dan Cleary, "Prompt Engineering Simplified", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Dan_Cleary_promptengineering_ai_simplified

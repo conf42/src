@@ -21,6 +21,14 @@ The session includes live examples using NRQL and Dynatrace Real User Monitoring
 
 Rather than using observability only to explain incidents after they happen, this approach turns production telemetry into a proactive engineering instrument for anticipating and engineering for peak demand before it arrives.
 
+## Key takeaways
+
+- The weak link in peak readiness is the workload model, not the load testing tool, and a green test built on guessed inputs gives false confidence on peak day.
+- Derive the model from APM telemetry with a drill-down from peak day to peak hour to the worst minute; in the example an observed 82 requests per second became a 114 target after explicit growth and safety factors.
+- Keep observed load separate from growth assumptions, anchor multipliers to real year-over-year growth, and rerun the same queries after the peak to check the forecast.
+- Size virtual users from session concurrency, sessions times average session duration divided by 3,600, and keep it separate from session population, which sets the test data pool.
+- Set scenario weights from the observed share of user journeys in the peak hour, including drop-offs such as abandoned carts and payment retries, not only the happy path.
+
 ## How to cite this talk
 
 Vasuki Uday Kiran Vudathala, "Automating peak readiness: turning observability signals into workload engineering insights", Conf42 Observability 2026, September 10 2026. https://www.conf42.com/Observability_2026_Vasuki_Uday_Kiran_Vudathala_loadtesting_performance_capacityplanning

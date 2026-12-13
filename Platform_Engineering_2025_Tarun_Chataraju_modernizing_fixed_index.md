@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=7snFR5YT5aM
 
 We transformed a legacy fixed-income index system from monolithic downtime nightmares to cloud-native success. Learn our platform engineering strategies: Kubernetes orchestration, microservices migration, and Infrastructure-as-Code that cut costs while boosting performance.
 
+## Key takeaways
+
+- Moving index calculation from a monolith to Kubernetes microservices cut calculation time by 88%, from 30 minutes to under five, and removed scheduled downtime during monthly rebalancing.
+- Use Apache Airflow as the conductor and Kubernetes as the engine: Airflow DAGs sequence ingestion, quality checks, calculation and publishing, and pause calculations automatically when pricing data fails.
+- Kafka absorbed three times the expected peak load without dropping a message, and Redis caching cut database reads by 90% with sub-millisecond access.
+- Migrate in phases with dual writes, a data validation framework, the strangler pattern and blue-green cutover, letting Airflow orchestrate across legacy and new systems during the transition.
+- A dedicated platform team with self-service portals, runbooks and pairing made the change sustainable and cut time to market for custom index products by 70%.
+
 ## How to cite this talk
 
 Tarun Chataraju, "Cloud-Native Platform Engineering: Modernizing Fixed-Income Index Systems", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Tarun_Chataraju_modernizing_fixed_index

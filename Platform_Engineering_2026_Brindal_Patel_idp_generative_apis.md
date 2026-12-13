@@ -18,6 +18,14 @@ Key Attendee Takeaways:
 - Semantic Caching at Scale: How vector-similarity caching with Redis intercepts repetitive queries, drastically curbing external token consumption and cutting API latency by 40–60%.
 - Policy-as-Code & Observability Pipeline: Implementing OPA filters for budget quotas and data masking alongside OpenTelemetry distributed tracing to map token spend directly to tenant namespaces.
 
+## Key takeaways
+
+- Route all foundation model calls through one gateway so each team gets a model alias, its own key, a budget with an owner and a distributed trace, instead of shared keys pasted into repos.
+- Budget tokens like card payments: atomically place a hold for input tokens plus maximum output tokens, capture what the response actually used, and release the rest, so parallel requests cannot overspend.
+- Serve a semantic cache hit only when scope matches, similarity passes a tuned threshold, extracted entities like amounts and accounts match by hash, and the prompt is not transactional or per user.
+- Fail over only to models that passed the tenant's evals in CI; the runtime router checks an in-memory passed flag and returns a clear error rather than silently downgrading.
+- Enforce policy with Open Policy Agent defaulting to deny, run PII redaction in an Envoy external processing filter before anything leaves, and put the calling tenant on each OpenTelemetry span for chargeback.
+
 ## How to cite this talk
 
 Brindal Patel, "Building the Internal Developer Platform (IDP) for Generative AI: From Foundation Models to Self-Service APIs", Conf42 Platform Engineering 2026, November 5 2026. https://www.conf42.com/Platform_Engineering_2026_Brindal_Patel_idp_generative_apis

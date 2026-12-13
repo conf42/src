@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=QQRhclG5M10
 
 In this session, we will dive into the intricacies of multimodal AI, exploring its mechanisms and the necessity for such advanced systems in today's digital landscape. We'll discuss how these models process and analyze diverse data streams to create a cohesive understanding of user inputs.
 
+## Key takeaways
+
+- Single-modality models cover one sense each: GPT models for text, Whisper for speech and DALL-E for images, while multimodal models reason across text, images and audio together.
+- Attention lets models weigh the relevant parts of an input within and across modalities, and transformers combine modality-specific encoders through a shared layer.
+- CLIP trains image and caption encoders into one vector space, pulling matching pairs together and pushing mismatched pairs apart, which enables classification and image generation.
+- GPT-4o can describe photos, spot anomalies in images, explain a Power BI dashboard and suggest new metrics, translate text in photos, and turn charts into code.
+- Azure OpenAI offers GPT-4o, GPT-3.5 Turbo, Whisper and DALL-E for building multimodal applications.
+
 ## How to cite this talk
 
 Bethany Jepchumba, "Inside Multimodal Models", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Bethany_Jepchumba_multimodal_models_data

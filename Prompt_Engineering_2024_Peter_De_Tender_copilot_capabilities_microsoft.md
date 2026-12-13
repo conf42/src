@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Il5D8EvQojU
 
 Copilot is the big announcement of 2024 within Microsoft. For some, it's just a fancy Bing search; for others, it's their new friend, colleague, and peer tutor. Learn in this session from Peter De Tender, Technical Trainer at Microsoft Redmond, what Copilot can do for you in your day-to-day job.
 
+## Key takeaways
+
+- A strong Copilot prompt states the goal, the context, the source to use and the expected output, for example a seven-bullet summary of a financial report for an executive meeting.
+- Copilot for Microsoft 365 switches between web answers from the model's training data and work answers grounded in your OneDrive, SharePoint, email and Teams data via Microsoft Graph, without using your data for training.
+- In PowerPoint, one prompt can turn a source document into a full deck with outline, slide content, images and speaker notes, and Copilot Lab offers vetted sample prompts per app.
+- GitHub Copilot with the @workspace keyword explains code across a whole project, adds integrations like Azure Key Vault, writes documentation and can rewrite C# into Python.
+- For custom copilots, Copilot Studio offers low-code templates and third-party connectors, while Azure AI Studio lets developers mix GPT, Llama, Phi and Mistral models and set system prompts.
+
 ## How to cite this talk
 
 Peter De Tender, "Exploring Copilot Capabilities", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Peter_De_Tender_copilot_capabilities_microsoft

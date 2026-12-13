@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=NjEUyVlMX8w
 
 Explore how prompt engineering powers real-world AI in insurance. From claims triage to underwriting automation, learn how enterprises deploy prompts for speed, accuracy, and compliance at scale.
 
+## Key takeaways
+
+- Prompting evolved from bare keywords in 2020 to few-shot examples, then role-based and chain-of-thought prompts, and now multimodal inputs.
+- A strong prompt states context, task, constraints and extra information, for example a word limit, target audience and product details for a marketing paragraph.
+- Vague asks like explaining AI or writing an email give generic output, while specific ones such as AI in 100 simple words or acting as a project manager give usable results.
+- Core techniques are role prompting, chain of thought, iterative multi-step instructions, few-shot and zero-shot prompting, combined with explicit format and tone restrictions.
+- Failures like a misleading airline chatbot, leaked confidential code and biased hiring models show why AI output needs human verification, data retention rules and disclosure.
+
 ## How to cite this talk
 
 Chetan Prakash Ratnawat, "Prompt Engineering at Scale: Driving AI-Powered Transformation in Insurance Workflows", Conf42 Prompt Engineering 2025, November 6 2025. https://www.conf42.com/Prompt_Engineering_2025_Chetan_Prakash_Ratnawat_insurance_transformation_workflows

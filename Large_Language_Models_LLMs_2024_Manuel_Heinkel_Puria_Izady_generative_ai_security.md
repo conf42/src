@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ZCbKZpG_rNs
 
 Generative AI brings both, great opportunities and new security challenges. This talk shows how to innovate with AI while protecting systems. Learn practical strategies to apply guardrails, ensure observability, evaluate security measures, and mitigate risks from ideation to production.
 
+## Key takeaways
+
+- The AWS generative AI scoping matrix sorts use cases into five scopes, from consumer apps to self-trained models, and most teams building their own apps sit in scope 3 (pre-trained models) or 4 (fine-tuned).
+- Harden prompt templates by scoping the allowed task, telling the model to ignore bypass attempts, wrapping user input in XML tags, and adding helpful, honest and harmless instructions.
+- Put input and output guards around the LLM that check PII, toxicity, jailbreak attempts, allowed task types and hallucinations, and load only the minimum per-user context through a cache.
+- Evaluate the model and its guardrails with the open source FMEval library, and test jailbreak resistance with benchmarks like DeepInception and in-the-wild jailbreak prompt collections.
+- Treat LLM output as untrusted input, validating and sanitizing it before other components use it, and layer these controls on top of defense in depth and least privilege.
+
 ## How to cite this talk
 
 Manuel Heinkel and Puria Izady, "Generative AI Security: A Practical Guide to Securing Your AI Application", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Manuel_Heinkel_Puria_Izady_generative_ai_security

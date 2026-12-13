@@ -12,6 +12,14 @@ In this talk we will focus on five critical security controls that will be integ
 
 Code examples will be showcased as part of this session.
 
+## Key takeaways
+
+- Minimum viable security means starting on day one with a small set of critical controls and adding more iteratively, rather than trying to cover every risk at once.
+- Bandit scans Python code for vulnerabilities and flagged SQL injection where a query was built with string formatting from user input.
+- Gitleaks detects hard-coded secrets such as AWS keys, and a leaked key must be rotated, not just deleted, because it already lives in the Git history.
+- Safety checks requirements.txt for known vulnerable dependencies, while OWASP ZAP uses the FastAPI OpenAPI spec to probe a running container for SQL injection.
+- A custom GitHub Actions check can list organisation members with 2FA disabled and fail the job, and it should run on a schedule rather than on every push.
+
 ## How to cite this talk
 
 David Melamed, "Minimum Viable Security for Python Applications", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_David_Melamed_minimum_viable_security_applications

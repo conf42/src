@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=un_FOIzFkqE
 
 New platforms are inherently disruptive technologies because they are often designed to abstract away or replace existing ones. There are common traits that help disruptive products succeed. I will discuss how "perceived size" is the most important trait of the platforms we're building today.
 
+## Key takeaways
+
+- Most platform value comes from abstracting away painful enterprise processes and toil, not from replacing cloud providers like AWS.
+- Through Conway's Law many enterprise platforms grow to mirror the org chart, turning into tool-sprawling monoliths with hundreds of tools that no single team can manage.
+- Treat the platform as a platform of platforms: portal, CI/CD, security, observability, cloud infrastructure, FinOps and AI/ML capabilities, each owned by its own team and roadmap.
+- Start from a thinnest viable platform as described in Team Topologies, and expose every capability through the same self-service interface so the platform feels small however much sits behind it.
+- Breaking up a monolithic platform needs value stream mapping and domain-driven design to find boundaries, plus product ownership, everything as code and API-first self-service.
+
 ## How to cite this talk
 
 Robert Kelly, "Platforms MUST Be Small, Regardless of Their Size", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Robert_Kelly_size_small_platforms

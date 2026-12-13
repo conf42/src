@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=uA_MHXsupt4
 
 Discover how quantum computing is revolutionizing financial technology through ultra-low-latency data streams and feature stores. Learn practical techniques to achieve quantum advantage in trading, fraud detection, and personalized recommendations—potentially saving millions per microsecond.
 
+## Key takeaways
+
+- A quantum-enhanced streaming stack keeps classical infrastructure for most work, Kafka and Flink for stream processing, and a feature store such as Feast or SageMaker, sending only the hardest problems to a QPU.
+- Quantum-aware connectors in the streaming layer decide when to route a computationally intensive task to the quantum co-processor and feed the answer back into the classical stream.
+- For fraud detection, quantum parallelism can score many risk vectors per transaction at once so fraudulent payments can be blocked before completion rather than analysed afterwards.
+- A quantum-optimized feature store computes heavy features such as derivatives pricing with quantum algorithms, uses quantum-inspired routing to cut delivery latency, and generates rare features just in time.
+- Hard engineering limits remain: cryogenic operation, quantum-classical data translation latency, error correction and noise mitigation, so architect for hybrid systems now and plug in QPUs as they mature.
+
 ## How to cite this talk
 
 Siva Prakash, "Quantum-Enhanced Real-Time Data Streaming and Feature Stores for Ultra-Low-Latency Financial Applications", Conf42 Quantum Computing 2025, June 19 2025. https://www.conf42.com/Quantum_Computing_2025_Siva_Prakash_quantum_data_streaming

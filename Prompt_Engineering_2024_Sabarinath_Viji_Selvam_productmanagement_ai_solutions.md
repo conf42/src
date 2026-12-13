@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=l7m9cLt5v2w
 
 AI is turning product management upside down. Imagine using AI to draft PRDs, create mockups, and run surveys in a fraction of the time, while machine learning predicts user behavior. I’ll show you how AI helps product teams move faster, launch smarter, and create personalized user experiences.
 
+## Key takeaways
+
+- AI can draft product specifications to roughly 75 percent completion, leaving the product manager to polish the last mile before handing them to engineering.
+- Strategy, specs, user research synthesis and roadmap ideas are highly exposed to AI, while stakeholder alignment and leading with influence see only moderate impact.
+- The PM, designer and engineer trifecta may merge into a hands-on product alchemist role, flattening product orgs and shrinking teams by an estimated 40 to 50 percent.
+- Giving ChatGPT a researcher persona plus PM terms like TAM, ICE or MoSCoW yields useful market sizing, feature lists per user segment and a first prioritization to validate with users.
+- Uploading a churn dataset to ChatGPT produces a correlation matrix and segment analysis in minutes, work that might wait days or weeks in an analytics team backlog.
+
 ## How to cite this talk
 
 Sabarinath Viji Selvam, "AI-Powered Digital Product Management: The Smart Shortcut from Idea to Market-Ready Solution", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Sabarinath_Viji_Selvam_productmanagement_ai_solutions

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=S5FJbG5i8Vo
 
 Developers often tend to overcomplicate the code. Consequently, customers do not always receive what they want. This approach is costly, time-consuming, and lacks support. I will share how you can effortlessly avoid these issues and create high-quality applications that genuinely satisfy the customer.
 
+## Key takeaways
+
+- Clarify load, response time and traffic before designing: a stats API serving a few dozen requests a day needs a simple FastAPI service, not message buses and local stores.
+- Overengineered designs stretch days of work into weeks, and teams then cut tests and code quality to catch up, leaving the client with a costly, hard-to-change system.
+- Split work into small increments that ship to production independently, such as creating an index first and switching the sort field in a later release.
+- Cover business scenarios with tests during development so later refactoring and optimization cannot silently break working interfaces.
+- Keep refactoring separate from performance optimization and rewrites, and agree a refactoring plan with the client before development starts.
+
 ## How to cite this talk
 
 Alex Sharypov, "How to improve application and code quality without overengineering", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Alex_Sharypov_improve_application_code_quality

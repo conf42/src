@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=2jXid_Sqja0
 
 Healthcare platforms need rock-solid engineering. I'll show how native mobile architecture + embedded AI creates scalable, HIPAA-compliant systems that process patient data locally, integrate with medical hardware, and deliver real-time care—even offline.
 
+## Key takeaways
+
+- Native mobile architecture suits healthcare because it delivers real-time alerts, deeper OS-level encryption and secure storage, direct integration with devices like glucose monitors and ECGs, and offline operation.
+- Running models on the device with TensorFlow Lite keeps sensitive patient data private while enabling fast predictive analytics and early warnings of deterioration.
+- Build HIPAA controls into the platform itself, encryption at rest and in transit, role-based access with biometrics and MFA, and audit trails, so every app inherits them automatically.
+- Continuous monitoring platforms combine wearable sensor integration, edge computing for local signal analysis, and alerts that adapt to each patient's baseline to reduce false positives.
+- Deploy clinical apps through small pilots and validation with diverse patients before expanding, as one children's hospital grew an asthma app from 50 families to 10,000 patients.
+
 ## How to cite this talk
 
 Srikanth Puram, "Platform Engineering for AI-Powered Healthcare: Native Mobile Architecture", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Srikanth_Puram_mobile_healthcare_powered

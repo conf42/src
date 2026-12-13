@@ -16,6 +16,14 @@ Finally, we will illuminate the benefits of setting up pipelines in GitLab, a va
 
 Upon completion of this presentation, you will have gained valuable insights into the intricacies of managing a high-volume multiplayer game and the strategies that can simplify the process. Whether you work with multiplayer games or have an interest in scalable system design, this talk will provide you with actionable information to help you succeed.
 
+## Key takeaways
+
+- Scheduled auto builds produce a fresh client and server pair with the latest changes every one to two hours, and on-demand test servers per developer are deleted twice a week.
+- Client-side Git hooks, installed and auto-updated from a central repo, check commit messages, branch names, protected branches and require rebasing before a push.
+- The game backend combines Eclipse Vert.x and Hazelcast for clustered messaging and in-memory data, Apache Kafka for logs, PostgreSQL for persistent data and Ansible for configuration.
+- Blue-green deployment uses an account server that tells clients which game server is live, and the old server broadcasts a reconnect so players move to the new one with zero downtime.
+- A staging status lets QA test the new server first and lets players finish a battle on the old one, and clients only connect to servers of their own version to avoid compatibility work.
+
 ## How to cite this talk
 
 Dmitrii Ivashchenko, "Building a scalable ecosystem for high-loaded multiplayer game", Conf42 Platform Engineering 2023, September 7 2023. https://www.conf42.com/Platform_Engineering_2023_Dmitrii_Ivashchenko_building_a_scalable_ecosystem_for_highloaded_multiplay

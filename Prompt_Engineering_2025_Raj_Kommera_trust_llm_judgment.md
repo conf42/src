@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=BGFIkq3LaJA
 
 LLMs need more than clever prompts—they need trusted ones. Learn how to design prompt architectures that build transparency, context, and user confidence into every interaction. From attribution to audit trails, prompt for trust from the first token.
 
+## Key takeaways
+
+- Enterprise LLM adoption is blocked less by capability than by a trust gap: users will not act on answers when they cannot see how or why the model reached them.
+- Five trust-building prompt principles are confidence tagging, source attribution, adaptive clarification, progressive disclosure and audit trail metadata in outputs.
+- Redesigning lead-scoring prompts to add confidence tags, citations and visible reasoning brought 71 percent more follow-up actions and 34 percent better conversions with no model change.
+- Section-level attribution and flagging ambiguous clauses in legal summaries cut review time and raised user confidence to around 90 percent.
+- Schema-driven JSON outputs, chain-of-thought reasoning and conditional instructions that ask for missing context, such as contract value before approval, make transparency scalable.
+
 ## How to cite this talk
 
 Raj Kommera, "Prompting for Trust: Designing Transparent LLM Systems That Align With Human Judgment", Conf42 Prompt Engineering 2025, November 6 2025. https://www.conf42.com/Prompt_Engineering_2025_Raj_Kommera_trust_llm_judgment

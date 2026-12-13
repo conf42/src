@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=UAumYwcnxd8
 
 Python has become the most widely used language for machine learning and data science projects due to its simplicity and versatility. For this purpose, Python provides access to great libraries and frameworks for AI and machine learning (ML), flexibility and platform independence.
 
+## Key takeaways
+
+- pandas-profiling generates an interactive web report on every variable's distribution with a few lines of code, replacing much of the manual work of exploratory data analysis.
+- scikit-learn's make_pipeline chains steps like feature selection, normalization and classification, making it easier to track outputs and justify chosen hyperparameters.
+- A validation curve plots training and validation scores across a hyperparameter: both low means underfitting, high training with low validation means overfitting.
+- PCA reduces dimensionality by projecting data onto directions of maximum variance, and explained variance guides how many components to keep before training.
+- Keras, the main API since TensorFlow 2.0, is the easiest entry point with its Sequential layer stacks, while TensorFlow and PyTorch work at a lower level with higher performance.
+
 ## How to cite this talk
 
 Jose Manuel Ortega, "Tips and tricks for data science projects with Python", Conf42 Python 2023, March 9 2023. https://www.conf42.com/Python_2023_Jose_Manuel_Ortega_tips_tricks_data_science_projects

@@ -32,6 +32,14 @@ Is it really automated testing when you still have to write all the tests?  What
 
 Now that's automated  - and it really does work!
 
+## Key takeaways
+
+- A complete sorting test checks two properties for any input: the output is in order, and collections.Counter shows the same elements as the input.
+- Hypothesis generates the inputs for property-based tests from a description of the data, finding cases you never thought of, such as NaN breaking equality.
+- The Hypothesis ghostwriter writes test code for you, covering idempotence, equivalence between old and new implementations, and round-trip properties.
+- Round-trip tests such as encode then decode or save then load are easy to write and catch many bugs, as a JSON test revealed with NaN and infinity.
+- Coverage-guided fuzzing with Atheris or HypoFuzz runs property tests for hours, adaptively focusing on the tests that find new coverage fastest.
+
 ## How to cite this talk
 
 Zac Hatfield-Dodds, "Stop Writing Tests!", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Zac_HatfieldDodds_stop_writing_tests_fuzzing_propertybased_testing

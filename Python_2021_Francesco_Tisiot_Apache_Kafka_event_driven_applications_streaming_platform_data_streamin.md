@@ -18,6 +18,14 @@ In micro-services contexts Apache Kafka runs the fundamental role of decoupling 
 I'm a Developer advocate at Aiven.io, leader in the managed Apache Kafka sector, spending most of my time in developer's shoes building reproducible examples of data pipelines. 
 I've been blogging and speaking around the world since 2014 about various aspects of the Data lifecycle: from producing applications, analytics, visualisation and streaming platforms.
 
+## Key takeaways
+
+- Apache Kafka stores events as key-value pairs in append-only, immutable logs called topics, copied across brokers according to a replication factor so a failed node loses no data.
+- Partitions let a topic outgrow a single disk and raise throughput, but ordering is only guaranteed within a partition; hashing the key, such as the restaurant, keeps related events in order.
+- Consumers commit offsets so a restarted consumer resumes where it stopped; by default a new consumer reads only new messages unless auto_offset_reset is set to earliest.
+- Consumers in the same consumer group split the partitions without reading a message twice, while a separate group such as billing gets its own full copy of the topic.
+- Kafka Connect moves data between Kafka and systems like PostgreSQL, BigQuery or S3 from a config file alone, for example a JDBC sink that auto-creates and keeps filling a table.
+
 ## How to cite this talk
 
 Francesco Tisiot, "Event-driven applications: Apache Kafka and Python", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Francesco_Tisiot_Apache_Kafka_event_driven_applications_streaming_platform_data_streamin

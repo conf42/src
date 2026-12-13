@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=jIqiojcliTQ
 
 Learn how to scale AI infrastructure using proven sharding strategies. Discover techniques for distributing prompt processing across zones, achieving 99.99% uptime, and building fault-tolerant systems that handle enterprise AI workloads efficiently.
 
+## Key takeaways
+
+- AI services differ from typical workloads through extreme traffic variability, stateful conversations, uneven resource intensity per task and unexpected failures.
+- Instead of one monolithic deployment, run multiple independent service shards across availability zones, with a metadata service tracking shards and routing each request.
+- Routing should keep session affinity so a user's conversation stays on one shard, while shifting load from overloaded shards and supporting priority and geographic routing.
+- Shard the compute but keep conversation context in a centralized store, so a failing shard's sessions can migrate by fetching state, choosing a new shard and updating routing.
+- Autoscale on queue depth, latency thresholds, predictive usage models and cost-aware triggers that shut down idle shards, backed by per-shard health checks and automatic failover.
+
 ## How to cite this talk
 
 Rahul Thakur, "Prompt-Driven Infrastructure: Sharding AI Services for Scale & Resilience", Conf42 Prompt Engineering 2025, November 6 2025. https://www.conf42.com/Prompt_Engineering_2025_Rahul_Thakur_infrastructure_resilience_scale

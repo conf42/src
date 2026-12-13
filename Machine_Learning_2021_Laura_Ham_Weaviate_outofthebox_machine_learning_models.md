@@ -12,6 +12,14 @@ Most of all data is unstructured. Additionally, data is often stored without con
 
 Weaviate is completely [open source](https://github.com/semi-technologies/weaviate), has a built-in machine learning model, has a graph-like data model, completely API-based and is cloud-native. Weaviate uses a GraphQL API next to RESTful endpoints to interact with the data in an intuitive manner. Additionally, Python, Go, Java and JavaScript clients are available to facilitate interaction between Weaviate and your applications. GraphQL and client examples will be shown in the presentation.
 
+## Key takeaways
+
+- Keyword search fails on unstructured data, for example a wine described as good with fish never matches a query for seafood, while vector search matches on meaning.
+- Weaviate vectorizes every data object and every query with a pretrained model such as fastText or a BERT transformer, then returns the objects nearest to the query vector.
+- Modules plug into the Weaviate core for text or image vectorization, question answering, or your own NLP model, making it a way to serve your own models at production scale.
+- A nearText query returns results with a certainty score that can be filtered, for example only results above 80 percent, and combined with scalar filters and graph references such as publication.
+- With the question answering module, a natural-language question returns the specific answer extracted from an article's unstructured text.
+
 ## How to cite this talk
 
 Laura Ham, "Search through your data with Weaviate and out-of-the-box machine learning models", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Laura_Ham_Weaviate_outofthebox_machine_learning_models

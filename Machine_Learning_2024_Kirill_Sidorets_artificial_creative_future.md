@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Ej-O2WoAJV8
 
 Imagine a future where AI fuels our creativity in design, pushing boundaries and unlocking new possibilities. Join me as we explore how AI revolutionizes creative thought, shaping a future where innovation knows no bounds!
 
+## Key takeaways
+
+- AI generates ideas from data about what already exists, so original concepts, emotional depth and intuition still have to come from human designers.
+- Uizard turns paper sketches into editable prototypes, while Midjourney, DALL-E 2, Adobe Firefly and Visual Electric generate images from text prompts.
+- The best results come from using AI as an assistant for repetitive work like resizing images or drafting basic layouts, leaving creative decisions to people.
+- A pet insurance company used AI to produce over 750 illustrations for internal communications and merchandise, cutting designer work hours by about 90%.
+- AI in design needs clear rules and continuous human oversight, because models follow instructions without any sense of what is fair or lawful.
+
 ## How to cite this talk
 
 Kirill Sidorets, "The Influence of Artificial Intelligence on Creative Thought in Design: Exploring the Intersection of AI and Creativity in Shaping the Future", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Kirill_Sidorets_artificial_creative_future

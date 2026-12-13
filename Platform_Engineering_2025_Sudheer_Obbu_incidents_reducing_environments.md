@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=kuzT122H6wk
 
 AI platforms are under siege—73% fewer breaches with Zero Trust! Live demos of battle-tested frameworks from 200+ deployments. Stop model poisoning, secure your ML pipelines, and sleep better at night. Real code, real results, zero fluff.
 
+## Key takeaways
+
+- AI workloads face threats perimeter security cannot stop, including model and data poisoning, adversarial inputs that cause misclassification, and model extraction attacks that rebuild a proprietary model from its outputs.
+- Zero trust for AI rests on verifying every request explicitly, granting least-privilege access to shrink the blast radius, and designing for containment on the assumption of an existing breach.
+- Give every AI service a cryptographic identity with mutual TLS and automated certificate rotation that can keep up when training jobs scale from one node to hundreds of workers in minutes.
+- Track data lineage with cryptographic integrity checks back to each training data source as the primary defense against data poisoning, with feature-level permissions in the feature store.
+- Start incrementally with mTLS between AI services, then broad network policies refined into microsegmentation, then data classification and lineage, testing service meshes like Istio for latency on GPU workloads.
+
 ## How to cite this talk
 
 Sudheer Obbu, "Building Secure AI Platform Infrastructure: A Zero Trust Framework for Reducing Security Incidents by 73% in Cloud-Native Environments", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Sudheer_Obbu_incidents_reducing_environments

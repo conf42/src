@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=s7tHhyxuXg4
 
 How to ensure data privacy and security? How is sensitive information in the database protected? How do data masking and encryption, a basic requirement for protecting data privacy and security, enable this function? This talk will focus on these questions in detail.
 
+## Key takeaways
+
+- Apply different protections at each data lifecycle phase: trusted sources at collection, encryption in transit and at rest for storage, masking for sharing, and expiry for archiving.
+- Use mature algorithms such as AES or RSA for encryption at rest and SSL or TLS, which most databases already support, for encryption in transit.
+- Encrypting at the proxy layer avoids code changes across many microservices, while database, file or disk encryption is coarse-grained and decrypts everything, which costs performance.
+- Apache ShardingSphere-Proxy poses as a MySQL or PostgreSQL server, parses each query and transparently encrypts chosen columns and masks others; Java apps can use the lightweight ShardingSphere-JDBC instead.
+- Masking and encryption rules are created with DistSQL statements, so the application sees plain or masked values while the database stores only ciphertext.
+
 ## How to cite this talk
 
 Trista Pan, "Dynamic data masking & encryption for MySQL/PostgreSQL with no code changes", Conf42 Quantum Computing 2023, June 29 2023. https://www.conf42.com/Quantum_Computing_2023_Trista_Pan_dynamic_data_masking_encryption_mysql_postgresql

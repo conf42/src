@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=k2xCTw7bPA4
 
 Unlock the power of SAP AI to transform industries! Discover how AI-driven solutions in retail, healthcare, manufacturing, finance, and more are optimizing operations, reducing costs, and boosting productivity. Learn how SAP’s seamless, scalable AI innovations are reshaping the future of business!
 
+## Key takeaways
+
+- SAP AI builds on the Business Technology Platform, whose integration layer, API management and data orchestration feed machine learning, NLP and computer vision services.
+- Retail demand forecasting combines LSTM networks with ARIMA models in an ensemble, adding external signals such as seasonality, market trends and social media sentiment.
+- Predictive maintenance with IoT telemetry and anomaly detection can cut unplanned downtime by up to 50% and maintenance costs by 10 to 40% compared with scheduled maintenance.
+- CNN-based visual inspection detects up to 99% of surface defects, against 80 to 90% for traditional machine vision and human inspectors.
+- For fraud detection, graph neural networks model relationships between entities to spot suspicious patterns, while SHAP and LIME provide explanations for each decision.
+
 ## How to cite this talk
 
 Venkata Kalyan Chakravarthy Mandavilli, "SAP AI's Transformative Power: Technical Insights & Industry-Specific Applications", Conf42 Quantum Computing 2025, June 19 2025. https://www.conf42.com/Quantum_Computing_2025_Venkata_Kalyan_Chakravarthy_Mandavilli_sap_ai_transformation

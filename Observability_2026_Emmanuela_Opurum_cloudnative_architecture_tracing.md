@@ -12,6 +12,14 @@ In this session, I’ll explore how observability can be designed into modern ar
 
 Attendees will gain practical guidance on implementing observability principles and understanding how visibility across systems can improve reliability, debugging, and operational confidence. Whether you are beginning your observability journey or improving an existing environment, this session offers practical takeaways that can be applied immediately.
 
+## Key takeaways
+
+- An all-green dashboard only answers the questions someone chose in advance, so it can hide failures such as customers in one availability zone being unable to pay.
+- Monitoring raises the alarm that something is wrong, while observability gives the clues to explain what is happening, where and why, so teams need both.
+- Logs, metrics and traces work together, and a shared trace ID lets engineers follow one customer's payment through every service span to the step that slowed down or failed.
+- Design observability into the architecture from the user journey: define service level indicators and objectives for business outcomes like completed checkouts, and alert on customer impact rather than every CPU change.
+- Keep telemetry useful, safe and affordable: never log passwords, card details or emails, drop repeated data, archive rarely used logs, and make sure a collector failure never stops the main application.
+
 ## How to cite this talk
 
 Emmanuela Opurum, "Beyond Dashboards: Building Observability into Modern Cloud Architectures", Conf42 Observability 2026, September 10 2026. https://www.conf42.com/Observability_2026_Emmanuela_Opurum_cloudnative_architecture_tracing

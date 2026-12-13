@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=twKb1YV-zVU
 
 Dive into the future of application development! Join me on an exhilarating journey as we unleash the magic of Hexagonal Architecture in Serverless realms with Python and AWS. Discover the art of building resilient applications effortlessly, turning complexity into simplicity.
 
+## Key takeaways
+
+- Hexagonal architecture keeps business logic in a central domain that talks to the outside world only through ports and adapters, so inputs and outputs can change without touching the core.
+- Serverless and hexagonal design complement each other: Lambda decouples functions from infrastructure, and ports and adapters decouple logic inside each function.
+- Isolated domain logic is easy to unit test with mock adapters, while integration tests cover the adapters that call services like DynamoDB and SES.
+- In a sign-up Lambda behind API Gateway, the handler holds only business logic while separate adapters save the user to DynamoDB and send a welcome email through SES.
+- Swapping DynamoDB for Aurora or email for SMS means replacing one adapter, which is why functions should be designed before coding starts.
+
 ## How to cite this talk
 
 Hazel Andrea Saenz Giron, "Building resilient applications - Implementing Hexagonal Architecture in Serverless Applications with Python", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Hazel_Andrea_Saenz_Giron_resilient_applications_serverless

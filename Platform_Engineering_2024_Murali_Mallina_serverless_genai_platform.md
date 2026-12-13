@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=vHO72MZ7BxE
 
 Natural language is the new programming language. It allows even non-technical people to create powerful generative AI applications. Learn how to build a safe, secure self-service GenAI platform that automates infrastructure, access control, guardrails, and observability for your teams.
 
+## Key takeaways
+
+- A self-service GenAI platform should let anyone, technical or not, build a grounded chatbot from their own documents in about five minutes, with infrastructure, access control and guardrails handled for them.
+- Group GenAI use cases into four capability types, chatbots, autonomous agents, AI for BI and multi-agent crews, and build the infrastructure, RAG pipelines and observability each type needs.
+- AI for BI lets business users ask data questions in natural language and get answers with evidence in roughly 30 seconds to 3 minutes, instead of the days or weeks a manual analysis cycle takes.
+- The core architecture is small: Cognito for authentication, an API gateway, an orchestrator service that calls models on Bedrock or other providers, and an ingestion pipeline into a RAG store, all deployable with CDK.
+- Adoption depends on training everyone in prompting, giving them a private sandbox with cost and latency feedback, hackathons, sample app catalogs and shared prompt libraries, and running the platform as a product from an MVP.
+
 ## How to cite this talk
 
 Murali Mallina, "Building a Serverless GenAI Platform", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Murali_Mallina_serverless_genai_platform

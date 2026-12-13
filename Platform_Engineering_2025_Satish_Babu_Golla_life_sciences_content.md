@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=XxgpFTN0YP4
 
 Discover how intelligent content platforms are slashing therapy development timelines, cutting global launch delays by 40%, and transforming compliance with AI. This talk reveals the tech behind faster, safer, and smarter drug delivery—at global scale.
 
+## Key takeaways
+
+- Around 40% of the time to bring a therapy to market goes to managing documentation, with a single clinical document often passing through six to eight review cycles.
+- Structured content platforms such as Veeva Vault treat content as reusable components, so documentation adapts to different markets and small changes do not trigger full re-approval.
+- Pre-approved templates, parallel workflows across 22 agencies and automated localization let one emergency regulatory submission finish in eight days instead of about six months.
+- A mid-sized biopharma launched in 18 markets at once with platform-based authoring, reusable submission components and automated translation, cutting localization timelines by 40%.
+- Start by benchmarking current document cycle times and finding reuse opportunities, then roll out in phases: assessment, foundation and governance, process integration, then scaling with AI.
+
 ## How to cite this talk
 
 Satish Babu Golla, "Engineering Velocity in Life Sciences: Scaling Global Access with Intelligent Content Platforms", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Satish_Babu_Golla_life_sciences_content

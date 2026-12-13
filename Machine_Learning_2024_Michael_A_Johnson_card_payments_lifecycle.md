@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=v5ukDRFwfb8
 
 Unravelling the card payment process from swipe to settlement
 
+## Key takeaways
+
+- A card payment involves the cardholder, issuer, card network, merchant, acquirer and often a payment gateway, with the network routing requests by the first six digits of the PAN, the BIN.
+- Authorization only freezes funds after balance, fraud and limit checks; capture is a later batch from the merchant, and settlement is when money actually moves.
+- Pre-authorizations, such as a fuel pump reserving 100 pounds and capturing 60, must be matched to the original authorization, and uncaptured transactions are reversed after roughly 7 to 15 days.
+- Reconciliation is the hardest step, matching reversals, chargebacks, fees and multi-currency settlements across all parties.
+- Machine learning helps with fraud detection against around 30 billion dollars of annual card fraud, spotting data discrepancies, forecasting currency liquidity and personalizing authentication.
+
 ## How to cite this talk
 
 Michael A Johnson, "Card Payments Lifecycle Explained", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Michael_A_Johnson_card_payments_lifecycle

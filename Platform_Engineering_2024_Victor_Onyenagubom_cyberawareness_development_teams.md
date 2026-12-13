@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=hDrlsZSAiHg
 
 Take your platform development team's security mindset to the next level with "Beyond the Code: Building Cyber-Awareness in Platform Development Teams." Learn how to cultivate a culture of cyber-awareness, integrate best practices, and protect your platforms from modern threats. Empower your team!
 
+## Key takeaways
+
+- Build platforms secure by design, and do not rush code to production without quality assurance, automated security tools, static code analysis for flaws like SQL injection, and penetration testing.
+- Security awareness training should happen regularly, not only at onboarding, covering clear desk policies, password hygiene and social engineering so staff do not become an attack vector themselves.
+- Apply secure coding basics: validate input, enforce strong password rules, encrypt sensitive data on a need-to-know basis, and keep secure logs of who accessed which resource and when.
+- Combine firewalls inside and outside the network, intrusion detection, strong authentication, penetration tests about every three months, physical data center security and reliable backups.
+- Keep a documented incident response plan with a dedicated team, and use threat modeling, security simulations and gamified quizzes to make security everyone's business.
+
 ## How to cite this talk
 
 Victor Onyenagubom, "Beyond the Code: Building Cyber-Awareness in Platform Development Teams", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Victor_Onyenagubom_cyberawareness_development_teams

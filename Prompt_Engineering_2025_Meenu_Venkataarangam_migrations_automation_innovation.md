@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=EyA_5eKKHWc
 
 Discover how automation and AI are redefining enterprise migrations. Learn proven frameworks that cut timelines, reduce risk, and boost agility plus emerging trends like AI-driven planning and zero-downtime cutovers that transform migrations into a strategic advantage.
 
+## Key takeaways
+
+- Treat migration as a continuous enterprise capability rather than a one-time lift-and-shift project, because manual migrations bring long timelines, unpredictable results and errors.
+- Repeatable migrations rest on four pillars: discovery automation, a transformation engine, an orchestration platform and automated testing.
+- Automated discovery maps dependencies, data lineage and system interconnections in a fraction of the weeks or months manual documentation used to take.
+- Transformation tools can convert Oracle schemas to PostgreSQL, rewrite stored procedures and move terabytes with built-in validation, while differential testing compares source and target.
+- Zero-downtime cutovers rely on continuous replication, intelligent routing and instant rollback, and machine learning on past migrations can forecast effort, cost and risk.
+
 ## How to cite this talk
 
 Meenu Venkataarangam, "Driving Enterprise Migrations with Process Automation and AI Innovation", Conf42 Prompt Engineering 2025, November 6 2025. https://www.conf42.com/Prompt_Engineering_2025_Meenu_Venkataarangam_migrations_automation_innovation

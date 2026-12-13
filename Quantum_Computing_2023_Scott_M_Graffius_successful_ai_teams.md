@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=u2qRKFbSKYE
 
 What do successful AI teams have in common? They possess technical skills and critical soft skills. Those talents fuel the delivery of successful AI products, including innovative solutions that address real-world challenges and have a positive impact on the world. Attend this talk to learn more!
 
+## Key takeaways
+
+- Of the 111 skills listed for AI teams, team development is the one successful teams have in common, a soft skill that IBM, Microsoft and MIT all highlight.
+- Bruce Tuckman's model has five phases, forming, storming, norming, performing and adjourning, since adjourning was added in 1977; performance is lowest in storming and highest in performing.
+- During forming, facilitate introductions with a short icebreaker, share all known information and success criteria early, and answer questions quickly.
+- To move out of storming, keep inviting feedback through any channel instead of waiting for the retrospective, and build trust by honoring commitments such as daily stand-ups.
+- In adjourning, run a retrospective, feed lessons into future work and have leadership publicly celebrate the team's accomplishments.
+
 ## How to cite this talk
 
 Scott M. Graffius, "What Successful AI Teams Have in Common", Conf42 Quantum Computing 2023, June 29 2023. https://www.conf42.com/Quantum_Computing_2023_Scott_M_Graffius_successful_ai_teams

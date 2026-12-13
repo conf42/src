@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=da5aC8aIJfc
 
 Unlock the power of microservices to create scalable, fault-tolerant ML systems! Learn strategies for resilient apps, tackle challenges like data consistency & performance overhead, and explore trends like AI-driven orchestration & serverless computing. Don’t miss out!
 
+## Key takeaways
+
+- Splitting an ML monolith into data processing, training and inference services lets each scale on its own, isolates crashes, and allows rewriting one layer, such as the API in Go, without touching the rest.
+- Microservices bring data consistency issues, network overhead and harder debugging across many services, so they pay off only when those challenges are handled.
+- gRPC over a reused HTTP/2 connection suits direct service calls, while event streaming or message queues decouple services; shared data stores are the riskiest pattern.
+- Start deployment with serverless functions like AWS Lambda, then move to specialized serving platforms such as KServe or SageMaker, or to Kubernetes if you have operators for it.
+- Begin with the service that gives 80% of the gain for 20% of the effort, decompose into four or five services rather than fifteen, and add centralized logging, Prometheus metrics and tracing with Jaeger or Zipkin.
+
 ## How to cite this talk
 
 Abhishek Walia, "Harnessing Microservices for Scalable, Fault-Tolerant ML Systems: Trends, Challenges & Best Practices", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Abhishek_Walia_microservices_practices_trends

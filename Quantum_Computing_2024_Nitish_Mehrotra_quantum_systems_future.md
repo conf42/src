@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=0F-Y2qsz6z8
 
 Explore the future of adaptive systems in the era of quantum computing! Learn how quantum algorithms and modern design principles transform performance and scalability.
 
+## Key takeaways
+
+- Build responsive components with Flexbox, CSS Grid, fluid grids in relative units and media queries, so one codebase adapts to every screen size instead of separate sites per device.
+- Responsive modules load about 37% faster, and image optimization with WebP, lazy loading, fewer HTTP requests and minified CSS and JavaScript can halve page load time.
+- Design mobile first, starting from the smallest viewport and enhancing for larger screens; mobile made up 67% of global online traffic by 2021.
+- Server-side rendering and static site generation with frameworks like Next.js cut reliance on client-side JavaScript and improve load times and search rankings.
+- Use semantic HTML, ARIA roles, keyboard navigation and sufficient color contrast to meet WCAG, and adopt a design system such as Material Design or Carbon for consistency.
+
 ## How to cite this talk
 
 Nitish Mehrotra, "Quantum Computing: Building Responsive and Adaptive Systems for the Future", Conf42 Quantum Computing 2024, June 27 2024. https://www.conf42.com/Quantum_Computing_2024_Nitish_Mehrotra_quantum_systems_future

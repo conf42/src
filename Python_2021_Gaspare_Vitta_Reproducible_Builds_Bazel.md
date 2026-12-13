@@ -11,6 +11,14 @@ Well, in most cases you will not!
 
 In this talk, we'll identify sources of non-determinism in most build processes and look at how Bazel can be used to create reproducible, hermetic builds. We'll then create a reproducible Flask application that can be built with Bazel so that the Python interpreter and all dependencies are hermetical.
 
+## Key takeaways
+
+- A build is reproducible only when any party can recreate bit-by-bit identical artifacts, which means pinning every input, compilers, build tools and libraries, by exact version or hash.
+- Hermetic builds make it possible to check out an old release, fix a bug and rebuild it with the same tool versions it used originally.
+- Remove internal randomness such as build timestamps and uninitialised values, because source control already tracks the build environment.
+- With Bazel, Python itself can be fetched via http_archive with a SHA-256, registered as a toolchain, and fed pinned, hashed requirements through pip_install without any virtualenv.
+- Compiling Python inside Bazel still depends on the host GCC and system libraries; pin those too with a Docker image, a checked-in prebuilt interpreter or Nix.
+
 ## How to cite this talk
 
 Gaspare Vitta, "Reproducible Builds with Bazel", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Gaspare_Vitta_Reproducible_Builds_Bazel

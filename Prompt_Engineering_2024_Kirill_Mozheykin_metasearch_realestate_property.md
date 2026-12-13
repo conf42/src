@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Kyrcuzm7zQw
 
 Discover how a meta-search platform, enhanced with machine learning, consolidates real estate listings from multiple sources into a single, accurate feed. It eliminates duplicate entries, personalizes searches, and provides full market visibility for consumers and businesses alike.
 
+## Key takeaways
+
+- Real estate metasearch aggregates listings from MLS databases and sites like Zillow, Redfin and Realtor, normalizes terms and formats, and removes duplicates into one feed.
+- Flatfy aggregates listings from over 10,000 websites in 30 countries, using machine learning to filter duplicates, fill in missing data and predict prices.
+- Combine collaborative filtering on user clicks and searches with content-based filtering on price, size, location and amenities for personalized recommendations.
+- Rank listings with BM25 and vector space models, and use NLP models like BERT to understand intent and synonyms such as condo and apartment in conversational queries.
+- Convolutional neural networks let users search by visual features like kitchens or pools, remove duplicate and watermarked images, and feed automated property valuations.
+
 ## How to cite this talk
 
 Kirill Mozheykin, "Meta-Search in Real Estate: Streamlining Property Search Across Multiple Platforms with Machine Learning", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Kirill_Mozheykin_metasearch_realestate_property

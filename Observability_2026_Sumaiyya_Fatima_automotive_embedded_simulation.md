@@ -14,6 +14,14 @@ A key contribution lies in the native integration of diagnostics and automation,
 
 The session will highlight how embedded observability advances validation reliability, accelerates defect detection, and enables sustainable scaling in increasingly complex embedded environments. It also outlines the foundation for future intelligent validation ecosystems, where data-driven insights and adaptive workflows further enhance system verification in software-defined vehicles.
 
+## Key takeaways
+
+- Software-defined vehicles create cross-domain dependencies and constant runtime change from CI/CD and OTA updates, so a feature like a hands-free liftgate can fail in a sensor, network, service or configuration.
+- Treat Hardware-in-the-Loop as shared validation infrastructure rather than per-project test benches, so vehicle programs reuse capabilities instead of rebuilding them.
+- A layered HIL architecture combines hardware abstraction, real-time simulation, signal governance, embedded diagnostics and automation orchestration, with observability built into every layer.
+- Embedded diagnostics record signal transitions, DTCs, timing and service communication during execution, so an intermittent fault already has its full context when it appears.
+- Automated orchestration removes timing variation between engineers and enables closed-loop validation that flags drifting response times or delayed messages before they become customer defects.
+
 ## How to cite this talk
 
 Sumaiyya Fatima, "Scalable HIL Architecture: Observability-Driven Validation in Software-Defined Vehicles", Conf42 Observability 2026, September 10 2026. https://www.conf42.com/Observability_2026_Sumaiyya_Fatima_automotive_embedded_simulation

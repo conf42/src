@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=JBkUFqwzN-Y
 
 The quick and easy way to supercharge your applications with many sources and types of data including unstructured, semistructured and structured.   I will show you how with Python and some other interesting tools.   I will also touch on Apache Iceberg, Apache NiFi, Snowflake and AI.
 
+## Key takeaways
+
+- Apache Iceberg gives large analytical tables schema evolution, time travel, hidden partitioning, rollback and compaction, and can be queried by Snowflake, Trino, Flink, Presto and PyIceberg through catalogs like Polaris or Nessie.
+- Snowpark lets you write Python DataFrame code from any notebook or IDE and push it down into Snowflake compute, keeping governance and security while scaling pipelines and ML.
+- Apache NiFi 2.0 runs Python code natively as processors inside a flow, so models from Hugging Face, spaCy or PyTorch can caption, classify or screen images and extract entities inline.
+- NiFi provides guaranteed delivery, buffering with back pressure and full data provenance per record, which makes distributed ingest auditable and safe when downstream systems slow down.
+- A demo flow pulls Boston transit GTFS Protobuf data with a Python processor, converts it to JSON, splits and enriches records, and routes results to Snowflake, Slack and S3 without extra code.
+
 ## How to cite this talk
 
 Tim Spann, "Unlocking Your Data's Potential with Python", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Tim_Spann_vector_databases_python

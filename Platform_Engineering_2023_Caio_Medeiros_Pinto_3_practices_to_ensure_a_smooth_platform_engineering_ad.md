@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=9AsrE_iAO7U
 
 Increase your chances of success with just 3 proven practices that will help you meet the current challenges behind building and adopting a Platform team.
 
+## Key takeaways
+
+- Platform engineering designs integrated toolchains and workflows for self-service, bringing standardization, lower cognitive load for product teams, and better reliability and stability.
+- The main adoption obstacles are lack of time under high demand, clashing ways of working across many teams, compliance processes, language barriers, staff turnover and keeping people engaged.
+- A customer-centric leader keeps the platform team close to product teams as internal customers and sets priorities by their real needs, not by what the rest of the market builds.
+- Practice what you preach: the platform team should build on its own platform and be measured by the same usage metrics it applies to product teams, then show results in demos and showcases.
+- Form a champion for each tool in the toolchain who leads its training, documentation and configuration while sharing knowledge so no one becomes an irreplaceable unicorn.
+
 ## How to cite this talk
 
 Caio Medeiros Pinto, "3 Practices to ensure a smooth Platform Engineering adoption", Conf42 Platform Engineering 2023, September 7 2023. https://www.conf42.com/Platform_Engineering_2023_Caio_Medeiros_Pinto_3_practices_to_ensure_a_smooth_platform_engineering_ad

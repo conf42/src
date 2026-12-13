@@ -10,6 +10,14 @@ While writing python code, you might have wondered about pointers and memory? Am
 
 We'll have a look at many topics of memory in this talk suck as allocation, de-allocation, garbage collector and many more.
 
+## Key takeaways
+
+- Every Python value is an object with an id, type, value and reference count; objects live on the heap, while function frames and local names live on the stack.
+- CPython uses pymalloc on top of the general allocator to speed up the many small allocations that Python's nested, dynamic objects need.
+- Reference counting frees an object as soon as its count hits zero; assignment, appending to a container and passing an argument all raise the count, so sys.getrefcount reports one extra.
+- Reference counting cannot free cycles such as a list that contains itself, so a periodic generational collector tracks objects across generations 0, 1 and 2, each with its own threshold.
+- The cycle detector copies reference counts into gc_refs, subtracts internal references, and frees objects that cannot be reached from anything referenced from outside.
+
 ## How to cite this talk
 
 Nisarg Shah, "Python Memory Understanding", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Nisarg_Shah_memory_understanding

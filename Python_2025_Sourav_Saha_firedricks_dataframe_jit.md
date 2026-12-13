@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=FPUby5Ecqj0
 
 We introduce a couple of frequently occurring intricate performance issues in large-scale data processing using pandas, along with a compiler-accelerated high-performance DataFrame library named FireDucks to auto-detect and optimize those issues without any manual effort.
 
+## Key takeaways
+
+- Write pandas queries as chained expressions so intermediate DataFrames lose their references and can be garbage collected instead of piling up in memory.
+- Apply projection pushdown and predicate pushdown by hand in pandas: select only needed columns and filter rows before sorts and merges, which cut a TPC-H Q3 run from 203 to 13 seconds and 60 GB to 5.5 GB.
+- Pass sort=False to groupby when the result is sorted by another column later; on 100 million high-cardinality rows this dropped a query from 50 to 30 seconds.
+- FireDucks is lazy: it records an intermediate representation, then its compiler applies pushdowns, common subexpression and dead code elimination before running multithreaded C kernels on Apache Arrow memory.
+- FireDucks runs existing pandas code unchanged on Linux with Python 3.9 to 3.12, by importing fireducks.pandas or running python -m fireducks.pandas, with speedups such as 15x on a Bitcoin moving-average demo.
+
 ## How to cite this talk
 
 Sourav Saha, "Introducing FireDucks: A Multithreaded DataFrame Library with JIT Compilation", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Sourav_Saha_firedricks_dataframe_jit

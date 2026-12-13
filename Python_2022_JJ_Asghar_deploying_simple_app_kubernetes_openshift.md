@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=t6r3SgK-bDQ
 
 JJ will walk you through deploying a simple python application to Kubernetes/OpenShift. We'll start from the ground up, then get a complete automated build. The goal is to enable your developers to focus on code, not the infrastructure! It's a chance to see the power of OpenShift and why taking the time to learn cloud native development can get you the velocity you need.
 
+## Key takeaways
+
+- Kubernetes is best understood as an API to compute: you declare deployments of pods, groups of containers, and the cluster keeps the desired replicas running across its nodes.
+- Namespaces let dev, QA and prod share one cluster in isolation, and OpenShift projects add RBAC tied to groups such as Active Directory and can act like short-lived feature branches.
+- Hand-edited Kubernetes ingress YAML grows unwieldy with dozens of services, while OpenShift routes manage that mapping with a couple of commands.
+- OpenShift can deploy straight from a Git repository, detect Python, build on a Red Hat UBI image, store it in the built-in registry and expose a public route.
+- Pasting the build config's webhook URL into GitHub triggers a new build on every push, and health checks let the new pod start before the old one is removed.
+
 ## How to cite this talk
 
 JJ Asghar, "Deploying a simple Python app to Kubernetes/OpenShift", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_JJ_Asghar_deploying_simple_app_kubernetes_openshift

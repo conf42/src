@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=9j-oDghxc30
 
 Why do you need a specialized database for time-series data? How do I know if a time series database is right for my application? These are questions on top of every developer's mind when building their applications architecture for time series data, and this presentation, we'll help answer them for you.
 
+## Key takeaways
+
+- Time series data comes as metrics, sampled at regular intervals like temperature or pulse, and events, recorded at irregular moments like an arrhythmia.
+- Time series databases trade fast single-point updates and deletes for very high ingest and fast reads, and store data ordered by time so range queries come back quickly.
+- Downsampling replaces raw data with aggregates: one temperature reading every 5 minutes is 288 records a day, which a daily average reduces to one, shrinking disk use and index size.
+- Repetitive values such as a railroad sensor reporting zero for hours compress very well, and retention policies expire old data in bulk at the engine level.
+- Choose a time series database when data has a time element, changes over time matter, volumes are large, analytics run over time ranges, or storage cost and query speed are concerns.
+
 ## How to cite this talk
 
 Anais Dotis-Georgiou, "Time series database: Should I use one in my application architecture?", Conf42 Python 2023, March 9 2023. https://www.conf42.com/Python_2023_Anais_DotisGeorgiou_time_series_database_application_architecture

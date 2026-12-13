@@ -14,6 +14,14 @@ The session demonstrates how retrieval context and generation behavior can adapt
 
 Drawing from production experience with a comparable system spanning SQL query history, dashboards, real-time analytics, and code notebooks at a billion-user-scale technology platform, the session also presents practical evaluation methods for retrieval personalization, response depth, format appropriateness, adaptation speed, and stale-profile detection.
 
+## Key takeaways
+
+- Personalize evidence emphasis and presentation, never the facts: an engineer, analyst and product manager asking why checkout conversion fell from 5% to 4.5% must all see the same numbers and uncertainty.
+- Give each persona a different work product: the engineer gets the query, metric definition and lineage, the analyst a segment breakdown, and the product manager relative impact with next steps and owners.
+- A user profile holds hints, not rules: the current request overrides history, users can inspect and reset preferences, and familiarity with a dataset never grants access to it.
+- Retrieve from separate indices for schemas, metric definitions, documentation, past queries and curated SQL, check eligibility and authority before ranking, and surface conflicting sources.
+- Roll out in phases, from governed sources to task-based RAG to editable preferences, and compare against a non-personalized baseline while testing drift, stale profiles and cross-tenant leakage.
+
 ## How to cite this talk
 
 Santosh Muthyala, "Personalizing RAG for Prompt-Driven Enterprise Analytics", Conf42 Prompt Engineering 2026, October 29 2026. https://www.conf42.com/Prompt_Engineering_2026_Santosh_Muthyala_rag_personalizing_analytics

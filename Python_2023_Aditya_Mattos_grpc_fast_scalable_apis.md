@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=kN1uhKzGsyY
 
 gRPC, an RPC framework developed by Google, allows you to build fast scalable APIs. In this talk, we will explore how to build gRPC APIs using Python. You will learn what gRPC is, when you should use it and how to build scalable APIs for your organization. No prior knowledge of gRPC is required.
 
+## Key takeaways
+
+- gRPC runs natively on HTTP/2, using binary framing, compression and multiplexing many calls over one TCP connection, which keeps messages small and latency low.
+- A shared protobuf file is compiled with protoc, via the grpcio-tools package, into typed Python stubs, so clients get the API interface generated instead of reimplementing it.
+- gRPC fits service-to-service communication and low-latency real-time workloads best, while REST stays easier for public APIs because gRPC clients need the proto file and generated stubs.
+- Interceptors act as middleware on both client and server, in unary and streaming variants, for logging, tracing, adding auth credentials on the client and validating them on the server.
+- Browsers cannot call gRPC directly, so gRPC-Web uses a generated browser client plus a translating proxy such as Envoy, and supports HTTP/1.1.
+
 ## How to cite this talk
 
 Aditya Mattos, "gRPC in Python. Build fast scalable APIs for your services", Conf42 Python 2023, March 9 2023. https://www.conf42.com/Python_2023_Aditya_Mattos_grpc_fast_scalable_apis

@@ -14,6 +14,14 @@ Throughout the presentation, we will discuss the challenges of input validation 
 
 Join us for an insightful exploration of this innovative approach to enhancing the security of LLM applications through advanced prompt engineering techniques, and learn how to implement robust input validation mechanisms to safeguard your AI-driven systems.
 
+## Key takeaways
+
+- Prompt injection works like SQL injection: user input is mixed with coded instructions, letting attackers override behavior or leak the internal prompt.
+- Validate each input field with a separate meta prompt before the main LLM call, describing the expected type, category, intent and examples, such as a location for trip planning.
+- Put validator rules in the system message and the user input inside a JSON object in the user message, so the model treats input as data rather than instructions.
+- Require the validator to echo a randomly generated secret in its JSON output, so code can detect when the meta prompt itself has been tampered with.
+- Prefer allow-listing what valid input looks like over deny-listing malicious content, and test the validator against datasets of valid and malicious inputs across models.
+
 ## How to cite this talk
 
 Hilik Paz, "Model-Based Input Validation for Preventing Prompt Injection Attacks", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Hilik_Paz_modelbased_input_validation

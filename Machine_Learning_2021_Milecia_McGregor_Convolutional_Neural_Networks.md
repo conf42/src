@@ -10,6 +10,14 @@ Neural networks are great for complex data sets, but some sets have more feature
 
 In this talk, you will learn some use cases for CNNs, how they work under the hood, and how you can create a CNN in Python. You’ll be able to see how convolutions and max-pooling help decrease the amount of pre-processing you have to do. By the end of the talk, you should have a good understanding of the basics of CNNs and how to implement them.
 
+## Key takeaways
+
+- A convolution slides a small filter such as a 3x3 matrix across an image with a set stride, taking dot products to produce a smaller feature map that keeps the spatial context lost when images are flattened to 1D.
+- Max pooling keeps the largest value in each kernel patch, cutting computation and acting as a noise suppressant that keeps the boldest features.
+- 1D CNNs suit time series, 2D CNNs are the standard for image classification, and 3D CNNs handle volumetric scans such as CT and MRI for tasks like tumor detection.
+- CNNs extract features themselves, saving preprocessing, but need much more data than plain neural networks and may underperform below roughly 10,000 images.
+- When stacking PyTorch convolution and pooling layers, each layer's input channels must match the previous layer's output channels, and tracking experiments with DVC records which code or hyperparameter change produced each result.
+
 ## How to cite this talk
 
 Milecia McGregor, "Convolutional Neural Networks in Action", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Milecia_McGregor_Convolutional_Neural_Networks

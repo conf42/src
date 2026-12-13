@@ -14,6 +14,14 @@ From a systems perspective, the architecture leverages event-driven microservice
 
 At scale, high-performance networking and distributed transaction protocols support extremely high throughput with microsecond-level latency. These capabilities enable real-time underwriting, fraud detection, and partner integrations without compromising compliance or resilience. The session also explores how AI/LLM-driven components can enhance anomaly detection, observability, and adaptive policy enforcement in regulated environments.
 
+## Key takeaways
+
+- Compliance by construction encodes regulatory constraints as system invariants at design time, enforces them in service contracts, evaluates policy continuously at runtime, and produces audit evidence automatically.
+- Economic security modeling prioritizes controls whose reduction in expected breach cost exceeds their own cost, avoiding over-investment in low-risk areas and under-investment in high-risk ones.
+- Since around 40 percent of breaches leave no trace in traditional logs, every state change should emit a structured, schema-enforced, tamper-evident event onto an event bus such as Kafka.
+- PCI DSS aligned micro-segmentation with mTLS between all services and network policy as code isolates cardholder data flows and shrinks audit scope.
+- Saga patterns with compensating transactions and outbox-based publishing guarantee compliance events are recorded at high throughput, where two-phase commit would add too much latency.
+
 ## How to cite this talk
 
 Ravindra Rajasekhar Kavuru, "Compliance-by-Construction for Scalable, Privacy-Resilient Credit Apps", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Ravindra_Rajasekhar_Kavuru_privacy_compliance_credit

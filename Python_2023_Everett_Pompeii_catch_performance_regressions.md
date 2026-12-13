@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=smbrrBTAMVg
 
 For the same reasons that unit tests are run in CI to prevent feature regressions, benchmarks should also be run in CI to prevent performance regressions. During this presentation, you’ll learn how to implement continuous benchmarking in your Python project.
 
+## Key takeaways
+
+- Detection is a prerequisite for prevention: performance regressions found in production already hurt users, and local benchmarks are hard to share across a team.
+- pytest-benchmark passes a benchmark fixture that times a function; saving results with --benchmark-save and comparing runs showed memoization made a naive Fibonacci step dramatically faster.
+- Micro benchmarks test a single function like unit tests, while macro benchmarks exercise a full Flask endpoint and also catch library regressions, at the cost of more noise and larger values.
+- Continuous benchmarking with Bencher runs pytest-benchmark in CI, outputs JSON for the Bencher CLI, and alerts when a result falls outside a statistical threshold of the historical distribution.
+- Writing a benchmark alongside the first version of a feature means later changes are measured automatically, catching a slow implementation before it ships instead of three weeks later.
+
 ## How to cite this talk
 
 Everett Pompeii, "Run Fast! Catch Performance Regressions in Python", Conf42 Python 2023, March 9 2023. https://www.conf42.com/Python_2023_Everett_Pompeii_catch_performance_regressions

@@ -11,6 +11,14 @@ Economists generally struggle to quantify the impact of policies at the ground l
 The alarming speed with which the COVID19 global pandemic spread across the world and the subsequent quarantine & work-from-home (WFH) measures initiated by various governments has created an unprecedent situation. There has been a sharp decline in economic activity and the global GDP is projected to contract by 3% (IMF projections April 2020) That is equivalent to $3tn of lost economic output & precious jobs.  World Bank believes that the pandemic will also push the poorer section of the society into extreme poverty. However the pandemic has also given us an opportunity to observe the impact - EO/ Satellite data is being used to quantify the impact on the global economy. 
 We discuss the various methods with which economic activity can be measured. As an example we will also illustrate how, NO2 data can be extracted from multi-spectral satellite imagery. And highlight changes in pollution levels across major industrial belts.
 
+## Key takeaways
+
+- NO2 readings from the Sentinel-5P satellite work as a proxy for economic activity: April 2020 composites showed sharp drops over Indian industrial belts after the strict lockdown.
+- Synthetic aperture radar sees through clouds and bad weather, making it useful for tracking construction such as field hospitals when optical imagery fails.
+- Moving trucks can be counted in 10-metre Sentinel-2 imagery by masking roads from OpenStreetMap and detecting the rainbow-like band offset of moving objects with the xcube library.
+- Surface water area comes from counting pixels with NDWI above about 0.3 in Google Earth Engine, and connected component analysis in OpenCV counts individual water bodies.
+- Know the limits of open earth observation data: long revisit gaps, cloud cover near the equator, ageing sensors, index false positives such as NDWI on built-up land, and local rules on high-resolution imagery.
+
 ## How to cite this talk
 
 Aakash Gupta and Abha Porwal & Apsal K, "Using Open Earth Observations for measuring economic indicators", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Aakash_Gupta_Abha_Porwal__Apsal_K_earth_observations_measuring_economic_indicators

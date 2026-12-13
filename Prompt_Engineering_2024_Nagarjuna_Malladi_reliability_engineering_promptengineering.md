@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=WYnNhyrRxUU
 
 Unlock the power of AI-driven prompts in Site Reliability Engineering! Discover how cutting-edge AI and prompt engineering are transforming reliability, scalability, and performance. Dive into real-world strategies and tools that will revolutionize how you build resilient, high-performing systems!
 
+## Key takeaways
+
+- SRE rests on three overlapping pillars, reliability, scalability and security, but each industry weights them differently based on its users and regulators.
+- In e-commerce a one second delay can cut conversions by 7 percent, so auto scaling, CDNs and chaos engineering during peak traffic directly protect revenue.
+- Financial services and healthcare depend on encryption, continuous monitoring, tested disaster recovery and full access logging to meet PCI DSS, GDPR and HIPAA.
+- Gaming needs latency under 100 milliseconds, achieved with network optimization, edge computing and monitoring for DDoS attacks.
+- Industry success metrics differ: page loads under three seconds for retail, 99.99 percent uptime for finance, and predictive maintenance from IoT data for transportation.
+
 ## How to cite this talk
 
 Nagarjuna Malladi, "Optimizing Reliability Across Domains: SRE Practices in Various Industries", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Nagarjuna_Malladi_reliability_engineering_promptengineering

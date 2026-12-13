@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=XsAPQiKC_eU
 
 What use are quantum computers today? Some say "none", but annealer-based optimizers can already provide business value. We have used annealers in a real world business context, and recently benchmarked a range of quantum and quantum-inspired annealers which we would like to present the results of.
 
+## Key takeaways
+
+- Annealers are single-purpose optimizers for binary problems with quadratic interactions, and all of Karp's 21 NP-complete problems can be formulated for them.
+- In benchmarks with fixed timeouts, the D-Wave hybrid cloud service, which pairs the QPU with classical resources, scored near 100% solution quality across spin glass, feature selection and traveling salesman problems.
+- The raw D-Wave QPU only handled about 100 variables on a fully connected spin glass, because limited qubit connectivity forces several physical qubits per logical qubit when embedding.
+- Toshiba SQBM+ was the strongest quantum-inspired annealer tested, scaling to 10,000 variables, while Gurobi still won easily on plain integer linear programming.
+- Encoding integer variables as binary makes the energy landscape much harder for annealers, so naive formulations such as bin packing should be reformulated, for example as a graph covering problem.
+
 ## How to cite this talk
 
 Peter den Haan, "Quantum and Quantum-Inspired Annealing: the State of Play", Conf42 Quantum Computing 2023, June 29 2023. https://www.conf42.com/Quantum_Computing_2023_Peter_den_Haan_annealing_state_of_play

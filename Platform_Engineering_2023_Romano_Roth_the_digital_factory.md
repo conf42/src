@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=czBslOClK1E
 
 We are entering the age of the industrialization of software development. The Digital Factory together with Platform Engineering will help industrialize digital product development across teams to efficiently develop products and improve the lives of our staff, time to market, quality, and alignment
 
+## Key takeaways
+
+- Silo organizations break the value stream with walls of confusion between business, development, testing and operations, so no one shares goals and the result is not what customers wanted.
+- DevOps is a mindset, culture and set of technical practices for continuously delivering value with products instead of projects, and research behind Accelerate links it to far more frequent deployments and lower change failure rates.
+- A central DevOps team between dev and ops just adds another silo, while fully autonomous product teams carry heavy cognitive load maintaining tool-heavy continuous delivery pipelines.
+- Platform teams build CI/CD pipelines, repositories, Kubernetes clusters, API gateways and test data as a product that product teams can choose to use, so it must be good enough that teams want it.
+- A digital factory links portfolio, product and team backlogs with telemetry and customer feedback, so leadership can test each idea's hypothesis and decide whether to keep investing.
+
 ## How to cite this talk
 
 Romano Roth, "The Digital Factory", Conf42 Platform Engineering 2023, September 7 2023. https://www.conf42.com/Platform_Engineering_2023_Romano_Roth_the_digital_factory

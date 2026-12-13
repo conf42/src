@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=EWbgZYC_JsI
 
 Buckle up: imagine AI automatically transforming your codebase overnight! In this talk, explore cutting-edge LLM tools - empowering developers to automate migrations, fix code issues, and squash compile errors at scale. Say goodbye to tedious edits!
 
+## Key takeaways
+
+- Plain LLMs fail at repository-scale changes because of context window limits, knowledge cutoffs on recently changed APIs, and plausible but hallucinated code.
+- CodePlan treats repository-level coding as a planning problem, combining LLM calls with dependency analysis, static analysis validation and orchestrated multi-step execution.
+- Chunking code along abstract syntax tree boundaries such as functions, classes and using declarations keeps every chunk syntactically valid, unlike splitting every 500 characters.
+- Retrieval-augmented generation feeds current docs, examples and organization best practices into each call, reducing hallucinations and covering library changes after training.
+- Mainframe modernization teams report around 70 percent shorter timelines, though dynamic languages like Python and JavaScript remain harder because static analysis is weaker.
+
 ## How to cite this talk
 
 Janak Bhalla, "AI-Powered Code Transformations at Scale: Empowering Developers", Conf42 Prompt Engineering 2025, November 6 2025. https://www.conf42.com/Prompt_Engineering_2025_Janak_Bhalla_code_developers_scale

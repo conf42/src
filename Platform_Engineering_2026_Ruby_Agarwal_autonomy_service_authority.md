@@ -18,6 +18,14 @@ The goal is not another layer of AI guardrails. It is to rethink what self-servi
 
 Self-service asks: “Can I do this?” Safe autonomy adds the harder question: “Should I be allowed to decide that this needs to be done?”
 
+## Key takeaways
+
+- Separate the platform contract into decision, authority and execution, so the same agent never diagnoses a problem, grants itself authority, executes the change and declares success.
+- Delegate authority to agents as short-lived, scoped leases with conditions, expiry and revocation, for example rolling back one stateless service only while evidence is fresh and no other remediation runs.
+- Run autonomous changes through four steps: propose a structured intent, adjudicate it in an independent authority service, commit after rechecking conditions, then verify the customer outcome.
+- Expand agent autonomy by decision class through observe, recommend, act within bounds, and act and report, narrowing authority again when performance deteriorates.
+- Review autonomous actions on evidence, confidence, blast radius, reversibility, ownership and time window, and keep a decision record of why each action was proposed and permitted.
+
 ## How to cite this talk
 
 Ruby Agarwal, "From Self-Service to Safe Autonomy: The Authority Shift", Conf42 Platform Engineering 2026, November 5 2026. https://www.conf42.com/Platform_Engineering_2026_Ruby_Agarwal_autonomy_service_authority

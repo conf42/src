@@ -10,6 +10,14 @@ Have you ever opened a file using the with keyword in Python? That little keywor
 
 This talk will cover all things Context Manager, from what they are, how to build them, when to use them, and more.
 
+## Key takeaways
+
+- Context managers guarantee that cleanup runs after a with block even on an exception, return or exit, giving a cleaner try-finally for files, sockets, database connections, locks and mocking.
+- A class-based context manager implements __enter__, whose return value is bound to the as variable, and __exit__, which receives the exception type, value and traceback.
+- Returning True from __exit__ suppresses the exception; anything else lets it propagate, so handle specific exceptions rather than the broad Exception class.
+- When a context manager modifies system state such as sys.stdout.write, save the original in __enter__ so __exit__ can restore it.
+- Parameters go to __init__, not __enter__; alternatively, decorate a generator with contextlib.contextmanager, use yield to split setup from teardown, and wrap it in try-finally.
+
 ## How to cite this talk
 
 Mason Egger, "The Enters and Exits of Context Managers", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Mason_Egger_context_managers

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=JjRDwRTinKo
 
 Managing GitHub, GitLab, and Gerrit for 50K+ engineers isn’t just infrastructure—it’s platform engineering. Learn how we unified access, security, and automation across SCMs to deliver scalable, developer-first experiences in a multi-Git world.
 
+## Key takeaways
+
+- Treat GitHub, GitLab and Gerrit as a platform rather than a tool, with self-service license activation, deactivation and reactivation automated so engineers are not blocked and unused seats stop costing money.
+- Unify access across Git systems with SCIM provisioning and SSO, classify projects by sensitivity, and control external collaboration such as guest collaborators through explicit policy.
+- An event-based listener with a runbook per event automates responses, such as sending docs to newly created users or alerting security when someone removes IPs from a repository allow list.
+- Define a minimum security baseline with the security team, for example no public repositories in any GitHub org, and shift left with CodeQL and GitHub Advanced Security scanning on every push.
+- Unified access and automation cut access sprawl by 46%, brought user onboarding under 30 minutes and lowered incident response times by 73%, while policies were tuned per repo to limit developer friction.
+
 ## How to cite this talk
 
 Vasdev Gullapalli, "Platform Engineering Meets SCM: Unified Policies, Access, and Automation Across Git Systems", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Vasdev_Gullapalli_scm_git_policies

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=NBMen0k6N6k
 
 Traditional methods of reviewing logs after they arrive often only identify issues reactively. This talk explores a proactive approach: leveraging the power of time series analysis on Logging to detect billing anomalies and predict potential cost increases before they happen.
 
+## Key takeaways
+
+- Turning on every available audit log type during an incident caused a 700% jump in the cloud bill, showing that logging itself can be the source of cost spikes.
+- Proactive cost management means detecting deviations in log volume before the bill arrives, instead of reacting to cost overruns after the fact.
+- Unsupervised methods such as clustering, autoencoders and Isolation Forest suit cloud anomaly detection because labeled anomaly data is rarely available.
+- Most operational time series are not stationary, so ARIMA uses differencing to make them stationary before modeling autoregression and moving-average error terms.
+- A practical pipeline routes Cloud Logging through a log sink into BigQuery, groups log entries per time bucket, and trains an ARIMA model with BigQuery ML in plain SQL to flag volume anomalies.
+
 ## How to cite this talk
 
 Yury Nino, "Proactive Cost Management: Detecting Anomalies in Logs with Time Series Analysis", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Yury_Nino_series_cost_anomalies

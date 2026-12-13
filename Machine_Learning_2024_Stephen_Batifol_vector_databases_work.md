@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=x0rVU3DnZcc
 
 Discover how Vector DB work behind the scene and how they are powered. Lot of people are using them but knowing how they work isn't something common. We will go over the different implementations, indexes, metrics and people should have a better idea on how they work after this talk.
 
+## Key takeaways
+
+- Vector search libraries like NumPy or FAISS work for prototypes, but at billions of vectors you need a vector database for filtering, hybrid search, updates, multi-tenancy and cost control.
+- Embeddings come from the second-to-last layer of a model trained on the right data, so German documents need an embedding model trained on German text.
+- Use the similarity metric your embedding model was trained with: cosine for most NLP models, inner product for orientation plus magnitude, and L2 mainly for simpler encodings.
+- FLAT gives 100% recall but scales linearly, IVF searches only the nearest partitions tuned by nprobe, and scalar or product quantization cuts memory at some accuracy cost.
+- HNSW combines skip lists with navigable small world graphs, starting at a sparse top layer and descending to find neighbors quickly, and suits indexes of roughly 2 to 20 GB.
+
 ## How to cite this talk
 
 Stephen Batifol, "Vector Databases 101 - How do they work?", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Stephen_Batifol_vector_databases_work

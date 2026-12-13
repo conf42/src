@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=2TTHrtTop70
 
 Discover how multi-agent AI is transforming enterprise ERP and hybrid IT systems. Learn a proven framework, see case studies with measurable ROI, and leave with a playbook to design and scale intelligent, resilient enterprise ecosystems.
 
+## Key takeaways
+
+- Siloed AI pilots per department do not scale; multi-agent systems coordinate specialized agents, such as compliance and inventory agents, toward one enterprise goal.
+- Enterprise orchestration rests on four pillars: goal-directed planning, dynamic reflection on performance, tool access to APIs and ERPs, and collaborative problem solving.
+- AutoGen suits conversational agent teams, LangGraph handles cyclical reasoning workflows as graphs, and CrewAI defines agents by role in a hierarchy.
+- Agents plug into existing SAP or Oracle landscapes through standard APIs and middleware, so modernization is incremental rather than rip and replace.
+- Adopt safely with full audit logging, bounded autonomy with escalation paths to humans, and one low-risk, high-value pilot before scaling.
+
 ## How to cite this talk
 
 Kasee Palaniappan, "Orchestrating Enterprise Intelligence: Designing Multi-Agent AI for ERP and Hybrid IT Systems", Conf42 Prompt Engineering 2025, November 6 2025. https://www.conf42.com/Prompt_Engineering_2025_Kasee_Palaniappan_enterprise_erp_intelligence

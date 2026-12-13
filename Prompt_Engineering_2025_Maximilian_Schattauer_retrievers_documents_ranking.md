@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=KqEQGHFoxXI
 
 We improved complex document retrieval by using an LLM-driven pairwise ranking approach, prompting the model to judge which document better answers a question. This method outperformed traditional retrievers, boosting recall@k in sspecial retrieval scenarios.
 
+## Key takeaways
+
+- Embedding and keyword retrievers like BM25 treat the whole query as a black box with no reasoning, so they break down in specialized corpora where documents look too similar.
+- A two-stage setup works better: a classic retriever fetches preliminary candidates, then an LLM re-ranks them and can use metadata and domain rules the retriever cannot.
+- Using the LLM as a pairwise operator, asking which of two documents better answers the query, builds a comparison matrix that yields a ranking.
+- Repeating pairwise verdicts at non-zero temperature and counting wins gave more reliable rankings than one prompt with all documents, which suffers from needle-in-a-haystack losses.
+- Pairwise re-ranking needs on the order of the square of the candidate count in LLM calls, so runtime and cost are much higher than plain retrieval.
+
 ## How to cite this talk
 
 Maximilian Schattauer, "Beyond semantic retrievers: leveraging LLMs for question-based document ranking", Conf42 Prompt Engineering 2025, November 6 2025. https://www.conf42.com/Prompt_Engineering_2025_Maximilian_Schattauer_retrievers_documents_ranking

@@ -18,6 +18,14 @@ We'll cover:
 - The tradeoff between false positives and false negatives, and why blocking too much is a real production failure too
 - An honest evaluation lesson: my first results file looked clean, but it turned out to contain only API throttling errors, not real model responses. How I caught it, and how to build an evaluation harness that won't fool you the same way.
 
+## Key takeaways
+
+- Across 190 attack prompts, keyword filtering caught 22.6% while a semantic intent classifier reading the conversation caught 96.8% with zero false alarms on 200 legitimate prompts.
+- A single-message filter caught 5 of 18 multi-turn attacks and a classifier with conversation context caught all 18, because the attack lives in the trajectory, not one message.
+- Keep AWS Bedrock Guardrails as a fast first layer and add an independent second layer: a cheap model that sees the last five turns and returns a JSON verdict with risk, attack type, confidence and reasoning.
+- Make evaluation harnesses fail loudly: store answers, blocks and errors as separate states, invalidate runs with too many errors, and read raw samples, since throttling errors once looked like valid results.
+- For agents, add tool authorization that classifies each call as routine, destructive or denied, an output check, and a human approval gate for high-risk actions.
+
 ## How to cite this talk
 
 Manvitha Potluri, "Why Single-Layer LLM Guardrails Fail: Lessons from Testing 390 Prompt Injection Attacks on AWS Bedrock", Conf42 Prompt Engineering 2026, October 29 2026. https://www.conf42.com/Prompt_Engineering_2026_Manvitha_Potluri_injection_guardrails_bedrock

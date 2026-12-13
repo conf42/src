@@ -10,6 +10,14 @@ In this talk, we will demonstrate through low-overhead profiling tools for user-
 
 This talk will walk through CPython internals and will then dive into PyPerf. It will then present a comparison to traditional profiling methods and will review the benefits of basing on eBPF vs. user-land, system-calls-based profilers, and how eBPF provides unique seamlessness and full transparency for Python applications.
 
+## Key takeaways
+
+- Deterministic profilers like cProfile give exact function and line metrics in development, but their instrumentation adds overhead and code or deployment changes that make them unsuitable for production.
+- Sampling profilers such as py-spy attach to a running CPython process by its PID with no code changes, making them much safer for production use.
+- eBPF programs are checked by a verifier so only safe code runs in the kernel, yet they read process memory much faster than an external profiler making system calls.
+- PyPerf, an eBPF profiler from BCC, was extended to profile every Python process system-wide at once and to capture native and kernel stacks alongside Python frames.
+- Native stacks reveal hidden costs: in a simple function, string concatenation dominated the profile, so switching to str.join was the first optimization, while the expected comparison cost almost nothing.
+
 ## How to cite this talk
 
 Yonatan Goldschmidt, "Low Overhead Python Application Profiling using eBPF", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_Yonatan_Goldschmidt_low_overhead_application_profiling_using_ebpf

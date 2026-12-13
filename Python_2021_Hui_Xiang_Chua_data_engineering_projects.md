@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=JsiwcZkH75c
 
 Collecting and maintaining quality data is at the heart of data engineering. Before we can perform data science or data analytics, we need data to begin with and using Python, we can automate the data collection process and keep data up-to-date. Data engineers are high in demand as they lay the foundation for data-driven enterprises. If you're interested to build up your portfolio of data engineering projects, watch my talk :)
 
+## Key takeaways
+
+- Data engineering pipelines usually follow ETL, extracting from APIs or sites, cleaning in transformation, then loading into a warehouse that should be the single source of truth; ELT into a data lake is the alternative.
+- For side projects on no budget, the free Google Sheets API with the gspread and gspread-dataframe packages can stand in for a warehouse, with Google Data Studio as the dashboard.
+- Selenium handles pages that need interaction, such as clicking show more 20 times with a 2-second sleep between clicks to look less like a bot, while Beautiful Soup parses the HTML.
+- After each scrape, append to the existing data and drop duplicates on author and title with pandas so overlapping runs do not double-count articles.
+- A daily scrape can be automated with Windows Task Scheduler or cron, pointing at the virtual environment's Python and the script; a six-week run collected 1,680 article titles.
+
 ## How to cite this talk
 
 Hui Xiang Chua, "Beginning your own data engineering projects", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Hui_Xiang_Chua_data_engineering_projects

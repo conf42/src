@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ilAoY7neTJA
 
 Discover how quantum computing is revolutionizing SaaS platforms! Unlock exponential performance gains, achieve real-time processing at the edge, and deploy hyper-personalized AI across tenant boundaries—all while slashing costs.
 
+## Key takeaways
+
+- Quantum-enhanced SaaS rests on three pillars: on-demand quantum compute for optimization and simulation, edge processing for low latency and privacy, and multi-tenancy for secure, cost-effective sharing.
+- Train complex models on central quantum hardware and deploy them to edge nodes, so decisions happen near the data with less latency and bandwidth instead of streaming raw data to a distant QPU.
+- Quantum federated learning lets tenants such as a hospital and a research institute train locally and share only encrypted model updates, building a stronger global model without raw data leaving their perimeter.
+- A QML-driven orchestration loop monitors platform metrics, forecasts each tenant's resource demand, and allocates infrastructure before the tenant needs it.
+- Adopt in phases: assess the architecture and find compute-bound workloads, pilot one integration pattern with measured latency or accuracy gains, then scale and build in-house expertise.
+
 ## How to cite this talk
 
 Srikar Kompella, "Quantum-Enhanced SaaS Architecture: Convergence of Quantum Computing, Edge Processing, and Multi-Tenancy", Conf42 Quantum Computing 2025, June 19 2025. https://www.conf42.com/Quantum_Computing_2025_Srikar_Kompella_quantum_saas_architecture

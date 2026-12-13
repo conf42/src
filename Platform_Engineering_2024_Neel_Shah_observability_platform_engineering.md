@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=x3NJBn-W0To
 
 By correlating metrics, logs, and traces, platform teams can optimize resource allocation, accelerate troubleshooting, enhance developer experience, improve reliability, and make data-driven decisions for platform evolution.
 
+## Key takeaways
+
+- Observability for a platform rests on three pillars: logs to understand behaviour, metrics to spot trends and troubleshoot proactively, and traces to follow a request across services and find bottlenecks.
+- Correlating CPU and usage metrics with demand lets teams scale up for peaks and down in quiet periods, and reveals over-provisioned resources where only 10 to 20 percent of capacity is used.
+- Avoid data overload with selective collection: decide which logs matter for the business and for security, then put filters and alerts on those instead of storing everything.
+- Multi-cloud setups benefit from one unified platform for logs, traces and metrics rather than a separate tool per environment.
+- Start with clear objectives, implement end-to-end tracing, automate, and build on open standards such as OpenTelemetry as AI-based anomaly detection matures.
+
 ## How to cite this talk
 
 Neel Shah, "Importance of Observability in Platform Engineering", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Neel_Shah_observability_platform_engineering

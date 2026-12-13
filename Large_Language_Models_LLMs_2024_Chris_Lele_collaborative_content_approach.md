@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=3LT9pB4IB5U
 
 Discover a new paradigm in content creation: collaborative AI. Learn how leveraging multiple LLMs in an iterative feedback loop led to outputs surpassing the original human-created content—all in mere minutes. Unlock the transformative potential of collaborative AI to achieve content perfection.
 
+## Key takeaways
+
+- Collaborative AI passes each model's draft to another model for a scored evaluation, then feeds that detailed critique back to the author model for a rewrite.
+- One round of cross-evaluation between GPT-4 and Claude 3 Opus raised scores from 7 and 8 out of 10 to 9.5 and 9, against a 4 out of 10 baseline and a 7 for a one-shot prompt.
+- Define explicit quality criteria first, such as engaging storytelling, relatable examples, thought-provoking questions and varied sentence structure, so both models score against the same rubric.
+- Use the second model as a hallucination check on the final version, but keep a human in the loop for factual content like education or healthcare.
+- At scale, watch for repeated AI phrasing such as openings like imagine a world, and counter it by feeding models high-caliber human prose to imitate.
+
 ## How to cite this talk
 
 Chris Lele, "Transforming Content Creation with Collaborative AI: A Groundbreaking Approach", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Chris_Lele_collaborative_content_approach

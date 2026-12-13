@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=VL0tKhMTFw4
 
 Empower your projects with HuggingFace agents and tools! Harness the strength of transformers in multi-modal tasks. Choose from curated tools or seamlessly integrate your own. This talk equips you to hit the ground running. Elevate your AI game – your readiness starts here!
 
+## Key takeaways
+
+- A HuggingFace agent is an LLM that turns a natural language prompt into a few lines of Python calling tools, each a single function with a name and a description.
+- Setup takes a HuggingFace read token and, for the OpenAI agent, an OpenAI API key; agent.run then chains tools like image captioning, translation and text to speech.
+- Curated tools cover document and text question answering, image segmentation, Whisper speech to text, BART classification and summarization, and Stable Diffusion images.
+- Translation runs on Meta's NLLB model, but not every advertised language worked through agents, so test a target language before relying on it.
+- A custom tool subclasses the transformers Tool class with a name, description, inputs, outputs and a call method, such as a gTTS voice tool that fixed poor Spanish pronunciation.
+
 ## How to cite this talk
 
 Darya Petrashka, "Unlock the Power of LLM: Build a HuggingFace Agent", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Darya_Petrashka_unlock_power_llm_build_huggingface_agent

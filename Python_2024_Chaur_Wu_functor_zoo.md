@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=3rT-tkETzkM
 
 Leverage the abstractions and composability of functors. Do you want to use covariant or contravariant functors to lift regular Python functions and compose them without side effects? Interested in building highly extensible and composable data pipelines with pro-functors? This talk will show you how.
 
+## Key takeaways
+
+- Picture Python types as dots and functions as arrows: that diagram is a category, and a functor maps dots and arrows to another category, with fmap lifting a plain function.
+- Wrapping console or network reads in an IO object keeps the core of a program free of side effects, since functions can be mapped over it and the actual I/O runs only at the boundary.
+- An Option functor with Nothing and Some turns a partial function like ten modulo n into a total one that still composes through fmap without any if-else checks.
+- Contravariant functors such as a predicate use cmap to adapt inputs, so an is-even predicate on int becomes one on str, and applicative functors apply curried functions inside a wrapper.
+- Bifunctors like Either map over two type arguments, while profunctors such as Star use dimap to adapt input and output, giving composable, extensible data pipelines.
+
 ## How to cite this talk
 
 Chaur Wu, "Functor Zoo", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Chaur_Wu_functor_zoo

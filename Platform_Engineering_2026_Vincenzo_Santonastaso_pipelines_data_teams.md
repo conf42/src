@@ -14,6 +14,14 @@ In this talk, we'll explore how Debezium Platform helps standardise CDC adoption
 
 In the live demo, we'll see how data from a single database can be consumed by three teams with different needs. We'll create and deploy pipelines for each use case and see how the platform manages their lifecycle, health, and observability from a single place.
 
+## Key takeaways
+
+- Change data capture streams only row-level inserts, updates and deletes instead of rescanning tables, cutting compute, source load and delay compared with batch ETL.
+- Log-based CDC reads the WAL, binlog or redo logs and captures every operation with minimal source impact, while query polling can miss deletes and triggers add write overhead.
+- Debezium records offsets so restarts resume where they left off, delivers at least once, and uses one event format across MySQL, Postgres, Oracle, SQL Server, MongoDB and more.
+- Once CDC is popular the platform team becomes the bottleneck reviewing configs and deploying connectors; Debezium Platform fixes this with reusable sources, destinations and transformations.
+- In the demo one Postgres database fed three independent pipelines, to a JDBC warehouse, an HTTP webhook and Redis, each with its own replication slot and metrics via OpenTelemetry and Prometheus.
+
 ## How to cite this talk
 
 Vincenzo Santonastaso, "Beyond the First Pipeline: Scaling Data Pipelines Across Teams", Conf42 Platform Engineering 2026, November 5 2026. https://www.conf42.com/Platform_Engineering_2026_Vincenzo_Santonastaso_pipelines_data_teams

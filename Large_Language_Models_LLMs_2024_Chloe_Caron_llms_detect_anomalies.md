@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=2EQ28kMx_ZA
 
 Bad data quality causes US companies to lose, on average, 12% of their revenue. In this talk, we will construct an anomaly detector, exploring LLMs, prompt engineering, and data type impacts. Along this path, we will analyze the use of multiple tools including OpenAI, BigQuery, and Mistral.
 
+## Key takeaways
+
+- On UK electricity data with two planted anomalies in 20 lines, GPT-4 found only about 32% of them in a basic prompt, and adding more lines did not help.
+- Prompt engineering lifted GPT-4 from 32% to about 68%: step-by-step chain of thought added about 8 points, two few-shot examples about 24, and an are-you-sure self-reflection step about 28.
+- LLMs are far better on text than numbers: on movie reviews with planted ads and nonsense, GPT-3.5 caught 78% and GPT-4 nearly all, versus 16% and 68% on numeric data.
+- For numeric time series, BigQuery ML's built-in anomaly detection with an ARIMA_PLUS model per column caught every planted anomaly but initially produced 21 false positives in 28 lines.
+- Raising the probability threshold from 95% to 99% and tuning the non-seasonal p, d and q terms toward a moving-average model cut false positives to about one, while extra training data caused overfitting.
+
 ## How to cite this talk
 
 Chloe Caron, "How well do LLMs detect anomalies in your data?", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Chloe_Caron_llms_detect_anomalies

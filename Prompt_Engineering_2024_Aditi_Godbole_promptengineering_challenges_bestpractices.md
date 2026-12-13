@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=EspiJdWdB8M
 
 Prompt engineering is a crucial skill for effective AI interaction. This talk explores challenges like ambiguity and bias, key considerations, and best practices such as clear instructions and iterative refinement. Learn to craft prompts that elicit accurate, relevant AI responses.
 
+## Key takeaways
+
+- Structure a prompt as relevant context, a clearly stated task, the desired format, examples where helpful, and any constraints.
+- A vague request like writing emergency evacuation instructions yields generic output, while naming a 1000-seat concert hall, emergency types, accessibility needs and format produces usable instructions.
+- Treat prompting as a loop: start with a basic prompt, evaluate the response, identify issues, refine and repeat.
+- Use chain-of-thought prompting, role assignment, few-shot examples, system instructions, conditional prompts and temperature to steer accuracy and creativity.
+- Validate prompts with accuracy, task completion, relevance, bias and consistency checks, and test with real users.
+
 ## How to cite this talk
 
 Aditi Godbole, "Prompt Engineering: Challenges, Considerations, and Best Practices", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Aditi_Godbole_promptengineering_challenges_bestpractices

@@ -10,6 +10,14 @@ OPA is an open source policy as code framework and toolset which can be used to 
 
 The challenges of building and modifying at-scale cloud infrastructure environments led to the development of infrastructure as code, and now the challenges of managing the security and compliance of those environments has led to policy as code. Cloud environments are simply too vast, complex and dynamic to address with traditional security and compliance approaches such as manual audits and checklists. Open Policy Agent (OPA) is an open source policy as code framework and toolset that’s a part of the Cloud Native Computing Foundation (CNCF).
 
+## Key takeaways
+
+- Most cloud breaches combine a flawed IAM setup, an overly open ingress port and object storage access, and compliance frameworks like NIST or CIS often miss these dangerous misconfigurations.
+- Policy as code gives security the same feedback loop compilers give programmers, so an engineer learns a security group opens a port to the whole internet without waiting for an audit.
+- OPA, a CNCF project, uses the declarative Rego language to validate any JSON data and can run either as a daemon service or embedded as a library when evaluation speed matters.
+- Policy as code does not require infrastructure as code first, and the same Rego files should be used at design time, as a CI/CD deployment gate and continuously against running infrastructure.
+- Regula checks Terraform plan files against Rego rules, such as blocking open ports 22 and 3389 or requiring KMS key rotation, and can run locally or as a GitHub Action.
+
 ## How to cite this talk
 
 Josh Stella, "Addressing Cloud Security with Open Policy Agent (OPA)", Conf42 Open Source Showcase 2020, June 25 2020. https://www.conf42.com/Open_Source_Showcase_2020_Josh_Stella_cloud_security__open_policy_agent_opa

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Q1NF_vC2m1w
 
 After a decade of writing code, I moved to the security team. At the job, I discovered the most useful AppSec theory ever - the CIA triad. The triad - Confidentiality, Integrity and Availability - is a powerful tool that can transform the way we approach security.
 
+## Key takeaways
+
+- Every one of the infinite possible threats falls into one of three categories of the CIA triad: confidentiality, integrity and availability.
+- Instead of walking through vulnerability lists, ask one question of any project: how can the confidentiality, integrity or availability of this be broken?
+- Example questions: who can see this resource and do we log sensitive data, who can create or delete it and is input sanitized against XSS, and is this endpoint rate limited?
+- Availability is not just the infrastructure team's job: every third-party dependency, such as a feature flag service, raises the question of whether its outage takes your product down.
+- Shift security left by adding a CIA section to design templates like RFCs and enhancement proposals, because changes cost little at design time and a lot just before release.
+
 ## How to cite this talk
 
 Wiktoria Dalach, "Great Security Is One Question Away", Conf42 Python 2023, March 9 2023. https://www.conf42.com/Python_2023_Wiktoria_Dalach_great_security_one_question_away

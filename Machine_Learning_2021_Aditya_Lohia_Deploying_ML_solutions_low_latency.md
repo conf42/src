@@ -11,6 +11,14 @@ When we aim for better accuracies, sometimes we forget that the algorithms becom
 NVIDIA TensorRT™ is an SDK for high-performance deep learning inference. It includes a deep learning inference optimizer and runtime that delivers low latency and high-throughput for deep learning inference applications. DeepStream offers a multi-platform scalable framework with TLS security to deploy on edge and connect to any cloud. If you are using a GPU and CUDA/Tensor cores, you can leverage the SDK framework to deploy bigger and better algorithms for your real-time scenarios. 
 The main focus of this talk will be to demonstrate why, where, and how to use TensorRT and DeepStream.
 
+## Key takeaways
+
+- Model inference is usually the latency bottleneck, attacked through quantization, pruning, knowledge distillation and framework-based deployment; FP16 often keeps accuracy while running 1.5 to 2 times faster than FP32.
+- TensorRT speeds inference with layer and tensor fusion, kernel auto-tuning, INT8 precision calibration from a small representative data sample, dynamic tensor memory and multi-stream execution.
+- The simplest TensorRT path is exporting a PyTorch or TensorFlow model to ONNX and importing it with the ONNX parser; a RetinaFace ResNet-50 model went from 81 FPS in FP32 to 190 FPS in INT8 on a GTX 1080.
+- TensorRT engines are specific to the GPU they were built on, so serialize the engine to disk and reuse it instead of rebuilding per inference, and install via Docker to save setup time.
+- DeepStream optimizes the whole video pipeline on NVIDIA GPUs with GPU decoding, preprocessing, automatic batching, TensorRT or Triton inference and built-in tracking, reaching real-time rates even on Jetson devices.
+
 ## How to cite this talk
 
 Aditya Lohia, "Deploying ML solutions with low latency in Python", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Aditya_Lohia_Deploying_ML_solutions_low_latency

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=NZvl0xFQBJg
 
 89% of AI platforms fail at scale—but what if your system got SMARTER under pressure? I'll reveal the multi-agent architecture that's delivering 40% faster performance while traditional systems crash. Real Fortune 500 data, live demos, actionable blueprints. This changes everything.
 
+## Key takeaways
+
+- Monolithic AI platforms slow development, force broad regression testing for minor features, and fail completely when one tightly coupled part breaks.
+- A multi-agent architecture replaces one complex system with specialized agents that communicate through a standard protocol such as MCP and are orchestrated by a coordination layer.
+- Structure agents in four layers: perception for data ingestion, cognition for reasoning and decisions, action for executing operations, and coordination for orchestrating collaboration.
+- Distributed agents enable graceful degradation, circuit breakers and granular recovery, restarting individual agents instead of the whole system.
+- Integrate legacy systems with adapter patterns, data synchronization, an API gateway and event-driven messaging, and secure agent interactions with zero trust and per-agent identities.
+
 ## How to cite this talk
 
 Sidhanta Panigrahy, "From Monoliths to Microminds: Building Resilient AI Platforms with Multi-Agentic Architecture", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Sidhanta_Panigrahy_microminds_monoliths_multi

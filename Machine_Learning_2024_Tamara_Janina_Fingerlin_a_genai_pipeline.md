@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=aDnp0eaes08
 
 Get a tour through the code of an end-to-end GenAI Airflow pipeline, using custom information in an RAG pattern and fine-tuning GPT-3.5 Turbo for your content generation use case. The pipeline code is open-source and will be provided to you.
 
+## Key takeaways
+
+- Anyone can wrap an LLM API, so what sets a GenAI product apart is your own data plus reliable orchestration that handles rate limits, changing tools, auditability and scale.
+- Configure retries for every production task, with exponential backoff and higher retry counts for flaky APIs, and use deferrable operators for long jobs like fine-tuning so worker slots are released.
+- Airflow 2.9 adds dataset scheduling on AND/OR expressions, combined dataset-or-time schedules, and a REST API endpoint that lets outside systems trigger downstream DAGs by updating a dataset.
+- Dynamic task mapping with partial for constant parameters and expand for changing ones creates one task per file or chunk at runtime, and custom map index templates make each instance easy to find.
+- The demo ingests guides into Weaviate for RAG, fine-tunes GPT-3.5 Turbo with a token-count budget check, and uses a champion vs challenger DAG to keep the more accurate model.
+
 ## How to cite this talk
 
 Tamara Janina Fingerlin, "A GenAI Pipeline for Content Generation with Apache Airflow", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Tamara_Janina_Fingerlin_a_genai_pipeline

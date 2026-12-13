@@ -10,6 +10,14 @@ Real-time data visibility is not about dashboards. It is about the right data si
 
 This talk walks through how the integration layer was rebuilt: identity first (tokenized SSN and EIN instead of email as the matching key), speed second, with isolated two-way point-to-point integrations, conflict resolution and per-pathway monitoring. You will hear the mistakes made along the way, the architecture that came out of it, and how Salesforce became a trusted source of truth again.
 
+## Key takeaways
+
+- Email is a poor matching key across systems because of shared inboxes, changed addresses and placeholder entries, and its failures surface silently as duplicate borrowers rather than integration errors.
+- Fix identity before speed: matching on tokenized or hashed SSN and EIN reliably reconciled one borrower across loans, otherwise faster syncs just spread bad data faster.
+- Isolated two-way point-to-point integrations between Salesforce and Encompass, BSI and Shellpoint contain the blast radius when one vendor has an outage or hits rate limits.
+- Replacing nightly Jitterbit batch jobs with event-driven MuleSoft flows, per-record retries and per-pathway monitoring made Salesforce trusted enough that teams dropped their shadow spreadsheets.
+- Two-way sync needs explicit conflict-resolution rules per object, field and direction, and unstructured PDFs and scans should go through intelligent document processing as first-class data.
+
 ## How to cite this talk
 
 Ravi Chandra Chinta, "Building Real-Time Data Visibility Across Salesforce Integrations", Conf42 Observability 2026, September 10 2026. https://www.conf42.com/Observability_2026_Ravi_Chandra_Chinta_salesforce_integrations_realtime

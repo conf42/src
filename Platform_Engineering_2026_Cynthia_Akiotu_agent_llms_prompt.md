@@ -29,6 +29,14 @@ Attendees will learn:
 * Practical principles for building controlled, observable, and secure AI agents
 * How to evolve from thinking only about prompt engineering to thinking about agent engineering
 
+## Key takeaways
+
+- Once an agent can act, every design choice about data sources, permissions and allowed actions becomes a security decision, because a wrong action changes a real system while a wrong answer only misleads.
+- Indirect prompt injection plants instructions in documents an agent retrieves, so control who can write to knowledge sources and never let retrieved text redefine the agent's authority.
+- Decide which identity an agent runs on, delegated user access, its own agent account or app-only access, and scope what that identity can actually do, since broad permissions widen the blast radius.
+- MCP standardizes tool integration but is not a trust decision: review tool descriptions for poisoning, restrict discovery, and enforce an independent authorization check before executing actions like deletes or exports.
+- Apply least agency: scope access to the use case, deny unapproved actions by default, require humans for irreversible changes, and keep correlated traces so denied actions are visible and the agent can be revoked.
+
 ## How to cite this talk
 
 Cynthia Akiotu, "From Prompt Engineering to Agent Engineering: When LLMs Can Take Action", Conf42 Platform Engineering 2026, November 5 2026. https://www.conf42.com/Platform_Engineering_2026_Cynthia_Akiotu_agent_llms_prompt

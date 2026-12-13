@@ -12,6 +12,14 @@ We propose a comprehensive model emphasizing multi-factor authentication, token-
 
 Our approach balances the drive for innovation with rigorous security measures, offering best practices for organizations seeking to leverage third-party integrations while ensuring data privacy and protection. This work provides a valuable roadmap for IoT stakeholders, emphasizing the ongoing need for adaptive, resilient security strategies to safeguard evolving IoT ecosystems.
 
+## Key takeaways
+
+- Third-party integrations add features and cut costs for IoT platforms, but they widen the attack surface, since a breach at the vendor can reach your own servers.
+- Secure IoT access with multi-factor authentication, stateless JSON Web Tokens, and OAuth2 or OpenID Connect with role, attribute or relation based access control.
+- Protect data in transit with AES-256 end-to-end encryption, HTTPS for APIs, MQTT over TLS for IoT devices and CoAP over DTLS for constrained devices.
+- Configure rate limits at the API gateway and alert operations when traffic exceeds a threshold, and use crypto shredding so deleted data cannot be recovered.
+- The SmartSantander smart city project in Spain used about 20,000 IoT devices to cut pollution by 20 percent and parking-related congestion by 25 percent.
+
 ## How to cite this talk
 
 Pavan Vovveti, "A Framework for Securing IoT Integrations with Third-Party Services Across Critical Sectors", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Pavan_Vovveti_securing_iot_integrations

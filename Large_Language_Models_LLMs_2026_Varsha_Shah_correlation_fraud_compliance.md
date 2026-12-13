@@ -14,6 +14,14 @@ The framework was evaluated on approximately 3 million anonymized records across
 
 By enabling continuous cross document analysis and learning from audit feedback, this approach shifts compliance from a reactive validation process to a predictive and intelligence driven model. The session will highlight architectural design, evaluation insights, and practical considerations for applying large language models in scalable enterprise compliance systems.
 
+## Key takeaways
+
+- Compliance risk increasingly lives between datasets rather than within them: payroll, tax and procurement records can each look valid yet reveal exposure once connected.
+- The framework answers three questions with three components: a graph-based entity correlation engine for what is connected, an adaptive probabilistic risk model for what is risky, and a jurisdictional normalization layer for what it means locally.
+- An employee who moved jurisdictions can have a correct HR record, correct payroll and a submitted tax filing, yet the filing still uses the old location, a risk only cross-document correlation exposes.
+- LLMs act as a reasoning layer rather than a chat interface, resolving ambiguous entity references in unstructured documents and producing explanations auditors can act on, grounded in verified evidence.
+- Evaluated on about 3 million records across four jurisdictions and five years, the approach cut false positives versus rule-based systems and reduced auditor effort, improving further through audit feedback loops.
+
 ## How to cite this talk
 
 Varsha Shah, "LLM Enabled Multi Document Correlation for Financial Compliance and Fraud Detection", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Varsha_Shah_correlation_fraud_compliance

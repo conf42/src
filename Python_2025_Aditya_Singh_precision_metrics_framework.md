@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=z9b1F5h6V8M
 
 Discover how to revolutionize search and recommendation systems with a cutting-edge metrics framework! Learn to tackle position bias, creative interactions, and attention decay using advanced normalization techniques, boosting engagement accuracy by 20%+ and optimization success by 28%.
 
+## Key takeaways
+
+- Raw CTR is inflated by position bias: items at the top get clicks because of where they sit, which can mislead ranking models and create feedback loops.
+- A position bias model applies an attention discount factor per slot; in one system position five needed about a 3x adjustment to reflect its true engagement rate.
+- Viewport tracking of scroll depth, visibility time and active attention is the data foundation for correcting bias, and it lowered position bias by up to 30%.
+- Content formats influence their neighbours: short videos lifted engagement on nearby items by 70 to 80% for three or four positions, and infographic plus text pairs gained up to 40%.
+- Layout matters as much as rank: tile grids, left-side bias, attention cliffs at folds and page breaks, and mobile versus desktop screens all change attention per position.
+
 ## How to cite this talk
 
 Aditya Singh, "Precision Metrics Framework: Context-Aware Evaluation for Search and Recommendation Systems", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Aditya_Singh_precision_metrics_framework

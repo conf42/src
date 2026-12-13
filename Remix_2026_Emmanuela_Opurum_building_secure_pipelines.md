@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=V0jzP1qWEA8
 
 Modern platform engineering teams are increasingly using Go to build fast, reliable, and cloud-native automation tools for CI/CD and infrastructure management.  In this talk, I explore how Go can be used to design secure, scalable CI/CD automation components that support modern DevOps pipelines. Drawing from real-world architecture experience across AWS, Azure, and GCP, I demonstrate how Go-based tooling can improve deployment reliability, enforce governance policies, and reduce operational risk.  We will focus on practical engineering patterns rather than theory, including how Go services can be integrated into CI/CD workflows, how to design for observability and resilience, and how to structure automation systems that scale across multi-cloud environments.  Attendees will gain insights into:  Why Go is well-suited for platform engineering and CI/CD automation How to design secure pipeline automation services using Go Common pitfalls when building infrastructure tooling Architecture patterns for scalable DevOps systems  This is a practical, experience-driven session aimed at engineers building real-world delivery platforms.
 
+## Key takeaways
+
+- Static scanners and standalone AI tools miss what matters because they do not know your organization's policy; feed the agent an explicit written policy.
+- A push to GitHub triggers a workflow where an AI agent checks code for secret detection, pattern scanning and policy validation before anything deploys.
+- When a rule is violated the pipeline fails and posts to Slack which line failed, why, and a quick fix, such as removing a hard-coded API key and using environment variables.
+- Humans stay in the loop twice: they write the policy the agent enforces and they respond to the incidents it raises.
+- The same guardrail flow works on any code platform, and can be extended with policies for more languages or tied into cloud integrations.
+
 ## How to cite this talk
 
 Emmanuela Opurum, "Building Secure CI/CD Pipelines with Go-Based Automation", Conf42 Remix 2026, August 20 2026. https://www.conf42.com/Remix_2026_Emmanuela_Opurum_building_secure_pipelines

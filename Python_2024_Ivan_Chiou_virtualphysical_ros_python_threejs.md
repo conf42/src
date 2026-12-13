@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=D2x5pJLiv14
 
 By leveraging Python+rosbridge and VueJS+Three.js, it becomes straightforward to create a ROS-based Digital Twins system. Through the integration of WebRTC and IP cameras, this system allows the operation and training of physical robotic arms on a cloud-based webpage, with Dockerization deployment.
 
+## Key takeaways
+
+- A ROS-based digital twin keeps a Three.js robotic arm and a physical six-axis arm in sync, letting students train on real hardware from a cloud web page at lower cost.
+- ROS organises code into nodes, packages and stacks, and nodes exchange messages over topics they subscribe to, plus blocking services and background actions.
+- Three.js renders a scene through a perspective camera defined by field of view, aspect ratio and near and far clipping planes, so only objects between the planes are drawn and lit.
+- Angle changes travel as ROS messages through rosbridge to the Vue front end and a Python subscriber, which stores them via a cloud API and drives the arm through a C# SDK.
+- Streaming an RTSP IP camera with webrtc-streamer worked in production only after running it with Docker Compose, switching from UDP to TCP and port forwarding with socat.
+
 ## How to cite this talk
 
 Ivan Chiou, "Implementing a Virtual-Physical Environment Manipulation System based on ROS using Python and Three.js", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Ivan_Chiou_virtualphysical_ros_python_threejs

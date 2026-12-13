@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=YQGurqQWkSw
 
 A slightly sentimental take on the topic of generational differences in the workplace applied to the IT industry. Most talks on this topic focus on proving that generational differences are myths or ignore that aspect and move on to listing those differences and tips. Here, I find a middle ground.
 
+## Key takeaways
+
+- Generational differences are real only statistically: individual, cultural and age-related personality changes weigh more, so use them as a delicate people skill, not a label.
+- Millennials dominate IT, making up roughly 80% of staff at a Polish software house, while a Dutch consultancy that hires more seniors has many more Generation X engineers.
+- Boomers value hierarchy, loyalty and hard skills and respond well to formal titles and mentoring roles, while Generation X wants autonomy, clear targets and measurable progress.
+- Millennials need to know why a task matters and value work-life balance and teamwork, while Generation Z expects quick feedback, earned respect and a purpose beyond profit.
+- Across all generations people want stability, a leader with direction, some independence, flexibility, feedback and respect, only with different emphasis.
+
 ## How to cite this talk
 
 Pawel Zajaczkowski, "S, BB, X, Y, Z, a - a plethora of generations in Tech", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Pawel_Zajaczkowski_s_bb_x_y_z_a_generations_tech

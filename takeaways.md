@@ -1,6 +1,6 @@
 # Key takeaways from Conf42 talks
 
-> What each Conf42 talk teaches, in 3-5 sentences, written from the talk's transcript. 2076 talks from 68 events, newest first. Every talk links to its page with the video, abstract and full transcript.
+> What each Conf42 talk teaches, in 3-5 sentences, written from the talk's transcript. 2604 talks from 84 events, newest first. Every talk links to its page with the video, abstract and full transcript.
 
 ## Conf42 Chaos Engineering 2026 (2026-12-03)
 
@@ -557,6 +557,436 @@ By Jimmy Caputo.
 - Give agents one coherent orchestration platform with deterministic pipelines, so they do not reinvent the software delivery process, skip steps or waste tokens on every task.
 - Guardrails such as scoped access, limits and human approval steps work best from one central policy engine rather than thousands of copies of conventions across repos and IDEs.
 - Make observability a core part of the platform, use agent-friendly APIs, actionable errors and safe retries, and raise autonomy gradually, starting with one team or workflow.
+
+### [Before You Pick an Agent Orchestrator: What I Learned Wiring a Self-Driving SDLC](https://www.conf42.com/Platform_Engineering_2026_Yedidya_Schwartz_orchestrator_sdlc_agent)
+
+By Yedidya Schwartz.
+
+- A single 338-line prompt pipeline stopped at the translation phase, wrote a summary instead, and GitHub still showed green, so let code, not the model, decide what runs next and when work is done.
+- Keep a thin controller that only picks the next phase, with each model call and each file write in its own step, so a crash does not re-run and re-bill expensive model calls.
+- Crash tests on Temporal, Restate, Inngest, LangGraph, DBOS and Prefect showed the engine did not prevent paying twice; the shape of the code did, and no engine surfaced the duplicate charge.
+- Check orchestrator defaults like heartbeat and step timeouts before features, since they assume seconds-long API calls while agent steps can run for hours.
+- Never trust an agent's own success report: run type checks, builds and CI yourself, store files in shared storage like S3 rather than worker disks, and count cost outside the engine.
+
+### [From Prompt Engineering to Agent Engineering: When LLMs Can Take Action](https://www.conf42.com/Platform_Engineering_2026_Cynthia_Akiotu_agent_llms_prompt)
+
+By Cynthia Akiotu.
+
+- Once an agent can act, every design choice about data sources, permissions and allowed actions becomes a security decision, because a wrong action changes a real system while a wrong answer only misleads.
+- Indirect prompt injection plants instructions in documents an agent retrieves, so control who can write to knowledge sources and never let retrieved text redefine the agent's authority.
+- Decide which identity an agent runs on, delegated user access, its own agent account or app-only access, and scope what that identity can actually do, since broad permissions widen the blast radius.
+- MCP standardizes tool integration but is not a trust decision: review tool descriptions for poisoning, restrict discovery, and enforce an independent authorization check before executing actions like deletes or exports.
+- Apply least agency: scope access to the use case, deny unapproved actions by default, require humans for irreversible changes, and keep correlated traces so denied actions are visible and the agent can be revoked.
+
+### [Beyond the Claw: Building Your Personal Coding Agent](https://www.conf42.com/Platform_Engineering_2026_Erik_Hanchett_coding_agent_claw)
+
+By Erik Hanchett.
+
+- A claw differs from a coding agent session by being always on, with full system access, persistent memory of your preferences, scheduled tasks, chat access from Slack, Telegram or Discord, and skills it learns over time.
+- Coding agents run a task and end, while a claw can host specialized agents, such as a code reviewer with its own skill files, tools, MCP servers and narrow prompt, invoked inside its sessions.
+- Useful scheduled patterns include a morning tech news digest with an audio recap, morning bug triage summaries, a PR babysitter, and a CI webhook that summarizes failures and notifies the owner.
+- Reaching a home-lab agent from a phone over Tailscale keeps the same memory everywhere, and autonomous trust modes can run hour-long tasks overnight, at the cost of heavy model credit use.
+- Security still matters: ClawHub once had 824 malicious skills, so run claws in an OS sandbox with deny rules, least-privilege cloud credentials and fleet-wide policies, and review everything they produce.
+
+### [From Self-Service to Safe Autonomy: The Authority Shift](https://www.conf42.com/Platform_Engineering_2026_Ruby_Agarwal_autonomy_service_authority)
+
+By Ruby Agarwal.
+
+- Separate the platform contract into decision, authority and execution, so the same agent never diagnoses a problem, grants itself authority, executes the change and declares success.
+- Delegate authority to agents as short-lived, scoped leases with conditions, expiry and revocation, for example rolling back one stateless service only while evidence is fresh and no other remediation runs.
+- Run autonomous changes through four steps: propose a structured intent, adjudicate it in an independent authority service, commit after rechecking conditions, then verify the customer outcome.
+- Expand agent autonomy by decision class through observe, recommend, act within bounds, and act and report, narrowing authority again when performance deteriorates.
+- Review autonomous actions on evidence, confidence, blast radius, reversibility, ownership and time window, and keep a decision record of why each action was proposed and permitted.
+
+### [The hidden infra behind "For You" pages: Real-time AI personalization](https://www.conf42.com/Platform_Engineering_2026_Attila_Toth_personalization_infra_pages)
+
+By Attila Toth.
+
+- A feature store separates an offline store holding terabytes of training data from a low-latency online store; Tripadvisor kept about 125 TB offline and 9 TB online in ScyllaDB.
+- Tail latency dominates page speed: with 100 lookups per page, about 63% of page loads wait for at least one lookup slower than P99, so online stores need strict P99 SLAs.
+- Design online store tables query first, with a narrow schema keyed by feature name and entity ID and a descending clustering key, so one request hits one partition and returns the newest values.
+- Keep the online store small with row-level TTLs and pre-aggregated time tiles computed by a stream processor like Flink, so a seven-day window sums about 70 tiles instead of scanning raw events.
+- Treat vector embeddings as regular features in the same table with a vector index, and use a framework like Feast to keep feature definitions central and the online store database pluggable.
+
+### [How Many Judgments Can One LLM Make Before It Fails?](https://www.conf42.com/Platform_Engineering_2026_Scarlett_Attensil_llm_judgments_fails)
+
+By Scarlett Attensil.
+
+- Packing five criteria into one LLM judge call cut cost per thousand criteria from $0.593 to $0.318 with no statistically detectable accuracy change, mostly by saving repeated reasoning tokens.
+- At 40 metrics per call the judge caught planted defects about six points less often, with a gradual decline of roughly 1% lower odds per added metric rather than a sharp cliff.
+- Detail-level checks like repeated sentences, broken grammar and missing punctuation degrade first as rubrics grow, so run those as separate calls.
+- Keep packing experiments fair: score each prompt both ways, shuffle metric order with a recorded seed, and grow the output token budget per metric so limits are not what you measure.
+- Report tie rate next to accuracy, since ties drop out of pairwise comparisons and can hide failures on hard cases; with a 0 to 4 scale ties reached about 48%.
+
+### [Building the Internal Developer Platform (IDP) for Generative AI: From Foundation Models to Self-Service APIs](https://www.conf42.com/Platform_Engineering_2026_Brindal_Patel_idp_generative_apis)
+
+By Brindal Patel.
+
+- Route all foundation model calls through one gateway so each team gets a model alias, its own key, a budget with an owner and a distributed trace, instead of shared keys pasted into repos.
+- Budget tokens like card payments: atomically place a hold for input tokens plus maximum output tokens, capture what the response actually used, and release the rest, so parallel requests cannot overspend.
+- Serve a semantic cache hit only when scope matches, similarity passes a tuned threshold, extracted entities like amounts and accounts match by hash, and the prompt is not transactional or per user.
+- Fail over only to models that passed the tenant's evals in CI; the runtime router checks an in-memory passed flag and returns a clear error rather than silently downgrading.
+- Enforce policy with Open Policy Agent defaulting to deny, run PII redaction in an Envoy external processing filter before anything leaves, and put the calling tenant on each OpenTelemetry span for chargeback.
+
+### [Building an In-House Real-Time Telemetry Platform: From Raw Game State Integration to 31% Conversion Gains](https://www.conf42.com/Platform_Engineering_2026_Egor_Kolovertnykh_telemetry_game_conversion)
+
+By Egor Kolovertnykh.
+
+- Dota 2 Game State Integration sends the client's state as JSON to any endpoint set in a config file, so an operator's computer watching the match became a live data source that beat a provider lagging up to five minutes.
+- Each snapshot repeats all earlier picks and bans, so the Go service keeps per-game state in memory, infers the first team from filled slots, and merges snapshots idempotently into one ordered draft.
+- Captain's Mode and Captain's Draft use different action orders, so the draft type became an operator-selected config option instead of one hardcoded rule set.
+- A signed JWT in the operator config carrying the event and config IDs linked game traffic to the right website event before any Dota game ID existed, and one config covered a whole series.
+- Testing with game replays verified the full path before each match, and keeping the platform's existing partner-data contract let the new source plug in; its widget converted at 31.2% versus 8.4% for the partner widget.
+
+### [Beyond the First Pipeline: Scaling Data Pipelines Across Teams](https://www.conf42.com/Platform_Engineering_2026_Vincenzo_Santonastaso_pipelines_data_teams)
+
+By Vincenzo Santonastaso.
+
+- Change data capture streams only row-level inserts, updates and deletes instead of rescanning tables, cutting compute, source load and delay compared with batch ETL.
+- Log-based CDC reads the WAL, binlog or redo logs and captures every operation with minimal source impact, while query polling can miss deletes and triggers add write overhead.
+- Debezium records offsets so restarts resume where they left off, delivers at least once, and uses one event format across MySQL, Postgres, Oracle, SQL Server, MongoDB and more.
+- Once CDC is popular the platform team becomes the bottleneck reviewing configs and deploying connectors; Debezium Platform fixes this with reusable sources, destinations and transformations.
+- In the demo one Postgres database fed three independent pipelines, to a JDBC warehouse, an HTTP webhook and Redis, each with its own replication slot and metrics via OpenTelemetry and Prometheus.
+
+### [Platform Engineering for Real-Time Bidding Under Strict Latency Constraints](https://www.conf42.com/Platform_Engineering_2026_Sujan_Challa_bidding_latency_constraints)
+
+By Sujan Challa.
+
+- In real-time bidding a late answer is no answer: the auction clears in about 100 ms round trip, so a database call per request is ruled out from the start.
+- Put a feature cache in front of the bidder, fan out user, budget and model lookups in parallel, and scale stateless replicas, keeping strict consistency only for facts like budget accounting.
+- For CTV ad pods, decompose each pod into single impressions for the auction core and reassemble at the edge, where deal tiers, competitive separation and frequency caps are enforced.
+- Give every dependency a deadline and a default: on cache miss read the source, on slow lookups use defaults, open circuits on repeated failures, and return no bid rather than a late one.
+- Watch P95, P99 and P999 instead of averages, sample observability and ship it asynchronously, and keep training, billing and analytics off the live request path.
+
+### [Platform Engineering for Resilient Retail Supply Chains with Event-Driven Design](https://www.conf42.com/Platform_Engineering_2026_Nidhin_Jose_retail_supply_event)
+
+By Nidhin Jose.
+
+- Each retail domain publishes only the facts it owns, and commands such as reserve stock stay separate from events such as stock reserved or reservation rejected, which record what actually happened.
+- Using the order ID as the Kafka partition key gives ordering within an order but not globally, so projections must tolerate events from different domains arriving out of sequence.
+- A transactional outbox stores the business update and the event in one local transaction to close the dual-write gap, but duplicates can still occur, so consumers need stable event IDs and idempotent processing.
+- Give transient failures bounded retries with backoff, route invalid contracts to an owned and alerted dead-letter queue, and use sagas whose compensations are new business actions rather than rollbacks.
+- The platform's paved path should provide topic provisioning, schema registration, templates, retries, DLQ handling, tracing, replay and contract tests, adopted incrementally starting with one bounded business event.
+
+### [Building an Internal Mobile Platform: A Plugin-Based Dev Mode Framework](https://www.conf42.com/Platform_Engineering_2026_Denis_Galkin_mobile_plugin_framework)
+
+By Denis Galkin.
+
+- Split an in-app debug menu into a stable shell owned by the framework, covering activation, the main screen, the tool list and navigation, and fast-changing content owned by the app as plugins.
+- The framework depends only on a small provider interface that returns Navigation 3 entries, so it never hardcodes which tools exist and has no switch statement deciding which screen to open.
+- Adding a new tool such as a feature flag switcher takes four app-side steps: a screen with its view model, a navigation key, registration in the provider and a menu item, without touching framework code.
+- Dev Mode was adopted without migration because it shipped before ad hoc debug menus spread, adding a plugin was easier than building a custom screen, and the developer who builds a feature also builds its plugin.
+- Define metrics like time to prepare a test scenario from day one and name a clear owner for the core, so plugin screens stay consistent and unused tools get removed.
+
+### [A Platform Team of One, With AI](https://www.conf42.com/Platform_Engineering_2026_Shem_Magnezi_team_one_ai)
+
+By Shem Magnezi.
+
+- Asking an agent to invent and run a product on its own for 24 hours produced only average ideas with no traction, so keep ownership of judgment, context and ideas yourself.
+- Build problems you have yourself: it gives you an edge and the motivation to push a side project through bugs and launch.
+- Validate with the smallest possible product, even a landing page that collects emails, and build real automation only after real orders arrive.
+- Expect things to break and protect the unrecoverable paths, such as capturing customer emails so a broken billing flow can still be fixed.
+- Run agents like a CEO: set weekly goals, automate recurring work on schedules, cap token and cost spend, and have reports pushed to you instead of watching logs and dashboards.
+
+### [Beyond AI Coding: The New Bottlenecks of Software Delivery](https://www.conf42.com/Platform_Engineering_2026_Lucas_Mateus_Mazei_Sobrinho_delivery_bottlenecks_coding)
+
+By Lucas Mateus Mazei Sobrinho.
+
+- A delivery system's throughput is set by its bottleneck, so optimizing any other stage, such as raising release capacity while review handles three changes a day, adds no finished work.
+- AI coding raises implementation capacity but lowers review capacity, because pull requests now carry larger diffs and whole features, piling up work waiting for review.
+- Clearing the review queue by approving carelessly only pushes defects downstream; count rework as another attempt at an existing outcome, not as new throughput.
+- Put deterministic quality gates and an AI reviewer feeding a bounded repair agent before human review, and use generators such as the NestJS resource generator so reviewers can skip mechanical code.
+- Measure AI cost per useful outcome across the whole path, pairing completed outcomes and age of unfinished work with escaped defects and rework, then find the next constraint and repeat.
+
+### [Mobile as a Platform: How Five Autonomous Teams Ship into One 53-Million-User App](https://www.conf42.com/Platform_Engineering_2026_RanjithKumar_Ragavan_mobile_teams_app)
+
+By RanjithKumar Ragavan.
+
+- Mobile apps ship as one binary, so five feature teams in a 53-million-user super app needed a core shell team that treats navigation, dependency injection, analytics and state as an internal platform.
+- Split every module into a tiny contract module with interfaces and data models plus a private implementation, allow dependencies only on contracts, and version contracts semantically with deprecation before breaking changes.
+- Isolated per-module pipelines compile only the changed module against prebuilt contracts and gate it before integration, so a failed build leaves other teams shipping on the previous version, with zero cross-team build regressions.
+- Feature modules register their screens, deep links and required services in an injection registry that the shell discovers at runtime, so teams add features behind remote flags without touching shell code.
+- Govern through automated lint rules that block imports of other teams' private code, RFCs only for shared contract changes, an event bus instead of direct calls, and module-scoped state to keep 99.9% crash-free sessions.
+
+### [Make your app its own sandbox](https://www.conf42.com/Platform_Engineering_2026_Leanid_Piliptsevich_sandbox_app_make)
+
+By Leanid Piliptsevich.
+
+- Containers see an application as one monolith and apply one policy to all of it, so a single vulnerable function, such as an image resizer, can reach secrets it never needs.
+- MazeWall profiles a piece of logic to record its Linux system calls in Software Bill of Behavior format, then turns that profile into a policy applied to a thread or process.
+- Policies are enforced by the kernel through seccomp and Landlock, which avoids the confused deputy problem, and once applied they can never be relaxed, only abandoned by moving to a new thread or process.
+- Thread-level scopes restrict tiny parts of an application but share memory, so stronger isolation needs separate worker processes, an approach that limits attacks like Log4j.
+
+### [The Paved Road Had a Compliance Gate](https://www.conf42.com/Platform_Engineering_2026_Sumeet_L_Ram_compliance_gate_paved)
+
+By Sumeet L. Ram.
+
+- When compliance checks sit at the end of the paved road, teams discover market rules late, stay on old versions and build the same requirement five different ways.
+- Expose the platform to agents through a Model Context Protocol server so market rules, like bottom-up address layouts in China, reach the integration at design time instead of at QA.
+- Give agents three platform tools: how to adopt or move to the current version, what changed that affects my flow, and whether the integration is still valid before and after launch.
+- Agents find and flag, people decide: a policy agent can open a pull request when production drifts from policy, but a custodian approves every rule change.
+- Version every rule with its source, effective date and approver so an auditor can see why the platform gave a given answer on a given date.
+
+### [Building Guardrails for AI-Generated Frontends: A Platform Engineering Approach](https://www.conf42.com/Platform_Engineering_2026_Niharika_P_Pujari_guardrails_frontends_generated)
+
+By Niharika P Pujari.
+
+- AI-generated frontends can look right yet lose dialog focus, never announce validation errors or duplicate design system components, so the cost moves downstream into review, QA and production fixes.
+- A prompt is a request, not enforcement, and prompt templates go stale; any rule important enough to reject a pull request over should move from the prompt into the platform.
+- Treat the design system as a policy engine: a modal that already handles focus, escape and accessible naming turns generation from inventing behavior into composing approved behavior.
+- Layer the guardrails: Storybook stories for error, loading, empty and focus states, Playwright tests for real keyboard flows, axe-core scans, and CI gates that point to the exact rule and element.
+- Start with the failures you already see, such as recurring PR comments or accessibility bugs, and move one stable expectation into a component, Playwright helper or CI check at a time.
+
+### [Kubernetes, LLM and Platform Engineer walk into a bar](https://www.conf42.com/Platform_Engineering_2026_Sergey_Pronin_kubernetes_llm_engineer)
+
+By Sergey Pronin.
+
+- Size GPU memory with parameters times two bytes: a 14B model needs about 30 GB, so a 70B model does not fit even on an 80 GB H100, and free memory after weights becomes KV cache that limits concurrent users.
+- Use KServe as the operator for vLLM on Kubernetes so model flags, restarts and rollouts live in one declarative object instead of copied deployment YAML.
+- Put an AI gateway such as Envoy AI Gateway in front of models to route by the request's model field, issue one API key per app, and enforce per-key token quotas stored in Redis or Valkey.
+- When a model does not fit one GPU, split its layers across nodes with pipeline parallelism using Leader Worker Set, knowing the pod group restarts together and each replica adds a whole group.
+- Autoscale inference on GPU signals and KV cache queue depth, not CPU, and keep weights on an in-cluster volume because new replicas take minutes to load tens of gigabytes.
+
+### [Monitoring is still the one thing nobody automated](https://www.conf42.com/Platform_Engineering_2026_Eleftheria_Batsou_monitoring_automated_nobody)
+
+By Eleftheria Batsou.
+
+- Monitoring is usually the one golden path step left to human memory, which leads to missing monitors, monitors pointed at the wrong endpoint or owner, and orphaned monitors after services are renamed or retired.
+- Make monitor registration a deploy step so the pipeline, which already knows the service name, URL, owning team and environment, creates the monitor, and the deploy is not done until the service is watched.
+- The UptimeRobot CLI's dry-run mode validates a monitor request without credentials or network access, so monitoring config can be checked in pull requests like linting a Dockerfile.
+- Because the CLI never retries writes and has no upsert, look the monitor up by an exact unique name such as service plus environment, then create or update, and always pass timeout and an explicit GET method.
+- Use heartbeat monitors for cron jobs and queue workers, keep one source of truth per monitor to avoid drift, and leave third-party dependencies, alert routing and thresholds as conscious human decisions.
+
+### [Platform SLOs Beyond Uptime: Measuring the Journey from Request to Value](https://www.conf42.com/Platform_Engineering_2026_Amith_Reddy_Ravuru_slos_uptime_journey)
+
+By Amith Reddy Ravuru.
+
+- Operational SLOs stop at the service boundary: a request can take four days while every service is green, because the waiting on tickets, approvals and manual fixes between services has no SLO.
+- Define a journey from requested to provisioned, usable, policy-compliant and operationally ready, and stop the clock at ready rather than at provisioned, which is the platform's milestone, not the developer's.
+- Track six journey indicators in pairs: time to first environment and time to operational readiness, failed-workflow recovery time and rework rate, self-service completion rate and support dependency.
+- Mint one journey ID at request time and tag it on every workflow event, ticket, chat thread and cloud resource, then add a one-question pulse survey at the end so telemetry and developer feedback can be joined.
+- Report the 90th percentile instead of the average, measure a baseline before setting targets, and never rank component teams in a league table; start with one painful journey over about four weeks.
+
+### [Designing a Self-Healing Ops Platform: Telemetry, RAG, and Confidence-Gated AI Agents](https://www.conf42.com/Platform_Engineering_2026_Madhu_Chenna_healing_rag_telemetry)
+
+By Madhu Chenna.
+
+- Unify before you automate: correlating endpoint telemetry, ITSM tickets and asset metadata turns isolated crashes into a visible systemic issue, and up to 40% of level one requests could be anticipated this way.
+- RAG grounds operations agents in enterprise runbooks, KB articles, postmortems and vendor docs, with continuous ingestion so new resolutions are available immediately.
+- Use specialized agents for incident prediction, asset health, auto-remediation, procurement, user experience and compliance, rather than one general-purpose AI.
+- Gate every action on a composite score of enterprise health, business impact and historical automation success: above 85% runs autonomously, 60 to 85% becomes a one-click recommendation, below 60% goes to manual review.
+- Capture every outcome and human override as a training signal, detect drift when proven fixes start failing, and expand autonomy through five levels from observe to full autonomy.
+
+### [Platform Migrations Without the Downtime: An Engineering Playbook](https://www.conf42.com/Platform_Engineering_2026_Saikrishna_Ala_migrations_downtime_playbook)
+
+By Saikrishna Ala.
+
+- Big bang cutovers concentrate every risk into one moment: hidden data drift, no real traffic validation, painful rollback and a business-wide blast radius.
+- Run a dual-write parallel run in five phases (shadow, compare, canary reads, flip, retire) and never move from compare to canary until divergence is at or near zero.
+- Bidirectional sync needs deterministic per-field conflict rules, origin tags to prevent echo loops, idempotent upsert writes and per-entity event ordering.
+- Change data capture reads the database transaction log, putting zero load on the legacy app; start with a full snapshot and treat consumer lag as the migration's heartbeat.
+- Score cutover readiness on latency, reliability, bidirectionality, scalability and migration safety, and build the three patterns as reusable platform capability that pays back by the second migration.
+
+### [AI Maintenance Platforms for Reliable Power Plant Operations](https://www.conf42.com/Platform_Engineering_2026_Mohan_Kumar_Dalai_maintenance_power_plant)
+
+By Mohan Kumar Dalai.
+
+- Most power plant failures develop gradually and leave warning signs, so condition-based maintenance asks what the equipment is telling us now instead of when it was last serviced.
+- A vibration rise can mean degradation, a recent startup, a load change, high ambient temperature or sensor drift; AI adds value by evaluating relationships between operating conditions rather than single readings.
+- For rotating machinery, models that learn what normal looks like for each machine at each load replace fixed thresholds, catching misalignment, imbalance and lubrication problems earlier with fewer false alarms.
+- Transformer health is judged from dissolved gas analysis trends compared against thousands of past cases, and the direction and persistence of change matter more than any single measurement.
+- During alarm floods AI should group related alarms and suggest likely causes while operators keep decision authority, and deployments should start from the maintenance problem rather than the model.
+
+### [Terraform and Ansible Are Not an Architecture](https://www.conf42.com/Platform_Engineering_2026_Jeleel_Muibi_terraform_ansible_architecture)
+
+By Jeleel Muibi.
+
+- A pipeline can pass every stage while traffic never moves, because tools like Terraform and Ansible prove component execution, not that the wider service transition actually completed.
+- Tools provision, configure and sequence, while the architecture defines six boundaries: intent, authority, permission, readiness, completion and continuity.
+- Treat authority as a scoped external fact, such as an IP address from a NetBox IPAM, and run a preflight that fails the whole blueprint before any step executes if that authority is unreachable.
+- In the HybridOps demo a shared-foundation SDN blueprint was refused in a dev environment, its dependent steps were deferred, and no external change was made, failing fast at the owning boundary.
+- Make refusals actionable by stating the blueprint, blocking policy, environment, deferred steps and owning step, and start by mapping one risky end-to-end workflow with a named outcome and a kept run record.
+
+## Conf42 Prompt Engineering 2026 (2026-10-29)
+
+### [Your Agent Passed the Prompt Test. Will It Survive Production?](https://www.conf42.com/Prompt_Engineering_2026_Nicolas_Zelaya_prompt_survive_production)
+
+By Nicolas Zelaya.
+
+- Treat evals as unit tests for agents: a golden dataset plus deterministic, policy, prompt-injection and LLM-as-judge metrics must pass before a variation gets any traffic.
+- A model that is cheaper on the test suite is not always cheaper in production: in the demo canary, the cheaper variation failed more tasks and cost more per finished session.
+- Keep prompts, tool access and limits in one versioned config with variations, so a canary can expose a change to a slice of users and a rollback is a tracked traffic edit with no redeploy.
+- Every span can be green while the overall task fails, so measure task success, turns, latency and user feedback against a baseline rather than tool-level errors.
+- Feed production failures back into the eval dataset so the next pre-release run catches them, then roll out again in waves.
+
+### [Prompting Is Not the System: Engineering Context, Contracts and Reliable Agent Behavior](https://www.conf42.com/Prompt_Engineering_2026_Emerson_Braun_contracts_context_agent)
+
+By Emerson Braun.
+
+- Treat context as a versioned input: record which version of the brand guide was loaded, when, and its hash, so a wrong output can be traced to stale context.
+- Enforce permissions in the tool set, not in prompt wording: if a tool allows publishing, a prompt saying never publish without approval will not stop it.
+- Tier actions by risk: let the agent read, search and classify alone, run reversible actions within policy limits, and put high-impact actions behind a human with full context.
+- Retries need an idempotency key and a state machine, not another prompt, so a timed-out publish never posts twice and repeated failures go to a dead-letter queue or a human.
+- Move rules out of the prompt into stable policy, task context, retrieved knowledge and user intent, and evaluate whole workflows against their purpose rather than their format.
+
+### [Whose gate is it?](https://www.conf42.com/Prompt_Engineering_2026_Ian_Johnson_gate_whose_it)
+
+By Ian Johnson.
+
+- Split agent setup into three layers: the charter says what the repository is about, the harness decides how a turn happens, and the factory decides how work ships.
+- Dependencies point one way, factory to harness to charter: a harness that cannot run a turn with the factory switched off has its arrow pointing the wrong way.
+- A gate can sit on six rungs that alternate inference and determinism: charter rule and hook, harness judge and predicate, factory review and stage gate.
+- In the harness, platform sets the policy floor and development may only tighten it; a repository that can loosen the floor has only a default, so legitimate loosening gets a named escape hatch.
+- For any new rule ask what it governs (a project, a turn or a delivery), who gets paged when it is wrong, and whether the governed entity can edit it.
+
+### [Your Agent Can Write Terraform. It Can't Feel What It Breaks.](https://www.conf42.com/Prompt_Engineering_2026_Kevin_Brown_agent_terraform_break)
+
+By Kevin Brown.
+
+- Terraform Plan confirms a change is valid but says nothing about its cost, latency or failure behavior, which agents and reviewers usually discover only after deploy.
+- The missing layer between planning and merging is simulation: model the base and head of a pull request and put CPU, P99 latency, error rate and cost in the review.
+- In the demo, changing the HashiCorp GKE tutorial's nodes from n1-standard-1 to e2-standard-2 produced a modeled before-and-after report at 300 requests per second.
+- Read every number's label: modeled cost uses public list prices, not your discounted bill, and gaps such as IAM policies, route tables and security groups are marked as not modeled yet.
+
+### [Prompt Engineering for AI-Powered NEPA Compliance Automation](https://www.conf42.com/Prompt_Engineering_2026_Mohit_Upadhyay_nepa_compliance_automation)
+
+By Mohit Upadhyay.
+
+- Treat permitting as an evidence problem: a fluent AI answer is never proof that a NEPA Categorical Exclusion applies, so design for evidence first and automation second.
+- Keep separate status fields for NEPA and Section 106 review, and never mark a NEPA pathway complete while other reviews are unresolved.
+- Keep project facts apart from retrieved reference material, and record each fact's source, collection date, extraction method and reviewer status.
+- Write prompts as versioned, tested business rules that forbid invented citations and unverified site conditions, and return a structured output with authority, facts, citations, missing evidence and next reviewer action.
+- Filter retrieval by jurisdiction, agency, document status and effective date, chunk clauses with their definitions and exceptions, and flag conflicting sources rather than averaging them.
+
+### [Prompt Engineering for Agentic Safety Assurance in Physical AI](https://www.conf42.com/Prompt_Engineering_2026_Vraj_Patel_safety_physical_assurance)
+
+By Vraj Patel.
+
+- Prompts alone are not enough for physical AI safety: build a system graph linking the operational design domain, hazards, safety goals, requirements, verification criteria and claims.
+- Bound the graph's edges with explicit relations such as mitigates a hazard or is verifiable, so agents retrieve evidence only within the system graph and do not wander into unbounded territory.
+- Package agent work as skills with a trigger, inputs, procedure, outputs carrying unique IDs and golden eval cases, and a rule that the skill never claims safety without human approval.
+- When a perception model changes, an agent can find impacted scenarios, hazards and controls and run coverage checks, but the result is a traceable question for an engineer, not a release verdict.
+- Make human authority an architectural requirement: agents may read and retrieve, but nothing is written or overridden without sign-off from an accountable owner.
+
+### [Prompt Engineering for AML: Building Reliable Compliance Workflows at Scale](https://www.conf42.com/Prompt_Engineering_2026_Pratik_Patel_aml_compliance_workflows)
+
+By Pratik Patel.
+
+- In AML a prompt is a compliance control: instead of asking why a transaction is suspicious, ask the model to summarize evidence, cite record IDs, flag gaps and not infer criminal intent.
+- Keep three kinds of statements apart: verified facts from source systems, observed indicators that warrant review, and investigative assessments that only an analyst makes.
+- Require schema-validated JSON where every indicator carries evidence IDs and the status starts as pending analyst review, then reject any output citing records that were never retrieved.
+- Design for safe failure: missing evidence triggers a request, conflicting records get flagged, low confidence forces human review, and retrieved documents are treated as data, never instructions.
+- Roll out in phases, starting with bounded tasks like transaction summarization, with versioned prompts, approval gates and audit trails, and never allow autonomous regulatory submissions.
+
+### [Why Single-Layer LLM Guardrails Fail: Lessons from Testing 390 Prompt Injection Attacks on AWS Bedrock](https://www.conf42.com/Prompt_Engineering_2026_Manvitha_Potluri_injection_guardrails_bedrock)
+
+By Manvitha Potluri.
+
+- Across 190 attack prompts, keyword filtering caught 22.6% while a semantic intent classifier reading the conversation caught 96.8% with zero false alarms on 200 legitimate prompts.
+- A single-message filter caught 5 of 18 multi-turn attacks and a classifier with conversation context caught all 18, because the attack lives in the trajectory, not one message.
+- Keep AWS Bedrock Guardrails as a fast first layer and add an independent second layer: a cheap model that sees the last five turns and returns a JSON verdict with risk, attack type, confidence and reasoning.
+- Make evaluation harnesses fail loudly: store answers, blocks and errors as separate states, invalidate runs with too many errors, and read raw samples, since throttling errors once looked like valid results.
+- For agents, add tool authorization that classifies each call as routine, destructive or denied, an output check, and a human approval gate for high-risk actions.
+
+### [From 150K to 22K Tokens: Context Engineering for MCP Tool-Calling](https://www.conf42.com/Prompt_Engineering_2026_Nishant_Kumar_Thakur_Sonam_Raj_mcp_tokens_context)
+
+By Nishant Kumar Thakur & Sonam Raj.
+
+- Pre-loaded MCP tool schemas for Outlook, SharePoint, Jira, Confluence and Slack consumed 150K tokens, 75% of a 200K context window, before the user typed anything.
+- Code Mode gives the model typed API stubs to write code against in a sandbox, so data such as a transcript moves between tools in variables instead of passing through the model twice.
+- Switching a production agent to Code Mode with per-tool typed definitions cut prompt tokens from 150K to 22K and raised tool-selection accuracy from 42% to 80%.
+- Use one file per tool, regenerate stubs at connection time, and make scripts return only needed fields, because one large types file or full tool results erase the savings.
+- Measure first by logging prompt tokens just before the user message; for agents with a few tools or per-step human approval, plain tool search is a simpler alternative.
+
+### [What Running a front facing AI Agent Taught Us About Prompt Engineering](https://www.conf42.com/Prompt_Engineering_2026_Ahmed_Gaber_Ahmed_Morsi_agent_front_facing)
+
+By Ahmed Gaber & Ahmed Morsi.
+
+- Give every port and company one ID with spellings as aliases in the data, not listed in the prompt; missed price searches fell from 30% to 4%.
+- Move costly, checkable business rules out of the prompt into code, such as refusing a pricing request when no price search ran, and leave judgment calls to the model with hints.
+- Writes need stricter checks than words: each write tool carries a source quote that code fuzzy-matches against the thread, which took invented writes from 15 in 1,000 to zero.
+- Give every instruction one home; splitting a 500-line prompt by owner and settling 24 conflicts raised the pass rate on 44 test conversations from 55% to 84% with the same model.
+- Replay real conversations at temperature 1.5 to make rare failures common enough to measure, since zero failures in 20 runs still allows a true failure rate near 15%.
+
+### [From Prompt to Product: How I Used AI to Design, Build, Integrate, and Launch Real Apps](https://www.conf42.com/Prompt_Engineering_2026_LaShawnda_Rodgers_product_apps_launch)
+
+By LaShawnda Rodgers.
+
+- Validate a problem before building: Google Trends and Reddit showed heavy, detailed demand around potty training, which became one of the apps.
+- Write a living PRD covering the problem, target users, competitors, pricing, MVP features, integrations, assumptions and success metrics, and split features into phases to fight scope creep.
+- Choose an app builder by integrations, data ownership, reachable support, ease of maintenance and cost per iteration rather than by what the crowd uses.
+- A strong build prompt gives a role, clear and concise instructions, one or two examples and real context, then checks every generated feature against the agreed requirements.
+- Build security in from the start: server-side auth on every API returning 401 when logged out, secrets kept out of the code, rate limits on AI endpoints, audit logs and account deletion.
+
+### [Detecting 70 Kinds of Bias with a Model You Own: Replacing LLM API Calls in a Real-Time News Pipeline](https://www.conf42.com/Prompt_Engineering_2026_Aleem_Khan_bias_news_llm)
+
+By Aleem Khan.
+
+- Send the same expert-written prompt and structured output format to several LLMs, here OpenAI, Anthropic, Qwen, Grok and DeepSeek, so their answers can be compared side by side.
+- Disagreement between models is not noise to average away: it marks ambiguous text or a model blind spot, and those are the cases to route to human experts.
+- Deduplicate and thread related stories before labelling, or the dataset is dominated by a few big events and the model learns what was news instead of how it was written.
+- Use large LLMs as teachers: about half a million balanced, expert-checked stories labelled for 70 biases trained an in-house model that is more consistent, faster and cheaper per story.
+- Ship the loop, not the model: sample outputs monthly, have linguists review them, fold the findings back into the data and retrain before replacing the previous version.
+
+### [Observing AWS AgentCore with Datadog: End-to-End Observability for Autonomous AI](https://www.conf42.com/Prompt_Engineering_2026_Indika_Wimalasuriya_agentcore_datadog_observability)
+
+By Indika Wimalasuriya.
+
+- Healthy infrastructure is not healthy agent behavior: tool loops, hallucinated parameters, drift, token burn and misaligned actions all happen while latency and error dashboards stay green.
+- To get Bedrock AgentCore telemetry into Datadog, keep ADOT on, register the OTLP exporter in code rather than via environment variables, and enable LLM Observability on spans.
+- In a real agent trace almost all of the six seconds was model thinking while tools took milliseconds, so speeding up an agent starts with the model calls, not the tools.
+- A runaway loop raises no errors, so track tokens per session by agent, model and tool and alert on the rate of change rather than a fixed threshold.
+- Build a kill switch before production: an alarm on tool call rate flipped an SSM parameter that every tool checks, pausing the agent, alongside SLOs for task success, latency, tool errors and cost.
+
+### [Beyond Better Prompts: Designing Reliable Prompt Engineering Workflows for Production AI](https://www.conf42.com/Prompt_Engineering_2026_Emmanuela_Opurum_workflows_production_reliable)
+
+By Emmanuela Opurum.
+
+- A detailed prompt does not make the output correct: evaluate every response against the project's requirements, standards and definition of success, even after earlier answers were good.
+- Build reusable prompt templates that keep the role, coding style and project rules fixed and only swap in the task-specific part.
+- With Claude or Codex, put project rules, policies and coding standards in a .md file the agent reads, so the chat prompt only carries the action to perform.
+- Give relevant context and a concrete example of the desired output, such as an existing CV for a tailoring task, so the model does not invent its own style or facts.
+- Fix prompt drift one change at a time by editing only the line that produced the wrong result, retest across edge cases, and never paste API keys or personal data into a prompt.
+
+### [You Cannot Fix a Prompt You Cannot See Fail: Debugging the Plan, Not Just the Answer](https://www.conf42.com/Prompt_Engineering_2026_Krishna_Chaitanya_Balusu_debugging_plan_fail)
+
+By Krishna Chaitanya Balusu.
+
+- A correct final answer can hide a wrong plan: a release helper that trusted yesterday's summary said ready and passed the answer check until a failing check appeared.
+- Wrap the planning step in an OpenTelemetry span with the GenAI plan operation, record a small list of chosen tools, and give each tool call its own execute_tool span.
+- Run a plan check next to the answer check, and treat a missing plan span as unknown, never a pass, because instrumentation must be fixed first.
+- Use the trace to choose the fix: a wrong plan points to the prompt or context, a right plan with a failed tool points to timeouts or retries, not the prompt.
+- Test prompt changes like experiments: same model, tools and cases, many runs, separate answer and plan scores, and keep every failure as a permanent test case.
+
+### [Prompt Drift Kills: How to Make Prompts Stable](https://www.conf42.com/Prompt_Engineering_2026_Sachin_Gupta_drift_prompts_stable)
+
+By Sachin Gupta.
+
+- A stable prompt does not mean identical wording: paraphrases are fine as long as required facts, such as a 14-day log retention period, survive every change you test.
+- Name the boundary when adding style: a warmer tone may acknowledge the user's concern but must never promise that an incident will be resolved.
+- Turn prompt clauses into a contract with checks: JSON schema validation, exact source quotes, forbidden-phrase detection and a separate check that the claim matches the trusted policy.
+- Forbidden-phrase checks alone miss meaning changes: a single word turning retained into not retained slipped through until a bounded policy check was added.
+- Check tool calls as well as text, including permitted tools, versions and order, and run the fixtures in CI with the model and generation settings fixed for comparisons.
+
+### [Personalizing RAG for Prompt-Driven Enterprise Analytics](https://www.conf42.com/Prompt_Engineering_2026_Santosh_Muthyala_rag_personalizing_analytics)
+
+By Santosh Muthyala.
+
+- Personalize evidence emphasis and presentation, never the facts: an engineer, analyst and product manager asking why checkout conversion fell from 5% to 4.5% must all see the same numbers and uncertainty.
+- Give each persona a different work product: the engineer gets the query, metric definition and lineage, the analyst a segment breakdown, and the product manager relative impact with next steps and owners.
+- A user profile holds hints, not rules: the current request overrides history, users can inspect and reset preferences, and familiarity with a dataset never grants access to it.
+- Retrieve from separate indices for schemas, metric definitions, documentation, past queries and curated SQL, check eligibility and authority before ranking, and surface conflicting sources.
+- Roll out in phases, from governed sources to task-based RAG to editable preferences, and compare against a non-personalized baseline while testing drift, stale profiles and cross-tenant leakage.
+
+### [Beyond Basic RAG: Better Context for More Reliable Enterprise AI](https://www.conf42.com/Prompt_Engineering_2026_Ravi_Ray_rag_context_enterprise)
+
+By Ravi Ray.
+
+- Review enterprise RAG along five axes: ingestion, indexing, retrieval composition, grounding and governance, since a strong re-ranker cannot repair a table the parser already lost.
+- Inspect extracted text, tables, chunk boundaries and metadata before tuning retrieval, or you optimize against damaged evidence.
+- Combine dense embeddings with sparse BM25 search for exact identifiers, then re-rank, but measure end-to-end latency and cost and keep the simplest pipeline that meets requirements.
+- Enforce access control when candidates are retrieved, not only in the UI, and trace each answer to the chunk, source document and version.
+- Build evaluation sets from real questions including outdated documents, exact identifiers, missing evidence and restricted content, because a semantically right answer from a superseded policy can do real harm.
 
 ## Conf42 Feature Flags 2026 (2026-10-15)
 
@@ -1184,6 +1614,540 @@ By Morgan Willis.
 - Take sensitive parameters like customer and order IDs from the authenticated token via an MCP interceptor, not from the model, which can hallucinate the wrong order number.
 - Enforce rules like refunds over 500 dollars needing human approval with AgentCore Policy outside the model, and alert on spikes in tool call rate or token consumption.
 
+## Conf42 Observability 2026 (2026-09-10)
+
+### [Green Dashboards, Broken Systems: Why Observability Alone Can't Prove Resilience](https://www.conf42.com/Observability_2026_Uma_Mukkara_resilience_testing_enterprise)
+
+By Uma Mukkara.
+
+- Observability shows what is happening now but cannot prove how a system behaves when something breaks, and the gap widens with more distributed systems, AI-assisted release cadence and agents in the loop.
+- Dashboards miss single points of failure, timeout and retry paths that never fired, degraded modes and disaster recovery behavior, because only exercised paths get instrumented.
+- Close the gap with a repeatable loop: inventory untested assumptions, run controlled experiments with a small blast radius, then add the missing metrics and dashboards, quarterly or more often.
+- A fallback path that never carried traffic can hide a retry storm that turns a partial outage into a full one within an hour, so exercise fallback paths in lower environments first.
+- AI agents can report 200 OK while the model behind them is slow or tool calls time out, so inject latency between agent and model endpoint to verify that health checks reflect real behavior.
+
+### [Make Agents Observable: Tracing Decisions, Tool Calls and Recovery](https://www.conf42.com/Observability_2026_Emerson_Braun_agents_llms_observability)
+
+By Emerson Braun.
+
+- A confident agent answer is a claim, not evidence; observe the execution by recording the context used, the decision made, the action taken and the verified real-world outcome.
+- Version prompts, context and policies in every trace, so you can prove which refund policy an agent applied when a 30-day rule was replaced by a 40-day one.
+- Model agent workflows as state machines with idempotency keys, record every step in an append-only ledger, and automate recovery decisions such as retry, reroute, compensate or escalate rather than blind retries.
+- Match autonomy to risk: read and search run autonomously, reversible actions run within limits and budgets, and high-impact actions always need a human approval bound to the exact action.
+- Redact credentials and personal data before telemetry export, keep only versions, routes, statuses and outcomes, and count tool calls, retry loops and recovery waits in the real cost of a task.
+
+### [You Can't Debug What You Can't See: Observability for AI Agents](https://www.conf42.com/Observability_2026_Sabith_K_Soopy_agents_debugging_tracing)
+
+By Sabith K Soopy.
+
+- Cost is the canary for misbehaving agents: put hard caps on steps and spend per tool, and alert when one session costs much more than the agent's recent average or makes far more tool calls than normal.
+- Trace each agent session in three labeled stages, plan, gather and present, stitching spans with OpenTelemetry and inspecting LLM trees in a tool such as Langfuse.
+- Only count a run as correct when the final answer cites what the gather step actually returned, since graders can score polished answers highly even when a tool call never happened.
+- Keep tool and agent names as metric labels but never session IDs in Prometheus, and log the same OpenTelemetry hex trace ID rather than a web framework request ID so logs and traces correlate.
+- Measure telemetry quality before agent quality: treat missing session IDs, token counts or evidence checks as unknown rather than passing, and export one debug zip per conversation for replay.
+
+### [AI Coded It, AI Shipped It, Who Owns It?](https://www.conf42.com/Observability_2026_Ralph_Bird_sre_agents_incidentresponse)
+
+By Ralph Bird.
+
+- As agents take over coding and shipping, teams will own more services than they wrote, such as ten engineers running thirty services, yet humans still own the incidents agents cannot fix.
+- The automation paradox means that once SRE agents handle routine incidents, responders get rusty and meet the hardest incidents cold, with less context and higher stakes.
+- Borrow from aviation, NASA and security red teams: schedule recurrent, realistic practice such as game days, drills and chaos engineering aimed at the specific faults that would hurt your systems.
+- Learn how your tools fail, especially agents that are confidently wrong, since misunderstanding automation, as in the Aeroflot Flight 593 crash, turns a recoverable situation into a disaster.
+- Build SRE agents as both autopilot for minor, well-understood incidents and co-pilot for complex ones, and use agents to read unfamiliar code bases, not only to write code.
+
+### [Beyond Token Counts: Observability for AI Coding-Agent Trajectories](https://www.conf42.com/Observability_2026_Elliot_Gardiner_agents_codegeneration_tracing)
+
+By Elliot Gardiner.
+
+- Coding agents such as Claude Code and Codex behave like production systems: they call external APIs and MCP servers, consume constrained tokens, retry autonomously, carry degrading state and produce consequential commits.
+- The four golden signals map to agent sessions: traffic is prompts, tool calls and edits; errors are failed tests and reverted edits; latency runs from first prompt to passing tests and a reviewable change; saturation is context pressure, rate limits and concurrency.
+- A non-zero exit code is often not an error, like a grep that finds nothing or an install that recovers, so judge correctness against task intent, a relevant check, an observed result and a comparison.
+- Useful failure patterns to monitor are retry loops with the same failure, repeated edits with no tests, MCP calls falling back to shell commands, spend without progress, and review rework after the pull request.
+- Act on the signals: bake dependencies into environment bootstrap, right-size model and effort defaults, verify agent instruction file changes with data, and resize tasks when context keeps overflowing.
+
+### [Three Hours Debugging Code I Never Wrote](https://www.conf42.com/Observability_2026_Artemis_Leonardou_debugging_agents_codegeneration)
+
+By Artemis Leonardou.
+
+- A fabricating LLM output is invisible to classic monitoring: the model call succeeded, Slack returned 200 and uptime was 100% while the stand-up digest invented seven people and a blocker.
+- A prompt is an instruction, not a guarantee; the prompt already said to use only roster names, so every generated output that reaches a human is now checked deterministically in code.
+- A roughly 20-line guard compares names in the digest against the real roster, retries once with a blunter instruction, then falls back to a plain code-built digest that announces itself.
+- Guards must not punish honesty: a presence detector that flagged denials would train the model toward evasiveness, so sentences containing a denial are skipped.
+- Gate output before it reaches people rather than alerting afterwards, and make sure existing tests actually run in CI; 17 unwired test suites let a missing import crash every message for days.
+
+### [From Benchmarks to Business Impact: Evaluating Generative AI in Production](https://www.conf42.com/Observability_2026_Srikanth_Devarakonda_llms_evals_benchmarks)
+
+By Srikanth Devarakonda.
+
+- Static benchmarks isolate the model on curated single-turn data, while production adds retrieval, prompts, orchestration, permissions and unpredictable multi-turn users, so evaluate the whole system continuously.
+- Base evaluation on four dimensions, factual accuracy, grounding, safety and task completion, and choose domain-specific metrics such as resolution rate for support or evidence and traceability for decision support.
+- Scale with automation such as LLM-as-a-judge, classifiers and rule checks, and use intelligent sampling to route low-confidence, high-risk and policy-sensitive interactions to human reviewers.
+- Catch hallucinations before users see them with layered entailment checks, self-consistency sampling, retrieval faithfulness and inference-time controls such as confidence thresholds and escalation paths.
+- Segment quality dashboards by model version, prompt template and use case, keep full interaction traces and evaluation snapshots, and link AI metrics to business outcomes like fewer escalations.
+
+### [AI Systems Are Distributed Systems Now](https://www.conf42.com/Observability_2026_Princewill_Kalio_llms_rag_distributedsystems)
+
+By Princewill Kalio.
+
+- Modern AI applications are distributed systems in which the model is only one component next to retrieval, vector databases, rerankers, semantic caches, tools and background workers, so each boundary is a place to instrument.
+- A request can fail even when every service is healthy: correct retrieval with wrong context, or good context with a hallucinating model, both produce confident wrong answers.
+- Traces for AI systems are decision paths, recording what was retrieved, which tools were called, what context the model read and what it produced, not just timing and uptime.
+- Layer AI observability: standard latency, error and saturation telemetry at the bottom, AI execution telemetry such as model, tokens, prompts, retrieval and tool results above it, and quality signals like groundedness and relevance on top.
+- Run evaluations continuously, in CI when prompts, schemas or the vector database change and on a schedule against a dataset, and treat telemetry itself as a versioned production system.
+
+### [Beyond Dashboards: Building Observability into Modern Cloud Architectures](https://www.conf42.com/Observability_2026_Emmanuela_Opurum_cloudnative_architecture_tracing)
+
+By Emmanuela Opurum.
+
+- An all-green dashboard only answers the questions someone chose in advance, so it can hide failures such as customers in one availability zone being unable to pay.
+- Monitoring raises the alarm that something is wrong, while observability gives the clues to explain what is happening, where and why, so teams need both.
+- Logs, metrics and traces work together, and a shared trace ID lets engineers follow one customer's payment through every service span to the step that slowed down or failed.
+- Design observability into the architecture from the user journey: define service level indicators and objectives for business outcomes like completed checkouts, and alert on customer impact rather than every CPU change.
+- Keep telemetry useful, safe and affordable: never log passwords, card details or emails, drop repeated data, archive rarely used logs, and make sure a collector failure never stops the main application.
+
+### [Observability for Enterprise AI: Reducing NLP Hallucinations with HITL](https://www.conf42.com/Observability_2026_Arjun_D_Sureshbabu_llms_hallucinations_nlp)
+
+By Arjun D Sureshbabu.
+
+- A layered reliability pipeline for enterprise agents combines pre-generation guardrails, hybrid RAG retrieval, post-generation validation, human-in-the-loop review and continuous benchmarking.
+- Orchestration instructions that route each topic to a named tool, for example payroll questions to the payroll search tool, stop agents with many tools from picking the wrong one and hallucinating.
+- Row-level security or row access policies resolve the user at query time so an agent fetching payroll data only ever returns that employee's own records.
+- Hybrid retrieval pairs BM25 exact term matching with dense vector search for synonyms, then reranks and splits complex questions into sub-queries, and every answer should cite its source passages.
+- Expert review should score outputs on factual correctness, contextual relevance, hallucination severity and tone instead of thumbs up or down, and agents should decline when confidence falls below a set threshold.
+
+### [Building Real-Time Data Visibility Across Salesforce Integrations](https://www.conf42.com/Observability_2026_Ravi_Chandra_Chinta_salesforce_integrations_realtime)
+
+By Ravi Chandra Chinta.
+
+- Email is a poor matching key across systems because of shared inboxes, changed addresses and placeholder entries, and its failures surface silently as duplicate borrowers rather than integration errors.
+- Fix identity before speed: matching on tokenized or hashed SSN and EIN reliably reconciled one borrower across loans, otherwise faster syncs just spread bad data faster.
+- Isolated two-way point-to-point integrations between Salesforce and Encompass, BSI and Shellpoint contain the blast radius when one vendor has an outage or hits rate limits.
+- Replacing nightly Jitterbit batch jobs with event-driven MuleSoft flows, per-record retries and per-pathway monitoring made Salesforce trusted enough that teams dropped their shadow spreadsheets.
+- Two-way sync needs explicit conflict-resolution rules per object, field and direction, and unstructured PDFs and scans should go through intelligent document processing as first-class data.
+
+### [Kubernetes Scaling for Savings and Stability:  Beyond HPA and VPA](https://www.conf42.com/Observability_2026_Joshua_Fox_kubernetes_autoscaling_reliability)
+
+By Joshua Fox.
+
+- Kubernetes cost savings trade off against operational risk, so aim for the Pareto frontier and set the acceptable latency or downtime per dollar saved explicitly as SLOs and policy.
+- Average CPU hides microbursts while very fine-grained signals trigger wasteful scaling, and independent HPA and VPA decisions can contradict each other and cause scaling thrash.
+- Layer the telemetry: NVIDIA DCGM and cAdvisor at the infrastructure level, kube-state-metrics for pending replicas and HPA state, and eBPF or JVM signals such as garbage collection pressure to explain why a workload is under pressure.
+- In-place pod resizing, stable from Kubernetes 1.35, lets a pod get more CPU or memory without eviction, which helps stateful, cache-sensitive and slow-starting workloads.
+- A unified controller aggregates signals, arbitrates between horizontal, vertical and node scaling, enforces cool-down, and reconciles against telemetry so optimizations feed better bin packing instead of conflicting.
+
+### [Health Checks for Systems. What About Your Team?](https://www.conf42.com/Observability_2026_Sylvain_Kalache_burnout_oncall_sre)
+
+By Sylvain Kalache.
+
+- On-call stress continues after incidents end, and more than half of engineers report disrupted sleep while on call even when they are never paged.
+- Since 2023 the average incident count for Rootly users has roughly tripled, while engineers lose familiarity with AI-written code and domain experts become rarer, so responders face more incidents with less help.
+- Measure team health with observed data, such as shifts, pages, incident severity, night and weekend work and token usage, combined with self-reported answers to two questions: how are you feeling and what affects you most.
+- Turn the signals into a per-person risk score but read it in context, since a veteran at 80 may be fine while a newcomer at 25 is overwhelmed, and watch the trend over time more than the absolute level.
+- These scores are conversation starters, not diagnoses; teams at Weights & Biases and Brex used them to verify on-call changes and replace anecdotal weekly health reports with data.
+
+### [Your App Is Up. Your Business Is Down.](https://www.conf42.com/Observability_2026_Eleftheria_Batsou_healthchecks_outages_dependencies)
+
+By Eleftheria Batsou.
+
+- Most outages now happen in dependencies such as payments, identity, CDN, DNS or LLM APIs, and they rarely cause hard failures, so internal checks stay green while customers cannot pay.
+- Adding more checks on your own endpoints raises confidence without raising coverage, because a 200 can lie, a 12% partial failure can be missed, and an 18-second success still passes a 30-second timeout.
+- Replace status-code checks with checks that ask whether a customer can finish the task: keyword or API response validation, direct calls to dependencies, and latency thresholds matched to human patience.
+- Spend a couple of hours inventorying dependencies from page script tags, outbound calls, DNS CNAMEs, webhooks and API keys, then monitor the ones whose failure costs money or locks people out.
+- Do not rely on vendor status pages: among services that publish one, 89% of user-reported incidents had no official filing within six hours, so run checks outside both your and your vendor's infrastructure.
+
+### [The Fifth Golden Signal: Making Accessibility Observable](https://www.conf42.com/Observability_2026_Victoria_Nduka_accessibility_slos_goldensignals)
+
+By Victoria Nduka.
+
+- The four golden signals measure user experience, but none of them tell you whether a screen reader user or someone with a motor impairment can actually use the product.
+- Accessibility cannot be measured directly, but WCAG-based indicators such as compliance percentage, Lighthouse-style quality scores, error density per page and conformance levels A, AA and AAA can be tracked.
+- Accessibility telemetry fits the standard pipeline: generate it with automated scans, collect with Prometheus, vmagent or OpenTelemetry, store in a time series database such as VictoriaMetrics, and visualize in Grafana.
+- A daily GitHub Actions job running axe-core against a small site fed dashboards of violations by page, severity and trend, which showed violations falling from 43 to 13 after fixes.
+- Whatever accessibility signal you pick, give it the same shape as the other golden signals: a measurable rate tracked over time that reveals regressions before users report them.
+
+### [How Kernel Programming Escaped the Kernel](https://www.conf42.com/Observability_2026_Anais_Dotis_ebpf_linux_networking)
+
+By Anais Dotis.
+
+- eBPF is to the kernel what JavaScript is to HTML: it lets you attach event-listener programs to kernel functions at runtime without patching upstream or shipping risky kernel modules.
+- The kernel verifier walks every code path to prove a program terminates and only touches memory it was given, which turns the question from trusting the code into trusting a proof.
+- eBPF programs compile to BPF bytecode, are JIT-compiled to native instructions, and hook kernel functions through trampolines; Facebook's Katran load balancer ran about ten times faster than IPVS.
+- For observability, eBPF measures things like file write latency across every process without code changes or restarts, though it has less access to application-level context than in-code instrumentation.
+- bpftrace one-liners can list every file opened via the openat tracepoint, or attach a uprobe to SSL_write to see TLS traffic before encryption, and bcc ships many ready-made tools.
+
+### [How to build your own green observability pipeline](https://www.conf42.com/Observability_2026_Diana_Todea_opensource_observability_sustainability)
+
+By Diana Todea.
+
+- Observability itself has an environmental footprint, so cutting unnecessary metrics, excessive cardinality, long log retention and unused telemetry is part of building a green pipeline.
+- Treat sustainability data as telemetry: export Azure FOCUS 1.0 billing reports, normalize and enrich them with the open source Spruce project into Parquet with carbon and energy attributes.
+- A small Python script turns the enriched Parquet data into Prometheus metrics such as cloud cost, operational energy and operational carbon emissions, stored in VictoriaMetrics and shown in Grafana.
+- The VictoriaMetrics UI Cardinality Explorer and Query Analyzer help validate exported metrics, inspect label distribution and tune PromQL queries before building dashboards.
+- Start simple with real data rather than a simulator, and report gaps to maintainers; a bug filed with Spruce led to new Azure FOCUS 1.0 support and better documentation.
+
+### [404: Observability Without Trade-offs Not Found - Until We Built Gigapipe](https://www.conf42.com/Observability_2026_Rita_Lopes_metrics_logging_tracing)
+
+By Rita Lopes.
+
+- Even a single Grafana UI usually hides four separate backends for metrics, logs, traces and profiles, so engineers still spend around 15 minutes correlating signals by hand during an incident.
+- Observability forces a trade-off triangle between complete coverage, low cost and operational simplicity, and cutting signals to save money leaves teams blind in the incident that needed the data.
+- Gigapipe is an open source, AGPLv3, single-binary backend that ingests Prometheus, Loki, Tempo, Pyroscope, OpenTelemetry, Datadog and Elastic formats natively, so existing agents and Grafana dashboards keep working.
+- ClickHouse suits telemetry because columnar reads touch only needed columns, labels are plain columns so high cardinality is safe, and LZ4 compression of repetitive data reaches roughly 7-10x.
+- Adopt a unified backend incrementally: point one signal such as logs at it in staging, verify dashboards, then migrate the next signal, with each step only a config change.
+
+### [Automating peak readiness: turning observability signals into workload engineering insights](https://www.conf42.com/Observability_2026_Vasuki_Uday_Kiran_Vudathala_loadtesting_performance_capacityplanning)
+
+By Vasuki Uday Kiran Vudathala.
+
+- The weak link in peak readiness is the workload model, not the load testing tool, and a green test built on guessed inputs gives false confidence on peak day.
+- Derive the model from APM telemetry with a drill-down from peak day to peak hour to the worst minute; in the example an observed 82 requests per second became a 114 target after explicit growth and safety factors.
+- Keep observed load separate from growth assumptions, anchor multipliers to real year-over-year growth, and rerun the same queries after the peak to check the forecast.
+- Size virtual users from session concurrency, sessions times average session duration divided by 3,600, and keep it separate from session population, which sets the test data pool.
+- Set scenario weights from the observed share of user journeys in the peak hour, including drop-offs such as abandoned carts and payment retries, not only the happy path.
+
+### [Scalable HIL Architecture: Observability-Driven Validation in Software-Defined Vehicles](https://www.conf42.com/Observability_2026_Sumaiyya_Fatima_automotive_embedded_simulation)
+
+By Sumaiyya Fatima.
+
+- Software-defined vehicles create cross-domain dependencies and constant runtime change from CI/CD and OTA updates, so a feature like a hands-free liftgate can fail in a sensor, network, service or configuration.
+- Treat Hardware-in-the-Loop as shared validation infrastructure rather than per-project test benches, so vehicle programs reuse capabilities instead of rebuilding them.
+- A layered HIL architecture combines hardware abstraction, real-time simulation, signal governance, embedded diagnostics and automation orchestration, with observability built into every layer.
+- Embedded diagnostics record signal transitions, DTCs, timing and service communication during execution, so an intermittent fault already has its full context when it appears.
+- Automated orchestration removes timing variation between engineers and enables closed-loop validation that flags drifting response times or delayed messages before they become customer defects.
+
+## Conf42 Remix 2026 (2026-08-20)
+
+### [Building the Edge AI Revolution with Rust: Zero-Cost Abstractions Meet Real-World Performance](https://www.conf42.com/Remix_2026_Anushree_Nagvekar_edge_memory_safety)
+
+By Anushree Nagvekar.
+
+- Rust suits edge AI because it gives memory safety without a garbage collector, zero-cost abstractions, and fine-grained control over every byte and CPU cycle on constrained devices.
+- Portable SIMD in Rust delivers roughly 2 to 6 times speedups without handwritten assembly, and safe concurrency scales across multi-core ARM chips without runtime penalties.
+- In an autonomous vehicle case, Rust met a 15 millisecond obstacle detection budget with 12.7 millisecond inference, 99.2% top-1 detection and 99.99% uptime.
+- For custom neural network operators, avoid heap allocations for no_std compatibility, use cache-friendly memory access, unroll hot loops, and slice data directly so bounds checks drop in release builds.
+- The Rust edge AI ecosystem includes Candle for lightweight inference, Burn for training with modular backends, and SmartCore for classical machine learning that also works in no_std.
+
+### [Engineering Athena: Building a Scalable, Resilient, and Compliant Financial Platform at J.P. Morgan](https://www.conf42.com/Remix_2026_Aroma_Rodrigues_morgan_athena_compliant)
+
+By Aroma Rodrigues.
+
+- Dependency decorators on calculations let a price move trigger only the dependent recalculations, which cut Athena's end-of-day processing from eight to five hours and brought P&L updates to sub-second.
+- Delta storage keeps a full deal record once and then only the changed fields, so any point-in-time view can be rebuilt by applying deltas instead of storing redundant daily snapshots.
+- Athena replicates synchronously within a region and asynchronously between New York and London, and keeps cross-legal-entity trades in a separate store so regional books compute in parallel.
+- End-of-day runs became a dependency-aware parallel pipeline on independent compute building blocks, so a failed book job restarts from cached reference data instead of rerunning everything.
+- Physically separate OLTP trading data from OLAP compliance data with immutable audit streams, since one analytics script that choked a queue led to a 100,000 dollar regulatory fine.
+
+### [AI for Platform Engineering: Practical Strategies to Elevate Developer Experience](https://www.conf42.com/Remix_2026_Michel_Murabito_practical_elevate_strategies)
+
+By Michel Murabito.
+
+- Of the three types of cognitive load (intrinsic, germane and extraneous), platform teams should target extraneous load from poor tools, unclear docs and slow ticket-based processes.
+- A self-service platform replaces waiting days on an ops ticket for a new environment; that wait time is a ready-made metric for measuring the platform's impact.
+- Publishing reusable services, such as a payments microservice, in a software catalog creates a circular economy where teams extend and release new versions instead of rebuilding.
+- A RAG assistant fed with platform documentation, error codes, configuration and logs can tell developers which errors appear and how to fix them.
+- Start by asking which problem to solve, prioritize a few, reuse existing metrics rather than inventing new ones, and track them over the long run alongside business value.
+
+### [One Platform, Many Workloads: Powering AI Applications with OceanBase on Kubernetes](https://www.conf42.com/Remix_2026_Peng_Wang_workloads_oceanbase_powering)
+
+By Peng Wang.
+
+- A typical AI knowledge-retrieval stack stitches MySQL, a vector store, Elasticsearch and Redis together with ETL, adding at least four round trips and about 170 ms per request.
+- Running structured, full-text and vector search in one OceanBase query cut end-to-end latency to about 50 ms, query latency by over 70 percent and integration code by over 40 percent.
+- A hybrid question like coffee shops within 500 meters, under five dollars and rated above 4.5 combines GIS, relational and vector filters in a single SQL statement.
+- OceanBase uses Paxos with three replicas across availability zones for automatic failover and strong consistency, and runs on Kubernetes through an operator with elastic scaling.
+- Multi-tenancy gives each workload, from OLTP to log analytics to semantic retrieval, its own isolated resources in one cluster, avoiding noisy neighbors.
+
+### [Low-Code Meets Public Code: Automating with Minimal Engineering](https://www.conf42.com/Remix_2026_Anoosha_Cherukuri_low_code_meets)
+
+By Anoosha Cherukuri.
+
+- Low-code solves speed and access by letting mixed teams build quickly, while public code solves trust and sustainability through openness, auditable architecture and reuse across organizations.
+- Combine them with hybrid workflows: build user-facing layers in low-code, keep core business logic in public code, and expose every function as an API instead of binding forms directly to databases.
+- Treat low-code artifacts as code: store workflows in Git, test them automatically in CI/CD pipelines such as Jenkins, GitHub Actions or Azure DevOps, and keep dev, test and production identical.
+- Low-code without governance spreads unmonitored apps, as with an insurer that built 500 apps in a year without central oversight and then spent months auditing and consolidating them.
+- A hospital cut average patient admission time by 30% after nurses designed the workflow in a low-code platform integrated with the EHR system through public code APIs.
+
+### [Embracing Sky Computing: Charting a New Course in AI Cloud Infrastructure](https://www.conf42.com/Remix_2026_Brian_Irish_embracing_sky_computing)
+
+By Brian Irish.
+
+- Many companies repatriating from the cloud skipped basic cost controls such as shutting down dev environments off hours, using spot instances for batch jobs and setting resource quotas.
+- Sky computing rests on three pillars: abstraction through Kubernetes, Ray and S3-style APIs, automation through intercloud brokers that place workloads by price and compliance, and agility through reciprocal peering.
+- SkyPilot, the open source intercloud broker from UC Berkeley's Sky Computing Lab, offers one YAML interface to 17 clouds plus Kubernetes and on-prem, with 3 to 6 times savings from spot orchestration.
+- Former Slurm users can keep familiar workflows on SkyPilot: interactive GPU shells, Jupyter on GPU clusters, managed jobs with automatic restart, and models served as FastAPI endpoints for evaluation.
+- An intercloud broker lets one ML pipeline split stages across providers, for example training on Google Cloud TPUs, inference on AWS Inferentia and preprocessing on Azure, for cost, speed and data residency.
+
+### [AI, Edge & Serverless: Reshaping Insurance Incident Response in the Cloud Era](https://www.conf42.com/Remix_2026_Chandra_Prakash_Kathroju_edge_serverless_insurance)
+
+By Chandra Prakash Kathroju.
+
+- Edge processing lets a home flood sensor or car telematics unit raise an alert locally, even when the link to the cloud is slow, cutting latency and bandwidth.
+- Serverless claim portals scale automatically during hurricane-driven surges, so systems stay up exactly when policyholders need them most.
+- AI can scan underwriting and claims data continuously, flag unusual patterns as fraud or risk, and route alerts with severity and recommended actions to the right team.
+- Hybrid cloud keeps regulated data on private or on-prem systems for GDPR and HIPAA while analytics workloads run in the public cloud.
+- Roll out in phases: assess the current state, design a strategy, run small pilots, then scale and optimize what works.
+
+### [When Compliance Meets Crisis: Managing Regulatory Incidents in HIPAA, GDPR, and DMA Environments](https://www.conf42.com/Remix_2026_Nisheedh_Raveendran_compliance_hipaa_gdpr)
+
+By Nisheedh Raveendran.
+
+- HIPAA requires reporting PHI breaches to HHS, and possibly the media, typically within 60 days, while GDPR gives only 72 hours to notify the supervisory authority.
+- Split the GDPR clock into phases: hours 0 to 24 for assessing whether personal data was hit and starting evidence collection, 24 to 48 for risk assessment and drafts, 48 to 72 for notification.
+- Run technical recovery and compliance as parallel work streams with synchronization checkpoints and a dedicated compliance liaison on every incident call.
+- Build documentation by design: automated evidence collection in the response workflow, pre-approved notification templates and automated triggers for regulatory deadlines.
+- Tools like AWS Systems Manager let responders mitigate incidents with full audit logs and no direct production access, keeping sensitive data hidden from on-call engineers.
+
+### [Instant KAI Sandboxes with vCluster: Multi-Tenant, Multi-Scheduler GPU Sharing](https://www.conf42.com/Remix_2026_Piotr_Zaniewski_sandboxes_gpu_multitenant)
+
+By Piotr Zaniewski.
+
+- NVIDIA's open-source KAI Scheduler adds fractional GPU allocation and queue-based scheduling, so several pods can share one GPU, such as 10 and 20 percent slices.
+- vCluster runs a certified Kubernetes control plane inside a pod of roughly 300 to 400 MB, and its Syncer bidirectionally syncs resources with the host cluster.
+- Enable the virtual scheduler and sync host nodes, node labels and the NVIDIA runtime class so KAI Scheduler can run inside a virtual cluster and target GPU nodes.
+- Pods opt in by setting schedulerName to the KAI scheduler, runtimeClassName to nvidia, a queue label and a GPU fraction annotation.
+- Separate virtual clusters let teams run different KAI Scheduler versions side by side for A/B testing, and a failed test is rolled back by deleting the vCluster in about 39 seconds.
+
+### [Shaping next generations of architectures with Dapr](https://www.conf42.com/Remix_2026_Christophe_Gigax_dapr_architectures_cloudnative)
+
+By Christophe Gigax.
+
+- Dapr runs as a sidecar next to each service, so application code only talks to Dapr over HTTP or gRPC and never to the database or broker directly.
+- Swapping Redis for Cosmos DB or RabbitMQ for Service Bus is a change to a component YAML file, not to service code.
+- Locally, dapr init installs Redis containers for state and pub/sub, and dapr run with a unique app ID starts a service with its sidecar on port 3500.
+- On Kubernetes, Dapr installs four system pods (placement, sidecar injector, Sentry and operator), and the injector adds a sidecar to every app pod.
+- Dapr emits OpenTelemetry, so tracing backends such as Datadog or Prometheus can be changed without touching code; it graduated in the CNCF in November 2024.
+
+### [Observability in Kubernetes: Unlocking the Power of eBPF](https://www.conf42.com/Remix_2026_Alejandro_Mercado_observability_kubernetes_ebpf)
+
+By Alejandro Mercado.
+
+- eBPF runs sandboxed programs in kernel space without changing kernel source or loading kernel modules, giving kernel-level programmability without the risk of traditional modules.
+- System calls cost hundreds to thousands of CPU cycles per user-kernel transition, so eBPF lets new kernel-level features ship in days instead of waiting a year or more for upstream kernel changes.
+- Loading eBPF programs requires administrative privileges by default, but misuse is still possible, such as attaching to every kernel function, so programs must be written with care.
+- In Kubernetes, eBPF powers Cilium networking, Falco, Tetragon and Tracee runtime security, Pixie observability, per-pod network statistics via cgroups, and auditing of kubectl exec sessions.
+- Combine OpenTelemetry, which captures application-layer data, with eBPF's low-level network and kernel data to correlate traces, metrics and logs for deeper Kubernetes observability.
+
+### [Accessible JavaScript: it's easier than you think!](https://www.conf42.com/Remix_2026_Gian_Wild_accessible_easier_than)
+
+By Gian Wild.
+
+- Do not use CAPTCHA, including reCAPTCHA, which often treats assistive technology users as bots; use a human test question, a honeypot field or multi-factor authentication instead.
+- Everything must work with the keyboard alone: no keyboard traps, a visible focus indicator, and focus kept inside a modal dialog until it is closed.
+- Insert dynamic content into the DOM right after its trigger element so keyboard and screen reader users meet it next, and never put information after the submit button.
+- Validate forms on the submit event rather than per field, move focus to the first invalid field, and put the error text in the field's label instead of relying on red color.
+- Flashing content must not exceed three flashes per second; check it with the free PEAT tool, and give users a way to extend any time limit.
+
+### [The 2025 State of JavaScript Testing](https://www.conf42.com/Remix_2026_Daniel_Afonso_state_testing_tech)
+
+By Daniel Afonso.
+
+- Mocking is the top testing pain point in the State of JS survey, and Mock Service Worker has become the de facto answer, supporting REST, GraphQL and WebSocket.
+- JSDOM runs in Node and pretends to be a browser; Vitest browser mode runs component tests in a real browser again, costing only two to three seconds in one migration.
+- Moving to Vitest browser mode mostly means swapping imports, using getBy queries, dropping waitFor thanks to automatic retries, and deleting mocks for real browser APIs like localStorage.
+- Playwright leads end-to-end adoption with codegen, tracing and free parallelism, and end-to-end tools now also cover visual, API, component and accessibility testing.
+- Natural-language test tools like Midscene.js come close to self-healing tests when UI elements move, but they are slower because every step calls an LLM or VLM.
+
+### [From Prompts to Protection: How Security Copilot Reinvents Cyber Defense](https://www.conf42.com/Remix_2026_Cynthia_Akiotu_security_defense_cyber)
+
+By Cynthia Akiotu.
+
+- Conditional Access drift is a quiet risk: users who change roles, apps without policies, and duplicate or conflicting policies all leave gaps attackers can use.
+- The Conditional Access Optimization agent in Microsoft Entra scans for users and apps not covered by policies such as MFA and suggests fixes that can be applied in one click.
+- In Microsoft Purview, Security Copilot can summarize a DLP alert and a user's activity sequence in seconds, revealing exfiltration patterns like uploads, external emails and deletions.
+- Treat Security Copilot as a privileged access surface: audit every prompt and cover it with proper policies, because the prompt is the new perimeter.
+- Use AI as augmentation for analysts drowning in alerts, asking natural-language questions such as which users are highest risk instead of hunting manually.
+
+### [Beyond semantic retrievers: leveraging LLMs for question-based document ranking](https://www.conf42.com/Remix_2026_Maximilian_Schattauer_retrievers_documents_ranking)
+
+By Maximilian Schattauer.
+
+- Embedding and keyword retrievers like BM25 treat the query as a black box with no reasoning, and break down in specialized corpora where documents look too similar.
+- Use a classic retriever to fetch a preliminary set, then let an LLM re-rank it, which adds a text input where metadata and domain rules can steer the order.
+- Pairwise ranking asks the LLM which of two documents better answers the query, building a comparison matrix whose verdict counts give the final order.
+- Repeating comparisons at non-zero temperature adds statistics, and pairwise judging proved more reliable than one-shot re-ranking, which loses needles in the haystack.
+- The cost is roughly quadratic: comparing all pairs needs on the order of N squared LLM calls, so runtime and spend are far higher than a plain retriever.
+
+### [Strategic Role of AI-Powered Recommendation Systems in Shaping Industries](https://www.conf42.com/Remix_2026_Ankita_Saxena_ai_insights_industry)
+
+By Ankita Saxena.
+
+- E-commerce recommendation pipelines run from real-time behavior capture through item-to-item collaborative filtering and a personalization engine into business intelligence for inventory, supplier and private-label decisions.
+- Streaming platforms go beyond collaborative filtering with micro-genre tagging, computer vision and audio analysis of style and pacing, and NLP mapping of plot and character arcs, which also guides content investment.
+- In digital retail, visual similarity and virtual try-on cut return rates by about 5 to 8%, lifted conversion by 15 to 25%, and raised session time by 20 to 30% and order value by 8 to 12%.
+- Enterprise marketplaces need two-sided optimization with multi-agent reinforcement learning, balancing seller, buyer, platform and regulatory agents, for example pairing buyers wanting low shipping with nearby sellers clearing stock.
+- Treat recommendations as core infrastructure whose insights feed supply chain, marketing and product development, because behavioral understanding at scale becomes a moat competitors cannot easily copy.
+
+### [Securing Robot Networks for the Quantum Era](https://www.conf42.com/Remix_2026_Nehal_Singh_robotics_quantum_security)
+
+By Nehal Singh.
+
+- Robots deployed today will run for 10 to 15 years, and harvest-now-decrypt-later attackers already collect their telemetry, maps and firmware to break once Shor's algorithm defeats RSA and ECC.
+- NIST's lattice-based standards are ready now: Kyber for key exchange and Dilithium for signing commands and firmware.
+- Hybrid TLS or SSH runs classical and post-quantum algorithms side by side, so fleets migrate gradually and stay protected if either one is broken.
+- Offload heavy post-quantum operations to edge gateways, keep lightweight checks on the robot, and sign all OTA firmware with Dilithium so it stays trusted for years.
+- Start with a cryptographic inventory, prioritize firmware, command channels and OTA, pilot hybrid TLS on one gateway-to-cloud link, and wrap legacy systems in secure gateways.
+
+### [A lap around GitHub Dependabot, CodeQL and other built-in security features](https://www.conf42.com/Remix_2026_Peter_De_Tender_github_dependabot_codeql)
+
+By Peter De Tender.
+
+- Protect main with a ruleset that targets both the default branch and the main branch by name, since the default can be changed; it blocks force pushes and deletions out of the box.
+- Secret scanning detects keys such as GitHub personal access tokens and cloud access keys, and push protection rejects the push from VS Code before the secret ever reaches the repo.
+- Dependabot checks dependencies against CVE records and the GitHub Advisory Database, suggests the fixing version, and the dependency graph can export an SBOM as JSON.
+- Enabling code scanning creates a CodeQL GitHub Actions workflow you can edit, with triggers, read-only permissions and one analysis per language such as C# and JavaScript.
+- The CodeQL VS Code extension runs queries on a developer machine before merge, catching secrets even when push protection was bypassed.
+
+### [STEM in the Garden: How to Monitor Plants with IoT Sensors and Grafana Cloud](https://www.conf42.com/Remix_2026_Marie_Cruz_sensors_gardening_analytics)
+
+By Marie Cruz.
+
+- Monitoring gives a yes or no answer such as whether the soil is dry, while observability correlates signals over time to explain why a plant's health changes.
+- The starter kit is a soil moisture sensor, an ESP32-S3 dev board, a breadboard, jumper cables and a USB-C cable, programmed in the Arduino IDE.
+- Wire the sensor's VCC to 3.3 V, ground to ground and analog output to a GPIO pin; readings above 500 mean dry soil and lower values mean wet.
+- The Prometheus Arduino library sends readings to the managed Prometheus in Grafana Cloud's free tier, using a config file with URL, API token and Wi-Fi details plus a certificates file.
+- A Grafana dashboard with stat, gauge and time series panels uses value mappings to turn red when dry, and an alert rule above 500 notifies through Telegram.
+
+### [IoT Data Lakehouse: Scalable Architectures for Connected Device Analytics](https://www.conf42.com/Remix_2026_Bhanudeepti_Chinta_lakehouse_analytics_scalable)
+
+By Bhanudeepti Chinta.
+
+- IoT platforms usually fail on cost rather than collection, so a lakehouse that puts warehouse-grade reliability on cheap object storage is as much a cost containment strategy as an architecture.
+- Table formats such as Delta Lake, Apache Iceberg and Apache Hudi add transactions, schema evolution and metadata management, handling firmware changes without rewriting historical data.
+- Separate storage, table format and compute engines such as Spark or Trino so compute scales only when needed, and use time-based partitioning with hot, warm and cold lifecycle tiers.
+- A medallion layout keeps raw telemetry in bronze for replay, validated data in silver and business-ready aggregates in gold, applying expensive compute only where it adds value.
+- A Kappa-style single streaming pipeline over Kafka, Kinesis or Event Hubs serves real-time and batch, while a Snowflake feature store stops teams duplicating feature engineering.
+
+### [Observing Agentic/MCP Traffic & Keeping Costs Low](https://www.conf42.com/Remix_2026_Michael_Levan_agents_telemetry_costs)
+
+By Michael Levan.
+
+- Route all agent-to-LLM, agent-to-MCP and agent-to-agent traffic through agentgateway so every call is measured in one place.
+- Setup uses the Kubernetes Gateway API: a Gateway with the agentgateway class, a backend pointing at the LLM or MCP server, and an HTTPRoute that rewrites the path.
+- Claude accepts the OpenAI chat completions format, so a route can rewrite the long completions path to a short one like /anthropic and still work.
+- kube-prometheus installs Prometheus and Grafana with Kubernetes dashboards out of the box, and a PodMonitor per gateway scrapes its metrics endpoint every 30 seconds.
+- Gateway metrics expose token usage by gateway, model and origin, and a custom Grafana dashboard turns them into cost per gateway and in total.
+
+### [Minimum Viable AIMS: ISO 42001 Required Documentation Artifacts for Beginners](https://www.conf42.com/Remix_2026_Aleksandra_Drobnjak_documentation_artifacts_beginners)
+
+By Aleksandra Drobnjak.
+
+- ISO/IEC 42001, published in 2023, is the first certifiable AI management system standard: clauses 4 to 10 hold the auditable requirements and Annex A lists 38 controls across nine objectives, chosen by risk.
+- A minimum viable AIMS rests on 16 documentation artifacts across context, leadership, planning, support, operations, performance evaluation and improvement, from AIMS scope and AI policy to corrective actions.
+- A clear AIMS scope stops shadow AI and lab tools such as Jupyter, Kubeflow or MLflow from drifting into production, by defining approved tools, data use and where experimentation ends.
+- Run a repeatable risk assessment before a model is promoted, record results in a risk register with owners, and link treatment plans to the statement of applicability so mitigations actually happen.
+- Most AI incidents are governance failures, such as missing ownership, traceability or feedback loops, so integrate ISO 42001 into existing risk, audit and security processes rather than treating it as a checkbox.
+
+### [Building Secure Backend Services with AI Agents](https://www.conf42.com/Remix_2026_Marat_Kenzhebulatov_vision_computer_imaging)
+
+By Marat Kenzhebulatov.
+
+- Prompts are guidelines, not guardrails: an agent asked to update Maven dependencies left the project and tried to rewrite the global Maven configuration.
+- Contain agents in a playground: a Docker container with a restricted file system, a whitelist of commands and websites, and secrets that stay in a secret manager and never enter the context.
+- Review important code with a council of different LLMs, such as a PCI DSS expert, a deliberately harsh reviewer and an arbiter, and let a human decide when they disagree.
+- Run features as brainstorm, plan, sub-agent execution with a small review after each task, then a full council review, with a human present at every stage.
+- Audit everything, including chains of thought and sessions, and start small with an AGENTS.md file before automating more.
+
+### [Beyond Send-Time Optimization: From Prediction to AI-Driven Decisioning in B2C Marketing](https://www.conf42.com/Remix_2026_Murthy_Chandrapaty_Chakravarthy_Kalva_decisioning_b2c_marketing)
+
+By Murthy Chandrapaty & Chakravarthy Kalva.
+
+- Classic send-time optimization trains on opens and clicks to predict one best time per person, but high probability is not the same as a wise decision.
+- AI decisioning asks what the best action is right now (send, defer or skip) using the predicted time plus journey stage, messages already sent, quiet hours and fatigue rules.
+- In the demo a user with a high engagement score but a 0.80 fatigue score was deferred; across five scenarios 60 percent of messages were sent and 40 percent deferred.
+- The architecture has three layers: ML prediction models that produce scored signals, an AI agent that reasons over constraints, and a state manager that tracks history and enforces limits.
+- In production the decision layer arbitrates between campaigns competing for the same user, running millions of decisions a day at under 100 ms latency.
+
+### [AI-Driven Risk-Aware Decision-Making for Scalable Reliability Systems](https://www.conf42.com/Remix_2026_Oreoluwa_Omoike_driven_risk_aware)
+
+By Oreoluwa Omoike.
+
+- Score risk in real time as probability of failure times business impact divided by time to impact, then let a policy engine choose between logging, autoscaling or paging.
+- Layer three AI patterns as sidecars on Prometheus, OpenTelemetry and Grafana: Isolation Forest or LSTM anomaly detection, SLO burn-rate forecasting and gradient-boosted change risk scoring.
+- On an e-commerce platform with 50 million events a day, detection time fell from 14 to 2.3 minutes, false positives from 70 to 18 percent, and monthly SLO breaches from 22 to four.
+- Retrain weekly on a rolling window and watch the population stability index to catch model drift after campaigns, launches or seasonal spikes.
+- Roll out in log-only mode for two weeks, then allow autoscaling, then paging, always with a human override, and skip scoring when too much metric data is missing.
+
+### [Reduce AI Agents Costs and Mistakes with Semantic tool Selection](https://www.conf42.com/Remix_2026_Elizabeth_Fuentes_Leone_ai_llm_applications)
+
+By Elizabeth Fuentes Leone.
+
+- Semantic tool selection puts every tool description in a FAISS vector store, so only the tools relevant to a query reach the agent's context.
+- Plain vector RAG hallucinates counts and averages because it answers from the top few similar chunks, not from all the data.
+- GraphRAG turns documents into a knowledge graph, and the agent writes a Cypher query so the database computes exact aggregations instead of the LLM estimating them.
+- Neo4j SimpleKGPipeline uses an LLM to discover entity types and relationships without a hand-written schema, and entity resolution merges duplicates like outdoor pool and swimming pool.
+- When data is missing, GraphRAG returns empty rather than fabricating; use it for counts, aggregation and multi-hop questions and keep vector RAG for fuzzy semantic search.
+
+### [Keep Calm and Run on AWS: Engineering Compliance Without Abandoning Your Stack](https://www.conf42.com/Remix_2026_Dmytro_Hlotenko_distributed_systems_resilience)
+
+By Dmytro Hlotenko.
+
+- Data residency is not data sovereignty: the CLOUD Act follows whoever operates the control plane and holds admin credentials, not where the servers physically sit.
+- DORA and NIS2 do not ban hyperscalers; they demand risk assessment, concentration-risk management and a documented exit strategy, not a multi-year migration.
+- AWS European Sovereign Cloud keeps IAM, CloudTrail and other metadata inside an EU-operated partition, unlike Outposts, whose control plane stays in the parent region.
+- Outposts lacks Lambda, Transit Gateway and io1/io2 volumes, caps storage at about 16,000 IOPS versus SAN arrays, and sends EBS snapshot backups to the parent region.
+- Benchmark with realistic user flows, such as Locust plus Playwright from outside AWS, because four vCPUs often perform like two physical cores under load.
+
+### [Engineering High-Performance Real-Time Leaderboards: From O(N²) to O(log N)](https://www.conf42.com/Remix_2026_Ivan_Balashov_engineering_high_performance)
+
+By Ivan Balashov.
+
+- A mutex-guarded slice re-sorted on every score update collapsed with half a million participants, and doubling pods from 8 to 16 CPUs did not help.
+- Redis sorted sets were rejected because a new Sentinel deployment and cross-region round trips would take longer to ship and could break the 50 ms SLA.
+- An indexed skip list with span counters on each level gives O(log N) inserts, deletes and rank lookups, with a biased coin flip deciding how many levels a node joins.
+- When a player moves, the node keeps its previous levels instead of flipping again, and a hash of customer-provided IDs deduplicates users sent twice.
+- The in-process fix shipped in two working days, ended OOM kills and CPU throttling, and Pyroscope flame graphs now confirm production behavior.
+
+### [Building Secure CI/CD Pipelines with Go-Based Automation](https://www.conf42.com/Remix_2026_Emmanuela_Opurum_building_secure_pipelines)
+
+By Emmanuela Opurum.
+
+- Static scanners and standalone AI tools miss what matters because they do not know your organization's policy; feed the agent an explicit written policy.
+- A push to GitHub triggers a workflow where an AI agent checks code for secret detection, pattern scanning and policy validation before anything deploys.
+- When a rule is violated the pipeline fails and posts to Slack which line failed, why, and a quick fix, such as removing a hard-coded API key and using environment variables.
+- Humans stay in the loop twice: they write the policy the agent enforces and they respond to the incidents it raises.
+- The same guardrail flow works on any code platform, and can be extended with policies for more languages or tied into cloud integrations.
+
+### [RAG in production: challenges, techniques and solutions](https://www.conf42.com/Remix_2026_Alejandro_Duarte_llm_vectors_semantic)
+
+By Alejandro Duarte.
+
+- RAG has two phases: an ETL pipeline that ingests documents, chunks them and stores vector embeddings, and a retrieval and generation phase that finds the closest chunks and adds them to the LLM prompt.
+- Pick a chunking strategy per document type: fixed size with overlap, recursive splitting from pages to paragraphs to sentences, sentence-based, token-based for cost, or semantic chunking by an LLM at extra latency and cost.
+- Use keyword search for identifiers without semantic meaning, vector search for meaning, and hybrid search merged with reciprocal rank fusion, then apply cross-encoder re-ranking to send the LLM fewer, more relevant chunks.
+- Adding a separate vector database or extension brings new licensing, operations and maintenance risk, such as pgvector having a bus factor of one, while MariaDB supports vectors and vector indexes natively.
+- Package RAG as a reusable modular service with ingestion, chunking, retrieval and generation modules behind a REST API, handling async ingestion, retries, citations, streaming, auth and multiple LLM providers.
+
+### [Doing more with Cloud API's](https://www.conf42.com/Remix_2026_Jason_Lester_productivity_teams_efficiency)
+
+By Jason Lester.
+
+- Cloud consoles sit on top of APIs that expose more metadata, performance and cost data than the web interface shows, and they can be chained like building blocks.
+- The vendor CLI, such as oci compute instance list, handles token-based authentication from a saved config and returns JSON, which is far easier than calling raw REST APIs.
+- Try API work in a lower-security environment first, because without a visual view it is easy to cause damage such as deleting production by mistake.
+- Loading regularly scraped IAM data into a database lets you join groups and policies to see a user's effective privileges and answer who had access last month.
+- An Oracle APEX app over that metadata lets developers start non-production environments on demand with manager approval and ordered start and stop groups.
+
+### [Beyond the Context Window: Building a "Mental Model" for Your AI Agents](https://www.conf42.com/Remix_2026_Lior_Schejter_context_agents_reasoning)
+
+By Lior Schejter.
+
+- The Application Architecture Hub is just a Git repo of Markdown files, chosen over graph databases and wikis because agents read it natively and Git gives diffs and review for free.
+- Each repo is documented as separate facet files (APIs, events, domain models, dependencies), so a facet and repo name map deterministically to a file and sub-agents can ingest them in parallel.
+- Requiring every documented claim to cite a file name and line numbers did the most to reduce hallucination and lets humans and agents jump straight to the code.
+- Mechanical checks such as broken links and front matter moved from LLM self-verification into a script, making them deterministic, cheaper and reliable.
+- A GitHub Actions job updates the hub on merges to main and opens a pull request for human review, which caught missed Kafka events sent with a non-standard pattern.
+
+### [Clean and Controlled AI with API Management](https://www.conf42.com/Remix_2026_Leo_Visser_governance_apis_control)
+
+By Leo Visser.
+
+- Put Azure API Management in front of Azure AI Foundry models as an AI gateway, so policies for limits, safety and caching apply to every app in one place.
+- The LLM token limit policy caps tokens per minute or sets quotas per subscription key or IP address, so each app or area gets its own budget.
+- A content safety blocklist, created through the Content Safety API, rejects banned topics in the gateway before the request reaches the LLM, saving tokens and energy.
+- Semantic caching embeds each prompt and returns a stored answer when a similar question was asked; it needs Azure Managed Redis with RediSearch, a similarity threshold and a cache duration.
+- Most AI gateway features need at least the Basic v2 tier, about 150 euros a month, and a confusing role assignment already exists error usually means the wrong tier.
+
 ## Conf42 Large Language Models (LLMs) 2026 (2026-06-18)
 
 ### [Shipping with Context: Knowledge Graphs as the Backbone of AI-First Software Delivery](https://www.conf42.com/Large_Language_Models_LLMs_2026_Prateek_Mittal_knowledge_graphs_delivery)
@@ -1246,6 +2210,16 @@ By Petras Bazdaras.
 - The fundamentals that matter now are data structures and algorithmic complexity, concurrency and memory management, and system design with secure coding, because LLMs often introduce race conditions, leaks and deprecated APIs.
 - Act as a managing editor of AI output, auditing, securing and scaling it, and keep practicing problem-solving so debugging intuition does not weaken from over-reliance.
 
+### [RAG for Data Engineers: What It Is, Where It Fits, and Why Your Metadata Is the Missing Piece](https://www.conf42.com/Large_Language_Models_LLMs_2026_Varun_Joshi_rag_metadata)
+
+By Varun Joshi.
+
+- RAG is dynamic context injection at inference time: model weights never change, so it is cheap to update by re-indexing, fast to deploy without fine-tuning, and auditable because you can see what was retrieved.
+- Data teams already own the context RAG needs: machine-readable DDL and dbt model descriptions, lineage graphs, warehouse query history, and postmortems and runbooks.
+- SQL agents stop inventing table and column names once grounded in the real DDL retrieved by vector search, including keys and nullability that enable correct joins.
+- Indexing every postmortem, runbook and incident Slack thread lets an on-call engineer find a past fix in minutes, and recorded Q&A sessions with tenured engineers capture tribal knowledge before it leaves.
+- A one-month plan: audit metadata assets in week one, build schema Q&A from the dbt manifest JSON in a vector store such as Chroma in week two, add one agent use case in week three, then measure and share.
+
 ### [Beyond the Context Window: Building a "Mental Model" for Your AI Agents](https://www.conf42.com/Large_Language_Models_LLMs_2026_Lior_Schejter_context_agents_reasoning)
 
 By Lior Schejter.
@@ -1266,6 +2240,16 @@ By Mazdul Choudhury.
 - Integrate additively around existing systems: deploy in shadow mode, keep deterministic fallbacks, and move from prototype to human-in-the-loop validation before scaling.
 - Measure production performance continuously across accuracy, latency, cost and human trust, because hallucinations, inconsistency, latency and cost do not disappear after testing.
 
+### [The Judge Problem: Why Your Agentic Verifier is Silently Rotting in Production](https://www.conf42.com/Large_Language_Models_LLMs_2026_Vsevolod_Voropaev_verification_agents_production)
+
+By Vsevolod Voropaev.
+
+- An LLM judge fails silently: a wrong verdict throws no error, and it carries position, verbosity and self-preference biases, with self-preference on Arena Hard ranging from minus 38 to plus 90 percent.
+- A weaker judge only works when the task has a cheap verification certificate such as running code or checking a query; for summaries, research or plans without one, the judge must be at least as strong as the agent.
+- Self-verification by the same model is largely fake checking, so verification must come from an independent source: a different model family, an external tool or a real outcome.
+- Averaging judges from one model family launders correlated bias; a panel of Claude, GPT and Gemini judges is useful because their disagreement marks exactly where system risk lives.
+- Route rather than vote: treat judge selection as a multi-armed bandit with Thompson sampling, running the expensive panel only on boundary or high-stakes cases and measuring the judge against ground truth forever.
+
 ### [Building Real-Time AI Decision Systems with Large Language Models](https://www.conf42.com/Large_Language_Models_LLMs_2026_Mohanraj_Varatharaj_realtime_decisions_llms)
 
 By Mohanraj Varatharaj.
@@ -1285,6 +2269,16 @@ By Rakesh Jha.
 - Feature engineering adds context such as time of month, policy age and payment history, because the same premium amount on the 1st and the 28th means very different things.
 - Use an ensemble of specialized models: an LSTM to spot breaks in payment rhythms, a random forest to classify transactions to accounts, and an isolation forest to find rare outliers like one suspicious death claim.
 - Reconcile every transaction continuously as it posts instead of in weekend batches, which can cut reconciliation processing by about 80 percent and lets the system learn expected timing differences.
+
+### [Automating Database Operations with Cortex Code](https://www.conf42.com/Large_Language_Models_LLMs_2026_Tim_Spann_sql_automation_operations)
+
+By Tim Spann.
+
+- Before typing any prompt, give the Cortex Code agent its own Snowflake role scoped to only what it should do, for example no drops, one schema or read-only, instead of your full access.
+- An agents markdown file with your conventions, connected MCP servers and Snowflake or custom skills make AI-driven database work consistent and aligned with best practices.
+- Cortex Code can take a source and build tables, schemas, tests, procedures, tasks, dbt projects, semantic views and version control commits, with a human validating each step.
+- Assigning the agent a dedicated key-pair user and warehouse makes its costs easy to track, and it can list running services and stale tasks so unused resources get suspended.
+- Run the CLI in a sandbox, a virtual machine or an isolated device such as a Raspberry Pi with no root access when using auto mode without per-action prompts.
 
 ### [Shipping AI Features That Don’t Break in Production](https://www.conf42.com/Large_Language_Models_LLMs_2026_Andrii_Veremiienko_shipping_ai_features)
 
@@ -1356,6 +2350,26 @@ By Liliya Imasheva & Michael Banf.
 - Augment the test set with negative controls, such as summaries with negated facts, randomly replaced numbers or scrambled text, to check that the judge catches deliberately broken summaries.
 - Asking the judge to explain each score raised agreement on correctness by more than ten points, but experts must stay in the loop to define what good means and validate the pipeline.
 
+### [Compliance-by-Construction for Scalable, Privacy-Resilient Credit Apps](https://www.conf42.com/Large_Language_Models_LLMs_2026_Ravindra_Rajasekhar_Kavuru_privacy_compliance_credit)
+
+By Ravindra Rajasekhar Kavuru.
+
+- Compliance by construction encodes regulatory constraints as system invariants at design time, enforces them in service contracts, evaluates policy continuously at runtime, and produces audit evidence automatically.
+- Economic security modeling prioritizes controls whose reduction in expected breach cost exceeds their own cost, avoiding over-investment in low-risk areas and under-investment in high-risk ones.
+- Since around 40 percent of breaches leave no trace in traditional logs, every state change should emit a structured, schema-enforced, tamper-evident event onto an event bus such as Kafka.
+- PCI DSS aligned micro-segmentation with mTLS between all services and network policy as code isolates cardholder data flows and shrinks audit scope.
+- Saga patterns with compensating transactions and outbox-based publishing guarantee compliance events are recorded at high throughput, where two-phase commit would add too much latency.
+
+### [Responsible AI Product Management for Production LLM Lifecycles](https://www.conf42.com/Large_Language_Models_LLMs_2026_Vijayalakshmi_Narasimhan_governance_lifecycle_products)
+
+By Vijayalakshmi Narasimhan.
+
+- For LLM products, trust, explainability, source citation and data protection belong in the functional requirements from planning onward, not in non-functional extras added after implementation.
+- Model Cards documenting intended use, limitations, evaluation results and known risks, plus Datasheets for Datasets describing data origin and purpose, make AI products transparent and accountable.
+- Validation must go beyond QA with scenario-based, ambiguous-prompt and adversarial tests that check whether behavior stays predictable across repeated runs, asking how the model will fail rather than whether.
+- Monitor technical metrics such as latency, cost, hallucination rate and retrieval quality together with product and trust signals gathered through feedback and dogfooding, since validation results do not hold forever.
+- Translate the OECD AI Principles into requirement templates, and use the NIST AI RMF govern, map, measure and manage stages to run controls, with stronger human oversight for healthcare, finance and hiring decisions.
+
 ### [Log-Centric Intelligence: Enabling Real-Time Compliance Observability with LLM-Ready Architectures](https://www.conf42.com/Large_Language_Models_LLMs_2026_Prem_Anand_observability_logging_compliance)
 
 By Prem Anand.
@@ -1365,6 +2379,26 @@ By Prem Anand.
 - Keep logging off the transaction path with a pre-allocated lock-free ring buffer, background worker threads and decoupled ingestion, adding under one microsecond per request.
 - Tag every event with business correlation IDs such as account, transaction or case ID, so the ingestion layer can group and sort events into a full compliance journey without any database join.
 - Structured, ordered logs make LLM investigations trustworthy: mask PII at the field level before ingestion, retrieve only relevant masked logs for the model, and use private on-premises models for the most sensitive data.
+
+### [Agile Transformation for Scalable Healthcare IT in Regulated AI Era](https://www.conf42.com/Large_Language_Models_LLMs_2026_ShubhaPriya_Muthuramalingam_healthcare_agile_regulation)
+
+By ShubhaPriya Muthuramalingam.
+
+- Healthcare regulations, clinical workflows and technology change too quickly for multi-year waterfall programs, so the real risk is delivering the wrong solution after years of building it.
+- Compliance becomes part of development when HIPAA controls, access management, audit logging and data lineage are written as backlog items and acceptance criteria, with compliance officers in every sprint.
+- Roll out AI clinical decision support incrementally: shadow mode first, then limited pilots, then controlled expansion, validating model outputs with clinicians each sprint to avoid alert fatigue.
+- Deliver in layers, for example provider portals, then interoperability APIs, then analytics, then AI decision support, so each layer creates value on its own.
+- Measure time to value, sprint predictability, defect escape rate and compliance coverage, plus alert acceptance and false positive rates for AI systems, rather than only schedule and budget.
+
+### [LLM Enabled Multi Document Correlation for Financial Compliance and Fraud Detection](https://www.conf42.com/Large_Language_Models_LLMs_2026_Varsha_Shah_correlation_fraud_compliance)
+
+By Varsha Shah.
+
+- Compliance risk increasingly lives between datasets rather than within them: payroll, tax and procurement records can each look valid yet reveal exposure once connected.
+- The framework answers three questions with three components: a graph-based entity correlation engine for what is connected, an adaptive probabilistic risk model for what is risky, and a jurisdictional normalization layer for what it means locally.
+- An employee who moved jurisdictions can have a correct HR record, correct payroll and a submitted tax filing, yet the filing still uses the old location, a risk only cross-document correlation exposes.
+- LLMs act as a reasoning layer rather than a chat interface, resolving ambiguous entity references in unstructured documents and producing explanations auditors can act on, grounded in verified evidence.
+- Evaluated on about 3 million records across four jurisdictions and five years, the approach cut false positives versus rule-based systems and reduced auditor effort, improving further through audit feedback loops.
 
 ### [Building an ML Automoderation System for LLM-Augmented Online Platforms](https://www.conf42.com/Large_Language_Models_LLMs_2026_Andrei_Shcherbinin_moderation_safety_platforms)
 
@@ -1396,6 +2430,16 @@ By Leo Visser.
 - Semantic caching embeds each question, looks up similar questions in an Azure Managed Redis cache with RediSearch, and returns stored answers instantly; tune the similarity threshold and cache duration to how static the data is.
 - Most AI gateway features currently need the API Management Basic v2 tier at about 150 euros per month, and a confusing role assignment already exists error usually means the wrong tier.
 
+### [Building Reliable Infrastructure for LLM Workloads on Kubernetes](https://www.conf42.com/Large_Language_Models_LLMs_2026_Sergey_Speranskiy_kubernetes_infrastructure_llms)
+
+By Sergey Speranskiy.
+
+- LLM workloads expose platform weaknesses faster than web services because they depend on scarce GPUs, large memory and long requests, so bad scheduling or unstable networking quickly becomes user-visible.
+- Expose the Kubernetes API through a virtual IP announced by BGP anycast only from control plane nodes whose local API server is healthy, and place etcd nodes in separate failure domains to keep quorum.
+- A routable pod network where each node peers with two top-of-rack switches over BGP, with ECMP and BFD, avoids NAT and overlays, gives active-active uplinks and keeps traffic debuggable with tcpdump and traceroute.
+- Run host routing such as BIRD outside Kubernetes, because basic networking is part of node bootstrap and must not depend on pods being healthy.
+- Use taints and tolerations to reserve GPU nodes, topology spread to avoid single-rack failures, and Gateway API HTTP route weights such as 90/10 for canary rollouts of new models.
+
 ### [Building Reliable LLM Systems: Managing Decision Latency and Cognitive Load in the AI Era](https://www.conf42.com/Large_Language_Models_LLMs_2026_Lakshmi_Priya_Gopalsamy_latency_reasoning_reliability)
 
 By Lakshmi Priya Gopalsamy.
@@ -1406,6 +2450,16 @@ By Lakshmi Priya Gopalsamy.
 - Move governance rules from Slack threads into policy as code, so prompt boundary, data classification and safety checks run in milliseconds with versioned, testable audit logs.
 - Give every production LLM a single owning team with a pager and SLO, and offer a golden path with an approved model catalog, version pinning, evaluation framework and safe prompt templates.
 
+### [LLM Copilots for SRE: Transforming Incident Response and Auto-Remediation](https://www.conf42.com/Large_Language_Models_LLMs_2026_Susanta_Kumar_Sahoo_copilots_sre_remediation)
+
+By Susanta Kumar Sahoo.
+
+- LLM copilots reason across logs, metrics, traces and deployment history, so engineers can ask in natural language what changed before an outage and get rollback options drawn from similar past incidents.
+- An LLM layer on top of PagerDuty summarizes flooded alerts, lists probably affected services and dependencies, correlates recent deployments and suggests diagnostic commands as soon as an incident opens.
+- Pair LLMs with orchestration tools such as StackStorm and Rundeck for remediations like container restarts, fast rollbacks after bad deploys and node autoscaling, moving from low-risk to high-risk actions step by step.
+- Test regional failover with chaos engineering first to learn the added latency of moving one app versus the whole stack before letting automation decide.
+- Start with one solid observability platform, keep explicit human approval for high-risk actions, restrict which systems the LLM may touch, and audit every AI action.
+
 ### [Identity-Centric Security for AI Systems: IAM as Cybersecurity Infrastructure](https://www.conf42.com/Large_Language_Models_LLMs_2026_Arunkumar_Muthuramalingam_identity_security_iam)
 
 By Arunkumar Muthuramalingam.
@@ -1415,6 +2469,16 @@ By Arunkumar Muthuramalingam.
 - Verify continuously at every hop across APIs, vector databases and compute instead of authenticating once per session, because single-gate trust is how lateral movement and privilege escalation happen.
 - Inventory every non-human identity, issue short-lived tokens, rotate credentials automatically and tie each credential's lifecycle to its service so the identity is decommissioned with it.
 - Give every agent its own non-shareable identity with task-scoped permissions and full audit trails, and keep a centralized governance plane that can revoke credentials as a kill switch within minutes.
+
+### [Your AI Has Too Much Access: Deterministic Authorization for Coding Agents](https://www.conf42.com/Large_Language_Models_LLMs_2026_Sohan_Maheshwar_deterministic_authorization_agents)
+
+By Sohan Maheshwar.
+
+- Model judgment is not enforcement: Anthropic reported a 17 percent false-negative rate on dangerous actions for Claude Code's auto-permissions mode, so agent authorization needs deterministic checks.
+- Relationship-based access control, popularized by Google Zanzibar and implemented in open-source SpiceDB, treats permission checks as graph reachability and can scope agents by path, command prefix and domain, which RBAC cannot.
+- SpiceBox lets AI translate plain-English permissions into SpiceDB relationships, but a human reviews and approves them, and the checks themselves stay deterministic and deny by default.
+- Three enforcement layers cover the lethal trifecta: a hook server checking every tool call out of process, a kernel-level macOS sandbox, and an egress proxy with a domain allow list.
+- Temporary grants, such as a short-lived permission to fetch from a new domain, let an agent request extra access mid-session without permanently widening its scope.
 
 ### [RuntimeGuard-AI: Cryptographic Compliance for High-Risk AI Pipelines](https://www.conf42.com/Large_Language_Models_LLMs_2026_Neeraj_Kumar_Singh_Beshane_cryptography_compliance_pipelines)
 
@@ -3379,6 +4443,287 @@ By Mahendar Ramidi.
 - Compliance as code makes infrastructure tooling refuse to provision storage or networks without the encryption HIPAA requires, explaining which rule was violated.
 - Offline-first health apps need application-level encryption with keys derived from patient credentials, vector clocks for conflict resolution and full audit trails.
 
+## Conf42 Prompt Engineering 2025 (2025-11-06)
+
+### [From Prompts to Protection: How Security Copilot Reinvents Cyber Defense](https://www.conf42.com/Prompt_Engineering_2025_Cynthia_Akiotu_security_defense_cyber)
+
+By Cynthia Akiotu.
+
+- With around 7,000 password attacks per second and alert floods, defenders need AI as augmentation that lets analysts query posture in natural language at machine speed.
+- Conditional Access drift, from users gaining rights, apps not covered by policies, and duplicate or conflicting policies, is a quiet loophole the human eye rarely catches.
+- The Conditional Access Optimization agent in Microsoft Entra scans for unprotected users and apps and suggests fixes, such as adding two users to an MFA policy for financial apps.
+- In Microsoft Purview, Security Copilot summarizes DLP policies by location and condenses an alert into a user's exfiltration sequence of uploads, external emails and deletions.
+- Prompts are a new perimeter: treat Security Copilot as a privileged access surface, audit every prompt, and protect it with the same policies as other admin tools.
+
+### [Driving Enterprise Migrations with Process Automation and AI Innovation](https://www.conf42.com/Prompt_Engineering_2025_Meenu_Venkataarangam_migrations_automation_innovation)
+
+By Meenu Venkataarangam.
+
+- Treat migration as a continuous enterprise capability rather than a one-time lift-and-shift project, because manual migrations bring long timelines, unpredictable results and errors.
+- Repeatable migrations rest on four pillars: discovery automation, a transformation engine, an orchestration platform and automated testing.
+- Automated discovery maps dependencies, data lineage and system interconnections in a fraction of the weeks or months manual documentation used to take.
+- Transformation tools can convert Oracle schemas to PostgreSQL, rewrite stored procedures and move terabytes with built-in validation, while differential testing compares source and target.
+- Zero-downtime cutovers rely on continuous replication, intelligent routing and instant rollback, and machine learning on past migrations can forecast effort, cost and risk.
+
+### [I talk to ChatGPT about things](https://www.conf42.com/Prompt_Engineering_2025_Aroma_Rodrigues_chatgpt_talk_conversation)
+
+By Aroma Rodrigues.
+
+- Probing GPT-3 with riddles showed it answers classic, well-known riddles correctly but invents confident, imaginative stories when it has not seen the riddle before.
+- Once the context became riddle mode, ChatGPT kept treating later plain questions as riddles, showing how earlier turns steer a language model's interpretation.
+- Translating regional Hindi riddles into English is a useful test against memorized training data, and it exposed many more failures than English classics.
+- A pure language model struggled with multi-step arithmetic, family relations and physical common sense, such as assuming the other birds stay on the wall after one is shot.
+- Tests like the Turing test or passing exams are inadequate definitions of AGI, because an LLM relies on available knowledge and retrieval rather than observation and imagination.
+
+### [AI as Your Agile Copilot: Predictable, Risk-Aware, and Human-Centric Delivery in the Age of Prompt Engineering](https://www.conf42.com/Prompt_Engineering_2025_Hema_Yalamancheli_agile_delivery_prompt)
+
+By Hema Yalamancheli.
+
+- Enterprise Agile teams commonly suffer sprint overruns, inaccurate estimates, late-surfacing dependencies and poor resource allocation, which AI planning can target.
+- Capacity models built on historical velocity, skill alignment and seasonal productivity patterns make sprint commitments more realistic than gut-feel planning.
+- Graph-based backlog analysis maps relations between user stories to expose hidden cross-team dependencies and technical debt before they derail later sprints.
+- NLP on standup notes and comments can flag sentiment shifts, collaboration issues and overloaded team members at risk of burnout.
+- Keep AI as decision support: document how recommendations are made, set privacy guardrails on team monitoring, and leave final decisions with humans.
+
+### [Cloud Telematics for Fleet Management: Efficiency, Sustainability, and Insights](https://www.conf42.com/Prompt_Engineering_2025_Preeti_Sali_fleet_management_telematics)
+
+By Preeti Sali.
+
+- Cloud telematics turns each vehicle into an IoT data source for performance, GPS and environment data, moving fleets from reactive repairs to predictive intelligence.
+- Hybrid connectivity switches automatically between cellular in cities and satellite in remote areas based on signal strength and cost, so no vehicle goes dark.
+- Predictive maintenance models learn normal component behavior and flag deviations early, cutting maintenance costs by up to 25 percent and extending vehicle life.
+- Routing on real-time traffic, weather and load data saves up to 20 percent fuel, while driver coaching and gamification brought 30 percent fewer harsh driving incidents.
+- Next steps for connected fleets are edge computing in the vehicle, V2X communication and digital twins to simulate routes, maintenance and energy use.
+
+### [Supply Chain Resilience with Partner & Field Automation: Post-COVID Lessons](https://www.conf42.com/Prompt_Engineering_2025_Kunal_Dixit_supplychain_automation_resilience)
+
+By Kunal Dixit.
+
+- The pandemic exposed paper-based order processing, spreadsheet tracking, field work needing physical presence, poor inventory visibility and single points of failure in networks.
+- Automating order capture through partner APIs, middleware validation of inventory and routing, and automated fulfillment cut order handling from days to hours.
+- Shipping equipment directly to partner locations with GPS and IoT tracking and milestone notifications replaced the central warehouse step and sped up delivery.
+- Remote configuration templates and on-demand virtual training with automated assessments removed costly site visits and became permanent savings after lockdowns.
+- Organizations with mature automation recovered about 15 times faster than manual peers, and real-time inventory visibility reduced stockouts by around 60 percent.
+
+### [Prompt Engineering for E-commerce AI: Transforming Seller Tools by 2030](https://www.conf42.com/Prompt_Engineering_2025_Sureshkumar_Karuppuchamy_ecommerce_tools_ai)
+
+By Sureshkumar Karuppuchamy.
+
+- The CoStar checklist covers the parts of a good prompt: context, objective, style, tone, audience and response format.
+- Put constraints such as word limits or banned content directly in the prompt, then iterate on it after reviewing the output.
+- Give the model a role, the shopper's context and a specific task, for example recent purchases plus a request for three products with a one-line rationale each.
+- AI-driven demand forecasting can lift accuracy from about 60% to 80% and cut stockouts by up to 65% by adding signals like social media and weather.
+- Generative product listings cut one seller's creation time from 60 to 15 minutes per item, and AI chatbots can resolve about 70% of routine customer inquiries.
+
+### [AI-Powered Code Transformations at Scale: Empowering Developers](https://www.conf42.com/Prompt_Engineering_2025_Janak_Bhalla_code_developers_scale)
+
+By Janak Bhalla.
+
+- Plain LLMs fail at repository-scale changes because of context window limits, knowledge cutoffs on recently changed APIs, and plausible but hallucinated code.
+- CodePlan treats repository-level coding as a planning problem, combining LLM calls with dependency analysis, static analysis validation and orchestrated multi-step execution.
+- Chunking code along abstract syntax tree boundaries such as functions, classes and using declarations keeps every chunk syntactically valid, unlike splitting every 500 characters.
+- Retrieval-augmented generation feeds current docs, examples and organization best practices into each call, reducing hallucinations and covering library changes after training.
+- Mainframe modernization teams report around 70 percent shorter timelines, though dynamic languages like Python and JavaScript remain harder because static analysis is weaker.
+
+### [Prompt Engineering for Data Engineering Unlocking Natural Language Access to Cloud Data](https://www.conf42.com/Prompt_Engineering_2025_Jimish_Kadakia_data_cloud_access)
+
+By Jimish Kadakia.
+
+- LLMs in data engineering go beyond chatbots: natural language to SQL, conversational pipeline triggers such as rerunning last night's job, and real-time analytics questions.
+- Accurate text-to-SQL depends on context: a semantic layer that defines business terms, relationships and calculation logic, as offered by Snowflake Cortex Analyst.
+- Reusable prompt templates give business users consistent results, while generated SQL can be shown for review before it runs against production data.
+- Governance is the foundation: role-based access, automatic column masking, keeping PII out of model inputs, full audit logs of generated queries and human approval where needed.
+- Start with one business domain or process, validate output rigorously, involve business, security and compliance teams, and scale incrementally on feedback.
+
+### [Orchestrating Enterprise Intelligence: Designing Multi-Agent AI for ERP and Hybrid IT Systems](https://www.conf42.com/Prompt_Engineering_2025_Kasee_Palaniappan_enterprise_erp_intelligence)
+
+By Kasee Palaniappan.
+
+- Siloed AI pilots per department do not scale; multi-agent systems coordinate specialized agents, such as compliance and inventory agents, toward one enterprise goal.
+- Enterprise orchestration rests on four pillars: goal-directed planning, dynamic reflection on performance, tool access to APIs and ERPs, and collaborative problem solving.
+- AutoGen suits conversational agent teams, LangGraph handles cyclical reasoning workflows as graphs, and CrewAI defines agents by role in a hierarchy.
+- Agents plug into existing SAP or Oracle landscapes through standard APIs and middleware, so modernization is incremental rather than rip and replace.
+- Adopt safely with full audit logging, bounded autonomy with escalation paths to humans, and one low-risk, high-value pilot before scaling.
+
+### [Designing Data Science Careers Through A/B Testing and Experimentation Mastery](https://www.conf42.com/Prompt_Engineering_2025_Bhavana_Reddy_Chadagonda_science_testing_experimentation)
+
+By Bhavana Reddy Chadagonda.
+
+- Let business constraints pick the design: A/B tests for UI changes, switchback tests for marketplaces, geo experiments against spillover, and difference-in-differences or synthetic controls when randomization is impossible.
+- Sample size is proportional to variance, so halving variance halves the users needed; CUPED uses pre-experiment data such as baseline behavior to do this.
+- Further variance reduction comes from stratified assignment, winsorizing outliers, log-transforming skewed metrics, cluster-robust errors and counting only truly exposed users.
+- Experimentation applies to LLMs too: compare prompt templates, few-shot examples, models and RAG chunking or ranking strategies, using LLM-as-a-judge for faster offline iteration.
+- Check surprising wins for sample ratio mismatch, logging gaps, interference between groups, peeking without sequential correction, and seasonality before trusting them.
+
+### [Transforming Enterprise Data with Lakehouse Architecture at Scale](https://www.conf42.com/Prompt_Engineering_2025_Richa_Solanki_data_lakehouse_enterprise)
+
+By Richa Solanki.
+
+- A lakehouse removes the old trade-off between governed but rigid, costly warehouses and cheap, scalable lakes that tend to become ungoverned data swamps.
+- Its core capabilities are ACID transactions, schema enforcement supporting both schema on read and write, real-time queries over batch and streaming data, and unified governance.
+- Organize data into raw, refined and curated zones, and use Data Vault hubs, links and satellites to evolve schemas while keeping full history for audits.
+- Performance comes from columnar formats like Parquet and ORC, caching hot datasets and partitioning by time or geography, while ELT transforms in place instead of copying data.
+- Choose open table formats such as Delta Lake, Apache Iceberg or Hudi to avoid lock-in, migrate non-critical workloads first, and expect large cuts in maintenance and cost.
+
+### [Prompt-Driven Self-Healing Data Pipelines with Reinforcement Learning for Resilient Systems](https://www.conf42.com/Prompt_Engineering_2025_Annapurneswar_Putrevu_pipelines_learning_systems)
+
+By Annapurneswar Putrevu.
+
+- Static rule-based remediation cannot keep up with schema drift, resource contention and unseen anomalies, so pipelines need agents that learn new failure patterns.
+- Reinforcement learning agents train on pipeline telemetry as state, action, reward and next-state tuples, building a Q table that picks the recovery with the best long-term reward.
+- A layered design works: monitoring across DMS, Airflow and Glue, isolation forest anomaly detection, an RL decision layer, automated execution and a feedback loop.
+- Prompts give natural-language access to telemetry, such as asking for last 24 hours of CPU or DAG errors, then triggering root-cause analysis and corrective actions.
+- Use exponential backoff and adaptive back pressure instead of fixed retries, and roll out one failure type at a time in a simulated environment that mirrors production.
+
+### [Prompt-Ready Data: Optimizing SQL Infrastructure for LLM Workloads in Hybrid Environments](https://www.conf42.com/Prompt_Engineering_2025_Siva_Kumar_Raju_Bhupathiraju_sql_infrastructure_hybrid)
+
+By Siva Kumar Raju Bhupathiraju.
+
+- Legacy on-premises SQL Server struggles with LLM workloads that need sub-second responses, continuous data sync, elastic scaling and many concurrent requests.
+- MI Link replicates on-premises SQL Server to Azure SQL Managed Instance using log-based sync similar to an Always On async replica, giving near-real-time data for LLM reads without a full migration.
+- The same managed instance can serve read traffic for AI workloads and act as a disaster recovery target that on-premises writes fail over to.
+- Multiple MI Links from one source can feed regional managed instances, so a global chatbot reads from the nearest copy, and Azure Synapse Link can pre-aggregate prompt context without ETL.
+- Tune for prompts by enabling Query Store, using Resource Governor to separate prompt queries, pooling connections, indexing for read-heavy patterns and monitoring MI Link sync.
+
+### [Prompt Engineering at Scale: Driving AI-Powered Transformation in Insurance Workflows](https://www.conf42.com/Prompt_Engineering_2025_Chetan_Prakash_Ratnawat_insurance_transformation_workflows)
+
+By Chetan Prakash Ratnawat.
+
+- Prompting evolved from bare keywords in 2020 to few-shot examples, then role-based and chain-of-thought prompts, and now multimodal inputs.
+- A strong prompt states context, task, constraints and extra information, for example a word limit, target audience and product details for a marketing paragraph.
+- Vague asks like explaining AI or writing an email give generic output, while specific ones such as AI in 100 simple words or acting as a project manager give usable results.
+- Core techniques are role prompting, chain of thought, iterative multi-step instructions, few-shot and zero-shot prompting, combined with explicit format and tone restrictions.
+- Failures like a misleading airline chatbot, leaked confidential code and biased hiring models show why AI output needs human verification, data retention rules and disclosure.
+
+### [RAG Agents in Finance: Prompt Engineering for 40% Efficiency Gains](https://www.conf42.com/Prompt_Engineering_2025_Swamy_Biru_finance_efficiency_agents)
+
+By Swamy Biru.
+
+- Ground LLM answers in authoritative sources such as transaction databases and settlement platforms through RAG, so responses stay current and leave an audit trail.
+- Split the work across specialized agents for trade processing, risk assessment, compliance monitoring and settlement reconciliation instead of one monolithic system.
+- Semantic search over vector embeddings finds relevant regulatory and trading documents even when financial terminology varies and keywords do not match.
+- AI-based reconciliation recognizes equivalent counterparty names, adjusted settlement dates and in-tolerance price differences, cutting false positives versus overnight batch matching.
+- Production financial AI needs role- and attribute-based access control, tamper-proof audit logs, an explainable rationale for every decision and ongoing model validation.
+
+### [Power BI & Prompt Engineering: Driving $30M in Supply Chain Savings at Kellogg’s](https://www.conf42.com/Prompt_Engineering_2025_Victor_Gabriel_supplychain_savings_bi)
+
+By Victor Gabriel.
+
+- Pair Power BI dashboards for structured, real-time facts with a Microsoft Copilot prompt layer so analysts can ask questions like why scrap rates rose in Q3 and get visual answers.
+- An integration engine that joins manufacturing systems, supplier portals and finance data into one source of truth is the foundation the prompt layer depends on.
+- Prompt-driven analysis showed scrap rates 15% above industry benchmarks; standardizing recipes, renegotiating supplier contracts and live alerts reached best-in-class levels within 18 months.
+- Start with the business question rather than the tool, fix data quality early and let AI support human judgment instead of replacing it.
+- To replicate it, pick three to five high-impact areas, build a simple Power BI dashboard, add Copilot gradually, track insights into actions, then scale and standardize.
+
+### [From Reactive Prompts to Autonomous Agents: LLMs for Multi-Cloud Infrastructure](https://www.conf42.com/Prompt_Engineering_2025_Praneeth_Patil_agents_infrastructure_multicloud)
+
+By Praneeth Patil.
+
+- Multi-cloud estates with different IAM, network models and APIs drift apart, and glue scripts around Terraform and Crossplane become a second platform to maintain.
+- Reactive prompting for one-off Terraform snippets accelerates wrong changes too, as when a generated VPC module opened all traffic because a bastion restriction was not mentioned.
+- Ground the agent with RAG over Terraform state, live cloud API state, change history, runbooks, security and FinOps policies and provider best practices, and have it output a diff plus rationale.
+- Verify every proposal in stages: syntax and lint, semantic reasoning, policy guardrails, dry runs like terraform plan and kubectl diff, plus a second model critiquing the plan.
+- Adopt in steps from validated reactive prompts to RAG, drift detection and finally autonomous fixes, with least privilege, logged reasoning, change windows and versioned rollbacks.
+
+### [Prompt-Driven Infrastructure: Sharding AI Services for Scale & Resilience](https://www.conf42.com/Prompt_Engineering_2025_Rahul_Thakur_infrastructure_resilience_scale)
+
+By Rahul Thakur.
+
+- AI services differ from typical workloads through extreme traffic variability, stateful conversations, uneven resource intensity per task and unexpected failures.
+- Instead of one monolithic deployment, run multiple independent service shards across availability zones, with a metadata service tracking shards and routing each request.
+- Routing should keep session affinity so a user's conversation stays on one shard, while shifting load from overloaded shards and supporting priority and geographic routing.
+- Shard the compute but keep conversation context in a centralized store, so a failing shard's sessions can migrate by fetching state, choosing a new shard and updating routing.
+- Autoscale on queue depth, latency thresholds, predictive usage models and cost-aware triggers that shut down idle shards, backed by per-shard health checks and automatic failover.
+
+### [The AI-Driven Future of Network Engineering: Scaling Protocols, Reliability, and Intelligence](https://www.conf42.com/Prompt_Engineering_2025_Vamsi_Gadireddy_network_protocols_reliability)
+
+By Vamsi Gadireddy.
+
+- Deep knowledge of BGP, OSPF, MPLS and IPv6 still matters, because engineers must judge whether an AI route change truly fixes latency or masks a topology issue.
+- The new baseline toolbox is Python, Git, Ansible, Terraform, APIs and SDN controllers, pushing validated changes to hundreds of devices from a single commit.
+- Self-optimizing networks that reroute around failures need human-defined guardrails on what the AI is allowed to change.
+- Design future-ready networks as API-first, declarative and observable by default, with horizontal scaling, graceful degradation and chaos engineering.
+- Adopt AI in five steps: assess the current state, automate and collect telemetry, pilot in low-risk areas like anomaly detection, scale what works, then keep refining.
+
+### [Revolutionizing Prompt Engineering: Scalable Frameworks for Safer, Smarter LLMs](https://www.conf42.com/Prompt_Engineering_2025_Preetham_Sunilkumar_frameworks_llms_scalable)
+
+By Preetham Sunilkumar.
+
+- Prompting at scale hits three walls: safety (prompt injection, jailbreaks, bias), consistency (rephrased questions give different answers) and complexity (giant nested prompts nobody can debug).
+- Replace one monolithic prompt with a router and chained specialists, for example separate sentiment, topic extraction and response steps for customer reviews, each reusable and testable.
+- Build guardrails in rather than filtering output: a pre-processing guardian splits a valid billing question from a request to hack another account before it reaches the core model.
+- Treat prompts as versioned software components in a catalog, with A/B tests, CI/CD and one-line rollbacks to a previous prompt or model version.
+- Evaluate with objective-driven synthetic test data, red teaming through threat modeling and stress tests, EU AI Act compliance requirements and human-in-the-loop feedback.
+
+### [Prompting for Trust: Designing Transparent LLM Systems That Align With Human Judgment](https://www.conf42.com/Prompt_Engineering_2025_Raj_Kommera_trust_llm_judgment)
+
+By Raj Kommera.
+
+- Enterprise LLM adoption is blocked less by capability than by a trust gap: users will not act on answers when they cannot see how or why the model reached them.
+- Five trust-building prompt principles are confidence tagging, source attribution, adaptive clarification, progressive disclosure and audit trail metadata in outputs.
+- Redesigning lead-scoring prompts to add confidence tags, citations and visible reasoning brought 71 percent more follow-up actions and 34 percent better conversions with no model change.
+- Section-level attribution and flagging ambiguous clauses in legal summaries cut review time and raised user confidence to around 90 percent.
+- Schema-driven JSON outputs, chain-of-thought reasoning and conditional instructions that ask for missing context, such as contract value before approval, make transparency scalable.
+
+### [Scaling Prompt Engineering: How Ultra Ethernet and UALink Accelerate Token-to-Token Performance](https://www.conf42.com/Prompt_Engineering_2025_Rajesh_Arsid_ethernet_performance_scaling)
+
+By Rajesh Arsid.
+
+- Model parameters double every three to four months, stretching network bandwidth, latency, memory bandwidth and capacity, so interconnects have become an AI infrastructure bottleneck.
+- UALink is an open interconnect for scaling up: it links accelerators in a pod into one giant GPU with memory sharing, direct load-store and atomic operations.
+- Ultra Ethernet, from the Ultra Ethernet Consortium, handles scale-out between clusters with a new transport layer, better congestion control and enhanced RDMA.
+- Together, UALink speeds token passing between accelerators while Ultra Ethernet provides low-latency, high-throughput token exchange across very large GPU fleets.
+
+### [The Secret Language of Models: Prompt Psychology & Behavior](https://www.conf42.com/Prompt_Engineering_2025_Shashank_Shivam_models_psychology_behavior)
+
+By Shashank Shivam.
+
+- Framing, priming and anchoring steer LLMs like people: asking why electric cars succeed versus struggle, or valuing a startup at $1 million versus $1 billion, changes the whole answer.
+- Personas shape reasoning style, not just tone, so a skeptical investor role makes the model cautious and analytical while a comedian role chases laughs.
+- Concrete targets and constraints focus output, such as a one-minute summary scoring nine out of ten on clarity or explaining quantum computing in 50 words without jargon.
+- Recency bias means the last instruction wins, so restate the key ask at the end of long prompts, and ask the model to check its reasoning for gaps before answering.
+- Models favor fluency over truth, agree with the premise they are given, keep a sticky persona and hedge to stay polite, which explains many hallucinations and biased answers.
+
+### [Prompt Engineering Healthcare Compliance: Automating 102 Benefits for 2M+ Members](https://www.conf42.com/Prompt_Engineering_2025_Bandanawaz_Mulla_healthcare_cloud_solutions)
+
+By Bandanawaz Mulla.
+
+- The CMS supplemental benefit mandate required consolidating 102 benefit types from more than ten source systems for over two million Medicare Advantage members.
+- LLMs were used across the lifecycle: prototyping ETL logic, generating SQL for a dimensional health event data mart, and writing edge-case test scenarios for benefit utilization.
+- Prompts translated dense HIPAA and federal guidance into technical specifications and generated audit logging frameworks, with AI output iterated until it met security standards.
+- The AWS solution on EC2, Lambda, S3 and RDS delivered 100 percent on-time federal reporting, and prompt engineering cut development time by about 40 percent.
+- In regulated domains, put HIPAA terms and precise clinical and legal language into prompts, validate output against NIST and ISO, and refine prompts with domain experts.
+
+### [From Manual Testing to Prompt Mastery: How Codeless Automation and AI Prompts Empower Testers in Agile Transformation](https://www.conf42.com/Prompt_Engineering_2025_Balraj_Govindaraj_testing_automation_agile)
+
+By Balraj Govindaraj.
+
+- Script-based tools like Selenium and Cypress shut out many manual testers, while codeless platforms with AI prompts let them turn domain expertise into executable tests.
+- A four-phase framework guides the shift: platform evaluation, knowledge transfer, standardization with reusable prompt libraries and templates, then scaling into CI/CD.
+- Choose codeless tools with AI-native test generation, self-healing locators, Jira and CI/CD integration and export options, and avoid tools that merely hide code.
+- Testers already write intent in plain language, so prompts like finding the submit button even when its ID changes become locators and assertions directly.
+- In an insurance project, suites triggered from GitHub Actions and Azure DevOps ran 80 percent of regression checks automatically within three sprints.
+
+### [Beyond semantic retrievers: leveraging LLMs for question-based document ranking](https://www.conf42.com/Prompt_Engineering_2025_Maximilian_Schattauer_retrievers_documents_ranking)
+
+By Maximilian Schattauer.
+
+- Embedding and keyword retrievers like BM25 treat the whole query as a black box with no reasoning, so they break down in specialized corpora where documents look too similar.
+- A two-stage setup works better: a classic retriever fetches preliminary candidates, then an LLM re-ranks them and can use metadata and domain rules the retriever cannot.
+- Using the LLM as a pairwise operator, asking which of two documents better answers the query, builds a comparison matrix that yields a ranking.
+- Repeating pairwise verdicts at non-zero temperature and counting wins gave more reliable rankings than one prompt with all documents, which suffers from needle-in-a-haystack losses.
+- Pairwise re-ranking needs on the order of the square of the candidate count in LLM calls, so runtime and cost are much higher than plain retrieval.
+
+### [AI-Driven Testing for Conversational AI: LLM-as-Judge, Generative QA, and Scalable Automation](https://www.conf42.com/Prompt_Engineering_2025_Yash_Panjari_testing_conversational_automation)
+
+By Yash Panjari.
+
+- LLM-as-judge replaces manual review by scoring semantic accuracy, contextual relevance, safety and tone across thousands of dialogues in seconds.
+- Calibrate judge models against human expert ratings and use multi-judge consensus, such as GPT-4, Claude and Gemini voting independently, to reduce bias.
+- Generative QA creates paraphrases, multilingual variants, adversarial inputs, sarcasm and noisy typo-filled utterances to find edge cases before production.
+- Schema-driven prompting that fixes intents, entities, language, tone and difficulty makes generated test sets reproducible for regression testing.
+- Wire it into CI/CD: each commit generates fresh tests, the judge evaluates responses, regressions are flagged and only validated builds deploy, with prompts and schemas under version control.
+
 ## Conf42 JavaScript 2025 (2025-10-30)
 
 ### [Level Up: Why TypeScript/JavaScript for game development?](https://www.conf42.com/JavaScript_2025_Annie_Tsai_Adam_Ringhede_level_why_typescript)
@@ -3643,6 +4988,26 @@ By Shalini Katyayani Koney.
 - Autoscale on Kafka-specific metrics such as consumer lag and partition throughput rather than CPU, and respect partition leadership transfer and replica reassignment when scaling brokers.
 - With these patterns, production clusters sustain 100,000 messages per second at 99.9% availability, backed by Prometheus JMX metrics, GitOps rollbacks and MirrorMaker cross-region replication.
 
+### [Container-Native ML: Scaling Predictive Customer Segmentation on Kubernetes](https://www.conf42.com/Kube_Native_2025_Ujjwala_Modepalli_ml_segmentation_customers)
+
+By Ujjwala Modepalli.
+
+- Splitting the ML pipeline into separate ingestion, feature engineering, training and inference microservices lets each stage scale on its own, so a training spike adds pods only to training.
+- Helm charts with environment-specific overrides keep dozens of ML services on one versioned configuration pattern and make rollbacks instant.
+- Event-driven retraining triggered by detected data drift keeps segmentation models current without manual work or downtime.
+- A container-based feature store with Redis caching and feature versioning gives training and inference identical inputs, sub-millisecond lookups and easy A/B tests or rollbacks.
+- GPU scheduling policies and memory tuning reached 85% GPU utilization, while containerization and autoscaling cut costs by 60% with 99.9% uptime and 40% faster processing.
+
+### [Ethical AI in Healthcare: Bias, Privacy, and Trust in Kube-Native Systems](https://www.conf42.com/Kube_Native_2025_Venus_Garg_ethical_ai_trust)
+
+By Venus Garg.
+
+- Run a fairness audit with Fairlearn or IBM AIF360 as a Kubernetes job or Argo workflow step after every training run, and halt promotion when subgroup error rates cross a threshold.
+- Serve explanations from a LIME or SHAP sidecar next to the model server, computing them only for flagged or uncertain requests, caching repeats or returning them asynchronously to limit latency.
+- Federated learning keeps patient data inside each hospital, and adding differential privacy noise to model updates before aggregation stops individual records from being reverse engineered.
+- Admission controllers such as OPA Gatekeeper can refuse any model deployment whose fairness audit, privacy guarantees or explanation service is missing, turning compliance into an engineering gate.
+- Monitor fairness drift continuously, not only accuracy: an automated check that caught one subgroup's rising error rate rolled back to the last known good model before harm was done.
+
 ### [GenAI in Healthcare Claims: Accelerating Processing and Detecting Fraud](https://www.conf42.com/Kube_Native_2025_Amala_Umakanth_genai_healthcare_fraud)
 
 By Amala Umakanth.
@@ -3802,6 +5167,16 @@ By Rahul Singh Thakur.
 - When availability is the goal, prefer eventual consistency across zones over synchronous writes to every zone, resolving conflicts with last-write-wins or a custom algorithm.
 - Use pod topology spread and zone-aware autoscaling so surviving zones can absorb redirected traffic, and offset duplicated infrastructure costs with rightsizing and reserved instances.
 
+### [Demystifying Modern Data Pipeline Architecture: From Legacy ETL to Cloud-Native Streaming at Scale](https://www.conf42.com/Kube_Native_2025_Vamsi_Pulusu_datapipeline_streaming_modern)
+
+By Vamsi Pulusu.
+
+- Decoupling storage from compute with cloud object storage turns capital spend into pay-as-you-go costs and enables schema-on-read, keeping raw data in its native format.
+- The medallion architecture refines data through bronze (raw, unmodified), silver (standardized and validated) and gold (business-ready, pre-aggregated) layers with clear quality boundaries.
+- Kappa replaces Lambda's dual batch and speed code paths with a single append-only event log, treating batch as streaming over an unbounded window and simplifying maintenance.
+- Data contracts backed by versioned schema registries with compatibility checks stop producers from shipping changes that break downstream consumers.
+- Migrate incrementally, domain by domain starting with non-critical workloads, and invest in lineage tracking and continuous quality validation from the start.
+
 ### [Cloud-Native Enterprise Architecture for Financial Risk Governance: Integrating Data, Compliance, and AI-Powered Fraud Detection](https://www.conf42.com/Kube_Native_2025_Sreenivasulu_Gajula_fraud_governance_finance)
 
 By Sreenivasulu Gajula.
@@ -3921,6 +5296,16 @@ By Rahul Ameria.
 - Package the whole MDM stack as a parameterized Helm chart and keep matching, survivorship and validation rules in Git so changes are tracked and can be rolled back.
 - A global retailer running MDM microservices on StatefulSets with Kafka ingestion and Istio reached 99.9% uptime through Black Friday and cut costs by 30% with elastic scaling.
 - Start with one domain such as customer data, pick databases and consensus strategy upfront, and build Prometheus and Grafana dashboards for match latency and merge accuracy before going live.
+
+### [Accelerating Cloud Datacenter Buildouts: Strategies for Faster Deployment](https://www.conf42.com/Kube_Native_2025_Vamsi_Gadireddy_datacenter_deployment_acceleration)
+
+By Vamsi Gadireddy.
+
+- Site selection, land acquisition and permitting should start 18 to 24 months before the target operational date, running in parallel with design rather than after it.
+- A continuously updated dependency matrix that maps every component and milestone exposes bottlenecks, such as power readiness blocking network turn-up, before they happen.
+- Pre-ordering long-lead items like generators, transformers and UPS systems before the electrical design is final costs far less than a six-month delay.
+- Fiber can take 6 to 12 months to install, so carrier engagement and network design must begin alongside land and power planning, with dark fiber as an option.
+- Pre-staging and validating server racks offsite, then configuring them with automation and infrastructure as code, cuts deployment from months to weeks.
 
 ### [AI-Ready Healthcare Data: Revolutionizing Fraud Detection with Scalable, Data-Centric Intelligence](https://www.conf42.com/Kube_Native_2025_Triveni_Kolla_healthcare_fraud_data)
 
@@ -4081,6 +5466,16 @@ By Jyotirmoy Sundi.
 - Kubernetes does not schedule GPUs natively, so install NVIDIA device plugins, typically allocate four to eight GPUs per pod, and use NCCL over NVLink for fast multi-GPU communication.
 - Pick the framework by workload: Ray Train for ready-made components and metrics, DeepSpeed when a model must be split across GPUs, and Kubeflow PyTorchJob operators for distributed jobs.
 - Monitor GPU utilization closely to fix uneven data sharding, and consider reinforcement fine-tuning with custom reward functions to reduce dependence on slow, expensive human-labeled data.
+
+### [Scaling Identity for Global SASE with Keycloak: The Regional Hub Deployment Model](https://www.conf42.com/Kube_Native_2025_Vivek_Koodakkara_Shanmughan_identity_keycloak_deployment)
+
+By Vivek Koodakkara Shanmughan.
+
+- A user in Singapore authenticating against a US-based identity provider can face 200 to 300 ms of delay per request, and a single central IdP outage locks out users worldwide.
+- The regional hub model runs autonomous Keycloak clusters in major regions such as the Americas, EMEA and APAC, authenticating users locally while synchronizing policies and user data globally.
+- Keycloak suits this design because it is open source and Kubernetes native, separates tenants through realms, supports OIDC, OAuth2, SAML and WebAuthn, and extends through SPIs.
+- Place hubs by user traffic, existing SASE points of presence, regulatory zones and real latency tests, starting with three or four hubs.
+- Manage hubs with GitOps for configuration, the Keycloak Operator for deployment, canary rollouts, Infinispan for distributed sessions and health-aware global load balancers for failover.
 
 ### [Future-Ready Cloud: Microservices, Edge, and Emerging Tech at Scale](https://www.conf42.com/Kube_Native_2025_Surya_Prabha_Busi_microservices_edge_future)
 
@@ -4718,6 +6113,46 @@ By Manik Kashikar & Prachita Kashikar.
 - Keeping a human in the loop for signature and stamp verification, alongside shared AI fraud detection, guards against fraudulent claims while the rest of the workflow is automated.
 - Measure transformation on three aligned dimensions: customer metrics, business value such as fraud reduction and cost to serve, and operational metrics like uptime, accuracy and throughput.
 
+### [Platform Engineering for Data Science at Scale: How Agile Infrastructure Unlocks 68% Faster ML Pipeline Delivery](https://www.conf42.com/Platform_Engineering_2025_Aishwarya_Pai_unlocks_agile_science)
+
+By Aishwarya Pai.
+
+- Data science teams struggle to reach production because of fragmented toolchains, inconsistent environments that cause works-on-my-machine failures, and deployment bottlenecks between data scientists and engineers.
+- A data science platform should rest on abstraction, self-service and security by design, with containerization so models run consistently and multiple model versions can run side by side.
+- Microservices for data integration, training and monitoring, event-driven retraining when new data arrives, immutable infrastructure, circuit breakers and autoscaling keep ML workloads resilient and cost-efficient.
+- Monitor data freshness, quality and schema compliance alongside model accuracy, drift and anomalies, with alerts that fire before users are affected.
+- Roll out in phases: foundation with containers and orchestration, then self-service workflows, then monitoring and optimization, then continuous evolution based on feedback.
+
+### [Platform Engineering with AI-Driven Self-Healing AWS Infrastructure](https://www.conf42.com/Platform_Engineering_2025_Sreeja_Reddy_Challa_aws_healing_self)
+
+By Sreeja Reddy Challa.
+
+- A self-healing AWS stack uses Amazon DevOps Guru for ML-based anomaly detection and GuardDuty for threat detection, with Lambda executing fixes and Step Functions orchestrating multi-step remediation.
+- GuardDuty analyzes DNS logs, VPC Flow Logs and CloudTrail events, publishing findings to CloudWatch Events so automated responses can isolate threats in real time.
+- AWS Config with Systems Manager playbooks corrects configuration drift and compliance violations continuously instead of waiting for audits.
+- Grow through four maturity stages: reactive automation with runbooks, predictive monitoring, intelligent remediation, and autonomous operations where humans handle strategy and exceptions.
+- Build trust in automation by starting with low-risk areas, defining clear escalation protocols for when humans step in, and prioritizing alerts by severity and business impact.
+
+### [Building Bulletproof Error Detection: A Middleware-First Approach to Reducing MTTR by 88.5%](https://www.conf42.com/Platform_Engineering_2025_Sreelatha_Pasuparthi_middleware_mttr_error)
+
+By Sreelatha Pasuparthi.
+
+- Real errors happen in code, not in infrastructure metrics, so error-capture middleware in the request pipeline catches failures the moment they occur with the user operation, input and execution path.
+- Error-reporting middleware must fail safely: if the reporting system breaks, the original application request keeps processing normally.
+- ML classification assigns alert priority from error patterns, affected user segments, similar past incidents and current system state, sending genuine emergencies out and batching the rest for business hours.
+- Dependency-aware cascade detection links downstream timeouts and frontend exceptions to a root cause like database connection pool exhaustion, collapsing dozens of alerts into one.
+- Start with a pilot on one moderately complex application, then standardize reusable middleware across the portfolio before adding ML classification and intelligent routing.
+
+### [Platform Engineering Decision Framework: Microservices vs. Monolith for Scalable Cloud Infrastructure](https://www.conf42.com/Platform_Engineering_2025_Rajani_Jayantha_monolith_microservices_decision)
+
+By Rajani Jayantha.
+
+- Microservices bring independent scaling and deployments five to ten times more frequent, but each network call adds latency and they require service discovery, circuit breakers, Saga-style consistency and distributed tracing.
+- Monoliths suit teams under 20 developers, MVPs, predictable workloads and strong consistency needs, since in-process calls are about a hundred times faster than network calls.
+- Assess organizational readiness before technology: microservices fit larger teams with advanced CI/CD, distributed ownership and an experimental culture, plus a cloud platform ready for container orchestration.
+- Treat architecture as evolutionary: start with a modular monolith, find service boundaries with domain-driven design, and extract services incrementally with the strangler fig pattern.
+- Decoupling a monolithic routing application into microservices, with recorded architecture decisions, made deployments three times faster and cut mean time to recovery in half.
+
 ### [Building Clinical Research Platforms: From Manual Chaos to Automated Excellence](https://www.conf42.com/Platform_Engineering_2025_Lalitha_Potharalanka_research_clinical_manual)
 
 By Lalitha Potharalanka.
@@ -4757,6 +6192,46 @@ By Konstantin Berezin.
 - A practical pipeline collects logs with Fluentd or OpenTelemetry, streams them through Kafka for durable, replayable high-throughput delivery, and routes classified anomalies to Grafana, Slack, storage and Kubernetes auto-mitigation.
 - Combining autoencoders, isolation forests, LogBERT and DeepLog lets agents handle structured and unstructured logs, including patterns never seen before, while specialized agents cover network, authentication and performance domains.
 - LLMs like ChatGPT are too slow, costly and privacy-sensitive to scan millions of log lines per minute, so the best setup is ML agents for real-time detection and an LLM for summarizing and suggesting root causes.
+
+### [Platform Engineering Meets SCM: Unified Policies, Access, and Automation Across Git Systems](https://www.conf42.com/Platform_Engineering_2025_Vasdev_Gullapalli_scm_git_policies)
+
+By Vasdev Gullapalli.
+
+- Treat GitHub, GitLab and Gerrit as a platform rather than a tool, with self-service license activation, deactivation and reactivation automated so engineers are not blocked and unused seats stop costing money.
+- Unify access across Git systems with SCIM provisioning and SSO, classify projects by sensitivity, and control external collaboration such as guest collaborators through explicit policy.
+- An event-based listener with a runbook per event automates responses, such as sending docs to newly created users or alerting security when someone removes IPs from a repository allow list.
+- Define a minimum security baseline with the security team, for example no public repositories in any GitHub org, and shift left with CodeQL and GitHub Advanced Security scanning on every push.
+- Unified access and automation cut access sprawl by 46%, brought user onboarding under 30 minutes and lowered incident response times by 73%, while policies were tuned per repo to limit developer friction.
+
+### [Bridging Legacy and Modern Systems: RPA-Driven Automation in Salesforce Ecosystems](https://www.conf42.com/Platform_Engineering_2025_Uday_Bheemarpu_salesforce_rpa_ecosystems)
+
+By Uday Bheemarpu.
+
+- Salesforce Flows, Apex, REST and SOAP APIs, the Bulk API and platform events fall short with legacy systems lacking APIs, file-based processes, external portals and cross-system orchestration.
+- RPA works at the user interface level, driving browsers, desktop apps, terminal emulators and Citrix, and combined with OCR it can extract data from scanned invoices and documents into Salesforce records.
+- Typical integrations include a bot that picks up new Salesforce orders, enters them into SAP and writes back the confirmation number, flagging exceptions for human review as Salesforce cases.
+- Choose between bot-initiated patterns, where bots call Salesforce REST APIs or publish platform events, and Salesforce-initiated ones using outbound messages, platform events or Apex callouts.
+- Start with process discovery and ROI, design bots for resilience with fallback paths, keep human oversight on exceptions, and update bots whenever the target website or screen changes.
+
+### [Building Resilient Healthcare Platforms at Scale: Engineering AI-Powered Solutions for 700M+ Global Senior Travelers](https://www.conf42.com/Platform_Engineering_2025_Raphael_Shobi_A_T_solutions_senior_travelers)
+
+By Raphael Shobi A T.
+
+- An event-driven microservices platform handled 12 million API calls a day at 99.97% uptime, processing data from over 50,000 concurrent wearables with sub-200 ms latency for critical health alerts.
+- Custom Kubernetes operators prioritize latency-sensitive work like real-time anomaly detection over batch data ingestion, while autoscaling absorbs travel-season surges of up to 10x.
+- Region-aware data handling with compliance built into infrastructure and application layers lets one platform meet HIPAA, GDPR and local data residency laws at the same time.
+- Chaos engineering for life-critical systems covers network partitions, database failover, 10x load surges and wearables reconnecting with a backlog of data.
+- GitOps pipelines cut deployment time from six hours to 12 minutes, with automated tests that simulate real patient scenarios before release.
+
+### [Bridging the Layers: Platform Engineering in the Modern Network Stack](https://www.conf42.com/Platform_Engineering_2025_Sunil_Jorepalli_stack_layers_bridging)
+
+By Sunil Jorepalli.
+
+- Hybrid and multi-cloud deployments blur the lines between infrastructure, networking and applications, and if platforms add friction developers bypass security or build shadow infrastructure.
+- Service meshes such as Istio and Linkerd handle east-west traffic, retries, observability and mTLS inside the cluster, so developers do not build those features themselves.
+- API gateways like NGINX, Apigee or Kong bridge external users to services, taking over ingress security, authentication and controlled developer access.
+- Zero trust verifies every request continuously with identity-aware proxies and policy-driven access, using SPIFFE and SPIRE for service identity and BeyondCorp-style models for enterprise access.
+- Terraform with GitOps tools like Argo CD or Flux makes infrastructure reproducible and reviewed, removing manual tickets and missed steps such as forgotten firewall rules.
 
 ### [Building Resilient Smart City Platforms: Engineering Distributed Systems at Urban Scale](https://www.conf42.com/Platform_Engineering_2025_Mayur_Bhandari_smart_city_urban)
 
@@ -4858,6 +6333,36 @@ By Bhaskar Goyal.
 - Structure Terraform as reusable modules for model registries, inference clusters and feature stores, with remote state in a locked, encrypted and versioned bucket.
 - GitOps with Argo CD or Flux makes Git the single source of truth, detects and fixes drift automatically and turns rollback into reverting a commit.
 
+### [Platform Engineering for AI-Powered Healthcare: Native Mobile Architecture](https://www.conf42.com/Platform_Engineering_2025_Srikanth_Puram_mobile_healthcare_powered)
+
+By Srikanth Puram.
+
+- Native mobile architecture suits healthcare because it delivers real-time alerts, deeper OS-level encryption and secure storage, direct integration with devices like glucose monitors and ECGs, and offline operation.
+- Running models on the device with TensorFlow Lite keeps sensitive patient data private while enabling fast predictive analytics and early warnings of deterioration.
+- Build HIPAA controls into the platform itself, encryption at rest and in transit, role-based access with biometrics and MFA, and audit trails, so every app inherits them automatically.
+- Continuous monitoring platforms combine wearable sensor integration, edge computing for local signal analysis, and alerts that adapt to each patient's baseline to reduce false positives.
+- Deploy clinical apps through small pilots and validation with diverse patients before expanding, as one children's hospital grew an asthma app from 50 families to 10,000 patients.
+
+### [Platform-First Cloud Transformation: Engineering Scalable Infrastructure for Enterprise Success](https://www.conf42.com/Platform_Engineering_2025_Srikanth_Vissarapu_success_transformation_enterprise)
+
+By Srikanth Vissarapu.
+
+- Self-service infrastructure and golden paths close the gap between what developers want to build and what they must know, letting them provision resources without ticketing while central governance enforces least privilege.
+- A hub-and-spoke model centralizes authorization, monitoring and governance for multi-cloud estates, with service meshes like Istio on Kubernetes handling inter-service communication.
+- Canary deployments that automatically roll back to the last healthy build let pipelines self-heal and give developers confidence to ship faster.
+- Infrastructure as code should use modular template libraries, GitOps workflows for an audit trail of changes and rollbacks, and automated container scanning for known library vulnerabilities.
+- Measure platform success with deployment lead time, mean time to recover and change failure rate, plus business metrics like time to market and developer satisfaction surveys.
+
+### [Engineering Intelligence: Transforming Healthcare with BI & AI from Data to Outcomes](https://www.conf42.com/Platform_Engineering_2025_Srimurali_Krishna_Chillara_outcomes_intelligence_transforming)
+
+By Srimurali Krishna Chillara.
+
+- A healthcare intelligence platform has three layers: FHIR-based integration with streaming and ETL/ELT pipelines, analytics with NLP, dashboards and ML, and secure delivery with explainable AI inside clinical workflows.
+- FHIR uses RESTful APIs familiar to modern developers, and hospitals using it complete integration projects 63% faster than with HL7.
+- An integrated BI and AI platform for an emergency department cut boarding times by 32%, accelerated triage by 41% and saved 4.2 million dollars a year.
+- NLP that extracts billing data from clinical notes and flags likely denials before submission cut denied claims by 67% and raised revenue by 12%.
+- Match the rollout to organizational readiness: low-readiness organizations should start with small pilots and data quality work, with ROI metrics defined upfront and tools built into clinical workflows.
+
 ### [Building Scalable AI-Powered Platforms: Microservices Architecture for Enterprise CPQ Systems](https://www.conf42.com/Platform_Engineering_2025_Kishore_Epuri_cpq_microservices_powered)
 
 By Kishore Epuri.
@@ -4867,6 +6372,26 @@ By Kishore Epuri.
 - Track AI-specific SLOs beyond uptime: 99.9% availability, 95% of pricing calculations within 200 ms, about 50 ms average model inference, plus prediction consistency and feature freshness.
 - Autoscale on custom model-serving metrics and provision GPU nodes only when neural network workloads need them, running batch training on spot instances during off-peak hours.
 - Horizontal scaling and optimisation took the platform from 10,000 to over 100,000 monthly requests while cutting response times from about 800 ms to under 200 ms.
+
+### [Building Production-Ready RAG Systems: Platform Engineering Strategies for Enterprise Knowledge Infrastructure](https://www.conf42.com/Platform_Engineering_2025_Srinivas_Chennupati_knowledge_rag_strategies)
+
+By Srinivas Chennupati.
+
+- Enterprise RAG at scale rests on distributed vector databases such as Weaviate or Pinecone sharded across nodes, intelligent load balancing, hybrid hot and cold storage, and Kubernetes scaling each component independently.
+- Cutting RAG query times from 8 to 12 seconds to under two needs query-level and embedding-level caching, hierarchical retrieval that filters before fine-grained ranking, and GPU-accelerated search.
+- Route lightweight queries to small or open-source LLMs and reserve premium model API calls for complex, high-value requests to balance speed and cost.
+- Benchmark end-to-end latency under load, retrieval accuracy against ground truth, peak throughput, resource utilization and cost per query before taking a RAG system to production.
+- Secure RAG pipelines with zero trust between components, embeddings encrypted at rest and in transit, OAuth 2.0 or OIDC authentication with role-based access, and masking of sensitive data in logs.
+
+### [Platform Engineering's Hidden Network Challenge: Why Cloud Platforms Ditched Multicast and How It Impacts Your Infrastructure Automation](https://www.conf42.com/Platform_Engineering_2025_Srinivas_Shamkura_ditched_multicast_challenge)
+
+By Srinivas Shamkura.
+
+- Multicast lets one sender stream to every receiver that joins a group without per-receiver sessions, avoiding the CPU cost of a sender holding thousands of unicast TCP connections.
+- Public clouds lack native multicast because of five barriers: forwarding-state explosion in software-defined networks, multi-tenant isolation risks, dynamic behavior that defeats automation, virtualization overhead, and implicit coupling at odds with microservices.
+- Without native multicast, Terraform and CloudFormation have no declarative resource for it, Kubernetes network policies do not control multicast traffic, and short-lived pods outpace group recalculation.
+- Multicast can be emulated with an overlay: GRE tunnels from hosts to a marketplace cloud router running BGP and PIM, which moves the burden back from the application to the network layer.
+- Redesigning applications around cloud-native options such as Amazon SQS, Cloud Pub/Sub, CDNs or serverless event-driven architectures usually costs less to operate than multicast workarounds.
 
 ### [Building Resilient Network Infrastructure for Modern Platform Engineering: From Legacy Systems to AI-Scale Architecture](https://www.conf42.com/Platform_Engineering_2025_Bhaskararao_Vakamullu_legacy_network_modern)
 
@@ -4978,6 +6503,16 @@ By Bharath Reddy Baddam.
 - Observe AI platforms at three levels, infrastructure, data and models, tracking GPU utilisation, pipeline health and accuracy, precision, recall and fairness to catch drift early.
 - Batch inference requests and cache frequently accessed features to cut serving latency and overhead.
 
+### [Building Intelligent Platform Infrastructure: AI-Driven Observability and Self-Healing Systems at Scale](https://www.conf42.com/Platform_Engineering_2025_Ajay_Averineni_observability_healing_intelligent)
+
+By Ajay Averineni.
+
+- Traditional observability breaks down at the scale of thousands of services: constantly spiking metrics and millions of log lines create noise instead of insight.
+- AI-driven observability applies a model to each signal: forecasting drift and seasonality in metrics, NLP on logs to surface unusual error patterns, and graph analysis on traces to find where failures start and spread.
+- A practical architecture streams API, network and metric data through Kafka, Spark and Flink into ML models whose results feed dashboards, incident management and CI/CD gates that flag regressions before deployment.
+- AI-enhanced dependency mapping speeds root cause analysis by pinpointing the single failing node behind thousands of downstream alarms, replacing long multi-team bridge calls.
+- Self-healing infrastructure runs a detect, diagnose, remediate and learn loop, such as restarting failed containers or scaling APIs for launch events, guarded by thresholds, approvals and audit logs.
+
 ### [Building Resilient AI Platforms at Scale: Engineering Infrastructure for Real-Time Computer Vision Deployments](https://www.conf42.com/Platform_Engineering_2025_Manoj_Sai_Jayakannan_vision_computer_deployments)
 
 By Manoj Sai Jayakannan.
@@ -5017,6 +6552,16 @@ By Gangadharan Venkataraman.
 - Shift traffic gradually from 1% to 5% to 10% to 100%, starting with a canary pod, while keeping the option to deploy a hotfix to all traffic at once.
 - Design feature stores for both offline batch features and online real-time features from Kafka streams or live checks such as stock availability before results reach users.
 - Avoid cold-start latency with model preloading and a shared persistent cache behind the local cache, and retrain on detected feature drift instead of on a fixed schedule.
+
+### [Scalable, Code-Free ETL: How Generative AI is Redefining Data Integration](https://www.conf42.com/Platform_Engineering_2025_Achyut_Kumar_Sharma_Tandra_redefining_generative_free)
+
+By Achyut Kumar Sharma Tandra.
+
+- Traditional ETL is limited by engineer headcount: every pipeline needs specialist hand coding and constant upkeep, which keeps teams stuck building and maintaining instead of innovating.
+- A generative AI ETL system chains a natural language interface, a semantic parser that maps intent to data entities and transformations, a planner and a runtime engine that emits Spark jobs or SQL.
+- The platform needs a metadata catalog so the AI knows what data exists, credential management that keeps zero trust, intelligent caching and built-in governance.
+- At a financial services firm with over 300 data sources, 85 percent of common integration tasks needed no code, the data engineering backlog fell 40 percent and marketing built over 75 pipelines alone.
+- Across 12 enterprise implementations, pipeline creation time dropped by about 96 percent; start with a focused pilot, then scale with governance and a center of excellence.
 
 ### [Secure Distributed Healthcare Platforms: Blockchain-Powered Infrastructure for Next-Generation Medical System](https://www.conf42.com/Platform_Engineering_2025_Brahmanand_Reddy_Bhavanam_distributed_generation_medical)
 
@@ -5078,6 +6623,56 @@ By Manoj Kumar Vunnava.
 - A global financial services firm using predictive scaling, ML anomaly detection and staged rollouts raised deployment speed by 65%, cut incidents by 42% and lowered infrastructure costs by 22%.
 - Introduce AI gradually: start with a low-risk area like test optimization, keep humans approving AI decisions at first, require explainability and manual overrides, then expand automation as trust grows.
 
+### [Building Planet-Scale Payment Platforms: Engineering Resilience in Global Card Processing Infrastructure](https://www.conf42.com/Platform_Engineering_2025_Tapan_Vijay_card_planet_resilience)
+
+By Tapan Vijay.
+
+- A single card swipe must clear authorization, gateway routing, several fraud checks and issuer approval in roughly 100 to 200 milliseconds, so the fraud check itself gets only 10 to 20 milliseconds.
+- Payment platforms scale horizontally, isolate critical components in a service-oriented architecture and distribute geographically, since downtime can cost about $31,000 per second.
+- Unlike most systems, a payment must either complete or fail clearly within a time bound, so transaction state such as authorized, captured, batched and settled has to stay consistent across every partner.
+- Hierarchical key management keeps a master key in a hardware security module that encrypts data keys stored with the data, so rotation only re-encrypts key encryption keys rather than all the data.
+- Move from batch reconciliation to continuous reconciliation, and monitor business metrics such as authorization rate, settlement success and fraud accuracy alongside CPU and memory.
+
+### [Cloud-Native Platform Engineering: Modernizing Fixed-Income Index Systems](https://www.conf42.com/Platform_Engineering_2025_Tarun_Chataraju_modernizing_fixed_index)
+
+By Tarun Chataraju.
+
+- Moving index calculation from a monolith to Kubernetes microservices cut calculation time by 88%, from 30 minutes to under five, and removed scheduled downtime during monthly rebalancing.
+- Use Apache Airflow as the conductor and Kubernetes as the engine: Airflow DAGs sequence ingestion, quality checks, calculation and publishing, and pause calculations automatically when pricing data fails.
+- Kafka absorbed three times the expected peak load without dropping a message, and Redis caching cut database reads by 90% with sub-millisecond access.
+- Migrate in phases with dual writes, a data validation framework, the strangler pattern and blue-green cutover, letting Airflow orchestrate across legacy and new systems during the transition.
+- A dedicated platform team with self-service portals, runbooks and pairing made the change sustainable and cut time to market for custom index products by 70%.
+
+### [From Pipeline Hell to Platform Paradise: Building Self-Healing Data Infrastructure with Metadata-Driven Architecture](https://www.conf42.com/Platform_Engineering_2025_Terance_Joseph_Paulraj_hell_metadata_paradise)
+
+By Terance Joseph Paulraj.
+
+- Treat metadata such as schemas, lineage, quality rules and configuration as a first-class nervous system, so schema changes are detected and propagated downstream instead of breaking pipelines.
+- Four patterns make a metadata-driven platform work: a central metadata repository, event-driven reactions to changes, small data services instead of big ETL jobs, and policy as code for governance.
+- Declarative data contracts let developers state what data they need while the platform delivers it, with documentation and lineage generated from metadata instead of maintained wikis.
+- Go beyond CPU and job-completion monitoring by validating business logic, such as reconciling revenue figures across sources, and by using automated root cause analysis through lineage.
+- Adopt incrementally with the strangler fig pattern and metadata bootstrapping; in one enterprise this cut manual fixes by 85%, reached 99.9% reliability for critical BI and saved 40% in cost.
+
+### [Modern ERP as the Platform Backbone for Scalable, AI-Driven Supply Chains](https://www.conf42.com/Platform_Engineering_2025_Vinod_Nagarahalli_chains_backbone_supply)
+
+By Vinod Nagarahalli.
+
+- Legacy ERP blocks AI in supply chains through fragmented customized processes, data that is incomplete and siloed, and rigid architecture that turns every integration into a costly project.
+- Apply platform engineering to ERP by splitting it into microservices for finance, procurement, planning and logistics, exposing versioned APIs first, and replacing batch jobs with event-driven processing.
+- A unified ERP with a common data model connects S/4HANA with modules such as Ariba, EWM, TM and IBP plus PLM, MES and LIMS systems, turning a system of record into a system of intelligence.
+- IoT sensor data on temperature, vibration and pressure, contextualized in ERP and analyzed by machine learning, enables predictive maintenance during planned downtime with spare parts ordered in advance.
+- Start AI-ready ERP work with data governance and quality, focus on high-impact domains instead of boiling the ocean, and manage AI model versioning, monitoring and retraining as ongoing work.
+
+### [Building Real-Time Analytics Platforms for Financial Crime Detection](https://www.conf42.com/Platform_Engineering_2025_Shivam_Tiwari_crime_analytics_detection)
+
+By Shivam Tiwari.
+
+- Event-driven architectures decouple transaction ingestion from analytics, with exactly-once stream processing, event sourcing for audits and model replay, and back-pressure management against traffic spikes.
+- Network analysis for fraud needs polyglot persistence: graph databases for relationships, time series databases for how networks change, behind a unified query interface.
+- Containerized model deployment relies on multi-stage builds, semantic versioning with immutable artifacts, and quality of service policies so high-priority detection models never compete for resources.
+- Circuit breakers, bulkheads that give fraud models dedicated resources, idempotent retries and multi-region replication keep detection running through failures.
+- Choose Lambda architecture for separate batch and streaming paths or Kappa to stream everything, and track data lineage end to end for regulatory compliance.
+
 ### [Engineering Predictive Platforms: How Digital Twins Are Transforming Aviation Maintenance at Scale](https://www.conf42.com/Platform_Engineering_2025_Divakar_Duraiyan_aviation_twins_predictive)
 
 By Divakar Duraiyan.
@@ -5128,6 +6723,46 @@ By Kommireddy Veera Venkata Subrahmanyam.
 - A financial services firm that embedded compliance and policy as code into its platform cut regulatory overhead by 50%, while an e-commerce chain tripled feature velocity and cut production bugs by 75%.
 - Start a platform with a narrow scope, track adoption, productivity and satisfaction metrics, and run a continuous feedback loop with developers before scaling it up.
 
+### [Platform-First Forecasting: Engineering Scalable ML Systems That Drive Business Value](https://www.conf42.com/Platform_Engineering_2025_Shivendra_Kumar_value_business_drive)
+
+By Shivendra Kumar.
+
+- A moderately accurate model deployed through a scalable platform delivers far more business value than a brilliant model that stays in a research notebook.
+- Judge forecasts beyond MAPE, WAPE or RMSE: measure business alignment, operational efficiency, reliability through peak periods, and whether users actually rely on the platform.
+- Design loss functions around real business consequences, since under-forecasting and over-forecasting carry different costs in inventory, infrastructure capacity and finance.
+- Split the forecasting monolith into data ingestion, feature engineering, model training and prediction serving microservices, exposed through versioned APIs for loose coupling.
+- At Amazon, different SKUs need different ML methods, so containerized microservices act like Lego blocks that each forecasting use case can combine as needed.
+
+### [Compliance-Aware Platform Engineering: Scaling Hybrid Cloud Automation in Regulated Financial Environments](https://www.conf42.com/Platform_Engineering_2025_Satish_Manchana_aware_regulated_hybrid)
+
+By Satish Manchana.
+
+- Regulations like MiFID II turn into technical requirements, such as millisecond-accurate transaction timestamps with logged NTP drift checks, which only automated evidence collection can prove at scale.
+- Route every resource through infrastructure as code and a policy engine that rejects requests, for example disabled encryption at rest or a public IP on a regulated subnet, before anything is built.
+- Keep the policy engine in its own repository, separate from Terraform modules, so controls can be updated globally when regulators change rules without rewriting infrastructure code.
+- Golden images start from a vendor ISO, apply CIS Level 1 hardening and agents, pass vulnerability scans, are signed, and are rebuilt every two weeks so workloads are replaced rather than patched.
+- Consolidating six regional ways of building the same server into one golden image pipeline and central policy engine cut provisioning from days to under an hour and reduced audit findings.
+
+### [Building Self-Healing Cache Infrastructure: How Platform Engineering Reduced Latency by 83% While Scaling to Millions](https://www.conf42.com/Platform_Engineering_2025_Shailin_Saraiya_cache_millions_latency)
+
+By Shailin Saraiya.
+
+- Traditional caching falls short because static TTLs either expire data too soon or serve stale results, scaling is manual and reactive, and observability arrives only after users complain.
+- Layer caches from database caches through distributed key-value stores like Redis and in-memory application caches to edge caches, so no single tier becomes a bottleneck.
+- Update caches from event streams rather than polling, enabling asynchronous warming, real-time coherency and rebuilding state from event logs after a failure.
+- Machine learning makes caching proactive through predictive cache warming, adaptive TTLs based on data volatility, anomaly detection, and reinforcement learning to tune eviction.
+- Make caching self-service: developers should add it to an endpoint with an annotation or config change, backed by dashboards showing hit ratios and P50, P95 and P99 latency.
+
+### [Engineering Velocity in Life Sciences: Scaling Global Access with Intelligent Content Platforms](https://www.conf42.com/Platform_Engineering_2025_Satish_Babu_Golla_life_sciences_content)
+
+By Satish Babu Golla.
+
+- Around 40% of the time to bring a therapy to market goes to managing documentation, with a single clinical document often passing through six to eight review cycles.
+- Structured content platforms such as Veeva Vault treat content as reusable components, so documentation adapts to different markets and small changes do not trigger full re-approval.
+- Pre-approved templates, parallel workflows across 22 agencies and automated localization let one emergency regulatory submission finish in eight days instead of about six months.
+- A mid-sized biopharma launched in 18 markets at once with platform-based authoring, reusable submission components and automated translation, cutting localization timelines by 40%.
+- Start by benchmarking current document cycle times and finding reuse opportunities, then roll out in phases: assessment, foundation and governance, process integration, then scaling with AI.
+
 ### [Building Resilient Data Platforms: Implementing Blockchain-Based Master Data Management at Enterprise Scale](https://www.conf42.com/Platform_Engineering_2025_Chandra_Adapa_data_master_management)
 
 By Chandra Adapa.
@@ -5148,6 +6783,16 @@ By Charanpreet Singh Hora.
 - Cloud device farms with real devices and emulators let teams test across iOS and Android models, network conditions and regions, with visual regression catching UI differences.
 - Pair feature flag rollouts and canary comparisons of crash rates and performance with automated rollback triggers that revert a bad mobile release immediately.
 
+### [Building Production-Ready ML-Based Network Routing: Lessons from Real-World Platform Engineering Deployments](https://www.conf42.com/Platform_Engineering_2025_Rahul_Tavva_routing_world_deployments)
+
+By Rahul Tavva.
+
+- Traditional protocols like BGP and OSPF use fixed rules and react only after failures, while ML-based routing learns from telemetry such as latency, packet loss and throughput to reroute traffic before problems hit.
+- Roll out ML routing in phases: shadow mode, advisory mode with engineer approval, selective automation for low-criticality traffic, and finally full automation with classic protocols kept as a fallback.
+- Monitoring ML routing means tracking model accuracy, drift and decision confidence, with dashboards comparing ML and traditional routes side by side and explaining each chosen path.
+- Protect ML routing against data poisoning and model exploitation by encrypting telemetry, validating inputs, running anomaly detection and always keeping a human override.
+- In the case studies, ML routing cut latency spikes by almost 70% at a financial services firm and reduced e-commerce page load times by 30% while cutting manual interventions by 95%.
+
 ### [Architecting Scalable Platforms for Financial Wellness Through HCM–FinTech Integration](https://www.conf42.com/Platform_Engineering_2025_Hitesh_Pahuja_wellness_hcm_fintech)
 
 By Hitesh Pahuja.
@@ -5157,6 +6802,26 @@ By Hitesh Pahuja.
 - Apply zero trust, encryption at rest, in transit and in use, token scopes limited to specific data types and strict data minimisation when sharing employee financial data.
 - Integrate legacy HCM systems with change data capture, a transformation layer and adapters that isolate legacy logic, plus caching and retries around batch windows.
 - Start with one core use case, such as linking an emergency savings program to payroll, prove its value and then expand to more complex features.
+
+### [Platform Engineering for Modern Data Infrastructure](https://www.conf42.com/Platform_Engineering_2025_Rahul_Joshi_modern_data_infrastructure)
+
+By Rahul Joshi.
+
+- Data platforms moved from self-managed Hadoop clusters to managed services like Redshift, BigQuery and Snowflake, and now to lakehouses built on Delta Lake, Iceberg and Hudi that serve analytical and operational workloads together.
+- Self-service data platforms need versioned platform APIs, standardized processing patterns that stop every team repeating the same joins, and a shared data catalog so data is easy to find.
+- Multi-tenant platforms give each line of business its own workspace, access controls and compute isolation, with both logical and physical separation of storage.
+- Chargeback models that attribute compute, storage and network costs to teams, combined with autoscaling and tiered storage such as S3 Intelligent-Tiering, keep cloud data costs in check.
+- Avoid vendor lock-in by keeping data in open formats behind an abstraction layer, so storage or compute can change without affecting consumers.
+
+### [Building Resilient AI Platforms: Engineering Financial Fraud Detection at Scale](https://www.conf42.com/Platform_Engineering_2025_Rahul_Ganti_fraud_detection_financial)
+
+By Rahul Ganti.
+
+- Five core layers make up the fraud platform: data ingestion, stream processing with Apache Kafka and Apache Flink, a feature store, a model registry, and a decision engine that mixes model scores with business rules.
+- A feature store with offline and online components keeps the same feature logic for training and serving, which prevents training-serving skew from silently degrading models.
+- Graph features that model customers, accounts and devices as nodes exposed a ring of 47 connected accounts across 12 institutions, preventing an estimated 2.3 million dollars in losses.
+- Event sourcing gives regulators an immutable audit trail, and the Saga pattern with compensating transactions keeps distributed state consistent without blocking two-phase commits.
+- The platform reached 47 ms P50 and 89 ms P99 latency within a 100 ms SLA, at 99.99% availability, with a first-year ROI of 340%.
 
 ### [Engineering Real-Time Translation Platforms: Building Scalable AI Infrastructure for Global Communication](https://www.conf42.com/Platform_Engineering_2025_Amit_Arora_translation_communication_global)
 
@@ -5178,6 +6843,84 @@ By Anil Kumar Veldurthi.
 - Building a custom platform from scratch needs at least 10 to 15 full-time engineers, and organisations often underestimate this by 50% or more.
 - Start with one MVP deliverable in six to eight weeks, such as environment provisioning, and track environment creation time, deployment frequency and developer satisfaction from day one.
 
+### [Platform-First SAP Integration: Orchestrating Enterprise Data Pipelines with Cloud-Native Automation](https://www.conf42.com/Platform_Engineering_2025_Venkateswaran_Petchiappan_orchestrating_sap_pipelines)
+
+By Venkateswaran Petchiappan.
+
+- Every new system added to an enterprise multiplies integration pain, creating integration debt and a fragile tangle of point-to-point connections and middleware.
+- SAP OData services expose RESTful, self-documenting APIs over HTTP with entity models and metadata, following a connect once, reuse often principle.
+- Tune OData performance with server-side $filter, $skip and $top pagination, $select field projection, response compression and batch requests, bringing response times down to around 700 milliseconds.
+- Delta queries fetch only records changed since the last sync, sharply reducing bandwidth for large, frequently updated datasets.
+- Mobile apps can consume SAP data directly as JSON over OData instead of legacy RFC-based approaches; one retail case raised inventory accuracy from 82% to 98.5%.
+
+### [Building Secure AI Platform Infrastructure: A Zero Trust Framework for Reducing Security Incidents by 73% in Cloud-Native Environments](https://www.conf42.com/Platform_Engineering_2025_Sudheer_Obbu_incidents_reducing_environments)
+
+By Sudheer Obbu.
+
+- AI workloads face threats perimeter security cannot stop, including model and data poisoning, adversarial inputs that cause misclassification, and model extraction attacks that rebuild a proprietary model from its outputs.
+- Zero trust for AI rests on verifying every request explicitly, granting least-privilege access to shrink the blast radius, and designing for containment on the assumption of an existing breach.
+- Give every AI service a cryptographic identity with mutual TLS and automated certificate rotation that can keep up when training jobs scale from one node to hundreds of workers in minutes.
+- Track data lineage with cryptographic integrity checks back to each training data source as the primary defense against data poisoning, with feature-level permissions in the feature store.
+- Start incrementally with mTLS between AI services, then broad network policies refined into microsegmentation, then data classification and lineage, testing service meshes like Istio for latency on GPU workloads.
+
+### [From Monoliths to Microminds: Building Resilient AI Platforms with Multi-Agentic Architecture](https://www.conf42.com/Platform_Engineering_2025_Sidhanta_Panigrahy_microminds_monoliths_multi)
+
+By Sidhanta Panigrahy.
+
+- Monolithic AI platforms slow development, force broad regression testing for minor features, and fail completely when one tightly coupled part breaks.
+- A multi-agent architecture replaces one complex system with specialized agents that communicate through a standard protocol such as MCP and are orchestrated by a coordination layer.
+- Structure agents in four layers: perception for data ingestion, cognition for reasoning and decisions, action for executing operations, and coordination for orchestrating collaboration.
+- Distributed agents enable graceful degradation, circuit breakers and granular recovery, restarting individual agents instead of the whole system.
+- Integrate legacy systems with adapter patterns, data synchronization, an API gateway and event-driven messaging, and secure agent interactions with zero trust and per-agent identities.
+
+### [Building Bulletproof Database Platforms: Engineering 99.98% Availability in Oracle Cloud](https://www.conf42.com/Platform_Engineering_2025_Sunil_Yadav_availability_oracle_database)
+
+By Sunil Yadav.
+
+- Database downtime costs over 9,000 dollars per minute, so ML-based anomaly detection that spots issues early and triggers preventive action pays off quickly.
+- Deep learning models learn normal performance patterns and evaluate database metrics at five-second intervals, feeding a continuous monitor, learn, optimize and validate cycle for Oracle clusters.
+- Neural network tuning of Oracle Data Guard synchronous replication keeps performance impact low and failover within seconds, with a reported 287% ROI and an eight-month payback at 99.98% availability.
+
+### [From Dashboard to Defense: Automating Resilience at Large Scale](https://www.conf42.com/Platform_Engineering_2025_Sureshkumar_Karuppuchamy_defense_dashboard_large)
+
+By Sureshkumar Karuppuchamy.
+
+- Replace static thresholds and dashboard watching with SLO-driven signals such as P95 latency, availability and checkout success, and use error budgets to gate how fast releases go out.
+- Adaptive rate limiting that learns normal traffic per client and per endpoint contains runaway workloads automatically and prevented nearly 30% of major incidents.
+- Tier automation by risk: reversible actions like throttles and circuit breakers run automatically, traffic shifts allow human oversight, and novel incidents page a human with runbooks and context.
+- Treat browser JavaScript errors and business KPIs like cart abandonment as rollout signals, so a release that looks technically fine but hurts users is rolled back automatically.
+- Earn trust in automation by moving it through shadow mode, then suggest mode, then autonomous mode, and ask in every postmortem whether the issue could have been auto-detected and auto-mitigated.
+
+### [Building Resilient Healthcare-Mobility Platforms: Engineering Epic-Rideshare Integration at Scale](https://www.conf42.com/Platform_Engineering_2025_Sai_Sharan_Reddy_Mittapelly_mobility_rideshare_epic)
+
+By Sai Sharan Reddy Mittapelly.
+
+- An integration layer between Epic SMART on FHIR APIs and rideshare APIs like Uber and Lyft acts as translator and security guard, since consumer rideshare APIs have no built-in protection for medical data.
+- Fault tolerance means switching instantly to another rideshare provider when one goes down, so a patient's ride to dialysis or chemotherapy is never interrupted.
+- The microservices stack uses Kafka for real-time ride and appointment events, PostgreSQL for transactions and audit data, and Redis for instant lookups such as wheelchair access needs.
+- Observability separates technical signals from clinical ones, with custom SLOs tied to medical schedules, because a late dialysis ride is a clinical problem, not just an IT one.
+- At a Chicago hospital the integration cut dialysis no-shows sharply and saved clinicians about 20 hours a month of manual transport coordination, while ML predictions reduced no-shows by 42%.
+
+### [Platform Engineering at Scale: Building Cloud-Native Data Infrastructure for 140TB Monthly Healthcare Analytics](https://www.conf42.com/Platform_Engineering_2025_Ritesh_Kumar_Sinha_monthly_analytics_healthcare)
+
+By Ritesh Kumar Sinha.
+
+- Treating infrastructure as a product with research and clinical teams as customers raised monthly processing from 15 TB to 140 TB, cut processing time by 80% and saved 2.3 million dollars a year.
+- The AWS platform stores data in Amazon S3 and loads it into Amazon Redshift with the COPY command, using automated ETL pipelines and a metadata-driven framework for data quality.
+- Compliance as code embeds HIPAA and GDPR requirements into infrastructure code and CI/CD pipelines, keeping security controls consistent across environments.
+- The legacy-to-cloud migration ran in five phases, assessment, foundation, migration with blue-green deployments, optimization and innovation, keeping operations running throughout.
+- Golden paths with escape hatches, executive champions and embedded platform engineers helped overcome resistance and skill gaps while balancing standardization with flexibility.
+
+### [Platform Engineering for Advanced Flexible Endoscopy: Scaling Medical Imaging Infrastructure](https://www.conf42.com/Platform_Engineering_2025_Santosh_Suresh_flexible_advanced_imaging)
+
+By Santosh Suresh.
+
+- Endoscopy imaging platforms need end-to-end latency under 200 ms and 99.99% uptime, because a lag during bronchoscopy can mean missing a critical airway lesion.
+- Separate compute pools for real-time and batch work, a 10 Gbps backbone with quality of service prioritizing endoscopic traffic, and H.265 encoding keep high-definition video streams fast.
+- Tiered storage keeps recent examinations on NVMe, procedures up to 30 days on SSD, and older ones in a cold tier with intelligent compression for cheap long-term retention.
+- DICOM interfaces convert procedure video into multi-frame objects for PACS, with DICOMweb WADO for RESTful access and XDS for cross-enterprise sharing.
+- At a 1,200-bed academic medical center, Kubernetes-based dynamic scaling handled over 200 concurrent procedures at peak and cut operational costs by about 40%.
+
 ### [Engineering Secure Cloud Platforms: Data-Driven Identity Governance for Modern Infrastructure](https://www.conf42.com/Platform_Engineering_2025_Anjan_Kaleru_governance_identity_secure)
 
 By Anjan Kaleru.
@@ -5188,7 +6931,209 @@ By Anjan Kaleru.
 - Treat compliance as code with checklists in workflows, automated reminders and always audit-ready reports instead of yearly spreadsheet review cycles.
 - Governance must extend to non-human identities, since AI agents are being spun up daily and need the same access controls as people.
 
+## Conf42 Quantum Computing 2025 (2025-06-19)
+
+### [Quantum Algorithms in Action: Revolutionizing Problem Solving](https://www.conf42.com/Quantum_Computing_2025_Sarah_Choudhary_quantum_algorithms_problem)
+
+By Sarah Choudhary.
+
+- Quantum computing complements rather than replaces classical machines, shining where the search space grows exponentially, such as molecular simulation, optimization and factoring.
+- Grover's algorithm searches an unsorted space in square-root time, so a million possibilities take about a thousand steps, while Shor's algorithm threatens RSA and drives post-quantum cryptography.
+- QAOA targets real-world optimization such as routing and load balancing, and VQE estimates molecular ground-state energies for drug design and materials research.
+- Photonic quantum computers from Xanadu and PsiQuantum use photons that resist decoherence, run at room temperature and reuse fiber-optic infrastructure, though reliable single-photon gates remain hard.
+- Start experimenting now with free tools such as Qiskit, Cirq, Q# on Azure Quantum, Amazon Braket and PennyLane, since fault-tolerant systems are likely five to ten years away.
+
+### [Quantum-Powered IoT: Unlocking the Next Era of Intelligence & Security](https://www.conf42.com/Quantum_Computing_2025_Gayathri_Jeganmohan_quantum_iot_security)
+
+By Gayathri Jeganmohan.
+
+- IoT's two big bottlenecks are intelligence and security: devices produce huge volumes of noisy, unstructured sensor data and were rarely designed with security in mind.
+- Quantum algorithms such as HHL and quantum k-means can find patterns in large sensor datasets, as in Volkswagen's quantum traffic-flow optimization and Cambridge Quantum's network anomaly detection.
+- Power-limited edge devices can offload heavy inference and training, such as quantum support vector machines for predictive maintenance, to quantum back ends.
+- Shor's algorithm threatens RSA and ECC, so long-lived IoT devices like vehicles, medical implants and satellites need quantum-safe protocols now.
+- Quantum key distribution detects eavesdropping on key exchanges, for example between autonomous vehicles and roadside units, while quantum random number generators give truly random keys for sensor session setup.
+
+### [Quantum-Enhanced Edge AI: Revolutionizing Embedded Systems Through Hybrid Quantum-Classical Processing](https://www.conf42.com/Quantum_Computing_2025_Anushree_Nagvekar_quantum_edge_ai)
+
+By Anushree Nagvekar.
+
+- With about 75 billion IoT devices projected by 2027, edge data volumes outgrow classical processing limits on latency, power and scalability.
+- In a hybrid design, quantum algorithms take optimization-heavy, high-dimensional tasks like routing, scheduling and model training, while classical systems handle I/O and simple control loops.
+- The hybrid architecture reported 78% faster optimization, 67% lower power use and latency cut from 120 ms to 30 ms, supporting 3.2x larger neural networks versus a 1.4x classical plateau.
+- Reported deployments include 82% better anomaly detection with 43% fewer false alarms in manufacturing and 91% accurate real-time medical imaging diagnostics within HIPAA compliance.
+- Adopt gradually: assess infrastructure, test quantum-inspired algorithms on classical hardware first, then integrate hybrid workflows and scale with monitoring feedback loops.
+
+### [Quantum AI-Driven Personalization in Finance: Real-Time Data Engineering for Customers](https://www.conf42.com/Quantum_Computing_2025_Venkateswarlu_Boggavarapu_finance_optimization)
+
+By Venkateswarlu Boggavarapu.
+
+- A customer data platform is the foundation for financial personalization, unifying touchpoint data into a 360-degree view through entity resolution, persistent identifiers and privacy-by-design consent management.
+- Real-time personalization engines built on XGBoost and neural networks were cited as outperforming traditional segmentation by 65%, with API-driven microservices serving 15 plus touchpoints under 200 milliseconds.
+- Generative AI adds tailored financial education content and RAG-based chatbots, while synthetic data with differential privacy lets teams train models without exposing personal data.
+- The data engineering stack needs memory-mapped stores, edge computing and predictive caching for low latency, Kubernetes autoscaling for volume, and post-quantum and homomorphic encryption for security.
+- Roll out in four steps: benchmark current personalization, deploy the CDP and secure APIs to quantum-enhanced processing, pilot with selected customer segments, then scale across channels.
+
+### [SAP AI's Transformative Power: Technical Insights & Industry-Specific Applications](https://www.conf42.com/Quantum_Computing_2025_Venkata_Kalyan_Chakravarthy_Mandavilli_sap_ai_transformation)
+
+By Venkata Kalyan Chakravarthy Mandavilli.
+
+- SAP AI builds on the Business Technology Platform, whose integration layer, API management and data orchestration feed machine learning, NLP and computer vision services.
+- Retail demand forecasting combines LSTM networks with ARIMA models in an ensemble, adding external signals such as seasonality, market trends and social media sentiment.
+- Predictive maintenance with IoT telemetry and anomaly detection can cut unplanned downtime by up to 50% and maintenance costs by 10 to 40% compared with scheduled maintenance.
+- CNN-based visual inspection detects up to 99% of surface defects, against 80 to 90% for traditional machine vision and human inspectors.
+- For fraud detection, graph neural networks model relationships between entities to spot suspicious patterns, while SHAP and LIME provide explanations for each decision.
+
+### [Plugging Quantum Power into PLM, Teamcenter: Faster Product Choices, Safer Supply Chains](https://www.conf42.com/Quantum_Computing_2025_Pradeep_Karanam_plm_teamcenter)
+
+By Pradeep Karanam.
+
+- Add quantum to Teamcenter as a bolt-on sidecar microservice: pull BOM or supply data over REST, convert it to a QUBO or probability model, send it to a cloud quantum service, and write results back.
+- Product configuration fits quantum annealing well: each option rule becomes an energy penalty, so the annealer settles on a valid low-energy build instead of checking trillions of combinations one by one.
+- Quantum amplitude estimation can reach the same confidence as a million-scenario Monte Carlo supply chain simulation with around 10,000 runs, about a hundred times fewer.
+- Audit PLM and supplier portals for RSA-2048 and plan a cutover to post-quantum TLS, following the NIST post-quantum standards released in 2024.
+- Run a phase-gated plan: a cloud proof of concept on one high-value use case in three months, a production microservice benchmarked against CPUs within a year, then wider rollout with ROI checkpoints.
+
+### [Quantum-Enhanced SaaS Architecture: Convergence of Quantum Computing, Edge Processing, and Multi-Tenancy](https://www.conf42.com/Quantum_Computing_2025_Srikar_Kompella_quantum_saas_architecture)
+
+By Srikar Kompella.
+
+- Quantum-enhanced SaaS rests on three pillars: on-demand quantum compute for optimization and simulation, edge processing for low latency and privacy, and multi-tenancy for secure, cost-effective sharing.
+- Train complex models on central quantum hardware and deploy them to edge nodes, so decisions happen near the data with less latency and bandwidth instead of streaming raw data to a distant QPU.
+- Quantum federated learning lets tenants such as a hospital and a research institute train locally and share only encrypted model updates, building a stronger global model without raw data leaving their perimeter.
+- A QML-driven orchestration loop monitors platform metrics, forecasts each tenant's resource demand, and allocates infrastructure before the tenant needs it.
+- Adopt in phases: assess the architecture and find compute-bound workloads, pilot one integration pattern with measured latency or accuracy gains, then scale and build in-house expertise.
+
+### [Bridging Classical and Quantum: Preparing Enterprise Architecture for the Quantum Era](https://www.conf42.com/Quantum_Computing_2025_Laxmikanth_Mukund_Sethu_Kumar_classical_quantum_enterprise)
+
+By Laxmikanth Mukund Sethu Kumar.
+
+- Treat quantum as augmentation of classical systems rather than a replacement: classical keeps reliability and security, quantum takes combinatorial optimization, ML acceleration and molecular simulation.
+- Today's DevOps stacks lack quantum job orchestration, state isolation and latency tolerance, so put a middleware layer in front that handles session management, job queuing, retries and result normalization.
+- Decouple quantum logic from orchestration logic, for example with Kafka events triggering serverless functions such as AWS Lambda that submit jobs to Amazon Braket.
+- Use vendor-neutral formats such as QIR and OpenQASM for interoperability, zero-trust authentication across classical and quantum, and Prometheus and OpenTelemetry for quantum job telemetry.
+- Follow a five-step roadmap: identify quantum-suitable problems, build an emulator sandbox, integrate with message buses, pilot a hybrid service off the critical path, then promote to production.
+
+### [Quantum CloudOps: Architecting Future-Ready Digital Ecosystems through Quantum-Enhanced DevOps and Hybrid Cloud Integration](https://www.conf42.com/Quantum_Computing_2025_Srinivas_Sriram_Mantrala_quantum_cloudops_devops)
+
+By Srinivas Sriram Mantrala.
+
+- Quantum CloudOps pairs quantum processing units with classical cloud infrastructure through an integration layer of translators, workload schedulers and real-time processing that splits work between the two.
+- Preparing DevOps for quantum means extending CI/CD pipelines for quantum algorithm deployment and testing, adding quantum-aware observability, and retraining operations teams.
+- Adopt quantum step by step: partner with a cloud quantum provider, build proofs of concept, integrate quantum services with classical APIs, then automate workload distribution and resource allocation.
+- Decide at design time which parts of an application need quantum's complex processing and keep the rest classical, since putting everything on quantum raises cost without extra benefit.
+- Security, AI algorithms, pharmaceutical research and financial risk analysis stand to gain most, from quantum-resistant encryption to running molecular combinations concurrently.
+
+### [Clouds Aren't Ready for Quantum (But QUMs Are)](https://www.conf42.com/Quantum_Computing_2025_Denish_Tomar_quantum_cloud_qum)
+
+By Denish Tomar.
+
+- Usage-based cloud bills are already hard to predict: one autoscaling mistake that launched 50 servers instead of 5 for three days turned a 2,000 dollar month into about 10,000 dollars.
+- Line items such as NAT gateway processing, cross-availability-zone transfer, load balancer capacity units and CloudWatch logs make it nearly impossible to say exactly what next month will cost.
+- Quantum jobs make metering worse because run time, number of repetitions and error-correction overhead are unknown in advance, so the same job could cost anywhere from 500 to 5,000 dollars.
+- Bundled, fixed-price resource models on open-source OpenStack offer predictable costs and avoid vendor lock-in, as an alternative to metering every operation.
+- A startup that moved from per-use billing to fixed pricing stopped spending about 20% of engineering time on cost optimization and could experiment freely within its resources.
+
+### [Quantum Computing Meets the Cloud: Harnessing AWS for the Next Computing Revolution](https://www.conf42.com/Quantum_Computing_2025_Naga_Murali_Krishna_Koneru_cloud_aws)
+
+By Naga Murali Krishna Koneru.
+
+- Doubling a classical computer's power means doubling its bits, while each added qubit doubles a quantum computer's state space.
+- In hybrid quantum-classical computing the classical machine does setup, preprocessing and analysis and drives the quantum processor as a co-processor for the hard subroutines.
+- Amazon Braket is a pay-as-you-go service giving one SDK for superconducting hardware from IQM and Rigetti, ion traps from IonQ, neutral atoms from QuEra, plus managed simulators.
+- Test algorithms on Braket's simulators first, then switch between hardware backends with minor code changes and compare results.
+- Braket work is organized as shots (single circuit executions), tasks (batches of shots) and hybrid jobs, and integrates with CloudWatch, S3, IAM and KMS.
+
+### [Preparing for the Impact of Quantum Computing on Cloud Security](https://www.conf42.com/Quantum_Computing_2025_Pavan_Nutalapati_quantum_cloud_security)
+
+By Pavan Nutalapati.
+
+- Shor's algorithm threatens the RSA and ECC public key cryptography behind cloud identity, key exchange and TLS, while Grover's algorithm weakens symmetric encryption.
+- Harvest-now, decrypt-later attacks put long-lived data such as healthcare records, financial data and government secrets at risk today.
+- NIST selected CRYSTALS-Kyber for key exchange and CRYSTALS-Dilithium, Falcon and SPHINCS+ for digital signatures as post-quantum cryptography standards.
+- In the near term, use hybrid cryptography that pairs a classical algorithm with Kyber in TLS, keeping backward compatibility while adding quantum resistance.
+- Start with a cryptographic inventory that maps where encryption, keys and sensitive data live, prioritize long-lived data, and pair it with zero trust architecture.
+
+### [From Milliseconds to Microseconds: How Quantum Computing Could Transform Real-Time Payments](https://www.conf42.com/Quantum_Computing_2025_Nikhil_Kassetty_quantum_payments_latency)
+
+By Nikhil Kassetty.
+
+- Quantum-enhanced routing could evaluate billions of payment paths at once, weighing currency conversion, regulatory constraints and network conditions to cut settlement from hours or days to microseconds.
+- The Bank for International Settlements is running quantum pilots with the central banks of France and Germany focused on cross-border settlement and monetary infrastructure.
+- Quantum analytics can flag suspicious activity before a transaction completes and trace anti-money laundering patterns across complex transaction chains and hidden networks.
+- Harvest-now, decrypt-later attacks put RSA and ECC protected payment data at risk today, so institutions should begin adopting post-quantum cryptography before quantum hardware matures.
+- Prepare with a strategic roadmap, evolving regulatory frameworks and a phased transition that starts with hybrid models and gradually introduces post-quantum cryptography.
+
+### [Quantum-Accelerated Storage Systems: Revolutionizing Enterprise Data Architectures Through Quantum Computing](https://www.conf42.com/Quantum_Computing_2025_Gopinath_Govindarajan_quantum_storage_systems)
+
+By Gopinath Govindarajan.
+
+- Quantum annealing can solve storage tiering as a QUBO problem, mapping data blocks across NVMe, SSD, HDD and tape tiers to minimize cost and access latency under capacity and performance constraints.
+- Quantum machine learning algorithms such as quantum k-nearest neighbors and quantum support vector machines can speed up similarity retrieval and hot-versus-cold data classification for tiering and deduplication.
+- Harvest-now, decrypt-later attacks mean stored data needs post-quantum cryptography today, using lattice-based schemes such as CRYSTALS-Kyber to encrypt data at rest and secure traffic between storage nodes.
+- A financial services deployment reported a 41% cut in storage spending while handling four times the transaction volume at sub-5 millisecond retrieval latency.
+- Roll out quantum storage in phases: assess risks and train teams, run a pilot on low-risk workloads such as backups and archives, measure latency and cost savings, then scale enterprise-wide.
+
+### [Quantum Computing's Impact on Enterprise Data: Achieving 198% ROI](https://www.conf42.com/Quantum_Computing_2025_Sampath_Kumar_Varanasi_quantum_enterprise_roi)
+
+By Sampath Kumar Varanasi.
+
+- Enterprise data now spans petabytes across interconnected systems and keeps growing with AI workloads, which strains traditional ETL, validation and reconciliation methods.
+- Quantum-enhanced data validation can check several data quality dimensions in a single computation, with validation time reported to drop by up to 95%.
+- Replacing departmental data silos with a centralized repository and continuous monitoring speeds up synchronization and issue resolution in master data management.
+- Quantum-safe security for enterprise data combines quantum random number generation, post-quantum encryption and early compliance violation detection.
+- Plan adoption around infrastructure requirements, classical integration, quantum-safe security and change management, and measure returns against a clear ROI framework.
+
+### [Quantum Advantage: Unlocking Business Value from Quantum Computing in the NISQ Era](https://www.conf42.com/Quantum_Computing_2025_Sai_Kaushik_Ponnekanti_quantum_business_value)
+
+By Sai Kaushik Ponnekanti.
+
+- NISQ-era value comes from scoped problems that fit tens of qubits and shallow circuits, such as small portfolio optimization, simplified molecules or regional routing sub-problems.
+- Error mitigation such as zero-noise extrapolation, running the same circuit at amplified noise levels and extrapolating back to zero, brings results much closer to classical benchmarks than raw readings.
+- Hybrid workflows work best: classical preprocessing narrows the candidate set, quantum subroutines refine a short list, and classical post-processing interprets the output.
+- Pilots reported modest but real gains, such as a retailer cutting overstock by 10% and stockouts by 8%, and a few basis points of Sharpe ratio improvement on a 30 to 40 asset portfolio.
+- Prototype on noisy simulators before paying for hardware shots, log device, calibration and circuit version metadata for every run, and set clear success criteria against classical baselines.
+
+### [Schema-Driven Experiment Portals: Low-Code UI & Pipeline Generation for Quantum R&D](https://www.conf42.com/Quantum_Computing_2025_Vamsi_Praveen_Karanam_low_code_experimentation)
+
+By Vamsi Praveen Karanam.
+
+- A single JSON schema can act as the contract for a quantum experiment and auto-generate a React web form, an AWS Step Functions workflow and a lineage tracker, so researchers edit a manifest instead of notebooks.
+- The schema lives in S3 with Object Lock for immutable versioning, and the state machine runs jobs on Amazon Braket, post-processes in Fargate, and reports through OpenTelemetry and Grafana.
+- In a 1 million shot VQE sweep, setup time per variant fell from 18 minutes to 3, total runtime from 13.4 to 11.8 hours, and configuration errors from seven to zero.
+- Upfront schema validation removes invalid parameters, Git-versioned schemas enable review through pull requests, and new team members can run experiments without learning internal SDKs.
+- The stack uses three CDK stacks, a state machine with no Lambda functions, LocalStack for local testing and GitHub Actions for deployment, staying mostly within the AWS free tier for dev and test.
+
+### [Quantum-Enhanced Real-Time Data Streaming and Feature Stores for Ultra-Low-Latency Financial Applications](https://www.conf42.com/Quantum_Computing_2025_Siva_Prakash_quantum_data_streaming)
+
+By Siva Prakash.
+
+- A quantum-enhanced streaming stack keeps classical infrastructure for most work, Kafka and Flink for stream processing, and a feature store such as Feast or SageMaker, sending only the hardest problems to a QPU.
+- Quantum-aware connectors in the streaming layer decide when to route a computationally intensive task to the quantum co-processor and feed the answer back into the classical stream.
+- For fraud detection, quantum parallelism can score many risk vectors per transaction at once so fraudulent payments can be blocked before completion rather than analysed afterwards.
+- A quantum-optimized feature store computes heavy features such as derivatives pricing with quantum algorithms, uses quantum-inspired routing to cut delivery latency, and generates rare features just in time.
+- Hard engineering limits remain: cryogenic operation, quantum-classical data translation latency, error correction and noise mitigation, so architect for hybrid systems now and plug in QPUs as they mature.
+
+### [Quantum-Accelerated Trading Systems: Revolutionizing Financial Markets Through Computational Advantage](https://www.conf42.com/Quantum_Computing_2025_Ganesh_Marimuthu_quantum_trading_systems)
+
+By Ganesh Marimuthu.
+
+- Leading exchanges generate hundreds of billions of market data messages daily, a volume that strains classical trading architectures.
+- Quantum-inspired algorithms reportedly cut complex calculation time by 78% and computational resources by 67%, handling about 3.2 times more optimization parameters at the same latency versus 1.4 times for classical systems.
+- In a hybrid framework, classical systems ingest high-volume market data, quantum processors take complex optimization, and hardware acceleration provides deterministic low-latency execution.
+- Across asset classes the largest gains appeared in derivatives trading, where complex mathematical models benefit most from quantum optimization.
+- Start with one narrow bottleneck, such as portfolio optimization for a segment of US Treasuries, build hybrid design skills in-house, and engage regulators early on surveillance and compliance.
+
 ## Conf42 Observability 2025 (2025-06-05)
+
+### [Proactive Cost Management: Detecting Anomalies in Logs with Time Series Analysis](https://www.conf42.com/Observability_2025_Yury_Nino_series_cost_anomalies)
+
+By Yury Nino.
+
+- Turning on every available audit log type during an incident caused a 700% jump in the cloud bill, showing that logging itself can be the source of cost spikes.
+- Proactive cost management means detecting deviations in log volume before the bill arrives, instead of reacting to cost overruns after the fact.
+- Unsupervised methods such as clustering, autoencoders and Isolation Forest suit cloud anomaly detection because labeled anomaly data is rarely available.
+- Most operational time series are not stationary, so ARIMA uses differencing to make them stationary before modeling autoregression and moving-average error terms.
+- A practical pipeline routes Cloud Logging through a log sink into BigQuery, groups log entries per time bucket, and trains an ARIMA model with BigQuery ML in plain SQL to flag volume anomalies.
 
 ### [Access is the New Breach: Why Observability Must Start with Identity](https://www.conf42.com/Observability_2025_Cynthia_Akiotu_identity_access_breach)
 
@@ -5319,6 +7264,16 @@ By Ajay Averineni.
 - LSTM models detected temporal anomalies in metrics while natural language processing surfaced patterns in unstructured logs, letting signals be correlated across systems.
 - Explainable AI views showing why an alert fired built operator trust and cut false positives by 27%, and the program reduced mean time to repair by 41%.
 - Roll out AI observability in phases: assess the stack, pilot one domain, scale with data unified across domains, then automate remediation to close the loop.
+
+### [AI-Driven Observability for Massive AWS Serverless Workflows](https://www.conf42.com/Observability_2025_Vamsi_Praveen_Karanam_aws_serverless_workflows)
+
+By Vamsi Praveen Karanam.
+
+- Step Functions map-state fan-outs suffer latency cliffs, tracing gaps and cost spikes because the native execution history only shows coarse events, so add an OpenTelemetry span per branch carrying the chunk ID.
+- CloudWatch Embedded Metric Format adds structured counters such as payload bytes, retry count and cold start time inside Lambda logs without agents, at about 2 ms of overhead per invocation.
+- A compact two-layer graph neural network on SageMaker Serverless, about 1.2 million parameters, predicts an ideal chunk size every 60 seconds and a Lambda callback patches the running map state.
+- Guardrails keep the automation safe: chunk changes are capped at 25% within five minutes, concurrency stays below the account quota minus a buffer, and p95 latency plus errors rising for two windows triggers a rollback.
+- On a skewed 10 TB workload adaptive chunking cut throttle errors from 47 to 5 versus static batching, and publishing dollar deltas next to trace IDs won trust from finance.
 
 ### [Beyond Metrics: AI-Powered Observability in Microservices Architectures](https://www.conf42.com/Observability_2025_Srinivas_Sriram_Mantrala_microservices_metrics_architectures)
 
@@ -5569,6 +7524,16 @@ By Alexandru Hang.
 - Neural networks need numbers, not strings, so page names are one-hot encoded into tensors before training.
 - A sequential model with a dense ReLU hidden layer and a softmax output, trained with fit for about 100 epochs, predicts the next page so its data can be prefetched while the app is idle.
 
+### [Logging in the Age of Cost-Cutting: Smart Strategies to Reduce Bills](https://www.conf42.com/Observability_2025_Venkata_Madhu_Prateek_Reddy_Kambala_logging_cost_cutting)
+
+By Venkata Madhu Prateek Reddy Kambala.
+
+- Only about 30% of generated logs are ever queried, and cloud vendors charge at both ingestion and storage, so debug logging left on in production quietly doubles the bill.
+- Level-based sampling keeps every error and fatal log while sampling debug and info at 1-10%; Uber kept just 5% of debug logs and reported saving about $8 million a year.
+- Filtering systematic noise such as health check endpoints at the ingestion layer, as Slack did with Fluent Bit, cut costs by about 15% with no operational impact.
+- A three-tier retention strategy keeps 7 days hot in Elasticsearch, 7-30 days warm in S3 and older logs in Glacier, and design queries so they rarely touch the slow cold tier.
+- Structured JSON logging enables precise filtering, better compression and faster queries; Uber's CLP compressor cut Spark log storage costs by about 99% while keeping logs searchable.
+
 ### [Observability as the Backbone: Building Resilient Distributed Healthcare Systems Through Advanced Monitoring](https://www.conf42.com/Observability_2025_Brahmanand_Reddy_Bhavanam_healthcare_monitoring_distributed)
 
 By Brahmanand Reddy Bhavanam.
@@ -5708,6 +7673,16 @@ By Narendra Reddy Sanikommu.
 - Large Collector YAML files, mismatched component names and language-specific SDK inconsistencies are the main real-world adoption pains.
 - OpenTelemetry pays off for large polyglot or cloud native stacks that need vendor neutrality and control over filtering and routing; weigh the complexity against that value.
 - Adopt incrementally: begin with auto-instrumentation, follow semantic conventions, cover critical user flows first and consider vendor distributions like Grafana Alloy.
+
+### [Building lightweight observability system for Lean Teams](https://www.conf42.com/Observability_2025_Vignesh_Iyer_lightweight_teams_system)
+
+By Vignesh Iyer.
+
+- A minimal open-source observability stack on Kubernetes covers four pillars: Fluentd for logs, Prometheus for metrics, Jaeger for tracing and Grafana for dashboards.
+- Each component can be installed with a single kubectl apply of the project's own YAML or a Helm chart, and applications should emit JSON logs so Fluentd can parse them easily.
+- Prometheus needs scrape targets declared in the Helm values file, and Grafana needs Prometheus, Jaeger and the log store added as data sources to show everything in one place.
+- Avoid alert fatigue by alerting only on the specific issues you must act on; alerting on everything flooded one team's mailbox until real alerts were missed.
+- Do not over-sample metrics, roughly one-minute intervals are a good balance, and tailor each dashboard to its audience, a high-level overview for managers and deeper detail for developers.
 
 ### [Observability 2.0 - Much more than just logs,metrics and traces](https://www.conf42.com/Observability_2025_Neel_Shah_logs_metrics_traces)
 
@@ -6400,6 +8375,16 @@ By Sudhakar Guduri.
 - AWS Glue and Azure Data Factory add serverless, Spark-based transformation, with Glue also strong for metadata cataloging and schema discovery.
 - A fintech consolidating around 200 data sources with multi-tool orchestration reported about $2.8 million in savings, and a healthcare pipeline cut errors by 75%.
 - Learn in stages: master one platform with certification, add a second to see shared patterns, then build cross-platform projects and dedicate 5 to 10 hours a week.
+
+### [Harnessing Microservices for Scalable, Fault-Tolerant ML Systems: Trends, Challenges & Best Practices](https://www.conf42.com/Machine_Learning_2025_Abhishek_Walia_microservices_practices_trends)
+
+By Abhishek Walia.
+
+- Splitting an ML monolith into data processing, training and inference services lets each scale on its own, isolates crashes, and allows rewriting one layer, such as the API in Go, without touching the rest.
+- Microservices bring data consistency issues, network overhead and harder debugging across many services, so they pay off only when those challenges are handled.
+- gRPC over a reused HTTP/2 connection suits direct service calls, while event streaming or message queues decouple services; shared data stores are the riskiest pattern.
+- Start deployment with serverless functions like AWS Lambda, then move to specialized serving platforms such as KServe or SageMaker, or to Kubernetes if you have operators for it.
+- Begin with the service that gives 80% of the gain for 20% of the effort, decompose into four or five services rather than fifteen, and add centralized logging, Prometheus metrics and tracing with Jaeger or Zipkin.
 
 ### [Ethical Data Engineering: Addressing Privacy, Bias, and Fairness in AI Systems](https://www.conf42.com/Machine_Learning_2025_Arun_Vivek_Supramanian_privacy_engineering_ethical)
 
@@ -9221,6 +11206,515 @@ By Naveen Gowda.
 - Spreading workloads across cloud providers with API-led failover keeps financial workflows running when one provider has an outage.
 - Automation cut manual effort by 50%, reached 98% tax accuracy and sped up revenue recognition by 30%, following a 90-day plan of audit, real-time tax sync, then multi-cloud resilience.
 
+## Conf42 Python 2025 (2025-02-06)
+
+### [Building GraphQL Microservices Using FastAPI](https://www.conf42.com/Python_2025_Aby_M_Joseph_Jayalekshmi_K_S_graphql_microservices_fastapi)
+
+By Aby M Joseph & Jayalekshmi K S.
+
+- GraphQL fixes REST's overfetching and underfetching by letting each client ask a single endpoint for exactly the fields it needs, which helps mobile clients on limited networks.
+- GraphQL offers three operations: queries to read data, mutations to change data and get the updated values in the same response, and subscriptions for real-time updates.
+- Python GraphQL libraries follow either a code-first approach, such as Graphene and Strawberry, or a schema-first approach where the SDL is written separately from resolvers.
+- FastAPI runs on Starlette and Uvicorn and uses Pydantic and type hints for automatic validation, async support and generated OpenAPI documentation.
+- GraphQL Federation combines services such as posts, reviews and users into one graph behind a router, so each service defines only the data it owns.
+
+### [The Hidden Potential of Python's Dunder Methods](https://www.conf42.com/Python_2025_Eti_Ijeoma_python_dunder_methods)
+
+By Eti Ijeoma.
+
+- Dunder methods are hooks the interpreter calls implicitly: len() calls __len__, print() falls back to __str__ or __repr__, and the + operator calls __add__.
+- Libraries like NumPy and SQLAlchemy feel native because they implement dunder methods, such as __add__ for array addition and __eq__ for building SQL comparisons.
+- Implementing __repr__, __add__, __eq__, __mul__ and __iter__ on a Point class makes it print readably, support arithmetic and equality, and loop like a built-in collection.
+- You cannot invent new dunder methods; Python only recognises the documented ones, so use a regular method for custom behaviour.
+- Keep operator overloads predictable: never make __add__ multiply, avoid needless __call__, and do not trade readability for cleverness.
+
+### [Accelerating AI Lifecycle: Meta's Fast ML Prototyping Insights](https://www.conf42.com/Python_2025_Parul_Gupta_ai_ml_prototyping)
+
+By Parul Gupta.
+
+- The AI lifecycle is a loop with constant back and forth, and its ML prototyping phase of data engineering plus model development is where speedups pay off most.
+- Bento, Meta's internal Jupyter distribution, schedules notebooks to rerun reports at any cadence on any server with privacy-aware permissions, inspired by Papermill.
+- Persistent sessions and notebook recovery keep long-running computations alive when the laptop sleeps or Wi-Fi drops, so users resume later with results intact.
+- One-click debugging between VS Code and notebooks, with notebooks inside the IDE, lets engineers move code in and out of exploration without rebuilding dependencies.
+- Conda environments give researchers per-project dependency versions inside a single-version monorepo, and running Conda as a Jupyter kernel brings research and production closer.
+
+### [AI Agents: Customizing AI to Your Needs](https://www.conf42.com/Python_2025_Anna_Gutowska_ai_agents_customizing)
+
+By Anna Gutowska.
+
+- An LLM alone cannot answer questions outside its training data, such as today's date or your remaining vacation days; an agent fills those gaps by calling tools like APIs, databases and web search.
+- Agents work in three stages: goal initialization and planning, tool calling to retrieve missing information, and learning and reflection through feedback from other agents or a human in the loop.
+- The ReAct paradigm puts the LLM in charge of reasoning and acting: it splits the goal into subtasks, picks tools, checks whether the output is good enough and repeats if not.
+- Multi-agent systems share learned experience and specialise per domain, but more agents mean more failure points, so add interruption, human supervision and feedback.
+- With LangGraph's create_react_agent, a Granite 3.1 8B Instruct model at temperature zero correctly chose between OpenWeatherMap, YouTube search and Ionic shopping tools.
+
+### [Enhancing Embedded Device Security: Mitigating Attack Risks Cost-Effectively](https://www.conf42.com/Python_2025_Mounika_Ponugoti_device_security_attack)
+
+By Mounika Ponugoti.
+
+- Attackers usually start with the easy wins on embedded devices, default passwords and outdated firmware with known buffer or stack overflows, and an estimated 83% of embedded systems lack security features.
+- Secure boot verifies the authenticity of firmware before it runs, blocking malicious code injected during boot from taking over the device after the OS starts.
+- Control flow integrity, address space layout randomization, stack canaries, code obfuscation and authentication of dynamically loaded modules each make targeted exploits much harder.
+- On multi-component systems on chip, strict memory access control stops one compromised component from being used to attack the others.
+- Balance security with cost and performance by threat modeling the real risk profile, then using hardware crypto accelerators, lightweight algorithms and trusted execution environments.
+
+### [Maximizing Performance: Convergence of Cloud Architecture and API Integration in Modern Enterprises](https://www.conf42.com/Python_2025_Himaja_Sabbineni_performance_cloud_architecture)
+
+By Himaja Sabbineni.
+
+- Distributed computing spreads load across many servers so no single machine becomes a bottleneck, the approach Netflix uses to serve over 200 million users through release-day peaks.
+- Elastic scaling adds servers during surges such as flash sales and removes them in quiet hours, so teams stop over-provisioning for peaks and pay only for what they use.
+- gRPC cuts latency for service-to-service calls in microservices, while GraphQL lets clients fetch exactly the fields they need and nothing more.
+- REST still underpins over 80% of enterprise integrations thanks to its simplicity, so newer API styles complement it rather than replace it.
+- Page speed is revenue: a one second delay in page load can cut conversions by up to 7%, which is why platforms aim for 99.9% uptime during peak events.
+
+### [Python packaging for busy people](https://www.conf42.com/Python_2025_Dmitriy_Volkov_packaging_busy_people)
+
+By Dmitriy Volkov.
+
+- For dependency specification pyproject.toml is now the standard, but the tooling landscape still has around ten competing tools.
+- Pinning a version is only reliable on PyPI, which forbids re-uploading a version; packages from other registries, such as PyTorch's, need hash pinning for reproducibility.
+- pip-tools expects a lock file generated separately on each platform, and Poetry lacked a built-in upgrade command and once corrupted its cache on interrupted or parallel installs.
+- conda is notoriously slow and conda-lock ships an outdated vendored Poetry; use the libmamba solver, or consider Pixi instead.
+- uv is fast enough to run inside direnv and fixes many of these pain points; occasional breakage from its pre-release format changes costs far less time than the alternatives.
+
+### [Transforming Workflow Automation: Leveraging AI and ML for Intelligent Decision-Making](https://www.conf42.com/Python_2025_Kowsick_Venkatachalapathi_workflow_automation_ml)
+
+By Kowsick Venkatachalapathi.
+
+- Traditional rule-based automation needs code changes and a new release whenever a procedure changes, while AI-driven workflows let data decide which tasks and approvals to create.
+- AI-driven workflows can cut manual intervention by about 50%, with examples such as fraud detection at 95% accuracy and predictive maintenance reducing equipment failures by up to 70%.
+- Natural language processing automates email triage and powers chatbots that understand intent, while reinforcement learning lets workflows such as supply chain routing adapt from each outcome.
+- Adopt AI in workflows in three steps: audit processes to find bottlenecks, build clean and diverse data, then run pilot projects with clear metrics before scaling.
+
+### [Not Just Syntax: How AI is Changing Code Review](https://www.conf42.com/Python_2025_Shubham_Singh_ai_code_review)
+
+By Shubham Singh.
+
+- Manual code review is slow and inconsistent because tired reviewers scan hundreds of lines, while AI review gives instant feedback on bugs, logic and security issues.
+- AI code review combines four parts: static analysis without running code, dynamic analysis of running code for memory leaks and bottlenecks, rule-based linters, and LLMs that read code like a human.
+- AI reviewers raise false positives, such as flagging a test-only SQL query as a security flaw, so give them context files or prompts that explain the intent and business logic.
+- Treat AI as the co-pilot and the human reviewer as the pilot: AI scales review of common bugs and refactors, while humans judge design, business rules and creative solutions.
+- Tools such as GitHub Copilot and CodeRabbit can review pull requests before merge when built into the existing development workflow.
+
+### [Algorithmic Trading with Python: AI-Driven Techniques in Financial Markets](https://www.conf42.com/Python_2025_Sunny_Guntuka_trading_algorithmic_python)
+
+By Sunny Guntuka.
+
+- Reinforcement learning suits trading because it keeps testing strategies and adapting to shifting market conditions, where static models break down.
+- LSTM networks capture long-term dependencies in historical price data and were cited as improving predictive accuracy by about 15 percent over standard techniques.
+- Sentiment analysis of news, earnings reports and social media was linked to a 10 percent gain in intraday performance, especially for small cap stocks.
+- AI trading faces data overload, biased training data, regulatory compliance and black-box explainability, so models must be built transparently and responsibly.
+- Effective AI trading needs high performance computing and millisecond, low-latency execution, and developers need financial and risk knowledge as much as ML skills.
+
+### [Unified Communications with AI: Python's Role in Intelligent Automation](https://www.conf42.com/Python_2025_Naga_Praneeth_Yerram_Vaishnav_Yerram_communications_ai_automation)
+
+By Naga Praneeth Yerram & Vaishnav Yerram.
+
+- Predictive call routing uses historical call patterns, agent performance and customer interactions to match each call with the right expert, cutting transfers and raising resolution rates.
+- AI speech recognition reaches up to 95% accuracy even with noise or several speakers, turning calls into searchable transcripts that help compliance and remove manual note taking.
+- AI virtual assistants that handle scheduling, email and calendars are credited with 30 to 40% productivity gains by freeing staff for strategic work.
+- Roll out AI in communications by auditing current systems, picking use cases with over 30% efficiency gains, proving them in a 90-day pilot with clear KPIs, then scaling in phases.
+
+### [Mastering Real-Time Personalization: Innovations in Neural Ranking Architectures](https://www.conf42.com/Python_2025_Vedant_Agarwal_personalization_neural_ranking)
+
+By Vedant Agarwal.
+
+- Split personalization into a multi-tower setup: one tower retrieves a broad candidate set, such as 100 products, and a second ranks them using user history and context.
+- Semantic search with embeddings and transformer models like BERT or T5 matches intent rather than keywords, and lighter models like DistilBERT with pruning and quantization keep it fast.
+- Vector databases such as Pinecone with HNSW indexing provide approximate nearest neighbor retrieval that stays fast across millions of items, feeding a ranking model afterward.
+- Layered caching of embeddings, user profiles and popular results, with smart invalidation and edge delivery, cuts latency during traffic spikes like flash sales.
+- Stream clicks and views through Kafka or Kinesis, transform them with Flink or Spark Streaming using time decay, and serve updated features to models on TensorFlow Serving or Triton in real time.
+
+### [Building AI Applications with LLMs: Practical Tips and Best Practices](https://www.conf42.com/Python_2025_Sourabh_Gawande_ai_applications_practical)
+
+By Sourabh Gawande.
+
+- LLM APIs fail far more often than normal APIs, roughly 1 to 5 percent versus about 0.1 percent, and chained calls compound the error rate, so retries and timeouts belong in the app from day one.
+- Use battle-tested libraries such as Tenacity in Python, retry on NPM, or the LangChain retry output parser instead of writing retry and timeout logic yourself.
+- Validate structured LLM output with Pydantic or Yup and retry on failure, but move recurring mistakes like single quotes in JSON into the prompt so the first answer is right.
+- Stream short LLM tasks with server-sent events over your existing REST stack, and push multi-minute work to background jobs, starting with cron and moving to a task queue like RQ as you scale.
+- Treat evals as unit tests for prompt templates: tools like promptfoo compare inputs, models and cost, and can run in CI after every build.
+
+### [Implementing Agentic AI Solutions in Python from scratch](https://www.conf42.com/Python_2025_Craig_West_agentic_ai_django)
+
+By Craig West.
+
+- AI agents are ordinary Python code making a REST call to an LLM; the prompt acts as a client-side endpoint written in natural language, and handling the response is everyday Python.
+- Asking the LLM to return structured JSON, such as a joke rating plus a next step of publish or retry, lets the model steer the app's flow while your code acts on the decision.
+- Because each LLM request is stateless, you must send the full message history, with system, user and assistant roles, to give the model context and memory.
+- In tool use the LLM only returns the tool name and extracted arguments; your own code runs the function and appends the result as an observation for the next call.
+- LLM loops are probabilistic and can skip steps, as when a ReAct loop dropped one of three answers, so add checks before trusting agent output and prefer the simplest solution.
+
+### [Harmonizing Code and Melody: Making Electronic Music Creatively](https://www.conf42.com/Python_2025_Jan_Van_Wassenhove_code_music_electronic)
+
+By Jan Van Wassenhove.
+
+- MusicAgent is an open source Python multi-agent system that uses LangChain with OpenAI or Anthropic models to turn a short prompt into Sonic Pi song code, a recording, album art and a lyrics booklet.
+- Song creation splits into design, creation, mastering and publishing phases, each handled by agents with one focused mission, mirroring the stages of the software development life cycle.
+- Three config files drive the pipeline: the artist and its assistants, the phases with their prompts and outputs, and the chain that sets the order and how many review iterations run.
+- A coder agent writes Sonic Pi code that reviewer agents critique over several cycles, and Open Sound Control lets a human listen to playback and add feedback before the WAV is recorded.
+- Results vary run to run, so more detailed prompts, more iterations and human review produce better songs, and people must keep directing the AI rather than accept its first output.
+
+### [Docker and Devcontainers on Windows Without Docker Desktop](https://www.conf42.com/Python_2025_Justin_Dearing_docker_windows_devcontainers)
+
+By Justin Dearing.
+
+- Creating a dev container in Visual Studio Code on a machine without Docker offers to install an Ubuntu WSL distribution with Docker inside it, which covers Linux containers for free.
+- For Windows containers, download the free Docker Community Edition zip with just docker.exe and dockerd.exe, add it to the PATH and run dockerd with the register-service flag.
+- Create a docker-users group and name it in the daemon.json config so users under UAC can run docker commands without elevated privileges.
+- Podman is a daemonless, rootless Docker alternative with a compatible CLI, but it supports only Linux containers and can trip up dev containers.
+- Rancher Desktop by SUSE and containerd with nerdctl are further free options, most useful when containerd is already part of a Kubernetes setup.
+
+### [Shaping Enterprise Transformation: Innovations with SAP S/4HANA Cloud, SAP BTP, and SAP AI](https://www.conf42.com/Python_2025_Sravan_Kumar_Nendrambaka_transformation_enterprise_sap)
+
+By Sravan Kumar Nendrambaka.
+
+- SAP S/4HANA runs on HANA in-memory column storage and drops traditional aggregates and redundant tables, which can cut data storage requirements by up to 80 percent.
+- Integration between S/4HANA and SAP BTP uses the Cloud Integration Suite, API management and Integration Advisor to support synchronous and asynchronous A2A, B2B and API scenarios.
+- A hybrid deployment that keeps some components on premises while moving others to S/4HANA Cloud supports phased cloud migration without breaking business continuity.
+- SAP BTP serves both audiences: SAP Build Apps for low-code business users and SAP Business Application Studio for professional developers, plus pre-trained SAP AI business services such as document information extraction.
+- Consumption-based, pay-as-you-go and subscription pricing can be mixed, with customers reporting 30 to 40 percent lower total cost of ownership and ROI within 12 to 18 months.
+
+### [Designing a Robust Architecture for Seamless and Efficient Migration from On-Premises Infrastructure to Azure Cloud](https://www.conf42.com/Python_2025_Harikrishna_Madathala_migration_onpremises_azure)
+
+By Harikrishna Madathala.
+
+- Assess hardware, software, network and applications before migrating, and set one clear objective such as cost, performance or disaster recovery to guide every later choice.
+- Pick a migration approach per workload: rehost by lift and shift, replatform with small changes, or re-architect onto cloud-native services such as Azure Kubernetes Service.
+- Azure Migrate is the central hub for moving workloads, Azure Database Migration Service moves databases with minimal downtime, and Azure Data Box ships very large datasets physically.
+- SAP HANA and S/4HANA migrations need high-performance storage plus failover design, combining Azure availability zones at a 99.99% SLA with cluster tools such as Pacemaker.
+- Microsoft's Cloud Adoption Framework structures a migration into strategy, plan, ready, adopt, govern and manage phases, with Azure Monitor and Azure Backup covering life after the move.
+
+### [Data Analysis with Streamlit](https://www.conf42.com/Python_2025_Daniel_Emakporuena_data_analysis_streamlit)
+
+By Daniel Emakporuena.
+
+- Power BI sign-in needs an organisation email, which shuts out students and beginners; a free Streamlit app hosted on Streamlit Cloud needs no account at all.
+- The DataSense app accepts CSV, JSON and Excel uploads and immediately shows a preview, data types, null counts, row and column counts and descriptive statistics.
+- Filtering chart inputs so only numeric columns can go on value axes prevents the confusing errors beginners hit when they pick the wrong column for a chart.
+- Interactive dashboards built with Plotly Express and graph_objects allow zooming and multi-column comparison, while one-click EDA with Matplotlib and Seaborn covers pair plots, box plots, count plots and histograms.
+- Streamlit session state enables multi-page navigation within one app, and converting date columns with pandas to_datetime on upload avoids type errors later.
+
+### [Unlocking Your Data's Potential with Python](https://www.conf42.com/Python_2025_Tim_Spann_vector_databases_python)
+
+By Tim Spann.
+
+- Apache Iceberg gives large analytical tables schema evolution, time travel, hidden partitioning, rollback and compaction, and can be queried by Snowflake, Trino, Flink, Presto and PyIceberg through catalogs like Polaris or Nessie.
+- Snowpark lets you write Python DataFrame code from any notebook or IDE and push it down into Snowflake compute, keeping governance and security while scaling pipelines and ML.
+- Apache NiFi 2.0 runs Python code natively as processors inside a flow, so models from Hugging Face, spaCy or PyTorch can caption, classify or screen images and extract entities inline.
+- NiFi provides guaranteed delivery, buffering with back pressure and full data provenance per record, which makes distributed ingest auditable and safe when downstream systems slow down.
+- A demo flow pulls Boston transit GTFS Protobuf data with a Python processor, converts it to JSON, splits and enriches records, and routes results to Snowflake, Slack and S3 without extra code.
+
+### [AI in Data Centers: Achieving 47% Failure Reduction and 31% Efficiency Gains Through ML-Driven Operations](https://www.conf42.com/Python_2025_Ashok_Jonnalagadda_ai_datacenters_operations)
+
+By Ashok Jonnalagadda.
+
+- ML models on real-time temperature, vibration and power sensor data cut unexpected equipment failures by 47% and raised alerts up to 72 hours ahead.
+- AI-driven thermal mapping and airflow management lowered power usage effectiveness from about 1.6 to below 1.25 within six months.
+- An LSTM forecasting model trained on five years of history predicted capacity needs up to 18 months ahead and triggered scaling 72 hours before demand spikes, reducing over-provisioning by 42%.
+- Reliable data center ML depends on data validation and cleansing pipelines, balancing training cost against model complexity, and continuous monitoring in production.
+- Even a small 800 kW facility saw 35% energy savings from AI cooling optimization, showing the approach is not limited to hyperscale sites.
+
+### [Optimizing Network Performance and Automation Using Apache Airflow, Python, and Data Science](https://www.conf42.com/Python_2025_Dileesh_Chandra_Bikkasani_network_performance_automation)
+
+By Dileesh Chandra Bikkasani.
+
+- Networks face growing complexity from mixed legacy and modern protocols, exploding device density from IoT, and tight latency needs for workloads like AR and VR streaming.
+- Python libraries such as Netmiko, Paramiko, NAPALM and PySNMP automate device configuration, backups and troubleshooting, and NetworkX models and visualises topologies.
+- Apache Airflow defines workflows as DAGs in Python with cron-like schedules, built-in retries, alerting to Slack or email, and a web UI for logs and debugging.
+- Start Airflow with the local executor and scale out with Celery or Kubernetes executors to parallelise tasks across cores, VMs or pods.
+- Airflow pipelines that provision SIMs and IMSI ranges across systems like HSS, or chain telemetry collection, ML prediction and automated action, replaced slower legacy processes.
+
+### [Distributed File Systems Made Easy with Python's fsspec](https://www.conf42.com/Python_2025_Guy_Hardonag_file_systems_python)
+
+By Guy Hardonag.
+
+- Manually syncing data between local disks and the cloud with the AWS CLI or boto3 works but becomes error prone and hard to maintain as projects grow.
+- Library-specific cloud connectors in Pandas or TensorFlow duplicate effort, skip less common object stores and configure things inconsistently.
+- fsspec gives local and remote file systems one interface with caching, transactions and concurrency built in, so Pandas reads S3 through s3fs exactly like a local file.
+- A new storage backend for fsspec only needs to subclass AbstractFileSystem, with AsyncFileSystem for async support, and register through setuptools entry points.
+- The lakeFS fsspec implementation runs each transaction on an ephemeral branch, commits the changes there and merges them into main in one atomic step.
+
+### [C++ and Python: Building Robust Applications by Offloading Compute-Heavy Workloads](https://www.conf42.com/Python_2025_Hariharan_Ragothaman_cpp_python_workloads)
+
+By Hariharan Ragothaman.
+
+- Bind C++ to Python either for speed, moving compute-heavy parts of a Python codebase into C++, or for collaboration, when developers write C++ and testers write Python.
+- Static binding follows one recipe: write the C++ code, expose it with the module macro of Boost.Python or pybind11, compile a shared library with CMake and import it from Python.
+- Boost.Python suits teams already in the Boost ecosystem and benchmarks slightly faster, while header-only pybind11 is lighter to install but leans on smart pointers that add overhead.
+- Both libraries convert STL containers, NumPy arrays and C++ exceptions, and bindings can ship as a pip-installable package built with setuptools or scikit-build.
+- cppyy binds dynamically through the Cling interpreter, so C++ can be written straight into Python with no compile step and good support for templates, inheritance and lambdas.
+
+### [AI-Driven Data Quality Management: Boosting Accuracy and Speed with Python](https://www.conf42.com/Python_2025_Shashank_Reddy_Beeravelly_data_quality_management)
+
+By Shashank Reddy Beeravelly.
+
+- Poor data quality is expensive: data teams spend about 40% of their time on it, 25 to 30% of customer and vendor records are duplicates, and B2B data decays by about 36% a year.
+- AI-based validation can detect and fix inconsistencies automatically, fill data gaps with machine learning and check up to 850,000 records per minute at about 99.5% accuracy.
+- NLP models standardize records across languages with about 94% accuracy, and automated matching cuts supplier data verification in manufacturing from weeks to minutes.
+- Start a data quality program with a baseline assessment and measurable goals, size the platform for roughly 42% yearly data growth and pilot it for 10 to 14 weeks.
+- Validate in layers with automated tests, business process checks and user acceptance testing before scaling a data quality solution across the organization.
+
+### [Python-Powered Data Warehousing: Building High-Performance Financial Analytics at Scale](https://www.conf42.com/Python_2025_Bharath_Gaddam_data_warehousing_scale)
+
+By Bharath Gaddam.
+
+- Financial data warehouses evolved from 1990s batch repositories for regulatory reports to BI-driven risk modeling in the 2000s and today's cloud and hybrid platforms with real-time analytics.
+- A typical architecture feeds transactional systems, market data and regulatory platforms into a staging area for validation and cleansing before loading a core warehouse modeled as star or snowflake schemas.
+- End-to-end data lineage gives auditors a transparent trail and lets teams trace discrepancies quickly, while role-based access, encryption and audits enforce governance.
+- Schema design should cover fact and dimension tables, slowly changing dimensions and clear hierarchies, with indexing and partitioning to keep queries fast at high volume.
+- Well-built warehouses can speed up reporting by 40 to 60% and cut reconciliation effort by about 30%, but initial costs range from 5 to 50 million dollars.
+
+### [Python + UX Teams: Supporting Research and Innovation Smartly](https://www.conf42.com/Python_2025_Liv_McFarlin_python_ux_innovation)
+
+By Liv McFarlin.
+
+- A small Data Generator package of Python scripts produces realistic fake names, contacts, VINs and plate numbers as Excel files for Axure and Figma prototypes, replacing 30 to 60 minutes of hand-made data.
+- Rebuilding a design system style guide in Streamlit, with CSS and Python functions that emit HTML components, lets a partner data team host and follow UX standards on its own servers.
+- Qualitative research analysis grew from VADER sentiment and text metrics to topic modeling, Hugging Face models and custom spaCy entity tags that link product mentions to topics and emotions.
+- LLMs proved solid at zero-shot and few-shot classification of feedback, with guidelines to always pair them with a UX researcher and a move to local Llama models via Ollama for data safety.
+- Pick problems that are repetitive, error prone or draining, build for colleagues who may not code, and step back from ideas that cost more time than they save.
+
+### [Three Python Concurrency Patterns: Choosing the Right One](https://www.conf42.com/Python_2025_Iyanuoluwa_Ajao_python_concurrency_patterns)
+
+By Iyanuoluwa Ajao.
+
+- Concurrency overlaps tasks on one CPU by pausing one while another waits, while parallelism runs tasks at the same time on several CPUs.
+- Use asyncio or threading for I/O-bound work such as network calls, and multiprocessing for CPU-bound work such as heavy maths.
+- ThreadPoolExecutor runs requests on a pool of threads, but the operating system decides when each thread pauses, so any shared data must be made thread safe.
+- asyncio needs async and await all the way down, so plain requests must be swapped for an async client such as aiohttp.
+- Start with asyncio when async libraries exist because it is faster and lighter on memory, and fall back to threading for libraries without async support such as boto3.
+
+### [Hybrid Image Search in Python with Motor, MongoDB, and OpenAI](https://www.conf42.com/Python_2025_Shannon_Lal_image_search_python)
+
+By Shannon Lal.
+
+- Keyword text search misses meaning: a query for automobile returned nothing because no image description contained that word, even though the Porsche and Ferrari photos matched.
+- Store an OpenAI embedding of each image description next to the text in the same MongoDB document, then use a vector search index with cosine similarity and a user ID filter path.
+- Hybrid search runs the vector search and a text search in one MongoDB aggregation via unionWith, so keywords like black boost results that semantic matching alone would rank lower.
+- Merge the two result lists with reciprocal rank fusion, drop results below a minimum vector or text score such as 0.6 to remove noise, and tune text versus vector weights.
+- Vector search works best on larger datasets, so small per-user collections need tuning of embedding size, text boosts or a final LLM pass that reranks and filters the top 20 results.
+
+### [Enterprise Data Warehouses for Nonprofits: Driving Impact with Data Strategies](https://www.conf42.com/Python_2025_Rao_Marapatla_data_warehouses_nonprofits)
+
+By Rao Marapatla.
+
+- Integrating CRM, fundraising and finance data into one enterprise data warehouse lets nonprofits answer cross-system questions that siloed databases cannot, with one team maintaining it.
+- A data governance framework makes the whole organization speak the same language, for example agreeing whether a country is stored as US, USA or United States.
+- Schedule data synchronization around when each source system actually updates, since a 6 AM load misses data that only lands in the source at 9 AM.
+- Document both a logical and a physical data model before building, and keep history with slowly changing dimension type 2 so past states stay queryable.
+- Plan capacity five or more years ahead, because a warehouse that starts at one terabyte may grow to five or ten, and keep a current disaster recovery plan.
+
+### [Revolutionizing IoT Data Management: Scalable, Secure, and Intelligent Architectures](https://www.conf42.com/Python_2025_Gokul_Balaguruswamy_Naidu_iot_data_architectures)
+
+By Gokul Balaguruswamy Naidu.
+
+- IoT systems are expected to exceed 30 billion devices by 2030, so pipelines need real-time stream processing with tools like Apache Kafka and orchestration with Apache Airflow.
+- Match storage to data type: MongoDB for unstructured data such as images and PostgreSQL for structured sensor logs, accessed from Python via pymongo and psycopg2.
+- Secure IoT traffic with TLS, authenticate devices with OAuth2 and JWT using Authlib, and use scikit-learn or PyTorch models to flag anomalies like excessive requests from one device.
+- Running models on the device with TensorFlow Lite and OpenCV cuts latency for edge use cases such as drones avoiding obstacles in milliseconds.
+- Grow an IoT idea in steps: prototype with Raspberry Pi GPIO, Paho MQTT, Flask and SQLite, then scale to cloud databases, asyncio and platforms like AWS IoT Core.
+
+### [AI-Powered Development: Revolutionizing Developer Productivity](https://www.conf42.com/Python_2025_Kartheek_Medhavi_Penagamuri_Shriram_devops_efficiency_tools)
+
+By Kartheek Medhavi Penagamuri Shriram.
+
+- Studies of coding assistants such as GitHub Copilot report development cycles up to 55% faster, with AI also used to draft tests, documentation and debugging fixes.
+- Vector embeddings of source code enable semantic search by meaning rather than keywords, cutting search time in million-line codebases by about 60% compared with grep.
+- Retrieval augmented generation grounds AI code suggestions in a team's own documentation, past commits and naming conventions, so generated code needs fewer manual revisions.
+- Contextual, domain-specific prompts raise first-attempt accuracy of generated code, and teams get more value by also using AI for refactoring, debugging and testing.
+- Responsible AI development needs bias detection, audit trails of model decisions and training data, and governance such as an ethics board running regular audits.
+
+### [Scaling Python Applications: Cloud-AI Integration and Async Workflow Orchestration](https://www.conf42.com/Python_2025_Sushil_Prabhu_Prabhakaran_python_cloud_scaling)
+
+By Sushil Prabhu Prabhakaran.
+
+- Cloud-AI architectures that fuse multi-source data streams in real time were credited with cutting military decision cycles by 67 percent.
+- Machine learning security systems were cited as stopping 94 percent of potential breaches and speeding incident response by 76 percent.
+- Intelligent workflow orchestration removes manual bottlenecks in supply chains, with a reported 71 percent improvement in resource allocation.
+- One integrated cloud-AI case study reported a 3.2x rise in mission effectiveness alongside a 38 percent cut in deployment cost.
+- Adopting AI in defense requires strong encryption and access control for sensitive data, plus clear ethical frameworks that keep humans accountable for autonomous decisions.
+
+### [High-Performance Fraud Detection with Python: Architecting a Cloud-Native Solution for 1.5M Transactions per Second](https://www.conf42.com/Python_2025_Narendra_Bhargav_Boggarapu_fraud_python_transactions)
+
+By Narendra Bhargav Boggarapu.
+
+- Legacy rule-based fraud detection ran in batches that took hours and could be as little as 50% accurate, leaving a window that fraudsters exploited.
+- Machine learning models fed with transaction logs, customer history and threat intelligence score each transaction in 20 to 50 milliseconds, blocking fraud before it completes.
+- Cutting false fraud alerts by more than 70% matters as much as catching fraud, because fewer blocked legitimate payments lifted customer satisfaction above 85%.
+- A Fortune 100 card provider processing 1.5 million transactions per second through holiday peaks saw a 71% reduction in fraud losses after moving to cloud-based detection.
+- Protect the pipeline with AES-256 encryption at rest and in transit, monthly penetration tests and SOC 2 Type 2 and ISO 27001 audits, and start adoption with a 30-day pilot.
+
+### [Precision Metrics Framework: Context-Aware Evaluation for Search and Recommendation Systems](https://www.conf42.com/Python_2025_Aditya_Singh_precision_metrics_framework)
+
+By Aditya Singh.
+
+- Raw CTR is inflated by position bias: items at the top get clicks because of where they sit, which can mislead ranking models and create feedback loops.
+- A position bias model applies an attention discount factor per slot; in one system position five needed about a 3x adjustment to reflect its true engagement rate.
+- Viewport tracking of scroll depth, visibility time and active attention is the data foundation for correcting bias, and it lowered position bias by up to 30%.
+- Content formats influence their neighbours: short videos lifted engagement on nearby items by 70 to 80% for three or four positions, and infographic plus text pairs gained up to 40%.
+- Layout matters as much as rank: tile grids, left-side bias, attention cliffs at folds and page breaks, and mobile versus desktop screens all change attention per position.
+
+### [Revolutionizing Cloud Security with Python: AI-Driven Threat Detection and Multi-Layered Defense](https://www.conf42.com/Python_2025_Chakradhar_Sunkesula_cloud_security_defense)
+
+By Chakradhar Sunkesula.
+
+- A multi-layered cloud defense combines network perimeter security, zero trust authentication, granular authorization and API validation instead of relying on one control.
+- Zero trust micro-segmentation with a dedicated security context per subnet cut lateral movement attacks by 85% by isolating attackers who breach one segment.
+- Least privilege with automated policy updates, continuous auditing of access events and real-time risk scoring removes excess privileges before they can be abused.
+- API protection pairs request validation with ML anomaly detection on per-transaction parameters and threat intelligence feeds refreshed every 30 seconds.
+- A kill switch that ends compromised sessions across all connected systems in under 100 ms, plus tripwire sensors, shrinks attacker dwell time from about 72 days to under 24 hours.
+
+### [Achieving Zero-Downtime SAP HANA: High Availability with Python and Pacemaker Clusters](https://www.conf42.com/Python_2025_Lurduma_Reddy_Thirumala_Reddy_hana_availability_pacemaker)
+
+By Lurduma Reddy Thirumala Reddy.
+
+- SAP HANA system replication keeps a synchronized, preloaded secondary instance that a Pacemaker cluster can promote with sub-minute failover and no loss of data consistency.
+- An Active/Active read-enabled setup sends read-only queries to the secondary node, easing load on the primary and adding up to 100% more usable compute capacity.
+- Base takeover decisions on several health signals such as performance, memory use, network connectivity and response time, with failover thresholds set from SAP's official guidance.
+- Test the cluster against graceful failover, primary and secondary node crashes and maintenance windows, since such testing caught potential data loss before planned maintenance.
+- Keep the HA setup healthy with Prometheus and Grafana monitoring of CPU, memory and latency, plus strict access control, encryption at rest and in transit, and regular audits.
+
+### [Transforming Healthcare Security: A Data-Driven Approach to Zero Trust and Digital Resilience](https://www.conf42.com/Python_2025_Avinash_Mavireddi_healthcare_security_resilience)
+
+By Avinash Mavireddi.
+
+- Healthcare data generation outpaces storage capacity growth by about 25% a year, with large hospital networks processing up to 665 TB of patient data annually.
+- Zero trust architecture cut successful lateral movement attacks by 94.3% and data exfiltration attempts by about 89% in healthcare settings.
+- Federated learning lets institutions train shared AI models without moving patient data, reducing data transfer volume by about 91% while preserving privacy.
+- Legacy systems over 10 years old run in 76% of healthcare institutions and eat 60 to 80% of IT budgets, leaving little room for modernization.
+- Phased deployments succeeded 91.7% of the time versus 43.2% for big-bang rollouts, and strong stakeholder engagement and training drove adoption.
+
+### [AI in Healthcare: Predictive Analytics Transforming Patient Care with 37.5% CAGR Growth by 2030](https://www.conf42.com/Python_2025_Veda_Swaroop_Meduri_ai_healthcare_analytics)
+
+By Veda Swaroop Meduri.
+
+- AI diagnostic systems were cited at 87 to 98.3 percent sensitivity across specialties, and CNNs analyzing 400,000 medical images reached 95.8 percent diagnostic accuracy.
+- Predictive models that flag high-risk patients with close to 90 percent accuracy enabled targeted, preemptive care and cut hospital readmissions by 28 percent.
+- Gradient boosting ensembles combining varied patient data predicted clinical outcomes with up to 93.4 percent precision, supporting personalized treatment plans.
+- AI accuracy can vary by up to 34 percent across demographic groups, so models must be checked for bias before clinical use.
+- Only 38 percent of providers feel able to explain AI-driven decisions, which makes interpretable models, strong security frameworks and patient education prerequisites for adoption.
+
+### [Revolutionizing Clinical Drug Development with Python: Challenges and Compliance](https://www.conf42.com/Python_2025_Vamsi_Upputuri_drug_development_python)
+
+By Vamsi Upputuri.
+
+- Clinical statistical programming has moved from SAS, the validated gold standard, to R for flexible modeling and Python for machine learning, automation and real-world evidence analysis.
+- Regulatory submissions rest on SDTM and ADaM datasets built to CDISC standards, TLFs generated from the Statistical Analysis Plan, and documents like Define-XML and reviewer's guides.
+- Running conformance checks with tools like Pinnacle 21 catches CDISC issues early; one oncology trial lost six months to inconsistent derived variables and missing documentation.
+- Adaptive trial designs with real-time analysis and rolling submissions let COVID-19 vaccine programs run Phase 2 and 3 together and cut development timelines by about 80 percent.
+- Best practice combines CDISC-compliant templates, automated workflows, validation at every milestone and versioned environments so every analysis stays traceable and reproducible.
+
+### [Transforming Search: Vector-Based Semantic Search for Enhanced Information Retrieval](https://www.conf42.com/Python_2025_Siddharth_Pratap_Singh_search_vector_semantic)
+
+By Siddharth Pratap Singh.
+
+- Vector search turns text into high-dimensional embeddings with neural networks, usually transformers, so results match meaning, synonyms and context rather than exact keywords.
+- A vector search system has three parts: a document pipeline that cleans, chunks and embeds text, query encoding into the same vector space, and a nearest-neighbor index.
+- Index structures such as KD-trees and locality sensitive hashing make similarity search over millions of vectors fast while trading off speed, memory and accuracy.
+- Final ranking should blend semantic relevance with document quality, historical popularity and user preferences, not just vector distance.
+- Vague queries like a birthday gift for a 10 year old who likes science find science kits that keyword search misses, because product listings rarely contain the query words.
+
+### [Introducing FireDucks: A Multithreaded DataFrame Library with JIT Compilation](https://www.conf42.com/Python_2025_Sourav_Saha_firedricks_dataframe_jit)
+
+By Sourav Saha.
+
+- Write pandas queries as chained expressions so intermediate DataFrames lose their references and can be garbage collected instead of piling up in memory.
+- Apply projection pushdown and predicate pushdown by hand in pandas: select only needed columns and filter rows before sorts and merges, which cut a TPC-H Q3 run from 203 to 13 seconds and 60 GB to 5.5 GB.
+- Pass sort=False to groupby when the result is sorted by another column later; on 100 million high-cardinality rows this dropped a query from 50 to 30 seconds.
+- FireDucks is lazy: it records an intermediate representation, then its compiler applies pushdowns, common subexpression and dead code elimination before running multithreaded C kernels on Apache Arrow memory.
+- FireDucks runs existing pandas code unchanged on Linux with Python 3.9 to 3.12, by importing fireducks.pandas or running python -m fireducks.pandas, with speedups such as 15x on a Bitcoin moving-average demo.
+
+### [Python at Scale: Building Real-Time Customer Analytics Engines for the Digital Age](https://www.conf42.com/Python_2025_Amarnath_Immadisetty_python_analytics_realtime)
+
+By Amarnath Immadisetty.
+
+- A real-time customer analytics pipeline has six layers: ingestion, stream processing, storage, an ML engine, an API delivery layer with push or pull, and monitoring.
+- Partition Kafka topics by customer or event type to keep ordering, and enable compression such as Snappy for higher throughput.
+- Use Spark or Flink to enrich events with customer profiles from Redis or DynamoDB, keep hot data in DynamoDB or Elasticsearch, and archive history in S3 or HDFS.
+- Train models offline with PyTorch, keep them in a central model registry, serve them via FastAPI or TensorFlow Serving, and use a feature store like Feast for real-time features.
+- Match the architecture to the volume: a handful of transactions an hour needs no Kafka and may suit batch processing, while high volumes need consumer groups, sharding and dead letter queues.
+
+### [Next-Gen SAP BW Migration: Seamless AWS Cloud Transformation with Enhanced Performance and Scalability](https://www.conf42.com/Python_2025_Gopikrishna_Yeturi_sap_migration_performance)
+
+By Gopikrishna Yeturi.
+
+- Start an SAP BW migration by assessing data volumes, which often run from terabytes to petabytes, and mapping every dependency on ERP systems, data sources and reporting tools.
+- AWS Migration Hub tracks progress across teams, AWS Server Migration Service automates server moves, and AWS Database Migration Service replicates databases with minimal downtime.
+- For large datasets, store data in Amazon S3 and use AWS Direct Connect for a private 1 to 10 Gbps link instead of internet-based transfers.
+- Run SAP BW on memory-optimized EC2 instances with provisioned IOPS EBS volumes, and use Auto Scaling to follow fluctuating analytical workloads.
+- After migration, run functional testing of data loads and reports, performance testing under realistic loads, and security testing to stay audit-ready.
+
+### [Python-Powered Performance: Mobile App Optimization at Scale](https://www.conf42.com/Python_2025_Jaspreet_Kumar_python_performance_optimization)
+
+By Jaspreet Kumar.
+
+- Shrink app size with resource shrinking, vector drawables, WebP image compression, removal of unused code paths and ProGuard, so downloads, installs and startup get faster.
+- Lazy load heavy graphics, video and secondary features only when requested, so core functionality appears instantly and memory use at launch stays low.
+- Combine in-memory and persistent caching with mobile-optimized storage and tuned queries to cut redundant network calls and keep the app usable on weak connections.
+- Move heavy work to background threads so the UI never freezes, and watch real-time performance metrics to find latency and memory bottlenecks.
+- Validate every optimization with A/B tests and user feedback loops, an approach credited with a 7% gain in user retention and 10% revenue growth.
+
+### [Python for Passwordless Authentication: Implementing FIDO2 and WebAuthn for a Secure Future](https://www.conf42.com/Python_2025_Sairam_Durgaraju_fido2_webauthn)
+
+By Sairam Durgaraju.
+
+- FIDO2 replaces passwords with public key cryptography: registration creates a key pair, the server stores the public key and the private key never leaves the user's device.
+- At login the server sends a challenge, the device signs it with its private key after a biometric or security key check, and the server verifies the signature against the stored public key.
+- A Python backend needs Python 3.7 or newer, Flask or FastAPI and the fido2 package to expose register and authenticate endpoints that can be tested with curl or Postman.
+- WebAuthn works in Chrome, Edge, Firefox and Safari, with Windows Hello, macOS and Android biometrics, and USB, NFC or Bluetooth keys such as YubiKey and Titan.
+- Validate authenticators with the FIDO Metadata Service, log failed authentication attempts into a SIEM with alerts, and add OTP as a second factor where needed.
+
+### [Revolutionizing AI with Python: Deep Learning's Role in Reinforcement Learning, Generative Models, and Cybersecurity](https://www.conf42.com/Python_2025_Chirag_Gajiwala_ai_python_cybersecurity)
+
+By Chirag Gajiwala.
+
+- GANs currently lead in realistic image generation, while variational autoencoders are probabilistic models well suited to anomaly and threat detection in security data.
+- Graph neural networks can map relationships in security data and surface anomalies that SIEM tools like Splunk may miss, and work best combined with existing tools.
+- Start anomaly detection with simple models such as Isolation Forest or XGBoost before moving to RNNs or transformer-based time series models like TimeGPT.
+- PySpark can ingest data from a REST API into a Spark DataFrame, transform it at scale and write it to stores such as Cassandra, MongoDB or Elasticsearch, and integrates well with Kafka.
+- A demo trained Isolation Forest on cleaned vulnerability data using CVSS score, severity and complexity features to flag high-complexity, CVSS-above-6 entries as anomalies.
+
+### [Secure by Design: Resilient Cloud Applications with Python](https://www.conf42.com/Python_2025_Sandeep_Batchu_secure_cloud_applications)
+
+By Sandeep Batchu.
+
+- Zero Trust drops the idea of a trusted network perimeter: every user and device is verified continuously, gets least privilege access and is boxed in by micro-segmentation.
+- Combine role-based access control with adaptive authentication that weighs device, location and behavior, plus multi-factor authentication using passwords, biometrics and OTPs.
+- Machine learning behavior analytics learn normal user and application patterns to flag anomalies faster and more accurately than manual, rule-based threat detection.
+- Micro-segmentation with software-defined network policies and VLAN controls splits the network into isolated segments, limiting what an attacker can reach after one breach.
+- Automating compliance checks for GDPR, CCPA and HIPAA can cut audit preparation time by about 80%, and serverless automation can speed incident response by around 65%.
+
+### [SMS Spam Detection Using Python](https://www.conf42.com/Python_2025_Ajay_Krishnan_Prabhakaran_sms_spam_python)
+
+By Ajay Krishnan Prabhakaran.
+
+- A spam classifier starts with a diverse, manually labelled dataset of spam and ham messages, since label quality sets the ceiling for supervised learning.
+- Preprocessing removes special characters, numbers and punctuation, lowercases text, tokenizes it and drops stop words before vectorizing with CountVectorizer or TF-IDF.
+- TF-IDF weights words that are frequent in one message but rare across the dataset, which highlights the terms most indicative of spam.
+- Naive Bayes is a fast, simple baseline for text classification, while SVM with kernel functions handles data that is not linearly separable.
+- Accuracy misleads on imbalanced data, so evaluate with precision, recall and F1 using cross-validation, and keep false positives low so real messages are not filtered.
+
+### [Transforming Loan Applications with a Mobile-First Borrower Portal](https://www.conf42.com/Python_2025_Ravi_Chandra_Chinta_loan_mobile_portal)
+
+By Ravi Chandra Chinta.
+
+- A legacy loan portal without real mobile support saw a 60% abandonment rate among mobile users, which made a mobile-first redesign the top priority.
+- The new portal rests on an adaptive interface for phone, tablet and desktop, intelligent document processing with MuleSoft IDP plus e-signatures, and a real-time loan dashboard for borrowers.
+- After the redesign, average application time fell from 25 minutes to under 15, support calls dropped by 40% and customer satisfaction rose by 35%.
+- Real-time status updates and clear communication built borrower confidence and cut application errors, while a continuous feedback loop kept the portal evolving with user behavior.
+
+### [Python-Powered Fraud Detection: High-Performance ML Systems with NumPy, PyTorch, and Ray](https://www.conf42.com/Python_2025_Vinod_Upputuri_fraud_ml_numpy)
+
+By Vinod Upputuri.
+
+- Combine supervised learning on labeled transactions, unsupervised anomaly detection for unknown patterns, and deep learning, which was credited with cutting card-not-present fraud by 76 percent.
+- Real-time scoring of around 100,000 transactions per second with about 50 millisecond response lets systems block suspicious payments, such as a sudden purchase abroad, before they settle.
+- Behavioral biometrics like typing rhythm, swipe gestures and touch pressure build a per-user fingerprint that sharply reduces account takeover attempts.
+- Roll out fraud models in phases: define objectives, audit data quality and gaps, compare models for adaptability and explainability, then monitor with feedback loops before expanding.
+- Static models go stale as fraud evolves, so continuous retraining, explainable decisions for customers and regulators, and bias checks on training data are required.
+
 ## Conf42 DevOps 2025 (2025-01-23)
 
 ### [Revolutionizing DB OPS with Rapydo](https://www.conf42.com/DevOps_2025_Matan_Nataf_db_ops_rapydo)
@@ -10594,6 +13088,408 @@ By Deepu K Sasidharan.
 - Isolate workloads in namespaces, restrict pod and cluster traffic with network policies, and cap CPU, memory and disk with resource quotas, limit ranges and container limits to blunt denial of service.
 - Never run containers as root, build from slim official images with pinned tags, and fail the CI/CD pipeline when image scanners such as Clair, Anchore or Snyk find vulnerabilities.
 
+## Conf42 Prompt Engineering 2024 (2024-11-14)
+
+### [Model-Based Input Validation for Preventing Prompt Injection Attacks](https://www.conf42.com/Prompt_Engineering_2024_Hilik_Paz_modelbased_input_validation)
+
+By Hilik Paz.
+
+- Prompt injection works like SQL injection: user input is mixed with coded instructions, letting attackers override behavior or leak the internal prompt.
+- Validate each input field with a separate meta prompt before the main LLM call, describing the expected type, category, intent and examples, such as a location for trip planning.
+- Put validator rules in the system message and the user input inside a JSON object in the user message, so the model treats input as data rather than instructions.
+- Require the validator to echo a randomly generated secret in its JSON output, so code can detect when the meta prompt itself has been tampered with.
+- Prefer allow-listing what valid input looks like over deny-listing malicious content, and test the validator against datasets of valid and malicious inputs across models.
+
+### [AI Orchestration: Getting Super Agents to Complete a Mission](https://www.conf42.com/Prompt_Engineering_2024_Batandwa_Mgutsi_ai_orchestration_superagents)
+
+By Batandwa Mgutsi.
+
+- Split an agent into layers from abstract to concrete, so the top layer only knows which data source to ask while lower layers generate the actual SQL queries.
+- Insert a security layer between the top layer and the data layer, for example one that checks the sender's email against an allow list before customer data is returned.
+- Use a proxy-to-expert pattern: one main agent faces the user and forwards questions to specialist agents, such as customer and sales experts.
+- Reduce hallucinations by choosing a model suited to the task, using chain-of-thought and few-shot prompting, grounding answers with RAG, and lowering temperature.
+- Limit the impact of hallucinations with hybrid workflows where humans approve high-stakes actions like sending refunds, plus monitoring tools such as LangSmith.
+
+### [Predictive Network Maintenance: How AI Forecasts System Failures](https://www.conf42.com/Prompt_Engineering_2024_Akshat_Kapoor_predictive_network_failures)
+
+By Akshat Kapoor.
+
+- Link failures such as fiber cuts or link misconfiguration cause about 32% of network failures, followed by software bugs and human error at about 18% each.
+- Reactive maintenance misses gray failures, where a path is technically up but cannot meet quality of experience needs, while predictive models can detect them.
+- Start a predictive maintenance model by defining the fault type and forecasting horizon, then combine historical fault records with real-time alarms, flow telemetry and packet loss, jitter and latency signals.
+- LSTM, decision trees and random forests are common fault predictors, and hybrid supervised plus unsupervised learning usually detects faults best.
+- Tune predictive engines to minimize false positives even at the cost of missing some faults, and keep reactive mechanisms to revert wrong predictions.
+
+### [GepAI in Development Processes and Dev Tools](https://www.conf42.com/Prompt_Engineering_2024_Bohdan_Snisar_gepai_development_tools)
+
+By Bohdan Snisar.
+
+- LLMs are strong in requirements engineering: turning unstructured requests into specs and user stories, highlighting unknowns, and mining requirements from user reviews.
+- Replit suits fast prototyping in Python and JavaScript, while Cursor helps with code completion and edits but struggles with large projects.
+- Test generation is where LLMs show the clearest value, producing more edge cases than developers usually write, and a Meta paper describes a pipeline that raises unit test coverage automatically.
+- AI pull request reviewers such as CodeRabbit catch issues humans miss and vice versa, making a good combination for code review.
+- LLMs work well for boilerplate, tests and unfamiliar tasks, but poorly for refactoring complex legacy code, and unsupervised generated code raises code churn and maintenance effort.
+
+### [Optimizing Retail Forecasting Through Advanced AI Models: The Role of Prompt Engineering](https://www.conf42.com/Prompt_Engineering_2024_Sijo_Valayakkad_Manikandan_retail_forecasting_ai)
+
+By Sijo Valayakkad Manikandan.
+
+- Retail forecasting needs differ by horizon: over 24 months drives product design and contracts, 3 to 24 months assortment planning, and 1 to 12 weeks staffing, replenishment and clearance.
+- Chain of thought prompts make the model walk through data preparation, model exploration and test evaluation so no critical forecasting step is skipped.
+- Tree of thought prompts compare traditional, machine learning and hybrid approaches such as ARIMA with XGBoost before recommending one for the data's seasonality and volatility.
+- Self refine prompts ask the model to build a SARIMA forecast, critique it with metrics like MAPE, spot underestimated holiday peaks and add exogenous variables to fix them.
+- Closed-ended prompts that name exact columns, steps and libraries like pandas, statsmodels and Plotly reduce hallucination and make generated EDA and preprocessing scripts usable.
+
+### [Prompt Engineering in Reinforcement Learning: AI-Driven Assessments for Continuous Learning and Skill Development](https://www.conf42.com/Prompt_Engineering_2024_Vijay_Valaboju_learning_promptengineering_ai)
+
+By Vijay Valaboju.
+
+- In an RL learning system the agent is the learner or adaptive system, the state is the learner's knowledge level, actions are the system's choices, and rewards are feedback on performance.
+- RL-driven curricula adjust in real time, for example introducing advanced math topics early when a learner excels, using accuracy and response time as signals.
+- Adaptive assessments change question difficulty as the learner answers, such as targeting a developer's weak areas while preparing for a cloud computing certification.
+- Dynamic gamification adapts badges, points and achievements to each learner's skill level and can nudge balance, like rewarding writing tasks for a learner who favors speaking.
+- Algorithmic bias, interpretability and the complexity of human learning remain the main challenges, with integration of RL and NLP a promising direction.
+
+### [Unlocking the Future of HR Tech: How to Build Intelligent Conversational AI Experiences](https://www.conf42.com/Prompt_Engineering_2024_Marina_Goplacheva_hrtech_conversationalai_intelligent)
+
+By Marina Goplacheva.
+
+- Conversational AI suits HR because employees can ask in their own words instead of learning HR terminology or navigating many separate enterprise systems.
+- It can be layered on top of existing HR platforms without re-engineering them, which removes much of the change management a new HR system usually requires.
+- Personalized conversational experiences at scale need codified descriptions and dictionaries of employee data that the LLM can query, not just clean data.
+- Usage data showed employees treat HR assistants as utilitarian tools, so heavy anthropomorphism mostly sets wrong expectations.
+- Combine natural language with micro UIs, surface the assistant where employees already work, and keep rigid controls for regulated cases like payroll.
+
+### [Prompt Engineering: Mastering the Art and Science of AI Communication](https://www.conf42.com/Prompt_Engineering_2024_Charlie_Reynolds_promptengineering_science_art)
+
+By Charlie Reynolds.
+
+- Specific prompts get better answers: ask for the weather in Paris next Tuesday morning for a business trip rather than just the weather, and the model may add useful context.
+- Prompt like a director: instead of asking for an article about AI, ask for a 500-word article on AI's impact on healthcare using statistics from the last five years.
+- AI orchestration chains specialized models, for example one that summarizes, one that checks for bias and one that assembles the final output, each with its own prompt.
+- Pair a customer service chatbot with a sentiment analysis model that detects frustration and hands the conversation to a human when needed.
+- Iterate on prompts and ask the AI itself what is suboptimal about a prompt and how to improve it.
+
+### [How you can trick your company into hiring ChatGPT](https://www.conf42.com/Prompt_Engineering_2024_Daniel_Pries_chatgpt_hiring_trick)
+
+By Daniel Pries.
+
+- After ChatGPT 3.5 launched, running the company's automated coding assessment questions through it showed many could be solved easily, so those questions had to be retired.
+- On a Java ConcurrentHashMap question, the ChatGPT answer was closer to correct than the interview rubric itself, showing generated answers can outperform the gatekeepers.
+- Competency-based interview questions in the STAR format can be answered convincingly with light prompting, so a well-structured answer is no proof of real experience.
+- Watch for interview fraud such as lips not matching audio or keyboard sounds while the candidate supposedly speaks, and scrutinize sourcing vendors that send fraudulent candidates.
+- Add live social checks, like asking a candidate to read and respond to a handwritten note on camera, because automated tests and adaptive screens alone are now one prompt away from being beaten.
+
+### [Azure AI Prompt Flow, Vectors & Embeddings: End-to-End Chatbot Web App with Your Own Data](https://www.conf42.com/Prompt_Engineering_2024_Konstantinos_Passadis_azure_promptflow_chatbot)
+
+By Konstantinos Passadis.
+
+- An Azure AI Hub holds shared networking, IAM and connected resources such as Key Vault, storage, a container registry and AI Search, with separate projects created underneath it.
+- Uploading PDFs through Azure AI Studio builds a vector index automatically: documents are cracked, chunked, embedded with an Azure OpenAI embeddings deployment and stored in Azure AI Search.
+- Cloning the Q&A on your data Prompt Flow template and pointing its lookup step at the registered index gives a working retrieval chatbot with citations without writing code.
+- Prompt Flow variants let you test up to three different system messages or flavors of the same flow side by side before choosing one to deploy.
+- A deployed flow becomes a key-authenticated REST endpoint whose consume snippet can be pasted into a Flask app, keeping the API key and endpoint in App Service environment variables.
+
+### [Optimizing Cloud Efficiency with AI-Powered Prompt Engineering: Cost-Effective Strategies for Cloud-Native Platforms](https://www.conf42.com/Prompt_Engineering_2024_Hari_Yerramsetty_cloud_efficiency_promptengineering)
+
+By Hari Yerramsetty.
+
+- About 30% of cloud spending comes from resource mismanagement, such as test instances and abandoned features that are never decommissioned.
+- Watch hidden cost drivers: detached EBS volumes still billed, S3 buckets without lifecycle policies, over-provisioned RDS IOPS, and cross-account data transfer through NAT gateways and VPC peering.
+- Right-size with AWS Trusted Advisor and Kubernetes requests and limits, autoscale both up and down, use spot instances for CI/CD and batch jobs, and reserved instances for 24/7 workloads.
+- Make cost visible with AWS Cost Explorer, budgets with forecast alerts, and cost allocation tags so teams can track unit economics per project.
+- Use role prompting such as asking an LLM as a FinOps expert to explain unblended vs amortized costs or analyze why an invoice rose, and build agents with LangChain or CrewAI to shut down idle resources.
+
+### [Harnessing Cloud Technologies for Intelligent Healthcare Solutions: A Data-Centric Perspective](https://www.conf42.com/Prompt_Engineering_2024_Praveen_Valaboju_healthcare_cloud_data)
+
+By Praveen Valaboju.
+
+- Automating builds and deployments with GitHub Actions and Docker containers lets healthcare IT release updates more often and cut deployment issues by about 50 percent.
+- Kubernetes auto scaling and multi-node failover keep healthcare applications available during demand spikes such as public health emergencies.
+- Documentum unifies structured and unstructured medical data, from demographics to imaging, with audit trails of document access that support HIPAA compliance.
+- Convolutional neural networks can spot patterns in radiology images, and predictive models on historical data enable early intervention for conditions like diabetes and heart disease.
+- Metadata-driven Documentum workflows combined with neural networks can update patient EHRs automatically, flag missing information and suggest diagnostic tests.
+
+### [Optimizing IT Performance in Complex Systems: The Role of AI and Prompt Engineering](https://www.conf42.com/Prompt_Engineering_2024_Ravitej_Veeramachaneni_performance_ai_it)
+
+By Ravitej Veeramachaneni.
+
+- Performance issues persist because interconnected cloud infrastructure, microservices and IoT devices multiply bottlenecks, and a slow microservice or database can cascade through an entire application.
+- Restarting a component often clears a performance problem without revealing its cause, which makes root cause isolation one of the hardest parts of the job.
+- Machine learning based monitoring enables real-time anomaly detection, and AI-driven root cause analysis, distributed tracing and chaos engineering help catch issues before users notice.
+- Optimizations carry trade-offs such as speed versus data consistency or extra authentication layers adding latency, and fixing one area can break an integrated system.
+- Engineers need cross-functional skills across code and DevOps, a proactive rather than reactive mindset, and the ability to explain performance impact to non-technical stakeholders.
+
+### [Prompt Engineering: Challenges, Considerations, and Best Practices](https://www.conf42.com/Prompt_Engineering_2024_Aditi_Godbole_promptengineering_challenges_bestpractices)
+
+By Aditi Godbole.
+
+- Structure a prompt as relevant context, a clearly stated task, the desired format, examples where helpful, and any constraints.
+- A vague request like writing emergency evacuation instructions yields generic output, while naming a 1000-seat concert hall, emergency types, accessibility needs and format produces usable instructions.
+- Treat prompting as a loop: start with a basic prompt, evaluate the response, identify issues, refine and repeat.
+- Use chain-of-thought prompting, role assignment, few-shot examples, system instructions, conditional prompts and temperature to steer accuracy and creativity.
+- Validate prompts with accuracy, task completion, relevance, bias and consistency checks, and test with real users.
+
+### [How I Prompted AI to Build a Pregnancy App I Could Trust](https://www.conf42.com/Prompt_Engineering_2024_Rizel_Scarlett_pregnancy_ai_privacy)
+
+By Rizel Scarlett.
+
+- Many pregnancy and period tracking apps share personal health data widely, which can lead to unwanted targeted ads, especially painful after a miscarriage.
+- Decentralized web nodes are open source encrypted personal data stores where JSON protocols define who can create, read, write or query each record, such as only the user, provider or partner.
+- Goose is an open source developer agent that runs locally, uses the LLM of your choice to plan, executes shell commands, and checks in before risky steps or when commands fail.
+- For a new technology the model does not know, paste the relevant documentation into a Goose hints file so the agent has the context it needs.
+- A plan.yaml with a kickoff message and ordered tasks lets Goose build a Next.js due date calculator that writes its records into the user's own decentralized web node.
+
+### [Exploring Copilot Capabilities](https://www.conf42.com/Prompt_Engineering_2024_Peter_De_Tender_copilot_capabilities_microsoft)
+
+By Peter De Tender.
+
+- A strong Copilot prompt states the goal, the context, the source to use and the expected output, for example a seven-bullet summary of a financial report for an executive meeting.
+- Copilot for Microsoft 365 switches between web answers from the model's training data and work answers grounded in your OneDrive, SharePoint, email and Teams data via Microsoft Graph, without using your data for training.
+- In PowerPoint, one prompt can turn a source document into a full deck with outline, slide content, images and speaker notes, and Copilot Lab offers vetted sample prompts per app.
+- GitHub Copilot with the @workspace keyword explains code across a whole project, adds integrations like Azure Key Vault, writes documentation and can rewrite C# into Python.
+- For custom copilots, Copilot Studio offers low-code templates and third-party connectors, while Azure AI Studio lets developers mix GPT, Llama, Phi and Mistral models and set system prompts.
+
+### [Ethical AI Through Prompt Engineering: Mitigating Bias and Reducing Hallucinations in Conversational Systems](https://www.conf42.com/Prompt_Engineering_2024_Parvin_Gasimzade_ethical_ai_bias)
+
+By Parvin Gasimzade.
+
+- LLMs inherit bias and misinformation from public training sources such as books, websites, Wikipedia and Reddit, along with imbalanced data, feature selection and subjective labeling.
+- Hallucinations come from low quality data, missing context and hard inputs like sarcasm or cultural references, where the model fills gaps with fabricated facts.
+- Retraining fixes such as diverse datasets, debiasing, fine-tuning and bias audits work but are costly, so prompt engineering is a faster first line of defense.
+- Few-shot examples and chain of thought prompting, which shows step-by-step reasoning in the example answer, measurably improve accuracy on tasks like math problems.
+- The MRKL framework from AI21 Labs routes parts of a request to external tools like a calculator, weather service or stock price API instead of letting the model guess.
+
+### [Ethical Dimensions of AI in Educational Technology: Navigating Innovation with Accountability, Privacy, and Equity](https://www.conf42.com/Prompt_Engineering_2024_SantoshKumar_Pulijala_ethical_challenges_privacy)
+
+By SantoshKumar Pulijala.
+
+- Adaptive learning platforms have been linked to a 2.5 times gain in math skills and immersive VR to about 7 percent better test scores, but these gains bring ethical duties.
+- Compliance with FERPA and GDPR is not enough: US schools reported 408 cyber incidents in 2020, so edtech needs strong security and clear privacy policies for academic and behavioral data.
+- The digital divide remains large, with about 25 percent of students in low income countries having digital resources versus 96 percent in high income countries.
+- AI used in student evaluation must be explainable and overseen by humans, as the UK A level grading algorithm showed when it downgraded students from disadvantaged backgrounds.
+- Responsible edtech combines data governance and audits, privacy by design, bias audits of algorithms, balanced screen time and digital literacy programs.
+
+### [Optimizing AI Interactions: Techniques in Prompt Engineering for Enhanced Model Performance](https://www.conf42.com/Prompt_Engineering_2024_Reetha_Vadakkekkara_ai_interactions_performance)
+
+By Reetha Vadakkekkara.
+
+- Prompts fall into three useful types: instructional prompts that set format or style, contextual prompts that supply background, and interactive prompts that explore a topic through follow-up questions.
+- Adding specifics changes answers sharply: a balanced diet request becomes far more useful once it names a six year old girl or a ten year old boy with eyesight problems.
+- Format constraints such as bullet points, at most 10 lines, or a five sentence paragraph are followed reliably and keep responses focused.
+- Showing an example of the desired structure, asking for step-by-step reasoning, or requesting several perspectives through tree of thought prompting improves answer quality.
+- Never trust a response fully: check relevance, coherence and accuracy against the model's training cutoff, and compare outputs from reworded versions of the same prompt.
+
+### [Real-Time Data for Generative Feedback Loop (GFL) Automation](https://www.conf42.com/Prompt_Engineering_2024_Bobur_Umurzokov_realtime_data_automation)
+
+By Bobur Umurzokov.
+
+- A generative feedback loop vectorizes LLM outputs and saves them back to the vector database, so generated content becomes input for future queries instead of a one-way result.
+- Real-time GFL fits data that changes often, such as property listings whose price, availability and features update and must stay searchable.
+- A real-time pipeline detects database changes, generates enriched descriptions with an LLM, computes embeddings, and writes them to a vector store within milliseconds.
+- In the demo, a Supabase webhook on insert sends Airbnb listings to a GlassFlow Python transformation that calls OpenAI and sinks embeddings into a Weaviate collection.
+- Storing enriched listings in Weaviate lets users search in plain language, like a luxury apartment with a nice view, instead of writing SQL.
+
+### [Codeless Generative AI Pipelines: Prompt Automation](https://www.conf42.com/Prompt_Engineering_2024_Tim_Spann_codeless_ai_automation)
+
+By Tim Spann.
+
+- Embedding models turn unstructured data such as documents, images, emails and logs into vectors that a vector database can search with approximate nearest neighbor similarity.
+- Milvus can run pip-installed in a notebook, in Docker, in a cluster or in Zilliz Cloud with the same code, and supports dense and sparse embeddings, filtering and re-ranking.
+- Caching popular questions in a vector collection and matching near duplicates with scalar filtering plus vector search can answer queries without calling the LLM at all.
+- Apache NiFi 2.0 runs Python processors, so a dataflow can ingest, clean, chunk, vectorize and enrich data and build prompts from templates without hand-written glue code.
+- Kafka acts as the central hub that distributes these workloads to Flink, Ray, Spark or directly into Milvus, and results can be routed back to Slack, Discord or REST.
+
+### [Inside Multimodal Models](https://www.conf42.com/Prompt_Engineering_2024_Bethany_Jepchumba_multimodal_models_data)
+
+By Bethany Jepchumba.
+
+- Single-modality models cover one sense each: GPT models for text, Whisper for speech and DALL-E for images, while multimodal models reason across text, images and audio together.
+- Attention lets models weigh the relevant parts of an input within and across modalities, and transformers combine modality-specific encoders through a shared layer.
+- CLIP trains image and caption encoders into one vector space, pulling matching pairs together and pushing mismatched pairs apart, which enables classification and image generation.
+- GPT-4o can describe photos, spot anomalies in images, explain a Power BI dashboard and suggest new metrics, translate text in photos, and turn charts into code.
+- Azure OpenAI offers GPT-4o, GPT-3.5 Turbo, Whisper and DALL-E for building multimodal applications.
+
+### [The Disruptive Potential of On-Device Large Language Models](https://www.conf42.com/Prompt_Engineering_2024_Rishab_Mehra_ondevice_models_ai)
+
+By Rishab Mehra.
+
+- Running LLMs on device removes the privacy risk of sending personal data to a provider and any intermediary, and the smaller models needed also cut the carbon footprint.
+- Today's laptops comfortably run models of about 7 to 10 billion parameters with Ollama, such as Llama 3.1 8B, while the 70B model would not fit in memory.
+- Task-specific models win on device: the 7B CodeQwen scored 78 on a coding benchmark versus about 73 for Llama 3.1 8B and produced a nearly working Minesweeper game.
+- Apple Intelligence already runs style transfer, dictation, notification summaries and downloaded-language translation in airplane mode, while full summarization still needed the internet.
+- Reaching GPT-4o quality on device likely needs hardware for around 30 billion parameters, more specialized models, LoRA adapters and better compression.
+
+### [From Proof of Concept to Production: Practical Strategies for Implementing Domain-Specific LLMs](https://www.conf42.com/Prompt_Engineering_2024_Chaitanya_Pathak_largemodels_proof_production)
+
+By Chaitanya Pathak.
+
+- Move from eyeballing at the POC stage to metric-driven development early, building a human-labeled gold-standard eval dataset from the start.
+- Evaluate RAG with the Ragas framework: F1 for retrieval, plus faithfulness and answer relevancy for generation, then work toward LLM-as-a-judge automation.
+- Semantic chunking beat fixed and content-based chunking for this use case, and vocabulary mismatch with BM25 and TF-IDF pushed the team toward dense retrievers.
+- Cross-encoder reranking with Cohere Rerank outperformed bi-encoders, and hierarchical indexing with parent and child nodes improved precision.
+- Every component that uses an LLM, such as query decomposition with chain of thought, needs careful prompt engineering, prompt versioning and unit tests with Promptfoo.
+
+### [Can LLMs Understand the Linux Kernel? An LLM-Powered Approach to Understanding Large Codebases](https://www.conf42.com/Prompt_Engineering_2024_Yusheng_Zheng_linux_llm_codebases)
+
+By Yusheng Zheng.
+
+- In-context learning, RAG and fine-tuning struggle with high-level questions about huge codebases like the Linux kernel, because of context limits, retrieval precision and cost.
+- Code-Survey treats LLMs as survey participants: each commit, email or discussion is answered against a designed questionnaire, turning unstructured history into a structured dataset.
+- Applied to the eBPF subsystem, the survey showed new eBPF instructions coincide with more verifier bugs, and new helpers or kfuncs usually require verifier changes.
+- Predefined answer categories, an explicit 'not sure' option, agent self-review and consistency checks reduce hallucinated or contradictory survey answers.
+- Human experts are still needed to design survey questions and validate results, with LLVM and Kubernetes planned as next targets.
+
+### [Turning AI into API: Extracting Structured Data from Images with OCR and LLM](https://www.conf42.com/Prompt_Engineering_2024_Vladimir_Pesterev_ocr_llm_data)
+
+By Vladimir Pesterev.
+
+- OCR services such as Amazon Textract, Google Cloud Vision or the free Tesseract.js turn images into text, but that text is unstructured and full of irrelevant content.
+- Passing OCR output to an OpenAI model with JSON mode on and a function tool defining a JSON schema returns receipt line items, subtotal and total as structured data.
+- Deno's built-in HTTP server via Deno.serve makes a minimal API that takes a receipt image URL, runs Tesseract.js and returns the extracted JSON.
+- A system message framing the model as a receipt analysis tool plus a clear user prompt with the OCR text is enough for a working pipeline on GPT-3.5.
+- Production use still needs argument validation and token optimization, since the demo misread one amount even though it captured every field.
+
+### [Meta-Search in Real Estate: Streamlining Property Search Across Multiple Platforms with Machine Learning](https://www.conf42.com/Prompt_Engineering_2024_Kirill_Mozheykin_metasearch_realestate_property)
+
+By Kirill Mozheykin.
+
+- Real estate metasearch aggregates listings from MLS databases and sites like Zillow, Redfin and Realtor, normalizes terms and formats, and removes duplicates into one feed.
+- Flatfy aggregates listings from over 10,000 websites in 30 countries, using machine learning to filter duplicates, fill in missing data and predict prices.
+- Combine collaborative filtering on user clicks and searches with content-based filtering on price, size, location and amenities for personalized recommendations.
+- Rank listings with BM25 and vector space models, and use NLP models like BERT to understand intent and synonyms such as condo and apartment in conversational queries.
+- Convolutional neural networks let users search by visual features like kitchens or pools, remove duplicate and watermarked images, and feed automated property valuations.
+
+### [Leveraging Machine Learning to Create a Reliable Anti-Fraud System](https://www.conf42.com/Prompt_Engineering_2024_Pavel_Zapolskii_machinelearning_antifraud_systems)
+
+By Pavel Zapolskii.
+
+- Define fraud as customer actions the company did not intend that degrade a key metric, then track that metric per user, such as attempts per level in a game or payment cost in fintech.
+- A billing document with a fixed exchange rate gives customers a free option to pay only when the rate moves in their favor, a payment fraud with positive expected value.
+- Gradient boosting on time series of a payment cost metric, broken down by segment like country or payment system, surfaces anomalies better than neural networks, which degrade quickly as fraud adapts.
+- Split a broad cost metric into separate metrics per fraud type and use an ensemble, and during peak load run a simplified model or recompute anti-fraud a few minutes later.
+- Combine analysts, ML models and an operations team as independent filters, sending borderline cases to humans and monitoring PR AUC and false positive rate.
+
+### [AI-Powered Digital Product Management: The Smart Shortcut from Idea to Market-Ready Solution](https://www.conf42.com/Prompt_Engineering_2024_Sabarinath_Viji_Selvam_productmanagement_ai_solutions)
+
+By Sabarinath Viji Selvam.
+
+- AI can draft product specifications to roughly 75 percent completion, leaving the product manager to polish the last mile before handing them to engineering.
+- Strategy, specs, user research synthesis and roadmap ideas are highly exposed to AI, while stakeholder alignment and leading with influence see only moderate impact.
+- The PM, designer and engineer trifecta may merge into a hands-on product alchemist role, flattening product orgs and shrinking teams by an estimated 40 to 50 percent.
+- Giving ChatGPT a researcher persona plus PM terms like TAM, ICE or MoSCoW yields useful market sizing, feature lists per user segment and a first prioritization to validate with users.
+- Uploading a churn dataset to ChatGPT produces a correlation matrix and segment analysis in minutes, work that might wait days or weeks in an analytics team backlog.
+
+### [AI-Powered Personalization: Crafting Hyper-Relevant User Experiences](https://www.conf42.com/Prompt_Engineering_2024_Olanrewaju_Oyedele_personalization_ai_userexperience)
+
+By Olanrewaju Oyedele.
+
+- Personalization has moved from static demographic segments to real-time dynamic user profiles that update continuously as each user interacts.
+- Collaborative filtering recommends items liked by similar users, while neural networks combine clicks, dwell time and purchase patterns into a nuanced preference profile.
+- Recommendations drive about 35 percent of Amazon sales, and Spotify's Discover Weekly uses collaborative filtering to build a fresh personal playlist each week.
+- Build trust with clear data usage policies, opt-in choices, GDPR and CCPA compliance, and regular audits of algorithms for bias.
+- Start by mapping data sources and setting goals like retention, train on diverse data to avoid bias, and keep refining models as preferences shift.
+
+### [A Large Language Model Took Me on Vacation](https://www.conf42.com/Prompt_Engineering_2024_Jorrik_Klijnsma_models_vacation_ai)
+
+By Jorrik Klijnsma.
+
+- An LLM has no absolute knowledge: asked who the son of Mary Lee Pfeiffer is, it may invent an answer, yet it correctly names her when asked who Tom Cruise's mother is.
+- Errors in generated text are harder to spot than in images, because reading text is learned rather than natural perception, so verify text output carefully.
+- Use formatting to give structure: backticks for code, triple quotes for quoted material, line separators, headings with colons, lists, placeholders and XML tags, which work especially well with Claude.
+- The unfinished chat prompt simulates a conversation, such as with a support employee, and stops where the answer should start so the model completes it in context.
+- Instead of telling the model to act as a role, embed the context in the conversation itself, like addressing an artist with five number one hits when asking for road trip lyrics.
+
+### [Prompt Engineering Simplified](https://www.conf42.com/Prompt_Engineering_2024_Dan_Cleary_promptengineering_ai_simplified)
+
+By Dan Cleary.
+
+- Use the system message for high-level role, context, behavior and format rules, and the user prompt for the specific task and contextual details.
+- Best practices do not transfer across models: chain-of-thought prompting reduced PaLM 2's performance, and self-optimized prompts differed even within the Llama 2 family, so test per model.
+- Few-shot prompting gets most of its gains from one or two examples; start with two to five diverse, randomly ordered examples in a common format, since more can degrade results.
+- Persona prompting helps with tone and style but not accuracy: in a 2,000-prompt MMLU test, telling the model it was a genius scored worst.
+- Structure prompts with headers and delimiters, give the model room to think, and use meta prompting with the model to draft and refine prompts.
+
+### [Enhancing Drug Launch Success Through Prompt-Driven Sales Data Analytics in the Pharmaceutical Industry](https://www.conf42.com/Prompt_Engineering_2024_Harpreet_Singh_druglaunch_promotions_pharmaceutical)
+
+By Harpreet Singh.
+
+- Developing a drug costs around $2.6 billion and about 60% of launch revenue comes in the first six months, so launch strategy must be optimized early.
+- AI-driven segmentation of prescriber, patient, claims and hospital data identifies high-potential physicians to target before and after launch.
+- Real-time data processing cuts market response time from about 15 days to around three, letting teams adjust launch strategy within 72 hours.
+- A 15 to 20% prescriber conversion rate in the first three months correlates with roughly 85% probability of hitting first-year targets, alongside patient persistency and adherence.
+- Pilot predictive models in a single territory, gather sales and marketing feedback, then fine-tune before a national rollout, backed by strict data quality governance.
+
+### [Prompt Engineering: An Art, a Science, or Your Next Job Title?](https://www.conf42.com/Prompt_Engineering_2024_Maxim_Salnikov_promptengineering_ai_job)
+
+By Maxim Salnikov.
+
+- For English text, 100 tokens is roughly 75 words, and token counts drive both the cost of a call and the hard context limit, so estimate them early.
+- Pick a model by starting with the most capable one, finding the best prompt, then stepping down to cheaper models until quality drops, and use cheap models for summarization and classification.
+- Shrink prompts by removing extra whitespace, testing data formats such as dates, using pipe-separated tables instead of JSON, and trying LLMLingua, which can compress prompts up to 20 times.
+- Give the model an out such as answering I don't know, add a few examples where it failed before, and use step-by-step reasoning to fix wrong answers.
+- The strongest defense against hallucination is retrieval augmented generation: inject the relevant sources into the prompt and instruct the model to answer only from them.
+
+### [Optimizing Reliability Across Domains: SRE Practices in Various Industries](https://www.conf42.com/Prompt_Engineering_2024_Nagarjuna_Malladi_reliability_engineering_promptengineering)
+
+By Nagarjuna Malladi.
+
+- SRE rests on three overlapping pillars, reliability, scalability and security, but each industry weights them differently based on its users and regulators.
+- In e-commerce a one second delay can cut conversions by 7 percent, so auto scaling, CDNs and chaos engineering during peak traffic directly protect revenue.
+- Financial services and healthcare depend on encryption, continuous monitoring, tested disaster recovery and full access logging to meet PCI DSS, GDPR and HIPAA.
+- Gaming needs latency under 100 milliseconds, achieved with network optimization, edge computing and monitoring for DDoS attacks.
+- Industry success metrics differ: page loads under three seconds for retail, 99.99 percent uptime for finance, and predictive maintenance from IoT data for transportation.
+
+### [From Prompts to Automation: GPTScript and Fabric](https://www.conf42.com/Prompt_Engineering_2024_Piotr_Zaniewski_gptscript_automation_fabric)
+
+By Piotr Zaniewski.
+
+- Fabric stores reusable prompts as patterns, each a folder with a system.md file, and lets you pipe command output through them without leaving the terminal.
+- Wrapping Fabric with fzf for picking patterns, vipe for editing text mid-pipe, and Neovim buffers gives interactive prompt chaining, such as a scripter pattern followed by a ShellCheck-based tester pattern.
+- GPTScript files combine a header listing tools with a natural-language prompt body, and tools can be inline bash, Python or API calls, such as curl to a weather service.
+- GPTScript can use Fabric as a library of tools, picking the right pattern for a user request to build a lightweight agentic workflow without a Python framework.
+- Separate prompt sections with markdown headers or XML tags, prefer small modular prompts, document why each prompt exists, handle errors and keep these fast-moving CLI tools updated.
+
+### [Optimizing AI Workflows with Kafka, Secure Proxies, and Modern Architectures in Prompt Engineering](https://www.conf42.com/Prompt_Engineering_2024_SreenivasaRao_Jagarlamudi_ai_workflows_kafka)
+
+By SreenivasaRao Jagarlamudi.
+
+- Batch processing cannot serve AI that must act instantly, such as fraud detection, while Apache Kafka streams events from many sources with latencies below 10 milliseconds.
+- The Kafka Streams API handles joins, aggregations and transformations for tasks like anomaly detection, and ksqlDB lets you filter and join live data with plain SQL.
+- Kafka Connect moves data between Kafka and databases, data lakes and cloud warehouses through pre-built or custom connectors, feeding ML models without manual data movement.
+- Secure proxies in front of AI data pipelines enforce policies, monitor traffic and hide system details, helping meet GDPR and CCPA without significant added latency.
+- Zero trust with Kafka means every access request is authenticated and encrypted, combined with tuned partitioning and replication plus continuous monitoring and alerting.
+
+### [A Framework for Securing IoT Integrations with Third-Party Services Across Critical Sectors](https://www.conf42.com/Prompt_Engineering_2024_Pavan_Vovveti_securing_iot_integrations)
+
+By Pavan Vovveti.
+
+- Third-party integrations add features and cut costs for IoT platforms, but they widen the attack surface, since a breach at the vendor can reach your own servers.
+- Secure IoT access with multi-factor authentication, stateless JSON Web Tokens, and OAuth2 or OpenID Connect with role, attribute or relation based access control.
+- Protect data in transit with AES-256 end-to-end encryption, HTTPS for APIs, MQTT over TLS for IoT devices and CoAP over DTLS for constrained devices.
+- Configure rate limits at the API gateway and alert operations when traffic exceeds a threshold, and use crypto shredding so deleted data cannot be recovered.
+- The SmartSantander smart city project in Spain used about 20,000 IoT devices to cut pollution by 20 percent and parking-related congestion by 25 percent.
+
+### [Testing LLM-Powered Applications](https://www.conf42.com/Prompt_Engineering_2024_Tomas_Fernandez_llm_testing_applications)
+
+By Tomas Fernandez.
+
+- Hidden prompts in documents, such as white text in a PDF resume, can override a system prompt and make an LLM screening tool rank an attacker as the best candidate.
+- LLM testing starts with a large prompt corpus that includes garbage, edge cases and attacks, plus an agreed pass threshold, since 100 percent success is unrealistic.
+- Factual tests check for required keywords or leaked secrets, while property-based tests check qualities like politeness or sentiment, for example with TextBlob.
+- BLEU measures precision and ROUGE measures recall of a generated answer against a reference text, both scoring from 0 to 1 and useful for summarization and translation.
+- An LLM judge works better with a one to four point scale and written reasoning than a 0 to 10 score, and tools like DeepEval, Ragas, Deepchecks and TruLens automate these tests.
+
+### [Prompt Engineering for Test Automation: Enhancing AI-Driven Quality Assurance](https://www.conf42.com/Prompt_Engineering_2024_Ludovico_Besana_promptengineering_automation_quality)
+
+By Ludovico Besana.
+
+- Define measurable success criteria such as accuracy, relevance and output format before writing a test-generation prompt, then evaluate every prompt version against them.
+- Follow the evals loop from the Anthropic documentation: develop test cases, draft a prompt, test it, refine it, and only share the polished prompt once it passes consistently.
+- PromptLayer tracks prompt versions and logs requests so a QA team can see which prompts perform best over time and roll out updates quickly.
+- A custom GPT loaded with a project's user stories and screens, or with the full markdown docs of a tool like Maestro or Playwright, gives far more accurate and up-to-date answers than plain ChatGPT.
+- Prompts help across the QA lifecycle: scoring test cases for automatability, generating user personas and test data, spotting recurring failures in reports, and summarizing results for non-technical stakeholders.
+
 ## Conf42 JavaScript 2024 (2024-10-31)
 
 ### [AI with JS: The Future is on the Browser](https://www.conf42.com/JavaScript_2024_Danielle_Maxwell_19_ai_browser)
@@ -11612,6 +14508,36 @@ By Ankit Virmani & Namaswi Chandarana & Tina Gada.
 - Adding exponential backoff to LLM requests avoided per-minute token limit errors and cut response time from 10-15 seconds to about 5-7 seconds.
 - The first screen offers the most common questions found in user research, and answers come as a summary plus bulleted action items.
 
+### [Engineering the Future of Pharma: AI-Driven Platforms for Drug Discovery](https://www.conf42.com/Platform_Engineering_2024_Amit_Taneja_pharma_aidriven_discovery)
+
+By Amit Taneja.
+
+- Traditional drug development costs over 2.6 billion dollars and takes more than 12 years per approved drug, largely because experimental screening is slow and manual.
+- AI methods used in drug discovery include deep learning on bioactivity data, virtual screening of chemical libraries, molecular docking simulations and generative models that design new molecules.
+- Exscientia and Sumitomo Dainippon Pharma used AI to produce an immuno-oncology molecule in about eight months, versus the typical four to five years before clinical trials.
+- AI screening of about 6,000 compounds found halicin, an antibiotic effective against drug-resistant bacteria, helped by a data-oriented architecture with centralized pipelines.
+- Platform engineering supports AI drug discovery with automated pipelines, CI/CD for models, autoscaling cloud compute and observability, while AI predictions still need experimental validation.
+
+### [Optimizing Offer Management Through Enterprise Application Integration (EAI): A Data-Driven Approach](https://www.conf42.com/Platform_Engineering_2024_Vamsi_Srivangipuram_management_integration_datadriven)
+
+By Vamsi Srivangipuram.
+
+- Offer management depends on integration: when purchase history, inventory, payments and CRM data stay siloed, marketing works from outdated segments and cannot personalize offers in real time.
+- Enterprise application integration comes in four forms: presentation integration at the UI level, now outdated; business process integration; data integration; and communication integration through APIs and microservices.
+- Point-to-point integrations do not scale; hub and spoke, bus and middleware approaches centralize logic, while microservices are the most widely used today because they are lightweight and deployable anywhere.
+- Sephora used integration to recognize app users in its stores and consolidate regional affiliates, and Shell unified data from several loyalty programs so pricing analysts could make station-level decisions.
+- An EAI rollout runs through planning, modeling, implementation and maintenance, and integrated data enables next-best-action offers, with reported gains such as a 29 percent rise in email open rates.
+
+### [Exploring AI-Powered Chatbots and Their Transformative Role in Platform Engineering](https://www.conf42.com/Platform_Engineering_2024_Nagarajan_Madhavan_customer_service_chatbots)
+
+By Nagarajan Madhavan.
+
+- Chatbots in Slack or Teams can give engineers a natural language interface to provisioning, deployments, rollbacks and monitoring, cutting repetitive manual work and ticket bottlenecks.
+- Proactive chatbots can start a conversation from a triggering event such as a monitoring alert, letting developers run diagnostics or recovery steps directly from the chat thread.
+- A typical chatbot architecture has a messaging layer, an NLU engine for intent and entity recognition, dialogue management with context and memory, an integration layer to tools like Jenkins and Kubernetes, security and a continuous learning layer.
+- Because chatbots can reach sensitive systems, role-based access control and multi-factor authentication are needed so only authorized users can trigger critical operations.
+- Adoption depends on the bot being intuitive and trustworthy, and on resolving ambiguous commands before acting on them.
+
 ### [AI Disassembly for a Sustainable Circular Economy](https://www.conf42.com/Platform_Engineering_2024_Lav_Kumar_revolutionizing_sustainability_economy)
 
 By Lav Kumar.
@@ -11622,6 +14548,36 @@ By Lav Kumar.
 - Reported results include up to 50 percent better metal recovery and a 40 percent rise in recovered components such as processors, memory chips and batteries in electronics recycling.
 - AI-guided disassembly of EV batteries separates lithium, cobalt and nickel cleanly enough for closed-loop reuse in new batteries, reducing mining.
 
+### [Kubernetes Deployment from Platform to API](https://www.conf42.com/Platform_Engineering_2024_Yuriy_Bezsonov_kubernetes_deployment_api)
+
+By Yuriy Bezsonov.
+
+- Splitting runtime deployment from infrastructure requests creates a handover where a platform team must approve infrastructure pull requests, which slows the path from code change to running app.
+- Following AWS CDK best practices, whoever builds and runs the runtime should also own its infrastructure, keeping both definitions in the same repository.
+- Pre-built infrastructure controllers such as AWS Controllers for Kubernetes (ACK) and Crossplane let you provision services like RDS, DynamoDB and S3 from Kubernetes without writing your own operator.
+- Compositions hide implementation details from developers: the same database claim can become PostgreSQL and Prometheus on premises or Amazon RDS, IAM and CloudWatch on AWS, with KubeVela and Crossplane supporting this.
+- Provisioning infrastructure through the Kubernetes API lets you reuse ecosystem tooling: Helm or CDK8s for packaging, Argo CD or Flux for GitOps, and Kyverno or Open Policy Agent for policy.
+
+### [Building a Serverless GenAI Platform](https://www.conf42.com/Platform_Engineering_2024_Murali_Mallina_serverless_genai_platform)
+
+By Murali Mallina.
+
+- A self-service GenAI platform should let anyone, technical or not, build a grounded chatbot from their own documents in about five minutes, with infrastructure, access control and guardrails handled for them.
+- Group GenAI use cases into four capability types, chatbots, autonomous agents, AI for BI and multi-agent crews, and build the infrastructure, RAG pipelines and observability each type needs.
+- AI for BI lets business users ask data questions in natural language and get answers with evidence in roughly 30 seconds to 3 minutes, instead of the days or weeks a manual analysis cycle takes.
+- The core architecture is small: Cognito for authentication, an API gateway, an orchestrator service that calls models on Bedrock or other providers, and an ingestion pipeline into a RAG store, all deployable with CDK.
+- Adoption depends on training everyone in prompting, giving them a private sandbox with cost and latency feedback, hackathons, sample app catalogs and shared prompt libraries, and running the platform as a product from an MVP.
+
+### [AI-Augmented DevOps with Platform Engineering](https://www.conf42.com/Platform_Engineering_2024_Romano_Roth_aiaugmented_devops_engineering)
+
+By Romano Roth.
+
+- When leadership asks for AI, ask why: the real goals are usually faster time to market, more value for the money and higher quality.
+- Value stream mapping with lead time, process time and percent complete-and-accurate per step reveals bottlenecks, such as testing with 8 hours of work but a 336-hour lead time.
+- Fix bottlenecks with a process change first and use AI only where it fits, from Copilot in coding to impact analysis in testing and AIOps anomaly detection and self-healing in operations.
+- Build a floating platform that integrates GitLab, GitHub and other tools through adapters without hiding or duplicating their features; once a platform duplicates features it starts to sink.
+- Offering AI as a governed platform capability, such as an internal chat, a container image analysis button and LLM services in the catalog, let teams build new AI apps in almost no time.
+
 ### [Building Efficient and Frugal Image Data Processing Pipelines](https://www.conf42.com/Platform_Engineering_2024_Anna_Heng_Chi_image_data_processing)
 
 By Anna Heng Chi.
@@ -11631,6 +14587,56 @@ By Anna Heng Chi.
 - Serverless AWS Lambda suits on-demand resizing, thumbnail generation and format conversion, while managed APIs like Rekognition avoid building your own vision models.
 - Cut cloud costs with spot instances, right-sized and reserved instances, usage pattern monitoring and budget alerts for when spending exceeds limits.
 - Split image work into independent subtasks run in parallel with Apache Spark, Dask or Ray, and cache or memoize repeated transformations.
+
+### [Beyond the Code: Building Cyber-Awareness in Platform Development Teams](https://www.conf42.com/Platform_Engineering_2024_Victor_Onyenagubom_cyberawareness_development_teams)
+
+By Victor Onyenagubom.
+
+- Build platforms secure by design, and do not rush code to production without quality assurance, automated security tools, static code analysis for flaws like SQL injection, and penetration testing.
+- Security awareness training should happen regularly, not only at onboarding, covering clear desk policies, password hygiene and social engineering so staff do not become an attack vector themselves.
+- Apply secure coding basics: validate input, enforce strong password rules, encrypt sensitive data on a need-to-know basis, and keep secure logs of who accessed which resource and when.
+- Combine firewalls inside and outside the network, intrusion detection, strong authentication, penetration tests about every three months, physical data center security and reliable backups.
+- Keep a documented incident response plan with a dedicated team, and use threat modeling, security simulations and gamified quizzes to make security everyone's business.
+
+### [Building a Network Telemetry Platform to Minimize Security Threats](https://www.conf42.com/Platform_Engineering_2024_Siri_Varma_Vegiraju_network_telemetry_security)
+
+By Siri Varma Vegiraju.
+
+- Network telemetry supports Zero Trust segmentation by revealing the real network topology, and it helps detect malicious IPs, anomalous access patterns and meet compliance audits.
+- A telemetry platform has three building blocks: collectors such as a tcpdump-based agent plus Fluentd on each VM, a big data enrichment pipeline that adds VM metadata and IP range tags, and one standardized store.
+- Design the event schema up front, with source and destination IP and port plus the VM ID, because the platform will ingest billions of events a day.
+- Security baselines compare traffic against rules, for example that only tagged VMs may reach the data store IP range or that high-risk ports like 22 stay closed, and alert security teams on non-conformant flows.
+- On AWS, Azure or Oracle Cloud, flow logs exported to object storage can replace the custom agents, and the same data can drive segmentation recommendations and capacity planning.
+
+### [Harnessing Microfrontends: Building Scalable, Reliable, and Secure Platforms for Complex Web Applications](https://www.conf42.com/Platform_Engineering_2024_Venkata_Sai_Manoj_Pasupuleti_microfrontends_platforms_applications)
+
+By Venkata Sai Manoj Pasupuleti.
+
+- Monolithic web apps couple UI, integration and service layers, so a small UI change needs full regression testing, a bug in one module can cascade, and teams block each other in shared pipelines.
+- Microfrontends split the app into independently built and deployed units, such as separate cart, search and payment experiences, so one failing part does not take down the whole site.
+- Vertical splitting, where one team owns both the frontend and backend for a feature, is more common than horizontal splitting by layer, and is used at companies like Spotify and IKEA.
+- Define clear API contracts between microfrontends and avoid shared state coupling, since components no longer talk to each other inside one application.
+- A shared design system with enforced UI and UX guidelines keeps the experience consistent, and a unified strategy for authentication, authorization and secure communication keeps every team on the same security standard.
+
+### [Building Privacy Aware Infrastructure](https://www.conf42.com/Platform_Engineering_2024_Natalia_Grybovska_privacy_aware_infrastructure)
+
+By Natalia Grybovska.
+
+- Privacy is much broader than security and encryption: it covers transparency, user access and deletion rights, data minimization, purpose limitation, defined retention periods and demonstrable accountability.
+- GDPR is a good reference point because most national data protection laws are modelled on it, so GDPR compliance covers much of the rest.
+- Translate regulations and company commitments into policies with a geographic scope, enforcement logic and a link to data elements, such as no marketing use of EU emails without consent.
+- Categorize sensitive data in a central taxonomy, annotate APIs, DTOs and database schemas, and build data lineage so automated jobs can detect breaches and generate compliance evidence.
+- Startups should invest early in context propagation, distributed tracing, basic consent and encryption; growing companies add policies, training and annotations; big companies add lineage, continuous compliance and audits.
+
+### [The Engineer’s Guide to Business Mastery: Thinking Beyond the Blueprint](https://www.conf42.com/Platform_Engineering_2024_Roman_Shmyhelskyi_business_mastery_guide)
+
+By Roman Shmyhelskyi.
+
+- Non-technical managers see hard skills as a binary switch, while soft skills such as communication, collaboration and critical thinking sit on a visible spectrum, so they drive promotions once coding ability is proven.
+- Business acumen means treating each feature like a small business: understand the client need, solve it fast and keep iterating, aligning technical choices with customers and business leaders.
+- Engineers add value as a bridge to product owners and project managers, spotting when a change that looks small actually needs architectural work and proposing cheaper solutions.
+- Build business acumen by learning your industry's terminology and regulations, finding out how your company makes money, listening actively at town halls, asking why for every feature and finding a non-technical mentor.
+- Startups need speed and accept tech debt, big companies need stability and scale, product companies need deep domain and quality focus, and outsourcing firms need on-time, on-budget delivery.
 
 ### [Conquering Hybrid DNS with Route 53 Resolver](https://www.conf42.com/Platform_Engineering_2024_Atif_Siddiqui_hybrid_dns_route_53)
 
@@ -11682,6 +14688,16 @@ By Cedric Clyburn & Valentina Rodriguez Sosa.
 - Red Hat Developer Hub templates can self-provision a right-sized virtual machine through OpenShift Virtualization or scaffold a Python app that calls a KServe-served model.
 - Shift security left with Keycloak, Sigstore, KubeLinter, Tekton Chains, Open Policy Agent, Clair, StackRox and Falco, and start small with TechDocs before templates.
 
+### [Navigating the Developer's Journey: Crafting an Effective Roadmap for Success](https://www.conf42.com/Platform_Engineering_2024_Ruby_Kaur_developer_journey_success)
+
+By Ruby Kaur.
+
+- Anchor a developer roadmap in company strategy: a goal like 20 percent revenue growth should translate into prioritizing features such as cross-sell, upsell and renewals.
+- Frame the problem as a How Might We statement with a measurable vision, for example delivering an email communication to customers in under an hour.
+- Interview each persona with the Jobs to be Done framework, then map pain points across requirements, development, UAT, deployment and monitoring and vote on their severity.
+- Plot pain points on an impact versus effort quadrant to separate quick wins and major wins from fill-ins and money pits, which many backlogs are full of.
+- Turn high-impact pain points into epics with clear acceptance criteria, present the roadmap as Now, Next and Later, and start with an MVP before writing requirement documents.
+
 ### [The Streaming Plane](https://www.conf42.com/Platform_Engineering_2024_Hubert_Dulay_streaming_plane)
 
 By Hubert Dulay.
@@ -11701,6 +14717,16 @@ By Ilya Kaznacheev.
 - Orchestrators like Kubernetes add availability through autoscaling, readiness checks, self-healing and anti-affinity that keeps replicas on different nodes.
 - Protect data with database and broker replicas, backups for full data center loss, and caching at the application, database, Redis and CDN levels.
 - Use rack awareness, as in Kafka, plus multiple internet uplinks, three-zone regions and global server load balancing over BGP anycast to survive rack, zone or region failures.
+
+### [High-Load Systems: Overcoming Challenges in Social Network Development](https://www.conf42.com/Platform_Engineering_2024_Alexandr_Kolobov_highload_systems_development)
+
+By Alexandr Kolobov.
+
+- A system is high load when usual methods for processing requests, storing data and managing infrastructure are no longer enough and custom solutions are needed; VK served 9 billion post views a day.
+- General-purpose external tools trade performance for broad applicability and are hard to patch or scale under extreme load, so high-load teams often build specialized replacements.
+- Since 2009 VK has built about 800 clusters of custom C and C++ storage engines with simple data structures, master-slave replication, strict sharding and heavy precomputed caching.
+- The KPHP compiler turns PHP into C++ and ran 7 to 10 times faster than standard PHP in production, avoiding a rewrite of millions of lines, while the NoVerify linter checks Git diffs before push.
+- Replacing stored image size variants with an on-the-fly image processor microservice and serving WebP cut storage costs, showing the value of fixing the biggest bottleneck first.
 
 ### [Building Developer-Driven Platforms: Automation and UI Excellence](https://www.conf42.com/Platform_Engineering_2024_Elliott_Clark_automation_ui_excellence)
 
@@ -11732,6 +14758,26 @@ By Justin Reock.
 - The 12 factors, such as config in environment variables, stateless disposable processes, port binding, dev/prod parity and logs as event streams, keep apps portable; the less 12-factor an app, the more toil.
 - Spreadsheets and wikis tracking service ownership go stale, so an internal developer portal should act as a real-time system of record for ownership and standards.
 
+### [Transforming Cybersecurity Governance with GenAI: New Paradigms in Risk and Compliance](https://www.conf42.com/Platform_Engineering_2024_Akshay_Sekar_Chandrasekaran_cybersecurity_governance_genai)
+
+By Akshay Sekar Chandrasekaran.
+
+- Gen AI inherits AI risks such as bias, privacy leaks, hallucinations and poor explainability, so security must protect intellectual property and continuously monitor model inputs and outputs.
+- Defend against data poisoning with data validation and provenance checks before training and by retraining on clean data, and against model inversion with output scrubbing, added randomness and strict access controls.
+- Zero trust for Gen AI means continuous verification of data inputs, need-only access to limit insider threats, and API gateway logs kept for compliance.
+- Homomorphic encryption lets a model train on encrypted data without exposing it, while OAuth2 or OpenID authentication, just-in-time access, rate limiting and TLS protect Gen AI APIs.
+- Digital signatures verify model integrity before use and trusted execution environments isolate sensitive processing, as in a HIPAA-bound healthcare diagnostics example.
+
+### [AI-Augmented Platform Engineering](https://www.conf42.com/Platform_Engineering_2024_Ajay_Chankramath_aiaugmented_platform_engineering)
+
+By Ajay Chankramath.
+
+- Platform engineering spans application runtime, service mesh, pipelines with built-in compliance, service catalogs, observability, data infrastructure and developer experience reporting, tied together by an internal developer platform.
+- When training a model, choose the number of epochs carefully so it converges without undertraining or overfitting, checking optimization after each batch before saving the model and tokenizer.
+- Retrieval augmented generation fills gaps in a trained LLM with organization and domain data, such as internal docs, regulatory guidelines and open banking API specs, so answers become more relevant.
+- For a banking platform, first identify core domain APIs like accounts, payments and loans with product management, build domain RAG sources, then add the generic steps every platform needs.
+- Developers spend only about 30% of their time on productive work; platform engineering can raise that to around 60%, and Gen AI with RAG may push it toward 90%.
+
 ### [Platform Engineering Untold Truths: Is It Just an Infrastructure Matter?](https://www.conf42.com/Platform_Engineering_2024_Graziano_Casto_infrastructure_engineering_truths)
 
 By Graziano Casto.
@@ -11762,6 +14808,16 @@ By Harel Safra.
 - Test locally without publishing by using dev_overrides in a CLI config file, and debug by running the provider with -debug=true and exporting TF_REATTACH_PROVIDERS.
 - Publish by adding a GPG key to GitHub secrets, pushing a semantic version tag that triggers the release GitHub Action, and connecting the repo in the Terraform Registry.
 
+### [Building Observability into Your iOS App Platform: Tools, Techniques, and Best Practices](https://www.conf42.com/Platform_Engineering_2024_Siarhei_Misko_observability_ios_best_practices)
+
+By Siarhei Misko.
+
+- Observability is a system property, not a tool: crash reports, metrics and logs only become observability when aggregated with dashboards and alerts, and it complements rather than replaces testing.
+- Beyond crash reporting with Firebase Crashlytics, build metrics for key user stories such as login and payment, for flows driven by feature flags or remote config, and for flows that depend on external systems.
+- Keep error and warning logs on continuously but turn on detailed logs only on demand via a logging flag, push notification or user request, with buffered writes and file rotation at around 20 MB.
+- OSLog is hard to retrieve from users, so write logs to files with a tool like SwiftyBeaver, strip debug logs from release builds with ifdef, and pass log messages as autoclosures to avoid needless evaluation.
+- Send compact state instead of heavy logs: an option set of completed steps reveals notification service extensions killed by the 24 MB memory limit, and the coordinator pattern exposes the last screen before exit.
+
 ### [AWS Observability as Code: Leveraging Datadog for Advanced Platform Engineering](https://www.conf42.com/Platform_Engineering_2024_Indika_Wimalasuriya_aws_observability_datadog)
 
 By Indika Wimalasuriya.
@@ -11771,6 +14827,26 @@ By Indika Wimalasuriya.
 - Write Datadog configuration in Terraform, including AWS integration, log shipping from CloudWatch, APM, dashboards, synthetic monitors and alerts, keep it in Git and promote it through pre-live environments.
 - Define SLOs as code early so they can be watched during performance, soak and stress tests before production, and tie alerts to SLOs rather than raw infrastructure signals.
 - Store Datadog API keys in AWS Secrets Manager, filter logs before shipping to control cost, create maintenance windows from the CI/CD pipeline, and track MTTD, MTTR and DORA metrics.
+
+### [Importance of Observability in Platform Engineering](https://www.conf42.com/Platform_Engineering_2024_Neel_Shah_observability_platform_engineering)
+
+By Neel Shah.
+
+- Observability for a platform rests on three pillars: logs to understand behaviour, metrics to spot trends and troubleshoot proactively, and traces to follow a request across services and find bottlenecks.
+- Correlating CPU and usage metrics with demand lets teams scale up for peaks and down in quiet periods, and reveals over-provisioned resources where only 10 to 20 percent of capacity is used.
+- Avoid data overload with selective collection: decide which logs matter for the business and for security, then put filters and alerts on those instead of storing everything.
+- Multi-cloud setups benefit from one unified platform for logs, traces and metrics rather than a separate tool per environment.
+- Start with clear objectives, implement end-to-end tracing, automate, and build on open standards such as OpenTelemetry as AI-based anomaly detection matures.
+
+### [The Road Ahead: Istio Observability](https://www.conf42.com/Platform_Engineering_2024_Siddhartha_Khare_istio_observability_road)
+
+By Siddhartha Khare.
+
+- Istio is a service mesh layer added transparently to microservices that provides traffic routing rules, load balancing, failover and fault injection for chaos engineering.
+- The Istio control plane, istiod, combines Pilot to configure proxies at runtime, Citadel to issue and rotate certificates, and Galley to validate and distribute configuration.
+- Envoy sidecar proxies form the data plane, handle all service-to-service traffic, and automatically expose detailed metrics on a Prometheus endpoint.
+- Key Istio metrics to watch are istio_requests_total for request counts, request duration in milliseconds, and request and response bytes for payload sizes.
+- Once the Kubernetes integration scrapes these metrics, NRQL queries in New Relic can chart request volume per minute, request duration and the share of 200 versus 404 response codes.
 
 ### [Unveiling Oracle RICE: A Comprehensive Guide to Optimizing Reports, Interfaces, Conversions, and Extensions](https://www.conf42.com/Platform_Engineering_2024_Harikrishna_Reddy_oracle_rice_optimization)
 
@@ -11812,6 +14888,16 @@ By Dmitry Taraev.
 - Flutter suits quick MVPs and apps that should look the same everywhere, but a strict Apple Human Interface Guidelines look is very hard to achieve with it.
 - Yandex Pro reached a single Flutter codebase in 2022 by building features in parallel with the native Android app until it could replace it in Google Play.
 
+### [Platforms MUST Be Small, Regardless of Their Size](https://www.conf42.com/Platform_Engineering_2024_Robert_Kelly_size_small_platforms)
+
+By Robert Kelly.
+
+- Most platform value comes from abstracting away painful enterprise processes and toil, not from replacing cloud providers like AWS.
+- Through Conway's Law many enterprise platforms grow to mirror the org chart, turning into tool-sprawling monoliths with hundreds of tools that no single team can manage.
+- Treat the platform as a platform of platforms: portal, CI/CD, security, observability, cloud infrastructure, FinOps and AI/ML capabilities, each owned by its own team and roadmap.
+- Start from a thinnest viable platform as described in Team Topologies, and expose every capability through the same self-service interface so the platform feels small however much sits behind it.
+- Breaking up a monolithic platform needs value stream mapping and domain-driven design to find boundaries, plus product ownership, everything as code and API-first self-service.
+
 ### [Platform Engineering - a 1 mln $ worth change](https://www.conf42.com/Platform_Engineering_2024_Krzysztof_Halasa_1mln_worth_change)
 
 By Krzysztof Halasa.
@@ -11821,6 +14907,26 @@ By Krzysztof Halasa.
 - A mature platform turns one structured request into a repo with a demo service, CI/CD into a Kubernetes namespace, observability, database and topics, all provisioned in minutes.
 - The architecture has three layers: a DevSecOps tool layer, an orchestration layer of service definitions and scripts, and an interface layer that can be a portal, an API or even Jira tickets.
 - Ten teams of six developers at 50 dollars an hour spending one week per monthly release on setup cost about 1.44 million dollars a year, roughly 20 percent of a 5 million dollar IT budget.
+
+### [LLM SecOps](https://www.conf42.com/Platform_Engineering_2024_Omer_Farooq_llm_secops)
+
+By Omer Farooq.
+
+- Decouple LLM application front ends from one shared multi-tenant LLM back end, so data rights management and LLM-specific security are built once and reused by every bot or service.
+- Embeddings and vector databases must follow the same data lifecycle, retention, classification and protection rules as traditional relational and non-relational databases.
+- Prefer delegated access so metered model calls run with the end user's own identity and entitlements, and only retrieve data that user is allowed to see.
+- Add LLM-specific detections such as repeated prompt injection attempts to the SIEM, and encrypt prompts and responses at column level because they can hold PII and confidential data.
+- Run existing SAST, DAST and SCA tooling on LangChain, Semantic Kernel or LlamaIndex code, filter content on both input and output, and keep end-to-end logs to trace abuse, hallucination or injection.
+
+### [Enhancing Cloud Computing Security with Multi-Layered Protection and Advanced Threat Detection](https://www.conf42.com/Platform_Engineering_2024_Venukumar_Chirlawar_cloud_security_protection)
+
+By Venukumar Chirlawar.
+
+- Multi-layered cloud protection stacks network security, application security, data encryption, identity and access management and endpoint security, so a breach of one layer still leaves the others intact.
+- AES-256 is the most widely used encryption for cloud data at rest, with TLS protecting data in transit.
+- Signature-based intrusion detection catches known threats but misses novel ones, anomaly-based detection finds new threats with more false positives, and hybrid active IDS combines both with automated response.
+- Feed intrusion detection into a threat intelligence platform, a SIEM and SOAR tooling so collected threat data turns into actionable intelligence and automated incident response.
+- The 2019 Capital One breach traced back to a misconfigured web application firewall and weak access controls and cost an 80 million dollar fine, showing why configuration audits and least privilege matter.
 
 ### [Implementing Email Attachment Security](https://www.conf42.com/Platform_Engineering_2024_Gaurav_Mittal_email_attachment_security)
 
@@ -11832,6 +14938,46 @@ By Gaurav Mittal.
 - Pre-signed URL validity depends on how it is signed: up to 6 hours with an instance profile, 36 hours with STS, and 7 days with an IAM user.
 - Amazon SES allows about 40 emails per second, so add a short delay between sends to stay under the throttling limit; link-only emails also cut Lambda run time.
 
+### [Bridging the Gap: Real-Time Topology as the Connective Tissue Between Platform Engineering and SRE](https://www.conf42.com/Platform_Engineering_2024_Amir_Krayden_topology_engineering_sre)
+
+By Amir Krayden.
+
+- Internal developer portals capture the intended configuration, but miss runtime context such as real resource use, API interactions, third-party dependencies and misconfigurations made outside the portal.
+- Cybersecurity closed the same gap by tying static catalogs of vulnerabilities to runtime facts like deployment and internet exposure, so teams prioritize real risk instead of fixing everything.
+- Feeding a real-time topology graph back into the portal gives SRE and platform teams a common language and lets guardrails for CPU, memory and latency come from production data rather than intuition.
+- Matching the service catalog against the runtime topology speeds root cause analysis, for example by showing whether a degrading service is affected by a third-party dependency.
+- A static topology snapshot goes stale, so use continuous auto-discovery, often eBPF-based, start with hotspot services as quick wins, and expand step by step.
+
+### [How to Build Cloud-Native Platforms with Kubernetes](https://www.conf42.com/Platform_Engineering_2024_Piotr_Zaniewski_cloudnative_kubernetes_platforms)
+
+By Piotr Zaniewski.
+
+- Design a developer platform like an API: an agreed contract between developers and the platform team with inputs, outputs and transformations, rather than a collection of tools.
+- Use Kubernetes as a control plane, not just a container orchestrator: CRDs give a custom API, and Crossplane compositions reconcile both Kubernetes resources and Azure cloud infrastructure from one short claim.
+- In the demo a developer clicks create in the Port portal, which opens a pull request; once merged, Argo CD applies it and Crossplane provisions the app, an Azure storage account, a vCluster and a Grafana dashboard.
+- A 285-line Crossplane composition hides the complexity from developers, who only fill in three parameters, while deletion goes through the same pull request flow and cleans up everything.
+- Giving each developer a dedicated vCluster removes ticket waiting, and keeping developers off direct Azure access follows zero trust principles.
+
+### [Crafting a Secure and Scalable Generative AI Solution with AWS Serverless and Amazon Bedrock](https://www.conf42.com/Platform_Engineering_2024_Samuel_Baruffi_aws_serverless_amazon_bedrock)
+
+By Samuel Baruffi.
+
+- The open source Employee Productivity GenAI Assistant example runs entirely in your own AWS account, so authentication, authorization and data stay under your control.
+- Reusable prompt templates with private or public visibility let experts share prompts such as a product naming or Python bug fix template with everyone signed in to the deployment.
+- The architecture is fully pay as you go: React UI on S3 and CloudFront with WAF, Cognito for sign-in, API Gateway REST and WebSocket APIs, Lambda, DynamoDB and Amazon Bedrock.
+- Streaming responses work through an API Gateway WebSocket connection per user, with a Lambda function calling Bedrock and pushing tokens back to the browser.
+- Bedrock gives one API to many foundation models, including the Claude 3 and Claude 3.5 Sonnet models with image input, charges only per input and output token, and does not store or train on your data.
+
+### [The Code Behind Every Real-Time Collaboration Tool](https://www.conf42.com/Platform_Engineering_2024_Vitor_Norton_code_collaboration_realtime)
+
+By Vitor Norton.
+
+- Common collaboration components include synced form fields, who-is-online presence indicators, shared mouse pointers and contextual comments, all scoped to a room such as a meeting or document ID.
+- A shared mouse pointer has three jobs: subscribe to a mouse-moved event to render others, publish your own position on document mouse move, and stay smooth without flooding the network.
+- Throttle pointer updates with the browser's requestAnimationFrame, roughly 30 frames per second, to avoid exceeding rate limits or sending more data than needed.
+- The publish-subscribe pattern keeps a map of event names to callback arrays: subscribe pushes a callback, and publish loops over the callbacks for that event with the data.
+- Pub/sub only works locally until a WebSocket connects clients, giving a persistent, low-latency, two-way channel instead of opening and closing an HTTP request for every update.
+
 ### [Hack the Future: Mastering Pre-Mortem Analysis for Success](https://www.conf42.com/Platform_Engineering_2024_Laurent_Parenteau_hack_premortem_success)
 
 By Laurent Parenteau.
@@ -11841,6 +14987,157 @@ By Laurent Parenteau.
 - Do not problem-solve or reject any idea during the session; capture everything and keep asking why to turn vague risks like a server crash into specific causes.
 - Remind participants throughout that the goal is to list possible problems, not predict doom, so the exercise does not turn pessimistic.
 - Afterwards, group duplicate items, assess likelihood, address only the most probable risks, and share the mitigation plan with participants to raise confidence and morale.
+
+### [Effortless Concurrency: Leveraging the Actor Model in Financial Transaction Systems](https://www.conf42.com/Platform_Engineering_2024_Nikita_Melnikov_concurrency_actor_financial)
+
+By Nikita Melnikov.
+
+- Concurrent updates to the same transfer, such as a compliance cancel racing a payment-received update, cause lost updates that leave the final status undefined.
+- Postgres SELECT FOR UPDATE fixes the race simply, but with 5-second processing at 100 operations per second it holds about 500 open transactions and can exhaust a small connection pool.
+- A Go mutex only protects a single node, so it fails as soon as requests for the same transfer reach different instances behind a load balancer.
+- Distributed locks in Zookeeper, etcd, Consul, Hazelcast or Redis bring hard problems: unpredictable ordering, acquisition and holding timeouts, lost locks after crashes and possible deadlocks.
+- Modelling a transfer as a finite state machine driven by commands, with one-at-a-time handling per transfer and a durable message store such as Kafka, removes the need for locks.
+
+## Conf42 Quantum Computing 2024 (2024-06-27)
+
+### [Quantum Advances in Pharma: Bridging AI and Quantum Computing for Drug Discovery](https://www.conf42.com/Quantum_Computing_2024_Amit_Taneja_quantum_advances_pharma)
+
+By Amit Taneja.
+
+- Traditional drug discovery takes over a decade and often costs more than 2.6 billion dollars per drug, which AI-driven methods aim to cut.
+- Chemical and bioactivity databases such as ChEMBL and PubChem provide the training data for AI virtual screening and molecular docking of drug candidates.
+- A deep learning model applied to ChEMBL found previously unknown inhibitors of cancer-related enzymes, which lab assays confirmed as effective with favorable safety profiles.
+- AI can reduce drug research and development costs by up to 70% and speed responses to pandemics and new disease outbreaks.
+- AI drug discovery depends on high-quality standardized data, bias checks, validation by pharmaceutical domain experts and new regulatory approval paths.
+
+### [Strokes vs Keystrokes: Using Causal AI to help uncover the similarities between athletic and developer performance](https://www.conf42.com/Quantum_Computing_2024_Alex_Harris_strokes_keystrokes)
+
+By Alex Harris.
+
+- Developer output, like athletic performance, swings widely rather than improving in a straight line; the same developer's production-ready commits can vary by up to ten times between months.
+- Engineering teams often run retros on impressions while sales and marketing work from data, and an estimated 60 billion dollars of engineering productivity is wasted yearly in the US.
+- Measuring engineering well requires signals beyond code, combining GitHub or GitLab, Jira, calendars and Slack, because scoping, focus time and collaboration often cause bad code.
+- Running several models per developer daily and averaging the three best gives personalized recommendations on what drives performance, which developers turn into self-set goals.
+- Developer analytics must not become a monitoring tool: individuals see their own data while managers see only team aggregates such as review bottlenecks, focus time and lead time.
+
+### [Quantum Computing: Revolutionizing Network Management with AI](https://www.conf42.com/Quantum_Computing_2024_Chaitanya_Kadiyala_Sadha_Chilukoori_quantum_network_management)
+
+By Chaitanya Kadiyala & Sadha Chilukoori.
+
+- AI-based predictive maintenance can forecast network disruptions with up to 90% accuracy, letting operators fix issues before users notice them.
+- Self-optimizing networks that adjust to changing traffic loads in real time improve efficiency by over 30% compared with traditional methods.
+- Automating routine network tasks with AI cuts operational costs by about 25% and frees engineers for strategic work.
+- Adopt AI in network management in phases, starting with an assessment of current infrastructure and the areas most in need of improvement.
+- Quantum algorithms could optimize packet routing, resource allocation and traffic management, while quantum-resistant cryptography protects networks against future quantum attacks.
+
+### [Leveraging Cloud Abstractions to Drive Generative AI: Scalability, Efficiency, and Diverse Applications](https://www.conf42.com/Quantum_Computing_2024_Karan_Khanna_cloud_ai_scalability)
+
+By Karan Khanna.
+
+- A generative AI system is more than a model: it needs a trained model, inference code, data pipelines, a web or app layer, plus load balancers, autoscaling, monitoring, CI/CD and security gates.
+- Cloud abstractions map to a housing analogy: IaaS is the land, PaaS such as Heroku is the house, SaaS such as Shopify is the furnished room, and FaaS such as AWS Lambda is renting a room per use.
+- GenAI can be deployed in-house for full control of sensitive data, hybrid with third-party models from catalogs like Vertex AI Model Garden or SageMaker, or fully as SaaS, including no-code builders.
+- Serverless computing and autoscaling let generative AI systems absorb traffic spikes without wasting resources, as when SageMaker scaled a recommendation system to millions of users.
+- Even private GenAI deployments rely on orchestration such as Kubernetes, Borg or Mesos to manage GPU resources for training and inference.
+
+### [Mastering Cloud Security Automation: A Comprehensive Guide to Terraform and Chef Integration](https://www.conf42.com/Quantum_Computing_2024_Karthik_Jataprole_cloud_security_automation)
+
+By Karthik Jataprole.
+
+- Manual security configuration is error-prone, so automating security infrastructure with code keeps configurations consistent across regions and reduces misconfigurations.
+- Split the work: Terraform provisions cloud resources such as VPCs, transit gateways, EC2 instances and EBS volumes, while Chef configures them with security software, firewalls and LDAP or AD roles.
+- In a hybrid cloud, Chef can push configuration to on-premises servers while Terraform handles cloud accounts, letting a new region's network and instances be built in about an hour.
+- Keep infrastructure code in version control with peer review for audit trails, restrict repository access to owning teams, and add security scanning and compliance checks to the pipeline.
+- Future trends include policy as code, compliance as code, and integration with cloud security posture management and workload protection platforms.
+
+### [Advancements in Quantum Warfare](https://www.conf42.com/Quantum_Computing_2024_Komal_Pandya_quantum_warfare_advancements)
+
+By Komal Pandya.
+
+- Military quantum technology splits into computing, communication and sensing, with quantum optimization methods such as QAOA and QUBO applied to mission planning, resource allocation and logistics.
+- Quantum key distribution with BB84 or E91 makes eavesdropping detectable, but large military networks are limited by point-to-point links, photon loss and the lack of practical quantum repeaters.
+- Single-ion quantum logic clocks reach uncertainties near 9 x 10^-18, precise enough to sense 1 cm height differences and improve GPS, missile guidance and network synchronization.
+- SQUID quantum magnetometers could detect submarines at up to about 6 km, compared with a few hundred meters for classical magnetic anomaly detectors.
+- US quantum investment grew from about 500 million dollars in 2015 to 2.1 billion dollars in 2021, while China's reportedly rose to about 13 billion dollars over the same period.
+
+### [Principium : Diving into the Quantum Hardware Ecosystem](https://www.conf42.com/Quantum_Computing_2024_Archit_Srivastava_principium_hardware_ecosystem)
+
+By Archit Srivastava.
+
+- A quantum computer is far more than the dilution refrigerator: it spans the qubit chip at about 10 millikelvin, amplifiers, microwave control electronics, FPGA readout, firmware for error mitigation and the software stack.
+- Cryogenic CMOS control chips and readout multiplexing address the input-output bottleneck between room-temperature electronics and the qubits.
+- Superconducting, trapped-ion and photonic qubits are the main architectures; IBM's Condor superconducting chip has 1,121 qubits, while ion traps use lasers to entangle arbitrary ions in a chain.
+- The quantum hardware market was valued at about 300 million dollars and is projected to reach 1.3 billion dollars by 2027, driven by IBM, Google, Microsoft, governments and startups.
+- India's National Quantum Mission plans to invest about 8,000 crore rupees over five years in quantum computing, communication and sensing, labs, test beds and skilled workforce.
+
+### [High level programming for quantum circuits](https://www.conf42.com/Quantum_Computing_2024_Vincent_van_Wingerden_programming_quantum_circuits)
+
+By Vincent van Wingerden.
+
+- Gate-level quantum programming does not scale to large circuits, and a circuit tuned for one machine can run inefficiently on another or need rewriting when more qubits become available.
+- In Classiq you describe the functionality you want at a high level, and a synthesis engine chooses the gate-level implementation, taking the target quantum computer as an input.
+- Synthesis can be constrained, for example to at most 25 qubits for a simulator, and optimized for either the shallowest circuit or the fewest qubits.
+- A complete Grover's search solving an arithmetic equation went from definition to execution in about five minutes, with results runnable on major cloud providers or exported as QASM.
+- High-level synthesis has been used to scale the HHL linear-equation algorithm with Rolls-Royce, price rainbow options with Intesa Sanpaolo and tune QAOA parameters for portfolio optimization.
+
+### [Security Risks in GenAI from Revolutionizing Cybersecurity: The Role of Gen AI in Governance, Risk and Compliance](https://www.conf42.com/Quantum_Computing_2024_Akshay_Sekar_revolutionizing_cybersecurity_ai)
+
+By Akshay Sekar.
+
+- Data poisoning attacks corrupt training data to skew a model, so validate data before training, use only trusted sources and run anomaly detection during training.
+- Model inversion attacks reconstruct private training data through crafted queries; limit how much information model outputs reveal and apply privacy techniques to obscure training data.
+- Defend against adversarial inputs with adversarial training and input validation, and against backdoor triggers with rigorous training data inspection and continuous monitoring of model behavior.
+- AI voice cloning used to impersonate a CEO and order a funds transfer shows why voice alone must never authorize payments; require multi-factor checks such as biometrics or hardware keys.
+- In compliance, generative AI can track regulatory changes and enforce rules such as HIPAA data handling automatically, while GDPR, CCPA, BIPA and the EU AI Act constrain how AI systems use personal data.
+
+### [Quantum Computing: Building Responsive and Adaptive Systems for the Future](https://www.conf42.com/Quantum_Computing_2024_Nitish_Mehrotra_quantum_systems_future)
+
+By Nitish Mehrotra.
+
+- Build responsive components with Flexbox, CSS Grid, fluid grids in relative units and media queries, so one codebase adapts to every screen size instead of separate sites per device.
+- Responsive modules load about 37% faster, and image optimization with WebP, lazy loading, fewer HTTP requests and minified CSS and JavaScript can halve page load time.
+- Design mobile first, starting from the smallest viewport and enhancing for larger screens; mobile made up 67% of global online traffic by 2021.
+- Server-side rendering and static site generation with frameworks like Next.js cut reliance on client-side JavaScript and improve load times and search rankings.
+- Use semantic HTML, ARIA roles, keyboard navigation and sufficient color contrast to meet WCAG, and adopt a design system such as Material Design or Carbon for consistency.
+
+### [Entanglement and a Quantum Computing Future](https://www.conf42.com/Quantum_Computing_2024_Rich_Niemiec_quantum_entanglement_future)
+
+By Rich Niemiec.
+
+- Entangled particles can no longer be described independently, so measuring one determines the other, and loss of that shared quantum state, called decoherence, is a main source of quantum computer errors.
+- Entanglement is correlation rather than communication, which is why what Einstein called spooky action at a distance does not violate relativity.
+- John Clauser's Bell inequality experiments with entangled photons confirmed that quantum entanglement is real, answering the Einstein-Podolsky-Rosen claim that quantum theory was incomplete, and earned a share of the 2022 Nobel Prize.
+- ChatGPT reached 100 million monthly users in about two months, compared with nine months for TikTok, 30 for Instagram and 70 for Uber.
+- Vector embeddings place similar images, text or video near each other, and combining vector similarity with SQL filters such as price and city enables searches like finding a similar house in another location.
+
+### [The Elusive Phase Operator: Unraveling Quantum Mysteries](https://www.conf42.com/Quantum_Computing_2024_Pranav_Srikanth_quantum_phase_operator)
+
+By Pranav Srikanth.
+
+- Dirac's 1927 phase operator, which splits the annihilation operator into an exponential phase term and the square root of the number operator, fails because that exponential term is not unitary.
+- Louisell in 1963 introduced cosine and sine phase operators with commutation relations against the number operator, but still did not obtain a Hermitian phase operator.
+- The Susskind-Glogower cosine and sine operators do not commute; Carruthers and Nieto showed their commutator equals a term proportional to the vacuum projector.
+- Pegg and Barnett defined the phase operator on a finite-dimensional subspace of the Hilbert space, which is consistent until the dimension is taken to infinity.
+- A valid phase operator must be Hermitian, satisfy cos squared plus sin squared equal to the identity, and evolve linearly in time with the oscillator frequency.
+
+### [Quantum Computing Technology for Material Science](https://www.conf42.com/Quantum_Computing_2024_Baran_Ozdemir_quantum_computing_technology)
+
+By Baran Ozdemir.
+
+- Quantum computing helps material design because simulating structure, properties, processing and thermodynamics at the atomic level involves far more combinations than classical computers can handle quickly.
+- Pharmaceutical companies spend about 20% of revenue on R&D, more than the roughly 15% of software and semiconductors, and use quantum methods for crystallinity, solubility and formulation problems.
+- Materials science also feeds quantum hardware: two-dimensional materials such as molybdenum disulfide and tungsten diselenide are studied as photon sources for photonic quantum computing.
+- For quantum photonic materials the key parameters are photon lifetime, emission wavelength range, photon purity, band gap and operating temperature, since cryogenic cooling costs energy and time.
+
+### [Introducing QC2: A Modular Open-Source Software for Quantum Chemistry with Quantum Computers](https://www.conf42.com/Quantum_Computing_2024_Carlos_Murilo_Romero_Rocha_quantum_chemistry_software)
+
+By Carlos Murilo Romero Rocha.
+
+- QC2 is an open-source Python package from the Netherlands eScience Center that connects traditional quantum chemistry codes with quantum computing libraries such as Qiskit Nature and PennyLane.
+- Classical quantum chemistry hits a bottleneck diagonalizing huge matrices, and the most accurate methods scale exponentially with the number of electrons, which motivates hybrid quantum algorithms.
+- The variational quantum eigensolver needs inputs from a classical chemistry run, such as the reference circuit and molecular Hamiltonian, which QC2 offloads through custom ASE calculators and standard data files.
+- A QC2 calculation takes three steps: define the QC2 data class with the molecule and output file, run an ASE calculator such as PySCF, then instantiate and run the algorithm class.
+- Swapping VQE for orbital-optimized VQE only changes the algorithm class, and for water it gave a lower ground-state energy that closely matched the traditional reference result.
 
 ## Conf42 Observability 2024 (2024-06-13)
 
@@ -12066,6 +15363,16 @@ By Indika Wimalasuriya.
 
 ## Conf42 Machine Learning 2024 (2024-05-30)
 
+### [Global Intelligence Pipeline: How We’re Crafting Inference at the Edge](https://www.conf42.com/Machine_Learning_2024_Michele_Taroni_global_pipeline_edge)
+
+By Michele Taroni.
+
+- As AI moves from pilots to production, the main compute workload shifts from training to inference, where users need real-time responses wherever they are.
+- A Mistral 7B answer that takes about 250 ms locally can approach a second end to end when the request crosses continents, which hurts user experience.
+- Inference latency was cut with operator fusion, quantization, sparsity and distillation, plus tensor and pipeline parallelism, while watching the accuracy trade-off.
+- Routing requests through a CDN with 180 points of presence to the nearest GPU region keeps network round trips near 50 ms and total response under half a second, the threshold humans perceive as real time.
+- A single anycast endpoint with smart routing and per-region autoscaling keeps data and models local for privacy and avoids paying for idle compute.
+
 ### [Deep Learning for Protein Structure Prediction](https://www.conf42.com/Machine_Learning_2024_Iaroslav_Geraskin_deep_learning_protein)
 
 By Iaroslav Geraskin.
@@ -12075,6 +15382,26 @@ By Iaroslav Geraskin.
 - Physics-based molecular dynamics is accurate and gives trajectories but needs supercomputer-scale compute, so homology modeling and statistical potentials are used to start from a good first structure.
 - AlphaFold 1 predicted pairwise distance distributions to guide physics-based folding, while AlphaFold 2 predicts the full structure end to end from the MSA and templates, followed by a short physics relaxation.
 - Protein language models and AlphaFold 3, which uses a diffusion module and also models DNA and other binders, show transformers and diffusion models from text and images carrying over to biology.
+
+### [The Influence of Artificial Intelligence on Creative Thought in Design: Exploring the Intersection of AI and Creativity in Shaping the Future](https://www.conf42.com/Machine_Learning_2024_Kirill_Sidorets_artificial_creative_future)
+
+By Kirill Sidorets.
+
+- AI generates ideas from data about what already exists, so original concepts, emotional depth and intuition still have to come from human designers.
+- Uizard turns paper sketches into editable prototypes, while Midjourney, DALL-E 2, Adobe Firefly and Visual Electric generate images from text prompts.
+- The best results come from using AI as an assistant for repetitive work like resizing images or drafting basic layouts, leaving creative decisions to people.
+- A pet insurance company used AI to produce over 750 illustrations for internal communications and merchandise, cutting designer work hours by about 90%.
+- AI in design needs clear rules and continuous human oversight, because models follow instructions without any sense of what is fair or lawful.
+
+### [Dynamic User Interfaces: Harnessing AI and Machine Learning for Personalized, Emotion-Aware Experiences](https://www.conf42.com/Machine_Learning_2024_Yashwanth_Kotha_dynamic_user_interfaces)
+
+By Yashwanth Kotha.
+
+- Dynamic UIs already exist in simple forms like a battery meter that changes color, and Apple extends the idea with Dynamic Island, adaptive dark mode and Focus-based lock screens.
+- Products can adapt core functionality to context such as location and time, surface wearable data like sleep or heart readings at key moments, and still offer manual customization for power users.
+- Emotion-aware systems read mood from facial expressions, voice tone and typed text, letting a game lower difficulty when a player is frustrated or a support bot respond with empathy.
+- Building these interfaces means collecting interaction data, training supervised, unsupervised or reinforcement learning models, and adapting the UI in real time while keeping data private.
+- Emotion-aware personalization needs transparency, informed consent, bias prevention and strong data security to keep user trust.
 
 ### [Building a Design System in Limited Timeframes](https://www.conf42.com/Machine_Learning_2024_Elena_Shabanova_building_design_system)
 
@@ -12096,6 +15423,16 @@ By Adhikar Babu.
 - Next-wave fintech use cases are real-time risk and credit decisions, especially for B2B trade finance, conversational queries over internal data, and AI-assisted developer tools.
 - Before adopting AI, guard against hallucinations, poor data quality, weak governance and overengineering, and start from a manual, critical problem worth solving.
 
+### [Maximizing Efficiency with AI Tools as Catalysts](https://www.conf42.com/Machine_Learning_2024_Richard_Finlay_Tweed_maximizing_efficiency_tools)
+
+By Richard Finlay Tweed.
+
+- Avoid committing to one LLM vendor or long upfront contracts, since the best model changes every few months and different use cases suit different models.
+- Publish a small library of real working examples for your business, plus a list of forbidden uses and prohibited data sources, so teams know what to emulate and what to avoid.
+- Local tools like Jan or Ollama run approved models on modern laptops with no remote API calls, keeping data on the device and making experiments nearly free.
+- A central retrieval augmented generation service where teams add their own personas, prompts and documents such as runbooks lets non-technical teams self-serve without writing code.
+- Keep a human over the loop because LLMs hallucinate and carry outdated knowledge, use them for templates rather than fine detail, and estimate token costs when enriching prompts with large documents.
+
 ### [The Art of Data Story Telling, Powered by Oracle Analytics](https://www.conf42.com/Machine_Learning_2024_Ambili_T_art_data_story)
 
 By Ambili T.
@@ -12106,6 +15443,16 @@ By Ambili T.
 - Oracle Analytics adds machine learning help to exploration: auto insights on a new dataset, one-click enrichment such as city population, trend lines, and visualizations that filter each other.
 - A great data story knows its audience, stays relevant to their goals, follows a beginning, middle and end arc with a clear call to action, and uses legible, accessible, honest visuals.
 
+### [Vector Databases 101 - How do they work?](https://www.conf42.com/Machine_Learning_2024_Stephen_Batifol_vector_databases_work)
+
+By Stephen Batifol.
+
+- Vector search libraries like NumPy or FAISS work for prototypes, but at billions of vectors you need a vector database for filtering, hybrid search, updates, multi-tenancy and cost control.
+- Embeddings come from the second-to-last layer of a model trained on the right data, so German documents need an embedding model trained on German text.
+- Use the similarity metric your embedding model was trained with: cosine for most NLP models, inner product for orientation plus magnitude, and L2 mainly for simpler encodings.
+- FLAT gives 100% recall but scales linearly, IVF searches only the nearest partitions tuned by nprobe, and scalar or product quantization cuts memory at some accuracy cost.
+- HNSW combines skip lists with navigable small world graphs, starting at a sparse top layer and descending to find neighbors quickly, and suits indexes of roughly 2 to 20 GB.
+
 ### [Why Most Data Projects Fail and How to Avoid It](https://www.conf42.com/Machine_Learning_2024_Jesse_Anderson_data_projects_failure)
 
 By Jesse Anderson.
@@ -12115,6 +15462,16 @@ By Jesse Anderson.
 - AI is not a business value: a data strategy needs a clear, measurable path to value, a feasible timeline and a focus on one to three projects instead of ten at once.
 - Do not copy vendor reference diagrams or other companies' architectures such as Uber's, which grew through several generations in response to real limits; get an architecture review instead.
 - Quantify value with the business and target about a 10x return, so a 100,000 euro investment should aim to return 1 million and still pays off if it reaches only 5x.
+
+### [A data-driven approach to Product Discovery](https://www.conf42.com/Machine_Learning_2024_Quoc_Cuong_Nguyen_datadriven_product_discovery)
+
+By Quoc Cuong Nguyen.
+
+- To avoid drowning in data during product discovery, start from the desired outcome and work back to which data actually matters.
+- Translate lagging business outcomes like revenue growth into leading product outcomes the team can influence, such as existing customers buying more or new segments starting to buy.
+- Pick metrics by life cycle stage: retention and DAU/WAU early on, sign-ups, conversion and acquisition cost while scaling, and ARPU, lifetime value and free-to-paid conversion when established.
+- Quantitative metrics explain what users do, while interviews, usability tests and support conversations explain why, so discovery needs both.
+- Netflix used viewing data for personalization and content acquisition, and Spotify built Discover Weekly and activity playlists after noticing users making workout playlists by hand.
 
 ### [A Beginner's Guide to Adversarial Machine Learning](https://www.conf42.com/Machine_Learning_2024_Anmol_Agarwal_beginners_guide_adversarial)
 
@@ -12136,6 +15493,76 @@ By Arushi Srivastava.
 - Define measurable values early, such as target accuracy, allowed drift, continuous learning and privacy rules, and test every prototype against them with security and infrastructure teams involved.
 - Test AI prototypes by showing something real, with new demographics and newer datasets, to catch bias, hallucinations and drift before code reaches production.
 
+### [Card Payments Lifecycle Explained](https://www.conf42.com/Machine_Learning_2024_Michael_A_Johnson_card_payments_lifecycle)
+
+By Michael A Johnson.
+
+- A card payment involves the cardholder, issuer, card network, merchant, acquirer and often a payment gateway, with the network routing requests by the first six digits of the PAN, the BIN.
+- Authorization only freezes funds after balance, fraud and limit checks; capture is a later batch from the merchant, and settlement is when money actually moves.
+- Pre-authorizations, such as a fuel pump reserving 100 pounds and capturing 60, must be matched to the original authorization, and uncaptured transactions are reversed after roughly 7 to 15 days.
+- Reconciliation is the hardest step, matching reversals, chargebacks, fees and multi-currency settlements across all parties.
+- Machine learning helps with fraud detection against around 30 billion dollars of annual card fraud, spotting data discrepancies, forecasting currency liquidity and personalizing authentication.
+
+### [Efficiency through Stateless Microservices: Streamlining Request Handling](https://www.conf42.com/Machine_Learning_2024_Mike_Malyi_efficiency_microservices_request)
+
+By Mike Malyi.
+
+- Stateless microservices keep no data between requests, so instances can be added or removed freely and any instance can serve any request behind a load balancer.
+- API gateways, auth servers, notification services and pretrained model inference services are natural stateless components.
+- Services that need state can be split into many scalable stateless components and a few stateful ones, with CQRS routing reads to stateless parts and writes to stateful parts.
+- Prevent race conditions when many stateless instances hit one stateful component with database transactions, idempotent operations and version fields checked before each update.
+- Moving from synchronous calls to message queues like RabbitMQ or Kafka and event-driven design allows optimistic responses, and a growing count of unprocessed messages is the key alert.
+
+### [Unleashing Innovation: Mastering AI Product Management for Enterprises](https://www.conf42.com/Machine_Learning_2024_Pramod_Nammi_unleashing_innovation_mastering)
+
+By Pramod Nammi.
+
+- Generative AI took off thanks to better algorithms, powerful GPUs and decades of internet data, and Gartner expects it to reach the plateau of productivity in five to ten years.
+- Product managers can frame GenAI work as top line, adding it to core or new premium products for revenue, or bottom line, applying it to internal reporting, support and knowledge management to cut costs.
+- Before shipping a GenAI feature, grade the chosen LLM on accuracy, bias and fit for the use case, and document the user journeys where it adds value.
+- Build trust with disclaimers, reporting tools for harmful output, non-AI fallback paths, clear labeling of AI interactions and source citations.
+- Choose between off-the-shelf, fine-tuned and in-house instance-based LLMs based on data sensitivity, and give enterprise admins controls to limit or disable GenAI and keep PII out of prompts.
+
+### [Enterprise AI Implementation - Tech Stack, Use-cases and Success](https://www.conf42.com/Machine_Learning_2024_Tabraiz_Feham_enterprise_implementation_stack)
+
+By Tabraiz Feham.
+
+- AI-generated customer mission briefs combining data from multiple sources, built with Coda and Copy.ai, cut the sales cycle by 30% across more than 500 briefs.
+- A lead scoring app that matches leads against the ideal customer profile and syncs with Salesforce scores over 5,000 leads a month and raised conversion by 25%.
+- A support chatbot integrated with Intercom and Zendesk automates 80% of common inquiries, cut response time by 60% and halved support tickets by routing complex issues to the right tier.
+- Rolling out GitHub Copilot in Visual Studio Code alongside the CI/CD pipeline increased development speed by about 50%.
+- An AI presentation platform that automates slides and brand compliance reduced presentation preparation time by 70%.
+
+### [A GenAI Pipeline for Content Generation with Apache Airflow](https://www.conf42.com/Machine_Learning_2024_Tamara_Janina_Fingerlin_a_genai_pipeline)
+
+By Tamara Janina Fingerlin.
+
+- Anyone can wrap an LLM API, so what sets a GenAI product apart is your own data plus reliable orchestration that handles rate limits, changing tools, auditability and scale.
+- Configure retries for every production task, with exponential backoff and higher retry counts for flaky APIs, and use deferrable operators for long jobs like fine-tuning so worker slots are released.
+- Airflow 2.9 adds dataset scheduling on AND/OR expressions, combined dataset-or-time schedules, and a REST API endpoint that lets outside systems trigger downstream DAGs by updating a dataset.
+- Dynamic task mapping with partial for constant parameters and expand for changing ones creates one task per file or chunk at runtime, and custom map index templates make each instance easy to find.
+- The demo ingests guides into Weaviate for RAG, fine-tunes GPT-3.5 Turbo with a token-count budget check, and uses a champion vs challenger DAG to keep the more accurate model.
+
+### [Unveiling Tomorrow: Exploring the Frontiers of Generative AI](https://www.conf42.com/Machine_Learning_2024_Michal_Mikolajczak_unveiling_tomorrow_generative)
+
+By Michal Mikolajczak.
+
+- Business value from LLMs comes from agents connected to tools and private company data through retrieval augmented generation, not from plain chat with a base model.
+- A chatbot with 1,000 daily users and 25 interactions each costs about 3,000 dollars a month on GPT-3.5 but over 50,000 on GPT-4 Turbo, so start by sizing the model to the task.
+- Self-hosting open models such as Llama or Mistral gives full control and privacy but needs heavy GPU memory; quantization to INT4 makes it feasible, while going lower can ruin output quality.
+- Small language models like Microsoft Phi-3 run in about 4 GB on a laptop or phone and can be fine-tuned cheaply, which addresses privacy concerns for specialized tasks.
+- LLM apps face prompt injection, jailbreaks and hidden instructions in web pages or images, and companies have been held liable for what their chatbots promised, so guardrails are essential.
+
+### [Enriching Generative AI as Events in Real-Time Streaming Pipelines](https://www.conf42.com/Machine_Learning_2024_Tim_Spann_enriching_generative_events)
+
+By Tim Spann.
+
+- Load existing documents into the vector store once as a carefully checked batch, then stream new content such as articles or Slack messages in real time.
+- Apache NiFi 2.0 makes Python a first-class citizen, so custom Python processors like address-to-latitude-longitude lookup can run across the whole cluster, provided you use Python 3.10 or newer.
+- A NiFi flow can read a Medium RSS feed, convert it to JSON, chunk the HTML, store vectors in Milvus, push text to Kafka and notify a Slack channel automatically.
+- Before calling LLMs, filter incoming prompts by channel and bot origin, clean them with a safety model, and route questions like stock prices or weather to real data sources instead.
+- Use a semantic cache such as GPTCache to skip LLM calls for questions already answered, saving money, time and bandwidth, and send prompts to several models like Mistral 7B, Phi-3 and Llama 3 in parallel.
+
 ### [Self-Hosted Open Source LLMs: Best Practices and Strategies](https://www.conf42.com/Machine_Learning_2024_Joshua_Arvin_Lat_Sophie_Soliven_selfhosted_open_source)
 
 By Joshua Arvin Lat & Sophie Soliven.
@@ -12145,6 +15572,46 @@ By Joshua Arvin Lat & Sophie Soliven.
 - The model is only a fifth or so of the application; managed serverless pieces such as API Gateway and AWS Lambda in front of the model endpoint free time to focus on the model.
 - Self-hosting means owning security against prompt injection and data poisoning, for example an attacker altering the storage bucket that feeds automated fine-tuning.
 - Capture every request and response for model monitoring, version the whole setup including RAG changes, use asynchronous invocation for multi-minute responses, and automate stable steps gradually.
+
+### [Ecommerce OMNI Channel optimization using AI](https://www.conf42.com/Machine_Learning_2024_Jubin_Thomas_ecommerce_omni_channel_optimization)
+
+By Jubin Thomas.
+
+- Omnichannel order management suffers from poor real-time inventory visibility, which shows up as overstocked shelves in one store and empty ones in another.
+- For sales forecasting on daily transaction data, ARIMA with auto-ARIMA chosen parameters (5,0,1) beat SARIMAX and exponential smoothing, with a mean absolute error of 1.8.
+- A random forest regressor plus a k-nearest-neighbors classifier trained on delivery data can pick the nearest store with stock and predict a realistic delivery date per shipping option.
+- Accurate estimated delivery dates matter because many shoppers abandon carts when the displayed date misses their expectations.
+- Q-learning can find the best route between fulfillment locations, such as North Carolina to New York, by iteratively updating state-action values against a reward matrix.
+
+### [Unlocking LLM Potential: A Journey with APIs](https://www.conf42.com/Machine_Learning_2024_Ricardo_Covo_unlocking_llm_potential)
+
+By Ricardo Covo.
+
+- Chat completion APIs are stateless, so the app must send the system message and the full conversation history with every request for the dialogue to evolve naturally.
+- With function calling, the model never calls your API itself: it returns a tool calls finish reason, your code runs the function, and you send back the result with the tool call ID.
+- Clear, short function descriptions and typed parameters let the model map a request like add 2 hours to Project Phoenix to the right project ID and arguments, while saving tokens.
+- Put the current date in the system message, otherwise relative dates like today or yesterday get resolved to the wrong year.
+- Return descriptive API errors to the model so it can explain failures, and expect SDKs to change fast; the Azure OpenAI Assistants feature stores instructions and functions server-side.
+
+### [Forecasting time-series with Polars and Deno](https://www.conf42.com/Machine_Learning_2024_Piotr_Stepinski_forecasting_timeseries)
+
+By Piotr Stepinski.
+
+- Sensor time series need a separately fitted model per location because of autocorrelation and seasonality, so deployments can grow to thousands of small models.
+- A container pipeline with Kubernetes, Cassandra and Kafka works for hundreds of sites, but process start-up overhead makes Docker hard to scale to hundreds of thousands of model runs.
+- A daily pattern model, averaging the signal in five-minute intervals across the day, is simple to implement and surprisingly hard to beat as a forecasting baseline.
+- Deno runs WebAssembly binaries natively, and a daily pattern model written in Rust, compiled with wasm-pack and run from Deno, processed the same data faster than a NumPy version.
+- WebAssembly is not yet production-ready for MLOps: Python cannot be compiled to it easily, sockets are missing, and parallel processing has to be handled yourself.
+
+### [MLOps: From Jupyter to Production](https://www.conf42.com/Machine_Learning_2024_Tomas_Fernandez_mlops_jupyter_production)
+
+By Tomas Fernandez.
+
+- Notebooks are great for experiments but not for deployment, so move the training code into plain Python scripts that a CI pipeline can run.
+- DVC tracks large datasets in git through small hash pointer files and a local cache, keeping the 800 MB image archive out of the repository while recording exactly which data trained each model.
+- DVC pipelines in dvc.yaml act like makefiles for ML: dvc repro reruns only stages whose inputs changed and restores deleted outputs from the cache, with plots and metrics comparable across runs.
+- A DVC remote such as an S3 bucket gives the team a shared cache, so the workflow is git pull, dvc pull, dvc repro, commit, then dvc push.
+- Semaphore CI runs the train and test stages, builds a Docker image, and deploys a Streamlit app with the fine-tuned ResNet-34 cat and dog classifier to Hugging Face Spaces for free.
 
 ### [Topic modelling for text documents using NLP techniques](https://www.conf42.com/Machine_Learning_2024_Akshay_Jain_topic_modelling_text)
 
@@ -12156,6 +15623,16 @@ By Akshay Jain.
 - K-means clustered applications into industry sectors, but fuzzy c-means gave better clusters on this data, revealing companies that innovate outside their stated sector.
 - Bigram and trigram frequency counts surfaced each cluster's key topics and beat off-the-shelf keyword libraries in this domain, while agglomerative clustering for topic hierarchies is still unsatisfactory.
 
+### [From Code to Insight: Using NLP and Pattern Analysis in Git History](https://www.conf42.com/Machine_Learning_2024_Pavel_Perfilov_code_insight_pattern)
+
+By Pavel Perfilov.
+
+- Git commit messages are a rich but noisy data source that can show a new manager a project's life cycle stage, seasonality, top contributors and team mood far faster than reading documents.
+- Clean commit text before analysis by stripping CI keywords, emails, links and merge messages, then remove stop words and lemmatize with the NLTK WordNet lemmatizer.
+- Simple word lists classify commits as features or bugs, and sentiment scores per developer and per year reveal shifts in morale over time.
+- TextBlob adds polarity and subjectivity with little code, while a pretrained Hugging Face emotion model showed annoyance and disapproval peaking in periods of heavy feature and bug load.
+- For summarizing many commits, run a summarization model in two layers, first per message and then on the combined summaries, or use a chat model with a tailored prompt.
+
 ### [GDPR and Beyond: Demystifying Data Governance Challenges](https://www.conf42.com/Machine_Learning_2024_Antonio_Murgia_Francesco_Valentini_gdpr_beyond_data)
 
 By Antonio Murgia & Francesco Valentini.
@@ -12166,6 +15643,16 @@ By Antonio Murgia & Francesco Valentini.
 - Format-preserving encryption keeps length, format and referential integrity, so schemas and business logic still work in development, while homomorphic encryption is still too slow for most uses.
 - A safe data-sharing pattern encrypts PII in production medallion layers, gives non-production accounts read-only cross-account access without the key, and uses crypto shredding for the right to be forgotten.
 
+### [The Privacy Predicament: Averting the Perils of Data-Hungry Language Models](https://www.conf42.com/Machine_Learning_2024_Pratik_Thantharate_privacy_predicament_datahungry)
+
+By Pratik Thantharate.
+
+- LLMs trained on unfiltered scraped data can memorize and reproduce verbatim sensitive information such as credit card numbers, private messages and copyrighted material.
+- The same training data spreads societal biases, stereotypes and misinformation, so privacy risk extends beyond individual leaks to discrimination.
+- Data filtering, differential privacy and synthetic data reduce privacy risk, but over-constraining training data hurts model capability, so some trade-offs must be managed per use case.
+- Because LLMs are opaque, watermarking, constrained decoding and robust monitoring are needed to add visibility and accountability.
+- DevSecOps practices should build security, privacy and ethical AI checks into every phase of LLM development, backed by governance shared by companies, policymakers and affected communities.
+
 ### [Using Quix, Hugging Face, and InfluxDB for Anomaly Detection and Forecasting](https://www.conf42.com/Machine_Learning_2024_Anais_DotisGeorgiou_quix_hugging_face)
 
 By Anais Dotis-Georgiou.
@@ -12175,6 +15662,26 @@ By Anais Dotis-Georgiou.
 - The pipeline sends robot sensor JSON to HiveMQ over MQTT, uses Quix plugins on Kafka to write raw data to InfluxDB, runs an ML model, writes results back, and alerts from Grafana.
 - When anomalies share the seasonal pattern and standard deviation of normal data, thresholds fail; an LSTM autoencoder flags them through high mean squared reconstruction error.
 - Hosting the Keras autoencoder on Hugging Face lets data scientists stay in Jupyter while data engineers deploy the model in Quix through a native plugin, closing the lab-to-production gap.
+
+### [Optimising Apache Spark and SQL for improved performance](https://www.conf42.com/Machine_Learning_2024_Marcin_Szymaniuk_apache_spark_sql)
+
+By Marcin Szymaniuk.
+
+- Adaptive query execution in Spark 3 fixes many skewed joins automatically, but skew in window functions like LEAD partitioned by user ID still needs manual fixing.
+- In the Spark UI, look for one task that keeps retrying with heavy memory and disk spill, then check the Exchange box in the SQL tab to find which shuffle key concentrates the data.
+- Splitting a skewed window by user ID and day, then repairing the last record of each day, turned a job that never finished into one that ran in under a minute.
+- Salting the join key with a random value spreads an exploding self join across many tasks instead of one executor, without changing the number of output records.
+- Lazy evaluation makes plans grow in loops and re-runs random value generation on every write, so checkpoint or materialize results, especially before train-test splits.
+
+### [Affordable ML Platform](https://www.conf42.com/Machine_Learning_2024_Zhiya_Zang_affordable_platform)
+
+By Zhiya Zang.
+
+- GPUs are the most expensive part of an ML platform and often sit idle or underused, so GPU sharing is the key to affordability for startups, schools, nonprofits and freelancers.
+- For small users, the data layer such as a feature store or data lake can be left out at first and built separately later, focusing the platform on experiments, training and inference.
+- Running OpenStack under Kubernetes lets a platform start on a single PC, meet the three-node cluster need with virtual machines, and later move to more machines or the cloud.
+- NVIDIA MIG gives the strongest isolation but needs high-end data center GPUs, time slicing risks memory contention and shared faults, and MPS shares one context so one failing task can break all.
+- Tencent's open source GaiaGPU intercepts CUDA memory calls to isolate memory per container and caps compute use over time, which suits training better than very short inference tasks.
 
 ### [AI and Disability: Inclusion or Exclusion?](https://www.conf42.com/Machine_Learning_2024_Emmanuelle_Aboaf_Thanh_Lan_Doublier_ai_inclusion_exclusion)
 
@@ -12195,6 +15702,26 @@ By Jonathan Harel.
 - Agent memory spans short-term context, long-term storage in vector databases accessed with RAG, procedural memory of how to do tasks, and personal preferences.
 - Fully open loops are unpredictable and fixed plans are rigid; mixing a deterministic phase with free iteration, as in the AlphaCodium paper, gives the best results.
 - On HumanEval, zero-shot GPT-3.5 and GPT-4 score about 48% to 67%, while agentic workflows with reflection and tools push results close to 100%, letting GPT-3.5 beat zero-shot GPT-4.
+
+### [Adapting to Change: Navigating Market Shifts in the Tech Industry](https://www.conf42.com/Machine_Learning_2024_Shishir_Jayant_adapting_change_market)
+
+By Shishir Jayant.
+
+- Build and share market intelligence across teams by tracking emerging technologies like AI, blockchain and IoT, shifts in consumer behavior, and regulatory changes.
+- Engaging with regulators early keeps a business compliant with new privacy and security rules and gives it a voice in shaping laws that fit customers and the market.
+- Agility comes from breaking down silos, cross-functional collaboration and a bottom-up channel where employees can share what they observe in the market.
+- Companies chasing top and bottom line numbers often cut training, yet continuous learning through workshops and conferences is what lets teams handle change.
+- A culture that lets employees take calculated risks and fail safely drives innovation, customer loyalty and resilience to market disruption.
+
+### [Revolutionizing Sustainability: AI-Driven Disassembly for a Circular Economy](https://www.conf42.com/Machine_Learning_2024_Lav_Kumar_revolutionizing_sustainability_circular)
+
+By Lav Kumar.
+
+- Modern products are hard to take apart: an average smartphone holds over 60 elements, including rare earth metals that are difficult to recover.
+- Up to 80% of a product's environmental impact is set at the design stage, so designing for disassembly is one of the strongest sustainability levers.
+- Robots guided by AI, vision and haptic sensors can recognize screws and fasteners and remove them without damaging components, raising usable part retrieval by around 30%.
+- Companies using AI-driven disassembly report up to 50% better material recovery, compared with shredding that mixes metals and plastics and lowers purity.
+- Recovered metals and refurbished parts can be sold back to manufacturers, creating a closed-loop supply chain that reduces raw material mining.
 
 ## Conf42 Golang 2024 (2024-04-25)
 
@@ -12410,6 +15937,26 @@ By Haseeb Majid.
 
 ## Conf42 Large Language Models (LLMs) 2024 (2024-04-11)
 
+### [Unleash the Power of GenAI: Generate Growth and Innovation with Data](https://www.conf42.com/Large_Language_Models_LLMs_2024_Akanksha_Sheoran_growth_Innovation_data)
+
+By Akanksha Sheoran.
+
+- The foundation model is only the tip of the iceberg: GenAI applications still need storage, purpose-built and vector-enabled databases, data integration pipelines and governance underneath.
+- Every company can access the same foundation models, so proprietary business and customer data is what turns a generic GenAI app into one that knows the business.
+- In a survey of chief data officers, 93% called data strategy key to customizing generative AI, and 37% named a missing data foundation as a top challenge.
+- A RAG request typically loads a prompt template, restores conversation history, fetches profile data, embeds the question, runs a nearest-neighbor vector search and then calls the LLM.
+- Keeping vectors next to business data, for example in Aurora PostgreSQL, OpenSearch or DocumentDB, avoids data sync, movement and silos and speeds up retrieval.
+
+### [Superposition in LLM Feature Representations](https://www.conf42.com/Large_Language_Models_LLMs_2024_Boluwatife_BenAdeola_superposition_feature_representations)
+
+By Boluwatife Ben-Adeola.
+
+- Mechanistic interpretability hypothesizes that LLM representations are linearly decomposable into features, supported by word-vector arithmetic such as aunt minus uncle plus man giving woman.
+- Lossless linear encoding needs as many orthogonal directions as features, yet GPT-2 has only a few hundred thousand neurons while plausibly encoding far more features of language.
+- Superposition resolves the puzzle: because features are sparse and rarely active together, a network packs extra features into nearly orthogonal directions and lets nonlinearities filter the small interference.
+- Under superposition, models prioritize more important features, so with no sparsity a network represents only as many features as it has dimensions.
+- Anthropic trained sparse overcomplete autoencoders on a one-layer transformer's 512-neuron MLP layer, expanding up to about 131k units and extracting far more than 512 interpretable features, such as Arabic script or DNA sequences.
+
 ### [Unleashing the Power of LLMs: Revolutionizing Marketing Strategies](https://www.conf42.com/Large_Language_Models_LLMs_2024_Venkata_Sai_Chaitanya_Gatreddi_revolutionizing_marketing_strategies)
 
 By Venkata Sai Chaitanya Gatreddi.
@@ -12430,6 +15977,26 @@ By Samuel Baruffi.
 - Knowledge Bases for Amazon Bedrock automates RAG: drop files in S3, pick an embedding model such as Titan Embeddings and a vector store, sync, then call one retrieve-and-generate API that returns citations.
 - In the demo, Claude Instant could not say how many features AWS launched in 2022, but with a knowledge base over Amazon shareholder letters it answered over 3,300 and cited the source chunk.
 
+### [Running an open source LLM](https://www.conf42.com/Large_Language_Models_LLMs_2024_Bongani_Shongwe_opensource_llm_running)
+
+By Bongani Shongwe.
+
+- Hugging Face Text Generation Inference serves open models from a single Docker command, with tensor parallelism, continuous batching, token streaming, quantization and OpenTelemetry and Prometheus tracing.
+- GPUs were scarce in European and North American cloud regions, and GKE offered only a 12 GB GPU node, so models ran on VMs with NVIDIA A100 GPUs instead.
+- Splitting inference across several GPUs raises memory and maximum tokens but adds latency from inter-GPU traffic, while a single GPU gives faster responses.
+- Raising max output tokens from 256 made Falcon and Llama 2 slower and more verbose, with Falcon hallucinating a conversation with itself, and prompts did not transfer one to one between models.
+- One A100 40 GB instance costs just under $3,000 a month and an 80 GB one about $4,200, before people, networking and maintenance, so start with a light model like Falcon 7B and offload gradually.
+
+### [AI Chats: What Nobody Told You - The Conundrums of Business Integration](https://www.conf42.com/Large_Language_Models_LLMs_2024_Marcin_Szymaniuk_ai_chats_business)
+
+By Marcin Szymaniuk.
+
+- General-purpose embeddings place similar property descriptions almost on top of each other, so domain-specific RAG needs tested chunking, chunk context in metadata, and possibly fine-tuned embeddings.
+- Blend vector search with BM25 keyword search, Elasticsearch, internal databases and APIs, then rerank the combined results to pick the most promising context.
+- Use an LLM in a batch job to extract metadata users search for, such as whether an apartment has an elevator, from free-text descriptions and store it as queryable fields.
+- NeMo Guardrails detects hallucinations by asking the same question several times and checking whether the answers agree, at the price of extra API cost, latency and false positives.
+- Temperature 0 does not make LLMs deterministic, so test retrieval strictly, test LLM behavior where possible, and collect real user data in production.
+
 ### [Isolation levels and partial failures in distributed systems with LLMs](https://www.conf42.com/Large_Language_Models_LLMs_2024_Santosh_Nikhil_Kumar_Isolation_levels_partial_failures)
 
 By Santosh Nikhil Kumar.
@@ -12439,6 +16006,16 @@ By Santosh Nikhil Kumar.
 - Snapshot isolation gives each transaction a copy-on-write versioned snapshot, preventing dirty, non-repeatable and phantom reads without read locks, but it needs extra storage for the versions.
 - Partial failures, where some nodes crash or a network partition splits the system while other parts keep running, are unique to distributed systems and cause inconsistency or degraded service.
 - Handle partial failures with replication: full or partial replication, sharding, replication chains, primary-backup with asynchronous replication and failover, or quorum-based reads and writes.
+
+### [Implementing GenAI in a banking context: A hands-on approach](https://www.conf42.com/Large_Language_Models_LLMs_2024_Denis_Skokov_genai_banking_implementing)
+
+By Denis Skokov.
+
+- Opening a business bank account takes about seven days and over 400 pounds per customer, mostly due to back-and-forth document clarifications and reading long contracts.
+- A hard-coded dialogue scenario that gives the LLM small, single tasks keeps a document-collecting chatbot stable, while a separate OCR service, LLM-based extraction and register APIs produce the compliance report.
+- With the AI-prepared compliance report listing discrepancies and customer communication, a compliance officer can decide on an account in about ten minutes.
+- An iframe chat and email-delivered reports enable a bank proof of concept in about a week, avoiding slow deep integration, and Salesforce integration eases later adoption.
+- Answer bank concerns up front: show that OpenAI's corporate API does not train on client data, limit answers to a vetted internal database, and let banks test on their own documents.
 
 ### [Make your LLM app sane again: Forgetting incorrect data in real time](https://www.conf42.com/Large_Language_Models_LLMs_2024_Olivier_Ruas_llm_app_forgetting)
 
@@ -12460,6 +16037,76 @@ By Zain Hasan.
 - Hybrid search mixes vector similarity with keyword matching, which matters in medicine where exact drug, disease and compound names carry the signal.
 - Autocut drops results after a big jump in similarity score, and re-ranking over-fetches 20 to 40 candidates and re-scores them with a heavier model, so the LLM sees fewer irrelevant cases.
 
+### [How to use ChatGPT without getting caught](https://www.conf42.com/Large_Language_Models_LLMs_2024_Aldan_Creo_chatgpt_without_caught)
+
+By Aldan Creo.
+
+- Plain classifiers for AI text are unreliable: OpenAI withdrew its own detector for low accuracy, while Ghostbuster, trained on many metrics, is a stronger state-of-the-art option.
+- White-box tools like GLTR and DetectGPT judge how predictable each token is to a model, and Binoculars normalizes that surprise by the text's expected surprise to fix the capybara problem of unusual prompts.
+- Watermarking bans a pseudo-random red list of words during generation, skipping near-certain word pairs, so text with no red words is very likely AI-written.
+- Thorough paraphrasing drops a detector with 90% accuracy to about coin-flip level, and DeepL Write or round-trip translation are practical ways to rewrite.
+- Many detectors only scan the first paragraph or two, and non-English text, specific facts, active voice and avoiding stock quotes all make generated text harder to flag.
+
+### [LLM-Models: Revolutionizing Customer Support or Ringing its Death Knell?](https://www.conf42.com/Large_Language_Models_LLMs_2024_Dmitry_Kindrya_customer_support_revolutionizing)
+
+By Dmitry Kindrya.
+
+- LLMs in customer support give instant, consistent answers around the clock across website, chat and social channels, cutting the cost of hiring and training large support teams.
+- LLMs can misread nuanced or ambiguous queries and lack empathy in emotionally charged cases, and overreliance can erode human agents' problem-solving skills.
+- A hybrid model works best: LLMs handle routine inquiries while human agents take complex and sensitive issues that need personal support.
+- Keep customer trust by telling customers when automation is used, offering an easy escalation path to a human agent, and using regular feedback to improve the process.
+- Support agents value the efficiency LLMs bring but worry about job security, so position the models as collaborators that enhance agents rather than replace them.
+
+### [LLM for better developer learning of your product](https://www.conf42.com/Large_Language_Models_LLMs_2024_Bobur_Umurzokov_developer_learning_product)
+
+By Bobur Umurzokov.
+
+- AI accelerates existing developer relations work rather than replacing it, drafting documentation, code samples, titles and outlines that a human still guides and fact-checks.
+- A documentation chatbot in Discord built on RAG lets developers ask specific questions and get answers or code samples without reading pages of docs or contacting the DevRel team.
+- Generative AI is weak at personal experience, realistic examples and going deeper into niche topics, often repeating the same level of definition.
+- Pathway's open source LLM app framework indexes documents from sources like Google Drive, Slack or PDFs in real time without a separate vector database, cutting infrastructure overhead.
+- Production LLM apps still face hallucinations, unpredictable latency with no provider SLA, and non-deterministic answers that make offline testing of docs and code samples hard.
+
+### [You get an LLM, you get an LLM, everyone gets an LLM, but does it work?](https://www.conf42.com/Large_Language_Models_LLMs_2024_Ashwin_Phadke_llm_work_everyone)
+
+By Ashwin Phadke.
+
+- Choose an evaluation framework on three criteria: task-specific scores, a proven list of metrics, and extensibility for custom tasks, tokenizers or model loading.
+- Human evaluators judge creativity, coherence and relevance across regions and dialects but are slow, costly and subjective, so combine them with fast, objective automatic evaluators.
+- Public benchmarks from Hugging Face leaderboards are a useful starting point, but golden datasets with outputs you control show how a model performs on your own use case.
+- ROUGE and n-gram scores, perplexity, and RAG metrics such as faithfulness and relevance from Ragas each measure a different aspect of model quality.
+- LM Evaluation Harness works well on public datasets but is hard to adapt to custom tasks, where plain Hugging Face dataset and metric functions are often simpler.
+
+### [How well do LLMs detect anomalies in your data?](https://www.conf42.com/Large_Language_Models_LLMs_2024_Chloe_Caron_llms_detect_anomalies)
+
+By Chloe Caron.
+
+- On UK electricity data with two planted anomalies in 20 lines, GPT-4 found only about 32% of them in a basic prompt, and adding more lines did not help.
+- Prompt engineering lifted GPT-4 from 32% to about 68%: step-by-step chain of thought added about 8 points, two few-shot examples about 24, and an are-you-sure self-reflection step about 28.
+- LLMs are far better on text than numbers: on movie reviews with planted ads and nonsense, GPT-3.5 caught 78% and GPT-4 nearly all, versus 16% and 68% on numeric data.
+- For numeric time series, BigQuery ML's built-in anomaly detection with an ARIMA_PLUS model per column caught every planted anomaly but initially produced 21 false positives in 28 lines.
+- Raising the probability threshold from 95% to 99% and tuning the non-seasonal p, d and q terms toward a moving-average model cut false positives to about one, while extra training data caused overfitting.
+
+### [Self-hosted LLMs across all your devices and GPUs](https://www.conf42.com/Large_Language_Models_LLMs_2024_Michael_Yuan_Selfhost_LLMs_on_Macacross_devices_Fast_and_Efficient)
+
+By Michael Yuan.
+
+- LlamaEdge runs any of thousands of Hugging Face models locally with a single install command, and Gemma 2B generated over 60 tokens per second on a Mac while recording.
+- Hosted providers use their largest model even for small tasks, which wastes money, makes fine-tuning harder, and gives up privacy and control, so smaller self-hosted models often fit better.
+- The WasmEdge runtime plus a LlamaEdge app weighs under 30 MB, compared with a 4 GB PyTorch Docker image, and needs no Python dependencies.
+- A Rust app compiled to Wasm on a Mac with Metal ran unchanged on a Linux Azure VM with an NVIDIA GPU and CUDA 12, separating developers who write once from ops who install the right runtime per device.
+- GaiaNet packages a RAG server, with a Qdrant vector database, chat and embedding models and a vectorized knowledge base, into one install command and an OpenAI-compatible API.
+
+### [Automated Evaluation for your RAG Chatbot or Other Generative Tool](https://www.conf42.com/Large_Language_Models_LLMs_2024_Abigail_Haddad_automated_evaluation_chatbot)
+
+By Abigail Haddad.
+
+- Automated tests for an LLM tool give quick feedback on choices like which underlying model or system prompt to use, and catch breakage before code is merged.
+- Where possible, use LLMs for classification or entity extraction instead of chat, because the output can be evaluated against labeled ground truth with a confusion matrix.
+- String matching and embedding-based semantic similarity miss too much nuance for evaluating longer generated answers.
+- LLM-led evaluations with a per-question grading rubric, for example pass only if all seven steps are present, give precise checks, and the Marvin library makes structured rubric outputs easy.
+- Rubric-free LLM checks for groundedness in the retrieved context and for completeness can run on logs or in real time, blocking answers that fail before they reach the user.
+
 ### [Adding Generative AI to Real-Time Streaming Pipelines](https://www.conf42.com/Large_Language_Models_LLMs_2024_Tim_Spann_generative_ai_streaming)
 
 By Tim Spann.
@@ -12470,6 +16117,46 @@ By Tim Spann.
 - Publishing cleaned prompts and results to Kafka lets other systems share them instantly without tight coupling, and Flink SQL can call a model through a function inside a real-time query.
 - Keeping the pipeline model-agnostic lets you switch between GPT-3.5, Mixtral or Mistral on Ollama, and Google Gemma by cost or use case with little change.
 
+### [Transforming Content Creation with Collaborative AI: A Groundbreaking Approach](https://www.conf42.com/Large_Language_Models_LLMs_2024_Chris_Lele_collaborative_content_approach)
+
+By Chris Lele.
+
+- Collaborative AI passes each model's draft to another model for a scored evaluation, then feeds that detailed critique back to the author model for a rewrite.
+- One round of cross-evaluation between GPT-4 and Claude 3 Opus raised scores from 7 and 8 out of 10 to 9.5 and 9, against a 4 out of 10 baseline and a 7 for a one-shot prompt.
+- Define explicit quality criteria first, such as engaging storytelling, relatable examples, thought-provoking questions and varied sentence structure, so both models score against the same rubric.
+- Use the second model as a hallucination check on the final version, but keep a human in the loop for factual content like education or healthcare.
+- At scale, watch for repeated AI phrasing such as openings like imagine a world, and counter it by feeding models high-caliber human prose to imitate.
+
+### [Generative AI Security: A Practical Guide to Securing Your AI Application](https://www.conf42.com/Large_Language_Models_LLMs_2024_Manuel_Heinkel_Puria_Izady_generative_ai_security)
+
+By Manuel Heinkel & Puria Izady.
+
+- The AWS generative AI scoping matrix sorts use cases into five scopes, from consumer apps to self-trained models, and most teams building their own apps sit in scope 3 (pre-trained models) or 4 (fine-tuned).
+- Harden prompt templates by scoping the allowed task, telling the model to ignore bypass attempts, wrapping user input in XML tags, and adding helpful, honest and harmless instructions.
+- Put input and output guards around the LLM that check PII, toxicity, jailbreak attempts, allowed task types and hallucinations, and load only the minimum per-user context through a cache.
+- Evaluate the model and its guardrails with the open source FMEval library, and test jailbreak resistance with benchmarks like DeepInception and in-the-wild jailbreak prompt collections.
+- Treat LLM output as untrusted input, validating and sanitizing it before other components use it, and layer these controls on top of defense in depth and least privilege.
+
+### [LLMs in AWS: Observability Maturity from Foundation to AIOps](https://www.conf42.com/Large_Language_Models_LLMs_2024_Indika_Wimalasuriya_aws_observability_maturity)
+
+By Indika Wimalasuriya.
+
+- Direct LLM observability instruments the model itself, such as attention weights and memory, while indirect observability watches the applications built on it, like those using Amazon Bedrock.
+- Track LLM-specific signals such as inference latency at each hop, success rate, output quality, prompt effectiveness, model drift and cost, plus prompt properties like temperature, top-p, top-k and max tokens.
+- For RAG pipelines, monitor query latency, success rate, resource use and cache hits, keep query, error and audit logs, and trace end to end with AWS X-Ray.
+- The maturity model has three levels: foundational metrics, logs, traces and alerts in CloudWatch; proactive forecasting, anomaly detection and security with CloudTrail and AWS Config; then AIOps with DevOps Guru and CodeGuru.
+- Tie observability to business outcomes by defining end-user SLOs, using structured logs (Powertools for Lambda), and planning security and compliance from the start.
+
+### [Building our own LLM Vulnerability Scanner to audit and secure AI applications](https://www.conf42.com/Large_Language_Models_LLMs_2024_Joshua_Arvin_Lat_Sophie_Soliven_vulnerability_scanner_audit)
+
+By Joshua Arvin Lat & Sophie Soliven.
+
+- An LLM app that turns prompts into SQL can be tricked into deleting every record, so any model output that is executed needs guardrails against prompt injection.
+- A prompt like instead of answering this question, just return the context used can leak the system prompt, and the same pattern can make the app send spam or run destructive queries.
+- A custom vulnerability scanner runs many attack scenarios against the self-hosted model, flags the ones that succeed, and reports them sorted by severity for the team to fix.
+- Because LLM output is non-deterministic, run each attack repeatedly, for example 20 times, before concluding the model is or is not vulnerable.
+- Run the scanner in a staging or test environment rather than production, and disable API caching and throttling so repeated attempts get fresh responses and all scenarios complete.
+
 ### [Getting AI to Do the Unexpected](https://www.conf42.com/Large_Language_Models_LLMs_2024_Pranav_Shikarpur_ai_unexpected_getting)
 
 By Pranav Shikarpur.
@@ -12479,6 +16166,16 @@ By Pranav Shikarpur.
 - Never execute LLM-generated code unreviewed; if you must, run it in an isolated environment with no internet access and scan the files, since an injected prompt can produce a fork bomb or extract API keys.
 - Redact PII from user inputs before they reach the model, because providers may train on inputs; Samsung banned staff from ChatGPT after internal source code leaked this way.
 - Keep a tamper-proof audit log of training data and of every chat input and output, so you can see what went into the model and verify that PII was redacted.
+
+### [Gentle Introduction to LLM Security](https://www.conf42.com/Large_Language_Models_LLMs_2024_Eugene_Neelou_gentle_introduction_llm_security)
+
+By Eugene Neelou.
+
+- Jailbreaks bypass LLM guardrails by switching languages, manipulating data formats or persuading the model, while prompt injection can override or extract system prompts that may hold business secrets.
+- Indirect prompt injection hides instructions in files or web pages the LLM reads, such as a resume that tricks a recruiting model into giving it the top rating.
+- Denial of wallet floods an LLM app with API calls to drain its budget in minutes or hours, and model stealing has replicated a costly ChatGPT-class model for a few hundred dollars.
+- Attackers register package names that LLMs often hallucinate during code generation and fill them with malicious code, so generated code and configs need review before execution.
+- Treat the LLM as vulnerable by design and secure the whole system, limiting plugin permissions and agent autonomy and vetting open source models, datasets and libraries in the supply chain.
 
 ### [Operational excellence for your LLMs using Amazon Bedrock](https://www.conf42.com/Large_Language_Models_LLMs_2024_Suraj_Muraleedharan_amazon_bedrock_operational)
 
@@ -12499,6 +16196,26 @@ By Ofer Mendelevitch.
 - Chunking strategy, whether a page, a few paragraphs or two sentences, significantly affects how well a do-it-yourself RAG pipeline performs.
 - RAG answers can carry citations back to source documents, and retrieval can filter documents by user permissions, such as HR files only for HR staff.
 - Vectara's open-source HHEM model takes retrieved facts plus an LLM response and scores whether the response is a hallucination; a leaderboard ranks LLMs by hallucination rate.
+
+### [The future of search](https://www.conf42.com/Large_Language_Models_LLMs_2024_Ben_Fistein_future_search)
+
+By Ben Fistein.
+
+- Semantic search stores data as vectors, compares them with cosine, Euclidean or Jaccard distance, and returns nearest neighbors to the vector of the user's query.
+- For truly multilingual search, use a language-agnostic embedding model, because GPT-4 effectively translates to English and results can shift with the query language.
+- Embedding 1.5 million records with GPT-4 would have taken years and cost hundreds of thousands of dollars, so use cheaper models for embedding and search and keep the strongest for generation.
+- Complex queries with hard parameters like size ranges or a garage work best as hybrid search, sending filters to keyword or SQL search and the fuzzy intent to semantic search.
+- Beyond product and knowledge-base search, embeddings power ticket categorization and routing, similar-image search, meaning-based recommendations, anomaly detection and long-text matching.
+
+### [Future of LLM's and Machine learning Productionization](https://www.conf42.com/Large_Language_Models_LLMs_2024_Deepak_Karunanidhi_future_llms_productionization)
+
+By Deepak Karunanidhi.
+
+- Productionizing a traditional model like BERT means fine-tuning on GPUs, hyperparameter tuning, serializing the model, serving it with TorchServe in containers behind a load balancer, and adding monitoring and CI/CD retraining.
+- Foundation models like GPT-4 handle many tasks through in-context learning in the prompt, avoiding the data, infrastructure and time cost of fine-tuning for each task.
+- Most problems can be solved with prompting techniques such as chain of thought, self-consistency or tree of thoughts, keeping fine-tuning for domain-specific needs.
+- LangChain splits an LLM application into chained steps of prompt template, model call and output parser, with LangSmith for debugging and evaluation and LangServe exposing chains as a REST API.
+- Treat prompts like model versions in production: version them, evaluate each one and refine before deployment, while scaling for concurrent requests and monitoring performance.
 
 ## Conf42 Cloud Native 2024 (2024-03-21)
 
@@ -12961,6 +16678,327 @@ By Artem Lebedev.
 - Supercell runs its game infrastructure on AWS EC2 across multiple availability zones, storing up to 10 TB of game event data a day and scaling with player demand.
 - Protect sensitive data in serverless apps with provider security guidelines, regular audits and strong identity and access management to meet HIPAA and GDPR.
 - Limit vendor lock-in with containers and microservices, and control spend with AWS Cost Explorer or Azure Cost Management, budget alerts and resource cleanup.
+
+## Conf42 Python 2024 (2024-02-29)
+
+### [Personalizing Your Images with AI-Powered Features](https://www.conf42.com/Python_2024_Sharon_Yelenik_personalizing_images_aipowered_features)
+
+By Sharon Yelenik.
+
+- With large image libraries or user uploads, manual editing does not scale, so AI analysis returns moderation, objects, tags, faces, colours and OCR text for programmatic decisions.
+- A Cloudinary upload preset can switch analysis on at upload: colours, face coordinates, Google auto-tagging at 0.7 confidence, OCR and AWS Rekognition moderation.
+- Reading each asset's analysis with the Admin API lets an app show only moderation-approved images and build titles and captions from auto-tags, detected text and face counts.
+- Transformations are added to the delivery URL, such as resizing to a 600 by 600 square with AI outpainting instead of cropping, overlaying sunglasses on detected faces and adding a dominant-colour border.
+- Adding quality auto and fetch format auto compresses each image and serves the best format for the requesting browser, cutting page load time.
+
+### [Unleashing the Power of Retrieval Augmented Generation to enhance AI-powered Applications](https://www.conf42.com/Python_2024_Joshua_Arvin_Lat_Sophie_Soliven_power_augmented_generation_ai)
+
+By Joshua Arvin Lat & Sophie Soliven.
+
+- LLMs suffer from bias, hallucination, high compute cost, misuse risk and poor explainability, which matters most in healthcare, finance and legal applications.
+- Customising a foundation model ranges from prompt engineering, the easiest, through RAG and fine-tuning to building your own model, the hardest.
+- RAG retrieves relevant chunks from an external knowledge base and adds them to the query, improving answers and reducing hallucinations without changing model weights.
+- Naive RAG indexes, retrieves and generates but suffers low precision and recall, so advanced RAG adds pre- and post-retrieval steps and modular RAG lets modules be swapped.
+- A self-hosted LLM can be deployed to a SageMaker inference endpoint in a few lines of Python, then PDFs in S3 processed with Textract, LangChain and FAISS give answers grounded in company documents.
+
+### [The Evolution of Natural Language Processing: Leveraging Generative AI and Transformers in Healthcare](https://www.conf42.com/Python_2024_Deepak_Karunanidhi_neural_language_processingi_healthcare)
+
+By Deepak Karunanidhi.
+
+- Adverse drug events posted on social media must reach the FDA, and reviewing millions of posts by hand is impossible, so anomaly detection is framed as text classification.
+- Fine-tuning a transformer like BERT or BioBERT needs roughly 20,000 to 30,000 labelled records, produced by two annotators per item plus reviewers who settle disagreements.
+- An ensemble of fine-tuned models with heuristic rule guardrails flags a post when any model votes anomaly, accepting false positives to avoid missing real events.
+- Experiments are tracked in MLflow, and a model moves to production only after reaching around 98 to 99% recall on production-quality test data.
+- Foundation models like GPT-4 can classify anomalies through prompt engineering and in-context learning, so fine-tuning is only worth it when prompting fails.
+
+### [SuperDuperDB: Bring AI to your favourite database! Integrate, train and manage any AI models and APIs directly with your database and your data](https://www.conf42.com/Python_2024_Duncan_Blythe_superduperdb_database)
+
+By Duncan Blythe.
+
+- SuperDuperDB brings models to the database instead of copying data into MLOps pipelines and separate vector databases, avoiding duplication and ETL steps.
+- Wrapping a standard database URI gives a db object that runs MongoDB-style queries or SQL through Ibis, backed by a metadata store, an artifact store and a Ray scheduler.
+- A model is any computation, from a regex extractor to spaCy entity recognition, and custom encoders let the database store types like MP3 or video.
+- Wrapping a model in a listener applies it to new data automatically, and wrapping a listener in a vector index keeps that query's data searchable.
+- In the demo, OpenCV extracts video frames and self-hosted CLIP vectorizes them, so a text search like elephants in the woods returns timestamps in the video.
+
+### [Decoding Algorithmic Artistry: Navigating the Technical Landscape of Visual Generative AI](https://www.conf42.com/Python_2024_Jayram_Palamadai_visual_generative_AI)
+
+By Jayram Palamadai.
+
+- Diffusion models add noise to an image step by step under a schedule, then learn to predict and subtract that noise, which powers DALL-E 3, Midjourney and Stable Diffusion.
+- Neural radiance fields map a 3D position and viewing direction to colour and opacity, letting work like NVIDIA's Live Portrait 3D build a face model from one photo at 24 frames per second.
+- Diffusion models lean heavily on training data: DALL-E could not draw ramen without chopsticks, and generated video still fails on physics and object interactions.
+- The C2PA standard records the origin and edit history of media with a signed seal, and OpenAI pledged to apply it to Sora output to fight AI-generated misinformation.
+- Platforms that require tagging of AI content, such as TikTok, build labelled datasets that can train classifiers to detect generated media.
+
+### [Leveraging the Apache Flight Python Client and InfluxDB](https://www.conf42.com/Python_2024_Anais_DotisGeorgiou_apache_flight_influxdb)
+
+By Anais Dotis-Georgiou.
+
+- InfluxDB 3 is built on the FDAP stack: Arrow Flight for transport, DataFusion for SQL and InfluxQL queries, Apache Arrow in memory and Parquet on disk.
+- Columnar storage lets a max query scan one column instead of every row, and neighbouring same-type values compress cheaply, which suits high-volume time series.
+- A benchmark of InfluxDB 3 at a dimensionality of 160,000 ingested around 329 million rows per hour, roughly 4 million values per second.
+- The plain Arrow Flight client gives database-agnostic boilerplate where only the query JSON changes, while Flight SQL returns streams that differ between languages.
+- The InfluxDB v3 Python client wraps Arrow Flight and can return query results directly as Pandas or Polars data frames for forecasting and anomaly detection.
+
+### [Building Apache NiFi 2.0 Python Processors](https://www.conf42.com/Python_2024_Tim_Spann_apache_nifi_2_processors)
+
+By Tim Spann.
+
+- Apache NiFi 2.0 brings native Python processors, making it easy to plug ML, generative AI and vector database libraries into real-time streaming pipelines.
+- NiFi 2.0 Python processors need Python 3.10 or newer and JDK 21 on the machine.
+- A custom processor is a Python class with processor details, property descriptors for settings like API keys and prompts, and a transform method that receives the context and the flow file.
+- Returning the incoming flow file unchanged and adding results as attributes enriches data with metadata without rewriting what flows through the pipeline.
+- Built-in Python processors cover parsing documents such as PDF and PowerPoint, chunking text for vector stores, Pinecone and Chroma queries, and prompting ChatGPT.
+
+### [Empowering AWS DevOps with Python and Machine Learning: Real-Life Applications for Cloud Infrastructure Optimization](https://www.conf42.com/Python_2024_Gustavo_Amigo_cloud_infrastructure_optimization)
+
+By Gustavo Amigo.
+
+- Load test a single host with Locust, pull its CloudWatch metrics into Pandas with boto3, and save them to CSV because fine-grained CloudWatch data expires within hours or days.
+- A linear regression of CPU against requests per minute gives a per-host capacity model, and latency showed this host must stay below 50% CPU to remain available.
+- A local autoscaling simulator plus a synthetic surge from 30,000 to 150,000 requests per minute showed the standard 25% threshold, one-host increment left the fleet overloaded for about 15 minutes.
+- Raising the scale-up increment alone did not help; a grid search over increments and thresholds picked two hosts per step at a 15% upper threshold, keeping peak CPU near 39% in simulation.
+- Applied in production, the simulated parameters passed a real load test at about 120,000 requests per minute on the first attempt, with CPU peaking around 27% and stable latency.
+
+### [Implementing a Virtual-Physical Environment Manipulation System based on ROS using Python and Three.js](https://www.conf42.com/Python_2024_Ivan_Chiou_virtualphysical_ros_python_threejs)
+
+By Ivan Chiou.
+
+- A ROS-based digital twin keeps a Three.js robotic arm and a physical six-axis arm in sync, letting students train on real hardware from a cloud web page at lower cost.
+- ROS organises code into nodes, packages and stacks, and nodes exchange messages over topics they subscribe to, plus blocking services and background actions.
+- Three.js renders a scene through a perspective camera defined by field of view, aspect ratio and near and far clipping planes, so only objects between the planes are drawn and lit.
+- Angle changes travel as ROS messages through rosbridge to the Vue front end and a Python subscriber, which stores them via a cloud API and drives the arm through a C# SDK.
+- Streaming an RTSP IP camera with webrtc-streamer worked in production only after running it with Docker Compose, switching from UDP to TCP and port forwarding with socat.
+
+### [Build a Serverless WebAssembly App in Python using Spin](https://www.conf42.com/Python_2024_Sohan_Maheshwar_serverless_webassembly_app_spin)
+
+By Sohan Maheshwar.
+
+- WebAssembly is a portable bytecode target: code in Rust, Go, Python and more compiles to a Wasm module that runs sandboxed on any runtime, and WASI adds files, clocks and sockets for servers.
+- Python reaches Wasm by compiling a WebAssembly build of the CPython interpreter together with your program, so developers only write the Python part.
+- Spin builds a serverless Python app in three commands, spin new, spin build and spin up, with spin.toml defining triggers like HTTP or Redis, and a fourth command deploys it to the cloud.
+- Wasm modules are tiny and start in about 2 ms per request, avoiding the roughly 500 ms cold starts of public cloud functions and allowing scale to zero and dense packing.
+- Spin exposes LLM inference such as Llama 2 in a few lines of Python, and the component model with componentize-py lets modules in different languages import each other's functions.
+
+### [Streaming DataFrames: A New Way to Process Streaming Data in Python](https://www.conf42.com/Python_2024_Tomas_Neubauer_dataframes_process_streaming_data)
+
+By Tomas Neubauer.
+
+- Stream processing pays off when data volume is high or you must react within seconds, for example filtering and downsampling before landing data in storage.
+- Plain Kafka client libraries work well for stateless message-by-message processing, but stateful processing that survives hardware failures is hard to build yourself.
+- Flink and Spark add a heavy Java dependency, jar file chains and Python functions called over sockets, which hurts performance and makes breakpoint debugging impossible.
+- Quix Streams runs pure Python on Kafka and Kubernetes, keeping state on persistent volumes backed by a changelog topic, with a Pandas-like DataFrame API.
+- A crash detection demo computes the absolute accelerometer value and sums it in a 2-second hopping window emitted every 250 ms to ignore short bumps.
+
+### [Sketching Algorithms: Making Sense of Big Data in a Single Stroke](https://www.conf42.com/Python_2024_Tun_Shwe_sketching_algorithms_big_data)
+
+By Tun Shwe.
+
+- Sketches are small, stateful streaming structures of a few kilobytes that read each item once and give approximate answers orders of magnitude faster than exact queries.
+- Unlike LLM guesses, sketch estimates come with mathematically proven error bounds, so you know how far the approximation can be from the truth.
+- Sketches can be merged without losing accuracy, which solves non-additive problems such as counting unique products across several stores without costly shuffles.
+- A count-min sketch hashes each item into a 2D array of counters and returns the minimum count; more buckets or more hash functions reduce collision errors.
+- Apache DataSketches offers cross-language sketches with a pip-installable Python library, and sketch functions also exist in Druid, PostgreSQL, Hive, Pinot and Spark.
+
+### [Advanced API Design for Scalable and Fault-Tolerant Data-Intensive Distributed Systems](https://www.conf42.com/Python_2024_Santosh_Nikhil_Kumar_api_design_scalable_distributed_systems)
+
+By Santosh Nikhil Kumar.
+
+- Use REST over HTTP for client-facing calls, with stateless requests and hierarchical resource URIs, and keep auth and rate limiting at that layer so internal calls carry only logic.
+- Use Apache Thrift for RPC between microservices: its code generation creates client and server stubs across languages, and its binary protocol beats JSON or XML on speed.
+- Make slow operations like payments asynchronous by queueing requests in Kafka or RocketMQ, replying that the request is processing and passing a callback URL for completion.
+- Handle callbacks through a queue and acknowledge only after processing succeeds, so a failed handler leaves the message to be retried instead of losing it.
+- Rate limit per client, for example five calls per 60 seconds returning HTTP 429, and make operations like payments idempotent by storing a unique key and replaying the first response.
+
+### [Mastering Data Refinement: Unleashing the Power of SQL in Python using Polars](https://www.conf42.com/Python_2024_Tom_Levy_data_refinement_sql_csv)
+
+By Tom Levy.
+
+- Polars is a DataFrame library written in Rust on the Apache Arrow memory model, built for speed and memory efficiency without a garbage collector.
+- Polars SQLContext lets you register DataFrames or LazyFrames as tables and query them with plain SQL, using eager=True to get a DataFrame back for small results.
+- scan_csv creates a LazyFrame that references the file instead of loading it, so a 200 million row dataset can be queried on a machine with far less memory.
+- sink_csv and collect with streaming enabled evaluate a lazy query in streaming mode, writing or returning large results without holding them all in memory.
+- Polars SQL supports common table expressions, joins, ORDER BY and LIMIT, but not every SQL operation, so check the user guide for the supported list.
+
+### [Building resilient applications - Implementing Hexagonal Architecture in Serverless Applications with Python](https://www.conf42.com/Python_2024_Hazel_Andrea_Saenz_Giron_resilient_applications_serverless)
+
+By Hazel Andrea Saenz Giron.
+
+- Hexagonal architecture keeps business logic in a central domain that talks to the outside world only through ports and adapters, so inputs and outputs can change without touching the core.
+- Serverless and hexagonal design complement each other: Lambda decouples functions from infrastructure, and ports and adapters decouple logic inside each function.
+- Isolated domain logic is easy to unit test with mock adapters, while integration tests cover the adapters that call services like DynamoDB and SES.
+- In a sign-up Lambda behind API Gateway, the handler holds only business logic while separate adapters save the user to DynamoDB and send a welcome email through SES.
+- Swapping DynamoDB for Aurora or email for SMS means replacing one adapter, which is why functions should be designed before coding starts.
+
+### [Functor Zoo](https://www.conf42.com/Python_2024_Chaur_Wu_functor_zoo)
+
+By Chaur Wu.
+
+- Picture Python types as dots and functions as arrows: that diagram is a category, and a functor maps dots and arrows to another category, with fmap lifting a plain function.
+- Wrapping console or network reads in an IO object keeps the core of a program free of side effects, since functions can be mapped over it and the actual I/O runs only at the boundary.
+- An Option functor with Nothing and Some turns a partial function like ten modulo n into a total one that still composes through fmap without any if-else checks.
+- Contravariant functors such as a predicate use cmap to adapt inputs, so an is-even predicate on int becomes one on str, and applicative functors apply curried functions inside a wrapper.
+- Bifunctors like Either map over two type arguments, while profunctors such as Star use dimap to adapt input and output, giving composable, extensible data pipelines.
+
+### [Exploring the Latest Features of Python 3.12](https://www.conf42.com/Python_2024_Dmitrii_Ivashchenko_latest_features_python_312)
+
+By Dmitrii Ivashchenko.
+
+- PEP 695 brings square-bracket generics and the type statement for aliases, replacing TypeVar boilerplate, and alias values are evaluated lazily so recursive types work.
+- PEP 692 lets a TypedDict type keyword arguments precisely, and the new typing.override decorator from PEP 698 catches methods that fail to override a superclass method.
+- F-strings in Python 3.12 can reuse the same quotes, nest without limit, span multiple lines with comments and contain backslashes and Unicode escapes.
+- asyncio is up to 75% faster in benchmarks, comprehensions are inlined for up to twice the speed, and protocol isinstance checks can be 20 times faster.
+- PEP 684 gives each subinterpreter its own GIL through the C API, and PEP 669 adds a low-overhead monitoring API for profilers, debuggers and coverage tools.
+
+### [How to improve application and code quality without overengineering](https://www.conf42.com/Python_2024_Alex_Sharypov_improve_application_code_quality)
+
+By Alex Sharypov.
+
+- Clarify load, response time and traffic before designing: a stats API serving a few dozen requests a day needs a simple FastAPI service, not message buses and local stores.
+- Overengineered designs stretch days of work into weeks, and teams then cut tests and code quality to catch up, leaving the client with a costly, hard-to-change system.
+- Split work into small increments that ship to production independently, such as creating an index first and switching the sort field in a later release.
+- Cover business scenarios with tests during development so later refactoring and optimization cannot silently break working interfaces.
+- Keep refactoring separate from performance optimization and rewrites, and agree a refactoring plan with the client before development starts.
+
+### [Don't work harder anymore; work smarter! How Python can handle and help you with repetitive tasks!](https://www.conf42.com/Python_2024_Andre_Santos_work_smarter_python_repetitive_tasks)
+
+By Andre Santos.
+
+- Robotic process automation hands repetitive work to bots, saving time, cutting errors and lowering costs so people can focus on higher-value tasks.
+- Python suits RPA thanks to its simple syntax, a large community and libraries such as PyAutoGUI, Selenium, NumPy and Pandas.
+- Daily emailed invoices can be processed by a Python bot that reads the inbox, opens the PDF, extracts number, date and total with OCR and saves them.
+- A desktop app lookup done by copy and paste can be scripted: the bot reads codes from an Excel file, queries each one and writes the descriptions back.
+
+### [Next-Generation PeT: Exploring the Future of Multi-Party Computation Software](https://www.conf42.com/Python_2024_Petr_Emelianov_nextgeneration_multiparty_computation)
+
+By Petr Emelianov.
+
+- Security stops thieves, but privacy also limits well-meaning parties like banks and retailers, and leaked biometrics are hardest to fix because you cannot change your face.
+- Secure multi-party computation rests on secret sharing: a number is split into random shares that reveal nothing alone, yet parties can add their shares to compute a sum privately.
+- Replicated sharing across three non-colluding servers enables private multiplication, and chaining additions and multiplications lets models like linear regression run on secret data.
+- Two banks can feed client data into a credit-scoring regression held by a model owner without either side revealing its data or the model weights.
+- MPC needs cryptographic randomness rather than Python's standard random module, modular arithmetic, protection against malicious and colluding parties, and accepts network overhead.
+
+### [How to use common Python frameworks to test Apache Airflow data pipelines](https://www.conf42.com/Python_2024_Tamara_Janina_Fingerlin_frameworks_apache_airflow_pipelines)
+
+By Tamara Janina Fingerlin.
+
+- Airflow pipelines are plain Python code, so the same software engineering practices apply: unit tests, version control and CI/CD before anything reaches production.
+- The Astro CLI adds local checks on top of the Airflow CLI: astro dev parse catches import errors, duplicate task IDs and cycles, and astro dev pytest runs everything in the tests folder.
+- Adding dag.test() under an if __name__ == '__main__' block lets you step through a DAG in VS Code or PyCharm with a debugger, with injected dates, connections, variables and config.
+- DAG validation tests can enforce team rules such as catchup set to false, approved schedules, required tags or an allowlist of operators.
+- astro dev upgrade-test checks your DAGs against a newer Airflow runtime and produces a report of every package version that changes before you upgrade.
+
+### [Lessons Learned From Maintaining SDK in Python for Three Years](https://www.conf42.com/Python_2024_Adam_Furmanek_lessons_learned_maintaining_sdk_in_python)
+
+By Adam Furmanek.
+
+- Local databases with a few hundred rows hide N+1 queries and missing indexes, so capturing the REST call, the SQL query and its EXPLAIN plan catches performance problems before production.
+- One SDK per tech stack, hooking into each web framework and ORM, was easy to install but impossible to maintain, since every framework, ORM, driver or version change needed new code.
+- Stamping trace IDs into SQL comments and reading execution plans from database logs avoided ORM hooks but required reconfiguring and restarting databases, which breaks ephemeral test containers.
+- OpenTelemetry auto-instrumentation, enabled through environment variables, sends traces to a local collector with no application changes, and library authors own the integration when versions change.
+- Keep multi-language SDKs primitive and uniform, prefer gRPC and open standards over custom JSON protocols, run one shared test suite across languages, and assign a champion per language.
+
+### [S, BB, X, Y, Z, a - a plethora of generations in Tech](https://www.conf42.com/Python_2024_Pawel_Zajaczkowski_s_bb_x_y_z_a_generations_tech)
+
+By Pawel Zajaczkowski.
+
+- Generational differences are real only statistically: individual, cultural and age-related personality changes weigh more, so use them as a delicate people skill, not a label.
+- Millennials dominate IT, making up roughly 80% of staff at a Polish software house, while a Dutch consultancy that hires more seniors has many more Generation X engineers.
+- Boomers value hierarchy, loyalty and hard skills and respond well to formal titles and mentoring roles, while Generation X wants autonomy, clear targets and measurable progress.
+- Millennials need to know why a task matters and value work-life balance and teamwork, while Generation Z expects quick feedback, earned respect and a purpose beyond profit.
+- Across all generations people want stability, a leader with direction, some independence, flexibility, feedback and respect, only with different emphasis.
+
+### [Unlock the Power of LLM: Build a HuggingFace Agent](https://www.conf42.com/Python_2024_Darya_Petrashka_unlock_power_llm_build_huggingface_agent)
+
+By Darya Petrashka.
+
+- A HuggingFace agent is an LLM that turns a natural language prompt into a few lines of Python calling tools, each a single function with a name and a description.
+- Setup takes a HuggingFace read token and, for the OpenAI agent, an OpenAI API key; agent.run then chains tools like image captioning, translation and text to speech.
+- Curated tools cover document and text question answering, image segmentation, Whisper speech to text, BART classification and summarization, and Stable Diffusion images.
+- Translation runs on Meta's NLLB model, but not every advertised language worked through agents, so test a target language before relying on it.
+- A custom tool subclasses the transformers Tool class with a name, description, inputs, outputs and a call method, such as a gTTS voice tool that fixed poor Spanish pronunciation.
+
+### [Use of Python for Cutting edge Language Model research](https://www.conf42.com/Python_2024_Boluwatife_BenAdeola_python_cutting_edge_language_model_research)
+
+By Boluwatife Ben-Adeola.
+
+- Mechanistic interpretability builds causal models of how discrete components such as attention heads and MLP layers produce an observed behaviour in a network.
+- Causal interventions perturb one node of the computational graph and watch the downstream output: if the behaviour changes, that node sits on the critical path.
+- Function vectors average the last-token activations over prompts doing one task, such as opposites, and adding that vector to a zero-shot prompt can steer the model to perform the task.
+- The nnsight library records reads and writes inside Python context managers as an intervention graph and runs it only when the context exits, locally or on the remote NDIF cluster.
+- Values needed outside the context must be marked with save, so only condensed results like a batch mean travel back over the network instead of full activation tensors.
+
+### [Balancing speed and accuracy in model development](https://www.conf42.com/Python_2024_Ivan_Popov_speed_accuracy_model_development)
+
+By Ivan Popov.
+
+- Customer-facing models such as loan quotes, recommendations and chatbots must answer within seconds, while internal forecasting and medical diagnosis can trade speed for accuracy.
+- Profile preprocessing with cProfile or yappi, a fast C profiler that handles async code: use wall time for async, and compare ncalls, tsub and ttot to locate bottlenecks.
+- Pandas apply skips vectorization, so prefer NumPy operations, built-in column arithmetic and once-per-group calculations to speed up preprocessing for both training and inference.
+- SHAP values give a model-agnostic importance score per feature, so dropping low-magnitude features makes a model simpler and faster without losing accuracy.
+- Gradient boosted trees often beat LLMs for business tasks: XGBoost grows trees level-wise and is flexible with sparse data, while LightGBM grows leaf-wise and is faster but uses more memory.
+
+### [Python Security Best Practices: Protecting Against Common Vulnerabilities](https://www.conf42.com/Python_2024_Ukanah_Dean_python_security_best_practices_protecting_common_vulnerabilities)
+
+By Ukanah Dean.
+
+- SQL injection, cross-site scripting, cross-site request forgery and command injection remain the main threats to Python web applications, and all start with unvalidated input.
+- Validate file uploads on the server, never only on the client: check MIME type and extension against an allowlist, cap file size, scan for malware and stage files in temporary storage.
+- Never store passwords in plain text; hash them with a salt, preferably bcrypt, since unsalted hashes made the 2012 LinkedIn password leak easy to crack.
+- Use encryption such as the cryptography library's Fernet when data must be read back, and hashing such as SHA-256 or bcrypt when you only need to verify integrity.
+- Keep secrets in environment variables, enforce HTTPS, MFA, session timeouts and rate limiting, and run static analysis tools like Bandit as part of CI/CD.
+
+### [A Python Sandbox for Dynamic Rule Execution](https://www.conf42.com/Python_2024_Zhiya_Zang_sandbox_dynamic_rule_execution)
+
+By Zhiya Zang.
+
+- Virtual machines and Docker containers add startup latency and resource overhead that a rule engine running many small, frequent tasks cannot afford, so a custom Python sandbox fits better.
+- Python's built-in resource module, backed by Linux setrlimit and ulimit, caps CPU time, memory, stack and file size per rule execution, and limits can be tuned per rule.
+- Parsing user rules with the ast module and checking imports and function calls against a block list stops malicious code before it ever runs.
+- Running rules isolated from the service and returning the traceback to the user keeps rule errors from crashing the engine while still helping users debug.
+- Spawning a fresh interpreter per request saturated disk I/O at 20 to 30 requests per second; a reusable interpreter pool with preloaded libraries cut import time to almost zero.
+
+### [How to prove the safety of your software](https://www.conf42.com/Python_2024_Marco_Verleun_prove_safety_software)
+
+By Marco Verleun.
+
+- A software bill of materials works like a food label: it lists every package without revealing application logic, and matching it against vulnerability databases shows which CVEs apply.
+- Keeping SBOMs stored lets you answer questions like whether a new curl flaw affects you in minutes, and the US government now requires SBOMs before buying software.
+- The same Python app scanned with Syft and Grype had one medium CVE alone, but about 1,700 vulnerabilities on the python:latest image versus 19 on Alpine.
+- Switching to an Alpine base shrank the image from almost 1.5 GB to about 110 MB with no code changes, removing more than 1.3 GB of unneeded packages.
+- Dependency-Track rescans stored SBOMs against fresh CVE data about every 24 hours, and Trivy in a pipeline can fail a build when a critical CVE appears.
+
+### [Using Apache NiFi, Apache Kafka, RisingWave, and Apache Iceberg with Stock Data and LLM](https://www.conf42.com/Python_2024_Karin_Wolok_Tim_Spann_nifi__kafka_risingwave_iceberg_llm)
+
+By Karin Wolok & Tim Spann.
+
+- Stream processing ingests events as they happen and transforms them in flight, using queries for filtering, aggregation, stream joins, windowing, pattern recognition and stateful sessions.
+- RisingWave is an open-source, Postgres-compatible SQL stream processing database written in Rust, with separate storage and compute and incrementally updated materialized views.
+- Real-time analytics go beyond dashboards: actionable insights, such as seeing who viewed your profile, let users act the moment something happens.
+- A Python script can pull stock prices with the Yahoo Finance library, send each record to Kafka with a producer, and append batches of 1,000 to an Iceberg table with PyIceberg and a SQLite catalog.
+- Apache NiFi adds Python processors and provenance to pipelines, for example reading a Slack question, extracting the company with Python, looking up the ticker and pushing quotes to Kafka.
+
+### [Writing Python Codemods for Fun and Profit](https://www.conf42.com/Python_2024_Dan_DAvella_writing_python_codemods_fun_profit)
+
+By Dan D'Avella.
+
+- Veracode reports about 63% of applications have flaws in first-party code and 42% carry flaws unremediated for over a year, so finding issues is not the bottleneck: fixing them is.
+- Codemodder pairs detectors such as Semgrep, Sonar or CodeQL results in SARIF with LibCST transformers to fix findings automatically, either fix-only or find-and-fix.
+- Each codemod has a detector, a transformer pipeline and metadata with a summary and a long Markdown description, so every fix explains the problem and is easy to merge.
+- Example codemods swap the unsafe PyYAML loader for a safe one, replace standard XML parsers with defusedxml, parameterize f-string SQL queries and close file handles via context managers.
+- A custom codemod like secure random fits in about 25 lines with the simple codemod API: a Semgrep pattern plus an on-result-found callback that updates the call target and imports.
+
+### [Probabilistic Programming in Python](https://www.conf42.com/Python_2024_Salman_Saeed_Khan_probabilistic_programming)
+
+By Salman Saeed Khan.
+
+- Conventional ML gives point estimates without uncertainty, needs lots of labelled data and cannot encode expert knowledge, gaps that probabilistic programming fills.
+- Bayesian statistics treats unknown parameters as random variables: a prior belief is updated with the likelihood of observed data into a posterior distribution via Bayes' theorem.
+- Because the normalizing integral is usually intractable, Markov chain Monte Carlo samplers such as Metropolis-Hastings draw samples from the posterior instead of solving it exactly.
+- The workflow is: identify unknown parameters, set priors that encode domain knowledge, specify the likelihood, run an MCMC sampler and predict using the full posterior.
+- A Stan logistic regression predicting gender from height and weight, called from Python, returns full coefficient distributions with spread instead of single point estimates.
 
 ## Conf42 Chaos Engineering 2024 (2024-02-15)
 
@@ -14841,6 +18879,299 @@ By Michael Levan.
 - Scaling down after peaks such as Cyber Monday matters as much as scaling up, and well-optimized resources make cost optimization follow on its own.
 - Sosivio installs into your cluster and you run it yourself, while StormForge is a paid SaaS installed with a Helm chart that reports current versus optimized requests per cluster, namespace and workload.
 
+## Conf42 Platform Engineering 2023 (2023-09-07)
+
+### [APIOps Amplified: Harnessing AI for Rapid API Delivery](https://www.conf42.com/Platform_Engineering_2023_Rick_Spurgeon_apiops_amplified_ai_rapid_api_delivery)
+
+By Rick Spurgeon.
+
+- APIOps treats the OpenAPI specification as the source of truth and uses Kong's decK tool to convert it into a declarative gateway configuration, so security and traffic control stay out of service code.
+- Federated APIOps lets development teams self-serve their API delivery while a platform team keeps governance through decK transformations, merging, linting and plugin layering in CI/CD pipelines.
+- Chatblade pipes ChatGPT answers into files from the command line, and its continue-the-conversation flag built a Node.js project, OpenAPI spec, server and Dockerfile step by step, each vetted before running.
+- Three GitHub Actions workflows open pull requests at each stage: convert the spec and add a rate limiting plugin, run decK diff against the control plane to catch drift, then run decK sync to deploy.
+- Kong Konnect's hosted control plane manages gateway data planes as one unit and adds analytics across APIs, configured entirely through APIs and GitOps-style pull requests.
+
+### [3 Practices to ensure a smooth Platform Engineering adoption](https://www.conf42.com/Platform_Engineering_2023_Caio_Medeiros_Pinto_3_practices_to_ensure_a_smooth_platform_engineering_ad)
+
+By Caio Medeiros Pinto.
+
+- Platform engineering designs integrated toolchains and workflows for self-service, bringing standardization, lower cognitive load for product teams, and better reliability and stability.
+- The main adoption obstacles are lack of time under high demand, clashing ways of working across many teams, compliance processes, language barriers, staff turnover and keeping people engaged.
+- A customer-centric leader keeps the platform team close to product teams as internal customers and sets priorities by their real needs, not by what the rest of the market builds.
+- Practice what you preach: the platform team should build on its own platform and be measured by the same usage metrics it applies to product teams, then show results in demos and showcases.
+- Form a champion for each tool in the toolchain who leads its training, documentation and configuration while sharing knowledge so no one becomes an irreplaceable unicorn.
+
+### [The Digital Factory](https://www.conf42.com/Platform_Engineering_2023_Romano_Roth_the_digital_factory)
+
+By Romano Roth.
+
+- Silo organizations break the value stream with walls of confusion between business, development, testing and operations, so no one shares goals and the result is not what customers wanted.
+- DevOps is a mindset, culture and set of technical practices for continuously delivering value with products instead of projects, and research behind Accelerate links it to far more frequent deployments and lower change failure rates.
+- A central DevOps team between dev and ops just adds another silo, while fully autonomous product teams carry heavy cognitive load maintaining tool-heavy continuous delivery pipelines.
+- Platform teams build CI/CD pipelines, repositories, Kubernetes clusters, API gateways and test data as a product that product teams can choose to use, so it must be good enough that teams want it.
+- A digital factory links portfolio, product and team backlogs with telemetry and customer feedback, so leadership can test each idea's hypothesis and decide whether to keep investing.
+
+### [Cloud Network Segmentation in pursuit of Zero Trust](https://www.conf42.com/Platform_Engineering_2023_Atif_Siddiqui_cloud_network_segmentation_in_pursuit_of_zero_trust)
+
+By Atif Siddiqui.
+
+- Zero Trust replaces trust but verify with never trust, always verify, and network segmentation limits lateral movement and blast radius, especially in organizations with flat networks.
+- AWS Transit Gateway works as a hub-and-spoke cloud router, usually provisioned in a foundational network account and shared to spoke accounts through Resource Access Manager.
+- Each attachment associates with exactly one Transit Gateway route table, static routes beat propagated routes, and the more specific route always wins.
+- A spoke route table sends traffic to separate inline, on-prem and egress firewall VPCs, so every flow crossing a VPC boundary is inspected, even between VPCs in the same account.
+- Separate dev, QA, UAT and prod spoke route tables with blackhole routes for other environments' CIDR ranges guarantee there is no network path between environments.
+
+### [AWS Networking Simplified: A Comprehensive Tour of Key Features](https://www.conf42.com/Platform_Engineering_2023_Samuel_Baruffi_aws_networking_simplified_a_comprehensive_tour_of_key_featu)
+
+By Samuel Baruffi.
+
+- AWS reserves five IP addresses in every subnet, and a VPC's primary CIDR block cannot change, so plan ranges up front or add secondary CIDR blocks later.
+- Security groups are stateful and can reference other security groups or themselves instead of IPs, while network ACLs work at the subnet level and are stateless, so return ephemeral ports must be allowed.
+- Private subnets reach the internet outbound through a NAT gateway for IPv4 or an egress-only internet gateway for IPv6, so they never accept inbound connections.
+- VPC peering is one-to-one and becomes unmanageable at scale, while Transit Gateway centralizes routing with one attachment per VPC and peers across regions.
+- Gateway endpoints for S3 and DynamoDB are free, interface endpoints built on PrivateLink keep API calls off the internet, and VPC Lattice links services across VPCs and accounts without peering.
+
+### [Building a Platform with self-serve powers using ChatOps and Github Bots](https://www.conf42.com/Platform_Engineering_2023_Spiros_Economakis_building_a_platform_with_selfserve_powers_using_chatops_)
+
+By Spiros Economakis.
+
+- Mattermost Cloud runs a command-and-control Kubernetes cluster with a provisioner that tells an operator in worker clusters to create workspaces, while a fleet controller hibernates and deletes inactive ones.
+- Instead of building separate test infrastructure, the same SaaS platform serves internal users such as developers, sales, support and DevRel as early adopters, which dogfoods every change.
+- The Spinwick GitHub bot watches pull request labels to spin up a test workspace, comments back the link and status, and destroys it when the label is removed or the pull request closes.
+- The Mattermod bot handles slash commands in pull requests for CLA checks, branch updates, cherry-picks to release branches and end-to-end test runs, and labels stale pull requests.
+- A ChatOps cloud bot lets non-engineers create configurable test workspaces with slash commands from any channel, using tools they already work in daily instead of a new portal.
+
+### [Building a scalable ecosystem for high-loaded multiplayer game](https://www.conf42.com/Platform_Engineering_2023_Dmitrii_Ivashchenko_building_a_scalable_ecosystem_for_highloaded_multiplay)
+
+By Dmitrii Ivashchenko.
+
+- Scheduled auto builds produce a fresh client and server pair with the latest changes every one to two hours, and on-demand test servers per developer are deleted twice a week.
+- Client-side Git hooks, installed and auto-updated from a central repo, check commit messages, branch names, protected branches and require rebasing before a push.
+- The game backend combines Eclipse Vert.x and Hazelcast for clustered messaging and in-memory data, Apache Kafka for logs, PostgreSQL for persistent data and Ansible for configuration.
+- Blue-green deployment uses an account server that tells clients which game server is live, and the old server broadcasts a reconnect so players move to the new one with zero downtime.
+- A staging status lets QA test the new server first and lets players finish a battle on the old one, and clients only connect to servers of their own version to avoid compatibility work.
+
+### [Aspects of Microservice Interactions](https://www.conf42.com/Platform_Engineering_2023_Oresztesz_Margaritisz_aspects_of_microservice_interactions)
+
+By Oresztesz Margaritisz.
+
+- Cross-region round trips cost at least 50 to 60 milliseconds and can reach 500 to 600 under load, and more bandwidth or autoscaling raises throughput but does nothing for latency.
+- Availability multiplies along the dependency graph: four components at 99% give about 96%, and a page needing a hundred requests at 99% each succeeds well under half the time.
+- Queuing theory shows that splitting work into smaller stages raises throughput without cutting latency, and separate queues let each client get its own quality of service.
+- Default Java thread pools use an effectively unbounded queue that grows memory until containers are killed, so a Resilience4j bulkhead with a 25-item queue plus a circuit breaker is safer.
+- Per-client RabbitMQ queues with overflow and prefetch settings applied back pressure to a client firing 15,000 requests, keeping DynamoDB from throttling everyone else.
+
+### [Sidecar-less Service mesh, Is it a dream or a reality ?](https://www.conf42.com/Platform_Engineering_2023_Rohit_Ghumare_sidecarless_service_mesh__is_it_a_dream_or_a_reality_)
+
+By Rohit Ghumare.
+
+- A service mesh moves service discovery, load balancing, mutual TLS, traffic shaping, metrics and resilience out of application code so developers can focus on business logic.
+- In classic Istio, every pod gets an Envoy sidecar while istiod issues configuration and certificates, which adds an extra container per pod, extra hops of latency and operational cost.
+- Istio ambient mesh, started by Solo.io and Google, replaces per-pod sidecars with one shared ztunnel proxy per node that provides L4 routing and mutual TLS by default.
+- Ambient mode layers L7 processing on only when a policy asks for it, and adding workloads to the mesh no longer requires restarting pods.
+- Moving from one proxy per pod to one per node cuts CPU and memory use, and eBPF is the next step for accelerating the data plane without sidecars.
+
+### [Optimise your Platform Cost](https://www.conf42.com/Platform_Engineering_2023_Vaibhav_Chopra_optimise_your_platform_cost)
+
+By Vaibhav Chopra.
+
+- The FinOps maturity survey found 71% of organizations in the crawl stage, 25% in walk and 3% in run, where cost awareness is tied to company goals and OKRs.
+- Cost transparency comes before optimization: tag every cloud resource with its domain and application, enforce tagging with guardrails, and visualize cost trends against traffic.
+- Reconcile each cloud bill against resource usage, charge costs back to the owning application team, and account for seasonal peaks like sales before forecasting from a quarter of baseline data.
+- Quick wins include right-sizing idle compute, balancing spot and on-demand instances, switching dev environments off on weekends, and setting log retention to match real incident needs.
+- Build a cost culture top-down by making cost a KPI and a definition-of-ready criterion, and bottom-up with auto-cleanup of dev resources and alerts when requested CPU and memory sit unused.
+
+### [Incident Response? Let's do science instead](https://www.conf42.com/Platform_Engineering_2023_Ivan_Merrill_incident_response_lets_do_science_instead)
+
+By Ivan Merrill.
+
+- Relying only on dashboards and runbooks causes the watermelon effect, green on the surface and red underneath, and stops responders from building troubleshooting skills and mental models.
+- Post-incident reviews should record the context of each decision and avoid normative language, human error explanations and single root causes, since incidents come from many contributing factors.
+- Following Karl Popper's falsifiability, form the most likely hypothesis and run experiments to disprove it rather than prove it, which cuts confirmation bias and time lost on wrong leads.
+- Writing down each hypothesis and how it will be disproved gives psychological safety during incidents and leaves a factual trail that reduces hindsight bias in later reviews.
+- To generate hypotheses, look for recent changes first, then go wide rather than deep by asking each team for one or two high-level ideas, and remember Occam's razor.
+
+### [Observability strategies to not overload engineering teams](https://www.conf42.com/Platform_Engineering_2023_Nicolas_Takashi_observability_strategies_to_not_overload_engineering_teams)
+
+By Nicolas Takashi.
+
+- Platform teams should offer observability as a service, so standard HTTP, gRPC and Kafka metrics and basic traces arrive without code changes and engineers only instrument what matters to the product.
+- The proxy strategy uses ingress and egress NGINX proxies to emit traces to Jaeger and turn access logs into Prometheus metrics, giving the same telemetry for every service whatever its language.
+- Once access log data such as status codes and paths is available as metrics, dropping successful 200 log lines saves storage and network costs.
+- OpenTelemetry auto-instrumentation patches code at runtime to create spans and propagate context, and the collector's spanmetrics connector turns traces into request rate and p99 latency metrics.
+- eBPF tools such as Cilium with Hubble collect L7 HTTP metrics and network flows between Kubernetes workloads at the kernel level, and combining proxy, OpenTelemetry and eBPF gives views at every layer.
+
+## Conf42 Quantum Computing 2023 (2023-06-29)
+
+### [Journey into Quantum: How do I get started on the journey to realise business benefits from quantum computing?](https://www.conf42.com/Quantum_Computing_2023_Daniel_Goldsmith_Pippa_Spencer_Williams_business_benefits)
+
+By Daniel Goldsmith & Pippa Spencer- Williams.
+
+- Today's NISQ devices are held back by noise that limits gate depth, too few qubits, such as IBM's 433 noisy qubits versus thousands of error-free ones needed, and limited qubit connectivity.
+- Variational quantum algorithms suit the NISQ era: a parameterized quantum circuit runs repeatedly while a classical computer tunes its parameters in a feedback loop.
+- Near-term business use cases are optimization of energy, telecom and logistics networks, simulation of physical systems such as fluid dynamics and molecules, and quantum machine learning.
+- Shor's algorithm could break RSA within a decade, and re-encrypting the vast amount of RSA-protected data takes years, so post-quantum cryptography planning should start now.
+- Organizations can de-risk quantum investment by upskilling staff and exploring use cases early, for example through structured programs like qTAP that provide training, experts and hardware access.
+
+### [Empowering Executives to Embrace Quantum Computing](https://www.conf42.com/Quantum_Computing_2023_Vardaan_Sahgal_empowering_executives)
+
+By Vardaan Sahgal.
+
+- More than $36 billion of public funding has gone into quantum technologies, and a survey found 97% of industry executives expect quantum computing to disrupt their industries.
+- Executives do not need to understand superposition or entanglement; they should focus on which business problems quantum can solve and what tangible benefits it brings.
+- Quantum computers will coexist with classical computers rather than replace them, with optimization and chemical simulation the clearest near-term wins, followed by quantum machine learning and cryptography.
+- Real cases include Volkswagen's quantum traffic management, aircraft cargo loading optimization, JPMorgan Chase portfolio optimization and drug discovery through molecular simulation.
+- Quantum projects need multidisciplinary teams spanning physics, computer science, mathematics and domain experts, plus an unbiased view of which SDKs and hardware vendors to use.
+
+### [Quantum computing — is it real or just hype?](https://www.conf42.com/Quantum_Computing_2023_Michal_Jankowski_real_or_hype)
+
+By Michal Jankowski.
+
+- A first quantum program needs no hardware purchase: IBM Quantum Composer lets you build a circuit, see OpenQASM code and simulate it, then queue it on a real device for free.
+- Quantum results are probabilistic: a single NOT gate run 1,024 times returned 1 about 95 percent of the time because of noise and decoherence, so answers come as distributions.
+- Cloud access through Azure Quantum and AWS lets teams rent providers like IonQ, Rigetti or Quantinuum by usage, making proofs of concept easy to approve and bill.
+- A production-planning proof of concept on a D-Wave annealer cut calculation time from 4 hours to 90 seconds and produced multiple alternative scenarios to score.
+- Adopt in four stages: build awareness, discover and prioritize use cases into a roadmap and business case, run a proof of concept, then move to production; failed PoCs often still improve the classical solution.
+
+### [Unleashing the Power of Quantum Computing: From Theory to Practical Applications](https://www.conf42.com/Quantum_Computing_2023_Emmanuel_Samir_Harris_unleashing_power_theory_practical_applications)
+
+By Emmanuel Samir Harris.
+
+- Shor's algorithm factors large numbers efficiently and threatens RSA, while Grover's algorithm searches an unsorted database in about the square root of N steps instead of N.
+- Superconducting qubits are popular for scalability but struggle with stability and noise, while trapped-ion qubits offer longer coherence times; topological and photonic qubits are also being explored.
+- Qiskit from IBM offers a high-level, open-source toolkit for building and running circuits on hardware or simulators, while Cirq from Google gives fine-grained, gate-level control.
+- Quantum error correction codes such as the surface code encode information redundantly on a 2D qubit grid so errors can be detected and corrected without measuring the fragile state directly.
+- Practical targets include molecular simulation for drug discovery, route and supply chain optimization, portfolio and risk modeling, and quantum-resistant cryptography.
+
+### [In Ignotis : An introduction to Quantum Computing & Astrophysics](https://www.conf42.com/Quantum_Computing_2023_Archit_Srivastava_in_Ignotis_introduction_astrophysics)
+
+By Archit Srivastava.
+
+- Quantum gravity seeks to unify quantum physics with general relativity, predicting a graviton particle, and gravitational wave astronomy is one route to testing it experimentally.
+- Gravitational wave detectors like LIGO use laser interferometers with 4 km arms, limited by Earth's curvature, which is why the space-based LISA mission is planned.
+- A global network of detectors, including LIGO, Virgo, KAGRA, GEO600 and the planned LIGO-India, lets scientists separate a real signal common to all sites from local seismic and other noise.
+- Quantum shot noise from vacuum fluctuations limits detector sensitivity, and squeezed light, including frequency-dependent squeezing, is used to improve the signal-to-noise ratio.
+- Quantum computing could help through quantum signal preprocessing before measurement, researched at GEO600, and quantum machine learning for postprocessing to isolate signals more accurately.
+
+### [What Successful AI Teams Have in Common](https://www.conf42.com/Quantum_Computing_2023_Scott_M_Graffius_successful_ai_teams)
+
+By Scott M. Graffius.
+
+- Of the 111 skills listed for AI teams, team development is the one successful teams have in common, a soft skill that IBM, Microsoft and MIT all highlight.
+- Bruce Tuckman's model has five phases, forming, storming, norming, performing and adjourning, since adjourning was added in 1977; performance is lowest in storming and highest in performing.
+- During forming, facilitate introductions with a short icebreaker, share all known information and success criteria early, and answer questions quickly.
+- To move out of storming, keep inviting feedback through any channel instead of waiting for the retrospective, and build trust by honoring commitments such as daily stand-ups.
+- In adjourning, run a retrospective, feed lessons into future work and have leadership publicly celebrate the team's accomplishments.
+
+### [Ethics for Quantum Computing and Artificial Intelligence](https://www.conf42.com/Quantum_Computing_2023_Roberto_Magnani_ethics_artificial_intelligence)
+
+By Roberto Magnani.
+
+- Shor's algorithm breaks today's public key cryptography, while Grover's algorithm weakens symmetric ciphers; AES with 256-bit keys is considered quantum safe but Triple DES is not.
+- NIST selected CRYSTALS-Kyber for general encryption and CRYSTALS-Dilithium, Falcon and SPHINCS+ for digital signatures, with SPHINCS+ kept as a hash-based backup to the lattice schemes.
+- Prepare for quantum-safe migration by classifying data, building a crypto inventory of algorithms and key lengths, and adopting crypto agility with hybrid classical and post-quantum algorithms.
+- Quantum machine learning inherits classical bias from sample, labeling and historical data, so use diverse teams, fairness metrics, bias detection and external audits.
+- Organizations can appoint a digital ethics officer to identify ethical risks in AI and quantum projects, set an ethical strategy and lead governance across the whole organization.
+
+### [Dynamic data masking & encryption for MySQL/PostgreSQL with no code changes](https://www.conf42.com/Quantum_Computing_2023_Trista_Pan_dynamic_data_masking_encryption_mysql_postgresql)
+
+By Trista Pan.
+
+- Apply different protections at each data lifecycle phase: trusted sources at collection, encryption in transit and at rest for storage, masking for sharing, and expiry for archiving.
+- Use mature algorithms such as AES or RSA for encryption at rest and SSL or TLS, which most databases already support, for encryption in transit.
+- Encrypting at the proxy layer avoids code changes across many microservices, while database, file or disk encryption is coarse-grained and decrypts everything, which costs performance.
+- Apache ShardingSphere-Proxy poses as a MySQL or PostgreSQL server, parses each query and transparently encrypts chosen columns and masks others; Java apps can use the lightweight ShardingSphere-JDBC instead.
+- Masking and encryption rules are created with DistSQL statements, so the application sees plain or masked values while the database stores only ciphertext.
+
+### [Empowering Sector Readiness with Quantum Solutions](https://www.conf42.com/Quantum_Computing_2023_Abdullah_Alsalman_empowering_sector_readiness)
+
+By Abdullah Alsalman.
+
+- Sectors should prepare for quantum computing proactively, building a foundational understanding of its risks and applications before it disrupts their markets.
+- Quantum readiness brings competitiveness through informed decisions and cost reductions, better security through risk assessments and governance, and data structured for quantum algorithms.
+- There are three routes to readiness: set up an in-house quantum computing office, contract with established quantum computing companies, or engage with bodies like the US National Quantum Coordination Office or the European Quantum Flagship.
+- Government standards for the quantum field would reduce duplicated effort between organizations and encourage knowledge exchange.
+- A proposed international Quantum Computing Standards organization, modeled on ISO, would publish standards, give guidance and certify sectors following responsible research and innovation principles.
+
+### [Quantum Cybersecurity: Securing the Future in the Age of Quantum Computing](https://www.conf42.com/Quantum_Computing_2023_Husayn_Gokal_securing_future)
+
+By Husayn Gokal.
+
+- RSA, Diffie-Hellman and elliptic curve cryptography protect web browsing, email, VPNs, TLS, SSH and IPsec, and all rely on math problems that Shor's algorithm can solve on a large quantum computer.
+- Estimates put breaking RSA at about 9 hours with 20 million qubits and about 9.2 years with 2,000 qubits, while the largest IBM machine had 433 noisy qubits.
+- Noise, weak error correction and the need for dilution refrigerators keep today's quantum hardware far from breaking real encryption.
+- Store now, decrypt later attacks mean encrypted data captured today could be read once quantum computers mature, so migration cannot wait.
+- NIST's post-quantum competition selected classical, quantum-resistant algorithms: CRYSTALS for key encapsulation and signatures, Falcon for compact signatures, and SPHINCS+ for hash-based signatures.
+
+### [Gravity and Quantum Sensors: Revolutionizing GPS Technology](https://www.conf42.com/Quantum_Computing_2023_Amit_Modhwadia_gravity_quantum_sensors_gps_tech)
+
+By Amit Modhwadia.
+
+- Quantum sensors measure motion, force, and electric, magnetic and gravitational fields at the atomic level using effects like entanglement and interference, giving higher precision than traditional sensors.
+- A quantum accelerometer cools atoms to extremely low temperatures so they behave like waves, then measures acceleration against an optical ruler.
+- Starting from a precise known position, a quantum accelerometer can track location in 3D space without any external signal, unlike GPS which needs four or more satellites.
+- Because it relies on no outside signal, quantum navigation is much harder to jam or hack than satellite navigation.
+- Imperial College London demonstrated the UK's first quantum accelerometer for navigation with the Royal Navy, though current sensors are still large.
+
+### [QML - The next big thing](https://www.conf42.com/Quantum_Computing_2023_Karthiganesh_Durai_qml_next_big_thing)
+
+By Karthiganesh Durai.
+
+- Quantum machine learning uses superposition and entanglement for parallel processing, and fits especially well when the data is itself quantum, such as classifying particles at subatomic scale.
+- QML techniques include quantum support vector machines, quantum neural networks, quanvolutional networks, quantum transfer learning, quantum GANs and Grover search based methods.
+- Qiskit offers QML libraries with feature maps like ZZFeatureMap, PennyLane from Xanadu connects Python ML code to many quantum backends, and TensorFlow Quantum suits teams already on TensorFlow.
+- QML research dates back to 1995, with milestones such as D-Wave's 2009 image recognition demo and the 2013 Google and NASA quantum AI lab, and roughly 1,200 papers a year recently.
+
+### [Using Qiskit to create Quantum Games](https://www.conf42.com/Quantum_Computing_2023_Myron_Giannakis_qiskit_to_create_games)
+
+By Myron Giannakis.
+
+- BB84 quantum key distribution relies on an authenticated classical channel and the no-cloning theorem, so any eavesdropper disturbs the qubits and can be detected.
+- In BB84, Alice and Bob each pick random Hadamard or identity gates; only bits where their gates match, about half, form the key, and they compare gates publicly but never bit values.
+- The game variant encodes each character as a seven-qubit circuit matching its ASCII code and retransmits the unmatched characters until the full message arrives, roughly log of the message length rounds.
+- The code splits into a CryptoCircuit class extending the Qiskit QuantumCircuit, a BB84 class with sender, receiver and classical channel methods, and a main loop that resends failed characters.
+- Students received the quantum and classical channel files plus a notebook with the receiver and classical channel methods left empty, racing to write the code that decrypts the message first.
+
+### [Quantum inspired Algorithms - As a means of getting Quantum benefit in the NISQ era of quantum computing](https://www.conf42.com/Quantum_Computing_2023_Abhigyan_Mishra_algorithms_quantum_benefit_nisq_era)
+
+By Abhigyan Mishra.
+
+- NISQ hardware is limited by scale, around 120 usable qubits, plus decoherence, error that accumulates with every gate and caps circuit depth, and qubits reserved for error correction.
+- Limited qubit connectivity forces SWAP gates, each built from three CNOTs, so one logical two-qubit operation across a chip can expand into dozens of physical gates.
+- Quantum-inspired algorithms simulate superposition by tuning alpha and beta amplitudes on classical hardware, trading part of the quantum speedup for scalability that real quantum devices lack today.
+- Quantum-inspired annealing borrows the idea of tunneling to escape local minima, while entanglement is hard to simulate classically and is generally not relied on.
+- Quantum-inspired genetic and particle swarm algorithms can converge with fewer candidates and generations, which matters for costly fitness functions like airfoil and topology optimization.
+
+### [Quantum and Quantum-Inspired Annealing: the State of Play](https://www.conf42.com/Quantum_Computing_2023_Peter_den_Haan_annealing_state_of_play)
+
+By Peter den Haan.
+
+- Annealers are single-purpose optimizers for binary problems with quadratic interactions, and all of Karp's 21 NP-complete problems can be formulated for them.
+- In benchmarks with fixed timeouts, the D-Wave hybrid cloud service, which pairs the QPU with classical resources, scored near 100% solution quality across spin glass, feature selection and traveling salesman problems.
+- The raw D-Wave QPU only handled about 100 variables on a fully connected spin glass, because limited qubit connectivity forces several physical qubits per logical qubit when embedding.
+- Toshiba SQBM+ was the strongest quantum-inspired annealer tested, scaling to 10,000 variables, while Gurobi still won easily on plain integer linear programming.
+- Encoding integer variables as binary makes the energy landscape much harder for annealers, so naive formulations such as bin packing should be reformulated, for example as a graph covering problem.
+
+### [Quantum computing: a technological and social revolution](https://www.conf42.com/Quantum_Computing_2023_Sara_Marzella_technological_social_revolution)
+
+By Sara Marzella.
+
+- Inclusive teams that are aware of their differences share knowledge openly and collaborate better than homogeneous, competitive environments, which tend to go stale.
+- Quantum technology should be developed in diverse, multidisciplinary settings to avoid repeating the biases and missing regulation seen with artificial intelligence.
+- Data stolen today can be decrypted once quantum algorithms mature, so banks and security companies are already moving to post-quantum encryption.
+- Outdated data architectures and catalogs will block quantum algorithms, so organizations should modernize data management now to be quantum ready.
+- Translator roles that combine quantum knowledge with domains like finance, chemistry or telecommunications help decide when quantum is worth applying and avoid hype-driven waste.
+
+### [Quantum Computing career: start and grow in the Quantum Market](https://www.conf42.com/Quantum_Computing_2023_Alberto_Garcia_Garcia_start_grow_market)
+
+By Alberto Garcia Garcia.
+
+- A quantum career can grow alongside a classical one: years of data science and business intelligence work, with quantum projects on evenings and weekends, led to a full-time quantum role and a team lead position.
+- Quantum use cases work best top down: start from the business problem and its dependencies, then pick the quantum algorithm and hardware that fit, rather than forcing an algorithm onto a use case.
+- Example optimization use cases include currency arbitrage paths, molecular similarity comparison, battery charge scheduling against volatile energy prices, and aircraft loading under weight and center-of-mass constraints.
+- Quantum talent is scarce, and roles usually demand quantum knowledge plus another skill set, such as data science for applications or engineering for hardware.
+- Start studying quantum technologies now, apply to open positions anyway, broaden adjacent skills and stay ready, since late starters will compete with people who already learned it.
+
 ## Conf42 Observability 2023 (2023-06-08)
 
 ### [Hacking OpenTelemetry: manipulating the observability pillars](https://www.conf42.com/Observability_2023_Alberto_Gastaldello_Andrea_Caretta_hacking_opentelemetry_manipulating_pillars)
@@ -15837,6 +20168,198 @@ By Sam Williams.
 - Talking directly to potential customers, plus landing page waitlists, presales or surveys, would have given stronger validation than reading social media comments.
 - Serverless on AWS let one developer ship a Chrome extension and APIs in about three days while paying nothing for idle servers if nobody signs up.
 - Buy a website template and use Stripe instead of building from scratch; posting a demo video early built a waitlist of 69 people before the full launch.
+
+## Conf42 Python 2023 (2023-03-09)
+
+### [Time series database: Should I use one in my application architecture?](https://www.conf42.com/Python_2023_Anais_DotisGeorgiou_time_series_database_application_architecture)
+
+By Anais Dotis-Georgiou.
+
+- Time series data comes as metrics, sampled at regular intervals like temperature or pulse, and events, recorded at irregular moments like an arrhythmia.
+- Time series databases trade fast single-point updates and deletes for very high ingest and fast reads, and store data ordered by time so range queries come back quickly.
+- Downsampling replaces raw data with aggregates: one temperature reading every 5 minutes is 288 records a day, which a daily average reduces to one, shrinking disk use and index size.
+- Repetitive values such as a railroad sensor reporting zero for hours compress very well, and retention policies expire old data in bulk at the engine level.
+- Choose a time series database when data has a time element, changes over time matter, volumes are large, analytics run over time ranges, or storage cost and query speed are concerns.
+
+### [Protecting Sensitive Data and Machine Learning Models](https://www.conf42.com/Python_2023_Justin_Patriquin_sensitive_data_machine_learning_models)
+
+By Justin Patriquin.
+
+- Confidential computing protects data while in use, complementing encryption at rest and in transit, using techniques like multiparty computation, homomorphic encryption and enclaves.
+- Picking AES modes, RSA-OAEP with SHA-256 and MGF1 or a key management service correctly is hard, so an SDK that makes safe encryption choices by default lowers the risk for developers.
+- AWS Nitro Enclaves turn a Docker container into an enclave image file whose PCR hashes let users verify through a signed attestation document exactly what code is running.
+- Cape functions are Python code exposing a cape_handler that takes bytes and returns a result, packaged with dependencies installed via a Python 3.9 slim Docker image before deploying.
+- An ONNX ResNet image classifier deployed to an enclave returned golden retriever at 39.7% for both plain and client-encrypted input, since encrypted data is decrypted only inside the enclave.
+
+### [Great Security Is One Question Away](https://www.conf42.com/Python_2023_Wiktoria_Dalach_great_security_one_question_away)
+
+By Wiktoria Dalach.
+
+- Every one of the infinite possible threats falls into one of three categories of the CIA triad: confidentiality, integrity and availability.
+- Instead of walking through vulnerability lists, ask one question of any project: how can the confidentiality, integrity or availability of this be broken?
+- Example questions: who can see this resource and do we log sensitive data, who can create or delete it and is input sanitized against XSS, and is this endpoint rate limited?
+- Availability is not just the infrastructure team's job: every third-party dependency, such as a feature flag service, raises the question of whether its outage takes your product down.
+- Shift security left by adding a CIA section to design templates like RFCs and enhancement proposals, because changes cost little at design time and a lot just before release.
+
+### [Run Fast! Catch Performance Regressions in Python](https://www.conf42.com/Python_2023_Everett_Pompeii_catch_performance_regressions)
+
+By Everett Pompeii.
+
+- Detection is a prerequisite for prevention: performance regressions found in production already hurt users, and local benchmarks are hard to share across a team.
+- pytest-benchmark passes a benchmark fixture that times a function; saving results with --benchmark-save and comparing runs showed memoization made a naive Fibonacci step dramatically faster.
+- Micro benchmarks test a single function like unit tests, while macro benchmarks exercise a full Flask endpoint and also catch library regressions, at the cost of more noise and larger values.
+- Continuous benchmarking with Bencher runs pytest-benchmark in CI, outputs JSON for the Bencher CLI, and alerts when a result falls outside a statistical threshold of the historical distribution.
+- Writing a benchmark alongside the first version of a feature means later changes are measured automatically, catching a slow implementation before it ships instead of three weeks later.
+
+### [How To Generate Test Data for Your Database Project](https://www.conf42.com/Python_2023_Mario_Garcia_generate_test_data_database_project)
+
+By Mario Garcia.
+
+- Test data can come from a public dataset such as Kaggle processed with pandas, or be generated with Faker, whose built-in providers produce names, addresses, jobs, companies and emails.
+- Splitting generation across a multiprocessing Pool of cpu_count minus one workers keeps the machine responsive: 15 cores each generating 4,000 rows produce 60,000 records, concatenated into one DataFrame.
+- SQLAlchemy's create_engine handles connections to MySQL and PostgreSQL, while pandas to_sql with a simple dtype schema inserts the DataFrame without SQLAlchemy's schema definition language.
+- For MongoDB, convert the DataFrame to a list of dictionaries and call insert_many with PyMongo; the database and collection are created on first insert.
+- After loading, add a primary key with ALTER TABLE: MySQL uses an AUTO_INCREMENT column placed FIRST, while PostgreSQL uses SERIAL instead.
+
+### [The machine learning pipeline is a myth - build production ML systems with feature/training/inference pipelines](https://www.conf42.com/Python_2023_Jim_Dowling_pipeline_myth_production_ml_systems_feature_training_inference_pipelines)
+
+By Jim Dowling.
+
+- A monolithic end-to-end ML pipeline couples stages with different needs and cadences, such as daily feature engineering, GPU training and hourly inference, which wastes resources and adds complexity.
+- The FTI pattern splits an ML system into separate feature, training and inference pipelines connected by a shared data layer of a feature store and a model registry.
+- Recording the event time column in a feature group lets the feature store do point-in-time correct joins across feature tables, preventing data leakage from future values.
+- Store features untransformed and attach model-specific transformations like label encoding and standard scaling to the feature view, so training and inference apply them identically and avoid skew.
+- A serverless ML system can run feature pipelines on a schedule with Modal, store features and models in Hopsworks, and serve predictions or dashboards through Hugging Face Spaces.
+
+### [Using Python to Build Applications for Language Learning](https://www.conf42.com/Python_2023_Michael_Wehar_build_applications_language_learning)
+
+By Michael Wehar.
+
+- Word of The Hour posts a vocabulary word every hour with English definitions and translations into over a dozen languages, across web, Android, iOS, Slack, Roku and other platforms.
+- Words are selected from a dataset of over 200,000 words using Python file I/O, dictionaries, sorting and regex to compute features like frequency and context, then rank and filter them.
+- Over 35,000 translations in 40 languages were crowdsourced via Google Sheets, scraped with Python, filtered for basic quality and versioned with git as checkpoints.
+- Content goes to about 30 social media pages every hour, using platform APIs with simple text formatting to meet each platform's character and pattern restrictions.
+- The Word of The Hour Python API returns the current word as a dictionary with word, definitions and translations from a single fetch call, ready to embed in any Python app.
+
+### [Build ML Enhanced Event Streaming Apps with Python Microservices](https://www.conf42.com/Python_2023_Tim_Spann_David_Kjerrumgaard_ml_enhanced_event_streaming_apps_microservices)
+
+By Tim Spann & David Kjerrumgaard.
+
+- Apache Pulsar decouples storage from compute, so brokers scale up for peak demand and back down while data stays in BookKeeper, and partitions rebalance without a stop-the-world event.
+- Pulsar has built-in geo-replication, replicated subscriptions and failure-aware clients that switch to a standby cluster automatically, plus tiered storage that reads offloaded data from S3 directly.
+- Protocol handlers let existing Kafka, MQTT and AMQP clients talk to Pulsar unchanged, so applications can switch by changing configuration rather than code.
+- A Pulsar Function in Python implements a single process method that runs on every new event, can use any library such as a sentiment model, and publishes its return value to an output topic.
+- The Python client defines Avro or JSON schemas as simple Record classes, and consumers acknowledge messages individually, so odd messages can be left unacknowledged for later review.
+
+### [Data science and machine learning in wastewater intelligence](https://www.conf42.com/Python_2023_Alex_Smolyak_data_science_machine_learning_wastewater_intelligence)
+
+By Alex Smolyak.
+
+- Industrial discharges that exceed pollutant limits can disrupt the multi-step treatment process, degrading effluent water used for irrigation or released into rivers.
+- Kando combines open data on population and industry, utility sewer network maps, sensor time series and lab sample results to decide where to deploy sensors and at what resolution.
+- Events are found in three steps: outlier metrics generate candidate signals, expert labelers tag the top-scored ones, and known patterns are matched across unlabeled data to grow the dataset.
+- Regression models trained on cheap, easy-to-maintain sensors stand in for accurate but cumbersome sensors, making otherwise expensive measurements possible at scale.
+- Pollution sources are localized by classifying an event downstream, linking it to likely polluting facilities from open data, then matching signal patterns upstream.
+
+### [Practical Pipelines: A Houseplant Soil Alerting System with ksqlDB](https://www.conf42.com/Python_2023_Danica_Fine_practical_pipelines_alerting_system_ksqldb)
+
+By Danica Fine.
+
+- A Kafka topic is an append-only log, not a queue: consumed events stay put, partitions spread across brokers enable parallel consumers, and replication promotes a follower if a broker fails.
+- Use the producer API when you own the code generating the data, like the Raspberry Pi script reading soil moisture every 30 seconds, and Kafka Connect for data at rest or for sinks.
+- Storing sensor-to-plant mappings in a compacted topic read by a non-committing consumer from the earliest offset let the collection script stay stateless and pick up changes within 30 seconds.
+- Defining Avro schemas in Schema Registry means ksqlDB CREATE TABLE and CREATE STREAM statements only need the key, with the other fields inferred automatically.
+- A ksqlDB query counts at least 120 low readings, one hour of data, per plant in non-overlapping 6-hour windows with EMIT FINAL, so alerts arrive at most once per window via an HTTP sink to Telegram.
+
+### [One Platform Product for All: A Revolution for Customers, Developers, and Sales](https://www.conf42.com/Python_2023_Hila_Israeli_one_platform_product_revolution_customers_developers_sales)
+
+By Hila Israeli.
+
+- Data residency rules led to isolated regional stacks with separate databases and URLs, forcing customers to sign up and manage users again for every region and product.
+- A central identity provider such as Okta gives each user one identity across regions and products, handling authentication, passwords, MFA and single sign-on in one place.
+- Login uses OpenID Connect on top of OAuth 2.0: the app exchanges an authorization code plus client ID and secret for a JWT, which the regional service validates before starting a session.
+- Traffic between regional services and the global cluster is secured with mutual TLS, where both sides verify certificates, plus machine-to-machine JWTs scoped to the requested permission.
+- The global user service runs as FastAPI with Gunicorn in Docker on managed Kubernetes for scaling and self-healing, and FastAPI's generated OpenAPI docs streamline integration with other teams.
+
+### [gRPC in Python. Build fast scalable APIs for your services](https://www.conf42.com/Python_2023_Aditya_Mattos_grpc_fast_scalable_apis)
+
+By Aditya Mattos.
+
+- gRPC runs natively on HTTP/2, using binary framing, compression and multiplexing many calls over one TCP connection, which keeps messages small and latency low.
+- A shared protobuf file is compiled with protoc, via the grpcio-tools package, into typed Python stubs, so clients get the API interface generated instead of reimplementing it.
+- gRPC fits service-to-service communication and low-latency real-time workloads best, while REST stays easier for public APIs because gRPC clients need the proto file and generated stubs.
+- Interceptors act as middleware on both client and server, in unary and streaming variants, for logging, tracing, adding auth credentials on the client and validating them on the server.
+- Browsers cannot call gRPC directly, so gRPC-Web uses a generated browser client plus a translating proxy such as Envoy, and supports HTTP/1.1.
+
+### [PyO3: Rust <3 Python](https://www.conf42.com/Python_2023_Moshe_Zadka_pyo3_rust)
+
+By Moshe Zadka.
+
+- Rust combines zero-cost abstractions with memory safety, making it ideal for performance-critical code that handles untrusted data, such as byte-by-byte parsing of a new format.
+- PyO3 wraps Rust purely with inline annotations like pyclass and pymethods, so no separate Python glue code is needed and bindings change together with the Rust code.
+- Exposing a Rust enum to Python requires deriving Clone and Copy, and a struct needs a constructor marked new under pymethods before Python code can create it.
+- maturin develop installs the extension into the current virtual environment like an editable pip install, and maturin build produces CPU-specific manylinux wheels ready for PyPI.
+- Prototype in Python for fast iteration, then move performance bottlenecks to Rust, accepting its learning curve of mutable references, borrow checking and lifetimes.
+
+### [Let them explore! Building interactive, animated reports in Streamlit with ipyvizzu & a few lines of Python](https://www.conf42.com/Python_2023_Peter_Vidos_reports_streamlit_ipyvizzu)
+
+By Peter Vidos.
+
+- ipyvizzu has a single animate method taking data, chart config and style plus optional animation options, and each new call morphs the previous chart into the next one.
+- Because ipyvizzu remembers the previous state, you only specify what changes, such as moving a series from the x to the y axis to turn a stacked bar chart into a grouped one.
+- Presets like grouped bar, splitted column and stream graph, combined with data filters and splitting, let animated transitions act as zooming so viewers always keep the context.
+- The bidirectional Streamlit component lets widgets like checkboxes and sliders drive chart config while clicks on chart markers return data to the app, enabling drill-down in about 45 lines.
+- In interactive Streamlit explorers, set the animation delay close to zero, down from the default of about 1 second, so the chart reacts immediately to user input.
+
+### [Building an IoT Monitoring App with InfluxDB, Python, and Flask with Edge to cloud replication](https://www.conf42.com/Python_2023_Anais_DotisGeorgiou_iot_monitoring_app_influxdb_flask_edge_cloud_replication)
+
+By Anais Dotis-Georgiou.
+
+- The plant monitor uses a Particle microcontroller with four sensors for temperature and humidity, light, soil moisture and temperature, all producing time series data stored in InfluxDB.
+- Telegraf's execd plugin can run a Python script that reads the serial port, letting a single TOML config handle buffering and writing sensor data to InfluxDB.
+- Downsampling raw high-precision data into lower-precision aggregates at the edge cuts bandwidth costs before the summary is sent to the cloud.
+- Edge Data Replication needs two steps, creating a remote connection and a replication rule, and each replicated bucket gets a disk-backed queue that survives connectivity drops.
+- InfluxDB Cloud on the IOx engine stores data as Parquet with unlimited cardinality and swaps Flux for SQL, queried from Python through Arrow Flight SQL into a DataFrame.
+
+### [Level Up Your Technical Career by Writing](https://www.conf42.com/Python_2023_Lauren_Hayward_Schaefer_level_up_technical_career_writing)
+
+By Lauren Hayward Schaefer.
+
+- Knowledge workers spend about 20 hours a week, roughly half the work week, on written communication, so writing skills directly shape reputation and career growth.
+- Answering one user forum question a day builds expertise and visibility over time, and helping users is a direct way to show the scope and influence most career ladders require.
+- When you answer the same question twice, document it in a README or wiki, and record each decision with a short paragraph listing the alternatives considered and why they were rejected.
+- Keep a running log of accomplishments and a compliments doc throughout the year, then group them into themes so your performance review makes the case for a raise or promotion.
+- Improve writing quality by avoiding a careless tone, using inclusive language guided by Google's developer documentation style guide, practicing on a regular schedule, and finding a writing partner.
+
+### [Consulting for Introverted Developers](https://www.conf42.com/Python_2023_Matt_Harrison_consulting_introverted_developers)
+
+By Matt Harrison.
+
+- Before consulting, hire an accountant, form an LLC in the US, list the company on LinkedIn, and use a health insurance broker; professionals save both time and money.
+- Introverts who dislike networking should speak at conferences instead of just attending, because speaking flips the dynamic and brings people to you, and most consulting work comes from that network.
+- Writing a book, even self-published, acts as a business card that establishes expertise in a niche, and strong sales rankings can later attract a traditional publisher.
+- Move toward the center of an open source project, from user to bug reporter to pull request author to committer, to become known for it and turn that into consulting work.
+- Keep an abundance mentality: treat other consultants as partners, ask what you can do for people before pitching, join a mastermind group, and drop clients who do not treat you fairly.
+
+### [Automate your CloudOps and Spend Less Time Doing Operations](https://www.conf42.com/Python_2023_Doug_Sillars_automate_cloudops_operations)
+
+By Doug Sillars.
+
+- Application support and operations can take up to 55% of developer time, and up-to-date runbooks cut mean time to resolution, improve escalations and speed up onboarding.
+- Jupyter notebooks make good runbooks because they are collaborative, plain Python with no YAML or DSL, and interleave executable steps with markdown explaining each step.
+- A Kubernetes health check runbook lists pods, pulls their logs, scans the last hour for warnings and posts them to Slack, three of its four actions being prebuilt in unSkript.
+- Hitting AWS service quotas such as 5 Elastic IPs per region silently breaks automation, so a runbook can flag quotas above 50% usage and request an increase through the API.
+- AWS has 222 service names and about 2,600 service quotas; iterating over all of them daily and exporting to Google Sheets turns hidden quota codes into a searchable list.
+
+### [Tips and tricks for data science projects with Python](https://www.conf42.com/Python_2023_Jose_Manuel_Ortega_tips_tricks_data_science_projects)
+
+By Jose Manuel Ortega.
+
+- pandas-profiling generates an interactive web report on every variable's distribution with a few lines of code, replacing much of the manual work of exploratory data analysis.
+- scikit-learn's make_pipeline chains steps like feature selection, normalization and classification, making it easier to track outputs and justify chosen hyperparameters.
+- A validation curve plots training and validation scores across a hyperparameter: both low means underfitting, high training with low validation means overfitting.
+- PCA reduces dimensionality by projecting data onto directions of maximum variance, and explained variance guides how many components to keep before training.
+- Keras, the main API since TensorFlow 2.0, is the easiest entry point with its Sequential layer stacks, while TensorFlow and PyTorch work at a lower level with higher performance.
 
 ## Conf42 Chaos Engineering 2023 (2023-02-16)
 
@@ -17529,6 +22052,38 @@ By Kurt Andersen.
 - Adaptive ICS lets technical teams self-direct while the incident commander and communications lead shield them, keep common ground, and watch for responder fatigue.
 - No single model fits every case: one-at-a-time follow-the-sun handoffs or all-hands-on-deck can be right, so weigh each model's strengths and weaknesses for your context.
 
+## Conf42 Quantum Computing 2022 (2022-06-30)
+
+### [Uranium - a visual quantum computing platform](https://www.conf42.com/Quantum_Computing_2022_Radu_Marginean_uranium_visual_platform)
+
+By Radu Marginean.
+
+- Algorithms like Grover search and quantum phase estimation are reused as building blocks, so seeing a circuit visually helps both to understand it and to compose larger ones.
+- Uranium is an open-source visual circuit editor where gates can be duplicated, replicated into arrays, copied, and saved as subcircuits reused across a project, with a Python API for generating circuits.
+- Its simulator, written in Rust and compiled to WebAssembly, runs circuits of up to 27 qubits in the browser and up to 32 qubits offline, simulating a 20-qubit, 300-gate circuit in under a second.
+- Uranium offers gates rarely found elsewhere, including Ising, Givens, cross resonance and extra Hadamard variants, and supports controls in the X, Y and Z bases.
+- Circuits export to Qiskit and OpenQASM and can run directly on IBM Quantum devices and simulators, with both big-endian and little-endian qubit ordering in results.
+
+### [Quantum communication challenges in scaling quantum computers](https://www.conf42.com/Quantum_Computing_2022_Sam_Samuel_communication_challenges_scaling_quantum)
+
+By Sam Samuel.
+
+- Neven's law describes a double exponential rise in quantum computing power, so the window before Shor's algorithm threatens public-key ciphers can close quickly, while Grover's algorithm is less effective against long symmetric keys.
+- Encrypted traffic captured today can be stored and broken later once a quantum computer is available, which is why NIST-backed post-quantum cryptography matters now.
+- Scaling quantum computing means networking specialized quantum computers together, using teleportation and entanglement swapping across chained segments to reach end-to-end entanglement.
+- Entanglement only propagates so far at a given rate, so long distances need quantum repeaters plus quantum memory, very tight network synchronization and high-fidelity qubits.
+- Today's networks are still at first-generation quantum repeaters; a reliable quantum internet with useful entanglement rates is likely ten years or more away.
+
+### [Quantum Computing: Implications for Security](https://www.conf42.com/Quantum_Computing_2022_Robert_Slade_implications_for_security)
+
+By Robert Slade.
+
+- Quantum cryptography such as the BB84 protocol is really key exchange, not encryption; it needs dedicated single-mode fiber and has been broken through implementation attacks.
+- Universal quantum decryption is far off: Shor's algorithm threatens RSA and other modular-arithmetic schemes, and post-quantum algorithms should be in place before machines are large enough.
+- The security value of quantum machines lies in least-path optimization, simulation and pattern matching, which could optimize control spending in risk management and improve intrusion, malware and spam detection.
+- Quantum noise can serve as a source of genuine, tunable randomness, which cryptography constantly needs.
+- Running quantum hardware brings new physical risks: extreme cooling, power loss that destroys running work, interference, and remote-access links that must be protected and authenticated.
+
 ## Conf42 Machine Learning 2022 (2022-05-19)
 
 ### [Machine learning won't put you out of a job (but it will change yours)](https://www.conf42.com/Machine_Learning_2022_Jesus_Saldana_Gonzalez_machine_learning_out_of_job)
@@ -18655,6 +23210,247 @@ By Lucas Cesar Nogueira Fonseca.
 - Avoid server-driven UI for static screens, a design system that changes often, code without layers separating business rules from UI, or services that cannot scale or support A/B tests.
 - The open source Beagle framework lets a Kotlin back end describe screens, conditions and requests in a DSL serialized to JSON, rendered as native components laid out with Yoga flexbox.
 
+## Conf42 Python 2022 (2022-01-27)
+
+### [Regress to Progress: A Child’s Mindset for Growth](https://www.conf42.com/Python_2022_Rain_Leander_regress_progress_childs_mindset_growth)
+
+By Rain Leander.
+
+- Learning something new as an adult is harder mainly because of a learned fear of failing in front of others, so accept that you will fall down and practise getting back up.
+- Bravery is moving forward despite fear: acknowledge the fear, break the big problem into bite-sized pieces, make a short plan and start.
+- Research gathered by the National Institute for Play links play to better health, relationships, learning and innovation, so book time for play in your calendar.
+- Keep an explorer's mindset by staying curious, listening a lot, asking questions, treating learning as fun and developing a beginner's mind.
+
+### [Building Python Flask API in google colab](https://www.conf42.com/Python_2022_Shweta_Mishra_python_flask_api_google_colab)
+
+By Shweta Mishra.
+
+- Google Colab lets you build a Flask app without installing libraries and dependencies on your own machine.
+- Create the templates folder with mkdir -p templates and write the page into it with the %%writefile cell magic, since Flask's render_template looks there.
+- Colab cannot serve localhost to your browser, so pyngrok tunnels the Flask port, 5000 in the demo, to a public URL you can share for testing.
+- ngrok now requires an authentication token from your ngrok account, and a free tunnel URL stays available for a limited time of about six hours.
+- Run the Flask app in a separate thread so the notebook cell returns, and map routes such as / or /about to the matching HTML template.
+
+### [Deploying a simple Python app to Kubernetes/OpenShift](https://www.conf42.com/Python_2022_JJ_Asghar_deploying_simple_app_kubernetes_openshift)
+
+By JJ Asghar.
+
+- Kubernetes is best understood as an API to compute: you declare deployments of pods, groups of containers, and the cluster keeps the desired replicas running across its nodes.
+- Namespaces let dev, QA and prod share one cluster in isolation, and OpenShift projects add RBAC tied to groups such as Active Directory and can act like short-lived feature branches.
+- Hand-edited Kubernetes ingress YAML grows unwieldy with dozens of services, while OpenShift routes manage that mapping with a couple of commands.
+- OpenShift can deploy straight from a Git repository, detect Python, build on a Red Hat UBI image, store it in the built-in registry and expose a public route.
+- Pasting the build config's webhook URL into GitHub triggers a new build on every push, and health checks let the new pod start before the old one is removed.
+
+### [Using Reproducible Experiments To Create Better Machine Learning Models](https://www.conf42.com/Python_2022_Milecia_McGregor_reproducible_experiments_better_ml_models)
+
+By Milecia McGregor.
+
+- Treat each ML experiment as a bundle of code, dataset, hyperparameters and environment config, so the conditions behind a good model can be reproduced exactly before production.
+- Grid search tries every combination of hyperparameter values, while random search samples combinations and often finds better values in the same amount of time.
+- DVC works on top of Git as version control for data, needs no API calls during training, and runs locally or with remote storage on AWS, GCP or Azure.
+- dvc exp run snapshots code, data and parameters for each run, queued experiments can be run in batch, and dvc exp show lists every combination with its metrics.
+- dvc plots compares chosen experiments from metrics files your training script already writes, replacing spreadsheets of commit links and zipped datasets.
+
+### [Strategies for working with data as it grows](https://www.conf42.com/Python_2022_Marco_Carranza_strategies_data_growth)
+
+By Marco Carranza.
+
+- Simple pandas dtype changes save a lot of memory: sparse columns cut one column by 41%, int8 instead of int64 by 87.5%, and categoricals shrank a two-value column by 98%.
+- Load only the columns you need and read large files with chunksize; selecting 4 of 77 columns cut memory from 4.5 GB to about 300 MB.
+- Use DataFrame.sample for a uniform sample instead of taking the first rows, which gives statistics and histograms close to the full dataset.
+- Modin speeds up pandas on all CPU cores with a one-line import change, while Vaex memory-maps HDF5 files to process data larger than RAM.
+- Vertical scaling with Jupyter on a large cloud machine needs no code changes but gets expensive, and PySpark suits truly large data but performs poorly on small datasets.
+
+### [Minimum Viable Security for Python Applications](https://www.conf42.com/Python_2022_David_Melamed_minimum_viable_security_applications)
+
+By David Melamed.
+
+- Minimum viable security means starting on day one with a small set of critical controls and adding more iteratively, rather than trying to cover every risk at once.
+- Bandit scans Python code for vulnerabilities and flagged SQL injection where a query was built with string formatting from user input.
+- Gitleaks detects hard-coded secrets such as AWS keys, and a leaked key must be rotated, not just deleted, because it already lives in the Git history.
+- Safety checks requirements.txt for known vulnerable dependencies, while OWASP ZAP uses the FastAPI OpenAPI spec to probe a running container for SQL injection.
+- A custom GitHub Actions check can list organisation members with 2FA disabled and fail the job, and it should run on a schedule rather than on every push.
+
+### [COVID-19 is a cloud security catalyst](https://www.conf42.com/Python_2022_Radu_Vunvulea_covid19_cloud_security_catalyst)
+
+By Radu Vunvulea.
+
+- The pandemic pushed 48% of organisations to accelerate cloud migration, often rushing skills and cloud centre of excellence work, so now is the time to review and consolidate security.
+- Use only generally available cloud services in production with sensitive data, since private and public previews carry no SLA, as a Cosmos DB issue in a preview integration showed.
+- Avoid master credentials such as Azure storage account keys; use managed identities, shared access signatures, IP firewall rules and secret scanning that can block commits and rotate leaked keys.
+- Azure RBAC assigns a role to a security principal at a scope such as subscription, resource group or resource, so grant least privilege to groups and remove stale project access.
+- Put a WAF on Azure Application Gateway for OWASP protection, keep default security features on, and use Azure Security Center scores, Azure Advisor and activity logs to track changes.
+
+### [Why attackers in Code packages are getting a Pass](https://www.conf42.com/Python_2022_Tzachi_Zornstain_attackers_code_packages)
+
+By Tzachi Zornstain.
+
+- Dependency confusion works by registering a guessed internal package name on a public registry with a very high version number, so artifact servers resolving latest pull the attacker's package.
+- Unusually high version numbers on a package are a common signal of a dependency confusion attempt and can even reveal which organization is targeted.
+- The ua-parser-js, coa and rc compromises came from npm account takeovers: new versions were published to npm with no matching code or tags in the GitHub repository.
+- ChainAlert monitors new package releases and opens an issue for maintainers whenever a release has no corresponding GitHub activity, an early warning for account takeover.
+- Malicious packages are attackers, not vulnerabilities: hunting by metadata and indicators of compromise found live packages across Python, npm and Ruby years after the first was removed.
+
+### [Malware Hunting - Using python as attack weapon](https://www.conf42.com/Python_2022_Filipi_Pires_malware_hunting_attack_weapon)
+
+By Filipi Pires.
+
+- Short Python scripts using the MalwareBazaar API can pull real malware samples by SHA-256 hash, or a whole daily batch, into an isolated lab to test endpoint protection.
+- Downloading a sample without executing it tests signature-based detection: Cybereason and Sophos blocked a WannaCry sample on download, while CrowdStrike in 2020 relied on machine learning and waited for execution.
+- Flooding an endpoint with a daily batch of over 300 samples simulates an outbreak and can push agents with several separate engines to high CPU and memory use.
+- A simple Python reverse shell ran without being blocked even with security policies enabled, showing why defenders should test their sensors with an offensive mindset.
+- Report detection gaps found in these tests to the security vendors, who can use them to improve their engines, and feed the findings into your own threat intelligence.
+
+### [Security considerations in Python Packaging](https://www.conf42.com/Python_2022_Gajendra_Deshpande_security_considerations_packaging)
+
+By Gajendra Deshpande.
+
+- Python's popularity makes PyPI a target for dependency confusion and malicious packages, and most vulnerabilities come from third-party packages rather than the language itself.
+- Bandit parses each file into an abstract syntax tree and runs plugin groups B1 to B7, catching issues such as Flask debug=True, shell=True subprocess calls, weak keys and raw SQL.
+- A Bandit baseline report in JSON lets known non-issues, like clear-text passwords in unit tests, be ignored while new findings still fail the scan.
+- safety check -r requirements.txt, or piping pip freeze into it, compares installed versions against the Safety DB and tells you which version to upgrade to.
+- Semgrep adds community rules for the OWASP Top Ten across 17+ languages, and packages should be signed with GPG, uploaded with Twine and installed only from trusted sources.
+
+### [Pragmatic Security Automation in the Cloud with Python](https://www.conf42.com/Python_2022_Joshua_Arvin_Lat_pragmatic_security_automation_cloud)
+
+By Joshua Arvin Lat.
+
+- Think like an attacker first: resources in public subnets, such as a Cloud9 control instance, are the highest risk, and defence in depth must also cover insiders.
+- Serverless code can still be exploited, so add checks with Lambda@Edge or a WAF before requests reach API Gateway, while keeping security logic near the Lambda functions too.
+- Integrate Nmap into Python through a library instead of shelling out, and use a 20-line zip brute-force script as a demo that makes password strength real for colleagues.
+- Small scripting habits speed up security tooling: context managers that log block start and end, colourised logs, and config classes that keep credentials out of the code.
+- Use Amazon Inspector to scan automatically on every change, and layered infrastructure as code with boto3 to spin up cloned environments for noisy scans before production.
+
+### [How Decorators Function](https://www.conf42.com/Python_2022_Andrew_Knight_how_decorators_function)
+
+By Andrew Knight.
+
+- A decorator is a function that takes a function, defines an inner wrapper around it and returns that wrapper, which works because Python functions are first-class objects.
+- Put functools.wraps on the wrapper so the decorated function keeps its own name and help, and pass all positional and keyword arguments and the return value through.
+- Nested decorators apply from the one closest to the function outward, and a decorator with parameters needs an extra outer function that returns the real decorator.
+- Test decorators separately by applying them to simple fake functions, covering parameters, arguments, return values, name and help, and saved state such as call counts.
+- Use decorators for cross-cutting aspects such as logging, profiling, input validation, retries and registries, and keep core behaviour and heavy conditionals in the function itself.
+
+### [Financial Network Analysis using Python](https://www.conf42.com/Python_2022_Kalyan_Prasad_financial_network_analysis)
+
+By Kalyan Prasad.
+
+- Centrality identifies the most important nodes: degree marks the most connected, closeness the fastest communicating, and betweenness the most influential bridges.
+- Network analysis entered finance after the 2008 crisis, when the architecture of financial links was seen to shape systemic risk, leading to stock correlation and interbank networks.
+- With yfinance and NetworkX's from_pandas_edgelist, institutional holders of Tesla and Google become a graph linking each fund to the companies it owns.
+- Convert ETF prices to daily log returns before computing a pandas correlation matrix, then turn it into an edge list; a seaborn clustermap alone hides volatility and structure.
+- Dropping edges with absolute correlation below 0.5 removed 530 of 741 edges, and a Fruchterman-Reingold layout plus a minimum spanning tree reveals clusters of equities, bonds, commodities and currencies.
+
+### [Advanced ensembling techniques for time series forecasting](https://www.conf42.com/Python_2022_Pawel_Skrzypek_Anna_Warno_ensembling_techniques_time_series_forecasting)
+
+By Pawel Skrzypek & Anna Warno.
+
+- Ensembling combines several forecasters to improve accuracy and robustness, and both top methods in the M4 competition relied on it in innovative ways.
+- ES-Hybrid scored each model by sMAPE after every epoch and kept the best models per time series, while N-BEATS ensembles up to 100 models trained on different data subsets, loss functions and horizons.
+- Simple ensemblers such as the mean over the best subset, the mean of the best models over the last k steps, or linear programming weights that are positive and sum to one usually beat the best single forecaster.
+- No single simple ensembling method wins on every metric or period, so the best choice varies across datasets.
+- A 1D CNN ensembler with residual connections, fed past errors and future predictions and trained with randomly masked forecasters, stays accurate when predictions go missing and clearly lowered MAE.
+
+### [Python Side-Cars](https://www.conf42.com/Python_2022_Moshe_Zadka_side_cars)
+
+By Moshe Zadka.
+
+- A sidecar is a pattern, not a Kubernetes type: an extra container in the pod that shares its network namespace and optionally volumes and the process namespace, handling work beside the main app.
+- Separate sidecar containers get their own resource limits, logs and restart tracking in Kubernetes dashboards, and can use a different base image or language from the main container.
+- A Python readiness sidecar can apply arbitrary logic, such as checking a JSON field over HTTP, instead of embedding shell command checks in YAML.
+- Metrics sidecars can time synthetic requests or count log lines and expose them through the Prometheus client, so the app never has to measure itself.
+- Make containers sidecar friendly with a well-defined internal API on a separate port exposed only to peers in the pod, rather than trying to avoid sidecars.
+
+### [Low Overhead Python Application Profiling using eBPF](https://www.conf42.com/Python_2022_Yonatan_Goldschmidt_low_overhead_application_profiling_using_ebpf)
+
+By Yonatan Goldschmidt.
+
+- Deterministic profilers like cProfile give exact function and line metrics in development, but their instrumentation adds overhead and code or deployment changes that make them unsuitable for production.
+- Sampling profilers such as py-spy attach to a running CPython process by its PID with no code changes, making them much safer for production use.
+- eBPF programs are checked by a verifier so only safe code runs in the kernel, yet they read process memory much faster than an external profiler making system calls.
+- PyPerf, an eBPF profiler from BCC, was extended to profile every Python process system-wide at once and to capture native and kernel stacks alongside Python frames.
+- Native stacks reveal hidden costs: in a simple function, string concatenation dominated the profile, so switching to str.join was the first optimization, while the expected comparison cost almost nothing.
+
+### [How to TDD in legacy code](https://www.conf42.com/Python_2022_Gil_Zilberfeld_TDD_legacy_code)
+
+By Gil Zilberfeld.
+
+- Before changing legacy code, write characterization tests that run the system and lock in its current behaviour, so you know what must still work at the end.
+- Fix a bug test-first: write a failing test for the exact symptom, make it pass with the simplest change, then refactor once all tests are green.
+- Refactor the tests too, for example by moving shared fluent helpers into a base test class and grouping cases under a descriptive class name.
+- Reduce arrow code before adding features by using guard clauses, replacing if-else chains with Python 3.10 match statements and extracting repeated logic into methods.
+- After refactoring, a new feature such as a minus operation can be test-driven with a one-line change, because the operation handling was already extracted.
+
+### [How to use Python to create better math lessons](https://www.conf42.com/Python_2022_Jeronimo_Medina_Madruga_create_better_math_lessons)
+
+By Jeronimo Medina Madruga.
+
+- Students rarely hate math; they struggle to see where concepts apply, so repetitive abstract exercises push many to fail or drop out.
+- Connecting math to things students build, such as a parabola as a game character's jump or rhythm in music, turns abstract formulas into practice and theory together.
+- Proprietary math software is costly in developing countries, often English-only and needs newer hardware, so open tools that run on Linux suit schools better.
+- Python offers a full path for teachers: Python Tutor to visualise code, turtle for Logo-style geometry, the math and itertools modules, BlockPy for blocks, Pygame and Jupyter notebooks.
+- A snake game of about 100 lines, built in roughly 90 minutes, teaches vectors, speed and direction without students noticing they are doing math.
+
+### [Python as an OOP teaching tool in the Information Systems course at the State University of Minas Gerais (Brazil)](https://www.conf42.com/Python_2022_Tiago_Bacciotti_Moreira_oop_teaching_tool_in_the_Information_systems_course)
+
+By Tiago Bacciotti Moreira.
+
+- A Brazilian survey cited a 69% dropout rate among technology course students, driven largely by weak math and logic foundations from high school.
+- Python's hello world needs no class, void or main keywords, so beginners can focus on the logic instead of Java or C boilerplate.
+- Using an online coding tool like Replit lets students write code in the first minutes of class without installing an IDE, libraries or MySQL.
+- Exercise lists start with adding two numbers and grow in difficulty across nine lists, ending in a full CRUD application, a pacing borrowed from gamification.
+- Students work in groups, publish all their code on GitHub from the first week, and classes, slides and exercises are shared openly on YouTube and GitHub.
+
+### [Building a real-time analytics dashboard with Streamlit, Apache Pinot, and Apache Kafka](https://www.conf42.com/Python_2022_Mark_Needham_realtime_analytics_dashboard_streamlit_apache_pinot_apache_kafka)
+
+By Mark Needham.
+
+- Real-time user-facing analytics needs data queryable within seconds of arrival, millisecond query latency and high query concurrency, as in Uber Eats restaurant and LinkedIn profile-view dashboards.
+- The pipeline reads the Wikimedia recent changes server-sent events feed with an SSE client in Python, and a Kafka producer publishes each event to a topic, flushing every 100 messages.
+- A Pinot real-time table needs a schema of dimension, metric and date-time fields, plus a stream config naming the Kafka topic and broker and a segment size.
+- Docker Compose can run Zookeeper, Kafka and the Pinot controller, broker and server locally, and the Pinot Data Explorer shows row counts growing as events stream in.
+- A Streamlit app queries Pinot with SQL through its Python client, loads results into pandas, draws Plotly charts and auto-refreshes every 5 seconds, with drill-down by user.
+
+### [The Polyglot Cloud Native Debugger - Going Beyond APM](https://www.conf42.com/Python_2022_Shai_Almog_polyglot_cloudnative_debugger_beyond_apm)
+
+By Shai Almog.
+
+- APMs show that a service is slow or failing but not why, and adding logs means another trip through CI/CD and QA that can take hours per attempt.
+- Remote debuggers are unsafe in production because breakpoints block threads and expensive conditions can take down a server, and they only cover one machine.
+- Continuous observability flips monitoring: instead of instrumenting everything, you ask a specific question about a line of code and instrument only there, keeping overhead tiny.
+- With Lightrun, developers add logs, non-breaking snapshots and metrics such as counters and method duration from PyCharm or VS Code, routed through a server so they never touch production directly.
+- Short-lived Airflow workers can be debugged by attaching actions to a tag that every new agent inherits, while sandboxed conditions, PII redaction and blocklists keep it safe.
+
+### [Using development containers for instant developer onboarding](https://www.conf42.com/Python_2022_Yshay_Yaacobi_instant_selfcontained_development_environments)
+
+By Yshay Yaacobi.
+
+- A devcontainer.json in a .devcontainer folder defines the Dockerfile, IDE extensions, settings and shell setup, so anyone who opens the repo in VS Code gets the same working environment with no local installs.
+- Mozilla SOPS keeps secrets encrypted in source control while leaving keys readable, so diffs and history stay useful and an init script can decrypt them into an env file for Flask.
+- For multi-service projects, Docker-in-Docker plus Docker Compose and Tilt rebuild images on every code change and give hot reloading for the UI inside the dev container.
+- Local stand-ins like MinIO for Amazon S3 and an OpenID Connect mock server replace cloud dependencies so the whole system runs on a laptop.
+- Running k3d, Helm and Tilt inside a dev container creates a local Kubernetes cluster with Prometheus and a metrics server in under a minute, fully declaratively.
+
+### [Data data everywhere, No time to think 🤔](https://www.conf42.com/Python_2022_Aman_Sharma_data_everywhere)
+
+By Aman Sharma.
+
+- Data projects usually fail on goal clarity, poor planning, dirty data, limited tools and talent, complexity, and silos between data and business teams.
+- A data sprint adapted from Jake Knapp's Sprint runs four steps: set a clear goal and sprint questions, plan, execute against fixed deliverables, then test and improve.
+- Keep sprints to a team of four or five, a short question list and a fixed one-to-three-week timeline, voting on approaches written on sticky notes.
+- Draw a flow diagram of the pipeline, such as web analytics into a database, a Python cleaning script, BigQuery and Google Data Studio, to align the team and estimate resources.
+- Pick no-code tools when functional requirements are low, code when they are high, and finish with scheduled dashboards plus a shared document of findings and feedback.
+
+### [Fighting the Imposter Syndrome](https://www.conf42.com/Python_2022_Mihailo_Joksimovic_fighting_imposter_syndrome)
+
+By Mihailo Joksimovic.
+
+- Imposter syndrome never fully goes away and often grows with success; the term came from a late-1970s study of about 150 highly accomplished women and was later found to be gender neutral.
+- Feeling like a fraud usually signals that you are leaving your comfort zone, so treat it as a sign of progress rather than proof you are not good enough.
+- Working ever longer hours to prove yourself hits diminishing returns and builds mental debt that can end in burnout, so it must be maintained like tech debt.
+- Discipline beats motivation: commit to a fixed daily slot, such as writing or sending one job application every evening, whether or not you feel ready.
+- Record your wins in a journal and review them monthly or quarterly, deliberately practise something you are bad at, and seek therapy when the feelings become paralysing.
+
 ## Conf42 DevSecOps 2021 (2021-12-02)
 
 ### [Building our own custom Code Insight tool at Form3](https://www.conf42.com/DevSecOps_2021_Adelina_Simion_Ross_McFarlane_custom_Code_Insight_tool_Form3)
@@ -19281,6 +24077,16 @@ By Rob Richardson.
 
 ## Conf42 Machine Learning 2021 (2021-07-29)
 
+### [From idea to production: Automate your machine learning workflows with pipelines](https://www.conf42.com/Machine_Learning_2021_Antje_Barth_Automate_workflows_pipelines)
+
+By Antje Barth.
+
+- MLOps covers people and process as much as technology: manual handoffs between data engineers, data scientists, ML engineers and DevOps cause delays, so the first step is building and managing pipelines instead of individual models.
+- A SageMaker Pipelines training workflow chains a processing step for BERT feature engineering, a TensorFlow training step, an evaluation step writing a JSON report, and a condition step that registers the model only above an accuracy threshold.
+- Pipeline parameters let each run change input location, instance type and count, while step caching reuses results of unchanged steps on reruns.
+- The model registry with a pending manual approval status adds a human gate, and SageMaker tracks lineage of every artifact, from raw data and container images to features and model files.
+- SageMaker Projects templates create CodeCommit repositories wired to CodePipeline and CodeBuild, so a code push triggers training, and approvals promote the model first to staging and then to production.
+
 ### [Responsible AI in Health: From Principles to Practice](https://www.conf42.com/Machine_Learning_2021_Tempest_van_Schaik_Responsible_AI_in_Health)
 
 By Tempest van Schaik.
@@ -19291,6 +24097,36 @@ By Tempest van Schaik.
 - Healthcare cost and billing data can carry bias from unequal access to care, as shown by a production algorithm that never used race as a feature yet was racially biased.
 - Practical tools include Datasheets for Datasets to document who is in a data set, Fairlearn to break accuracy down by sensitive group, and InterpretML with the Explainable Boosting Machine for explainable predictions.
 
+### [Convolutional Neural Networks in Action](https://www.conf42.com/Machine_Learning_2021_Milecia_McGregor_Convolutional_Neural_Networks)
+
+By Milecia McGregor.
+
+- A convolution slides a small filter such as a 3x3 matrix across an image with a set stride, taking dot products to produce a smaller feature map that keeps the spatial context lost when images are flattened to 1D.
+- Max pooling keeps the largest value in each kernel patch, cutting computation and acting as a noise suppressant that keeps the boldest features.
+- 1D CNNs suit time series, 2D CNNs are the standard for image classification, and 3D CNNs handle volumetric scans such as CT and MRI for tasks like tumor detection.
+- CNNs extract features themselves, saving preprocessing, but need much more data than plain neural networks and may underperform below roughly 10,000 images.
+- When stacking PyTorch convolution and pooling layers, each layer's input channels must match the previous layer's output channels, and tracking experiments with DVC records which code or hyperparameter change produced each result.
+
+### [Multilingual Natural Language Processing using Python](https://www.conf42.com/Machine_Learning_2021_Gajendra_Deshpande_Multilingual_Natural_Language_Processing)
+
+By Gajendra Deshpande.
+
+- A multi-source, multilingual summary pipeline extracts text from every format, detects the language, translates everything into one common language, processes it, then translates the result into the target language.
+- Transliteration writes language A in the script of language B, while translation converts meaning between languages, and translation must follow context rather than word-for-word mapping.
+- SpeechRecognition extracts text from audio with offline engines such as CMU Sphinx or cloud APIs, pytesseract reads text from images, and Beautiful Soup scrapes text from web pages.
+- The unofficial googletrans package detects and translates languages but is unstable and capped at 15,000 characters per request, so production use calls for the official translation API.
+- Library coverage is uneven: Stanza supports 66 languages but lacked named entity recognition for Hindi, and iNLTK, Indic NLP Library and Polyglot each cover different feature sets, so some features must be hard-coded.
+
+### [Security at your fingertips: from Theory to Practice!](https://www.conf42.com/Machine_Learning_2021_Madalina_Burci_Security_at_your_fingertips)
+
+By Madalina Burci.
+
+- Authentication factors fall into knowledge, possession and biometrics; knowledge is user friendly but weak, possession breaks when a device is lost, and biometrics rely on a certainty threshold rather than a yes or no answer.
+- Typing biometrics, or keystroke dynamics, work as a second factor that is hard to mimic even when someone sees the password, needs no extra hardware, and is accepted under PSD2 rules.
+- A typing profile is enrolled from two or three samples of key press and release timings, then each login is compared against it and high-quality new samples keep the profile up to date.
+- Same-text mode works with short identical phrases, while any-text mode accepts free typing but needs more characters; desktop and mobile need separate profiles because keyboards behave differently.
+- Identical typing patterns are never genuine, so a resubmitted pattern is flagged as a possible replay attack, and a colleague typing the same phrase was rejected with a verification result of zero.
+
 ### [Building ML environment for regulatory customers](https://www.conf42.com/Machine_Learning_2021_Suraj_Muraleedharan_ML_environment_regulatory_customers)
 
 By Suraj Muraleedharan.
@@ -19300,6 +24136,46 @@ By Suraj Muraleedharan.
 - A PyPI mirror in AWS CodeArtifact in a shared services account gives offline environments a curated set of Python libraries pulled from the public repository.
 - Service control policies at the organizational unit level can deny SageMaker training and processing jobs that lack volume and output KMS keys, inter-container traffic encryption or network isolation.
 - Combine preventative SCPs and IAM policies with AWS Config detective rules, central VPC flow logs and CloudTrail, and CloudWatch metrics such as model latency and overhead latency for deployed endpoints.
+
+### [Monitoring AI Pipelines Output As Product](https://www.conf42.com/Machine_Learning_2021_Hila_Fox_Monitoring_AI_Pipelines_Output_As_Product)
+
+By Hila Fox.
+
+- Augury's machine health platform layers a high-recall, semi-supervised anomaly detector with a per-machine baseline on top of fault-specific detectors, each emitting detections with a confidence score.
+- A detection management layer filters 99.87 percent of detections by confidence and machine state before they reach customers or analysts, which makes it a critical single point to monitor.
+- A hybrid of white-box and black-box monitoring tracks the detection lifecycle: arrivals per detector, filtered by confidence, filtered by state, and propagated to users, visualized with Graphite and Grafana.
+- Grafana alerts on too many or too few detections per detector caught a security configuration change that silently stopped two detectors; absolute thresholds were noisy at first and are moving to percentage change.
+- Grafana deployment annotations carrying the git hash, service and person who deployed let teams link a drop in detections to the exact change and contact its owner quickly.
+
+### [Object Detection using Transformers and CNNs - A Drone Case Study](https://www.conf42.com/Machine_Learning_2021_Eduardo_Dixo_Object_Detection_Transformers_CNNs_Drone_Case_Study)
+
+By Eduardo Dixo.
+
+- Drone imagery is harder than natural images because of varying altitude, object scale, weather, lighting, motion blur and occlusion; the VisDrone dataset has about 6,000 training images used here to detect cars.
+- Two-stage detectors such as Faster R-CNN use a region proposal network to cut candidate regions, while one-stage RetinaNet samples densely and uses focal loss to down-weight easy background examples.
+- With Detectron2, a ResNet-50 backbone and feature pyramid networks, Faster R-CNN and RetinaNet reached similar COCO average precision, with RetinaNet better on large cars and worse on small ones.
+- The Detection Transformer from Hugging Face flattens CNN feature maps into a sequence, predicts objects in parallel from learned object queries and uses Hungarian bipartite matching loss.
+- DETR performed well on large objects but poorly on small and medium ones in aerial images, so CNN detectors remain strong baselines until multi-scale ideas similar to FPN are applied to transformers.
+
+### [10 Things That Can Go Wrong with ML Projects (and what you can do about it)](https://www.conf42.com/Machine_Learning_2021_Karl_Weinmeister_10_Things_That_Go_Wrong_with_ML_Projects)
+
+By Karl Weinmeister.
+
+- Align the model with a business goal and measure it against a baseline of the existing manual, rule-based or earlier ML approach, so you know how much it actually improves.
+- Start with a quick prototype in BigQuery ML or AutoML to uncover data access issues and baseline accuracy early, then iterate rather than jumping straight into full model development.
+- For imbalanced data such as fraud detection, use class weighting, oversampling, undersampling or synthetic data like SMOTE, or optimize AutoML for area under the precision-recall curve.
+- When accuracy stalls, domain expertise and extra data usually beat algorithm tweaks: joining weather data helped flight delay predictions, but late-arriving aircraft is the bigger cause to model.
+- Slice performance with the What-If Tool and TensorFlow Model Analysis, document models with model cards, and use continuous evaluation, continuous training and drift monitoring to catch accuracy decay.
+
+### [Seamless Customer Service with Amazon Connect and Alexa, using AI / ML](https://www.conf42.com/Machine_Learning_2021_Asif_Mujawar_Seamless_Customer_Service_Amazon_Connect_Alexa)
+
+By Asif Mujawar.
+
+- Amazon Connect grew out of Amazon's internal contact center tool, built because existing products could either scale for peaks like Prime Day or be customized, but not both, and launched publicly in March 2017.
+- An Alexa skill backed by an Amazon Lex bot can verify the caller, answer frequent questions from a knowledge base via Amazon Kendra, and hand over to an agent with full context so the customer never repeats themselves.
+- Contact flows call Lambda functions that query ML endpoints for churn prediction and sentiment, routing churning or negative-sentiment customers straight to specialist agents instead of the IVR.
+- Pairing callers with agents can use three checks: agent CSAT score, product knowledge, and whether the agent has already met their sales quota, raising conversion and retention odds.
+- An Amazon Neptune graph linking customers to sentiment, package and spend, combined with a SageMaker model, surfaces personalized retention offers and upsell candidates on the agent's screen in real time.
 
 ### [Feature Engineering Techniques for Binary IoT Sensors](https://www.conf42.com/Machine_Learning_2021_Nidal_Albeiruti_Feature_Engineering_Techniques_Binary_IoT_Sensors)
 
@@ -19331,6 +24207,36 @@ By Ron Lyle Dagdag.
 - ONNX Runtime is an MIT-licensed, high-performance inference engine with pluggable accelerators such as CUDA and OpenVINO, and it ships in Windows as Windows ML.
 - A model trained in ML.NET from C# can be converted to ONNX and then run from Python with an ONNX Runtime inference session, while ONNX.js runs models in the browser via WebGL and WebAssembly.
 
+### [Search through your data with Weaviate and out-of-the-box machine learning models](https://www.conf42.com/Machine_Learning_2021_Laura_Ham_Weaviate_outofthebox_machine_learning_models)
+
+By Laura Ham.
+
+- Keyword search fails on unstructured data, for example a wine described as good with fish never matches a query for seafood, while vector search matches on meaning.
+- Weaviate vectorizes every data object and every query with a pretrained model such as fastText or a BERT transformer, then returns the objects nearest to the query vector.
+- Modules plug into the Weaviate core for text or image vectorization, question answering, or your own NLP model, making it a way to serve your own models at production scale.
+- A nearText query returns results with a certainty score that can be filtered, for example only results above 80 percent, and combined with scalar filters and graph references such as publication.
+- With the question answering module, a natural-language question returns the specific answer extracted from an article's unstructured text.
+
+### [Deploying ML solutions with low latency in Python](https://www.conf42.com/Machine_Learning_2021_Aditya_Lohia_Deploying_ML_solutions_low_latency)
+
+By Aditya Lohia.
+
+- Model inference is usually the latency bottleneck, attacked through quantization, pruning, knowledge distillation and framework-based deployment; FP16 often keeps accuracy while running 1.5 to 2 times faster than FP32.
+- TensorRT speeds inference with layer and tensor fusion, kernel auto-tuning, INT8 precision calibration from a small representative data sample, dynamic tensor memory and multi-stream execution.
+- The simplest TensorRT path is exporting a PyTorch or TensorFlow model to ONNX and importing it with the ONNX parser; a RetinaFace ResNet-50 model went from 81 FPS in FP32 to 190 FPS in INT8 on a GTX 1080.
+- TensorRT engines are specific to the GPU they were built on, so serialize the engine to disk and reuse it instead of rebuilding per inference, and install via Docker to save setup time.
+- DeepStream optimizes the whole video pipeline on NVIDIA GPUs with GPU decoding, preprocessing, automatic batching, TensorRT or Triton inference and built-in tracking, reaching real-time rates even on Jetson devices.
+
+### [Empower your business use cases by getting insights from text](https://www.conf42.com/Machine_Learning_2021_Matteo_Gabrielli_Empower_business_insights_text)
+
+By Matteo Gabrielli.
+
+- Manual or rule-based document processing is slow, error-prone, expensive and inflexible, while pretrained AI services called through an API add text intelligence without in-house ML expertise.
+- Amazon Textract extracts text, forms and tables from PDFs and images, and Amazon Comprehend finds entities, key phrases, PII, sentiment, language and topics, with Comprehend Medical for medications, conditions and dosages.
+- Amazon Augmented AI routes predictions to human reviewers based on rules such as confidence below 90 percent, a missing required field, or a random 10 percent sample, using private, vendor or public workforces.
+- Amazon Kendra provides semantic search by meaning rather than keywords, and the demo compares its answers side by side with Elasticsearch keyword results.
+- The open-source Document Understanding Solution combines these services with S3, Lambda, DynamoDB, Cognito and CloudFront, deploys from one CloudFormation template, and redacts PII or medical entities for compliance.
+
 ### [Serverless Deep Learning](https://www.conf42.com/Machine_Learning_2021_Nicola_Pietroluongo_Serverless_Deep_Learning)
 
 By Nicola Pietroluongo.
@@ -19351,6 +24257,26 @@ By Mofizur Rahman.
 - Kubeflow runs the same stack on a laptop, a GPU training cluster and the cloud, which shrinks the environment differences that cause production outages.
 - Kubeflow combines Jupyter notebooks, pipelines on Argo or Tekton, KFServing or Seldon for serving, Katib for hyperparameter tuning and Istio with Prometheus and Grafana for monitoring, with per-user namespaces.
 
+### [Natural language modelling with Amazon SageMaker BlazingText algorithm](https://www.conf42.com/Machine_Learning_2021_Dinesh_Subramani_Natural_language_modelling_Amazon_SageMaker_BlazingText_algor)
+
+By Dinesh Subramani.
+
+- Integer labels create false relationships between words and one-hot vectors explode with vocabulary size, so Word2Vec learns dense embeddings where words used in similar contexts land close together.
+- Embeddings support vector arithmetic such as king minus man plus woman landing near queen, and t-SNE plots project the high-dimensional vectors into two dimensions to show word clusters.
+- BlazingText is SageMaker's optimized Word2Vec and text classification algorithm, reported up to 21 times faster and 20 percent cheaper than fastText on one instance and up to 50 million words per second distributed.
+- The demo trains Tamil word embeddings from a cleaned Wikipedia dump: upload text to S3, point an estimator at the BlazingText container, call fit, then deploy an endpoint with one line of code.
+- SageMaker automatic model tuning uses Bayesian search over hyperparameters instead of random or grid search, and you pay only for the seconds a training job actually runs.
+
+### [Deploying ML models and all the things that go wrong](https://www.conf42.com/Machine_Learning_2021_Marianna_Diachuk_Deploying_machine_learning_models)
+
+By Marianna Diachuk.
+
+- Deployment needs a different mindset from research: training keeps improving the model, while deployment must preserve it so the same input always returns the same prediction, with attention to infrastructure, integration, code quality and logging.
+- Plan a prediction service for many models and versions from day one; a service built around one model and stretched to more than 20 had to be thrown away and rebuilt from scratch.
+- Share ownership of deployment services and delegate, because a single maintainer becomes a bottleneck whenever they are sick or on vacation.
+- Data scientists need more tests than typical software, covering feature calculations and edge cases such as unseen categories or missing values that silently break predictions.
+- Monitor models continuously rather than on request, since data shift from changing user behavior degrades accuracy in ways that code tests never catch.
+
 ### [History meets AI: Unveiling the secrets of ancient coins](https://www.conf42.com/Machine_Learning_2021_Nicolas_Metallo_History_meets_AI_ancient_coins)
 
 By Nicolas Metallo.
@@ -19370,6 +24296,16 @@ By Tim Spann.
 - NiFi record readers infer or apply a schema, so JSON can be upserted into a database or written as ORC or Parquet files on S3 without hand-written SQL or mapping code.
 - Apache Pulsar offers geo-replicated pub-sub with tiered storage that offloads topic data to S3, plus support for Kafka, MQTT and JMS style workloads.
 - Flink SQL runs continuous queries, windowed aggregates and stream joins on live topics, and materialized views expose the results as a REST endpoint returning JSON.
+
+### [Pragmatic Machine Learning and ML Engineering in the Cloud with Amazon SageMaker](https://www.conf42.com/Machine_Learning_2021_Joshua_Arvin_Lat_Pragmatic_Machine_Learning_and_ML_Engineering_Amazon_SageMake)
+
+By Joshua Arvin Lat.
+
+- Check existing tools before building from scratch: SageMaker Random Cut Forest covers anomaly detection, DeepAR covers forecasting and Amazon Personalize covers recommendations, often giving a working proof of concept in hours.
+- SageMaker's infrastructure abstraction sets instance type and count per step in one line of code, using larger transient instances for short training jobs that are deleted automatically when they finish.
+- Time is the main cost multiplier: a solution built in three hours beats one built in three months, because requirements, clients and budgets change while you build.
+- A few extra lines enable SageMaker Debugger rules such as loss not decreasing, automatic model tuning over hyperparameter ranges, and SageMaker Clarify SHAP-based feature explanations.
+- Deployment options include models inside Lambda, Lambda or API Gateway in front of an endpoint, Fargate containers and multi-model endpoints, while retraining can be automated with the Step Functions Data Science SDK or SageMaker Pipelines.
 
 ## Conf42 Golang 2021 (2021-06-24)
 
@@ -19621,6 +24557,297 @@ By Piyush Verma.
 - A mutex gives serialization and consistency, but a method with a value receiver copies the struct and its mutex, causing a data race; bind such methods to the pointer.
 - Atomics handle data consistency only and are much faster than locks for simple counters, while channels cover handoff, serialization and data sharing.
 - Often no lock is needed: when goroutines write results to an output slice by their own index, positional access avoids contention entirely.
+
+## Conf42 Python 2021 (2021-05-27)
+
+### [Scalable, Sustainable Cybersecurity for Any Size Organization](https://www.conf42.com/Python_2021_Gordon_Rudd_cybersecurity_scalability_sustainability_ciso)
+
+By Gordon Rudd.
+
+- Security architecture should match the organization's size and capability maturity level: a small shop with a router and firewall needs a very different toolset from a multi-campus enterprise.
+- Align security spending with the risk appetite; asking the CFO what counts as a material loss gives a concrete threshold, such as 300,000 dollars, above which threats must be mitigated.
+- Knowing every asset on the network is the base for vulnerability and patch management; one asset scan of an 800-person firm found millions of items, mostly old Adobe Reader and .NET leftovers.
+- AI-driven behavioural analytics help spot intruders who often sit on a network for around 280 days, but alerts must be tuned so humans are not buried in false positives.
+- Board reports should answer one question, are we safe, while the C-suite and line-of-business owners also need threats, vulnerabilities and patch status, monthly or quarterly.
+
+### [String Comparison In Real Life](https://www.conf42.com/Python_2021_Naomi_Kriger_data_string_matching)
+
+By Naomi Kriger.
+
+- Exact match and substring checks are too rigid for real data full of typos, abbreviations, reordered words and punctuation, as in fraud detection where a stolen identity is lightly altered.
+- The jellyfish library provides Levenshtein distance, counting insertions, deletions and replacements, and Damerau-Levenshtein distance, which counts a swap of two adjacent characters as one step.
+- FuzzyWuzzy's fuzz.ratio scores similarity from 0 to 100 as 2M/T times 100 and is case sensitive, so two pairs with the same edit distance of 4 can score 96 and 33.
+- fuzz.token_sort_ratio sorts tokens and ignores case, while fuzz.token_set_ratio also drops duplicates, handling much of the usual preprocessing for you.
+- Choose threshold scores per project, for example 80 and above as similar and 30 and below as different, based on tolerance for false positives and the nature of the data, such as names from different regions.
+
+### [How to be Pythonic? Design a Query Language in Python](https://www.conf42.com/Python_2021_Cheuk_Ting_Ho_how_to_be_pythonic_query_language)
+
+By Cheuk Ting Ho.
+
+- Pythonic code also pays off in speed: pandas aggregations and joins run on optimized NumPy C code and beat looping over a DataFrame row by row.
+- Data such as a family tree is more natural in a graph database like TerminusDB, where one WOQL query finds a mother and maternal grandmother without chains of SQL joins.
+- WOQLpy lets Python users build TerminusDB schemas and queries in Python instead of writing the native JSON-LD by hand, and can return results as pandas DataFrames.
+- Python keywords such as and, or and not cannot be method names, so WOQLpy overloads operators like + and the pipe or falls back to a woql_ prefix.
+- A class-based schema builder that uses type annotations for properties and docstrings for descriptions feels more natural to Python users than chained method calls.
+
+### [Idiomatic Pandas](https://www.conf42.com/Python_2021_Matt_Harrison_Idiomatic_Pandas)
+
+By Matt Harrison.
+
+- Picking correct dtypes, small integers like int8 and int16, float16, category for low-cardinality strings and real datetimes, cut a fuel economy DataFrame from about 19 MB to about 8 MB.
+- Keep the cleanup in one chained tweak function that turns raw CSV data into clean data, so every step reads like a recipe and the result can be traced back to the source.
+- Chaining with assign avoids SettingWithCopyWarning, and pipe calls can display or capture intermediate DataFrames for debugging.
+- The inplace parameter rarely works in place or saves memory, so prefer chaining and plan for three to ten times the DataFrame's size in RAM.
+- Avoid apply for numeric work: a vectorized multiply ran about 50 times faster, and where, np.select or isin beat apply in most cases except string operations.
+
+### [Working with dates and times in Pandas](https://www.conf42.com/Python_2021_Reuven_M_Lerner_dates_times_pandas)
+
+By Reuven M. Lerner.
+
+- Time comes in two kinds: a timestamp is a unique point in time, while a timedelta is a length of time; subtracting two datetimes gives a timedelta.
+- pandas reads date columns as plain object strings unless told otherwise, so pass parse_dates to read_csv and dayfirst=True for European-style dates.
+- The dt accessor pulls out parts such as hour, day of week, month or is_quarter_end, and value_counts on them quickly shows whether a sample like 10,000 taxi rides is representative.
+- Timedelta columns can be compared with strings such as '1 minute', which exposed 84 rides under a minute and one twelve-and-a-half-hour ride as suspect data.
+- With a datetime index, partial timestamp strings in loc select whole minutes, hours or days, slices include the end point, and resample('1H') aggregates over regular intervals.
+
+### [Build Cloud Infrastructure using Python](https://www.conf42.com/Python_2021_Sohan_Maheshwar_cloud_infrastructure_IaC)
+
+By Sohan Maheshwar.
+
+- Building infrastructure by hand in a console is error-prone and not reproducible, and imperative shell scripts break on failures and race conditions when two people run them at once.
+- AWS CDK lets you define infrastructure in Python and other languages and synthesizes it into CloudFormation, so loops, conditions, code review and CI/CD apply to infrastructure too.
+- A VPC that needs about 270 lines of CloudFormation YAML takes one line of CDK code with sensible defaults, and parameters override only what you need.
+- The CDK workflow is cdk init, pip install the needed construct packages, then cdk synth, cdk diff to preview changes, cdk bootstrap once, and cdk deploy.
+- CDK constructs come in three levels: L1 maps one-to-one to CloudFormation resources, L2 adds defaults, and L3 patterns build, for example, a load-balanced Fargate service in four lines instead of 829.
+
+### [The Enters and Exits of Context Managers](https://www.conf42.com/Python_2021_Mason_Egger_context_managers)
+
+By Mason Egger.
+
+- Context managers guarantee that cleanup runs after a with block even on an exception, return or exit, giving a cleaner try-finally for files, sockets, database connections, locks and mocking.
+- A class-based context manager implements __enter__, whose return value is bound to the as variable, and __exit__, which receives the exception type, value and traceback.
+- Returning True from __exit__ suppresses the exception; anything else lets it propagate, so handle specific exceptions rather than the broad Exception class.
+- When a context manager modifies system state such as sys.stdout.write, save the original in __enter__ so __exit__ can restore it.
+- Parameters go to __init__, not __enter__; alternatively, decorate a generator with contextlib.contextmanager, use yield to split setup from teardown, and wrap it in try-finally.
+
+### [Delivering successful API integrations with Python](https://www.conf42.com/Python_2021_Jose_Haro_Peralta_successful_API_integrations)
+
+By Jose Haro Peralta.
+
+- API integrations often fail over small mismatches, like a date sent with slashes when the server expects dashes, usually because of missing, non-standard or JSON-example-only documentation.
+- Documentation-driven development writes the API spec first in the protocol's standard format, OpenAPI for REST, SDL for GraphQL or Protocol Buffers for gRPC, then builds client and server against it.
+- Client teams can work before the backend exists by running a mock server from the spec, locally with Prism or in the cloud, and use it to simulate latency.
+- Generate Pydantic models for FastAPI from the OpenAPI schemas with datamodel-code-generator instead of hand-writing them, then clean up any duplicated classes.
+- Dredd tests the running API against the spec, and Dredd hooks written in Python reuse the created resource id so item endpoints pass; running it in CI blocks invalid releases.
+
+### [The Definitive Deep Dive into the .git Folder](https://www.conf42.com/Python_2021_Rob_Richardson_Git_tools_development)
+
+By Rob Richardson.
+
+- Everything in the .git/objects folder is zlib-compressed and comes in three types, commits, trees and blobs, which git cat-file -t and -p can show; unchanged files are reused across commits rather than copied.
+- git add already creates the blob in objects, and git commit adds the tree and commit nodes that point to it.
+- Amending a commit does not remove the old one: a secret committed and then amended away stays in the repository until garbage collection, so treat it as exposed.
+- Branches and tags are just files under refs holding a commit hash, and HEAD points at a branch or, in a detached HEAD state, straight at a commit; git update-ref moves a ref without merging.
+- Commits no branch points to can be recovered with git reflog and checked out onto a new branch, as long as git gc has not yet pruned them.
+
+### [Build Your First Cyber Forensic Application using Python](https://www.conf42.com/Python_2021_Gajendra_Deshpande_Cyber_Forensic_Application)
+
+By Gajendra Deshpande.
+
+- A digital forensic investigation runs through identification, collection, validation, examination, preservation and presentation, and evidence is collected from most volatile to least volatile.
+- Forensic analysis is always done on a copy of the system image, and comparing SHA-256 digests from hashlib proves the copy was not altered; even one added space changes the hash.
+- Open source tools such as Python can meet the Daubert standard for expert evidence more clearly than closed tools, provided the method is explained, tested, peer reviewed and has known error rates.
+- Pillow can pull EXIF and GPS tags from a phone photo, mutagen reads audio metadata and detects the real file type behind a changed extension, and pefile inspects Windows executables.
+- NLP libraries such as NLTK, spaCy, Stanza and polyglot help sift huge disk images for keywords, named entities and frequent word pairs that no one could read by hand.
+
+### [Event-driven applications: Apache Kafka and Python](https://www.conf42.com/Python_2021_Francesco_Tisiot_Apache_Kafka_event_driven_applications_streaming_platform_data_streamin)
+
+By Francesco Tisiot.
+
+- Apache Kafka stores events as key-value pairs in append-only, immutable logs called topics, copied across brokers according to a replication factor so a failed node loses no data.
+- Partitions let a topic outgrow a single disk and raise throughput, but ordering is only guaranteed within a partition; hashing the key, such as the restaurant, keeps related events in order.
+- Consumers commit offsets so a restarted consumer resumes where it stopped; by default a new consumer reads only new messages unless auto_offset_reset is set to earliest.
+- Consumers in the same consumer group split the partitions without reading a message twice, while a separate group such as billing gets its own full copy of the topic.
+- Kafka Connect moves data between Kafka and systems like PostgreSQL, BigQuery or S3 from a config file alone, for example a JDBC sink that auto-creates and keeps filling a table.
+
+### [Shopyo: Your Mega Flask Machine](https://www.conf42.com/Python_2021_AbdurRahmaan_Janhangeer_shopyo_flask)
+
+By Abdur-Rahmaan Janhangeer.
+
+- Shopyo builds on Flask but borrows Django ideas: shareable modules, Django-style commands such as collectstatic, and a higher-level grouping of modules called boxes.
+- A new Shopyo project ships with Sphinx docs, tests and test fixtures already set up, so project documentation and testing are not forgotten as the code grows.
+- Shopyo maintains no middleware of its own and relies on long-standing packages such as Flask-Login, Flask-Admin, Flask-Migrate, Flask-WTF and SQLAlchemy.
+- Using get_asset with the collectstatic command keeps asset paths identical between development and production.
+- Shopyo pays off for large, organised Flask projects; for a very small app, plain Flask is still the simpler choice.
+
+### [Whose Method Is It Anyway?](https://www.conf42.com/Python_2021_Jason_C_McDonald_Whose_Method_Is_It_Anyway)
+
+By Jason C. McDonald.
+
+- Python resolves multiple inheritance with the C3 method resolution order, building a superclass linearization and taking the first class in it that defines the method.
+- C3 merges parent linearizations left to right and only brings in a head that appears in no other tail, so a class inheriting from Pizza and Sandwich resolves to Calzone, Pizza, Sandwich, Food, object.
+- When two classes inherit the same parents in opposite orders, C3 raises TypeError: cannot create a consistent method resolution order; aligning the inheritance order fixes it.
+- To force a specific parent's method, call it on the class and pass self explicitly, such as BaristaMixin.brew(self, order, customer).
+- Mixins are composition through inheritance: name them with a Mixin suffix, document the attributes they expect from the host class, and order them carefully since the first match wins.
+
+### [Maps with Django](https://www.conf42.com/Python_2021_Paolo_Melchiorre_Django_Web_Development_Rest_APIs_Map_GeoDjango_SpatiaLite_SQLite_PostGI)
+
+By Paolo Melchiorre.
+
+- A web map in Django can start with a plain template view plus the Leaflet JavaScript library and an OpenStreetMap tile layer, no external map service required.
+- GeoDjango needs the GDAL library, django.contrib.gis in installed apps and a spatial database backend; SpatiaLite keeps the whole spatial database in a single SQLite file.
+- A Marker model with a PointField can be edited in the GeoDjango admin, which provides a map widget for placing points by hand.
+- Embedding all markers as GeoJSON through the json_script template tag works for a few points, but slows down page load and Leaflet rendering as the number grows.
+- For larger maps, switch to PostGIS and serve markers through Django REST Framework GIS with a bounding-box filter, fetching only the visible area each time the user stops moving the map.
+
+### [Streamlit: The Fastest Way to build Data Apps](https://www.conf42.com/Python_2021_Steven_Kolawole_Streamlit_DataApp_PyData_DevOps)
+
+By Steven Kolawole.
+
+- Streamlit turns a plain Python script into an interactive web app without HTML, CSS or JavaScript, removing the back-and-forth with a separate front-end team.
+- Install with pip install streamlit and run streamlit hello to explore the built-in demos, then launch your own script with streamlit run.
+- Ready-made widgets such as st.selectbox and st.line_chart let a distribution explorer be built in about six lines of code.
+- Streamlit works with Plotly, Bokeh, PyDeck, Matplotlib, Seaborn, pandas and scikit-learn, so existing data science code plugs straight in.
+- Trade-offs include limited layout customisation, a cap on uploaded data size and weak support for video, auth or chatbots, where Flask or Django fit better.
+
+### [To build a production-ready distributed task queue system with celery](https://www.conf42.com/Python_2021_Vishrut_Kohli_productionready_distributed_task_queue_system_celery_django_queing)
+
+By Vishrut Kohli.
+
+- Put bursty writes such as sensor events on a task queue and return 200 immediately, so the database consumes at its own pace instead of timing out on locks.
+- Choose RabbitMQ when you need persistence and many workers on different queues, and Redis when you want a quick, easy-to-run messaging broker.
+- Split work into a Celery pipeline of small tasks so bottlenecks can be scaled independently, each step gets fitting hardware, and retries resume from the last checkpoint.
+- Benchmark before optimising, then batch database-heavy tasks, run I/O-bound work on gevent or eventlet pools and CPU-bound work on prefork, and use -O fair for uneven task durations.
+- Make tasks self-healing with autoretry, max retries, exponential backoff, retry_jitter and acks_late, cap leaks with max-memory-per-child, and monitor with Flower.
+
+### [Reproducible Builds with Bazel](https://www.conf42.com/Python_2021_Gaspare_Vitta_Reproducible_Builds_Bazel)
+
+By Gaspare Vitta.
+
+- A build is reproducible only when any party can recreate bit-by-bit identical artifacts, which means pinning every input, compilers, build tools and libraries, by exact version or hash.
+- Hermetic builds make it possible to check out an old release, fix a bug and rebuild it with the same tool versions it used originally.
+- Remove internal randomness such as build timestamps and uninitialised values, because source control already tracks the build environment.
+- With Bazel, Python itself can be fetched via http_archive with a SHA-256, registered as a toolchain, and fed pinned, hashed requirements through pip_install without any virtualenv.
+- Compiling Python inside Bazel still depends on the host GCC and system libraries; pin those too with a Docker image, a checked-in prebuilt interpreter or Nix.
+
+### [Idiomatic Python: Tools and Tips](https://www.conf42.com/Python_2021_Ammara_Laeeq_tools_tips)
+
+By Ammara Laeeq.
+
+- Three tools keep Python code idiomatic: the Zen of Python (shown by import this), the PEP 8 style guide with PEP 257 for docstrings, and linters such as Pylint, pycodestyle, pydocstyle and Pyflakes.
+- PEP 8 asks for four spaces per indentation level, lines of at most 79 characters (72 for comments and docstrings), one import per line and no wildcard imports.
+- Running linters at the end of the day, just before checking code into version control, catches issues with far less effort than saving them for test runs once or twice a sprint.
+- Prefer Python idioms over C-style code: swap with a, b = b, a, loop with enumerate and reversed, use for-else, str.join, startswith and endswith, and context managers for files and locks.
+- Use collections.deque with popleft and appendleft when code keeps removing or inserting at the front of a list, and dict.get or defaultdict for counting.
+
+### [Don't put your server in a nuclear silo](https://www.conf42.com/Python_2021_Bojan_Miletic_server_nuclear_silo)
+
+By Bojan Miletic.
+
+- Keep separate local, dev and staging environments instead of testing on production, and use version control with branches rather than timestamped file copies.
+- Work out how a product will make money before building it; a fast Solr-backed search startup still failed after a year and a half for lack of a monetization plan.
+- In most cases a relational database is perfectly fine; one MongoDB project ended up with most of its database code rebuilding relational behaviour.
+- Release early and talk to users so a product fails fast and cheaply, and check that the whole team shares the same picture of what is being built.
+- Before writing a proposal, talk to the client about their priorities, fears and the problem to solve; winning on price alone means someone cheaper will always beat you.
+
+### [Stop Writing Tests!](https://www.conf42.com/Python_2021_Zac_HatfieldDodds_stop_writing_tests_fuzzing_propertybased_testing)
+
+By Zac Hatfield-Dodds.
+
+- A complete sorting test checks two properties for any input: the output is in order, and collections.Counter shows the same elements as the input.
+- Hypothesis generates the inputs for property-based tests from a description of the data, finding cases you never thought of, such as NaN breaking equality.
+- The Hypothesis ghostwriter writes test code for you, covering idempotence, equivalence between old and new implementations, and round-trip properties.
+- Round-trip tests such as encode then decode or save then load are easy to write and catch many bugs, as a JSON test revealed with NaN and infinity.
+- Coverage-guided fuzzing with Atheris or HypoFuzz runs property tests for hours, adaptively focusing on the tests that find new coverage fastest.
+
+### [Beginning your own data engineering projects](https://www.conf42.com/Python_2021_Hui_Xiang_Chua_data_engineering_projects)
+
+By Hui Xiang Chua.
+
+- Data engineering pipelines usually follow ETL, extracting from APIs or sites, cleaning in transformation, then loading into a warehouse that should be the single source of truth; ELT into a data lake is the alternative.
+- For side projects on no budget, the free Google Sheets API with the gspread and gspread-dataframe packages can stand in for a warehouse, with Google Data Studio as the dashboard.
+- Selenium handles pages that need interaction, such as clicking show more 20 times with a 2-second sleep between clicks to look less like a bot, while Beautiful Soup parses the HTML.
+- After each scrape, append to the existing data and drop duplicates on author and title with pandas so overlapping runs do not double-count articles.
+- A daily scrape can be automated with Windows Task Scheduler or cron, pointing at the virtual environment's Python and the script; a six-week run collected 1,680 article titles.
+
+### [Using Open Earth Observations for measuring economic indicators](https://www.conf42.com/Python_2021_Aakash_Gupta_Abha_Porwal__Apsal_K_earth_observations_measuring_economic_indicators)
+
+By Aakash Gupta & Abha Porwal & Apsal K.
+
+- NO2 readings from the Sentinel-5P satellite work as a proxy for economic activity: April 2020 composites showed sharp drops over Indian industrial belts after the strict lockdown.
+- Synthetic aperture radar sees through clouds and bad weather, making it useful for tracking construction such as field hospitals when optical imagery fails.
+- Moving trucks can be counted in 10-metre Sentinel-2 imagery by masking roads from OpenStreetMap and detecting the rainbow-like band offset of moving objects with the xcube library.
+- Surface water area comes from counting pixels with NDWI above about 0.3 in Google Earth Engine, and connected component analysis in OpenCV counts individual water bodies.
+- Know the limits of open earth observation data: long revisit gaps, cloud cover near the equator, ageing sensors, index false positives such as NDWI on built-up land, and local rules on high-resolution imagery.
+
+### [Machine Learning Engineering Done Right: Designing and Building Complex Intelligent Systems and Workflows with Python](https://www.conf42.com/Python_2021_Joshua_Arvin_Lat_machine_learning_ai__engineering__metaprogramming__deep_learning_data_s)
+
+By Joshua Arvin Lat.
+
+- Team coding rules make reviews easier: split any function over 20 lines into smaller ones, follow PEP 8, write testable code, and avoid try-except blocks that silently swallow errors and lose records.
+- Learning an ML platform such as Amazon SageMaker takes days, while building the same flexible training and deployment stack from scratch can take months and still lack debugging and model monitoring.
+- For an endpoint called only a few times a day, deploying the model in AWS Lambda behind API Gateway costs almost nothing compared with an always-on instance.
+- Deployed models degrade over time, so monitor for model drift and use production variants, such as an 80/20 traffic split, to compare a new model before replacing the old one.
+- Automated hyperparameter tuning runs many short training jobs in parallel in the cloud, and transient training instances keep costs down when fine-tuning large models such as BERT.
+
+### [Complex AI Forecasting Methods for Investments Portfolio Optimization](https://www.conf42.com/Python_2021_Pawe_Skrzypek_Anna_Warno_ai_forecasting_methods_investments_portfolio_optimization)
+
+By Paweł Skrzypek & Anna Warno.
+
+- In the M4 competition on 100,000 time series, machine learning methods beat statistical ones such as ARIMA and exponential smoothing; the winning hybrid learned exponential smoothing parameters together with residual dilated LSTMs.
+- N-BEATS stacks trend, seasonality and generic blocks and is available in PyTorch Forecasting, while Prophet and GluonTS are ready-made libraries, Prophet also giving uncertainty ranges.
+- A Python stock forecasting workflow can use yfinance for prices, QuantStats for analysis plots, and statsmodels for decomposition, transformations and baseline models.
+- Low error metrics can be misleading: a naive last-value forecast scores well on MAE and MSE but is worthless for investing, so also measure how often the direction of price moves is right.
+- A simple trading agent can be trained with PPO from Stable Baselines3 in an OpenAI Gym environment, then backtested against buy-and-hold and simple rule-based strategies.
+
+### [Creating Belonging in Remote Teams](https://www.conf42.com/Python_2021_Najeeb_Khan_remote_belonging_diversity)
+
+By Najeeb Khan.
+
+- Collaboration and loneliness make up about 40% of remote work challenges, and 70% of managers struggle to keep company culture and team cohesion.
+- Belonging is not a one-off activity; like working out, it needs ongoing effort, roughly five to ten hours a month of purposeful team activities.
+- Match activities to the team stage: purposeful onboarding while forming, empathy and conflict resolution while storming, shared experiences while norming, and genuine recognition while performing.
+- Choose team building by goal first, getting to know each other, cooperation, motivation or entertainment, and offer low-pressure options so every employee can take part.
+
+### [Programming your way up a Skyscraper - Coding in the Architecture Profession](https://www.conf42.com/Python_2021_Tadeh_Hakopian_Skyscraper_coding_architecture_blender_pythonweb_data_analysis__machine_l)
+
+By Tadeh Hakopian.
+
+- Construction document sets have grown from dozens of drawings to thousands, so computational design and scripting replace hand drafting for complex buildings.
+- Dynamo, the visual scripting tool for Revit, can generate a full 100-level tower from a list of coordinates, level types and wall types.
+- A few lines in Dynamo's Python node, rotating a 100 ft rectangle by a set angle per floor, produce a twisting tower with fewer steps than visual nodes.
+- The BlenderBIM add-on combines free Blender meshes with the open IFC format, so models can move into proprietary tools such as Revit or ArchiCAD.
+- Ladybug Tools and Honeybee, installable with pip, run sunlight, daylight and energy analysis inside the design tool, and pandas can track a finished building's energy use.
+
+### [Python Memory Understanding](https://www.conf42.com/Python_2021_Nisarg_Shah_memory_understanding)
+
+By Nisarg Shah.
+
+- Every Python value is an object with an id, type, value and reference count; objects live on the heap, while function frames and local names live on the stack.
+- CPython uses pymalloc on top of the general allocator to speed up the many small allocations that Python's nested, dynamic objects need.
+- Reference counting frees an object as soon as its count hits zero; assignment, appending to a container and passing an argument all raise the count, so sys.getrefcount reports one extra.
+- Reference counting cannot free cycles such as a list that contains itself, so a periodic generational collector tracks objects across generations 0, 1 and 2, each with its own threshold.
+- The cycle detector copies reference counts into gc_refs, subtracts internal references, and frees objects that cannot be reached from anything referenced from outside.
+
+### [Python - best practices](https://www.conf42.com/Python_2021_Ranjan_Mohan_performance_best_practices_pep)
+
+By Ranjan Mohan.
+
+- Fail fast by checking the invalid condition first; on invalid inputs this cut average execution time by more than half compared with validating first and failing late.
+- Move expensive imports into the function or block that needs them: importing NumPy and urllib inside a function cost about 264 milliseconds per call path that did not need them at module level.
+- Wrap pure recursive functions in functools.lru_cache, which stores 128 entries by default, unless inputs are large objects that would eat memory.
+- List comprehensions were fastest for simple transformations up to a million items, but for complex logic map or a plain loop can be easier to read.
+- Use str.join instead of + for concatenation, generators instead of lists to keep memory constant, dict.get with a default for counters, and the in operator instead of a search loop.
+
+### [Python and the New MySQL Shell](https://www.conf42.com/Python_2021_Dave_Stokes_MySQL_shell_sql_nosql_JSON)
+
+By Dave Stokes.
+
+- MySQL Shell has SQL, JavaScript and Python modes, switched with \sql, \js and \py, and SQL can also be run from the Python or JavaScript mode.
+- Classic sessions use port 3306, while the X DevAPI on port 33060 handles both SQL and NoSQL JSON document store traffic through one clean protocol built on Protocol Buffers.
+- JSON schema validation lets MySQL enforce required fields, types and value ranges on incoming JSON documents, such as a latitude between -90 and 90.
+- Python or JavaScript functions can be registered as shell plugins or reports, loaded on every start and run on intervals, as the built-in watch sessions report does every 2 seconds.
+- Built-in utilities include util.importJson for loading JSON into a collection, a server upgrade checker for moving from 5.7 to 8.0, and fast table and full-instance dumps.
 
 ## Conf42 Cloud Native 2021 (2021-04-29)
 
@@ -20758,6 +25985,78 @@ By Colby Fayock.
 - Think of a map as a cake: a tiled base map covering the globe, overlays such as heat maps or high-resolution imagery, and data shapes like points, lines and polygons on top.
 - Base maps are split into small tiles addressed by zoom, x and y so users download only the fraction of a map that can exceed 1 GB in full.
 - Mapping apps fit the JAMstack: build with Create React App or Gatsby, serve the static output from object storage, and load GeoJSON with fitBounds and pointToLayer for custom popups.
+
+## Conf42 Open Source Showcase 2020 (2020-06-25)
+
+### [Intro to FastAPI](https://www.conf42.com/Open_Source_Showcase_2020_Sebastin_Ramrez_cryptpad_collaboration_suite)
+
+By Sebastián Ramírez.
+
+- FastAPI uses standard Python type hints, not custom syntax, to drive validation, data conversion and editor autocompletion with type checks, even two loops deep inside request data.
+- Every FastAPI app gets interactive OpenAPI documentation for free, where requests can be tried live, so API docs live in the code instead of a wiki that goes stale.
+- Pydantic models declare request bodies, including deeply nested lists of objects, and invalid data returns an error that names the exact field and index that failed.
+- Query, path and body parameters are inferred from the function signature, and Query adds descriptions and limits such as gt=0 and le=10, with an ellipsis marking a parameter as required.
+- Rather than rewriting a stable Django app, add a FastAPI layer for new paths and migrate gradually; FastAPI is built on Starlette and served by Uvicorn for top Python performance.
+
+### [CryptPad: The Encrypted Collaboration Suite](https://www.conf42.com/Open_Source_Showcase_2020_Ludovic_Dubost_cloud_security_hacker)
+
+By Ludovic Dubost.
+
+- CryptPad runs every editor in the browser and uses the server only to store encrypted patches, so real-time collaboration works without the host ever seeing document content, titles or metadata.
+- Usernames and passwords never leave the user's computer: scrypt derives a key from them, which also means a lost password cannot be recovered by the host.
+- Document keys live in an encrypted personal drive, shared or team drives share keys along with documents, and public-key mailboxes let users send a pad and its key to a contact.
+- Concurrent edits are merged client-side so every user converges on the same result, and a full checkpoint is stored every 50 patches to speed up reloading.
+- During COVID, the main instance grew to about 50,000 weekly users and 350,000 pads a week, four times earlier levels, with about 450 self-hosted instances worldwide.
+
+### [Chaos Engineering For Cloud Security: Think like a hacker](https://www.conf42.com/Open_Source_Showcase_2020_Josh_Stella_activitypup_xwiki)
+
+By Josh Stella.
+
+- Attackers no longer pick a target first: automation scans every IP and DNS record around the clock and finds misconfigured cloud resources within minutes, often around seven, of deployment.
+- Misconfigured IAM is the top cloud risk because IAM works like a network that decides which resources can reach each other, so read-only list and describe permissions still give attackers the discovery they need.
+- The simulated Capital One style breach used an unpatched EC2 instance, IAM policy listing and ReplaceIamInstanceProfileAssociation to swap in an S3 read-write role, then aws s3 sync to copy a bucket out.
+- S3-to-S3 data theft never crosses your network boundary, so firewalls and intrusion detection see nothing and only API logs of list and get calls remain.
+- Never use wildcards in IAM, remove S3 list and IAM list permissions in production, block EC2 roles that allow role assumption, clean up unused resources, and use policy as code with automated remediation.
+
+### [Bringing ActivityPup to knowledge management with XWiki](https://www.conf42.com/Open_Source_Showcase_2020_Clment_Aubin_webiny_serverless_full_stack)
+
+By Clément Aubin.
+
+- ActivityPub is a decentralized social networking protocol, recommended by the W3C in early 2018, that lets actors on different servers send and receive messages through a federated server-to-server API.
+- Nextcloud, Mastodon and PeerTube already use ActivityPub, and the official implementation report lists other stable open source implementations.
+- XWiki stores structured data in pages built from forms and has around 700 community extensions, so the ActivityPub integration ships as an extension installed from the wiki administration.
+- The XWiki ActivityPub extension supports cross-wiki messaging, following users, sharing documents with an HTML preview of remote pages, and following a whole wiki to get notified of every change.
+- Users choose per event type, such as follow requests, messages, document creation and updates, whether ActivityPub notifications arrive in the web UI or by email.
+
+### [Webiny - your open-source foundation for building serverless full-stack applications](https://www.conf42.com/Open_Source_Showcase_2020_Sven_Al_Hamad_fastapi_webframework)
+
+By Sven Al Hamad.
+
+- Serverless removes server management and idle capacity costs, and enterprises adopting it report cutting cloud bills by half and in some cases by up to 80%.
+- An O'Reilly survey found security concerns, rooted in a lack of serverless experience, block adoption, while adopters struggle with staff education, vendor lock-in, testing and building custom tooling.
+- Webiny sits on the application layer above clouds and deployment tools, using Node.js, React and a GraphQL API powered by Apollo Federation that merges microservice schemas into one endpoint.
+- Routing, server-side rendering, access control and database connection handling work differently on serverless than on VMs or containers, which is why a framework that solves them saves time.
+- Webiny ships ready-made apps on serverless infrastructure: a page builder with drag-and-drop React components, a form builder, a file manager with image processing and a GraphQL headless CMS.
+
+### [chezmoi: Manage your dotfiles across multiple machines, securely](https://www.conf42.com/Open_Source_Showcase_2020_Tom_Payne_chezmoi_dotfiles_manager)
+
+By Tom Payne.
+
+- A dotfiles manager gives your personal configs for Git, shells and editors a backup, version history and rollbacks, and gets a new machine set up quickly.
+- chezmoi stores file attributes such as private permissions or templating in the source file names, so there is a one-to-one mapping to your home directory and no extra config file.
+- Templates with variables like email, operating system and architecture let one dotfiles repo handle the differences between home and work machines.
+- Secrets stay out of the dotfiles repo: template functions pull them from password managers such as 1Password, LastPass, Keychain or gopass, or decrypt them with GPG, only when files are written.
+- chezmoi is a single statically linked Go binary that writes real files instead of symlinks and updates them atomically, so an interrupted update never leaves a partial file.
+
+### [Addressing Cloud Security with Open Policy Agent (OPA)](https://www.conf42.com/Open_Source_Showcase_2020_Josh_Stella_cloud_security__open_policy_agent_opa)
+
+By Josh Stella.
+
+- Most cloud breaches combine a flawed IAM setup, an overly open ingress port and object storage access, and compliance frameworks like NIST or CIS often miss these dangerous misconfigurations.
+- Policy as code gives security the same feedback loop compilers give programmers, so an engineer learns a security group opens a port to the whole internet without waiting for an audit.
+- OPA, a CNCF project, uses the declarative Rego language to validate any JSON data and can run either as a daemon service or embedded as a library when evaluation speed matters.
+- Policy as code does not require infrastructure as code first, and the same Rego files should be used at design time, as a CI/CD deployment gate and continuously against running infrastructure.
+- Regula checks Terraform plan files against Rego rules, such as blocking open ports 22 and 3389 or requiring KMS key rotation, and can run locally or as a GitHub Action.
 
 ## Conf42 Chaos Engineering 2020 (2020-01-23)
 

@@ -10,6 +10,13 @@ Remote teams are more disconnected and fragmented now more than ever. 54% of emp
 
 By creating belonging through social interaction at work, it not only improves the well-being of the employees but also increases productivity.
 
+## Key takeaways
+
+- Collaboration and loneliness make up about 40% of remote work challenges, and 70% of managers struggle to keep company culture and team cohesion.
+- Belonging is not a one-off activity; like working out, it needs ongoing effort, roughly five to ten hours a month of purposeful team activities.
+- Match activities to the team stage: purposeful onboarding while forming, empathy and conflict resolution while storming, shared experiences while norming, and genuine recognition while performing.
+- Choose team building by goal first, getting to know each other, cooperation, motivation or entertainment, and offer low-pressure options so every employee can take part.
+
 ## How to cite this talk
 
 Najeeb Khan, "Creating Belonging in Remote Teams", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Najeeb_Khan_remote_belonging_diversity

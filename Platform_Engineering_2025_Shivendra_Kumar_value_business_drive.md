@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=aelVxuOUL-8
 
 Stop building isolated ML models! Learn how Amazon's platform engineering transformed forecasting into $80MM revenue driver. Discover microservices architecture, containerization & API-first design patterns that enable strategic forecast consumption & auto-scaling. Build ML platforms that scale now!
 
+## Key takeaways
+
+- A moderately accurate model deployed through a scalable platform delivers far more business value than a brilliant model that stays in a research notebook.
+- Judge forecasts beyond MAPE, WAPE or RMSE: measure business alignment, operational efficiency, reliability through peak periods, and whether users actually rely on the platform.
+- Design loss functions around real business consequences, since under-forecasting and over-forecasting carry different costs in inventory, infrastructure capacity and finance.
+- Split the forecasting monolith into data ingestion, feature engineering, model training and prediction serving microservices, exposed through versioned APIs for loose coupling.
+- At Amazon, different SKUs need different ML methods, so containerized microservices act like Lego blocks that each forecasting use case can combine as needed.
+
 ## How to cite this talk
 
 Shivendra Kumar, "Platform-First Forecasting: Engineering Scalable ML Systems That Drive Business Value", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Shivendra_Kumar_value_business_drive

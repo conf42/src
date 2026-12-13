@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=v9g8NbC6Bbw
 
 In this pitch, I will talk about the benefits of programming a quantum program with a high level instead of a traditional gate-based approach. This method will allow higher productivity and more efficient quantum circuits.
 
+## Key takeaways
+
+- Gate-level quantum programming does not scale to large circuits, and a circuit tuned for one machine can run inefficiently on another or need rewriting when more qubits become available.
+- In Classiq you describe the functionality you want at a high level, and a synthesis engine chooses the gate-level implementation, taking the target quantum computer as an input.
+- Synthesis can be constrained, for example to at most 25 qubits for a simulator, and optimized for either the shallowest circuit or the fewest qubits.
+- A complete Grover's search solving an arithmetic equation went from definition to execution in about five minutes, with results runnable on major cloud providers or exported as QASM.
+- High-level synthesis has been used to scale the HHL linear-equation algorithm with Rolls-Royce, price rainbow options with Intesa Sanpaolo and tune QAOA parameters for portfolio optimization.
+
 ## How to cite this talk
 
 Vincent van Wingerden, "High level programming for quantum circuits", Conf42 Quantum Computing 2024, June 27 2024. https://www.conf42.com/Quantum_Computing_2024_Vincent_van_Wingerden_programming_quantum_circuits

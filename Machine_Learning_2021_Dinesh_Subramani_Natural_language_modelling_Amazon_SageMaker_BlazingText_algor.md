@@ -10,6 +10,14 @@ In this session, we showcase the power of machine learning in taking a large cor
 
 This is typically the first key step in building natural language processing (NLP) solutions, such as text classification or topic modelling. You see how easy it is to apply the BlazingText algorithm built into Amazon SageMaker in order to process the entire contents of Wikipedia in this language and visualize the results. You then can apply these learnings to any language of your choice.
 
+## Key takeaways
+
+- Integer labels create false relationships between words and one-hot vectors explode with vocabulary size, so Word2Vec learns dense embeddings where words used in similar contexts land close together.
+- Embeddings support vector arithmetic such as king minus man plus woman landing near queen, and t-SNE plots project the high-dimensional vectors into two dimensions to show word clusters.
+- BlazingText is SageMaker's optimized Word2Vec and text classification algorithm, reported up to 21 times faster and 20 percent cheaper than fastText on one instance and up to 50 million words per second distributed.
+- The demo trains Tamil word embeddings from a cleaned Wikipedia dump: upload text to S3, point an estimator at the BlazingText container, call fit, then deploy an endpoint with one line of code.
+- SageMaker automatic model tuning uses Bayesian search over hyperparameters instead of random or grid search, and you pay only for the seconds a training job actually runs.
+
 ## How to cite this talk
 
 Dinesh Subramani, "Natural language modelling with Amazon SageMaker BlazingText algorithm", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Dinesh_Subramani_Natural_language_modelling_Amazon_SageMaker_BlazingText_algor

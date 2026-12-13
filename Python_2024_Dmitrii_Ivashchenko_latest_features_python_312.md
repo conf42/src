@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=-B11--3JNBU
 
 Take a deep dive into Python 3.12 and leverage its enhanced syntax, improved typing, and significant removals to optimize your code's efficiency.
 
+## Key takeaways
+
+- PEP 695 brings square-bracket generics and the type statement for aliases, replacing TypeVar boilerplate, and alias values are evaluated lazily so recursive types work.
+- PEP 692 lets a TypedDict type keyword arguments precisely, and the new typing.override decorator from PEP 698 catches methods that fail to override a superclass method.
+- F-strings in Python 3.12 can reuse the same quotes, nest without limit, span multiple lines with comments and contain backslashes and Unicode escapes.
+- asyncio is up to 75% faster in benchmarks, comprehensions are inlined for up to twice the speed, and protocol isinstance checks can be 20 times faster.
+- PEP 684 gives each subinterpreter its own GIL through the C API, and PEP 669 adds a low-overhead monitoring API for profilers, debuggers and coverage tools.
+
 ## How to cite this talk
 
 Dmitrii Ivashchenko, "Exploring the Latest Features of Python 3.12", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Dmitrii_Ivashchenko_latest_features_python_312

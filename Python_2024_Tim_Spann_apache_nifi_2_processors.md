@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=awxzG7laWx4
 
 Let's enhance real-time streaming pipelines with smart Python code. Adding code for vector databases and LLM.
 
+## Key takeaways
+
+- Apache NiFi 2.0 brings native Python processors, making it easy to plug ML, generative AI and vector database libraries into real-time streaming pipelines.
+- NiFi 2.0 Python processors need Python 3.10 or newer and JDK 21 on the machine.
+- A custom processor is a Python class with processor details, property descriptors for settings like API keys and prompts, and a transform method that receives the context and the flow file.
+- Returning the incoming flow file unchanged and adding results as attributes enriches data with metadata without rewriting what flows through the pipeline.
+- Built-in Python processors cover parsing documents such as PDF and PowerPoint, chunking text for vector stores, Pinecone and Chroma queries, and prompting ChatGPT.
+
 ## How to cite this talk
 
 Tim Spann, "Building Apache NiFi 2.0 Python Processors", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Tim_Spann_apache_nifi_2_processors

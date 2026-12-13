@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=1PrYq3d-QQ4
 
 Join us for a deep dive into prompt engineering and discover how to combat AI's biggest challenges: bias and hallucination. Learn cutting-edge techniques like Chain of Thought and MRKL to enhance accuracy and inclusivity in AI, making your applications smarter and more reliable.
 
+## Key takeaways
+
+- LLMs inherit bias and misinformation from public training sources such as books, websites, Wikipedia and Reddit, along with imbalanced data, feature selection and subjective labeling.
+- Hallucinations come from low quality data, missing context and hard inputs like sarcasm or cultural references, where the model fills gaps with fabricated facts.
+- Retraining fixes such as diverse datasets, debiasing, fine-tuning and bias audits work but are costly, so prompt engineering is a faster first line of defense.
+- Few-shot examples and chain of thought prompting, which shows step-by-step reasoning in the example answer, measurably improve accuracy on tasks like math problems.
+- The MRKL framework from AI21 Labs routes parts of a request to external tools like a calculator, weather service or stock price API instead of letting the model guess.
+
 ## How to cite this talk
 
 Parvin Gasimzade, "Ethical AI Through Prompt Engineering: Mitigating Bias and Reducing Hallucinations in Conversational Systems", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Parvin_Gasimzade_ethical_ai_bias

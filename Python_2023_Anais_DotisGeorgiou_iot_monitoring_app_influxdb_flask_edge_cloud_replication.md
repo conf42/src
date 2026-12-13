@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=KnOjmPHvwe4
 
 The Internet of Things (IoT) is increasingly driven by sensor data, with devices taking measured actions based on everything from wind speed and direction, vital body functions, illumination intensity, and temperature. Learn how to build a functional IoT monitoring application built on InfluxDB.
 
+## Key takeaways
+
+- The plant monitor uses a Particle microcontroller with four sensors for temperature and humidity, light, soil moisture and temperature, all producing time series data stored in InfluxDB.
+- Telegraf's execd plugin can run a Python script that reads the serial port, letting a single TOML config handle buffering and writing sensor data to InfluxDB.
+- Downsampling raw high-precision data into lower-precision aggregates at the edge cuts bandwidth costs before the summary is sent to the cloud.
+- Edge Data Replication needs two steps, creating a remote connection and a replication rule, and each replicated bucket gets a disk-backed queue that survives connectivity drops.
+- InfluxDB Cloud on the IOx engine stores data as Parquet with unlimited cardinality and swaps Flux for SQL, queried from Python through Arrow Flight SQL into a DataFrame.
+
 ## How to cite this talk
 
 Anais Dotis-Georgiou, "Building an IoT Monitoring App with InfluxDB, Python, and Flask with Edge to cloud replication", Conf42 Python 2023, March 9 2023. https://www.conf42.com/Python_2023_Anais_DotisGeorgiou_iot_monitoring_app_influxdb_flask_edge_cloud_replication

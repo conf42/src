@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=hxmFNUuu8qg
 
 The era of passwords is ending, and passwordless authentication is the future. This session showcases how Python can be used to implement secure, phishing-resistant authentication using FIDO2, WebAuthn, and biometric authentication. Attendees will learn how to build passwordless login systems, integrate hardware security keys, and use Python to enforce strong authentication policies.
 
+## Key takeaways
+
+- FIDO2 replaces passwords with public key cryptography: registration creates a key pair, the server stores the public key and the private key never leaves the user's device.
+- At login the server sends a challenge, the device signs it with its private key after a biometric or security key check, and the server verifies the signature against the stored public key.
+- A Python backend needs Python 3.7 or newer, Flask or FastAPI and the fido2 package to expose register and authenticate endpoints that can be tested with curl or Postman.
+- WebAuthn works in Chrome, Edge, Firefox and Safari, with Windows Hello, macOS and Android biometrics, and USB, NFC or Bluetooth keys such as YubiKey and Titan.
+- Validate authenticators with the FIDO Metadata Service, log failed authentication attempts into a SIEM with alerts, and add OTP as a second factor where needed.
+
 ## How to cite this talk
 
 Sairam Durgaraju, "Python for Passwordless Authentication: Implementing FIDO2 and WebAuthn for a Secure Future", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Sairam_Durgaraju_fido2_webauthn

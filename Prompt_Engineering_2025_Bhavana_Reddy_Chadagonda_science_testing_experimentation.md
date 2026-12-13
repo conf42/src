@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=uvS2gARo31k
 
 Master the art of A/B testing to supercharge your data science career! Learn how top-tier experimentation, statistical precision, and real-world impact can set you apart in AI-driven roles—from optimizing products to fine-tuning LLMs. Don’t just analyze—experiment!
 
+## Key takeaways
+
+- Let business constraints pick the design: A/B tests for UI changes, switchback tests for marketplaces, geo experiments against spillover, and difference-in-differences or synthetic controls when randomization is impossible.
+- Sample size is proportional to variance, so halving variance halves the users needed; CUPED uses pre-experiment data such as baseline behavior to do this.
+- Further variance reduction comes from stratified assignment, winsorizing outliers, log-transforming skewed metrics, cluster-robust errors and counting only truly exposed users.
+- Experimentation applies to LLMs too: compare prompt templates, few-shot examples, models and RAG chunking or ranking strategies, using LLM-as-a-judge for faster offline iteration.
+- Check surprising wins for sample ratio mismatch, logging gaps, interference between groups, peeking without sequential correction, and seasonality before trusting them.
+
 ## How to cite this talk
 
 Bhavana Reddy Chadagonda, "Designing Data Science Careers Through A/B Testing and Experimentation Mastery", Conf42 Prompt Engineering 2025, November 6 2025. https://www.conf42.com/Prompt_Engineering_2025_Bhavana_Reddy_Chadagonda_science_testing_experimentation

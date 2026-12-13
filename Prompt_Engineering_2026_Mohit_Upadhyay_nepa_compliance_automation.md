@@ -16,6 +16,14 @@ The presentation will cover practical implementation lessons, including prompt d
 
 Attendees will leave with reusable prompt engineering patterns and system design approaches that can be applied to other high-stakes domains where accuracy, explainability, compliance, and operational efficiency are critical.
 
+## Key takeaways
+
+- Treat permitting as an evidence problem: a fluent AI answer is never proof that a NEPA Categorical Exclusion applies, so design for evidence first and automation second.
+- Keep separate status fields for NEPA and Section 106 review, and never mark a NEPA pathway complete while other reviews are unresolved.
+- Keep project facts apart from retrieved reference material, and record each fact's source, collection date, extraction method and reviewer status.
+- Write prompts as versioned, tested business rules that forbid invented citations and unverified site conditions, and return a structured output with authority, facts, citations, missing evidence and next reviewer action.
+- Filter retrieval by jurisdiction, agency, document status and effective date, chunk clauses with their definitions and exceptions, and flag conflicting sources rather than averaging them.
+
 ## How to cite this talk
 
 Mohit Upadhyay, "Prompt Engineering for AI-Powered NEPA Compliance Automation", Conf42 Prompt Engineering 2026, October 29 2026. https://www.conf42.com/Prompt_Engineering_2026_Mohit_Upadhyay_nepa_compliance_automation

@@ -12,6 +12,14 @@ Funny enough, due to keeping it "to ourselves", we almost never realize that oth
 
 As someone who has spent years in therapy and has been exploring the causes, effects and ways to mitigate imposter syndrome, I see it as my job to share my findings and experiences with others. And that's exactly what this talk is all about!
 
+## Key takeaways
+
+- Imposter syndrome never fully goes away and often grows with success; the term came from a late-1970s study of about 150 highly accomplished women and was later found to be gender neutral.
+- Feeling like a fraud usually signals that you are leaving your comfort zone, so treat it as a sign of progress rather than proof you are not good enough.
+- Working ever longer hours to prove yourself hits diminishing returns and builds mental debt that can end in burnout, so it must be maintained like tech debt.
+- Discipline beats motivation: commit to a fixed daily slot, such as writing or sending one job application every evening, whether or not you feel ready.
+- Record your wins in a journal and review them monthly or quarterly, deliberately practise something you are bad at, and seek therapy when the feelings become paralysing.
+
 ## How to cite this talk
 
 Mihailo Joksimovic, "Fighting the Imposter Syndrome", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_Mihailo_Joksimovic_fighting_imposter_syndrome

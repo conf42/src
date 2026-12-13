@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=N9RL8t4qmVE
 
 This session is a presentation of novel concept of time-series processing pipeline for MLOps - polars for data modelling - fast task running framework written in Deno - WASM tasks in which we do forecasting Focus on possible performance improvement in production deployments of time-series models‎ .
 
+## Key takeaways
+
+- Sensor time series need a separately fitted model per location because of autocorrelation and seasonality, so deployments can grow to thousands of small models.
+- A container pipeline with Kubernetes, Cassandra and Kafka works for hundreds of sites, but process start-up overhead makes Docker hard to scale to hundreds of thousands of model runs.
+- A daily pattern model, averaging the signal in five-minute intervals across the day, is simple to implement and surprisingly hard to beat as a forecasting baseline.
+- Deno runs WebAssembly binaries natively, and a daily pattern model written in Rust, compiled with wasm-pack and run from Deno, processed the same data faster than a NumPy version.
+- WebAssembly is not yet production-ready for MLOps: Python cannot be compiled to it easily, sockets are missing, and parallel processing has to be handled yourself.
+
 ## How to cite this talk
 
 Piotr Stepinski, "Forecasting time-series with Polars and Deno", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Piotr_Stepinski_forecasting_timeseries

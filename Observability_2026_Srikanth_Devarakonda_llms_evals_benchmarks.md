@@ -16,6 +16,14 @@ Finally, we present a continuous evaluation pipeline integrated into the AI life
 
 By aligning evaluation strategies with real user interactions and business KPIs, this session equips practitioners to move beyond benchmarks toward building trustworthy, scalable, and production-ready generative AI systems.
 
+## Key takeaways
+
+- Static benchmarks isolate the model on curated single-turn data, while production adds retrieval, prompts, orchestration, permissions and unpredictable multi-turn users, so evaluate the whole system continuously.
+- Base evaluation on four dimensions, factual accuracy, grounding, safety and task completion, and choose domain-specific metrics such as resolution rate for support or evidence and traceability for decision support.
+- Scale with automation such as LLM-as-a-judge, classifiers and rule checks, and use intelligent sampling to route low-confidence, high-risk and policy-sensitive interactions to human reviewers.
+- Catch hallucinations before users see them with layered entailment checks, self-consistency sampling, retrieval faithfulness and inference-time controls such as confidence thresholds and escalation paths.
+- Segment quality dashboards by model version, prompt template and use case, keep full interaction traces and evaluation snapshots, and link AI metrics to business outcomes like fewer escalations.
+
 ## How to cite this talk
 
 Srikanth Devarakonda, "From Benchmarks to Business Impact: Evaluating Generative AI in Production", Conf42 Observability 2026, September 10 2026. https://www.conf42.com/Observability_2026_Srikanth_Devarakonda_llms_evals_benchmarks

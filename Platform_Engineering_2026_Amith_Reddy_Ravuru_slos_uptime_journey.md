@@ -12,6 +12,14 @@ This presentation introduces journey-based platform SLOs that measure the comple
 
 Using a multi-cloud tenant-provisioning journey as a practical example, the session shows how platform teams can combine technical telemetry with developer-experience outcomes. Attendees will leave with a framework for selecting platform indicators that demonstrate whether a golden path is genuinely faster, safer and easier—not merely available.
 
+## Key takeaways
+
+- Operational SLOs stop at the service boundary: a request can take four days while every service is green, because the waiting on tickets, approvals and manual fixes between services has no SLO.
+- Define a journey from requested to provisioned, usable, policy-compliant and operationally ready, and stop the clock at ready rather than at provisioned, which is the platform's milestone, not the developer's.
+- Track six journey indicators in pairs: time to first environment and time to operational readiness, failed-workflow recovery time and rework rate, self-service completion rate and support dependency.
+- Mint one journey ID at request time and tag it on every workflow event, ticket, chat thread and cloud resource, then add a one-question pulse survey at the end so telemetry and developer feedback can be joined.
+- Report the 90th percentile instead of the average, measure a baseline before setting targets, and never rank component teams in a league table; start with one painful journey over about four weeks.
+
 ## How to cite this talk
 
 Amith Reddy Ravuru, "Platform SLOs Beyond Uptime: Measuring the Journey from Request to Value", Conf42 Platform Engineering 2026, November 5 2026. https://www.conf42.com/Platform_Engineering_2026_Amith_Reddy_Ravuru_slos_uptime_journey

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=uZlH4cKGyVI
 
 Delve into advanced AI and analytics strategies to optimize omnichannel order fulfillment, incorporating intelligent sourcing and inventory management. Witness tangible results knowing how machine learning can analyze your historical order data, and give a near to accurate prediction.
 
+## Key takeaways
+
+- Omnichannel order management suffers from poor real-time inventory visibility, which shows up as overstocked shelves in one store and empty ones in another.
+- For sales forecasting on daily transaction data, ARIMA with auto-ARIMA chosen parameters (5,0,1) beat SARIMAX and exponential smoothing, with a mean absolute error of 1.8.
+- A random forest regressor plus a k-nearest-neighbors classifier trained on delivery data can pick the nearest store with stock and predict a realistic delivery date per shipping option.
+- Accurate estimated delivery dates matter because many shoppers abandon carts when the displayed date misses their expectations.
+- Q-learning can find the best route between fulfillment locations, such as North Carolina to New York, by iteratively updating state-action values against a reward matrix.
+
 ## How to cite this talk
 
 Jubin Thomas, "Ecommerce OMNI Channel optimization using AI", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Jubin_Thomas_ecommerce_omni_channel_optimization

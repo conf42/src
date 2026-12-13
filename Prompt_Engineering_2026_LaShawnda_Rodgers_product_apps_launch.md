@@ -13,6 +13,14 @@ Prompting is not the beginning of bringing your idea to life it starts long befo
 3. How to make sure your prompt keeps your product in scope and recognize when it hallucinates.
 4. The attendees will leave with a sense of understanding how to use tools like Resend, OpenAI Realtime, APIs, and other tools for integration and how they fit in the process.
 
+## Key takeaways
+
+- Validate a problem before building: Google Trends and Reddit showed heavy, detailed demand around potty training, which became one of the apps.
+- Write a living PRD covering the problem, target users, competitors, pricing, MVP features, integrations, assumptions and success metrics, and split features into phases to fight scope creep.
+- Choose an app builder by integrations, data ownership, reachable support, ease of maintenance and cost per iteration rather than by what the crowd uses.
+- A strong build prompt gives a role, clear and concise instructions, one or two examples and real context, then checks every generated feature against the agreed requirements.
+- Build security in from the start: server-side auth on every API returning 401 when logged out, secrets kept out of the code, rate limits on AI endpoints, audit logs and account deletion.
+
 ## How to cite this talk
 
 LaShawnda Rodgers, "From Prompt to Product: How I Used AI to Design, Build, Integrate, and Launch Real Apps", Conf42 Prompt Engineering 2026, October 29 2026. https://www.conf42.com/Prompt_Engineering_2026_LaShawnda_Rodgers_product_apps_launch

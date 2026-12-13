@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=aK1p4WANtbE
 
 Ever wondered what those double-underscore methods in Python can really do? This talk goes beyond the usual __str__ and __repr__ to show how they can make your APIs more intuitive and even help you design mini DSLs. It's all about using Python in clever, practical ways to simplify your work.
 
+## Key takeaways
+
+- Dunder methods are hooks the interpreter calls implicitly: len() calls __len__, print() falls back to __str__ or __repr__, and the + operator calls __add__.
+- Libraries like NumPy and SQLAlchemy feel native because they implement dunder methods, such as __add__ for array addition and __eq__ for building SQL comparisons.
+- Implementing __repr__, __add__, __eq__, __mul__ and __iter__ on a Point class makes it print readably, support arithmetic and equality, and loop like a built-in collection.
+- You cannot invent new dunder methods; Python only recognises the documented ones, so use a regular method for custom behaviour.
+- Keep operator overloads predictable: never make __add__ multiply, avoid needless __call__, and do not trade readability for cleverness.
+
 ## How to cite this talk
 
 Eti Ijeoma, "The Hidden Potential of Python's Dunder Methods", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Eti_Ijeoma_python_dunder_methods

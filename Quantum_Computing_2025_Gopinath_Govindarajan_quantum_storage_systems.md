@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=KNMTfPKawIQ
 
 Discover how quantum computing is revolutionizing data storage! Learn how our breakthrough algorithms slash optimization time by 78%, handle 3.2x larger datasets, and cut costs by 41%.
 
+## Key takeaways
+
+- Quantum annealing can solve storage tiering as a QUBO problem, mapping data blocks across NVMe, SSD, HDD and tape tiers to minimize cost and access latency under capacity and performance constraints.
+- Quantum machine learning algorithms such as quantum k-nearest neighbors and quantum support vector machines can speed up similarity retrieval and hot-versus-cold data classification for tiering and deduplication.
+- Harvest-now, decrypt-later attacks mean stored data needs post-quantum cryptography today, using lattice-based schemes such as CRYSTALS-Kyber to encrypt data at rest and secure traffic between storage nodes.
+- A financial services deployment reported a 41% cut in storage spending while handling four times the transaction volume at sub-5 millisecond retrieval latency.
+- Roll out quantum storage in phases: assess risks and train teams, run a pilot on low-risk workloads such as backups and archives, measure latency and cost savings, then scale enterprise-wide.
+
 ## How to cite this talk
 
 Gopinath Govindarajan, "Quantum-Accelerated Storage Systems: Revolutionizing Enterprise Data Architectures Through Quantum Computing", Conf42 Quantum Computing 2025, June 19 2025. https://www.conf42.com/Quantum_Computing_2025_Gopinath_Govindarajan_quantum_storage_systems

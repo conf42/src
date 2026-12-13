@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=-d0ekeOv7sU
 
 Building an end-to-end ML platform requires vision, strategy, and execution. From data acquisition to model deployment, it's about seamless integration, robust infrastructure, and scalable workflows. Let's empower innovation with a comprehensive ML ecosystem.
 
+## Key takeaways
+
+- GPUs are the most expensive part of an ML platform and often sit idle or underused, so GPU sharing is the key to affordability for startups, schools, nonprofits and freelancers.
+- For small users, the data layer such as a feature store or data lake can be left out at first and built separately later, focusing the platform on experiments, training and inference.
+- Running OpenStack under Kubernetes lets a platform start on a single PC, meet the three-node cluster need with virtual machines, and later move to more machines or the cloud.
+- NVIDIA MIG gives the strongest isolation but needs high-end data center GPUs, time slicing risks memory contention and shared faults, and MPS shares one context so one failing task can break all.
+- Tencent's open source GaiaGPU intercepts CUDA memory calls to isolate memory per container and caps compute use over time, which suits training better than very short inference tasks.
+
 ## How to cite this talk
 
 Zhiya Zang, "Affordable ML Platform", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Zhiya_Zang_affordable_platform

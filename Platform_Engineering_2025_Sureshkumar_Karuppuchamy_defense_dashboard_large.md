@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=L5Y4Wt3yP4o
 
 Go beyond dashboards: see how we engineered adaptive rate limiting, auto-rollbacks, circuit breakers, and closed-loop pipelines to build a self-healing, high-scale listing platform that keeps billions of transactions resilient — with zero manual firefighting.
 
+## Key takeaways
+
+- Replace static thresholds and dashboard watching with SLO-driven signals such as P95 latency, availability and checkout success, and use error budgets to gate how fast releases go out.
+- Adaptive rate limiting that learns normal traffic per client and per endpoint contains runaway workloads automatically and prevented nearly 30% of major incidents.
+- Tier automation by risk: reversible actions like throttles and circuit breakers run automatically, traffic shifts allow human oversight, and novel incidents page a human with runbooks and context.
+- Treat browser JavaScript errors and business KPIs like cart abandonment as rollout signals, so a release that looks technically fine but hurts users is rolled back automatically.
+- Earn trust in automation by moving it through shadow mode, then suggest mode, then autonomous mode, and ask in every postmortem whether the issue could have been auto-detected and auto-mitigated.
+
 ## How to cite this talk
 
 Sureshkumar Karuppuchamy, "From Dashboard to Defense: Automating Resilience at Large Scale", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Sureshkumar_Karuppuchamy_defense_dashboard_large

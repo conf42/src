@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Td7EABbElkk
 
 Ever wonder why GCP, AWS, and Azure killed native multicast? This hidden decision is breaking your K8s scaling, slowing your automation, and costing you millions in bandwidth. Discover the 5 technical barriers that forced this choice and the game-changing solutions coming next.
 
+## Key takeaways
+
+- Multicast lets one sender stream to every receiver that joins a group without per-receiver sessions, avoiding the CPU cost of a sender holding thousands of unicast TCP connections.
+- Public clouds lack native multicast because of five barriers: forwarding-state explosion in software-defined networks, multi-tenant isolation risks, dynamic behavior that defeats automation, virtualization overhead, and implicit coupling at odds with microservices.
+- Without native multicast, Terraform and CloudFormation have no declarative resource for it, Kubernetes network policies do not control multicast traffic, and short-lived pods outpace group recalculation.
+- Multicast can be emulated with an overlay: GRE tunnels from hosts to a marketplace cloud router running BGP and PIM, which moves the burden back from the application to the network layer.
+- Redesigning applications around cloud-native options such as Amazon SQS, Cloud Pub/Sub, CDNs or serverless event-driven architectures usually costs less to operate than multicast workarounds.
+
 ## How to cite this talk
 
 Srinivas Shamkura, "Platform Engineering's Hidden Network Challenge: Why Cloud Platforms Ditched Multicast and How It Impacts Your Infrastructure Automation", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Srinivas_Shamkura_ditched_multicast_challenge

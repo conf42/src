@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=maii9nI5eDs
 
 Protect your embedded devices from sophisticated cyberattacks! Learn cost-effective strategies like secure coding, secure boot, CFI, encryption, ASLR, and more to reduce vulnerabilities by up to 85%. Balance performance and security to safeguard IoT, vehicles, and medical devices
 
+## Key takeaways
+
+- Attackers usually start with the easy wins on embedded devices, default passwords and outdated firmware with known buffer or stack overflows, and an estimated 83% of embedded systems lack security features.
+- Secure boot verifies the authenticity of firmware before it runs, blocking malicious code injected during boot from taking over the device after the OS starts.
+- Control flow integrity, address space layout randomization, stack canaries, code obfuscation and authentication of dynamically loaded modules each make targeted exploits much harder.
+- On multi-component systems on chip, strict memory access control stops one compromised component from being used to attack the others.
+- Balance security with cost and performance by threat modeling the real risk profile, then using hardware crypto accelerators, lightweight algorithms and trusted execution environments.
+
 ## How to cite this talk
 
 Mounika Ponugoti, "Enhancing Embedded Device Security: Mitigating Attack Risks Cost-Effectively", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Mounika_Ponugoti_device_security_attack

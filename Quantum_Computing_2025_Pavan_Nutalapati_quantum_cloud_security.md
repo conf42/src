@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=m1veul-6zy0
 
 Quantum computing is coming fast—and it threatens to break today’s encryption. This talk explores how it impacts cloud security and what you must do now to defend your data. Learn key risks, emerging standards, and how to build a quantum-safe strategy.
 
+## Key takeaways
+
+- Shor's algorithm threatens the RSA and ECC public key cryptography behind cloud identity, key exchange and TLS, while Grover's algorithm weakens symmetric encryption.
+- Harvest-now, decrypt-later attacks put long-lived data such as healthcare records, financial data and government secrets at risk today.
+- NIST selected CRYSTALS-Kyber for key exchange and CRYSTALS-Dilithium, Falcon and SPHINCS+ for digital signatures as post-quantum cryptography standards.
+- In the near term, use hybrid cryptography that pairs a classical algorithm with Kyber in TLS, keeping backward compatibility while adding quantum resistance.
+- Start with a cryptographic inventory that maps where encryption, keys and sensitive data live, prioritize long-lived data, and pair it with zero trust architecture.
+
 ## How to cite this talk
 
 Pavan Nutalapati, "Preparing for the Impact of Quantum Computing on Cloud Security", Conf42 Quantum Computing 2025, June 19 2025. https://www.conf42.com/Quantum_Computing_2025_Pavan_Nutalapati_quantum_cloud_security

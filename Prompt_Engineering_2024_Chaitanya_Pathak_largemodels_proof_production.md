@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=0Ou_92y8ESE
 
 Unlock the power of Large Language Models! I'll share insights on fine-tuning vs. Retrieval-Augmented Generation (RAG), reveal best practices, and discuss key lessons from real-world use cases. Learn how to take models like LLaMA 2 and GPT-4 from POC to production for real impact.
 
+## Key takeaways
+
+- Move from eyeballing at the POC stage to metric-driven development early, building a human-labeled gold-standard eval dataset from the start.
+- Evaluate RAG with the Ragas framework: F1 for retrieval, plus faithfulness and answer relevancy for generation, then work toward LLM-as-a-judge automation.
+- Semantic chunking beat fixed and content-based chunking for this use case, and vocabulary mismatch with BM25 and TF-IDF pushed the team toward dense retrievers.
+- Cross-encoder reranking with Cohere Rerank outperformed bi-encoders, and hierarchical indexing with parent and child nodes improved precision.
+- Every component that uses an LLM, such as query decomposition with chain of thought, needs careful prompt engineering, prompt versioning and unit tests with Promptfoo.
+
 ## How to cite this talk
 
 Chaitanya Pathak, "From Proof of Concept to Production: Practical Strategies for Implementing Domain-Specific LLMs", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Chaitanya_Pathak_largemodels_proof_production

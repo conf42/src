@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=U8IsvkPMVNg
 
 Quantum computing promises to be transformational. This talk reviews opportunities and threats; assesses progress along the path to useful quantum computers, and introduces qTAP, a quantum technology programme that will start business users on their quantum journey.
 
+## Key takeaways
+
+- Today's NISQ devices are held back by noise that limits gate depth, too few qubits, such as IBM's 433 noisy qubits versus thousands of error-free ones needed, and limited qubit connectivity.
+- Variational quantum algorithms suit the NISQ era: a parameterized quantum circuit runs repeatedly while a classical computer tunes its parameters in a feedback loop.
+- Near-term business use cases are optimization of energy, telecom and logistics networks, simulation of physical systems such as fluid dynamics and molecules, and quantum machine learning.
+- Shor's algorithm could break RSA within a decade, and re-encrypting the vast amount of RSA-protected data takes years, so post-quantum cryptography planning should start now.
+- Organizations can de-risk quantum investment by upskilling staff and exploring use cases early, for example through structured programs like qTAP that provide training, experts and hardware access.
+
 ## How to cite this talk
 
 Daniel Goldsmith and Pippa Spencer- Williams, "Journey into Quantum: How do I get started on the journey to realise business benefits from quantum computing?", Conf42 Quantum Computing 2023, June 29 2023. https://www.conf42.com/Quantum_Computing_2023_Daniel_Goldsmith_Pippa_Spencer_Williams_business_benefits

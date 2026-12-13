@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=4QVRaDASDDw
 
 Stop wiring notebooks by hand. JSON-schema documents can auto-generate the front-end control panels and the back-end pipelines that launch, monitor, and version quantum circuits, letting researchers adjust a simple manifest instead of wrestling with a huge codebase.
 
+## Key takeaways
+
+- A single JSON schema can act as the contract for a quantum experiment and auto-generate a React web form, an AWS Step Functions workflow and a lineage tracker, so researchers edit a manifest instead of notebooks.
+- The schema lives in S3 with Object Lock for immutable versioning, and the state machine runs jobs on Amazon Braket, post-processes in Fargate, and reports through OpenTelemetry and Grafana.
+- In a 1 million shot VQE sweep, setup time per variant fell from 18 minutes to 3, total runtime from 13.4 to 11.8 hours, and configuration errors from seven to zero.
+- Upfront schema validation removes invalid parameters, Git-versioned schemas enable review through pull requests, and new team members can run experiments without learning internal SDKs.
+- The stack uses three CDK stacks, a state machine with no Lambda functions, LocalStack for local testing and GitHub Actions for deployment, staying mostly within the AWS free tier for dev and test.
+
 ## How to cite this talk
 
 Vamsi Praveen Karanam, "Schema-Driven Experiment Portals: Low-Code UI & Pipeline Generation for Quantum R&D", Conf42 Quantum Computing 2025, June 19 2025. https://www.conf42.com/Quantum_Computing_2025_Vamsi_Praveen_Karanam_low_code_experimentation

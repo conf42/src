@@ -10,6 +10,14 @@ Pandas has become extremely popular over the last few years, offering people the
 
 But it also offers a powerful set of tools for working with time and dates. Using this functionality opens the door to new types of analysis.
 
+## Key takeaways
+
+- Time comes in two kinds: a timestamp is a unique point in time, while a timedelta is a length of time; subtracting two datetimes gives a timedelta.
+- pandas reads date columns as plain object strings unless told otherwise, so pass parse_dates to read_csv and dayfirst=True for European-style dates.
+- The dt accessor pulls out parts such as hour, day of week, month or is_quarter_end, and value_counts on them quickly shows whether a sample like 10,000 taxi rides is representative.
+- Timedelta columns can be compared with strings such as '1 minute', which exposed 84 rides under a minute and one twelve-and-a-half-hour ride as suspect data.
+- With a datetime index, partial timestamp strings in loc select whole minutes, hours or days, slices include the end point, and resample('1H') aggregates over regular intervals.
+
 ## How to cite this talk
 
 Reuven M. Lerner, "Working with dates and times in Pandas", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Reuven_M_Lerner_dates_times_pandas

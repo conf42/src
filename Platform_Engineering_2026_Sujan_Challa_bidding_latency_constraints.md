@@ -14,6 +14,14 @@ We’ll examine a modular auction architecture spanning feature retrieval, targe
 
 Attendees will leave with practical architectural patterns for operating and modernizing latency-sensitive platforms while maintaining reliability and minimizing disruption to live traffic.
 
+## Key takeaways
+
+- In real-time bidding a late answer is no answer: the auction clears in about 100 ms round trip, so a database call per request is ruled out from the start.
+- Put a feature cache in front of the bidder, fan out user, budget and model lookups in parallel, and scale stateless replicas, keeping strict consistency only for facts like budget accounting.
+- For CTV ad pods, decompose each pod into single impressions for the auction core and reassemble at the edge, where deal tiers, competitive separation and frequency caps are enforced.
+- Give every dependency a deadline and a default: on cache miss read the source, on slow lookups use defaults, open circuits on repeated failures, and return no bid rather than a late one.
+- Watch P95, P99 and P999 instead of averages, sample observability and ship it asynchronously, and keep training, billing and analytics off the live request path.
+
 ## How to cite this talk
 
 Sujan Challa, "Platform Engineering for Real-Time Bidding Under Strict Latency Constraints", Conf42 Platform Engineering 2026, November 5 2026. https://www.conf42.com/Platform_Engineering_2026_Sujan_Challa_bidding_latency_constraints

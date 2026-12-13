@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=6X7JtkEhRX8
 
 Twenty percent of the population has a disability: that means your users! It's easy enough to make your forms and JavaScript accessible, if you know how. Gian Wild gives concrete code examples and explains the three types of JavaScript functionality and the ten JavaScript and form principles.
 
+## Key takeaways
+
+- Do not use CAPTCHA, including reCAPTCHA, which often treats assistive technology users as bots; use a human test question, a honeypot field or multi-factor authentication instead.
+- Everything must work with the keyboard alone: no keyboard traps, a visible focus indicator, and focus kept inside a modal dialog until it is closed.
+- Insert dynamic content into the DOM right after its trigger element so keyboard and screen reader users meet it next, and never put information after the submit button.
+- Validate forms on the submit event rather than per field, move focus to the first invalid field, and put the error text in the field's label instead of relying on red color.
+- Flashing content must not exceed three flashes per second; check it with the free PEAT tool, and give users a way to extend any time limit.
+
 ## How to cite this talk
 
 Gian Wild, "Accessible JavaScript: it's easier than you think!", Conf42 Remix 2026, August 20 2026. https://www.conf42.com/Remix_2026_Gian_Wild_accessible_easier_than

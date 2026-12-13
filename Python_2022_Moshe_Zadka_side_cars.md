@@ -10,6 +10,14 @@ The application has been written. The container build is done on each merge. The
 
 How do you do this? How do you integrate into your container management system? And when is it better to modify the original application?
 
+## Key takeaways
+
+- A sidecar is a pattern, not a Kubernetes type: an extra container in the pod that shares its network namespace and optionally volumes and the process namespace, handling work beside the main app.
+- Separate sidecar containers get their own resource limits, logs and restart tracking in Kubernetes dashboards, and can use a different base image or language from the main container.
+- A Python readiness sidecar can apply arbitrary logic, such as checking a JSON field over HTTP, instead of embedding shell command checks in YAML.
+- Metrics sidecars can time synthetic requests or count log lines and expose them through the Prometheus client, so the app never has to measure itself.
+- Make containers sidecar friendly with a well-defined internal API on a separate port exposed only to peers in the pod, rather than trying to avoid sidecars.
+
 ## How to cite this talk
 
 Moshe Zadka, "Python Side-Cars", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_Moshe_Zadka_side_cars

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=OORwIuqgKV8
 
 Observability can tell you what your system is doing, but it cannot prove how it will behave when something breaks. Dashboards may stay green while hidden dependencies, degraded services, or unexpected failure modes quietly put users at risk. This talk explores the gap between visibility and resilience, and why teams need to actively test failure scenarios rather than rely on monitoring alone.
 
+## Key takeaways
+
+- Observability shows what is happening now but cannot prove how a system behaves when something breaks, and the gap widens with more distributed systems, AI-assisted release cadence and agents in the loop.
+- Dashboards miss single points of failure, timeout and retry paths that never fired, degraded modes and disaster recovery behavior, because only exercised paths get instrumented.
+- Close the gap with a repeatable loop: inventory untested assumptions, run controlled experiments with a small blast radius, then add the missing metrics and dashboards, quarterly or more often.
+- A fallback path that never carried traffic can hide a retry storm that turns a partial outage into a full one within an hour, so exercise fallback paths in lower environments first.
+- AI agents can report 200 OK while the model behind them is slow or tool calls time out, so inject latency between agent and model endpoint to verify that health checks reflect real behavior.
+
 ## How to cite this talk
 
 Uma Mukkara, "Green Dashboards, Broken Systems: Why Observability Alone Can't Prove Resilience", Conf42 Observability 2026, September 10 2026. https://www.conf42.com/Observability_2026_Uma_Mukkara_resilience_testing_enterprise

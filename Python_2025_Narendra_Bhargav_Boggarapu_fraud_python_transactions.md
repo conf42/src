@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=21_u_XDBnTo
 
 Learn how Python powers a fraud detection system processing 1.5M transactions/second across 1,000+ nodes! Discover the architecture behind 97% detection accuracy using FastAPI, Ray, and MLflow. See how async processing and distributed ML saved a Fortune 100 company $2.3B in fraud losses.
 
+## Key takeaways
+
+- Legacy rule-based fraud detection ran in batches that took hours and could be as little as 50% accurate, leaving a window that fraudsters exploited.
+- Machine learning models fed with transaction logs, customer history and threat intelligence score each transaction in 20 to 50 milliseconds, blocking fraud before it completes.
+- Cutting false fraud alerts by more than 70% matters as much as catching fraud, because fewer blocked legitimate payments lifted customer satisfaction above 85%.
+- A Fortune 100 card provider processing 1.5 million transactions per second through holiday peaks saw a 71% reduction in fraud losses after moving to cloud-based detection.
+- Protect the pipeline with AES-256 encryption at rest and in transit, monthly penetration tests and SOC 2 Type 2 and ISO 27001 audits, and start adoption with a 30-day pilot.
+
 ## How to cite this talk
 
 Narendra Bhargav Boggarapu, "High-Performance Fraud Detection with Python: Architecting a Cloud-Native Solution for 1.5M Transactions per Second", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Narendra_Bhargav_Boggarapu_fraud_python_transactions

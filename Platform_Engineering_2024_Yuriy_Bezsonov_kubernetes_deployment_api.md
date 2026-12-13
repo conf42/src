@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=FsoXZFafvD0
 
 Organizations that adopt Kubernetes aim to improve productivity and the developer experience when deploying applications. We will explore various perspectives on application deployment in Kubernetes and highlight the open-source tooling and AWS solutions that enable these advancements.
 
+## Key takeaways
+
+- Splitting runtime deployment from infrastructure requests creates a handover where a platform team must approve infrastructure pull requests, which slows the path from code change to running app.
+- Following AWS CDK best practices, whoever builds and runs the runtime should also own its infrastructure, keeping both definitions in the same repository.
+- Pre-built infrastructure controllers such as AWS Controllers for Kubernetes (ACK) and Crossplane let you provision services like RDS, DynamoDB and S3 from Kubernetes without writing your own operator.
+- Compositions hide implementation details from developers: the same database claim can become PostgreSQL and Prometheus on premises or Amazon RDS, IAM and CloudWatch on AWS, with KubeVela and Crossplane supporting this.
+- Provisioning infrastructure through the Kubernetes API lets you reuse ecosystem tooling: Helm or CDK8s for packaging, Argo CD or Flux for GitOps, and Kyverno or Open Policy Agent for policy.
+
 ## How to cite this talk
 
 Yuriy Bezsonov, "Kubernetes Deployment from Platform to API", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Yuriy_Bezsonov_kubernetes_deployment_api

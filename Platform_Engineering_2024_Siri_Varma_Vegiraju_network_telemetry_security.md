@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=H5dYpYp6Eu0
 
 In today's digital landscape, network security is paramount. Imagine a platform that gathers telemetry from virtual machines, scrutinizes traffic for anomalies, and alerts teams to take swift action. This approach minimizes the attack surface, ensuring security across the entire infrastructure.
 
+## Key takeaways
+
+- Network telemetry supports Zero Trust segmentation by revealing the real network topology, and it helps detect malicious IPs, anomalous access patterns and meet compliance audits.
+- A telemetry platform has three building blocks: collectors such as a tcpdump-based agent plus Fluentd on each VM, a big data enrichment pipeline that adds VM metadata and IP range tags, and one standardized store.
+- Design the event schema up front, with source and destination IP and port plus the VM ID, because the platform will ingest billions of events a day.
+- Security baselines compare traffic against rules, for example that only tagged VMs may reach the data store IP range or that high-risk ports like 22 stay closed, and alert security teams on non-conformant flows.
+- On AWS, Azure or Oracle Cloud, flow logs exported to object storage can replace the custom agents, and the same data can drive segmentation recommendations and capacity planning.
+
 ## How to cite this talk
 
 Siri Varma Vegiraju, "Building a Network Telemetry Platform to Minimize Security Threats", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Siri_Varma_Vegiraju_network_telemetry_security

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=FxYK-WnFGOA
 
 58% of ML platforms fail to deliver value. Discover how platform engineering unlocks 68% faster model delivery and 37% higher AI success rates through cloud-native architecture and automated pipelines.
 
+## Key takeaways
+
+- Data science teams struggle to reach production because of fragmented toolchains, inconsistent environments that cause works-on-my-machine failures, and deployment bottlenecks between data scientists and engineers.
+- A data science platform should rest on abstraction, self-service and security by design, with containerization so models run consistently and multiple model versions can run side by side.
+- Microservices for data integration, training and monitoring, event-driven retraining when new data arrives, immutable infrastructure, circuit breakers and autoscaling keep ML workloads resilient and cost-efficient.
+- Monitor data freshness, quality and schema compliance alongside model accuracy, drift and anomalies, with alerts that fire before users are affected.
+- Roll out in phases: foundation with containers and orchestration, then self-service workflows, then monitoring and optimization, then continuous evolution based on feedback.
+
 ## How to cite this talk
 
 Aishwarya Pai, "Platform Engineering for Data Science at Scale: How Agile Infrastructure Unlocks 68% Faster ML Pipeline Delivery", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Aishwarya_Pai_unlocks_agile_science

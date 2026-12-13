@@ -16,6 +16,14 @@ The session will show how observability can help engineers understand agent beha
 
 Attendees will leave with a practical reference architecture and an SRE-oriented methodology for moving from simply deploying AI agents to operating autonomous AI reliably at production scale.
 
+## Key takeaways
+
+- Healthy infrastructure is not healthy agent behavior: tool loops, hallucinated parameters, drift, token burn and misaligned actions all happen while latency and error dashboards stay green.
+- To get Bedrock AgentCore telemetry into Datadog, keep ADOT on, register the OTLP exporter in code rather than via environment variables, and enable LLM Observability on spans.
+- In a real agent trace almost all of the six seconds was model thinking while tools took milliseconds, so speeding up an agent starts with the model calls, not the tools.
+- A runaway loop raises no errors, so track tokens per session by agent, model and tool and alert on the rate of change rather than a fixed threshold.
+- Build a kill switch before production: an alarm on tool call rate flipped an SSM parameter that every tool checks, pausing the agent, alongside SLOs for task success, latency, tool errors and cost.
+
 ## How to cite this talk
 
 Indika Wimalasuriya, "Observing AWS AgentCore with Datadog: End-to-End Observability for Autonomous AI", Conf42 Prompt Engineering 2026, October 29 2026. https://www.conf42.com/Prompt_Engineering_2026_Indika_Wimalasuriya_agentcore_datadog_observability

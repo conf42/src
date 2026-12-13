@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=UYXCPvNbVhw
 
 LLMs like ChatGPT and Bard revolutionize language processing but face security risks. My talk covers SecOps best practices, automation for data hygiene, and DevSecOps collaboration to secure LLMs and ensure a trustworthy AI ecosystem.
 
+## Key takeaways
+
+- Decouple LLM application front ends from one shared multi-tenant LLM back end, so data rights management and LLM-specific security are built once and reused by every bot or service.
+- Embeddings and vector databases must follow the same data lifecycle, retention, classification and protection rules as traditional relational and non-relational databases.
+- Prefer delegated access so metered model calls run with the end user's own identity and entitlements, and only retrieve data that user is allowed to see.
+- Add LLM-specific detections such as repeated prompt injection attempts to the SIEM, and encrypt prompts and responses at column level because they can hold PII and confidential data.
+- Run existing SAST, DAST and SCA tooling on LangChain, Semantic Kernel or LlamaIndex code, filter content on both input and output, and keep end-to-end logs to trace abuse, hallucination or injection.
+
 ## How to cite this talk
 
 Omer Farooq, "LLM SecOps", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Omer_Farooq_llm_secops

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=3HN5_EPdnV0
 
 Python skills aren't just for engineers--it's a powerful ally for UX teams, too. At Wheels, we've integrated python into our workflows to better support product development and innovation. This talk will discuss how the UX team uses python to enable better research, prototyping, and collaboration.
 
+## Key takeaways
+
+- A small Data Generator package of Python scripts produces realistic fake names, contacts, VINs and plate numbers as Excel files for Axure and Figma prototypes, replacing 30 to 60 minutes of hand-made data.
+- Rebuilding a design system style guide in Streamlit, with CSS and Python functions that emit HTML components, lets a partner data team host and follow UX standards on its own servers.
+- Qualitative research analysis grew from VADER sentiment and text metrics to topic modeling, Hugging Face models and custom spaCy entity tags that link product mentions to topics and emotions.
+- LLMs proved solid at zero-shot and few-shot classification of feedback, with guidelines to always pair them with a UX researcher and a move to local Llama models via Ollama for data safety.
+- Pick problems that are repetitive, error prone or draining, build for colleagues who may not code, and step back from ideas that cost more time than they save.
+
 ## How to cite this talk
 
 Liv McFarlin, "Python + UX Teams: Supporting Research and Innovation Smartly", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Liv_McFarlin_python_ux_innovation

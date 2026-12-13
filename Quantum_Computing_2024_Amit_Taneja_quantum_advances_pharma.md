@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=2h0dSACnruk
 
 Unveil how AI & Quantum Computing are revolutionizing drug discovery, slashing costs by 70% and accelerating market readiness. Join us to explore groundbreaking integrations shaping the future of pharmaceuticals. Don’t miss out on this cutting-edge innovation.
 
+## Key takeaways
+
+- Traditional drug discovery takes over a decade and often costs more than 2.6 billion dollars per drug, which AI-driven methods aim to cut.
+- Chemical and bioactivity databases such as ChEMBL and PubChem provide the training data for AI virtual screening and molecular docking of drug candidates.
+- A deep learning model applied to ChEMBL found previously unknown inhibitors of cancer-related enzymes, which lab assays confirmed as effective with favorable safety profiles.
+- AI can reduce drug research and development costs by up to 70% and speed responses to pandemics and new disease outbreaks.
+- AI drug discovery depends on high-quality standardized data, bias checks, validation by pharmaceutical domain experts and new regulatory approval paths.
+
 ## How to cite this talk
 
 Amit Taneja, "Quantum Advances in Pharma: Bridging AI and Quantum Computing for Drug Discovery", Conf42 Quantum Computing 2024, June 27 2024. https://www.conf42.com/Quantum_Computing_2024_Amit_Taneja_quantum_advances_pharma

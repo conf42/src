@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=oonsb29WAUg
 
 Dive into the heartbeat of product discovery! Join me in unlocking the power of a data-driven approach. From Uber to Revolut, my journey unveils how strategic data insights can transform product road mapping. Let's amplify your discovery process with actionable data for innovation that resonates!
 
+## Key takeaways
+
+- To avoid drowning in data during product discovery, start from the desired outcome and work back to which data actually matters.
+- Translate lagging business outcomes like revenue growth into leading product outcomes the team can influence, such as existing customers buying more or new segments starting to buy.
+- Pick metrics by life cycle stage: retention and DAU/WAU early on, sign-ups, conversion and acquisition cost while scaling, and ARPU, lifetime value and free-to-paid conversion when established.
+- Quantitative metrics explain what users do, while interviews, usability tests and support conversations explain why, so discovery needs both.
+- Netflix used viewing data for personalization and content acquisition, and Spotify built Discover Weekly and activity playlists after noticing users making workout playlists by hand.
+
 ## How to cite this talk
 
 Quoc Cuong Nguyen, "A data-driven approach to Product Discovery", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Quoc_Cuong_Nguyen_datadriven_product_discovery

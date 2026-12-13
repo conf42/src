@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=JT9mhxn8SgY
 
 Traditional APM tells you a request was slow. It won't tell you an agent burned 40k tokens narrating a wrong answer. Observability for AI agents needs new primitives: session traces across multi-step reasoning, tool attribution (which call cost what), and token budgets as first-class signals. This talk covers what we instrument at StackGen — spans that follow an agent through plan/gather/present, per-tool cost and latency, and evidence checks that show whether output was grounded — plus how we debug a bad session after the fact. You'll leave with an observability starter set that goes beyond dashboards into "why did this agent do that."
 
+## Key takeaways
+
+- Cost is the canary for misbehaving agents: put hard caps on steps and spend per tool, and alert when one session costs much more than the agent's recent average or makes far more tool calls than normal.
+- Trace each agent session in three labeled stages, plan, gather and present, stitching spans with OpenTelemetry and inspecting LLM trees in a tool such as Langfuse.
+- Only count a run as correct when the final answer cites what the gather step actually returned, since graders can score polished answers highly even when a tool call never happened.
+- Keep tool and agent names as metric labels but never session IDs in Prometheus, and log the same OpenTelemetry hex trace ID rather than a web framework request ID so logs and traces correlate.
+- Measure telemetry quality before agent quality: treat missing session IDs, token counts or evidence checks as unknown rather than passing, and export one debug zip per conversation for replay.
+
 ## How to cite this talk
 
 Sabith K Soopy, "You Can't Debug What You Can't See: Observability for AI Agents", Conf42 Observability 2026, September 10 2026. https://www.conf42.com/Observability_2026_Sabith_K_Soopy_agents_debugging_tracing

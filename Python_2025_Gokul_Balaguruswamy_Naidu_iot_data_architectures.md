@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=u0bazRHflA0
 
 Unlock the future of IoT with cutting-edge strategies! Learn how to harness scalable architectures, AI-driven analytics, and breakthrough security solutions to manage massive real-time data streams. From edge-to-cloud innovation to 5G-powered ecosystems, this talk is your gateway to IoT excellence.
 
+## Key takeaways
+
+- IoT systems are expected to exceed 30 billion devices by 2030, so pipelines need real-time stream processing with tools like Apache Kafka and orchestration with Apache Airflow.
+- Match storage to data type: MongoDB for unstructured data such as images and PostgreSQL for structured sensor logs, accessed from Python via pymongo and psycopg2.
+- Secure IoT traffic with TLS, authenticate devices with OAuth2 and JWT using Authlib, and use scikit-learn or PyTorch models to flag anomalies like excessive requests from one device.
+- Running models on the device with TensorFlow Lite and OpenCV cuts latency for edge use cases such as drones avoiding obstacles in milliseconds.
+- Grow an IoT idea in steps: prototype with Raspberry Pi GPIO, Paho MQTT, Flask and SQLite, then scale to cloud databases, asyncio and platforms like AWS IoT Core.
+
 ## How to cite this talk
 
 Gokul Balaguruswamy Naidu, "Revolutionizing IoT Data Management: Scalable, Secure, and Intelligent Architectures", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Gokul_Balaguruswamy_Naidu_iot_data_architectures

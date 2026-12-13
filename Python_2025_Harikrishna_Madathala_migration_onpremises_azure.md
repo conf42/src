@@ -12,6 +12,14 @@ This presentation, "Designing a Robust Architecture for Seamless and Efficient M
 
 By the end of the session, participants will gain actionable insights into designing a robust architecture that not only simplifies migration but also prepares their organizations for the dynamic, cloud-driven future. This presentation is suitable for IT professionals, cloud architects, and decision-makers involved in cloud adoption and migration initiatives.
 
+## Key takeaways
+
+- Assess hardware, software, network and applications before migrating, and set one clear objective such as cost, performance or disaster recovery to guide every later choice.
+- Pick a migration approach per workload: rehost by lift and shift, replatform with small changes, or re-architect onto cloud-native services such as Azure Kubernetes Service.
+- Azure Migrate is the central hub for moving workloads, Azure Database Migration Service moves databases with minimal downtime, and Azure Data Box ships very large datasets physically.
+- SAP HANA and S/4HANA migrations need high-performance storage plus failover design, combining Azure availability zones at a 99.99% SLA with cluster tools such as Pacemaker.
+- Microsoft's Cloud Adoption Framework structures a migration into strategy, plan, ready, adopt, govern and manage phases, with Azure Monitor and Azure Backup covering life after the move.
+
 ## How to cite this talk
 
 Harikrishna Madathala, "Designing a Robust Architecture for Seamless and Efficient Migration from On-Premises Infrastructure to Azure Cloud", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Harikrishna_Madathala_migration_onpremises_azure

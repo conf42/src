@@ -10,6 +10,14 @@ It is not an easy task to design and build systems in the cloud that involve Mac
 
 We will start by discussing some of the important concepts and patterns used in production environments and systems. As we discuss these concepts and patterns, we will provide a couple of practical solutions and examples on using the different features and capabilities of Amazon SageMaker to solve the different needs of data science and MLOps teams.
 
+## Key takeaways
+
+- Check existing tools before building from scratch: SageMaker Random Cut Forest covers anomaly detection, DeepAR covers forecasting and Amazon Personalize covers recommendations, often giving a working proof of concept in hours.
+- SageMaker's infrastructure abstraction sets instance type and count per step in one line of code, using larger transient instances for short training jobs that are deleted automatically when they finish.
+- Time is the main cost multiplier: a solution built in three hours beats one built in three months, because requirements, clients and budgets change while you build.
+- A few extra lines enable SageMaker Debugger rules such as loss not decreasing, automatic model tuning over hyperparameter ranges, and SageMaker Clarify SHAP-based feature explanations.
+- Deployment options include models inside Lambda, Lambda or API Gateway in front of an endpoint, Fargate containers and multi-model endpoints, while retraining can be automated with the Step Functions Data Science SDK or SageMaker Pipelines.
+
 ## How to cite this talk
 
 Joshua Arvin Lat, "Pragmatic Machine Learning and ML Engineering in the Cloud with Amazon SageMaker", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Joshua_Arvin_Lat_Pragmatic_Machine_Learning_and_ML_Engineering_Amazon_SageMake

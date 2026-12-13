@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=HW5gTJCUx3Y
 
 Unlock the future of enterprise innovation with SAP S/4HANA Cloud, SAP BTP, and SAP AI! Discover game-changing strategies to boost efficiency by 40%, slash IT costs by 25%, and leverage AI-driven insights for real-time decision-making. Learn how to transform operations and outpace the competition.
 
+## Key takeaways
+
+- SAP S/4HANA runs on HANA in-memory column storage and drops traditional aggregates and redundant tables, which can cut data storage requirements by up to 80 percent.
+- Integration between S/4HANA and SAP BTP uses the Cloud Integration Suite, API management and Integration Advisor to support synchronous and asynchronous A2A, B2B and API scenarios.
+- A hybrid deployment that keeps some components on premises while moving others to S/4HANA Cloud supports phased cloud migration without breaking business continuity.
+- SAP BTP serves both audiences: SAP Build Apps for low-code business users and SAP Business Application Studio for professional developers, plus pre-trained SAP AI business services such as document information extraction.
+- Consumption-based, pay-as-you-go and subscription pricing can be mixed, with customers reporting 30 to 40 percent lower total cost of ownership and ROI within 12 to 18 months.
+
 ## How to cite this talk
 
 Sravan Kumar Nendrambaka, "Shaping Enterprise Transformation: Innovations with SAP S/4HANA Cloud, SAP BTP, and SAP AI", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Sravan_Kumar_Nendrambaka_transformation_enterprise_sap

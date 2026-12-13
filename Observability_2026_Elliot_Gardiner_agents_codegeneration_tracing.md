@@ -18,6 +18,14 @@ Finally, we’ll build a deliberately simple, explainable trajectory grader that
 
 The goal is not another developer-productivity score. It is evidence you can inspect.
 
+## Key takeaways
+
+- Coding agents such as Claude Code and Codex behave like production systems: they call external APIs and MCP servers, consume constrained tokens, retry autonomously, carry degrading state and produce consequential commits.
+- The four golden signals map to agent sessions: traffic is prompts, tool calls and edits; errors are failed tests and reverted edits; latency runs from first prompt to passing tests and a reviewable change; saturation is context pressure, rate limits and concurrency.
+- A non-zero exit code is often not an error, like a grep that finds nothing or an install that recovers, so judge correctness against task intent, a relevant check, an observed result and a comparison.
+- Useful failure patterns to monitor are retry loops with the same failure, repeated edits with no tests, MCP calls falling back to shell commands, spend without progress, and review rework after the pull request.
+- Act on the signals: bake dependencies into environment bootstrap, right-size model and effort defaults, verify agent instruction file changes with data, and resize tasks when context keeps overflowing.
+
 ## How to cite this talk
 
 Elliot Gardiner, "Beyond Token Counts: Observability for AI Coding-Agent Trajectories", Conf42 Observability 2026, September 10 2026. https://www.conf42.com/Observability_2026_Elliot_Gardiner_agents_codegeneration_tracing

@@ -12,6 +12,14 @@ In this talk, Denis Galkin presents the architecture of a unified, plugin-based 
 
 Listeners will learn how standardizing internal tooling as a reusable SDK improves cross-application consistency, accelerates QA workflows, and reduces developer friction.
 
+## Key takeaways
+
+- Split an in-app debug menu into a stable shell owned by the framework, covering activation, the main screen, the tool list and navigation, and fast-changing content owned by the app as plugins.
+- The framework depends only on a small provider interface that returns Navigation 3 entries, so it never hardcodes which tools exist and has no switch statement deciding which screen to open.
+- Adding a new tool such as a feature flag switcher takes four app-side steps: a screen with its view model, a navigation key, registration in the provider and a menu item, without touching framework code.
+- Dev Mode was adopted without migration because it shipped before ad hoc debug menus spread, adding a plugin was easier than building a custom screen, and the developer who builds a feature also builds its plugin.
+- Define metrics like time to prepare a test scenario from day one and name a clear owner for the core, so plugin screens stay consistent and unused tools get removed.
+
 ## How to cite this talk
 
 Denis Galkin, "Building an Internal Mobile Platform: A Plugin-Based Dev Mode Framework", Conf42 Platform Engineering 2026, November 5 2026. https://www.conf42.com/Platform_Engineering_2026_Denis_Galkin_mobile_plugin_framework

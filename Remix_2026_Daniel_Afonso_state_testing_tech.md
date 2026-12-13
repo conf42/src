@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=CRzEAv1GzSI
 
 This talk will go over what changed in the past decade regarding testing Web applications. We will focus on practices, patterns, and library changes and learn what the future holds for us around test runners, testing libraries, mocking, production practices, and AI-based tools.
 
+## Key takeaways
+
+- Mocking is the top testing pain point in the State of JS survey, and Mock Service Worker has become the de facto answer, supporting REST, GraphQL and WebSocket.
+- JSDOM runs in Node and pretends to be a browser; Vitest browser mode runs component tests in a real browser again, costing only two to three seconds in one migration.
+- Moving to Vitest browser mode mostly means swapping imports, using getBy queries, dropping waitFor thanks to automatic retries, and deleting mocks for real browser APIs like localStorage.
+- Playwright leads end-to-end adoption with codegen, tracing and free parallelism, and end-to-end tools now also cover visual, API, component and accessibility testing.
+- Natural-language test tools like Midscene.js come close to self-healing tests when UI elements move, but they are slower because every step calls an LLM or VLM.
+
 ## How to cite this talk
 
 Daniel Afonso, "The 2025 State of JavaScript Testing", Conf42 Remix 2026, August 20 2026. https://www.conf42.com/Remix_2026_Daniel_Afonso_state_testing_tech

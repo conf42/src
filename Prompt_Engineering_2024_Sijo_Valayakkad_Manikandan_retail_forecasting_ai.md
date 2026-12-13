@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=In4O0C0BTAk
 
 Unlock the future of retail with AI-powered forecasting! Discover how prompt engineering revolutionizes demand prediction, boosts customer experience, and slashes costs. Learn from industry giants like Amazon and Kroger to stay ahead in an ever-changing market with cutting-edge predictive models!
 
+## Key takeaways
+
+- Retail forecasting needs differ by horizon: over 24 months drives product design and contracts, 3 to 24 months assortment planning, and 1 to 12 weeks staffing, replenishment and clearance.
+- Chain of thought prompts make the model walk through data preparation, model exploration and test evaluation so no critical forecasting step is skipped.
+- Tree of thought prompts compare traditional, machine learning and hybrid approaches such as ARIMA with XGBoost before recommending one for the data's seasonality and volatility.
+- Self refine prompts ask the model to build a SARIMA forecast, critique it with metrics like MAPE, spot underestimated holiday peaks and add exogenous variables to fix them.
+- Closed-ended prompts that name exact columns, steps and libraries like pandas, statsmodels and Plotly reduce hallucination and make generated EDA and preprocessing scripts usable.
+
 ## How to cite this talk
 
 Sijo Valayakkad Manikandan, "Optimizing Retail Forecasting Through Advanced AI Models: The Role of Prompt Engineering", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Sijo_Valayakkad_Manikandan_retail_forecasting_ai

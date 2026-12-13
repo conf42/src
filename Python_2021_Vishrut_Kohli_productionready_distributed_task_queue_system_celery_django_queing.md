@@ -10,6 +10,14 @@ We hear a lot about queuing technologies like Redis, RabbitMQ etc., but building
 
 In this talk, we will see how we can take advantage of Celery to build a Highly efficient, Resilient, transparent, and scalable set up to run at scale.
 
+## Key takeaways
+
+- Put bursty writes such as sensor events on a task queue and return 200 immediately, so the database consumes at its own pace instead of timing out on locks.
+- Choose RabbitMQ when you need persistence and many workers on different queues, and Redis when you want a quick, easy-to-run messaging broker.
+- Split work into a Celery pipeline of small tasks so bottlenecks can be scaled independently, each step gets fitting hardware, and retries resume from the last checkpoint.
+- Benchmark before optimising, then batch database-heavy tasks, run I/O-bound work on gevent or eventlet pools and CPU-bound work on prefork, and use -O fair for uneven task durations.
+- Make tasks self-healing with autoretry, max retries, exponential backoff, retry_jitter and acks_late, cap leaks with max-memory-per-child, and monitor with Flower.
+
 ## How to cite this talk
 
 Vishrut Kohli, "To build a production-ready distributed task queue system with celery", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Vishrut_Kohli_productionready_distributed_task_queue_system_celery_django_queing

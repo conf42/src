@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=F7P_NuoFYsk
 
 Discover how our startup leverages the Actor model with Golang and Kafka to revolutionize financial transaction processing. Dive into real-world applications and learn how to simplify and scale systems effortlessly, proving that the best concurrency is no concurrency.
 
+## Key takeaways
+
+- Concurrent updates to the same transfer, such as a compliance cancel racing a payment-received update, cause lost updates that leave the final status undefined.
+- Postgres SELECT FOR UPDATE fixes the race simply, but with 5-second processing at 100 operations per second it holds about 500 open transactions and can exhaust a small connection pool.
+- A Go mutex only protects a single node, so it fails as soon as requests for the same transfer reach different instances behind a load balancer.
+- Distributed locks in Zookeeper, etcd, Consul, Hazelcast or Redis bring hard problems: unpredictable ordering, acquisition and holding timeouts, lost locks after crashes and possible deadlocks.
+- Modelling a transfer as a finite state machine driven by commands, with one-at-a-time handling per transfer and a durable message store such as Kafka, removes the need for locks.
+
 ## How to cite this talk
 
 Nikita Melnikov, "Effortless Concurrency: Leveraging the Actor Model in Financial Transaction Systems", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Nikita_Melnikov_concurrency_actor_financial

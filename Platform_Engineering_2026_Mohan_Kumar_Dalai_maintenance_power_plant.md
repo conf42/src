@@ -16,6 +16,14 @@ Attendees will gain practical insight into what it takes to move from reactive m
 
 The goal is to provide engineers, architects, and platform practitioners with clear, practical takeaways for building and operating AI-driven maintenance systems that improve reliability, reduce maintenance friction, and support safer, more sustainable power generation.
 
+## Key takeaways
+
+- Most power plant failures develop gradually and leave warning signs, so condition-based maintenance asks what the equipment is telling us now instead of when it was last serviced.
+- A vibration rise can mean degradation, a recent startup, a load change, high ambient temperature or sensor drift; AI adds value by evaluating relationships between operating conditions rather than single readings.
+- For rotating machinery, models that learn what normal looks like for each machine at each load replace fixed thresholds, catching misalignment, imbalance and lubrication problems earlier with fewer false alarms.
+- Transformer health is judged from dissolved gas analysis trends compared against thousands of past cases, and the direction and persistence of change matter more than any single measurement.
+- During alarm floods AI should group related alarms and suggest likely causes while operators keep decision authority, and deployments should start from the maintenance problem rather than the model.
+
 ## How to cite this talk
 
 Mohan Kumar Dalai, "AI Maintenance Platforms for Reliable Power Plant Operations", Conf42 Platform Engineering 2026, November 5 2026. https://www.conf42.com/Platform_Engineering_2026_Mohan_Kumar_Dalai_maintenance_power_plant

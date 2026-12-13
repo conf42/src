@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=PLgKAeRkawI
 
 Let's explore how to build an SDK that stands the test of time and garners adoption from other developers. We'll delve into proven patterns, examine the long-term impact of early-stage mistakes on the software, and discover strategies to introduce changes without breaking users' code.
 
+## Key takeaways
+
+- Local databases with a few hundred rows hide N+1 queries and missing indexes, so capturing the REST call, the SQL query and its EXPLAIN plan catches performance problems before production.
+- One SDK per tech stack, hooking into each web framework and ORM, was easy to install but impossible to maintain, since every framework, ORM, driver or version change needed new code.
+- Stamping trace IDs into SQL comments and reading execution plans from database logs avoided ORM hooks but required reconfiguring and restarting databases, which breaks ephemeral test containers.
+- OpenTelemetry auto-instrumentation, enabled through environment variables, sends traces to a local collector with no application changes, and library authors own the integration when versions change.
+- Keep multi-language SDKs primitive and uniform, prefer gRPC and open standards over custom JSON protocols, run one shared test suite across languages, and assign a champion per language.
+
 ## How to cite this talk
 
 Adam Furmanek, "Lessons Learned From Maintaining SDK in Python for Three Years", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Adam_Furmanek_lessons_learned_maintaining_sdk_in_python

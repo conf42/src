@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=tLHli0K594g
 
 For years we have been creating APIs, opening our systems to other applications and users. Now, we can use all that functionality with the simplest of interfaces: Natural Language.
 
+## Key takeaways
+
+- Chat completion APIs are stateless, so the app must send the system message and the full conversation history with every request for the dialogue to evolve naturally.
+- With function calling, the model never calls your API itself: it returns a tool calls finish reason, your code runs the function, and you send back the result with the tool call ID.
+- Clear, short function descriptions and typed parameters let the model map a request like add 2 hours to Project Phoenix to the right project ID and arguments, while saving tokens.
+- Put the current date in the system message, otherwise relative dates like today or yesterday get resolved to the wrong year.
+- Return descriptive API errors to the model so it can explain failures, and expect SDKs to change fast; the Azure OpenAI Assistants feature stores instructions and functions server-side.
+
 ## How to cite this talk
 
 Ricardo Covo, "Unlocking LLM Potential: A Journey with APIs", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Ricardo_Covo_unlocking_llm_potential

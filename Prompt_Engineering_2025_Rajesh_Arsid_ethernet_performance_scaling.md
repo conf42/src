@@ -8,6 +8,13 @@ Video: https://www.youtube.com/watch?v=XVwTw5oj94g
 
 Prompt engineering at scale needs more than clever text it needs blazing-fast infrastructure. Learn how Ultra Ethernet and UALink boost throughput, reduce inference latency, and accelerate real-time LLM performance across distributed AI systems.
 
+## Key takeaways
+
+- Model parameters double every three to four months, stretching network bandwidth, latency, memory bandwidth and capacity, so interconnects have become an AI infrastructure bottleneck.
+- UALink is an open interconnect for scaling up: it links accelerators in a pod into one giant GPU with memory sharing, direct load-store and atomic operations.
+- Ultra Ethernet, from the Ultra Ethernet Consortium, handles scale-out between clusters with a new transport layer, better congestion control and enhanced RDMA.
+- Together, UALink speeds token passing between accelerators while Ultra Ethernet provides low-latency, high-throughput token exchange across very large GPU fleets.
+
 ## How to cite this talk
 
 Rajesh Arsid, "Scaling Prompt Engineering: How Ultra Ethernet and UALink Accelerate Token-to-Token Performance", Conf42 Prompt Engineering 2025, November 6 2025. https://www.conf42.com/Prompt_Engineering_2025_Rajesh_Arsid_ethernet_performance_scaling

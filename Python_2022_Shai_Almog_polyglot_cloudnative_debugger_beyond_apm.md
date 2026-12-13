@@ -10,6 +10,14 @@ Production bugs are the **WORST** bugs. They got through unit tests, integration
 
 This is 2021. There are better ways. With modern debugging tools we can follow a specific process as it goes through several different microservices and “step into” as if we were using a local debugger without interrupting the server flow. Magic is possible.
 
+## Key takeaways
+
+- APMs show that a service is slow or failing but not why, and adding logs means another trip through CI/CD and QA that can take hours per attempt.
+- Remote debuggers are unsafe in production because breakpoints block threads and expensive conditions can take down a server, and they only cover one machine.
+- Continuous observability flips monitoring: instead of instrumenting everything, you ask a specific question about a line of code and instrument only there, keeping overhead tiny.
+- With Lightrun, developers add logs, non-breaking snapshots and metrics such as counters and method duration from PyCharm or VS Code, routed through a server so they never touch production directly.
+- Short-lived Airflow workers can be debugged by attaching actions to a tag that every new agent inherits, while sandboxed conditions, PII redaction and blocklists keep it safe.
+
 ## How to cite this talk
 
 Shai Almog, "The Polyglot Cloud Native Debugger - Going Beyond APM", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_Shai_Almog_polyglot_cloudnative_debugger_beyond_apm

@@ -10,6 +10,14 @@ Python is the 2nd best language for everything. But the arrival of languages tha
 
 This talk will expose you to the different concurrency patterns available to a Python developer and their respective advantages.
 
+## Key takeaways
+
+- Concurrency overlaps tasks on one CPU by pausing one while another waits, while parallelism runs tasks at the same time on several CPUs.
+- Use asyncio or threading for I/O-bound work such as network calls, and multiprocessing for CPU-bound work such as heavy maths.
+- ThreadPoolExecutor runs requests on a pool of threads, but the operating system decides when each thread pauses, so any shared data must be made thread safe.
+- asyncio needs async and await all the way down, so plain requests must be swapped for an async client such as aiohttp.
+- Start with asyncio when async libraries exist because it is faster and lighter on memory, and fall back to threading for libraries without async support such as boto3.
+
 ## How to cite this talk
 
 Iyanuoluwa Ajao, "Three Python Concurrency Patterns: Choosing the Right One", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Iyanuoluwa_Ajao_python_concurrency_patterns

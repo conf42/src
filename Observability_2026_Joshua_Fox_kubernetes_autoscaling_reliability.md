@@ -27,6 +27,14 @@ This session explores how to build smarter, proactive scaling with a rich, multi
 
 Observability is only as valuable as the actions it enables. We will demonstrate how to build a unified controller that aggregates the telemetry layers into a state machine. By weighting different application signals and validating cluster state, the controller arbitrates between horizontal and vertical scaling, eliminating HPA/VPA conflict. We will show how to feed this multi-dimensional telemetry directly into the Kubernetes **InPlacePodVerticalScaling API**. Attendees will leave with the blueprints for translating deep observability directly into cluster optimization—mutating CPU and memory allocations on the fly without dropped connections or pod restarts.
 
+## Key takeaways
+
+- Kubernetes cost savings trade off against operational risk, so aim for the Pareto frontier and set the acceptable latency or downtime per dollar saved explicitly as SLOs and policy.
+- Average CPU hides microbursts while very fine-grained signals trigger wasteful scaling, and independent HPA and VPA decisions can contradict each other and cause scaling thrash.
+- Layer the telemetry: NVIDIA DCGM and cAdvisor at the infrastructure level, kube-state-metrics for pending replicas and HPA state, and eBPF or JVM signals such as garbage collection pressure to explain why a workload is under pressure.
+- In-place pod resizing, stable from Kubernetes 1.35, lets a pod get more CPU or memory without eviction, which helps stateful, cache-sensitive and slow-starting workloads.
+- A unified controller aggregates signals, arbitrates between horizontal, vertical and node scaling, enforces cool-down, and reconciles against telemetry so optimizations feed better bin packing instead of conflicting.
+
 ## How to cite this talk
 
 Joshua Fox, "Kubernetes Scaling for Savings and Stability:  Beyond HPA and VPA", Conf42 Observability 2026, September 10 2026. https://www.conf42.com/Observability_2026_Joshua_Fox_kubernetes_autoscaling_reliability

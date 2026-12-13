@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=NQl2tRTrY1Y
 
 What if we could leverage the advanced NLP techniques of LLMs to complete complex tasks that require up-to-date information, planning, and external tools? How can developers automate and scale these complex multi-step workflows? One effective solution is to leverage custom tools.
 
+## Key takeaways
+
+- An LLM alone cannot answer questions outside its training data, such as today's date or your remaining vacation days; an agent fills those gaps by calling tools like APIs, databases and web search.
+- Agents work in three stages: goal initialization and planning, tool calling to retrieve missing information, and learning and reflection through feedback from other agents or a human in the loop.
+- The ReAct paradigm puts the LLM in charge of reasoning and acting: it splits the goal into subtasks, picks tools, checks whether the output is good enough and repeats if not.
+- Multi-agent systems share learned experience and specialise per domain, but more agents mean more failure points, so add interruption, human supervision and feedback.
+- With LangGraph's create_react_agent, a Granite 3.1 8B Instruct model at temperature zero correctly chose between OpenWeatherMap, YouTube search and Ionic shopping tools.
+
 ## How to cite this talk
 
 Anna Gutowska, "AI Agents: Customizing AI to Your Needs", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Anna_Gutowska_ai_agents_customizing

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=eoXwZTQvZwE
 
 Dive into ‘Mastering Data Refinement’ with me! Learn to filter datasets using SQL queries in Python, amplified by the power of the Polars package. Elevate your skills for unparalleled data analysis.
 
+## Key takeaways
+
+- Polars is a DataFrame library written in Rust on the Apache Arrow memory model, built for speed and memory efficiency without a garbage collector.
+- Polars SQLContext lets you register DataFrames or LazyFrames as tables and query them with plain SQL, using eager=True to get a DataFrame back for small results.
+- scan_csv creates a LazyFrame that references the file instead of loading it, so a 200 million row dataset can be queried on a machine with far less memory.
+- sink_csv and collect with streaming enabled evaluate a lazy query in streaming mode, writing or returning large results without holding them all in memory.
+- Polars SQL supports common table expressions, joins, ORDER BY and LIMIT, but not every SQL operation, so check the user guide for the supported list.
+
 ## How to cite this talk
 
 Tom Levy, "Mastering Data Refinement: Unleashing the Power of SQL in Python using Polars", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Tom_Levy_data_refinement_sql_csv

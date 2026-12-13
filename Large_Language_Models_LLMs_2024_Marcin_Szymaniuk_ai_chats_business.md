@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=kmVB_-NmEkw
 
 Explore the intricacies of integrating ChatGPT into business systems with data privacy challenges, cost implications, and the strategic analysis required for successful integration. Learn about direct API integration, cost optimization, and customizing privately hosted models to fit your resources and needs.
 
+## Key takeaways
+
+- General-purpose embeddings place similar property descriptions almost on top of each other, so domain-specific RAG needs tested chunking, chunk context in metadata, and possibly fine-tuned embeddings.
+- Blend vector search with BM25 keyword search, Elasticsearch, internal databases and APIs, then rerank the combined results to pick the most promising context.
+- Use an LLM in a batch job to extract metadata users search for, such as whether an apartment has an elevator, from free-text descriptions and store it as queryable fields.
+- NeMo Guardrails detects hallucinations by asking the same question several times and checking whether the answers agree, at the price of extra API cost, latency and false positives.
+- Temperature 0 does not make LLMs deterministic, so test retrieval strictly, test LLM behavior where possible, and collect real user data in production.
+
 ## How to cite this talk
 
 Marcin Szymaniuk, "AI Chats: What Nobody Told You - The Conundrums of Business Integration", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Marcin_Szymaniuk_ai_chats_business

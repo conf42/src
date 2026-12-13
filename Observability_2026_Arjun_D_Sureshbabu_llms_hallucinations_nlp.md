@@ -16,6 +16,14 @@ The session further examines hallucination reduction strategies using Hybrid Uti
 
 Attendees will leave with an implementation blueprint, observability metrics, validation workflows, and an enterprise rollout checklist for building safer, auditable, and production-grade generative AI systems.
 
+## Key takeaways
+
+- A layered reliability pipeline for enterprise agents combines pre-generation guardrails, hybrid RAG retrieval, post-generation validation, human-in-the-loop review and continuous benchmarking.
+- Orchestration instructions that route each topic to a named tool, for example payroll questions to the payroll search tool, stop agents with many tools from picking the wrong one and hallucinating.
+- Row-level security or row access policies resolve the user at query time so an agent fetching payroll data only ever returns that employee's own records.
+- Hybrid retrieval pairs BM25 exact term matching with dense vector search for synonyms, then reranks and splits complex questions into sub-queries, and every answer should cite its source passages.
+- Expert review should score outputs on factual correctness, contextual relevance, hallucination severity and tone instead of thumbs up or down, and agents should decline when confidence falls below a set threshold.
+
 ## How to cite this talk
 
 Arjun D Sureshbabu, "Observability for Enterprise AI: Reducing NLP Hallucinations with HITL", Conf42 Observability 2026, September 10 2026. https://www.conf42.com/Observability_2026_Arjun_D_Sureshbabu_llms_hallucinations_nlp

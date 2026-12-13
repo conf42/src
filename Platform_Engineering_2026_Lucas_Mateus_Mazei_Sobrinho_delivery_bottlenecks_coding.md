@@ -10,6 +10,14 @@ AI coding tools radically change one part of software delivery: producing code. 
 
 This talk shows how platform teams can make those constraints visible before AI turns speed into larger queues. We will map the delivery path, identify signals that work is waiting rather than moving, and use platform capabilities—golden paths, paved CI/CD, policy as code, self-service environments, and delivery telemetry—to remove friction at the current constraint. AI is not the enemy; it is a stress test for the delivery system.
 
+## Key takeaways
+
+- A delivery system's throughput is set by its bottleneck, so optimizing any other stage, such as raising release capacity while review handles three changes a day, adds no finished work.
+- AI coding raises implementation capacity but lowers review capacity, because pull requests now carry larger diffs and whole features, piling up work waiting for review.
+- Clearing the review queue by approving carelessly only pushes defects downstream; count rework as another attempt at an existing outcome, not as new throughput.
+- Put deterministic quality gates and an AI reviewer feeding a bounded repair agent before human review, and use generators such as the NestJS resource generator so reviewers can skip mechanical code.
+- Measure AI cost per useful outcome across the whole path, pairing completed outcomes and age of unfinished work with escaped defects and rework, then find the next constraint and repeat.
+
 ## How to cite this talk
 
 Lucas Mateus Mazei Sobrinho, "Beyond AI Coding: The New Bottlenecks of Software Delivery", Conf42 Platform Engineering 2026, November 5 2026. https://www.conf42.com/Platform_Engineering_2026_Lucas_Mateus_Mazei_Sobrinho_delivery_bottlenecks_coding

@@ -16,6 +16,14 @@ Key lessons include designing prompts that balance healthcare domain specificity
 
 Attendees will learn practical prompt engineering techniques for regulated industries, strategies for AI-assisted architecture in complex integrations, and methods to accelerate compliance-driven solution delivery.
 
+## Key takeaways
+
+- The CMS supplemental benefit mandate required consolidating 102 benefit types from more than ten source systems for over two million Medicare Advantage members.
+- LLMs were used across the lifecycle: prototyping ETL logic, generating SQL for a dimensional health event data mart, and writing edge-case test scenarios for benefit utilization.
+- Prompts translated dense HIPAA and federal guidance into technical specifications and generated audit logging frameworks, with AI output iterated until it met security standards.
+- The AWS solution on EC2, Lambda, S3 and RDS delivered 100 percent on-time federal reporting, and prompt engineering cut development time by about 40 percent.
+- In regulated domains, put HIPAA terms and precise clinical and legal language into prompts, validate output against NIST and ISO, and refine prompts with domain experts.
+
 ## How to cite this talk
 
 Bandanawaz Mulla, "Prompt Engineering Healthcare Compliance: Automating 102 Benefits for 2M+ Members", Conf42 Prompt Engineering 2025, November 6 2025. https://www.conf42.com/Prompt_Engineering_2025_Bandanawaz_Mulla_healthcare_cloud_solutions

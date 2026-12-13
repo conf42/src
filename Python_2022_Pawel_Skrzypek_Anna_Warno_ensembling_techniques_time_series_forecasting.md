@@ -10,6 +10,14 @@ Presentation of the advanced ensemble techniques for time series forecasting. Th
 
 The Temporal Fusion Transformer and N-Beats forecaster will be ensembled using various techniques and the results will be presented in the live session. In the conclusion we will share some suggestions regarding design of efficient and robust time series forecasting solutions.
 
+## Key takeaways
+
+- Ensembling combines several forecasters to improve accuracy and robustness, and both top methods in the M4 competition relied on it in innovative ways.
+- ES-Hybrid scored each model by sMAPE after every epoch and kept the best models per time series, while N-BEATS ensembles up to 100 models trained on different data subsets, loss functions and horizons.
+- Simple ensemblers such as the mean over the best subset, the mean of the best models over the last k steps, or linear programming weights that are positive and sum to one usually beat the best single forecaster.
+- No single simple ensembling method wins on every metric or period, so the best choice varies across datasets.
+- A 1D CNN ensembler with residual connections, fed past errors and future predictions and trained with randomly masked forecasters, stays accurate when predictions go missing and clearly lowered MAE.
+
 ## How to cite this talk
 
 Pawel Skrzypek and Anna Warno, "Advanced ensembling techniques for time series forecasting", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_Pawel_Skrzypek_Anna_Warno_ensembling_techniques_time_series_forecasting

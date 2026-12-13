@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=KeAO1lgzoBQ
 
 Learn how to use Large Language Models to optimise workflows by automating repetitive tasks, boosting productivity. This talk illustrates suitable applications and example architectures to empower teams' self-service.
 
+## Key takeaways
+
+- Avoid committing to one LLM vendor or long upfront contracts, since the best model changes every few months and different use cases suit different models.
+- Publish a small library of real working examples for your business, plus a list of forbidden uses and prohibited data sources, so teams know what to emulate and what to avoid.
+- Local tools like Jan or Ollama run approved models on modern laptops with no remote API calls, keeping data on the device and making experiments nearly free.
+- A central retrieval augmented generation service where teams add their own personas, prompts and documents such as runbooks lets non-technical teams self-serve without writing code.
+- Keep a human over the loop because LLMs hallucinate and carry outdated knowledge, use them for templates rather than fine detail, and estimate token costs when enriching prompts with large documents.
+
 ## How to cite this talk
 
 Richard Finlay Tweed, "Maximizing Efficiency with AI Tools as Catalysts", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Richard_Finlay_Tweed_maximizing_efficiency_tools

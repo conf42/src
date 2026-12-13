@@ -11,6 +11,14 @@ Tired of unwanted SMS spam? Leverage powerful machine learning techniques to acc
 * Supervised learning algorithms for robust classification.
 * High accuracy and low false positives.
 
+## Key takeaways
+
+- A spam classifier starts with a diverse, manually labelled dataset of spam and ham messages, since label quality sets the ceiling for supervised learning.
+- Preprocessing removes special characters, numbers and punctuation, lowercases text, tokenizes it and drops stop words before vectorizing with CountVectorizer or TF-IDF.
+- TF-IDF weights words that are frequent in one message but rare across the dataset, which highlights the terms most indicative of spam.
+- Naive Bayes is a fast, simple baseline for text classification, while SVM with kernel functions handles data that is not linearly separable.
+- Accuracy misleads on imbalanced data, so evaluate with precision, recall and F1 using cross-validation, and keep false positives low so real messages are not filtered.
+
 ## How to cite this talk
 
 Ajay Krishnan Prabhakaran, "SMS Spam Detection Using Python", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Ajay_Krishnan_Prabhakaran_sms_spam_python

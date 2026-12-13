@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=vI1-ATx7tls
 
 Understand the problems and trade-offs you'll encounter when building an AI application on top of LLMs based on my learnings of building KushoAI, an AI agent used by 5000+ engineers to make API testing completely autonomous by leveraging LLMs.
 
+## Key takeaways
+
+- LLM APIs fail far more often than normal APIs, roughly 1 to 5 percent versus about 0.1 percent, and chained calls compound the error rate, so retries and timeouts belong in the app from day one.
+- Use battle-tested libraries such as Tenacity in Python, retry on NPM, or the LangChain retry output parser instead of writing retry and timeout logic yourself.
+- Validate structured LLM output with Pydantic or Yup and retry on failure, but move recurring mistakes like single quotes in JSON into the prompt so the first answer is right.
+- Stream short LLM tasks with server-sent events over your existing REST stack, and push multi-minute work to background jobs, starting with cron and moving to a task queue like RQ as you scale.
+- Treat evals as unit tests for prompt templates: tools like promptfoo compare inputs, models and cost, and can run in CI after every build.
+
 ## How to cite this talk
 
 Sourabh Gawande, "Building AI Applications with LLMs: Practical Tips and Best Practices", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Sourabh_Gawande_ai_applications_practical

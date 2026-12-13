@@ -17,6 +17,14 @@ Drawing on production work with a bandit-based verification layer routing across
 
 Attendees will leave with a clear framework for building verification layers that are more resilient than the agents they monitor.
 
+## Key takeaways
+
+- An LLM judge fails silently: a wrong verdict throws no error, and it carries position, verbosity and self-preference biases, with self-preference on Arena Hard ranging from minus 38 to plus 90 percent.
+- A weaker judge only works when the task has a cheap verification certificate such as running code or checking a query; for summaries, research or plans without one, the judge must be at least as strong as the agent.
+- Self-verification by the same model is largely fake checking, so verification must come from an independent source: a different model family, an external tool or a real outcome.
+- Averaging judges from one model family launders correlated bias; a panel of Claude, GPT and Gemini judges is useful because their disagreement marks exactly where system risk lives.
+- Route rather than vote: treat judge selection as a multi-armed bandit with Thompson sampling, running the expensive panel only on boundary or high-stakes cases and measuring the judge against ground truth forever.
+
 ## How to cite this talk
 
 Vsevolod Voropaev, "The Judge Problem: Why Your Agentic Verifier is Silently Rotting in Production", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Vsevolod_Voropaev_verification_agents_production

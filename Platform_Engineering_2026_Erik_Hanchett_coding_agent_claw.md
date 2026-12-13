@@ -12,6 +12,14 @@ In this session, we'll look at what AI agents can actually do today and how a "C
 
 You'll leave with practical and fun ways to start using one without having to build everything from scratch.
 
+## Key takeaways
+
+- A claw differs from a coding agent session by being always on, with full system access, persistent memory of your preferences, scheduled tasks, chat access from Slack, Telegram or Discord, and skills it learns over time.
+- Coding agents run a task and end, while a claw can host specialized agents, such as a code reviewer with its own skill files, tools, MCP servers and narrow prompt, invoked inside its sessions.
+- Useful scheduled patterns include a morning tech news digest with an audio recap, morning bug triage summaries, a PR babysitter, and a CI webhook that summarizes failures and notifies the owner.
+- Reaching a home-lab agent from a phone over Tailscale keeps the same memory everywhere, and autonomous trust modes can run hour-long tasks overnight, at the cost of heavy model credit use.
+- Security still matters: ClawHub once had 824 malicious skills, so run claws in an OS sandbox with deny rules, least-privilege cloud credentials and fleet-wide policies, and review everything they produce.
+
 ## How to cite this talk
 
 Erik Hanchett, "Beyond the Claw: Building Your Personal Coding Agent", Conf42 Platform Engineering 2026, November 5 2026. https://www.conf42.com/Platform_Engineering_2026_Erik_Hanchett_coding_agent_claw

@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=eilVdQQgo9Q
 Studies show that DevOps teams spend as much as 55% of their time on system and operational tasks.
 In this talk, we'll use Pythonic Jupyter Notebooks to automate common DevOps tasks, and introduce a repository with hundreds of prebuilt Connectors and Actions to get started immediately.
 
+## Key takeaways
+
+- Application support and operations can take up to 55% of developer time, and up-to-date runbooks cut mean time to resolution, improve escalations and speed up onboarding.
+- Jupyter notebooks make good runbooks because they are collaborative, plain Python with no YAML or DSL, and interleave executable steps with markdown explaining each step.
+- A Kubernetes health check runbook lists pods, pulls their logs, scans the last hour for warnings and posts them to Slack, three of its four actions being prebuilt in unSkript.
+- Hitting AWS service quotas such as 5 Elastic IPs per region silently breaks automation, so a runbook can flag quotas above 50% usage and request an increase through the API.
+- AWS has 222 service names and about 2,600 service quotas; iterating over all of them daily and exporting to Google Sheets turns hidden quota codes into a searchable list.
+
 ## How to cite this talk
 
 Doug Sillars, "Automate your CloudOps and Spend Less Time Doing Operations", Conf42 Python 2023, March 9 2023. https://www.conf42.com/Python_2023_Doug_Sillars_automate_cloudops_operations

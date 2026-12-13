@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=d8d9orr7WQQ
 
 What if you could take all your big data problems and shrink them down into small data problems so that you can process everything faster with less memory and constant query times? Data sketching applies theoretical math to computing to make slow big data problems into fast small data problems.
 
+## Key takeaways
+
+- Sketches are small, stateful streaming structures of a few kilobytes that read each item once and give approximate answers orders of magnitude faster than exact queries.
+- Unlike LLM guesses, sketch estimates come with mathematically proven error bounds, so you know how far the approximation can be from the truth.
+- Sketches can be merged without losing accuracy, which solves non-additive problems such as counting unique products across several stores without costly shuffles.
+- A count-min sketch hashes each item into a 2D array of counters and returns the minimum count; more buckets or more hash functions reduce collision errors.
+- Apache DataSketches offers cross-language sketches with a pip-installable Python library, and sketch functions also exist in Druid, PostgreSQL, Hive, Pinot and Spark.
+
 ## How to cite this talk
 
 Tun Shwe, "Sketching Algorithms: Making Sense of Big Data in a Single Stroke", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Tun_Shwe_sketching_algorithms_big_data

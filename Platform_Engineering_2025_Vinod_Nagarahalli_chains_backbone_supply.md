@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=3YKxzKke4YY
 
 Legacy ERP is killing your AI ambitions. Learn how platform engineering can modernize ERP into a unified, composable backbone unlocking AI-driven forecasting, predictive maintenance, and autonomous planning. If you're building intelligent supply chains, this is your blueprint.
 
+## Key takeaways
+
+- Legacy ERP blocks AI in supply chains through fragmented customized processes, data that is incomplete and siloed, and rigid architecture that turns every integration into a costly project.
+- Apply platform engineering to ERP by splitting it into microservices for finance, procurement, planning and logistics, exposing versioned APIs first, and replacing batch jobs with event-driven processing.
+- A unified ERP with a common data model connects S/4HANA with modules such as Ariba, EWM, TM and IBP plus PLM, MES and LIMS systems, turning a system of record into a system of intelligence.
+- IoT sensor data on temperature, vibration and pressure, contextualized in ERP and analyzed by machine learning, enables predictive maintenance during planned downtime with spare parts ordered in advance.
+- Start AI-ready ERP work with data governance and quality, focus on high-impact domains instead of boiling the ocean, and manage AI model versioning, monitoring and retraining as ongoing work.
+
 ## How to cite this talk
 
 Vinod Nagarahalli, "Modern ERP as the Platform Backbone for Scalable, AI-Driven Supply Chains", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Vinod_Nagarahalli_chains_backbone_supply

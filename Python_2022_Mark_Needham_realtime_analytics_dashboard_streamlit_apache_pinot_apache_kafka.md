@@ -14,6 +14,14 @@ After introducing each of these tools, we’ll stream data into Kafka using its 
 
 This session is aimed at application developers and data engineers who want to quickly make sense of streaming data.
 
+## Key takeaways
+
+- Real-time user-facing analytics needs data queryable within seconds of arrival, millisecond query latency and high query concurrency, as in Uber Eats restaurant and LinkedIn profile-view dashboards.
+- The pipeline reads the Wikimedia recent changes server-sent events feed with an SSE client in Python, and a Kafka producer publishes each event to a topic, flushing every 100 messages.
+- A Pinot real-time table needs a schema of dimension, metric and date-time fields, plus a stream config naming the Kafka topic and broker and a segment size.
+- Docker Compose can run Zookeeper, Kafka and the Pinot controller, broker and server locally, and the Pinot Data Explorer shows row counts growing as events stream in.
+- A Streamlit app queries Pinot with SQL through its Python client, loads results into pandas, draws Plotly charts and auto-refreshes every 5 seconds, with drill-down by user.
+
 ## How to cite this talk
 
 Mark Needham, "Building a real-time analytics dashboard with Streamlit, Apache Pinot, and Apache Kafka", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_Mark_Needham_realtime_analytics_dashboard_streamlit_apache_pinot_apache_kafka

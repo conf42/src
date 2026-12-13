@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=YD6S68UqGyc
 
 Dive into Python’s peculiar packaging woes, the breakthrough of a GIL-free future, and how AI is turbocharging CPython. This talk unpacks challenges, showcases innovations, and explores how Python is gearing up to stay the dominant programming language for decades to come.
 
+## Key takeaways
+
+- For dependency specification pyproject.toml is now the standard, but the tooling landscape still has around ten competing tools.
+- Pinning a version is only reliable on PyPI, which forbids re-uploading a version; packages from other registries, such as PyTorch's, need hash pinning for reproducibility.
+- pip-tools expects a lock file generated separately on each platform, and Poetry lacked a built-in upgrade command and once corrupted its cache on interrupted or parallel installs.
+- conda is notoriously slow and conda-lock ships an outdated vendored Poetry; use the libmamba solver, or consider Pixi instead.
+- uv is fast enough to run inside direnv and fixes many of these pain points; occasional breakage from its pre-release format changes costs far less time than the alternatives.
+
 ## How to cite this talk
 
 Dmitriy Volkov, "Python packaging for busy people", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Dmitriy_Volkov_packaging_busy_people

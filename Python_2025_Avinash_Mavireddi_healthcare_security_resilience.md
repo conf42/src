@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=7AxmDUx5KgM
 
 Discover how cutting-edge data architectures, zero-trust security, and AI-driven innovations are revolutionizing healthcare. Learn to cut attacks by 94%, slash costs, and boost compliance—all while transforming patient care with edge computing and blockchain. Actionable insights await!
 
+## Key takeaways
+
+- Healthcare data generation outpaces storage capacity growth by about 25% a year, with large hospital networks processing up to 665 TB of patient data annually.
+- Zero trust architecture cut successful lateral movement attacks by 94.3% and data exfiltration attempts by about 89% in healthcare settings.
+- Federated learning lets institutions train shared AI models without moving patient data, reducing data transfer volume by about 91% while preserving privacy.
+- Legacy systems over 10 years old run in 76% of healthcare institutions and eat 60 to 80% of IT budgets, leaving little room for modernization.
+- Phased deployments succeeded 91.7% of the time versus 43.2% for big-bang rollouts, and strong stakeholder engagement and training drove adoption.
+
 ## How to cite this talk
 
 Avinash Mavireddi, "Transforming Healthcare Security: A Data-Driven Approach to Zero Trust and Digital Resilience", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Avinash_Mavireddi_healthcare_security_resilience

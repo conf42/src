@@ -12,6 +12,13 @@ QML is providing techniques like QSVM, QNN, Quanvolutional NN, QTL.
 
 Thus the application of QML is helping the Quantum computing professionals to build Quantum computing solutions.
 
+## Key takeaways
+
+- Quantum machine learning uses superposition and entanglement for parallel processing, and fits especially well when the data is itself quantum, such as classifying particles at subatomic scale.
+- QML techniques include quantum support vector machines, quantum neural networks, quanvolutional networks, quantum transfer learning, quantum GANs and Grover search based methods.
+- Qiskit offers QML libraries with feature maps like ZZFeatureMap, PennyLane from Xanadu connects Python ML code to many quantum backends, and TensorFlow Quantum suits teams already on TensorFlow.
+- QML research dates back to 1995, with milestones such as D-Wave's 2009 image recognition demo and the 2013 Google and NASA quantum AI lab, and roughly 1,200 papers a year recently.
+
 ## How to cite this talk
 
 Karthiganesh Durai, "QML - The next big thing", Conf42 Quantum Computing 2023, June 29 2023. https://www.conf42.com/Quantum_Computing_2023_Karthiganesh_Durai_qml_next_big_thing

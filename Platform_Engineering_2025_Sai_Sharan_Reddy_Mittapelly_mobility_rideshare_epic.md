@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=G4UG39WMxqc
 
 Building fault-tolerant platforms handling 6.5M daily patient records? Learn how we engineered Epic-rideshare integration with <3s latency, 99.97% uptime, and HIPAA compliance. Real microservices war stories from healthcare's most critical systems!
 
+## Key takeaways
+
+- An integration layer between Epic SMART on FHIR APIs and rideshare APIs like Uber and Lyft acts as translator and security guard, since consumer rideshare APIs have no built-in protection for medical data.
+- Fault tolerance means switching instantly to another rideshare provider when one goes down, so a patient's ride to dialysis or chemotherapy is never interrupted.
+- The microservices stack uses Kafka for real-time ride and appointment events, PostgreSQL for transactions and audit data, and Redis for instant lookups such as wheelchair access needs.
+- Observability separates technical signals from clinical ones, with custom SLOs tied to medical schedules, because a late dialysis ride is a clinical problem, not just an IT one.
+- At a Chicago hospital the integration cut dialysis no-shows sharply and saved clinicians about 20 hours a month of manual transport coordination, while ML predictions reduced no-shows by 42%.
+
 ## How to cite this talk
 
 Sai Sharan Reddy Mittapelly, "Building Resilient Healthcare-Mobility Platforms: Engineering Epic-Rideshare Integration at Scale", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Sai_Sharan_Reddy_Mittapelly_mobility_rideshare_epic

@@ -12,6 +12,13 @@ As we get older, we forget how to fall down, how to play, how to explore and be 
 
 Most recently I'm diving into two new technologies - distributed databases and javascript and I invite you to join me and my inner child, who really wants to be a unicorn, as we explore rainbows, build mountains, and tear it all down again with joy, curiosity, and eagerness. I will provide specific examples, from using editors to troubleshooting issues, and conclude with practical recommendations on getting started, becoming a unicorn, and conquering the world.
 
+## Key takeaways
+
+- Learning something new as an adult is harder mainly because of a learned fear of failing in front of others, so accept that you will fall down and practise getting back up.
+- Bravery is moving forward despite fear: acknowledge the fear, break the big problem into bite-sized pieces, make a short plan and start.
+- Research gathered by the National Institute for Play links play to better health, relationships, learning and innovation, so book time for play in your calendar.
+- Keep an explorer's mindset by staying curious, listening a lot, asking questions, treating learning as fun and developing a beginner's mind.
+
 ## How to cite this talk
 
 Rain Leander, "Regress to Progress: A Child’s Mindset for Growth", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_Rain_Leander_regress_progress_childs_mindset_growth

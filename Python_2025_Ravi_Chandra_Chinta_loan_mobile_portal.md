@@ -8,6 +8,13 @@ Video: https://www.youtube.com/watch?v=orodWcDYrb0
 
 Discover how we transformed loan applications with a cutting-edge, mobile-first borrower portal! Learn how Python-powered innovations slashed processing time by 40%, boosted customer satisfaction by 35%, and delivered seamless, scalable solutions. Perfect for anyone modernizing financial platforms!
 
+## Key takeaways
+
+- A legacy loan portal without real mobile support saw a 60% abandonment rate among mobile users, which made a mobile-first redesign the top priority.
+- The new portal rests on an adaptive interface for phone, tablet and desktop, intelligent document processing with MuleSoft IDP plus e-signatures, and a real-time loan dashboard for borrowers.
+- After the redesign, average application time fell from 25 minutes to under 15, support calls dropped by 40% and customer satisfaction rose by 35%.
+- Real-time status updates and clear communication built borrower confidence and cut application errors, while a continuous feedback loop kept the portal evolving with user behavior.
+
 ## How to cite this talk
 
 Ravi Chandra Chinta, "Transforming Loan Applications with a Mobile-First Borrower Portal", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Ravi_Chandra_Chinta_loan_mobile_portal

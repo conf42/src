@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=HgmBVS06BDc
 
 Transform your platform with caching that thinks for itself! 83% latency drop, 6.5x user growth, 97% hit rates—all automated. Get the blueprints for self-healing infrastructure that eliminates toil and empowers developers. Production-proven strategies revealed
 
+## Key takeaways
+
+- Traditional caching falls short because static TTLs either expire data too soon or serve stale results, scaling is manual and reactive, and observability arrives only after users complain.
+- Layer caches from database caches through distributed key-value stores like Redis and in-memory application caches to edge caches, so no single tier becomes a bottleneck.
+- Update caches from event streams rather than polling, enabling asynchronous warming, real-time coherency and rebuilding state from event logs after a failure.
+- Machine learning makes caching proactive through predictive cache warming, adaptive TTLs based on data volatility, anomaly detection, and reinforcement learning to tune eviction.
+- Make caching self-service: developers should add it to an endpoint with an annotation or config change, backed by dashboards showing hit ratios and P50, P95 and P99 latency.
+
 ## How to cite this talk
 
 Shailin Saraiya, "Building Self-Healing Cache Infrastructure: How Platform Engineering Reduced Latency by 83% While Scaling to Millions", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Shailin_Saraiya_cache_millions_latency

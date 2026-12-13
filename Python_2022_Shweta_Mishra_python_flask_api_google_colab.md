@@ -10,6 +10,14 @@ While working on a project, if you want to create an API for your portfolio site
 Google Colab on other hand, provides a virtual machine with unlimited computational capacity. However, while using it we cannot access the localhost as we do on our local machine.
 We can build and get the URL of a complete flask application on Google Colab.
 
+## Key takeaways
+
+- Google Colab lets you build a Flask app without installing libraries and dependencies on your own machine.
+- Create the templates folder with mkdir -p templates and write the page into it with the %%writefile cell magic, since Flask's render_template looks there.
+- Colab cannot serve localhost to your browser, so pyngrok tunnels the Flask port, 5000 in the demo, to a public URL you can share for testing.
+- ngrok now requires an authentication token from your ngrok account, and a free tunnel URL stays available for a limited time of about six hours.
+- Run the Flask app in a separate thread so the notebook cell returns, and map routes such as / or /about to the matching HTML template.
+
 ## How to cite this talk
 
 Shweta Mishra, "Building Python Flask API in google colab", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_Shweta_Mishra_python_flask_api_google_colab

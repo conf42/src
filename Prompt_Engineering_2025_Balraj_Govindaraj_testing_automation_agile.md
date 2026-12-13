@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=fDGvgGjekDk
 
 Discover how codeless automation and prompt engineering transform manual testers into automation leaders. Learn a proven framework that preserves domain expertise, accelerates CI/CD, and unleashes the true potential of QA in agile organizations
 
+## Key takeaways
+
+- Script-based tools like Selenium and Cypress shut out many manual testers, while codeless platforms with AI prompts let them turn domain expertise into executable tests.
+- A four-phase framework guides the shift: platform evaluation, knowledge transfer, standardization with reusable prompt libraries and templates, then scaling into CI/CD.
+- Choose codeless tools with AI-native test generation, self-healing locators, Jira and CI/CD integration and export options, and avoid tools that merely hide code.
+- Testers already write intent in plain language, so prompts like finding the submit button even when its ID changes become locators and assertions directly.
+- In an insurance project, suites triggered from GitHub Actions and Azure DevOps ran 80 percent of regression checks automatically within three sprints.
+
 ## How to cite this talk
 
 Balraj Govindaraj, "From Manual Testing to Prompt Mastery: How Codeless Automation and AI Prompts Empower Testers in Agile Transformation", Conf42 Prompt Engineering 2025, November 6 2025. https://www.conf42.com/Prompt_Engineering_2025_Balraj_Govindaraj_testing_automation_agile

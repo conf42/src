@@ -12,6 +12,14 @@ This presentation, the topic is another child of curiosity, an intersection betw
 
 The presentation will dive into the field exploring Quantum Gravity and how Quantum Computing can be a boon to the research going on in the field. We'll explore the research done and the current works going on in, and around globe and the potential this topic has which will help open a completely new world of possibilities and potentially leading us to the Theory of Everything.
 
+## Key takeaways
+
+- Quantum gravity seeks to unify quantum physics with general relativity, predicting a graviton particle, and gravitational wave astronomy is one route to testing it experimentally.
+- Gravitational wave detectors like LIGO use laser interferometers with 4 km arms, limited by Earth's curvature, which is why the space-based LISA mission is planned.
+- A global network of detectors, including LIGO, Virgo, KAGRA, GEO600 and the planned LIGO-India, lets scientists separate a real signal common to all sites from local seismic and other noise.
+- Quantum shot noise from vacuum fluctuations limits detector sensitivity, and squeezed light, including frequency-dependent squeezing, is used to improve the signal-to-noise ratio.
+- Quantum computing could help through quantum signal preprocessing before measurement, researched at GEO600, and quantum machine learning for postprocessing to isolate signals more accurately.
+
 ## How to cite this talk
 
 Archit Srivastava, "In Ignotis : An introduction to Quantum Computing & Astrophysics", Conf42 Quantum Computing 2023, June 29 2023. https://www.conf42.com/Quantum_Computing_2023_Archit_Srivastava_in_Ignotis_introduction_astrophysics

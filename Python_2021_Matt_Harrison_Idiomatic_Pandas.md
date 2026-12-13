@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=PHhOTEYDvHQ
 Pandas can be tricky, and there is a lot of bad advice floating around. 
 This talk will cut through some of the biggest issues I've seen with Pandas code after working with the library for a while and writing two books on it.
 
+## Key takeaways
+
+- Picking correct dtypes, small integers like int8 and int16, float16, category for low-cardinality strings and real datetimes, cut a fuel economy DataFrame from about 19 MB to about 8 MB.
+- Keep the cleanup in one chained tweak function that turns raw CSV data into clean data, so every step reads like a recipe and the result can be traced back to the source.
+- Chaining with assign avoids SettingWithCopyWarning, and pipe calls can display or capture intermediate DataFrames for debugging.
+- The inplace parameter rarely works in place or saves memory, so prefer chaining and plan for three to ten times the DataFrame's size in RAM.
+- Avoid apply for numeric work: a vectorized multiply ran about 50 times faster, and where, np.select or isin beat apply in most cases except string operations.
+
 ## How to cite this talk
 
 Matt Harrison, "Idiomatic Pandas", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Matt_Harrison_Idiomatic_Pandas

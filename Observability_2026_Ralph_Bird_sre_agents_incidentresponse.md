@@ -14,6 +14,14 @@ We've faced this kind of transition before. Civil aviation automated huge parts 
 
 This talk looks at what "owning" an incident means when you didn't write the code and an agent already tried and failed to fix it, and lays out what observability and incident tooling needs to provide to make that ownership possible, from helping you to train for the big one, to providing you with support when it happens.
 
+## Key takeaways
+
+- As agents take over coding and shipping, teams will own more services than they wrote, such as ten engineers running thirty services, yet humans still own the incidents agents cannot fix.
+- The automation paradox means that once SRE agents handle routine incidents, responders get rusty and meet the hardest incidents cold, with less context and higher stakes.
+- Borrow from aviation, NASA and security red teams: schedule recurrent, realistic practice such as game days, drills and chaos engineering aimed at the specific faults that would hurt your systems.
+- Learn how your tools fail, especially agents that are confidently wrong, since misunderstanding automation, as in the Aeroflot Flight 593 crash, turns a recoverable situation into a disaster.
+- Build SRE agents as both autopilot for minor, well-understood incidents and co-pilot for complex ones, and use agents to read unfamiliar code bases, not only to write code.
+
 ## How to cite this talk
 
 Ralph Bird, "AI Coded It, AI Shipped It, Who Owns It?", Conf42 Observability 2026, September 10 2026. https://www.conf42.com/Observability_2026_Ralph_Bird_sre_agents_incidentresponse

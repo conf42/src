@@ -10,6 +10,14 @@ This presentation is based on my master's thesis in the field of mathematics edu
 
 Therefore, the idea is to pass on these lessons so that other educators can try to implement different experiences in their classes.
 
+## Key takeaways
+
+- Students rarely hate math; they struggle to see where concepts apply, so repetitive abstract exercises push many to fail or drop out.
+- Connecting math to things students build, such as a parabola as a game character's jump or rhythm in music, turns abstract formulas into practice and theory together.
+- Proprietary math software is costly in developing countries, often English-only and needs newer hardware, so open tools that run on Linux suit schools better.
+- Python offers a full path for teachers: Python Tutor to visualise code, turtle for Logo-style geometry, the math and itertools modules, BlockPy for blocks, Pygame and Jupyter notebooks.
+- A snake game of about 100 lines, built in roughly 90 minutes, teaches vectors, speed and direction without students noticing they are doing math.
+
 ## How to cite this talk
 
 Jeronimo Medina Madruga, "How to use Python to create better math lessons", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_Jeronimo_Medina_Madruga_create_better_math_lessons

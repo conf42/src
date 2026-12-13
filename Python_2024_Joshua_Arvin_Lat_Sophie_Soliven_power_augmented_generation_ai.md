@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=A-CVWM4P8Sw
 
 More companies globally have started to utilize Retrieval Augmented Generation (RAG) to significantly enhance their AI-powered applications. In this session, we will take a closer look at how RAG works, and we will demonstrate how to implement a RAG-powered chatbot using Python.
 
+## Key takeaways
+
+- LLMs suffer from bias, hallucination, high compute cost, misuse risk and poor explainability, which matters most in healthcare, finance and legal applications.
+- Customising a foundation model ranges from prompt engineering, the easiest, through RAG and fine-tuning to building your own model, the hardest.
+- RAG retrieves relevant chunks from an external knowledge base and adds them to the query, improving answers and reducing hallucinations without changing model weights.
+- Naive RAG indexes, retrieves and generates but suffers low precision and recall, so advanced RAG adds pre- and post-retrieval steps and modular RAG lets modules be swapped.
+- A self-hosted LLM can be deployed to a SageMaker inference endpoint in a few lines of Python, then PDFs in S3 processed with Textract, LangChain and FAISS give answers grounded in company documents.
+
 ## How to cite this talk
 
 Joshua Arvin Lat and Sophie Soliven, "Unleashing the Power of Retrieval Augmented Generation to enhance AI-powered Applications", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Joshua_Arvin_Lat_Sophie_Soliven_power_augmented_generation_ai

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=GZff7pUS35k
 
 Istio: A Game-Changer for Microservices. In today's fast-paced tech world, effective microservices management is essential. This talk dives deep into Istio Observability (O11y), showcasing how it accelerates development, enhances quality, and drives market competitiveness.
 
+## Key takeaways
+
+- Istio is a service mesh layer added transparently to microservices that provides traffic routing rules, load balancing, failover and fault injection for chaos engineering.
+- The Istio control plane, istiod, combines Pilot to configure proxies at runtime, Citadel to issue and rotate certificates, and Galley to validate and distribute configuration.
+- Envoy sidecar proxies form the data plane, handle all service-to-service traffic, and automatically expose detailed metrics on a Prometheus endpoint.
+- Key Istio metrics to watch are istio_requests_total for request counts, request duration in milliseconds, and request and response bytes for payload sizes.
+- Once the Kubernetes integration scrapes these metrics, NRQL queries in New Relic can chart request volume per minute, request duration and the share of 200 versus 404 response codes.
+
 ## How to cite this talk
 
 Siddhartha Khare, "The Road Ahead: Istio Observability", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Siddhartha_Khare_istio_observability_road

@@ -25,6 +25,14 @@ By the end of the talk, I will make sure that:
 •	How do complex systems move in time in the stock market?
 I promise you; it is an interesting one!
 
+## Key takeaways
+
+- Centrality identifies the most important nodes: degree marks the most connected, closeness the fastest communicating, and betweenness the most influential bridges.
+- Network analysis entered finance after the 2008 crisis, when the architecture of financial links was seen to shape systemic risk, leading to stock correlation and interbank networks.
+- With yfinance and NetworkX's from_pandas_edgelist, institutional holders of Tesla and Google become a graph linking each fund to the companies it owns.
+- Convert ETF prices to daily log returns before computing a pandas correlation matrix, then turn it into an edge list; a seaborn clustermap alone hides volatility and structure.
+- Dropping edges with absolute correlation below 0.5 removed 530 of 741 edges, and a Fruchterman-Reingold layout plus a minimum spanning tree reveals clusters of equities, bonds, commodities and currencies.
+
 ## How to cite this talk
 
 Kalyan Prasad, "Financial Network Analysis using Python", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_Kalyan_Prasad_financial_network_analysis

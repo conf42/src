@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ASBY-UrPFv8
 
 Learn how to slash RAG query times from 12s to <2s while serving 10K+ users! Discover battle-tested patterns from 50+ enterprise deployments that cut costs 60% and deliver 400% ROI. Platform engineers: master the infrastructure secrets behind production AI systems that actually work at scale!
 
+## Key takeaways
+
+- Enterprise RAG at scale rests on distributed vector databases such as Weaviate or Pinecone sharded across nodes, intelligent load balancing, hybrid hot and cold storage, and Kubernetes scaling each component independently.
+- Cutting RAG query times from 8 to 12 seconds to under two needs query-level and embedding-level caching, hierarchical retrieval that filters before fine-grained ranking, and GPU-accelerated search.
+- Route lightweight queries to small or open-source LLMs and reserve premium model API calls for complex, high-value requests to balance speed and cost.
+- Benchmark end-to-end latency under load, retrieval accuracy against ground truth, peak throughput, resource utilization and cost per query before taking a RAG system to production.
+- Secure RAG pipelines with zero trust between components, embeddings encrypted at rest and in transit, OAuth 2.0 or OIDC authentication with role-based access, and masking of sensitive data in logs.
+
 ## How to cite this talk
 
 Srinivas Chennupati, "Building Production-Ready RAG Systems: Platform Engineering Strategies for Enterprise Knowledge Infrastructure", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Srinivas_Chennupati_knowledge_rag_strategies

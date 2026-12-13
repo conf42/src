@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=UI4rQc-VOxE
 
 What is it & why IT will be the most pressing topic as it's where the future is created. It's what Einstein was working on when he died. More on the latest with Bohr, Susskind (lately), Schroedinger...etc. It's where many future discoveries will come from. Is it what links us all together?
 
+## Key takeaways
+
+- Entangled particles can no longer be described independently, so measuring one determines the other, and loss of that shared quantum state, called decoherence, is a main source of quantum computer errors.
+- Entanglement is correlation rather than communication, which is why what Einstein called spooky action at a distance does not violate relativity.
+- John Clauser's Bell inequality experiments with entangled photons confirmed that quantum entanglement is real, answering the Einstein-Podolsky-Rosen claim that quantum theory was incomplete, and earned a share of the 2022 Nobel Prize.
+- ChatGPT reached 100 million monthly users in about two months, compared with nine months for TikTok, 30 for Instagram and 70 for Uber.
+- Vector embeddings place similar images, text or video near each other, and combining vector similarity with SQL filters such as price and city enables searches like finding a similar house in another location.
+
 ## How to cite this talk
 
 Rich Niemiec, "Entanglement and a Quantum Computing Future", Conf42 Quantum Computing 2024, June 27 2024. https://www.conf42.com/Quantum_Computing_2024_Rich_Niemiec_quantum_entanglement_future

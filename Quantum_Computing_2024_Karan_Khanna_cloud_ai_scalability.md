@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=q_n5AGc6eM8
 
 Discover how Gen-AI, projected to add $15.7 trillion to the global economy by 2030, is revolutionizing industries from healthcare to creative arts through cloud technologies. Learn about its explosive growth, critical cloud integrations, and the future of AI in transforming business and innovation.
 
+## Key takeaways
+
+- A generative AI system is more than a model: it needs a trained model, inference code, data pipelines, a web or app layer, plus load balancers, autoscaling, monitoring, CI/CD and security gates.
+- Cloud abstractions map to a housing analogy: IaaS is the land, PaaS such as Heroku is the house, SaaS such as Shopify is the furnished room, and FaaS such as AWS Lambda is renting a room per use.
+- GenAI can be deployed in-house for full control of sensitive data, hybrid with third-party models from catalogs like Vertex AI Model Garden or SageMaker, or fully as SaaS, including no-code builders.
+- Serverless computing and autoscaling let generative AI systems absorb traffic spikes without wasting resources, as when SageMaker scaled a recommendation system to millions of users.
+- Even private GenAI deployments rely on orchestration such as Kubernetes, Borg or Mesos to manage GPU resources for training and inference.
+
 ## How to cite this talk
 
 Karan Khanna, "Leveraging Cloud Abstractions to Drive Generative AI: Scalability, Efficiency, and Diverse Applications", Conf42 Quantum Computing 2024, June 27 2024. https://www.conf42.com/Quantum_Computing_2024_Karan_Khanna_cloud_ai_scalability

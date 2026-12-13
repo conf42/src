@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=MJFy3gucdIs
 
 Many of the quantum circuits used in the NISQ era, and beyond, can be understood visually as a collection of gates in circuits placed according to some pattern. Hence, the use case for designing circuits visually using an editor is a strong one. However, most of the existing circuit editors are rather basic. Uranium is an open-source platform that intends to fill this unoccupied space: https://uranium.transilvania-quantum.org/. At its core, it comprises an advanced circuit editor which is easy to use and versatile, and a high-performance simulator written in Rust that can run in your browser or offline. It features a large collection of one and two-qubit gates, many of which are not available elsewhere, plus several larger gates.  Circuits can be composed and reused, this way large, complex circuits can be easily created. The editor is easy to use, productive, and supports export to external formats. Circuits with up to 27 qubits can be simulated in your browser. We also provide support for offline simulation for up to 32 qubits.
 
+## Key takeaways
+
+- Algorithms like Grover search and quantum phase estimation are reused as building blocks, so seeing a circuit visually helps both to understand it and to compose larger ones.
+- Uranium is an open-source visual circuit editor where gates can be duplicated, replicated into arrays, copied, and saved as subcircuits reused across a project, with a Python API for generating circuits.
+- Its simulator, written in Rust and compiled to WebAssembly, runs circuits of up to 27 qubits in the browser and up to 32 qubits offline, simulating a 20-qubit, 300-gate circuit in under a second.
+- Uranium offers gates rarely found elsewhere, including Ising, Givens, cross resonance and extra Hadamard variants, and supports controls in the X, Y and Z bases.
+- Circuits export to Qiskit and OpenQASM and can run directly on IBM Quantum devices and simulators, with both big-endian and little-endian qubit ordering in results.
+
 ## How to cite this talk
 
 Radu Marginean, "Uranium - a visual quantum computing platform", Conf42 Quantum Computing 2022, June 30 2022. https://www.conf42.com/Quantum_Computing_2022_Radu_Marginean_uranium_visual_platform

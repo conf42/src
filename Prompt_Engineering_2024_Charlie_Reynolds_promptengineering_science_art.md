@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=dbc-zMn1UZo
 
 Unlock the secrets behind crafting effective AI prompts that power everything from chatbots to code generation. Learn real-world techniques and best practices to optimize interactions with AI models, whether you're a developer, product manager, or tech enthusiast.
 
+## Key takeaways
+
+- Specific prompts get better answers: ask for the weather in Paris next Tuesday morning for a business trip rather than just the weather, and the model may add useful context.
+- Prompt like a director: instead of asking for an article about AI, ask for a 500-word article on AI's impact on healthcare using statistics from the last five years.
+- AI orchestration chains specialized models, for example one that summarizes, one that checks for bias and one that assembles the final output, each with its own prompt.
+- Pair a customer service chatbot with a sentiment analysis model that detects frustration and hands the conversation to a human when needed.
+- Iterate on prompts and ask the AI itself what is suboptimal about a prompt and how to improve it.
+
 ## How to cite this talk
 
 Charlie Reynolds, "Prompt Engineering: Mastering the Art and Science of AI Communication", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Charlie_Reynolds_promptengineering_science_art

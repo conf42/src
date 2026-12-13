@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=H7dZ8BoJdpM
 
 Platform engineering teams are increasingly the ones owning the hardest kind of project: replacing a legacy system the business depends on every hour of every day. This talk presents a practitioner-built architecture playbook for exactly that problem, drawn from real migrations of enterprise order management, healthcare claims, and CRM platforms. It covers three core patterns platform teams can build as reusable internal capability — dual-write parallel-run architecture, bidirectional synchronization for legacy/new system consistency, and change data capture for scalable incremental data movement — along with a five-dimension maturity framework (latency, reliability, bidirectionality, scalability, migration safety) for assessing whether an internal platform is actually ready to support a major cutover. Forrester-cited data shows event-driven approaches can cut data latency from hours to milliseconds; attendees will leave with criteria for building this as platform capability rather than reinventing it project by project.
 
+## Key takeaways
+
+- Big bang cutovers concentrate every risk into one moment: hidden data drift, no real traffic validation, painful rollback and a business-wide blast radius.
+- Run a dual-write parallel run in five phases (shadow, compare, canary reads, flip, retire) and never move from compare to canary until divergence is at or near zero.
+- Bidirectional sync needs deterministic per-field conflict rules, origin tags to prevent echo loops, idempotent upsert writes and per-entity event ordering.
+- Change data capture reads the database transaction log, putting zero load on the legacy app; start with a full snapshot and treat consumer lag as the migration's heartbeat.
+- Score cutover readiness on latency, reliability, bidirectionality, scalability and migration safety, and build the three patterns as reusable platform capability that pays back by the second migration.
+
 ## How to cite this talk
 
 Saikrishna Ala, "Platform Migrations Without the Downtime: An Engineering Playbook", Conf42 Platform Engineering 2026, November 5 2026. https://www.conf42.com/Platform_Engineering_2026_Saikrishna_Ala_migrations_downtime_playbook

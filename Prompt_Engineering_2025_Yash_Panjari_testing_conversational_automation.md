@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=TnLH2P2BEDU
 
 Testing conversational AI is hard—human dialogue is unpredictable and diverse. This talk reveals how LLM-as-Judge and generative AI redefine QA with automated evaluation and intelligent test data, enabling scalable, reliable, and cost-efficient testing of voice and chat systems.
 
+## Key takeaways
+
+- LLM-as-judge replaces manual review by scoring semantic accuracy, contextual relevance, safety and tone across thousands of dialogues in seconds.
+- Calibrate judge models against human expert ratings and use multi-judge consensus, such as GPT-4, Claude and Gemini voting independently, to reduce bias.
+- Generative QA creates paraphrases, multilingual variants, adversarial inputs, sarcasm and noisy typo-filled utterances to find edge cases before production.
+- Schema-driven prompting that fixes intents, entities, language, tone and difficulty makes generated test sets reproducible for regression testing.
+- Wire it into CI/CD: each commit generates fresh tests, the judge evaluates responses, regressions are flagged and only validated builds deploy, with prompts and schemas under version control.
+
 ## How to cite this talk
 
 Yash Panjari, "AI-Driven Testing for Conversational AI: LLM-as-Judge, Generative QA, and Scalable Automation", Conf42 Prompt Engineering 2025, November 6 2025. https://www.conf42.com/Prompt_Engineering_2025_Yash_Panjari_testing_conversational_automation

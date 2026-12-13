@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=mIX_TU-7kP4
 
 AWS AI services are putting Machine Learning in the hands of every builder. In this talk we will explore how services like Amazon Comprehend could speed-up customers in getting insights from text and deliver value to their business.
 
+## Key takeaways
+
+- Manual or rule-based document processing is slow, error-prone, expensive and inflexible, while pretrained AI services called through an API add text intelligence without in-house ML expertise.
+- Amazon Textract extracts text, forms and tables from PDFs and images, and Amazon Comprehend finds entities, key phrases, PII, sentiment, language and topics, with Comprehend Medical for medications, conditions and dosages.
+- Amazon Augmented AI routes predictions to human reviewers based on rules such as confidence below 90 percent, a missing required field, or a random 10 percent sample, using private, vendor or public workforces.
+- Amazon Kendra provides semantic search by meaning rather than keywords, and the demo compares its answers side by side with Elasticsearch keyword results.
+- The open-source Document Understanding Solution combines these services with S3, Lambda, DynamoDB, Cognito and CloudFront, deploys from one CloudFormation template, and redacts PII or medical entities for compliance.
+
 ## How to cite this talk
 
 Matteo Gabrielli, "Empower your business use cases by getting insights from text", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Matteo_Gabrielli_Empower_business_insights_text

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=YInhHfUZsLc
 
 As a developer, staying curious is the most important trait. Next is getting motivated to build your own projects. In this talk, I guide you throughout my journey of setting up a green observability pipeline, built entirely from open source projects. I'll explain to the audience how to start contributing to open source projects, communicate with maintainers, overcome technical hurdles and complete the mission. A technical talk referenced by a blog post and a GitHub repository.
 
+## Key takeaways
+
+- Observability itself has an environmental footprint, so cutting unnecessary metrics, excessive cardinality, long log retention and unused telemetry is part of building a green pipeline.
+- Treat sustainability data as telemetry: export Azure FOCUS 1.0 billing reports, normalize and enrich them with the open source Spruce project into Parquet with carbon and energy attributes.
+- A small Python script turns the enriched Parquet data into Prometheus metrics such as cloud cost, operational energy and operational carbon emissions, stored in VictoriaMetrics and shown in Grafana.
+- The VictoriaMetrics UI Cardinality Explorer and Query Analyzer help validate exported metrics, inspect label distribution and tune PromQL queries before building dashboards.
+- Start simple with real data rather than a simulator, and report gaps to maintainers; a bug filed with Spruce led to new Azure FOCUS 1.0 support and better documentation.
+
 ## How to cite this talk
 
 Diana Todea, "How to build your own green observability pipeline", Conf42 Observability 2026, September 10 2026. https://www.conf42.com/Observability_2026_Diana_Todea_opensource_observability_sustainability

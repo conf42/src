@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=OAwmnmY-IO0
 
 Agentic Workloads and MCP is at the forefront of every engineering organization in the cloud-native realm. That's why there are two major questions coming up. 1). How can we observe metrics. 2) How can we control posts. In this session, you'll learn how to produce Agentic and MCP traffic
 
+## Key takeaways
+
+- Route all agent-to-LLM, agent-to-MCP and agent-to-agent traffic through agentgateway so every call is measured in one place.
+- Setup uses the Kubernetes Gateway API: a Gateway with the agentgateway class, a backend pointing at the LLM or MCP server, and an HTTPRoute that rewrites the path.
+- Claude accepts the OpenAI chat completions format, so a route can rewrite the long completions path to a short one like /anthropic and still work.
+- kube-prometheus installs Prometheus and Grafana with Kubernetes dashboards out of the box, and a PodMonitor per gateway scrapes its metrics endpoint every 30 seconds.
+- Gateway metrics expose token usage by gateway, model and origin, and a custom Grafana dashboard turns them into cost per gateway and in total.
+
 ## How to cite this talk
 
 Michael Levan, "Observing Agentic/MCP Traffic & Keeping Costs Low", Conf42 Remix 2026, August 20 2026. https://www.conf42.com/Remix_2026_Michael_Levan_agents_telemetry_costs

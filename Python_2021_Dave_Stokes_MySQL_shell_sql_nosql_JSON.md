@@ -10,6 +10,14 @@ The MySQL Shell is an advanced command-line client and code editor for MySQL and
 
 The Python mode allows you to use your favorite libraries directly with your database, provides a  and you can write your own scripts in Python to check on server status. When MySQL Shell is connected to the MySQL Server through the X Protocol, the X DevAPI can be used to work with both relational and document data (NoSQL), or both.
 
+## Key takeaways
+
+- MySQL Shell has SQL, JavaScript and Python modes, switched with \sql, \js and \py, and SQL can also be run from the Python or JavaScript mode.
+- Classic sessions use port 3306, while the X DevAPI on port 33060 handles both SQL and NoSQL JSON document store traffic through one clean protocol built on Protocol Buffers.
+- JSON schema validation lets MySQL enforce required fields, types and value ranges on incoming JSON documents, such as a latitude between -90 and 90.
+- Python or JavaScript functions can be registered as shell plugins or reports, loaded on every start and run on intervals, as the built-in watch sessions report does every 2 seconds.
+- Built-in utilities include util.importJson for loading JSON into a collection, a server upgrade checker for moving from 5.7 to 8.0, and fast table and full-instance dumps.
+
 ## How to cite this talk
 
 Dave Stokes, "Python and the New MySQL Shell", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Dave_Stokes_MySQL_shell_sql_nosql_JSON

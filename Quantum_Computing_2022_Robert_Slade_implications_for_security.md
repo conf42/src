@@ -14,6 +14,14 @@ On the other hand, there are some very interesting applications that are much cl
 
 This presentation will provide a brief outline of the realities and limitations of quantum computing, and then look at a wide variety of applications and implications in all domains of security.
 
+## Key takeaways
+
+- Quantum cryptography such as the BB84 protocol is really key exchange, not encryption; it needs dedicated single-mode fiber and has been broken through implementation attacks.
+- Universal quantum decryption is far off: Shor's algorithm threatens RSA and other modular-arithmetic schemes, and post-quantum algorithms should be in place before machines are large enough.
+- The security value of quantum machines lies in least-path optimization, simulation and pattern matching, which could optimize control spending in risk management and improve intrusion, malware and spam detection.
+- Quantum noise can serve as a source of genuine, tunable randomness, which cryptography constantly needs.
+- Running quantum hardware brings new physical risks: extreme cooling, power loss that destroys running work, interference, and remote-access links that must be protected and authenticated.
+
 ## How to cite this talk
 
 Robert Slade, "Quantum Computing: Implications for Security", Conf42 Quantum Computing 2022, June 30 2022. https://www.conf42.com/Quantum_Computing_2022_Robert_Slade_implications_for_security

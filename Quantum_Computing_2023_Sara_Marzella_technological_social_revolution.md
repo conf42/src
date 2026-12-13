@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=JppfbhkKov0
 
 Why should you approach Quantum Computing even if you are not a physicist? How will you ever understand all those super difficult concepts? What are you trying to do if STEM is led by cisgender heterosexual neurotypical white males anyway? Or is it?
 
+## Key takeaways
+
+- Inclusive teams that are aware of their differences share knowledge openly and collaborate better than homogeneous, competitive environments, which tend to go stale.
+- Quantum technology should be developed in diverse, multidisciplinary settings to avoid repeating the biases and missing regulation seen with artificial intelligence.
+- Data stolen today can be decrypted once quantum algorithms mature, so banks and security companies are already moving to post-quantum encryption.
+- Outdated data architectures and catalogs will block quantum algorithms, so organizations should modernize data management now to be quantum ready.
+- Translator roles that combine quantum knowledge with domains like finance, chemistry or telecommunications help decide when quantum is worth applying and avoid hype-driven waste.
+
 ## How to cite this talk
 
 Sara Marzella, "Quantum computing: a technological and social revolution", Conf42 Quantum Computing 2023, June 29 2023. https://www.conf42.com/Quantum_Computing_2023_Sara_Marzella_technological_social_revolution

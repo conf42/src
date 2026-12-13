@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=jb5iInhGO6o
 
 In this session full of personal stories and practical advice, Lauren will provide you with concrete strategies for writing internally at your company and externally in the wider tech community. You’ll leave this session energized and ready to level up your career by writing.
 
+## Key takeaways
+
+- Knowledge workers spend about 20 hours a week, roughly half the work week, on written communication, so writing skills directly shape reputation and career growth.
+- Answering one user forum question a day builds expertise and visibility over time, and helping users is a direct way to show the scope and influence most career ladders require.
+- When you answer the same question twice, document it in a README or wiki, and record each decision with a short paragraph listing the alternatives considered and why they were rejected.
+- Keep a running log of accomplishments and a compliments doc throughout the year, then group them into themes so your performance review makes the case for a raise or promotion.
+- Improve writing quality by avoiding a careless tone, using inclusive language guided by Google's developer documentation style guide, practicing on a regular schedule, and finding a writing partner.
+
 ## How to cite this talk
 
 Lauren Hayward Schaefer, "Level Up Your Technical Career by Writing", Conf42 Python 2023, March 9 2023. https://www.conf42.com/Python_2023_Lauren_Hayward_Schaefer_level_up_technical_career_writing

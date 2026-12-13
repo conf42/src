@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=GIs01hFdzko
 
 Unlock the future of cloud computing with WebAssembly! Spin is the open-source framework to build serverless applications using Wasm. This talk is an introduction to how WebAssembly works, what makes it great, and how you can get started by building your first Wasm app using Python (+ a live demo!)
 
+## Key takeaways
+
+- WebAssembly is a portable bytecode target: code in Rust, Go, Python and more compiles to a Wasm module that runs sandboxed on any runtime, and WASI adds files, clocks and sockets for servers.
+- Python reaches Wasm by compiling a WebAssembly build of the CPython interpreter together with your program, so developers only write the Python part.
+- Spin builds a serverless Python app in three commands, spin new, spin build and spin up, with spin.toml defining triggers like HTTP or Redis, and a fourth command deploys it to the cloud.
+- Wasm modules are tiny and start in about 2 ms per request, avoiding the roughly 500 ms cold starts of public cloud functions and allowing scale to zero and dense packing.
+- Spin exposes LLM inference such as Llama 2 in a few lines of Python, and the component model with componentize-py lets modules in different languages import each other's functions.
+
 ## How to cite this talk
 
 Sohan Maheshwar, "Build a Serverless WebAssembly App in Python using Spin", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Sohan_Maheshwar_serverless_webassembly_app_spin

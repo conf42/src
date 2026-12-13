@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=fTZ13_rOhmU
 
 As data-intensive distributed systems become increasingly prevalent in modern computing landscapes, designing robust and efficient APIs becomes paramount. The talk addresses the challenges of scalability, fault tolerance, and performance in complex, distributed environments.
 
+## Key takeaways
+
+- Use REST over HTTP for client-facing calls, with stateless requests and hierarchical resource URIs, and keep auth and rate limiting at that layer so internal calls carry only logic.
+- Use Apache Thrift for RPC between microservices: its code generation creates client and server stubs across languages, and its binary protocol beats JSON or XML on speed.
+- Make slow operations like payments asynchronous by queueing requests in Kafka or RocketMQ, replying that the request is processing and passing a callback URL for completion.
+- Handle callbacks through a queue and acknowledge only after processing succeeds, so a failed handler leaves the message to be retried instead of losing it.
+- Rate limit per client, for example five calls per 60 seconds returning HTTP 429, and make operations like payments idempotent by storing a unique key and replaying the first response.
+
 ## How to cite this talk
 
 Santosh Nikhil Kumar, "Advanced API Design for Scalable and Fault-Tolerant Data-Intensive Distributed Systems", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Santosh_Nikhil_Kumar_api_design_scalable_distributed_systems

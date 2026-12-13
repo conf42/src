@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Q4oxGUg4Fco
 
 The privacy paradox raises alarming risks of data leaks, bias propagation, and psychological harm. This session unravels this ethical quandary, exploring cutting-edge solutions to preserve privacy while responsibly harnessing language AI's immense potential.
 
+## Key takeaways
+
+- LLMs trained on unfiltered scraped data can memorize and reproduce verbatim sensitive information such as credit card numbers, private messages and copyrighted material.
+- The same training data spreads societal biases, stereotypes and misinformation, so privacy risk extends beyond individual leaks to discrimination.
+- Data filtering, differential privacy and synthetic data reduce privacy risk, but over-constraining training data hurts model capability, so some trade-offs must be managed per use case.
+- Because LLMs are opaque, watermarking, constrained decoding and robust monitoring are needed to add visibility and accountability.
+- DevSecOps practices should build security, privacy and ethical AI checks into every phase of LLM development, backed by governance shared by companies, policymakers and affected communities.
+
 ## How to cite this talk
 
 Pratik Thantharate, "The Privacy Predicament: Averting the Perils of Data-Hungry Language Models", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Pratik_Thantharate_privacy_predicament_datahungry

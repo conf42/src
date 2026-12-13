@@ -10,6 +10,14 @@ It’s no secret that the deployment of the Machine Learning models conceptually
 
 In this talk I’d like to share my experience with deployment starting from 2017 as well as the lessons I’ve learned. Wait for a couple of wild and sometimes embarrassing stories but at least (oops) I didn’t do it again.
 
+## Key takeaways
+
+- Deployment needs a different mindset from research: training keeps improving the model, while deployment must preserve it so the same input always returns the same prediction, with attention to infrastructure, integration, code quality and logging.
+- Plan a prediction service for many models and versions from day one; a service built around one model and stretched to more than 20 had to be thrown away and rebuilt from scratch.
+- Share ownership of deployment services and delegate, because a single maintainer becomes a bottleneck whenever they are sick or on vacation.
+- Data scientists need more tests than typical software, covering feature calculations and edge cases such as unseen categories or missing values that silently break predictions.
+- Monitor models continuously rather than on request, since data shift from changing user behavior degrades accuracy in ways that code tests never catch.
+
 ## How to cite this talk
 
 Marianna Diachuk, "Deploying ML models and all the things that go wrong", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Marianna_Diachuk_Deploying_machine_learning_models

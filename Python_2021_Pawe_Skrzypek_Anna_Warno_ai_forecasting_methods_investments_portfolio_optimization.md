@@ -10,6 +10,14 @@ Presentation of the first complete AI investment platform. It is based on most i
 
 It shows how the complex AI system which covers both supervised and reinforcement learning could be successfully used to investment portfolio optimization in real time. The architecture of the platform and used algorithms will be presented together with the workflow of machine learning. Also, the real demo of the platform will be shown. The M4 conference winning forecasting method will be presented, with the application to financial time series forecasting.
 
+## Key takeaways
+
+- In the M4 competition on 100,000 time series, machine learning methods beat statistical ones such as ARIMA and exponential smoothing; the winning hybrid learned exponential smoothing parameters together with residual dilated LSTMs.
+- N-BEATS stacks trend, seasonality and generic blocks and is available in PyTorch Forecasting, while Prophet and GluonTS are ready-made libraries, Prophet also giving uncertainty ranges.
+- A Python stock forecasting workflow can use yfinance for prices, QuantStats for analysis plots, and statsmodels for decomposition, transformations and baseline models.
+- Low error metrics can be misleading: a naive last-value forecast scores well on MAE and MSE but is worthless for investing, so also measure how often the direction of price moves is right.
+- A simple trading agent can be trained with PPO from Stable Baselines3 in an OpenAI Gym environment, then backtested against buy-and-hold and simple rule-based strategies.
+
 ## How to cite this talk
 
 Paweł Skrzypek and Anna Warno, "Complex AI Forecasting Methods for Investments Portfolio Optimization", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Pawe_Skrzypek_Anna_Warno_ai_forecasting_methods_investments_portfolio_optimization

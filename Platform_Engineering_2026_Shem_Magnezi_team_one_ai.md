@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=-O8L8q-YggE
 
 AI can help you build a side project quickly. The harder question is whether you can operate it without becoming its permanent support team. Drawing from my experiments building and running multiple projects alongside a full-time job, I’ll describe the problem as a platform-engineering problem at a team size of one: reducing repeated work, making delegation usable, and deciding which tasks deserve human attention. I’ll share what worked and what failed when I used AI beyond coding, automated routine work, and built tools and controls around the projects. The talk focuses on the operating model after launch, with practical takeaways for developers who want more independent projects without more obligations.
 
+## Key takeaways
+
+- Asking an agent to invent and run a product on its own for 24 hours produced only average ideas with no traction, so keep ownership of judgment, context and ideas yourself.
+- Build problems you have yourself: it gives you an edge and the motivation to push a side project through bugs and launch.
+- Validate with the smallest possible product, even a landing page that collects emails, and build real automation only after real orders arrive.
+- Expect things to break and protect the unrecoverable paths, such as capturing customer emails so a broken billing flow can still be fixed.
+- Run agents like a CEO: set weekly goals, automate recurring work on schedules, cap token and cost spend, and have reports pushed to you instead of watching logs and dashboards.
+
 ## How to cite this talk
 
 Shem Magnezi, "A Platform Team of One, With AI", Conf42 Platform Engineering 2026, November 5 2026. https://www.conf42.com/Platform_Engineering_2026_Shem_Magnezi_team_one_ai

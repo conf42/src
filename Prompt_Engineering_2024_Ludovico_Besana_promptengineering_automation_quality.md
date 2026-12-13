@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=dZIKsjfEFUQ
 
 Discover how prompt engineering can revolutionize test automation by improving the accuracy, speed, and reliability of AI-driven quality assurance in modern software development pipelines.
 
+## Key takeaways
+
+- Define measurable success criteria such as accuracy, relevance and output format before writing a test-generation prompt, then evaluate every prompt version against them.
+- Follow the evals loop from the Anthropic documentation: develop test cases, draft a prompt, test it, refine it, and only share the polished prompt once it passes consistently.
+- PromptLayer tracks prompt versions and logs requests so a QA team can see which prompts perform best over time and roll out updates quickly.
+- A custom GPT loaded with a project's user stories and screens, or with the full markdown docs of a tool like Maestro or Playwright, gives far more accurate and up-to-date answers than plain ChatGPT.
+- Prompts help across the QA lifecycle: scoring test cases for automatability, generating user personas and test data, spotting recurring failures in reports, and summarizing results for non-technical stakeholders.
+
 ## How to cite this talk
 
 Ludovico Besana, "Prompt Engineering for Test Automation: Enhancing AI-Driven Quality Assurance", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Ludovico_Besana_promptengineering_automation_quality

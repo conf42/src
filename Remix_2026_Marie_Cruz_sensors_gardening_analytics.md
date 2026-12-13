@@ -10,6 +10,14 @@ Are you a parent who wants to do a fun project with your kids? Are you trying to
 
 If any of the following resonates, this talk is for you!
 
+## Key takeaways
+
+- Monitoring gives a yes or no answer such as whether the soil is dry, while observability correlates signals over time to explain why a plant's health changes.
+- The starter kit is a soil moisture sensor, an ESP32-S3 dev board, a breadboard, jumper cables and a USB-C cable, programmed in the Arduino IDE.
+- Wire the sensor's VCC to 3.3 V, ground to ground and analog output to a GPIO pin; readings above 500 mean dry soil and lower values mean wet.
+- The Prometheus Arduino library sends readings to the managed Prometheus in Grafana Cloud's free tier, using a config file with URL, API token and Wi-Fi details plus a certificates file.
+- A Grafana dashboard with stat, gauge and time series panels uses value mappings to turn red when dry, and an alert rule above 500 notifies through Telegram.
+
 ## How to cite this talk
 
 Marie Cruz, "STEM in the Garden: How to Monitor Plants with IoT Sensors and Grafana Cloud", Conf42 Remix 2026, August 20 2026. https://www.conf42.com/Remix_2026_Marie_Cruz_sensors_gardening_analytics

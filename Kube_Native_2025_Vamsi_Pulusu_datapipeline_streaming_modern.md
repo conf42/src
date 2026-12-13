@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=P0z7za4xN0g
 
 Legacy ETL is dead. Learn how cloud-native streaming, medallion and lake house architectures are revolutionizing data pipelines. We’ll compare tools, tackle hybrid batch-stream challenges, and offer migration strategies, all with real-world data to back it up.
 
+## Key takeaways
+
+- Decoupling storage from compute with cloud object storage turns capital spend into pay-as-you-go costs and enables schema-on-read, keeping raw data in its native format.
+- The medallion architecture refines data through bronze (raw, unmodified), silver (standardized and validated) and gold (business-ready, pre-aggregated) layers with clear quality boundaries.
+- Kappa replaces Lambda's dual batch and speed code paths with a single append-only event log, treating batch as streaming over an unbounded window and simplifying maintenance.
+- Data contracts backed by versioned schema registries with compatibility checks stop producers from shipping changes that break downstream consumers.
+- Migrate incrementally, domain by domain starting with non-critical workloads, and invest in lineage tracking and continuous quality validation from the start.
+
 ## How to cite this talk
 
 Vamsi Pulusu, "Demystifying Modern Data Pipeline Architecture: From Legacy ETL to Cloud-Native Streaming at Scale", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Vamsi_Pulusu_datapipeline_streaming_modern

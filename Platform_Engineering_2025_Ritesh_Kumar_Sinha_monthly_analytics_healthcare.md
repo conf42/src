@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ZbLYt21GGWA
 
 From 12-hour queries to 2.4 hours. From 15TB to 140TB monthly. $2.3M saved. See how platform engineering transformed a Fortune 500's healthcare data chaos into a self-service powerhouse that accelerated drug discovery by 4.2 months per compound. Real metrics, real impact.
 
+## Key takeaways
+
+- Treating infrastructure as a product with research and clinical teams as customers raised monthly processing from 15 TB to 140 TB, cut processing time by 80% and saved 2.3 million dollars a year.
+- The AWS platform stores data in Amazon S3 and loads it into Amazon Redshift with the COPY command, using automated ETL pipelines and a metadata-driven framework for data quality.
+- Compliance as code embeds HIPAA and GDPR requirements into infrastructure code and CI/CD pipelines, keeping security controls consistent across environments.
+- The legacy-to-cloud migration ran in five phases, assessment, foundation, migration with blue-green deployments, optimization and innovation, keeping operations running throughout.
+- Golden paths with escape hatches, executive champions and embedded platform engineers helped overcome resistance and skill gaps while balancing standardization with flexibility.
+
 ## How to cite this talk
 
 Ritesh Kumar Sinha, "Platform Engineering at Scale: Building Cloud-Native Data Infrastructure for 140TB Monthly Healthcare Analytics", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Ritesh_Kumar_Sinha_monthly_analytics_healthcare

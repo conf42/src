@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=s1Q9xbnEn1Q
 
 Turn your infrastructure into a self-healing machine! Learn how AI cut our downtime from 4.38 hours to 5 minutes yearly, saved $3.2M in ops costs, and made deployments 3x faster. Real code, real metrics, zero hype - just battle-tested ML that actually works in production.
 
+## Key takeaways
+
+- Traditional observability breaks down at the scale of thousands of services: constantly spiking metrics and millions of log lines create noise instead of insight.
+- AI-driven observability applies a model to each signal: forecasting drift and seasonality in metrics, NLP on logs to surface unusual error patterns, and graph analysis on traces to find where failures start and spread.
+- A practical architecture streams API, network and metric data through Kafka, Spark and Flink into ML models whose results feed dashboards, incident management and CI/CD gates that flag regressions before deployment.
+- AI-enhanced dependency mapping speeds root cause analysis by pinpointing the single failing node behind thousands of downstream alarms, replacing long multi-team bridge calls.
+- Self-healing infrastructure runs a detect, diagnose, remediate and learn loop, such as restarting failed containers or scaling APIs for launch events, guarded by thresholds, approvals and audit logs.
+
 ## How to cite this talk
 
 Ajay Averineni, "Building Intelligent Platform Infrastructure: AI-Driven Observability and Self-Healing Systems at Scale", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Ajay_Averineni_observability_healing_intelligent

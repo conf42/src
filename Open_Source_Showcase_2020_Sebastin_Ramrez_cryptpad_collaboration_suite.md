@@ -10,6 +10,14 @@ FastAPI is a modern, fast (high-performance), web framework for building APIs wi
 
 Your API will support open standards like OpenAPI and JSON Schema by default. And your code will have autocompletion and type checks in your editor everywhere, even for your own JSON request data. It has integrated tools to handle auth with OAuth2, a powerful but simple dependency injection system, and more. FastAPI is currently used by Microsoft, Uber, Netflix, and many others for different tools and projects.
 
+## Key takeaways
+
+- FastAPI uses standard Python type hints, not custom syntax, to drive validation, data conversion and editor autocompletion with type checks, even two loops deep inside request data.
+- Every FastAPI app gets interactive OpenAPI documentation for free, where requests can be tried live, so API docs live in the code instead of a wiki that goes stale.
+- Pydantic models declare request bodies, including deeply nested lists of objects, and invalid data returns an error that names the exact field and index that failed.
+- Query, path and body parameters are inferred from the function signature, and Query adds descriptions and limits such as gt=0 and le=10, with an ellipsis marking a parameter as required.
+- Rather than rewriting a stable Django app, add a FastAPI layer for new paths and migrate gradually; FastAPI is built on Starlette and served by Uvicorn for top Python performance.
+
 ## How to cite this talk
 
 Sebastián Ramírez, "Intro to FastAPI", Conf42 Open Source Showcase 2020, June 25 2020. https://www.conf42.com/Open_Source_Showcase_2020_Sebastin_Ramrez_cryptpad_collaboration_suite

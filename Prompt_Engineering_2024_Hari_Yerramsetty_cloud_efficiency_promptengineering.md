@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=bY5_rVkGcB0
 
 Unlock the full potential of your cloud-native platform with AI-powered cost optimization! Discover cutting-edge strategies to slash cloud waste, enhance resource efficiency, and achieve up to 35% cost savings—all without sacrificing performance or scalability.
 
+## Key takeaways
+
+- About 30% of cloud spending comes from resource mismanagement, such as test instances and abandoned features that are never decommissioned.
+- Watch hidden cost drivers: detached EBS volumes still billed, S3 buckets without lifecycle policies, over-provisioned RDS IOPS, and cross-account data transfer through NAT gateways and VPC peering.
+- Right-size with AWS Trusted Advisor and Kubernetes requests and limits, autoscale both up and down, use spot instances for CI/CD and batch jobs, and reserved instances for 24/7 workloads.
+- Make cost visible with AWS Cost Explorer, budgets with forecast alerts, and cost allocation tags so teams can track unit economics per project.
+- Use role prompting such as asking an LLM as a FinOps expert to explain unblended vs amortized costs or analyze why an invoice rose, and build agents with LangChain or CrewAI to shut down idle resources.
+
 ## How to cite this talk
 
 Hari Yerramsetty, "Optimizing Cloud Efficiency with AI-Powered Prompt Engineering: Cost-Effective Strategies for Cloud-Native Platforms", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Hari_Yerramsetty_cloud_efficiency_promptengineering

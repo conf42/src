@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=RFTaKTEH9g4
 
 Unlock the power of prompt-driven sales data analytics to revolutionize drug launches in the pharmaceutical industry! Learn how precise prompts can predict market demand, boost prescription rates by 30%, and drive real-time agility.
 
+## Key takeaways
+
+- Developing a drug costs around $2.6 billion and about 60% of launch revenue comes in the first six months, so launch strategy must be optimized early.
+- AI-driven segmentation of prescriber, patient, claims and hospital data identifies high-potential physicians to target before and after launch.
+- Real-time data processing cuts market response time from about 15 days to around three, letting teams adjust launch strategy within 72 hours.
+- A 15 to 20% prescriber conversion rate in the first three months correlates with roughly 85% probability of hitting first-year targets, alongside patient persistency and adherence.
+- Pilot predictive models in a single territory, gather sales and marketing feedback, then fine-tune before a national rollout, backed by strict data quality governance.
+
 ## How to cite this talk
 
 Harpreet Singh, "Enhancing Drug Launch Success Through Prompt-Driven Sales Data Analytics in the Pharmaceutical Industry", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Harpreet_Singh_druglaunch_promotions_pharmaceutical

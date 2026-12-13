@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=TeiLhP54hfU
 
 Unleash Large Language Models in AWS! Join "AWS LLMs Observability: Foundation to AIOps" Boost LLM performance, troubleshoot precisely, stay ahead. Dive into a comprehensive maturity model for immediate impact, creating value for GenAI applications. Innovate now! Elevate your insights.
 
+## Key takeaways
+
+- Direct LLM observability instruments the model itself, such as attention weights and memory, while indirect observability watches the applications built on it, like those using Amazon Bedrock.
+- Track LLM-specific signals such as inference latency at each hop, success rate, output quality, prompt effectiveness, model drift and cost, plus prompt properties like temperature, top-p, top-k and max tokens.
+- For RAG pipelines, monitor query latency, success rate, resource use and cache hits, keep query, error and audit logs, and trace end to end with AWS X-Ray.
+- The maturity model has three levels: foundational metrics, logs, traces and alerts in CloudWatch; proactive forecasting, anomaly detection and security with CloudTrail and AWS Config; then AIOps with DevOps Guru and CodeGuru.
+- Tie observability to business outcomes by defining end-user SLOs, using structured logs (Powertools for Lambda), and planning security and compliance from the start.
+
 ## How to cite this talk
 
 Indika Wimalasuriya, "LLMs in AWS: Observability Maturity from Foundation to AIOps", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Indika_Wimalasuriya_aws_observability_maturity

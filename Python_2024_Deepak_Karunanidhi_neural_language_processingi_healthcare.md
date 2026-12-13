@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=IUsXHfDjaF0
 
 Dive into the future of AI with "Neural Networks Unleashed: Python's Role." Join me in exploring Python's pivotal role in shaping advanced neural architectures. From cutting-edge frameworks to real-world applications, discover how Python is driving the evolution of artificial intelligence.
 
+## Key takeaways
+
+- Adverse drug events posted on social media must reach the FDA, and reviewing millions of posts by hand is impossible, so anomaly detection is framed as text classification.
+- Fine-tuning a transformer like BERT or BioBERT needs roughly 20,000 to 30,000 labelled records, produced by two annotators per item plus reviewers who settle disagreements.
+- An ensemble of fine-tuned models with heuristic rule guardrails flags a post when any model votes anomaly, accepting false positives to avoid missing real events.
+- Experiments are tracked in MLflow, and a model moves to production only after reaching around 98 to 99% recall on production-quality test data.
+- Foundation models like GPT-4 can classify anomalies through prompt engineering and in-context learning, so fine-tuning is only worth it when prompting fails.
+
 ## How to cite this talk
 
 Deepak Karunanidhi, "The Evolution of Natural Language Processing: Leveraging Generative AI and Transformers in Healthcare", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Deepak_Karunanidhi_neural_language_processingi_healthcare

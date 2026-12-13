@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=k3tw9GeTgiM
 
 From RAG to intelligent Q&A, semantic search, and log analytics — see how OceanBase brings native vector search and AI capabilities to Kubernetes platforms, combining multi-tenancy, strong consistency, and full SQL access in a single, production-ready database.
 
+## Key takeaways
+
+- A typical AI knowledge-retrieval stack stitches MySQL, a vector store, Elasticsearch and Redis together with ETL, adding at least four round trips and about 170 ms per request.
+- Running structured, full-text and vector search in one OceanBase query cut end-to-end latency to about 50 ms, query latency by over 70 percent and integration code by over 40 percent.
+- A hybrid question like coffee shops within 500 meters, under five dollars and rated above 4.5 combines GIS, relational and vector filters in a single SQL statement.
+- OceanBase uses Paxos with three replicas across availability zones for automatic failover and strong consistency, and runs on Kubernetes through an operator with elastic scaling.
+- Multi-tenancy gives each workload, from OLTP to log analytics to semantic retrieval, its own isolated resources in one cluster, avoiding noisy neighbors.
+
 ## How to cite this talk
 
 Peng Wang, "One Platform, Many Workloads: Powering AI Applications with OceanBase on Kubernetes", Conf42 Remix 2026, August 20 2026. https://www.conf42.com/Remix_2026_Peng_Wang_workloads_oceanbase_powering

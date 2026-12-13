@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Y0xwmXPQmow
 
 Discover how Python is revolutionizing real-time customer analytics at enterprise scale. From processing millions of interactions per second to building ML-powered recommendation engines, learn battle-tested patterns for high-performance data pipelines.
 
+## Key takeaways
+
+- A real-time customer analytics pipeline has six layers: ingestion, stream processing, storage, an ML engine, an API delivery layer with push or pull, and monitoring.
+- Partition Kafka topics by customer or event type to keep ordering, and enable compression such as Snappy for higher throughput.
+- Use Spark or Flink to enrich events with customer profiles from Redis or DynamoDB, keep hot data in DynamoDB or Elasticsearch, and archive history in S3 or HDFS.
+- Train models offline with PyTorch, keep them in a central model registry, serve them via FastAPI or TensorFlow Serving, and use a feature store like Feast for real-time features.
+- Match the architecture to the volume: a handful of transactions an hour needs no Kafka and may suit batch processing, while high volumes need consumer groups, sharding and dead letter queues.
+
 ## How to cite this talk
 
 Amarnath Immadisetty, "Python at Scale: Building Real-Time Customer Analytics Engines for the Digital Age", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Amarnath_Immadisetty_python_analytics_realtime

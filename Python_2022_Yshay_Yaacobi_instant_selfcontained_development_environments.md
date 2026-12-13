@@ -10,6 +10,14 @@ It has become increasingly difficult & time consuming to start working on a new 
 
 Using several patterns & developer containers we can create an amazing developer experience that will allow anyone to instantly deep-dive into coding on any machine
 
+## Key takeaways
+
+- A devcontainer.json in a .devcontainer folder defines the Dockerfile, IDE extensions, settings and shell setup, so anyone who opens the repo in VS Code gets the same working environment with no local installs.
+- Mozilla SOPS keeps secrets encrypted in source control while leaving keys readable, so diffs and history stay useful and an init script can decrypt them into an env file for Flask.
+- For multi-service projects, Docker-in-Docker plus Docker Compose and Tilt rebuild images on every code change and give hot reloading for the UI inside the dev container.
+- Local stand-ins like MinIO for Amazon S3 and an OpenID Connect mock server replace cloud dependencies so the whole system runs on a laptop.
+- Running k3d, Helm and Tilt inside a dev container creates a local Kubernetes cluster with Prometheus and a metrics server in under a minute, fully declaratively.
+
 ## How to cite this talk
 
 Yshay Yaacobi, "Using development containers for instant developer onboarding", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_Yshay_Yaacobi_instant_selfcontained_development_environments

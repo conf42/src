@@ -22,6 +22,14 @@ Outline
 5.- Scaling Pandas with Modin and Dask (5 mins)
 6.- All-in with Pyspark (5 mins)
 
+## Key takeaways
+
+- Simple pandas dtype changes save a lot of memory: sparse columns cut one column by 41%, int8 instead of int64 by 87.5%, and categoricals shrank a two-value column by 98%.
+- Load only the columns you need and read large files with chunksize; selecting 4 of 77 columns cut memory from 4.5 GB to about 300 MB.
+- Use DataFrame.sample for a uniform sample instead of taking the first rows, which gives statistics and histograms close to the full dataset.
+- Modin speeds up pandas on all CPU cores with a one-line import change, while Vaex memory-maps HDF5 files to process data larger than RAM.
+- Vertical scaling with Jupyter on a large cloud machine needs no code changes but gets expensive, and PySpark suits truly large data but performs poorly on small datasets.
+
 ## How to cite this talk
 
 Marco Carranza, "Strategies for working with data as it grows", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_Marco_Carranza_strategies_data_growth

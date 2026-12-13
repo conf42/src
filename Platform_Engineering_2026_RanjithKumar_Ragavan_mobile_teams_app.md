@@ -18,6 +18,14 @@ This talk shows how the core app shell was treated as an internal platform with 
 
 The approach delivered zero build regression across teams and helps sustain a crash-free session rate above 99.9%. Attendees leave with patterns for building an internal mobile platform that scales with the organization.
 
+## Key takeaways
+
+- Mobile apps ship as one binary, so five feature teams in a 53-million-user super app needed a core shell team that treats navigation, dependency injection, analytics and state as an internal platform.
+- Split every module into a tiny contract module with interfaces and data models plus a private implementation, allow dependencies only on contracts, and version contracts semantically with deprecation before breaking changes.
+- Isolated per-module pipelines compile only the changed module against prebuilt contracts and gate it before integration, so a failed build leaves other teams shipping on the previous version, with zero cross-team build regressions.
+- Feature modules register their screens, deep links and required services in an injection registry that the shell discovers at runtime, so teams add features behind remote flags without touching shell code.
+- Govern through automated lint rules that block imports of other teams' private code, RFCs only for shared contract changes, an event bus instead of direct calls, and module-scoped state to keep 99.9% crash-free sessions.
+
 ## How to cite this talk
 
 RanjithKumar Ragavan, "Mobile as a Platform: How Five Autonomous Teams Ship into One 53-Million-User App", Conf42 Platform Engineering 2026, November 5 2026. https://www.conf42.com/Platform_Engineering_2026_RanjithKumar_Ragavan_mobile_teams_app

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=9VU_2ud21yA
 
 Have less resources to spend? Don't worry. Discover innovative open-source tools and practical strategies to build lightweight telemetry pipelines to monitor and debug your distributed system.
 
+## Key takeaways
+
+- A minimal open-source observability stack on Kubernetes covers four pillars: Fluentd for logs, Prometheus for metrics, Jaeger for tracing and Grafana for dashboards.
+- Each component can be installed with a single kubectl apply of the project's own YAML or a Helm chart, and applications should emit JSON logs so Fluentd can parse them easily.
+- Prometheus needs scrape targets declared in the Helm values file, and Grafana needs Prometheus, Jaeger and the log store added as data sources to show everything in one place.
+- Avoid alert fatigue by alerting only on the specific issues you must act on; alerting on everything flooded one team's mailbox until real alerts were missed.
+- Do not over-sample metrics, roughly one-minute intervals are a good balance, and tailor each dashboard to its audience, a high-level overview for managers and deeper detail for developers.
+
 ## How to cite this talk
 
 Vignesh Iyer, "Building lightweight observability system for Lean Teams", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Vignesh_Iyer_lightweight_teams_system

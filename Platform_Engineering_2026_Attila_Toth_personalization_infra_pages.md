@@ -19,6 +19,14 @@ In this talk, we cover the underlying systems that power these user facing recom
 
 By the end, attendees will learn how to design AI infrastructure that serves fresh features in milliseconds. They will also see real data models, latency numbers, and cost trade-offs from three production systems.
 
+## Key takeaways
+
+- A feature store separates an offline store holding terabytes of training data from a low-latency online store; Tripadvisor kept about 125 TB offline and 9 TB online in ScyllaDB.
+- Tail latency dominates page speed: with 100 lookups per page, about 63% of page loads wait for at least one lookup slower than P99, so online stores need strict P99 SLAs.
+- Design online store tables query first, with a narrow schema keyed by feature name and entity ID and a descending clustering key, so one request hits one partition and returns the newest values.
+- Keep the online store small with row-level TTLs and pre-aggregated time tiles computed by a stream processor like Flink, so a seven-day window sums about 70 tiles instead of scanning raw events.
+- Treat vector embeddings as regular features in the same table with a vector index, and use a framework like Feast to keep feature definitions central and the online store database pluggable.
+
 ## How to cite this talk
 
 Attila Toth, "The hidden infra behind "For You" pages: Real-time AI personalization", Conf42 Platform Engineering 2026, November 5 2026. https://www.conf42.com/Platform_Engineering_2026_Attila_Toth_personalization_infra_pages

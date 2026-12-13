@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=fHxHsfVUk8o
 
 Over my career I made lots of mistakes, lots of them very stupid but I got some cool anecdotes. My hope is that you walk away amused and wiser for this experience :)
 
+## Key takeaways
+
+- Keep separate local, dev and staging environments instead of testing on production, and use version control with branches rather than timestamped file copies.
+- Work out how a product will make money before building it; a fast Solr-backed search startup still failed after a year and a half for lack of a monetization plan.
+- In most cases a relational database is perfectly fine; one MongoDB project ended up with most of its database code rebuilding relational behaviour.
+- Release early and talk to users so a product fails fast and cheaply, and check that the whole team shares the same picture of what is being built.
+- Before writing a proposal, talk to the client about their priorities, fears and the problem to solve; winning on price alone means someone cheaper will always beat you.
+
 ## How to cite this talk
 
 Bojan Miletic, "Don't put your server in a nuclear silo", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Bojan_Miletic_server_nuclear_silo

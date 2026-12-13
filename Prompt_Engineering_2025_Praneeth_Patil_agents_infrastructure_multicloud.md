@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Y_8vRkJsbZA
 
 Discover how LLMs can move beyond generating snippets of code to become autonomous agents for multi-cloud infrastructure, balancing opportunity with the risks of hallucinations, misconfigurations, and cost. Learn practical architectures for safe, scalable orchestration.
 
+## Key takeaways
+
+- Multi-cloud estates with different IAM, network models and APIs drift apart, and glue scripts around Terraform and Crossplane become a second platform to maintain.
+- Reactive prompting for one-off Terraform snippets accelerates wrong changes too, as when a generated VPC module opened all traffic because a bastion restriction was not mentioned.
+- Ground the agent with RAG over Terraform state, live cloud API state, change history, runbooks, security and FinOps policies and provider best practices, and have it output a diff plus rationale.
+- Verify every proposal in stages: syntax and lint, semantic reasoning, policy guardrails, dry runs like terraform plan and kubectl diff, plus a second model critiquing the plan.
+- Adopt in steps from validated reactive prompts to RAG, drift detection and finally autonomous fixes, with least privilege, logged reasoning, change windows and versioned rollbacks.
+
 ## How to cite this talk
 
 Praneeth Patil, "From Reactive Prompts to Autonomous Agents: LLMs for Multi-Cloud Infrastructure", Conf42 Prompt Engineering 2025, November 6 2025. https://www.conf42.com/Prompt_Engineering_2025_Praneeth_Patil_agents_infrastructure_multicloud

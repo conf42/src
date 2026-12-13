@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=KH-fPbummfI
 
 Discover the power of quantum computing in our engaging session! Learn its potential, applications, and skills required to harness this cutting-edge technology. Dive into real-world use and debunk the hype. Join us & run your first quantum app!
 
+## Key takeaways
+
+- A first quantum program needs no hardware purchase: IBM Quantum Composer lets you build a circuit, see OpenQASM code and simulate it, then queue it on a real device for free.
+- Quantum results are probabilistic: a single NOT gate run 1,024 times returned 1 about 95 percent of the time because of noise and decoherence, so answers come as distributions.
+- Cloud access through Azure Quantum and AWS lets teams rent providers like IonQ, Rigetti or Quantinuum by usage, making proofs of concept easy to approve and bill.
+- A production-planning proof of concept on a D-Wave annealer cut calculation time from 4 hours to 90 seconds and produced multiple alternative scenarios to score.
+- Adopt in four stages: build awareness, discover and prioritize use cases into a roadmap and business case, run a proof of concept, then move to production; failed PoCs often still improve the classical solution.
+
 ## How to cite this talk
 
 Michal Jankowski, "Quantum computing — is it real or just hype?", Conf42 Quantum Computing 2023, June 29 2023. https://www.conf42.com/Quantum_Computing_2023_Michal_Jankowski_real_or_hype

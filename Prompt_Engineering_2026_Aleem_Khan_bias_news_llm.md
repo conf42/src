@@ -16,6 +16,14 @@ You'll see how we designed the taxonomy, how we kept the dataset balanced, where
 2. Designing and balancing a multi-label bias taxonomy
 3. Where to keep humans in the loop, and how to measure fairness
 
+## Key takeaways
+
+- Send the same expert-written prompt and structured output format to several LLMs, here OpenAI, Anthropic, Qwen, Grok and DeepSeek, so their answers can be compared side by side.
+- Disagreement between models is not noise to average away: it marks ambiguous text or a model blind spot, and those are the cases to route to human experts.
+- Deduplicate and thread related stories before labelling, or the dataset is dominated by a few big events and the model learns what was news instead of how it was written.
+- Use large LLMs as teachers: about half a million balanced, expert-checked stories labelled for 70 biases trained an in-house model that is more consistent, faster and cheaper per story.
+- Ship the loop, not the model: sample outputs monthly, have linguists review them, fold the findings back into the data and retrain before replacing the previous version.
+
 ## How to cite this talk
 
 Aleem Khan, "Detecting 70 Kinds of Bias with a Model You Own: Replacing LLM API Calls in a Real-Time News Pipeline", Conf42 Prompt Engineering 2026, October 29 2026. https://www.conf42.com/Prompt_Engineering_2026_Aleem_Khan_bias_news_llm

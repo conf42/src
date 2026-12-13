@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=z77vlwwk6dc
 
 Unlock the secrets of Apache Spark optimisation. Dive into manual aspects and technical know-how for enhancing performance. Our talk provides practical solutions to optimise Spark's functionality, empowering you with the skills to achieve peak performance in your data-driven projects.
 
+## Key takeaways
+
+- Adaptive query execution in Spark 3 fixes many skewed joins automatically, but skew in window functions like LEAD partitioned by user ID still needs manual fixing.
+- In the Spark UI, look for one task that keeps retrying with heavy memory and disk spill, then check the Exchange box in the SQL tab to find which shuffle key concentrates the data.
+- Splitting a skewed window by user ID and day, then repairing the last record of each day, turned a job that never finished into one that ran in under a minute.
+- Salting the join key with a random value spreads an exploding self join across many tasks instead of one executor, without changing the number of output records.
+- Lazy evaluation makes plans grow in loops and re-runs random value generation on every write, so checkpoint or materialize results, especially before train-test splits.
+
 ## How to cite this talk
 
 Marcin Szymaniuk, "Optimising Apache Spark and SQL for improved performance", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Marcin_Szymaniuk_apache_spark_sql

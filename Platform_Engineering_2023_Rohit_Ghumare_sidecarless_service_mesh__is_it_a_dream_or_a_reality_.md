@@ -10,6 +10,14 @@ Every service mesh, including Istio, uses a sidecar proxy as its data plane. Wit
 
 Benefits: the top concerns we address with sidecar-less mode are simplified operational and management overhead, broader application compatibility, reduced infrastructure costs, and improved performance.
 
+## Key takeaways
+
+- A service mesh moves service discovery, load balancing, mutual TLS, traffic shaping, metrics and resilience out of application code so developers can focus on business logic.
+- In classic Istio, every pod gets an Envoy sidecar while istiod issues configuration and certificates, which adds an extra container per pod, extra hops of latency and operational cost.
+- Istio ambient mesh, started by Solo.io and Google, replaces per-pod sidecars with one shared ztunnel proxy per node that provides L4 routing and mutual TLS by default.
+- Ambient mode layers L7 processing on only when a policy asks for it, and adding workloads to the mesh no longer requires restarting pods.
+- Moving from one proxy per pod to one per node cuts CPU and memory use, and eBPF is the next step for accelerating the data plane without sidecars.
+
 ## How to cite this talk
 
 Rohit Ghumare, "Sidecar-less Service mesh, Is it a dream or a reality ?", Conf42 Platform Engineering 2023, September 7 2023. https://www.conf42.com/Platform_Engineering_2023_Rohit_Ghumare_sidecarless_service_mesh__is_it_a_dream_or_a_reality_

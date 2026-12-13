@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=-oKAk-3Oufw
 
 Stop wrestling with data platform complexity! Discover proven platform engineering patterns that turn infrastructure headaches into developer self-service wins. Real lessons from years of evolution: avoid vendor traps, scale efficiently, delight users.
 
+## Key takeaways
+
+- Data platforms moved from self-managed Hadoop clusters to managed services like Redshift, BigQuery and Snowflake, and now to lakehouses built on Delta Lake, Iceberg and Hudi that serve analytical and operational workloads together.
+- Self-service data platforms need versioned platform APIs, standardized processing patterns that stop every team repeating the same joins, and a shared data catalog so data is easy to find.
+- Multi-tenant platforms give each line of business its own workspace, access controls and compute isolation, with both logical and physical separation of storage.
+- Chargeback models that attribute compute, storage and network costs to teams, combined with autoscaling and tiered storage such as S3 Intelligent-Tiering, keep cloud data costs in check.
+- Avoid vendor lock-in by keeping data in open formats behind an abstraction layer, so storage or compute can change without affecting consumers.
+
 ## How to cite this talk
 
 Rahul Joshi, "Platform Engineering for Modern Data Infrastructure", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Rahul_Joshi_modern_data_infrastructure

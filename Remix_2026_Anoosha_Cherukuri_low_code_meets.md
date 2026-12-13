@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=1olXcU-PWIQ
 
 Explore how low-code platforms can augment public sector systems—saving time, reducing costs, and delivering faster.
 
+## Key takeaways
+
+- Low-code solves speed and access by letting mixed teams build quickly, while public code solves trust and sustainability through openness, auditable architecture and reuse across organizations.
+- Combine them with hybrid workflows: build user-facing layers in low-code, keep core business logic in public code, and expose every function as an API instead of binding forms directly to databases.
+- Treat low-code artifacts as code: store workflows in Git, test them automatically in CI/CD pipelines such as Jenkins, GitHub Actions or Azure DevOps, and keep dev, test and production identical.
+- Low-code without governance spreads unmonitored apps, as with an insurer that built 500 apps in a year without central oversight and then spent months auditing and consolidating them.
+- A hospital cut average patient admission time by 30% after nurses designed the workflow in a low-code platform integrated with the EHR system through public code APIs.
+
 ## How to cite this talk
 
 Anoosha Cherukuri, "Low-Code Meets Public Code: Automating with Minimal Engineering", Conf42 Remix 2026, August 20 2026. https://www.conf42.com/Remix_2026_Anoosha_Cherukuri_low_code_meets

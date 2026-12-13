@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Xt-tRiOrHhk
 
 I would like to share my experience and knowledge regarding prompt engineering with different GenAI tools.
 
+## Key takeaways
+
+- Prompts fall into three useful types: instructional prompts that set format or style, contextual prompts that supply background, and interactive prompts that explore a topic through follow-up questions.
+- Adding specifics changes answers sharply: a balanced diet request becomes far more useful once it names a six year old girl or a ten year old boy with eyesight problems.
+- Format constraints such as bullet points, at most 10 lines, or a five sentence paragraph are followed reliably and keep responses focused.
+- Showing an example of the desired structure, asking for step-by-step reasoning, or requesting several perspectives through tree of thought prompting improves answer quality.
+- Never trust a response fully: check relevance, coherence and accuracy against the model's training cutoff, and compare outputs from reworded versions of the same prompt.
+
 ## How to cite this talk
 
 Reetha Vadakkekkara, "Optimizing AI Interactions: Techniques in Prompt Engineering for Enhanced Model Performance", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Reetha_Vadakkekkara_ai_interactions_performance

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=UQTo4VgF1qo
 
 Explore how Generative AI revolutionizes cybersecurity in our session! Learn about its impact on GRC, enhancing policy enforcement, improving threat prediction by 30%, and cutting compliance issues by 25%. Elevate your cybersecurity to new heights with GenAI.
 
+## Key takeaways
+
+- Gen AI inherits AI risks such as bias, privacy leaks, hallucinations and poor explainability, so security must protect intellectual property and continuously monitor model inputs and outputs.
+- Defend against data poisoning with data validation and provenance checks before training and by retraining on clean data, and against model inversion with output scrubbing, added randomness and strict access controls.
+- Zero trust for Gen AI means continuous verification of data inputs, need-only access to limit insider threats, and API gateway logs kept for compliance.
+- Homomorphic encryption lets a model train on encrypted data without exposing it, while OAuth2 or OpenID authentication, just-in-time access, rate limiting and TLS protect Gen AI APIs.
+- Digital signatures verify model integrity before use and trusted execution environments isolate sensitive processing, as in a HIPAA-bound healthcare diagnostics example.
+
 ## How to cite this talk
 
 Akshay Sekar Chandrasekaran, "Transforming Cybersecurity Governance with GenAI: New Paradigms in Risk and Compliance", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Akshay_Sekar_Chandrasekaran_cybersecurity_governance_genai

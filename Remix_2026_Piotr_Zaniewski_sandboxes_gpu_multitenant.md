@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=FGLb4xDZ2VY
 
 Sick of GPU deadlocks and cluster sprawl? In 30 min we’ll spin up vCluster sandboxes, drop NVIDIA’s open-source KAI Scheduler inside, and watch fractional GPUs push utilization from 40 % → 90 %. Multi-tenant, multi-scheduler, zero downtime—copy the YAML and go.
 
+## Key takeaways
+
+- NVIDIA's open-source KAI Scheduler adds fractional GPU allocation and queue-based scheduling, so several pods can share one GPU, such as 10 and 20 percent slices.
+- vCluster runs a certified Kubernetes control plane inside a pod of roughly 300 to 400 MB, and its Syncer bidirectionally syncs resources with the host cluster.
+- Enable the virtual scheduler and sync host nodes, node labels and the NVIDIA runtime class so KAI Scheduler can run inside a virtual cluster and target GPU nodes.
+- Pods opt in by setting schedulerName to the KAI scheduler, runtimeClassName to nvidia, a queue label and a GPU fraction annotation.
+- Separate virtual clusters let teams run different KAI Scheduler versions side by side for A/B testing, and a failed test is rolled back by deleting the vCluster in about 39 seconds.
+
 ## How to cite this talk
 
 Piotr Zaniewski, "Instant KAI Sandboxes with vCluster: Multi-Tenant, Multi-Scheduler GPU Sharing", Conf42 Remix 2026, August 20 2026. https://www.conf42.com/Remix_2026_Piotr_Zaniewski_sandboxes_gpu_multitenant

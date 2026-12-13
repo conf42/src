@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=on88-QZzLE0
 
 Discover how Python transforms cloud security with AI-driven threat detection and prevention! In this talk, I unveil a cutting-edge, multi-layered defense framework that enhances agility, reduces threats by 60%, and empowers you to safeguard cloud systems against evolving cyber risks. Don’t miss it!
 
+## Key takeaways
+
+- A multi-layered cloud defense combines network perimeter security, zero trust authentication, granular authorization and API validation instead of relying on one control.
+- Zero trust micro-segmentation with a dedicated security context per subnet cut lateral movement attacks by 85% by isolating attackers who breach one segment.
+- Least privilege with automated policy updates, continuous auditing of access events and real-time risk scoring removes excess privileges before they can be abused.
+- API protection pairs request validation with ML anomaly detection on per-transaction parameters and threat intelligence feeds refreshed every 30 seconds.
+- A kill switch that ends compromised sessions across all connected systems in under 100 ms, plus tripwire sensors, shrinks attacker dwell time from about 72 days to under 24 hours.
+
 ## How to cite this talk
 
 Chakradhar Sunkesula, "Revolutionizing Cloud Security with Python: AI-Driven Threat Detection and Multi-Layered Defense", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Chakradhar_Sunkesula_cloud_security_defense

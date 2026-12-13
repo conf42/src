@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=PvWSg2Rz-gE
 
 AI agents with many tools face a dual problem: they pick the wrong tool and waste tokens because tool descriptions get serialized into the context on every call. As agents scale to 50+ tools, errors increase and costs explode. Semantic tool selection filters tools before they reach the LLM context using vector search, reducing errors and token costs. This talk walks you through building TWO versions of the same travel agent to prove semantic tool selection works. By comparing the agents side-by-side on identical queries, you'll see dramatic improvements in both accuracy and cost and learn how to implement dynamic tool filtering that preserves conversation memory across multi-turn sessions. You'll leave with working Python code and production patterns you can deploy immediately.
 
+## Key takeaways
+
+- Semantic tool selection puts every tool description in a FAISS vector store, so only the tools relevant to a query reach the agent's context.
+- Plain vector RAG hallucinates counts and averages because it answers from the top few similar chunks, not from all the data.
+- GraphRAG turns documents into a knowledge graph, and the agent writes a Cypher query so the database computes exact aggregations instead of the LLM estimating them.
+- Neo4j SimpleKGPipeline uses an LLM to discover entity types and relationships without a hand-written schema, and entity resolution merges duplicates like outdoor pool and swimming pool.
+- When data is missing, GraphRAG returns empty rather than fabricating; use it for counts, aggregation and multi-hop questions and keep vector RAG for fuzzy semantic search.
+
 ## How to cite this talk
 
 Elizabeth Fuentes Leone, "Reduce AI Agents Costs and Mistakes with Semantic tool Selection", Conf42 Remix 2026, August 20 2026. https://www.conf42.com/Remix_2026_Elizabeth_Fuentes_Leone_ai_llm_applications

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=2P4GUP3lS7Q
 
 I will explain what teams need to get right in Kubernetes before LLM services become reliable enough for real-world use, as running LLM workloads in production is not only a model problem but also an infrastructure one. The session will focus on the operational side of LLM platforms, including cluster design, networking, redundancy, secrets handling, and control-plane stability in environments where teams need predictable behavior under load. Attendees will learn which infrastructure assumptions break first when LLM workloads move from experimentation to production, especially in on-prem or tightly controlled environments. Drawing on hands-on experience with Kubernetes networking, BGP, ECMP, kube-router, Ansible, Vault, and etcd, I will show how platform decisions affect service availability, failover behavior, and operational risk. I will also cover practical lessons on reducing fragility, improving observability around platform behavior, and building a stronger foundation for AI services that need to be reliable.
 
+## Key takeaways
+
+- LLM workloads expose platform weaknesses faster than web services because they depend on scarce GPUs, large memory and long requests, so bad scheduling or unstable networking quickly becomes user-visible.
+- Expose the Kubernetes API through a virtual IP announced by BGP anycast only from control plane nodes whose local API server is healthy, and place etcd nodes in separate failure domains to keep quorum.
+- A routable pod network where each node peers with two top-of-rack switches over BGP, with ECMP and BFD, avoids NAT and overlays, gives active-active uplinks and keeps traffic debuggable with tcpdump and traceroute.
+- Run host routing such as BIRD outside Kubernetes, because basic networking is part of node bootstrap and must not depend on pods being healthy.
+- Use taints and tolerations to reserve GPU nodes, topology spread to avoid single-rack failures, and Gateway API HTTP route weights such as 90/10 for canary rollouts of new models.
+
 ## How to cite this talk
 
 Sergey Speranskiy, "Building Reliable Infrastructure for LLM Workloads on Kubernetes", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Sergey_Speranskiy_kubernetes_infrastructure_llms

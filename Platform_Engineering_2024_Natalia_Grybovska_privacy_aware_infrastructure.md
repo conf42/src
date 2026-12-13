@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=rmwSQnrS_-g
 
 Concepts of functional programming and performance optimization are my specialty when addressing challenges associated with big data. Let's connect to explore how I can help your organization build efficient data pipelines that drive business value.
 
+## Key takeaways
+
+- Privacy is much broader than security and encryption: it covers transparency, user access and deletion rights, data minimization, purpose limitation, defined retention periods and demonstrable accountability.
+- GDPR is a good reference point because most national data protection laws are modelled on it, so GDPR compliance covers much of the rest.
+- Translate regulations and company commitments into policies with a geographic scope, enforcement logic and a link to data elements, such as no marketing use of EU emails without consent.
+- Categorize sensitive data in a central taxonomy, annotate APIs, DTOs and database schemas, and build data lineage so automated jobs can detect breaches and generate compliance evidence.
+- Startups should invest early in context propagation, distributed tracing, basic consent and encryption; growing companies add policies, training and annotations; big companies add lineage, continuous compliance and audits.
+
 ## How to cite this talk
 
 Natalia Grybovska, "Building Privacy Aware Infrastructure", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Natalia_Grybovska_privacy_aware_infrastructure

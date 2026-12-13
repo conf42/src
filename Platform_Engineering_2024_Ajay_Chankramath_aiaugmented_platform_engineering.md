@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=NTLmY4UdCa8
 
 AI-augmented platform engineering is transforming software delivery in 2024. By integrating predictive and generative AI, platforms are improving developer experience, efficiency, and infrastructure optimization.
 
+## Key takeaways
+
+- Platform engineering spans application runtime, service mesh, pipelines with built-in compliance, service catalogs, observability, data infrastructure and developer experience reporting, tied together by an internal developer platform.
+- When training a model, choose the number of epochs carefully so it converges without undertraining or overfitting, checking optimization after each batch before saving the model and tokenizer.
+- Retrieval augmented generation fills gaps in a trained LLM with organization and domain data, such as internal docs, regulatory guidelines and open banking API specs, so answers become more relevant.
+- For a banking platform, first identify core domain APIs like accounts, payments and loans with product management, build domain RAG sources, then add the generic steps every platform needs.
+- Developers spend only about 30% of their time on productive work; platform engineering can raise that to around 60%, and Gen AI with RAG may push it toward 90%.
+
 ## How to cite this talk
 
 Ajay Chankramath, "AI-Augmented Platform Engineering", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Ajay_Chankramath_aiaugmented_platform_engineering

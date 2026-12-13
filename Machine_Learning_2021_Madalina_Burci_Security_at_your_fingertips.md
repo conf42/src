@@ -11,6 +11,14 @@ Attend this session if you want to find out about typing biometrics and how they
 
 The session will have a theoretical part, covering some basics of Multi-Factor Authentication and deep-diving into Typing Biometrics. The second part will be practical, seeing a live demo of how any user could easily leverage one of the most advanced keystroke dynamics recognition algorithms, through the TypingDNA API and Postman.
 
+## Key takeaways
+
+- Authentication factors fall into knowledge, possession and biometrics; knowledge is user friendly but weak, possession breaks when a device is lost, and biometrics rely on a certainty threshold rather than a yes or no answer.
+- Typing biometrics, or keystroke dynamics, work as a second factor that is hard to mimic even when someone sees the password, needs no extra hardware, and is accepted under PSD2 rules.
+- A typing profile is enrolled from two or three samples of key press and release timings, then each login is compared against it and high-quality new samples keep the profile up to date.
+- Same-text mode works with short identical phrases, while any-text mode accepts free typing but needs more characters; desktop and mobile need separate profiles because keyboards behave differently.
+- Identical typing patterns are never genuine, so a resubmitted pattern is flagged as a possible replay attack, and a colleague typing the same phrase was rejected with a verification result of zero.
+
 ## How to cite this talk
 
 Madalina Burci, "Security at your fingertips: from Theory to Practice!", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Madalina_Burci_Security_at_your_fingertips

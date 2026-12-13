@@ -14,6 +14,14 @@ In the documented five-criterion pilot, cost per thousand criteria fell from $0.
 
 This talk walks through the experimental controls, a rubric-anchoring failure, and the limits of extending the study with synthetic corruptions. Attendees will leave with a method for testing a packing change before adopting it in a shared evaluation pipeline, including what to hold constant, which quality and cost measures to report, and when the evidence is too weak to justify rollout.
 
+## Key takeaways
+
+- Packing five criteria into one LLM judge call cut cost per thousand criteria from $0.593 to $0.318 with no statistically detectable accuracy change, mostly by saving repeated reasoning tokens.
+- At 40 metrics per call the judge caught planted defects about six points less often, with a gradual decline of roughly 1% lower odds per added metric rather than a sharp cliff.
+- Detail-level checks like repeated sentences, broken grammar and missing punctuation degrade first as rubrics grow, so run those as separate calls.
+- Keep packing experiments fair: score each prompt both ways, shuffle metric order with a recorded seed, and grow the output token budget per metric so limits are not what you measure.
+- Report tie rate next to accuracy, since ties drop out of pairwise comparisons and can hide failures on hard cases; with a 0 to 4 scale ties reached about 48%.
+
 ## How to cite this talk
 
 Scarlett Attensil, "How Many Judgments Can One LLM Make Before It Fails?", Conf42 Platform Engineering 2026, November 5 2026. https://www.conf42.com/Platform_Engineering_2026_Scarlett_Attensil_llm_judgments_fails

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=VZEh4sbiDLE
 
 Discover how AI and BI are reshaping healthcare from the inside out! This talk unveils real-world wins like AI outperforming doctors and slashing ER wait times while showing you how platform engineering drives it all. Data, speed, and outcomes like you’ve never seen before.
 
+## Key takeaways
+
+- A healthcare intelligence platform has three layers: FHIR-based integration with streaming and ETL/ELT pipelines, analytics with NLP, dashboards and ML, and secure delivery with explainable AI inside clinical workflows.
+- FHIR uses RESTful APIs familiar to modern developers, and hospitals using it complete integration projects 63% faster than with HL7.
+- An integrated BI and AI platform for an emergency department cut boarding times by 32%, accelerated triage by 41% and saved 4.2 million dollars a year.
+- NLP that extracts billing data from clinical notes and flags likely denials before submission cut denied claims by 67% and raised revenue by 12%.
+- Match the rollout to organizational readiness: low-readiness organizations should start with small pilots and data quality work, with ROI metrics defined upfront and tools built into clinical workflows.
+
 ## How to cite this talk
 
 Srimurali Krishna Chillara, "Engineering Intelligence: Transforming Healthcare with BI & AI from Data to Outcomes", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Srimurali_Krishna_Chillara_outcomes_intelligence_transforming

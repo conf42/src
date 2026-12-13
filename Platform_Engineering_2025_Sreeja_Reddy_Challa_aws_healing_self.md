@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Dzk7inbmFdc
 
 Platform teams managing hundreds of AWS accounts are moving beyond reactive ops to AI-driven autonomous systems. Learn how to build self-healing infrastructure using AWS services, reduce operational toil, and evolve your platform engineering maturity.
 
+## Key takeaways
+
+- A self-healing AWS stack uses Amazon DevOps Guru for ML-based anomaly detection and GuardDuty for threat detection, with Lambda executing fixes and Step Functions orchestrating multi-step remediation.
+- GuardDuty analyzes DNS logs, VPC Flow Logs and CloudTrail events, publishing findings to CloudWatch Events so automated responses can isolate threats in real time.
+- AWS Config with Systems Manager playbooks corrects configuration drift and compliance violations continuously instead of waiting for audits.
+- Grow through four maturity stages: reactive automation with runbooks, predictive monitoring, intelligent remediation, and autonomous operations where humans handle strategy and exceptions.
+- Build trust in automation by starting with low-risk areas, defining clear escalation protocols for when humans step in, and prioritizing alerts by severity and business impact.
+
 ## How to cite this talk
 
 Sreeja Reddy Challa, "Platform Engineering with AI-Driven Self-Healing AWS Infrastructure", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Sreeja_Reddy_Challa_aws_healing_self

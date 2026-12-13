@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=UTvxLEIWEpM
 
 Tired of pregnancy apps selling out your privacy? Join me to discover how I used AI to build a truly secure maternal health app. Learn about privacy pitfalls, AI-guided development, and open-source tools that put moms in control.
 
+## Key takeaways
+
+- Many pregnancy and period tracking apps share personal health data widely, which can lead to unwanted targeted ads, especially painful after a miscarriage.
+- Decentralized web nodes are open source encrypted personal data stores where JSON protocols define who can create, read, write or query each record, such as only the user, provider or partner.
+- Goose is an open source developer agent that runs locally, uses the LLM of your choice to plan, executes shell commands, and checks in before risky steps or when commands fail.
+- For a new technology the model does not know, paste the relevant documentation into a Goose hints file so the agent has the context it needs.
+- A plan.yaml with a kickoff message and ordered tasks lets Goose build a Next.js due date calculator that writes its records into the user's own decentralized web node.
+
 ## How to cite this talk
 
 Rizel Scarlett, "How I Prompted AI to Build a Pregnancy App I Could Trust", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Rizel_Scarlett_pregnancy_ai_privacy

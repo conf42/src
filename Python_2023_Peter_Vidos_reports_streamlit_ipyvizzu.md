@@ -14,6 +14,14 @@ Useful links:
 * [Streamlit sample app](https://intro-to-vizzu-in.streamlit.app/)
 * [Feedback form](https://forms.gle/UjDtpW7X9SKCdkWs8)
 
+## Key takeaways
+
+- ipyvizzu has a single animate method taking data, chart config and style plus optional animation options, and each new call morphs the previous chart into the next one.
+- Because ipyvizzu remembers the previous state, you only specify what changes, such as moving a series from the x to the y axis to turn a stacked bar chart into a grouped one.
+- Presets like grouped bar, splitted column and stream graph, combined with data filters and splitting, let animated transitions act as zooming so viewers always keep the context.
+- The bidirectional Streamlit component lets widgets like checkboxes and sliders drive chart config while clicks on chart markers return data to the app, enabling drill-down in about 45 lines.
+- In interactive Streamlit explorers, set the animation delay close to zero, down from the default of about 1 second, so the chart reacts immediately to user input.
+
 ## How to cite this talk
 
 Peter Vidos, "Let them explore! Building interactive, animated reports in Streamlit with ipyvizzu & a few lines of Python", Conf42 Python 2023, March 9 2023. https://www.conf42.com/Python_2023_Peter_Vidos_reports_streamlit_ipyvizzu

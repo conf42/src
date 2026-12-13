@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=jWeOeN59n98
 
 During shopping for food, consumers have the ability to learn what the contents of a package are before buying it by looking at the food label. Why not do the same and examine the ingredients of software before deploying or purchasing it? This allows you to assess the risks.
 
+## Key takeaways
+
+- A software bill of materials works like a food label: it lists every package without revealing application logic, and matching it against vulnerability databases shows which CVEs apply.
+- Keeping SBOMs stored lets you answer questions like whether a new curl flaw affects you in minutes, and the US government now requires SBOMs before buying software.
+- The same Python app scanned with Syft and Grype had one medium CVE alone, but about 1,700 vulnerabilities on the python:latest image versus 19 on Alpine.
+- Switching to an Alpine base shrank the image from almost 1.5 GB to about 110 MB with no code changes, removing more than 1.3 GB of unneeded packages.
+- Dependency-Track rescans stored SBOMs against fresh CVE data about every 24 hours, and Trivy in a pipeline can fail a build when a critical CVE appears.
+
 ## How to cite this talk
 
 Marco Verleun, "How to prove the safety of your software", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Marco_Verleun_prove_safety_software

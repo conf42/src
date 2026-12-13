@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=BaWTWtKP7nE
 
 The use of AI and AI Agents in everyday Django can be viewed as `AI as API` where we can create on the Django side powerful agentic APIs.
 
+## Key takeaways
+
+- AI agents are ordinary Python code making a REST call to an LLM; the prompt acts as a client-side endpoint written in natural language, and handling the response is everyday Python.
+- Asking the LLM to return structured JSON, such as a joke rating plus a next step of publish or retry, lets the model steer the app's flow while your code acts on the decision.
+- Because each LLM request is stateless, you must send the full message history, with system, user and assistant roles, to give the model context and memory.
+- In tool use the LLM only returns the tool name and extracted arguments; your own code runs the function and appends the result as an observation for the next call.
+- LLM loops are probabilistic and can skip steps, as when a ReAct loop dropped one of three answers, so add checks before trusting agent output and prefer the simplest solution.
+
 ## How to cite this talk
 
 Craig West, "Implementing Agentic AI Solutions in Python from scratch", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Craig_West_agentic_ai_django

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=1RYM42ZJzkg
 
 Discover how quantum computing is revolutionizing financial markets! Learn how our breakthrough algorithms slash calculation time by 78%, process 3.2x more complex portfolios, and respond to market signals 5x faster than classical systems.
 
+## Key takeaways
+
+- Leading exchanges generate hundreds of billions of market data messages daily, a volume that strains classical trading architectures.
+- Quantum-inspired algorithms reportedly cut complex calculation time by 78% and computational resources by 67%, handling about 3.2 times more optimization parameters at the same latency versus 1.4 times for classical systems.
+- In a hybrid framework, classical systems ingest high-volume market data, quantum processors take complex optimization, and hardware acceleration provides deterministic low-latency execution.
+- Across asset classes the largest gains appeared in derivatives trading, where complex mathematical models benefit most from quantum optimization.
+- Start with one narrow bottleneck, such as portfolio optimization for a segment of US Treasuries, build hybrid design skills in-house, and engage regulators early on surveillance and compliance.
+
 ## How to cite this talk
 
 Ganesh Marimuthu, "Quantum-Accelerated Trading Systems: Revolutionizing Financial Markets Through Computational Advantage", Conf42 Quantum Computing 2025, June 19 2025. https://www.conf42.com/Quantum_Computing_2025_Ganesh_Marimuthu_quantum_trading_systems

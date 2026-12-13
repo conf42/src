@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=NUul_Ux8S4k
 
 FastAPI is a Python web framework built on top of the ASGI standard. The fusion of GraphQL and FastAPI emerges as a pivotal approach for constructing agile and scalable microservices.
 
+## Key takeaways
+
+- GraphQL fixes REST's overfetching and underfetching by letting each client ask a single endpoint for exactly the fields it needs, which helps mobile clients on limited networks.
+- GraphQL offers three operations: queries to read data, mutations to change data and get the updated values in the same response, and subscriptions for real-time updates.
+- Python GraphQL libraries follow either a code-first approach, such as Graphene and Strawberry, or a schema-first approach where the SDL is written separately from resolvers.
+- FastAPI runs on Starlette and Uvicorn and uses Pydantic and type hints for automatic validation, async support and generated OpenAPI documentation.
+- GraphQL Federation combines services such as posts, reviews and users into one graph behind a router, so each service defines only the data it owns.
+
 ## How to cite this talk
 
 Aby M Joseph and Jayalekshmi K S, "Building GraphQL Microservices Using FastAPI", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Aby_M_Joseph_Jayalekshmi_K_S_graphql_microservices_fastapi

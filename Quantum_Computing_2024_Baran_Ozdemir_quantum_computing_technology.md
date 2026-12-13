@@ -8,6 +8,13 @@ Video: https://www.youtube.com/watch?v=wRNLnADbXBA
 
 Quantum Computing Technology represents many opportunities in every field of life. These opportunities become real with material science. How about developments in materials science regarding quantum computing technology?
 
+## Key takeaways
+
+- Quantum computing helps material design because simulating structure, properties, processing and thermodynamics at the atomic level involves far more combinations than classical computers can handle quickly.
+- Pharmaceutical companies spend about 20% of revenue on R&D, more than the roughly 15% of software and semiconductors, and use quantum methods for crystallinity, solubility and formulation problems.
+- Materials science also feeds quantum hardware: two-dimensional materials such as molybdenum disulfide and tungsten diselenide are studied as photon sources for photonic quantum computing.
+- For quantum photonic materials the key parameters are photon lifetime, emission wavelength range, photon purity, band gap and operating temperature, since cryogenic cooling costs energy and time.
+
 ## How to cite this talk
 
 Baran Ozdemir, "Quantum Computing Technology for Material Science", Conf42 Quantum Computing 2024, June 27 2024. https://www.conf42.com/Quantum_Computing_2024_Baran_Ozdemir_quantum_computing_technology

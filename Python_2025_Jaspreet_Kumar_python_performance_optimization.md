@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=oB_5a_LSFCg
 
 Discover how to leverage Python's power to transform mobile app performance using AI-driven optimization, predictive analytics, and real-time monitoring. Learn battle-tested strategies that cut load times by 50%, reduce crashes by 15%, and boost user retention by 7%.
 
+## Key takeaways
+
+- Shrink app size with resource shrinking, vector drawables, WebP image compression, removal of unused code paths and ProGuard, so downloads, installs and startup get faster.
+- Lazy load heavy graphics, video and secondary features only when requested, so core functionality appears instantly and memory use at launch stays low.
+- Combine in-memory and persistent caching with mobile-optimized storage and tuned queries to cut redundant network calls and keep the app usable on weak connections.
+- Move heavy work to background threads so the UI never freezes, and watch real-time performance metrics to find latency and memory bottlenecks.
+- Validate every optimization with A/B tests and user feedback loops, an approach credited with a 7% gain in user retention and 10% revenue growth.
+
 ## How to cite this talk
 
 Jaspreet Kumar, "Python-Powered Performance: Mobile App Optimization at Scale", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Jaspreet_Kumar_python_performance_optimization

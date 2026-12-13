@@ -12,6 +12,14 @@ This talk applies system-level discipline to team health. Taking inspiration fro
 
 You'll leave with a practical framework to spot overwork before it turns into resignations.
 
+## Key takeaways
+
+- On-call stress continues after incidents end, and more than half of engineers report disrupted sleep while on call even when they are never paged.
+- Since 2023 the average incident count for Rootly users has roughly tripled, while engineers lose familiarity with AI-written code and domain experts become rarer, so responders face more incidents with less help.
+- Measure team health with observed data, such as shifts, pages, incident severity, night and weekend work and token usage, combined with self-reported answers to two questions: how are you feeling and what affects you most.
+- Turn the signals into a per-person risk score but read it in context, since a veteran at 80 may be fine while a newcomer at 25 is overwhelmed, and watch the trend over time more than the absolute level.
+- These scores are conversation starters, not diagnoses; teams at Weights & Biases and Brex used them to verify on-call changes and replace anecdotal weekly health reports with data.
+
 ## How to cite this talk
 
 Sylvain Kalache, "Health Checks for Systems. What About Your Team?", Conf42 Observability 2026, September 10 2026. https://www.conf42.com/Observability_2026_Sylvain_Kalache_burnout_oncall_sre

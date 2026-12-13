@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Co2GQBtgOjk
 
 Let me show you how GepAI can revolutionize your development process. By automating coding, debugging, and deployments, your team can focus on innovation, launch faster, and reduce errors. In just a few minutes, I'll explain how GepAI unlocks your team’s full potential.
 
+## Key takeaways
+
+- LLMs are strong in requirements engineering: turning unstructured requests into specs and user stories, highlighting unknowns, and mining requirements from user reviews.
+- Replit suits fast prototyping in Python and JavaScript, while Cursor helps with code completion and edits but struggles with large projects.
+- Test generation is where LLMs show the clearest value, producing more edge cases than developers usually write, and a Meta paper describes a pipeline that raises unit test coverage automatically.
+- AI pull request reviewers such as CodeRabbit catch issues humans miss and vice versa, making a good combination for code review.
+- LLMs work well for boilerplate, tests and unfamiliar tasks, but poorly for refactoring complex legacy code, and unsupervised generated code raises code churn and maintenance effort.
+
 ## How to cite this talk
 
 Bohdan Snisar, "GepAI in Development Processes and Dev Tools", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Bohdan_Snisar_gepai_development_tools

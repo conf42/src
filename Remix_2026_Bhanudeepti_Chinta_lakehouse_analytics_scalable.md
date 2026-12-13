@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=b34tpd-0uSk
 
 Learn how IoT Lakehouse architectures solve massive sensor data challenges by unifying streaming telemetry, device logs, and analytics in scalable platforms that power predictive maintenance, smart city monitoring, and connected device intelligence.
 
+## Key takeaways
+
+- IoT platforms usually fail on cost rather than collection, so a lakehouse that puts warehouse-grade reliability on cheap object storage is as much a cost containment strategy as an architecture.
+- Table formats such as Delta Lake, Apache Iceberg and Apache Hudi add transactions, schema evolution and metadata management, handling firmware changes without rewriting historical data.
+- Separate storage, table format and compute engines such as Spark or Trino so compute scales only when needed, and use time-based partitioning with hot, warm and cold lifecycle tiers.
+- A medallion layout keeps raw telemetry in bronze for replay, validated data in silver and business-ready aggregates in gold, applying expensive compute only where it adds value.
+- A Kappa-style single streaming pipeline over Kafka, Kinesis or Event Hubs serves real-time and batch, while a Snowflake feature store stops teams duplicating feature engineering.
+
 ## How to cite this talk
 
 Bhanudeepti Chinta, "IoT Data Lakehouse: Scalable Architectures for Connected Device Analytics", Conf42 Remix 2026, August 20 2026. https://www.conf42.com/Remix_2026_Bhanudeepti_Chinta_lakehouse_analytics_scalable

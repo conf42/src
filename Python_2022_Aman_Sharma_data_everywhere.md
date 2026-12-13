@@ -19,6 +19,14 @@ This talk will cover the following things -
 
 After attending this talk, you would be able to think more clearly through the data project and really get amazing results.
 
+## Key takeaways
+
+- Data projects usually fail on goal clarity, poor planning, dirty data, limited tools and talent, complexity, and silos between data and business teams.
+- A data sprint adapted from Jake Knapp's Sprint runs four steps: set a clear goal and sprint questions, plan, execute against fixed deliverables, then test and improve.
+- Keep sprints to a team of four or five, a short question list and a fixed one-to-three-week timeline, voting on approaches written on sticky notes.
+- Draw a flow diagram of the pipeline, such as web analytics into a database, a Python cleaning script, BigQuery and Google Data Studio, to align the team and estimate resources.
+- Pick no-code tools when functional requirements are low, code when they are high, and finish with scheduled dashboards plus a shared document of findings and feedback.
+
 ## How to cite this talk
 
 Aman Sharma, "Data data everywhere, No time to think 🤔", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_Aman_Sharma_data_everywhere

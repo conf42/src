@@ -12,6 +12,14 @@ There are different modes of operations that a quantum network could have, each 
 
 In this session, we will explore the role of quantum communication in getting quantum computers to scale meaningfully, the related challenges the industry needs to overcome and how Cisco is approaching these issues through close collaboration with selected academic partners.
 
+## Key takeaways
+
+- Neven's law describes a double exponential rise in quantum computing power, so the window before Shor's algorithm threatens public-key ciphers can close quickly, while Grover's algorithm is less effective against long symmetric keys.
+- Encrypted traffic captured today can be stored and broken later once a quantum computer is available, which is why NIST-backed post-quantum cryptography matters now.
+- Scaling quantum computing means networking specialized quantum computers together, using teleportation and entanglement swapping across chained segments to reach end-to-end entanglement.
+- Entanglement only propagates so far at a given rate, so long distances need quantum repeaters plus quantum memory, very tight network synchronization and high-fidelity qubits.
+- Today's networks are still at first-generation quantum repeaters; a reliable quantum internet with useful entanglement rates is likely ten years or more away.
+
 ## How to cite this talk
 
 Sam Samuel, "Quantum communication challenges in scaling quantum computers", Conf42 Quantum Computing 2022, June 30 2022. https://www.conf42.com/Quantum_Computing_2022_Sam_Samuel_communication_challenges_scaling_quantum

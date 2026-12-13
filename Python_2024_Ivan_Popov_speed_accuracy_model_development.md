@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=U7DS7PQWw4w
 
 When building a commercial ML model, it's crucial to contemplate not only its predictive accuracy but also its speed, as users won't patiently wait for results for hours. Let's delve into how to strike a balance between these parameters to achieve optimal business value and ensure high customer satisfaction.
 
+## Key takeaways
+
+- Customer-facing models such as loan quotes, recommendations and chatbots must answer within seconds, while internal forecasting and medical diagnosis can trade speed for accuracy.
+- Profile preprocessing with cProfile or yappi, a fast C profiler that handles async code: use wall time for async, and compare ncalls, tsub and ttot to locate bottlenecks.
+- Pandas apply skips vectorization, so prefer NumPy operations, built-in column arithmetic and once-per-group calculations to speed up preprocessing for both training and inference.
+- SHAP values give a model-agnostic importance score per feature, so dropping low-magnitude features makes a model simpler and faster without losing accuracy.
+- Gradient boosted trees often beat LLMs for business tasks: XGBoost grows trees level-wise and is flexible with sparse data, while LightGBM grows leaf-wise and is faster but uses more memory.
+
 ## How to cite this talk
 
 Ivan Popov, "Balancing speed and accuracy in model development", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Ivan_Popov_speed_accuracy_model_development

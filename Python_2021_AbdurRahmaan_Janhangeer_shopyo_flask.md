@@ -16,6 +16,14 @@ This talk is an advanced one. It requires the user to have knowledge of common p
 ## Why should you waste your time attending this presentation?
 I decided to present the conclusion of years and years of Flask development as a framework which allows you to stand on the shoulders of giants from day one.
 
+## Key takeaways
+
+- Shopyo builds on Flask but borrows Django ideas: shareable modules, Django-style commands such as collectstatic, and a higher-level grouping of modules called boxes.
+- A new Shopyo project ships with Sphinx docs, tests and test fixtures already set up, so project documentation and testing are not forgotten as the code grows.
+- Shopyo maintains no middleware of its own and relies on long-standing packages such as Flask-Login, Flask-Admin, Flask-Migrate, Flask-WTF and SQLAlchemy.
+- Using get_asset with the collectstatic command keeps asset paths identical between development and production.
+- Shopyo pays off for large, organised Flask projects; for a very small app, plain Flask is still the simpler choice.
+
 ## How to cite this talk
 
 Abdur-Rahmaan Janhangeer, "Shopyo: Your Mega Flask Machine", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_AbdurRahmaan_Janhangeer_shopyo_flask

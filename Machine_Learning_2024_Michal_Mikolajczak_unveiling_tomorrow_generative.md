@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=-9sf6LBd6v0
 
 With millions already benefiting from models like Chat-GPT or Claude, transformative power of GenAI is reshaping industries. That’s just the beginning. Discover the emerging trends in this field, as we delve into the technical, ethical, and business implications of this groundbreaking technology!
 
+## Key takeaways
+
+- Business value from LLMs comes from agents connected to tools and private company data through retrieval augmented generation, not from plain chat with a base model.
+- A chatbot with 1,000 daily users and 25 interactions each costs about 3,000 dollars a month on GPT-3.5 but over 50,000 on GPT-4 Turbo, so start by sizing the model to the task.
+- Self-hosting open models such as Llama or Mistral gives full control and privacy but needs heavy GPU memory; quantization to INT4 makes it feasible, while going lower can ruin output quality.
+- Small language models like Microsoft Phi-3 run in about 4 GB on a laptop or phone and can be fine-tuned cheaply, which addresses privacy concerns for specialized tasks.
+- LLM apps face prompt injection, jailbreaks and hidden instructions in web pages or images, and companies have been held liable for what their chatbots promised, so guardrails are essential.
+
 ## How to cite this talk
 
 Michal Mikolajczak, "Unveiling Tomorrow: Exploring the Frontiers of Generative AI", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Michal_Mikolajczak_unveiling_tomorrow_generative

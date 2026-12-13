@@ -12,6 +12,14 @@ Video: https://www.youtube.com/watch?v=04dSp07n8iM
 
 This session will focus on how corporate size and growth rate actually dictate cybersecurity methodology, strategy and operations.  Setup and maintenance of CyberOps is very different for these companies. IT and Cybersecurity operate in hybrid models, focused on five areas. Successful information security teams must understand each of these areas and their operation to succeed.
 
+## Key takeaways
+
+- Security architecture should match the organization's size and capability maturity level: a small shop with a router and firewall needs a very different toolset from a multi-campus enterprise.
+- Align security spending with the risk appetite; asking the CFO what counts as a material loss gives a concrete threshold, such as 300,000 dollars, above which threats must be mitigated.
+- Knowing every asset on the network is the base for vulnerability and patch management; one asset scan of an 800-person firm found millions of items, mostly old Adobe Reader and .NET leftovers.
+- AI-driven behavioural analytics help spot intruders who often sit on a network for around 280 days, but alerts must be tuned so humans are not buried in false positives.
+- Board reports should answer one question, are we safe, while the C-suite and line-of-business owners also need threats, vulnerabilities and patch status, monthly or quarterly.
+
 ## How to cite this talk
 
 Gordon Rudd, "Scalable, Sustainable Cybersecurity for Any Size Organization", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Gordon_Rudd_cybersecurity_scalability_sustainability_ciso

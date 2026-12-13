@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=O3MCMwLQ3VM
 
 Teamcenter already knows every part and option of your product, but when you ask big “What‑if?” questions can wait forever for an answer. We added a small sidecar that sends only the hardest parts of those questions to a cloud quantum computer. The result: option lists that appear 8× faster and purchase plans that cut shortage risk by one‑third without changing anyone’s daily workflow.
 
+## Key takeaways
+
+- Add quantum to Teamcenter as a bolt-on sidecar microservice: pull BOM or supply data over REST, convert it to a QUBO or probability model, send it to a cloud quantum service, and write results back.
+- Product configuration fits quantum annealing well: each option rule becomes an energy penalty, so the annealer settles on a valid low-energy build instead of checking trillions of combinations one by one.
+- Quantum amplitude estimation can reach the same confidence as a million-scenario Monte Carlo supply chain simulation with around 10,000 runs, about a hundred times fewer.
+- Audit PLM and supplier portals for RSA-2048 and plan a cutover to post-quantum TLS, following the NIST post-quantum standards released in 2024.
+- Run a phase-gated plan: a cloud proof of concept on one high-value use case in three months, a production microservice benchmarked against CPUs within a year, then wider rollout with ROI checkpoints.
+
 ## How to cite this talk
 
 Pradeep Karanam, "Plugging Quantum Power into PLM, Teamcenter: Faster Product Choices, Safer Supply Chains", Conf42 Quantum Computing 2025, June 19 2025. https://www.conf42.com/Quantum_Computing_2025_Pradeep_Karanam_plm_teamcenter

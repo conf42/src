@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=NcFms1dpLQ8
 
 Eager to decipher AWS networking? Let's simplify! From VPC to Transit Gateway and VPC Lattice, this talk demystifies core AWS networking services, introducing you to the critical security mechanisms and empowering you for your cloud journey. Dive in and transform your understanding of AWS!
 
+## Key takeaways
+
+- AWS reserves five IP addresses in every subnet, and a VPC's primary CIDR block cannot change, so plan ranges up front or add secondary CIDR blocks later.
+- Security groups are stateful and can reference other security groups or themselves instead of IPs, while network ACLs work at the subnet level and are stateless, so return ephemeral ports must be allowed.
+- Private subnets reach the internet outbound through a NAT gateway for IPv4 or an egress-only internet gateway for IPv6, so they never accept inbound connections.
+- VPC peering is one-to-one and becomes unmanageable at scale, while Transit Gateway centralizes routing with one attachment per VPC and peers across regions.
+- Gateway endpoints for S3 and DynamoDB are free, interface endpoints built on PrivateLink keep API calls off the internet, and VPC Lattice links services across VPCs and accounts without peering.
+
 ## How to cite this talk
 
 Samuel Baruffi, "AWS Networking Simplified: A Comprehensive Tour of Key Features", Conf42 Platform Engineering 2023, September 7 2023. https://www.conf42.com/Platform_Engineering_2023_Samuel_Baruffi_aws_networking_simplified_a_comprehensive_tour_of_key_featu

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=5j1uKBJ57hw
 
 As apps grow complex, the lines between infrastructure, platform engineering, and networking blur. "Bridging the Layers" explores how platform engineers abstract and automate networks via service meshes, API gateways, and zero-trust models, unifying operations.
 
+## Key takeaways
+
+- Hybrid and multi-cloud deployments blur the lines between infrastructure, networking and applications, and if platforms add friction developers bypass security or build shadow infrastructure.
+- Service meshes such as Istio and Linkerd handle east-west traffic, retries, observability and mTLS inside the cluster, so developers do not build those features themselves.
+- API gateways like NGINX, Apigee or Kong bridge external users to services, taking over ingress security, authentication and controlled developer access.
+- Zero trust verifies every request continuously with identity-aware proxies and policy-driven access, using SPIFFE and SPIRE for service identity and BeyondCorp-style models for enterprise access.
+- Terraform with GitOps tools like Argo CD or Flux makes infrastructure reproducible and reviewed, removing manual tickets and missed steps such as forgotten firewall rules.
+
 ## How to cite this talk
 
 Sunil Jorepalli, "Bridging the Layers: Platform Engineering in the Modern Network Stack", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Sunil_Jorepalli_stack_layers_bridging

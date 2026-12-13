@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Qpu5C5MUzYg
 
 Discover how cloud-based telematics is revolutionizing fleet management. Learn how IoT, AI, and predictive analytics boost efficiency, cut costs, and drive sustainability while keeping fleets connected anywhere. Real-world results and future trends included.
 
+## Key takeaways
+
+- Cloud telematics turns each vehicle into an IoT data source for performance, GPS and environment data, moving fleets from reactive repairs to predictive intelligence.
+- Hybrid connectivity switches automatically between cellular in cities and satellite in remote areas based on signal strength and cost, so no vehicle goes dark.
+- Predictive maintenance models learn normal component behavior and flag deviations early, cutting maintenance costs by up to 25 percent and extending vehicle life.
+- Routing on real-time traffic, weather and load data saves up to 20 percent fuel, while driver coaching and gamification brought 30 percent fewer harsh driving incidents.
+- Next steps for connected fleets are edge computing in the vehicle, V2X communication and digital twins to simulate routes, maintenance and energy use.
+
 ## How to cite this talk
 
 Preeti Sali, "Cloud Telematics for Fleet Management: Efficiency, Sustainability, and Insights", Conf42 Prompt Engineering 2025, November 6 2025. https://www.conf42.com/Prompt_Engineering_2025_Preeti_Sali_fleet_management_telematics

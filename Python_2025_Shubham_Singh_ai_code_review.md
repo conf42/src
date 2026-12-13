@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=q3J_RNmMMBo
 Transform your pull request reviews with AI! 
 Learn how to go beyond basic syntax checks using context-aware systems that analyze code, provide actionable feedback, and help developers write better software. A must-see session for anyone aiming to make code reviews faster and smarter.
 
+## Key takeaways
+
+- Manual code review is slow and inconsistent because tired reviewers scan hundreds of lines, while AI review gives instant feedback on bugs, logic and security issues.
+- AI code review combines four parts: static analysis without running code, dynamic analysis of running code for memory leaks and bottlenecks, rule-based linters, and LLMs that read code like a human.
+- AI reviewers raise false positives, such as flagging a test-only SQL query as a security flaw, so give them context files or prompts that explain the intent and business logic.
+- Treat AI as the co-pilot and the human reviewer as the pilot: AI scales review of common bugs and refactors, while humans judge design, business rules and creative solutions.
+- Tools such as GitHub Copilot and CodeRabbit can review pull requests before merge when built into the existing development workflow.
+
 ## How to cite this talk
 
 Shubham Singh, "Not Just Syntax: How AI is Changing Code Review", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Shubham_Singh_ai_code_review

@@ -19,6 +19,14 @@ Lectures
 7. All open and published
 8. Online classes
 
+## Key takeaways
+
+- A Brazilian survey cited a 69% dropout rate among technology course students, driven largely by weak math and logic foundations from high school.
+- Python's hello world needs no class, void or main keywords, so beginners can focus on the logic instead of Java or C boilerplate.
+- Using an online coding tool like Replit lets students write code in the first minutes of class without installing an IDE, libraries or MySQL.
+- Exercise lists start with adding two numbers and grow in difficulty across nine lists, ending in a full CRUD application, a pacing borrowed from gamification.
+- Students work in groups, publish all their code on GitHub from the first week, and classes, slides and exercises are shared openly on YouTube and GitHub.
+
 ## How to cite this talk
 
 Tiago Bacciotti Moreira, "Python as an OOP teaching tool in the Information Systems course at the State University of Minas Gerais (Brazil)", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_Tiago_Bacciotti_Moreira_oop_teaching_tool_in_the_Information_systems_course

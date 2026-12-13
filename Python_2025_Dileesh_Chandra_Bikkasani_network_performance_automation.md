@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=GU_2qZXacRs
 
 Discover how Apache Airflow + Python transforms network performance and workflow automation. Learn how it powers real-time monitoring, resource optimization, and predictive analytics to tackle challenges in network operations.
 
+## Key takeaways
+
+- Networks face growing complexity from mixed legacy and modern protocols, exploding device density from IoT, and tight latency needs for workloads like AR and VR streaming.
+- Python libraries such as Netmiko, Paramiko, NAPALM and PySNMP automate device configuration, backups and troubleshooting, and NetworkX models and visualises topologies.
+- Apache Airflow defines workflows as DAGs in Python with cron-like schedules, built-in retries, alerting to Slack or email, and a web UI for logs and debugging.
+- Start Airflow with the local executor and scale out with Celery or Kubernetes executors to parallelise tasks across cores, VMs or pods.
+- Airflow pipelines that provision SIMs and IMSI ranges across systems like HSS, or chain telemetry collection, ML prediction and automated action, replaced slower legacy processes.
+
 ## How to cite this talk
 
 Dileesh Chandra Bikkasani, "Optimizing Network Performance and Automation Using Apache Airflow, Python, and Data Science", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Dileesh_Chandra_Bikkasani_network_performance_automation

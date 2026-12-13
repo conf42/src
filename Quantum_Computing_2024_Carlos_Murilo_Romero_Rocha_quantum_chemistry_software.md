@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=UODQCrXN2qE
 
 This presentation features QC2, an open-source software that seamlessly integrates computational chemistry codes with quantum computing frameworks. Designed for hybrid workflows, QC2 relies on ASE calculators to efficiently offload electron integrals for various quantum computing SDKs.
 
+## Key takeaways
+
+- QC2 is an open-source Python package from the Netherlands eScience Center that connects traditional quantum chemistry codes with quantum computing libraries such as Qiskit Nature and PennyLane.
+- Classical quantum chemistry hits a bottleneck diagonalizing huge matrices, and the most accurate methods scale exponentially with the number of electrons, which motivates hybrid quantum algorithms.
+- The variational quantum eigensolver needs inputs from a classical chemistry run, such as the reference circuit and molecular Hamiltonian, which QC2 offloads through custom ASE calculators and standard data files.
+- A QC2 calculation takes three steps: define the QC2 data class with the molecule and output file, run an ASE calculator such as PySCF, then instantiate and run the algorithm class.
+- Swapping VQE for orbital-optimized VQE only changes the algorithm class, and for water it gave a lower ground-state energy that closely matched the traditional reference result.
+
 ## How to cite this talk
 
 Carlos Murilo Romero Rocha, "Introducing QC2: A Modular Open-Source Software for Quantum Chemistry with Quantum Computers", Conf42 Quantum Computing 2024, June 27 2024. https://www.conf42.com/Quantum_Computing_2024_Carlos_Murilo_Romero_Rocha_quantum_chemistry_software

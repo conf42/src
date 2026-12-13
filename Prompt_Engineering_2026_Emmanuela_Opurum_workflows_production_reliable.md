@@ -16,6 +16,14 @@ Attendees will gain practical guidance on moving beyond isolated prompts and des
 
 Whether you're experimenting with generative AI or deploying LLM-powered systems in production, this session provides practical lessons and architectural insights that can be applied immediately.
 
+## Key takeaways
+
+- A detailed prompt does not make the output correct: evaluate every response against the project's requirements, standards and definition of success, even after earlier answers were good.
+- Build reusable prompt templates that keep the role, coding style and project rules fixed and only swap in the task-specific part.
+- With Claude or Codex, put project rules, policies and coding standards in a .md file the agent reads, so the chat prompt only carries the action to perform.
+- Give relevant context and a concrete example of the desired output, such as an existing CV for a tailoring task, so the model does not invent its own style or facts.
+- Fix prompt drift one change at a time by editing only the line that produced the wrong result, retest across edge cases, and never paste API keys or personal data into a prompt.
+
 ## How to cite this talk
 
 Emmanuela Opurum, "Beyond Better Prompts: Designing Reliable Prompt Engineering Workflows for Production AI", Conf42 Prompt Engineering 2026, October 29 2026. https://www.conf42.com/Prompt_Engineering_2026_Emmanuela_Opurum_workflows_production_reliable

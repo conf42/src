@@ -12,6 +12,14 @@ This talk cuts through the hype to show you what eBPF actually is and why it mat
 
 You will be introduced to some useful eBPF scripts that will assist you in your daily tasks, will understand where eBPF fits in your stack and how to start tinkering with it today. It will be fun!
 
+## Key takeaways
+
+- eBPF is to the kernel what JavaScript is to HTML: it lets you attach event-listener programs to kernel functions at runtime without patching upstream or shipping risky kernel modules.
+- The kernel verifier walks every code path to prove a program terminates and only touches memory it was given, which turns the question from trusting the code into trusting a proof.
+- eBPF programs compile to BPF bytecode, are JIT-compiled to native instructions, and hook kernel functions through trampolines; Facebook's Katran load balancer ran about ten times faster than IPVS.
+- For observability, eBPF measures things like file write latency across every process without code changes or restarts, though it has less access to application-level context than in-code instrumentation.
+- bpftrace one-liners can list every file opened via the openat tracepoint, or attach a uprobe to SSL_write to see TLS traffic before encryption, and bcc ships many ready-made tools.
+
 ## How to cite this talk
 
 Anais Dotis, "How Kernel Programming Escaped the Kernel", Conf42 Observability 2026, September 10 2026. https://www.conf42.com/Observability_2026_Anais_Dotis_ebpf_linux_networking

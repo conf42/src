@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=3yoUOWXoyVg
 
 AI is transforming healthcare—but are your Kube-native stacks ready to handle bias, privacy, and trust? Learn how to scale ethical, explainable AI on Kubernetes using real-world tools and patterns that align innovation with responsibility.
 
+## Key takeaways
+
+- Run a fairness audit with Fairlearn or IBM AIF360 as a Kubernetes job or Argo workflow step after every training run, and halt promotion when subgroup error rates cross a threshold.
+- Serve explanations from a LIME or SHAP sidecar next to the model server, computing them only for flagged or uncertain requests, caching repeats or returning them asynchronously to limit latency.
+- Federated learning keeps patient data inside each hospital, and adding differential privacy noise to model updates before aggregation stops individual records from being reverse engineered.
+- Admission controllers such as OPA Gatekeeper can refuse any model deployment whose fairness audit, privacy guarantees or explanation service is missing, turning compliance into an engineering gate.
+- Monitor fairness drift continuously, not only accuracy: an automated check that caught one subgroup's rising error rate rolled back to the last known good model before harm was done.
+
 ## How to cite this talk
 
 Venus Garg, "Ethical AI in Healthcare: Bias, Privacy, and Trust in Kube-Native Systems", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Venus_Garg_ethical_ai_trust

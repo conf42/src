@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=HoYi90euqvU
 
 In this technical session, Ivan Balashov explores how to design and implement high-performance leaderboards capable of handling 100K+ concurrent users with real-time updates. He presents a case study where a production system suffered from daily outages due to O(N²) update complexity, CPU spikes, and memory pressure. The talk covers the end-to-end solution: an indexed skip list augmented with span counters for O(log N) position queries, combined with a hash-based user deduplication system. Ivan shares practical lessons from replacing a naive slice-based leaderboard with a memory-efficient, concurrency-safe, in-process solution delivered in just 2 days. Attendees will gain insight into probabilistic data structures, cache-aware design, and how to pragmatically balance technical excellence with urgent business requirements in production-critical systems.
 
+## Key takeaways
+
+- A mutex-guarded slice re-sorted on every score update collapsed with half a million participants, and doubling pods from 8 to 16 CPUs did not help.
+- Redis sorted sets were rejected because a new Sentinel deployment and cross-region round trips would take longer to ship and could break the 50 ms SLA.
+- An indexed skip list with span counters on each level gives O(log N) inserts, deletes and rank lookups, with a biased coin flip deciding how many levels a node joins.
+- When a player moves, the node keeps its previous levels instead of flipping again, and a hash of customer-provided IDs deduplicates users sent twice.
+- The in-process fix shipped in two working days, ended OOM kills and CPU throttling, and Pyroscope flame graphs now confirm production behavior.
+
 ## How to cite this talk
 
 Ivan Balashov, "Engineering High-Performance Real-Time Leaderboards: From O(N²) to O(log N)", Conf42 Remix 2026, August 20 2026. https://www.conf42.com/Remix_2026_Ivan_Balashov_engineering_high_performance

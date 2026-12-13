@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=IZSGBQd702A
 
 Explore the detection of AI-generated text! Learn from scratch how AI text generation works. Discover classifier systems, black/white box models, watermarking, and manual techniques for detection. Uncover the tricks to bypass these systems by diving into the world of detection of AI-generated texts!
 
+## Key takeaways
+
+- Plain classifiers for AI text are unreliable: OpenAI withdrew its own detector for low accuracy, while Ghostbuster, trained on many metrics, is a stronger state-of-the-art option.
+- White-box tools like GLTR and DetectGPT judge how predictable each token is to a model, and Binoculars normalizes that surprise by the text's expected surprise to fix the capybara problem of unusual prompts.
+- Watermarking bans a pseudo-random red list of words during generation, skipping near-certain word pairs, so text with no red words is very likely AI-written.
+- Thorough paraphrasing drops a detector with 90% accuracy to about coin-flip level, and DeepL Write or round-trip translation are practical ways to rewrite.
+- Many detectors only scan the first paragraph or two, and non-English text, specific facts, active voice and avoiding stock quotes all make generated text harder to flag.
+
 ## How to cite this talk
 
 Aldan Creo, "How to use ChatGPT without getting caught", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Aldan_Creo_chatgpt_without_caught

@@ -12,6 +12,14 @@ In this talk, I share what we learned taking a customer-facing AI agent from pil
 
 Attendees will leave with a practical checklist for designing, testing, and monitoring prompts for any agent that talks directly to customers.
 
+## Key takeaways
+
+- Give every port and company one ID with spellings as aliases in the data, not listed in the prompt; missed price searches fell from 30% to 4%.
+- Move costly, checkable business rules out of the prompt into code, such as refusing a pricing request when no price search ran, and leave judgment calls to the model with hints.
+- Writes need stricter checks than words: each write tool carries a source quote that code fuzzy-matches against the thread, which took invented writes from 15 in 1,000 to zero.
+- Give every instruction one home; splitting a 500-line prompt by owner and settling 24 conflicts raised the pass rate on 44 test conversations from 55% to 84% with the same model.
+- Replay real conversations at temperature 1.5 to make rare failures common enough to measure, since zero failures in 20 runs still allows a true failure rate near 15%.
+
 ## How to cite this talk
 
 Ahmed Gaber and Ahmed Morsi, "What Running a front facing AI Agent Taught Us About Prompt Engineering", Conf42 Prompt Engineering 2026, October 29 2026. https://www.conf42.com/Prompt_Engineering_2026_Ahmed_Gaber_Ahmed_Morsi_agent_front_facing

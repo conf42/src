@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=IEAiODaTPok
 
 The joke goes that the extroverted developer is the one who looks at the other person's feet during a discussion. How do you take your skills and leverage them for consulting or moonlighting? Where do you start? We'll walk through getting started with hints for building marketing, billing & more.
 
+## Key takeaways
+
+- Before consulting, hire an accountant, form an LLC in the US, list the company on LinkedIn, and use a health insurance broker; professionals save both time and money.
+- Introverts who dislike networking should speak at conferences instead of just attending, because speaking flips the dynamic and brings people to you, and most consulting work comes from that network.
+- Writing a book, even self-published, acts as a business card that establishes expertise in a niche, and strong sales rankings can later attract a traditional publisher.
+- Move toward the center of an open source project, from user to bug reporter to pull request author to committer, to become known for it and turn that into consulting work.
+- Keep an abundance mentality: treat other consultants as partners, ask what you can do for people before pitching, join a mastermind group, and drop clients who do not treat you fairly.
+
 ## How to cite this talk
 
 Matt Harrison, "Consulting for Introverted Developers", Conf42 Python 2023, March 9 2023. https://www.conf42.com/Python_2023_Matt_Harrison_consulting_introverted_developers

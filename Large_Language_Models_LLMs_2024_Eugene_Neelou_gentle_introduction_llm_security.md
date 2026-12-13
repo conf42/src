@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=4-6vspDuyMI
 
 Large language models (LLMs) present new opportunities for software while also introducing new AI safety and security risks. AI security expert explains how LLMs expand the attack surface and open doors for malicious actors.
 
+## Key takeaways
+
+- Jailbreaks bypass LLM guardrails by switching languages, manipulating data formats or persuading the model, while prompt injection can override or extract system prompts that may hold business secrets.
+- Indirect prompt injection hides instructions in files or web pages the LLM reads, such as a resume that tricks a recruiting model into giving it the top rating.
+- Denial of wallet floods an LLM app with API calls to drain its budget in minutes or hours, and model stealing has replicated a costly ChatGPT-class model for a few hundred dollars.
+- Attackers register package names that LLMs often hallucinate during code generation and fill them with malicious code, so generated code and configs need review before execution.
+- Treat the LLM as vulnerable by design and secure the whole system, limiting plugin permissions and agent autonomy and vetting open source models, datasets and libraries in the supply chain.
+
 ## How to cite this talk
 
 Eugene Neelou, "Gentle Introduction to LLM Security", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Eugene_Neelou_gentle_introduction_llm_security

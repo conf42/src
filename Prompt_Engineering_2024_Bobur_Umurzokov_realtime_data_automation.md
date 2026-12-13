@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=mdh66-HwToY
 
 Explore diverse real-world applications of GFL across different industries.
 
+## Key takeaways
+
+- A generative feedback loop vectorizes LLM outputs and saves them back to the vector database, so generated content becomes input for future queries instead of a one-way result.
+- Real-time GFL fits data that changes often, such as property listings whose price, availability and features update and must stay searchable.
+- A real-time pipeline detects database changes, generates enriched descriptions with an LLM, computes embeddings, and writes them to a vector store within milliseconds.
+- In the demo, a Supabase webhook on insert sends Airbnb listings to a GlassFlow Python transformation that calls OpenAI and sinks embeddings into a Weaviate collection.
+- Storing enriched listings in Weaviate lets users search in plain language, like a luxury apartment with a nice view, instead of writing SQL.
+
 ## How to cite this talk
 
 Bobur Umurzokov, "Real-Time Data for Generative Feedback Loop (GFL) Automation", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Bobur_Umurzokov_realtime_data_automation

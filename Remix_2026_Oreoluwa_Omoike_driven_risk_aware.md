@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=4BELqysbNsA
 
 Resilience in Site Reliability Engineering encompasses more than just failure detection; it also includes the ability to make informed choices amidst uncertainty. This talk delves into how AI-driven, risk-aware decision-making extends automation, optimizes risk management, and guarantees the construction of scalable, high-reliability systems.
 
+## Key takeaways
+
+- Score risk in real time as probability of failure times business impact divided by time to impact, then let a policy engine choose between logging, autoscaling or paging.
+- Layer three AI patterns as sidecars on Prometheus, OpenTelemetry and Grafana: Isolation Forest or LSTM anomaly detection, SLO burn-rate forecasting and gradient-boosted change risk scoring.
+- On an e-commerce platform with 50 million events a day, detection time fell from 14 to 2.3 minutes, false positives from 70 to 18 percent, and monthly SLO breaches from 22 to four.
+- Retrain weekly on a rolling window and watch the population stability index to catch model drift after campaigns, launches or seasonal spikes.
+- Roll out in log-only mode for two weeks, then allow autoscaling, then paging, always with a human override, and skip scoring when too much metric data is missing.
+
 ## How to cite this talk
 
 Oreoluwa Omoike, "AI-Driven Risk-Aware Decision-Making for Scalable Reliability Systems", Conf42 Remix 2026, August 20 2026. https://www.conf42.com/Remix_2026_Oreoluwa_Omoike_driven_risk_aware

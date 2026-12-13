@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=LJgfnC-iXgg
 
 Data pipelines keep breaking under schema drift, anomalies, and scaling stress. What if they could heal themselves? Discover how prompt-engineered RL agents build self-healing, resilient pipelines that detect, fix, and optimize failures in real time—without human intervention.
 
+## Key takeaways
+
+- Static rule-based remediation cannot keep up with schema drift, resource contention and unseen anomalies, so pipelines need agents that learn new failure patterns.
+- Reinforcement learning agents train on pipeline telemetry as state, action, reward and next-state tuples, building a Q table that picks the recovery with the best long-term reward.
+- A layered design works: monitoring across DMS, Airflow and Glue, isolation forest anomaly detection, an RL decision layer, automated execution and a feedback loop.
+- Prompts give natural-language access to telemetry, such as asking for last 24 hours of CPU or DAG errors, then triggering root-cause analysis and corrective actions.
+- Use exponential backoff and adaptive back pressure instead of fixed retries, and roll out one failure type at a time in a simulated environment that mirrors production.
+
 ## How to cite this talk
 
 Annapurneswar Putrevu, "Prompt-Driven Self-Healing Data Pipelines with Reinforcement Learning for Resilient Systems", Conf42 Prompt Engineering 2025, November 6 2025. https://www.conf42.com/Prompt_Engineering_2025_Annapurneswar_Putrevu_pipelines_learning_systems

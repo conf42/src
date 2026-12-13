@@ -10,6 +10,14 @@ Send-time optimization has traditionally been treated as a prediction problem—
 
 This session reframes send-time optimization as an AI-driven decision system that combines machine learning and artificial intelligence in complementary ways. Machine learning provides predictive signals such as engagement likelihood and time-based patterns, while AI adds reasoning, orchestration, and goal awareness—resolving tradeoffs between urgency, relevance, frequency, and customer experience in real time.
 
+## Key takeaways
+
+- Classic send-time optimization trains on opens and clicks to predict one best time per person, but high probability is not the same as a wise decision.
+- AI decisioning asks what the best action is right now (send, defer or skip) using the predicted time plus journey stage, messages already sent, quiet hours and fatigue rules.
+- In the demo a user with a high engagement score but a 0.80 fatigue score was deferred; across five scenarios 60 percent of messages were sent and 40 percent deferred.
+- The architecture has three layers: ML prediction models that produce scored signals, an AI agent that reasons over constraints, and a state manager that tracks history and enforces limits.
+- In production the decision layer arbitrates between campaigns competing for the same user, running millions of decisions a day at under 100 ms latency.
+
 ## How to cite this talk
 
 Murthy Chandrapaty and Chakravarthy Kalva, "Beyond Send-Time Optimization: From Prediction to AI-Driven Decisioning in B2C Marketing", Conf42 Remix 2026, August 20 2026. https://www.conf42.com/Remix_2026_Murthy_Chandrapaty_Chakravarthy_Kalva_decisioning_b2c_marketing

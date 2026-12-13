@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=XFSdVb479T4
 
 In this talk, we will explore the options available for harnessing LLMs, including deploying your own service or using existing LLM APIs. Attendees will learn best practices for leveraging LLMs effectively, whether by building or subscribing.
 
+## Key takeaways
+
+- Hugging Face Text Generation Inference serves open models from a single Docker command, with tensor parallelism, continuous batching, token streaming, quantization and OpenTelemetry and Prometheus tracing.
+- GPUs were scarce in European and North American cloud regions, and GKE offered only a 12 GB GPU node, so models ran on VMs with NVIDIA A100 GPUs instead.
+- Splitting inference across several GPUs raises memory and maximum tokens but adds latency from inter-GPU traffic, while a single GPU gives faster responses.
+- Raising max output tokens from 256 made Falcon and Llama 2 slower and more verbose, with Falcon hallucinating a conversation with itself, and prompts did not transfer one to one between models.
+- One A100 40 GB instance costs just under $3,000 a month and an 80 GB one about $4,200, before people, networking and maintenance, so start with a light model like Falcon 7B and offload gradually.
+
 ## How to cite this talk
 
 Bongani Shongwe, "Running an open source LLM", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Bongani_Shongwe_opensource_llm_running

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=mQOu7UaUT1k
 
 Your data is the key to unlocking GenAI's true potential! This session dives deep into real-world GenAI use cases across various industries. We'll then explore how to optimize your data for these applications. Discover practical strategies to transform your data into the fuel that ignites GenAI's power.  Learn how to unlock fresh ideas, streamline processes, and achieve exceptional results – propelling your business forward with innovation and growth.
 
+## Key takeaways
+
+- The foundation model is only the tip of the iceberg: GenAI applications still need storage, purpose-built and vector-enabled databases, data integration pipelines and governance underneath.
+- Every company can access the same foundation models, so proprietary business and customer data is what turns a generic GenAI app into one that knows the business.
+- In a survey of chief data officers, 93% called data strategy key to customizing generative AI, and 37% named a missing data foundation as a top challenge.
+- A RAG request typically loads a prompt template, restores conversation history, fetches profile data, embeds the question, runs a nearest-neighbor vector search and then calls the LLM.
+- Keeping vectors next to business data, for example in Aurora PostgreSQL, OpenSearch or DocumentDB, avoids data sync, movement and silos and speeds up retrieval.
+
 ## How to cite this talk
 
 Akanksha Sheoran, "Unleash the Power of GenAI: Generate Growth and Innovation with Data", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Akanksha_Sheoran_growth_Innovation_data

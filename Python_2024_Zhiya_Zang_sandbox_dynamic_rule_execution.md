@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=2uAVQxYeSgo
 
 Unlock business rule potential with a Python sandbox! Isolate, secure, and optimize performance. Forget Docker complexities. Choose thread/process wisely. Employ AST, Linux security, ulimit, Time Guard. Speed up with dependency preloading. Reuse the sandbox, reduce IO. Elevate your rule execution game!
 
+## Key takeaways
+
+- Virtual machines and Docker containers add startup latency and resource overhead that a rule engine running many small, frequent tasks cannot afford, so a custom Python sandbox fits better.
+- Python's built-in resource module, backed by Linux setrlimit and ulimit, caps CPU time, memory, stack and file size per rule execution, and limits can be tuned per rule.
+- Parsing user rules with the ast module and checking imports and function calls against a block list stops malicious code before it ever runs.
+- Running rules isolated from the service and returning the traceback to the user keeps rule errors from crashing the engine while still helping users debug.
+- Spawning a fresh interpreter per request saturated disk I/O at 20 to 30 requests per second; a reusable interpreter pool with preloaded libraries cut import time to almost zero.
+
 ## How to cite this talk
 
 Zhiya Zang, "A Python Sandbox for Dynamic Rule Execution", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Zhiya_Zang_sandbox_dynamic_rule_execution

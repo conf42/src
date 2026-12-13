@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=_wq6BP9Es10
 
 At Designstripe, we revolutionized image search by combining traditional text search with AI-powered semantic search. This talk demonstrates how we implemented hybrid search using Python, MongoDB, and OpenAI, significantly improving search relevancy for our users.
 
+## Key takeaways
+
+- Keyword text search misses meaning: a query for automobile returned nothing because no image description contained that word, even though the Porsche and Ferrari photos matched.
+- Store an OpenAI embedding of each image description next to the text in the same MongoDB document, then use a vector search index with cosine similarity and a user ID filter path.
+- Hybrid search runs the vector search and a text search in one MongoDB aggregation via unionWith, so keywords like black boost results that semantic matching alone would rank lower.
+- Merge the two result lists with reciprocal rank fusion, drop results below a minimum vector or text score such as 0.6 to remove noise, and tune text versus vector weights.
+- Vector search works best on larger datasets, so small per-user collections need tuning of embedding size, text boosts or a final LLM pass that reranks and filters the top 20 results.
+
 ## How to cite this talk
 
 Shannon Lal, "Hybrid Image Search in Python with Motor, MongoDB, and OpenAI", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Shannon_Lal_image_search_python

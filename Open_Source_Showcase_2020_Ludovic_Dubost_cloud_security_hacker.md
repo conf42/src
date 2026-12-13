@@ -13,6 +13,14 @@ Is there any way we can be more in control of our data ?
 
 The CryptPad project is being build based on a new approach, end-to-end encryption, raising the bar of data security and privacy, while providing a high usability and many collaboration features, including real-time collaboration.
 
+## Key takeaways
+
+- CryptPad runs every editor in the browser and uses the server only to store encrypted patches, so real-time collaboration works without the host ever seeing document content, titles or metadata.
+- Usernames and passwords never leave the user's computer: scrypt derives a key from them, which also means a lost password cannot be recovered by the host.
+- Document keys live in an encrypted personal drive, shared or team drives share keys along with documents, and public-key mailboxes let users send a pad and its key to a contact.
+- Concurrent edits are merged client-side so every user converges on the same result, and a full checkpoint is stored every 50 patches to speed up reloading.
+- During COVID, the main instance grew to about 50,000 weekly users and 350,000 pads a week, four times earlier levels, with about 450 self-hosted instances worldwide.
+
 ## How to cite this talk
 
 Ludovic Dubost, "CryptPad: The Encrypted Collaboration Suite", Conf42 Open Source Showcase 2020, June 25 2020. https://www.conf42.com/Open_Source_Showcase_2020_Ludovic_Dubost_cloud_security_hacker

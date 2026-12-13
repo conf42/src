@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=k0efl-XnOE0
 
 Unlock the future of HR with AI! In How to Build Intelligent Conversational AI Experiences, I'll show you how to harness chatbots and virtual assistants to transform recruitment, onboarding, and employee engagement—making your HR processes smarter, faster, and more human-centric.
 
+## Key takeaways
+
+- Conversational AI suits HR because employees can ask in their own words instead of learning HR terminology or navigating many separate enterprise systems.
+- It can be layered on top of existing HR platforms without re-engineering them, which removes much of the change management a new HR system usually requires.
+- Personalized conversational experiences at scale need codified descriptions and dictionaries of employee data that the LLM can query, not just clean data.
+- Usage data showed employees treat HR assistants as utilitarian tools, so heavy anthropomorphism mostly sets wrong expectations.
+- Combine natural language with micro UIs, surface the assistant where employees already work, and keep rigid controls for regulated cases like payroll.
+
 ## How to cite this talk
 
 Marina Goplacheva, "Unlocking the Future of HR Tech: How to Build Intelligent Conversational AI Experiences", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Marina_Goplacheva_hrtech_conversationalai_intelligent

@@ -13,6 +13,14 @@ As an IBM Qiskit Advocate, and the Software Head at Quantum Solutions Launchpad,
 
 By attending this talk, you will become part of a forward-thinking community of executives driving innovation through quantum computing. Together, let's leverage this emerging technology to shape the future and unlock new possibilities.
 
+## Key takeaways
+
+- More than $36 billion of public funding has gone into quantum technologies, and a survey found 97% of industry executives expect quantum computing to disrupt their industries.
+- Executives do not need to understand superposition or entanglement; they should focus on which business problems quantum can solve and what tangible benefits it brings.
+- Quantum computers will coexist with classical computers rather than replace them, with optimization and chemical simulation the clearest near-term wins, followed by quantum machine learning and cryptography.
+- Real cases include Volkswagen's quantum traffic management, aircraft cargo loading optimization, JPMorgan Chase portfolio optimization and drug discovery through molecular simulation.
+- Quantum projects need multidisciplinary teams spanning physics, computer science, mathematics and domain experts, plus an unbiased view of which SDKs and hardware vendors to use.
+
 ## How to cite this talk
 
 Vardaan Sahgal, "Empowering Executives to Embrace Quantum Computing", Conf42 Quantum Computing 2023, June 29 2023. https://www.conf42.com/Quantum_Computing_2023_Vardaan_Sahgal_empowering_executives

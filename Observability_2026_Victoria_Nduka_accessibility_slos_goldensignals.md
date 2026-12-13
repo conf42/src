@@ -12,6 +12,14 @@ In this talk, I'll share how I applied cloud-native observability principles to 
 
 If we believe user experience is worth monitoring, then accessibility deserves a place on the dashboard too.
 
+## Key takeaways
+
+- The four golden signals measure user experience, but none of them tell you whether a screen reader user or someone with a motor impairment can actually use the product.
+- Accessibility cannot be measured directly, but WCAG-based indicators such as compliance percentage, Lighthouse-style quality scores, error density per page and conformance levels A, AA and AAA can be tracked.
+- Accessibility telemetry fits the standard pipeline: generate it with automated scans, collect with Prometheus, vmagent or OpenTelemetry, store in a time series database such as VictoriaMetrics, and visualize in Grafana.
+- A daily GitHub Actions job running axe-core against a small site fed dashboards of violations by page, severity and trend, which showed violations falling from 43 to 13 after fixes.
+- Whatever accessibility signal you pick, give it the same shape as the other golden signals: a measurable rate tracked over time that reveals regressions before users report them.
+
 ## How to cite this talk
 
 Victoria Nduka, "The Fifth Golden Signal: Making Accessibility Observable", Conf42 Observability 2026, September 10 2026. https://www.conf42.com/Observability_2026_Victoria_Nduka_accessibility_slos_goldensignals

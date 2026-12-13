@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=pdicFktAeXs
 
 Quantum computing could accelerate real-time payments, enhance fraud detection, and transform settlement systems. This session explores emerging pilots, industry experiments, and the future of quantum-driven financial transactions.
 
+## Key takeaways
+
+- Quantum-enhanced routing could evaluate billions of payment paths at once, weighing currency conversion, regulatory constraints and network conditions to cut settlement from hours or days to microseconds.
+- The Bank for International Settlements is running quantum pilots with the central banks of France and Germany focused on cross-border settlement and monetary infrastructure.
+- Quantum analytics can flag suspicious activity before a transaction completes and trace anti-money laundering patterns across complex transaction chains and hidden networks.
+- Harvest-now, decrypt-later attacks put RSA and ECC protected payment data at risk today, so institutions should begin adopting post-quantum cryptography before quantum hardware matures.
+- Prepare with a strategic roadmap, evolving regulatory frameworks and a phased transition that starts with hybrid models and gradually introduces post-quantum cryptography.
+
 ## How to cite this talk
 
 Nikhil Kassetty, "From Milliseconds to Microseconds: How Quantum Computing Could Transform Real-Time Payments", Conf42 Quantum Computing 2025, June 19 2025. https://www.conf42.com/Quantum_Computing_2025_Nikhil_Kassetty_quantum_payments_latency

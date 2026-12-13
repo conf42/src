@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=IEc3URt5fIg
 
 Showcasing how strategic prompt engineering transforms financial operations through RAG-enhanced AI agents, delivering 40% efficiency gains and 95% accuracy in processing 50M+ daily transactions at major investment banks.
 
+## Key takeaways
+
+- Ground LLM answers in authoritative sources such as transaction databases and settlement platforms through RAG, so responses stay current and leave an audit trail.
+- Split the work across specialized agents for trade processing, risk assessment, compliance monitoring and settlement reconciliation instead of one monolithic system.
+- Semantic search over vector embeddings finds relevant regulatory and trading documents even when financial terminology varies and keywords do not match.
+- AI-based reconciliation recognizes equivalent counterparty names, adjusted settlement dates and in-tolerance price differences, cutting false positives versus overnight batch matching.
+- Production financial AI needs role- and attribute-based access control, tamper-proof audit logs, an explainable rationale for every decision and ongoing model validation.
+
 ## How to cite this talk
 
 Swamy Biru, "RAG Agents in Finance: Prompt Engineering for 40% Efficiency Gains", Conf42 Prompt Engineering 2025, November 6 2025. https://www.conf42.com/Prompt_Engineering_2025_Swamy_Biru_finance_efficiency_agents

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=FVP-wFzJzA4
 
 Unlock the future of network management with quantum computing! Discover how integrating quantum technology with AI predicts disruptions, optimizes traffic, and cuts costs. Join us to explore groundbreaking advancements making networks smarter, faster, and more efficient.
 
+## Key takeaways
+
+- AI-based predictive maintenance can forecast network disruptions with up to 90% accuracy, letting operators fix issues before users notice them.
+- Self-optimizing networks that adjust to changing traffic loads in real time improve efficiency by over 30% compared with traditional methods.
+- Automating routine network tasks with AI cuts operational costs by about 25% and frees engineers for strategic work.
+- Adopt AI in network management in phases, starting with an assessment of current infrastructure and the areas most in need of improvement.
+- Quantum algorithms could optimize packet routing, resource allocation and traffic management, while quantum-resistant cryptography protects networks against future quantum attacks.
+
 ## How to cite this talk
 
 Chaitanya Kadiyala and Sadha Chilukoori, "Quantum Computing: Revolutionizing Network Management with AI", Conf42 Quantum Computing 2024, June 27 2024. https://www.conf42.com/Quantum_Computing_2024_Chaitanya_Kadiyala_Sadha_Chilukoori_quantum_network_management

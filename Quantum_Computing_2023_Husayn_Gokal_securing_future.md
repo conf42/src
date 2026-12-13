@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=e2ZfDrlZahc
 
 As quantum computers continue to advance, traditional encryption methods that protect our sensitive data may become vulnerable. Join us as we explore the potential threats posed by quantum computers to our digital security and how researchers are working on developing quantum-resistant encryption algorithms.
 
+## Key takeaways
+
+- RSA, Diffie-Hellman and elliptic curve cryptography protect web browsing, email, VPNs, TLS, SSH and IPsec, and all rely on math problems that Shor's algorithm can solve on a large quantum computer.
+- Estimates put breaking RSA at about 9 hours with 20 million qubits and about 9.2 years with 2,000 qubits, while the largest IBM machine had 433 noisy qubits.
+- Noise, weak error correction and the need for dilution refrigerators keep today's quantum hardware far from breaking real encryption.
+- Store now, decrypt later attacks mean encrypted data captured today could be read once quantum computers mature, so migration cannot wait.
+- NIST's post-quantum competition selected classical, quantum-resistant algorithms: CRYSTALS for key encapsulation and signatures, Falcon for compact signatures, and SPHINCS+ for hash-based signatures.
+
 ## How to cite this talk
 
 Husayn Gokal, "Quantum Cybersecurity: Securing the Future in the Age of Quantum Computing", Conf42 Quantum Computing 2023, June 29 2023. https://www.conf42.com/Quantum_Computing_2023_Husayn_Gokal_securing_future

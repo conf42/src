@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=lpQ3maIbZi4
 Quantum computing is around the corner, but today's clouds still operate on chaotic, usage-based pricing.
 Let's explore why bundled, predictable resource models could be the key to surviving the quantum future without surprises or sky-high costs.
 
+## Key takeaways
+
+- Usage-based cloud bills are already hard to predict: one autoscaling mistake that launched 50 servers instead of 5 for three days turned a 2,000 dollar month into about 10,000 dollars.
+- Line items such as NAT gateway processing, cross-availability-zone transfer, load balancer capacity units and CloudWatch logs make it nearly impossible to say exactly what next month will cost.
+- Quantum jobs make metering worse because run time, number of repetitions and error-correction overhead are unknown in advance, so the same job could cost anywhere from 500 to 5,000 dollars.
+- Bundled, fixed-price resource models on open-source OpenStack offer predictable costs and avoid vendor lock-in, as an alternative to metering every operation.
+- A startup that moved from per-use billing to fixed pricing stopped spending about 20% of engineering time on cost optimization and could experiment freely within its resources.
+
 ## How to cite this talk
 
 Denish Tomar, "Clouds Aren't Ready for Quantum (But QUMs Are)", Conf42 Quantum Computing 2025, June 19 2025. https://www.conf42.com/Quantum_Computing_2025_Denish_Tomar_quantum_cloud_qum

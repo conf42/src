@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=bH8XA9zIpwk
 
 Unlock the power of probabilistic programming in Python with this presentation! Dive into foundational principles, explore Bayesian inference, and master PyMC3 for seamless implementation. From basic models to advanced techniques, simplify complexities for researchers and practitioners.
 
+## Key takeaways
+
+- Conventional ML gives point estimates without uncertainty, needs lots of labelled data and cannot encode expert knowledge, gaps that probabilistic programming fills.
+- Bayesian statistics treats unknown parameters as random variables: a prior belief is updated with the likelihood of observed data into a posterior distribution via Bayes' theorem.
+- Because the normalizing integral is usually intractable, Markov chain Monte Carlo samplers such as Metropolis-Hastings draw samples from the posterior instead of solving it exactly.
+- The workflow is: identify unknown parameters, set priors that encode domain knowledge, specify the likelihood, run an MCMC sampler and predict using the full posterior.
+- A Stan logistic regression predicting gender from height and weight, called from Python, returns full coefficient distributions with spread instead of single point estimates.
+
 ## How to cite this talk
 
 Salman Saeed Khan, "Probabilistic Programming in Python", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Salman_Saeed_Khan_probabilistic_programming

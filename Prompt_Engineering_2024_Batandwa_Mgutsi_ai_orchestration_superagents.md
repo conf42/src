@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=2iBv8LBfHo0
 
 I will discuss how AI agents can be orchestrated to manage a business, particularly for individuals with side hustles. The focus will be on leveraging AI to "multiply efforts." I will also address safety concerns, challenges, and potential solutions to overcome these obstacles.
 
+## Key takeaways
+
+- Split an agent into layers from abstract to concrete, so the top layer only knows which data source to ask while lower layers generate the actual SQL queries.
+- Insert a security layer between the top layer and the data layer, for example one that checks the sender's email against an allow list before customer data is returned.
+- Use a proxy-to-expert pattern: one main agent faces the user and forwards questions to specialist agents, such as customer and sales experts.
+- Reduce hallucinations by choosing a model suited to the task, using chain-of-thought and few-shot prompting, grounding answers with RAG, and lowering temperature.
+- Limit the impact of hallucinations with hybrid workflows where humans approve high-stakes actions like sending refunds, plus monitoring tools such as LangSmith.
+
 ## How to cite this talk
 
 Batandwa Mgutsi, "AI Orchestration: Getting Super Agents to Complete a Mission", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Batandwa_Mgutsi_ai_orchestration_superagents

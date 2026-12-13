@@ -10,6 +10,14 @@ AWS Transit Gateway (TGW) is the protagonist in SDN space to implement network s
 Multi account strategy with network segmentation allows for partitioning env e.g dev vs prod.
 This talk will demonstrate why this Defense in Depth tactic is essential.
 
+## Key takeaways
+
+- Zero Trust replaces trust but verify with never trust, always verify, and network segmentation limits lateral movement and blast radius, especially in organizations with flat networks.
+- AWS Transit Gateway works as a hub-and-spoke cloud router, usually provisioned in a foundational network account and shared to spoke accounts through Resource Access Manager.
+- Each attachment associates with exactly one Transit Gateway route table, static routes beat propagated routes, and the more specific route always wins.
+- A spoke route table sends traffic to separate inline, on-prem and egress firewall VPCs, so every flow crossing a VPC boundary is inspected, even between VPCs in the same account.
+- Separate dev, QA, UAT and prod spoke route tables with blackhole routes for other environments' CIDR ranges guarantee there is no network path between environments.
+
 ## How to cite this talk
 
 Atif Siddiqui, "Cloud Network Segmentation in pursuit of Zero Trust", Conf42 Platform Engineering 2023, September 7 2023. https://www.conf42.com/Platform_Engineering_2023_Atif_Siddiqui_cloud_network_segmentation_in_pursuit_of_zero_trust

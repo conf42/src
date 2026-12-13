@@ -10,6 +10,14 @@ Infrastructure as code (IaC) is the process of managing and provisioning compute
 
 This talk will show how you can build cloud infrastructure using Python and serves as a good introduction to what IaC is.
 
+## Key takeaways
+
+- Building infrastructure by hand in a console is error-prone and not reproducible, and imperative shell scripts break on failures and race conditions when two people run them at once.
+- AWS CDK lets you define infrastructure in Python and other languages and synthesizes it into CloudFormation, so loops, conditions, code review and CI/CD apply to infrastructure too.
+- A VPC that needs about 270 lines of CloudFormation YAML takes one line of CDK code with sensible defaults, and parameters override only what you need.
+- The CDK workflow is cdk init, pip install the needed construct packages, then cdk synth, cdk diff to preview changes, cdk bootstrap once, and cdk deploy.
+- CDK constructs come in three levels: L1 maps one-to-one to CloudFormation resources, L2 adds defaults, and L3 patterns build, for example, a load-balanced Fargate service in four lines instead of 829.
+
 ## How to cite this talk
 
 Sohan Maheshwar, "Build Cloud Infrastructure using Python", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Sohan_Maheshwar_cloud_infrastructure_IaC

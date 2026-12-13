@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=otivU4xTjXA
 How to enable a deep rooted Cloud Cost Optimisation culture 
 Where we don't do quarterly or month cost optimise exercise rather we embed cost efficiency in the each feature we develop for our platform
 
+## Key takeaways
+
+- The FinOps maturity survey found 71% of organizations in the crawl stage, 25% in walk and 3% in run, where cost awareness is tied to company goals and OKRs.
+- Cost transparency comes before optimization: tag every cloud resource with its domain and application, enforce tagging with guardrails, and visualize cost trends against traffic.
+- Reconcile each cloud bill against resource usage, charge costs back to the owning application team, and account for seasonal peaks like sales before forecasting from a quarter of baseline data.
+- Quick wins include right-sizing idle compute, balancing spot and on-demand instances, switching dev environments off on weekends, and setting log retention to match real incident needs.
+- Build a cost culture top-down by making cost a KPI and a definition-of-ready criterion, and bottom-up with auto-cleanup of dev resources and alerts when requested CPU and memory sit unused.
+
 ## How to cite this talk
 
 Vaibhav Chopra, "Optimise your Platform Cost", Conf42 Platform Engineering 2023, September 7 2023. https://www.conf42.com/Platform_Engineering_2023_Vaibhav_Chopra_optimise_your_platform_cost

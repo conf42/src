@@ -14,6 +14,14 @@ We’ll compare three approaches: relying on AI-generated code as-is, adding sta
 
 Attendees will leave with practical ideas for evolving developer platforms so that AI-generated code follows more of the same standards expected from human-written code.
 
+## Key takeaways
+
+- AI-generated frontends can look right yet lose dialog focus, never announce validation errors or duplicate design system components, so the cost moves downstream into review, QA and production fixes.
+- A prompt is a request, not enforcement, and prompt templates go stale; any rule important enough to reject a pull request over should move from the prompt into the platform.
+- Treat the design system as a policy engine: a modal that already handles focus, escape and accessible naming turns generation from inventing behavior into composing approved behavior.
+- Layer the guardrails: Storybook stories for error, loading, empty and focus states, Playwright tests for real keyboard flows, axe-core scans, and CI gates that point to the exact rule and element.
+- Start with the failures you already see, such as recurring PR comments or accessibility bugs, and move one stable expectation into a component, Playwright helper or CI check at a time.
+
 ## How to cite this talk
 
 Niharika P Pujari, "Building Guardrails for AI-Generated Frontends: A Platform Engineering Approach", Conf42 Platform Engineering 2026, November 5 2026. https://www.conf42.com/Platform_Engineering_2026_Niharika_P_Pujari_guardrails_frontends_generated

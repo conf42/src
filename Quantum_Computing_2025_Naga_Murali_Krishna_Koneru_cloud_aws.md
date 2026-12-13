@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=2t0g-I-vhBk
 
 Quantum computing is poised to transform industries by solving problems that are intractable for classical computers. With the advent of cloud-based quantum services like Amazon Braket, AWS is democratizing access to cutting-edge quantum hardware and hybrid quantum-classical solutions. This talk introduces the fundamentals of quantum computing, explores the unique challenges and opportunities it presents, and demonstrates how AWS is making quantum technology accessible for experimentation and real-world applications. Attendees will gain a clear understanding of quantum concepts, AWS’s quantum portfolio, and practical steps for getting started with quantum computing in the cloud.
 
+## Key takeaways
+
+- Doubling a classical computer's power means doubling its bits, while each added qubit doubles a quantum computer's state space.
+- In hybrid quantum-classical computing the classical machine does setup, preprocessing and analysis and drives the quantum processor as a co-processor for the hard subroutines.
+- Amazon Braket is a pay-as-you-go service giving one SDK for superconducting hardware from IQM and Rigetti, ion traps from IonQ, neutral atoms from QuEra, plus managed simulators.
+- Test algorithms on Braket's simulators first, then switch between hardware backends with minor code changes and compare results.
+- Braket work is organized as shots (single circuit executions), tasks (batches of shots) and hybrid jobs, and integrates with CloudWatch, S3, IAM and KMS.
+
 ## How to cite this talk
 
 Naga Murali Krishna Koneru, "Quantum Computing Meets the Cloud: Harnessing AWS for the Next Computing Revolution", Conf42 Quantum Computing 2025, June 19 2025. https://www.conf42.com/Quantum_Computing_2025_Naga_Murali_Krishna_Koneru_cloud_aws

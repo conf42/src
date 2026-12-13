@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=-ff20DuMctQ
 
 Dive into the essential world of Observability and discover the pivotal differences from Monitoring. From development analytics to the art of log management, learn how to collect, store, and analyze data like a pro.
 
+## Key takeaways
+
+- Observability is a system property, not a tool: crash reports, metrics and logs only become observability when aggregated with dashboards and alerts, and it complements rather than replaces testing.
+- Beyond crash reporting with Firebase Crashlytics, build metrics for key user stories such as login and payment, for flows driven by feature flags or remote config, and for flows that depend on external systems.
+- Keep error and warning logs on continuously but turn on detailed logs only on demand via a logging flag, push notification or user request, with buffered writes and file rotation at around 20 MB.
+- OSLog is hard to retrieve from users, so write logs to files with a tool like SwiftyBeaver, strip debug logs from release builds with ifdef, and pass log messages as autoclosures to avoid needless evaluation.
+- Send compact state instead of heavy logs: an option set of completed steps reveals notification service extensions killed by the 24 MB memory limit, and the coordinator pattern exposes the last screen before exit.
+
 ## How to cite this talk
 
 Siarhei Misko, "Building Observability into Your iOS App Platform: Tools, Techniques, and Best Practices", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Siarhei_Misko_observability_ios_best_practices

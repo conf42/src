@@ -16,6 +16,14 @@ Attendees will leave with actionable insights into designing event-driven platfo
 
 This version is a stronger fit for Conf42 Platform Engineering 2026 because it: Aligns with the CFP's emphasis on real-world architecture decisions and lessons learned. Highlights platform engineering concerns such as scalability, reliability, maintainability, and service evolution. Focuses on practical implementation rather than theory. Preserves your original retail supply chain and Event-Driven Architecture context without introducing unsupported or fabricated content.
 
+## Key takeaways
+
+- Each retail domain publishes only the facts it owns, and commands such as reserve stock stay separate from events such as stock reserved or reservation rejected, which record what actually happened.
+- Using the order ID as the Kafka partition key gives ordering within an order but not globally, so projections must tolerate events from different domains arriving out of sequence.
+- A transactional outbox stores the business update and the event in one local transaction to close the dual-write gap, but duplicates can still occur, so consumers need stable event IDs and idempotent processing.
+- Give transient failures bounded retries with backoff, route invalid contracts to an owned and alerted dead-letter queue, and use sagas whose compensations are new business actions rather than rollbacks.
+- The platform's paved path should provide topic provisioning, schema registration, templates, retries, DLQ handling, tracing, replay and contract tests, adopted incrementally starting with one bounded business event.
+
 ## How to cite this talk
 
 Nidhin Jose, "Platform Engineering for Resilient Retail Supply Chains with Event-Driven Design", Conf42 Platform Engineering 2026, November 5 2026. https://www.conf42.com/Platform_Engineering_2026_Nidhin_Jose_retail_supply_event

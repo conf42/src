@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ecd60IxMPU4
 
 Experimenting with LLMs is fun until someone asks: who approved this, mwhat changed, what data was used, and can we explain it? Let's demystify "Minimum Viable AIMS": ISO 42001 documentation artifacts that make your organization’s AI management system audit-ready.
 
+## Key takeaways
+
+- ISO/IEC 42001, published in 2023, is the first certifiable AI management system standard: clauses 4 to 10 hold the auditable requirements and Annex A lists 38 controls across nine objectives, chosen by risk.
+- A minimum viable AIMS rests on 16 documentation artifacts across context, leadership, planning, support, operations, performance evaluation and improvement, from AIMS scope and AI policy to corrective actions.
+- A clear AIMS scope stops shadow AI and lab tools such as Jupyter, Kubeflow or MLflow from drifting into production, by defining approved tools, data use and where experimentation ends.
+- Run a repeatable risk assessment before a model is promoted, record results in a risk register with owners, and link treatment plans to the statement of applicability so mitigations actually happen.
+- Most AI incidents are governance failures, such as missing ownership, traceability or feedback loops, so integrate ISO 42001 into existing risk, audit and security processes rather than treating it as a checkbox.
+
 ## How to cite this talk
 
 Aleksandra Drobnjak, "Minimum Viable AIMS: ISO 42001 Required Documentation Artifacts for Beginners", Conf42 Remix 2026, August 20 2026. https://www.conf42.com/Remix_2026_Aleksandra_Drobnjak_documentation_artifacts_beginners

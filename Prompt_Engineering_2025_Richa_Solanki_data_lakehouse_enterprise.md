@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=EpC1PDiZ7mM
 
 Discover how Data Lakehouse Architecture unifies the power of data lakes and warehouses to deliver real-time, AI-ready insights at scale. Learn best practices to cut costs, streamline workflows, and fuel next-gen prompt engineering innovation.
 
+## Key takeaways
+
+- A lakehouse removes the old trade-off between governed but rigid, costly warehouses and cheap, scalable lakes that tend to become ungoverned data swamps.
+- Its core capabilities are ACID transactions, schema enforcement supporting both schema on read and write, real-time queries over batch and streaming data, and unified governance.
+- Organize data into raw, refined and curated zones, and use Data Vault hubs, links and satellites to evolve schemas while keeping full history for audits.
+- Performance comes from columnar formats like Parquet and ORC, caching hot datasets and partitioning by time or geography, while ELT transforms in place instead of copying data.
+- Choose open table formats such as Delta Lake, Apache Iceberg or Hudi to avoid lock-in, migrate non-critical workloads first, and expect large cuts in maintenance and cost.
+
 ## How to cite this talk
 
 Richa Solanki, "Transforming Enterprise Data with Lakehouse Architecture at Scale", Conf42 Prompt Engineering 2025, November 6 2025. https://www.conf42.com/Prompt_Engineering_2025_Richa_Solanki_data_lakehouse_enterprise

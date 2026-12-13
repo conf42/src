@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=uOpzfCw0azU
 
 Build the platforms powering life-saving endoscopy systems! Learn how to architect resilient infrastructure for real-time medical imaging, handle high-def video streams, and achieve 99.99% uptime when patient lives depend on your platform reliability.
 
+## Key takeaways
+
+- Endoscopy imaging platforms need end-to-end latency under 200 ms and 99.99% uptime, because a lag during bronchoscopy can mean missing a critical airway lesion.
+- Separate compute pools for real-time and batch work, a 10 Gbps backbone with quality of service prioritizing endoscopic traffic, and H.265 encoding keep high-definition video streams fast.
+- Tiered storage keeps recent examinations on NVMe, procedures up to 30 days on SSD, and older ones in a cold tier with intelligent compression for cheap long-term retention.
+- DICOM interfaces convert procedure video into multi-frame objects for PACS, with DICOMweb WADO for RESTful access and XDS for cross-enterprise sharing.
+- At a 1,200-bed academic medical center, Kubernetes-based dynamic scaling handled over 200 concurrent procedures at peak and cut operational costs by about 40%.
+
 ## How to cite this talk
 
 Santosh Suresh, "Platform Engineering for Advanced Flexible Endoscopy: Scaling Medical Imaging Infrastructure", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Santosh_Suresh_flexible_advanced_imaging

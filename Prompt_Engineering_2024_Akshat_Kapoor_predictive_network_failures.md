@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=XcU30sOUymw
 
 Imagine a world where network outages are nearly obsolete, and system failures are predicted before they happen. In my talk, Predictive Network Maintenance: How AI Forecasts System Failures, I’ll show how AI predicts issues and suggests preventive actions, saving time and costs.
 
+## Key takeaways
+
+- Link failures such as fiber cuts or link misconfiguration cause about 32% of network failures, followed by software bugs and human error at about 18% each.
+- Reactive maintenance misses gray failures, where a path is technically up but cannot meet quality of experience needs, while predictive models can detect them.
+- Start a predictive maintenance model by defining the fault type and forecasting horizon, then combine historical fault records with real-time alarms, flow telemetry and packet loss, jitter and latency signals.
+- LSTM, decision trees and random forests are common fault predictors, and hybrid supervised plus unsupervised learning usually detects faults best.
+- Tune predictive engines to minimize false positives even at the cost of missing some faults, and keep reactive mechanisms to revert wrong predictions.
+
 ## How to cite this talk
 
 Akshat Kapoor, "Predictive Network Maintenance: How AI Forecasts System Failures", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Akshat_Kapoor_predictive_network_failures

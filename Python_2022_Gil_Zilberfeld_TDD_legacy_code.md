@@ -20,6 +20,14 @@ Key points
 -        Use test-first principles to add new features and fix bugs
 -        Refactor before and after adding code
 
+## Key takeaways
+
+- Before changing legacy code, write characterization tests that run the system and lock in its current behaviour, so you know what must still work at the end.
+- Fix a bug test-first: write a failing test for the exact symptom, make it pass with the simplest change, then refactor once all tests are green.
+- Refactor the tests too, for example by moving shared fluent helpers into a base test class and grouping cases under a descriptive class name.
+- Reduce arrow code before adding features by using guard clauses, replacing if-else chains with Python 3.10 match statements and extracting repeated logic into methods.
+- After refactoring, a new feature such as a minus operation can be test-driven with a one-line change, because the operation handling was already extracted.
+
 ## How to cite this talk
 
 Gil Zilberfeld, "How to TDD in legacy code", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_Gil_Zilberfeld_TDD_legacy_code

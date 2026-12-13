@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=n3YWbT_oVVc
 
 By utilizing a real-time streaming tool such as Apache NiFi, you can automate all of your prompt building and make data engineering for GenAI a snap.
 
+## Key takeaways
+
+- Embedding models turn unstructured data such as documents, images, emails and logs into vectors that a vector database can search with approximate nearest neighbor similarity.
+- Milvus can run pip-installed in a notebook, in Docker, in a cluster or in Zilliz Cloud with the same code, and supports dense and sparse embeddings, filtering and re-ranking.
+- Caching popular questions in a vector collection and matching near duplicates with scalar filtering plus vector search can answer queries without calling the LLM at all.
+- Apache NiFi 2.0 runs Python processors, so a dataflow can ingest, clean, chunk, vectorize and enrich data and build prompts from templates without hand-written glue code.
+- Kafka acts as the central hub that distributes these workloads to Flink, Ray, Spark or directly into Milvus, and results can be routed back to Slack, Discord or REST.
+
 ## How to cite this talk
 
 Tim Spann, "Codeless Generative AI Pipelines: Prompt Automation", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Tim_Spann_codeless_ai_automation

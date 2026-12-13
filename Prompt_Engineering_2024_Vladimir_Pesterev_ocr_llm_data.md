@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=E2xqClEKbdk
 
 Discover how combining OCR with LLMs can transform unstructured image data into structured, usable formats. This talk demonstrates building AI pipelines to automate data extraction, improve workflows, and enhance decision-making, turning visual information into business-ready insights.
 
+## Key takeaways
+
+- OCR services such as Amazon Textract, Google Cloud Vision or the free Tesseract.js turn images into text, but that text is unstructured and full of irrelevant content.
+- Passing OCR output to an OpenAI model with JSON mode on and a function tool defining a JSON schema returns receipt line items, subtotal and total as structured data.
+- Deno's built-in HTTP server via Deno.serve makes a minimal API that takes a receipt image URL, runs Tesseract.js and returns the extracted JSON.
+- A system message framing the model as a receipt analysis tool plus a clear user prompt with the OCR text is enough for a working pipeline on GPT-3.5.
+- Production use still needs argument validation and token optimization, since the demo misread one amount even though it captured every field.
+
 ## How to cite this talk
 
 Vladimir Pesterev, "Turning AI into API: Extracting Structured Data from Images with OCR and LLM", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Vladimir_Pesterev_ocr_llm_data

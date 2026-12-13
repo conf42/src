@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Y3exQA1iY7k
 
 What are the recent challenges of microservice interactions? Have you ever had any issues with service-to-service calls which were especially hard to manage? Were you wondering about the reasons? Unfortunately, there are some rules we can not bend. But luckily some problems are easily solvable.
 
+## Key takeaways
+
+- Cross-region round trips cost at least 50 to 60 milliseconds and can reach 500 to 600 under load, and more bandwidth or autoscaling raises throughput but does nothing for latency.
+- Availability multiplies along the dependency graph: four components at 99% give about 96%, and a page needing a hundred requests at 99% each succeeds well under half the time.
+- Queuing theory shows that splitting work into smaller stages raises throughput without cutting latency, and separate queues let each client get its own quality of service.
+- Default Java thread pools use an effectively unbounded queue that grows memory until containers are killed, so a Resilience4j bulkhead with a 25-item queue plus a circuit breaker is safer.
+- Per-client RabbitMQ queues with overflow and prefetch settings applied back pressure to a client firing 15,000 requests, keeping DynamoDB from throttling everyone else.
+
 ## How to cite this talk
 
 Oresztesz Margaritisz, "Aspects of Microservice Interactions", Conf42 Platform Engineering 2023, September 7 2023. https://www.conf42.com/Platform_Engineering_2023_Oresztesz_Margaritisz_aspects_of_microservice_interactions

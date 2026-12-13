@@ -14,6 +14,14 @@ I'll walk through how we measured the baseline (and why most teams never notice 
 
 Everything shown is from a real production system, not a benchmark.
 
+## Key takeaways
+
+- Pre-loaded MCP tool schemas for Outlook, SharePoint, Jira, Confluence and Slack consumed 150K tokens, 75% of a 200K context window, before the user typed anything.
+- Code Mode gives the model typed API stubs to write code against in a sandbox, so data such as a transcript moves between tools in variables instead of passing through the model twice.
+- Switching a production agent to Code Mode with per-tool typed definitions cut prompt tokens from 150K to 22K and raised tool-selection accuracy from 42% to 80%.
+- Use one file per tool, regenerate stubs at connection time, and make scripts return only needed fields, because one large types file or full tool results erase the savings.
+- Measure first by logging prompt tokens just before the user message; for agents with a few tools or per-step human approval, plain tool search is a simpler alternative.
+
 ## How to cite this talk
 
 Nishant Kumar Thakur and Sonam Raj, "From 150K to 22K Tokens: Context Engineering for MCP Tool-Calling", Conf42 Prompt Engineering 2026, October 29 2026. https://www.conf42.com/Prompt_Engineering_2026_Nishant_Kumar_Thakur_Sonam_Raj_mcp_tokens_context

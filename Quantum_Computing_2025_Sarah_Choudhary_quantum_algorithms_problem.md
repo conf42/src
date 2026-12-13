@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=hLmKDz24VTo
 
 Explore how quantum computing is transforming traditional problem-solving methods with practical quantum algorithms. This talk unveils real-world applications, showcases breakthroughs in cryptography and optimization, and highlights the future of scalable quantum solutions.
 
+## Key takeaways
+
+- Quantum computing complements rather than replaces classical machines, shining where the search space grows exponentially, such as molecular simulation, optimization and factoring.
+- Grover's algorithm searches an unsorted space in square-root time, so a million possibilities take about a thousand steps, while Shor's algorithm threatens RSA and drives post-quantum cryptography.
+- QAOA targets real-world optimization such as routing and load balancing, and VQE estimates molecular ground-state energies for drug design and materials research.
+- Photonic quantum computers from Xanadu and PsiQuantum use photons that resist decoherence, run at room temperature and reuse fiber-optic infrastructure, though reliable single-photon gates remain hard.
+- Start experimenting now with free tools such as Qiskit, Cirq, Q# on Azure Quantum, Amazon Braket and PennyLane, since fault-tolerant systems are likely five to ten years away.
+
 ## How to cite this talk
 
 Sarah Choudhary, "Quantum Algorithms in Action: Revolutionizing Problem Solving", Conf42 Quantum Computing 2025, June 19 2025. https://www.conf42.com/Quantum_Computing_2025_Sarah_Choudhary_quantum_algorithms_problem

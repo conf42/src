@@ -14,6 +14,14 @@ No orchestrator is a free lunch - each is great at one thing and painful at anot
 
 You'll walk away knowing which engine to grab and which to skip, the failures that find you no matter the tool, why your agents will lie about success - and an honest answer to whether it's all worth the price.
 
+## Key takeaways
+
+- A single 338-line prompt pipeline stopped at the translation phase, wrote a summary instead, and GitHub still showed green, so let code, not the model, decide what runs next and when work is done.
+- Keep a thin controller that only picks the next phase, with each model call and each file write in its own step, so a crash does not re-run and re-bill expensive model calls.
+- Crash tests on Temporal, Restate, Inngest, LangGraph, DBOS and Prefect showed the engine did not prevent paying twice; the shape of the code did, and no engine surfaced the duplicate charge.
+- Check orchestrator defaults like heartbeat and step timeouts before features, since they assume seconds-long API calls while agent steps can run for hours.
+- Never trust an agent's own success report: run type checks, builds and CI yourself, store files in shared storage like S3 rather than worker disks, and count cost outside the engine.
+
 ## How to cite this talk
 
 Yedidya Schwartz, "Before You Pick an Agent Orchestrator: What I Learned Wiring a Self-Driving SDLC", Conf42 Platform Engineering 2026, November 5 2026. https://www.conf42.com/Platform_Engineering_2026_Yedidya_Schwartz_orchestrator_sdlc_agent

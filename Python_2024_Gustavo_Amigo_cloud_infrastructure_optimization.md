@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=bUYA2c3LvJk
 
 Unlock the full potential of AWS DevOps with Python and Machine Learning! Join Gustavo Amigo, Senior Software Engineer at Prime Video, as he shares real-life examples of optimizing autoscaling, alarming, and cache configurations. Elevate your cloud infrastructure game with data-driven precision.
 
+## Key takeaways
+
+- Load test a single host with Locust, pull its CloudWatch metrics into Pandas with boto3, and save them to CSV because fine-grained CloudWatch data expires within hours or days.
+- A linear regression of CPU against requests per minute gives a per-host capacity model, and latency showed this host must stay below 50% CPU to remain available.
+- A local autoscaling simulator plus a synthetic surge from 30,000 to 150,000 requests per minute showed the standard 25% threshold, one-host increment left the fleet overloaded for about 15 minutes.
+- Raising the scale-up increment alone did not help; a grid search over increments and thresholds picked two hosts per step at a 15% upper threshold, keeping peak CPU near 39% in simulation.
+- Applied in production, the simulated parameters passed a real load test at about 120,000 requests per minute on the first attempt, with CPU peaking around 27% and stable latency.
+
 ## How to cite this talk
 
 Gustavo Amigo, "Empowering AWS DevOps with Python and Machine Learning: Real-Life Applications for Cloud Infrastructure Optimization", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Gustavo_Amigo_cloud_infrastructure_optimization

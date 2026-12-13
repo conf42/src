@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=QMjNMqyYKfk
 
 Join me as I unveil the strategies and insights behind Product Management for Enterprise Generative AI. Learn from my experiences at Microsoft and Meta to navigate the complexities of AI product development and drive innovation in enterprise solutions.
 
+## Key takeaways
+
+- Generative AI took off thanks to better algorithms, powerful GPUs and decades of internet data, and Gartner expects it to reach the plateau of productivity in five to ten years.
+- Product managers can frame GenAI work as top line, adding it to core or new premium products for revenue, or bottom line, applying it to internal reporting, support and knowledge management to cut costs.
+- Before shipping a GenAI feature, grade the chosen LLM on accuracy, bias and fit for the use case, and document the user journeys where it adds value.
+- Build trust with disclaimers, reporting tools for harmful output, non-AI fallback paths, clear labeling of AI interactions and source citations.
+- Choose between off-the-shelf, fine-tuned and in-house instance-based LLMs based on data sensitivity, and give enterprise admins controls to limit or disable GenAI and keep PII out of prompts.
+
 ## How to cite this talk
 
 Pramod Nammi, "Unleashing Innovation: Mastering AI Product Management for Enterprises", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Pramod_Nammi_unleashing_innovation_mastering

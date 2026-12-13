@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=r3c9Gcu4lkw
 
 The word ChatGPT has captured the imagination and the internet, but does ChatGPT truly know everything, is it truly AGI?
 
+## Key takeaways
+
+- Probing GPT-3 with riddles showed it answers classic, well-known riddles correctly but invents confident, imaginative stories when it has not seen the riddle before.
+- Once the context became riddle mode, ChatGPT kept treating later plain questions as riddles, showing how earlier turns steer a language model's interpretation.
+- Translating regional Hindi riddles into English is a useful test against memorized training data, and it exposed many more failures than English classics.
+- A pure language model struggled with multi-step arithmetic, family relations and physical common sense, such as assuming the other birds stay on the wall after one is shot.
+- Tests like the Turing test or passing exams are inadequate definitions of AGI, because an LLM relies on available knowledge and retrieval rather than observation and imagination.
+
 ## How to cite this talk
 
 Aroma Rodrigues, "I talk to ChatGPT about things", Conf42 Prompt Engineering 2025, November 6 2025. https://www.conf42.com/Prompt_Engineering_2025_Aroma_Rodrigues_chatgpt_talk_conversation

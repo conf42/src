@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=vgpLrhLnMZ8
 
 Production ML routing systems are crushing traditional protocols—40% faster convergence, fewer outages, real ROI. Platform engineers reveal actual architectures, deployment gotchas, and code you can use. No marketing fluff, just engineering wins.
 
+## Key takeaways
+
+- Traditional protocols like BGP and OSPF use fixed rules and react only after failures, while ML-based routing learns from telemetry such as latency, packet loss and throughput to reroute traffic before problems hit.
+- Roll out ML routing in phases: shadow mode, advisory mode with engineer approval, selective automation for low-criticality traffic, and finally full automation with classic protocols kept as a fallback.
+- Monitoring ML routing means tracking model accuracy, drift and decision confidence, with dashboards comparing ML and traditional routes side by side and explaining each chosen path.
+- Protect ML routing against data poisoning and model exploitation by encrypting telemetry, validating inputs, running anomaly detection and always keeping a human override.
+- In the case studies, ML routing cut latency spikes by almost 70% at a financial services firm and reduced e-commerce page load times by 30% while cutting manual interventions by 95%.
+
 ## How to cite this talk
 
 Rahul Tavva, "Building Production-Ready ML-Based Network Routing: Lessons from Real-World Platform Engineering Deployments", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Rahul_Tavva_routing_world_deployments

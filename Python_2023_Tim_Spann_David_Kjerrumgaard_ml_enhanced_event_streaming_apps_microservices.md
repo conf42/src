@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ptjRobC1FSw
 
 The easy way to build and scale machine learning apps.
 
+## Key takeaways
+
+- Apache Pulsar decouples storage from compute, so brokers scale up for peak demand and back down while data stays in BookKeeper, and partitions rebalance without a stop-the-world event.
+- Pulsar has built-in geo-replication, replicated subscriptions and failure-aware clients that switch to a standby cluster automatically, plus tiered storage that reads offloaded data from S3 directly.
+- Protocol handlers let existing Kafka, MQTT and AMQP clients talk to Pulsar unchanged, so applications can switch by changing configuration rather than code.
+- A Pulsar Function in Python implements a single process method that runs on every new event, can use any library such as a sentiment model, and publishes its return value to an output topic.
+- The Python client defines Avro or JSON schemas as simple Record classes, and consumers acknowledge messages individually, so odd messages can be left unacknowledged for later review.
+
 ## How to cite this talk
 
 Tim Spann and David Kjerrumgaard, "Build ML Enhanced Event Streaming Apps with Python Microservices", Conf42 Python 2023, March 9 2023. https://www.conf42.com/Python_2023_Tim_Spann_David_Kjerrumgaard_ml_enhanced_event_streaming_apps_microservices

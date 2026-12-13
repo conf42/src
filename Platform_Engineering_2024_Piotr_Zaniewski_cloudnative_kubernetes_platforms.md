@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=HQNeAZUXzbk
 
 Platform Engineering and SRE focus on empowering developers and organizations by creating and maintaining internal software products known as platforms. In this blog, we will explore what platforms are, why they are important, and uncover best practices for well-architected platforms.
 
+## Key takeaways
+
+- Design a developer platform like an API: an agreed contract between developers and the platform team with inputs, outputs and transformations, rather than a collection of tools.
+- Use Kubernetes as a control plane, not just a container orchestrator: CRDs give a custom API, and Crossplane compositions reconcile both Kubernetes resources and Azure cloud infrastructure from one short claim.
+- In the demo a developer clicks create in the Port portal, which opens a pull request; once merged, Argo CD applies it and Crossplane provisions the app, an Azure storage account, a vCluster and a Grafana dashboard.
+- A 285-line Crossplane composition hides the complexity from developers, who only fill in three parameters, while deletion goes through the same pull request flow and cleans up everything.
+- Giving each developer a dedicated vCluster removes ticket waiting, and keeping developers off direct Azure access follows zero trust principles.
+
 ## How to cite this talk
 
 Piotr Zaniewski, "How to Build Cloud-Native Platforms with Kubernetes", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Piotr_Zaniewski_cloudnative_kubernetes_platforms

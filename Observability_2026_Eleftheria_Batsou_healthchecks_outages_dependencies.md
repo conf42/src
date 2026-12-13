@@ -16,6 +16,14 @@ I'll also make an argument I'm happy to defend: you can't trust a platform to re
 
 Practical takeaways for anyone who owns an on-call rotation and has ever watched a dashboard stay green through an incident.
 
+## Key takeaways
+
+- Most outages now happen in dependencies such as payments, identity, CDN, DNS or LLM APIs, and they rarely cause hard failures, so internal checks stay green while customers cannot pay.
+- Adding more checks on your own endpoints raises confidence without raising coverage, because a 200 can lie, a 12% partial failure can be missed, and an 18-second success still passes a 30-second timeout.
+- Replace status-code checks with checks that ask whether a customer can finish the task: keyword or API response validation, direct calls to dependencies, and latency thresholds matched to human patience.
+- Spend a couple of hours inventorying dependencies from page script tags, outbound calls, DNS CNAMEs, webhooks and API keys, then monitor the ones whose failure costs money or locks people out.
+- Do not rely on vendor status pages: among services that publish one, 89% of user-reported incidents had no official filing within six hours, so run checks outside both your and your vendor's infrastructure.
+
 ## How to cite this talk
 
 Eleftheria Batsou, "Your App Is Up. Your Business Is Down.", Conf42 Observability 2026, September 10 2026. https://www.conf42.com/Observability_2026_Eleftheria_Batsou_healthchecks_outages_dependencies

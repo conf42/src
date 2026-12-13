@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=1gzfEGBO5yY
 
 Discover how AI vacation planning unlocks advanced prompting techniques for coding and problem-solving. Learn to master context, explore "Indirect Conversation," and elevate your AI interactions for smarter web applications and seamless user experiences.
 
+## Key takeaways
+
+- An LLM has no absolute knowledge: asked who the son of Mary Lee Pfeiffer is, it may invent an answer, yet it correctly names her when asked who Tom Cruise's mother is.
+- Errors in generated text are harder to spot than in images, because reading text is learned rather than natural perception, so verify text output carefully.
+- Use formatting to give structure: backticks for code, triple quotes for quoted material, line separators, headings with colons, lists, placeholders and XML tags, which work especially well with Claude.
+- The unfinished chat prompt simulates a conversation, such as with a support employee, and stops where the answer should start so the model completes it in context.
+- Instead of telling the model to act as a role, embed the context in the conversation itself, like addressing an artist with five number one hits when asking for road trip lyrics.
+
 ## How to cite this talk
 
 Jorrik Klijnsma, "A Large Language Model Took Me on Vacation", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Jorrik_Klijnsma_models_vacation_ai

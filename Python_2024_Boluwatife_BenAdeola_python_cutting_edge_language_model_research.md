@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=uv8CnN9lcpc
 
 Join me as I share insights - from Financial Technology at Bloomberg to leading projects at Palantir Tech. Explore the pivot to LLMs, with a focus on Mechanistic Interpretability. Learn how Python, with its versatility, is the key to unraveling the potential of AI in shaping the future of humanity.
 
+## Key takeaways
+
+- Mechanistic interpretability builds causal models of how discrete components such as attention heads and MLP layers produce an observed behaviour in a network.
+- Causal interventions perturb one node of the computational graph and watch the downstream output: if the behaviour changes, that node sits on the critical path.
+- Function vectors average the last-token activations over prompts doing one task, such as opposites, and adding that vector to a zero-shot prompt can steer the model to perform the task.
+- The nnsight library records reads and writes inside Python context managers as an intervention graph and runs it only when the context exits, locally or on the remote NDIF cluster.
+- Values needed outside the context must be marked with save, so only condensed results like a batch mean travel back over the network instead of full activation tensors.
+
 ## How to cite this talk
 
 Boluwatife Ben-Adeola, "Use of Python for Cutting edge Language Model research", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Boluwatife_BenAdeola_python_cutting_edge_language_model_research

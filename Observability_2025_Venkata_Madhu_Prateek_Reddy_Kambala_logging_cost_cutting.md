@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=IVC8lfsO244
 
 As organizations adopt cloud-native architectures, logging costs have surged due to escalating data volumes, vendor pricing models, and inefficient practices. This paper examines the root causes of rising logging expenses (e.g., unstructured data, over-retention) and presents a framework for cost optimization without compromising observability. We evaluate three key strategies: (1) sampling (head- and tail-based) to reduce volume, (2) filtering to eliminate low-value logs (e.g., health checks), and (3) tiered storage (hot/cold) to align retention with access needs. Furthermore, we compare open-source alternatives (Grafana Loki, SigNoz) to commercial solutions (Datadog, Elastic Cloud), highlighting trade-offs in cost, scalability, and functionality. A case study demonstrates how structured logging and pipeline optimizations reduced costs by 60% for a mid-sized enterprise. The paper concludes with best practices for implementing these strategies, emphasizing the importance of context-aware logging and vendor-agnostic tooling. This work provides actionable insights for engineering teams seeking to balance cost efficiency with diagnostic capability in distributed systems.
 
+## Key takeaways
+
+- Only about 30% of generated logs are ever queried, and cloud vendors charge at both ingestion and storage, so debug logging left on in production quietly doubles the bill.
+- Level-based sampling keeps every error and fatal log while sampling debug and info at 1-10%; Uber kept just 5% of debug logs and reported saving about $8 million a year.
+- Filtering systematic noise such as health check endpoints at the ingestion layer, as Slack did with Fluent Bit, cut costs by about 15% with no operational impact.
+- A three-tier retention strategy keeps 7 days hot in Elasticsearch, 7-30 days warm in S3 and older logs in Glacier, and design queries so they rarely touch the slow cold tier.
+- Structured JSON logging enables precise filtering, better compression and faster queries; Uber's CLP compressor cut Spark log storage costs by about 99% while keeping logs searchable.
+
 ## How to cite this talk
 
 Venkata Madhu Prateek Reddy Kambala, "Logging in the Age of Cost-Cutting: Smart Strategies to Reduce Bills", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Venkata_Madhu_Prateek_Reddy_Kambala_logging_cost_cutting

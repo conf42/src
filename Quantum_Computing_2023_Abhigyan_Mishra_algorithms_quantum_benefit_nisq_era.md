@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=RSI2-OQncKg
 
 The development of Quantum-Inspired Algorithms has emerged as a promising approach to unlock quantum benefits in the Noisy Intermediate-Scale Quantum (NISQ) era of quantum computing. With the current limitations of NISQ devices in terms of qubit coherence and error rates, quantum-inspired algorithms offer a bridge between classical and quantum computing, leveraging the principles of quantum mechanics to enhance computational performance on existing hardware.
 
+## Key takeaways
+
+- NISQ hardware is limited by scale, around 120 usable qubits, plus decoherence, error that accumulates with every gate and caps circuit depth, and qubits reserved for error correction.
+- Limited qubit connectivity forces SWAP gates, each built from three CNOTs, so one logical two-qubit operation across a chip can expand into dozens of physical gates.
+- Quantum-inspired algorithms simulate superposition by tuning alpha and beta amplitudes on classical hardware, trading part of the quantum speedup for scalability that real quantum devices lack today.
+- Quantum-inspired annealing borrows the idea of tunneling to escape local minima, while entanglement is hard to simulate classically and is generally not relied on.
+- Quantum-inspired genetic and particle swarm algorithms can converge with fewer candidates and generations, which matters for costly fitness functions like airfoil and topology optimization.
+
 ## How to cite this talk
 
 Abhigyan Mishra, "Quantum inspired Algorithms - As a means of getting Quantum benefit in the NISQ era of quantum computing", Conf42 Quantum Computing 2023, June 29 2023. https://www.conf42.com/Quantum_Computing_2023_Abhigyan_Mishra_algorithms_quantum_benefit_nisq_era

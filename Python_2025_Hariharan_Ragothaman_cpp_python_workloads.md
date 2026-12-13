@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=DlQQCvHFiho
 
 Are you ready to take your development skills to the next level by combining the best of Python and C++? This strategy ensures you’re using the right tool for the right job, resulting in a robust and scalable architecture. It's not just about theory we'll cover the practical aspects. Don't miss it!
 
+## Key takeaways
+
+- Bind C++ to Python either for speed, moving compute-heavy parts of a Python codebase into C++, or for collaboration, when developers write C++ and testers write Python.
+- Static binding follows one recipe: write the C++ code, expose it with the module macro of Boost.Python or pybind11, compile a shared library with CMake and import it from Python.
+- Boost.Python suits teams already in the Boost ecosystem and benchmarks slightly faster, while header-only pybind11 is lighter to install but leans on smart pointers that add overhead.
+- Both libraries convert STL containers, NumPy arrays and C++ exceptions, and bindings can ship as a pip-installable package built with setuptools or scikit-build.
+- cppyy binds dynamically through the Cling interpreter, so C++ can be written straight into Python with no compile step and good support for templates, inheritance and lambdas.
+
 ## How to cite this talk
 
 Hariharan Ragothaman, "C++ and Python: Building Robust Applications by Offloading Compute-Heavy Workloads", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Hariharan_Ragothaman_cpp_python_workloads

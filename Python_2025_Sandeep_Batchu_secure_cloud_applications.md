@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=LdFluW-oExg
 
 Discover how Python's security ecosystem is evolving to combat modern threats! From quantum-resistant encryption to AI-powered threat detection, learn battle-tested strategies and tools that help companies slash security incidents by 60%.
 
+## Key takeaways
+
+- Zero Trust drops the idea of a trusted network perimeter: every user and device is verified continuously, gets least privilege access and is boxed in by micro-segmentation.
+- Combine role-based access control with adaptive authentication that weighs device, location and behavior, plus multi-factor authentication using passwords, biometrics and OTPs.
+- Machine learning behavior analytics learn normal user and application patterns to flag anomalies faster and more accurately than manual, rule-based threat detection.
+- Micro-segmentation with software-defined network policies and VLAN controls splits the network into isolated segments, limiting what an attacker can reach after one breach.
+- Automating compliance checks for GDPR, CCPA and HIPAA can cut audit preparation time by about 80%, and serverless automation can speed incident response by around 65%.
+
 ## How to cite this talk
 
 Sandeep Batchu, "Secure by Design: Resilient Cloud Applications with Python", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Sandeep_Batchu_secure_cloud_applications

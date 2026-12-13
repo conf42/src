@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=wqxQMQJzcS0
 
 Join me to explore whether these models are the game-changers or potential disruptors, and gain insights into navigating this transformative landscape.
 
+## Key takeaways
+
+- LLMs in customer support give instant, consistent answers around the clock across website, chat and social channels, cutting the cost of hiring and training large support teams.
+- LLMs can misread nuanced or ambiguous queries and lack empathy in emotionally charged cases, and overreliance can erode human agents' problem-solving skills.
+- A hybrid model works best: LLMs handle routine inquiries while human agents take complex and sensitive issues that need personal support.
+- Keep customer trust by telling customers when automation is used, offering an easy escalation path to a human agent, and using regular feedback to improve the process.
+- Support agents value the efficiency LLMs bring but worry about job security, so position the models as collaborators that enhance agents rather than replace them.
+
 ## How to cite this talk
 
 Dmitry Kindrya, "LLM-Models: Revolutionizing Customer Support or Ringing its Death Knell?", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Dmitry_Kindrya_customer_support_revolutionizing

@@ -8,6 +8,13 @@ Video: https://www.youtube.com/watch?v=ocTU94tvX7c
 
 Discover how AI-driven workflow automation is revolutionizing industries! From reducing human intervention by 50% to boosting decision accuracy to 90%, explore actionable strategies that merge AI, IoT, and robotics for smarter, faster, and more adaptive operations.
 
+## Key takeaways
+
+- Traditional rule-based automation needs code changes and a new release whenever a procedure changes, while AI-driven workflows let data decide which tasks and approvals to create.
+- AI-driven workflows can cut manual intervention by about 50%, with examples such as fraud detection at 95% accuracy and predictive maintenance reducing equipment failures by up to 70%.
+- Natural language processing automates email triage and powers chatbots that understand intent, while reinforcement learning lets workflows such as supply chain routing adapt from each outcome.
+- Adopt AI in workflows in three steps: audit processes to find bottlenecks, build clean and diverse data, then run pilot projects with clear metrics before scaling.
+
 ## How to cite this talk
 
 Kowsick Venkatachalapathi, "Transforming Workflow Automation: Leveraging AI and ML for Intelligent Decision-Making", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Kowsick_Venkatachalapathi_workflow_automation_ml

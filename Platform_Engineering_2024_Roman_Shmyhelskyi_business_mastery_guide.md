@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=pC_WqExEc0s
 
 Discover how to elevate your engineering career by mastering business skills. I’ll show you how to communicate effectively with stakeholders and strategically advance using real-world examples.
 
+## Key takeaways
+
+- Non-technical managers see hard skills as a binary switch, while soft skills such as communication, collaboration and critical thinking sit on a visible spectrum, so they drive promotions once coding ability is proven.
+- Business acumen means treating each feature like a small business: understand the client need, solve it fast and keep iterating, aligning technical choices with customers and business leaders.
+- Engineers add value as a bridge to product owners and project managers, spotting when a change that looks small actually needs architectural work and proposing cheaper solutions.
+- Build business acumen by learning your industry's terminology and regulations, finding out how your company makes money, listening actively at town halls, asking why for every feature and finding a non-technical mentor.
+- Startups need speed and accept tech debt, big companies need stability and scale, product companies need deep domain and quality focus, and outsourcing firms need on-time, on-budget delivery.
+
 ## How to cite this talk
 
 Roman Shmyhelskyi, "The Engineer’s Guide to Business Mastery: Thinking Beyond the Blueprint", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Roman_Shmyhelskyi_business_mastery_guide

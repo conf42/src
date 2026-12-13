@@ -10,6 +10,14 @@ Taking care of the overall security of systems and applications running in cloud
 
 In this session, we will make our lives easier by using **Python** to automate different security tasks and responsibilities and use it with different security tools and services. We will talk about the tips and tricks on how to design and build your own custom security tools to solve real-world requirements. These include **Infrastructure as Code** solutions, code design patterns, data engineering techniques, and even basic penetration testing techniques.
 
+## Key takeaways
+
+- Think like an attacker first: resources in public subnets, such as a Cloud9 control instance, are the highest risk, and defence in depth must also cover insiders.
+- Serverless code can still be exploited, so add checks with Lambda@Edge or a WAF before requests reach API Gateway, while keeping security logic near the Lambda functions too.
+- Integrate Nmap into Python through a library instead of shelling out, and use a 20-line zip brute-force script as a demo that makes password strength real for colleagues.
+- Small scripting habits speed up security tooling: context managers that log block start and end, colourised logs, and config classes that keep credentials out of the code.
+- Use Amazon Inspector to scan automatically on every change, and layered infrastructure as code with boto3 to spin up cloned environments for noisy scans before production.
+
 ## How to cite this talk
 
 Joshua Arvin Lat, "Pragmatic Security Automation in the Cloud with Python", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_Joshua_Arvin_Lat_pragmatic_security_automation_cloud

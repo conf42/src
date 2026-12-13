@@ -10,6 +10,14 @@ Modern web applications are usually served over APIs. Through API integrations, 
 
 In documentation-driven development, we write the API specification first using a standard specification format. I’ll show how we can leverage documentation to test and validate our API implementations before we release them, and how we can develop our clients using API mock servers. The approach described in this presentation won’t eliminate completely the risk of API integration failures, but it’ll surely lead to a more robust software delivery process for our APIs.
 
+## Key takeaways
+
+- API integrations often fail over small mismatches, like a date sent with slashes when the server expects dashes, usually because of missing, non-standard or JSON-example-only documentation.
+- Documentation-driven development writes the API spec first in the protocol's standard format, OpenAPI for REST, SDL for GraphQL or Protocol Buffers for gRPC, then builds client and server against it.
+- Client teams can work before the backend exists by running a mock server from the spec, locally with Prism or in the cloud, and use it to simulate latency.
+- Generate Pydantic models for FastAPI from the OpenAPI schemas with datamodel-code-generator instead of hand-writing them, then clean up any duplicated classes.
+- Dredd tests the running API against the spec, and Dredd hooks written in Python reuse the created resource id so item endpoints pass; running it in CI blocks invalid releases.
+
 ## How to cite this talk
 
 Jose Haro Peralta, "Delivering successful API integrations with Python", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Jose_Haro_Peralta_successful_API_integrations

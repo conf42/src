@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Sj5E_L2BMxo
 
 Be a better plant parent and build a practical, event-driven pipeline with Raspberry Pi and Apache Kafka! Soil moisture readings are streamed into Kafka and transformed, driving real-time alerts. Learn how ksqlDB and Kafka Connect made this pipeline possible as we dive in and get our hands dirty!
 
+## Key takeaways
+
+- A Kafka topic is an append-only log, not a queue: consumed events stay put, partitions spread across brokers enable parallel consumers, and replication promotes a follower if a broker fails.
+- Use the producer API when you own the code generating the data, like the Raspberry Pi script reading soil moisture every 30 seconds, and Kafka Connect for data at rest or for sinks.
+- Storing sensor-to-plant mappings in a compacted topic read by a non-committing consumer from the earliest offset let the collection script stay stateless and pick up changes within 30 seconds.
+- Defining Avro schemas in Schema Registry means ksqlDB CREATE TABLE and CREATE STREAM statements only need the key, with the other fields inferred automatically.
+- A ksqlDB query counts at least 120 low readings, one hour of data, per plant in non-overlapping 6-hour windows with EMIT FINAL, so alerts arrive at most once per window via an HTTP sink to Telegram.
+
 ## How to cite this talk
 
 Danica Fine, "Practical Pipelines: A Houseplant Soil Alerting System with ksqlDB", Conf42 Python 2023, March 9 2023. https://www.conf42.com/Python_2023_Danica_Fine_practical_pipelines_alerting_system_ksqldb

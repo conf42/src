@@ -12,6 +12,14 @@ This session presents a practical five-axis framework for enterprise RAG systems
 
 Attendees will also explore seven engineering challenges that continue to shape enterprise AI, including long-document grounding, retrieval across heterogeneous content, freshness through change data capture, confidentiality-preserving evaluation, multi-agent retrieval, and balancing latency with operational cost. Rather than focusing on prompt templates or a specific framework, the session provides a vendor-neutral perspective on designing knowledge systems that consistently deliver higher-quality context for enterprise AI applications.
 
+## Key takeaways
+
+- Review enterprise RAG along five axes: ingestion, indexing, retrieval composition, grounding and governance, since a strong re-ranker cannot repair a table the parser already lost.
+- Inspect extracted text, tables, chunk boundaries and metadata before tuning retrieval, or you optimize against damaged evidence.
+- Combine dense embeddings with sparse BM25 search for exact identifiers, then re-rank, but measure end-to-end latency and cost and keep the simplest pipeline that meets requirements.
+- Enforce access control when candidates are retrieved, not only in the UI, and trace each answer to the chunk, source document and version.
+- Build evaluation sets from real questions including outdated documents, exact identifiers, missing evidence and restricted content, because a semantically right answer from a superseded policy can do real harm.
+
 ## How to cite this talk
 
 Ravi Ray, "Beyond Basic RAG: Better Context for More Reliable Enterprise AI", Conf42 Prompt Engineering 2026, October 29 2026. https://www.conf42.com/Prompt_Engineering_2026_Ravi_Ray_rag_context_enterprise

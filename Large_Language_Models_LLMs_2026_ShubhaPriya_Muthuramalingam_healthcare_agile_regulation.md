@@ -14,6 +14,14 @@ Drawing from large healthcare IT programs that integrate legacy systems, modern 
 
 The talk also presents a scalable Agile architecture tailored for regulated healthcare environments, spanning experience, application, integration, data, and infrastructure layers. This model supports incremental delivery of capabilities—such as provider portals, interoperability APIs, and AI-enabled systems—while maintaining stability and compliance.
 
+## Key takeaways
+
+- Healthcare regulations, clinical workflows and technology change too quickly for multi-year waterfall programs, so the real risk is delivering the wrong solution after years of building it.
+- Compliance becomes part of development when HIPAA controls, access management, audit logging and data lineage are written as backlog items and acceptance criteria, with compliance officers in every sprint.
+- Roll out AI clinical decision support incrementally: shadow mode first, then limited pilots, then controlled expansion, validating model outputs with clinicians each sprint to avoid alert fatigue.
+- Deliver in layers, for example provider portals, then interoperability APIs, then analytics, then AI decision support, so each layer creates value on its own.
+- Measure time to value, sprint predictability, defect escape rate and compliance coverage, plus alert acceptance and false positive rates for AI systems, rather than only schedule and budget.
+
 ## How to cite this talk
 
 ShubhaPriya Muthuramalingam, "Agile Transformation for Scalable Healthcare IT in Regulated AI Era", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_ShubhaPriya_Muthuramalingam_healthcare_agile_regulation

@@ -13,6 +13,14 @@ Video: https://www.youtube.com/watch?v=ioFwOt3_aWg
 
 Python easily makes it to the top 5 on several reports for widely used programming languages due to its ease of use. Due to this, it is very important to enforce best practices while coding which we'll be covering in this session  which can be attended by everyone interested in python programming.
 
+## Key takeaways
+
+- Fail fast by checking the invalid condition first; on invalid inputs this cut average execution time by more than half compared with validating first and failing late.
+- Move expensive imports into the function or block that needs them: importing NumPy and urllib inside a function cost about 264 milliseconds per call path that did not need them at module level.
+- Wrap pure recursive functions in functools.lru_cache, which stores 128 entries by default, unless inputs are large objects that would eat memory.
+- List comprehensions were fastest for simple transformations up to a million items, but for complex logic map or a plain loop can be easier to read.
+- Use str.join instead of + for concatenation, generators instead of lists to keep memory constant, dict.get with a default for counters, and the in operator instead of a search loop.
+
 ## How to cite this talk
 
 Ranjan Mohan, "Python - best practices", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Ranjan_Mohan_performance_best_practices_pep

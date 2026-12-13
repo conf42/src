@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=dQ2ao_kJrXw
 
 Quantum Gravity and Quantum Sensors, particularly in the context of revolutionizing Global Positioning System (GPS) technology. We explore how advancements in both fields hold the potential to enhance the accuracy, sensitivity, and reliability of GPS systems, enabling a new era of navigation and positioning capabilities.
 
+## Key takeaways
+
+- Quantum sensors measure motion, force, and electric, magnetic and gravitational fields at the atomic level using effects like entanglement and interference, giving higher precision than traditional sensors.
+- A quantum accelerometer cools atoms to extremely low temperatures so they behave like waves, then measures acceleration against an optical ruler.
+- Starting from a precise known position, a quantum accelerometer can track location in 3D space without any external signal, unlike GPS which needs four or more satellites.
+- Because it relies on no outside signal, quantum navigation is much harder to jam or hack than satellite navigation.
+- Imperial College London demonstrated the UK's first quantum accelerometer for navigation with the Royal Navy, though current sensors are still large.
+
 ## How to cite this talk
 
 Amit Modhwadia, "Gravity and Quantum Sensors: Revolutionizing GPS Technology", Conf42 Quantum Computing 2023, June 29 2023. https://www.conf42.com/Quantum_Computing_2023_Amit_Modhwadia_gravity_quantum_sensors_gps_tech

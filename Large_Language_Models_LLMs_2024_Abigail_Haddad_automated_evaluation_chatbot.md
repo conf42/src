@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=OikG1kjbvP0
 
 Retrieval Augmented Generation (RAG) chatbots and other generative tools that you want to build out for narrow use cases are software and can be tested like software. In this talk, I’ll discuss how to write automated evaluations of your tools by using LLMs to assess your LLM.
 
+## Key takeaways
+
+- Automated tests for an LLM tool give quick feedback on choices like which underlying model or system prompt to use, and catch breakage before code is merged.
+- Where possible, use LLMs for classification or entity extraction instead of chat, because the output can be evaluated against labeled ground truth with a confusion matrix.
+- String matching and embedding-based semantic similarity miss too much nuance for evaluating longer generated answers.
+- LLM-led evaluations with a per-question grading rubric, for example pass only if all seven steps are present, give precise checks, and the Marvin library makes structured rubric outputs easy.
+- Rubric-free LLM checks for groundedness in the retrieved context and for completeness can run on logs or in real time, blocking answers that fail before they reach the user.
+
 ## How to cite this talk
 
 Abigail Haddad, "Automated Evaluation for your RAG Chatbot or Other Generative Tool", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Abigail_Haddad_automated_evaluation_chatbot

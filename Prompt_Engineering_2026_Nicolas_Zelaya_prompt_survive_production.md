@@ -10,6 +10,14 @@ A great prompt doesn't guarantee a reliable AI agent. What happens when your age
 
 In this session, we'll explore why prompt testing alone isn't enough and how developers can test, monitor, and improve AI agents for real-world conditions. Learn how to move beyond getting the right response to ensuring your agents behave reliably, safely, and predictably in production.
 
+## Key takeaways
+
+- Treat evals as unit tests for agents: a golden dataset plus deterministic, policy, prompt-injection and LLM-as-judge metrics must pass before a variation gets any traffic.
+- A model that is cheaper on the test suite is not always cheaper in production: in the demo canary, the cheaper variation failed more tasks and cost more per finished session.
+- Keep prompts, tool access and limits in one versioned config with variations, so a canary can expose a change to a slice of users and a rollback is a tracked traffic edit with no redeploy.
+- Every span can be green while the overall task fails, so measure task success, turns, latency and user feedback against a baseline rather than tool-level errors.
+- Feed production failures back into the eval dataset so the next pre-release run catches them, then roll out again in waves.
+
 ## How to cite this talk
 
 Nicolas Zelaya, "Your Agent Passed the Prompt Test. Will It Survive Production?", Conf42 Prompt Engineering 2026, October 29 2026. https://www.conf42.com/Prompt_Engineering_2026_Nicolas_Zelaya_prompt_survive_production

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=wwAwNaF3TpE
 
 Discover how Enterprise Data Warehouses can revolutionize nonprofit operations! Learn to integrate donor, fundraising, and financial data into a single platform, drive insights with real-time analytics, and boost efficiency by 35%. Empower your mission with data-driven strategies for lasting impact!
 
+## Key takeaways
+
+- Integrating CRM, fundraising and finance data into one enterprise data warehouse lets nonprofits answer cross-system questions that siloed databases cannot, with one team maintaining it.
+- A data governance framework makes the whole organization speak the same language, for example agreeing whether a country is stored as US, USA or United States.
+- Schedule data synchronization around when each source system actually updates, since a 6 AM load misses data that only lands in the source at 9 AM.
+- Document both a logical and a physical data model before building, and keep history with slowly changing dimension type 2 so past states stay queryable.
+- Plan capacity five or more years ahead, because a warehouse that starts at one terabyte may grow to five or ten, and keep a current disaster recovery plan.
+
 ## How to cite this talk
 
 Rao Marapatla, "Enterprise Data Warehouses for Nonprofits: Driving Impact with Data Strategies", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Rao_Marapatla_data_warehouses_nonprofits

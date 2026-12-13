@@ -10,6 +10,14 @@ Do you write Python Code or Pythonic Code? What is the difference between the tw
 
 What tools are available to measure the quality of code and help you in writing pythonic code? Why writing pythonic code is important and what are the helpful tools available to guide programmers? I will try to answer all these questions along with tips, for writting idiomatic python, in this talk.
 
+## Key takeaways
+
+- Three tools keep Python code idiomatic: the Zen of Python (shown by import this), the PEP 8 style guide with PEP 257 for docstrings, and linters such as Pylint, pycodestyle, pydocstyle and Pyflakes.
+- PEP 8 asks for four spaces per indentation level, lines of at most 79 characters (72 for comments and docstrings), one import per line and no wildcard imports.
+- Running linters at the end of the day, just before checking code into version control, catches issues with far less effort than saving them for test runs once or twice a sprint.
+- Prefer Python idioms over C-style code: swap with a, b = b, a, loop with enumerate and reversed, use for-else, str.join, startswith and endswith, and context managers for files and locks.
+- Use collections.deque with popleft and appendleft when code keeps removing or inserting at the front of a list, and dict.get or defaultdict for counting.
+
 ## How to cite this talk
 
 Ammara Laeeq, "Idiomatic Python: Tools and Tips", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Ammara_Laeeq_tools_tips

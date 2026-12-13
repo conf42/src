@@ -14,6 +14,13 @@ Practical examples will show how runtime profiling helps generate policy candida
 
 The presentation examines how application-aware sandboxing complements containers, its performance and deployment trade-offs, and its security limitations. Attendees will learn how to give application components fewer privileges—and why restricting a thread is not the same as isolating arbitrary hostile code.
 
+## Key takeaways
+
+- Containers see an application as one monolith and apply one policy to all of it, so a single vulnerable function, such as an image resizer, can reach secrets it never needs.
+- MazeWall profiles a piece of logic to record its Linux system calls in Software Bill of Behavior format, then turns that profile into a policy applied to a thread or process.
+- Policies are enforced by the kernel through seccomp and Landlock, which avoids the confused deputy problem, and once applied they can never be relaxed, only abandoned by moving to a new thread or process.
+- Thread-level scopes restrict tiny parts of an application but share memory, so stronger isolation needs separate worker processes, an approach that limits attacks like Log4j.
+
 ## How to cite this talk
 
 Leanid Piliptsevich, "Make your app its own sandbox", Conf42 Platform Engineering 2026, November 5 2026. https://www.conf42.com/Platform_Engineering_2026_Leanid_Piliptsevich_sandbox_app_make

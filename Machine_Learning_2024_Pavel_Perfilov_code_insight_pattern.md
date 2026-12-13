@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=c7pWif_qx9E
 
 Discover how NLP and pattern analysis can transform raw Git history into valuable insights. Explore innovative ways to leverage Apache Tika, Git archives, and data aggregation to reveal trends, behaviors, and project dynamics.
 
+## Key takeaways
+
+- Git commit messages are a rich but noisy data source that can show a new manager a project's life cycle stage, seasonality, top contributors and team mood far faster than reading documents.
+- Clean commit text before analysis by stripping CI keywords, emails, links and merge messages, then remove stop words and lemmatize with the NLTK WordNet lemmatizer.
+- Simple word lists classify commits as features or bugs, and sentiment scores per developer and per year reveal shifts in morale over time.
+- TextBlob adds polarity and subjectivity with little code, while a pretrained Hugging Face emotion model showed annoyance and disapproval peaking in periods of heavy feature and bug load.
+- For summarizing many commits, run a summarization model in two layers, first per message and then on the combined summaries, or use a chat model with a tailored prompt.
+
 ## How to cite this talk
 
 Pavel Perfilov, "From Code to Insight: Using NLP and Pattern Analysis in Git History", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Pavel_Perfilov_code_insight_pattern

@@ -8,6 +8,13 @@ Video: https://www.youtube.com/watch?v=LsnHzFmhDPk
 
 Elevate your productivity with Python! Unlock the power of Python to conquer repetitive tasks! Join me at Conf42.com Python 2024 and discover how Python can supercharge your productivity! 🚀 #RPA #AutomateWithPython
 
+## Key takeaways
+
+- Robotic process automation hands repetitive work to bots, saving time, cutting errors and lowering costs so people can focus on higher-value tasks.
+- Python suits RPA thanks to its simple syntax, a large community and libraries such as PyAutoGUI, Selenium, NumPy and Pandas.
+- Daily emailed invoices can be processed by a Python bot that reads the inbox, opens the PDF, extracts number, date and total with OCR and saves them.
+- A desktop app lookup done by copy and paste can be scripted: the bot reads codes from an Excel file, queries each one and writes the descriptions back.
+
 ## How to cite this talk
 
 Andre Santos, "Don't work harder anymore; work smarter! How Python can handle and help you with repetitive tasks!", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Andre_Santos_work_smarter_python_repetitive_tasks

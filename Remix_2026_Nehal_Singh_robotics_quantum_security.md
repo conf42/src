@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=yPdOXma-pcM
 
 Quantum computers could soon compromise robotic systems. Learn how to secure your robot networks with post-quantum cryptography, using NIST standards and real-world case studies without breaking real-time performance.
 
+## Key takeaways
+
+- Robots deployed today will run for 10 to 15 years, and harvest-now-decrypt-later attackers already collect their telemetry, maps and firmware to break once Shor's algorithm defeats RSA and ECC.
+- NIST's lattice-based standards are ready now: Kyber for key exchange and Dilithium for signing commands and firmware.
+- Hybrid TLS or SSH runs classical and post-quantum algorithms side by side, so fleets migrate gradually and stay protected if either one is broken.
+- Offload heavy post-quantum operations to edge gateways, keep lightweight checks on the robot, and sign all OTA firmware with Dilithium so it stays trusted for years.
+- Start with a cryptographic inventory, prioritize firmware, command channels and OTA, pilot hybrid TLS on one gateway-to-cloud link, and wrap legacy systems in secure gateways.
+
 ## How to cite this talk
 
 Nehal Singh, "Securing Robot Networks for the Quantum Era", Conf42 Remix 2026, August 20 2026. https://www.conf42.com/Remix_2026_Nehal_Singh_robotics_quantum_security

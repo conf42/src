@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=pfOYLX1XXvo
 
 LLMs, large language models, are one of the most impressive pieces of tech we've had in a long time. But from a developer's viewpoint, LLMs are kind of a nightmare to test, aren't they? In this talk, I adapt traditional testing methodologies like TDD and BDD to the realm of LLM-powered applications.
 
+## Key takeaways
+
+- Hidden prompts in documents, such as white text in a PDF resume, can override a system prompt and make an LLM screening tool rank an attacker as the best candidate.
+- LLM testing starts with a large prompt corpus that includes garbage, edge cases and attacks, plus an agreed pass threshold, since 100 percent success is unrealistic.
+- Factual tests check for required keywords or leaked secrets, while property-based tests check qualities like politeness or sentiment, for example with TextBlob.
+- BLEU measures precision and ROUGE measures recall of a generated answer against a reference text, both scoring from 0 to 1 and useful for summarization and translation.
+- An LLM judge works better with a one to four point scale and written reasoning than a 0 to 10 score, and tools like DeepEval, Ragas, Deepchecks and TruLens automate these tests.
+
 ## How to cite this talk
 
 Tomas Fernandez, "Testing LLM-Powered Applications", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Tomas_Fernandez_llm_testing_applications

@@ -14,6 +14,14 @@ This session walks through how you can add explicit, enforceable permission boun
 
 The talk includes a live demo that will show scoping a coding agent to not write outside its allowed paths, and see what network isolation actually looks like in practice. We’ll also show how an agent can request more access and a human can grant it cryptographically. Learnings from this talk could prevent a big data breach!
 
+## Key takeaways
+
+- Model judgment is not enforcement: Anthropic reported a 17 percent false-negative rate on dangerous actions for Claude Code's auto-permissions mode, so agent authorization needs deterministic checks.
+- Relationship-based access control, popularized by Google Zanzibar and implemented in open-source SpiceDB, treats permission checks as graph reachability and can scope agents by path, command prefix and domain, which RBAC cannot.
+- SpiceBox lets AI translate plain-English permissions into SpiceDB relationships, but a human reviews and approves them, and the checks themselves stay deterministic and deny by default.
+- Three enforcement layers cover the lethal trifecta: a hook server checking every tool call out of process, a kernel-level macOS sandbox, and an egress proxy with a domain allow list.
+- Temporary grants, such as a short-lived permission to fetch from a new domain, let an agent request extra access mid-session without permanently widening its scope.
+
 ## How to cite this talk
 
 Sohan Maheshwar, "Your AI Has Too Much Access: Deterministic Authorization for Coding Agents", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Sohan_Maheshwar_deterministic_authorization_agents

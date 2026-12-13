@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=A7-bZPYk9_Q
 
 Are you part of an organization too large to use docker desktop for free? Do you just not want the Docker Desktop GUI. I'll show you at least three ways to run windows and linux containers without docker desktop on Windows 10/11 for free, including using real docker.
 
+## Key takeaways
+
+- Creating a dev container in Visual Studio Code on a machine without Docker offers to install an Ubuntu WSL distribution with Docker inside it, which covers Linux containers for free.
+- For Windows containers, download the free Docker Community Edition zip with just docker.exe and dockerd.exe, add it to the PATH and run dockerd with the register-service flag.
+- Create a docker-users group and name it in the daemon.json config so users under UAC can run docker commands without elevated privileges.
+- Podman is a daemonless, rootless Docker alternative with a compatible CLI, but it supports only Linux containers and can trip up dev containers.
+- Rancher Desktop by SUSE and containerd with nerdctl are further free options, most useful when containerd is already part of a Kubernetes setup.
+
 ## How to cite this talk
 
 Justin Dearing, "Docker and Devcontainers on Windows Without Docker Desktop", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Justin_Dearing_docker_windows_devcontainers

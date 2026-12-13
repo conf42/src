@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=vPEYy6BrIUw
 
 In Python-powered software development, knowing and implementing robust security measures are paramount. Join me as we discuss protecting Python applications against common vulnerabilities, following a comprehensive guide and strategies against prevalent threats in the evolving cybersecurity landscape.
 
+## Key takeaways
+
+- SQL injection, cross-site scripting, cross-site request forgery and command injection remain the main threats to Python web applications, and all start with unvalidated input.
+- Validate file uploads on the server, never only on the client: check MIME type and extension against an allowlist, cap file size, scan for malware and stage files in temporary storage.
+- Never store passwords in plain text; hash them with a salt, preferably bcrypt, since unsalted hashes made the 2012 LinkedIn password leak easy to crack.
+- Use encryption such as the cryptography library's Fernet when data must be read back, and hashing such as SHA-256 or bcrypt when you only need to verify integrity.
+- Keep secrets in environment variables, enforce HTTPS, MFA, session timeouts and rate limiting, and run static analysis tools like Bandit as part of CI/CD.
+
 ## How to cite this talk
 
 Ukanah Dean, "Python Security Best Practices: Protecting Against Common Vulnerabilities", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Ukanah_Dean_python_security_best_practices_protecting_common_vulnerabilities

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=fk6u-vdgiWw
 
 The talk signifies the progress in quantum techs in the military. It covers the breakthroughs and applications of quantum technology in warfare, highlighting how these advancements are transforming military strategies and operations, and their potential impact on national security and defense mechanisms.
 
+## Key takeaways
+
+- Military quantum technology splits into computing, communication and sensing, with quantum optimization methods such as QAOA and QUBO applied to mission planning, resource allocation and logistics.
+- Quantum key distribution with BB84 or E91 makes eavesdropping detectable, but large military networks are limited by point-to-point links, photon loss and the lack of practical quantum repeaters.
+- Single-ion quantum logic clocks reach uncertainties near 9 x 10^-18, precise enough to sense 1 cm height differences and improve GPS, missile guidance and network synchronization.
+- SQUID quantum magnetometers could detect submarines at up to about 6 km, compared with a few hundred meters for classical magnetic anomaly detectors.
+- US quantum investment grew from about 500 million dollars in 2015 to 2.1 billion dollars in 2021, while China's reportedly rose to about 13 billion dollars over the same period.
+
 ## How to cite this talk
 
 Komal Pandya, "Advancements in Quantum Warfare", Conf42 Quantum Computing 2024, June 27 2024. https://www.conf42.com/Quantum_Computing_2024_Komal_Pandya_quantum_warfare_advancements

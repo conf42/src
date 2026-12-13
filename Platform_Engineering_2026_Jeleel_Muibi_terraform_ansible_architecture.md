@@ -14,6 +14,14 @@ Using HybridOps as a practical public example, Jeleel Muibi will show how infras
 
 Attendees will learn: why automation tools alone do not create a platform operating model; how source-of-truth data, validation gates and execution boundaries reduce operational risk; how recovery evidence and structured documentation make infrastructure easier to hand over, review and improve.
 
+## Key takeaways
+
+- A pipeline can pass every stage while traffic never moves, because tools like Terraform and Ansible prove component execution, not that the wider service transition actually completed.
+- Tools provision, configure and sequence, while the architecture defines six boundaries: intent, authority, permission, readiness, completion and continuity.
+- Treat authority as a scoped external fact, such as an IP address from a NetBox IPAM, and run a preflight that fails the whole blueprint before any step executes if that authority is unreachable.
+- In the HybridOps demo a shared-foundation SDN blueprint was refused in a dev environment, its dependent steps were deferred, and no external change was made, failing fast at the owning boundary.
+- Make refusals actionable by stating the blueprint, blocking policy, environment, deferred steps and owning step, and start by mapping one risky end-to-end workflow with a named outcome and a kept run record.
+
 ## How to cite this talk
 
 Jeleel Muibi, "Terraform and Ansible Are Not an Architecture", Conf42 Platform Engineering 2026, November 5 2026. https://www.conf42.com/Platform_Engineering_2026_Jeleel_Muibi_terraform_ansible_architecture

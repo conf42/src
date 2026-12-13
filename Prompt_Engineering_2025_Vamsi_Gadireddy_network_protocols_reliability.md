@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Q55GIEy-p4g
 
 Discover how AI is transforming network engineering from static infrastructure to intelligent, adaptive systems. Learn the skills, strategies, and tools needed to design scalable, resilient networks built for the future.
 
+## Key takeaways
+
+- Deep knowledge of BGP, OSPF, MPLS and IPv6 still matters, because engineers must judge whether an AI route change truly fixes latency or masks a topology issue.
+- The new baseline toolbox is Python, Git, Ansible, Terraform, APIs and SDN controllers, pushing validated changes to hundreds of devices from a single commit.
+- Self-optimizing networks that reroute around failures need human-defined guardrails on what the AI is allowed to change.
+- Design future-ready networks as API-first, declarative and observable by default, with horizontal scaling, graceful degradation and chaos engineering.
+- Adopt AI in five steps: assess the current state, automate and collect telemetry, pilot in low-risk areas like anomaly detection, scale what works, then keep refining.
+
 ## How to cite this talk
 
 Vamsi Gadireddy, "The AI-Driven Future of Network Engineering: Scaling Protocols, Reliability, and Intelligence", Conf42 Prompt Engineering 2025, November 6 2025. https://www.conf42.com/Prompt_Engineering_2025_Vamsi_Gadireddy_network_protocols_reliability

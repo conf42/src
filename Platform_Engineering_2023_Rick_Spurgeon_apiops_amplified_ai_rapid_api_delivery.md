@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=rDtTWuSqZrs
 
 APIOps is the process of applying the proven principles of DevOps and GitOps to the API and microservice lifecycle. Looking for a way to put it into practice? In this hands-on session, we’ll leverage chat-based Artificial Intelligence (AI) tools to swiftly build a new API and deliver it using modern Kong declarative automation workflows.
 
+## Key takeaways
+
+- APIOps treats the OpenAPI specification as the source of truth and uses Kong's decK tool to convert it into a declarative gateway configuration, so security and traffic control stay out of service code.
+- Federated APIOps lets development teams self-serve their API delivery while a platform team keeps governance through decK transformations, merging, linting and plugin layering in CI/CD pipelines.
+- Chatblade pipes ChatGPT answers into files from the command line, and its continue-the-conversation flag built a Node.js project, OpenAPI spec, server and Dockerfile step by step, each vetted before running.
+- Three GitHub Actions workflows open pull requests at each stage: convert the spec and add a rate limiting plugin, run decK diff against the control plane to catch drift, then run decK sync to deploy.
+- Kong Konnect's hosted control plane manages gateway data planes as one unit and adds analytics across APIs, configured entirely through APIs and GitOps-style pull requests.
+
 ## How to cite this talk
 
 Rick Spurgeon, "APIOps Amplified: Harnessing AI for Rapid API Delivery", Conf42 Platform Engineering 2023, September 7 2023. https://www.conf42.com/Platform_Engineering_2023_Rick_Spurgeon_apiops_amplified_ai_rapid_api_delivery

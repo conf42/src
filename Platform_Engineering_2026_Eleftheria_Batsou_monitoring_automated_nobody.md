@@ -12,6 +12,14 @@ I work on monitoring, and this talk is about closing that gap from the command l
 
 Useful if you own a platform and want new services to arrive already being watched.
 
+## Key takeaways
+
+- Monitoring is usually the one golden path step left to human memory, which leads to missing monitors, monitors pointed at the wrong endpoint or owner, and orphaned monitors after services are renamed or retired.
+- Make monitor registration a deploy step so the pipeline, which already knows the service name, URL, owning team and environment, creates the monitor, and the deploy is not done until the service is watched.
+- The UptimeRobot CLI's dry-run mode validates a monitor request without credentials or network access, so monitoring config can be checked in pull requests like linting a Dockerfile.
+- Because the CLI never retries writes and has no upsert, look the monitor up by an exact unique name such as service plus environment, then create or update, and always pass timeout and an explicit GET method.
+- Use heartbeat monitors for cron jobs and queue workers, keep one source of truth per monitor to avoid drift, and leave third-party dependencies, alert routing and thresholds as conscious human decisions.
+
 ## How to cite this talk
 
 Eleftheria Batsou, "Monitoring is still the one thing nobody automated", Conf42 Platform Engineering 2026, November 5 2026. https://www.conf42.com/Platform_Engineering_2026_Eleftheria_Batsou_monitoring_automated_nobody

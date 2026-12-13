@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=8Xk9igDeQuk
 
 Learn how to modernize your SQL backend to power AI and LLM-driven apps. Discover how Azure SQL MI and MI Link deliver scalable, observable, prompt-ready infrastructure for hybrid environments with optimized performance and real-time data flow.
 
+## Key takeaways
+
+- Legacy on-premises SQL Server struggles with LLM workloads that need sub-second responses, continuous data sync, elastic scaling and many concurrent requests.
+- MI Link replicates on-premises SQL Server to Azure SQL Managed Instance using log-based sync similar to an Always On async replica, giving near-real-time data for LLM reads without a full migration.
+- The same managed instance can serve read traffic for AI workloads and act as a disaster recovery target that on-premises writes fail over to.
+- Multiple MI Links from one source can feed regional managed instances, so a global chatbot reads from the nearest copy, and Azure Synapse Link can pre-aggregate prompt context without ETL.
+- Tune for prompts by enabling Query Store, using Resource Governor to separate prompt queries, pooling connections, indexing for read-heavy patterns and monitoring MI Link sync.
+
 ## How to cite this talk
 
 Siva Kumar Raju Bhupathiraju, "Prompt-Ready Data: Optimizing SQL Infrastructure for LLM Workloads in Hybrid Environments", Conf42 Prompt Engineering 2025, November 6 2025. https://www.conf42.com/Prompt_Engineering_2025_Siva_Kumar_Raju_Bhupathiraju_sql_infrastructure_hybrid

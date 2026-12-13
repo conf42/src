@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=CgZVZ7Jhmn0
 
 Discover how prompt engineering and LLMs are reshaping data engineering. I’ll show how natural language interfaces let anyone build queries, trigger pipelines, and unlock real time insights without deep technical skills. Smarter data, simpler access, faster decisions.
 
+## Key takeaways
+
+- LLMs in data engineering go beyond chatbots: natural language to SQL, conversational pipeline triggers such as rerunning last night's job, and real-time analytics questions.
+- Accurate text-to-SQL depends on context: a semantic layer that defines business terms, relationships and calculation logic, as offered by Snowflake Cortex Analyst.
+- Reusable prompt templates give business users consistent results, while generated SQL can be shown for review before it runs against production data.
+- Governance is the foundation: role-based access, automatic column masking, keeping PII out of model inputs, full audit logs of generated queries and human approval where needed.
+- Start with one business domain or process, validate output rigorously, involve business, security and compliance teams, and scale incrementally on feedback.
+
 ## How to cite this talk
 
 Jimish Kadakia, "Prompt Engineering for Data Engineering Unlocking Natural Language Access to Cloud Data", Conf42 Prompt Engineering 2025, November 6 2025. https://www.conf42.com/Prompt_Engineering_2025_Jimish_Kadakia_data_cloud_access

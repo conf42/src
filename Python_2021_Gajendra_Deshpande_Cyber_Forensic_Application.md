@@ -20,6 +20,14 @@ Outline
 7. Code walkthrough of sample forensic application
 8. Conclusion and Next steps
 
+## Key takeaways
+
+- A digital forensic investigation runs through identification, collection, validation, examination, preservation and presentation, and evidence is collected from most volatile to least volatile.
+- Forensic analysis is always done on a copy of the system image, and comparing SHA-256 digests from hashlib proves the copy was not altered; even one added space changes the hash.
+- Open source tools such as Python can meet the Daubert standard for expert evidence more clearly than closed tools, provided the method is explained, tested, peer reviewed and has known error rates.
+- Pillow can pull EXIF and GPS tags from a phone photo, mutagen reads audio metadata and detects the real file type behind a changed extension, and pefile inspects Windows executables.
+- NLP libraries such as NLTK, spaCy, Stanza and polyglot help sift huge disk images for keywords, named entities and frequent word pairs that no one could read by hand.
+
 ## How to cite this talk
 
 Gajendra Deshpande, "Build Your First Cyber Forensic Application using Python", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Gajendra_Deshpande_Cyber_Forensic_Application

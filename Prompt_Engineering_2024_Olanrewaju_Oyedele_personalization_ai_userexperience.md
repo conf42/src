@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=IVEeLrklGL0
 
 In this talk, I’ll share how I’ve used AI to create personalized, real-time user experiences. I’ll cover key techniques, challenges, and how AI helps tailor seamless, relevant interactions that boost engagement and loyalty.
 
+## Key takeaways
+
+- Personalization has moved from static demographic segments to real-time dynamic user profiles that update continuously as each user interacts.
+- Collaborative filtering recommends items liked by similar users, while neural networks combine clicks, dwell time and purchase patterns into a nuanced preference profile.
+- Recommendations drive about 35 percent of Amazon sales, and Spotify's Discover Weekly uses collaborative filtering to build a fresh personal playlist each week.
+- Build trust with clear data usage policies, opt-in choices, GDPR and CCPA compliance, and regular audits of algorithms for bias.
+- Start by mapping data sources and setting goals like retention, train on diverse data to avoid bias, and keep refining models as preferences shift.
+
 ## How to cite this talk
 
 Olanrewaju Oyedele, "AI-Powered Personalization: Crafting Hyper-Relevant User Experiences", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Olanrewaju_Oyedele_personalization_ai_userexperience

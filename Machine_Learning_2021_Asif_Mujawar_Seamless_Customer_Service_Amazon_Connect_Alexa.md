@@ -10,6 +10,14 @@ The solution describes the best practices and available services in the AWS Clou
 
 The seamless aspect of the solution refers to the effortless and trouble-free transition between the different means of support: chat with an Artificial Intelligence (AI) powered bot, live chat with an agent or phone support. From this unified solution access Customer Relationship Management (CRM) data and knowledge base information and route the call / chat based on ML Churn / Sentiment prediction within Amazon Connect.
 
+## Key takeaways
+
+- Amazon Connect grew out of Amazon's internal contact center tool, built because existing products could either scale for peaks like Prime Day or be customized, but not both, and launched publicly in March 2017.
+- An Alexa skill backed by an Amazon Lex bot can verify the caller, answer frequent questions from a knowledge base via Amazon Kendra, and hand over to an agent with full context so the customer never repeats themselves.
+- Contact flows call Lambda functions that query ML endpoints for churn prediction and sentiment, routing churning or negative-sentiment customers straight to specialist agents instead of the IVR.
+- Pairing callers with agents can use three checks: agent CSAT score, product knowledge, and whether the agent has already met their sales quota, raising conversion and retention odds.
+- An Amazon Neptune graph linking customers to sentiment, package and spend, combined with a SageMaker model, surfaces personalized retention offers and upsell candidates on the agent's screen in real time.
+
 ## How to cite this talk
 
 Asif Mujawar, "Seamless Customer Service with Amazon Connect and Alexa, using AI / ML", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Asif_Mujawar_Seamless_Customer_Service_Amazon_Connect_Alexa

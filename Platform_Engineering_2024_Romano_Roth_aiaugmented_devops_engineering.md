@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=CNhoyLoZRJY
 
 Explore the fusion of AI with DevOps and platform engineering to automate workflows, enhance efficiency, and drive innovation. Learn about cutting-edge tools, practices, and future trends.
 
+## Key takeaways
+
+- When leadership asks for AI, ask why: the real goals are usually faster time to market, more value for the money and higher quality.
+- Value stream mapping with lead time, process time and percent complete-and-accurate per step reveals bottlenecks, such as testing with 8 hours of work but a 336-hour lead time.
+- Fix bottlenecks with a process change first and use AI only where it fits, from Copilot in coding to impact analysis in testing and AIOps anomaly detection and self-healing in operations.
+- Build a floating platform that integrates GitLab, GitHub and other tools through adapters without hiding or duplicating their features; once a platform duplicates features it starts to sink.
+- Offering AI as a governed platform capability, such as an internal chat, a container image analysis button and LLM services in the catalog, let teams build new AI apps in almost no time.
+
 ## How to cite this talk
 
 Romano Roth, "AI-Augmented DevOps with Platform Engineering", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Romano_Roth_aiaugmented_devops_engineering

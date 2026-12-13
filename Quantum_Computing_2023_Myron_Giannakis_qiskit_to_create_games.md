@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=dy_y89Zflmk
 
 What is the most effective way to introduce a revolutionary advancement to the world if not gameplay? That's what I asked myself before creating a game using qiskit for the users to test their quantum programming skills in a race to decrypt a message utilizing Quantum Key Distribution.
 
+## Key takeaways
+
+- BB84 quantum key distribution relies on an authenticated classical channel and the no-cloning theorem, so any eavesdropper disturbs the qubits and can be detected.
+- In BB84, Alice and Bob each pick random Hadamard or identity gates; only bits where their gates match, about half, form the key, and they compare gates publicly but never bit values.
+- The game variant encodes each character as a seven-qubit circuit matching its ASCII code and retransmits the unmatched characters until the full message arrives, roughly log of the message length rounds.
+- The code splits into a CryptoCircuit class extending the Qiskit QuantumCircuit, a BB84 class with sender, receiver and classical channel methods, and a main loop that resends failed characters.
+- Students received the quantum and classical channel files plus a notebook with the receiver and classical channel methods left empty, racing to write the code that decrypts the message first.
+
 ## How to cite this talk
 
 Myron Giannakis, "Using Qiskit to create Quantum Games", Conf42 Quantum Computing 2023, June 29 2023. https://www.conf42.com/Quantum_Computing_2023_Myron_Giannakis_qiskit_to_create_games

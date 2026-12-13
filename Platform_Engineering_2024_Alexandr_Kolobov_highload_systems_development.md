@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=JM-S7-ZAmeE
 
 Learn from Aleksander Kolobov, ex-team lead at VK, one of the world's largest social networks, on how to scale architecture. Discover strategies for optimizing performance, mastering data management, and ensuring reliability—all while handling 10,000+ requests per second with sub-300ms latency.
 
+## Key takeaways
+
+- A system is high load when usual methods for processing requests, storing data and managing infrastructure are no longer enough and custom solutions are needed; VK served 9 billion post views a day.
+- General-purpose external tools trade performance for broad applicability and are hard to patch or scale under extreme load, so high-load teams often build specialized replacements.
+- Since 2009 VK has built about 800 clusters of custom C and C++ storage engines with simple data structures, master-slave replication, strict sharding and heavy precomputed caching.
+- The KPHP compiler turns PHP into C++ and ran 7 to 10 times faster than standard PHP in production, avoiding a rewrite of millions of lines, while the NoVerify linter checks Git diffs before push.
+- Replacing stored image size variants with an on-the-fly image processor microservice and serving WebP cut storage costs, showing the value of fixing the biggest bottleneck first.
+
 ## How to cite this talk
 
 Alexandr Kolobov, "High-Load Systems: Overcoming Challenges in Social Network Development", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Alexandr_Kolobov_highload_systems_development

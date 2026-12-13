@@ -18,6 +18,14 @@ During this talk, I will walk you through several methods to compare inexact tex
 
 By the end of the talk, you should have a good basis to start comparing texts efficiently and elegantly in your code.
 
+## Key takeaways
+
+- Exact match and substring checks are too rigid for real data full of typos, abbreviations, reordered words and punctuation, as in fraud detection where a stolen identity is lightly altered.
+- The jellyfish library provides Levenshtein distance, counting insertions, deletions and replacements, and Damerau-Levenshtein distance, which counts a swap of two adjacent characters as one step.
+- FuzzyWuzzy's fuzz.ratio scores similarity from 0 to 100 as 2M/T times 100 and is case sensitive, so two pairs with the same edit distance of 4 can score 96 and 33.
+- fuzz.token_sort_ratio sorts tokens and ignores case, while fuzz.token_set_ratio also drops duplicates, handling much of the usual preprocessing for you.
+- Choose threshold scores per project, for example 80 and above as similar and 30 and below as different, based on tolerance for false positives and the nature of the data, such as names from different regions.
+
 ## How to cite this talk
 
 Naomi Kriger, "String Comparison In Real Life", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Naomi_Kriger_data_string_matching

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=nMLdku1n7zc
 
 From 162-minute detection delays to instant alerts. From angry customer calls to proactive fixes. One middleware strategy saved $2.3M and cut MTTR by 88.5%. Learn the exact architecture that transformed chaos into operational excellence across 230K users.
 
+## Key takeaways
+
+- Real errors happen in code, not in infrastructure metrics, so error-capture middleware in the request pipeline catches failures the moment they occur with the user operation, input and execution path.
+- Error-reporting middleware must fail safely: if the reporting system breaks, the original application request keeps processing normally.
+- ML classification assigns alert priority from error patterns, affected user segments, similar past incidents and current system state, sending genuine emergencies out and batching the rest for business hours.
+- Dependency-aware cascade detection links downstream timeouts and frontend exceptions to a root cause like database connection pool exhaustion, collapsing dozens of alerts into one.
+- Start with a pilot on one moderately complex application, then standardize reusable middleware across the portfolio before adding ML classification and intelligent routing.
+
 ## How to cite this talk
 
 Sreelatha Pasuparthi, "Building Bulletproof Error Detection: A Middleware-First Approach to Reducing MTTR by 88.5%", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Sreelatha_Pasuparthi_middleware_mttr_error

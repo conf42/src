@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ZoaT3XYHijM
 
 Embark on a journey through tech's ever-changing landscapes! Join me to explore dynamic strategies for navigating market shifts. Learn to identify trends, pivot strategies, and unearth case studies of companies thriving amidst change. Don't just adapt, thrive in the evolving tech industry!
 
+## Key takeaways
+
+- Build and share market intelligence across teams by tracking emerging technologies like AI, blockchain and IoT, shifts in consumer behavior, and regulatory changes.
+- Engaging with regulators early keeps a business compliant with new privacy and security rules and gives it a voice in shaping laws that fit customers and the market.
+- Agility comes from breaking down silos, cross-functional collaboration and a bottom-up channel where employees can share what they observe in the market.
+- Companies chasing top and bottom line numbers often cut training, yet continuous learning through workshops and conferences is what lets teams handle change.
+- A culture that lets employees take calculated risks and fail safely drives innovation, customer loyalty and resilience to market disruption.
+
 ## How to cite this talk
 
 Shishir Jayant, "Adapting to Change: Navigating Market Shifts in the Tech Industry", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Shishir_Jayant_adapting_change_market

@@ -10,6 +10,14 @@ Serverless infrastructure is changing the way how applications are architected a
 
 Webiny is an open-source framework for building serverless applications. Webiny is coded 100% in JS, with React.js on the frontend, and Node.js on the backend. Webiny gives you a blueprint to code your first serverless application, but without the pains of figuring out how to do proper routing, SSR, a file system, ACL, DB connection pooling and much more - these things behave differently when using a serverless infrastructure. Essentially Webiny removes the risk of adopting serverless.
 
+## Key takeaways
+
+- Serverless removes server management and idle capacity costs, and enterprises adopting it report cutting cloud bills by half and in some cases by up to 80%.
+- An O'Reilly survey found security concerns, rooted in a lack of serverless experience, block adoption, while adopters struggle with staff education, vendor lock-in, testing and building custom tooling.
+- Webiny sits on the application layer above clouds and deployment tools, using Node.js, React and a GraphQL API powered by Apollo Federation that merges microservice schemas into one endpoint.
+- Routing, server-side rendering, access control and database connection handling work differently on serverless than on VMs or containers, which is why a framework that solves them saves time.
+- Webiny ships ready-made apps on serverless infrastructure: a page builder with drag-and-drop React components, a form builder, a file manager with image processing and a GraphQL headless CMS.
+
 ## How to cite this talk
 
 Sven Al Hamad, "Webiny - your open-source foundation for building serverless full-stack applications", Conf42 Open Source Showcase 2020, June 25 2020. https://www.conf42.com/Open_Source_Showcase_2020_Sven_Al_Hamad_fastapi_webframework

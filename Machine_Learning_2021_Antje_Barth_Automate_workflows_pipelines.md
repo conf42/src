@@ -10,6 +10,14 @@ Developing high-quality machine learning models involve many steps. We typically
 
 In this session, I show you how to create, automate, and manage machine learning workflows using Amazon SageMaker Pipelines. We will create a reusable NLP model training pipeline to prepare data, store the features in a feature store, fine-tune a BERT model, and deploy the model into production if it passes our defined quality metrics.
 
+## Key takeaways
+
+- MLOps covers people and process as much as technology: manual handoffs between data engineers, data scientists, ML engineers and DevOps cause delays, so the first step is building and managing pipelines instead of individual models.
+- A SageMaker Pipelines training workflow chains a processing step for BERT feature engineering, a TensorFlow training step, an evaluation step writing a JSON report, and a condition step that registers the model only above an accuracy threshold.
+- Pipeline parameters let each run change input location, instance type and count, while step caching reuses results of unchanged steps on reruns.
+- The model registry with a pending manual approval status adds a human gate, and SageMaker tracks lineage of every artifact, from raw data and container images to features and model files.
+- SageMaker Projects templates create CodeCommit repositories wired to CodePipeline and CodeBuild, so a code push triggers training, and approvals promote the model first to staging and then to production.
+
 ## How to cite this talk
 
 Antje Barth, "From idea to production: Automate your machine learning workflows with pipelines", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Antje_Barth_Automate_workflows_pipelines

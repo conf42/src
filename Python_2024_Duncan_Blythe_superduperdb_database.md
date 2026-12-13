@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=SA38b0-Pfl0
 
 Bring AI to your database. Instead of moving your data to complex MLOps pipelines and specialized vector databases, implement AI more efficiently. Integrate and train AI directly with your preferred database using only Python. This framework transforms your database into an AI powerhouse!
 
+## Key takeaways
+
+- SuperDuperDB brings models to the database instead of copying data into MLOps pipelines and separate vector databases, avoiding duplication and ETL steps.
+- Wrapping a standard database URI gives a db object that runs MongoDB-style queries or SQL through Ibis, backed by a metadata store, an artifact store and a Ray scheduler.
+- A model is any computation, from a regex extractor to spaCy entity recognition, and custom encoders let the database store types like MP3 or video.
+- Wrapping a model in a listener applies it to new data automatically, and wrapping a listener in a vector index keeps that query's data searchable.
+- In the demo, OpenCV extracts video frames and self-hosted CLIP vectorizes them, so a text search like elephants in the woods returns timestamps in the video.
+
 ## How to cite this talk
 
 Duncan Blythe, "SuperDuperDB: Bring AI to your favourite database! Integrate, train and manage any AI models and APIs directly with your database and your data", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Duncan_Blythe_superduperdb_database

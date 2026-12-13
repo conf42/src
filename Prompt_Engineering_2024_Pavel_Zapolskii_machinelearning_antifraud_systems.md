@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=XbwDFsVD7go
 
 For FinTech companies with high turnover, fraud and abusive customer behavior are common challenges that degrade product quality or exploit vulnerabilities. I propose a framework with key strategies that achieve 80% success with just 20% effort, effectively combating unwanted user actions.
 
+## Key takeaways
+
+- Define fraud as customer actions the company did not intend that degrade a key metric, then track that metric per user, such as attempts per level in a game or payment cost in fintech.
+- A billing document with a fixed exchange rate gives customers a free option to pay only when the rate moves in their favor, a payment fraud with positive expected value.
+- Gradient boosting on time series of a payment cost metric, broken down by segment like country or payment system, surfaces anomalies better than neural networks, which degrade quickly as fraud adapts.
+- Split a broad cost metric into separate metrics per fraud type and use an ensemble, and during peak load run a simplified model or recompute anti-fraud a few minutes later.
+- Combine analysts, ML models and an operations team as independent filters, sending borderline cases to humans and monitoring PR AUC and false positive rate.
+
 ## How to cite this talk
 
 Pavel Zapolskii, "Leveraging Machine Learning to Create a Reliable Anti-Fraud System", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Pavel_Zapolskii_machinelearning_antifraud_systems

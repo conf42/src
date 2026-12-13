@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=RUreD6HcOYk
 
 Presentation on the PubSub design pattern and WebSocket will showcase real-case scenarios.
 
+## Key takeaways
+
+- Common collaboration components include synced form fields, who-is-online presence indicators, shared mouse pointers and contextual comments, all scoped to a room such as a meeting or document ID.
+- A shared mouse pointer has three jobs: subscribe to a mouse-moved event to render others, publish your own position on document mouse move, and stay smooth without flooding the network.
+- Throttle pointer updates with the browser's requestAnimationFrame, roughly 30 frames per second, to avoid exceeding rate limits or sending more data than needed.
+- The publish-subscribe pattern keeps a map of event names to callback arrays: subscribe pushes a callback, and publish loops over the callbacks for that event with the data.
+- Pub/sub only works locally until a WebSocket connects clients, giving a persistent, low-latency, two-way channel instead of opening and closing an HTTP request for every update.
+
 ## How to cite this talk
 
 Vitor Norton, "The Code Behind Every Real-Time Collaboration Tool", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Vitor_Norton_code_collaboration_realtime

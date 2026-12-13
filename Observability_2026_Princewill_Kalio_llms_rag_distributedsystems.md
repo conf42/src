@@ -14,6 +14,14 @@ We will also discuss the growing role of automated evaluation pipelines in produ
 
 Attendees will leave with a clear architecture for building observable AI systems, practical instrumentation strategies, and a deeper understanding of why the future of AI engineering looks much more like distributed systems than prompt engineering.
 
+## Key takeaways
+
+- Modern AI applications are distributed systems in which the model is only one component next to retrieval, vector databases, rerankers, semantic caches, tools and background workers, so each boundary is a place to instrument.
+- A request can fail even when every service is healthy: correct retrieval with wrong context, or good context with a hallucinating model, both produce confident wrong answers.
+- Traces for AI systems are decision paths, recording what was retrieved, which tools were called, what context the model read and what it produced, not just timing and uptime.
+- Layer AI observability: standard latency, error and saturation telemetry at the bottom, AI execution telemetry such as model, tokens, prompts, retrieval and tool results above it, and quality signals like groundedness and relevance on top.
+- Run evaluations continuously, in CI when prompts, schemas or the vector database change and on a schedule against a dataset, and treat telemetry itself as a versioned production system.
+
 ## How to cite this talk
 
 Princewill Kalio, "AI Systems Are Distributed Systems Now", Conf42 Observability 2026, September 10 2026. https://www.conf42.com/Observability_2026_Princewill_Kalio_llms_rag_distributedsystems

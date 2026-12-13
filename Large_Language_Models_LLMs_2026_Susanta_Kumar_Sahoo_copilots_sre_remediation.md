@@ -16,6 +16,14 @@ However, reliability risks remain. LLM hallucinations, automation failures, and 
 
 Attendees will gain architectural insights and practical strategies for integrating LLM copilots into incident response systems, enabling faster detection, smarter remediation, and more resilient operations.
 
+## Key takeaways
+
+- LLM copilots reason across logs, metrics, traces and deployment history, so engineers can ask in natural language what changed before an outage and get rollback options drawn from similar past incidents.
+- An LLM layer on top of PagerDuty summarizes flooded alerts, lists probably affected services and dependencies, correlates recent deployments and suggests diagnostic commands as soon as an incident opens.
+- Pair LLMs with orchestration tools such as StackStorm and Rundeck for remediations like container restarts, fast rollbacks after bad deploys and node autoscaling, moving from low-risk to high-risk actions step by step.
+- Test regional failover with chaos engineering first to learn the added latency of moving one app versus the whole stack before letting automation decide.
+- Start with one solid observability platform, keep explicit human approval for high-risk actions, restrict which systems the LLM may touch, and audit every AI action.
+
 ## How to cite this talk
 
 Susanta Kumar Sahoo, "LLM Copilots for SRE: Transforming Incident Response and Auto-Remediation", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Susanta_Kumar_Sahoo_copilots_sre_remediation

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=UE0kRWODmOQ
 
 In most 90s movies the nerds and the jocks were depicted as polar opposites. In reality, however, these two groups of people have more in common than most. Lets take performance for example. Most would describe athletic performance as a more or less straight line showing improvement over time. Most devs would also argue that they are quite consistent with how effective their output is. Neither of these is true. Join us to see how software development can learn from sports and how data science is revolutionising both fields.
 
+## Key takeaways
+
+- Developer output, like athletic performance, swings widely rather than improving in a straight line; the same developer's production-ready commits can vary by up to ten times between months.
+- Engineering teams often run retros on impressions while sales and marketing work from data, and an estimated 60 billion dollars of engineering productivity is wasted yearly in the US.
+- Measuring engineering well requires signals beyond code, combining GitHub or GitLab, Jira, calendars and Slack, because scoping, focus time and collaboration often cause bad code.
+- Running several models per developer daily and averaging the three best gives personalized recommendations on what drives performance, which developers turn into self-set goals.
+- Developer analytics must not become a monitoring tool: individuals see their own data while managers see only team aggregates such as review bottlenecks, focus time and lead time.
+
 ## How to cite this talk
 
 Alex Harris, "Strokes vs Keystrokes: Using Causal AI to help uncover the similarities between athletic and developer performance", Conf42 Quantum Computing 2024, June 27 2024. https://www.conf42.com/Quantum_Computing_2024_Alex_Harris_strokes_keystrokes

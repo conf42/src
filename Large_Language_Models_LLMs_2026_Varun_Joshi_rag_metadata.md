@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=g4tV8ESA2g0
 
 Large language models are only as useful as the context you give them. For data engineers, that context is your schema, your lineage graph, your query history, your dbt models — and most teams haven't connected those dots yet. This session is a practical introduction to Retrieval-Augmented Generation from a data engineering lens. We'll cover what RAG actually does under the hood, why it matters more for data teams than most, and the four places it shows up naturally in the data engineering workflow: answering schema questions without digging through a stale catalog, grounding SQL agents in your actual table definitions, giving incident response agents access to historical pipeline context, and surfacing institutional knowledge that currently lives only in senior engineers' heads.
 
+## Key takeaways
+
+- RAG is dynamic context injection at inference time: model weights never change, so it is cheap to update by re-indexing, fast to deploy without fine-tuning, and auditable because you can see what was retrieved.
+- Data teams already own the context RAG needs: machine-readable DDL and dbt model descriptions, lineage graphs, warehouse query history, and postmortems and runbooks.
+- SQL agents stop inventing table and column names once grounded in the real DDL retrieved by vector search, including keys and nullability that enable correct joins.
+- Indexing every postmortem, runbook and incident Slack thread lets an on-call engineer find a past fix in minutes, and recorded Q&A sessions with tenured engineers capture tribal knowledge before it leaves.
+- A one-month plan: audit metadata assets in week one, build schema Q&A from the dbt manifest JSON in a vector store such as Chroma in week two, add one agent use case in week three, then measure and share.
+
 ## How to cite this talk
 
 Varun Joshi, "RAG for Data Engineers: What It Is, Where It Fits, and Why Your Metadata Is the Missing Piece", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Varun_Joshi_rag_metadata

@@ -11,6 +11,14 @@ After an introduction to XWiki, we'll focus on how ActivityPub can help you supe
 
 ActivityPub is an open, decentralized social networking protocol which provides a federated server-to-server API for delivering notifications and content. The integration of such protocols greatly ease platform intercommunication, allowing content to flow through different platforms over a structured protocol.This talk aims to provide a glimpse at the possibilities offered by the integration of ActivityPub within knowledge-oriented platforms, focusing particularly on XWiki, which recently developed its own ActivityPub integration.
 
+## Key takeaways
+
+- ActivityPub is a decentralized social networking protocol, recommended by the W3C in early 2018, that lets actors on different servers send and receive messages through a federated server-to-server API.
+- Nextcloud, Mastodon and PeerTube already use ActivityPub, and the official implementation report lists other stable open source implementations.
+- XWiki stores structured data in pages built from forms and has around 700 community extensions, so the ActivityPub integration ships as an extension installed from the wiki administration.
+- The XWiki ActivityPub extension supports cross-wiki messaging, following users, sharing documents with an HTML preview of remote pages, and following a whole wiki to get notified of every change.
+- Users choose per event type, such as follow requests, messages, document creation and updates, whether ActivityPub notifications arrive in the web UI or by email.
+
 ## How to cite this talk
 
 Clément Aubin, "Bringing ActivityPup to knowledge management with XWiki", Conf42 Open Source Showcase 2020, June 25 2020. https://www.conf42.com/Open_Source_Showcase_2020_Clment_Aubin_webiny_serverless_full_stack

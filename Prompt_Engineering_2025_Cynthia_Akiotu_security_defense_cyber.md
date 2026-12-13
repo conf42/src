@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=GRMUiGIMVrM
 
 Cyber defense is no longer just written in code or policy, it’s spoken in prompts. I’ll explore how Security Copilot turns those prompts into protection by optimizing Conditional Access, enforcing Zero Trust, and transforming AI insights. Join me to see how words become your line of defense.
 
+## Key takeaways
+
+- With around 7,000 password attacks per second and alert floods, defenders need AI as augmentation that lets analysts query posture in natural language at machine speed.
+- Conditional Access drift, from users gaining rights, apps not covered by policies, and duplicate or conflicting policies, is a quiet loophole the human eye rarely catches.
+- The Conditional Access Optimization agent in Microsoft Entra scans for unprotected users and apps and suggests fixes, such as adding two users to an MFA policy for financial apps.
+- In Microsoft Purview, Security Copilot summarizes DLP policies by location and condenses an alert into a user's exfiltration sequence of uploads, external emails and deletions.
+- Prompts are a new perimeter: treat Security Copilot as a privileged access surface, audit every prompt, and protect it with the same policies as other admin tools.
+
 ## How to cite this talk
 
 Cynthia Akiotu, "From Prompts to Protection: How Security Copilot Reinvents Cyber Defense", Conf42 Prompt Engineering 2025, November 6 2025. https://www.conf42.com/Prompt_Engineering_2025_Cynthia_Akiotu_security_defense_cyber

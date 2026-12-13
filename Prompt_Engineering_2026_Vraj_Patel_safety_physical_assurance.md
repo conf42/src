@@ -16,6 +16,14 @@ The result is a practical architecture for using prompts and bounded agents to s
 
 Disclaimer: Presenting in an individual professional capacity. Views expressed are my own.
 
+## Key takeaways
+
+- Prompts alone are not enough for physical AI safety: build a system graph linking the operational design domain, hazards, safety goals, requirements, verification criteria and claims.
+- Bound the graph's edges with explicit relations such as mitigates a hazard or is verifiable, so agents retrieve evidence only within the system graph and do not wander into unbounded territory.
+- Package agent work as skills with a trigger, inputs, procedure, outputs carrying unique IDs and golden eval cases, and a rule that the skill never claims safety without human approval.
+- When a perception model changes, an agent can find impacted scenarios, hazards and controls and run coverage checks, but the result is a traceable question for an engineer, not a release verdict.
+- Make human authority an architectural requirement: agents may read and retrieve, but nothing is written or overridden without sign-off from an accountable owner.
+
 ## How to cite this talk
 
 Vraj Patel, "Prompt Engineering for Agentic Safety Assurance in Physical AI", Conf42 Prompt Engineering 2026, October 29 2026. https://www.conf42.com/Prompt_Engineering_2026_Vraj_Patel_safety_physical_assurance

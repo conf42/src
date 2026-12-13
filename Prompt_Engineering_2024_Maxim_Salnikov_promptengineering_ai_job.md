@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=AtaSBySKKH4
 
 I will introduce prompt engineering as an emerging discipline with its own methodologies, tools, and best practices. Expect lots of examples that will help you write ideal prompts for all occasions.
 
+## Key takeaways
+
+- For English text, 100 tokens is roughly 75 words, and token counts drive both the cost of a call and the hard context limit, so estimate them early.
+- Pick a model by starting with the most capable one, finding the best prompt, then stepping down to cheaper models until quality drops, and use cheap models for summarization and classification.
+- Shrink prompts by removing extra whitespace, testing data formats such as dates, using pipe-separated tables instead of JSON, and trying LLMLingua, which can compress prompts up to 20 times.
+- Give the model an out such as answering I don't know, add a few examples where it failed before, and use step-by-step reasoning to fix wrong answers.
+- The strongest defense against hallucination is retrieval augmented generation: inject the relevant sources into the prompt and instruct the model to answer only from them.
+
 ## How to cite this talk
 
 Maxim Salnikov, "Prompt Engineering: An Art, a Science, or Your Next Job Title?", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Maxim_Salnikov_promptengineering_ai_job

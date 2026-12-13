@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=2DiY2pVybmo
 
 Rust + Edge AI = Game Changer! See how zero-cost abstractions deliver 92% faster inference, 99.997% uptime, and memory safety that C++ can't match. Real autonomous vehicle code, live benchmarks, and the crates powering tomorrow's intelligent devices. The future runs on Rust!
 
+## Key takeaways
+
+- Rust suits edge AI because it gives memory safety without a garbage collector, zero-cost abstractions, and fine-grained control over every byte and CPU cycle on constrained devices.
+- Portable SIMD in Rust delivers roughly 2 to 6 times speedups without handwritten assembly, and safe concurrency scales across multi-core ARM chips without runtime penalties.
+- In an autonomous vehicle case, Rust met a 15 millisecond obstacle detection budget with 12.7 millisecond inference, 99.2% top-1 detection and 99.99% uptime.
+- For custom neural network operators, avoid heap allocations for no_std compatibility, use cache-friendly memory access, unroll hot loops, and slice data directly so bounds checks drop in release builds.
+- The Rust edge AI ecosystem includes Candle for lightweight inference, Burn for training with modular backends, and SmartCore for classical machine learning that also works in no_std.
+
 ## How to cite this talk
 
 Anushree Nagvekar, "Building the Edge AI Revolution with Rust: Zero-Cost Abstractions Meet Real-World Performance", Conf42 Remix 2026, August 20 2026. https://www.conf42.com/Remix_2026_Anushree_Nagvekar_edge_memory_safety

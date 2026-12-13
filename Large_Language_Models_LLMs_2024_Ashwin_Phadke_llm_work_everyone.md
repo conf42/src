@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=anmXNMEaNhg
 
 While everyone wants to say those magical words AI, LLM, have you evaluated your models to see if they actually work for you and your use case, or are you just using whatever's the most trending model out there? In this talk, we will explore the language models and evaluate those choices.
 
+## Key takeaways
+
+- Choose an evaluation framework on three criteria: task-specific scores, a proven list of metrics, and extensibility for custom tasks, tokenizers or model loading.
+- Human evaluators judge creativity, coherence and relevance across regions and dialects but are slow, costly and subjective, so combine them with fast, objective automatic evaluators.
+- Public benchmarks from Hugging Face leaderboards are a useful starting point, but golden datasets with outputs you control show how a model performs on your own use case.
+- ROUGE and n-gram scores, perplexity, and RAG metrics such as faithfulness and relevance from Ragas each measure a different aspect of model quality.
+- LM Evaluation Harness works well on public datasets but is hard to adapt to custom tasks, where plain Hugging Face dataset and metric functions are often simpler.
+
 ## How to cite this talk
 
 Ashwin Phadke, "You get an LLM, you get an LLM, everyone gets an LLM, but does it work?", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Ashwin_Phadke_llm_work_everyone

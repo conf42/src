@@ -13,6 +13,14 @@ When I started working on the latest high rise for San Francisco a challenge sto
 This talk explains how I used Python to dive into open source tools for my projects. This includes scripting with open source tools like Dynamo, Rhino and Blender. My talk is meant to encourage others to learn how to use open source tools with Python and enhance their projects whether it is in digital or physical space.
 "
 
+## Key takeaways
+
+- Construction document sets have grown from dozens of drawings to thousands, so computational design and scripting replace hand drafting for complex buildings.
+- Dynamo, the visual scripting tool for Revit, can generate a full 100-level tower from a list of coordinates, level types and wall types.
+- A few lines in Dynamo's Python node, rotating a 100 ft rectangle by a set angle per floor, produce a twisting tower with fewer steps than visual nodes.
+- The BlenderBIM add-on combines free Blender meshes with the open IFC format, so models can move into proprietary tools such as Revit or ArchiCAD.
+- Ladybug Tools and Honeybee, installable with pip, run sunlight, daylight and energy analysis inside the design tool, and pandas can track a finished building's energy use.
+
 ## How to cite this talk
 
 Tadeh Hakopian, "Programming your way up a Skyscraper - Coding in the Architecture Profession", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Tadeh_Hakopian_Skyscraper_coding_architecture_blender_pythonweb_data_analysis__machine_l

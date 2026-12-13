@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=GfK9OMI3aUE
 
 Join me in exploring the ethical frontier of AI in education! Discover how innovative technologies can revolutionize learning while addressing critical issues like privacy, equity and accountability. Together, we’ll uncover actionable strategies to ensure a fair and transparent educational landscape
 
+## Key takeaways
+
+- Adaptive learning platforms have been linked to a 2.5 times gain in math skills and immersive VR to about 7 percent better test scores, but these gains bring ethical duties.
+- Compliance with FERPA and GDPR is not enough: US schools reported 408 cyber incidents in 2020, so edtech needs strong security and clear privacy policies for academic and behavioral data.
+- The digital divide remains large, with about 25 percent of students in low income countries having digital resources versus 96 percent in high income countries.
+- AI used in student evaluation must be explainable and overseen by humans, as the UK A level grading algorithm showed when it downgraded students from disadvantaged backgrounds.
+- Responsible edtech combines data governance and audits, privacy by design, bias audits of algorithms, balanced screen time and digital literacy programs.
+
 ## How to cite this talk
 
 SantoshKumar Pulijala, "Ethical Dimensions of AI in Educational Technology: Navigating Innovation with Accountability, Privacy, and Equity", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_SantoshKumar_Pulijala_ethical_challenges_privacy

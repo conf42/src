@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=g9fiU7lIEso
 
 Use AI for bulk image personalization, including smart crop and resize, background customization, object detection & captioning. For instance, dynamically determine orientation (profile or landscape) based on content, add sunglasses to faces & overlay captions matching the image's predominant color.
 
+## Key takeaways
+
+- With large image libraries or user uploads, manual editing does not scale, so AI analysis returns moderation, objects, tags, faces, colours and OCR text for programmatic decisions.
+- A Cloudinary upload preset can switch analysis on at upload: colours, face coordinates, Google auto-tagging at 0.7 confidence, OCR and AWS Rekognition moderation.
+- Reading each asset's analysis with the Admin API lets an app show only moderation-approved images and build titles and captions from auto-tags, detected text and face counts.
+- Transformations are added to the delivery URL, such as resizing to a 600 by 600 square with AI outpainting instead of cropping, overlaying sunglasses on detected faces and adding a dominant-colour border.
+- Adding quality auto and fetch format auto compresses each image and serves the best format for the requesting browser, cutting page load time.
+
 ## How to cite this talk
 
 Sharon Yelenik, "Personalizing Your Images with AI-Powered Features", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Sharon_Yelenik_personalizing_images_aipowered_features

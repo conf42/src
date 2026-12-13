@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=q4sLggLcytc
 
 The area where data is being processed and held in memory is nearly always unencrypted and may be at higher risk of cyberattacks. This talk will share how engineers can deploy functions containing proprietary algorithms, models, and secrets while keeping your intellectual property confidential.
 
+## Key takeaways
+
+- Confidential computing protects data while in use, complementing encryption at rest and in transit, using techniques like multiparty computation, homomorphic encryption and enclaves.
+- Picking AES modes, RSA-OAEP with SHA-256 and MGF1 or a key management service correctly is hard, so an SDK that makes safe encryption choices by default lowers the risk for developers.
+- AWS Nitro Enclaves turn a Docker container into an enclave image file whose PCR hashes let users verify through a signed attestation document exactly what code is running.
+- Cape functions are Python code exposing a cape_handler that takes bytes and returns a result, packaged with dependencies installed via a Python 3.9 slim Docker image before deploying.
+- An ONNX ResNet image classifier deployed to an enclave returned golden retriever at 39.7% for both plain and client-encrypted input, since encrypted data is decrypted only inside the enclave.
+
 ## How to cite this talk
 
 Justin Patriquin, "Protecting Sensitive Data and Machine Learning Models", Conf42 Python 2023, March 9 2023. https://www.conf42.com/Python_2023_Justin_Patriquin_sensitive_data_machine_learning_models

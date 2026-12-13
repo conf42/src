@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=jyM0f5Gy9gA
 
 AI is a hot and rapidly developing topic in the cloud space. In this session, topics covered will include market trends, future directions, training, and inference. Get up to date on the latest AI trends and news, including the value cloud can deliver to AI and Gcore's Inference at the Edge, including real-life scenarios where the company helped customers using AI
 
+## Key takeaways
+
+- As AI moves from pilots to production, the main compute workload shifts from training to inference, where users need real-time responses wherever they are.
+- A Mistral 7B answer that takes about 250 ms locally can approach a second end to end when the request crosses continents, which hurts user experience.
+- Inference latency was cut with operator fusion, quantization, sparsity and distillation, plus tensor and pipeline parallelism, while watching the accuracy trade-off.
+- Routing requests through a CDN with 180 points of presence to the nearest GPU region keeps network round trips near 50 ms and total response under half a second, the threshold humans perceive as real time.
+- A single anycast endpoint with smart routing and per-region autoscaling keeps data and models local for privacy and avoids paying for idle compute.
+
 ## How to cite this talk
 
 Michele Taroni, "Global Intelligence Pipeline: How We’re Crafting Inference at the Edge", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Michele_Taroni_global_pipeline_edge

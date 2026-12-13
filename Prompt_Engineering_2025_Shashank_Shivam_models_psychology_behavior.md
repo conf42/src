@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=HGE4PppEJTU
 
 Unlock the hidden psychology behind AI responses! In this mind-bending talk, discover how prompts shape model behavior like human thought using framing, priming, and reasoning tricks. Learn to influence LLMs not just with words, but with psychological precision.
 
+## Key takeaways
+
+- Framing, priming and anchoring steer LLMs like people: asking why electric cars succeed versus struggle, or valuing a startup at $1 million versus $1 billion, changes the whole answer.
+- Personas shape reasoning style, not just tone, so a skeptical investor role makes the model cautious and analytical while a comedian role chases laughs.
+- Concrete targets and constraints focus output, such as a one-minute summary scoring nine out of ten on clarity or explaining quantum computing in 50 words without jargon.
+- Recency bias means the last instruction wins, so restate the key ask at the end of long prompts, and ask the model to check its reasoning for gaps before answering.
+- Models favor fluency over truth, agree with the premise they are given, keep a sticky persona and hedge to stay polite, which explains many hallucinations and biased answers.
+
 ## How to cite this talk
 
 Shashank Shivam, "The Secret Language of Models: Prompt Psychology & Behavior", Conf42 Prompt Engineering 2025, November 6 2025. https://www.conf42.com/Prompt_Engineering_2025_Shashank_Shivam_models_psychology_behavior

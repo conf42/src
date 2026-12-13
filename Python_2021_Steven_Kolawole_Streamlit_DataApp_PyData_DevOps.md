@@ -13,6 +13,14 @@ The best thing about Streamlit is that it doesn’t require any knowledge of web
 
 In this talk, we'll go through how to build a very simple Streamlit app step-by-step. I will also review the pros and cons of Streamlit, as regards to other popular Python web frameworks being used by Data Scientists and ML Engineers.
 
+## Key takeaways
+
+- Streamlit turns a plain Python script into an interactive web app without HTML, CSS or JavaScript, removing the back-and-forth with a separate front-end team.
+- Install with pip install streamlit and run streamlit hello to explore the built-in demos, then launch your own script with streamlit run.
+- Ready-made widgets such as st.selectbox and st.line_chart let a distribution explorer be built in about six lines of code.
+- Streamlit works with Plotly, Bokeh, PyDeck, Matplotlib, Seaborn, pandas and scikit-learn, so existing data science code plugs straight in.
+- Trade-offs include limited layout customisation, a cap on uploaded data size and weak support for video, auth or chatbots, where Flask or Django fit better.
+
 ## How to cite this talk
 
 Steven Kolawole, "Streamlit: The Fastest Way to build Data Apps", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Steven_Kolawole_Streamlit_DataApp_PyData_DevOps

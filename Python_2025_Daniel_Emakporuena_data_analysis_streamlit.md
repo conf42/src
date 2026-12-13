@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=gSmz4xW-x3w
 
 Data analysis doesn’t have to be hard, even for beginners. While tools like Power BI and Tableau have limitations, I’ve created an analytical tool using Python, hosted on Streamlit. It allows you to build dashboards and perform EDA easily—no account required. Let me show you!
 
+## Key takeaways
+
+- Power BI sign-in needs an organisation email, which shuts out students and beginners; a free Streamlit app hosted on Streamlit Cloud needs no account at all.
+- The DataSense app accepts CSV, JSON and Excel uploads and immediately shows a preview, data types, null counts, row and column counts and descriptive statistics.
+- Filtering chart inputs so only numeric columns can go on value axes prevents the confusing errors beginners hit when they pick the wrong column for a chart.
+- Interactive dashboards built with Plotly Express and graph_objects allow zooming and multi-column comparison, while one-click EDA with Matplotlib and Seaborn covers pair plots, box plots, count plots and histograms.
+- Streamlit session state enables multi-page navigation within one app, and converting date columns with pandas to_datetime on upload avoids type errors later.
+
 ## How to cite this talk
 
 Daniel Emakporuena, "Data Analysis with Streamlit", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Daniel_Emakporuena_data_analysis_streamlit

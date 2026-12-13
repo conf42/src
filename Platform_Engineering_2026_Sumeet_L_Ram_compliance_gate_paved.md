@@ -12,6 +12,14 @@ I own a Model Context Protocol server at PayPal that exposes three tools in fron
 
 This talk covers the part of platform engineering that does not fit the golden-path story: what happens when your consumers are AI agents instead of engineers, and the paved road has to carry a compliance gate. Permission scoping per market. The failure modes we hit when a tool call was confidently correct about the wrong market. And how you show an auditor what a self-service platform did two years ago.
 
+## Key takeaways
+
+- When compliance checks sit at the end of the paved road, teams discover market rules late, stay on old versions and build the same requirement five different ways.
+- Expose the platform to agents through a Model Context Protocol server so market rules, like bottom-up address layouts in China, reach the integration at design time instead of at QA.
+- Give agents three platform tools: how to adopt or move to the current version, what changed that affects my flow, and whether the integration is still valid before and after launch.
+- Agents find and flag, people decide: a policy agent can open a pull request when production drifts from policy, but a custodian approves every rule change.
+- Version every rule with its source, effective date and approver so an auditor can see why the platform gave a given answer on a given date.
+
 ## How to cite this talk
 
 Sumeet L. Ram, "The Paved Road Had a Compliance Gate", Conf42 Platform Engineering 2026, November 5 2026. https://www.conf42.com/Platform_Engineering_2026_Sumeet_L_Ram_compliance_gate_paved

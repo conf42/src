@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=wDDhnQlM35A
 
 Learn how an LLM app can solve key challenges in developer learning.
 
+## Key takeaways
+
+- AI accelerates existing developer relations work rather than replacing it, drafting documentation, code samples, titles and outlines that a human still guides and fact-checks.
+- A documentation chatbot in Discord built on RAG lets developers ask specific questions and get answers or code samples without reading pages of docs or contacting the DevRel team.
+- Generative AI is weak at personal experience, realistic examples and going deeper into niche topics, often repeating the same level of definition.
+- Pathway's open source LLM app framework indexes documents from sources like Google Drive, Slack or PDFs in real time without a separate vector database, cutting infrastructure overhead.
+- Production LLM apps still face hallucinations, unpredictable latency with no provider SLA, and non-deterministic answers that make offline testing of docs and code samples hard.
+
 ## How to cite this talk
 
 Bobur Umurzokov, "LLM for better developer learning of your product", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Bobur_Umurzokov_developer_learning_product

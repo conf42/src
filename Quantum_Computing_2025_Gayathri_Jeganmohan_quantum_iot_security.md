@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=NOpys6h6xMA
 
 With 75B IoT devices by 2035, quantum computing will revolutionize security, AI, and optimization, enabling 1000x faster processing and unbreakable encryption for next-gen IoT
 
+## Key takeaways
+
+- IoT's two big bottlenecks are intelligence and security: devices produce huge volumes of noisy, unstructured sensor data and were rarely designed with security in mind.
+- Quantum algorithms such as HHL and quantum k-means can find patterns in large sensor datasets, as in Volkswagen's quantum traffic-flow optimization and Cambridge Quantum's network anomaly detection.
+- Power-limited edge devices can offload heavy inference and training, such as quantum support vector machines for predictive maintenance, to quantum back ends.
+- Shor's algorithm threatens RSA and ECC, so long-lived IoT devices like vehicles, medical implants and satellites need quantum-safe protocols now.
+- Quantum key distribution detects eavesdropping on key exchanges, for example between autonomous vehicles and roadside units, while quantum random number generators give truly random keys for sensor session setup.
+
 ## How to cite this talk
 
 Gayathri Jeganmohan, "Quantum-Powered IoT: Unlocking the Next Era of Intelligence & Security", Conf42 Quantum Computing 2025, June 19 2025. https://www.conf42.com/Quantum_Computing_2025_Gayathri_Jeganmohan_quantum_iot_security

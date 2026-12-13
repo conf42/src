@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=CWiSUO-ymp4
 Quantum Talent is one of the biggest problems inside the Quantum Industry. Moreover, Quantum Winter is coming and companies are undecided whether to hire people. So, how can you work in the QMarket?
 Come and see a clear example on how to grow in the Quantum Market till become a Quantum Leader!
 
+## Key takeaways
+
+- A quantum career can grow alongside a classical one: years of data science and business intelligence work, with quantum projects on evenings and weekends, led to a full-time quantum role and a team lead position.
+- Quantum use cases work best top down: start from the business problem and its dependencies, then pick the quantum algorithm and hardware that fit, rather than forcing an algorithm onto a use case.
+- Example optimization use cases include currency arbitrage paths, molecular similarity comparison, battery charge scheduling against volatile energy prices, and aircraft loading under weight and center-of-mass constraints.
+- Quantum talent is scarce, and roles usually demand quantum knowledge plus another skill set, such as data science for applications or engineering for hardware.
+- Start studying quantum technologies now, apply to open positions anyway, broaden adjacent skills and stay ready, since late starters will compete with people who already learned it.
+
 ## How to cite this talk
 
 Alberto Garcia Garcia, "Quantum Computing career: start and grow in the Quantum Market", Conf42 Quantum Computing 2023, June 29 2023. https://www.conf42.com/Quantum_Computing_2023_Alberto_Garcia_Garcia_start_grow_market

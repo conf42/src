@@ -22,6 +22,14 @@ Through this intervention you can learn how to add a map on your
 website, starting from a simple map based on Spatialite/SQLite up to a
 more complex and interactive map based on PostGIS/PostgreSQL.
 
+## Key takeaways
+
+- A web map in Django can start with a plain template view plus the Leaflet JavaScript library and an OpenStreetMap tile layer, no external map service required.
+- GeoDjango needs the GDAL library, django.contrib.gis in installed apps and a spatial database backend; SpatiaLite keeps the whole spatial database in a single SQLite file.
+- A Marker model with a PointField can be edited in the GeoDjango admin, which provides a map widget for placing points by hand.
+- Embedding all markers as GeoJSON through the json_script template tag works for a few points, but slows down page load and Leaflet rendering as the number grows.
+- For larger maps, switch to PostGIS and serve markers through Django REST Framework GIS with a bounding-box filter, fetching only the visible area each time the user stops moving the map.
+
 ## How to cite this talk
 
 Paolo Melchiorre, "Maps with Django", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Paolo_Melchiorre_Django_Web_Development_Rest_APIs_Map_GeoDjango_SpatiaLite_SQLite_PostGI

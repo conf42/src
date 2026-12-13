@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=nQR3fz1KD3g
 
 Developers often erroneously talk about ML pipelines. But real-world ML systems have many moving components, not a single monolithic ML pipeline. In this talk, we show how to build ML systems as a composition of feature pipelines, training pipelines, and inference pipelines with a shared data layer.
 
+## Key takeaways
+
+- A monolithic end-to-end ML pipeline couples stages with different needs and cadences, such as daily feature engineering, GPU training and hourly inference, which wastes resources and adds complexity.
+- The FTI pattern splits an ML system into separate feature, training and inference pipelines connected by a shared data layer of a feature store and a model registry.
+- Recording the event time column in a feature group lets the feature store do point-in-time correct joins across feature tables, preventing data leakage from future values.
+- Store features untransformed and attach model-specific transformations like label encoding and standard scaling to the feature view, so training and inference apply them identically and avoid skew.
+- A serverless ML system can run feature pipelines on a schedule with Modal, store features and models in Hopsworks, and serve predictions or dashboards through Hugging Face Spaces.
+
 ## How to cite this talk
 
 Jim Dowling, "The machine learning pipeline is a myth - build production ML systems with feature/training/inference pipelines", Conf42 Python 2023, March 9 2023. https://www.conf42.com/Python_2023_Jim_Dowling_pipeline_myth_production_ml_systems_feature_training_inference_pipelines

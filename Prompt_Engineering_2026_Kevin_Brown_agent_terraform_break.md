@@ -12,6 +12,13 @@ This talk is about the missing layer between an agent's plan and the real cloud:
 
 You'll leave with a way to give an agent consequences before it has access, and a clearer sense of which infrastructure questions a simulation can answer and which still need a real environment.
 
+## Key takeaways
+
+- Terraform Plan confirms a change is valid but says nothing about its cost, latency or failure behavior, which agents and reviewers usually discover only after deploy.
+- The missing layer between planning and merging is simulation: model the base and head of a pull request and put CPU, P99 latency, error rate and cost in the review.
+- In the demo, changing the HashiCorp GKE tutorial's nodes from n1-standard-1 to e2-standard-2 produced a modeled before-and-after report at 300 requests per second.
+- Read every number's label: modeled cost uses public list prices, not your discounted bill, and gaps such as IAM policies, route tables and security groups are marked as not modeled yet.
+
 ## How to cite this talk
 
 Kevin Brown, "Your Agent Can Write Terraform. It Can't Feel What It Breaks.", Conf42 Prompt Engineering 2026, October 29 2026. https://www.conf42.com/Prompt_Engineering_2026_Kevin_Brown_agent_terraform_break

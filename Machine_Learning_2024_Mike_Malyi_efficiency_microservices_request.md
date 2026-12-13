@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=phD-V0uUsW8
 
 Discover how stateless microservices streamline request handling in distributed systems, ensuring scalability and reliability. Learn key design principles and implementation strategies for optimizing performance in a fast-paced world of dozens of requests.
 
+## Key takeaways
+
+- Stateless microservices keep no data between requests, so instances can be added or removed freely and any instance can serve any request behind a load balancer.
+- API gateways, auth servers, notification services and pretrained model inference services are natural stateless components.
+- Services that need state can be split into many scalable stateless components and a few stateful ones, with CQRS routing reads to stateless parts and writes to stateful parts.
+- Prevent race conditions when many stateless instances hit one stateful component with database transactions, idempotent operations and version fields checked before each update.
+- Moving from synchronous calls to message queues like RabbitMQ or Kafka and event-driven design allows optimistic responses, and a growing count of unprocessed messages is the key alert.
+
 ## How to cite this talk
 
 Mike Malyi, "Efficiency through Stateless Microservices: Streamlining Request Handling", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Mike_Malyi_efficiency_microservices_request

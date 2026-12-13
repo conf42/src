@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=eJ6sm-LLhOc
 
 For testing purposes, especially if you're building an app that uses any database technology to store information, you may need data to try out your project. In that case, you have to find a good dataset or use Faker, a Python library that you will learn how to use through this talk.
 
+## Key takeaways
+
+- Test data can come from a public dataset such as Kaggle processed with pandas, or be generated with Faker, whose built-in providers produce names, addresses, jobs, companies and emails.
+- Splitting generation across a multiprocessing Pool of cpu_count minus one workers keeps the machine responsive: 15 cores each generating 4,000 rows produce 60,000 records, concatenated into one DataFrame.
+- SQLAlchemy's create_engine handles connections to MySQL and PostgreSQL, while pandas to_sql with a simple dtype schema inserts the DataFrame without SQLAlchemy's schema definition language.
+- For MongoDB, convert the DataFrame to a list of dictionaries and call insert_many with PyMongo; the database and collection are created on first insert.
+- After loading, add a primary key with ALTER TABLE: MySQL uses an AUTO_INCREMENT column placed FIRST, while PostgreSQL uses SERIAL instead.
+
 ## How to cite this talk
 
 Mario Garcia, "How To Generate Test Data for Your Database Project", Conf42 Python 2023, March 9 2023. https://www.conf42.com/Python_2023_Mario_Garcia_generate_test_data_database_project

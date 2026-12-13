@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=BuZ85d0w58c
 The most difficult part of any idea, and making it a reality, is the very effort of getting it started. With the Quantum Ecosystem getting exponentially interesting each day, new advancements being made in the early years of Quantum Computing, for any economy it is very much important to have a head start. With the session, we will dive into the concepts surrounding Quantum Hardware, what are the different architectures.
 Different quantum architectures cater to different areas and problems that they can solve, and also they govern what type of quantum based approach a country can take commercially based on the availability of materials to build them. 'Principium', means 'The Beginning' in Latin is a talk, condensed on what is Quantum Hardware, what is the current ecosystem and landscape looking like, and how the future looks, potentially how different quantum hardware can govern which problem statements can be tackled, the dependencies of one nation to the other to sustainably build various quantum computers, how and where is India currently in the Global Quantum Landscape. We will also try to explore the potential ways in which different quantum architectures can be utilised to solve various different problems prevalent in astrophysics, finance & supply chain and how can the commercialization of quantum hardware might look for India.
 
+## Key takeaways
+
+- A quantum computer is far more than the dilution refrigerator: it spans the qubit chip at about 10 millikelvin, amplifiers, microwave control electronics, FPGA readout, firmware for error mitigation and the software stack.
+- Cryogenic CMOS control chips and readout multiplexing address the input-output bottleneck between room-temperature electronics and the qubits.
+- Superconducting, trapped-ion and photonic qubits are the main architectures; IBM's Condor superconducting chip has 1,121 qubits, while ion traps use lasers to entangle arbitrary ions in a chain.
+- The quantum hardware market was valued at about 300 million dollars and is projected to reach 1.3 billion dollars by 2027, driven by IBM, Google, Microsoft, governments and startups.
+- India's National Quantum Mission plans to invest about 8,000 crore rupees over five years in quantum computing, communication and sensing, labs, test beds and skilled workforce.
+
 ## How to cite this talk
 
 Archit Srivastava, "Principium : Diving into the Quantum Hardware Ecosystem", Conf42 Quantum Computing 2024, June 27 2024. https://www.conf42.com/Quantum_Computing_2024_Archit_Srivastava_principium_hardware_ecosystem

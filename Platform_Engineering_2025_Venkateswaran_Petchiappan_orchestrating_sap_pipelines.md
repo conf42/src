@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=5uCEZv0sywU
 
 Platform engineers: Turn SAP nightmares into cloud-native wins! Sub-700ms response times, 40% overhead reduction, Kubernetes-native pipelines. Real Fortune 500 case studies reveal how to eliminate legacy complexity and supercharge developer experience. Actionable insights guaranteed!
 
+## Key takeaways
+
+- Every new system added to an enterprise multiplies integration pain, creating integration debt and a fragile tangle of point-to-point connections and middleware.
+- SAP OData services expose RESTful, self-documenting APIs over HTTP with entity models and metadata, following a connect once, reuse often principle.
+- Tune OData performance with server-side $filter, $skip and $top pagination, $select field projection, response compression and batch requests, bringing response times down to around 700 milliseconds.
+- Delta queries fetch only records changed since the last sync, sharply reducing bandwidth for large, frequently updated datasets.
+- Mobile apps can consume SAP data directly as JSON over OData instead of legacy RFC-based approaches; one retail case raised inventory accuracy from 82% to 98.5%.
+
 ## How to cite this talk
 
 Venkateswaran Petchiappan, "Platform-First SAP Integration: Orchestrating Enterprise Data Pipelines with Cloud-Native Automation", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Venkateswaran_Petchiappan_orchestrating_sap_pipelines

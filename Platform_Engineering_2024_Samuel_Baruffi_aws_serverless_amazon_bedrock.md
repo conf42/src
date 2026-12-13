@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ihTsMpOiwpU
 
 Empower platform engineers with a secure, scalable, and AI-driven assistant built on AWS Serverless and Amazon Bedrock. This talk will showcase how the Employee Productivity GenAI Assistant boosts productivity by streamlining tasks with customizable AI models. Learn how this tool offers a pay-as-you-go, fully managed solution, enhancing your workflow without compromising on security or scalability. Perfect for platform engineers looking to leverage AI to optimize their daily operations.
 
+## Key takeaways
+
+- The open source Employee Productivity GenAI Assistant example runs entirely in your own AWS account, so authentication, authorization and data stay under your control.
+- Reusable prompt templates with private or public visibility let experts share prompts such as a product naming or Python bug fix template with everyone signed in to the deployment.
+- The architecture is fully pay as you go: React UI on S3 and CloudFront with WAF, Cognito for sign-in, API Gateway REST and WebSocket APIs, Lambda, DynamoDB and Amazon Bedrock.
+- Streaming responses work through an API Gateway WebSocket connection per user, with a Lambda function calling Bedrock and pushing tokens back to the browser.
+- Bedrock gives one API to many foundation models, including the Claude 3 and Claude 3.5 Sonnet models with image input, charges only per input and output token, and does not store or train on your data.
+
 ## How to cite this talk
 
 Samuel Baruffi, "Crafting a Secure and Scalable Generative AI Solution with AWS Serverless and Amazon Bedrock", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Samuel_Baruffi_aws_serverless_amazon_bedrock

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=RQrUssJRK6Q
 
 Discover how to fortify your cloud security effortlessly! Dive into the seamless integration of Terraform and Chef, where infrastructure-as-code meets robust configuration management. Uncover best practices, real-world case studies, and future trends.
 
+## Key takeaways
+
+- Manual security configuration is error-prone, so automating security infrastructure with code keeps configurations consistent across regions and reduces misconfigurations.
+- Split the work: Terraform provisions cloud resources such as VPCs, transit gateways, EC2 instances and EBS volumes, while Chef configures them with security software, firewalls and LDAP or AD roles.
+- In a hybrid cloud, Chef can push configuration to on-premises servers while Terraform handles cloud accounts, letting a new region's network and instances be built in about an hour.
+- Keep infrastructure code in version control with peer review for audit trails, restrict repository access to owning teams, and add security scanning and compliance checks to the pipeline.
+- Future trends include policy as code, compliance as code, and integration with cloud security posture management and workload protection platforms.
+
 ## How to cite this talk
 
 Karthik Jataprole, "Mastering Cloud Security Automation: A Comprehensive Guide to Terraform and Chef Integration", Conf42 Quantum Computing 2024, June 27 2024. https://www.conf42.com/Quantum_Computing_2024_Karthik_Jataprole_cloud_security_automation

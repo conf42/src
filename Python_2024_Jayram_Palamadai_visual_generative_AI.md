@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=zHdHgcOugGk
 
 My research focuses on text-to-3D scene generation via voxel grid optimization. Broadly, this means creating software that generates fully interactive 3D scenes from text prompts. I’d like to talk about generative AI, my research, and the potential of AI-powered 3D workflows at a technical level.
 
+## Key takeaways
+
+- Diffusion models add noise to an image step by step under a schedule, then learn to predict and subtract that noise, which powers DALL-E 3, Midjourney and Stable Diffusion.
+- Neural radiance fields map a 3D position and viewing direction to colour and opacity, letting work like NVIDIA's Live Portrait 3D build a face model from one photo at 24 frames per second.
+- Diffusion models lean heavily on training data: DALL-E could not draw ramen without chopsticks, and generated video still fails on physics and object interactions.
+- The C2PA standard records the origin and edit history of media with a signed seal, and OpenAI pledged to apply it to Sora output to fight AI-generated misinformation.
+- Platforms that require tagging of AI content, such as TikTok, build labelled datasets that can train classifiers to detect generated media.
+
 ## How to cite this talk
 
 Jayram Palamadai, "Decoding Algorithmic Artistry: Navigating the Technical Landscape of Visual Generative AI", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Jayram_Palamadai_visual_generative_AI

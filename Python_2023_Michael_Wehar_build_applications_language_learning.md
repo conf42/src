@@ -10,6 +10,14 @@ We demonstrate how Python developers can use API's to build applications and too
 
 ####[Michael's GitHub repo](https://github.com/MichaelWehar/Word-of-The-Hour-API)
 
+## Key takeaways
+
+- Word of The Hour posts a vocabulary word every hour with English definitions and translations into over a dozen languages, across web, Android, iOS, Slack, Roku and other platforms.
+- Words are selected from a dataset of over 200,000 words using Python file I/O, dictionaries, sorting and regex to compute features like frequency and context, then rank and filter them.
+- Over 35,000 translations in 40 languages were crowdsourced via Google Sheets, scraped with Python, filtered for basic quality and versioned with git as checkpoints.
+- Content goes to about 30 social media pages every hour, using platform APIs with simple text formatting to meet each platform's character and pattern restrictions.
+- The Word of The Hour Python API returns the current word as a dictionary with word, definitions and translations from a single fetch call, ready to embed in any Python app.
+
 ## How to cite this talk
 
 Michael Wehar, "Using Python to Build Applications for Language Learning", Conf42 Python 2023, March 9 2023. https://www.conf42.com/Python_2023_Michael_Wehar_build_applications_language_learning

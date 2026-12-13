@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=iwGPzDzRVmE
 
 We'll dive into real-world code showing how to process 100K transactions/second using PyTorch, Ray, and asyncio. Walk away with hands-on examples for building distributed ML pipelines that catch fraudsters before they strike.
 
+## Key takeaways
+
+- Combine supervised learning on labeled transactions, unsupervised anomaly detection for unknown patterns, and deep learning, which was credited with cutting card-not-present fraud by 76 percent.
+- Real-time scoring of around 100,000 transactions per second with about 50 millisecond response lets systems block suspicious payments, such as a sudden purchase abroad, before they settle.
+- Behavioral biometrics like typing rhythm, swipe gestures and touch pressure build a per-user fingerprint that sharply reduces account takeover attempts.
+- Roll out fraud models in phases: define objectives, audit data quality and gaps, compare models for adaptability and explainability, then monitor with feedback loops before expanding.
+- Static models go stale as fraud evolves, so continuous retraining, explainable decisions for customers and regulators, and bias checks on training data are required.
+
 ## How to cite this talk
 
 Vinod Upputuri, "Python-Powered Fraud Detection: High-Performance ML Systems with NumPy, PyTorch, and Ray", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Vinod_Upputuri_fraud_ml_numpy

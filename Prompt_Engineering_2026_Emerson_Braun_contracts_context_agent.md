@@ -24,6 +24,14 @@ Using AgentsKit as a concrete example, we will compare a prompt-only implementat
 
 Attendees will leave with a practical checklist for diagnosing whether an agent needs a better prompt, better context, a stronger tool contract, or a different system design altogether.
 
+## Key takeaways
+
+- Treat context as a versioned input: record which version of the brand guide was loaded, when, and its hash, so a wrong output can be traced to stale context.
+- Enforce permissions in the tool set, not in prompt wording: if a tool allows publishing, a prompt saying never publish without approval will not stop it.
+- Tier actions by risk: let the agent read, search and classify alone, run reversible actions within policy limits, and put high-impact actions behind a human with full context.
+- Retries need an idempotency key and a state machine, not another prompt, so a timed-out publish never posts twice and repeated failures go to a dead-letter queue or a human.
+- Move rules out of the prompt into stable policy, task context, retrieved knowledge and user intent, and evaluate whole workflows against their purpose rather than their format.
+
 ## How to cite this talk
 
 Emerson Braun, "Prompting Is Not the System: Engineering Context, Contracts and Reliable Agent Behavior", Conf42 Prompt Engineering 2026, October 29 2026. https://www.conf42.com/Prompt_Engineering_2026_Emerson_Braun_contracts_context_agent

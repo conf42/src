@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=A1_hTbee4KU
 
 Discover how we achieved 47% fewer equipment failures and 31% better resource efficiency using AI in data centers. Through real case studies and hard metrics, learn how ML transformed our operations from predictive maintenance to security, delivering $2.4M annual savings for enterprise deployments.
 
+## Key takeaways
+
+- ML models on real-time temperature, vibration and power sensor data cut unexpected equipment failures by 47% and raised alerts up to 72 hours ahead.
+- AI-driven thermal mapping and airflow management lowered power usage effectiveness from about 1.6 to below 1.25 within six months.
+- An LSTM forecasting model trained on five years of history predicted capacity needs up to 18 months ahead and triggered scaling 72 hours before demand spikes, reducing over-provisioning by 42%.
+- Reliable data center ML depends on data validation and cleansing pipelines, balancing training cost against model complexity, and continuous monitoring in production.
+- Even a small 800 kW facility saw 35% energy savings from AI cooling optimization, showing the approach is not limited to hyperscale sites.
+
 ## How to cite this talk
 
 Ashok Jonnalagadda, "AI in Data Centers: Achieving 47% Failure Reduction and 31% Efficiency Gains Through ML-Driven Operations", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Ashok_Jonnalagadda_ai_datacenters_operations

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=6FfBDsxIoCE
 
 Do you want to automatically harden and improve your Python code? Are you struggling with processing the results of security and code quality tools? Come learn about the Python Codemodder framework: an open-source library for automating code quality and security fixes.
 
+## Key takeaways
+
+- Veracode reports about 63% of applications have flaws in first-party code and 42% carry flaws unremediated for over a year, so finding issues is not the bottleneck: fixing them is.
+- Codemodder pairs detectors such as Semgrep, Sonar or CodeQL results in SARIF with LibCST transformers to fix findings automatically, either fix-only or find-and-fix.
+- Each codemod has a detector, a transformer pipeline and metadata with a summary and a long Markdown description, so every fix explains the problem and is easy to merge.
+- Example codemods swap the unsafe PyYAML loader for a safe one, replace standard XML parsers with defusedxml, parameterize f-string SQL queries and close file handles via context managers.
+- A custom codemod like secure random fits in about 25 lines with the simple codemod API: a Semgrep pattern plus an on-result-found callback that updates the call target and imports.
+
 ## How to cite this talk
 
 Dan D'Avella, "Writing Python Codemods for Fun and Profit", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Dan_DAvella_writing_python_codemods_fun_profit

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ed-ImXeupi0
 
 Unlock the future of AI product development with Sky Computing. Learn how seamless, intelligent cloud orchestration can revolutionize scalability, cost management, and compliance, paving the way for smarter, more resilient AI in production.
 
+## Key takeaways
+
+- Many companies repatriating from the cloud skipped basic cost controls such as shutting down dev environments off hours, using spot instances for batch jobs and setting resource quotas.
+- Sky computing rests on three pillars: abstraction through Kubernetes, Ray and S3-style APIs, automation through intercloud brokers that place workloads by price and compliance, and agility through reciprocal peering.
+- SkyPilot, the open source intercloud broker from UC Berkeley's Sky Computing Lab, offers one YAML interface to 17 clouds plus Kubernetes and on-prem, with 3 to 6 times savings from spot orchestration.
+- Former Slurm users can keep familiar workflows on SkyPilot: interactive GPU shells, Jupyter on GPU clusters, managed jobs with automatic restart, and models served as FastAPI endpoints for evaluation.
+- An intercloud broker lets one ML pipeline split stages across providers, for example training on Google Cloud TPUs, inference on AWS Inferentia and preprocessing on Azure, for cost, speed and data residency.
+
 ## How to cite this talk
 
 Brian Irish, "Embracing Sky Computing: Charting a New Course in AI Cloud Infrastructure", Conf42 Remix 2026, August 20 2026. https://www.conf42.com/Remix_2026_Brian_Irish_embracing_sky_computing

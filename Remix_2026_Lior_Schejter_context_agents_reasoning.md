@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=xUtMaen3D3Y
 
 Weve all seen what happens when you give an LLM a single repo: its usually quite successful. But what happens when you give it a distributed system with 200 microservices? It gets lost in the "muddy middle". The bottleneck in AI-driven development isn't code generation; its architectural context.  This talk introduces the Application Architecture Hub - a living, AI-maintained knowledge base designed specifically for agent consumption.   We will explore how to move away from static, stale documentation and toward a system of automated "facets" (APIs, Domain Models, Events, and more) that allow AI agents to troubleshoot, design, and assess impact across your entire ecosystem. We'll explore how this can benefit workflows beyond coding, across the organization.  Attendees will leave with a blueprint for building an ingestion pipeline that keeps their AI agents (and their humans) in sync with the "truth" of the codebase.
 
+## Key takeaways
+
+- The Application Architecture Hub is just a Git repo of Markdown files, chosen over graph databases and wikis because agents read it natively and Git gives diffs and review for free.
+- Each repo is documented as separate facet files (APIs, events, domain models, dependencies), so a facet and repo name map deterministically to a file and sub-agents can ingest them in parallel.
+- Requiring every documented claim to cite a file name and line numbers did the most to reduce hallucination and lets humans and agents jump straight to the code.
+- Mechanical checks such as broken links and front matter moved from LLM self-verification into a script, making them deterministic, cheaper and reliable.
+- A GitHub Actions job updates the hub on merges to main and opens a pull request for human review, which caught missed Kafka events sent with a non-standard pattern.
+
 ## How to cite this talk
 
 Lior Schejter, "Beyond the Context Window: Building a "Mental Model" for Your AI Agents", Conf42 Remix 2026, August 20 2026. https://www.conf42.com/Remix_2026_Lior_Schejter_context_agents_reasoning

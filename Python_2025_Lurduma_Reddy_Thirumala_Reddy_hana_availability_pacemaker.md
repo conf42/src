@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=HF1vhSnmJV8
 
 Discover how to achieve zero-downtime SAP HANA with Python and Pacemaker clusters! From sub-minute failovers to doubling resource utilization with Active/Active setups, learn real-world strategies, automation hacks, and foolproof testing frameworks to build resilient, 99.999% uptime systems.
 
+## Key takeaways
+
+- SAP HANA system replication keeps a synchronized, preloaded secondary instance that a Pacemaker cluster can promote with sub-minute failover and no loss of data consistency.
+- An Active/Active read-enabled setup sends read-only queries to the secondary node, easing load on the primary and adding up to 100% more usable compute capacity.
+- Base takeover decisions on several health signals such as performance, memory use, network connectivity and response time, with failover thresholds set from SAP's official guidance.
+- Test the cluster against graceful failover, primary and secondary node crashes and maintenance windows, since such testing caught potential data loss before planned maintenance.
+- Keep the HA setup healthy with Prometheus and Grafana monitoring of CPU, memory and latency, plus strict access control, encryption at rest and in transit, and regular audits.
+
 ## How to cite this talk
 
 Lurduma Reddy Thirumala Reddy, "Achieving Zero-Downtime SAP HANA: High Availability with Python and Pacemaker Clusters", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Lurduma_Reddy_Thirumala_Reddy_hana_availability_pacemaker

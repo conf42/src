@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=mCh6qtqNBes
 
 Unlock the future of LLMs and Machine Learning Productionization in my talk! Dive into the cutting-edge trends and transformative potential that will redefine how we use LLMs and implement machine learning at scale. Don't miss the chance to navigate the next frontier of AI innovation.
 
+## Key takeaways
+
+- Productionizing a traditional model like BERT means fine-tuning on GPUs, hyperparameter tuning, serializing the model, serving it with TorchServe in containers behind a load balancer, and adding monitoring and CI/CD retraining.
+- Foundation models like GPT-4 handle many tasks through in-context learning in the prompt, avoiding the data, infrastructure and time cost of fine-tuning for each task.
+- Most problems can be solved with prompting techniques such as chain of thought, self-consistency or tree of thoughts, keeping fine-tuning for domain-specific needs.
+- LangChain splits an LLM application into chained steps of prompt template, model call and output parser, with LangSmith for debugging and evaluation and LangServe exposing chains as a REST API.
+- Treat prompts like model versions in production: version them, evaluate each one and refine before deployment, while scaling for concurrent requests and monitoring performance.
+
 ## How to cite this talk
 
 Deepak Karunanidhi, "Future of LLM's and Machine learning Productionization", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Deepak_Karunanidhi_future_llms_productionization

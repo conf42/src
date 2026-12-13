@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=_52VVf9ZBMA
 
 Unlock the power of GPTScript—turn your prompts into full-fledged automation! From running CLI commands to managing APIs, GPTScript lets you control your workflows using plain language. Join my talk to see how this game-changing tool makes complex tasks effortless.
 
+## Key takeaways
+
+- Fabric stores reusable prompts as patterns, each a folder with a system.md file, and lets you pipe command output through them without leaving the terminal.
+- Wrapping Fabric with fzf for picking patterns, vipe for editing text mid-pipe, and Neovim buffers gives interactive prompt chaining, such as a scripter pattern followed by a ShellCheck-based tester pattern.
+- GPTScript files combine a header listing tools with a natural-language prompt body, and tools can be inline bash, Python or API calls, such as curl to a weather service.
+- GPTScript can use Fabric as a library of tools, picking the right pattern for a user request to build a lightweight agentic workflow without a Python framework.
+- Separate prompt sections with markdown headers or XML tags, prefer small modular prompts, document why each prompt exists, handle errors and keep these fast-moving CLI tools updated.
+
 ## How to cite this talk
 
 Piotr Zaniewski, "From Prompts to Automation: GPTScript and Fabric", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Piotr_Zaniewski_gptscript_automation_fabric

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=qgljhGMOOYE
 
 Unlock the power of AWS for SAP BW! Discover proven strategies to migrate seamlessly from on-prem to cloud, cutting timelines by 40% and boosting query performance by 30%. Learn to handle petabyte-scale data, optimize costs
 
+## Key takeaways
+
+- Start an SAP BW migration by assessing data volumes, which often run from terabytes to petabytes, and mapping every dependency on ERP systems, data sources and reporting tools.
+- AWS Migration Hub tracks progress across teams, AWS Server Migration Service automates server moves, and AWS Database Migration Service replicates databases with minimal downtime.
+- For large datasets, store data in Amazon S3 and use AWS Direct Connect for a private 1 to 10 Gbps link instead of internet-based transfers.
+- Run SAP BW on memory-optimized EC2 instances with provisioned IOPS EBS volumes, and use Auto Scaling to follow fluctuating analytical workloads.
+- After migration, run functional testing of data loads and reports, performance testing under realistic loads, and security testing to stay audit-ready.
+
 ## How to cite this talk
 
 Gopikrishna Yeturi, "Next-Gen SAP BW Migration: Seamless AWS Cloud Transformation with Enhanced Performance and Scalability", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Gopikrishna_Yeturi_sap_migration_performance
