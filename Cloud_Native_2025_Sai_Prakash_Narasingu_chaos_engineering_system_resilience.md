@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=p7guJnLFKys
 
 Discover how chaos engineering revolutionizes system reliability by proactively testing failures in real-world conditions. Learn proven practices to build resilient, scalable systems, minimize downtime, and fortify your infrastructure against unexpected disruptions. Resilience starts with chaos!
 
+## Key takeaways
+
+- Cloud native observability rests on three signals: metrics show how a system performs, logs record what it is doing, and traces show how a request flows across services.
+- Microservice architectures with many APIs and interdependencies need observability to pinpoint performance issues at a specific service, cutting mean time to identify and resolve problems.
+- Prometheus scrapes and stores metrics, Grafana visualizes and alerts on them, Jaeger stitches distributed traces end to end, and the Elastic Stack handles log aggregation and analytics.
+- OpenTelemetry standardizes how telemetry is collected and reported, ending vendor lock-in from proprietary agents and schemas and making it far easier to switch backends.
+- Rising telemetry volume drives up cost and visualization is still not standardized; AI-driven anomaly detection, eBPF and tighter security integration are the trends to watch.
+
 ## How to cite this talk
 
 Sai Prakash Narasingu, "Resilience: Harnessing Chaos Engineering to Build Robust Systems", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Sai_Prakash_Narasingu_chaos_engineering_system_resilience

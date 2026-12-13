@@ -1,6 +1,6 @@
 # Key takeaways from Conf42 talks
 
-> What each Conf42 talk teaches, in 3-5 sentences, written from the talk's transcript. 2964 talks from 96 events, newest first. Every talk links to its page with the video, abstract and full transcript.
+> What each Conf42 talk teaches, in 3-5 sentences, written from the talk's transcript. 2967 talks from 96 events, newest first. Every talk links to its page with the video, abstract and full transcript.
 
 ## Conf42 Chaos Engineering 2026 (2026-12-03)
 
@@ -12670,6 +12670,16 @@ By Arun Pandiyan Perumal.
 - Open source tools like Prometheus, Grafana, Jaeger and OpenTelemetry are free but self-managed, while SaaS platforms scale elastically with costs that rise with data ingestion.
 - Normalize and correlate telemetry across clouds, choose a vendor-agnostic platform to avoid lock-in, and embed observability into CI/CD pipelines.
 
+### [Resilience: Harnessing Chaos Engineering to Build Robust Systems](https://www.conf42.com/Cloud_Native_2025_Sai_Prakash_Narasingu_chaos_engineering_system_resilience)
+
+By Sai Prakash Narasingu.
+
+- Cloud native observability rests on three signals: metrics show how a system performs, logs record what it is doing, and traces show how a request flows across services.
+- Microservice architectures with many APIs and interdependencies need observability to pinpoint performance issues at a specific service, cutting mean time to identify and resolve problems.
+- Prometheus scrapes and stores metrics, Grafana visualizes and alerts on them, Jaeger stitches distributed traces end to end, and the Elastic Stack handles log aggregation and analytics.
+- OpenTelemetry standardizes how telemetry is collected and reported, ending vendor lock-in from proprietary agents and schemas and making it far easier to switch backends.
+- Rising telemetry volume drives up cost and visualization is still not standardized; AI-driven anomaly detection, eBPF and tighter security integration are the trends to watch.
+
 ### [Building Observability into Cloud-Native Applications](https://www.conf42.com/Cloud_Native_2025_Muhammad_Ahmad_Saeed_observability_application_visibility)
 
 By Muhammad Ahmad Saeed.
@@ -15053,6 +15063,16 @@ By Anirudha Karandikar.
 - Cap request and response payload sizes and enforce schema compliance at the API gateway to block resource exhaustion attacks before they reach backends.
 - Monitor RED metrics, rate, errors and duration, sample traces with tools like Jaeger, and correlate logs in a SIEM such as Splunk to catch anomalies across services.
 
+### [From Pain to Gain: Vulnerability Management that developers won't hate](https://www.conf42.com/DevSecOps_2024_Anthony_Laiuppa_vulnerability_management_developers)
+
+By Anthony Laiuppa.
+
+- CVSS measures severity, not risk; combine it with EPSS exploit likelihood, code reachability and network exposure to decide which vulnerabilities are truly critical.
+- Scan both the code base and the container image: a clean npm scan can still ship a vulnerable Chromium binary installed in the Dockerfile, so pin installed package versions.
+- Code reachability analysis separates reachable from unreachable findings, such as a Lodash app that calls get instead of the vulnerable merge, cutting triage work.
+- A VEX document generated with vexctl can mark a vulnerability as not affected with a justification, letting the CI scanner suppress it and turn the pipeline green.
+- Route AWS Inspector findings through an event bus, SQS and a Lambda into Jira tickets with owners and SLAs adjusted by resource tags, and close them automatically when fixed.
+
 ### [Mastering Kubernetes Security: From Containers to Cluster Fortresses](https://www.conf42.com/DevSecOps_2024_Deepu_K_Sasidharan_kubernetes_security_containers)
 
 By Deepu K Sasidharan.
@@ -16470,6 +16490,16 @@ By Anita Ihuman.
 - Remote environments keep mocks current and laptops light, but every change still needs a container build, registry push and deploy, and per-developer clusters drive up cloud costs.
 - Remocal development runs only the service you are changing locally while it talks to real databases and services in a shared cluster, giving a production-like environment at lower cost.
 - mirrord pairs a layer in the local process with a temporary agent pod in the target's network namespace, can steal the target's traffic, needs no root access, and removes the agent when debugging ends.
+
+### [Cloud Native Nix!](https://www.conf42.com/Kube_Native_2024_Leigh_Capili_cloud_native_nix_development)
+
+By Leigh Capili.
+
+- Nix hashes every package and stores it in its own Nix store folder, so two versions of the same tool, such as MySQL, can coexist without fighting over /usr/bin.
+- A Flox environment keeps a declarative manifest plus a lock file in a .flox folder; commit it and teammates on Apple Silicon or Linux under WSL get the same pinned tools natively.
+- Flox services work like Docker Compose without containers: processes such as Ollama and a Weaviate database run natively and stop when the last activated shell closes.
+- Turning a Nix environment into a container image hits the overlay layer limit of roughly 127, so Flox caps at 99 layers and must merge packages, which hurts cache hits.
+- The nix-snapshotter plugin for containerd bind-mounts Nix store paths instead of pulling overlay layers, pointing toward deduplicated registries and near-instant container starts.
 
 ## Conf42 Platform Engineering 2024 (2024-09-05)
 
