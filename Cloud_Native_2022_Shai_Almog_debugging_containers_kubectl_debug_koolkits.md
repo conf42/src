@@ -20,18 +20,6 @@ We’ll finish the talk by delving into how to get better at debugging on a real
 
 This session will go back and forth between explanation slides and demonstration of the topic at hand.
 
-## Key takeaways
-
-- Today we'll talk about kubernetes debugging at scale in production. The Kubectl debug command adds ephemeral containers to a running pod. Each failure requires a different set of skills and solutions. We need new tools to deal with those scale.
-
-- Koolkits includes the common things most of us need based on the platform or language. It has sensible defaults and comes with ubuntu as the distribution. This lets us debug the source code directly from the IDE. To start, we need to sign up for free lightrun. com.
-
-- The snapshot gives us a stack twice and variables, just like a regular breakpoint. You can define a condition for a log and for metrics as well. This is one of those key features of continuous observability. Let's up the ante a bit and talk about user specific problems.
-
-- The next thing I want to talk about is metrics. Here we can count the number of times a line of code was reached using a cluster. We also have a method duration, which tells us how long a method took to execute. All these measurements can be piped to stacksd and Prometheus.
-
-- Koolkits made Kubectl debug easier to use with preinstalled tools. Lightrun made keeps secure, readonly real time debugging at scale easy. If you have any questions, my email is listed were and I'll be happy to help.
-
 ## How to cite this talk
 
 Shai Almog, "Debugging at Scale in Production - Deep into your Containers with kubectl debug, KoolKits and Continuous Observability", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Shai_Almog_debugging_containers_kubectl_debug_koolkits

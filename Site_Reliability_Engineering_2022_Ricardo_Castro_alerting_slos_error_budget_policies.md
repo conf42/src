@@ -10,16 +10,6 @@ Assessing your system's reliability through SLOs is a great way to really unders
 
 That's where alerting on SLOs and Error Budget Policies come into the picture. By tracking how happy your users are, through SLOs, and alerting way before their level of insatisfaction reaches critical levels you’ll be able to define policies to deal with issues in a timely manner, ensuring operational excellence.
 
-## Key takeaways
-
-- Today we're going to talk about alerting on slos and what are error budget policies and how we can leverage them. We'll then talk about some reliability concepts. At the end, we're just going to conclude on why all of this is important.
-
-- AnovA works in industrial IoT service. We need a way and a framework to ensure our systems are being reliable. We want to be alerted when something is not being reliable in us. How can you measure reliability?
-
-- In practice, slas are nothing more than an SLO that has consequences when that SLO is not met. The idea is that I will trigger an alert when the available error budget reaches a critical level. Slas are usually looser than slos so that we know when an SLA is broken.
-
-- An SLO is how many times an SLI needs to be achieved so that our users are happy with our services. SLO alerts can trigger an effort budget policy. This way we can define reliability in the eyes of our users. I'm writing a book on overcoming SRE antipatterns.
-
 ## How to cite this talk
 
 Ricardo Castro, "Alerting on SLOs and Error Budget Policies", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Ricardo_Castro_alerting_slos_error_budget_policies

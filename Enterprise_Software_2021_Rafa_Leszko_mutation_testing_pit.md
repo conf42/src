@@ -10,16 +10,6 @@ How well tested is your system? How do you measure it? Code coverage can give yo
 
 Mutation testing is a method to check the quality of your unit tests and show more reasonable code coverage reports. In this session I will describe the idea of mutation testing and show a live example with the use of PIT Mutation Testing framework.
 
-## Key takeaways
-
-- Rafael is a cloud native team lead at Hazelcast before he worked at Google and CERN. Hazelcast is a distributed company and it is distributed in two meanings. First meaning is we produce distributed software. Second meaning is that we all work remotely.
-
-- Mutation testing was discovered by Richard Limpton in 1971. It was not really used until 2012. There is a method of testing your tests without writing more tests. The whole idea behind mutation testing is behind the whole idea of the idea.
-
-- For Java, there is a very good library called pit. And you can use this tool, the speed mutation testing tool. You can use it from command line, you can integrate it with maven or gradle, or use it as plugin to intellij. How can we improve it? Obviously write better unit tests.
-
-- Richard Limpton discovered this in 1971. The first like Java mutation testing framework was created in 2000 and the pit was in 2012. There were two reasons why mutation testing was not widely used. One was the problem with equivalent mutants. Another was slow performance.
-
 ## How to cite this talk
 
 Rafał Leszko, "Mutation Testing with PIT", Conf42 Enterprise Software 2021, March 25 2021. https://www.conf42.com/Enterprise_Software_2021_Rafa_Leszko_mutation_testing_pit

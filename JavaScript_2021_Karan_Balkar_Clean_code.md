@@ -8,26 +8,6 @@ Video: https://www.youtube.com/watch?v=4zhBnBwPsm8
 
 This talk describes how software developers can use open source frameworks to ensure good quality code. It will also highlight the importance of writing clean code, what are the current challenges that exists and what is the possible solutions to overcome the same.
 
-## Key takeaways
-
-- Karan will be talking about the topic why clean code is no longer a myth. His current work assignment includes developing mobile applications using React native. Apart from being passionate about technology, Karan also loves writing poems.
-
-- The second block actually talks about software design principles. The lack of the early adoption of these principles in software projects has caused a lot of concerns. These principles have to be incorporated as early as possible in the software development lifecycle.
-
-- Third block talks about the age in which we all live in, which is the age of automation. The objective of this session is to describe how one can actually go about developing or writing a clean code. There are some drawbacks which are associated with this kind of an approach.
-
-- Writing clean code also needs to be, or become a habit. The four stages of building a habit are queue craving, response and reward. Husky is a framework which allows developers to run certain scripts while doing specific actions. I would recommend using the latest version of husky.
-
-- Eslint helps developers to find problems in their code without actually running or executing it. prettier on the other hand, is like an optional code formatter. This is basically a pretty simple way of installing Eslint and prettier.
-
-- Eslint would help you to find out problems in a code without executing it. There are certain rules that you could add for basic syntax validation or variable declaration or say brace styles to fit your requirements of the project. Two ways of configuring Eslint.
-
-- One of the most important tasks which is often neglected is providing meaningful commit messages. For this, basically one can actually leverage the commit lint. Using this kind of a linting type, you could ensure that every developer follows a particular standard. Eventually, later on maybe in the project, can be tracked by someone in case of issue.
-
-- A node version manager is used to install a specific version of a framework or library. This would help you ensure that there's a consistency among the versions. It could help you to basically even avoid any dependency conflicts, aversion conflicts in the future.
-
-- Writing clean code definitely would help you to improve the efficiency and the overall output of your code. Project team should focus more on the environmental setup and configuring the frameworks for clean code before even the actual development starts. Refactoring should definitely be made a continuous process.
-
 ## How to cite this talk
 
 Karan Balkar, "Clean code is no longer a myth", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Karan_Balkar_Clean_code

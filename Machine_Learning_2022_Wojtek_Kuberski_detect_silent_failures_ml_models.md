@@ -10,16 +10,6 @@ The objective of the talk is to build understanding on why and how you need to m
 
 We'll cover the taxonomy of failures based on use cases, data, characteristics of systems they interact with, and human involvement. You'll learn the tools (both statistical and algorithmic) used in dealing with these failures, their applications, and their limits. Fact is, the world changes and data drift and concept drift lead to model degradation and losses to the business. We'll leverage real-life use cases to showcase the importance of ML monitoring in one of the biggest industries. Finally, we'll show you how to address this by by monitoring ML performance
 
-## Key takeaways
-
-- Today we're going to discuss two main reasons why machine learning models can fail in production. These reasons are concept drift and data drift. We'll discuss how they can impact performance of your models and to what extent they normally impact these models. And we'll discuss why calculation is rarely possible and we need to estimate performance instead.
-
-- Just monitoring data drift is not enough, because data drift does not always lead to performance. Performance is the best proxy we have for the business impact. Only way we can quantify it easily in development is to look at technical metrics.
-
-- We want to figure out what features or sets of features or segments of the data can be responsible for the drop in performance. The simplest and most interpretable option is of course the univariate data drift. To alleviate this problem, we can look at the multivariable data drift detection approaches.
-
-- Data drift and concept drift are two main reasons why performance can drop in machine learning models deployed in production. Performance estimation of our target data is key to machine learning monitoring. Visit our website or add me on LinkedIn to learn more about detection of silent machine learning failures.
-
 ## How to cite this talk
 
 Wojtek Kuberski, "How to detect silent failures in ML models", Conf42 Machine Learning 2022, May 19 2022. https://www.conf42.com/Machine_Learning_2022_Wojtek_Kuberski_detect_silent_failures_ml_models

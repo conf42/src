@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=Pps07QsyvzU
 
 This session explores chaos engineering, a proactive approach to identifying and resolving vulnerabilities in distributed systems. We will dive deep about techniques for injecting controlled failures into environments, simulating real-world disruptions, and observing system behavior under stress.
 
-## Key takeaways
-
-- Hari Shah is a solutions architect at AWS. Today we are going to talk about chaos engineering. My goal for this session is to give you a high level introduction to chaos engineering and talk a little bit about the best practices.
-
-- In December 2022, Southwest Airlines had a huge meltdown. Other examples include Facebook, Instagram, WhatsApp, and Amazon Web Services. These outages have significant business and financial impact to organizations. Why are these issues not being surfaced during the testing phase?
-
-- It all starts with understanding the steady state behavior of your application. The next step is to build your hypothesis. Once you have the hypothesis, we will run experiments. The goal for the experiment is to verify the behavior and validate that against the hypothesis that you have.
-
-- The first step is all about observing the steady state of your application. Once you have that, you can start building your hypothesis around it. Choose the right experiments to get the most out of chaos engineering. The last step is to verify the results of your experiments and then act upon it.
-
-- I want to give you pointers to some of the tools available to automate your chaos engineering experiments. If you're on AWS, AWS has a managed service called AWS fault Injection service which allows you to build hypothesis and run experiments. The last one in the list here, litmus, is an open source option.
-
 ## How to cite this talk
 
 Hareesh Iyer, "Chaos Engineering in Action: Practical Techniques for Building Fault-Tolerant Systems", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Hareesh_Iyer_chaos_engineering_practical

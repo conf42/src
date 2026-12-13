@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=9QxxNRI7cUg
 
 Despite countless innovations in CI/CD over the past 15 years, E2E testing remains stuck in the past. Instead of running E2E tests against each feature branch, most organizations test five or more branches at a time after merging to staging. Testing before merge limits bugs in staging (and production)
 
-## Key takeaways
-
-- Today's talk is on end to end testing formerge and why it's the latest and greatest best practice in continuous integration and continuous deployment. Then I'm going to go into how you can get more out of your CI by using it more frequently and testing more often. And then I'm introducing the concept of ephemeral environments as a vessel for more frequent testing.
-
-- Cypress allows you to run end to end tests before merge using an ephemeral environment. Here's a real sample workflow that we're looking at right now. It will be automated on every commit and pull request.
-
-- All right. And then we have our environment here. And as expected, the first test passed, but now the moment of truth, if the next test passed with our fixed feature. Again, thank you very much for joining me today. And if you have any questions, feel free to email me.
-
 ## How to cite this talk
 
 Natalie Lunbeck, "E2E Test Before Merge", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Natalie_Lunbeck_e2e_test_merge

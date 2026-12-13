@@ -10,22 +10,6 @@ Production bugs are the **WORST** bugs. They got through unit tests, integration
 
 This is 2021. There are better ways. With modern debugging tools we can follow a specific process as it goes through several different microservices and “step into” as if we were using a local debugger without interrupting the server flow. Magic is possible.
 
-## Key takeaways
-
-- With kubernetes, the deployment scaled to such a level that we need tools like this to get some insight into production. Without an APM, we're, well, not as blind as a bat, but it's pretty close. There has to be a better solution than this hard separation between developers and ops. logs are the way we solve bugs in this day and age.
-
-- An APM needs to observe everything. The more you instrument, the more you have runtime overhead. By observing, we effectively change some of the outcome. We need a way to connect with the server and debug it.
-
-- Continuous observability is complementary to the APM. With continuous observability, we don't ship new code either, but we can ask questions about the code. There's clear separation between the developer and production. This talk will go into the code portions soon.
-
-- A log lets me inject a new log into the code at runtime without restarting the server. A snapshot is kind of like a breakpoint you have in a regular debugger. Airflow lets you write workflows with Python and execute them at scale. This is a perfect use case for continuous observability.
-
-- A simple Kotlin prime number calculator simply logs over numbers and checks if they are a prime number. The simplest tool we have is the ability to inject a log into an application. We can also inject a snapshot or add metrics. I'll discuss all of those soon.
-
-- The next thing I want to talk about is metrics. Here we can count the number of times a line of code was reached using a counter. We also have a method duration, which tells us how long a method took to execute. All of these measurements can be piped to statsd and Prometheus.
-
-- Lartran supports Java languages like Java, Kotlin, Scala, etc. Conditions run within a sandbox so they don't take up cpu or crash the system. Blacklisting lets us block specific classes, methods or files. Lightrun and can be used from the cloud or using an on premise install.
-
 ## How to cite this talk
 
 Shai Almog, "The Polyglot Cloud Native Debugger - Going Beyond APM", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_Shai_Almog_polyglot_cloudnative_debugger_beyond_apm

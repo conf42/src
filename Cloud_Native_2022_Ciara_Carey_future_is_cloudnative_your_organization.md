@@ -14,24 +14,6 @@ In 2022, your entire tech stack is likely in the Cloud - so why aren’t your so
 - How being cloud native helps Cloudsmith succeed and can help you succeed too!
 - Getting started: A look at the cloud native ecosystem and what to consider when setting up your pipeline
 
-## Key takeaways
-
-- Today we're going to be covering what a cloud native system looks like. Why enterprises are making the move to cloud native and why not. Then we'll talk about the benefits of adding cloud native package repository like cloudsmith. Finally we'll look into what you should consider when selecting cloud native tools.
-
-- Cloudsmith is a cloud native fully managed package management as a service. In Cloudsmith we've seen a huge increase in the number of packages stored on Cloudsmith associated with cloud native technologies like helm and Docker. Why would anybody do it? Well, there's loads of really good reasons.
-
-- A secure system needs a secure building, training, constant security updates, high availability monitoring and disaster recovery infrastructure. You can actually raise your security posture using cloud infrastructure and cloud native services. Security is definitely a risk when moving to the cloud, but designing a system with security in mind can be more secure than a traditional on prem system.
-
-- Covid has really supercharged the rise of the distributed teams. Cloud native services are multi region and provide consistent response times no matter where you are in the world. Cloud software can use techniques like content delivery networks and edge caching to further improve performance on their cloud native systems.
-
-- The banking industry has been slow to adopt to the cloud and update their systems to be cloud native. Several banks have undergone a cloud transformation during the pandemic. Regulatory agencies in the US, the UK, the EU and others are now more open to cloud only banks.
-
-- Cloudsmith is a cloud native, fully managed package management as a service. As a service, we're built on top of a content delivery network with over 225 points of presence. Adding Cloudsmith's cloud native package repository to your tech stack can really help your build pipeline.
-
-- Cloud native engineering teams need a cloud native tech stack to help them build their software. It facilitates increased automation and stability. Here's what it can look like for building, testing, packaging, securing and monitoring. And then let's talk about what to look out for when adding a cloudnative tool.
-
-- Cloudsmith is a package management as a service. Can be part of your cloud native tech stack. Even highly regulated industries like banking are moving their core systems to the cloud. I think the journey is now worth the effort.
-
 ## How to cite this talk
 
 Ciara Carey, "The Future is Cloud-native and Your Organization Should Be Too", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Ciara_Carey_future_is_cloudnative_your_organization

@@ -10,18 +10,6 @@ How do you ensure the stability of your Kubernetes clusters? How do you know tha
 
 In this talk, we will review how to overcome this challenge with OSS tooling that can be integrated seamlessly into your deployment process.
 
-## Key takeaways
-
-- The tree is an open source tool for developers or engineers. It can help you prevent any Kubernetes misconfigurations the way that it's doing it. It's a CLI tool, so it's integrated inside your CI CD workflow and it will run automatically.
-
--  Kubernetes schema validation is a set of unit tests to verify that your manifest contains the correct properties, key and value. It's activated by default every time that you're trying to apply a configuration into a cluster. But it's not supported on the client mode because those validations are not part of the scheme of validation.
-
-- Kubeconform is not supporting crds. Last commit was eight days ago. But the good news that is still maintained by the container and by the community. So who is the winner in this case?
-
-- The first thing that you want to consider is shifting left. Remember the extra validation that we talked about that are happening on the server side. There's alternative to running a fake cluster locally or in your CI machines. There are a lot of open source tools to implement to overcome those challenges.
-
-- Inside this repository you're going to find this presentation. This is the only repository all over GitHub that has this name. If you have any questions you can open an issue inside this repository. Everything that I discussed is also listed there.
-
 ## How to cite this talk
 
 Eyar Zilberman, "A Deep Dive Into Kubernetes Schema Validation", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Eyar_Zilberman_kubernetes_schema_validation

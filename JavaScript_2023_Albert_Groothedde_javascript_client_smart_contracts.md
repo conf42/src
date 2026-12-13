@@ -12,18 +12,6 @@ Discover how we expertly parse smart contracts written in Pact and generate Type
 
 Join to unravel the secrets behind @kadena/client's flexibility, adaptability, and seamless integration with the blockchain. Whether you're a blockchain enthusiast or a Javascript developer eager for new possibilities, this talk explains to you the principles of retrieving data from the blockchain.
 
-## Key takeaways
-
-- Albert Rotede is the architect at Kadena for developers Experience squad. Kadena client is a multipurpose tool to build transactions, sign transactions, and submit those transactions to the blockchain. The talk will look at how we can parse smart contracts and generate typescript definitions.
-
-- A smart contract is a set of secure, serverless functions that can interact with a database on a decentralized platform. Pact is a turing incomplete language that provides an interface to the Kadena blockchain. Model checking is the way we can make our smart contracts 100% testable.
-
-- A smart contract is a piece of code that is stored on a decentralized platform. A serverless function contains a definition of a schema and functions to interact with a schema. A function can restrict these operations. Let's take a look at what the transaction looks like in the blockchain.
-
-- A parser is basically the grammar of a language. In this case, the language is a programming language which sums some things together. We want to make sure that we can work with a plus symbol and ideally also with an underscore. To process the operator in a logical way, we can add some processing logic.
-
-- A smart contract with a transfer function and a capability. We actually want to convert these into the parts that we actually need. Here we have a parser and a type rule. We use this part to create the elements that we want to extract from the code. Now we can use these elements in the client code.
-
 ## How to cite this talk
 
 Albert Groothedde, "Typesafe Client for Smart Contracts", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Albert_Groothedde_javascript_client_smart_contracts

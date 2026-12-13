@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=u53vvq_kTa0
 
 Sparked by my daughter's fascination with Lacrosse - a vibrant mix of badminton, soccer, and butterfly catching, we're blending Go, Neo4j and network graph concepts to pinpoint pivotal plays and players. Dive into this energetic session for a ground graphing perspective on sports analytics!
 
-## Key takeaways
-
-- Sports analytics is the study of how teams use data to improve their performance. Knowledge graphs are now the norm of powerful AI based engines and analytic systems. Powerful knowledge graphs are becoming the norm in any industry, so to speak. Albert wants to look at two specific cases in the next couple of slides.
-
-- Cypherql is a very effective, concise and text based representation. Claims that it scales like 1000 x faster than your SQL for greenfield development. This is going to solve the sports peaks analytics users both on mobile and web browsers.
-
-- Coming onto our favorite part, a few code snippets. A lot of graph based relationships can be used in lacrosse. Analytics is the backbone of sports betting. This presentation is a blueprint on how sports analytics can be clapped with the awesomeness of Go ecosystem.
-
 ## How to cite this talk
 
 Rangarajan Lakshminarayanachar, "Graph your Game with Go: Strategic playbooks unveiled", Conf42 Golang 2024, April 25 2024. https://www.conf42.com/Golang_2024_Rangarajan_Lakshminarayanachar_strategic_playbooks_mapped_lacrosse

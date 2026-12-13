@@ -14,18 +14,6 @@ Early in my career, I envied those who answered calls at 2am to jump in and hero
 
 I'll dig into an architecture where we are able to artificially inject chaos as part of the normal running of the system and discuss tradeoffs of where an approach like this  makes sense.
 
-## Key takeaways
-
-- Ryan Guest is a software architect at Salesforce. He'll talk about normalizing chaos a cloud architectures for embracing failure. If you'd like to chat on email, my email is included. Or at social media, my Twitter hashtag is at Ryan Guest.
-
-- Aims to optimize for getting paged at 02:00 p. m. or 03:00 a. m., not in the middle of the night. Taking a look at some of the principles from chaos engineering, could we use some of those and apply them to the architectures we built?
-
-- Ryan has been at Salesforce for 13 years. Working in data privacy and security are probably the two areas that interest him the most. Salesforce just completed a complete rearchitecture of their most important infrastructure. The company wanted to interoperate with the latest and greatest, but also legacy systems.
-
-- Given those challenges in running a large scale cloud operation, I think it's easy for engineers to fall into the firefighter mentality. If you're always trying to keep things up and fighting fires, it can sometimes hurt innovation and product growth. So I want to show you how our architecture evolved to get there right.
-
-- It's not good for is if your data changes often. You really want something where changes don't happen that often. Similar to that, if you value performance over reliability, this isn't the protocol for you. Like all engineering decisions, you consider those trade offs and look at what's the best.
-
 ## How to cite this talk
 
 Ryan Guest, "Normalizing Chaos: A Cloud Architecture for Embracing Failover", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Ryan_Guest_cloud_architecture_embracing_failover

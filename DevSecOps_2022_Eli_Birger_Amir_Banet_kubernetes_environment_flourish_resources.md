@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=pW2gw_F1Wqo
 
 Keeping K8s environments optimized is a complex and time consuming task that only few master. There are hundreds of parameters R&D should define with a goal to reach optimal capacity, one that perfectly balances performance, resilience and cost. Join us to learn some best practices to achieve that.
 
-## Key takeaways
-
-- Today we will be talking about the efficiency and the resiliency of large scale Kubernetes environments. The second day operation basically starts when your environment goes live. Environments scales up and down horizontally according to the demands and the needs. This is a good sign that our system is not properly right sized.
-
-- We need to provision as few resources as possible, but without compromising our performance. The request should guarantee enough resources for a proper operation and limit should protect our nodes from overutilization. Switching from data to actionable intelligence will streamline the decision making process.
-
-- Perfect scale approach can help with right sizing kubernetes. We detected 131 different resilience issues related to the missing or misconfigured resources. Those recommendations are combined into a convenient YaML file that you can use to fix the problem.
-
 ## How to cite this talk
 
 Eli Birger and Amir Banet, "Let your Kubernetes environment flourish with just the right amount of resources", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Eli_Birger_Amir_Banet_kubernetes_environment_flourish_resources

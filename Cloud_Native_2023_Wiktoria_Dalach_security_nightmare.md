@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=ZMjtDuF9TfU
 
 How to build secure products? After a decade of coding, I moved to the security team where I discovered a better, more manageable approach to security. From my talk, you will learn how to design with security in mind so that security isn’t a blocker but an enabler for innovation.
 
-## Key takeaways
-
-- Wiktoria Dalach: Having security review at the last sprint of the project, it's not good. She says there are some low hanging fruit like access control that you need to pay attention to in order to create good, secure products. All the notes from this talk are available under this link.
-
-- The problem with security is that from the product team perspective, the product people. treat security solely as an engineering problem. Instead of looking at security as an ocean, you can use the CIA triad. Ask questions for each of the categories for confidentiality, integrity, and availability.
-
-- Shifting security left is this new approach to security when we look at the SDL fee. It means let's shift security to the basically design phase. How do you implement the CI Triad in your organization?
-
 ## How to cite this talk
 
 Wiktoria Dalach, "Security Doesn't Have To Be a Nightmare", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Wiktoria_Dalach_security_nightmare

@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=2keh5BniAes
 
 In this talk I describe how functional programming patterns and conditional compilation in Rust can result in the same code being compiled to both native and wasm targets. This has applications in some blockchain-powered software because smart contracts can be reused as indexers.
 
-## Key takeaways
-
-- Michael Birch is a senior Rust engineer working at Aurora Labs. His goal is to show how patterns in functional programming can be used in rust to write code that is easier to test, maintain, and reused in multiple applications. He hopes this talk will be both accessible and interesting to blockchain developers, rust experts, and functional programming enthusiasts.
-
-- A blockchain is an appendonly data structure with immutable history. Once something has been added to the blockchain, it cannot be changed. A smart contract is a program that can run in the virtual machine of whatever blockchain you're talking about.
-
-- Getting data off of the blockchain is slow because it requires multiple network calls. Indexers help address this by having a specialized view of the state which is optimized for particular queries. How are we going to accomplish that using rust?
-
-- Aurora is an ethereum scaling solution built on top of the near blockchain platform. Aurora claims to be compatible with many tools in the Ethereum ecosystem. All of the code is available on GitHub, it's all open source.
-
-- On most blockchains, calls to other contracts are synchronous, but on Nier, they are asynchronous. Rust can accomplish this using traits and type generics along with a little bit of conditional compilation. You can write business logic in a way that uses pure reusable code by abstracting away platform specific effects.
-
 ## How to cite this talk
 
 Michael Birch, "Turning smart contracts into indexers with cross-compilation in Rust", Conf42 Rustlang 2023, August 24 2023. https://www.conf42.com/Rustlang_2023_Michael_Birch_smart_contracts_indexers_crosscompilation

@@ -16,22 +16,6 @@ Based on this corrected definition of SSR, I'll show you how you can solve the "
 
 **Segment your renders and make your customers rich again!**
 
-## Key takeaways
-
-- Jamaica real time feedback into the behavior of your distributed systems. Errors in real time allows you to not only experiment with confidence, but respond instantly to get things working again. Treat your users right with segmented rendering.
-
-- Eric Burel is the founder of a company based Elbecau. He is also the maintainer of the open source framework vulcanjs. Also a next JS teacher at human coders. You can find him on Twitter and medium.
-
-- Most common example of web personalization is theming. Anything that adapts a website to who the user is. Dynamic patterns can adapt to the current request or user. But they are slower because they need to do a new computation for each request. Segmented rendering is a way to use the static pattern for personalized content.
-
-- The idea of segmented rendering is that I don't want the theme to appear in the URL. This means that things personalization doesn't require a new computation. It applies to any kind of personalization where you can define a segment. Finally I use a URL rewrite to rewrite the URL of the request.
-
-- Nextjs can create a new version of the page on the go on the first request. Based on this we can renders different themes. This is all open source. It's actually really a few lines of code and using approach that you already know.
-
-- Segmented rendering will be translated as edge personalized at the costs level. Because it happens at the edge. The idea is that the personalized is very fast and because it happens near the end users. This is typically useful if you have a global company.
-
-- Nextjs 13 changes the way next JS server side rendering is structured. Segmented rendering is about avoiding to call those functions when it's not needed. In the future we will have a unified API that encompasses static, perrequest and everything in between.
-
 ## How to cite this talk
 
 Eric Burel, "Treat your users right with segmented rendering", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Eric_Burel_segmented_rendering

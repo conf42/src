@@ -8,22 +8,6 @@ Video: https://www.youtube.com/watch?v=1K6M7o7FTy4
 
 We will explore the latest breakthroughs and discuss how LLMs can be used to solve complex problems that require reasoning and planning. By unlocking these capabilities, LLMs can be used to build sophisticated chatbots, intelligent assistants, and other NLP applications
 
-## Key takeaways
-
-- In this session, logesh Kumar Umapathi will take you through the different methodologies and techniques to elicit reasoning abilities from llms. His research interests include biomedical, NLP, large language models and code generation.
-
-- In literature the reasoning is usually measured as these separate categories, mathematical reasoning, common sense reasoning and symbolic reasoning. So now that we know what is reasoning and how is it measured, let's see how and what are the methodology to elicit reasoning.
-
-- Chain of thought prompting is one of the most popular techniques to elicit reasoning. Another variation of this prompting, or this type of prompting, is plan and solve prompting. These methods have shown to give better results across all the reasoning data sets.
-
-- So one paper is learning math reasoning from cell sample, the correct and partially correct solution. Another recent approach in distilling is these step by step paper from Hashe et al. This has proved to improve the mathematical reasoning abilities even by using only the partial training data set.
-
-- One paper that implements is least to most prompting. First stage prompts model to come up with sub questions. In stage two they sequentially ask the model to solve the questions one by one. This way the author has shown that the model does better compared to the vanilla chain of thought prompting.
-
-- Another paper that implemented the recursive or iterative prompting is plan, eliminate and track. They have tried to evaluate and embodied the agent on a data set called as half world data set. And these the actor does the action and the tracker tracks whether a given task is finished or not.
-
-- Another interesting paper that does this iterative prompting is describe, explain, plan and select. Another paper uses plug and play tools for answering science questions. Recent advancements have enabled LLMs to use tools to make the model even more accurate when it comes to reasoning and planning.
-
 ## How to cite this talk
 
 Logesh Kumar Umapathi, "Unlocking reasoning and planning abilities in Large language models", Conf42 Machine Learning 2023, May 18 2023. https://www.conf42.com/Machine_Learning_2023_Logesh_Kumar_Umapathi_reasoning_planning_abilities_language_models

@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=x2s0THeqm38
 
 The elusive phase operator for oscillators has puzzled scientists since quantum inception. This talk explores the latest breakthroughs, tracing back to Dirac’s phase operator dilemma. Discover how phase and angle operators intertwine and the cutting-edge formulations shaping our understanding today.
 
-## Key takeaways
-
-- This presentation will take you through the fascinating journey of a phase operator for oscillators. Describing the phase of an electromagnetic field mode or a harmonic oscillator has been an obstacle since since the early days of modern quantum theory. I hope you find this talk both informative and engaging.
-
-- The phase operator is a crucial in describing the phase of the oscillating system. Despite their importance, defining a proper phase operator has been a challenge since the inception of quantum theory. It has profound implications for the field, such as quantum optics and quantum information and computation.
-
-- In 1927, Paul Dirac made the first significant attempt to define a phase operator for a quantum harmonic oscillator. William Louise in 1963 proposed an alternative approach to tackle the issues left unresolved by Dirac's definition. However, his approach still did not yield a hermitian phase operator.
-
-- A perfect phase operator satisfying all the desired criteria is still eluding us. To determine the effectiveness of any proposed phase operator, it is important to consider certain desired properties. Meeting these criteria is crucial for the phase operator to be physically meaningful and mathematically consistent.
-
-- The journey to define a phase operator for quantum harmonic oscillators has been both challenging and enlightening. Many open questions remain, particularly regarding the extension of these concepts to more complex quantum systems. Future research will likely focus on resolving these issues and exploring new applications in emerging quantum technologies.
-
 ## How to cite this talk
 
 Pranav Srikanth, "The Elusive Phase Operator: Unraveling Quantum Mysteries", Conf42 Quantum Computing 2024, June 27 2024. https://www.conf42.com/Quantum_Computing_2024_Pranav_Srikanth_quantum_phase_operator

@@ -8,12 +8,6 @@ Video: https://www.youtube.com/watch?v=bH8XA9zIpwk
 
 Unlock the power of probabilistic programming in Python with this presentation! Dive into foundational principles, explore Bayesian inference, and master PyMC3 for seamless implementation. From basic models to advanced techniques, simplify complexities for researchers and practitioners.
 
-## Key takeaways
-
-- Probabilistic programming addresses critical challenges in traditional machine learning and AI techniques. It enables us to embrace uncertainty, incorporate expert knowledge, and enhance transparency in the decision making. Finally, I will present the implementation of probabilistic models in Python.
-
--  probabilistic programming is merely a programming framework for bayesian statistics. It inherently uncertainty within its parameters. The whole model architecture offers transparency and more explainable models. Here's a quick demo on implementing bayesian models in python.
-
 ## How to cite this talk
 
 Salman Saeed Khan, "Probabilistic Programming in Python", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Salman_Saeed_Khan_probabilistic_programming

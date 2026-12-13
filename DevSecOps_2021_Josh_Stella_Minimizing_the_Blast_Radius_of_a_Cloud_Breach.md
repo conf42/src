@@ -19,30 +19,6 @@ You’ll walk away from this session with an understanding of how to:
 * Employ penetration testing methodologies to assess the blast radius of public-facing resource misconfigurations
 * Harden your cloud security posture using policy as code to address complex, multi-resource “blast radius” risks
 
-## Key takeaways
-
-- Josh Stella: Today's focus is going to minimize the blast radius of a, of a cloud breach. Blast radius refers to how much damage has begun done by the breach. Real world breaches are the only way to actually understand cloud security topics.
-
-- We're not going to be doing slideware today. We are going to spend most of our time at a whiteboard and reviewing some content online around that particular breach. The reason we're using to be spending so much time at the whiteboard today is because minimizing the blast radius of a function of one trick.
-
-- Fugitive releases data from its latest state of cloud security survey. IAM is a major factor in most, if not all of them. It is the network in the cloud. Other things like security group and firewall rules can also be related.
-
-- Encryption is another area on here that's talked about at rest and in transit in the cloud. Intransit encryption is much, actually less important within the application than in the data center days. I have yet to see a real world cloud breach where those kinds of network data center oriented approaches were being taken.
-
-- A naval architect's goal is to not let so much water in that it sinks. How do naval architects address this? They do it by segmenting the interior of the vessel. That's what we're trying to do when we are talking about building computer systems that limit blast radius.
-
-- More than ones hundred gigabytes of leaked data was publicly posted online to four chan on Wednesday. Among the posted data included three years of payment information showing how much Twitch compensated its elite gamers. We see it a lot in the industry where folks are just unaware that they've been breached until the hackers brag about it.
-
-- The leak allegedly contains the source code from almost 6000 internal git repositories. Includes the entirety of twitch tv, various twitch clients. Also creator payout reports dating back to 2019 and more. We don't have exactly all the details on this breach.
-
-- The breach included payment information, right, for their streamers. Most or all of this data we don't know was stored in git repositories. Why a server that was Internet facing in any capacity had access to source code repos is another question.
-
-- Why in the world would there be source code for AWS services? Not twitch services, but AWS services. If you're not thinking about segmentation within your engineering team, what you're doing is creating a really attractive vector. None of this is an attack on any production systems or databases.
-
-- The first thing is understand what you have that's valuable. Understand potential blast radius or potential damage. Segment, segment access segment, important things. And worry about Dev as well. Hackers like getting into Dev.
-
-- Josh Stella: If you want to reach out and talk to me or ask a question or get a conversation going, feel free. Enjoy the rest of your conference and thank you for your time.
-
 ## How to cite this talk
 
 Josh Stella, "Minimizing the Blast Radius of a Cloud Breach", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Josh_Stella_Minimizing_the_Blast_Radius_of_a_Cloud_Breach

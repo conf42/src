@@ -12,14 +12,6 @@ This presentation motivates the need for post-quantum cryptography,  offers an i
 
 Among the remaining candidates, we selected Kyber and Dilithium - two  schemes offering respectively a Key Encapsulation Mechanism and a  Signature algorithm- and ported the reference implementations to Go. We  deviate from a straightforward code translation in order to preserve the  security of the implementation, especially against Side-Channel attacks,  and to benefit from Go’s special features to obtain a fast and reliable  library. We are open-sourcing the library we developed, and it will be  available on Github at the time of the talk. We will go through its API and  the way one might use it in their own codebase to obtain quantum  resistant protocols.
 
-## Key takeaways
-
-- Matilde is from Kudelski Security, which provides quantum resistant security services. Quantum attacks on quantum computers totally break the security of public key schemes such as RSA. We don't know how long do we have before scalable quantum computers are accessible to attackers.
-
-- Public key cryptography has two main uses. authentication is given by digital signature algorithms. A second case where public key cryptography is very useful is for encryption. Kudelski Security's implementation is open source and available at the following link.
-
-- Our library is both theoretically and practically secure in comparison to the other libraries that provide the crystal sweeps. We integrated countermeasure for many of the published implementation attacks. Regarding the runtime and the size of the outputs, we reported the numbers for the recommended security level.
-
 ## How to cite this talk
 
 Mathilde Raynal, "Quantum-Resistant Native Go Programs: Taking the (Quantum) Leap", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Mathilde_Raynal_quantumresistant_native_go_programs

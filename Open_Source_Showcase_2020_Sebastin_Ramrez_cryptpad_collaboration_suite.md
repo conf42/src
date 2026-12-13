@@ -10,20 +10,6 @@ FastAPI is a modern, fast (high-performance), web framework for building APIs wi
 
 Your API will support open standards like OpenAPI and JSON Schema by default. And your code will have autocompletion and type checks in your editor everywhere, even for your own JSON request data. It has integrated tools to handle auth with OAuth2, a powerful but simple dependency injection system, and more. FastAPI is currently used by Microsoft, Uber, Netflix, and many others for different tools and projects.
 
-## Key takeaways
-
-- Fast API highperformance, easy to learn, fast to code, ready for production. Currently being used by Microsoft, Uber, Netflix and a bunch of other organizations and application systems. Based on standards like open API, JSOn, schema of two os. The more fast API code you write, the lessapi code you actually write.
-
-- Fast cb application takes a body and a query parameter. Then fast API will read it from the query parameters also fast API we are declaring this as being a boolean. By using standard Python type annotations like this or this fast API is one side doing documentation for application and on the other side data serialization or data conversion.
-
-- Fast API is doing documentation serialization or data conversion and validation. Because we are doing all this based on type annotations, on standard Python type annotations or type hints, we get autocompletion everywhere. This is all based on Python types. So we get all these things for free.
-
-- One does not simply make all query parameters required because it's not very common for query parameters to be required. If you have a query parameter that is required, then just try to limit the amount of them. But if you need to make them required, you can do it as well.
-
-- Fast API is in the top rank for python frameworks in performance. Has a dependency injection system which allows you to do very fancy stuff like authentication, authorization, or even database session management. Just make sure that it actually makes sense before just going on with fast API.
-
-- Fast API is like the fast API of command lined interfaces. It's also based on Python type annotations. For bash fish Seashell Powershell think is the functional deep learning framework. If you have any questions, you can ask them on the issues in the GitHub repository.
-
 ## How to cite this talk
 
 Sebastián Ramírez, "Intro to FastAPI", Conf42 Open Source Showcase 2020, June 25 2020. https://www.conf42.com/Open_Source_Showcase_2020_Sebastin_Ramrez_cryptpad_collaboration_suite

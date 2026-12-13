@@ -8,28 +8,6 @@ Video: https://www.youtube.com/watch?v=YQGurqQWkSw
 
 A slightly sentimental take on the topic of generational differences in the workplace applied to the IT industry. Most talks on this topic focus on proving that generational differences are myths or ignore that aspect and move on to listing those differences and tips. Here, I find a middle ground.
 
-## Key takeaways
-
-- Pablo: I would like to tell you a story about generations and generational differences. In the second act, we'll move to particular generations and we'll see about those differences. A disclaimer: Most of those memes are kind of offensive. But be advised and just keep your distance or we will all die.
-
-- The idea of generation or demographic cohort is the ideas. When we are young, when we are up to 20 years old, the events that take place, the technology that is currently developing that we are using shapes us. Do those differences even exist? Or are they just myths?
-
-- The ages of particular generations vary depending on the source. This is more or less the consensus, but it's not always very strict. To visualize how it looks in a population, look at a population of Poland.
-
-- There are myths and facts about generational differences. The perception of generation is shifting with time. Our personality has changed as we age. We shouldn't discriminate based on age or the generations.
-
-- We talk a little bit about our particular generations and how to deal with them. We start with the silent generation and move on to the baby boomers. If you want to make them happy, you can put them in some formal position of power.
-
-- Next generation, X generation, born after 65, currently roughly 42 to 50 air, 58 years old. Generation X tend to be very autonomous. They are prone to burnout, so be careful with them.
-
--  millennials like to know why they do things like those. Sometimes they are called 90s kids. They are more flexible than an earlier generation, more geared toward teamwork. How to deal with millennials?
-
-- Traditional Z is mostly just entering the work market, at least older of them. Generation Z is more educated than the previous generation. They are more focused on environment, more environment conscious. Some kind of gamification at work or in the recruitment process might be helpful.
-
-- Experiment with different generations. How different generations would approach being told to roll the boat. All of us need some kind of stability in the company. Different generations put emphasis on different things.
-
-- All right, so we are nearing to an end, so called those last slide. QR code actually leads to my LinkedIn profile. You're very welcome to join my network. If you'd like to reach me in private, ask some questions, you are very welcome.
-
 ## How to cite this talk
 
 Pawel Zajaczkowski, "S, BB, X, Y, Z, a - a plethora of generations in Tech", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Pawel_Zajaczkowski_s_bb_x_y_z_a_generations_tech

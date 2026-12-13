@@ -8,30 +8,6 @@ Video: https://www.youtube.com/watch?v=8bELc7axPPQ
 
 Learn how to build an observability system using generative art & Rising Wave streaming database. Collect, process & visualize data in real-time to proactively identify issues & improve performance. A visually appealing approach to observability that is both effective & easy to understand.
 
-## Key takeaways
-
-- What's observability for folks outside engineering? Anyone who has zero experience with production code base or has not worked with DevOps. Then we have a quick overview of how we make a system observable. And then we get into the block diagram of the project to understand observability better.
-
-- Ritzvi is a maker and a coach at major league hacking. The theme for this presentation is quite unusual. We are talking about observation and correlation. So might as well come up with a nice fruity summary, recipes based presentation theme to kind of go with our topics.
-
-- Think of the first thing that comes to your head when you think of observability. This is something called the intuition exercise that I do for most of the topics that I especially take virtual sessions on. Trust me, this will really help you relate correlate with everything that I talk about today much easily.
-
-- A great example to go about imagining observability is fast fashion. It is more than just a status on those startup websites. They are constantly, constantly observing customer versus trend versus social media versus influencers. If you read more about this, you'll realize how this analogy makes perfect sense.
-
-- The term observability was coined by engineer Dolph E in 1960. It has its own meaning and definition in the modern software systems. For a software to have observability, there needs to be the following.
-
-- Observability is not an equivalent to monitoring. It's about the software reaching unpredictable places. You being able to be ready with an incident response before it reaches that unpredictable place. Keep a tab on different factors that can even remotely affect your system.
-
-- Every application has an inherent amount of reducible complexity. Why do we need observability? So who is dealing with the problem of this complexity? That is where observability steps in. When you have an application with irreducible complexity, you bring in observability.
-
--  cardinality refers to specifically data, which is very rare. Dimensions basically keep value based on the permutations you create with your cardinal data. Comparing high dimensionality and high cardinality data becomes a critical component.
-
-- The more highly dimensional your data is, the more likely you will be able to find hidden or elusive patterns in application behavior. There are four steps to making a system observable: instrumentation, data correlation, incident response and aiops.
-
-- The best way to correlate a lot of data and to take out your correlated data in a separate location altogether is a streaming database. Rising wave supports real time analytics by ingesting and transforming data in real time with a variety of data sources. This is a great example to deploy if you all ever want to get started with streaming databases.
-
-- I hope you all had a lot of fun learning about observability. If you all did the intuitive exercise. Now is a good time to kind of correlate and see how much you understood on what you intuitively understood. All right folks, I shall see you hopefully at another conference soon.
-
 ## How to cite this talk
 
 Ritvi Mishra, "Observability 101 using Generative art and Rising Wave", Conf42 Observability 2023, June 8 2023. https://www.conf42.com/Observability_2023_Ritvi_Mishra_generative_art_rising_wave

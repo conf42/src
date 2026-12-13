@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=KRX3pr5iR2E
 
 Have you ever asked yourself why Go is fast and how to squeeze more speed from you Go apps? This talks dive deep into Go memory model and runtime scheduler and which best practices to use to make your Go code lightning fast.
 
-## Key takeaways
-
-- Marko is a software engineer at AIon. He is a master degree student in AI at University of Pisa. He will talk about everything that is related to cloud, native and kubernetes. As a first topic, he wants to go deep down through the go runtime scheduler.
-
-- Go is a fast language, but why? What makes go stand out in the gorgeous realm of programming languages when it comes to performance? Two fundamental aspects of go are the memory model and the runtime shutter.
-
-- How can you measure the performance of your go application applications in a systematic way? How to write a benchmark? It's totally up to the go runtime to decide how many times to iterate your benchmark. To compare benchmarks, the benchmark function must be the same.
-
-- Profiling is the process of keeping track of all the inner functions that your main function runs. It allows you to track the cpu and the memory of all instructions. Any benchmark should be careful to avoid any kind of optimization optimizations. Always keep track of memory usage as it can actually cause garbage collection.
-
 ## How to cite this talk
 
 Marco Marino, "Go Performance Unleashed - Memory Model, Profiling and Optimization for your Go apps", Conf42 Golang 2024, April 25 2024. https://www.conf42.com/Golang_2024_Marco_Marino_performance_memory_optimization

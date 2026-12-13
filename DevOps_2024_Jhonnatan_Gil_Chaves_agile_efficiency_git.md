@@ -8,26 +8,6 @@ Video: https://www.youtube.com/watch?v=VBNL7-Za-SM
 
 In this presentation, we will explore how to unlock agile efficiency by leveraging the power of DevOps and Git. Discover how integrating Git into your SDLC can streamline collaboration, enable effective version control, and facilitate continuous delivery
 
-## Key takeaways
-
-- Jonathan, Jill or Johnny Punk is a DevOps and si re engineer at Lawan. Today we start talking about for unlocking agile efficiently DevOps speedup with kit. Let me share with you this little quote. Life is really simple but wins is making complicated by confusions.
-
-- Start with DevOps and Agile. What is exactly agile for define Agile? The beginning side are related for waterfall, right. Another part we have the new age that is related for agile. That reduces friction on the development and QA and business side and you generate small and quick releases.
-
-- When we move for DevOps, we base on agile, right? But we need exactly the agile are currently implemented on the company. If the company doesn't have this culture, it's very hard to implement DevOps.
-
-- Let's move on to the second part that is related for the CDLC and also the BCs. These are the biggest core values that we have currently. We need to test exactly in every part of the software development lifecycle, the new feature that we will to deliver in every time.
-
-- BCS is a version control system for software development. When you drop all your values for the code, you also enable infrastructure as code. It doesn't just occupy for development site, you impact more than this.
-
-- When we start cyclic talk for DevOps site we have here three biggest part. One that is related for development, another for operation and also the customers. How do you change the culture and move a lot of things for ascode definition.
-
-- You need to create here in your GitHub organization you create a new free organization. When you create this organization you need to enable the tokens for this organization. You need to generate this configuration like a manual site. And also if you will generate these configurations like continuous documentation.
-
-- So we talk in a big scope about the agile, about DevOps, about what is bcs and CDLC. What kind of features we can enable using exactly the IAC concepts behind of the DevOps and how to base it on these tools. That is the biggest challenge here.
-
-- So that for today. I appreciate if you will be contact for me. You can follow me on this social network that you able to check for that. Thank you for your time and see you on the next one.
-
 ## How to cite this talk
 
 Jhonnatan Gil Chaves, "Unlocking Agile Efficiency: DevOps Speedup with GIT", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Jhonnatan_Gil_Chaves_agile_efficiency_git

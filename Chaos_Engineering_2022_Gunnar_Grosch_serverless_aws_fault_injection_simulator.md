@@ -10,24 +10,6 @@ Companies of all sizes and industries perform chaos experiments on instance- and
 
 This session looks at forming hypotheses to fit serverless, what the experiments can achieve, and how to perform them safely using AWS Fault Injection Simulator and open-source libraries.
 
-## Key takeaways
-
-- Kuna George will talk about chaos engineering for serverless using AWS fault injection simulator. Errors in real time allows you to not only experiment with confidence, but respond instantly to get things working again.
-
-- When we say serverless, we mean that it's about removing the undifferentiated heavy lifting that is server operations. With serverless we pay for value. And serverless is built with availability and fault tolerance in mind. The serverless landscape is really growing all the time.
-
--  Serverless chaos experiments look at common serverless weaknesses. Are we handling errors correctly within our applications? How we handle events within our solutions is really important. We want to fix them before they break and create a big outage in our serverless applications.
-
-- We can modify different types of service configurations and we can change IAM policies. And to do that, we can use the AWS console straight away, just make changes there, observe what's happening, and then change it back. The safeguards that we get with a managed chaos engineering service act as this automated stop button.
-
-- There are two main options for using fault injection for AWS Lambda. There is chaos lambda for Python and then failure lambda for node JS based. You can add latency, change status code and create disk space faults. Let's look at an example of how we can use this in practice.
-
-- An example of how we can use AWS fis to once again automate use these experiments in a safer way. We are using an experiment ourselves with an action type that basically is put parameters. When the experiment stops, either by the duration is over or by stop condition. Very cool.
-
--  AWS FIS can first off do these experiments updating a parameter. What if an alarm sets off? We can use the CLI to set the alarm state for my specific alarm. About 50% of invocations seems to work. The experiment and demo site should now be back to normal.
-
-- Gunnar Grosch: To find the hypothesis for your serverless application, use those what ifs. Make use of both configuration network and code manipulation. If you want to have more chaos engineering for serverless, just scan the QR code shown on screen.
-
 ## How to cite this talk
 
 Gunnar Grosch, "Chaos engineering for serverless with AWS Fault Injection Simulator", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_Gunnar_Grosch_serverless_aws_fault_injection_simulator

@@ -12,22 +12,6 @@ During the talk, I would like to share our research work on chaos engineering fo
 
 The corresponding research paper could be found here: https://arxiv.org/abs/2006.04444
 
-## Key takeaways
-
-- Long Zhang is a software engineer at Tencent in China. One of his main research topics is chaos engineering. His topic is maximizing error injection realism for chaos engineering with system calls. How to improve the efficiency of chaos experiments.
-
-- One of the idea is to synthesize realistic failure models for chaos engineering. This could be quite interesting, and then we can learn more in limited time. We want to focus on system call invocations at this moment. But of course this idea can be used and explored at other levels.
-
-- System call is a fundamental interface between an application and the operating system. In Linux kernel there are more than 300 different kinds of system calls. Linux provides more than 100 different types of error codes when system call invocation fails. We need a better strategy to generate some error injection models.
-
-- OBS is a software that monitors all kinds of system calls invocations for us. By attaching the system call invocation monitor, we can collect metrics like the failure rate, the total number of system call invocations and also like the latency of the system calls. It can be quite interesting to explore this using chaos engineering experiments.
-
-- Fabi is doing research at system come level and also about analyzing the realistic errors and generating the realistic error models for error invocations. The idea is to amplify the errors rate. And of course we can visualize the results using a visualizer.
-
-- Using EPPF, it's quite easy to capture the system call invocation information. Fabi of course has its limitations and we need to do lots of future work to explore this field. Still, the response time, the cpu load and the memory usage are quite slightly improved.
-
-- Fabi takes the naturally happening errors as input and automatically synthesize realistic error models for chaos engineering experiments in the FAbi. The framework has already been made open source. If you feel interested please you are welcome to contact me at any time.
-
 ## How to cite this talk
 
 Long Zhang, "Maximizing Error Injection Realism for Chaos Engineering with System Calls", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Long_Zhang_error_injection_system_calls

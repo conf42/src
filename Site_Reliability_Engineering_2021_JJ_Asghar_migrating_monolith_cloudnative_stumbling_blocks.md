@@ -27,32 +27,6 @@ Introductions
 * Visibility and Monitoring
 * Conclusion and where you can go from here
 
-## Key takeaways
-
-- You can enable your DevOps for reliability with chaos native. Create your free account at Chaos native. JJ Asghar is a developer advocate for IBM Cloud. Hopefully you can hear me and see me.
-
-- The promise of containerization or migrating to the cloud native ecosystem can be a lie if you don't do your homework. In this talk, I'll explain a few gotchas that a few enterprises in the guise of a company called Asgar Labs hit. Hopefully you'll learn from their mistakes.
-
--  JJ Asgharlabs is just a multinational tech conglomerate with multiple subsidiaries. He asked some very simple but very tough questions to these companies. Spoiler alert: It's nowhere near what they thought they could provide.
-
-- Who containerized your app? Was it developers or the operations team? You need to know what made them decide to do the thing they did and who they are. Why did you containerize? If you dont actually need to, you shouldn't need to if you're making money.
-
-- Containerization is the promise of it is you should be able to take your app, wrap it up in a container and ship it anywhere. The next step is naturally repackaging to microservices. Is this cloud the best for your company? Or is this something just forced upon you?
-
-- Now we need to talk about refactoring into the strangler pattern. So as you take your different was files and you break them up, now you create them into little microservices. In turn, you'll be able to allow things to be rolled out quicker.
-
-- The goal is to move away from the change control board now. Your Kubernetes cluster can actually be scoped to what it needs to be. One pod isn't as good as multiple smaller pods. You're going to have to sit down and really refactor and architect your application.
-
-- You need to lean towards more of the pipelines and collaborate to get the different widgets out and the different applications out at the right time. You'll need CI and CD pipelines. You also need to learn to collaborate with the other teams. It is unbelievably powerful when you start really, truly learning how to share, collaborate and move forward.
-
-- When it came to visibility monitoring, Nagius wouldn't cut it anymore. There are too many moving parts in the cloud native ecosystem that you just don't have that visibility. As long as you can get that graph that goes up and to the right, that'll be some of the best monitoring.
-
-- How do the economics of the cloud differ from your data center? You can't depreciate anything that is in the cloud. You're going to have to work with your CFO and your accounting teams to make sure you sit inside. There are some companies that want to leverage fully open source work.
-
-- When moving to the cloud native ecosystem, be sure you're choosing the right tool, the right job. Look for optimizations instead of features. You pay up front, you'll be able to get dividends for that later on.
-
-- Thank you. And again at jjasgar on Twitter and awesome@ibm. com. I look forward to hopefully seeing you in real life soon. Things so much. Bye.
-
 ## How to cite this talk
 
 JJ Asghar, "Migrating a monolith to Cloud-Native and the stumbling blocks that you don’t know about", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_JJ_Asghar_migrating_monolith_cloudnative_stumbling_blocks

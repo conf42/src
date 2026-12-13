@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=CKv3o9oBu-M
 
 Incidents can be a real eye-opener when it comes to the flaws in your infrastructure and product. In this talk, you'll learn how to turn incidents into opportunities to boost collaboration between Platform Eng and Product Mgmt by implementing Reliability via product-driven monitoring.
 
-## Key takeaways
-
-- Hi, this is bridging the gap, leveraging incidents to align platform and product engineering. Explain how severe incidents happen. How to make the most out of an incident. Even more tips and conclusions.
-
-- This talk is about how to survive at 02:00 a. m. Do you revert the code and pray that it fixed the issue? Or do you investigate the issue further? There is definitely something else that you have done. And the goal of this talk is to share with you all what that something else is.
-
-- Bacteria cause cheese, and bugs create incidents. Even with three very good layers, issues can get through. Incidents are great as a wake up call to invest in modernizing your code base. But if you choose the wrong metric, you'll end up fixing the wrong thing.
-
-- Tests are not enough to catch all the issues that you're looking at. DNS, BPS issues, these things are extremely common. It's really hard to catch these issues if you rely on testing alone.
-
--  implementing business value proxy metrics, bpms for short. Bpms are objective measures on how well your system is performing business wise. This allows us to build a lot of alignment between different parts of our business.
-
-- Make sure that you're using some sort of incident management software to capture your learnings. Just utilize the learnings to create BPM backed alerts. The most successful way to introduce bpms is to have alignment with the rest of your company.
-
 ## How to cite this talk
 
 Gonzalo Maldonado, "Bridging the Gap: Leveraging Incidents to Align Platform and Product Engineering", Conf42 Site Reliability Engineering 2023, May 4 2023. https://www.conf42.com/Site_Reliability_Engineering_2023_Gonzalo_Maldonado_incidents_align_platform_product_engineering

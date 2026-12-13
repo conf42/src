@@ -10,22 +10,6 @@ Ever wondered how all the big frameworks make the "magic" called Dependency Inje
  
 Allow me to demystify Dependency Injection.
 
-## Key takeaways
-
-- Mark Hendriks: Inversion of control is an architectural pattern in which an outside entity wires together all the dependencies that you need and passes them through the class that needs them. He built his own dependency injection framework and he called it the injectinator.
-
-- We want to have our framework to be self reliant, no dependencies to outside code. Let's make our own annotation and let's call it injectme. Tell the compiler at what time do we want this annotation to be available. And the second thing we want to do is tell the compiler on which types of elements can we put this annotation.
-
-- Next thing that we want to do is make a little configuration class in which we can wire together the dependencies. We want to get the actual implementation of the, or actually the implementation class of our dependencies that we're going to inject. Make sure that you are working with an actual subclass of this base class.
-
-- There are three places which we could do dependency injection. There are constructors, fields and setters. But please don't do this in production. I'm not going to properly handle exceptions.
-
-- The next one we're going to do is constructor injection. We only want to do this with publicly accessible constructors. What we want is an actual array to save all the actual implementations into. If I did everything correctly, this should still work.
-
-- There's one more place where we can implement dependency injection, and that is via setters or method injection. Be careful though. If something goes wrong with calling the setters for whatever reason, you might end up with an incomplete object.
-
-- Inject via setters. First of all, we want to store our singleton implementation. If after this talk you've got any questions, feel free to contact me. Have a look at my GitHub repository for a more complete version of the framework.
-
 ## How to cite this talk
 
 Mark Hendriks, "Let's build our own Dependency Injection framework!", Conf42 Enterprise Software 2021, March 25 2021. https://www.conf42.com/Enterprise_Software_2021_Mark_Hendriks_dependency_injection_framework

@@ -11,12 +11,6 @@ If you’ve never tried NestJS - I’ll talk briefly about its advantages and us
 We’ll explore a hands-on example of scalability issues that can happen and the common approaches to solving them.
 Thanks and see you.
 
-## Key takeaways
-
-- NestJs is a framework for building node JS applications. It was inspired by angular and relies heavily on typescript. How does it help us build scalable applications? The common approaches are building the monolith with a modular design, microservices, event driven application, or a mixed approach.
-
-- Next, we can think about application applications that would include profiling, investigating database queries and similar activities. NestJs can help us with it's to separate the queues and prioritize some events. You can get the demo application repository at my GitHub.
-
 ## How to cite this talk
 
 Dmitry Khorev, "Scalable event-driven applications with NestJS", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Dmitry_Khorev_scalable_eventdriven_applications_nestjs

@@ -8,22 +8,6 @@ Video: https://www.youtube.com/watch?v=kwkFGvaVfpI
 
 In this session, we'll uncover the power of GitOps and automation as we navigate the landscape of modern development, simplifying processes and enhancing efficiency for a seamless developer experience.
 
-## Key takeaways
-
-- This talk today is called declarative everything, a GitHubs and automation based approach to building efficient developer platforms. On the production side, obviously, there's the true production environment. There might also be staging, which might get a small percentage of the production traffic. So yeah, the traffic split depends on how that's configured.
-
-- A dev workflow normally includes, and I'll use the terminologies SDLC and software development lifecycle interchangeably. Hit CI CD after that, and then pre production and then prod. Which parts of this process can benefit from automation?
-
-- Gitops is just trying to drive a configuration backed approach to codify various of the DevOps best practices. The ultimate rationale behind all of this is standardization will fundamentally improve the developer experience. Because it fundamentally helps us improve our development and deployment times.
-
-- An environment needs to have whatever runtime requirements or dependencies an application needs. Depending on the use case, if it's a production environment, obviously it shouldn't be isolated from prod. Testing at its core exists for just one core reason is acceptance criteria.
-
-- A GitHub based approach can let us get into a world where ephemeral preproduction environments are just coming up. Each of our changes gets tested in isolation. When all of the changes land up in the main branch, similar tests can also be run. This is where DevOps can essentially further add superpowers their capabilities.
-
-- GitOps can help engineers get to having a lot more confidence a lot faster in the SDLC, right? While they are in the inner loop, instead of having to discover issues after it, back into the outer loop. The fastest way before production would be when we were writing code first.
-
-- Thanks for listening to my talk. I work at this company called Devzero. We are trying to operationalize various things that we discussed in this talk. If you're interested in checking out how any of these things can be applied to your day to day engineering workflows, check us out at www. devzerode.
-
 ## How to cite this talk
 
 Debosmit Ray, "Declarative everything: a GitOps/automation-based approach to building efficient developer platforms", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Debosmit_Ray_gitops_automation_efficient_platforms

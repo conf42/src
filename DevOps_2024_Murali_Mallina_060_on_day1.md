@@ -8,22 +8,6 @@ Video: https://www.youtube.com/watch?v=-isNp3F8Gh4
 
 What does it take in your organization for an idea to go from 0 (idea) to 60 (deployment)? Software factories have the promise of empowering teams to take an idea and build or compose a deployable solution on day 1 and iterate fast, within the organizational guardrails
 
-## Key takeaways
-
-- Every organization across the world is now a technology company. The pace of innovation is also just amazing, thanks in large to the open source community. One important factor that will make it or break it is our ability to learn, experiment and adopt quickly.
-
-- Murali Mallina is the founder and CEO of Softrams. He also founded Teaching for Good, an ad tech nonprofit with a twist. He shares some strategies to help your teams and organizations to create that culture and the supporting systems.
-
-- Avery is our new full stack developer that's just joined our team. Layla is our senior DevOps engineer. Emma is our product manager that advocates for the customer. These are common scenarios in many organizations. Each of us must support to make a difference.
-
-- There are three different important aspects, tools, processes and the content itself. Treat this whole exercise like you're building a product. Make sure it is fully self service. Next layer is building the overall infrastructure. Last but the most important aspect is the governance.
-
--  platform engineering and internal developer portals or internal development portals. In our internal implementation we call codename Eagle. We bring both platform engineering as well as IDP as one product or service. Both are equally important for this innovation platform to be successful in your organization.
-
-- First look for managed services within your cloud before you venture into bringing them onto your own surface. The more you use matured products or managed products in this ecosystem, you will be the better off. Every single service that you bring you is just increasing your total cost of ownership exponentially.
-
-- Do not try to build your own cloud. Make sure that you use as many serverless services as possible. Build a new model that makes the existing model obsolete. Appreciate if you take a minute to share your thoughts and questions.
-
 ## How to cite this talk
 
 Murali Mallina, "0 to 60 on Day 1: The Promise of Software Factories", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Murali_Mallina_060_on_day1

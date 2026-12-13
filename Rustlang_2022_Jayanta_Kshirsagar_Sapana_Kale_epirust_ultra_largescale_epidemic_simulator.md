@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=LPqdiDEv6zQ
 
 EpiRust is an open-source, large-scale, distributed agent-based epidemic simulation framework. It follows a minimalist approach for modeling an epidemic in a virtual society. An agent in the simulation is an individual person with certain characteristics and behaviours attached to it. These agents interact with the environment and among themselves giving rise to various different emergent phenomena. In this talk, we would be sharing our journey about, how we started from serial implementation representing one city with 5 million agents to distributed setup which can simulate more than 100+ million agents depicting multiple cities and even larger geographical areas. More about EpiRust can be found [here](https://github.com/thoughtworks/epirust).
 
-## Key takeaways
-
-- EpIs is a scientific computing case study. We'll be speaking about building epidemic simulator using a rust language. What is out of scope for these specific talk is we will not be speaking much more detailed about our Covid-19 epidemic model. This talk is purely going to be technical in nature.
-
-- An agent based large scale open source epidemic simulator. Created a virtual life virtual society where individuals are performing their day to day routine. All of these interactions can potentially cause a spread of disease. Next goal is to reach a scale which is 100 million.
-
-- Taranta: Now we will be seeing how do we optimize for the throughput performance. Our throughput is six times better as the 100 million engines. We need some sort of scale optimization for some of the infrastructure which can be used at cloud scale.
-
-- Rust is closer to the metal and it gives the performance pretty much similar to the C language. With the fearless concurrency, we could easily go with the parallel implementation. Overall ecosystem also help us the documentation, the way it's written. Now we will see how Rust helped us achieve our goals.
-
 ## How to cite this talk
 
 Jayanta Kshirsagar and Sapana Kale, "EpiRust - Building ultra large-scale epidemic simulator using Rust", Conf42 Rustlang 2022, September 1 2022. https://www.conf42.com/Rustlang_2022_Jayanta_Kshirsagar_Sapana_Kale_epirust_ultra_largescale_epidemic_simulator

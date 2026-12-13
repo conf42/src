@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=pEt9llGhqLE
 
 Walk away with actionable insights and best practices to optimize your open-source initiatives and excel in this competitive landscape.
 
-## Key takeaways
-
-- Scarf provides usage metrics, marketing and sales intelligence for commercial open source businesses. The data comes from the distribution of about 2500 software, open source packages. We'll talk about the trends that we see in the data and then what we can learn from it and why you should care.
-
-- Most governments around the world also use open source. 1.2 million businesses in the data also represents 95% of the Fortune 500. Most largest companies in the world are leveraging open source in terms of the public cloud.
-
-- A lot of the downloads that you may have as an open source maintainer, they come from totally automated systems. One really standout piece of software is Pip, the Python package manager. We'd love to see more programs include this kind of very rich information in their user agents.
-
-- Most users will never download a second version once they get one. If you want to see fewer companies ditch open source licenses, the trend that we see is that you have all these companies that they kind of hit a wall with how much they can grow. Better analytics and better data, better observability, is crucial.
-
 ## How to cite this talk
 
 Avi Press, "Open Source Success: Learnings from 1 Billion Downloads", Conf42 Observability 2024, June 13 2024. https://www.conf42.com/Observability_2024_Avi_Press_billion_downloads_learnings

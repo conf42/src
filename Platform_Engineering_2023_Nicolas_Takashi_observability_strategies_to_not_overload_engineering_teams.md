@@ -8,40 +8,6 @@ Video: https://www.youtube.com/watch?v=PJDT_GzeWXg
 
 Revolutionize your engineering team's approach to observability with game-changing strategies that won't overload them. Learn how to streamline observability with Proxy, OpenTelemetry, and eBPF approaches. Build better products by empowering your engineers to focus on what really matters!
 
-## Key takeaways
-
-- Today I'm going to show you some strategies to implement observability in your company without acquiring engineers efforts. The idea is to let developers focus on what really matters for them. So I hope you enjoy and let's get started.
-
-- Nicolas Takashi is a software engineer living in Portugal. He is an open source contributor especially on the observability ecosystem. Currently working at quarter logs it analytics platform for logs, metrics, traces. Usually talking about Kubernetes, observability, Githubs distributed system.
-
-- In the context of software engineers, observability is crucial for understanding how system is behaving. When we're talking about observability, we need to talk about also application observability. The idea of this talk is to show some strategies to let engineers focus on the things that really matters for them.
-
-- The proxy strategy, the open telemetry strategies, and the EBPF strategies. The idea of these strategies is to give to your engineering team a solid foundation of observability without having any code change. After I show you the live demo of each strategies, we are going to see table of comparison.
-
-- We are going to leverage existing piece of infrastructure that you probably already have on your company, which is your web proxies. The idea is that you can produce standard telemetry data independent of the technology that you are using to build your serve.
-
-- We are using a very specific image for this container which is the NgInX open tracing. We can start generating a few load on those services and see the things happening. If you are starting doing this strategy right now, I really recommend you using the Opentelemetry version.
-
-- Opentelemetry strategies aims to rely in the infrastructure piece that you will deploy on your company and it will start collecting metrics and traces out of the box for you. We are going to use today the open telemetry, open instrumentation and the open Telemetry collector to generate, auto generating and collecting the traces.
-
-- On the Yeager view we can see the traces from the services. We have checkout and payments. Since we are using Opentelemetry in this puns metrics and we are creating metrics from traces, we can leverage another Yeager feature, which is the monitor feature.
-
-- We are ensure that those metrics are being produced using open standard. Most of the vendors are supporting opentelemetry data. Open source solutions are supporting open telemetry data as well. This is very useful, especially if you want to build dynamic dashboards.
-
-- EBPF is an emerging technology, especially on the cloud native space. It is extending your Linux kernel to trace, monitor and analyze system performances and behavior. A few products leveraging EBPF, but it's not highly adopted yet.
-
-- Celine is a networking interface for Kubernetes. Using Celine and its EBPF agent, we can collect metrics like TCP, HTTP networking metrics. All the source code will be available on the GitHub.
-
-- We are going to start in a Kubernetes cluster and then we will start installing all the things that we need like Celian, Grafana, Prometheus and so on. Hubble is an observability solution that gets network flows from your pod communications and then extracting metrics and providing network visibility from your cluster.
-
-- Hubble L seven HTTP metrics by workload, where we can see what is the source workload. We can build in alerts for error, h latence and so on. You can use all those metrics on the same standard that we have. This is on the application level, it's not on the load balancer level.
-
-- EBPF agent is providing a few metrics. Not very detailed as Celine is doing. But I do believe this is a project that's going to be very mature in a few weeks and a few months maybe. EBPF is a technology that you must watch for your observability systems.
-
-- Third strategy is to not change any line of code to include instrumentation. All the three options are environment agnostic. You need to understand your user case to choose the best fit for you.
-
-- So folks, that's it. I really hope you enjoyed it. If you have any questions, feel free to ping me out. Talk to you and have a nice conversation about cloud native, about observability and many other subjects.
-
 ## How to cite this talk
 
 Nicolas Takashi, "Observability strategies to not overload engineering teams", Conf42 Platform Engineering 2023, September 7 2023. https://www.conf42.com/Platform_Engineering_2023_Nicolas_Takashi_observability_strategies_to_not_overload_engineering_teams

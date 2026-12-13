@@ -12,18 +12,6 @@ This demo app uses Go, Java, NodeJS, .Net, and Python all communicating in a dis
 
 Michael will talk about the challenges he faced to get everything to connect and show up in a single OpenTelemetry Trace.
 
-## Key takeaways
-
-- Michael Sickles talks about how to get open telemetry working in a polyglot environment. Opentelemetry gives you tools, APIs and sdks to ask questions about your system. It's a standard so that you can spend the work to instrument and get application insights once.
-
-- Google microservices demo uses scaffold to automatically deploy in Kubernetes environment. Uses open census manual instrumentation to automatically add trace, connect and span durations for my GRPC calls. Can add absolutely anything that will be useful for me later when I want to ask questions about that data.
-
-- Getting that automatic instrumentation was very similar. The documentation was a little bit lacking on the Python side. There was a lot of learnings in that where I didn't get tracing propagating. Eventually we were able to see this grand trace of my system.
-
-- So my next steps, add more information. Just recently I wanted to figure out how to use baggage. Eventually we also want to use this as a demo environment. We want to be able to add some arbitrary slowness. I definitely need to add more manual instrumentation.
-
-- Thank you. Here's some of the resources. At the bottom there you can see the microservices fork that I created on our GitHub repository page. Also you can look at the Opentelemetry docs and GitHub. And then there is also a Slack channel.
-
 ## How to cite this talk
 
 Michael Sickles, "Using OpenTelemetry in a polyglot environment", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Michael_Sickles_telemetry_polyglot_environment

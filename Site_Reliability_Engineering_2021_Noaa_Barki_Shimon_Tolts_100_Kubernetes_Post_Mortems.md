@@ -12,32 +12,6 @@ When launching our product, we wanted to learn as much as possible about typical
 
 In this talk we have aggregated for you the insights we gathered, and in particular will review the most obvious DON'Ts and some less obvious ones, that may help you prevent your next production outage by learning from others' real world (horror) stories.
 
-## Key takeaways
-
-- Are you an SRe? A developer, a quality engineer who wants to tackle the challenge of improving reliability in your DevOps? You can enable your Dev Ops for reliability with chaos native. Create your free account at Chaos native.
-
-- Today we're going to talk to you about what we've learned from working with companies and experiencing and reading a lot of Kubernetes postmortems. We'll also talk about what are the best practices in order to avoid taking your cluster down or introducing security hazards.
-
-- Shimon Barki is one of the co founders and the CEO of the Tree. The company is aimed to prevent misconfigurations from reaching production. They use an open source Cli. that scans the Kubernetes manifests and helm charts. Today they will publish 100 plus postmortems.
-
-- Shimon: We are going to do it in my very own. Private game show. What are the prizes? What can I win? It's a million dollars. If you're curious about it, just contact me later. I'll tell you what you wanted to won or did not win.
-
--  Kubernetes shows you a default cron job configuration. With Cron job you always mix up the scheduler and the configuration. The problem is not the scheduling but the concurrency policy. Never ever trust the default configuration.
-
-- This is another cron job configuration. What's the mistake here? It's incorrect yaml structure. We always want to make sure that our yaml Structure in our Kubernetes resources is valid. It's not using the default behavior that was not the behavior that you should have used.
-
-- One of the developer set a star in their ingress resource and just immediately took their entire cluster down. The lesson that we learned from target here is how important it is to delegate the knowledge from the DevOps team to the developers teams. You need to educate them and give them the tools in order to do the right thing.
-
-- Blue Metador blew their cluster with a pod that didn't have any limits. It can really happen to anyone. The way to go is to automate and have automated tests during your development process.
-
-- Three main tools that you can use in order to use policies in your organization. We'll talk about confidence and gatekeeper, which are based on OPA, OPA under the hood. And we'll also talk about our own, the tree application which is also open source. The important thing is to think where would be the most suitable place to use these tools in your pipeline.
-
-- Conftest enables you to write tests on any structured file. Any structured file can be Yaml, XMl, Docker, JSoN, anything. Also allows you to push and pull your policies to a docker registry. It's really simple and I really like that it's in the CI pipeline.
-
-- The tree is basically the same as confidence and gatekeeper only. We have predefined rules and rule packs that you can enable and disable. And then finally it has a centralized management mechanism. I really hope that this will inspire you to start thinking about your policies.
-
-- Great. Thank you very much, Iman. And let us know if you have any questions. Bye.
-
 ## How to cite this talk
 
 Noaa Barki and Shimon Tolts, "What we learned from reading 100+ Kubernetes Post-Mortems", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Noaa_Barki_Shimon_Tolts_100_Kubernetes_Post_Mortems

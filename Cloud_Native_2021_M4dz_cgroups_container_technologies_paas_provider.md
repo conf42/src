@@ -10,16 +10,6 @@ Kubernetes, Docker, LXC, Virtual Machines, Micro-services… And what if all the
 
 We power a PaaS platform, but we don't choose to rely on fancy containers technologies to run isolation. Instead, we intensively rely on permissions and cgroups. Here's an explanation of our architecture, how we use it in production, and why we made those choices that we support for a while now. A proper introduction to isolation in production, for a lightweight environment, far away from Docker, Kubernetes, and others trendy stuff.
 
-## Key takeaways
-
-- Hi everyone, thank you for being here for those new edition of Cloud Native. To talk to you about cgroups and this technology, about containerization and isolation of the process. Let's using to talk a bit about the future and how you could architecture your whole application.
-
-- A microservices architecture is an application with a collection of different services. Each one is responsible for a small business in your application. They are loosely coupled, which means that you do not depend on a service to run another service. If you need real scaling capabilities, then yes you do have to run microservices.
-
-- Most of our prediction server are running with Linux and Linux is POSIX compatible. The underlying technology under every container technology is a feature in the Linux kernel called C groups. It's not the same things that containers because it's something more complex. But it's easier in the long term than running containers.
-
-- Cgroups based isolation is a mechanism that isolate its process per user. It allows you to finely grain your permission and the resources that you add to a dedicated process. Nevertheless, you will still need an orchestrator to maintain everything.
-
 ## How to cite this talk
 
 M4dz, "Cgroups for the best: Using container technologies as a PaaS provider", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_M4dz_cgroups_container_technologies_paas_provider

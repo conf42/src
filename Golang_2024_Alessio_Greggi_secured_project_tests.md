@@ -10,14 +10,6 @@ The whole test coverage feature introduced a better visibility in Go projects. L
 
 ####[Alessio on GitHub](https://github.com/alegrey91)
 
-## Key takeaways
-
-- Alessio Veggie is a software engineer, full time cat food opener for his furry friend. Today he will talk about security by testing and how he tries to improve the security of his go projects just by writing more tests.
-
-- Code coverage is a metric that can help developers understand how much of their source code is tested and how much is not. With Golang it was first time introduced in version 1.2, April 2013, and this support was specifically for unit tests. Now with new grid support for the integration test, the coverage percentage of projects sensibly increased.
-
-- The Europe probe overwrite the return address of the probed function with an address of a trampoline. U probes can be attached to a specific offset in the binary function. The use of LibfDo makes the project even more distributable.
-
 ## How to cite this talk
 
 Alessio Greggi, "How we almost secured our project by writing more tests", Conf42 Golang 2024, April 25 2024. https://www.conf42.com/Golang_2024_Alessio_Greggi_secured_project_tests

@@ -8,24 +8,6 @@ Video: https://www.youtube.com/watch?v=2EQ28kMx_ZA
 
 Bad data quality causes US companies to lose, on average, 12% of their revenue. In this talk, we will construct an anomaly detector, exploring LLMs, prompt engineering, and data type impacts. Along this path, we will analyze the use of multiple tools including OpenAI, BigQuery, and Mistral.
 
-## Key takeaways
-
-- Today we're going to be talking about llms and whether or not they're good anomaly detectors. And if they're not, then what are the alternatives? There are different types of data anomalies out there. You can also have data anomalies which are caused by bad data quality.
-
-- Data quality is so important for lots and lots of reasons. If your data quality is bad, it can have a really big impact on your decision making. Also affects trust between your data engineers and the people who lead the business. And if you have bad data quality, that's going to also affect the security of your data.
-
-- We're going to be using OpenAI and seeing if it's good as anomaly detector. The data that we can have is very varied. Being able to use OpenAI gives us a bit more flexibility in kind of the data we're handling. We'll also talk about prompt engineering and how that's going to affect the results.
-
-- With chain of thought, you're really encouraging the model to break down a complex process into smaller steps before giving a response. It increases the percentage of intended anomalies detected by about 8% for GPT four. Prompt engineering really has helped us detect more of the intended using OpenAI.
-
-- OpenAI is notorious for being bad with numerical data. But it's great with text based data. Here, we see how it works with different data types. The percentage of intended anomalies detected jumps from 16% to nearly 100%.
-
-- Bigquery's ML anomaly detector has three parameters that you can fine tune. You can tune the non seasonal order terms that you have. This is super important to do because that's where you realize that you really need to tune for your particular application.
-
-- OpenAI is great with textual data. Bigquery ML has this inbuilt anomaly detector which performs very, very well. But there is a cost associated to using OpenAI and for numerical data. There are other open source models which are doing much, much better now.
-
-- We've managed to build two different types of anomaly detectors. If you want to try things out yourself. I published some things on Twitter and LinkedIn, including the two articles that kind of mention everything that I've done here with the code extract.
-
 ## How to cite this talk
 
 Chloe Caron, "How well do LLMs detect anomalies in your data?", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Chloe_Caron_llms_detect_anomalies

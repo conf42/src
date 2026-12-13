@@ -33,20 +33,6 @@ In this talk, I'll chat about:
  - How to code for SPA websites
  - Debugging
 
-## Key takeaways
-
-- Bill Code talks about the art and science of a b test development. Currently works as a front end optimization developer at Love Every. Offers stage based play kits and digital products for early learning.
-
-- A B testing is a method of showing several different variations of a web page or application of visitors at random, and comparing which variant converts better. With experiments, you'll need some basic roles at your organization.
-
-- With client side testing you will want to implement your main platform snippet as high up in the document as possible. Every A B test has a duration, which is the length of time the test should run until a statistical significance is reached. Having this test plan in place makes it really easy for you as a developer to understand exactly what you need to code for this a B test.
-
--  optimizely has a really easy way to create audiences with these sort of drop downs. This is anywhere we want to add certain goals, such as clickables or visitors to pages. You really want something like a build tool so that all of these files can be separated and compiled into a single build.
-
-- Software development has leaned heavily on architecture analogies. Experimentation, however, is the art of building sandcastles. What we're doing here is we want to make quick, iterative experiments. velocity is key.
-
-- A B test development is a separate work stream from your regular sites development. Avoid concurrent tests on the same page. Small iterative changes are usually best. Having enough traffic for your test to reach a statistical significance is important.
-
 ## How to cite this talk
 
 Bill Coloe, "The Art & Science of AB Test Development", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Bill_Coloe_Art_Science_AB_Test_Development

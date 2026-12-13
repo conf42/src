@@ -12,20 +12,6 @@ The APIs keeps changing, and the programming languages like Go are shifting the 
 
 In this talk, we’ll look at proper ways to secure our Go APIs with Decentralised Identity Tokens. We’ll go from learning what Decentralised Identity standards are, how the users’ identities are self-sovereign by leveraging blockchain public-private key pairs, why they’re the future of API security, and to put theory into practice we will build a real-world implementation using Go where I’ll show common best practices.
 
-## Key takeaways
-
-- In this talk you will learn how to secure go APIs with decentralized identity tokens. We will also see what is authentication authorization and also see how to build a go API. Later on go on to secure that go API with magic.
-
-- 59% of all users reuse their passwords across apps. Companies might get hacked and lose secrets along with users trust. Magic leverages technology that hides and protects users private keys from companies. It provides familiar passwordless auth UX.
-
-- In this talk we will see both of it, how to authenticate and then authorization. We will see in action how that happens in Go APIs. The idea is to just simulate and see how we can protect a normal API of Go.
-
-- How do you get a did token and how to use that? You can generate front end from multiple templates. The front end of the code is hosted on GitHub under a repo called frontend go API. Here we will see how you can access the protected route.
-
-- You can build a full fledged rest API which has its cred application, everything around that. It's called securing a go back scrappy twitter API with magic. Get a single tweet and then save user info and multiple things you can learn about.
-
-- With magic you just need to run NPX make magic and select from that. There is one server side application express APIs and go API. You are always welcome to join the authentication community where we share and learn from each other. Once again thank you for having me and enjoy the rest of the conference.
-
 ## How to cite this talk
 
 Mohammad Shahbaz Alam, "Secure your Go APIs with Decentralised Identity Tokens", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Mohammad_Shahbaz_Alam_API_authorization

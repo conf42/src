@@ -8,24 +8,6 @@ Video: https://www.youtube.com/watch?v=QTqH2_Y9Kow
 
 As we begin to rely on machine learning for daily tasks, threat actors will begin to target machine learning. In this session, attendees will learn about adversarial machine learning and the different kinds of attacks on ML and about open-source industry solutions that aim to mitigate these attacks.
 
-## Key takeaways
-
-- Welcome to a beginner's guide to adversarial machine learning. I'm a senior security researcher and I work in AI and machine learning security. The best way to reach me is on LinkedIn, so you can scan this QR code.
-
--  attacks against machine learning can attack both learning and inference phases of machine learning. The first kind of attack is the poisoning attack, when an adversary changes the training data or training data labels. There could be two types of poisoning, an availability attack or an integrity attack.
-
-- Next kind of adversarial machine learning attack we'll talk about today is the property inference attack. This is when an adversary determines properties of the training data set, even though those features were not directly used by the model. The next kind of attack is a model extraction attack.
-
-- An adversarial example is something that looks like a normal image, but has slight variations which trick the machine learning model. You can also use the evasion attack to attack Tesla's autopilot. In 2019, researchers were able to remotely control the steering system, disrupt auto wipers, and trick the Tesla car to drive into an incorrect lane.
-
-- There are many mitigation strategies to make your system less susceptible to an adversarial machine learning attack. Make sure that you design your machine learning model with security in mind. Also recommend anonymizing your data if you can. There are many open source tools that exist to help defend against machine learning attacks.
-
-- The first open source industry solution is adversarial robustness toolbox. This is a python library that you can use to defend and evaluate machine learning. Demo shows you how a poisoning attack can be carried out using this tool. It was successful 90% of the time.
-
-- Model scan is an open source tool from protect AI. You can use it to scan models to prevent malicious code from being loaded onto the model. It's a useful tool to use if you want to scan your machine learning model to see if it's secure.
-
-- Final open source industry solution we'll talk about is the adversarial threat landscape for artificial intelligence systems, or Atlas. It has tactics and techniques that adversaries can use to perform well known adversarial machine learning attacks. There are many open source tools to evaluate the security of machine learning.
-
 ## How to cite this talk
 
 Anmol Agarwal, "A Beginner's Guide to Adversarial Machine Learning", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Anmol_Agarwal_beginners_guide_adversarial

@@ -14,10 +14,6 @@ automatically create code in javascript or typescript, both for client and serve
 automatically create a mock server, which allows the front team not to have to wait for the API to be finished
 check that an API meets the indicated OpenAPI specifications, which allows us to test within the development flow for early detection of changes in the API
 
-## Key takeaways
-
-- Julio Regis is head frontend developer at Singular. He talks about communication between front end and back end teams. Using open API specifications files, development teams can work in parallel. Two tools are currently in production and another is being developed.
-
 ## How to cite this talk
 
 Julio Cesar Abalde Reyes, "The changing API problem", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Julio_Cesar_Abalde_Reyes_changing_api_problem

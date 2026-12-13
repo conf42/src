@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=h4DDl0hmq3o
 
 In cloud-native applications, resilience is paramount. This talk delves into a comprehensive toolkit of deployment and runtime patterns, equipping you with the knowledge to design and implement resilient systems that can withstand and gracefully recover from disruptions.
 
-## Key takeaways
-
-- Today we're going to focus on practical tips for deployment and runtime patterns. We'll explore some of the patterns to build resilient cloud native applications. To truly harness the power of cloud native development, we must make resilience a foundational principle.
-
-- How do we deploy new code or features without taking our applications offline? These are strategic approaches to rolling out changes in a way that minimizes or even eliminates any disruptions to our users. We'll explore four key patterns, bluegreen deployments, rolling updates, canary deployments, and dart launches.
-
-- You deploy your new feature or code changes completely behind the scenes, hidden from your users. This allows you to conduct live testing, collect real world performance data, and even gather feedback from targeted and selected groups. Once you're confident in the new feature, you simply turn on the switch.
-
--  runtime resiliency patterns provide mechanisms to cope with partial failures, network issues, and incoming surging traffic. Timeouts and retries rate limiting bulkheads and circuit breakers help prevent single failures from cascading through your system.
-
 ## How to cite this talk
 
 Ricardo Castro, "Architecting Resilient Cloud Native Applications: A Practical Guide to Deployment and Runtime Patterns", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Ricardo_Castro_architecting_resilient_cloud

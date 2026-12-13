@@ -22,24 +22,6 @@ Dave will tell you about the challenges he encountered building this web app and
 
 Getting FOMO? Make sure to sign up for the party and don’t miss out!
 
-## Key takeaways
-
-- Jamaica make a real time feedback into the behavior of your distributed systems. observing changes, exceptions, errors in real time allows youre to not only experiment with confidence but respond instantly to get things working again. We'll cover everything in the next 35 minutes and have a look together at web fundamentals.
-
--  remix is a full stack web framework, emphasis on the web part based on web fundamentals. It aims to help you leverage the browser, leverage the web as a platform instead of working against it. People are sometimes not embracing the platform we are building for which is the web.
-
-- What we use is file based routing. We have in remix an app folder, where we have a routes folder. Finally, we have this root TSX, which is basically the wrapper around the entire application remix, or rather react router nowadays. You can find all of that in the basic readme of remix.
-
--  remix is a tool that helps you handle forms on the web. Instead of just a regular HTML five form, it does full requests to handle your logic. What remix is really focused on is also your error handling. It can enhance the user experience.
-
-- Once you join or created a session where you can actually run the application that looks a bit like this. We're going to do some starts server side rendering and that's important. Then we have the core of our interactivity for the user, which is here.
-
-- Instead of an action you have something called a loader. This is a function that whenever somebody fits a URL, it's going to execute this function where we basically get our data. So we can get the latest state from the server basically of the session and display that. We can also add some interactivity now with CSS. It's not about your user not having client side Javascript it's about reducing the complexity of your app.
-
--  Remix offers a couple of helper functions to get you started. You can use server sessions to save data for you. We do everything on the server where it's safe and on the client is as dumb as we can keep it. We can even make this more secure.
-
-- Modern Ux doesn't need clients at Javascript to have real time updates. Instead it uses a use superbase subscription to subscribe on any change that you want to. That is the entire layer of adding real time to this application.
-
 ## How to cite this talk
 
 Dave Bitter, "Remix party, you’re invited!", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Dave_Bitter_remix_party

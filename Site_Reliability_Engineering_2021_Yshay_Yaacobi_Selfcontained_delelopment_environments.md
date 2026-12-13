@@ -15,24 +15,6 @@ We'll explore the idea of a development container and how we can use free OSS te
 
 Live code examples will be showcased as part of this talk.
 
-## Key takeaways
-
-- Ishai is a developer and CTO and co founder of Lifecycle. He talks about how to create an amazing developer experience when onboarding a new code base. You can enable your DevOps for reliability with chaos native.
-
--  complex development workflow that can be really difficult to set up and break easily. One of the reason is because we have so many tools and so many runtimes and this like huge fragmentation. We want environments that are consistent, that provide the same predictable experience.
-
-- Remote code editing capability, not just editing the code but also seeing like the autocomplete and everything work. Can it work for more complex project? And I'm going to show it.
-
-- Sops is a project by Mozilla that designed to deal with secrets encrypted and adding encrypted secrets inside the repository. It can integrate with cloud encryption and service solution such as AWS, kms or keyvault. The next project is a server app that sends email based on Sendgame.
-
-- Next project is called Ebetica. It's like a big application that has been around for eight or nine years. We have front end, back end and a database here. To achieve that, I'm going to run everything on a single port.
-
-- Tilt is a cloud native open source feature, flag and configuration management. All the services of tweak are running inside a nested container. tilt provides us tool for editing the files and changing them and replacing code inside the container. And the idea is that every time I'm going to do a change to the code it's going to either rebuild the project.
-
-- Using a single Kubernetes distro and version can make life easy. Using nested container with Docker compose, tilt is great for watching rebuilding on every code commit or doing code reloading or remote debugging.
-
-- The idea is that every repository will be self container. All the code, tools, knowledge and definition are in the repository git act. Time to build, run test code changes like 10 seconds time to onboard a new developer. There are some drawbacks, however, the initial setup can take some time to work.
-
 ## How to cite this talk
 
 Yshay Yaacobi, "Instant Self-contained Development Environments for Everyone", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Yshay_Yaacobi_Selfcontained_delelopment_environments

@@ -25,20 +25,6 @@ Target Audience - CTOs / Heads of Engineering / Technology Leaders, Senior Engin
 
 Pre-requisites - API Design Basics, Backward Compatibility, Service Virtualisation, Experience with Contract testing will be a bonus
 
-## Key takeaways
-
-- Hari Krishnan: We're talking about deploying your microservices independently without integration testing. What we'd like to achieve is to be able to take API specifications and treat them like executable contracts.
-
--  specmatic tries to send a null for a value that is not supposed to be null according to the API specification. The application instead threw a 500, which is not desirable. This could easily have become an incident in production. But lucky for us, we were able to identify it right here and we can now fix it.
-
-- OpenAPI specifications and specmatic are able to leverage it on the provider side. Let's look at how this can help the consumer side of the equation.
-
-- When you are adding a new capability to an API for supporting a newer consumer or a client or a new feature, existing consumers and clients can potentially become incompatible. It might be helpful if you could just take a contract and another version of the same contract and say, are these two compatible?
-
-- Open API or any other API specification standards should reside in a central contract repository which is a version control system. What we want is to have the API specification as a single source of truth. How do we treat code practically?
-
-- Contract driven development can help you identify compatibility issues early in your development cycle without depending on integration testing. It allows you to confidently deploy your applications independently to production. With that, I'll open up for the Q A on the discord server.
-
 ## How to cite this talk
 
 Hari Krishnan, "Contract Driven Development - Deploying your MicroServices independently without integration testing", Conf42 Incident Management 2022, September 29 2022. https://www.conf42.com/Incident_Management_2022_Hari_Krishnan_contract_driven_development_microservices

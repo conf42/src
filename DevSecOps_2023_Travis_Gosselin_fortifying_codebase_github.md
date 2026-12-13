@@ -8,24 +8,6 @@ Video: https://www.youtube.com/watch?v=8ERlgs_P2TM
 
 In a time where security tool sprawl is out of control, centralizing your security processes becomes not just a convenience but a necessity. GitHub's integrated toolset not only bolsters security but also significantly enhances the developer experience.
 
-## Key takeaways
-
-- We're focusing on fortifying your code base with GitHub specifically. The session focuses specifically on developer experience. Effective documentation is so important. Developers code on average 52 minutes a day. We need to make that 52 minutes longer and better.
-
-- GitHub Dependabot monitors vulnerabilities and dependencies used in your project. Over 90% of cves aren't present in most recent dependency versions. The single best security practice is to keep your packages up to date all the time.
-
-- GitHub has a dependency graph that maps all of these supply chain dependencies. By enabling the dependent bot alerts, you can see what dependencies are used across your entire organization. But a word of warning, as you begin to turn on and play with these features, that's the security updates alerts.
-
-- Dependabot now allows version updates to move into source control. One of the largest additions is the ability to handle grouped pull requests. This is essential for the effectiveness and the productivity of dependent.
-
-- GitHub advanced security is a feature that is all about thinking about the practices around your own code security. It gives you access to code scanning and secret scanning. It's important you know that this is a paid portion of the ecosystem.
-
-- Code scanning allows you to include a number of tools. It executes on your pull requests. The best part about code scanning is that it actually creates an annotation on your code. What makes code scanning so great?
-
-- Code scanning is the framework, right? It acts as a user interface that we can interact with. The queries that it runs are also open source queries that you can find on GitHub today. But the key is that whatever tool you're using, each of them are going to execute differently.
-
-- So that's all the time that we have for today. Thanks for checking out this talk on fortifying codebase with GitHub. I hope these two tools are something you're able to take advantage of. Let's continue to work towards this centralized ecosystem.
-
 ## How to cite this talk
 
 Travis Gosselin, "Fortifying Your Codebase with GitHub", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Travis_Gosselin_fortifying_codebase_github

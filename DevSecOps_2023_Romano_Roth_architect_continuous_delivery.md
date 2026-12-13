@@ -8,28 +8,6 @@ Video: https://www.youtube.com/watch?v=WW2srirtw3M
 
 In today’s world, everybody wants to do DevOps. But why? What problems are we trying to solve? Together we will take a step back and look at how you can architect for continuous delivery.
 
-## Key takeaways
-
-- Romanoroth Ross is the chief of DevOps and a partner at Silke. He talks about how to architect for continuous delivery. Also the president of the DevOps Days Zurich. Has his own YouTube channel with over 100 videos all around DevOps architecture and leadership.
-
-- In my project I work for different clients in different industries and I'm doing DevOps transformations. What we can see here, the business together with the clients, they have very, very bright ideas. But the value stream is broken by these walls of confusion.
-
-- In the past, we have done projects in the waterfall mode. Now, time and budget is still fixed in our project and the scope is variable. DevOps is about bringing all the people, process and technology together to continuous deliver value. In five years we will see these companies dominate the market.
-
-- These 24 key capabilities are very, very important when it comes to architect for continuous delivery. And for all of that you need to have transformational leadership. I will pick and dive a little bit deeper in my presentation today.
-
-- In DevOps, we are distinguishing between deployment and release. This is nothing else than modern software development across the value stream. CIOs nowadays want to have a faster time to market, more value for money, higher quality, higher customer satisfaction and top qualified employees.
-
-- Quality is essential for architecting for continuous delivery. 50% of Elon Musk's investment in new products goes into automated testing. What is important is built in security. Always first write a test before the implementation. When we then deploy production testing is a very important step.
-
-- When we are doing continuous security, then it's important in the planning that we do the threat modeling. In DevOps we want to do you build it, you run it, and this means, as I already mentioned, proactive detection. Also disaster recovery is a very important trying.
-
-- Modern software development is a continuous process across that value stream. DevOps is a mindset and a culture and a set of technical practices. These are the technical practices which we need to apply in order to continuously deliver value and to architect for continuous delivery.
-
-- Today we are talking about platform engineering. Platform engineering is here to enable DevOps or devsecops in the product teams. Gartner, BCG, McKinsey say that building such a platform is very important in the upcoming next five years.
-
-- This brings us to the summary how to architect for continuous delivery. You need to go away from that project's mindset into a product's mindset. Then it is very important to apply DevOps or devsecops. This is about bringing all the people, process and technology together to continuously deliver value.
-
 ## How to cite this talk
 
 Romano Roth, "How to architect for continuous delivery?", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Romano_Roth_architect_continuous_delivery

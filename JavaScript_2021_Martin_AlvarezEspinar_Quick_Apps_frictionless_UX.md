@@ -8,12 +8,6 @@ Video: https://www.youtube.com/watch?v=R-DoJx6AfOg
 
 [Quick App](https://quick-app-initiative.ow2.io/page/whitepaper/#what-is-a-quick-app) is a framework that implements the [W3C MiniApp specifications](https://w3c.github.io/miniapp/white-paper/), a new concept of hybrid light applications that do not require installation and offer native user interfaces. This talk presents Quick Apps as a platform for mobile application development, based on the widely known front-end web technologies (i.e., HTML, JS, CSS) and an MVVM architecture. It enables developers to __create "light" applications__ more efficiently, using built-in components and advanced access to a host devices' native resources like the calendar or running the app in the background. Quick apps help deliver products and services with an accelerated time-to-market process and tools for product lifecycle management, including promotion, user acquisition, monetization, and user retention… All packaged in __less than 1MB__.
 
-## Key takeaways
-
-- Quick apps is a new platform to create mini or light apps for Android. These mini apps can help us to create better user experiences for our customers. We are trying to reduce the fragmentation of the market with a common w three c miniapp specification.
-
-- Quickap is a framework that allows you to create a quick app. It uses a domain specific language, something similar to HTML. The two main engines, the JavaScript engine and the rendering engine, are running in separate threads. You can create your user interfaces very quickly and intuitively with prebuilt components.
-
 ## How to cite this talk
 
 Martin Alvarez-Espinar, "Quick Apps: easy coding, frictionless UX", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Martin_AlvarezEspinar_Quick_Apps_frictionless_UX

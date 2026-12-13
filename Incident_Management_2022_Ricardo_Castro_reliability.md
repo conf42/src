@@ -10,20 +10,6 @@ Technology ecosystems are complex and it is really important to understand every
 
 Reliability for systems means that they are doing what their users need them to do. A system's reliability is essentially how happy users are and we know those happy users are good for business. If reliability is one of the most important requirements of any system, users determine what reliability means, and it’s okay to not be perfect all the time. We need a way of thinking that can address this way of thinking since we have limited resources to spend, be they financial, human, or political.
 
-## Key takeaways
-
-- Ricardo Castro: Today we're going to talk about reliability. We are going to develop a framework that many of you already have heard about that surrounds around slos. We will then see where the real value of having such a framework in place comes from. At the end we will conclude this on why all of this is important.
-
-- Anova is developing a framework to ensure that services are doing what their users expected them to do. How can we assess if a supermarket is being reliable or not? We're going to start to build this, building this step by step.
-
-- Service level indicator is a quantifiable measure of service reliability. It helps us separate good events from bad events. Here are a few tips on how to create good slos.
-
-- What is an exoplasmable target? 90%, 95%? 100%? Of course, it depends. It will depend on your user needs. It can depend on business needs. Let's do some back of the envelope calculations to see what does this mean.
-
-- Can error budget is what it's left from an SLO. It's effectively the percentage of reliability left. It can help us make educated decisions on whether, for example, to release a new feature. We can set alerts when available error budget reaches a critical level.
-
-- So now we have a framework that will help us assess, measure and define reliability. And of course this facilitates prioritization. This help us facilitate, prioritize work and makes it easier to make decisions. I hope you enjoyed my talk and have a great conference.
-
 ## How to cite this talk
 
 Ricardo Castro, "Relia...bility?", Conf42 Incident Management 2022, September 29 2022. https://www.conf42.com/Incident_Management_2022_Ricardo_Castro_reliability

@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=jhzJOXohIks
 
 Have you ever thought about the carbon footprint of your online activities? I want to show you how to check the CO2 emissions of your website and how to reduce them by introducing simple changes. I will also show you a tool called ec0lint, which helps in creating more sustainable websites.
 
-## Key takeaways
-
-- I will focus today on building a better web, the role of front end code and resource optimization. The answer is simple, reducing carbon emissions. My presentation will be a little less technical, but I hope you learn a lot from it.
-
-- Digital ecology is trying to make the development of the Internet more sustainable and less aggressive towards the environment. Everything we do online and everything we do offline with our devices generates some amount of carbon footprint. What can we do about this to live more sustainable digital life?
-
-- Every page, every view of this page generates on average 1.8 grams of co2, what sums up to 216 annually. Tom Greenwood, the author of Sustainable web design book describes techniques that make a website more sustainable.
-
 ## How to cite this talk
 
 Julia Ziebinska, "Building a Better Web: The Role of Frontend Code and Resource Optimization in Reducing Carbon Emissions", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Julia_Ziebinska_better_web_reducing_carbon_emissions

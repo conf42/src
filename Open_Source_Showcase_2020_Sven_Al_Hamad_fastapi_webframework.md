@@ -10,18 +10,6 @@ Serverless infrastructure is changing the way how applications are architected a
 
 Webiny is an open-source framework for building serverless applications. Webiny is coded 100% in JS, with React.js on the frontend, and Node.js on the backend. Webiny gives you a blueprint to code your first serverless application, but without the pains of figuring out how to do proper routing, SSR, a file system, ACL, DB connection pooling and much more - these things behave differently when using a serverless infrastructure. Essentially Webiny removes the risk of adopting serverless.
 
-## Key takeaways
-
-- Sven: Webiny is your opensource foundation for building serverless applications. What is serverless and why does it matter? Sven: Because there is no infrastructure, we can spend more time on the actual product. Many enterprises are adopting serverless at a rapid pace.
-
-- A survey done by O'Reilly on one hundred different organizations on why they haven't adopted serverless. The challenge they're facing is educating current staff. Webiny is an open source project that helps you build a serverless application. If you like what we're doing and want to be part of it, welcome to join.
-
-- Webiny is all about creating and deploying serverless applications with ease. Webiny also provides you several readymade applications out of the box. Finally, Webiny provides you documentation. It's all about guides, tutorials, reference manuals.
-
-- The admin UI is built using a set of reusable react components. Each plugin you can changing, you can turn on or off. And the most important feature of all, webiny has a dark mode.
-
-- Webiny is a drag and drop tool designed to build serverless landing pages. It also has a headless CMS that runs on top of serverless infrastructure. Everything presented here is fully opensource and you can check out the full source code on GitHub.
-
 ## How to cite this talk
 
 Sven Al Hamad, "Webiny - your open-source foundation for building serverless full-stack applications", Conf42 Open Source Showcase 2020, June 25 2020. https://www.conf42.com/Open_Source_Showcase_2020_Sven_Al_Hamad_fastapi_webframework

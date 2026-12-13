@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=lDyxBqoC_ww
 
 Dive into the complexities of PromQL/MetricsQL expressions with Roman! Learn about query processing stages, identify bottlenecks, and discover speed optimizations for distributed processing.
 
-## Key takeaways
-
-- Roman Roman is working on an open source project called Victoria Metrics. The project uses Prometheus and Xtora Matrix query languages. In this talk, Roman explains how to make your queries faster. He also explains why some queries are so slow.
-
-- The more series you select and the more data samples you select, the slower this query will be. And one more trick to this, selected samples aren't always equal to processed samples. No matter what your query is, the more volume it selects, the faster it will work.
-
-- Subqueries are the most expensive. If you want queries to be fast, don't use subqueries. Reverse proxies are a middleware between a user and Prometheus server. They are pretty handy and will improve the query performance.
-
-- Victoria metrics provide a set of optimizations and instruments which will help you to understand and to understand complexity of the query and improve its performance. With query trace you can understand exactly what's happening when you execute the query. This will tremendously reduce the amount of resources your time series database need to have.
-
-- You can find more information in this additional materials if you scan the QR code. You will go to the slides of this presentation and all links there will be available for you. I will be happy to answer any questions if you will have them.
-
 ## How to cite this talk
 
 Roman Khavronenko, "How to Measure PromQL / MetricsQL Expression Complexity", Conf42 Observability 2024, June 13 2024. https://www.conf42.com/Observability_2024_Roman_Khavronenko_measure_promql_metricsql

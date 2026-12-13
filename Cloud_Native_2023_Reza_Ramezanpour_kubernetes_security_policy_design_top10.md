@@ -8,22 +8,6 @@ Video: https://www.youtube.com/watch?v=86tf66ici0s
 
 Building a scalable Kubernetes security policy design requires that you adopt a fully cloud-native mindset that takes into account how your streamlined CI/CD process should enable security policy provisioning. In this session, we'll cover the best practices for designing scalable security policies.
 
-## Key takeaways
-
-- Presentation is divided into seven sections. Talks about container and Kubernetes security policy design and ten critical best practices. To bring all those topics to life, I will demonstrate these concepts in action.
-
-- Project Calico offers a free and open source networking and network security solution for containers, virtual machines and native host based workloads. Project Calico will be attending Kubecon EU 2023, which is happening from April 18 to 21 in Amsterdam.
-
-- Application modernization is the process of updating or transforming existing legacy applications. It aims to make them more efficient, scalable and cloud native. This approach helps businesses to meet the demands of modern customers and remain competitive. But embarking on this journey is not an easy task.
-
-- Kubernetes has built in resource, which is called network policy. Policy resources can be attached to namespaces and pods to block or permit a traffic flow. Monitoring is a critical component of container security. By monitoring both the infrastructure and application, it teams can detect any potential issues before they become critical.
-
-- Next I'm going to compile a simple hello world application into two container images with different base image layers. Scan the end result with the Tigera image scanner to spot any vulnerabilities that might be inside the container image.
-
-- We can change this by installing Tigera operator and Calico on our cluster. Next stop is network segmentation. Create a couple of security policy resources to secure communication between Calico and Kubernetes components.
-
-- Calico components are capable of exposing Prometheus metrics, however, this is disabled by the default configuration. For infrastructure monitoring, I'm going to use the node exporter helm chart that can gather vital information from my vms. Use the top link in this page to create the demo and check each step by yourself.
-
 ## How to cite this talk
 
 Reza Ramezanpour, "Container and Kubernetes security policy design: 10 critical best practices", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Reza_Ramezanpour_kubernetes_security_policy_design_top10

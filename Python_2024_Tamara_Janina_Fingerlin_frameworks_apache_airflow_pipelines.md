@@ -8,36 +8,6 @@ Video: https://www.youtube.com/watch?v=NHq8gUS5Kb4
 
 You test all your apps; your data engineering and machine learning pipelines should be rigorously tested too! This talk will show you best practices and options to test Apache Airflow pipelines using common Python testing frameworks that can be integrated into a CI/CD pipeline.
 
-## Key takeaways
-
-- How to test your Apache Airflow data pipelines using common Python frameworks. I will show everything that I show in the slides in a demo as well. The demo repository code will be available in an open source GitHub repository.
-
-- Apache Airflow is the open standard for workflow management. It's being downloaded millions of times per month. You can use decorators or operator classes to create tasks. 81% of airflow users say it is important to their business.
-
--  astronomer is the best place to run Apache Airflow in production. Astronomer also provides additional tooling on top of airflow. Everything that I'm going to show you in this talk is possible with fully open source tools.
-
-- Airflow is really important in a lot of businesses. All software engineering and DevOps best practices apply, including testing and CI CD. Even if there is something going on, if your pipelines are tested, it will make it easier for you to debug.
-
-- All of the code is in source control. In this case, I use GitHub. If you're using Airflow for machine learning purposes, you will also have your ML artifacts inside of this version control. On each of the steps you can see I put a little gear icon and CI CD because we are doing testing all the way along.
-
-- If you want to develop with airflow locally, you have a lot of different options. There's one that I highly, highly recommend. The Astro Cli allows you to very easily spin up a local airflow environment within Docker. It also includes built in testing features.
-
-- You can test your DAx interactively in your ide with your favorite debugging tool. No matter which ide you use, you can run through your Dax the same way you run through other Python scripts with your debugger.
-
-- You can incorporate Astrodef pytests into your CI CD. This means you have DAC validation tests, unit tests, and integration tests. You can also add custom dag rules to enforce architectural decisions.
-
-- If you're using airflow, it really is important if you have custom hooks and operators. The third type of best is integration testing. This is if you are talking to an API. You can use any Python test framework that you like.
-
--  CI CD stands for continuous integration, continuous deployment. Since airflow is all just Python code, you can use any CI CD tool that you like. You can also consider having automated creation of your deployment. This is the next step in DevOps in a lot of cases.
-
-- All of the code is available to you if you go to GitHub and then astronomer externaltalkdemos. So 2024 conf 42 Python airflow testing prod. Here is where we pull in airflow into the Docker environment. It is a best practice to always pin your versions here.
-
-- The airflow DAX folder is where we can put all of our supporting code. And most importantly for this talk, we have the tests folder where all of the tests live. Sometimes you need to debug your tasks in more depth and you want to use the python debugger.
-
-- You can take this test and add it to your CI CD. Tests include DAC validation tests, integration tests and unit tests. You can run all of these with one command. This is how you can get real control over your DAX.
-
-- You can also do upgrade testing. The take home message airflow is written in Python. This means you should really test it. We recommend to have a robust testing suite inside of your tests folder to run with Astrodefpy tests on every step on the way.
-
 ## How to cite this talk
 
 Tamara Janina Fingerlin, "How to use common Python frameworks to test Apache Airflow data pipelines", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Tamara_Janina_Fingerlin_frameworks_apache_airflow_pipelines

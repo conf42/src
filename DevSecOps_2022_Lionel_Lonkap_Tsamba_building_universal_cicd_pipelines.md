@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=86xI0DzmZWk
 
 We are often tasked to create/maintain CI/CD pipelines which help streamline software delivery & continuously improve software quality. And what I realized is, from company to company, we are — actually — doing the same things over and over. What if I told you that I had a better way of doing this.
 
-## Key takeaways
-
-- Lionel Longcap is an independent DevOps and cloud engineer. He wants to discuss with you how to build universal CI CD pipelines. We will focus on the definition of some terms. How you can go further with the same ideas.
-
-- As a DevOps engineer, we are often tasked to create CI CD pipelines. CI CD stands for continuous integration and continuous delivery. A universal CI CD pipeline will be built around a ubiquitous language that is semantically correct and that is platform agnostic.
-
-- Dagger could also replace in some part tasked managers, because everything is defined in your script as code. Make sure that if you choose to write your pipeline in dagger to use the right abstraction to not confuse newcomers. It's important to focus on semantics and less on technology and also that onboarding is also important.
-
 ## How to cite this talk
 
 Lionel Lonkap Tsamba, "Building Universal CI/CD Pipelines", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Lionel_Lonkap_Tsamba_building_universal_cicd_pipelines

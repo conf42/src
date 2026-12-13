@@ -22,28 +22,6 @@ During this presentation we will use real production stories to explain:
 - The importance of combining Load testing and Chaos engineering
 - The Observability pillars that we will help us validating our experiments
 
-## Key takeaways
-
-- The freedom of Kubernetes requires chaos engineering to shine in production. If you're connected to this session, there is a big chance that you are interested in Kuber netes and also in chaos engineering. Enjoy yourself, relax and let's spend half an hour together.
-
-- Henrik rexed is a cloud native advocate at Dynatrace. Has become one of the producers of one of YouTube channel dedicated for performance engineers called Perfytes. Has also started a new fresh YouTube channel called is it observable?
-
-- To validate that we will use chaos engineering. Last, because we do some testing, we also need to have observability in place. And last, we will briefly explain how we could automate that process.
-
-- In kubernetes there are two type of nodes. The master node is one of the node that is in the top. The worker node are there to basically host our workload. When we deploy any workload within our cluster, Kubernetes will move our workload in different state.
-
--  Kubernetes eviction works by quality of services. We need to define requires and limits in our pods. The second recommendation of course is to put resource quotas in our namespaces. This avoids any node pressure events or infrastructure issues.
-
--  settings requests is very helpful because it helps kubernetes to properly orchestrate your workload. The second concept is limits. How do you express it? Cpu of course in mini cores and memory invites. And if these in the cpu side, basically we are very slow.
-
-- What is chaos engineering? Chaos engineering is a process to discover vulnerability by injecting failures and errors. Don't do it directly in production. First you do it on a non production environment. Once you're mature enough, you move to closer to a production environments.
-
-- All right, so what are the hypotheses related to Kubernetes? So my expectation is that kubernetes is good. I expect that my app is stable performance, no impact and no error rates. Then you have the maintenance scenario. These will clearly happen during your production hours or night hours.
-
-- What are the observerity pillars that we need to collect? Of course in observability there is plenty of pillars. But here in our particular case, because it's pretty much related to infrastructure topic, we will focus on metrics and Kubernetes events.
-
-- Captain allows you to deploy manage test similar to a CI CD process. It can also manage production use cases like automotions and so on. Captain is in a framework case on cloud events. At the end it provides a score, and at the end I have one SLA based on the score.
-
 ## How to cite this talk
 
 Henrik Rexed, "The Freedom of Kubernetes requires Chaos Engineering to shine in production", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Henrik_Rexed_kubernetes_chaos_engineering_production

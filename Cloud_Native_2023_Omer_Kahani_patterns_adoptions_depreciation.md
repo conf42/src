@@ -9,18 +9,6 @@ Video: https://www.youtube.com/watch?v=l2guSHfNaLI
 Infra and platform teams are usually required to support many tools. Retiring old tools, and intruduce new ones are a key factor in the cognitive load of the group.
 The talk will explore using incentives to improve the transition process with some real product use cases.
 
-## Key takeaways
-
-- Omar Kahani is a staff engineer in the infogroup at SNC. He shows a framework with a set of practices that can make migration and adoption successfully, fast and without frustration. The framework is based on the technology adoption lifecycle.
-
-- The next group is the majority, and as the name suggests, it's most of the organization. Crossing the Chessam put a gap between the early adopters and the majority. Good product and low migration effort should be our goal.
-
-- Trust is part of every buying decision we make. First way to build trust is by celebrating early adopters success. A PoC must end with as many people hearing about it. Find the best place to celebrate those in your company.
-
-- Early adoptions must represent as many use cases and groups as possible. Use high level manager support. Sticks are not excuse for not doing anything else. Trust, good product, self serve migration all must be used before sticks.
-
-- So to summarize, we talked about the technology adoptions cycle and how to segment our R D organization the different approaches for each segment. We talked about migration difficulty and how it affects the majority. And finally we talk about sticks and forcing change. For anything else please reach out on Twitter.
-
 ## How to cite this talk
 
 Omer Kahani, "Patterns of Adoptions and Depreciation", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Omer_Kahani_patterns_adoptions_depreciation

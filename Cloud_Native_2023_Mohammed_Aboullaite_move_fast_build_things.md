@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=PIp-uoV9B10
 
 How about learning to ship faster & secure artifacts from the fastest and safest motorsports in the world. In this talk, we're going to discuss different principles followed in F1, what lessons we can learn from and adopt in the way we design, architect, ship and secure our systems.
 
-## Key takeaways
-
-- Mohammed is a backend developer in Spotify and a Google developer expert in cloud technologies. DevOps enable us to release faster, ship faster, making sure that both developers and ops are aligned. However, security is also important because once you break that confidence with your customers, it's hard to get back.
-
-- The FIA, which oversee the Formula One industry, and the teams in the Formula one, value the safety of the drivers. What would happen if we design our systems, our architecture, our applications in the same way? Here are ten of the safest measures that the FIA applies.
-
-- Automation can enable SieM to deliver greater value by eliminating manual efforts. Tasks like checking software vulnerabilities can be handled automatically by a bot. It enables us to release the software faster, but also make sure that those softwares are actually secure.
-
-- The second thing I want to talk about is stranger, dynamic static and load test to ensure the safest of the drivers. From a software engineer perspective, this is similar to designing for failure. Developers need to think about failure tolerance when designing our application in basically all layers.
-
-- Software engineers use chaos engineering to identify failures before they become outages. From a software engineering perspective, this is not only designing for failures, but actually testing for failures. What would happen if we start to adopt the same attitude as the pit grows?
-
-- There are other metrics that we can adopt basically to ensure the security of our system. From a security point of view, even a zero day vulnerability, the maximum amount of time to fix all your vulnerabilities is basically the reverse uptime. And there are a lot of benefits of having a loosely coupled system.
-
 ## How to cite this talk
 
 Mohammed Aboullaite, "Move fast, build things… Safely!", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Mohammed_Aboullaite_move_fast_build_things

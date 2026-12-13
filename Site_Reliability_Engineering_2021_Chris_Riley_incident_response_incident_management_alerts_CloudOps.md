@@ -15,18 +15,6 @@ Responding to incidents is not just about wiring up the right tools, it's also a
 
 We will also talk about on-call scheduling, shift-left, and how machine learning supports incident response strategies.
 
-## Key takeaways
-
-- You can enable your DevOps for reliability with chaos native. Incident response, incident management and alerts are not the same thing. Where do they fit in cloud operations?
-
-- Chris Riley is a senior technology advocate at Splunk. The nature of applications has changed to be similar to the nature of cars. Think of your 1998 Honda as your monolith and your 2020 Tesla as your microservices cloud native application. How we approach fixing those problems also has to change.
-
-- As we transform, we can't just think about supporting our applications the same way. Instead of one server, we have many, many services, all doing very small, very specific things. Because of the complexity of these modern applications, the life of those who are on call becomes difficult.
-
--  Incident management is an entire architecture of the lifecycle of an alert. From the alert to mobilizing a responder and potentially taking action within side the incident itself. What we get with an incident over alerts is less noise.
-
-- Join me at another virtual event. The content here is fantastic. For you to take a little bit of your time and spend it with me means a lot. So I hope to see you at another event and have a great day.
-
 ## How to cite this talk
 
 Chris Riley, "Incident Response, Incident Management, and Alerts - Where do they fit in CloudOps", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Chris_Riley_incident_response_incident_management_alerts_CloudOps

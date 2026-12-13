@@ -17,16 +17,6 @@ In this talk we will look at a tale of creating and taming a monster of an all d
  
 This talk will cover tips, tricks, and tools that help you speed up builds - from adding resources to test splitting to bringing a hatchet to your test suite.
 
-## Key takeaways
-
-- Zan Zan: What's a fast build to you? Or on the other hand, what's a slow build for you? Have you ever had to deal with something so agonizingly slow that you thought about turning the CI CD off and just going manual again? Zan: My talk is about how we could make this better.
-
-- When do you know you have a problem with slow builds? The more you measure, the clearer you can present it to yourself, the better. With Circleci, we have these insights feature to drill down into your builds.
-
-- For us, first thing to increase horsepower is add more resources to your builds. Next thing to do is start thinking if you can go parallel. By that I mean speeding up all your work by running it in different streams. We can also utilize the cache to essentially deduplicate parts of our work.
-
-- What is the right build time for your team? Time to recovery tends to be more important than actual kind of build times. Your signal, your CI CD's cargo, if you will, is the most precious cargo. Please reach out to Zan Markan if you have any further questions.
-
 ## How to cite this talk
 
 Zan Markan, "The Need for Speed (in your CI/CD setup)", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Zan_Markan_need_for_speed_cicd_setup

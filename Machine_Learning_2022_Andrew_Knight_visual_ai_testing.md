@@ -10,20 +10,6 @@ Apps break. It's what they do. Everyone has seen skewed layouts, missing buttons
 
 If we can train an AI model to look for important visual differences between app snapshots, then we can automate visual testing! In this talk, I'll show how how to apply AI-backed visual comparisons to end-to-end test automation. We'll transform traditional tests into much simpler scenarios that save time for both development and execution. You'll see how to make visual comparisons between baselines and updated snapshots. A picture is truly worth a thousand assertions. Ultimately, visual testing like this enables you to spend more time on proper test coverage and less time on automation implementation!
 
-## Key takeaways
-
-- Andrew Knight is a developer advocate at Appletools. Also the director of Test Automation University, which offers several online courses to help you learn testing and automation. Check out his blog and follow him on Twitter.
-
--  Visual AI can quickly flag visual differences that both scripts and manual testers might miss. Testing is interaction plus verification. Visual testing is easier than traditional test automation. It's something teams should do first before attempting to automate longer, more complicated tests with traditional techniques.
-
-- We are going to automate a web test together in Java with selenium Webdriver. Then we will supercharge it with visual testing techniques using Apple tools. First we need a web app to test.
-
-- Apple tools uses visual AI to detect meaningful changes that humans would see. Pixel to pixel comparisons are inherently fragile. Visual AI makes visual testing robust and practical. Traditional assertions can be completely replaced by one line snapshot calls.
-
-- The visual test junit class has all visual testing code that I just showed you. It will capture a new snapshots and treat it as a checkpoints and compare against the baseline using visual AI to see if there's any differences. With Apple tools ultrafast grid you can test against multiple browsers.
-
-- Pandy: Teams should do visual testing from the start. Visual testing simplifies implementation and execution while catching more problems. It offers the advantage of making functional testing easier. You don't need to be an expert in AI or ML to use it.
-
 ## How to cite this talk
 
 Andrew Knight, "How Visual AI Makes Testing a Breeze", Conf42 Machine Learning 2022, May 19 2022. https://www.conf42.com/Machine_Learning_2022_Andrew_Knight_visual_ai_testing

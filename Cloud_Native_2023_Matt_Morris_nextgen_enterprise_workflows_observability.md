@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=Kk3fdtgj1No
 
 For the longest time, observability & APM integrations to enterprise workflow tools like ServiceNow have been unimaginative and lackluster: just toss a webhook over the wall and let them figure out what to do with that incident or alert. Join this talk to hear and see some real examples of what is possible with a rich, bidirectional integration between observability tools and enterprise workflow tools to enable previously unachievable outcomes with a few clicks and minimal setup.
 
-## Key takeaways
-
-- This talk will focus on unlocking observability at scale, especially in enterprises. reimagining what's possible when integrating ITSM tools with observability tools. Whether you work in dev, Ops, SRE, ITSM leadership, or some other functional area, I think you might find some value in this talk for you.
-
-- Dev and Ops used to exist separated the wall in between that once the product was developed, it would be tossed over the wall for Ops to run. Service maps have become more challenging than ever, and modeling them using traditional systems of mapping is suboptimal. These are consistently some of the toughest integrations to get the outcomes I want.
-
-- An integration that I made for honeycomb to integrate to servicenow. Allows me to route alerts directly to serviceNow. Also import all of the entities that are being observed in Honeycomb into CMDB and map them into services. Allows for workflows that will help with troubleshooting, observing changes.
-
 ## How to cite this talk
 
 Matt Morris, "Next-generation Enterprise Workflows: Unlock Observability at Scale", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Matt_Morris_nextgen_enterprise_workflows_observability

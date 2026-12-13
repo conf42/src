@@ -10,14 +10,6 @@ How to turn maps or any image into beautiful mosaics with the Canvas api? I have
 
 However, my algorithm runs through all the pixels of the canvas, which takes a long time: more than 2 seconds to render a map on a fullHD screen. I started exploring the WebGL API to speed up rendering.
 
-## Key takeaways
-
--  Victor is a lead developer at Theodo company based in Paris. Canvas pixel manipulation beauty comes slowly. This Conf 42 talk is basically a coding session. It will deal with the Javascript canvas API and in the second part with the usage of web workers to ease user interactions.
-
-- In order to copy mapbox pixels we need to get Mapbox pixels. We are going to apply our detection algorithm. We iterate over all pixels of the image. And we have a threshold to work very well with full colored images.
-
-- Web workers are a simple means for web content to run scripts in background threads. The worker thread can perform tasks without interfering with the user interface. How to ease user interaction with a web worker.
-
 ## How to cite this talk
 
 Victor Lebrun, "Canvas pixels transformation: beauty comes slowly", Conf42 JavaScript 2020, September 30 2020. https://www.conf42.com/JavaScript_2020_Victor_Lebrun_canvas_pixel_transformation

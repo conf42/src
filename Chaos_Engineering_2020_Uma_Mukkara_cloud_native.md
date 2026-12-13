@@ -10,18 +10,6 @@ The cloud native approach has taken the DevOps world by a pleasant surprise by t
 
 In Cloud Native Chaos engineering, the developers develop chaos tests as an extension of the development process. These tests are developed using standard Kubernetes Custom Resources or CRs so that they are easier to manipulate according to the environment. These chaos experiments are groomed in CI pipelines and finally published in the Chaos Hub so that they are available to SREs using the Cloud-Native applications in production. SREs use such chaos experiments of various microservices to schedule chaos in a random fashion to find weaknesses in their deployments, which leads to increased reliability.
 
-## Key takeaways
-
-- Uma Mukara: Most of these day, we have been talking about chaos engineering. This talk is a little bit more about how to practice it, rather than preaching why is it needed and what it is.
-
-- Cloud native chaos engineering is about practicing chaos engineering for specific environments, which are called cloud native environments. It's all about how Kubernetes is changing our lives, has developers and sres. It requires a continuous verification.
-
-- The principles of cloud native chaos engineering are the following. Whatever you try to do, it has to be open source. It should be usable and then it should be community driven. Litmus project is a manifestation of our effort to practice chaos engineering with kubernetes.
-
-- You can orchestrate all your experiments using litmus. The way they are written, you just need to convert them into a Docker image. And then these community is developing more tools to observe chaos. You will slowly see that the entire Kubernetes chaos engineering can be practiced just by installinglitmus.
-
-- So that's summary of how a cloud native chaos engineering framework can work. It's on the Kubernetes slack itself. And then hopefully more contributions will come from the community.
-
 ## How to cite this talk
 
 Uma Mukkara, "Cloud Native Chaos Engineering", Conf42 Chaos Engineering 2020, January 23 2020. https://www.conf42.com/Chaos_Engineering_2020_Uma_Mukkara_cloud_native

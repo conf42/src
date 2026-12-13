@@ -12,18 +12,6 @@ In this talk we will focus on five critical security controls that will be integ
 
 Code examples will be showcased as part of this session.
 
-## Key takeaways
-
-- The goal of this talk is to share with you an iterative approach to security called minimal viable security. Take as an example a fast API based application that I want to secure by adding a few critical security controls. I thank the 42 organizers for a carefully planned event full of excellent topics and speakers.
-
-- David Melamed is one of the cofounder CTO CTO at JIT, a dev first cybersecurity company. Start minimal and add security iteratively. It's a journey and a continuous investment, but its cost is lower if you start managing it on your first day.
-
-- So I will talk about static code analysis, secrets detection, dependency check, API security and MFA for GitHub. It's a movie applications based on a fast API framework that mostly returns a list of movies. Everything that I will show you here is available in the publicly repository.
-
-- All the jobs failed. This is what I expected because this is a goat project. Three issues that Bendy detected with the medium confidence. It found also some SQL injection as well as a couple of other issues that I need to fix in my code. There are a lot of different areas that you can add controls to your pipelines.
-
-- Don't wait any longer because you can start already today. I hope it will help you increase the security of your application from the zero. Thank you very much and see you soon.
-
 ## How to cite this talk
 
 David Melamed, "Minimum Viable Security for Python Applications", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_David_Melamed_minimum_viable_security_applications

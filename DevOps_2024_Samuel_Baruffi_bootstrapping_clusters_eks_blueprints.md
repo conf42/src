@@ -8,26 +8,6 @@ Video: https://www.youtube.com/watch?v=2qVAe8ypkUY
 
 EKS Blueprints help you compose complete EKS clusters that are fully bootstrapped with the operational software needed to deploy and operate workloads. With EKS Blueprints, you describe the configuration for the desired state of your EKS environment using modular IaC (Terraform or CDK)
 
-## Key takeaways
-
-- Samuel Barufi is a solutions architect with AWS. He will talk about how we can bootstrap eks clusters with EKS blueprint. After that, he will present some resources on how you can get started with blueprints. And then hopefully, a quick demo.
-
--  Kubernetes is a popular container orchestration platform. It's built on top of common APIs regardless of where you run. There are hundreds of thousands of solutions across the cloud native compute foundation ecosystem. The best one is the community.
-
-- EKS is a managed Kubernetes platform on the AWS cloud. It provides a highly available API because it's running across multiple availability zones. There are multiple ways you can run kubernetes on AWS. You can also run eks on your on premise, or maybe on other clouds.
-
-- EKS allows you to have flexibility for both cost and performance on how you decide to manage your data plane of ecgs. With manage node groups, AWS will help take care of the data plane as well. Also with managed node groups it allow you to ease off upgrade.
-
-- Amazon EKS Blueprint is an open source framework that allows you to easily configure and deploy EKS clusters in an automated and secure way. The great thing about EKS blueprint, it's fully extensible and customizable.
-
-- EKS blueprint will allow and help you create your clusters. Once you have the cluster now you want to build and install different add ons. Flexibility is something that comes with EKS blueprint. You can have the flexibility for team management on top of your EKS clusters.
-
-- You can use terraform or CDK depending on your preference. EkS blueprints also provides you with different patterns and different examples. Here is a simple example of deploying an application into my clusters and also installing a different add on into my cluster.
-
-- The other thing that eks blueprint allows you to do is the creation of teams. These teams are only view only, like they cannot write anything to my cluster. One thing I would like to do now is I want to create a Nginx deployment with three pods on my nodes and actually create an ingress using load balancer controller.
-
-- Samuel Baruffi: I deployed my Nginx simple application that uses the AWS load balancer controller into my namespace for Teamblue. If you want to go and do a workshop, I highly recommend you do this. Have a great one.
-
 ## How to cite this talk
 
 Samuel Baruffi, "Bootstrapping Clusters with EKS Blueprints", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Samuel_Baruffi_bootstrapping_clusters_eks_blueprints

@@ -17,14 +17,6 @@ We'll then talk about how to get the best value from the incidents which you do 
 
 Finally, we'll discuss how to make this part of the culture of an organisation: as part of the leadership team, what can you do to encourage this across your teams?
 
-## Key takeaways
-
-- Lisa Colin Curtis joined incident IO as employee number two last year. We build incident management tooling for your whole organization. incidents and incident response are very close to her heart. Here she talks about why she accelerated her career by running towards the fire.
-
-- Big changes in my understanding and my ability to solve larger, more complex problems came as a result of incidents. Incidents teach you to build systems that fail gracefully. A degraded service is far better than a completely absent one. They provide a great opportunity to meet people and forge strong relationships.
-
-- Use public slack channels wherever possible. By writing everything down, you're enabling everybody else to learn from your experience. Watch out for anybody playing the hero. If you think you get a lot of recognition for resolving incidents, imagine how much you can get.
-
 ## How to cite this talk
 
 Lisa Karlin Curtis, "Using incidents to level-up your teams", Conf42 Incident Management 2022, September 29 2022. https://www.conf42.com/Incident_Management_2022_Lisa_Karlin_Curtis_incidents_levelup_your_teams

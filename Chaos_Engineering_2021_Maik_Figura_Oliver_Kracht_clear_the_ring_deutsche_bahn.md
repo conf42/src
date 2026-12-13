@@ -13,20 +13,6 @@ As software developers, we have much more in common with circus trainers than we
 In this session you will learn about our top 5 excuses not to do Chaos Engineering and how even the most hostile environment can be used to do Chaos Engineering.
 Whatever your role is, product owner or developer, we will share our experience in establishing a chaos engineering centered culture at DB Vertrieb for future ringmasters to withstand turbulent conditions in production and ultimately to satisfy your customer's expectations.
 
-## Key takeaways
-
-- This talk focuses on the implementation and operation of chaos engineering. Deutsche Bahn is the biggest train operating group in Germany. Chaos engineering makes my system capable to withstand turbulent conditions in production. Why we are rolling out chaos engineering at Davy for clear is the last topic we cover.
-
-- A new feature which connects the new platform and the old agent monolithic went silently down. Customers started complaining online. Concerns regarding our new platform were expressed from all directions. Only knowing who is responsible will not prevent us from future outage.
-
-- We have a gap between Devon Ops and architecture. We wanted to get faster with lets errors and a better ux. So we used chaos engineering to mitigate those problems. Without plan, we felt like chaos Engineering has won the worst initiative of the year.
-
-- You just need to start doing chaos engineering. It helps you verify the non functional requirements. It increases cross team communication to reduce friction. And it increases the overall resilience of the system.
-
-- Five top five excuses not to start with chaos engineering. Invest in a great application performance monitoring solution. Stress out the value of chaos engineering for the product. Host some game days.
-
-- Get stakeholders together in game days to test the system and to learn more about it. Start small and aim for production. Share your findings with other teams. Even big organizations can do chaos engineering if they want to.
-
 ## How to cite this talk
 
 Maik Figura and Oliver Kracht, "Clear the ring for Chaos Engineering at Vertrieb Deutsche Bahn! One year sensations and attractions!", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Maik_Figura_Oliver_Kracht_clear_the_ring_deutsche_bahn

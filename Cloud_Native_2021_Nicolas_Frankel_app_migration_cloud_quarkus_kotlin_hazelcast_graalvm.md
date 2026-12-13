@@ -8,24 +8,6 @@ Video: https://www.youtube.com/watch?v=-0J5-_pCUs0
 
 With the Cloud becoming ubiquitous, it's time to assert whether our traditional application stack is up to it.
 
-## Key takeaways
-
-- Nicola Frankel talks about pragmatic application migration to the cloud with Quarkus Kotlin, Hazel, cost and VM. Right now he's a developer advocate for Hazelcast. Hazelcast has two products. One is an in memory data grid and the other is in memory stream processing.
-
-- Today I will talk to you about the cloud. There are good reasons to migrate to the cloud and there are not so good reasons. The first reason why you would like to migrate is visibility. If you think you'll gain money, or at least waste less money, that's probably wrong.
-
-- There are twelve principles that cloud native applications must follow. The first is to declare all your dependency. The second is to start up fast. The third is to have streaming logs in containers. There are a couple of issues if we want to rewrite the application.
-
-- But in both cases we need additional people. They will maintain and handle the change on the legacy application, while your own workforce will work on the new version. The middle path is actually to reuse the existing codes, but change the way they are used.
-
-- GraalVM has a GVM platform. It can speak multiple languages. You can use multiple languages in your application. There is an underlying framework called truffle. This allows you to create your own language.
-
-- GraalVM allows you to create native executable from existing bytecodes. Of course it has some limitations. Other limitation includes the lack of security manager. Now a generation of cloud native frameworks such as micronaut or quarkus.
-
-- Instead of having the Tomcat we just replace everything with Quarkus. Now we have a single process and it's a native binary. The best stuff happens when you want to deploy in a container.
-
-- The idea is I want to build that for the cloud. When possible, reuse your existing sync code. leverage different frameworks, cloud native frameworks. The demo that I've showed you is publicly available. If you got interested in Hazelcast, please join our slack.
-
 ## How to cite this talk
 
 Nicolas Frankel, "Pragmatic App Migration to the Cloud: Quarkus, Kotlin, Hazelcast and GraalVM in action", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Nicolas_Frankel_app_migration_cloud_quarkus_kotlin_hazelcast_graalvm

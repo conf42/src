@@ -10,18 +10,6 @@ The world of work is constantly changing as we create new products, provide exce
 
 I'll give you tools to overcome remote team challenges from confronting communication frustrations, setting expectations, and strategically building/equipping the right-fit remote team.
 
-## Key takeaways
-
-- Remote teams were unheard of a few months ago. As we reemerge into a collective society, many organizations are re evaluating the benefit and challenges of remote teams. Many are taking this time to evaluate what habits and routines should be added to our new normal.
-
-- Amber Vanderburg is the founder of the Pathways group, training in effective leadership. She says leading great teams boils down to four pillars of team management. The first pillar is to build your team. The next is to recruit a team member that is humble. The third is to look for someone who is hungry.
-
-- Communication, project management, and HR tools are all really important for equipping our teams to be successful. The tools for remote workers are slightly altered from brick and mortar. Separate personal and professional phones and emails and mediums of communication in that onboarding process.
-
-- Another way that we can show value is through communication and through benefits. Ask your team members what benefits your employees want. Lack of social interaction has proven to be very tough on some remote team members. Training your team is critical again, both in physical teams or remote teams.
-
-- The last pillar that you can use to lead your remote teams is to retain your team or to keep your team. Quality communication comes down to the right message, to theright audience in the right way at the right time. Be intentional about the method of communication that you are using.
-
 ## How to cite this talk
 
 Amber Vanderburg, "Building and Leading Remote Teams", Conf42 Site Reliability Engineering 2020, August 27 2020. https://www.conf42.com/Site_Reliability_Engineering_2020_Amber_Vanderburg_remote_teams

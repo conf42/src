@@ -10,18 +10,6 @@ Systems are becoming more and more complex, built on microservices architecture,
 
 Projects like Open Policy Agent (OPA) have brought policy management to forefront, and have provided one method for applying centralized policy at scale.  This talk will review different methods for applying centralized policy at scale, demoing this through OPA as a policy operator, and applying policies to Kubernetes config YAMLs, for a real world example for how you can apply this to your services as well.
 
-## Key takeaways
-
-- Today we're going to talk centralized policy management at scale. It's like our second Conf 42. Thank you very much for coming.
-
-- Today we're going to talk about how to manage centralized policy at scale. It can be applied not only for Kubernetes if you're a serverless organization or any other organization. We have an open source CLI that runs policies and we just passed 5000 GitHub stars.
-
-- OPA is a general proposed policy engine. It gives services the ability to decouple decision making logic from policy enforcement. To use OPA, it's very simple. Use OPA as an embedded package inside your project. This really empowers admins in the organization to have control over their system.
-
--  defining the policies is very important. All workloads should have memory limits. And number two, define a granular policy. Start from the top as broad policies and then go deeper and deeper to more granular policies.
-
-- If you want to enforce those policies in the CI pipeline we really recommend you to use conftest which is also built on top of OPA. To make sure that your policies are also enforced and checked on the runtime environment on your Kubernetes cluster, you can use Gatekeeper.
-
 ## How to cite this talk
 
 Noaa Barki and Shimon Tolts, "Centralized Policy Management at Scale", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Noaa_Barki_Shimon_Tolts_centralized_policy_management_at_scale

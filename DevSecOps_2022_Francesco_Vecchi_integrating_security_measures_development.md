@@ -18,16 +18,6 @@ Hacking passed the eJPT with an 85% score and actively studying for my OSCP cert
 - Broken Authentication 
 - LFI - How we can protect ourselves against these attacks
 
-## Key takeaways
-
-- Francesco goes through the importance of integrating security measures throughout development. Shows how we can exploit unsanitized input fields with reflected XSS or stored xss. Also shows how these can lead to SEO.
-
--  broken authentication is not as bad as SQL injections, but it still can cause a lot of damage. There's several types of broken authentication including insecure cookies and unsafe password policy. Even with this broken authentication, it should be really simple to just encrypt users passwords.
-
-- Local file inclusion vulnerabilities are really simple to exploit. Make sure that all your libraries are updated, that you get these code reviews done, and that you also listen to your package manager. There's many ways that you can just check that your website is relatively secure before you actually push it.
-
-- Once an attacker gets a foothold on one machine that was easy to exploit, it allows the attackers to get access to everything else using privilege escalation. You really want to make sure that all your inputs are sanitized, that you don't have some LFI vulnerabilities.
-
 ## How to cite this talk
 
 Francesco Vecchi, "The Importance of Integrating Security Measures Throughout Development", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Francesco_Vecchi_integrating_security_measures_development

@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=9PD0zdxTfDo
 
 Hi! I was following your events and I would be thrilled to give a talk about my favourite sphere - Computer Vision. I have experience in real tasks, articles, lectures, hackathons and I would love to share that experience, especially because some low cost techniques can really boost up performance
 
-## Key takeaways
-
-- A computer vision engineer at Diagnacad talks about a technique in computer vision. The technique uses two neural nets in cascade. Both nets are tuned in a specific was to complement each other. It can be used to solve business problems like security cameras and false alarms.
-
-- You need to collect data as close to inference as possible. As a first neural network detector, I often use yellow models. I highly recommend converting your models to tensor RT. Second thing I recommend having a serving solution.
-
-- Try using a classifier as your second model which runs on the crop of the detector when it finds anything. Increase precision without sacrificing speed.
-
 ## How to cite this talk
 
 Argo Saakyan, "Cascade models in computer vision to boost accuracy and performance", Conf42 Machine Learning 2023, May 18 2023. https://www.conf42.com/Machine_Learning_2023_Argo_Saakyan_cascade_models_computer_vision_accuracy_performance

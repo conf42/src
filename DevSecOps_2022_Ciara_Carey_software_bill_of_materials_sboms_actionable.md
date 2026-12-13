@@ -12,26 +12,6 @@ In response, Software Bill of Materials or SBOMs are being quickly adopted by en
 
 You can tune into this session to learn about this emerging standard, how it can improve the security of your supply chain, and open source tools to help you generate and analyze SBOMs and the future of SBOMs.
 
-## Key takeaways
-
-- Your software supply chain contains all the steps that go into developing, deploying your software. Most common source of attack are critical security vulnerabilities in open source software. Let's talk about sboms, your software bill of materials, as a way to mitigate against those threats.
-
-- Vulnerabilities in software are the suspected initial access vector in 31% of cases. log for shell was the most popular open source vulnerability to be used. Sometimes you're using an open source package which has been abandoned. Developers need a tool to help them identify all the components in their software.
-
-- The Biden administration published an executive order to improve the cybersecurity of the software supply chain. One of the ten points was sboms everywhere. Outside the US, the EU have published a cyber resilience act in September. It'll be a few years before that's consulted on and enacted.
-
-- Your software bill of materials lists all the components contained in a software product. An sboms in a standard readable format is really important. You can use this to trigger security alerts. SPDX and Cyclone DX are great standards.
-
-- How do you generate an S bump, host it and analyze it for vulnerabilities? There's loads of great open source tooling to generate an sboms. What would be great is take the best bits of all the different stages of emerging sbom generator.
-
-- Six Door aims to make it easy for developers to sign, verify and protect their open source. Cloudsmith we integrate with cosign, so you can do all that stuff using cloudsmith. The best way to host your non OCI artifacts so just your random packages.
-
-- The primary use case of sboms is to analyze them for vulnerabilities and to see if any components can be an attack vector for your software products. Sboms are especially powerful when critical new vulnerabilities like logj for shell are discovered and organizations want to know if and where they are affected.
-
-- Gripe. Brilliant. So we've created a vulnerability JSON file, and we can actually also push that to our container image in another layer as well. Next thing we want to do in our workflow is to actually quarantine that image. And that's using the cloudsmith Cli.
-
-- Future work needs to concentrate on more tooling, better workflows. You can generate your sboms now using tooling. These workflows are only going to get better. Thanks for listening to my session. Talk to you.
-
 ## How to cite this talk
 
 Ciara Carey, "Making Software Bill of Materials (SBOMs) Actionable", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Ciara_Carey_software_bill_of_materials_sboms_actionable

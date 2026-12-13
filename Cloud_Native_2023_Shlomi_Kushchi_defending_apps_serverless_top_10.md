@@ -8,32 +8,6 @@ Video: https://www.youtube.com/watch?v=MkRb16rBCC8
 
 Serverless architecture and patterns have changed the velocity and scale at which modern business applications can be delivered. As serverless gains adoption, the would-be attackers come prowling - and this means serverless security needs to level up. This talk will show you how.
 
-## Key takeaways
-
-- OASP top ten for serverless applications. Shlomi: Securing your application could be a hard task to do if you don't know how. He explains how top utilize the right tools in order to secure your application.
-
-- They have a list of the top ten risks for basically different areas. Identity and access. You have two data and then you have log and monitoring. These are the ten top risks for the OASP serverless.
-
-- If you're using an outdated resource, JIt could have known vulnerabilities. Because it's open source, it's scanned all the time. Common threats are common. They are known. So if you make sure that your dependencies are updated.
-
-- Next, let's talk about authentication and identity access. If something happens, you need to make sure that the data flow is secure as well. If it's broken, data leakage from the cloud, cloud happen. So ensure you have list privilege for all resources.
-
-- Make sure your data is not accessible through public endpoints. Always use SSL so you could have controls that make sure you don't have unencrypted data. If something is not configured properly, you need to make sure that you know about it.
-
-- OASP zap could can your web app and your API in order to find misconfiguration and vulnerabilities. Gitlix scans for secrets in git. You need to make sure that there are no secrets in the code. If you find them, you need to mitigate it properly.
-
-- Prowler is a runtime infrastructure misconfiguration tool. It works with Azure and AWS, and it could find misconfigurations in your cloud. Next, we are going to talk about Airim by bridge crew. It's a list privilege access tool.
-
-- The same set of tools give us a wide variety of protection in different aspects. If you don't have input validation, it could lead to exploits and data leakage. By scheduling a daily scan, a weekly can of your dependencies, you could make sure that you are always protected.
-
-- Two cloud tools that complement each other in order to find these misconfigurations. You could scan the parameter using OWASP, zap and you cloud use prowling. By creating scheduled scans you can find a lot of issues in your application.
-
-- When you secure your code, you want to make sure it's secured. Next, when we talk about the cloud, we want to manage identity and access. And last but not least, we have rim that will check that you have the least privilege policies.
-
-- Jit tries to leverage all these tools and help you configure it painlessly. We do it as code, which basically means that you could configure it in any way you want. It's not just scanning and finding an issue, it's also what do I do when I do find it?
-
-- All right, so now our home alone is much more secure using the OASP top ten for serverless, the open source tools. You can scan the barcode and try the application out, see if it works for you as well.
-
 ## How to cite this talk
 
 Shlomi Kushchi, "Defending Your Cloud Native Apps Against the Serverless Top 10", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Shlomi_Kushchi_defending_apps_serverless_top_10

@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=Gx5yVXwMsi8
 
 Robots are doing amazing things, and AWS is helping the robots builders to innovate. The first generations of robots, could perform simple systematic tasks. Next generation robots with a wide range of autonomy, powered by analytics, and natural human interfaces that can collaborate with humans.
 
-## Key takeaways
-
-- The number of robots is estimated to grow to 20 million by 2030. Connected robots can update themselves to ensure reliability and reduce downtime. With AWS, connected robots can capture, store and aggregate limitless amounts of data to train and develop new functionality.
-
-- AWS IoT robo Runner make it easy to build application for optimizing fleets of diverse robots. Solution implements CI CD pipeline with automated scenarios based testing and simulation. Results are automatically copied from a robomaker simulation to Amazon SS three bucket. Once a test in the simulation pass, the new container images can be automatically deployed to real robots.
-
-- I would encourage you to look at AWS robotics blogs. Also have a look at IoT greengrass as we've been talking before. IoT can help you with over the air update and running interfaces at the edge. There are open source sets available in AWS samples and AWS robotics.
-
 ## How to cite this talk
 
 Youhana Hana, "Build your Smart Robot with AWS IOT", Conf42 Internet of Things (IoT) 2023, December 14 2023. https://www.conf42.com/Internet_of_Things_IoT_2023_Youhana_Hana_build_smart_robot_aws

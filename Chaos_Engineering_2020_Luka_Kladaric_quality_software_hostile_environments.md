@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=nApPLgPfPYM
 
 Everyone loves features, right? Product loves features. Management loves features. The board loves features. Features are what make the users use and the investors invest, right? They certainly make the media pay attention.
 
-## Key takeaways
-
-- Luka Kladaric is the chaos manager at Sekura Collective. He mostly works as an architecture, infrastructure and security consultant. Also a former startup founder and a remote work evangelist. Catch him here if you want to talk about remote engineering teams.
-
-- Tech debt is the implied cost of an easy solution over a slower and better approach accumulated over time. It's insufficient upfront definition, tight coupling of components, lack of attention to the foundations. Unaddressed tech debt breeds more tech debt.
-
-- There's no concept of stable. Touching anything triggers a rollout of everything. One commit takes an hour and a half to deploy. Rollbacks take just as long because there's no rollbacks. Outages become a daily occurrence.
-
-- Tech debt is a pain index with no upper bound, and it can double by the next time you check your balance. It's incredibly difficult to schedule work to address tech type because nobody explicitly asked for it. A new approach suggests that software development is neither a sprint nor a marathon.
-
 ## How to cite this talk
 
 Luka Kladaric, "Shipping Quality Software in Hostile Environments", Conf42 Chaos Engineering 2020, January 23 2020. https://www.conf42.com/Chaos_Engineering_2020_Luka_Kladaric_quality_software_hostile_environments

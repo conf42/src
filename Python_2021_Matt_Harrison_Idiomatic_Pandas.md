@@ -9,32 +9,6 @@ Video: https://www.youtube.com/watch?v=PHhOTEYDvHQ
 Pandas can be tricky, and there is a lot of bad advice floating around. 
 This talk will cut through some of the biggest issues I've seen with Pandas code after working with the library for a while and writing two books on it.
 
-## Key takeaways
-
-- Matt Harrison: We're going to be talking about idiomatic pandas. He runs a company that does corporate training and consulting in python and data science. We'll talk about using the correct types for your data. And talk about some ways that you can make your pandas code better.
-
-- Getting the right types in pandas can be a challenge. But if you can do that, it's going to save you memory. It's also going to make your code easier to work with and it can save you computation time as well.
-
-- In pandas, there is 206 entries here where the cylinders are missing. This is because the lowercase int 64 type does not have support for missing numbers. Pandas also allows you to stick python objects into each cell there. This saves a lot more memory.
-
--  drive engine description, make, model, transmission and created on. An object represents string data, though it could also represent numeric data. If we convert them to categorical types, we can be able to do date operations on them.
-
-- Categoricals are a way to save a lot of memory in pandas. In order to use pandas, you need to be able to load your data in memory. Using the right types can allow you to process more data.
-
-- Jupyter makes it really nice to do that. I like to make a function that will take my raw data that ive read directly out of a CSV file. One thing that sticks out is whether it's automatic or manual. We've almost halved our memory by doing these little operations here.
-
-- In pandas, pandas generally does not mutate data. Rather it returns new data frames. Call pipe is a nice way to inline any arbitrary code. Chain programming is easy to read and easy to debug.
-
-- In place rarely actually does something in place. You are thinking you're saving memory, but you're not. Pandas is not really doing an in place operation, even though it says it is. It also prohibits this chaining, which I think is going to really mess up your code.
-
-- The next section is don't apply if you can. In this case, because it's working with strings instead of numbers, it's going to be slower. Don't use it unless you're in a string situation. And avoid apply if possible.
-
--  Pandas has two ways to do this. One is with a group by and then I'm going to take the mean here. This visualization tells me a lot more to me. Why was there an inflection point around 2007 eight that made things start ticking up.
-
-- Don't mutate. Apply is generally your enemy, so if you're trying to do math operations with apply, you're probably doing it the wrong way. Aggregations are very powerful. If you use this chain style and start building them up, it's going to help you understand what's going on.
-
-- I hope you enjoyed this. If you want two learn more about pandas, you can follow me on Twitter. I also have a discount code to my pandas. Course it's going to be 50% off for people who are watching this.
-
 ## How to cite this talk
 
 Matt Harrison, "Idiomatic Pandas", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Matt_Harrison_Idiomatic_Pandas

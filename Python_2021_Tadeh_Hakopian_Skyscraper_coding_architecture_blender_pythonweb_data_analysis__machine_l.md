@@ -13,12 +13,6 @@ When I started working on the latest high rise for San Francisco a challenge sto
 This talk explains how I used Python to dive into open source tools for my projects. This includes scripting with open source tools like Dynamo, Rhino and Blender. My talk is meant to encourage others to learn how to use open source tools with Python and enhance their projects whether it is in digital or physical space.
 "
 
-## Key takeaways
-
-- Toddy Copian: Coding in HMC Architects profession here at Conf 42. Common thread has been doing things better with data and automation. Something as simple as creating geometry with code and scripts. Just simple scripting has gone a long way.
-
-- We can get architects the tools they need to design faster and better, to get better results and to get the design they want. Tools with the Python open source community has been making that possible. Another tool helps you visualize the spaces for daylight energy analysis.
-
 ## How to cite this talk
 
 Tadeh Hakopian, "Programming your way up a Skyscraper - Coding in the Architecture Profession", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Tadeh_Hakopian_Skyscraper_coding_architecture_blender_pythonweb_data_analysis__machine_l

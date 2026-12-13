@@ -16,20 +16,6 @@ Reducing the time taken from the time and user first experiences and error to th
 
 Learn how to improve how quickly you can fix errors in Production
 
-## Key takeaways
-
-- Jamaica real time feedback into the behavior of your distributed systems. Errors in real time allows you to not only experiment with confidence, but respond instantly to get things working again. Today's session is titled improving the process of debugging JavaScript errors in production for better end user experience and happier developers.
-
-- Finbar Fleming is the lead customer engineer at Rollbar. Rollbar is a platform to group, respond to and gain insights from errors. In real time applications send data to rollbar. That data is analyzed and the errors are given an identity or a fingerprint.
-
-- 34% say that losing users is the biggest risk of errors in their software applications. 32% are spending up to 10 hours a week fixing bugs. 16% spend up to 15 hours per week fixing Bugs. Any improvement that you can make in how they work with existing errors and bugs in existing code dramatically increases their ability to develop new features and new functionality.
-
-- The first three steps take a lot of time and are a source of much unhappiness for end users. This really is where error monitoring helps greatly. The immediate benefits of enabling an error monitoring solution in your code base is immediately you get visibility into all errors.
-
-- If possible, try to add error monitoring to your application. You can make dramatic improvements quite quickly, and you can very quickly make it a part of your team's culture. Your customers and your colleagues will thank you.
-
-- I hope you take the next step in your journey to improve your capabilities around debugging production errors in your Javascript applications. You can try us out directly on rollbar. com or this here is a specific promo code for this conference and for the attendees of this conference.
-
 ## How to cite this talk
 
 Finbar Fleming, "Improving the process of debugging JavaScript errors in Production for better end user experience and happier developers", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Finbar_Fleming_debugging_errors_in_production

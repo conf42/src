@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=dy_y89Zflmk
 
 What is the most effective way to introduce a revolutionary advancement to the world if not gameplay? That's what I asked myself before creating a game using qiskit for the users to test their quantum programming skills in a race to decrypt a message utilizing Quantum Key Distribution.
 
-## Key takeaways
-
-- Myron Giannakis will present his talk on implementing quantum algorithms using Qiskit. The talk comprises two main parts. The first one is more theoretical, providing an abstract of quantum git distribution. The second part will be code oriented where I will present more practical concepts.
-
-- QKD aims at the creating of a secret key shared between authorized partners connected via both a quantum channel and a classical authenticated channel. No cloning theorem states that unlike classical computing in quantum, it is impossible to copy a quantum state. My idea was to use Qiskit to implement the protocol.
-
-- I implemented a variant of the BB 84 protocol in a game that engaged many of my fellow undergraduate students in quantum computing. This whole thing was done in the form of a competitive game where winner would be the first person to manage to decrypt my initial message. If you are interested in more about this and other projects, please check out my team's GitHub repository.
-
 ## How to cite this talk
 
 Myron Giannakis, "Using Qiskit to create Quantum Games", Conf42 Quantum Computing 2023, June 29 2023. https://www.conf42.com/Quantum_Computing_2023_Myron_Giannakis_qiskit_to_create_games

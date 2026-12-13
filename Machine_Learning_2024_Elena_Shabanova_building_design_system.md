@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=Bh-XYmuHKNI
 
 Gain insights on how designers in startups can efficiently create design systems despite time constraints. Gain practical strategies and AI tools for impactful designs in a sustainable manner.
 
-## Key takeaways
-
-- The biggest challenge that many designers and engineers and startups are facing is building a design system within limited time frames. Time constraints can make it tough to start, maintain, keep consistent and scale. We'll explore strategies to overcome these obstacles over your approaches to protest components and dive into different plugins and AI tools to build design system faster.
-
-- You would have discovery, design development and release. There should be audit, discussion, scoping, kickoff. Then there should be exploration, user testing of course, and documentation at each step. And also when you release, you also should think about announcement.
-
-- Use these plugins on figma to generate your color palette. Work on color palette can take from few hours to few weeks, depends. Next is icons. Instead of again spending hours on this basic element such as icon, you can buy already existing icon set.
-
-- These three plugins are just recently showed up and they're in beta version. Currently they can create styles, color fonts and few simple design components. By prompting them, by adding few lines of text, you can create your own design system. Using dev mode is really beneficial for our team.
-
-- And since we already discussed components and where to place it and how to move it from design to engineering, we also should think about scalability. Collaboration is essential for building scalable design system. Everything should be documented and your design system should be flexible and modular. Next step is adoption.
-
 ## How to cite this talk
 
 Elena Shabanova, "Building a Design System in Limited Timeframes", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Elena_Shabanova_building_design_system

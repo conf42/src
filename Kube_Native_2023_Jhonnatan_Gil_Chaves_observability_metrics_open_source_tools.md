@@ -8,24 +8,6 @@ Video: https://www.youtube.com/watch?v=zfDRV1yGh1M
 
 Dive into Kubernetes' Observability Ecosystem: Explore metrics, logs, and traces for holistic insights into your clusters. Enhance performance and troubleshooting with real-time data.
 
-## Key takeaways
-
-- Jonathan Jill: This talk is about observability in kubernetes also we talk in deep about metrics, logs and traces with open source tools. Life is really simple but we insist on making it complicated. Join to this awesome journey for today.
-
-- The talk focuses on the QR nets architecture for kubernetes. We take a look at the control plane and also the worker node that is related here. The pod is the minimal part that we can check inside of kubernets but is the most important. Depends on what kind of object you implemented for your clusters.
-
-- We start in deep about the observability equal in triangle. The second part is the metrics that is related for quantitative information around the components that support your application. If we don't take a look for these components inside of our application that it's a huge problem.
-
-- So we move from the spidey guy to instrumentation. How do we can explore these physical devices for obtain information about the environment. The second one is open telemetry. That is pretty huge projects behind of that the community.
-
-- With open telemetry you have the two possibilities for instrumenting your application. The second part is related for manual instrumentation. EBPF is more focused for implementation and efficiency. If you want take a look more in deep you can check this article and also read another resources.
-
-- Currently I deploy all my infrastructure using AWS. At this site we install a package management for qrnates that we will call it my hotel. And also we use the open telemetry,open telemetry demo site. We talk about the architecture behind the services.
-
-- In this demo, we look at the configuration side of Kubernetes. What is the behavior for every request that comes from our application or for the flow that I ingested? From Prometheus and also for Jagger. It's pretty awesome because enable the observability also for your components deployed for that.
-
-- So that is a brief resume that we talk for today that is from metrics loss and traces with open source tools. The observability what, why, where and how the instrumentation site that is part of the how site. So thank you, I appreciate your time.
-
 ## How to cite this talk
 
 Jhonnatan Gil Chaves, "Observability Ecosystem in Kubernetes: Metrics, Logs, and Traces with open source tools", Conf42 Kube Native 2023, September 28 2023. https://www.conf42.com/Kube_Native_2023_Jhonnatan_Gil_Chaves_observability_metrics_open_source_tools

@@ -8,12 +8,6 @@ Video: https://www.youtube.com/watch?v=4FqrMgPTA1s
 
 How does one serve telemetry metrics at cloud scale? At Confluent, raw telemetry is flowing in at 5 million metrics per second. This session will showcase how we tackled these challenges with Kafka Streams and Apache Druid.
 
-## Key takeaways
-
-- Shay Lin talks about the streaming aggregation of cloud scale telemetry. Telemetry is the unit measurement for observability as these foundation of chaos engineering. This is often considered as the prerequisite of continuous experiment. We talk about Kafka reliability in context of KLS engineering.
-
-- This is actually made available in some of these databases today. Your partition strategy should be highly coherent with how you're aggregating your data. The more dimension your data set have, the more likelihood that you're going to serve a broader set of use cases.
-
 ## How to cite this talk
 
 Shay Lin, "Streaming Aggregation on Cloud Scale Telemetry", Conf42 Chaos Engineering 2023, February 16 2023. https://www.conf42.com/Chaos_Engineering_2023_Shay_Lin_streaming_aggregation_cloud_scale_telemetry

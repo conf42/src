@@ -9,22 +9,6 @@ Video: https://www.youtube.com/watch?v=4PBB6X_f3X8
 Modern apps crave millisecond responses, demanding high speed. Implementing in-memory cache poses challenges; balancing speed with expenses is tricky.
 Solution: Amazon ElastiCache Serverless. Simplify operations, ensure high availability, and optimize costs with a seamless serverless approach
 
-## Key takeaways
-
-- Leveraging AWS elastic cache serverless was one of the main service offerings AWS has released as part of Reinvent 2023. Indika Wimalasuriya will walk you through how you can maximize the speed and reduce cost and increase the user experience.
-
-- In today's world, speed is everything. If you have a sluggish system, you can't expect high revenue. Even few milliseconds can have a greater end user impact and conversion rate and ultimately revenue. Performance is key and it's directly correlated with revenue.
-
-- Caching, frequently accessed data is allowing us to achieve low latency, high throughput and high scalability. Three of the main famous AWS cache solutions are elastic Cache for memcache, elastic cache for redis and memoryDB. There are a lot of capabilities AWS is offering and based on lot of your design, what is your design calling for?
-
-- There are some challenges in serverless based memory cache implementations. One of the challenges is managing capacity. Second one is scaling complexities. How we manage capacity is what the advantage or the benefit serverless is offering.
-
-- Amazon elastic cache service is having a great set of features. By simply doing a couple of clicks you can bring up either redis or memcache under a minute. This is allowing you to do rapid development, rapid deployment and rapid maintenance. AWS is guaranteeing 99.99 availability.
-
-- One of the traps I feel like is over reliance on caching. The second one is not handling cash misses. The other important thing is security. You will have to figure out where. You'll have to implement security policies, processes and procedures.
-
-- Optimize your data with access patterns. You can reduce data transfer cost and improve all performance by focusing on the efficient serialization. Monitor and analyst continuously monitoring, understanding your cache hits, missed rates, latencies, response times. By following these four best practices you can get the more benefits the AWS elastic cache offering.
-
 ## How to cite this talk
 
 Indika Wimalasuriya, "Maximizing Speed, Costs and UX with AWS ElastiCache Serverless", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Indika_Wimalasuriya_aws_elastic_cache_serverless

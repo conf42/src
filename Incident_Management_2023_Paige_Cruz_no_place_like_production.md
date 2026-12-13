@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=9zg5w8AZQj8
 
 It was 3 years on the pager before I "caused" my first production incident and it stuck with me. How did this happen on my watch? Over time I realized that no matter how much testing and validation you do in other environments...there truly is no place like production.
 
-## Key takeaways
-
-- Paige Cruz: There's no place like production. She tells the story of how a senior site reliability engineer made a change to a cannabis platform. Cruz wanted to create beautiful, indexed logs that would let her filter by request. She started with extensive local testing before making the change.
-
-- SRE Regina George says she didn't blame herself for an incident. She says the incident was an opportunity to learn more about how system works. She credits learning from incidents community and seasoned SREs who've seen it all.
-
-- The incident retro document details each step of translating from helm template to Kubernetes. The most popular part of the presentations, by and far, was the life of a request diagram. A metaphor that answered the immediate question of what happened allowed attendees to focus on the deeper details.
-
-- Paige Cruz: Catch up with me at Pagerduty on Mastodon LinkedIn. Email me would love to chat about the time you took production down. Thanks.
-
 ## How to cite this talk
 
 Paige Cruz, "There's No Place Like Production", Conf42 Incident Management 2023, October 19 2023. https://www.conf42.com/Incident_Management_2023_Paige_Cruz_no_place_like_production

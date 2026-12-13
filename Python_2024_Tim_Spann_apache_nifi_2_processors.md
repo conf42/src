@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=awxzG7laWx4
 
 Let's enhance real-time streaming pipelines with smart Python code. Adding code for vector databases and LLM.
 
-## Key takeaways
-
-- Tim Spann: I'm going to be talking today, be building Apache 9520 Python processors. One of the main purposes of supporting Python in the streaming tool Apache Nifi is to interface with new machine learning and AI and Gen AI. He says Python is a real game changer for Cloudera.
-
-- You're just going to add some metadata around it. It's a great way to pass a file along without changing it too substantially. We really need you to have Python 310 and again JDK 21 on your machine. You got to be smart about how you use these models.
-
-- There are a ton of python processors available. You can use them in multiple ways. We're still in the early world of Python processors, so now's the time to start putting yours out there. Love to see a lot of people write their own.
-
-- When we are parsing documents here, again, this is the Python one I'm picking PDF. Lots of different things you could do. If you're interested on writing your own python code for Apache Nifi, definitely reach out and thank.
-
 ## How to cite this talk
 
 Tim Spann, "Building Apache NiFi 2.0 Python Processors", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Tim_Spann_apache_nifi_2_processors

@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=_xL-j9jPpQY
 
 Discover how AI and robotics revolutionize product disassembly, boosting material recovery by 50%, reducing waste, and advancing sustainability. Join us to explore groundbreaking technologies that marry economic growth with ecological responsibility in the circular economy.
 
-## Key takeaways
-
--  AI and robotics are revolutionizing product assembly, boosting material recovery by 50%, reducing waste and advance sustainability. By recovering more usable components, we reduce the amount of waste that end up in landfills and increase the availability of materials for use.
-
-- Traditional methods of disassembly in recycling are often inefficient. By automating the disembly process and using AI to guide robots, we can overcome many of the limitations of traditional methods. These technologies allow for more precise and efficient disassembly, reducing waste and improving material recovery.
-
--  AI enhanced disembly is poised to become a cornerstone in achieving sustainability as we look to the future. By continuing to innovate and integrate these technologies, we can create a more sustainable future. Imagine a world where every product can be disassembled and cycled efficiently.
-
 ## How to cite this talk
 
 Lav Kumar, "Revolutionizing Sustainability: AI-Driven Disassembly for a Circular Economy", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Lav_Kumar_revolutionizing_sustainability_circular

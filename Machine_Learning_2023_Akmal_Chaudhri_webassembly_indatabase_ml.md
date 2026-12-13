@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=szdOtPWFuY4
 
 Very few WebAssembly examples exist that show how to embed it within a database system. This session will walk-through a code example on how to use WebAssembly with a database system for a Machine Learning application.
 
-## Key takeaways
-
-- Session on using Webassembly for in database machine learning. Akmal Chaudhri will walk you through some steps to show you how we can configure a web assembly development environment. A little bit later at the end of the presentation, I'll show you an actual live demo on the large movie review data set.
-
-- Single store DB is an example of a real time distributed SQL database system. There are a wide range of tools that we could potentially use with that database system to utilize machine learning capabilities. That's something perhaps for another presentation today.
-
-- Our focus though is going to be on Webassembly and specifically code engine using Webassembly. Webassembly really helps us to solve a number of problems that we might have with database systems. Let's now walk through the steps of how to set up a local WASM development environment.
-
-- We're going to use a MySQl client to connect to single store and this is going to be running in the cloud. We're now ready to build the WASM module. And then obviously we need to deploy that into single storedb. Let's take a look at how that works.
-
-- Thank you very much for attending this session and for watching the video. If you'd like to contact me, please just send an email to team at and just mention my name. Have a great conference, enjoy the rest of your day.
-
 ## How to cite this talk
 
 Akmal Chaudhri, "Using WebAssembly for in-database Machine Learning", Conf42 Machine Learning 2023, May 18 2023. https://www.conf42.com/Machine_Learning_2023_Akmal_Chaudhri_webassembly_indatabase_ml

@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=VNXFx8sZnpY
 
 In this talk, we will explore relevant strategies for securing JavaScript applications. We will dive deep into the various practical solutions when dealing with the different threats, risks, and issues involved building and deploying JavaScript applications.
 
-## Key takeaways
-
-- Joshua Arvin Lat is the chief technology officer of Nuworks Interactive Labs. He is also an AWS machine Learning hero. Today he will talk about how to secure your JavaScript applications.
-
-- In reality you need to take care of the security from day zero or day one. Security is kind of tricky to include once the app is already running. Most developers have no idea how an attack really works. One of the ways to help us understand what to prioritize is to understand the cyber attack chain.
-
-- Using javascript you would be able to deploy your machine learning model in the browser. The advantage of this approach is that, number one, you can work offline. There are several security considerations you have to research and think about before you have this type of architecture.
-
-- In order for us to fully secure our applications, we need to be fully aware of how to secure the libraries and library configurations as well. There are different tools available online, whether they're paid or free, and you can use that to further secure your JavaScript applications.
-
-- It is possible for an attacker to utilize something which is called an IAM role. This role is attached to the server when it's deployed in a cloud environment. Never give too much power or permissions to a server. Also include in your plan and architecture how to deal with ddos and denial of wallet attacks.
-
-- In this session we learned a lot of things. The first part focuses more on the JavaScript code. The second part involves how to secure your JavaScript applications which are machine learning powered. The third part focuses on the other aspects like securing the libraries and frameworks used.
-
 ## How to cite this talk
 
 Joshua Arvin Lat, "Beyond the Basics: Securing JavaScript Applications", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Joshua_Arvin_Lat_securing_applications

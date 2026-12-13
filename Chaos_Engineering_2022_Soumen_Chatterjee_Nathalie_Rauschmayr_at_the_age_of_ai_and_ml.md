@@ -9,26 +9,6 @@ Video: https://www.youtube.com/watch?v=NmpjMg62wuw
 AI is omnipresent in our every day; Embedded AI is embraced in almost all types of the business fabric. At this juncture, we are setting our course on the value frontier by reimagining how we operate and putting AI at the heart of everything we do. At the same time, the Adversarial Machine Learning evasions and poison attacks are introducing the complexities and new challenges in Model testing strategies. As we all see how chaos engineering has become a no-brainer testing approach, Adversarial ML techniques raises the unique question if ML Models Testing still benefits from Chaos Engineering; how do we adapt the chaos engineering strategies.
 This session will guide you through building an approach of Chaos Engineering at the age of AI and ML.
 
-## Key takeaways
-
-- Chaos engineering gives real time feedback into the behavior of your distributed systems. Embedded AI is embraced in almost all types of business fabric. How do we adopt the Cows engineering strategies within ML lifecycle? This session will guide you through building an approach of chaos engineering at at the age of AI.
-
-- Everything fails all the time. Introducing machine learning and its complexity model performs and predicts may not fail adversarial introducing a significant business impact. AWS Sagemaker model debug and monitoring chaos engineering as a continuum product thinking versus every time everywhere.
-
-- There are four key categories where we tend to use machine learning more than anything else. Use ML when you can't code it. Replacement repetitive tasks needing humanlike expertise. Fourth category is where you need to adapt or personalize like automated driving. But adversarial or adversarial input can also be fatal.
-
--  AI and AML systems are actually very complex. It's not because it's a complex algorithm, it is because it has got many steps. Two key stages are model evaluation and model test. Unlike traditional models, ML systems are not heuristics, they are probabilistic.
-
-- A adversarial machine learning is a machine learning method that crafts input to trick machine learning models. There are three different kind of attacks are predominantly observed, evasion, poison and model extraction. Natalie will take you through how to detect adversarial samples. She will also show you how to handle adversarial input in our model management and model lifecycle.
-
-- Sometimes adversal samples are very sophisticated and difficult to distinguish from normal samples. Adversarial samples can have devastating business impact. To detect adversely samples, we need to use the representations produced by the deeper layers of a deep neural network.
-
-- Amazon Sagemaker is a fully managed machine learning service that you can use to more easily build, train and deploy machine learning models. The main features I'm going to use is Sagemaker debugger and Sagemaker model monitor. Show us how you can detect adversarial inputs using Amazon Sage mega model monitor and debugger.
-
-- System design for detecting adversal inputs using Sagemaker model monitor and debugger. Every hour it will capture the layer representations that were recorded during the training. You can also use Amazon Sagemaker Studio to get some further insights.
-
-- We needed to build systems that embrace failures as a national occurrence. Let's build confident ML systems that withstand turbulent conditions and adversarial inputs every time it runs. And I would like to thank you all for your time today.
-
 ## How to cite this talk
 
 Soumen Chatterjee and Nathalie Rauschmayr, "Chaos Engineering: At the age of AI and ML", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_Soumen_Chatterjee_Nathalie_Rauschmayr_at_the_age_of_ai_and_ml

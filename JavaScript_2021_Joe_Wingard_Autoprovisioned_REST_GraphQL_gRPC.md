@@ -33,32 +33,6 @@ The [README on GitHub](https://github.com/sudowing/service-engine) has  extensiv
 * [GitHub  Source](https://github.com/sudowing/service-engine)
 * [NPM  Package](https://www.npmjs.com/package/service-engine)
 
-## Key takeaways
-
-- Service engine is an application that you can run that will connect to many popular databases. It will auto provision, rest, GraphQL and GRPC interfaces that support full crud to any of the tables, views and materialized views inside of that database. The application is available in multiple ways.
-
-- Most of the databases that are supported by Kinex support the schema object. This is the general structure for how you would call a specific resource inside of your database. Some of these operators support multiple arguments, they have a defined number of arguments that can be passed.
-
-- You can create one record or many with a call, and that's across all the interfaces. By default the separator is a comma. You can distinguish between a single unique record read and a table search. If you call a resource that doesn't exist, you'll get a 400 level error.
-
-- All of those actions create, read, update, delete and search all support the additional query context for fields. The last piece worth noting here for the rest interface are the headers. There are three headers that are used in this application.
-
-- The pattern is to normalize a request that comes in, validate it, and build SQL. What's new on this slide is the addition of card three. Card three is a standardized object. And then the query gets executed against the database.
-
-- There's two and a half hours of YouTube video that's been up that goes over every feature and every function. Most of the features are explained in rest. And then there are custom videos for GraphQL and GRPC that show you how to implement those same features in the other interfaces.
-
--  GraphQL playground and geo subqueries. The next one is GRPC service and geo subs. This application is powered by a database survey. Right now you have to pass in a configuration.
-
-- Middleware is the ability to intercept a query before it gets executed. The names of your databases, schemas, tables, views, and your fields, the names matter. If you're using a databases supported by Kinex, generally this should work.
-
-- By default, it runs migrations when you start the application. Not all of the database dialects support returning fields on mutations. There are methods for running the application and disabling databases schema migrations at startup.
-
-- Closing notes last SQLite starting with most obvious. If you have any notes about this talk, send me a note. So project feedback and closing thoughts. We'll come back to that.
-
-- A reverse proxy enables you to virtualize your data access layer. Project feedback feedback and recommendations are best received with pull requests and GitHub issues. I hope this project is useful to you and your team.
-
-- NPM services engine is my first NPM package. It's available as a docker container and there's plenty of documentation. I think you can use it right now, today.
-
 ## How to cite this talk
 
 Joe Wingard, "Service Engine: Auto-provisioned REST, GraphQL & gRPC Services", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Joe_Wingard_Autoprovisioned_REST_GraphQL_gRPC

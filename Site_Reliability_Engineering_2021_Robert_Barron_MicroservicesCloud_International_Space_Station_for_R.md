@@ -14,18 +14,6 @@ Despite the many (minor) reliability issues which have occurred over the decades
 
 In this session I will describe the way the space station was developed and the lessons Site Reliability and DevOps Engineers can learn from it.
 
-## Key takeaways
-
-- Robert Barron is an AI ops and site reliability engineer solution architect in IBM. He explains how the International Space Station is similar to the microservices we are developing today. You can enable your DevOps for reliability with chaos native.
-
-- In the early days of space exploration, we were going out into space, seeing what it's like. Modern space stations are very modular space stations, where you construct them in stages. Time goes by and this is the blueprint for future space exploration.
-
-- Simon is an independently flying assistant who can keep up with an astronaut and assist him or her with whatever they're doing. The International Space Station didn't actually start in 1988. International cooperation between countries was the thing that made the space station happen. The smallest things can cause the largest headaches.
-
-- Monoliths are simpler, even if they might be wasteful and more expensive in the long term. Technical debt is the biggest problem that we have in the industry. Technology is cool, but the business and the politics of the business is vital.
-
--  IBM working together with NASA, with HP, with other partners in order to deploy a unique version of cloud computing far, far above the cloud. Here are two links which will lead you down the rabbit hole into a lot of further information. Thank you and enjoy the rest of the conference.
-
 ## How to cite this talk
 
 Robert Barron, "Microservices above the Cloud - Designing the International Space Station for Reliability", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Robert_Barron_MicroservicesCloud_International_Space_Station_for_R

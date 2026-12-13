@@ -12,30 +12,6 @@ This session will cover what to watch out for in terms of building a model; mode
 
 The good news is that there are solutions. Attendees will hear about best practices and tools that will help address these issues.
 
-## Key takeaways
-
-- Machine learning practitioners are solving important problems every day. Today we're going to talk about ten things that can go wrong with ML projects. The issues fall into four categories: building a model, model accuracy, transparency and fairness, and mlops.
-
-- It's key that your machine learning model is aligned with your goals. Having users involved at each stage of your project is important. Set milestones that you can adapt and change as you go. These insights will help ensure that you're getting value out of your AI projects.
-
-- The next thing I want to focus on here is that your problem needs to be a good fit for machine learning. The first group is predictive analytics. There's another class of problems around unstructured data. Finally, personalization, where you want to understand how your users tick.
-
-- A huge problem can be jumping straight into model development with these prototype. A quick prototype can tell you a lot about challenges. Bigquery ML allows you to create machine learning models directly from the data warehouse in Bigquery. Use AutoML to handle the training, deployment and serving steps.
-
-- Problem number three, model training taking a long time. Serverless training with Vertex AI can be very helpful for this. Another option as far as training quickly is cloud tpus or tensor processing units. They allow you to create models very quickly at high scale.
-
-- Many machine learning tasks have many more examples that fall into one category than the other. Techniques can be applied to make sure that your accuracy is good across both of the classes. This really can be where projects might not even succeed.
-
-- Data scientist: Look at improving domain expertise for the problem you're trying to solve. Feature engineering of course is always useful to unlock information from some features. Also try different model architectures. Always doesn't hurt to try automl to see what kind of performance is possible.
-
-- Your model doesn't serve all of your users well. Here are a few questions to ask as you're building your model to help. What is the problem you're trying to solve? Who's your user? Things like the risks, success factors.
-
-- How was the training data collected, sampled, labeled. Key to ensure that you're collecting data and those sampling and labeling processes ensure you have a representative sample. What if tool allows you to slice your data by various factors. Tensorflow model analysis can produce estimates of performance by slice of the data.
-
-- On Google Cloud, we support explainability across multiple layers of the platform. From your notebook and model cards allow you to document your model. And explainable AI can tell you which features are driving the decisions.
-
-- Pipelines allow you to build a custom machine learning pipeline. Next issue, your model accuracy is drifting downward. Vertex model monitoring can help around detecting these issues. Finally, how do you handle spiky workloads that may result?
-
 ## How to cite this talk
 
 Karl Weinmeister, "10 Things That Can Go Wrong with ML Projects (and what you can do about it)", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Karl_Weinmeister_10_Things_That_Go_Wrong_with_ML_Projects

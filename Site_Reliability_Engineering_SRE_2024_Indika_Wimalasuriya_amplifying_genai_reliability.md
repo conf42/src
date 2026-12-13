@@ -8,32 +8,6 @@ Video: https://www.youtube.com/watch?v=PaA5I4lkvxo
 
 Elevate your SRE 2.0 practices with GenAI integration. Discover how GenAI addresses traditional challenges, amplifying reliability, scalability, and efficiency. Explore real-world use cases, implementation strategies, and future trends for navigating reliability enhancements in the digital age.
 
-## Key takeaways
-
-- A recent survey done by KPMG found 77% of their participants thought Jinya is going to have the largest impact on their businesses out of all emerging technologies. 73 participants believe Genei will have a larger impact on increasing their productivity. 71% of the participants of the view that they got to implement a Jennai solution within next two years.
-
-- Indigremera Surya is a reliable engineering advocate and a practitioner. His specializations are in site reliability engineering, observability, aiops and generative AI. He will discuss about SRE 2.0 which is about leveraging this genai and how we can amplify reliability.
-
-- The modern distributed systems are very complex. SRE 2.0, which is adapting generative AI, will amplify your reliability. By 2026, 50% of the code in our systems code will be written by AI. This opens up opportunities in software development and maintenance area.
-
--  observability is a very important aspects of your site reliability engineering. Some of the use cases are automatically generate anomaly detection models for monitoring system metrics. These are the high feasibility, high business value use cases. This will help you amplify implementation of observability.
-
-- So example analyze log data to automatically identify root causes to performance issues. With some collaborative feedback loops you are able to improve the outputs in over period of time. This is a great use case where you can obtain a lot of benefits.
-
-- So moving on to the second pillar which is service level indicators, slos and error budgets. One of the use cases recommend optimal error budget allocations based on business priorities and user expectation. And then some use case like analyze user satisfaction metrics to determine the impact of SLA violations on customer experience.
-
-- The third pillar of our SRE is system architecture and recovery objectives. We have a lot of use cases which you can use which will help you to really have a take it out. Some of the use cases are ability to predict the different failure scenarios on the system availability and performance.
-
-- The next pillar of site reliability engineering is your release and incident engineering. Here again have lots of use cases which can have a lasting impact. Some of the high feasible, high business impact use cases.
-
-- Generative AI is opening up and one of the use case is providing real time incident response recommendation based on the current situation and historical data. Automation plays a key roles in site reliability engineering journey. These are some of the great use cases generative AI can facilitate that can really accelerate.
-
-- This is a great way of implementing generative AI in a chaos engineering workflow. Automate the execution of chaos experiments based on the identified risk factor and failure scenarios. In future will help to for us to realize autonomous chaos engineering workflows in future.
-
-- Jennai can definitely come up with a big bandwidth here. It can have chatbots which can improve their knowledge and awareness. One of the use case is analyze historical postmortem data to identify recurrent patterns and trends in incident. These are some of the great use cases you can go.
-
-- Once you embrace genai and you embrace it to amplify your SRE implementations, then you must be able to improve your service level objectives aligned to area budgets. You have to be very careful and consider about the ethical considerations and ensuring that you understand the ethical generative AI implementation as well.
-
 ## How to cite this talk
 
 Indika Wimalasuriya, "SRE 2.0: Amplifying Reliability with GenAI", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Indika_Wimalasuriya_amplifying_genai_reliability

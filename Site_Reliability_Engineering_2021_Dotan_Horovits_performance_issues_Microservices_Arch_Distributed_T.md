@@ -10,18 +10,6 @@ Running a multi-tenant SaaS at scale is no easy task. With the massive scale-out
 
 In this talk I’ll share our journey to distributed tracing and Jaeger open source project, how it helped us overcome our performance issues in our application across the stack from the Node.js down to the Java and database backends, and how it has become an integral part of our daily routine. If you’re battling performance issues, if you’re considering making your first steps into distributed tracing - this talk is for you. I’ll show useful examples, best practices and tips to make your life easier in battling performance issues and gaining better observability into your system, as well as how to make this a gradual and smooth journey, even into high-scale production systems.
 
-## Key takeaways
-
-- Dotan Horovits is a developer advocate at Logs IO. He talks about the journey that led them to start using distributed tracing in handling performance issues in their system. He gives practical tips on how you can start with distributed tracing and use it in your performance investigations.
-
-- Recent surveys show that 33% of those using tracing use Jaeger. Going with an open standard is a recommendation. Open telemetry is the future path for instrumented. Check out the September 2021 episode for the latest on the Jaeger project.
-
-- Use open telemetry and onto instrumentation. Don't try to instrument every part of your system from day one. Prioritize the critical services where you need observability the most. Use auto instrumentation to ease the coding.
-
-- Use minimum duration filtering to hone in on problematic traces. Next, combine and correlate traces with logs. The last advice around investigation is to look for common patterns in your timeline.
-
-- So this is really the last part of this talk. I would like to look into a few common patterns to look for when inspecting your traces in the timeline view. If you're looking into how to go about it, then Yeager is a great open source option for the tracing analytics backend and for instrumented.
-
 ## How to cite this talk
 
 Dotan Horovits, "Investigating Performance Issues In Microservices Arch. With Distributed Tracing", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Dotan_Horovits_performance_issues_Microservices_Arch_Distributed_T

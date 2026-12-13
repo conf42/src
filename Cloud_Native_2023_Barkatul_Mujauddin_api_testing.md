@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=GLoYj_Htm-A
 
 Join me for a deep dive into API testing! I'll cover the importance of testing APIs for software quality and reliability, different types of API testing, tips for writing effective test cases and data mocks. Don't miss this opportunity to learn more about this crucial aspect of software development.
 
-## Key takeaways
-
-- Barkatul Mujauddin is a developer relation intern at Keploy. He believes that there are many problems in developers job and the root of maximum problems are strict timelines. All we need to reduce the bugs are just three things. We need a tool that could create the test cases and update them easily for us.
-
-- Record and replay approach. Record the traffic from production and replay it in a non production environment. This approach is good for load testing or stress testing, but not suitable for functional testing. Kipploy does keploy what basically converts your API to a virtual database.
-
-- I hope you have understood how keploy works. You can also find us on GitHub and if you want you can star us. Also, feel free to join our slack channel. We would love to have all of you in our community.
-
 ## How to cite this talk
 
 Barkatul Mujauddin, "API Testing Made Easy", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Barkatul_Mujauddin_api_testing

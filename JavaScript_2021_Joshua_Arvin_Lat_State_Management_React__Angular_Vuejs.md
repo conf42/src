@@ -12,16 +12,6 @@ Careful planning is needed to help manage risks, especially when suddenly introd
 
 Here, we will bridge the gap between reality and expectations especially on what really works in real-life projects.
 
-## Key takeaways
-
-- Joshua Arvin Lat is the chief technology officer of Nuworks Interactive Labs. He will talk about pragmatic state management in react, angular and UGS applications. He is also an AWS machine learning hero and the author of the book Machine Learning with Amazon Sagemaker Cookbook.
-
-- The question here is when do we use an additional state management library. As we have more components in our site, the usual challenge here is how do we make these components communicate with each other? There are so many options out there.
-
-- When you have a more complex setup, it will take more time to build it. If you have more developers in your team, you need to manage everyone's time. Do we want more magic or do we want less magic?
-
-- Don't use your real projects as a playground. Create a small pet project, or maybe create your own personal website. Use that as your pet project where you would try out these tools. Do your learning in a different environment where you can write messy code.
-
 ## How to cite this talk
 
 Joshua Arvin Lat, "Pragmatic State Management in React, Angular, and Vue.js Applications", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Joshua_Arvin_Lat_State_Management_React__Angular_Vuejs

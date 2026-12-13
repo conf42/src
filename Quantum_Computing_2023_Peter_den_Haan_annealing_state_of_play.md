@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=XsAPQiKC_eU
 
 What use are quantum computers today? Some say "none", but annealer-based optimizers can already provide business value. We have used annealers in a real world business context, and recently benchmarked a range of quantum and quantum-inspired annealers which we would like to present the results of.
 
-## Key takeaways
-
-- Peter Den Haan is a quantum computing specialist at objectivity. This is a very practical session in the sense that we're interested in technology as it is today. The focus will be very practical about what use is this quantum and quantum inspired technology today?
-
-- By 2025, about half of companies believe that quantum computing will start to impact really practically. But when does quantum computing become useful? Depends on the use case, the problem you're trying to solve.
-
-- We're interested in near term use of quantum and quantum inspired computing in a production context. How well do they perform across a range of different problem types? What are their strengths and weaknesses? We tested a fair number of them against a number of different problems.
-
-- Annealers can be used to solve optimization problems such as traveling salesman problems and bin packing. The Microsoft quantum inspired optimizer, which you can access very cheaply or even for free on the Azure cloud service, does a pretty good job. Other cloud services, such as Pantagonia and Ashiba, didn't perform as well.
-
-- Almost all annealers really start to struggle beyond ten items, with the exception of D wave. MSQio and Quantagonia start to drop off at larger sizes of 300,000, 3000 features. It will be interesting to see how the technology scale then.
-
-- Peter den Haan will be on discord if you want to know more, talk to me there. Send me an email pnhanondoptivity co. UK and I will be more than happy to talk to you.
-
 ## How to cite this talk
 
 Peter den Haan, "Quantum and Quantum-Inspired Annealing: the State of Play", Conf42 Quantum Computing 2023, June 29 2023. https://www.conf42.com/Quantum_Computing_2023_Peter_den_Haan_annealing_state_of_play

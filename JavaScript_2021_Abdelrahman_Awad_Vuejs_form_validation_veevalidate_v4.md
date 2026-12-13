@@ -17,22 +17,6 @@ We will cover:
 * JSON schema generated forms
 * Composing the validation logic into custom components with Vue.js composition API
 
-## Key takeaways
-
-- Abdelrahman Awad is a frontend engineer at Octopods. He created and maintained Vvalidate for vjs since 2016. He writes about JavaScript typescript vuejs on his blog. Today he will talk about Vuejs form validation with veevalidate V four.
-
-- There are various pain points when it comes to forms manifesting as friction in a lot of areas. Most libraries try to address these issues for the developer. Value tracking is really complicated because it depends on how you express and declare your forms. There is also the UI and UX aspect, and forms are tedious.
-
--  veevalidate V tries to solve these pain points. Also, it tries to offer a progressive API to match the Vuejs ideology. caters to those who are using it as an enhancement layer for their application. Everything for these developers scales well to match their needs.
-
-- A typical forum usually has three sections: state binding, state declaration and value retrieval. vvaldi tries to reduce it or completely eliminate it by reducing it to a single section. You only have to declare your fields and give it a name. That name can act as a field path in the model tree.
-
-- Having a Javascript functions as the baseline really makes sense and it's a must have. It opens the door for using third party libraries, form validations,js and custom functions. Using validation schemas you can pretty much build whatever dynamic schemas that you want to validate your forms.
-
--  UI nux is a form generator that allows you to add progressive integration. For example, you can prevent submission if the form is invalid and submit using exactly the same flow if everything is valid. There are a lot of meta flags like touched dirty and validated, and many others. Check the documentation for more information about what else is available here.
-
-- You can use the components API along with the composition API. The composition API allows you to integrate the vvalidate features into your own components. This is the main goal of the composition by veevalidate help you build your own custom components and custom forms.
-
 ## How to cite this talk
 
 Abdelrahman Awad, "Vue.js form validation with vee-validate v4", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Abdelrahman_Awad_Vuejs_form_validation_veevalidate_v4

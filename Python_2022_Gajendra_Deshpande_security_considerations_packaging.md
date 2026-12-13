@@ -18,18 +18,6 @@ Outline
 5. General guidelines for secure coding practices in Python (5 Minutes)
 6. Summary and Questions (3 Minutes)
 
-## Key takeaways
-
-- Gajendra Deshpande is assistant professor at Institute of Technology. Also run a startup called Eyesec Cyber Security Solutions Private Limited. Today I will be presenting a talk security security considerations packaging Python packaging. I will conclude talk with general guidelines for secure coding practices in Python.
-
-- Python has reached the number one position in tob index. Also ranked third in terms of number of active repositories on GitHub. This popularity itself has created a problem for Python because many of the hackers are targeting Python.
-
-- There's a misconception about security of open source software. Problem is when people start using unsecure third party packages. Bandit is a tool designed to find common security issues in the Python code. An insecure package will make your application vulnerable and prone to external threats.
-
-- Bandit comes with several plugins which you can use depending on which kind of application you have written. The next is safety checks your installed dependencies for known security vulnerabilities. You can also run the safety command for testing purpose.
-
-- SafetyDB is a database of known security vulnerabilities in Python packages. Samgrep is an open source static analyzer. Follow secure coding principles while writing code. Use tools to check vulnerabilities before using them in your projects.
-
 ## How to cite this talk
 
 Gajendra Deshpande, "Security considerations in Python Packaging", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_Gajendra_Deshpande_security_considerations_packaging

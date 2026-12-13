@@ -10,14 +10,6 @@ During the talk, I will introduce the main research work we did recently on chao
 
 For example, ChaosMachine provides unique and actionable analysis on exception-handling capabilities in production, at the level of try-catch blocks. TripleAgent combines monitoring, perturbation, and failure-obliviousness for automated resilience improvement, at the level of methods.
 
-## Key takeaways
-
-- My topic today is the application level chaos engineering in JVM. Almost 90% of the failures or bugs are related to exception handling mechanisms. I'm going to share some of our recent research work with you based on the GitHub rifle.
-
-- We could use chaos engineering to inject exceptions to trigger your system and see the abnormal behavior. But we could also combines some self healing techniques to evaluate. This is the core idea of failure oblivious computing. Some of them could provide more resilient behavior.
-
-- Almost 600 Java projects really use Docker in their source code base. For pops it's automated observability for dockerized Java applications. We integrate triple agent and other monitoring tools into the base image. Then for developers they can declare new base images which are augmented with this observability and fault injection features.
-
 ## How to cite this talk
 
 Long Zhang, "Application-Level Chaos Engineering in JVM", Conf42 Chaos Engineering 2020, January 23 2020. https://www.conf42.com/Chaos_Engineering_2020_Long_Zhang_jvm

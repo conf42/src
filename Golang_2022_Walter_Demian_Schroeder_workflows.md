@@ -12,16 +12,6 @@ Go is a very reliable technology that has an amazing performance that allows the
 
 Workflows with Go allow you to have all core functionality in Go and delegate the orchestration of business logic to a task flow that can be easily maintained and customisable for any business need.
 
-## Key takeaways
-
-- Andela has matched thousands of technologists across the globe to their next career adventure. Now the future of work is yours to create. Anytime, anywhere. The world is at your fingertips.
-
-- Today's business requirements are changing and need a great flexibility to adapt quickly with zero impact in the working ecosystems. But constantly new integrations along with the rapid updates making hard to maintain in the long period. Andela will explain today how can prevent these or at least mitigate this using workflows.
-
-- Using a workflows tool we can create a flow of the business process using existing microservices. It is possible to define each step of the process, have full visibility of what is happening and change it at any moment. Some workflows also allow the direct integration with other types of objects.
-
-- I hope this talk makes it more clear what a workflow is, why we are using this technology, and what is the potential of having in your solutions. If you have any questions here, my contact information. Thank you for joining and have a nice day.
-
 ## How to cite this talk
 
 Walter Demian Schroeder, "Go with Workflows", Conf42 Golang 2022, March 31 2022. https://www.conf42.com/Golang_2022_Walter_Demian_Schroeder_workflows

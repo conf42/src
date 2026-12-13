@@ -9,14 +9,6 @@ Video: https://www.youtube.com/watch?v=R8Y-dvN9enw
 This talk will focus on the existing vulnerabilities and downsides of using shared encrypted secrets to access key pieces of infrastructure programmatically using GitHub Actions and how you can greatly improve the security of your GitHub workflows. As GitHub Actions has matured as a product and more and more companies rely on it for their CI/CD workflows, an exposed secret in the repository can be the difference between a team being able to efficiently test/deploy code, and an infrastructure penetration nightmare. Allow your devops engineering team to sleep easier at night by replacing GitHub secret management with Teleport machineID, allowing your GitHub Actions workflow to manage infrastructure resources like Kubernetes clusters, databases and more, all without having to rely on shared secrets stored in your repository.
 The talk will include an overview of existing vulnerabilities, how Teleport MachineID rethinks automated infrastructure access, as well as a demo showing how you can control your Kubernetes clusters using GHA workflows without secrets while keeping a full audit trail and control of your workflow. Leave shared secrets behind in 2022 and enter the new year with Teleport MachineID, giving you, your engineers, and customers peace of mind.
 
-## Key takeaways
-
-- Kenneth Dumez: Why you should never use static shared secrets in GitHub actions. GitHub Actions allows you to centralize all of your integration and development testing workflows. Most organizations are just not equipped to deal with these leaks.
-
-- Using a solution like teleport machine id for GitHub actions. Instead of managing your access using long live credentials, you can instead use automated short lived certificates. This will make sure that you don't have to use any static credentials in your CI CD workflows.
-
--  teleport machineid can integrate with your GitHub actions workflows. It can reduce the risk of a hack through a leaked credential. Check us out on Slack at teleport slack. com. We have an open source and an enterprise version.
-
 ## How to cite this talk
 
 Kenneth DuMez, "Why you should never use static shared secrets in GitHub Actions", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Kenneth_DuMez_static_shared_secrets_github_actions

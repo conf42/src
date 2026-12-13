@@ -10,20 +10,6 @@ Can a Data Engineer be part of the domain team and implement the entire data lif
 After explaining DevOps best practices, DataOps best practices, and the Data Mesh paradigm, Agita will share her vision of how data teams can take advantage of them and eliminate dependencies by sharing lessons learned from her personal experience working in various DevOps and Data teams remotely and on-site.
 Agita is part of the Versatile Data Kit team and is working with the framework that automates the full DataOps lifecycle. She will briefly introduce the framework as part of this talk.
 
-## Key takeaways
-
-- Agita will talk about DevOps best practices and how they influence data ops mesh or data ops and data mesh concepts. She will provide an overview of each of these paradigms and explore how realistic it is to combine them. Also you will see some graphics that I made.
-
-- DevOps best practices are mainly focused on automation and collaboration. I'm going to combine everything that I just talked about into this data ops mesh concept. Then I will talk a little bit about open source projects and invite you to offer a little contribution.
-
-- When I finished with this three months in the first project, I got invited to another project that was basically infrastructure automation or orchestration with chef. What struck me the most in that project was that it was really focused on collaboration. I still believe it is possible to have the same level of automation of collaboration between people if these teams are really connected.
-
-- Data ops is DevOps, or data engineering equivalent of DevOps best practices. The idea is to speed up the data deployment while improving the quality. Data Ops lifecycle is similar to the DevOps lifecycle, but a little bit different.
-
-- Data mesh was invented by Jamaic Degani in 2019. It's a type of data platform architecture that leverages domain oriented and self service design. The result will bring the speed to the data driven projects to be as fast as possible with no dependencies. Two things can go wrong or possibly prevent data ops mesh from happening.
-
-- Open source projects are like versatile data kit. They deserve the visibility that is crucial for open source tools or projects to get more known and used and also to gain potential contributors. A little support or a little contribution, like giving a star can go a long way.
-
 ## How to cite this talk
 
 Agita Jaunzeme, "DevOps best practices for DataOps Mesh", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Agita_Jaunzeme_best_practices_dataops_mesh

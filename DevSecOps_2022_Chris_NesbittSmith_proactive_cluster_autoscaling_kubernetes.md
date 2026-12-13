@@ -8,24 +8,6 @@ Video: https://www.youtube.com/watch?v=AF2FjGTBRUQ
 
 TL;DR; Scaling nodes in a Kubernetes cluster could take several minutes with the default settings. Learn how to size your cluster nodes and proactively create nodes for quicker scaling.
 
-## Key takeaways
-
-- Kubernetes lets you scale infinitely, auto heal your cluster and so on. But how does the scheduler know how much memory and cpu a pod uses? Well, it doesn't, strictly speaking. You need to spoon feed this with requests and limits.
-
-- But that has actually only caused me a penalty in this scenario of $1,154. In effect, my company is in profit based on where it presumed it would be if it didn't have any auto scaling of about $15,000. Ultimately, this is an experiment to kind of play with and try and get your name on the leaderboard.
-
-- If we sized our machine correctly, we might be able to fit all of our workload in a node. So we've done some of the hard work for you in this space and created an instance calculator. With this I can tune and tweak the configuration of my nodes. Next live demo.
-
-- Samuel: What if we could always have at least one node that's ready for when you need it? To do this, we can create a placeholder pod that as soon as your workload comes along needing the resource, the placeholder pod becomes evicted. This will continue as you scale into further nodes, keeping you always one step ahead.
-
--  Kubernetes is not how it's designed to work in the same way. You need to give kubernetes as much information as you can in order for it to make the best decision. How does that work when we oversubscribing our vms in VMware?
-
-- A demo of how this works with autoscaling. On the left hand side, we can see the request per second that we're serving. And you can see my nodes can take up to four workload pods. How does this work in a more real worldish type scenario?
-
-- As the traffic builds up, that placeholder quickly becomes evicted and our workload pods become scheduled. Your plan is to always have extra capacity ready and waiting for your workload to require it. You can tune your workload in order to make sure that you're not leaving gaps.
-
-- I've been Chris Nesbittsmith thank you again for joining me today. Like subscribe, whatever the kids do on LinkedIn, GitHub, whatever you can be. Rest assured there'll be little to no spam since I'm much content.
-
 ## How to cite this talk
 
 Chris Nesbitt-Smith, "Proactive cluster autoscaling in Kubernetes", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Chris_NesbittSmith_proactive_cluster_autoscaling_kubernetes

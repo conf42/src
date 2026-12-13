@@ -12,14 +12,6 @@ In this talk, we’ll explore recent advances in object detection, comparing the
 
 This is aimed at a general audience familiar with Python. Knowledge of Computer Vision is a plus but not a requirement as we’ll introduce the necessary concepts. We’ll ground the presented model architectures and libraries on the task of object detection applied to aerial datasets and demonstrate that state-of-the-art methods are within everyone’s reach.
 
-## Key takeaways
-
-- Eduardo Dixo is a senior data scientist at Continental. He talks about object detectors using cnns and transformers applied to images recorded by datasets. Next we'll see some common CNNS based architectures like the faster RCNN and retinate.
-
-- The transformer was originally proposed as a sequence to sequence model for machine translation. But also it has found its way into computer vision and other tasks. Given large enough scale data, it can learn this from the data and perform on par or even surpassing the cnns.
-
-- The detection transformer is based on a CNN backbone. It has a fairly good average precision for large objects, but it is very small for small and medium objects. Similar approaches could also help improving the detection transformer further.
-
 ## How to cite this talk
 
 Eduardo Dixo, "Object Detection using Transformers and CNNs - A Drone Case Study", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Eduardo_Dixo_Object_Detection_Transformers_CNNs_Drone_Case_Study

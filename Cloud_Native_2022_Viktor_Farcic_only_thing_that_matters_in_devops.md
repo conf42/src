@@ -12,18 +12,6 @@ This session will explore the architecture and the critical ingredients needed f
 
 We'll combine tools like Backstage, Argo CD, Crossplane, and quite a few others into a platform that everyone can use, no matter their experience level.
 
-## Key takeaways
-
-- DevOps is about combining development and operations and enabling developers to be selfsufficient, to move faster. IDP or internal developer platform is a layer on top of the technology and the tooling that we already have. The aim is to free operations from doing mundane tasks.
-
-- And we need infrastructure and we need Arbec and a bunch of other things. Why not go into demos right away? I had five, six, seven slides prepared to talk about it. So let's go straight into those demo.
-
-- Let's say that I'm a developer and I want to have a cluster in somewhere. In my cluster there is a custom resource definition, or what we call in crossplane XRD or crossplane resource definition that is called composite cluster. All I have to do is push this manifest to git repository. The result from operational perspective can be this.
-
-- Argo CD already baked into that cluster and I can prove it to you. Let's say that it should be a backend application with database. Those let the details and the complexity into the hands of whoever is creating those crossplane compositions. Let Argo CD get it to the management cluster and let Crossplane do the rest.
-
-- Victor: What you saw in this demo was very brief, but probably gave you a glimpse of what you can do with Crossplane. Crossplane is open source. It was donated to cloud Native Computing foundation, CNCF, so you can use it freely. See you next time in the next conference or in my YouTube channel.
-
 ## How to cite this talk
 
 Viktor Farcic, "The Only Thing That Matters In DevOps Is...", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Viktor_Farcic_only_thing_that_matters_in_devops

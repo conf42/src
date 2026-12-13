@@ -10,14 +10,6 @@ Shaquille O’Neal is one of the most celebrated NBA players of all time — and
 
 Although that might win games and resolve incidents, it’s not setting your team up for sustained success. Attend this talk to understand why it’s time to pass the ball and learn three ways you can take fast action to get there today.
 
-## Key takeaways
-
-- Malcolm Preston talks about why instant heroes need to pass the ball. Most organizations have a handful of people who swoop in and save the day when a technical crisis arises. But are you truly setting your organization up for long term success by doing it for them every time?
-
-- In a post Covid world, most of us are working under further siloed environments. Take the first step toward formalizing an incident management runbook. Become an incidents commander and give the other team the opportunity to learn to expand their own skills.
-
-- Step three question the status quo. What does on call look like at your company? What tools are you using to manage your incidents? By helping our companies shift toward a better incident management posture, we can improve things for our customers, for our teammates, and for ourselves.
-
 ## How to cite this talk
 
 Malcolm Preston, "We can’t all be Shaq: why it’s time for the SRE hero to pass the ball and how to make it happen", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Malcolm_Preston_We_cant_all_be_shaq_pass_the_ball_make_it_happen

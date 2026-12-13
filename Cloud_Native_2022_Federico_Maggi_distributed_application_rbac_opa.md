@@ -10,16 +10,6 @@ Sooner or later, every business needs to design their data and API authorization
 
 In this talk we will present our journey of discovery for an efficient distributed solution leveraging OpenPolicy Agent, Go and other technologies, with everything running in the Kubernetes ecosystem.
 
-## Key takeaways
-
-- Distributed rogue based access control with open policy agent. Serei Komachi, senior technical leader at Miaplatform. We had to change our authorization model from simple session validation to using codebase access control. We will dive into technical problems we faced with using a stack based on CNCF technologies.
-
-- Airbux is introducing errorback into its Kubernetes platform. The company wanted to be able to filter data before they were retrieved from the database. How do we make it resilient enough to very high request volumes?
-
-- In order to integrate with OPA and Rego policies, our service has to gather a few information, bundles them together, and eventually run the policy evaluation. Having all the policies centralized in a single place allows us to define Orego functions to abstract complex logics.
-
-- So for real, the sky is the limit okay, now the talk is over. I leave you here some links the first one is OPA. The second one is a blog post I wrote for mia platform. I would really appreciate if you leave a feedback, so please scan the correct code and submit the form.
-
 ## How to cite this talk
 
 Federico Maggi, "Distributed application level RBAC with OPA", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Federico_Maggi_distributed_application_rbac_opa

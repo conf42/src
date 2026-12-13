@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=Ed6g6yFUE5E
 
 In this session, you will learn how to build a resilience model to create valuable hypotheses that enable you to maximize the value of your chaos engineering experiments.
 
-## Key takeaways
-
-- Resilience modeling guides teams to anticipate scenarios before they lead to incidents. Teams then prioritize these scenarios as hypothesis to test through experimentation. Experiments allows observation of controls to understand their effectiveness in detecting and preventing incidents. In this session, you will learn how to build a resilience model to create valuable hypotheses.
-
-- AWS has worked with numerous customers in North America, Latin America, Europe and Asia to anticipate incidents using the practices that I'm going to share with you today. Customers have probably avoided over 65 incidents if they had created a resilience model prior to going live.
-
-- In order to prevent what could go wrong with specific applications, we want to dive deeper into user journeys or system functions. Different workloads might be related to multiple different user journeys. This helps us understand what are the services within that critical path, and to exercise how that could fail.
-
-- An architecture diagram for an online storefront based on Kubernetes running in Amazon eks. What are the failure modes, what scenarios would cause the failure, and what controls are in place to mitigate these scenarios? With these hypothesis, you're able to design and run high quality chaos engineering experiments.
-
-- Gunnar Grosch: Please check out the new resilience space we have over at community AWS. We keep adding resources for how to build and operate resilient applications on AWS. I'd be happy to connect with all of you on social media.
-
 ## How to cite this talk
 
 Gunnar Grosch, "Enhancing Hypothesis Development Through Resilience Modeling", Conf42 Chaos Engineering 2024, February 15 2024. https://www.conf42.com/Chaos_Engineering_2024_Gunnar_Grosch_hypothesis_development_resilience_modeling

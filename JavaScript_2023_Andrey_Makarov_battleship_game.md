@@ -8,12 +8,6 @@ Video: https://www.youtube.com/watch?v=g6rL7r69ok8
 
 Develop a simple battleship game with react and node.js backend.
 
-## Key takeaways
-
-- Battleship game is a game for two participants in which player makes turns, calling or otherwise communicating the coordinates on the opponent map. Using react and socket IO we create a simple multiplayer game.
-
-- Let's make some little bit front end. We have boilerplate from yjs. Also we need to create function on click radio which set up a user's board and send to our back end event what we are ready to play. Basically we made a multiplayer multiplayer game.
-
 ## How to cite this talk
 
 Andrey Makarov, "Battleship game", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Andrey_Makarov_battleship_game

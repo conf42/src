@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=lpm2IK0N1nQ
 
 In this session, I will introduce you to What, Why and How of Chaos Engineering. I will dive deep into the principles behind Chaos Engineering and how to keep your micro services architectures up and running. How to apply these principles in the context of cloud applications using AWS Services.
 
-## Key takeaways
-
-- Kaios engineering focuses on operational excellence, reliability, and performance efficiency. Chaos engineering is a process of stressing an application by creating disruptive events and observing how the system responds to those events. More and more companies are turning to chaos engineering.
-
-- The AWS fault injection simulator, or FIS, is a fully managed service for conducting coyote engineering experiments provided by AWS. It allows you to test your systems for real world failures. FIS basically embraces the idea of blast radius and monitoring your blast radius.
-
-- How to build highly available fault tolerant systems on AWS. Set up kiosk experiments using AWS fault injection simulator. Create or cause a cpu stress as one of the scenarios you want to perform the experiments. Observe the impact of the resources from the cloud watch dashboard.
-
-- I invite you to start testing reliability of your systems using coyotes engineering techniques you've learned today. I'll share some resources in the next couple of slides that will help you on this journey. If you have not created an AWS account, this link will tell you how to.
-
 ## How to cite this talk
 
 Shirisha Vivekanand, "Building Resilience through Chaos Engineering", Conf42 Chaos Engineering 2023, February 16 2023. https://www.conf42.com/Chaos_Engineering_2023_Shirisha_Vivekanand_building_resilience

@@ -10,22 +10,6 @@ How to migrate your databases to the cloud or Kubernetes?
 How to create a distributed/sharding database system based on your existing monolithic databases?
 Find a solution to go cloud native and tackle the pain points and difficulties.
 
-## Key takeaways
-
-- Shista: How to upgrade your existing traditional databases to become a distributed one. He says you can leverage the distributed database system to have the higher performance. Shista: Sometimes I will post some articles about the open source on Twitter.
-
-- Today we will have the following topics we will talk. Let us dive into the distributed database system. How to make your favorite postgres or MySQL or SQL server or Oracle to become a distributed one. And then if we have time, I will introduce my demo show.
-
-- For SPCo, for big data or databases, all the new scenarios make us have the new definition about big data characteristics. The big data five v they are the value, veracity, volume, velocity and variety.
-
-- We cannot use one single databases or product to solve all of the issues, right? So generally speaking, we split the scenarios into two. One is about OLTP, that means or this kind of databases or productions. Why people want to adopt the new solutions at this point?
-
-- Use Apache sharding Sophia plus your existing favorite, MySQL, Postgres or Oracle. Solution can leverage your existing database cluster. It can help you consider how to move your databases into cloud.
-
-- Sharding Sophia is a lightweight GDBC driver for your Java application. It's deployed between your application and your databases. Shortening Sophia can help you do all of the encryption work and decryption work. Can be deployed anywhere thanks to cloud computing and storage architecture.
-
-- Sharding table is not a single table or standard table in a postgresql database. It's made up of many shards or many subtables or many physical tables. The demo show will include the following steps and I do it by myself.
-
 ## How to cite this talk
 
 Trista Pan, "Automatically shard and scale-out your traditional databases on Kubernetes for true digital transformation", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Trista_Pan_automatically_shard_scaleout_databases_kubernetes

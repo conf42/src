@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=kN1uhKzGsyY
 
 gRPC, an RPC framework developed by Google, allows you to build fast scalable APIs. In this talk, we will explore how to build gRPC APIs using Python. You will learn what gRPC is, when you should use it and how to build scalable APIs for your organization. No prior knowledge of gRPC is required.
 
-## Key takeaways
-
-- This talk will show you how to build fast, scalable APIs for your services. We will talk about the history of APIs, why you should use GRPC and some of the disadvantages of GRPC. And finally, we'll show how you can services front ends using GrPC web.
-
-- An API is just a way for a program to let other programs communicate with it. Modern web is hugely based on a set of different disparate services, all talking to each other via APIs. Apache Thrift and GrPC are fairly similar. GrPC seems to have won out in terms of adoption.
-
--  demo shows how to implement a GrPC server and client. Prodoc is a tool that ships with GRPC. You can use it to compile this protobuff file into code for a particular language. Once that's done, you can run this protoc command here.
-
-- In our protobuff file we had one method called Greet. Any server that we built has to implement this method here. Now we kind of need some sort of GrPC server to accept and serve clients. Because I use poetry I can basically just define a simple script to run the server.
-
-- Now that we have the server up and running, let's take a look at defining our GRPC client. The greeter stub is basically just a way to let the client know what methods it can call. Let's call it and see if it works. This project is available on GitHub.
-
-- GrPC allows apps to interact with incoming or outgoing GrPC calls. Unlike middleware, GRP interceptors can be on both the client as well as the server. Common use cases for interceptors are for logging, monitoring, authentication, validation. Now let's take a look at how we could services front ends using GrPC.
-
 ## How to cite this talk
 
 Aditya Mattos, "gRPC in Python. Build fast scalable APIs for your services", Conf42 Python 2023, March 9 2023. https://www.conf42.com/Python_2023_Aditya_Mattos_grpc_fast_scalable_apis

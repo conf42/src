@@ -13,18 +13,6 @@ We show examples of optimizing Kubernetes microservices for cost efficiency and 
 
 With the help of ML, SREs can achieve higher application performance, in days instead of months, and have a lot of fun in the process!
 
-## Key takeaways
-
-- The topic of this session is about a new approach SRE can use to automate performance tuning of system configurations leveraging machine learning techniques. You can enable your DevOps for reliability with chaos native.
-
-- System configuration are key for sres as they can really impact service performance, efficiency and reliability. Performance optimization is getting harder and harder these days. New approach should allow a full stack optimization, says CTO at Akamas.
-
-- SRES has a key role in the new automated optimization process. It defines the optimization goals and constraints and then lets the machine learning based optimization to automatically identify the optimal configurations. A configuration improving the cost efficiency by 77% was automatically identified in about 24 hours.
-
-- The goal for this use case is CTO increase the number of successful transaction processed by the Ad microservice. The SLO for this service is the average response time which should be kept no higher than 100 milliseconds. The best configurations identified by machine learning power optimization provides a 28% increase in transaction per second.
-
-- Tuning modern application is a complex problem that is hard to solve. Any traditional tuning approach cause a relevant toil for SRE teams. New approach based on fully automated machine learning based optimization. A huge improvement for rolexer is many thanks for your time.
-
 ## How to cite this talk
 
 Stefano Doni, "Let the machines optimize the machines: ML-driven automated performance tuning", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Stefano_Doni_MLdriven_automated_performance_tuning

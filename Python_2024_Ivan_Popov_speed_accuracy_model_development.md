@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=U7DS7PQWw4w
 
 When building a commercial ML model, it's crucial to contemplate not only its predictive accuracy but also its speed, as users won't patiently wait for results for hours. Let's delve into how to strike a balance between these parameters to achieve optimal business value and ensure high customer satisfaction.
 
-## Key takeaways
-
-- Ivan Popov will talk about balancing speed and accuracy in machine learning. The main factors that impact the model accuracy and speed are the complexity of the model architecture, the amount and quality of input data, and the hardware. In today's talk, he will give real world examples of this balance.
-
-- Get yourself a good data set with quality data and good labels. Data preprocessing is a part of model development where a lot of code is written. How to identify your model's needs you need to understand your business objectives.
-
-- Use numpy instead of pandas for data preprocessing. Feature selection is essentially the final step of data pre processing. By selecting the most important features and removing irrelevant ones, you can simplify your model and reduce the risk of overfitting.
-
 ## How to cite this talk
 
 Ivan Popov, "Balancing speed and accuracy in model development", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Ivan_Popov_speed_accuracy_model_development

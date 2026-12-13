@@ -10,18 +10,6 @@ The web is advancing at an unprecedented rate, and we should be taking advantage
 
 Most people think if they want to build an app they must build two apps for Android or iOS. The web has become so much more powerful in what we can do though. JavaScript frameworks allow developers to build powerful web app with a fraction of the time and resources of native apps. While tools like Ionic are allowing developers to make beautiful web apps that look and behave so much like native application with their UI and offline capabilities; so much so that users might not even tell the difference. Even cooler is now you can install apps from the web onto your phone like a native app. The web is advancing at an unprecedented rate, and you should be taking advantage of this.
 
-## Key takeaways
-
-- Michael Slotty is a web developer with a background in angular. Today's talk will cover concepts that are framework agnostic. Also include a little bit here and there about some framework specific solutions. Has a mass product. Check it out, hopefully you like it.
-
--  progressive web apps are web applications that provide a near native experience on mobile devices. When progressive web app criteria are met, Chrome will actually prompt users to add the PWA to their own home screens. Building a high quality progressive web application has incredible benefits.
-
-- In a lot of cases, this application isn't really doing what we need. Without the web app manifest file, it doesn't really meet the requirements for installability. There's other things about setting the address bar, theme, color, ensuring that the website still works with JavaScript disabled.
-
-- Lighthouse is an open source and automated tool for improving the quality of web pages. It's going two enable a PWA to load instantly, regardless of what the network state is. By pre caching key assets and resources, we can eliminate the dependence of the network. Introducing a service worker to your site can be super, super easy.
-
-- With the manifest in place, our app can now live like a native application on a user's screen. The application iOS fast integrated, reliable and engaging. If you guys want to check out the application, test it.
-
 ## How to cite this talk
 
 Michael Solati, "Building (Progressive) Web Apps", Conf42 JavaScript 2020, September 30 2020. https://www.conf42.com/JavaScript_2020_Michael_Solati_progressive_web_app

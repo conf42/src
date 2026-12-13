@@ -8,30 +8,6 @@ Video: https://www.youtube.com/watch?v=t6r3SgK-bDQ
 
 JJ will walk you through deploying a simple python application to Kubernetes/OpenShift. We'll start from the ground up, then get a complete automated build. The goal is to enable your developers to focus on code, not the infrastructure! It's a chance to see the power of OpenShift and why taking the time to learn cloud native development can get you the velocity you need.
 
-## Key takeaways
-
--  JJ Asghar is a developer advocate for the IBM cloud. You're here to see a simple python application deployed to Openshift or kubernetes. Let's see if we can do this under 20 minutes from soup to nuts.
-
-- Everything that's inside the container ecosystem is built off of something called a container. As you start getting more advanced into the container system, you need some way to orchestrate all of them. The underlying system of Kubernetes is open source, is run by the community.
-
-- Openshift is a containerization built on top of Kubernetes. It's actually four eight now there's actual enterprise support behind it. This is really important because it's no longer you have to build it. If you go whole hog into the openshift ecosystem, your developers will.
-
-- The next thing you need to know about is something called namespaces. Namespaces are extremely powerful inside of kubernetes. This is the way you can slice and dice your Kubernetes cluster. This allows you to do real performance testing, and there's actually huge benefits around it.
-
-- Projects extend the namespaces ecosystem into some really interesting isolated layers on top of it. You can actually leverage projects to be just like feature branches. Projects really are something that really do ramp up the Openshift ecosystem to help developers be successful.
-
-- The hardest thing in Kubernetes is something to understand about something called an ingress. This is the way you in kubernetes map all your pods to the different services. Inside of openshift they have something called routes. Routes actually extend the ingress so you don't have to worry about it.
-
--  Helm has become the de facto way to install applications to openshift and Kubernetes. Think of helm as just a package manager. It's very powerful and it's a very interesting project.
-
-- Next we have istio. Istio is in essence the service mesh. It allows you to have secure communication. You can actually trace communication between the containers. It's one of those things that you'll eventually get to inside of the Kubernetes ecosystem.
-
-- Knative is in essence the serverless platform on top of Kubernetes. It allows you to run those types of scale down to zero infrastructures. There's a lot more there, but it's good to know knative is serverless.
-
-- GitHub JJ Asghar cloud native Python example app. Most important part is being able to get this to talk to or deploying this to Openshift. They have built in webhooks for each build config.
-
-- IBM's John Jasgar shows you how to deploy to openshift in under 30 minutes. You can have liveliness checks inside of it, so if you have applications that take a while to start. There's other ways to extend it to do testing before releasing to the production environment.
-
 ## How to cite this talk
 
 JJ Asghar, "Deploying a simple Python app to Kubernetes/OpenShift", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_JJ_Asghar_deploying_simple_app_kubernetes_openshift

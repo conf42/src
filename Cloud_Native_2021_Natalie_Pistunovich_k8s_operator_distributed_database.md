@@ -24,14 +24,6 @@ Due to its stateful nature and the type of workloads that are usually handled, c
 
 In this talk we’ll cover the steps we took to plan and execute and the challenges we faced and share the best practices.
 
-## Key takeaways
-
-- Natalie Pistunovich will talk about the Kubernetes operator that we built at Aerospike for a distributed database. It's the first time that I'm speaking in a conference in such a format of a YouTube stream. If you learned anything interesting, please tag me.
-
-- Kubernetes operators are clients of the Kubernetes API. They act as controllers for a custom resource. The operator pattern is used for automating repeatable tasks. It is used to take the human out of the equation, because doing such things is boring.
-
-- The Kubernetes operator is driven by a single custom resource CR. Manages all the things lifecycle management, database cluster scale up and down, server version upgrade and downgrade. Next challenge is changes during a rolling update. How not to wipe data twice?
-
 ## How to cite this talk
 
 Natalie Pistunovich, "Building a K8s Operator for a Distributed Database", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Natalie_Pistunovich_k8s_operator_distributed_database

@@ -8,24 +8,6 @@ Video: https://www.youtube.com/watch?v=iMAWioCq80k
 
 Everyone wants to put tests into the release pipeline, but no one wants to wait hours for them to finish. In this talk we will discuss multiple options for adding dynamic application security testing (DAST) to your CI/CD, in ways that won’t compromise speed or results.
 
-## Key takeaways
-
-- Das is a dynamic application security testing tool to a CI CD pipeline. Batman says it's too slow. Tanya Janca wants to talk about how we can add Das without losing friends.
-
-- Tanya Jenka is the director of developer relations and community at Bright. She is also known as she hacks purple, which was acquired by Bright. Jenka wrote a book called Alice and Bob Learn Application Security. She's currently writing her second book about secure coding.
-
-- Insecure software is causing breaches, data breaches all over the world. Security folks working in a DevOps environment have to follow their rules. They want to test from multiple angles, not just one. And then lastly, they want to have bugs fixed as soon as possible.
-
-- DevOps is a more modern way to build software. It focuses on automation, efficiency, accuracy, and creating rugged software. Not all security testing needs to be in the pipeline.
-
-- You don't have to put everything in a CI CD to be doing DevOps. refine your scope using a Har file. Uncheck any box for a technology you're not using. Every bit of speed helps.
-
-- You could do scheduled automated regular scanning. Another thing you can do is do a one off or a manual scan. Other types of security tests I'd like you to think about are static application security testing. Just one tool is not enough. You need more.
-
-- It's really important if you're going to put an app on the Internet that you do security testing. Dynamic testing in a pipeline must be fast and it must be accurate. Other types of testing are still needed to find as many vulnerabilities as possible.
-
-- Tanya Janca: I would like to invite all of you to join the we hack purple community. We have a whole bunch of free courses about application security. Every Monday on Twitter I use this hashtag, cyber mentoring Monday to help people find professional mentors.
-
 ## How to cite this talk
 
 Tanya Janca, "Adding DAST to CI/CD, Without Any Losing Friends", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Tanya_Janca_dast_cicd

@@ -10,26 +10,6 @@ The solution describes the best practices and available services in the AWS Clou
 
 The seamless aspect of the solution refers to the effortless and trouble-free transition between the different means of support: chat with an Artificial Intelligence (AI) powered bot, live chat with an agent or phone support. From this unified solution access Customer Relationship Management (CRM) data and knowledge base information and route the call / chat based on ML Churn / Sentiment prediction within Amazon Connect.
 
-## Key takeaways
-
-- Session on seamless customer service with Amazon Connect and Alexa. How AI ML could help to improve the customer experience. How to perform data driven and personalized customer services. How Amazon came to market with a simple to use omnichannel cloud contact center offering.
-
-- Cox Communications Alexa customer services. In the background we use the Amazon Alexa NLP bot to process the customer through custom security checks. And if the customer wants to speak to an agent, we seamlessly transfer this customer to an agents.
-
-- Alexa app user or customer can come in via phone call or customer chat. Using an AI service in the background, Amazon Kendra is able to provide that information to agents. Your monthly phone bill will cover the cost of your plan and additional services.
-
-- Customer service is a key to a success of any business. Customer needs to receive the right support at the right time. A happy customer is more likely to recommend your business to the others. Amazon Eptune helps you build that relationship mapping between the right customer to right agent.
-
-- "I was just wondering, trying to see if 75 g package is something I should be using and what's the rate and see if that's something going to work for me "
-
-- What do you see yourself using this for? Is this a personal use or is this for a business use case? I normally work from home and I've got two kids who are normally on their tabs watching YouTube. What we did here, we looked at how the customer agent was presented with information. It converted that inquiry into a sales.
-
-- An unhappy customer who is looking to leave the service. We have an offer available for you for a 30% discount for can entire year. I'm going to escalate this to our technical team and we will have somebody from the technical team reach out to you straight after this call.
-
-- We build a three dimensional relationship with the customer to see customer to sentiment, customer to product and customer to spend. And then we then pair up the agent to the customer call to be able to better serve that customer. AWS far AWS converting the inquiries to sales goes at the same time.
-
-- We looked at the Amazon Connect, the first truly omnichannel cloud contact sensor. How our customers are using it to deliver dynamic, natural and personalized experiences at call using ML technologies in the background. Thank you for tuning in and thanks to conf fourty two team for opportunity.
-
 ## How to cite this talk
 
 Asif Mujawar, "Seamless Customer Service with Amazon Connect and Alexa, using AI / ML", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Asif_Mujawar_Seamless_Customer_Service_Amazon_Connect_Alexa

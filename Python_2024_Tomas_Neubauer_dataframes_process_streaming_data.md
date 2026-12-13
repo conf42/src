@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=u0HmjJZe8jk
 
 Introducing an open-source library in Python: Quix Streams. It solves all the complexities of stream processing in a cloud-native package with a familiar Pandas DataFrame API interface and lets you work with streaming data similarly to static data in your Jupyter Notebook.
 
-## Key takeaways
-
-- Today I want to talk about open source library quickstreams and how to use it to process streaming data in Python. Before Quix, I worked in McLaren and I was leading a team that was connecting f one cars to factory. To demonstrate the theory in practice, I will build a real stream processing pipeline in visual studio code.
-
-- You want to use streams processing if you're either getting lets of data or you want to react to that data fast, seconds, not minutes, hours or days. There are two options to choose from: using client libraries or full fledged stream processing framework like fling or spark.
-
-- Using Quickstream's library to process real time data in a broker. Here are the QR codes for GitHub. If you want to try to build a whole pipeline in the cloud, you can sign up for a free tier. I hope you enjoyed this talk.
-
 ## How to cite this talk
 
 Tomas Neubauer, "Streaming DataFrames: A New Way to Process Streaming Data in Python", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Tomas_Neubauer_dataframes_process_streaming_data

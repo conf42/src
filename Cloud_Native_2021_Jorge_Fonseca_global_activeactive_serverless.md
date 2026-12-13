@@ -12,14 +12,6 @@ In this session, you will learn how to improve customer experience on your globa
 
 See how to use path-based traffic routing to allow for gradual migrations of legacy API operations, how to route requests based on network latency, how to separate reads from writes with CQRS, how to use a Lake House to support multiple data-access patterns while keeping them in sync between regions, and how to simplify the complexity of deploying and maintaining a global active-active architecture by using serverless orchestration across regions.
 
-## Key takeaways
-
-- Organizations today are looking to become more agile so that they can innovate. One of the main factors impacting global applications is the end user network latency. Having locally available applications and content is becoming more and more important. But building and successfully running a multiregion active active architecture is hard.
-
-- The goal is to have our applications deployed to several regions across the globe. These regions will communicate through interregional secure connections. The next step is to keep the data in sync between the AWS regions. There are at least two approaches for this cross regional data replication.
-
-- Our last step is to ensure data consistency across the data persistence layers of the application's microservices. This is a failure management pattern to coordinate transactions between multiple microservices in AWS. There are some additional resources around multi regional architectures at AWS for you to explore.
-
 ## How to cite this talk
 
 Jorge Fonseca, "Global Active-Active Serverless", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Jorge_Fonseca_global_activeactive_serverless

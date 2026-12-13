@@ -8,30 +8,6 @@ Video: https://www.youtube.com/watch?v=FFK3vTiZeaE
 
 In an age where serverless is the buzz and Kubernetes reigns supreme, Karan dives into the revolutionary Knative—a game-changer in serverless Kubernetes platforms. Discover the transformative potential of Knative in modern DevOps and uncover the roadmap to next-gen serverless deployment.
 
-## Key takeaways
-
-- With Kubernetes we will be diving deep into what is serverless. How we can leverage this tool to create serverless applications. Contrary to popular belief, serverless is actually a misnomer. It makes it very easy to maintain and scale in the long run.
-
-- I will not be going deep into the entire Kubernetes architecture. I will just be covering some of the core building blocks that we would be using in the demo part of this talk. Towards the end we will be exploring how to use knative and how we can create our very own serverless infrastructure.
-
-- Knative is an open source serverless computing platform written in Go for kubernetes. You can create your very own serverless infrastructure right within your Kubernetes setup. In some cases using this tool may be better for you than using a serverless offering provided by your cloud provider.
-
-- First is Docker, then the next tool required is kind, which is basically Kubernetes in Docker. The last tool that is required is the knative client. I'll be going over the installation instructions in the demo part for a macOS operating system. If you are on a different system, you can scan the QR code.
-
-- You need three tools. One is Docker, second is kind, and third is knative client. I'll be going over how you can install knative on Mac operating system. Once both of these commands have successfully executed on your system, you can run the following command which is kn quickstart kind.
-
-- The first thing that I like to do in order to see what all has been installed in my cluster is to get all the namespaces. So eventing, serving and courier system, as I'd mentioned earlier, we would only be going over the serving component. Now we can jump into installing our first serverless application.
-
-- You create your serverless applications using YAML files itself. This is a very similar file that we would be creating for normal Kubernetes applications. Next command that we can run is the KgetksVC command. It is a custom resource definition created by the knative client. This lets us create our first serverless application.
-
-- There is this neat tool called hay, and this tool essentially allows you to load test any application. Basically what it is doing is it will load test our application for roughly 10 seconds. In total it was able to run 4390 requests per second.
-
-- A minimum number of pods can be specified to avoid the cold start problem. This is how you can customize your serverless service. There are a lot more things you can do, and I just wanted to show you how to do it.
-
-- All right, so we are towards the end of this talk. Before we conclude, I would like to recap all the things that we covered. We looked at the serverless architecture and how those problems can be addressed. And lastly, we jumped into the demo where we saw knative in action.
-
-- I would like to thank Conf 42 for having me here and giving me this platform to talk about the things I love. If you want to reach out to me, if you have any questions, you can do so through the links provided on the slide here.
-
 ## How to cite this talk
 
 Karan Jagtiani, "Beyond Traditional DevOps: A Dive into Serverless with Kubernetes using Knative", Conf42 Kube Native 2023, September 28 2023. https://www.conf42.com/Kube_Native_2023_Karan_Jagtiani_devops_serverless_knative

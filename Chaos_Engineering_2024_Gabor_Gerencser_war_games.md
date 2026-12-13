@@ -8,24 +8,6 @@ Video: https://www.youtube.com/watch?v=cN5n-D7XKjw
 
 Chaos engineering war games is a potent tool to drive resiliency goals. We conducted several war games to prepare for the unexpected. This presentation serves as an introduction to chaos engineering war games, offering a collection of lessons learned to assist organizations in jump-starting their war gaming initiatives.
 
-## Key takeaways
-
-- Gabor Gerencser: Chaos Engineering war games can help prepare your organization for random events. He says it's not just about the war games, it's about spreading the word about Chaos engineering and its benefits. Ultimately, chaos engineering war games help teams build confidence in their ability to respond effectively to unexpected challenges.
-
-- It's crucial to convince stakeholders that chaos engineering war games are an effective way to enhance organizations resilience. War games underscore the importance of war games in improving accessibility and availability, thus increasing customer satisfaction and revenue. While chaos engineering isn't cost free, it benefits outweigh the expenses.
-
-- There are two main categories, the tabletop exercises and the environment based war games. Tabletop exercises are an easy way to get started with chaos engineering War games. The more complex war game types requires dedicated environments and longer duration.
-
-- The gamification is super important. You can introduce like monopoly tide shuns cards to introduce chaos into the Chaos War games. For tabletop War games you can use tv fish show formats to make it more interesting. Just make sure that you keep it safe and keep it fun as well.
-
-- We began with tabletop war games, which proved to be effective and quick method for identifying obvious issues. From there we progressed to more complex war games. The more complex the exercise, the more costly it will be to run. Keep it simple, just pull a cable.
-
-- Start with common resilience scenarios. Fix first and then test it. As you learn about the war games, you increase your knowledge. The whole war gaming needs to be production like to prepare your team to handle production incidents. Keep the exercise straightforward and realistic.
-
-- One of the most important side of war games is the participant. Their knowledge, skills and readiness determines how well an organization can handle unexpected events. To set goals it's essential to consider both business and technical goals.
-
-- Nearly the final topic delivering results it's important to identify your improvement areas. Clear communication of the effort, findings and result of war games is important. Continuous improvements are essential to maintain resilience and effectiveness.
-
 ## How to cite this talk
 
 Gabor Gerencser, "Chaos engineering war games – prepare for the unexpected", Conf42 Chaos Engineering 2024, February 15 2024. https://www.conf42.com/Chaos_Engineering_2024_Gabor_Gerencser_war_games

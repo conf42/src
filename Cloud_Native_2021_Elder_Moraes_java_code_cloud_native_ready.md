@@ -14,26 +14,6 @@ How can your code be ready? Can the Java ecosystem help you?
 You bet! With the new Java release train, the latest MicroProfile updates, the orchestration of Kubernetes, and the modernity of Quarkus, you can turn your code cloud-native right now.
 This is the best time ever for cloud-native with Java! And this 100% practical session will help you to get ready to apply all those technologies to your code today.
 
-## Key takeaways
-
-- Audrey Morice will give you the session, your Java code called native. Everything that I'm going to show you starting from now, is based on live coding sessions and live coding.
-
-- OC project Blue Green Canary is a demonstration of cloud native applications. It's a layer that you can have on top of your application that will handle all the traffic. One of the main aspects of cloud. native application is that you should be able to make changes without downtime.
-
-- Elder Moraes is a developer advocate for Red Hat. He uses Java cloud native microservice containers kubernetes. He is also the author of the Jakarta e cookbook. His mission is to help Java developers build and deliver awesome applications.
-
-- I'm connected to a Kubernetes cluster that is hosted on the cloud, in this case on AWS. Let me just check this namespace is clean so we are able to move on. Amazing.
-
-- A Java application using Quarkus will give me a lot of productivity. Every change that I do in this application will be hot deployed. My intention here is to give you a bigger picture of all the possibilities that we have with Java in the cloud native world.
-
-- Today I change here to fruit. Fruit, wow it's there, it's working. And now I will change my fruity resource in order to use our new rest client. As I said, I will not deep dive into too much details to save time and show you much more stuff.
-
-- Using rest client I'm able to connect with remote applications and get some data. Now I'm adding some health shack features to my application. Now let's add some metrics. Here we add the quarkus micrometer. Let's see if it will work without.
-
-- We will work with fruits, then with beer, now with wine. We will keep doing reactive approach, but right now using reactive streams with Kafka. If everything is working, we should be able right now to call our application. If not, we will sometimes took some time to connect to the revolt application.
-
-- This was our call time so I would like to end just sharing with you those QR code and this URL from developers Redhead. com. We share a lot of content about Java containers, microservice, kubernetes. All free, all open source. See you next time.
-
 ## How to cite this talk
 
 Elder Moraes, "Your Java code Cloud Native ready: a live experience", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Elder_Moraes_java_code_cloud_native_ready

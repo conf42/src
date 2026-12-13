@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=gnWkTtprFsc
 
 By the end of this talk, attendees will have an understanding of how to use Go to manage Kubernetes objects, it'll take them through the first steps of cloud-native development . which might inspire some great minds to build Go-powered Kubernetes tools or even more.
 
-## Key takeaways
-
-- How to create different Kubernetes objects using the Go programming language. How to connect to our cluster from our go application. managing resources controllers and operators operator hub. I'll do my best to cover each of these topics within our limited time token.
-
-- What are client to go Kubernetes API and DBI machinery? Kubectl is the official client to the official Kubernets client. Ebay machinery is like a collection of utilities used to help us interact with Kubers Ebi. Let's see how it works.
-
-- So next thing we want to do is to create a deployment similar to creating boot. Gonna be the template, gonna be here template core v one template. Then within our template we wants to add our aspect like containers similar to our bot above. Finally, print out our deployment print line deploy result.
-
--  Kubernetes supports crds or custom resources definition which way we can develop our own resource. What we want to do next is to create a custom controller. The custom controller give us or example which we use to interact with this resource.
-
-- After that you would have your operator which lead us to the final part of our session with which is operator hub. You will find many operators here, some of them like search manager. With that being said, I hope you enjoyed this session and thank you for watching me to the end.
-
 ## How to cite this talk
 
 Mohamed Abdelrhman, "Go for Kubernetes", Conf42 Golang 2024, April 25 2024. https://www.conf42.com/Golang_2024_Mohamed_Abdelrhman_kubernetes

@@ -22,22 +22,6 @@ Web components have matured significantly over the last several year and are def
 
 [MDN](https://developer.mozilla.org/en-US/docs/Web/Web_Components)
 
-## Key takeaways
-
-- Andrew Desmarais: Every line of front end code is tech debt when it's written in a framework. He would encourage you to rewrite it using web components. Web components have great style encapsulation built in. They also have some of the greatest documentation on the web.
-
-- Web components are a combination of a few different pieces of web technology. Custom elements allow you to define your own HTML elements. slots allow consumers to bring their own content into your components. templates are just for faster render times.
-
-- Shadow DOM provides beautiful style encapsulation. The next one is slots, and this allows components to take advantage of consumers providing their blown content. MDN really is some of the best documentation we have on the web. Is web component devtools really enterprise ready?
-
-- If you're writing native ESM, you can deliver your ESM directly to the DOm using a script tag. And then your markup is, well, it's just markup. All the major modern browsers support it. Is it really well supported?
-
-- Using basic string concatenation we can get through with 99% of what we really want to accomplish. If you really want some advanced rendering, we can go with a really thin and small library, something like lid HTML. And once again, if you want something that feels a little bit more fluent, then you can use lit HTML.
-
-- Vodin has a router that's a standalone router. It gives you a lot of the features that you're used to getting with a framework. One of the biggest features is lazy loading of JavaScript bundles. It's much simpler because of the SAS rollup plugin.
-
-- State management is the last big one. I really like to keep the kiss principle in mind, keep it super simple. If you're using GraphQL, you can always use Apollo for that. I hope that you'll choose web components as your way to build your next application.
-
 ## How to cite this talk
 
 Andrew Desmarais, "Build your next app with web components!", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Andrew_Desmarais_app_web_components

@@ -10,18 +10,6 @@ Progressive Web Applications are the state of art of modern web solutions. With 
 
 In an increasingly mobile first world, optimising the time to load of web pages can be the success of our business. In this presentation, we’ll focus on how to ensure that our apps are fast, native-like and able to provide a truly seamless experience, delivering a unique experience to our users.
 
-## Key takeaways
-
--  progressive web apps can bring a lot of functionality and feature to our projects. Building a progressive web app is much cheaper than a native app. The used memory on the device is much smaller compared to a native apps. In this session we will see how it's possible to build such an application.
-
-- Workbox is a set of libraries and node modules that makes very easy to cache assets and to create or implement caching strategies. Demo shows how easy is to create a progressive web app starting from an angular project.
-
-- There is no network response or payload going back and forth while the search API for the cat image just comes back. We can provide the data even though we are offline from the cache. This is to show how easy is to create a progressive web app with very few steps.
-
-- Cloud Firestore is a NoSQL database that provides also offline storage. All requests that we ship will be cached by cloud firestore and will be saved locally. Not only it's possible to access this data while offline, but also to interact with it.
-
-- Before concluding, I would like to give you some links that might stimulate further your interest for progressive web apps. PWA Rocks and Upscope is a kind of media or application gallery where you can find a lot of samples of progressive apps. If you have questions please contact me in Twitter or just follow me if you are interested to get updates.
-
 ## How to cite this talk
 
 Francesco Leardini, "Offline web apps don't exist anymore!", Conf42 JavaScript 2020, September 30 2020. https://www.conf42.com/JavaScript_2020_Francesco_Leardini_offline_web_apps

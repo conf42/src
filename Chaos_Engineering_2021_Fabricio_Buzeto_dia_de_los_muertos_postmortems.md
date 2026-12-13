@@ -11,12 +11,6 @@ I've been developing software for the past 20 years and managing teams for over 
 Postmortems are a well-established way to document the history of a project, especially when things break or don't go as planned. Most teams have a hard time keeping up with it. Among those who do, to get value out of it is also another challenge.
 Let me share how my team brought postmortems as part of our process. By not only making it a must-have when handling emergencies but also celebrating it we transformed it as a tool for team bonding. Also, bringing postmortems as an onboarding tool to newcomers. To finish, I'll share two occasions where our postmortems helped us avoid issues and paid themselves.
 
-## Key takeaways
-
-- Fabricio: I think we can do more with postmortems in the tech community than we are using today. He says we are always focused on the failure part, but there is more for us to extract from it. Fabricio is the CTO at BXBlue.
-
-- A post mortem is a process used to identify the causes of a project failure. It's a tool for recording the history of a company, of a product, the tasks and the moments that were shared. Here are some techniques that you can use to improve on your postmortems.
-
 ## How to cite this talk
 
 Fabricio Buzeto, "Día de los Muertos - Postmortems that saves lives", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Fabricio_Buzeto_dia_de_los_muertos_postmortems

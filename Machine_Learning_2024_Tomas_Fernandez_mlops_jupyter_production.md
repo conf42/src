@@ -9,16 +9,6 @@ Video: https://www.youtube.com/watch?v=bddiQ21qrKY
 Taking a model from Jupyter to a production application is not a trivial task.
 In this short talk, we cover the whole process, starting from a Jupyter Notebook and finishing on a deployed model on HuggingFace.co. We'll be using open-source and free services only.
 
-## Key takeaways
-
-- Tommy Fernandez: How to take a model from Jupyter notebooks and deployed in production in a safe and automated way. Why use mlops? First, because automation means there's less work for us to do. Also provides consistencies because we track everything that goes into the model.
-
-- So I'm going to run script. The script unpacks and once it's unpacked DVC will cache. Every one of these images which are located here are going to be stored in the DBC cachet. They are then linked back into my working directory.
-
-- We're going to add a train stage that will fine tune a convolutional neural network. The test file loads some images from Wikipedia and loads the model and tries to run the prediction. All of this is tracked using metadata in our git repository. The whole process took about 15 minutes.
-
-- We can use any continuous integration product. We just need to push our changes into the git repository and let the A CD system take over, drain and deploy for us. Once I run the continuous integration pipeline and continue deployment pipeline, I have the application running on hiking face.
-
 ## How to cite this talk
 
 Tomas Fernandez, "MLOps: From Jupyter to Production", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Tomas_Fernandez_mlops_jupyter_production

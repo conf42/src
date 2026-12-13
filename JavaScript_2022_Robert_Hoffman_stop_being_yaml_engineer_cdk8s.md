@@ -12,20 +12,6 @@ With most tools for Infrastructure as Code, we describe our infrastructure in a 
 
 This talk gives an overview of this alternative approach to IaC and answers some of the most burning questions: Can we finally get rid of tons and tons of YAML and JSON files? What are the pros and cons of coding instead of configuring? What tools can we use, what are their differences? And most importantly, do they help us to build infrastructure like a boss without 30 years of experience?
 
-## Key takeaways
-
-- Instead of being a YAML engineer, you can be a software engineer by writing real code with the help of the cloud development kit for Kubernetes called cdks. You can use Python, JavaScript, typeScript, Java and go. Use cdks everywhere, so it's not something that only works in the cloud.
-
-- You need the CDKs CLI, and there are multiple ways to install that CLi. There's a built in command that helps you to scaffold an application skeleton. You can also reference custom resource definitions. The next step is actually coding what you want to deploy.
-
-- Using typescript, cdks can create standard Kubernetes manifests in Yaml. You can then give them to Kubectl apply and it will deploy that stuff in your cluster. Now you could publish this as a code package.
-
-- CDKs plus is an extension to the basic cdkates library. It exposes a number of high level handcrafted APIs that make it even easier to create and wire up multiple Kubernetes objects. By using code, we can make the code more readable and clearer.
-
-- CDks just creates vanilla Kubernetes manifests. You can mix and match existing tools. There are multiple ways to interact with the community. CDK day is a community event where you can learn all about the whole CDKs ecosystem.
-
-- Using programming languages to define your Kubernetes deployments. Let me know what experience you had with that when you tried it out. You can reach me on Twitter and you can find me on LinkedIn. Thanks a lot and have a great day.
-
 ## How to cite this talk
 
 Robert Hoffman, "Stop being a YAML engineer, be a software engineer with CDK8s", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Robert_Hoffman_stop_being_yaml_engineer_cdk8s

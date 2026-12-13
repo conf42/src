@@ -32,30 +32,6 @@ These two practices seem to contradict each other, but is there a way to achieve
 * Going above and beyond just writing some documents.
 * Making things run like a clockwork, while self sustaining!
 
-## Key takeaways
-
-- Failure and what you do with it can have a transformational effect on your organization. Do you blame people up, ignore indicators of underlying problems, and continue business as usual until the next crisis occurs? Or do you encourage feedback and try find ways to transform failures into learning opportunities?
-
-- What's a good postmortem? Why is it important to write them? Also how well written postmortem culture be an effective tool to influence culture around you. Towards the end, I'll cover some possibilities around what you can do after you've written a bunch of good postmortems.
-
-- I am currently a program manager at Google within site reliability engineering. By education, I'm an electrical engineer and Bollywood dance instructor. I love traveling and I love food. 2021 looks very optimistic with respect to vaccines and hopefully some sort of normalcy.
-
-- Postmortem culture can address a variety of failures for personal growth, growth of others, encouraging accountability, sharing knowledge and best practices. It can also be a very effective tool for leadership to be transparent about popular decisions. Introducing such a culture can seem intimidating at first, but making this change incrementally is possible.
-
-- A postmortem is a written record of an incident, its impact actions taken to mitigate or resolve it, the root cause, and then the follow up actions to prevent the incident from reoccurring. Teams need to define postmortem criteria before an incident occurs. Writing postmortem should ideally be looked at as a learning opportunity for the entire company.
-
-- Have some predefined postmortem writing criteria. What matters are that these criteria are defined in the first place and periodically revisited. A solid understanding of your own self will guide you to know when to write a postmortem.
-
-- If not written well, a postmortem can be counterproductive to your culture. Human nature makes accepting failure very difficult. The best practice to combat this fear is to keep your postmortems blameless.
-
-- A better way to express the gravity of the situation would be to gather facts and document them objectively with metrics. phrases such as disaster or of course, that happened add absolutely no value to your document. What it does is erode psychological safety and make your culture toxic.
-
-- Leaders can start writing a few postmortems yourself. Use this wealth of knowledge as training material for future leaders. Create a culture of rewarding people for doing the right things. Reward closure of postmortem action items.
-
-- The next big stretch goal could be creation of tools to aggregate these postmortems and identify common themes and break for improvement across product boundaries. Without intentional nurturing, any sort of culture can ultimately fizzle out.
-
-- The cost of failure is education. Focus on these system, not the people. Keep your postmortems blameless. When written well, acted upon and widely shared. Can be a very effective tool for driving positive cultural changes.
-
 ## How to cite this talk
 
 Pranjal Deo, "Blameless Postmortem Culture", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Pranjal_Deo_postmortem_culture_blameless

@@ -8,22 +8,6 @@ Video: https://www.youtube.com/watch?v=RsGZudfRbio
 
 Quality assurance is a crucial pillar of DevOps. It is essential to understand its real value and ways to ensure its effectiveness. Beyond measuring coverage, let's explore various methods to evaluate the effectiveness of testing. This discussion aims to emphasize the importance of QA and doing it correctly
 
-## Key takeaways
-
-- In this session I want to talk about the importance of quality assurance in DevOps principles. DevOps is trying to bring development activities and operations together or close to each other as much as possible. As quality assurance we want to contribute to the product or the project goals.
-
-- The role of quality assurance is to ensure we are developing functionalities which will meet customer expectancies. Whenever we have a new release candidate, there will be some potential risks or vulnerabilities. This would be possible only with an automated quality assurance process set.
-
-- The products that we are testing are really complex and complicated, right? Because they are deployed in different platforms or execution environments. Our quality metrics can be categorized in two fundamental groups, the speed and the reliability, or the quality of our features. We will discuss these two categories in detail.
-
-- Execution of test cases is directly affecting the delivery time. Even the reliability is affecting our test execution time. Why do we have even the false alarms or the silent horror cases in our test environments or test frameworks?
-
-- The second aspect of the quality assurance activities is effective testing. We might have some escape bugs or escaped issues which were not found in our testing activities but just reported from the production environments. To avoid these kind of issues, embracing different test design techniques can be a good approach.
-
-- Lets discuss the quality assurance improvements that we can do to contribute or bring value to the product perspective. One of the first metrics set from the quality perspective is the issues or the bugs that we have. We can transform them into some visual graphs or charts and monitoring dashboards.
-
-- So to sum up, we tried to discuss the role or the importance of quality assurance in DevOps practices. We discussed how we can support fast delivery in terms of the execution speed. And eventually, we discussed importance of continuous monitoring to continuously get some insights about potential improvements.
-
 ## How to cite this talk
 
 Mesut Durukal, "Quality Assurance as a DevOps Touchstone", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Mesut_Durukal_quality_assurance_touchstone

@@ -8,24 +8,6 @@ Video: https://www.youtube.com/watch?v=0UMmAvQm_H8
 
 The easy way to build and scale machine learning apps.
 
-## Key takeaways
-
-- David Kjerrumgaard will talk on how to build machine learning enhanced event streaming applications with Java. We'll start with why Apache Pulsar is a great fit for event driven microservices. What enhances event drivenmicroservices to include a machine learning element to it?
-
-- Event driven architecture is a completely decoupled system in which microservices independent systems communicate with one another asynchronously by exchanging events between them. You can couple the microservices philosophy with decomposing applications in very small pieces.
-
-- Apache Pulsar was founded originally in Yahoo in 2012. It was designed to be a cloud native messaging and event streaming platform. Why is it a good fit for event driven microservices?
-
-- Pulsar is designed to run in cloud environments, more containerized environments. It can take advantage of features like stateful sets to automatically restore state if one of the instances goes down or to scale up automatically dynamically. It's a pluggable architecture. You have a lot of choices on what you want to use.
-
-- Pulsar functions are a serverless computing framework that runs inside Apache Pulsar itself. They're designed for lightweight stream processing. They excel at basic use cases that don't require the complexity of full stream processing engines. They can also be deployed as Kubernetes pods.
-
-- Pulsar functions SDK software development kit that includes an API. Supported for all three languages, and it provides a richer set of API for doing interesting things. Also supports retention of state within pulsar functions. Third party libraries for machine learning specifically for this use case.
-
-- There are two maven modules within this repo. The first is a Java based microservice that will be using the machine learning model to perform a sentiment analysis on raw tweet data. The second is a tweet simulator that will publish data out for us. We will use these modules for deployment in a minute.
-
-- So now let's pivot and start generating the source data. Let's create a pulsar client to consume. Now let's start creating the pulsar sentiment analysis function. And shortly we'll start seeing the tweets coming in one by one.
-
 ## How to cite this talk
 
 David Kjerrumgaard, "Build ML Enhanced Event Streaming Apps with Java Microservices", Conf42 Machine Learning 2023, May 18 2023. https://www.conf42.com/Machine_Learning_2023_David_Kjerrumgaard_event_streaming_apps_java_microservices

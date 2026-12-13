@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=Iif64GuH5m4
 
 Developers building RAG applications want to overcome the inherent problem of hallucinations in LLMs. In this talk, I'll explain why hallucinations occur, how RAG supports them, and why the HHEM (Hallucination Evaluation Model) can help.
 
-## Key takeaways
-
-- Oper Mendeleevic: Today I'm going to talk about measuring hallucinations in rag or retrieval augmented generation. He says within five years, we'll see a transformation of all applications, from consumer to enterprise. Use cases for that include question answering and chatbots, he says.
-
-- Reg is built when you actually want to build it yourself and do all the steps on your own. You sort of ingest the data first into the system. Once you finish with the chunking, you go and you embed each chunk. This is used for neural search later on.
-
-- First sign up to a free account. Then you need to ingest some data. There's a lot of different ways to do that. You can use our APIs directly. Or you can use some of the tools we have available too.
-
-- So let me show you some of these apps that we've built just to demonstrate how to use this. The first one is an example called Ask News. It does the retrieval really quickly and it gives you a response here to answer the question. The next one is actually the same application, but now using hem.
-
-- This is a chatbot built with the Victor APIs. It answers questions based on the information I crawled in the website. Full disclosure and warning, please don't use this website other than for demo purposes, and use your tax advisor to file your taxes.
-
-- I encourage you to sign up to our free account. It's actually pretty generous and allows you to get started with up to 50 megabytes of text and 15,000 queries a month. If you're a startup, take a look at our startups program.
-
 ## How to cite this talk
 
 Ofer Mendelevitch, "Measuring hallucinations in RAG", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Ofer_Mendelevitch_rag_measuring_hallucinations

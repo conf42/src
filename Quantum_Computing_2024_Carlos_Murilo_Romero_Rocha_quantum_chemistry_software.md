@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=UODQCrXN2qE
 
 This presentation features QC2, an open-source software that seamlessly integrates computational chemistry codes with quantum computing frameworks. Designed for hybrid workflows, QC2 relies on ASE calculators to efficiently offload electron integrals for various quantum computing SDKs.
 
-## Key takeaways
-
-- Carlos Boschen is a research software engineer at the Netherlands ESI center. In this talk, he will give you an overview about QC two, a modular open source software for quantum chemistry with quantum computers.
-
-- Atoms and molecules are indeed true manifestation of quantum offsets. They show discrete characterized by discrete energy levels. This can be naturally described by solving the corresponding Schrodinger equation. Among the most popular strategies to perform these approximate solutions in quantum chemistry is by researching through the so called variational principle.
-
--  QC two uses popular quantum computing libraries like Qskit, Nature and Benellan Qgan. QC two is also designed to be highly modular and features are built in algorithm package. It's also very user friendly and has a very intuitive interface.
-
 ## How to cite this talk
 
 Carlos Murilo Romero Rocha, "Introducing QC2: A Modular Open-Source Software for Quantum Chemistry with Quantum Computers", Conf42 Quantum Computing 2024, June 27 2024. https://www.conf42.com/Quantum_Computing_2024_Carlos_Murilo_Romero_Rocha_quantum_chemistry_software

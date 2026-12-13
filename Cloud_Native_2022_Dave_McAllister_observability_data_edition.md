@@ -16,22 +16,6 @@ Join us to learn the rules you should understand with your approach to observabi
 - The innate drive for seamless workflow integration, from alerts to resolution
 - Why drift and skew could lead to erroneous conclusions
 
-## Key takeaways
-
-- Dave McAllister talks about living with observability, especially in production systems. He works for Nginx, the open source web server and reverse proxy model. Talks about some of the data science that you may need to consider when you're looking at an observability solution.
-
-- Every customer is on this cloud native journey here, whether their goal is migration, modernization, new app development. Cloud native technologies help them do so, but could increases complexity. Monitoring involves to use usability, observability here.
-
-- We look at three classes of data and observability metrics, traces and logs. Each of these pieces becomes equally important. The real answer is improving the visualization. Use the data, but improve the visualization so that you can drill the data into what you need it to be.
-
-- Trace sampling is a common approach to doing this. Traces are noisy. They produce a tremendous amount of data. This routinely misses troubleshooting edge cases. It can also miss intermittent failures because it's not being sampled correctly. All these things become a problem with observability sampling.
-
-- So rule two states, very simply, operate at the speed and resolution of your app and infrastructure. How fast we can get things in is usually less than the resolution of our data. That impacts the way we aggregate, analyze and visualize this data.
-
-- Aggregation and analysis can actually skew our precision and accuracy categories. There's a trade off between granularity, data resolution, porting resolution that you need to consider. The finer your granularity is, the more you can have potential precision.
-
-- Most of what we do for the observability and monitoring space is be predictive on alerts, safety too. But predictions are data intensive. Precision and accuracy. Can you trust the data? And is the data telling you the truth?
-
 ## How to cite this talk
 
 Dave McAllister, "Rules of Observability: The Data Edition", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Dave_McAllister_observability_data_edition

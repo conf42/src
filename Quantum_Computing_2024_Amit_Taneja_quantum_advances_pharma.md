@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=2h0dSACnruk
 
 Unveil how AI & Quantum Computing are revolutionizing drug discovery, slashing costs by 70% and accelerating market readiness. Join us to explore groundbreaking integrations shaping the future of pharmaceuticals. Don’t miss out on this cutting-edge innovation.
 
-## Key takeaways
-
-- The topic here is accelerating pharmaceutical innovation and how we can leverage artificial intelligence in drug discovery. The idea is transforming the drug discovery process with advanced machine learning algorithms.
-
-- The traditional drug discovery process is way too lengthy. It often takes like over a decade from initial discovery to market launch. Advanced machine learning algorithms are being employed to revolutionize the drug discovery. The integration of AI in drug discovery accelerates the delivery of new treatments to patients.
-
--  AI powered discovery has the potential to revolutionize the development of more effective target treatments. Addressing ethical concerns and potential biases in AI algorithms is essential to ensure fair and unbiased drug discovery. Continued research and development in aipowered drug discovery will help unlock its full potential and shape the future of pharmaceutical innovation.
-
 ## How to cite this talk
 
 Amit Taneja, "Quantum Advances in Pharma: Bridging AI and Quantum Computing for Drug Discovery", Conf42 Quantum Computing 2024, June 27 2024. https://www.conf42.com/Quantum_Computing_2024_Amit_Taneja_quantum_advances_pharma

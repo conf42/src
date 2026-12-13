@@ -13,18 +13,6 @@ Video: https://www.youtube.com/watch?v=ioFwOt3_aWg
 
 Python easily makes it to the top 5 on several reports for widely used programming languages due to its ease of use. Due to this, it is very important to enforce best practices while coding which we'll be covering in this session  which can be attended by everyone interested in python programming.
 
-## Key takeaways
-
-- Today's session will be about best practices with respect to python development. The first suggestion is to use built in methods. The second suggestion over here is to fail fast. Using inbuilt functions offers a very good performance boost.
-
-- Let's compare the performance between loops, list comprehensions, and a map. List comprehension is the clear winner for simple scenarios like this. But when you start generating in a much more complicated manner with several conditions or multiple objects, then reading list comprehension is not very developer friendly.
-
-- Using plus versus join is preferred method of concatenating strings. Regular way versus regular way to update a fruit versus get. Suggestion for collections is to use generators as opposed to collections.
-
-- Whenever we have huge list of values, there are two ways we can go about checking it. One is to use a for loop and then just check if the number is present within that. The other approach is simply to use the in. This is way more efficient in most of the scenarios.
-
-- Due to a time constraint, I had to restrict the number of best practices I could discuss with you folks. But I would love to hear feedback from you and any other best practices that you may recommend. And any constructive criticism feedback is more than welcome.
-
 ## How to cite this talk
 
 Ranjan Mohan, "Python - best practices", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Ranjan_Mohan_performance_best_practices_pep

@@ -14,16 +14,6 @@ Dealing with a crowd is never easy. We need to make our systems resilient agains
 * application of machine learning 
 * and more.
 
-## Key takeaways
-
-- Jamaica make up real time feedback into the behavior of your distributed systems and observing changes exceptions. Errors in real time allows you to not only experiment with confidence, but respond instantly to get things working again. New data sources are coming online and evolving all the time due to Chainlink world. The amount of data is growing massively.
-
-- The number of data collectors and analysts can be nearly limitless. A lot of organizations have data silos. For others, data access is often restricted to protect their competitive advantage. When dealing with a crowd, this protection is no longer viable.
-
-- Crowdsourcing data can also enable data analysis on a scale and depth that is not viable for a small organization. By providing small incentives for actions done on the blockchain, you encourage people to work together. Decentralized based systems can be more scalable and fault tolerant.
-
-- Etihad was the first blockchain to implement smart contracts functionality on a blockchain. Cardano is my favorite blockchain because it takes a different approach towards development. New blockchains are always coming online and they implement new functionality. This is only a review of the top blockchains to work on.
-
 ## How to cite this talk
 
 Ignas Galvelis, "Application for Blockchain in Crowdsourcing Data", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_Ignas_Galvelis_application_for_blockchain_in_crowdsourcing_data

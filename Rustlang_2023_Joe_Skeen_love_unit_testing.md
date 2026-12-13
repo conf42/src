@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=-fDIPnG6xJc
 
 Most developers I have worked with throughout my career have two things in common. First, they agree unit testing is important. Second, they HATE unit testing or even fear it. What is it really for? How can we make it a pleasure, not a pain? It's a lot easier than you think!
 
-## Key takeaways
-
-- Joe Skeen has been writing code for nearly 30 years. His passion is helping software engineers stay excited about software development. He says most developers are uncomfortable with unit testing because they never learned how to do it well. Skeen shares four keys to becoming a better software engineer.
-
-- A privacy doorknob when the push button is pressed should not turn the outside knob at all. There are other use cases as well, such as when the user tries to close the door. Thinking about these cases will shed light in the darker corners of your subject's defined behavior.
-
-- Every automated test case is made up of three stages in order of execution. Structure your unit test implementation using aaa. Create nested modules for each level of nesting of our use cases.
-
-- There are so many more topics in unit testing I'd love two cover, such as mocking external dependencies testing, asynchronous code testing, multithreaded code. If you would like to learn more about unit testing and how to apply it to your own code, please reach out to me.
-
 ## How to cite this talk
 
 Joe Skeen, "Fall in LOVE with Unit Testing!", Conf42 Rustlang 2023, August 24 2023. https://www.conf42.com/Rustlang_2023_Joe_Skeen_love_unit_testing

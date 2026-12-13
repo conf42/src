@@ -19,22 +19,6 @@ In this talk, Navendu will talk about best practices for API design that lean to
 - Modern API development best practices using API gateways.
 - How SREs can combine DevOps practices to build more reliable services.
 
-## Key takeaways
-
-- Navendu is a developer advocate at API seven AI. He currently contributes to Apache API six, which is a cloud native API gateway. We will look into what reliability means for APIs and reliability issues in a traditional API design. If you have any operations or if you would like to discuss things further, feel free to reach out to me over at Twitter.
-
--  reliability is more than just the uptime. latency is also an important factor when it comes to reliability and security. In a traditional API architecture, if you want to improve the reliability of your services, you have to do something about it. What is the solution? API gateways.
-
-- There are a lot of vendor neutral and open source API gateways available. authentication and security, as we discussed in the earlier session of this talk, is quite essential. Rate limiting is also important, mainly because it avoids intentional misuse of your APIs. And it also helps improve the scalability as your API encounter traffic spikes.
-
--  monitoring and observability deals with tracing, logging and metrics. By monitoring what you can get is you can monitor your reliability metrics. And setting up monitoring also helps you to know when your API has failed. Later on we will discuss some circuit breaking mechanisms.
-
-- An API gateway can direct all of your traffic to an upstream can. This will ensure that your services stay up all the time. In case something fails, or in case there are some issues, you still have your previous upstream in standby. Circuit breaking is essential in modern software architectures.
-
-- What happens when you change the path of your API? How does it affect users and how can you ensure reliability in such a case? How do you let your client know that this is the new API endpoint?
-
--  reliability is more than just the uptime. It is also about consistency, availability, low latency, security and status. We also looked into API gateways and how they overcome the issues faced by the traditional API architectures. If you'd like to learn more, check out the Apache API six documentation.
-
 ## How to cite this talk
 
 Navendu Pottekkat, "SRE Best Practices for API Design", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Navendu_Pottekkat_sre_best_practices_api_design

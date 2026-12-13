@@ -8,22 +8,6 @@ Video: https://www.youtube.com/watch?v=mB631adSjK4
 
 Data Mesh is the new black in analytics domain. But hold on, what is a Data Mesh? A lot have been written about the theory but not so much in term of implementation. During this talk we will see with concrete Cloud Services how to implement such a mesh and share our field feedbacks.
 
-## Key takeaways
-
-- In today's talk with Charles, we want you to introduce you with the infamous notion of data mesh coined by Zamag Delgani in 2019. We will first show what is the problem that the data mesh is trying to solve. Finally, we will share with you possible implementation.
-
-- The cycle begins with final users which will create what we call operational data serialized inside relational database. This operation will consist in bridging this very operational data into an analytics world. It's from the data that will fetch insights that will be important to create new features.
-
-- The problem is not really technical. Problem is mainly organizational. It would be hard to maintain an efficient communication between those teams. In the software design world, we can find some insights inside the domain driven approach.
-
-- Data as a product, self serve platform and federated computational governance. Stop thinking your business domain as a monolith. A data mesh is a path for better collaboration. It's a social technical concrete which solve an organizational scalability issue.
-
-- There is no data mesh ready solution. The catalog is the place where all domain can push their own products by product. subscriber can also build their own project based on those projects. This is definitely doable and needs to be included into the project characteristic.
-
-- Charles: The orchestrator will be in charge of managing the data from the moment we pull it from the data sources. Also, the orchestrator can provide an administration panel. This is helpful when you want to debug and see what is happening into the pipeline. Charles: Google is aiming to provide all those services under the hood.
-
-- GCP Dataplex is a product self services platform and federated computational governance. It will offer you logical layer that will federate the different services on GCP. Each asset will benefit from by design technical metadata. The real problem is not technical but more like organizational.
-
 ## How to cite this talk
 
 Ismael Hommani and Charles-Alban Benezech, "What is a Data mesh for god's sake !?", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Ismael_Hommani_CharlesAlban_Benezech_data_mesh

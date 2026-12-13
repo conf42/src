@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=GLV2Xxa9wFU
 
 Dependencies, trust, security and how to invest our development resources has become critical in recent years with several huge security / trust scandals in the development industry. Every dependency that we add is potentially a source of headaches... how do we face this challenge.
 
-## Key takeaways
-
-- Dependencies are collection containing high quality tested code that provides functionality. For example, we have frameworks, libraries, package modules and resources. Dependency managers like NPM have made possible that almost trivial functionality be packaged and published.
-
-- Before adding any dependencies, we should have some questions asked. For example, in terms of the design, is the documentation clear? How long has the code been actively maintained? And how many people are working in that package?
-
-- Owasp is a nonprofit that works to improve the security of software. I'm part of the OSSF foundation and we have just released the concise guide for evaluating open source software. More than 70% of the software out there has open source, so the importance of it is huge.
-
-- Aridofactory sits at the heart of every DevOps workflow. With x ray as integration, we can verify the dependencies in some cases. Security is not only about CVE, security is about the information that we generate. Three tools that please start using today.
-
 ## How to cite this talk
 
 Ixchel Ruiz, "A journey of the thousand binaries", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Ixchel_Ruiz_journey_thousand_binaries

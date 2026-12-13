@@ -10,26 +10,6 @@ You can start making VR apps right now with JavaScript. Once you have your VR ap
 
 If you are familiar with JavaScript, you can start making VR applications right now. These can be web apps, mobile apps, or even games and you can build it all within the JavaScript ecosystem. Once you have your VR app ready to go, you can go a step further and add Brain.js to start getting insights about how users interact with your app and make real-time updates to the UI.
 
-## Key takeaways
-
-- Malisha McGregor will talk about making VR more interesting with JavaScript and brainjs. We'll also talk about adding machine learning to these VR app. And finally, we'll wrap up with just some key takeaways and things that I really hope you remember and take away from this.
-
-- VR is a relatively new area of tech. What's so interesting about VR for developers in particular, is that this is a completely new career path. As this tech keeps getting pushed forward on the hardware side, it's going to need the software to support it.
-
-- How we make a VR application with JavaScript, in particular with the Aframe library. It was originally inspired by Super Hot, and then it took a completely different turn. You can add your own music to your VR app.
-
-- The most important thing about your VR world is the environment. Make sure it's something the user will like or they'll get some use from. When you want to make something super custom, you might want to use the a entity tag. It lets you set everything just by using attributes.
-
-- A neural network is just an algorithm that's used to make predictions. It's algorithms that make predictions on data. A neural network in particular is made of layers of nodes. If you have a neural network with more than one node, you're doing deep learning.
-
-- You can do machine learning with JavaScript and with brainjs. If you understand how to work with objects, arrays and arrays of objects, you're fine. Plus the tutorials are super straight to the point and easy to understand.
-
-- How to integrate machine learning into a VR application. Before you spend the time investing into building a machine learning model, make sure that the predictions that you're trying to get are things that people actually need or care about.
-
-- The most overlooked area of all programming is just the ethical use of data. Choosing the best algorithm doesn't exist. If you're doing machine learning, just choose the algorithm that works best for your problem. Python is exceptional for machine learning when you're starting to get into heavier applications.
-
-- It's important to try to combine multiple areas of tech. Remember that ethics is important. Just try out different things and see what works the best for your application. The most fun part of all of tech is just to learn things that you're interested in.
-
 ## How to cite this talk
 
 Milecia McGregor, "Making VR More interesting with JavaScript and Brain.js", Conf42 JavaScript 2020, September 30 2020. https://www.conf42.com/JavaScript_2020_Milecia_McGregor_vr_brainjs

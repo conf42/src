@@ -8,24 +8,6 @@ Video: https://www.youtube.com/watch?v=DMOFOIRZ42g
 
 Go, unlike many other low-level languages, is a fairly developer-friendly language, but even in it there are situations in which it is very easy to make a non-obvious mistake. In this talk we will look at such mistakes and learn how to avoid them.
 
-## Key takeaways
-
-- Dmitry Karolev tells you about popular mistakes in Golang. Slices are a superstructure on top of arrays with the ability to change the length. Go has a special built in copy function that allows you to safely copy any slices. But there are not all the problems you may encounter when working with slices.
-
-- Next we will talk about channels. Channels are a synchronization primitive that provides the ability for one coroutine to send data to another. When working with channels, two questions always who should close them, and whether this should be done at all.
-
-- Time after in Go is a function that returns a channel that will close after a specified time delay. It is commonly used to create timers or set timeouts for certain logic to be executed in programs. It can lead to some unexpected situations.
-
-- A gorting is a lightweight thread of execution in user space. There is a common trap that is very easy to fall for if you are not aware of it. The discrepancy arises because of closures which are functions that capture variables from their surroundings. Since version 1.22 this problem has completely stopped reproducing.
-
-- Next we will talk about sync and atomic pair packages. In the previous example, we used sync weight group to wait for the coroutines to execute. Now lets talk about the no copy field in the weight group structure. It is possible to mark any structure structure as impossible to copy.
-
--  atomics provide secure access to shared memory for reading, writing and modifying variables. atomic operations are generally faster than mutex operations due to use of a specific set of processor instructions. However, with this advantage comes also a disadvantage that is periodically forgotten.
-
-- Defer allows you to defer execution of a block of codes until the end of the function in which it was called. It is typically used to ensure that resources such as closing a file or unlocking a mutex are freed.
-
-- Interfaces in Go provide code flexibility by allowing you to write generic functions. However, not everything is smooth with them. Next we will talk about rendering peculiarities. We have taken a close look at several common mistakes when programming.
-
 ## How to cite this talk
 
 Dmitry Korolev, "Common Mistakes in Golang and How to Avoid Them", Conf42 Golang 2024, April 25 2024. https://www.conf42.com/Golang_2024_Dmitry_Korolev_common_mistakes

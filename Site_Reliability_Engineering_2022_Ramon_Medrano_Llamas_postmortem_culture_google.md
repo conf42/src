@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=qgHWzQ2zcqQ
 
 Writing postmortems after incidents and outages is an essential part of Google's SRE culture. They are blameless, widely shared internally, and allow us as an organization to maximize the insights from failures. We touch on how postmortems are written and used at Google, as well as how they can help in making decisions and driving improved reliability. We also show how you can get started with your own lightweight postmortem process.
 
-## Key takeaways
-
-- When something fails, what we do is we typically write a postmortem. Postmortems are written records of an incident. They are a great tool for learning about the system for reason. It's very important that the postmortems aren't blameless.
-
-- When you have an outage, you have to write a postmortem and analyze what happens. It's important to define the criteria beforehand to guide the person supporting the service. Producing a good postmortem is something that takes time.
-
-- The key idea is asking why until the root causes are understood and actionable. The action items need follow up and need execution, need closure for that. You need to prioritize those action items within your project.
-
-- Google has some review clubs, we have some postmortem of the month. I think it's interesting for socializing it and for other people to understand what failure modes a system has. How do we execute on action plans?
-
-- There are many more scenarios and many more angles for site reliability engineering. So we have these two books. The first one is the original SRE book, which covers the principles and the general practices. The second one, the workgroup, is an extension of the SRE.
-
 ## How to cite this talk
 
 Ramon Medrano Llamas, "Postmortem Culture at Google: How do we learn from failures and how can you too?", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Ramon_Medrano_Llamas_postmortem_culture_google

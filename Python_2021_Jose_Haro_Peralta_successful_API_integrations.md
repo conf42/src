@@ -10,20 +10,6 @@ Modern web applications are usually served over APIs. Through API integrations, 
 
 In documentation-driven development, we write the API specification first using a standard specification format. I’ll show how we can leverage documentation to test and validate our API implementations before we release them, and how we can develop our clients using API mock servers. The approach described in this presentation won’t eliminate completely the risk of API integration failures, but it’ll surely lead to a more robust software delivery process for our APIs.
 
-## Key takeaways
-
-- Today I'm going to talk about delivering successful API integrations with Python. I'm also the founder and creator of Microapis IO, a website that makes it easy to launch API mock service with one click. The book is published by Manning and it's currently available through manning early access program.
-
-- Why are API integrations so tricky? Why it's so tricky to make them succeed from the start? I'm going to introduce documentation driven development as an approach that can help us address the complexity of these integrations.
-
-- Fast API is a highly performant web API framework for Python. Fastapi works with pydantic to validate data payloads in the server. Data model code generator helps you translate any kind of API specification into binatic models.
-
-- Data model code generator makes an excellent job at translating the open APIs schemas into pydantic models. But if we look closely at the file, we see there are a couple of duplications. Let's delete these two classes to make maintenance easier in the future.
-
-- Fast API is capable of generating an open API specification from the implementation and also a swagger UI visualization of the API. thread is a classic API test framework that will get you covered with all possible edge cases when it comes to API communication.
-
-- Travis has run the threat test suite against the application. The tests are passing and therefore Travis is moving on to the deployment stage of the continuous integration process. We can monitor the deployment process in Heroku. And this is the URL that we can use to visit the application on this URL.
-
 ## How to cite this talk
 
 Jose Haro Peralta, "Delivering successful API integrations with Python", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Jose_Haro_Peralta_successful_API_integrations

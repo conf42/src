@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=EstawZAVaVo
 
 Both Litmus and APISIX Ingress are very active open-source projects. Combining these two projects, we have completed many exciting Chaos experiments and built a more robust project.
 
-## Key takeaways
-
-- Chaos Engineering is a process of evaluating software system by simulation destructive events. It can also help teams simulate real world scenarios in a security control environment to uncover hidden risk and identify performance botnecks in distributed system. This approach is an effective way to prevent system downtime or production interactions.
-
-- Ingress is a resource object in Kubernetes. It contains rules for how client outside the cluster can excise the service inside these cluster. The Ingress controller translator the ingress rules into configuration on a proxy. Different ingress controller have different implementations.
-
-- Litmus Chaos is an open source chaos engineering framework and incubating project of the CNCF. It provides an infrastructure experiments framework to validate the stability of controllers and microservice architecture. Kubernetes development developers and sres use litmus to manage cows in a declarative manner.
-
 ## How to cite this talk
 
 Jintao Zhang, "Building a more robust Apache APISIX Ingress controller with Litmus Chaos", Conf42 Chaos Engineering 2023, February 16 2023. https://www.conf42.com/Chaos_Engineering_2023_Jintao_Zhang_building_robust_apache_apisix_ingress_controller_litmus_chaos

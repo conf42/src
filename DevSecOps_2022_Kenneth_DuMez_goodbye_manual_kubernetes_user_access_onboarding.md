@@ -10,14 +10,6 @@ This talk will focus on the challenges with configuring access control for Kuber
 
 Below the surface however, you get other problems quickly: infrastructure security, credential management, identity-native access, RBAC role management, audit-logging and compliance standards. And then once you figure those out you have to ask: But what about at scale? What if you have tens, hundreds, maybe thousands of clusters? What if you have a team of 40, or 200 engineers? Configuring Kubernetes access in a secure, manageable way can be an extremely daunting task. This is where open-source Teleport comes in. Teleport makes it easy to securely onboard and off-board Kubernetes access for engineers at scale, without the need for hours of manual configuration, all without using long-lived credentials. This talk will include an overview of the problem-space for Kubernetes access today, an indepth look at the technology behind Teleport and a live-demo of accessing and managing a cluster with Teleport. Learn how open-source Teleport can ease the stress of your DevOps team, and allow your security engineers to sleep peacefully at night without worrying about Kubernetes attacks.
 
-## Key takeaways
-
-- One in four employees surveyed still have access to old passwords. 41.7% of employees admitted to having shared workplace passwords. Over 6 million leaked secrets in GitHub, and this is a two times increase since 2020. Every security breach has two things in common, a human error for the initial infiltration.
-
-- Open source teleport is a secure control accessing platform. It helps you manage all of your infrastructure access in a single place. In order to have secure access, you need authentication, authorization, connectivity and audit.
-
-- In teleport eleven, which we just released, we added support for GitHub actions. This means that you can interact with teleport protected resources directly from GitHub actions workflows. We also added Kate support for automatic service discovery. It's easy to scale up and down Kate's resources using teleport.
-
 ## How to cite this talk
 
 Kenneth DuMez, "Say Goodbye to Manual Kubernetes User Access Onboarding", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Kenneth_DuMez_goodbye_manual_kubernetes_user_access_onboarding

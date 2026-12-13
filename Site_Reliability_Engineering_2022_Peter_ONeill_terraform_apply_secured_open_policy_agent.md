@@ -12,18 +12,6 @@ OPA is an open source general-purpose policy engine that is especially adept at 
 
 Implementing policy can be challenging, but it doesn’t have to be. OPA comes paired with a purpose-built dedicated policy language called Rego. This talk will show how to get started by deploying an OPA into your CI/CD pipeline and writing your first Rego policies to secure some of the primary AWS resources we use every day.
 
-## Key takeaways
-
-- Peter Oneill Jr. is the community advocate for the open policy agent project. Today we're going to talk about adding policy as code to your infrastructure. We'll talk about introducing these concepts into Gitops best practices and putting them into your CI CD pipeline. And what does it look like to have a secure pipeline with Terraform?
-
-- Terraform brought about the idea of defining your infrastructure as code. The concept of moving from an imperative type of programming languages to a declarative type of language. Using that same analogy for driving, we are going to look at the three phases for deploying infrastructure.
-
-- Open policy agent is a general purpose policy engine. It is able to evaluate policies separate from the service that needs the policy evaluation. With this model you are able to have full control over the policy development lifecycle. OPA can also be part of your automated testing suite.
-
-- How to do some organizations on a terraform manifest file using OPA. First test case we're going to create 16 resources or 16 instances. The first one will fail. The second one will pass based on the policy that we have.
-
-- In the slideshow you'll see a couple of links here to help you get started with OPA. Using the OPA exec command, using another tool that you could use. Also have an integration with AWS cloudformation hooks if you are an AWS shop. So with that, say thank you for joining and I look forward to connecting with everyone.
-
 ## How to cite this talk
 
 Peter ONeill, "Terraform apply secured by Open Policy Agent", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Peter_ONeill_terraform_apply_secured_open_policy_agent

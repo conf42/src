@@ -15,38 +15,6 @@ The focus of this talk is to present some way to testing our apps in Go, describ
 This talk includes topics like: Why testing is important, where we should create our tests, how to mock dependencies, how to stub behaviors, use of standard testing libraries and checking for code coverage.
 The final part works as an introduction for Behavior Driven Development, checking for some modules that help us to implement acceptance tests in an idiomatic way (for example, ginkgo+gomega).
 
-## Key takeaways
-
-- Andela will talk about testing using Go language. The main propose is to present some alternatives and good practices. Whether you are a beginner in the go language or an experienced developer, this talk could be quite useful for you.
-
-- Francisco Daines is a principal software engineer at Walmart Chile. He talks about why we should test our applications and the benefits of doing so. He also presents two approaches for planning our efforts, coding different kind of tests.
-
-- Why is testing important? To explain the importance of testing, I included this diagram proposed by Ken Beck. The more stress you feel, the less testing you will do. Three benefits of application testing: to reduce bugs, improve security and increase software quality.
-
-- There are two different testing approaches. Mycon focus the effort on have faster feedback from testing. Kensidots prefers to focus our effort in integration testing. There is no rule of thumb to select the right testing approach.
-
-- In this section we are going to look at the testing tool provided by go language and standard package that we can use to create unit tests. The testing package is includes as part of these Go language, one of the standard packages. We are only using the unit test provided by this package.
-
-- Go testing tool can be used to test multiple cases. A grown approach is to copy and paste the test, changing only the input parameters and the expected values. To avoid code duplication, the main idea is to define a table with expected values and translate into code.
-
-- The behavior will be exactly the same. But the big difference is that we need much less code. And it's very simple to add new test cases. We can identify the input parameters for each case. Table driven test is a good approach.
-
--  examples are code snippets that will be running as tests by go testing tool but also are displayed as package documentation. We can visit and see these examples in the Godoc web page for the package. This is very useful to create some examples and tests in line how to use a specific function.
-
-- To create an example, we need to send a value or a couple of values to the standard output. The standard output receives the number ten and that's it. The example will be published as part of the Godoc web page of this package.
-
-- Test assertions are sentences that must be true. There are a lot of assertion libraries, but I prefer the testify package. Allows us to check if two slice have the same values but not necessarily in the same order. What happens these we will get a more readable output with more details.
-
-- Test doubles are a replacement for some dependency to EC testing. The test double merely has to provide the same API as the real dependency. There are five variations for test doubles: dummy, fake, spice, stabs and mocks.
-
-- Use mocks to test software that depends on specific system. An interface will define all the API for every concrete dependency that our system needs. A mock is very similar to a stack, but tests will also verify that the object under test calls these mock.
-
-- There is a convention in go. The go testing files should always be located in the same folder and package where the code they are testing receipts. The second option is to use a different package. There is no right way, but the convention is the first one you have to choose.
-
--  behavior driven development focuses on the gap between specification and coding. It uses a simple DSL to convert structured human language into executable tests. The idea is to make easy the task to match between acceptance criteria and every related test related to this acceptance criteria.
-
-- Thank you very much for joining me in this session. If you have any question, you can find me using my nickname, fdinus. And remember, as a gophers, we have many options to make test, to create test. See you another ten by.
-
 ## How to cite this talk
 
 Francisco Daines, "Testing in Go: 101", Conf42 Golang 2022, March 31 2022. https://www.conf42.com/Golang_2022_Francisco_Daines_testing_101

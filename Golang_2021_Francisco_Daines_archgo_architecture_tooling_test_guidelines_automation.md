@@ -12,20 +12,6 @@ Most authors defines software architecture as a set of important decisions which
 
 This talk is about Arch-Go, a testing tool which provides a simple way to document the architectural guidelines and checks if our Go code complies with those rules as part of a continuous integration pipeline. We will review why we need to check architecture quality and how Arch-Go can help us to automate it.
 
-## Key takeaways
-
-- Archgo is a very simple testing tool strongly inspired in Arc unit, a testing framework for Java language. Francisco defines will talk about Archgo and how we can use it to continuously test the quality of our architectures.
-
-- Architectural guidelines are important decisions that we take along the development of a product or a project. If you are thinking in publishing your architectural guidelines in systems like confluence or an internal wiki, you have to take care of an important risk. And finally, metrics. It's always about metrics.
-
-- Art go offers a simple way to describe architectural guidelines in a more readable way. The rules description process starts when we have created the Jammer file and described all our architectural guidelines inside this file. Just run Archgo with the describe option and the output will be the description.
-
-- Archgo supports five types of rules, dependency rules, content rules, function rules, naming rules and cycles rules. The rules evaluation process starts when we have created the Jammer file. Archgo will consolidate all the different evaluation results.
-
-- Archgo generates a simple verification report that shows the result of the verification process. Architecture tests are supported by Archgo. Do you want to contribute with Archgo? You just need to download these tool, use it, and create some pull requests.
-
-- This is the ideas backlog. There are many ideas in the backlog. I'm very interested to know what do you think about them? And of course, if you have new ideas, you are welcome. I invite you to participate in the rest of the sessions of this conference.
-
 ## How to cite this talk
 
 Francisco Daines, "Using Arch-Go to continuously test the quality of our architecture", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Francisco_Daines_archgo_architecture_tooling_test_guidelines_automation

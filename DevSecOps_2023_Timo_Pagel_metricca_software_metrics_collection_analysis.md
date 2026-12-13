@@ -8,10 +8,6 @@ Video: https://www.youtube.com/watch?v=VQqepKa4Dis
 
 Discover MetricCA: Our innovative solution automates software security metrics collection from tools like Jira and GitHub. Empower non-tech users to easily modify metrics, ensure security, and visualize data seamlessly in Grafana. Revolutionize your metric analysis with MetricCA!
 
-## Key takeaways
-
-- Timo Pagl: How do we automate devsecops assessments? The solution is Metrica. In Metricca we have manual assessments and automatic assessments. How can you enhance your security through DevOps strategies?
-
 ## How to cite this talk
 
 Timo Pagel, "MetricCA: Revolutionizing Software Security Metrics Collection & Analysis", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Timo_Pagel_metricca_software_metrics_collection_analysis

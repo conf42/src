@@ -8,30 +8,6 @@ Video: https://www.youtube.com/watch?v=jb5iInhGO6o
 
 In this session full of personal stories and practical advice, Lauren will provide you with concrete strategies for writing internally at your company and externally in the wider tech community. You’ll leave this session energized and ready to level up your career by writing.
 
-## Key takeaways
-
-- The written word is powerful. It can get you into trouble if you're not careful. But it also has the power to level up your career. Here are five ways to improve the quality of your writing.
-
-- After grad school, I started working as a software engineer. My manager recommended that I begin answering questions on our user forums. I eventually ranked in the top 1% of users on our forums in terms of reputation points. Writing to users improved my career at a company and then helped me pivot to a different career.
-
-- Your users might be internal at your company or external users of your product. Help them. There are so many ways you can do this. Take a look at your career ladder or talk with your manager to discover what you need to do to progress to the next level.
-
-- Second strategy for writing in order to level up your career is to write to educate the tech community. The more you write, the more you will become known as the go to person on a topic. It's going to get your name out there for potential new roles.
-
-- Third way to level up your career: Write to document team knowledge. Document team knowledge and processes so that your team can easily keep moving forward. Finally, document team processes it's not nice to feel needed at 03:00 a. m.
-
-- Most of us are not natural encouragers. Set a reminder on your calendar every Friday to encourage a teammate. When someone does great work, celebrate it and let others know about it. All of these efforts can help create a culture of compliments on your team.
-
-- Your performance review is your chance to make a case for yourself as to why your manager should give you a bonus, a raise, or a promotion. Set aside time, weekly or monthly, to document what you've accomplished. Taking the time to document your accomplishments can help you at your current company and help your career prospects at other companies.
-
-- Five strategies for writing to level up your career. Write to help your users, educate the tech community, document team knowledge. What strategy can you try over the next month? Write it down. Make a commitment to yourself.
-
-- Don't be a jerk. Use inclusive language, even if you don't care about being inclusive. The words you choose matter. Set aside time for writing. You will get better just by practicing.
-
-- You can use an aipowered writing assistant like Grammarly to teach you. Another way to educate yourself is to find a writing partner. Set up regular writing reviews to get feedback. There are so many ways to learn to be a better writer.
-
-- Use the power of the written word to level up your technical career. Here are three ways to improve the quality of your writing. Once again, I encourage you to think about what you want to try over the next month.
-
 ## How to cite this talk
 
 Lauren Hayward Schaefer, "Level Up Your Technical Career by Writing", Conf42 Python 2023, March 9 2023. https://www.conf42.com/Python_2023_Lauren_Hayward_Schaefer_level_up_technical_career_writing

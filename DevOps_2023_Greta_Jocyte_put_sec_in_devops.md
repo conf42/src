@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=YX6xFsRLfo8
 
 We often hear about how silos in organizations create issues and complexity around collaboration, productivity, strategy, and so many other areas. It’s also true for security, and it’s why as the term DevOps has become popular, so has the term DevSecOps. For developers that aren’t trained in security, how do we get them to adopt a security mindset and apply it in the process? How do we put the 'Sec' in DevOps for developers? In this talk, Greta Jocyte will discuss how she encourages a security-inclusive framework within her team, her customers, and her organization.
 
-## Key takeaways
-
-- Greta Yetzita is a senior technical program manager at Microsoft. She talks about how you can bring a security mindset to your team. Today she works with some of the largest companies around the world solving technical challenges.
-
-- The average cost of a data breach globally is $4.35 million. When an organizations doesn't have sufficient security measures in place, that number rises to $5.57 million. On average it takes 227 days for a team to be able to remediate that breach. The first thing that I would recommend is to document engineering best practices.
-
-- You should do threat modeling really whenever you're doing any major architectural changes. There are a ton of different frameworks out there that can help you go through the process of threat modeling. I highly recommend that you upskill at least one developers that is able to go through a threat modeling exercise.
-
-- The next thing I'd like to talk about is automation. There are different tools that you can use throughout your development processes to automate some of the security steps that you might need to take. Have you taken a look at your cloud provider security configuration?
-
 ## How to cite this talk
 
 Greta Jocyte, "Why Put Sec in DevOps – and How", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Greta_Jocyte_put_sec_in_devops

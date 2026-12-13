@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=CgZ_vvhj6LU
 
 In this talk, we will learn about the advantages of Apache Arrow and Arrow Flight as a data format and framework for transport of large datasets. Then we'll learn how to leverage the Arrow Flight Go Client to build an InfluxDB Go Client and use it.
 
-## Key takeaways
-
-- Ana Ystodis Giorgio is a developer at Influx Data. In this talk, we'll learn about how to use the influxDB 3.0 go client library. InfluxdB University offers free, live and self paced training on a wide variety of topics related to influxdb.
-
-- Time series data is any data that has a time stamp associated with it. Industrial IoT or IoT data can include anything that's coming from a sensor. A time series database has four components or pillars. The first is ingesting time series data; the other is accommodating for really high throughput.
-
--  influxdB is built on data fusion, and data fusion is the query execution framework that allows influxDB users to query influxDB with SQL. Columnar format is really well suited for time series use cases for multiple reasons. We really believe in open architecture and open data format.
-
-- The influxdb go client library allows any influxdb user using go to write in query to influxdb v three. You'll also need an authentication token. And last but not least, I'll share some resources and some places that you can get additional help.
-
-- Line protocol is just the ingest format for influxdB. It consists of the following components, measurements, tags, fields, and timestamps. The only difference between tags and fields is that tags are used to store metadata and fields are where you contain your actual time series data.
-
-- The influx community on GitHub contains a variety of examples for how to use influxdb with a bunch of projects. Also our go client library documentation at Docs dot in fluxdata. com. Last but not least, I want to encourage you to try the free trial and get started for yourself.
-
 ## How to cite this talk
 
 Anais Dotis-Georgiou, "Leveraging the Apache Flight Go Client and InfluxDB", Conf42 Golang 2024, April 25 2024. https://www.conf42.com/Golang_2024_Anais_DotisGeorgiou_leveraging_apache_flight

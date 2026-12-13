@@ -8,32 +8,6 @@ Video: https://www.youtube.com/watch?v=lL_vsqhja3U
 
 Site reliability engineering and DevOps practice boundaries merge and are often intertwined in most organizations.  We are here to highlight one of the most critical aspects of this overlap - continuous integration and continuous delivery-  and how it is a prerequisite for many core SRE practices
 
-## Key takeaways
-
-- Our talk is about CICD and how a number of SRE and DevOps practices are revolving around it. My book is book on architecting cloud native serverless solutions is coming out this June. If you are interested, please watch out for the release or connect with me.
-
-- There are certain principles that all SRE organizations draw from our foundational book that is the Google SRE book. Toil eliminate toil is an important pillar of SRE. Breaking down complex distributed systems into simplified services is key to managing a better infrastructure and bringing better reliability.
-
-- DevOps bridges the gap between traditional dev and Ops teams. It builds tools and platforms for continuous improvements. This is not an exhaustive list, but rather the most common and the most prioritized practices.
-
-- Class SRE implements DevOps. There are many key features and key areas where SRE and DevOps align. Accept the change as the medium for business and organizational progress. Use data for decision making along using observability tools.
-
-- Change is what brings business value. While all changes are well intended, they don't always bring value. Sometimes code and config changes can introduce bugs or even cause production outages. Change management allows SREs and developers to assess the risk of change.
-
--  CI CD is the vehicle of all changes in your software infrastructure. It involves verifying and testing the code, ensuring compliance, building artifacts, and deploying the code into different environments. In an organization that has both SRE and DevOps teams, this is how it usually evolves.
-
--  Infrastructure as code allows you to declare your infrastructure components as code and then have an automated system apply those changes to your infrastructure. A large number of DevOps and SRE practices can be implemented via CI CD. In the second part of this talk Gerima will discuss the more advanced concepts and the futuristic look into CICD.
-
-- CDF is a vendor neutral body that hosts a number of popular open source projects in the CI CD space. Its mission is to bring together vendors, developers and end users to advance the standardization and best practices of CI CD. Me and Garima are community ambassadors of the CDF.
-
-- Garima Bajpai: I'm here to talk about kudaneous integration and delivery, the SRE DevOps overlay. He is the founder for the DevOps community of Practice here in Canada. One of his core assignments for this year is publishing a book on strategizing content delivery in cloud.
-
-- There are challenges and opportunity for both sides, DevOps and site reliability engineering. Many aspects of learning people are getting behind due to lack of self development and increasing a major skill shortage.
-
-- Site reliability engineering and DevOps would be pivoting to an optimal operating model. To fully realize the potential of DevOps at scale, the integration of SRE practices is essential. Balancing investment in tools, upskilling for reliability, visa vis rapid innovation is needed.
-
-- Continuous delivery practices and associated practices can provide that common core for SRE and DevOps overlay. Gartner believes 60% of the organizations procuring software in 2025. Functional advancements of supercloud, providing interoperability with specifically content delivery capability.
-
 ## How to cite this talk
 
 Safeer CM and Garima Bajpai, "CICD - The SRE-DevOps Overlay", Conf42 Site Reliability Engineering 2023, May 4 2023. https://www.conf42.com/Site_Reliability_Engineering_2023_Safeer_CM_Garima_Bajpai_cicd_sre_devops_overlay

@@ -8,22 +8,6 @@ Video: https://www.youtube.com/watch?v=ItF7-ksHpJM
 
 Learn how to build a fast, cost-effective monitoring system for any software service using open-source tools ClickHouse and Grafana. Join us to discover the key elements of ingest, query, and visualization, and start monitoring your system like a pro!
 
-## Key takeaways
-
-- Robert Hodges is presenting today at Comp 42 devsecops 2023. He'll talk on fast, cheap doityourself monitoring with Opensource analytics and visualization. He'd like to thank the organizers for inviting him to talk.
-
-- Robert Hodges has been working on databases for over 30 years. He's been heavily involved with open source Kubernetes security. Other issues related to operational topics around managing data, particularly in cloud and cloud native environments.
-
-- For real time analytics, one of the best choices on the market is Clickhouse. Clickhouse allows you to run queries and get answers back almost instantly. It's in fact used for an enormous number of use cases ranging from web analytics to network flow logs. Here's how to build your own monitoring system.
-
--  clickhouse is optimized for very fast response on large data sets. Each column is stored separately, basically as an array. In observability cases, we can often get compression levels of 90 or even 95% on data. Clickhouse is extremely good support for time ordered data.
-
-- Grafana pairs really well with Clickhouse when you're building observability applications. Why is Grafana good? Well, it's built around display of time series data. How do we go then to build an actual monitoring application?
-
-- Using clickhouse. com's Grafana plugin, we can monitor the system at the ground level. We can create a simple display that shows me my cpu, and then a more detailed cpu usage graph. You can also turn this data into further displays.
-
-- You can build this system yourself and basically monitor anything you want and collect practically any kind of data you want. Clickhouse is a very popular project, certainly among the most popular analytic databases across all of GitHub. There's a huge number of libraries and software packages that work with it.
-
 ## How to cite this talk
 
 Robert Hodges, "Fast, Cheap, DIY Monitoring with Open Source Analytics and Visualization", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Robert_Hodges_monitoring_open_source_analytics_visualization

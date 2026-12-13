@@ -12,18 +12,6 @@ Some are doing the same as they used to do, and others are doing SRE activities 
 
 In this session, Niladri will be talking about such few anti-patterns and what needs to change, why and how.
 
-## Key takeaways
-
-- SRE will make a benefit only if there is scaling in the organization. For that they need to learn from failures. There's a lot of psychological safety that is required to implement SRE. How can we scale at a very fast growing scenario?
-
-- The third one is measuring until my age. We should never target 100% because it is not possible. SRE are responsible for better customer experience. Today customers experience is not just delivering some components. It is a journey that they are looking at, as I call it.
-
-- Traditional infrastructure is not suitable in today's world, because there are so many moving parts. Next is configuration management trap. We need everything to be automated. We are moving into a immutable scenario, with automation, with containers.
-
-- Next important aspect is incident response. We have to move from a project to product approach. One single cross functional, self sufficient, self organized team where all the capabilities are there. A lot of it has to be automated. How do we learn? Through blameless postmortem.
-
-- Sre is not about only automation. The value creation starts only when the users SRE using the product or service that you have created. DevOps India Summit 2022 is coming up on 26th August 2000. Join us for more speakers speaking on various things.
-
 ## How to cite this talk
 
 Niladri Choudhuri, "SRE Anti-patterns", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Niladri_Choudhuri_sre_antipatterns

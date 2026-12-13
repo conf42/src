@@ -10,14 +10,6 @@ Tracing and observability are becoming very popular as microservices are getting
 
 In this talk, we will review the concept of tracing by examining the opensource project OpenTelemetry and specifically its node.js version. We will also cover how to utilize opensource solutions, along with commercial products, to get the most out of tracing data OpenTelemetry collects.
 
-## Key takeaways
-
-- Mike Laboman is the co founder and CTO at Aspecto. He talks about distributed tracing for nodejs using open telemetry. He explains how to understand when you have issues in a distributed environment.
-
-- When it comes to open telemetry, you just need CTo have a single file. It's an Opensource tool that can visualize traces. We use it mostly when we have production issues. We can use it in other places as well.
-
-- You can tie together the logs with the traces so we'll be able to jump from one another. The code examples are available right here. In GitHub aspecto IO opentelemetry bootcamp, you can grab the first episode of the bootcamp.
-
 ## How to cite this talk
 
 Michael Haberman, "Distributed tracing for Node.js using OpenTelemetry", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Michael_Haberman_distributed_tracing_OpenTelemetry

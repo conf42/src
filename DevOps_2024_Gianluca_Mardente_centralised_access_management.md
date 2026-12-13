@@ -10,10 +10,6 @@ Platform admins might need to manage a fleet of Kubernetes clusters and provide 
 - platform admins to programmatically grant access to tenant admins
 - tenant admins to programmatically manage add-ons is crucial
 
-## Key takeaways
-
-- Luca Mardente: Sveltos can help platform admin to onboard tenant admins. Allows each tenant admin to deploy add ons and application in a subset of managed Kubernetes clusters. Only requirement is a network connectivity between the management cluster and those managed clusters.
-
 ## How to cite this talk
 
 Gianluca Mardente, "A Centralised Solution for Access Management Across Multitude of Clusters and Tenants", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Gianluca_Mardente_centralised_access_management

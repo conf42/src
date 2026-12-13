@@ -10,18 +10,6 @@ The application has been written. The container build is done on each merge. The
 
 How do you do this? How do you integrate into your container management system? And when is it better to modify the original application?
 
-## Key takeaways
-
-- Moshe Zadka: Today I want to talk to you about Python sidecars. A pod is a basic execution unit. Readiness is kind of a weird thing that is basically the criterion. Is the pod good? Why do you need to know if the pod is good?
-
-- The next thing that I want to make sure that we're all on the same page in is deployed and services. A deployment is really just something that will automatically configure a replica set and a service. Side cars are a pattern that will be really useful when you're designing a kubernetes installation.
-
-- The main thing that the sidecars will do is to look good in some sense on the dashboard. That means that you want a very fast feedback loop. Python has a lot of facilities that makes iteration a lot faster. If you can chase the container code faster than the container moves, you're in an advantage.
-
-- The challenge I gave to myself is to feed a sidecar on a slide. That does mean that the code is optimized for the slides, not best practices. In practice it's mostly to show what bits and pieces would make a sidecars work.
-
-- The more sidecars you have, the better your packaging architecture is. You can build the container to be more sidecar friendly. You don't want to mush around with a container. The simpler the container is, the easier it is to manage.
-
 ## How to cite this talk
 
 Moshe Zadka, "Python Side-Cars", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_Moshe_Zadka_side_cars

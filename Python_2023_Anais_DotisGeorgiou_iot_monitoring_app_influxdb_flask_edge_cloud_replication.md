@@ -8,26 +8,6 @@ Video: https://www.youtube.com/watch?v=KnOjmPHvwe4
 
 The Internet of Things (IoT) is increasingly driven by sensor data, with devices taking measured actions based on everything from wind speed and direction, vital body functions, illumination intensity, and temperature. Learn how to build a functional IoT monitoring application built on InfluxDB.
 
-## Key takeaways
-
-- Anais Dotisgeorgiou: We're going to be talking about building a plant monitoring application with influxDb python flask and with edge to cloud replication. If you have any questions about time series influxDb flask Python building this plant buddy application, I encourage you to reach out with me on LinkedIn.
-
-- You need at least one IoT sensor for your plant and a breadboard with jump wires and terminal strips. For our plant monitoring application, we decided to also go with four sensors. It's just a way of consolidating data from multiple edge devices to the cloud.
-
-- Flux is a microweb framework that's written in Python. We're also going to be using influxdb for storage. Telegraph is an open source plugin that is plugin driven for metrics and events. Plotly is a Python graphing library that makes interactive publication quality graphs.
-
-- Time series data is any data that has a timestamp associated with it. Examples include weather conditions, stock prices, customer monitoring. It appears in almost any application across a lot of different spaces.
-
-- There was a unique need for databases that can specifically handle time series. You need ways to interact with your time series effectively like you probably want. ideally you have a database that also contains additional features. That's what influxdata and influxDB aims to do.
-
-- You can either use telegraph or the client libraries to ingest data into your OSS instance. The main reason why we're using telegraph is because most users don't want to take on the burden of learning a new language. And the main reason in cloud flux is being replaced with SQLB.
-
-- Flux is a data scripting language that comes embedded with influxdB OSS. It allows you to build data pipelines to query, analyze and transform your data. It's kind of JavaScript esque in its syntax, but functionally sort of operates more like pandas.
-
-- We recently launched influxDB cloud powered by our IoT storage engine. It will allow storage in parquet file format with unlimited cardinality. The new cloud version also supports SQL. The plan is eventually to roll iocs and SQL capabilities to our open source actions.
-
-- Edge data replication is the process of replicating data from an edge instance of oss to cloud using the edge data replication tool. Using a hybrid solution for our application provides the flexibility to move mundane tasks to the edge. This provides more scope for more interesting analysis and data storage to occur in the cloud.
-
 ## How to cite this talk
 
 Anais Dotis-Georgiou, "Building an IoT Monitoring App with InfluxDB, Python, and Flask with Edge to cloud replication", Conf42 Python 2023, March 9 2023. https://www.conf42.com/Python_2023_Anais_DotisGeorgiou_iot_monitoring_app_influxdb_flask_edge_cloud_replication

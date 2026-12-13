@@ -9,30 +9,6 @@ Video: https://www.youtube.com/watch?v=VcTYEkCL8aE
 The rapidly growing complexity of distributed services and continuously evolving micro-service architectures currently affect individuals and organizations on every level. These phenomena, in turn, result in an ever-increasing amount of time-to-detect and time-to-resolve potential issues. Despite continuous and increasing investments in automation and security, the challenge remains with SRE and DevSecOps teams struggling to uncover and patch weak spots. While traditional, infrastructure-based chaos experiments only begin to scratch the surface of this challenge, Chaos Engineering powered by AI digs deeper.
 In this session, we will provide a detailed walkthrough on how to ideate, plan, implement, and run chaos experiments. To achieve better context-awareness on a more cloud-native level, we will apply an evolving piece of technology called eBPF, which makes the kernel programmable. On top of that, we will demonstrate how the integration of GenAI can help us evaluate the magnitude of the impact of the chaos experiment. All of that will be exemplified in a live demo, featuring a CI/CD DevSecOps deployment pipeline instrumented with eBPF, as well as integrated with OpenAI and observability tooling.
 
-## Key takeaways
-
-- Francesco Sbaraglia is SRE tech lead at Accenture in ISG and observability lead for EMEA. Michaela is a site reliability engineer and SME. Kaus Engineering in the fast lane, accelerating resilience with AI and EBPF.
-
-- We will provide an overview of today's burning challenges and trends in the world of chaos engineering. We will then introduce an interesting technology, EBPF, and show how we can leverage it to enhance our chaos engineering practices. As always, we will be presenting a custom demo in order to put into action everything that we've learned so far.
-
-- EBPF stands for extended Berkeley packet filter. It can run sandbox programs in a privileged context. EBPF extends the OS kernel without changing the kernel source, without requiring a reboot. A lot of enterprise companies are actively using the technology.
-
-- EBPF enables context awareness on a more cloud native level. Imagine a huge and complex microservice deployment. With EBPF, we have visibility into what is happening. How can we detect security vulnerabilities?
-
-- EBPF can be used to gain even better visibility into our system. We can use EBPF to collect even more events and metrics, which we can use to trigger the big red stop button. Data can then be used as an input to our AI prediction in order to generate actionable insights.
-
-- Design an inset security clouds experiments within kubernetes. APF will help us to design new security cows experiment. Top three vulnerabilities for Kubernetes attacks. Especially on unintentional cluster misconfiguration.
-
-- We use a causal engineering copilot powered by generative AI. Every time that we deploy something new, this will start to run. And what we'll do is try to understand based on various data. Those are not only the classical house experiments, but of course we can also extend in these security house experimentation.
-
-- A small script, we just use the OpenAI service. What we are doing is first of all we are creating a system role. Second step bringing more context hunting like more data. We always need to validate before we run. But this is a really good starting point.
-
-- We have a look first of all to our retail shop. Every process in this case will be monitored and will create an event inside VPF. The interesting is coming when I'm applying a tracing policy. To try to understand the behavior and I want to replicate the same behavior as an experiment.
-
-- So there will be a new experimentation that will come directly using a BPF. If you are interested, you can ping us also after this talk and I will hand over to Michaela for the wrap up. Thanks Francesco, for the fantastic demo.
-
-- Today we saw how we can leverage AI Genai and EBPF to better detect running chaos experiments. Start simple and scale fast.
-
 ## How to cite this talk
 
 Francesco Sbaraglia and Michele Dodic, "Chaos Engineering in the Fast Lane: Accelerating Resilience with AI and eBPF", Conf42 Chaos Engineering 2024, February 15 2024. https://www.conf42.com/Chaos_Engineering_2024_Francesco_Sbaraglia_Michele_Dodic_accelerating_resilience_ebpf

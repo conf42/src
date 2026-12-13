@@ -12,20 +12,6 @@ In this session, I cover how to modernize a monolithic application into a micros
 
 The session is targeted for cloud teams who are looking to modernize their monolithic application stacks rehosted on AWS including those in regulated industries where security and reliability are critical such as Financial Services and Healthcare.
 
-## Key takeaways
-
-- Lernak McJolo is a senior solutions architect with AWS. He will discuss how to move from monolithic applications towards microservices. In a practical example with a demo, we will be chipping away at the monolith using the strangler fig pattern.
-
-- Monolithic applications need to be deployed in its entirety together with all of its components. Over time, what you may see is the challenges of an overgrown monolith. One of the challenges is a list of feature requests that we are not able to deliver in a timely manner. Another challenge is frequency of releases.
-
-- Microservices are minimal function services and they're each organized around business capabilities. You can deploy each one independently and each can scale independently as well. Each microservice is focused on a specific business function with a single responsibility. How do we evolve the overgrown monolith?
-
-- Refactor spaces lets you get cross account visibility into the other accounts that are hosting the other services, such as the monolithic application and the shopping cart service. The recommendation is to use an account per app for isolation of resources.
-
-- One of the major benefits of moving towards microservices architecture is that we can develop each microservice using different technology stacks that is most suitable for the use case. Refactor spaces is enabling us to follow best practices in having account level isolation for these services.
-
-- We will be creating refactor spaces environments. In reality, in real world, you would likely first have the monolith and then add the new microservices as you create them. Best practice is to have multiple accounts, one account per application per environment. Let's dive into our app modernizing workshop.
-
 ## How to cite this talk
 
 Lerna Ekmekcioglu, "Journey from monolith to microservices on AWS", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Lerna_Ekmekcioglu_monolith_microservices_aws

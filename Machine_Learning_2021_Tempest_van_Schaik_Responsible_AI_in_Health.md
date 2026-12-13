@@ -10,20 +10,6 @@ AI has made amazing technological advances possible; as the field matures, the q
 
 She will share some of the practical RAI tools and techniques that can be used throughout the AI lifecycle, special RAI considerations for healthcare, and the experts she looks to as she continues in this journey.
 
-## Key takeaways
-
-- Tempest Vansky is a machine learning engineer at Microsoft. He will talk about responsible AI in health from principles to practice. When new technology is developed and unleashed, safety and responsibility considerations usually follow.
-
-- Some of the concerns with AI today are quite familiar from biomedical research. With medical research, privacy is obviously about most important, keeping that research data private. In responsible AI, we're starting to consider both of these types of harm and how to avoid them.
-
-- We have a responsible AI review board on my team because we work across really diverse customer AI projects. The following questions are very helpful to ask when thinking about the ethical implications of an AI project. How could this technology be misused and what could go wrong?
-
-- Health data is extremely sensitive and private, especially genetic data. An important aspect of responsible AI in health is collaborating with domain experts. Race and sex can also introduce a lot of bias into the model. There's also the issue of unequal access to healthcare.
-
-- The first tool is called data sheets for data sets. It helps us answer the question of whether a model treats different users fairly. The last tool helps us deal with models that need to be explainable.
-
-- So I wanted to share some resources. I would definitely recommend watching the coded bias documentary on Netflix. Kate Crawford's book Atlas of AI just came out. And then lastly, my team, commercial software engineering, the applied machine learning team is hiring in a number of different places.
-
 ## How to cite this talk
 
 Tempest van Schaik, "Responsible AI in Health: From Principles to Practice", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Tempest_van_Schaik_Responsible_AI_in_Health

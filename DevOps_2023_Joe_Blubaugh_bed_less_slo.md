@@ -9,12 +9,6 @@ Video: https://www.youtube.com/watch?v=LpOskhXZMWQ
 Bad on-call shifts make developers burn out and quit jobs. Noisy alerts that _don't mean anything_ give us the worst kind of on-call fatigue. Is the site still up? Then who cares if CPU usage is high?
 __Service Level Objectives__ make alerts meaningful by measuring what __really matters__ in your system. Understanding and monitoring the critical operations that users rely on can give you the confidence to stop getting paged for transient issues that don't affect end users. Learn how to choose the best indicators and useful objectives so you'll respond to the right problems if the pager goes off at 3 AM.
 
-## Key takeaways
-
-- A tool called a service level objective helps you understand what really matters in your system and how to alert on that. Burnout is a big topic in software engineering these days. A useful, good on call shift looks like having the right people on call for the right systems.
-
-- Alerting is not about maintaining systems. It's not about looking for underlying causes before something goes wrong. Alerting is for dealing with emergencies. So you need to be alerted not too early when there's some problem. To avoid sending alerts that cares resolved by the time somebody wakes up.
-
 ## How to cite this talk
 
 Joe Blubaugh, "Don't get out of bed for anything less than an SLO", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Joe_Blubaugh_bed_less_slo

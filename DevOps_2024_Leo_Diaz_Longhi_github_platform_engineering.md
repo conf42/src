@@ -8,12 +8,6 @@ Video: https://www.youtube.com/watch?v=8gcnuy3p5ZI
 
 Revolutionize and accelerate your deployment process effortlessly! Our GitHub Actions-powered solution ensures swift and foolproof code deployment in minutes. No IaC expertise needed!
 
-## Key takeaways
-
-- We're here to explore the role of GitHub as a platform engineer platform. We'll take you from the traditional code DevOps world, through the collaborative DevOps environments to the forward looking platform engineering world.
-
-- In order to produce what we needed in less time, we created a common code for all of our actions. This allows any user from a dev to a DevOps to assist admin to freely deploy and automate the resources with little to no interventions in just minutes instead of days.
-
 ## How to cite this talk
 
 Leo Diaz Longhi, "GitHub as a Platform Engineering Platform", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Leo_Diaz_Longhi_github_platform_engineering

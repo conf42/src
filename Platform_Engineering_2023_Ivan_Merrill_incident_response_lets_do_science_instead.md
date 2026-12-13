@@ -9,24 +9,6 @@ Video: https://www.youtube.com/watch?v=cB03JhntZVc
 Being on-call is stressful. Stress impacts our brain and the way we think, making decision-making harder, but resolving incidents relies on making good decisions quickly!
 This talk looks at a more scientific-based approach to incident decision making using Karl Popper’s theory of falsifiability.
 
-## Key takeaways
-
-- Ivan Merrill: This talk is an evolution, really, of my thinking around incidents. Having spent 15 years in the financial sector, working primarily in kind of monitoring and observability. Add in some research that other people have undertaken to help you.
-
-- The tech industry is still pretty young. Incident response can learn a lot from safety engineering in other domains. Too often it can descend into chaos. Let's make sure that we can take these ideas into the tech industry.
-
-- Incidents are a set of activities bounded in time that are related to an undesirable system behavior. One of the hallmarks of a complex system is the potential for a catastrophic outcome. And the fact is that incidents aren't actually very easy.
-
-- An over reliance on dashboards and runbooks can lead to low meantime to innocence for every team. Spending a long time on the wrong hypothesis is a massive time sink and can be costly for organizations. Fear of failure is a big thing and it's really important during incidents.
-
-- History doesn't repeat itself, but it often rhymes. And so it's really important that we learn and we improve with every incident that we have. But there are some pitfalls that we can fall into here, too. We need to record the context of why decisions were made.
-
-- The complex system isn't just the technology, right? It's actually everything involved, and that's the humans as well. As we introduce change, we introduce new forms of failure. The next failure is likely to be even more catastrophic.
-
-- A more scientificbased scientific approach to how humans perform and document incident investigations can improve reliability. We can apply Karl Popper's theory of false viability to creating hypotheses within incidents. But transferring this experience is really, really hard in most cases in many companies.
-
-- Think of lots and lots of different hypotheses. Keep it high level, though, and don't go too deep. Try and disprove as many of these as possible. Simplest is often the most common. All practitioner acts are a gamble. But hopefully by introducing more scientific method, by recording our actions, we can reduce this gamble.
-
 ## How to cite this talk
 
 Ivan Merrill, "Incident Response? Let's do science instead", Conf42 Platform Engineering 2023, September 7 2023. https://www.conf42.com/Platform_Engineering_2023_Ivan_Merrill_incident_response_lets_do_science_instead

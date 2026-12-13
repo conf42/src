@@ -8,24 +8,6 @@ Video: https://www.youtube.com/watch?v=p-Tsw_QhXtg
 
 API code can get messy. If we want to maintain it easily for a long time, we should take care of it. In this session I'll show how to refactor code to familiar patterns so it can be extended easily and tested more thoroughly in different ways.
 
-## Key takeaways
-
-- Gil Zilberfeld talks about how to take ugly prepared, very ugly API code and refactor it to patterns. Why we're doing that it because we want cleaner code and easy to maintain. Backside has all the things that you need to contact me if you have any questions.
-
-- The goal is always code that works over and over again. Cohesion is about having code that deals with the same things being in the same place. Separation of concerns means that each module addresses separate concerns. Second thing is about loosely coupled interfaces and events.
-
-- We need to test everything together. I need to raise everything together, not just the server, also the database, the patch Kafka queues to send the events out. Testing this is like an end to end test or API test as we know it, full microservice test, not easy.
-
-- Use domain, which comes from domain driven design. Basically we kind of draw a boundary around our objects and ask what's inside and what's outside. Our code is still coupled to the database. Just move stuff around. Didn't do much, but organization helps.
-
-- Next thing we're going to talk about is the idea of ports and adapters. We need to separate the logic application care from all the things that it talks with. Don't let data creates invalid entities in your logic. We want application logic to be as simple as possible.
-
-- Next thing I want to talk about is repository. It's like a wrapper for talking to the database, or mechanism for encapsulating storage, retrieval and search behavior. Cleaner code speaks one language. The more we have languages in our code it becomes harder to maintain.
-
-- Adapters are basically interface change like you see on the screen here. This comes from an actual design pattern from the Django four book. Allows the interface of an existing class to be used as another interface. All adapters repositories can be unit tested because they don't have much code.
-
-- Factory basically is a pattern, again from the Django folk book, a mechanism for encapsulating complex creation logic. It allows you to change things on the fly. With factories, we have a guidance of how to access external services. We know where to put the next feature in.
-
 ## How to cite this talk
 
 Gil Zilberfeld, "APIs - Refactoring to Patterns", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Gil_Zilberfeld_apis_refactoring_patterns

@@ -12,20 +12,6 @@ In this session we will explore how to deploy and configure Kubernetes-style app
 
 ####[Sign-up for free Microsoft Azure learning resources](https://aka.ms/AAjvb78)
 
-## Key takeaways
-
-- Azure Container apps enables executing application code package in any container with any runtime or programming model. With container apps, you enjoy the benefits of running container while leaving behind the concerns of managing cloud infrastructure. In this session we will explore different features and options provided by Azure Container apps solution.
-
-- In Kubernetes, we achieve the same logic with the use of namespaces. We define what we need and configure the environment based on the requirements. This is where revisions come into a play. What revisions enables us to do is to have different versions available.
-
-- We will explore solution on local machine and then set up the environment in the cloud. Solution is already containerized and is located in our Azure Container registry. Let's see the complex application in action.
-
-- We will use secrets inside of our container apps in order to secure our connection string so that malicious users cannot see the value. The same is true for the report API and let's do the same with our filestat server. Let us first check the application to see what is the problem again.
-
-- Dapper is portable, event driven, non time that makes it easy for any developer to build resilient, stateless and stateful applications that run on the cloud and the edge. It provides best practices for common capabilities when building microservices application the developer can use in a standard way and deploy to any environment.
-
-- When this will be saved, let's go to the revision management. Now check if the application is up and running. If you want, we can also define continuous deployment. To recap, what we saw is just a glimpse of what is possible with Azure container apps.
-
 ## How to cite this talk
 
 Bojan Vrhovnik, "Azure Container Apps – serverless container apps in action", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Bojan_Vrhovnik_azure_serverless_container_apps

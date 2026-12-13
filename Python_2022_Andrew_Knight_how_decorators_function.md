@@ -18,14 +18,6 @@ In this talk, we'll learn all about decorators:
 
 We'll walk through plenty of example code together. We'll also touch lightly on Functional Programming (FP) and Aspect-Oriented Programming (AOP) concepts to build a firm understanding about how decorators work. After this talk, you should be able to use decorators effectively in your own Python projects!
 
-## Key takeaways
-
-- Decorators are one of Python's niftiest language features. They wrap additional code around existing definitions. When used right, they can clean up your code better than oxiclean.
-
-- Decorators can be used to scrub and validate function arguments. They can also be applied directly to classes. Decorators should have their own separate unit tests. Tests will also be simpler if they use how decorators function.
-
-- When should you use decorators in your Python code? Use decorators for aspects an aspect is a special crosscutting concern. Good use cases for decorators include logging, profiling, input validation, retries.
-
 ## How to cite this talk
 
 Andrew Knight, "How Decorators Function", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_Andrew_Knight_how_decorators_function

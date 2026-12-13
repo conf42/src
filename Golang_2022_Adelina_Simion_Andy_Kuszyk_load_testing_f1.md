@@ -14,18 +14,6 @@ The key points of discussion in our talk are:
 - Live demo: let’s see F1 in action on a Go demo app!
 - Join us to learn how we load test our services in Go using our open source tool, F1, and let’s make testing cool again!
 
-## Key takeaways
-
-- Andela has matched thousands of technologists across the globe to their next career adventure. Now the future of work is yours to create. Anytime, anywhere. Today we will be looking into the world of load testing.
-
-- Performance testing examines stability, scalability and reliability of your software and infrastructure. Load testing tells us how many concurrent users or transactions your system can handle. Stress tests look for memory leaks, slowdowns, security issues, and even data corruption. Before you run your tests, it's important to have monitoring in place.
-
-- Performance testing is a very important test that should be run on your platform all the time. Our ideal tool should allow us to easily write asynchronous tests which integrate with our queues and services. We decided to write our own solution and then open source it for the community to use.
-
--  f one is our own internal load testing tool. It natively supports writing test scenarios in go. It does also support a variety of other modes of injecting load. Here's a 15 minute demo to show you how to use f one.
-
-- Use go to write load test scenarios from the command line. Use an SQS client to receive messages in the background of your test scenarios. Stitch together these messages to see what happens when a test fails.
-
 ## How to cite this talk
 
 Adelina Simion and Andy Kuszyk, "Load testing with F1", Conf42 Golang 2022, March 31 2022. https://www.conf42.com/Golang_2022_Adelina_Simion_Andy_Kuszyk_load_testing_f1

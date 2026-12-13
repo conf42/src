@@ -16,18 +16,6 @@ Salesforce runs a very large footprint of HBase and HDFS clusters in our data ce
 
  This talk will go over how we overcame these challenges and the benefits we are beginning to see from these efforts.
 
-## Key takeaways
-
-- Salesforce has been running HBS in its own private data centers. When it moved some of its clusters into public cloud, it used kubernetes to manage them. Using Kubernetes and its elastic management of pods is one of the most important reasons.
-
-- The difference between stateful and stateless applications. Typical stateless application is basically HTTP servers that run in a website. What Kubernetes provides is the ability to create these pods. Here are some of the challenges we faced once we started using it.
-
-- Using stateful set we were able to deploy Hadoop hbase. We found many of its features around managing compute storage failover et centers very useful. But there were challenges with its rolling upgrade process where you're trying to upgrade the software. Fortunately, Kubernetes is also very extensible.
-
-- Another area of problems that we experienced was around DNS. As pods move from one hosts to another, the IP addresses keep changing. We came up with a solution where for each one of our pods we put a load balancer. But there's no guarantee that your clients are actually running in the same Kubernetes cluster.
-
-- Typically you deploy software in a certain region. You can also spread your software across different availability zones. In kubernetes there has been significant effort to make sure that you can support this kind of deployment. It's really useful for resilience in general.
-
 ## How to cite this talk
 
 Dhiraj Hegde, "Containing an Elephant: How we took HBase and HDFS from private data centers into Kubernetes and Public Cloud", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Dhiraj_Hegde_hbase_hdfs_kubernetes_public_cloud

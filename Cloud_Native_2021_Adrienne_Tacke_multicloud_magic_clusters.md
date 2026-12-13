@@ -22,34 +22,6 @@ A demo on how to setup a multi-cloud cluster will also be shown.
 
 The audience will leave with a more confident understanding of real-world, multi-cloud use cases and see how to create their own!
 
-## Key takeaways
-
-- Adrian Teka is a senior developer advocate for MongoDB. He will talk about the different ways that you can use multicloud clusters in real world scenarios. Finally we'll see how to actually set up our own cluster and see how easy it is to do in MongoDB Atlas.
-
-- Multicloud is any single architectures that uses two or more cloud providers. This can also mean that it's a mixture of public and private clouds. We're going to be focusing on the big three. So that's AWS, GCP and Azure.
-
-- When was the last time that you had to deal with an outage of some sort of managed service? If we go back two years, we'll kind of see a timeline of how many of these outages have occurred and how much impact they had. What is important to know is that no cloud is spared from the pain.
-
-- Next is Mohan Pucha, who's the vice president of architecture and digital strategy at Aon. He says we have to be native AWS because of their advanced capabilities in analytics. Now in the real world, we will be seeing how some different multicloud solutions are used.
-
-- Canada has this direction for electronic data residency. All sensitive electronic data that's under government control needed to be located within the geographic boundaries of Canada. A couple provinces have actually gone a little bit further than that.
-
-- An emergency services application used multicloud to give them higher availability while still complying with this directive. Another very similar one is Australia passed some similar legislation. In both cases, companies were able to spread availability across multiple regions.
-
-- A client wanted to add a recommendation feature to their internal help desk software. One of the common ways to solve this problem is to write custom code. But that's not necessarily the best case because that's a lot of maintenance to put into something that is super custom and it's another thing to maintain. Multi-cloud clusters are the best solution.
-
-- Next is another very, I will say, experimental, and this is still being worked. If they're able to work out the kinks would make multicloud a really, really awesome options. But there are still very slight differences between the cloud providers.
-
-- A major auto manufacturing company had most of their applications primarily on AWS. They were able to negotiate better pricing deals at Azure. Being able to migrate over that quickly and that seamlessly was something that was very appealing. Depending on the size of data, multicloud clusters could be a nice thing to supplement that kind of architectures.
-
-- As we evolve and start to use more of these cloud services, we find that sometimes we want to use some of the other tools that may be on other cloud providers. The next thing that us as devs will have to worry about now is making sure that we're as cloud agnostic as possible.
-
-- Another common use case is that we have european companies who acquire other companies. They want a graceful rollover and they want to make sure that it all properly cuts over. Multi cloud cluster made sense because they already had MongoDB Atlas foundation. This allowed them to do this cross cloud migration much more gracefully.
-
-- The data has been the bottleneck for many of these scenarios. By using something like a multicloud cluster, they're able to move closer to that. And so now I'm going to quickly roll over and show you how easy it is to set up a cluster.
-
-- Thank you for taking the time to listen to me talk about multi cloud clusters. If you have any questions, please feel free to find me either on Twitter or in the chat. Enjoy the rest of Comp 42.
-
 ## How to cite this talk
 
 Adrienne Tacke, "Multi-Cloud Magic: Leveraging Multi-Cloud Clusters in Real-World Scenarios", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Adrienne_Tacke_multicloud_magic_clusters

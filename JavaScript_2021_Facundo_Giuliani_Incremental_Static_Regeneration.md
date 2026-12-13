@@ -10,12 +10,6 @@ Static sites are great. They are fast, cheap, secure, and easy to maintain. But 
 
 We will talk about static web pages, static site generation and, in particular, Next.js. We will present Next.js Incremental Static Regeneration (ISR). We'll see how it works and code a little example.
 
-## Key takeaways
-
--  Facundo Giuliani: A static web page is a web page that is delivered to the user's browser exactly as it's stored. Different is the case of the dynamic web pages where some of the content is generated dynamically when needed. There are a lot of options in the market depending on the market.
-
-- Nextjs generates the boilerplate that nextjs generates when we execute create next app. For server side rerendering we have the main function that generates the markup for our pages. The static site generation version of the page is using the same main function. When a user visits our website after 10 seconds we'll run the build process in the background.
-
 ## How to cite this talk
 
 Facundo Giuliani, "Incremental Static Regeneration: Static sites on steroids", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Facundo_Giuliani_Incremental_Static_Regeneration

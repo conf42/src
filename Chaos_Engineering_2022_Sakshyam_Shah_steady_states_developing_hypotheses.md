@@ -8,22 +8,6 @@ Video: https://www.youtube.com/watch?v=cYx5gVYj97Q
 
 This talk explores how teams can use existing security frameworks and benchmarks to define a Steady State and develop hypotheses for Security Chaos Engineering.
 
-## Key takeaways
-
-- Jamaica make up real time feedback into the behavior of your distributed systems. Errors in real time allows you to not only experiment with confidence, but respond instantly to get things working again. I hope by end of this talk is to explore a concept that would help adoption of security chaos engineering to broader cybersecurity practices.
-
-- Sakshyam Shah is a developer relations engineer at Teleport. He has eight years of experience exclusively in cybersecurity. He loves talking about new technologies and startups in general. If you have any question or you want to connect with him, feel free to ping him on Twitter or LinkedIn.
-
-- Security chaos engineering is applied chaos engineering to validate security implementation and test for resiliency. Despite all the efforts, data breach is nowhere going to end anytime soon. Security chaos engineering involves experimentation to validate assumption and find the unknowns.
-
-- The problem with testing these type of assumptions when it comes to security chaos engineering is how can you define and measure a steady state appropriately? There are many, many ways to bypass that cross site scripting attacks. Can we adapt security chaos testing to speed up compliance process?
-
-- Security chaos engineering based on security benchmarks and frameworks and best practices allows us to align security chaos engineering with existing security processes in your organization. And changes happen as the team grows, as the requirements grows.
-
-- Security chaos experiments are a noble way to find unknowns in security. But then again, the experiments should be aligned with existing security process to gain adoption. Security chaos testing is more effective as organizations move closer to the highest level of security maturity model.
-
-- I would like to thank again the organizers for giving me an opportunity to speak at this conference. If you have any questions feel free to ping me. Have a great day.
-
 ## How to cite this talk
 
 Sakshyam Shah, "Defining Steady States and Developing Hypotheses for Security Chaos Engineering", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_Sakshyam_Shah_steady_states_developing_hypotheses

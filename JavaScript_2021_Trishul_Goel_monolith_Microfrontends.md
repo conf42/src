@@ -10,18 +10,6 @@ In the modern app architecture, the frontend contributes a major chunk of the se
 
 In this talk, we will discuss the complete Microfrontends architecture pattern, how to destructure an existing monolith into Microfrontends with help of module federation from webpack 5. By the end of this talk, the attendees will be having a new vision of how they architect their frontends.
 
-## Key takeaways
-
-- Trishul: Today I'll be talking about destructuring front end monolith with micro frontends. Micro frontend architecture is a design pattern where a monolithic frontend app is destructure into small independent apps. This whole microfrontend architecture enables parallel development cycle.
-
-- Communication between micro frontend and Appshell has been set up. We also use custom events for communicating between one microfrontend ten to another. With webpack five we have module Federation. This allows webpack to reference some modules which are not present at the compile time.
-
-- Model federation plugin accepts a remote remote one at the address localhost 3002. And it exposes some shared libraries like React and React dome. It's seamlessly forwarding the state from host app to the shared component. With this we have lots of power from module Federation.
-
-- We have implemented microfrontend and investing in in our shop. The biggest challenge was keeping design consistent throughout all the micro front ends. Instead of doing it manually for every micro frontend, what we use is a templating engine. Another challenge was decoupling code from app shell.
-
-- Westwing broke its huge monolith into small micro front ends and app shell. Instead of copying this logic into every micro front end, we created small utility NPM packages. This helped us to have a smooth and more productive developer experience.
-
 ## How to cite this talk
 
 Trishul Goel, "Destructuring frontend monoliths with Microfrontends", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Trishul_Goel_monolith_Microfrontends

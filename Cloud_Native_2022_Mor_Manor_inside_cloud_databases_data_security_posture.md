@@ -21,18 +21,6 @@ The research leverages a minor users’ misconfiguration on one of the leading p
 
 We will present how we automate the process, what insights we accomplished from the research and reflect on our responsive disclosure process to the vendor.
 
-## Key takeaways
-
-- Imperva Snapshot is a patent pending technology that can provide robust insight about the cloud data security posture of your databases. The session will focus on the current state of cloud and data security. Then we'll move into more technical part of the presentation.
-
-- In 2020, over 31 billion data records have been compromised, while the majority of which were due to cloud data breach. By 2025, 99% of misconfiguration that probably could lead to some sort of data breach would be due to customer fault. These numbers emphasize the importance of cloud data security.
-
-- Imperva Snapshot provides visibility into misconfiguration and bad practices, known vulnerabilities and specifically to provide visibility into data. Currently, the tool is dedicated for AWS and RDS databases only.
-
-- An Imperva snapshot scan reveals the current security posture of a selected database. Security admin or cloud tech operators can simply run the tool. This is a real game changer that can make your life easier. Here are some examples based on recent scanning.
-
-- Make the correlation between the security states of the databases, the misconfiguration that you have, and the sensitive data being reside on the databases. Based on that, you can come up with a game plan to address the security gaps and with priority and visibility to the content and data that you want to protect.
-
 ## How to cite this talk
 
 Mor Manor, "Inside your cloud databases – the truth about your data security posture", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Mor_Manor_inside_cloud_databases_data_security_posture

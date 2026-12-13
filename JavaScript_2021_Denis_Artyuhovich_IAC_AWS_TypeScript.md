@@ -13,22 +13,6 @@ We will use these AWS services (so you can expect a small intro about each of th
 * AWS Certificate Manager 
 * Route53
 
-## Key takeaways
-
-- In the next 35 40 minutes we will be talking about infrastructure scored for JavaScript application on AWS. And my promise for you is that till the end of this talk you'll have complete infrastructure production ready one for your front application.
-
-- Today it's increasingly crucial to automate literally everything, what can be automated. terraform provides us option to write our infrastructure AWS code in a declarative approach. In the next 30 minutes we're going to build production ready infrastructure for our front end application.
-
-- We're going to use route 53, which is domain name system service provider by AWS DNS. To make it more production ready we need to connect it with real domain name. Deployment can be done with the infrastructure together. But during this execution, these time you will see that apply staff will fail on the very last part.
-
--  route 53 instead of elastic directly to the s three will be redirecting to closed edge location available with cloud front. Cloud front itself will be responsible to retrieve object for caching during cache invalidation or for the very first requests. You can later assign any restrictions you may have.
-
-- Cloudfront going to retrieve objects for caching from the s three as previously. But this time s three bucket going to have some bucket policies which will be allowing access to only those who have origin access identity. simplest option is to remove everything and redeploy it again, this time not specifying KCL.
-
-- Terraform provides better options for back ends. It supports various databases, including DynamoDB, it supports s three bucket. Why we need to use typescript to coding for our infrastructure. When for many front end engineers it's needed.
-
-- All code samples are available in this repo. Plus there is one more repo which I'd like to share with you. Terraform typescript frontend infrastructure which has slightly more advanced structuring. Hope youll enjoy it and see you later.
-
 ## How to cite this talk
 
 Denis Artyuhovich, "Infrastructure As Code for JS applications on AWS with TypeScript", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Denis_Artyuhovich_IAC_AWS_TypeScript

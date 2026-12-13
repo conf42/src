@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=SA38b0-Pfl0
 
 Bring AI to your database. Instead of moving your data to complex MLOps pipelines and specialized vector databases, implement AI more efficiently. Integrate and train AI directly with your preferred database using only Python. This framework transforms your database into an AI powerhouse!
 
-## Key takeaways
-
-- SuperduperDB aims to become the centerpiece of the modern data centric AI stack. It brings your AI to your database data deployment. With super Duper DB, you're able to build AI without moving data. We're open source licensed according to Apache two on GitHub.
-
-- SuperduperDB is a Python package, but at the same time it's a deployment system. It allows you to link different types of computation together, which might or might not involve traditional AI models. You can define whatever functionality you need via our system of wrappers and encoders and connectors.
-
-- SuperduperDB allows you to easily create high level AI functionality. You can even parameterize these stacks in order to make a higher level interface to your AI. Here's a demo of how this works.
-
 ## How to cite this talk
 
 Duncan Blythe, "SuperDuperDB: Bring AI to your favourite database! Integrate, train and manage any AI models and APIs directly with your database and your data", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Duncan_Blythe_superduperdb_database

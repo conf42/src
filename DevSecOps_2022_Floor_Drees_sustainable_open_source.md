@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=0yAZIVLLrcA
 
 FOSS is eating the world, but is at the same time a victim of its own success. Enterprises rely on code maintained by a single individual in Nebraska, or a single vendor that isn't being a good open source citizen. We need to support maintainers, and avoid regressions from creeping into our systems.
 
-## Key takeaways
-
-- In 2022 Austra open source security and risk report, 97% of commercial code bases contained open source software. Sometimes vulnerabilities are in our code bases for many weeks, months or even years before anyone notices. How can we contribute to the viability and sustainability of open source?
-
-- One of the issues is relicensing projects in order to avoid free writing. Another issue is the projects that are maintained by the proverbial single individual in Nebraska. Lack of resources prevent maintainers from spending the time that a project warrant. I would love to see open source be a more inclusive and equitable space.
-
-- The Commons Clause aims to restrict commercial free writing on open source code. Cloud service providers who don't give back to the FOSS community. There are also ethical licenses like the hippocratic license. Are these licenses really required for economic sustainability of a project?
-
-- A survey of 400 open source maintainers found that 46% of maintainers are not paid at all. Only 26% receive as much as $1,000 per year for maintenance work. We need to give individuals incentives for staying in open source and maintaining the software we've come to rely on.
-
-- The log for j or log for shell flaw scored ten out of ten on the common vulnerability scoring system. Developers are looking at open source for solutions, not problems. 98% of projects have safe versions available. Most vulnerabilities are patched before they're aiven disclosed.
-
 ## How to cite this talk
 
 Floor Drees, "SOS: Sustainable Open Source", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Floor_Drees_sustainable_open_source

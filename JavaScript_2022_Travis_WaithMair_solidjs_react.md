@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=cEbEYSN8o1U
 
 Solid.js has an API that feels very familiar to React developers, but under the hood is completely different. Solid.js has a suite of "fine-grained reactive primitives." It is these primitives that we will explore and learn how to use coming from the perspective of a React.js Developer.
 
-## Key takeaways
-
-- Travis Waithmair gives an intro to SolidJs for react developers or anyone else. What makes SolidJs different than react is how it's built under the hood. It's built on reactivity instead of the virtual dom. SolidJs is not a drop in replacement for react.
-
-- Don't return early in solidjs components. What you want to use instead are control flow components to help us do the things that we normally would have done otherwise in react without breaking reactivity. SolidJs has its own linter for reactJsdools.
-
-- Travis Waithmair: Great place to learn all about Solidjs is solidjs. com. The tutorial goes through all the basics. There is also a playground where you can play around with the reactivity. It's a fantastic community of developers who support each other.
-
 ## How to cite this talk
 
 Travis Waith-Mair, "Intro to Solid.js for React Developers (or anyone else)", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Travis_WaithMair_solidjs_react

@@ -12,24 +12,6 @@ These new test frameworks are especially appealing to its users because of the p
 
 In this talk, we dive into test solutions evolved from Selenium like Protractor, and talk about non-Selenium frameworks like TestCafe and Cypress.io. We discuss why these new tools are gaining popularity and continue to disrupt the traditional testing standards of Selenium WebDriver. More importantly, we address how to get started and what mistakes to avoid when first implementing TestCafe or Cypress.io in your team.
 
-## Key takeaways
-
-- Mitzvinik is a developer advocate on the Facebook open source team. Today he'll talk about modern web testing and how to go beyond using nonselenium. Also focusing on mobile, in particular Android, iOS and hybrid development like react native.
-
-- Takeaway from this presentation is how to do end to end testing that satisfies your developer's needs. Whether using Django for development or anything else, we will try to take an approach of an end user.
-
-- The test pyramid is usually the very good guidance and what people are introduced to. In ideal scenario, reality is very much different. What people usually end up using is ice cream cone, pattern, hourglass or cupcake. The way to change it is first to actually test something.
-
-- For web apps, you're seeing it from the end user perspective. Instead of back end resonating, we do front end testing even in the lowest levels. Focus on hybrid model, domain driven development and user centric testing.
-
-- Modern web testing focus on the web. It brings up the power of JavaScript. Regardless of what you have in the back end, throughout your application, unit integration and end to end, you can use JavaScript.
-
-- Webdriver Js is the official webdriver bindings for JavaScript. It's still de facto end to end tool, still a testing standard, still generic. Still very generic so it can work with anything. But still it looks limited though.
-
-- Proractor is end to end test framework for angular apps. It knows exactly when the app is loaded and ready to be tested. But there are so many other UI frameworks. Non selenium UI test frameworks is the next thing to try.
-
-- Test cafe and Cypressio both allow you to parallel execute your tests. Choose flexibility and your use case. Do not have different tools test tools in your test infrastructure. Think about return on investment.
-
 ## How to cite this talk
 
 Dmitry Vinnik, "Modern Web Testing: Going Beyond Selenium", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Dmitry_Vinnik_Web_Testing_Selenium

@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=gQitXDkq5oc
 
 In this talk we'll cover eBPF, and how this revolutionary technology is on its way to introducing completely new observability solutions for cloud-native environments
 
-## Key takeaways
-
-- Today we've reached a point where observability spends are about 20% to 30% of infrastructure spend. That's unheard of, and most teams are even not aware of it. Cloud native has just made things worse. The alternative would be integrating observability solutions from the infrastructure.
-
--  legacy observability solutions also have another disadvantage when it comes to cloud native environments. It's so hard to implement the same observability solution across such a heterogeneous R and D group in a big company. Ground cover is built to be a modern cloud native observable solution.
-
-- EBPF allows basically to run business logic in a sandbox environment inside the Linux kernel. What it actually means is that you can actually get value from the kernel really fast. Getting all these teams to do all this at the same time is the real pain in being part of the development cycle.
-
-- Ground cover is built differently than digesting data, storing it on the vendor side, and then accessing it. It allows teams to enjoy and reuse that value, and also allow them to keep that private. This is the current reality of ground cover and all future cloud native solutions.
-
 ## How to cite this talk
 
 Shahar Azulay, "True Kubernetes Observability with eBPF", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Shahar_Azulay_kubernetes_observability_ebpf

@@ -13,20 +13,6 @@ How we secure HMRC’s digital platform (AWS, 1000+ microservices, 100 teams, ~1
 - lean on an opinionated tech stack
 - service catalogue and async chat comms to power security collaboration
 
-## Key takeaways
-
-- Head of product at MDTP, which is the tax platform at HMRC. We try and make sure that Scala services running at HMRA are secure. We're intending to broaden it out and cover things that you can use elsewhere.
-
-- HMRC have a multi channel digital tax platform. The platform exists to make building and hosting digital services as easy as possible. And really importantly, nearly all of it is self service.
-
-- MDTP hosts nearly all of HMRC's customer facing digital services. The platform abstracts AWS services so that developers writing services to run on MDTP do not need any AWS credentials. What we're really trying to do is remove the complexity and in some ways remove a lot of the choices about which technology to use.
-
-- We have a platform security team and an application security team. Appsec focuses on the security of the applications that we host. Any sufficiently large system is going to be under attack. It's important to remember that security isn't a goal in its own right.
-
-- There are over 1000 microservices on the MDTP platform. This creates a challenge for HMRC as things are constantly changing. The number of changes is not in itself a security problem. How can HMRC protect itself? Trust, but verify.
-
-- A new vulnerability is found and the question is, how do we know whether we are vulnerabilities to it? One of my favorite tools that we've developed on the platform is called the dependency Explorer. It allows you to search through all the dependencies of all the services. It's just a set of spreadsheets that identify areas where risky code could live.
-
 ## How to cite this talk
 
 Ben Conrad and Gerald Benischke, "How HMRC Digital secures services at scale", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Ben_Conrad_Gerald_Benischke_securing_digital_services_hmrc_digital

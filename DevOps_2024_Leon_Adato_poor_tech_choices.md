@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=pP9yZZrHqUI
 
 Watching your technology choice go down the drain—because of broken promises, vendor implosion, or obsolescence—can feel like a career-ending experience. But in my experience, there's usually a lot of good that comes out of those seemingly bad tech choices
 
-## Key takeaways
-
-- Leonidato: In tech, we get to choose a lot. There is no such thing as a poor technical choice. Here are some common decisions which are clearly bad. Leonidato hopes to give you an idea that you can layer over with your own experiences.
-
-- In 1984, case Western Reserve University, IBM, and at and T wanted to build the world's first free online community. Freenet was basically a glorified message board. Without those hours I spent on freenet, I wouldn't have gotten the chance to move up.
-
-- Borland got his start in tech as a classroom instructor teaching adults how to use things like Wordstar Lotus. When he was out of work, he learned HTML and started building websites for people on the side. His leap into the world of monitoring started with a tool called Tivoli.
-
-- The sheer number of choices and possible negative outcomes can be paralyzing. Do not try to hide your mistakes. It's always worth working with what you have now compared with waiting for the next thing.
-
 ## How to cite this talk
 
 Leon Adato, "Looking Back at a Lifetime of Poor Tech Choices", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Leon_Adato_poor_tech_choices

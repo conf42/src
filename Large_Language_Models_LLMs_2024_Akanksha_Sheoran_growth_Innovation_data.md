@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=mQOu7UaUT1k
 
 Your data is the key to unlocking GenAI's true potential! This session dives deep into real-world GenAI use cases across various industries. We'll then explore how to optimize your data for these applications. Discover practical strategies to transform your data into the fuel that ignites GenAI's power.  Learn how to unlock fresh ideas, streamline processes, and achieve exceptional results – propelling your business forward with innovation and growth.
 
-## Key takeaways
-
-- Generative AI has taken the world by storm. The true power of generative AI goes beyond a search engine or a chatbot. Data is a foundation module of building your Jennai application. Generate growth and innovation with data.
-
-- When you want to build your Genai application, there are unique to your business needs and for, and unique for your customer base. Your data is your key differentiator. Lack of the right data foundation or a data strategy was one of the top challenges to implement generative AI.
-
-- JNAi uses what is called vector embeddings. It represents word and phrases and entities as numerical vectors in a multi dimensional space. This enables genai to understand similarities and relationship between words and entities. Jnai module will produce more relevant and contextual responses for the question asked.
-
-- Many of our customers are using vectors for their genai application. We store our vector and database together. It will help you break down data silos and, you know, empower your team to build Genai applications. There are a couple of ways where we can help you.
-
 ## How to cite this talk
 
 Akanksha Sheoran, "Unleash the Power of GenAI: Generate Growth and Innovation with Data", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Akanksha_Sheoran_growth_Innovation_data

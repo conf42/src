@@ -13,20 +13,6 @@ The best thing about Streamlit is that it doesn’t require any knowledge of web
 
 In this talk, we'll go through how to build a very simple Streamlit app step-by-step. I will also review the pros and cons of Streamlit, as regards to other popular Python web frameworks being used by Data Scientists and ML Engineers.
 
-## Key takeaways
-
-- Steven Kolawole will be speaking on Streamlit, the fastest way to build data apps. I'll be explaining the problem being faced by data scientists and machine learning engineers in building web apps. Also, we have in a sneak peek at the different use cases of Streamlit.
-
-- Streamlit is the app that data scientists have been waiting for. Building apps with Streamlit is as easy as writing Python script. But it might not be the ultimate solution to all data apps problem.
-
-- The idea behind this is this. I have a younger sister who is starting with data science journey. She gets to see what she's learning and get to know and see how it works. Everything youre seeing up there is implemented with this, I think less than 15 online support. Let's go through the process of getting the data upstream.
-
-- Streamlit demo lets you perform semantic search across the entire odor city self driving car for the data set. Another demo is an apartment pricing app. Gallery contains apps built by streamlit developers all over the world. Feel free to check out all of this on your own account.
-
-- Streamlit might not be the ultimate solution to all our web problems, but there, number one is the convenience. There is a cap on the size of data impute and it's 50 megabytes. Also there's limited support for video and animation. You can build an app with functionalities with complex functionalities.
-
-- Streamlit is simple enough to use for every Python program. It's superb if you want an interactive data very quickly. I could spin up a web app in less than 30 minutes. Also you can buy.
-
 ## How to cite this talk
 
 Steven Kolawole, "Streamlit: The Fastest Way to build Data Apps", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Steven_Kolawole_Streamlit_DataApp_PyData_DevOps

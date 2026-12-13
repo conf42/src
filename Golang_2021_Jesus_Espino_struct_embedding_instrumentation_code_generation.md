@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=Y-URSLmIPIg
 
 #### Reviewing how struct embedding and other techniques can be used to improve code design, performance, and usability in your Go applications.
 
-## Key takeaways
-
-- Maramos is a communication platform. It writes in the backend in go, we write in the front end in typescript and react. Each superstore have a single responsibility over a certain part of the data. We don't want to share responsibilities in the same code.
-
-- Go provides some kind of syntax sugar to make this track embedding more comfortable. It can be really easy to reuse for other things as we're going to see soon what didn't work well. Another problem is the interface has to be homogeneous.
-
-- Open tracing means that you have to add a lot of small details here and there in your code. We need to repeat the transactions when we receive a repeatable error. We just generate automatically a layer that catch any error. And how it's really interesting to have code generators.
-
-- Everything there implements the store interface, we can just say that they are all stores. All the layer has to share the same interface. Embedding is not inheritance. You need to understand that well and how embedding works to see how it works.
-
 ## How to cite this talk
 
 Jesus Espino, "Struct Embedding, Instrumentation and Code Generation", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Jesus_Espino_struct_embedding_instrumentation_code_generation

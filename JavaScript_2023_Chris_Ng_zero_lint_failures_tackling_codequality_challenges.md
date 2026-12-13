@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=MK9I0OVh90c
 
 Lint rules improves developer productivity and minimizes errors. But what if your large scale application contains thousands of lint failures? Discover effective strategies to resolve them so that we can once again rely on lint rules to ensure consistent code quality and a more maintainable codebase
 
-## Key takeaways
-
-- Chris Ng: For today's talk, we'll go over why lint rules, code quality at scale, and the challenges around that. Lin rules are perfect tools for automating code analysis and caching and even preventing error. Lint rules are amazing tools for making sure everyone's code is consistent.
-
-- All new rules must have existing failures resolved. Incentives, incentives, incentives. To get to zero in failures, everyone must chip in. Identify the owners, identify the errors, keep it up to date.
-
-- The road to zero lint failures took almost a year. The last 20% was really, really hard to get to zero. Sustainability is key. It's really important that it's not a chore.
-
 ## How to cite this talk
 
 Chris Ng, "Road to Zero Lint Failures: Tackling Code Quality Challenges at Scale", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Chris_Ng_zero_lint_failures_tackling_codequality_challenges

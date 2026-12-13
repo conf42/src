@@ -17,22 +17,6 @@ We will discuss:
 
 Let's discuss good serverless practices.
 
-## Key takeaways
-
-- Omega is 100% serverless in production, hundreds of millions of lambda invocations per month. In this session you learn how we drive our CLi CD flow in Omego. Quiz will share tips on how we cut our Cli CD time flow by two thirds.
-
-- Service is different. It affects the way CLI CD is conducted. It's distributed with maybe hundreds of components. The orchestration of building a serverless environment from scratch each time is difficult. For many of the components you can't run them on a regular Linux machine.
-
-- Each of our developers have an AWS environment on their name. For CLi CD driven integration tests, we are serverless first. We prefer to outsource everything that is not in the core of our product. No QA and no ops means we invest heavily in automation.
-
-- When omega started and we were small, we used Kanban to drive our workflow. As we grew, Apple management wanted more visibility, so we moved to a more detailed scrum. A lot of responsibility falls on the developer's shoulders. We are very continuous, delivery oriented.
-
-- We believe in automated testing without QA. Each one of our developer has their own AWS environment. We have three types of tests, unit tests, integration tests and end to end testing. By using parallelism we managed to reduce the test time from hour and a half to 40 minutes.
-
-- AWS well, another flow that we've developing internally is a staging flow. Integration metrics are important and they give us the ability to pinpoint potential issues. Another metric we are gathering is the deployment problems. Everything is in production now.
-
-- Lumigo is an observability and troubleshooting platform aimed mainly for serverless workloads. It fuses data for multiple resources and combines it into a coherent view. Use the power of serverless to parallel your testing and reduce costs.
-
 ## How to cite this talk
 
 Efi Merdler-Kravitz, "CI/CD in the serverless era", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Efi_MerdlerKravitz_cicd_serverless

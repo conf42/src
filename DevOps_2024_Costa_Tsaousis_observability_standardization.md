@@ -8,24 +8,6 @@ Video: https://www.youtube.com/watch?v=LpW4uhFGPEI
 
 Observability standardization: Everyone is talking about open standards and protocol compatibility, but the elephant is still in the room. Are we really that different to require a custom-made monitoring solution to monitor our infrastructure?
 
-## Key takeaways
-
-- A typical observability setup looks like this. We have time series databases or logs databases and dashboards. Some complexity exists also for alerting. What you need is a deep understanding of the metrics. You need to have a lot of best practices.
-
-- Most of our monitoring tools, most of the monitoring tools that exist today force us to think like this. This lack of standardization is actually the major shift in our focus. Instead of improving our infrastructure, we spent most of our time in a sea of challenges around the monitoring itself.
-
-- Netdata is an open source tool that provides opinionated observability. The idea of net data was to solve all these problems that we saw so far. Data says that we all have a lot in common. Even for custom applications today, this becomes increasingly true.
-
-- Netdata aims to kill the console for monitoring. High fidelity monitoring means everything collected every second. All the metrics visualized directly on the dashboard. Unsupervised anomaly detection. Can be installed mid crisis.
-
-- Data is a lot faster compared for example to Prometheus and requires a lot less resources. This is because we don't need a wall Sony that doesn't write all the time. We rely on streaming and replication for high availability. NetData also is one of the most power energy efficient platforms.
-
-- The first goal of machine learning in a data is to understand, to learn the patterns of the metrics. All 18 machine learning models need to agree that a sample is an outlier in order to say that it is. And a data dashboard is like this. Every metric can be visualized in a fully automated way.
-
-- Anomaly advisor is a tool that we developed in order to find the needle in the haystack. It will score all the metrics and figure out what's the anomaly rate for each chart within them. This allows you to quickly spot anomalies.
-
-- Spare data on a single node requires just 5% of a single nodes utilization and about 100 megabytes of ram. We want this to be extremely thin compared to the whole thing, so that it can be affordable for everyone.
-
 ## How to cite this talk
 
 Costa Tsaousis, "Observability Standardization: the elephant is still in the room!", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Costa_Tsaousis_observability_standardization

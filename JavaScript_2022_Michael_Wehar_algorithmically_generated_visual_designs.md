@@ -10,16 +10,6 @@ This past summer, I worked with two undergraduate students (Alyssa Zhang and May
 
 ####[Check out the GitHub repo](https://github.com/Algorithmically-Generated-Artwork/Drawing-Program)
 
-## Key takeaways
-
-- Make a real time feedback into the behavior of your distributed systems. Errors in real time allows you to not only experiment with confidence, but respond instantly to get things working. Close this talk is on algorithmically generated visual designs.
-
-- Michael Wehar: We investigated how computer algorithms can be used to generate visual designs and artworks. We did this by designing and implementing nine algorithms. Each algorithm generates a different type of design or a different types of artwork. Next to it, we actually have a blog article about each of the nine algorithms, and we encourage you to take a look.
-
-- So now we're going to show you a video that'll demonstrate the drawing processes. Each of the algorithms can be varied based on these parameters. This is called the wrapping paper algorithms. Also, we have a full length video showing six of our algorithms running.
-
--  framework allows you to design drawing algorithms in JavaScript. It'll actually draw them onto an HTML canvas. Our drawing program will take in one of these algorithms, it'll run it, and it'll display the resulting images in real time.
-
 ## How to cite this talk
 
 Michael Wehar, "Algorithmically Generated Visual Designs", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Michael_Wehar_algorithmically_generated_visual_designs

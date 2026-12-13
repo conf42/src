@@ -8,28 +8,6 @@ Video: https://www.youtube.com/watch?v=_eWEfXOs51M
 
 Agile's planning cycles can easily emphasize short-term deliverables at the expense of long-term success. Take a tour of how to avoid running into that major pitfall, and get the benefits of Agile without sacrificing your long-term vision.
 
-## Key takeaways
-
-- Dave Argent will talk about how to avoid becoming an agile victim. Code isn't your only deliverable and the big take home lessons. Conference 42, site reliability Engineering 2024.
-
-- I'm a veteran of Microsoft and Amazon, currently working for Salesforce. I am also a battle scar veteran of agile gone wrong. You can see the pitfalls of not designing things according to how they're actually going to need to be used over the longer term.
-
-- Agile is a set of principles which can help guide your software development. It prioritizes working software over comprehensive documentation. We learn things by iterating and that goes into our last point where we are responding to change instead of rigidly following a plan.
-
-- Failure 101: How do you know if your product is successful? Understand what is going to make people use your product. Also understand what would cause you to stop developing this product. Once you understand what success looks like, the next likely issue is you didn't plan for success.
-
-- There is no such thing as a safe change. Everything in your service must accommodate failure. It's not enough to plan for failure, but you also need to know how to recover from a complete outage.
-
-- Don't design for greater reliability than needed. The cheapest place to make changes is when you're designing and you haven't yet written a line of code. Most dangerous thing for an online service is being embarrassingly successful.
-
-- One of the big things with agile is agile has a tendency to concentrate on short term deliverables. In terms of tactics, you want to delay non critical decisions as long as possible. You really want to get the critical architecture right the first time.
-
-- Two way doors are decisions which can be easily reverted. One way doors put you on a set path with no easy way to backtrack. Sometimes you need to take a step back to go take three steps forward. What's important is that you get to the right end point.
-
-- Even in agile, planning is necessary. But this isn't the same as waterfall. Code is not your only deliverable online services really are more than just code. Integrate non code deliverables into your planning and execution cycles.
-
-- Dave Argent: My email is dargentmail. com. I work at salesforce. I also have a LinkedIn. I believe I'm the only David Argent out there. And again, thank you everyone.
-
 ## How to cite this talk
 
 David Argent, "How to Avoid Being an Agile Victim", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_David_Argent_avoid_agile_victim

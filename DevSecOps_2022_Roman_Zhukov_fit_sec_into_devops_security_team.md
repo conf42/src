@@ -8,24 +8,6 @@ Video: https://www.youtube.com/watch?v=ZM58CbLxICw
 
 It could be hard for DevOps engineers to learn all that vulnerability handling and Security tools. Based on my and industry-leading experience I will explain how DevOps team can implement cheap and useful tools and automation practices to address 80% Security concerns related to development pipeline
 
-## Key takeaways
-
-- Roman Zhukov: Today we are going to talk about how to fit SeC into DevOps, probably without security team. Intel actually DevOps a lot of different proprietary and open source software products. His opinions don't necessarily reflect the official views or opinions of his employer.
-
-- In all of these areas, baking security into DevOps actually can help. Let's see, five myths as you can see on this slide, right? Security team and their tools are aliens for RND. The last one, my lower one, security is boring and unnoticeable for everybody.
-
-- Security, along with all other DevOps practices, speed up development. Without properly including seC, the burden will be the only compliance. This is definitely increasing time to market faster development. Four practical recommendations could probably close 80% real could security problems related to development.
-
-- To build security and security into the DevOps without security team. From my opinion that could you help to solve up to 18% of all security related problems or your security related stuff in your development cycle.
-
-- Don't try to buy and to implement a lot of security tools. Instead, take a look at the native tools that you probably already have. Pay attention to embedded features that could be done without security team. If you want to leverage not only your development environment, you can use external tools.
-
-- There are a lot of great proprietary tools, but you can use the free stuff. You can use open source stuff. For example, dependency check dependency track is fully free for understanding your bomb software. Most of them are really development centric, not security centric for vulnerability scanning.
-
-- There are four key messages I wanted to deliver to you. Don't forget, of course, to secure your container on Kubernetes stuff. Select image responsibly, use official docker security guidance. Run scanning tools and intel tools like headerlint for example.
-
-- Salsa is an open framework that help you to understand and justify originality of every artifact on each development stage. Consider runtime security when you are running your Kubernetes clusters. Everything that I'm sharing today is easily integrated, is easily automated.
-
 ## How to cite this talk
 
 Roman Zhukov, "How to fit Sec into DevOps without Security team", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Roman_Zhukov_fit_sec_into_devops_security_team

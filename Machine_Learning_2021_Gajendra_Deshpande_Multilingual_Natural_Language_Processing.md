@@ -19,14 +19,6 @@ Outline
 6. code walkthrough for multi-source and multilingual summary generation (10 Minutes)
 7. Conclusion and Questions (05 Minutes)
 
-## Key takeaways
-
-- Gajendra Deshpande will be presenting a talk on multilingual natural language processing using Python. In today's tasks we will be discussing in brief about natural languageprocessing and its concepts. Then challenges in multisource multilingualnatural language processing tools.
-
-- Google Trans 3.00 is a free and unlimited Python library that implemented Google translation API. It uses Google translate ajax API to make calls to such methods as detect and translate. Once we translate the information to one language then we can process the text.
-
-- Stanza is a Python NLP package for many human languages. InLtk is a natural language toolkit for indic languages. The libraries are limited by features.
-
 ## How to cite this talk
 
 Gajendra Deshpande, "Multilingual Natural Language Processing using Python", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Gajendra_Deshpande_Multilingual_Natural_Language_Processing

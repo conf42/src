@@ -17,26 +17,6 @@ The envisaged solution includes the following directions of work:
 * Conducting and monitoring smart contracts-based service level agreements.
 The talk will shed light on the goals of the NebulOus project and its approach to cloud-fog-edge computing continuum in a native way by embracing the Kubernetes platform.
 
-## Key takeaways
-
-- Rodosov Pirisic: I'm at operating system for broken hyperdistributed applications on cloud computing continuums. Talk titled have your head in the clouds while keeping your feet firmly on the ground. Project that I'm about to describe is funded by the European Union.
-
-- Cloud continuum is an extension of the traditional cloud towards multiple entities. Examples given on Edgefork IoT and this dimensions provides analyzes, processing, storage and data generation capabilities. Data is what is describing the computation. No computation without the data.
-
-- Cloud is not a solution that will cater to all and every need that your application, that your infrastructure might have. You might have technical constraints and non technical constraints that are either hard to achieve with a cloud solution. Some companies are looking for an optimized way to utilize the clouds.
-
-- Data, now we hear the terms the big data, the Internet of Things, the IoT, the industrial Internet of things, that produce a lot of data. By adapting cloud continuum, what we are allowed to do is we can optimize these flow, the data flow. And achieve the best utilization of available resources.
-
-- The hybrid cloud is not really one type of the cloud. It could be the case that the other hybrid part is not even managed like a cloud. So you have the cloud continuum when you just go mix and match as you wish.
-
-- Nebulous is a name for a meta operating system for brokering hyperdistributed applications on cloud computing continuums. The project is funded by the European Union and its consortium of 16 organizations. The schedule is as follows.
-
-- Ad hoc cloud computing continuum designed specifically for your use case for your application. Mix and match whatever you want. Telcom providers with their multiple access edge are also to be selected by such a project.
-
-- Nebulous will be developed in open and it will be offered as open source software. The development platform is yet to be discussed again. The open call that I mentioned earlier is that we have this amount of euro in the fund for nine grants and this open call will open in 2024.
-
-- On all the sites of the site of the public cloud, the private cloud, and also the edge fog nodes, we consider that there will be another local Kubernetes cluster that will be somehow federated with the main cluster. Furthermore, we are discussing considering various elements of fault tolerance.
-
 ## How to cite this talk
 
 Radoslaw Piliszek, "Have your head in the clouds while keeping your feet firmly on the ground", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Radoslaw_Piliszek_head_in_the_clouds_feet_firmly_on_the_ground

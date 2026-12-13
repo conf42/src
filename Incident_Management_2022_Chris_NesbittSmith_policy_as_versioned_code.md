@@ -14,24 +14,6 @@ Key take aways:
 - Throwing some curly braces at a problem is not the solution. Policy if it is articulated as code, needs to embrace all the best practices of code.
 - Purposeless policy is potentially practically pointless. (now say it 5 times quickly)
 
-## Key takeaways
-
-- Youll. Please do leave a comment and let me know who you are, where you're joining from. It'd be really kind of great to get a feel for who youll guys are and who's interested in this sort of thing.
-
--  Setting and changing policy is often slow and hard to communicate. People ultimately go off and do their own thing. So what are the chances of hindering you in my imaginary lift today?
-
-- Staying on top of patching things so we can react to the next fire. Writing consistent, good quality code and avoiding technical debt. And then seamlessly communicate that to the people that need to consume it without derailing them. If any of that sounds a bit familiar, I may have some answers for you.
-
-- Chris Nesbittsmith: Can you leave a comment of policy breaker in the chat? He says policy can often lead to code generally going wrong. This could result in inconsistent deployment in an inconsistent state. Chris will be around to respond to questions and heckles.
-
-- In software we're used to handling dependencies. What if your policy was just another dependency? Consumers of this policy need to be able to test themselves against the policy locally and also in CI CD. Think automatic pull request best, even auto merging if you like.
-
-- The situational awareness piece around software supply chain is something your organization is hopefully already thinking about. Here's how youll might be actually able to do this. Create an example GitHub organization here. Allow multiple versions of the policy to coexist and evaluated within a single runtime.
-
-- The way the policies is actually designed and written and distributed lends itself well to coexist with itself in a Kubernetes cluster. When the risk landscape changes, your policy can move with it. The real culture change is needed, and the exemptions of that is likely a long series of talks.
-
-- Chris Esbet Smith wants to start building test cases with other willing organizations. Purposeless policy is potentially practically pointless policy. Questions are very welcome on this or anything else. Be around in the comments for a while.
-
 ## How to cite this talk
 
 Chris Nesbitt-Smith, "Policy as [versioned] Code - you're doing it wrong", Conf42 Incident Management 2022, September 29 2022. https://www.conf42.com/Incident_Management_2022_Chris_NesbittSmith_policy_as_versioned_code

@@ -9,22 +9,6 @@ Video: https://www.youtube.com/watch?v=9pBMn3DwHNY
 What's Chaos Engineering? Is it part of SRE? Is it breaking things randomly in production? 
 In this talk, we'll try to settle these questions once and for all, and to give you a life-like demo of what Chaos Engineering looks like in practice!
 
-## Key takeaways
-
-- Mikolaj Pawlikowski will talk about chaos engineering and how it overlaps with sres. He will also use this opportunity to talk about his latest book, Chaos Engineering. Two demos will show how chaos engineering can really help the sres in practice.
-
-- SRE, the site reliability engineering. It's a concept, a term that was coined at Google. If you go to an SRE pub, imagine what you're going to hear about. These are people who deeply care about making sure that things run smoothly.
-
-- Reliability is kind of this encompassing term that is a little bit vague. It might be performance based, it might be latency. Then you have all the monitoring, alerting, on call. SRE is software engineering being used to remove the bad bits, kind of automate them away.
-
-- The real magic happens when you start using chaos engineering for your SRE purposes. You can apply chaos engineering techniques to pretty much any system. It can be as simple as a single process running in a single computer. Test your applications.
-
-- A new tool called Pumba wraps up TC traffic control Linux utility in a really cool way. Lets see what happens if we introduce some slowness, some delay between the two at runtime. And as it turns out, it's pretty simple.
-
-- Second demo shows how useful chaos engineering can be for sres to verify their slos and to detect breaches. Uses tool called powerful seal for chaos engineering for kubernetes specifically. Shows the different policies that you can implement using powerful Sil.
-
-- Seal allows you to continuously verify that the assumption that you make the assumption being all pods sre running is actually true. You can configure powerful seal to either fail quickly if this happens, or if you want this kind of ongoing stuff, it can produce metrics that you can later scrape.
-
 ## How to cite this talk
 
 Mikolaj Pawlikowski, "SREs love Chaos Engineering", Conf42 Site Reliability Engineering 2020, August 27 2020. https://www.conf42.com/Site_Reliability_Engineering_2020_Mikolaj_Pawlikowski_sre_chaos_engineering

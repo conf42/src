@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=xtkgZxNbnPI
 
 Testing large systems with multiple microservices is hard. You need to understand the whole system, all connections, and how all services interconnect, making it hard to pinpoint issues. With distributed tracing, you get a map of everything which makes your whole system easier to understand.
 
-## Key takeaways
-
-- Adnan: Today I'll be talking about observabilitydriven, more specifically observability driven development with open telemetry. The four main things you need to remember throughout this talk will be pain of testing microservices and integration testing. And then finally we will go into an in practice session.
-
-- Distributed tracing refers to methods of observing requests as they propagate through distributed systems. We use this tracing instrumentation in your back end code as assertions for tests. It's really really cool because it enforces not just quality in your traces, but also an easier way to run integration tests.
-
--  integration tests require access to your services and your infrastructure. The problem is all of the piping you have to write to actually get to the assertions. Just to start integration testing, it's 90% writing the code, 10% is actually the testing itself.
-
-- This is when you're writing code and observability in parallel. It works with any existing open telemetry based distributed tracing. You're testing data from traces in real environments. If you have the Otel SDK installed, this will just work.
-
-- Trace test is an open source tool. It uses open telemetry trace bands as assertions. Unlike traditional API tools, trace based testing asserts against the system response and the trace result. It works with all of the tools that you're already using.
-
-- The most powerful thing that trace based testing allows you to do is asserting on every part of an HTTP transaction. It works with any distributed system as long as you have open telemetry instrumentation in your services. To install it you can use a CLI and then from there you install the server.
-
 ## How to cite this talk
 
 Adnan Rahic, "What is observability-driven development?", Conf42 Observability 2023, June 8 2023. https://www.conf42.com/Observability_2023_Adnan_Rahic_observabilitydriven_development

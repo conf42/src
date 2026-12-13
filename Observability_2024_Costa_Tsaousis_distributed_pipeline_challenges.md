@@ -8,24 +8,6 @@ Video: https://www.youtube.com/watch?v=6mvPvqvLUYw
 
 Netdata: open-source, distributed observability pipeline. Higher fidelity, easier scalability, and lower cost of ownership, but there are challenges too. An overview of the journey and the challenges we face while building Netdata.
 
-## Key takeaways
-
-- Most monitoring solutions today provide very low fidelity insights. There is no AI. Even the open source ones are really expensive to run. Netdata introduces an all in one, real time, high fidelity, AI powered and extremely cost efficient.
-
-- We need real time per second data and extremely low latency. We should use AI and machine learning to help us in observability. I prefer generally a system that provides a powerful, fully automated dynamic dashboards.
-
-- Net data can export metrics to third parties, prometheus or influx or whatever it is. Most of the time most of the data are never queried. It allows you to offload very sensitive production systems. The overall performance is much much much bigger, better.
-
-- Netida developed a model to describe the metrics in a way that will allow the automatic and automated dashboarder to work to visualize all the metrics. The query language is the biggest problem of monitoring tools. The biggest problem is how do we make a user, allow a user to grasp what the dashboard is about.
-
-- Netata has a scoring engine that goes through all metrics and scores them according to an algorithm. The scoring engine gives you an anomaly rate per section of the dashboard. This allows you, for example, to identify immediately that you know what. It's another way to use AI and machine learning in the troubleshooting process.
-
-- For logs, data has a very similar distributed approach. We rely on system djournal. It is secured by design. It indexes all fields and all values. And it can also be used to build log centralization points.
-
-- The next challenge is about going beyond metrics, logs and traces. We want metadata to be a console for any kind of information. Open source, but we monetize it through a SaaS through Netata cloud.
-
-- I am very sorry for my microphone problem. I hope I will see you again and I hope you enjoyed it. Of course. Bye.
-
 ## How to cite this talk
 
 Costa Tsaousis, "Netdata: Open Source, Distributed Observability Pipeline - Journey and Challenges", Conf42 Observability 2024, June 13 2024. https://www.conf42.com/Observability_2024_Costa_Tsaousis_distributed_pipeline_challenges

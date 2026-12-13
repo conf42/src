@@ -14,18 +14,6 @@ Do you know how channels handle the buffer or the blocked goroutines?
 
 If you don't know about that, this is your talk. I going to access the go runtime memory state of the maps, slices and channels, and show you how they evolve over time while we change them.
 
-## Key takeaways
-
-- Andela has matched thousands of technologists across the globe to their next career adventure. Now the future of work is yours to create. Anytime, anywhere. The world is at your fingertips.
-
-- In go. We are going to talk about the most commonly used building structures. Slices, maps and channels. We will analyze how they behave in memory when we modify, create or access these structures.
-
-- A map is just a set of map metadata and aSet of buckets. That is where the real data, the data that just stored in the map, is stored. The data structure in maps is way more complex than the data structures in slices. We will talk more about that later.
-
-- When a resize happens, it's going to reserve another chunk of memory and migrate all the data. This way you don't have a big blocked. When you need to resize a map, you have just resized the map. Getting that structure that in a readable way.
-
-- Reading the go runtime code is not complicated. It's not super straightforward, but it's not especially complicated. Understanding the building blocks of the language is going to help you to understand the implications that that building blocks comes with. Dissecting go and just reproduce these experiments is a lot of fun and some conclusions.
-
 ## How to cite this talk
 
 Jesus Espino, "Dissecting Slices, Maps and Channels in Go", Conf42 Golang 2022, March 31 2022. https://www.conf42.com/Golang_2022_Jesus_Espino_dissecting_slices_maps_channels

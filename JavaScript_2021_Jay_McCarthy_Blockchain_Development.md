@@ -10,20 +10,6 @@ Blockchain development is unreasonably complex, expensive, divided and exclusive
 
 We've built the Reach library with JavaScript syntax so it's a linear move. You can build DApps as a 1-(wo)man show. We've had developers rebuild the Balancer Exchange (thousands of line of code) with 100 lines of our code.
 
-## Key takeaways
-
-- How to break into blockchain development using the Reach programming language. Reach leverages JavaScript as the primary way of programming. This talk will primarily be about what the idea of blockchain is. Not like a tutor tutorial about how to program it.
-
-- When I talk about breaking into blockchain development, I'm not really talking about cryptocurrencies. There's simply a new category of programming that is based on decentralized applications and blockchains. It allows payment processors to impose constraints on front ends and back ends.
-
-- The standard way of developing blockchain programs is very low level. One of the most popular languages for blockchain programming right now is called solidity. We at reach have designed a programming language and platform that makes programming in this world easier.
-
--  Reach takes the Javascript model of concurrency and applies it to blockchain. It abstracts all of the low level complexities that blockchain imposes with regards to concurrency. The main tool that we use in reach to provide this is a compilation technique called Endpoint projection.
-
-- Blockchain programming is inherently dangerous. It exposes the entire database to control by arbitrary people on the outside world. The risk of writing the wrong program is higher because you can't update the program later. There are a wide variety of attacks and losses that have code about because programs fail to do this correctly.
-
-- Blockchains tend to be very quote, tribal. Reach is blockchain agnostic, which means that we allow you to go above the tribalism that tends to exist in the blockchain world. Reach provides automatic formal verification that makes it so that you won't make mistakes.
-
 ## How to cite this talk
 
 Jay McCarthy, "Breaking Into Blockchain Development with JavaScript", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Jay_McCarthy_Blockchain_Development

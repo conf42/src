@@ -14,36 +14,6 @@ This session will give you the tools and techniques to be a world class CISO. We
  - Plan the work and work the plan
  - Demonstrate why your programs, processes, and projects will keep the organization as secure as possible in the world we live in today.
 
-## Key takeaways
-
-- Gordon Rudd will talk to you about information security and specifically how to be a chief information security officer. Please feel free to connect with me on any social media platform. I'll be happy to answer any questions you may have.
-
-- We are going to talk about every CISO's 1st 90 days and how to achieve lasting success as a CISO. If you're going to have a great career, you've got to monitor these nine things all the time. Also talk about finding your company's rhythm, about due diligence, collaboration and automating.
-
-- Take a moment and decide what kind of CISo are you. Are you a technical or a managerial CISO? That's a hands on versus an executive. I strongly suggest that you find either a coach or an accountability partner.
-
-- As a CISo, you should have a 30, 60, 90 day plan in your possession. You want to assess the enterprise's cybersecurity, their architecture and their current training plan. Prep, measure, assess, plan, mapping everything out.
-
-- As we come up through our network with our itoperations, systems, applications, the whole thing, 123456 serves. Every time you build in scalability, you're building in economic flexibility. One size doesn't fit all. The differences in infrastructure and information security will change.
-
-- Go is becoming part of information security professional's arsenal. Python has been the biggest thing in the world for security forensics. Log aggregation, log management, very critical. Firewall clustering, AI user behavior analytics are critical for you.
-
-- The board is 100% responsible for the organization. You want to report to them every month, every time they meet. Cybersecurity board reports should include a total inventory of everything you're managing. If you don't communicate they're going to speculate.
-
-- Make sure you're assessing risks. You need to have an understanding of the people, processes and technology that are going on within your organization. Every line of business is an attack surface. The quantitative management capability is really the Golden Circle.
-
-- Stop looking for the unicorn employee. Build your own unicorns and do it using a model like this. Get a training plan in place to bring your team up to where they need to be. Make sure that your people and the IT people have certifications.
-
-- You're going to be doing risk assessments at least annually or as needed. Scan small network segments daily, but make it a different segment. Have continuity management in place so everything can be restored. Watch your numbers, watch your budget numbers, your employees.
-
-- Five areas where successful cisos excel. High performance team building. Third party risk management. Measure, assess, plan, map. The information security department, the people in it, and the organization it serves.
-
-- My big tell on operational readiness is showing me your sock. Network operating centers and security operating systems do have overlap. Make sure that you have critical infrastructure designations in your mind. Plans have to have a timeline on them.
-
-- Risk analysis is really simple. You should have a risk appetite statement. Be willing to invest in your team, get them certifications. You need to be aware of change management and how change management differs from the Internet of things.
-
-- The CISO has released its best practices to save you from being disrupted by ransomware. Filtering network traffic to prohibit ingress and egress communications with known malicious ip addresses. Backups should be tested every day. Make sure that you're doing everything you can to stay secure.
-
 ## How to cite this talk
 
 Gordon Rudd, "Every CISO’s First 90 Days on the Job", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Gordon_Rudd_306090dayplan_careerdevelopment_ciso_career_mapping_ciocareermapping_cyberse

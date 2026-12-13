@@ -54,22 +54,6 @@ In contrast to enclave SDKs for programming languages like C++ (e.g., Open Encla
  
 Most Go apps run out of the box on EGo. This includes the popular key management app HashiCorp Vault, which is a good example of an app that benefits greatly from CC.
 
-## Key takeaways
-
-- Edgeless is a startup from the city of Bohom in Germany. We're building confidential computing applications with a focus on open source cloud native tooling. This talk will focus on how to build cloud native confidential computing apps with go.
-
-- In approximately five years, the cloud will be fully confidential. All the computing power there, all the workloads will be done inside confidential computing. It's not just an additional product that gives you more security, additional features. It will be one of the building blocks for the future of those cloud.
-
-- Most software there is written in Go. When we started there was no go support for secure enclaves. So essentially we build eg. It's a modified go compiler that compiles your go code that is able to run inside an enclave. Microsoft like it as well and included it in their documentation for building confidential application for the Azure cloud.
-
-- Ego is a cloud service that's running there with ego in the cloud. It's basically a key value store. You can pass in a key and a value secret and the server stores it. Now let's say we want to put the server inside a secure enclave. How simple is that?
-
-- The next thing I want to show you is remote adaptation. It works with remote agitation. When a user does a request there, the service creates something like an identity report. This can be verified on the client side to verify the identity of the server.
-
-- Remote adaptation was very straightforward. We can now bring our map to disk. We need some kind of way of sharing this secrets to persistent storage. And this in terms of confidential computing is typically called seedling. And we can now deploy this application in a Kubernetes cluster.
-
-- I hope I got you excited about confidential computing and how easy it is to build confidential microservices with ego. Go to ego Dev, check out our docs, we have some samples you can try out. Same goes for Malvern, on Malvern sh, they're both open source. Hope you enjoyed the talk.
-
 ## How to cite this talk
 
 Moritz Eckert, "Confidential computing with Go", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Moritz_Eckert_confidential_computing_Intel_SGX_security_cloud_native

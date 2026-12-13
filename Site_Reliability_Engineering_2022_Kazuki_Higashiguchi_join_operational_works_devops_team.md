@@ -23,12 +23,6 @@ In the action phase, let's try service operation (e.g. fixing broken data by man
 #### Top-down approach
 Check the big picture of your service reliability (e.g. is there any SLA? SLO? SLI?)
 
-## Key takeaways
-
-- Kazki is a senior backend engineer at ODFI in Autify. His role includes infrastructure development and operations like instant handling. This talk will give you tips on quickly catching up your service specific knowledge.
-
-- Troubleshooting is one of the critical activities for anyone who operations web services. Lack of service understanding can be a challenge within that process. The more you jump into problem reports, the more knowledge you gain about problem patents. Keep participating in operations is essential.
-
 ## How to cite this talk
 
 Kazuki Higashiguchi, "A guide to join operational works in your new DevOps team", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Kazuki_Higashiguchi_join_operational_works_devops_team

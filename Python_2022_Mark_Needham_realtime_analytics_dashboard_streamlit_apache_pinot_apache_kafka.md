@@ -14,18 +14,6 @@ After introducing each of these tools, we’ll stream data into Kafka using its 
 
 This session is aimed at application developers and data engineers who want to quickly make sense of streaming data.
 
-## Key takeaways
-
-- Real time analytics is the discipline that applies logic and mathematics to data to provide insights for making better decisions quickly. We want to give our end users analytical querying capabilities on fresh data. Let's have a look at some examples of places where those type of dashboards have been built.
-
-- We're going to be using Streamlit, Pinot and Kafka. The idea here is that it's used for real time low latency analytics. We'll use data from the Wikimedia recent changes feed. How are we going to glue all these components together?
-
-- A pinot table also needs to attach to a schema. And columns like that basically store the data that's going into pinots. They're stored in segments. Let's have a look at how we can build a streamlit application on top of this.
-
-- Streamlit allows users to see changes made by different users. Can ingest rather any python libraries that we want to use. Built a sort of dashboard that we can build. Shows changes and what type of changes they've been making.
-
-- So we had this streamlit API on Wikipedia events. We then connected to Kafka using the Kafka Python driver. And then we were using a pinot Python client to then get the data out. The code used in the demo is all available on this GitHub repository.
-
 ## How to cite this talk
 
 Mark Needham, "Building a real-time analytics dashboard with Streamlit, Apache Pinot, and Apache Kafka", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_Mark_Needham_realtime_analytics_dashboard_streamlit_apache_pinot_apache_kafka

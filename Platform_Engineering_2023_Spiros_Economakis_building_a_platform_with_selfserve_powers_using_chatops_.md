@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=FsUQor3PbKI
 
 We will go through how we built Mattermost Cloud with the mindset Platform as a Product and utilise common services for the IDP.  In parallel we will present how we empowered the Platform with self-serve capabilities for all - not only devs - using ChatOps and Github bots.
 
-## Key takeaways
-
-- Today we will go through how we build the platform's product to serve internal and external customers with high sellers expectation. How we can use chatops and GitHub bots to boost developer productivity and services in parallel engineering and non engineering teams in mattermost.
-
-- The developer experience should happen only with the tools we use daily. We decided to use for GitHub the GitHub bots and for Mattermost to use actually that setups model. GitHub bots or apps are used to automate and improve workflows. The SaaS platform should be agnostic.
-
-- Chatops is a collaboration model that connects people, tools, process and automation into a transparent workflow. Mattermost can interact with bots and send common to initiate workflows in the platform tools. All of them interact with IDP right seamlessly without knowing exactly what's happening underneath.
-
 ## How to cite this talk
 
 Spiros Economakis, "Building a Platform with self-serve powers using ChatOps and Github Bots", Conf42 Platform Engineering 2023, September 7 2023. https://www.conf42.com/Platform_Engineering_2023_Spiros_Economakis_building_a_platform_with_selfserve_powers_using_chatops_

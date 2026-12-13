@@ -16,20 +16,6 @@ The time is now where I would like to try a wake up call to all of us and explai
 
 We're the new dinosaurs, let's try to survive instead of writing the next feature in the next sprint. This sprint — the one for our future — is a way bigger story.
 
-## Key takeaways
-
-- Manuel Carrasco Molina is a developer and a political activist. Has been active with the Green party and in the city council. Has written a book about building privacy into iOS and OS apps. Hopes to spread the good message about our privacy.
-
-- The video goes for another, like, in total for 14 minutes. They were fighting against the next problem, which is gas. Hamburg is the biggest polluter in Germany. The forest has been decimated for the last 40 years. Hopefully, luckily, all the activism together and a little bit of political work could stop this madness.
-
-- In 25 years, the world would be mostly vegan. Animal agriculture contributes 51% of total global greenhouse gas emissions. One third of all freshwater globally is used by the meat and dairy industry. If you think politics will solve the problem, it can.
-
-- Stop using Google, use Ecosia. org, a german company which is being founded by this guy Christian Krell. Once they get the revenues, like the pure revenues, they use it to plant trees with partners. Tune your code. This is very specific in this case to basically Xcode and iOS.
-
-- You should be 200% renewable and they should say, hey, we're carbon negative. Another thing, go vegan again. Offer breakfast at your company would be also a way to go kind of packaging free. The downside is that each one is taking their own decision, for example in electricity wise.
-
-- Try to reduce or quit flying. Make an app that does good for the world, not just the next useless app. Turn off your tv, use a power switch. Stop automatic updates. Keep it small and so you generate less co2.
-
 ## How to cite this talk
 
 Manuel Carrasco Molina, "How Devs can save the future generations", Conf42 Mobile 2022, February 17 2022. https://www.conf42.com/Mobile_2022_Manuel_Carrasco_Molina_how_devs_can_save_future_generations

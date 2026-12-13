@@ -8,24 +8,6 @@ Video: https://www.youtube.com/watch?v=vGhBnFUzem8
 
 Have you ever wanted to make your apps "smarter"? This session will cover what every ML/AI developer should know about Open Neural Network Exchange (ONNX) . Why it's important and how it can reduce friction in incorporating machine learning models to your apps. We will show how to train models using the framework of your choice, save or convert models into ONNX, and deploy to cloud and edge using a high-performance runtime.
 
-## Key takeaways
-
-- Onnx is short for open neural network exchange. It is an open format for machine learning models. Best place to learn more about Onnx about Onyx is through Onyx AI.
-
-- Onnx is kind of like PDF, right? You create your Word document in Microsoft Word. Now you can display it on different types of devices using acrobat or PDF viewer. How to create Onyx models, step one. And then we'll talk more about step two.
-
-- Onnx model zoo allows you to export or using Onyx model zoo. There's existing models out there that you can just download off the Internet and start using incorporating to your application. Once you train it, you can have a typical end to end machine learning process.
-
-- In order to create a successful business or successful bakery, you need both. Where we create these machine learning models, it is important where we're going to deploy them. Edge meaning how close it is to your customers or your users.
-
-- There is Onyx runtime where you can run it's a high performance inference engine for your onnx models. It's open sourced by Microsoft under MIT license. It has extensible architecture that allows to have different hardware accelerators. It gives you that flexibility where you want to deploy and run this inferencing.
-
-- Using ML Net, I wanted to convert a model trained in ML. Net into Onyx. I have two columns on this csv file, years of experience and salary. It would kind of guess how much is the salary based from that experience. Here's a simple example to show you how to do it.
-
-- As long as we can integrate it to our application, not just existing application or any greenfield application, we can start incorporating these machine learning models through Onnx. Use the right tool for the right job and how you can efficiently run it on a target platform.
-
-- Ron Dagdag is a lead software engineer at Spacey. He is a 50 year Microsoft MVP. The best way to contact him is through LinkedIn or Twitter. Have a good day.
-
 ## How to cite this talk
 
 Ron Lyle Dagdag, "Leverage Power of Machine Learning with ONNX", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Ron_Lyle_Dagdag_Leverage_Power_ONNX

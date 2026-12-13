@@ -10,18 +10,6 @@ Every service mesh, including Istio, uses a sidecar proxy as its data plane. Wit
 
 Benefits: the top concerns we address with sidecar-less mode are simplified operational and management overhead, broader application compatibility, reduced infrastructure costs, and improved performance.
 
-## Key takeaways
-
-- Today we are going to talk about what sidecarless service mesh mesh and what is ambient mesh. I run my own podcast which is named as a cloud native talks. It is for the people who are around cloud native DevOps. If you want to connect me, you can reach out to my sandals.
-
-- Service mesh is nothing but one programmable framework which allows you to observe the things, observe the integrations and secure your transport of packets from one endpoint to another. It connects the various microservices. It enables it by traffic resiliency failover, high quality.
-
-- Istio service mesh is like, it has. whatever. If your application is sitting outside of the cluster, he's sending something. Everything is managed by the person sitting outside, which is the STod control plane. There are a lot of challenges in the cycle, proxy, overhead, cost, operational complexity, performance is issues.
-
-- Future of service mesh always will happen around the data plane. HTML mesh is new open source contribution launched last year by collaboration with the Soloio and Google. Cost reduction happened, simplifying operations happened, then performance is improved.
-
-- The entire node has a one proxy which will talk to every applications of things. It reduces your complexity, it reduces your cost, it also do lot of things for you. All of these are available in one of the workshop provided by this istio brand mesh.
-
 ## How to cite this talk
 
 Rohit Ghumare, "Sidecar-less Service mesh, Is it a dream or a reality ?", Conf42 Platform Engineering 2023, September 7 2023. https://www.conf42.com/Platform_Engineering_2023_Rohit_Ghumare_sidecarless_service_mesh__is_it_a_dream_or_a_reality_

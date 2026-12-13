@@ -12,28 +12,6 @@ In this talk, we'll explore the answers to a few questions: - What are container
 - Why are people developing inside containers?
 - How do you use GitHub Codespaces?
 
-## Key takeaways
-
-- Today I am talking about why are people developing inside containers and how GitHub code spaces takes containerization to the next level. In 2018, I had no clue what containers were like. But then I went back to it, and I was like, you know what? It does matter.
-
-- A container is a standard unit of software that packages up code and all its dependencies so applications can run quickly and reliably from one computing environment to another. Docker came in 2013 and introduced a suite of management and packaging tools for containerization. And I think code spaces takes containerization to the next level.
-
-- Rizel Scarlett is a junior developer advocate at GitHub. Before that she was a software engineer for about three years. She is passionate about social media. Follow her at black girl Hykes on Twitter, mastodon, Instagram dev two hash node.
-
-- GitHub codespaces is an ide in your browser. Allows you to code in a container that's hosted on the cloud. It's not necessarily free. But GitHub web editor is free forever for all time.
-
-- GitHub allows you to code from anywhere as well. Because it's browser based, you don't have to download your repo or clone your repo onto your local machine. Or you can automate the onboarding process for folks.
-
-- Codespaces users this concept called configuration as code. Configuration is basically config files dictating how your app should run on the given environment. Now you can manage them in your repository with version control. This allows you to do things like have them all in a centralized location, have CI CD run on them.
-
-- JSOn is responsible for automatically installing things like extensions, environment variables, install commands, build commands. Docker files are used to automate the installation and containerization of a container. This is useful if you want to run multiple containers.
-
-- Code spaces could be useful for teaching people to code online or in person. The idea is to split up their HTML, CSS and Javascript files for them so they can see it clearly. Having the code tour extension helps them to stay on track and get guided.
-
-- GitHub codespaces allows you to do port forwarding. You can also manage code spaces from the command line. Next up, we're going to use GitHub code spaces to generate some AI art.
-
-- You need to make a GPU powered code space. Then you want to sign up for a hugging face account and generate an API token. Once you do that, you can open up a Jupyter notebook and you're going to run each of these lines. It's really fun to use GitHub code spaces.
-
 ## How to cite this talk
 
 Rizel Scarlett, "Why are people developing inside containers? How Codespaces takes containerization to the next level", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Rizel_Scarlett_developing_inside_containers_codespaces_containerization

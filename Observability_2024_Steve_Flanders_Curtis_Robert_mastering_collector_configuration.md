@@ -8,28 +8,6 @@ Video: https://www.youtube.com/watch?v=2rlAUkSNxVE
 
 Are you struggling to make sense of your telemetry data or overwhelmed by your system's sheer volume and complexity? Learn how the OpenTelemetry Collector can help you streamline data collection, optimize performance, and gain unparalleled insights into your applications.
 
-## Key takeaways
-
-- Curtis Robert is a software engineer at Cisco. He is currently an approver in the contrib distribution of the open telemetry collector. We'll have some live demos that show how to configure and deploy the collector. The goal is to help you be able to configure the collector for whatever your use case is.
-
-- Steve Flanders is an engineering leader at Cisco. He has more than a decade of experience in the monitoring and observability space. He is currently writing a book about open symmetry. He says open telemetry is the second most active project in the CNCF.
-
-- The open telemetry collector is a single binary that can be used to ingest, process and export telemetry data. You can deploy a single agent or gateway instance in order to collect traces, metrics and logs. And it's very flexible through its pipeline configuration.
-
-- The collector is configured through YAML, very, very common in cloud native environments. You can define receivers, processors and exporters. The newest component available is this notion of a connector. This allows you to reprocess information either the same or different after it's gone through a pipeline.
-
-- The telemetry collector is made up of different components. The primary types are receivers, processors, and exporters. To run the collector locally, you simply specify a config file, config and point it to your local system.
-
-- Any data point that is in the system memory usage metric and has state inactive will be dropped by the filter processor. We are able to view our metrics in Prometheus. The filter processor is working as expected.
-
-- We wanted to share a more involved example of the power and capabilities of the collector. So we'll be using the official open telemetry demo. This will allow us to deploy the collector in a Kubernetes environment and to observe a website built from a microservices based architecture.
-
-- Open telemetry shows us where a request goes when we're interacting with the website. With our instrumentation and sending traces through the collector, they can all be viewed in the same format. This helps a lot with being able to reduce our mean time to resolution for outages.
-
-- The opensymmetry collector is able to handle pretty much any use case that you can think of today. It can be deployed in a variety of different form factors that allows you to ingest, process and export your telemetry data. There's plenty of documentation out there. Feel free to contribute and add more.
-
-- We hope you learned a few things about how the collector can be used in your environment environment. If you have any questions, feel free to ping us on the CNCF slack instance. Thank you so much and we'll be chatting soon.
-
 ## How to cite this talk
 
 Steve Flanders and Curtis Robert, "Mastering OpenTelemetry Collector Configuration", Conf42 Observability 2024, June 13 2024. https://www.conf42.com/Observability_2024_Steve_Flanders_Curtis_Robert_mastering_collector_configuration

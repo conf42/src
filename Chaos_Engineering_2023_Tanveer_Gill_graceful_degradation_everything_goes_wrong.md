@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=nm62d2gYqNk
 
 Graceful degradation has been a buzzword in the reliability space for many years. In this talk, you'll learn practical techniques for graceful degradation through workload prioritization, enabling you to serve high quality experiences to customers even in the face of application failures.
 
-## Key takeaways
-
-- Tanveer Gill is co founder and CTO of Flux Ninja. He'll share techniques for implementing graceful degradation through prioritized load shedding. By prioritizing which workloads or users receive resources during a degraded state, we can ensure that critical user experiences are preserved.
-
-- A lack of effective load management can lead to cascading failures and even complete system outage. The goal of this discussion is to highlight that auto scaling is not a complete solution on its own, but rather a piece in the larger load management puzzle. In the last part, we will introduce you to aperture, which provides a dynamic and adaptive concurrency limit system.
-
-- When the service becomes overloaded, requests start to back up and response times skyrocket. There are several reasons why a service may become overwhelmed. In microservice architectures, any failure can quickly escalate into wider outage due to cascading failures.
-
-- Autoscaling is a popular solution for managing load in microservices. But it's not without its limitations. One of the main limitations is that auto enabling can be slow to respond. By setting a concurrency limit, we can ensure that the service remains performant even under high traffic.
-
-- Aperture is a platform for reliability automation. It brings rate limits and concurrency limits to any service and even performs load based auto scaling. With its integration with Prometheus and the ability to perform continuous signal processing on matrix, Aperture offers a comprehensive solution for controlling and automating microservices.
-
 ## How to cite this talk
 
 Tanveer Gill, "Graceful Degradation: Keeping The Lights On When Everything Goes Wrong", Conf42 Chaos Engineering 2023, February 16 2023. https://www.conf42.com/Chaos_Engineering_2023_Tanveer_Gill_graceful_degradation_everything_goes_wrong

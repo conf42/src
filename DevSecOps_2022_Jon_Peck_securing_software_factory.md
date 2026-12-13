@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=daTFoCCoqho
 
 Code written today introduces just as many vulnerabilities as it did in 2016. Instead of adding more post-hoc tools, simplify your approach: empower developers to secure code from the minute they start coding, and change the role of CISO from that of enforcer into one of companion/guide. Here's how.
 
-## Key takeaways
-
-- John Peck: The number of vulnerabilities continues to increase linearly with the number of lines of code in any given project. He says flaws in applications are consistently the number one attack vector for breaches. Peck: As companies introduce security tools, they often do so in a way which slows down application development.
-
-- GitHub scans every single push for security tokens. One of the biggest problems is that the false positives can get really high. GitHub worked directly with dozens of different secret providers and build precise pattern matches for each of their individual types of tokens. It brings that false positive rate way down.
-
-- GitHub uses codeqL to look not just at the actual text, but at the meaning of the code. It runs tests at every pull request, tracing through the actual execution paths of your program. Developers know that the code they bring in is secure long before it approaches production.
-
 ## How to cite this talk
 
 Jon Peck, "Securing the Software Factory", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Jon_Peck_securing_software_factory

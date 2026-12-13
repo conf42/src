@@ -10,22 +10,6 @@ It is not an easy task to design and build systems in the cloud that involve Mac
 
 We will start by discussing some of the important concepts and patterns used in production environments and systems. As we discuss these concepts and patterns, we will provide a couple of practical solutions and examples on using the different features and capabilities of Amazon SageMaker to solve the different needs of data science and MLOps teams.
 
-## Key takeaways
-
-- Joshua Arvin Lat is the chief technology officer of Nuworks Interactive Labs. He is also an AWS machine Learning hero and the author of Machine Learning with Amazon Sagemaker cookbook book. About 80 recipes to help data scientists and developers and machine learning practitioners perform ML experiments and deployments.
-
-- Machine learning is about creating something which helps you perform an intelligent decision. Once we start to work with more complex requirements, it becomes essential that we start using machine learning frameworks and platforms. These tools already have a lot of features and capabilities built in already.
-
-- Sagemaker was designed to help existing machine learning practitioners migrate and work with their existing code and set of scripts. You can save time by making use of existing features, and being aware of these features is the first step. The metric for that would definitely be time.
-
-- Sagemaker lets you run multiple planning instances running at the same time. With model training and tuning, all we need is a bunch of hyperparameter configuration ranges. Without much change in your code, you can improve your existing experiments.
-
-- With explainability it will allow us to know which features actually contributed the most to an existing output to an output. With Sagemaker, we do that by just configuring the ML explainability job. And you can use that to further improve your analysis of your experiments.
-
-- The advantage of using Sagemaker would be that it has great integration with the other services and features of AWS. If you were CTO, make the most out of Sagemaker. There's a lot of features and capabilities there, which just requires probably three to four lines of code.
-
--  automated workflows are very important because you don't want to run your experiments manually every single time. With Sagemaker pipelines, you can make use of the dedicated sagemaker pipelines to help you prepare your model. Sagemaker continues to evolve, even today, probably in one month there's a new feature.
-
 ## How to cite this talk
 
 Joshua Arvin Lat, "Pragmatic Machine Learning and ML Engineering in the Cloud with Amazon SageMaker", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Joshua_Arvin_Lat_Pragmatic_Machine_Learning_and_ML_Engineering_Amazon_SageMake

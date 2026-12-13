@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=ATqDrIkA8fA
 
 I spent a year writing a series of articles that explored best practices for building HTML forms in terms of semantics, accessibility, styling, user experience, and security. I want to show you how to leverage those lessons with JavaScript to give your forms super powers without bloating your client-side bundles.
 
-## Key takeaways
-
-- Today I'm going to be discussing adding JavaScript to HTML forms to give them superpowers. These improvements do not negatively impact functionality, native functionality, accessibility, semantics, performance or security. The slides will be available at this URL.
-
-- Almost every input would actually benefit from having a form HTML tag wrapped around it. Why not take the native HTML validation constraints and tap into those using JavaScript to enhance upon it. There are occasions when you might still consider a third party library.
-
-- Now, moving on from using JavaScript to achieve feature parity in terms of validation and form submissions for better user experience. We can add additional features such as preventing data loss. Those are things that we could do to take native HTML and use JavaScript to build on top of it.
-
-- The benefit of using component frameworks such as react or view means that it simplifies. Or we can simplify the form creation process. Next, we get repeatable quality. By having component frameworks, we can implement that same component in multiple places.
-
 ## How to cite this talk
 
 Austin Gil, "Building Super Powered HTML Forms with JavaScript", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Austin_Gil_Super_Powered_HTML_Forms

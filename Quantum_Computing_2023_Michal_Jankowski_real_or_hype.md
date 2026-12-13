@@ -8,24 +8,6 @@ Video: https://www.youtube.com/watch?v=KH-fPbummfI
 
 Discover the power of quantum computing in our engaging session! Learn its potential, applications, and skills required to harness this cutting-edge technology. Dive into real-world use and debunk the hype. Join us & run your first quantum app!
 
-## Key takeaways
-
-- Right now my main focus is quantum computing. I'm working for objectivity. I onboarding cuttingedge technologies to our customer organizations. If you have any question just ping me on LinkedIn or send me an email and I'm happy to answer.
-
--  quantum technology is the new way of making the calculation that give us a possibility either getting results faster, either getting better quality results, or working with bigger problems. Commercialization of the quantum computing will hit the market in next five years. 90% of organizations believe they will be transferred by quantum computing by 2030.
-
-- The quantum technology will start disrupting our market in next maybe three to ten years. Much more easier way to start using quantum devices is either run your application on one of the quantum vendors clouds or also in the public clouds like Microsoft or AWS.
-
-- There is a lot of fear about the possibility that quantum computing can break the encryption keys. There are already work to standardize the new way of using quantum devices. We are trying to prepare to the future, and this is a huge unknown when this future will get us.
-
-- Quantum computing is one of the methods that we are using to some kind of the challenges. Microsoft can run quantum application in the cloud. Technology roadmaps show progression in a speed improvement of quantum processors. Why is quantum computing so important?
-
-- I would like to show you two examples of what we managed to deliver in objectivity, in scope of the quantum computing. First one is PoC when we are trying to help our CEO to plan trips between our offices. Second is related to planning the production of goods.
-
-- How to prepare your organization for the quantum revolution from our perspective, we divided this process into four stages. First of all, you need to build awareness in your organization. The next stage is POC. And at the end, think about delivering the application to the production.
-
-- We can see a huge hype on the topics related to quantum computing. From my perspective, we should probably think about waiting like additional two, four to five years to get this technology enough mature to be ready for the universal purposes. Let's together unlock the potential of the quantum technology in your business operation.
-
 ## How to cite this talk
 
 Michal Jankowski, "Quantum computing — is it real or just hype?", Conf42 Quantum Computing 2023, June 29 2023. https://www.conf42.com/Quantum_Computing_2023_Michal_Jankowski_real_or_hype

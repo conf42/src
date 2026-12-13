@@ -8,22 +8,6 @@ Video: https://www.youtube.com/watch?v=ZjNN4av54e8
 
 Azure Chaos Studio allows organizations to run disaster exercises and stress-test their environments for outages and learn from it. This session will guide you through the concepts, using an action-packed demo scenario to blow you out of your seat.
 
-## Key takeaways
-
-- Peter Detender is a Microsoft technical trainer at Microsoft providing technical training. In the bit of free time that he has, he likes to share knowledge on any topic that's Azure related. Feel free to reach out on Twitter, by email or LinkedIn.
-
--  side reliability engineering stands for site reliability engineer or engineering. We refer to site as any possible workload that should run business critical and running 24/7. The engineering piece is applying to the principles of computer science. It could also mean figuring out how to apply existing solutions to new problems.
-
--  chaos engineering is the discipline of experimenting on a system in order to build confidence in the systems capability and withstanding turbulent conditions in production. The last part I included here is the DevOps engineer because human beings are still important.
-
-- Azure Chaos Studio is an Azure service offering chaos engineering as a service. Chaos studio allows you to bring in a full set of faults into your scenario. Faults can be organized to run in parallel or in sequence depending on the needs. Let's have a look at a couple of demo scenarios.
-
-- A managed identity is an Azure ad service principle, like a security object interaction from one Azure service. It can interact with other parts of the platform, virtual machines, kubernetes, clusters, app services, redis, cache, Cosmos, DB, and so many other services. Here's how to create a new backend from scratch.
-
-- You can run the same performance testing against multiple endpoints. Adding VM scale sets, web apps, testing kubernetes, clusters and anything else that I already talked about. From here you can add multiple steps, making it more complex. Some of these tests are failed, some of them are successful.
-
-- The first link here is our official Chaos studio documentation on the Microsoft Learn platform. The second one are pointers to additional learn resources. Enjoy the rest of 42 side reliability engineering conference and I hope to see you again.
-
 ## How to cite this talk
 
 Peter De Tender, "Stress-testing Azure Resources using Chaos Studio", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Peter_De_Tender_stresstesting_azure_chaos

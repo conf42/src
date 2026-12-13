@@ -15,18 +15,6 @@ Finally, we will look at some of the real-world applications of Rust. Rust is us
 
 By the end of this talk, you will have a good understanding of the key features of Rust and how they can be used to build safe, fast, and reliable software. You will also be familiar with some of the real-world applications of Rust.
 
-## Key takeaways
-
-- The rusts is a modern system programming language. It is gaining popularity due to its ability to build safe, fast, and reliable software. It has its own unique approach to memory management without using the garbage collector.
-
-- Ross: What if you actually want to modify in some cases, and in some other cases if don't modify. What if we want a function not to modify it? So let's explore that direction. And this behavior is something that we should be able to write out in the language.
-
-- Rusts is a program language that emphasizes safety and safety, performance and concurrency. It provides a variety of optimization techniques to help developers write efficient code without sacrificing safety. Many of these optimization you do not need to write yourself.
-
-- ROS can propagate constant expression in a number of ways. For example, if an expression contains a variable that has been assigned a constant value, the compiler can replace the variable with its value. By utilizing constant and static variable rusts compiler can perform various optimization, including constant propagation.
-
-- There are some notable projects that are already using roast for the operating system. Other applications of rusts something like in databases, game development, embedded system blockchain and cryptocurrency. Most of the optimization I want to do in rusts has already been done by the developers.
-
 ## How to cite this talk
 
 David Oyinbo, "Unlocking the Power of Rust: Building Safe and Fast Software for the Future", Conf42 Rustlang 2023, August 24 2023. https://www.conf42.com/Rustlang_2023_David_Oyinbo_building_safe_fast_software_future

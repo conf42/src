@@ -10,26 +10,6 @@ Ranjan would like to share the best development practices that has helped us red
 
 Even Golang beginners can attend and a GitHub repository containing the sample code/notes used in this presentation for future reference will be provided.
 
-## Key takeaways
-
-- Andela has matched thousands of technologists across the globe to their next career adventure. Now the future of work is yours to create. Anytime, anywhere. The world is at your fingertips.
-
-- Today I'll be taking a session on Gotchas and a few best practices in Golang. One thing to be careful of is when you pass trucks, always consider the possibility of pass by reference. Especially if the function that you're passing the input to is manipulating the input in some way, it could cause problems later.
-
-- Be careful when redeclaring variables using the shorthand notation. It can get a bit tricky in terms of shadowing variable shadowing. To fix this, we should be reinitializing the variable. And when we do that, we get the actual result as desired.
-
-- Coming to slices, one of my favorite parts of code. When I take the slice, I would like to see whether the slice produces a completely new string array or whether it only refers to the original string array. Any changes that you make to the slice variable will affect the original array.
-
-- In certain cases, especially when you have unicode characters emojis symbols, the len output is no longer the number of characters. A safer way to measure the length of the string is to use Rune count and string and not Len. Consider labels to break out of nested loops or even for switch scenarios.
-
-- Using the defer keyword to run tasks after everything else in the function is done. Whenever we use deferred statements, the behavior is like a stack. Whatever is the last function that's deferred is what runs first.
-
-- When we talk about iteration variable closure, especially in the context of a differ, you need to redeclare those variables and then use them in the subroutine. Just because we kick off subroutines, it doesn't mean all of them will occur one after the other. Some may terminate before, some may terminate after.
-
-- You cannot recover panics from panics by just calling recover in the same context of a panic or even after it. The approach to take is by recovering in a defer call.
-
-- I'll be uploading this to a git repository, GitHub specifically on GitHub, and I'll share the link. So it'll containing all the sample codes you could play around with it. Eventually I'll add a lot more go gotchas and best practices. So please feel free to take a look, reach out to me and I would love to hear from you.
-
 ## How to cite this talk
 
 Ranjan Mohan, "Go - Best practices", Conf42 Golang 2022, March 31 2022. https://www.conf42.com/Golang_2022_Ranjan_Mohan_best_practices

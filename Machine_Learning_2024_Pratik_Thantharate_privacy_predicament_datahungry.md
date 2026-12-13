@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=Q4oxGUg4Fco
 
 The privacy paradox raises alarming risks of data leaks, bias propagation, and psychological harm. This session unravels this ethical quandary, exploring cutting-edge solutions to preserve privacy while responsibly harnessing language AI's immense potential.
 
-## Key takeaways
-
-- Pratik is a principal software engineer in one of the leading human capital management companies in the US. He is also an active researcher in the field of artificial intelligence DevOps machine learning and security. We discuss the important topic of large language model and the security risk that there is.
-
-- As useful these models are, their training processes raises a significant privacy risk. These models are also absorbing and spreading the societal biases, stereotype and misinformation. The key will be developing a governance framework to assess and manage the risk appropriately.
-
-- Large language model present another major challenge. complexity makes it impossible to audit what is specific data influenced given output. Comprehensive AI governance framework align the technological development with the human values must be cooperatively developed. Together let's build a safer digital world.
-
 ## How to cite this talk
 
 Pratik Thantharate, "The Privacy Predicament: Averting the Perils of Data-Hungry Language Models", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Pratik_Thantharate_privacy_predicament_datahungry

@@ -9,14 +9,6 @@ Video: https://www.youtube.com/watch?v=T2aoaFLbUqQ
 In my talk I will present different ways to implement Backends for Frontends pattern with the help of Serverless services on AWS. 
 I will share best practices and also talk about some pitfalls. I also will do a live demo on how to set-up the developer environment, develop a service, test it and deploy on AWS.
 
-## Key takeaways
-
-- Roman Boycker: How to implement backend for frontend pattern with different AWS serverless services. The idea behind this pattern is to provide a certain layer of abstraction which allows you to build and to consume data from downstream microservices. It will allow you to modernize front ends and change them quickly.
-
--  AWS has a big serverless portfolio which allow you to implement business logic, to store the data, and implement security and development features. Another important characteristic of serverless is that of automatic scaling. You pay for what you use, especially for development and test environments.
-
-- AWS step functions can also help you to implement your back end for front end pattern. It is a state meshing which consists of different states and transitions between those states. You can use it to implement different workflows and orchestration patterns in your application.
-
 ## How to cite this talk
 
 Roman Boiko, "Serverless Backend for Frontend on AWS", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Roman_Boiko_serverless_backend_frontend_aws

@@ -12,30 +12,6 @@ This talk aims to provide a comprehensive overview of quantum computing, coverin
 
 Finally, we will showcase real-world use of cases and success stories, illustrating how quantum computing transforms industries and opens up new frontiers of innovation. Join us on this journey into the quantum realm and discover the immense potential of this game-changing technology.
 
-## Key takeaways
-
-- Unleashing the power of quantum computing from theory to practical application. Quantum computing makes use of principle quantum mechanics, including entanglement and tunneling. Researchers believe that it has the potential to revolutionarize fields such as cryptography, material science, and drug discovery.
-
-- Grover's algorithm is a quantum algorithm for searching an unsorted database. Quantum machine learning is an emerging field that combines quantum computing with artificial intelligence. Challenges new software tools and algorithms are needed to make quantum computing more accessible.
-
-- Quantum software development framework and programming language provides a high level interface and tool sets for developers to work with quantum hardware. Software plays a crucial role in designing and implementing quantum algorithm, simulating quantum system and optimizing quantum computations.
-
--  error correction techniques and quantum error correction code has been developed. Error Correction is a critical aspect of quantum computing as it allows for the detection and mitigation of errors. Researchers and scientists are actively exploring various error correction strategies and code to improve the stability and reliability of quantum computation.
-
-- Quantum computing is not just a theoretical concept, it has promising real world applications. With the advent of quantum computers, new cryptography algorithm resistant to quantum attacks are being developed. Let's come to the third part that is providing real world example and success stories to illustrate the practical impact of quantum computing.
-
-- When building a quantum circuit, it is often helpful to draw the circuit. We can either call print on the circuit or call the draw method on the object. This will render an ASCII art version of the circuit diagram.
-
-- One of the primary challenges we face in quantum computing is scaling up the number of qubits. Another challenge we encounter is improving qubit stability and reducing noise. To overcome these challenges, it is imperative to foster collaboration and knowledge sharing across academia, industry and government institutions.
-
-- The future of quantum computing is incredibly promising, incredibly promising. As we overcome the current challenges, we can expect to witness significant breakthrough and advancements in the field. Here are few potential futures prospective to look forward to.
-
--  quantum computing has these potential to revolutionize various industries by providing exponential computations power for solving complex problems. Quantum computing is poised to unleash its power in various practical applications from drug discovery and optimization of machine learning and secure communication. The potential impact is immense.
-
--  quantum computing represents a paradigm shift in computation. By harnessing the principles of quantum mechanics, we can unlock new frontiers in science, research, optimization, cryptography. However, realizing the full potential of quantum computing requires continuous research and collaboration.
-
-- In conclusion, quantum computing holds tremendous promise for solving complex problems. Its practical applications span diverse domain, including healthcare, finance, optimization, and cryptography. By embracing collaboration, research and innovation, we can unleash the transformative power of quantum computing.
-
 ## How to cite this talk
 
 Emmanuel Samir Harris, "Unleashing the Power of Quantum Computing: From Theory to Practical Applications", Conf42 Quantum Computing 2023, June 29 2023. https://www.conf42.com/Quantum_Computing_2023_Emmanuel_Samir_Harris_unleashing_power_theory_practical_applications

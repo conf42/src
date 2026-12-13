@@ -8,28 +8,6 @@ Video: https://www.youtube.com/watch?v=GrBGFzq_pMM
 
 Dive into the world of multi-tenant frontend architecture with us. Discover how we built a secure, compliant e-commerce platform using React and Next.js, and gain practical insights for your own development journey.
 
-## Key takeaways
-
-- Gilermi is the CTO and co founder at Mercloud, currently based in London. Mercloud develops an ecommerce platform that specializes for the b two B market. We work with companies across different industries to help them to provide a digital sales channel.
-
-- A B two B ecommerce scenario is where the goal is to establish a long term relationship with your customers rather than a one time transaction. It involves complex topics like customized pricing models based on customer profile. The volume of these orders are quite big and they usually involve multilayered approval process.
-
-- The first version of our solution was a very traditional react application. We wanted to take advantage of things like server side rendering and caching on the CDN level. We had to replicate this stack once per customer and that was causing us to have high costs. As the architecture grew it was harder to get it fully automated.
-
-- A multitenant architecture is an architecture where you have a single instance of your application serving multiple customers. This model will help you to maximize the resource utilization in an efficient way. Data isolation is something you need to consider when building such a solution.
-
-- To develop it, we chose NextJs. Next JS has a great dev experience with zero config in a matter of minutes. To deploy it we decided to use Versaille. Versailles helps us stick to our serverless first approach.
-
-- Nextjs middleware middleware allows you to run code before a request is completed. You can modify the request and the response by doing, rewriting, redirecting or simply modifying the request headers. If you're doing any API fetching requests here, you should be caching this response.
-
-- Next uses a file system based router where folders are used to define the routes. We can also use some special notation to define dynamic route paths. This router is pretty simple to use and allows us to do caching as well. But it can also lead to mixing cached resources from multiple tenants.
-
-- Nextjs can be used to create multitenant applications. Can identify multiple tenants based on a domain if running on localhost. Feel free to use this repo and raise any pull requests of improvements.
-
-- The lessons learned from this journey for us was the first one. Always look into adapting tools and technologies that will help you to focus on business value. Experience and performance is the main thing you need to consider.
-
-- Yes, and that's the end of the session today. Hope you have enjoyed. Please feel free to reach out to me on my social media and also check our website at Mercloud IO. Bye.
-
 ## How to cite this talk
 
 Guilherme Dalla Rosa, "Building a Scalable Multi-Tenant Frontend Architecture for an E-Commerce Platform", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Guilherme_Dalla_Rosa_architecture_ecommerce_platform

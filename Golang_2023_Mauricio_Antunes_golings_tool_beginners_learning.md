@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=58JCFkE8BqQ
 
 I am the author of the golings (https://github.com/mauricioabreu/golings/), a golang version of the very famous rustlings (for the Rust programming language). Designing the tool and the exercises has been a cool journey. How to better teach a programming language interactively?
 
-## Key takeaways
-
-- Golings is a tool to help beginners to learn the programming language by fixing small problems. I created golings because I believe in fast feedback while learning new programming language. All the exercise can be found in the director Golings exercises. They are ordered by the difficult.
-
-- Ato, like Golang, shines by giving you fast feedback. Fast feedback is something very important to me, and I believe that it's very important for beginners as well. If you feel like your exercises will be useful to other beginners, other students of the language, I would be very happy to review your pull request.
-
-- You can add a function to a struct by adding code similar to the one below. I think it's a good hint to the person so they can explore in the Internet books to find the answer. Now it outputs the error and you can ask a heat for go links.
-
-- And now we have a new exercises. I hope you have enjoyed this talk. If you want to know more about the project, you can send me DM on Twitter or find me on GitHub.
-
 ## How to cite this talk
 
 Mauricio Antunes, "golings - a tool for beginners learning golang", Conf42 Golang 2023, April 20 2023. https://www.conf42.com/Golang_2023_Mauricio_Antunes_golings_tool_beginners_learning

@@ -18,20 +18,6 @@ In micro-services contexts Apache Kafka runs the fundamental role of decoupling 
 I'm a Developer advocate at Aiven.io, leader in the managed Apache Kafka sector, spending most of my time in developer's shoes building reproducible examples of data pipelines. 
 I've been blogging and speaking around the world since 2014 about various aspects of the Data lifecycle: from producing applications, analytics, visualisation and streaming platforms.
 
-## Key takeaways
-
-- In this session we will check how you can build event driven applications using Apache, Kafka and Python. Kafka is a tool that makes this communication easy and reliable at scale. Now we live in a fast world and we don't want to wait the batch time.
-
-- With Ivan, you can create your open source data platform in many clouds. For Kafka it's just a series of bytes. How can you send that series ofbytes to Kafka? Here is a demo showing how to do it.
-
-- How to create and produce messages to Kafka. By default, when a consumer attaches to Kafka, it starts consuming. This is the default behavior and we will see how to change this later on. The wall pipeline producers consumer works. There is no end time in streaming.
-
-- With Kafka we have the concept of partitions. Partition is just a way of taking events of the same time belonging to the same topic and divide them into subtopics, sub logs. partitions are good because they ease the trade off between disk space and log size.
-
-- Kafka Connect allows you to event driven applications. When they read a message, the message is not deleted from Kafka. This makes it available for other applications to read. You will probably want to integrate Kafka with an existing set of data tools, databases, data stores.
-
-- Kafka Connect allows you to send data from a Kafka topic to any other data target. Here we show you how to do that with Ivan web UI. In less than an hour we saw how to produce and consume data, how to use partitions and how to define multiple applications via multiple consumer groups.
-
 ## How to cite this talk
 
 Francesco Tisiot, "Event-driven applications: Apache Kafka and Python", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Francesco_Tisiot_Apache_Kafka_event_driven_applications_streaming_platform_data_streamin

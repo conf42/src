@@ -10,16 +10,6 @@ Computer programming is a powerful field. You can tell the computer to do just a
 
 Waking up at 3 AM because of an obviously wrong bit of code is hitting a weird failure case and is causing downstream issues is a uniquely frustrating issue enough that it deserves to be categorically eliminated as much as possible. Static code analysis is an important part of reliability that will make it easier to make reliable systems because code that can't be put into production can't fail at 3 AM while you are trying to sleep.
 
-## Key takeaways
-
--  static analysis helps you engineer more reliable systems. This will help you make it harder for incorrect code to blow up production at 03:00 a. m. As a disclaimer, this talk may contain opinions. None of these opinions are my employers.
-
--  static analysis lets you step closer to correctness without going the maximalist route. It's a balance between pragmatism and correctness. Here are some patterns for things that can be solved with static analysis in go.
-
-- We have two different variables named x, and they are different types declared at different places. In a type assertion like this, the red variable is not an int, but the yellow variable is an int. The correct fix here is to rename the yellow x to xint.
-
-- Sometimes you need to write your own error types with go interfaces. This will help ensure that this kind of code never enters production. Adding static analysis to your continuous integration step can allow you to walk down a new middle path. Trivial errors will be blocked from going into production.
-
 ## How to cite this talk
 
 Xe Iaso, "How Static Code Analysis Prevents You From Waking Up at 3AM With Production on Fire", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Xe_Iaso_static_code_analysis

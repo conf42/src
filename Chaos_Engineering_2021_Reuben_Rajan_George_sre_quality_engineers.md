@@ -12,20 +12,6 @@ This talk would cover the following points:
  - Applying observability in testing processes (functional testing, performance testing etc.)
  - Automating resilience (chaos) tests along with performance tests
 
-## Key takeaways
-
-- Reuben Rajan George is a cloud reliability architect with Accenture. Today's talk is directed to quality engineers looking to make a career switch into SRE. And finally, product managers who like to engage their existing QE engineering pool in operations or SRE activities.
-
-- Modern day software development engineers in testing are highly skilled automation engineers. Unlike traditional testers, sdes today have varied responsibilities. Today they have responsibilities ranging from functional performance, security, usability and accessibility validation. Quality engineers come up with a mindset of curiosity, adaptability and exploratory.
-
-- Testers today and tomorrow would be involved in these following areas, and they are mentioned as four bullet points. First thing is the autonomous functional validation. Second is machine learning for any optimization of testing. And finally, as there is a great impetus to make our systems more reliable and resilient.
-
-- Autonomous functional validation in autonomous functional validation, the key points here is that they would be involved in setting up these test automation frameworks. The second thing is this environment provisioning template validation basically is testing deployment templates. The main goal here is to reduce as much toil as possible.
-
--  Continuous performance optimization is to automatically configure applications, runtimes, databases, cloud environments individually. Quality engineers will also be evolved in determining potential single points of failures and fault modes. There are cost benefits to any sort of performance optimization.
-
-- So that's all I has for today. You are free to ping me on LinkedIn with my name, Ruben Rajan George, or on Twitter. See you later.
-
 ## How to cite this talk
 
 Reuben Rajan George, "Role of Quality Engineers in SRE", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Reuben_Rajan_George_sre_quality_engineers

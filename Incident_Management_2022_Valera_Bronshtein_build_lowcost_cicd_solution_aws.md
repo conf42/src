@@ -8,22 +8,6 @@ Video: https://www.youtube.com/watch?v=Tq4_HQmXT68
 
 Typical start-up build its initial infrastructure quick and dirty to get relevant and grow fast. Its awesome, but the fee comes later as not-bestpractised tools that consume a lot of time and money to manage them. In this session we will show how to switch from huge one-node Jenkins server to high-performance Jenkins fleet based on on-spot agents.
 
-## Key takeaways
-
-- How to build low cost CSD solution on top of AWS. Talk will describe my own story and my own experience. You can take it from here to wherever you want.
-
-- Valera Bronson is head of DevOps at Memphis dev. Memphisdev is an open source real time data processing platform. We are building a full ecosystem for in upstreaming use cases.
-
-- A startup needs to run fast to do as much as possible in a small amount of time. With only one Jenkins instance, we cannot run build in a parallel way. We need monitoring, and we need to monitor everything. With this Jenkins instance is production for us.
-
-- So, first of all, I want to be high available. In this specific scenario, I wants to run parallel. I want faster build. I also want to reduce time to market. Eventually we achieve this by running a dedicated compute node per pipeline type per pipeline logic.
-
-- Using auto scaling groups and launch templates and ac two instances instead of only one Jenkins. On a day to day basis I have zero instances up. But you can see all the additional value that you get from this process.
-
-- The first one is for my big workloads, for my massive pipelines. The second is for the cron jobs, for the backup processing. What is the difference in the cost of those two instances? And you have the difference, you can realize it.
-
-- The big ac two pipeline will run on this particular node and the small will trigger a new machine, a new node in my auto scaling group. While we're waiting for it to start, I want to show you how it's configured. If you have any questions, feel free to contact me in my email.
-
 ## How to cite this talk
 
 Valera Bronshtein, "How to build low-cost CI/CD solution on top of AWS", Conf42 Incident Management 2022, September 29 2022. https://www.conf42.com/Incident_Management_2022_Valera_Bronshtein_build_lowcost_cicd_solution_aws

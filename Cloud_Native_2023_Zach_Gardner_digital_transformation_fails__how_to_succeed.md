@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=Hy0YhKr9TOE
 
 Digital Transformation has become the theme for 2023. Every CIO/CTO is already in the process of implementing it, or will be soon. There are four primary reasons why the transformation fails, but all is not lost. Attend this talk to better position for success, or ignore at your own peril.
 
-## Key takeaways
-
-- Zach Gardner is the chief architect at Keyhole Software. He says he helps companies digitally transform by focusing on user centric applications. Gardner: Four reasons comp 1234, why digital transformations usually fail, and how you can be successful.
-
-- Digital transformation seems to be on the top of everyone's minds. There is no single tool that will allow you to digitally transform your business. Every single business is unique. What it is not a failure of microservices is how you apply it to a particular problem.
-
-- DHL found if they create a chat bot, something on their website, it can be both on desktop as well as mobile. Not every company is going to be able to get away with a chat, but it really depends.
-
-- Disney has done a ton of work in the digital transformation sphere. Casey's has gone through a rebranding and they're looking holistically at all the different aspects of their business. They chose Salesforce for their digital transformation.
-
-- Software development team is responsible for delivering the digital transformation. We have to understand that a user is at the heart of everything that we do. The earlier you can have product owners and architects involved in the process, the better the project will be.
-
-- Zach Gardner: I want to help solve people's process through software. Software is one of those unique fields that allows us to do things that we thought potentially were impossible. We owe it to our customers to stop thinking about things in the way that we used to.
-
 ## How to cite this talk
 
 Zach Gardner, "4 Reasons why a "Digital Transformation" Fails, and How to Succeed", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Zach_Gardner_digital_transformation_fails__how_to_succeed

@@ -8,24 +8,6 @@ Video: https://www.youtube.com/watch?v=90yH2pe5-0U
 
 Building a cloud-agnostic multi-tenant Software as a Service (SaaS) application poses several challenges, given the diverse nature of cloud platforms and the need to cater to different tenants. In this session, I'll share lessons learned after building a few cloud-agnostic multi-tenant SaaS applications.
 
-## Key takeaways
-
-- Today's topic is cloud agnostic multitenant SaaS application challenges and solution. Cloud agnostic refers to a cloud design strategy in which applications, tools and services are designed to migrate seamlessly between multiple cloud platforms. Building a cloud strategy that meets a unique needs of your company isn't as simple as spinning up a few workloads.
-
-- Cloud based technology is becoming an increasingly popular choice for businesses around the world. By 2028, cloud computing will shift from being a technology disruptor to becoming a necessary component for maintaining business competitiveness. Why businesses moved or still moving to the cloud?
-
-- One of the advantage of cloudagnostic is avoid the risk of vendor lock in. It provides flexibility as well because developers are not restricted to one cloud platform. There are some disadvantages as well. The complexity of developing cloud agnostic application and features.
-
-- Stateful applications require persistent data storage, which can be difficult to manage in a containerized environment. Other challenges are related to failover or resilience and latency. Monitoring stateful application on Kubernetes can be a challenge.
-
-- SaaS means software as a service. Why companies are moving or asking for a SaaS solution? Because it provides a greater emphasis on the customer experience, rapid response to customer feedback and it promotes active customer engagement.
-
-- We need to think about the SaaS or multitenant at every layla level. For example, on the front end, how are we authenticating our user that are coming to access our system. Of course, all these things are running over some infrastructure, so we need to take care about the infrastructure provisioning or isolation or maintenance.
-
-- Tenant isolation is like silo model where every tenants gets their own environment. Second possible approach is like we can also isolate in a single environment using runtime policies. Data partitioning is not related to tenant solutions.
-
-- I started my talk with the cloud agnostic, why is it important and how to solve the solution. Then we moved into the multi tenant SaaS part. I mean how to why andhow to create a multi tenant saaS app. That's all for today's talk, thanks for listening, have a good day.
-
 ## How to cite this talk
 
 Abhay Dutt Paroha, "Cloud agnostic & multi tenant application challenges and solutions", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Abhay_Dutt_Paroha_cloud_agnostic_application

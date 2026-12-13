@@ -8,12 +8,6 @@ Video: https://www.youtube.com/watch?v=EQyN5URz7ak
 
 With blockchain technology and cryptocurrencies increasing in adoption and maturity, what key insights should companies take from these trends? And how can e-commerce and other organisations take part of this web3 centric world, incorporating virtual assets in their payment flow without any of the associated risks?
 
-## Key takeaways
-
-- UTrust's mission is to democratize access to new digital money, making it easy for any business to access and accept. With blockchain technology, it is possible for users to have direct custody of their own assets. Philippe explains how businesses can start in cryptocurrency with confidence.
-
-- While digital assets are based upon blockchain technology, there are different types of assets with varying degrees of openness, different use cases, value and properties. Almost 32% of SMEs in the US accept cryptocurrency and this number is trending. UTrust is the gateway to this market.
-
 ## How to cite this talk
 
 Filipe Castro, "Accepting cryptocurrency with confidence today", Conf42 Web 3.0 2022, December 15 2022. https://www.conf42.com/Web_30_2022_Filipe_Castro_cryptocurrency_confidence

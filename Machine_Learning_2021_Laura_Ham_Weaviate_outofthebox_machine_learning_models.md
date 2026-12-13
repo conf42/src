@@ -12,14 +12,6 @@ Most of all data is unstructured. Additionally, data is often stored without con
 
 Weaviate is completely [open source](https://github.com/semi-technologies/weaviate), has a built-in machine learning model, has a graph-like data model, completely API-based and is cloud-native. Weaviate uses a GraphQL API next to RESTful endpoints to interact with the data in an intuitive manner. Additionally, Python, Go, Java and JavaScript clients are available to facilitate interaction between Weaviate and your applications. GraphQL and client examples will be shown in the presentation.
 
-## Key takeaways
-
-- Weaviate is a cloud native, modular, real time vector search engine. It uses machine learning to understand the data that is in it. You can combine semantic search with traditionally search. It has full crud support for both data and vectors.
-
-- Weaviate uses semantics and the context rather than exact matching keywords. With VV you can combine these kind of factor searches with traditional scalar search. We can also ask for how certain we feel is to show certain results.
-
-- You can use weaviate for a big variety of use cases due to the flexibility of choosing your own machine learning model. In this presentation you learned that with the open source search factor engine vv eight you can search through unstructured data. Thank you and see you.
-
 ## How to cite this talk
 
 Laura Ham, "Search through your data with Weaviate and out-of-the-box machine learning models", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Laura_Ham_Weaviate_outofthebox_machine_learning_models

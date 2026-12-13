@@ -8,22 +8,6 @@ Video: https://www.youtube.com/watch?v=z77vlwwk6dc
 
 Unlock the secrets of Apache Spark optimisation. Dive into manual aspects and technical know-how for enhancing performance. Our talk provides practical solutions to optimise Spark's functionality, empowering you with the skills to achieve peak performance in your data-driven projects.
 
-## Key takeaways
-
-- Today we are going to discuss performance tuning of Apache Spark. Spark three is quite good, is good enough. But problems are still happening every now and then. If you know how to tune the performance, then you save time and money.
-
-- Martin Martin is CEO of Tantus Data. The company helps customers with everything data related. Today he will share some of the lessons learned from multiple projects. The techniques we will be applying are very much matching what you would do in production.
-
-- The Sparkui job has been running for 23 minutes. The output size so far is quite small. But the PO is 150 gigs of memory spill, 80 gigs of disk spill. That already shows us that there is some inefficiency. Whether we should be optimizing that or not, it very much depends.
-
-- Shuffle is something expensive in general, because it involves disk, network and so on. There are many things which are going wrong with exchanging of the data with. In this code we are doing just a single shuffle. So let's try to dig into the problematic tasks, the task which keep restarting.
-
-- How do you fix a skew in your data? First of all, you really need to understand where the problem is coming from. Upgrade Spark if you are not on spark version three yet. In many cases, Spark three allows you to avoid this kind of manual fixes.
-
-- The problem here is that all the records are processed within just a single executors. The simple technique to avoid this kind of behavior is salting in the product table. Instead of processing all the nine records in the same task, it will be processed by two separate tasks.
-
-- Lazy evaluation is something which is thought at the very beginning of every single spark curse. In some cases it really leads to growing complexity of the execution plan. If your execution plan is growing out of hand, it's worth considering checkpointing or materializing results on the way.
-
 ## How to cite this talk
 
 Marcin Szymaniuk, "Optimising Apache Spark and SQL for improved performance", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Marcin_Szymaniuk_apache_spark_sql

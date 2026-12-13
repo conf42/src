@@ -10,24 +10,6 @@ Chaos Engineering is a powerful tool to test your resilience when the unexpected
 
 In this talk, Leonid Belkind, StackPulse CTO and Co-Founder, discusses how to use Chaos Engineering together with generic mitigations to deliver resilience that can't be accomplished with either alone. He'll share examples of how to fit these practices together, what's needed to get started, and how to use both together to begin building out self-healing systems.
 
-## Key takeaways
-
-- How calcium paired with a method called generic mitigations can serve as these really strong foundation to building resilient systems. Could lead us to this dream of self healing systems. If any of this is of interest for you, stick around.
-
-- Kaus engineering is defined as a discipline of experimenting on a certain system. The goal is to build confidence in system's capability to withstand turbulent conditions in production. Engineering helps us shed a light spotlight on where we are not resilient enough and prioritize our work.
-
-- When talking about resilience, we define proficiency as the ability to deliver more resilient services for less cost. Usually it needs to be a combination of different tools, different methodologies. To achieve better results in this, we need to be familiar with different methods.
-
-- A mitigation is defined as any action taken to prevent certain impact of outage or breakage on our service. Generic mitigations is a concept that was born in the world's most advanced organizations. Sometimes it is being applied when an outage happens before the source of outage is fully analyzed.
-
-- Oraze explains a typical timeline of an outage. Instead of diving into analyzing it further, we apply a mitigations strategy. Only then we perform root cause analysis. We develop a fix and we deploy it to production. This is the gain of our service users because service becomes operational earlier.
-
-- Rollback of any kind, business logic, binary executing it, configuration change data status, rollback to last known. Scaling out without taking into consideration the relationship between different components may actually introduce more noise. How do you scale things down should be well thought of, well rehearsed, and of course when needed, applied.
-
-- Kaus: Engineering on one end, engineering mitigations on another end. calcium engineering can recreate unexpected, irregular, turbulent conditions. Using them, we prepare ourselves for keeping these service operational under unexpected conditions. Together it really helps us manage our investment.
-
-- What do you need to develop and use generic mitigations? First, you need a platform for developing these logical flows. It is very important that the infrastructure for orchestrating them is separate from your production infrastructure. Picking the right platform here again is extremely critical to success.
-
 ## How to cite this talk
 
 Leonid Belkind, "Chaos Engineering + Generic Mitigations: The Path to Self-Healing Systems", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Leonid_Belkind_generic_mitigations_self_healing_systems

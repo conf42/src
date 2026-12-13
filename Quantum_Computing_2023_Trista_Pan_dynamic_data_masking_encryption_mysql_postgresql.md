@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=s7tHhyxuXg4
 
 How to ensure data privacy and security? How is sensitive information in the database protected? How do data masking and encryption, a basic requirement for protecting data privacy and security, enable this function? This talk will focus on these questions in detail.
 
-## Key takeaways
-
-- Trista pan is the Sophia co founder and CTO. Today we will talk about the data security, all of the good technologies to help us to deal with the data. And if we have time, I will introduce the hands on practice or the demo show.
-
-- Data security is a big topic these days. What's the popular or common technologies can help us to do the data? Data encryption is the key technology. If we want to do data security or protection stuff, we need to apply different policies to different phases.
-
-- Data encryption in transit and at rest. And second one we will use the dynamic data masking. These features function to help us to protect our data. Later on I will introduce some open source project, you can just use it to do such the good features.
-
-- There are so many tools or projects can help us to do such features. These have their own props and cons. Even though today you don't want to use the open source project, I recommend you can just consider other ways.
-
-- Sharding Sophia is an open source project that's the distributed SQL engine to do the data sharding, data scaling and data encryption. Today we will use the sharding Sophia proxy to do data encryption and data masking.
-
 ## How to cite this talk
 
 Trista Pan, "Dynamic data masking & encryption for MySQL/PostgreSQL with no code changes", Conf42 Quantum Computing 2023, June 29 2023. https://www.conf42.com/Quantum_Computing_2023_Trista_Pan_dynamic_data_masking_encryption_mysql_postgresql

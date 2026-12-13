@@ -9,22 +9,6 @@ Video: https://www.youtube.com/watch?v=c74D17JsWTc
 Practical demonstration of how a Developer can use a SAST tool for static analysis in code vulnerability, executing it in source code, byte code and/or binary and identifying security holes during the development process, analyzing many languages and codes, like as, C, C #, Java, Kotlin, Python, Ruby, Golang, Javascript, JSON... 
 And searching for key leaks and security flaws in all files of your project, as well as in Git history and in addition to receiving a managerial view  with all this analysis information.
 
-## Key takeaways
-
-- Filipi Files is principal security engineer at Talkdesk and security research at Can Segura. He talks about how you can keep your code safe during the development path. You can enable your DevOps for reliability with chaos native.
-
-- SAST is a statistic application security testing. leaks is another interactive application security test. You can use in this strategy or this method during your development process or development path. This is just to clarify something related to the main topic about the security Andor software development lifecycle.
-
-- Sec. is an open source tool that performs statistical code analysis to identify security flows during the development process. Currently the language and tools for analyzing are C sharp, Java, Kotlin, Python, Ruby, Golang. It's pretty nice because you can improve your pipeline.
-
--  Rsack IO you can click here on a GitHub to see the main page in a GitHub. Here you can see you can using this to exchange knowledge with the community. So pretty nice that you have this opportunity.
-
-- Aurotech was developed by the security team from supernovation. Sonarcube is more focused in a quality code and Sec is using a security code. All those vulnerabilities that you find in your code in this platform. How exactly where you can using the auto sac analysis.
-
-- Ten possible vulnerabilities were found and we classified it into one critical, two highs, four low andor. Here we have a here guide to suggest you andor to improve your knowledge if you're a developer guy. Here's some examples and how you can find your code.
-
-- So I will use in the GitHub actions to explain you to simulate the pipeline. Actually you can using this the AWS code build so you can integrate. You can also write in the forum and the security team and the Orsec team can help you right to this project. So for example here you can set using some other different solutions.
-
 ## How to cite this talk
 
 Filipi Pires, "Keep your code safe during the development path using Opensource tools", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Filipi_Pires_safe_code_development_path_Opensource_tools

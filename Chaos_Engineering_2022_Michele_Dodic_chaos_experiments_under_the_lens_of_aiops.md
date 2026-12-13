@@ -16,20 +16,6 @@ For this session, we have prepared and analyzed several use cases, followed main
 
 Above all, we are SRE Engineers. As such, during this session, we will stay close to the SRE principles and best practices that we used to achieve our goals, e.g. reduce organizational silos, measure everything, learn from failures, analyze changes holistically, etc... As we proceed with our talk, the audience will be able to identify how these are related to AIOps, as well as CE, and finally, how it all ties together.
 
-## Key takeaways
-
-- Jamaica makes up real time feedback into the behavior of your distributed systems. observing changes, exceptions, errors in real time allows you to not only experiment with confidence, but respond instantly to get things working again. The highlight of this session for many will be our live demo.
-
-- Aiops is a term used to indicate the application of ML analytics to it ops in order to prevent system degradation and failure. And then we have silos engineering, which is all about experimenting and testing our system's resiliency.
-
-- SRI runs chaos experiment on online boutique. Is aiops capable of recognizing a running chaos experiment through observability? The experiment will then either fail or it will be under control.
-
-- In this experiment, I want to inject latency through litmus chaos into my card service microservice. I also want to see if slunk will be able to detect it. Let's start an experiment.
-
-- Let me go into litmus chaos. You want to create a chaos workflow. We want to inject network latency. Also, never forget to click here in advanced options and to enable cleanup chaos. This basically cleans up the chaos and restores your environment after the chaos experiments are over.
-
-- Aiops can leverage observability in order to identify when a chaos experiment is running. With every experiment, trust in the system is built. Start simple and scale fast.
-
 ## How to cite this talk
 
 Michele Dodic, "Chaos Experiments under the lens of AIOps", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_Michele_Dodic_chaos_experiments_under_the_lens_of_aiops

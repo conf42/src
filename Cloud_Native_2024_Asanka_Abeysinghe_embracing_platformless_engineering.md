@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=ku7FOuaYcjU
 
 Exploring the shift to 'platformless' in enterprise software: simplifying development by focusing on applications over platform management.
 
-## Key takeaways
-
-- Next 20 minutes, I'm going to speak about platformless, a new concept and how platformless is affecting enterprise software engineering. The problem is application development teams are focusing on building a platform rather than delivering applications. We are going to tell more about this concept during a conference that we are running.
-
-- The focus should shift from building platforms into application development. The business advantage or the competitive advantages an enterprise can get coming from the digital experiences and the business platform. API first, cloud native middleware, developer experience and then obviously the platform engineering.
-
-- Digital experiences are the key when it comes to an enterprise. The digital experiences should be modern and it has to leverage cloud native concepts. It's time to go platformless. We wrote a paper about this concept. If you have any suggestions, please send this information.
-
 ## How to cite this talk
 
 Asanka Abeysinghe, "Embracing Platformless: A Revolutionary Approach to Enterprise Software Engineering", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Asanka_Abeysinghe_embracing_platformless_engineering

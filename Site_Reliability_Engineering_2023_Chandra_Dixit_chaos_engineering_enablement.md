@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=822IC_tptqE
 
 Chaos Engineering is the "new kid on the block" in SRE.This talk explains how we at HCL Cloud Native Labs are on a journey to enable Enterprise Delivery teams in Chaos Engineering. It is a new paradigm to enable for an organisation of such scale and hence a path breaking journey to embark.
 
-## Key takeaways
-
-- Chandra Dikshit is Sre architect at HCL Cloud Native Labs, London. He will be breaking you through our journey of chaos Engineering through which we have enabled SRE upskilling and SRE practice enablement into various delivery teams and clients.
-
-- Our SRE services fall under three categories. SRE enablement services under which we do skill assessment of a team of a client. Also do SRE consulting services quite a bit to our clients. Since we started this program, now we have enablement more than 1000 SRE.
-
-- Chaos Engineering has been a niche, up and coming kind of practice. It started at Netflix and has been developed into more methodical, more customized kind of a practice. We've been running around 20 plus cohorts since then. We have done around 100 plus client showcases.
-
-- An example of how chaos workflow works in a cloud native kind of environment. Can contain multiple experiments and then drive value, make decisions on the basis of that. How this is how chaos engineering can make your service more reliable.
-
-- There is a rich selection of tools, chaos engineering tools now available. These are quite cloud native, all of these tools are compatible with almost all the versions of kubernetes. There are enterprise versions available for multiple of them. The chaos engineering practice has been a wonderful enabler in that journey.
-
 ## How to cite this talk
 
 Chandra Dixit, "Chaos Engineering for SRE Enablement", Conf42 Site Reliability Engineering 2023, May 4 2023. https://www.conf42.com/Site_Reliability_Engineering_2023_Chandra_Dixit_chaos_engineering_enablement

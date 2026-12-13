@@ -9,22 +9,6 @@ Video: https://www.youtube.com/watch?v=x9lX7rJ6yN4
 Are you burdened by the governing a multitude of Kafka topics, numbering in thousands, uncertain whether security measures are adequately enforced and to monitor numerous producers consumers ?
 If any of these concerns resonate with you this presentation is precisely tailored to address your needs.
 
-## Key takeaways
-
-- Orali Darbasani will go through a few challenges companies are currently facing when using Apache Kafka. We would also explore a few tools and aiven into claw which is an open source project. We have about 30 minutes for this talk, so let's begin.
-
-- Kafka is widely adopted in many companies of all sizes due to its unique measures such as scalability, retention, reliability. However, adapting Kafka comes with its share of challenges. In the next slide we will see how bringing structure to an entity would be more productive.
-
-- Claw is a toolkit web application designed to automate the process of creating and managing the kafka topics, ACL schemas and connectors. It focuses on four main principles, governance, self service, security and automation.
-
-- Claw is developed with React, the new UI as the front end technology. Claw has defined workflows for applying configurations to Apache, kafka clusters, and also other types of clusters. In the next five demos we will have two users, William and Jennifer, where one requests and the other approach them.
-
-- Promotion is a key feature of claw that improves governance, administration, and control of the topics. A topic can be initially created in the lowest environment and then promoted to next environments as needed. On approval, the topic is promoted to the next environment.
-
-- Claw supports synchronization of the configuration between claw and Apache, Kafka and other clusters. Claw allows for seamless synchronization of topics and acls from these clusters into your new setup. Disaster recovery is a common phenomenon in most of the software projects. Now Claw helps immensely in this recovery process.
-
-- Claw is an open source solution based on Apache license so you can download and deploy in any of your environments for free. It basically consists of two Java producers and is also available as docker images. Additionally, Claw offers a rich react based UI which can be accessed when the NPM assets are built.
-
 ## How to cite this talk
 
 Muralidhar Basani, "Simplifying Kafka Governance for Developers", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Muralidhar_Basani_simplifying_kafka_governance

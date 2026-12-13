@@ -12,18 +12,6 @@ Argo Workflows is chosen as our data pipeline framework as it provides a contain
 
 In this session, we will provide an overview of Argo Workflows and how we use it within Spectrum Labs to execute Spark jobs that process datasets that contain over 100 million records. We will demo our current pipelines and describe how we have built a framework that allows us to deploy a scalable Spark application with only a few lines of configuration. We will also provide an overview of Argo Events which allows us to orchestrate our pipelines in an automated manner. Lastly, we will discuss some of the advantages and challenges of using the Argo framework.
 
-## Key takeaways
-
-- This presentation will discuss describe how we're using Argo workflows within spectrum labs to build and deploy scalable data pipelines. In particular, it will show how we have built a framework that allows you to deploy can elastically scaling spark cluster using only a couple of lines of configuration.
-
-- Argo hosts a web server where you can basically post a request to run an argo workflow. This is a read only UI that allows you to view all the workflows that have executed in your cluster. I'll show you how we execute this and we will view it then in the argo UI.
-
-- I'm going to walk you through a demo of the IRO workflow to show how we use Spark within Argo. You can configure a spark job or spark pipeline with a couple of lines of Yaml. And when this pipeline is in deployed you get a fully scalable spark pipeline.
-
-- The spark operator is not a native aggregate component. The yaml definitions are cumbersome. Yaml by its definition it's easy to introduce typos. We have the ability to run all our pipelines locally and deploy them locally. This means we can get feedback on these kind of errors in seconds rather than minutes.
-
-- When you're running Spark on your own Kubernetes infrastructure instead of EMR, there's obviously a lot more configuration required. So that concludes my overview of argo workflows and argo events. I'd like now to invite any questions that people may have on the presentation.
-
 ## How to cite this talk
 
 David Joyce, "Building Scalable Data Pipelines With Argo Workflows", Conf42 Kube Native 2022, October 20 2022. https://www.conf42.com/Kube_Native_2022_David_Joyce_scalable_data_pipelines_argo_workflows

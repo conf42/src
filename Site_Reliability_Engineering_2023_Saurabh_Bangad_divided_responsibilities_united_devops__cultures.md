@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=5ft35itbye0
 
 Short talk refresher for those who work within Enterprises and large organizations. The end goal of the talk will be to mitigate the organizational issues with the SRE and the DevOps cultural practices to foster a collaborative workplace. A collaborative environment = highly efficient systems!
 
-## Key takeaways
-
-- Saurabh Bangad: Today's topic for conf SRE 2023 is divided by responsibilities united by the DevOps and SRE cultures. One of them is the primary one I'm focusing on is separation of duties. Talk is all about how can we take these best practices, but still not give up on collaboration.
-
-- One common way of doing it is allow developers to remain focused on developing new functionalities and features. The other set of people are responsibilities for more and more stability, fewer number of incidents and potentially no outages. How do we address this? One approach is DevOps style.
-
-- We need to have blameless culture, blameless philosophy where postmortems or retrospective analysis are done to fix processes and systems, not people. If people are blamed for issues that emerge from systems, it won't be a psychologically safe environment. The organization continues to have more and more failures.
-
-- Bringing a culture requires few things. Sense of ownership and accountability is required from each party. They also have to agree on change management practices. Lastly, this is probably the most important for enterprises where reorgs SRE common.
-
-- Let's dive into communication and collaboration. You need to have bi directional modes such as Google Chat faces or slack channels. Unnecessary approvals can come in when you have too many teams. Informal collaboration happens when you sre meeting agenda free.
-
 ## How to cite this talk
 
 Saurabh Bangad, "Divided by responsibilities united by the DevOps and SRE cultures!", Conf42 Site Reliability Engineering 2023, May 4 2023. https://www.conf42.com/Site_Reliability_Engineering_2023_Saurabh_Bangad_divided_responsibilities_united_devops__cultures

@@ -33,26 +33,6 @@ You'll learn:
 * Tips and tricks for defining SLOs for low frequency usecases
 * How to drive more impactful conversations
 
-## Key takeaways
-
-- Today I'm going to talk through how you can do lean product delivery through SLO. We're going to be talking lean theory, product development, and SRe all in about 25, 30 minutes. One of the powerful things about slos is they convert expectations into concrete outcomes.
-
-- I'm the AWS practice lead at Contino. I'm an AWS APN ambassador, which, if ever, means I do lots of stuff like this. And kind of most poignantly for this talk is I'm a bit of a lean junkie. I love kind of diving into everything about it.
-
-- We're going to be talking specifically about AWS landing zones. Today we're just going to look at one thing and that's account vending. Taking an SLO first approach really helps take some of the ambiguity out of this.
-
-- One of the core concepts of lean is this idea of waste. Defects, overproduction, waiting, unused talent, extra processing, transportation, motion and inventory. Product management is tension management, and that's the tension between delivery and consumers.
-
-- An SLO defines how frequently can I fail of every 100 or 1000 or 10,000 requests. And then you get down to an SLA, which is defining the penalty for exceeding the failure goal. In order to have an SLO, you have to have can SLI.
-
-- An SLO is a goal that you're trying to hit. It should be specific, measurable, attainable, relevant, and time boxed. What do we think is realistic and attainable?
-
-- Maintaining systems at three nines is ten times harder than maintaining a system at two nines. You want to negotiate the minimum slos for your features. By tracking how you are working and what the ongoing maintenance burden is on your team, you can make better decisions.
-
-- Another thing that comes with SLOS is we're ever inflating expectations. When you have this error budget, take risks. Make sure you remind people that systems can fail and your systems will fail. By making these things explicit, you can make these things real.
-
-- So eliminated waste drives better outcomes. The second is that implicit expectations exist. Slos are not only for the googles of the world, they're for everyone. Make sure you're building products that are fit for purpose.
-
 ## How to cite this talk
 
 Josh Armitage, "Lean Product Development Through SLOs", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Josh_Armitage_lean_product_development_SLOs

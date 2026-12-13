@@ -13,30 +13,6 @@ The first step is to establish observability, which focuses on enabling full-sta
 Once observability has been enabled across our end-to-end environment, we will employ AI/ML techniques in order to pre-emptively alert, as well as prevent any form of system degradation. We combine these strategies mentioned so far with SRE methodologies (e.g. SLO, error budget) when measuring our system's overall health. This type of approach provides an additional layer of reliability to DevOps pipelines.
 For this session, we have prepared and analyzed several use cases, followed main principles, summarized best practices and built a live demo through a combination of Observability and continuous deployment tools.
 
-## Key takeaways
-
-- Video was prepared by Francesco and myself. We're both part of an Accenture group of highly motivated SRE specializing the state of the art SRE DevOps practices. Our goal is to promote a growth mindset that embraces agility, DevOps and SRE as the new normal.
-
-- Francesco Sbaraglia is working as SRE and I ops tech lead EMEA at Accenture. He has over 20 years of experience solving production problems in corporate, startup and government. We will have a look at the classic continuous delivery pipelines architecture. Then we move to the AI driven approach.
-
-- SRE and DevOps needs a CICD to deploy Oddfix and Bugsfix during outages. Most of the time the CI CD platform is black box. We wanted to understand what is happening inside, how we can improve all processes.
-
-- This is the architecture for our CI CD flow integrated with the observability platform. In the upcoming slides we will explain more about observable platform and how we're using the open telemetry standard to collect data from our Jenkins pipelines.
-
-- KPIs that we want to derive from the data that we're collecting with open telemetry. By measuring the deployment speed, we also improve our realtime to recovery. The next KPI is build test success rate. The last one we ee in this slide is the availability of our CI CD platform.
-
-- Open telemetry is an open source standard for generating and capturing traces, metrics, logs. The ultimate goal is to derive actionable insights from the data. This basically translates to understanding how the various components in our systems are connected to each other.
-
-- We are using open telemetry collector agent to collect all the inside flows, metrics and traces from the CI CD pipeline. We are going to run a machine learning prediction. Correlation and prediction will try to understand if there will be a disruption and to predict the service alerts of the next Alphan hour.
-
-- We are running Jenkins inside our Kubernetes cluster. Using open telemetry we are getting these complexity dynamic and let's have a look on the inside. Here you can see the deep dive in all stages we can click inside and understand what is going on.
-
-- All of these metrics that youre saw in splunk observability have also been integrated in Splunk IT service intelligence. The idea is that all of these KPIs will contribute to the scoring that we ee up here, which is currently 100, therefore healthy.
-
-- We're talking about a critical platform that requires endtoend monitoring. We applied AI to all this data in order to create some predictions and derive actionable insights. Start simple and scale fast.
-
-- Well, it seems it's time to close the curtains. I really hope you got something from this session. Until next time. Cheers.
-
 ## How to cite this talk
 
 Michele Dodic and Francesco Sbaraglia, "AI-driven DevOps CI/CD pipelines", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Michele_Dodic_Francesco_Sbaraglia_aidriven_devops_cicd_pipelines

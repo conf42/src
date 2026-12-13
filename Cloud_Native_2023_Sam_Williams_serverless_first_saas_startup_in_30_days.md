@@ -11,18 +11,6 @@ My last try took 6 months to launch and then got just 3 free users
 This time I did it differently - I focused on getting users and payments as quickly as possible.
 I show how I used Serverless to minimise the time to launch and got revenue after 21 days
 
-## Key takeaways
-
-- Sauk: I built a serverless SaaS startup in 30 days and how you can do exactly the same. Key challenges for him come down to finding a customer pain point and engaging on LinkedIn. A month later it hasn't all crashed and burned and we're still doing over $120 in monthly recurring revenue.
-
--  LinkedIn is a growing tool, especially with Twitter recently going through all of its shenanigans. Where I should have done a lot better with the customer validation is actually talking with those potential customers. Other ways you can validate your customers are with like a landing page.
-
-- A chrome extension adds a button just like this to the LinkedIn payments section. Whenever you click it, it reads the text from the post, sends that to the API which generates the comment. By the time the beta launch was ready, 25 users were waiting to try out the product.
-
-- Marketing is the one issue with a 30 day challenge, and that is marketing. For the next couple of months, do a marketing month challenge, spend 30 days trying to find scalable marketing strategies. Find your unfair advantages and make the most of them.
-
-- I've managed to do this just using the serverless framework and serverless architecture on AWS. If you want to learn more about serverless and how it can help you build systems insanely fast, then maybe subscribe to the complete coding YouTube channel. And finally, if you do use LinkedIn and you're serious about growing an audience there, then you can try out LinkedIn power tools.
-
 ## How to cite this talk
 
 Sam Williams, "How I built a serverless first SaaS startup in 30 days", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Sam_Williams_serverless_first_saas_startup_in_30_days

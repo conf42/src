@@ -8,24 +8,6 @@ Video: https://www.youtube.com/watch?v=sVLGhZWDZ-k
 
 TL;DR; Scaling nodes in a Kubernetes cluster could take several minutes with the default settings. Learn how to size your cluster nodes and proactively create nodes for quicker scaling.
 
-## Key takeaways
-
-- Chris Nesbittsmith explains how to use Kubernetes to scale your cloud applications. He says the cluster autoscaler is configurable, but you need to specify requests and limits. Use the q and a in the comments if you've got any questions throughout the webinar.
-
-- But that has actually only caused me a penalty in this scenario of $1,154. In effect, my company is in profit based on where it presumed it would be if it didn't have any autoscaling of about $15,000. Ultimately, this is an experiment to kind of play with and try and get your name on the leaderboard.
-
-- If we sized our machine correctly, we might be able to fit all of our workload in a node. So we've done some of the hard work for you in this space and created an instance calculator. With this I can tune and tweak the configuration of my pod. Next live demo.
-
-- Samuel: What if we could always have at least one node ready for when you need it. To do this, we can create a placeholder pod that as soon as your workload comes along needing the resource, the placeholder pod becomes evicted. This will continue as you scale into further nodes, keeping you always one step ahead.
-
-- You really need to give Kubernetes as much information as you can in order for it to make the best decision. Firstly, we need a placeholder, and that needs to be big enough to know that it will never be schedulable alongside any real workload on a node. Then you need to specify a low priority class in order to make sure that's evicted as soon as a real workload comes along.
-
-- How does this work in a more real worldish type scenario where you may have your kind of horizontal port auto scaling. Here's a demo of how this works with auto scaling, however.
-
-- As the traffic builds up, we can see that that placeholder quickly becomes evicted. Your plan is to always have extra capacity ready and waiting for your workload to require it. You can tune your workload in order to make sure that you're not leaving gaps.
-
-- Chris Nesbittsmith: Like subscribe, whatever the kids do on LinkedIn, GitHub, whatever you can be. Questions are very welcome on this or pretty much anything else. Rest assured there'll be little to no spam since I'm much content.
-
 ## How to cite this talk
 
 Chris Nesbitt-Smith, "Proactive cluster autoscaling in Kubernetes", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Chris_NesbittSmith_proactive_cluster_autoscaling_kubernetes

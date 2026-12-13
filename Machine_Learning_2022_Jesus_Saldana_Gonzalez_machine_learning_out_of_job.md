@@ -10,16 +10,6 @@ No one can deny that artificial intelligence is all the rage. After a cold winte
 
 But in this uncertain landscape, one thing is clear: machine learning won't put you out of a job, although you may never work the same way again.
 
-## Key takeaways
-
--  Globant is a digitally native company that helps organizations unleash their potential. Right now I work in the data and AE studio to develop incredible stuff with data and mature learning. But I'm talking too much about myself. Let's talk about a much more interesting topic. Artificial intelligence.
-
-- We're immersed in a new industrial revolution driven by artificial intelligence. Thanks to machine learning, machines can perform repetitive jobs for us quickly, efficiently, and tastily. But this does not mean that jobs will be displaced. We will just leave that position to start performing new tasks that best match our skills.
-
-- GitHub Copilot is a tool capable of generating code for an input. Thanks to machine learning, in addition to modifying multimedia files, it is also possible to generate them. This kind of technology will revolutionate the world of design, but designers will not disappear.
-
-- Augmented intelligence is the use of artificial intelligence to augment your own capabilities. Artificial intelligence will become so commonplace that almost anyone will use it in their job. The challenge will be to understand how these machine learning algorithms think.
-
 ## How to cite this talk
 
 Jesus Saldana Gonzalez, "Machine learning won't put you out of a job (but it will change yours)", Conf42 Machine Learning 2022, May 19 2022. https://www.conf42.com/Machine_Learning_2022_Jesus_Saldana_Gonzalez_machine_learning_out_of_job

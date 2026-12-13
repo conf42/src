@@ -18,20 +18,6 @@ Talk outline:
  3. 10-minute Codelab: Build and run a simple terminal emulator in Golang.
  4. Conclusion/Q&A
 
-## Key takeaways
-
-- Golang to cover terminal emulator basics in Golang. First thing we're going to deal with is the Linux Tty subsystem. TTY stands for teletype. How did this typewriter looking device end up being an essential part of the Linux operating system?
-
-- The TTY device consists of the UART driver, line discipline, and the TTY driver. Instead of having physical terminals replaced with software terminals, software emulated terminals. The next part we're going to dig deep into how to create a terminal with Golan.
-
-- Using the ui toolkit, we can connect the pseudo terminal slave to the shell. We can also send commands to the pseudo terminals directly from the keyboard. Two callbacks are needed to make it interactive in real time.
-
-- We're going to have two go routines. One that refreshes the Ui. The other that reads from the properly reads and puts everything in a buffer. The buffer is going to hold the history of command outputs. Let's try and make a more legible user interface. That's the next step.
-
-- Instead of reading from. pseudo terminal master, we created a go routine to do that above. Second go routine reads everything from this buffer and then prints everything to the screen. The user interface is refreshing. We can type commands from the keyboard. Foreground programs remain in the foreground.
-
-- Yes, and that has been my time. My handle is at issuer. Understand on Twitter. If you have any questions or any comments about this talk, best way to reach out to me is via Twitter.
-
 ## How to cite this talk
 
 Ishuah Kariuki, "Terminal Emulator Basics in Golang", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Ishuah_Kariuki_tty_linux_terminal_emulator_basics

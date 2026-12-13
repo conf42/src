@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=ZwwikVitVpU
 
 Unlock the Secrets to Securing Your Software Supply Chain! Join us for a deep dive into open-source vulnerability risk assessment in DevSecOps. Discover cutting-edge approaches, tools, and strategies to protect your software. Don't miss out on the future of secure software delivery!
 
-## Key takeaways
-
-- There is a big hole in security in every software made and installed due to opensource components. 96% of companies are using Opensource. Are they using structured approaches to open source vulnerabilities? We have a concept and are developing a tool to cope with this problem.
-
-- We live in divided world, and open source can be weaponized, literally weaponized against us. Weaponizing the open source put the whole movement of open and free software at risk. When thinking about time zone and gopolitical risk, they're a little bit interwind.
-
-- If something is popular there is a higher chance that it will be safe because more people will try to break it, not use it, break it. The other thing is distribution of activity over the time. Next thing is the difference of delta basically of active contributor over time. If the code quality is high it'll be easier to maintain this project in the long run.
-
-- Scarm is opensource nation automation of Checking OpenSource. System to assess if you are using the right components. Includes security and security assessment, obvious risk. Will give you the ability to run images that are secured on various platforms.
-
 ## How to cite this talk
 
 Marek Najmajer and Aleksander Baranowski, "Securing the software supply chain: beyond SBOM - Vulnerability Risk Assessment in DevSecOps Environments", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Marek_Najmajer_Aleksander_Baranowski_beyond_sbom_risk_assessment

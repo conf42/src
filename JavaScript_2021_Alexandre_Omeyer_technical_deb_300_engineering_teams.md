@@ -25,24 +25,6 @@ Talk outline:
 * How to deal with 'large' debt.
 * High-level takeaways
 
-## Key takeaways
-
-- Stepsize is a SaaS product to help engineering teams manage technical deb debt. Last year alone, I interviewed over 300 top software development people about technical debt. In my talk on how to manage technical Deb debt, I'll share with you all the lessons I learned from these people.
-
-- Tech debt is code that you've decided is a liability. It's all that extra unnecessary work that you need to do to get your software out the door. This comic by monkey user does a great job at illustrating what tech debt is.
-
-- Software exists in a world of uncertainty. The code that we write to solve a problem is based on our current understanding of that problem. The best teams in the business do know how to handle such high uncertainty. They continuously refactor code that has accumulated too much cruft.
-
--  Technical debt is not an inherently evil and bad thing, just like financial debt. It's a tool that we can use to gain leverage and test ideas faster. If we take it on without being prudent, deliberate and managing it carefully, it will screw us over.
-
-- There's this myth that tech debt is bad and no one should ever take any on wrong. Too much tech debt means you'll get too many bugs, loads of performance issues, and too much downtime. Companies who have a strategy for technical debt will ship 50% faster.
-
-- You should allocate a fixed proportion of your sprint capacity to pay back technical debt. We like to think about these technet budgets like SRE teams think about their site reliability goals. You want to hover around the maximum amount of tech debt you'll tolerate.
-
-- Tech debt can hinder your capacity to deliver value to the customer in many ways. You need to have conversations about tech debt in your usual sprint ceremonies. We built an editor first issue tracker that engineers can use to keep track of tech debt right in the code where it lives.
-
-- Tech debt is inevitable due to entropy in the code base. The best way to manage technical deb is to create an engineering culture of ownership. Use step size to track tank debt directly from the editor. By managing tech debt carefully, you can start using our product for free on stepsize. com.
-
 ## How to cite this talk
 
 Alexandre Omeyer, "How to deal with technical debt: lessons learned from 300+ engineering teams", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Alexandre_Omeyer_technical_deb_300_engineering_teams

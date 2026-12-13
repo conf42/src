@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=aDTeOh-1n-M
 
 Open the future of industrial resilience! Join me at the Chaos Engineering event for a mind-bending journey into shaping tomorrow with cutting-edge Industrial Equipment Modeling. From oil & gas processes to remote control systems, we'll explore advancements, challenges, and the persistent impacts.
 
-## Key takeaways
-
-- Today I would like to discuss with you current status and problems which I see in the industrial equipment simulation software area. We will take a look what currently happens with typical simulation software and its main restrictions. Also, I will describe a real example of gas compressed simulation software, which was implemented by me.
-
-- Industrial companies have very complex and often interconnected technologies in operation. Clear understanding of the underlying technology is a key to companies successful operation. Industrial companies missing software tools. One of such example is industry rotary equipment. Why is it so difficult to simulate it in software?
-
-- So in a nutshell, there are options. Companies can do simple use, conservative approach and mostly likely lose some millions in future. Or if they want to be safe, they can do investment in modeling software development now and save a lot money later. There are a lot of blank spots on this market and definitely more discussions are required.
-
 ## How to cite this talk
 
 Eugene Lykov, "Shaping Tomorrow: Exploring the Advancements and Persistent Effects of Industrial Equipment Modeling", Conf42 Chaos Engineering 2024, February 15 2024. https://www.conf42.com/Chaos_Engineering_2024_Eugene_Lykov_shaping_tomorrow_advancements

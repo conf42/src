@@ -10,16 +10,6 @@ While writing python code, you might have wondered about pointers and memory? Am
 
 We'll have a look at many topics of memory in this talk suck as allocation, de-allocation, garbage collector and many more.
 
-## Key takeaways
-
-- Nisaraksha will be talking about Python memory and rabbit collection. After this presentation you'll have a thorough understanding how the memory deallocation and deallocations works. Now you might be able to write some efficient Python code.
-
-- In Python everything is object only. As soon as any assignment is done, an object will be created. The garbage collection automatically tracks all the objects and it deallocation the memory automatically. To speed up all these operations, Python has a manager called Pymeloc.
-
-- The reference counting algorithm scans the reference count. If it finds any reference count equal to equal to zero, then it deallocation the memory for that object. But this algorithm can't detect the circular reference. Also, there are some performance issues and all that. This is where the generational GC algorithm comes into picture.
-
-- The processing is done by TP underscore traverse function. It marks all this temporarily unreachable tag and all that. At the end, all the objects of this unreachable container will be deleted by the algorithm. I would highly recommend you to have a look at the design of the c Python's garbage collector.
-
 ## How to cite this talk
 
 Nisarg Shah, "Python Memory Understanding", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Nisarg_Shah_memory_understanding

@@ -15,14 +15,6 @@ In this talk you won’t learn just how to build things with WebRTC, but get a w
 
 Then see a quick demo of the Pion WebRTC API. How can you express these RTC topics using a simple Go API? Last we will finish with the most popular projects build with WebRTC in Go. This will inspire you to go build your project that will change the world.
 
-## Key takeaways
-
-- Pion is a collective for building real time communication software in Go. WebRTC is a protocol for browsers that gives you end to end secure connection between peers. If you're ever interested in getting involved in open source, we'd love to have you work on the project.
-
-- WebRTC has receiver feedback, and what that allows you to do is implement congestion control. The quality will fluctuate as the congestion of the network change. Another popular thing that people use WebRTC to solve is head of line blocking. Being able to bring all these things is super powerful.
-
-- We have the slack and email, but these are kind of the reasons that I love working in open source is you get to empower those that are helping the Internet. If you find a particular part of WebRTC interesting, here's your chance to deep dive on that.
-
 ## How to cite this talk
 
 Sean Dubois, "WebRTC: The secret power you didn't know Go has", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Sean_Dubois_WebRTC_secret_power

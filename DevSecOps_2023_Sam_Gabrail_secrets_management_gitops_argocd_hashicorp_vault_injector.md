@@ -8,32 +8,6 @@ Video: https://www.youtube.com/watch?v=BLln0YLXITE
 
 Do you want to streamline your app deployment process while maintaining security and compliance? Look no further! In this talk, you'll learn how to leverage a GitOps approach with ArgoCD and the HashiCorp Vault injector to easily manage secrets in your Kubernetes environment.
 
-## Key takeaways
-
-- Argocd is a tool that implements Gitops principles. It's implemented as a Kubernetes controller which continuously monitors running applications in your environment. It compares the current live state against the desired target state as specified inside of your Git repo. Many organizations are moving to Gitops.
-
-- I offer an academy, a teaching academy for DevOps and platform engineering. I use this school app as a demo application in my tech and aid academy. We have three pods. We've got an API pod, a front end pod and the MongoDB pod. All deployed as deployments.
-
-- All right, let's now add vault to the mix and see how things will work for our school app application. The first step of accessing vault is using Kubernetes authentication method. Then vault will deliver a token and a policy to authorize the application or the vault agent to retrieve secrets at specific paths.
-
-- The vault agent workflow in Kubernetes looks like this. The application can grab this token, talk directly to the vault server and retrieve the secrets directly. This makes the application vault unaware and you don't have to make any changes to the application.
-
-- Using vault agent templates. The app containers within this pod can consume vault secrets from the shared volume without being vault aware. There are two methods of configuring the vault agent containers to render secrets. The first is using annotations and the second is using a configuration map.
-
-- For this to work, you're going to need to have this run in your own visual studio code on your desktop. Because when it comes to the communication between the front end and the back end, the database, we're running all on local host.
-
-- We are going to now install Argocd. We just need our username and password. Now let's expose the ArgoCD API server so we can actually see the UI. Almost there. We have a couple more that need to be ready before we go.
-
-- All right, we have a freshly installed Argo CD server. Let's go ahead and deploy our application. We want to use Gitops as our approach to deploying this application. There is an issue here with our API pod. Next step is to introduce our vault, which is our final step for our demo.
-
-- Vault doesn't need to live inside of a Kubernetes cluster. But you will need the injector inside of the cluster so it can listen to annotations and then inject the agent. This is a demo environment. Please don't do this in a production environment.
-
-- The root token is only for creating authentication methods. It is to be revoked in production environments. Of course, this is a demo, so we're going to play with the root token. We won't bother doing anything else.
-
-- First of all, we got to create a secrets engine. Now let's set up the Kubernetes authentication method in vault. This allows our vault agent to talk to vault. And now let's test the school app with the vault injector.
-
-- A vault aware app can just grab and talk to vault directly. MongodB Vault has one for MongoDB. Once again, you can check out the vault 201 Kubernetes applications with vault. All of this I talk about in a lot of my courses in the tech and aid academy.
-
 ## How to cite this talk
 
 Sam Gabrail, "Effortless Secrets Management in Kubernetes: Streamlining App Deployment with GitOps and ArgoCD using the HashiCorp Vault Injector", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Sam_Gabrail_secrets_management_gitops_argocd_hashicorp_vault_injector

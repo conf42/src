@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=kFX9E5PkqLo
 
 I have all my infra in the cloud, so it does not emit CO2. Yes, it does. And you will need to take care of it. I'll show you why and how you can measure it, and how you can make your infra carbon-aware.
 
-## Key takeaways
-
--  Carbonifer is a platform for managing, measuring and reducing the Carbonifer emissions of your cloud. The cloud is emitting more co2 than flights and these numbers can be around 8% by 2038%. Looking at the carbon footprint of a company is also a great way for attracting SG funds.
-
-- In order to know what the company is responsible of very three scopes. Scop. Three is basically everything else. Other indirect emission, value chain emission. Companies are responsible of defining the parameter of their scope three.
-
-- The Green software foundation came up with this Sci formula. SCi stands for software carbon intensity. The idea is to calculate how many gram of co, 2 /hour your software is going to emit. The easiest way is to use some probes, but if you are running on the public cloud, you don't have access to the hardware.
-
-- All major hyperscalers, public cloud like AWS, GCP and Microsoft Azure are claiming to be net zero or even carbon negative by 2030. So basically you would like to use some finops good practices to be greenups.
-
 ## How to cite this talk
 
 Olivier Bierlaire, "Your cloud emits CO2", Conf42 Internet of Things (IoT) 2023, December 14 2023. https://www.conf42.com/Internet_of_Things_IoT_2023_Olivier_Bierlaire_your_cloud_emits_co2

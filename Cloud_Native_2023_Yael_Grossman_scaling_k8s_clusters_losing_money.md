@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=mInIQ8fHhzI
 
 Cloud computing offers different options of powerful, sustainable, cost effective infrastructure. How do you tailor it to meet your K8s workload needs? Karpenter! In this talk we will review how Karpenter (open-source) simplifies and accelerates provisioning cost-effective infrastructure.
 
-## Key takeaways
-
-- Yale is a options architect at AWS focusing on compute services. In this talk we will dive into Karpenter, an autoscaling solution that helps scale efficiently the Kubernetes infrastructure. We will touch on the technical aspects of the implementation.
-
-- Auto scaling aims to achieve efficiency, flexibility and density. Being able to scale automatically when scaling choose the right instances that maximize efficiency. Also want to minimize the operational overhead that you invest in order to get to this goal.
-
-- Kubernetes cluster autoscaler is a popular open source solution that is in charge of ensuring that your cluster has enough nodes to schedule your pods without wasting opensource. The goal is to bridge between the Kubernetes abstraction into the cloud abstraction. Using the most cost optimal resources as possible based on your container requirements.
-
-- Karpenter is an open source scaling solution that automatically provisions new nodes in response to unschedulable pod events. It directly scales resources based on the requirements without the middleware of node groups. This provides simplification of the configuration and improves efficiency.
-
-- Kubernetes and carpenter can binpack containers into shared resources. Containers fit really well to use spot instances. You can tap into spot capacity and gain up to 90% discount.
-
-- Next way to save on your compute is by using the Amazon develop chips Graviton. Graviton can provide you up to 40% better price performance. Carpenter is an open source project and new features are going out all the time. It offers flexibility and cost optimization using spot and gravitron instances.
-
 ## How to cite this talk
 
 Yael Grossman, "Scaling K8s Clusters Without Losing Your Mind or Your Money", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Yael_Grossman_scaling_k8s_clusters_losing_money

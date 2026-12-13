@@ -8,22 +8,6 @@ Video: https://www.youtube.com/watch?v=_8TFfBBHiY4
 
 While a lot of organizations utilize 3rd-party APIs and services to build generative AI-powered applications, we are seeing more teams set up their own self-hosted large language models (LLMs). In this session, we will discuss various best practices when building and managing self-hosted LLMs.
 
-## Key takeaways
-
-- Today we'll be talking about the different best practices and strategies when dealing with self hosted, open source, large language models. Have you ever wondered how long it will take to build that generative, AI powered application? These are the attributes that are necessary to build a proper AI application.
-
-- Under AI, there are for now, three different stages. We have Ani, AGI and Asi. Machine learning is a subset of AI. Under deep learning we have generative AI. So I'll turn you over to orbs to discuss more in detail how to answer the question.
-
-- Starting with an existing API involves a much more straightforward approach, meaning there's going to be less code, less installation. Once we get to deal with more complex queries, the cost would add up. And once we're locked in to these types of APIs and services, it becomes harder to migrate.
-
-- Open source LLMs generally involve a fixed infrastructure cost. Having an open source large language model self hosted setup would give us highest level of control. With this type of setup, we're able to allocate more time on the model part.
-
-- When dealing with security, we have to always think and position ourselves in the point of view of an attacker. No amount of best practices can really replace an actual attacker. When dealing with large language models and even machine learning models in general, it gets trickier once you have to deal with distributed setups.
-
-- Next would be model monitoring. If you're not able to save or capture the request and response, then it would be tricky for you to analyze and review whether the responses are actually acceptable. Versioning is critical because we're all pretty sure that your system is going to evolve.
-
-- Then finally, automation. Automation is critical because given the number of tasks and the types of duties that you'll have to worry about, you have to find ways to improve the workflow. While it's not a good idea to automate all the steps all in one go.
-
 ## How to cite this talk
 
 Joshua Arvin Lat and Sophie Soliven, "Self-Hosted Open Source LLMs: Best Practices and Strategies", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Joshua_Arvin_Lat_Sophie_Soliven_selfhosted_open_source

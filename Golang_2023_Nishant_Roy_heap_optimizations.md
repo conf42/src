@@ -8,24 +8,6 @@ Video: https://www.youtube.com/watch?v=q1p4K5se3jc
 
 Go programs are susceptible to severe performance regressions at large scale due to garbage collection (GC), resulting in degraded user experience. Learn about how Go GC works, and how to lower it's impact on your program's performance!
 
-## Key takeaways
-
-- Nishant Roy is the engineering manager for the ad serving platform team at Pinterest. He will talk to you about heap optimizations for Go systems. After this session, you should have a good idea of how to triage.
-
-- Go does not require users to perform any manual memory management. The garbage collector is able to run concurrently with your main program without using a stop the world pause. As memory pressure starts to increase, the garbage collector suddenly needs a lot more resources. This can really hinder the performance of your program itself.
-
-- So typically, if garbage collection is the reason for your application's performance suffering, you'll see really high tail latency. The next step is to confirm your hypothesis. Go has quite a few built in tools to study our heap usage.
-
-- The second package that I talked about is Pprof. It allows us to visualize several different system profiles. It is CPU memory usage, heap, et cetera. PProf puts you in an interactive command line tool to start visualizing this data.
-
-- Lower the number of objects in your heap. This will reduce the amount of time it takes a garbage collection to scan your heap and therefore lower its impact. The second one is to reduce the rate of object allocation. And then the third one is actually to optimize their data structures to minimize how much memory they use.
-
-- The third thing that we talked about is how we organize and represent our data to reduce the amount of memory that it's using. One way to do this is to clean up any unused data fields. If we remove those, we essentially went from 64 bytes to 40 bytes.
-
-- Stago memory allocator does not optimize for data structure alignment. If we simply reorder these, as we did in the good object on the right, the memory allocation is much better aligned. This simple method could just really reduce your memory usage and improve your system's performance.
-
-- I hope this helped you understand how guard garbage collection works and go. And how you can go about optimizing your system to minimize the impact of the garbage collector. If you have any questions, feel free to reach out to me. Have a great day.
-
 ## How to cite this talk
 
 Nishant Roy, "Heap Optimizations for Go Systems", Conf42 Golang 2023, April 20 2023. https://www.conf42.com/Golang_2023_Nishant_Roy_heap_optimizations

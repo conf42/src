@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=qorw4Vbe5zs
 
 Reliability is important. It's what keeps your service from having costly, infuriating outages. Sociotechnical resilience is the often overlooked heart of reliability. If your team isn’t trained, equipped, and supported, you’ll be scrambling to keep up with outages.
 
-## Key takeaways
-
-- Emily Arnott: What is reliability? It can be a surprisingly nebulous question. Orgs of all sizes are realizing that reliability should be a focus. She says it should be compared to customer expectations and sociotechnical resilience. How do you measure this new reliability?
-
-- High demand is also a customer oriented factor that puts a lot of strain on these systems. If they can't maintain the standard of communication, there is inconsistent messaging. This creates a sociotechnical resilience crisis. If you think of any sort of service you're unhappy with, you can see how it really is.
-
-- Product health, sociotechnical resilience and customer happiness are all important. It's not entirely clear just from this diagram which service you should prioritize. This can be a guiding framework to really uncover and highlight deficiencies.
-
-- The new definition of reliability is your system's health. It transforms it into something quantitative from something totally qualitative. It's not always trivial to get these numbers. But it's in the process of gathering this data that you can figure out where your strategic priorities should lie.
-
 ## How to cite this talk
 
 Emily Arnott, "Introducing a New Reliability", Conf42 Site Reliability Engineering 2023, May 4 2023. https://www.conf42.com/Site_Reliability_Engineering_2023_Emily_Arnott_new_reliability

@@ -8,28 +8,6 @@ Video: https://www.youtube.com/watch?v=toViG9WCtSE
 
 Dive into the world of Kubernetes as we unravel the secrets of complex deployments using Argo Rollouts. Discover strategies for robust, scalable applications and transform your deployment process into a seamless, resilient operation. Join us to master the art of modern Kubernetes deployments!
 
-## Key takeaways
-
-- Karan Jatan will give a talk on the art of complex deployments strategies in Kubernetes using Argo rollouts. He will talk about the different deployment strategies that are out there, their pros and cons and their use cases. After this we'll take a look at the best practices for setting up these strategies.
-
-- We ideally want to deploy a new release of the application without affecting the user experience and without causing any downtimes in the deployment. If there is any downtime in the application, it can affect the revenue of the business. These are a few reasons why zero downtime deployments are necessary.
-
-- Kubernetes offers us to use two different deployment strategies. One is the secrets deployments strategies and another is the rolling deployment strategy. The recreate deployments strategy works this way. First the current deployment is deleted, then a new deployment is created, and then the user is redirected to the new deployment.
-
-- The rolling deployment strategy does not delete the older version of the application first. What it does is it creates the new version in a rolling or a gradual way. This is a good strategy for your staging environment or your application. It is also resource efficient.
-
-- The Canary release deployments strategy asks us to create a canary group. This group is going to be responsible for serving to a subset of your traffic. Here are the pros and cons of the strategy.
-
-- The blue green deployment strategy allows you to keep your application highly available in a critical production environment. We will be using a tool called Argo rollouts to create these complex deployment strategies. The goal of this talk is to show how we can implement these strategies in a Kubernetes environment.
-
-- In this section we will be going over the blue green deployments strategies along with the canary release deployment strategy using Argo rollouts in a Kubernetes environment. All the prerequisites for this demo session are going to be provided in a readme file.
-
-- For the canary release deployments demo, I have created these two YAML files. And later we will be changing this tag to latest and we'll see how this deployment behaves in real time on the argo routes dashboard. Now let's go over the best practices for creating zero deployments strategies.
-
-- Your deployments strategy should allow you to rigorously test your applications in a live environment. Here are some of the common challenges and pitfalls while implementing zero downtime deployment strategies. Be mindful of all of these common pitfalls and challenges so that your entire process and your life is a lot smoother.
-
-- So we are done with the session. If you want to connect with me you can find all of my links present on the screen right now. And also I have made the project that we used in the demo part of this session available on GitHub for you to access and use. I hope that you enjoyed this session.
-
 ## How to cite this talk
 
 Karan Jagtiani, "The Art of Complex Deployments in Kubernetes Using Argo Rollouts", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Karan_Jagtiani_complex_deployments_kubernetes

@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=sL1YCk2ArTM
 
 How to react to something happening with the application as fast as possible? How to reach SLOs beyond three nines (99.9%)? The answer is to automate the reaction to an incident and to automate triggering this reaction. How to implement it? The answer is "Actionable Alerts".
 
-## Key takeaways
-
-- This talk looks into maximizing efficiency of the alerts by better targeting and reducing response times. Being actionable is one of the properties of the efficient alerts. At the end, I will demonstrate how to implement automating responses using alerting solution in Google Cloud.
-
-- Efficient means achieving maximum productivity with minimum wasted effort or expense. Processing large number of alerts leads to extended response times and churning. How to alert also plays an important role in enabling actionable alerts.
-
--  Alerting solution in Google Cloud is part of cloud monitoring service. It also supports multiple notification mechanisms called notification channels. Demo shows how actionable alerts help with automation.
-
 ## How to cite this talk
 
 Leonid Yankulin, "Praemonitus praemunitus: use actionable alerts to fix problems quickly", Conf42 Observability 2024, June 13 2024. https://www.conf42.com/Observability_2024_Leonid_Yankulin_actionable_alerts_fix

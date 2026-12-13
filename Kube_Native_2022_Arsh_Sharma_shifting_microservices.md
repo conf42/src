@@ -14,16 +14,6 @@ Containerization made us realize that it made more sense to break our monolithic
 
 This talk will go into the details of these problems and analyze how they lead to a bad developer experience when working on microservices-based applications. After discussing these problems, the talk will also go over the current attempts we as an industry are making to solve these issues and make lives easier for developers.
 
-## Key takeaways
-
-- In this talk we are going to look at the changes that have taken place in the deployment ecosystem over the last few years. Arsh is a devex engineer at Octeto and an active contributor to the open source Kubernetes project. Let's get started.
-
-- The thing with microservices is that they are interwoven and closely linked to each other. Localizing an application is no longer the same thing as how they are brought up in production. Even when Jane does spend things time bringing up and configuring all the microservices, she still can't be sure that everything would work as it works inproduction.
-
-- Cloud development environments first deploy your application to a Kubernetes cluster using these same manifests you deploy to production. With cloud dev environments you also get instantaneous feedback like you saw in the previous slide. These environments also provide a better developer experience for cloud native application developers.
-
-- I want to end this talk with a quote which I feel beautifully sums up whatever we have discussed. If everything is happening in the cloud, then why should your dev environments not be there too? Thank you so much for attending and I hope you have a great conference.
-
 ## How to cite this talk
 
 Arsh Sharma, "Did We Actually Make Developers Happy by Shifting to Microservices?", Conf42 Kube Native 2022, October 20 2022. https://www.conf42.com/Kube_Native_2022_Arsh_Sharma_shifting_microservices

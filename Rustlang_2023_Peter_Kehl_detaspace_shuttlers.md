@@ -9,12 +9,6 @@ Video: https://www.youtube.com/watch?v=2CCPeb71KUY
 A brief overview of features and differences/specialization of Deta.Space and Shuttle.rs. Those are web application platforms that support Rust.
 Both have their strengths, audience and purpose. Let's explore them.
 
-## Key takeaways
-
-- Data Space and shuttlers are platforms for development and deployment of cloud applications. Both platforms support rust and are work in progress, so there are good things coming. Some features and limits are not draft specific, but they do affect how the applications are deployed.
-
-- On data space there is a limitation of up to five applications per user for free. For commercial purposes you can or they are planning that you can use your own AWS account. Stability and ergonomics is better with shuttlers because of their attribute macros. I hope you will look at both data space and shuttle rs and enjoy them.
-
 ## How to cite this talk
 
 Peter Kehl, "Deta.Space and Shuttle.rs", Conf42 Rustlang 2023, August 24 2023. https://www.conf42.com/Rustlang_2023_Peter_Kehl_detaspace_shuttlers

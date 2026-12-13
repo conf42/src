@@ -8,12 +8,6 @@ Video: https://www.youtube.com/watch?v=prvToFySyBU
 
 We share our experiences building tooling that enables end-to-end testing of a platform release, and release bundling, improving the confidence developers have in changes beyond the level possible with standard unit, integration, and system testing
 
-## Key takeaways
-
-- Cisco's Jonathan Mounty presents a technique for efficiently testing platform components together. At scale, your configuration becomes a critical point of failure of your platform. Grenade testing provides an output of compatible versions that don't blow up when they're used together.
-
-- Grenade testing is mainly driven using a pull request based model. It's a lower cost way of maybe detecting issues before you hit integration. It is also entirely dependent on your stability of your pipelines and data centers.
-
 ## How to cite this talk
 
 Jonathan Mounty, "Automated ‘Grenade Testing’ for Platform Components", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Jonathan_Mounty_automared_grenade_testing_platform

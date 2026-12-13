@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=aNqc9tzo4Bc
 
 Robust, transparent, and secure communication between kubernetes services is absolutely crucial. In this talk, we will explore how to secure the communication between the services with TLS/mTLS encryption. Securing Ingress/Egress gateways and cross-service communication.
 
-## Key takeaways
-
-- Kufran: We will look into how we can use the istio service mesh to secure our applications running inside the Kubernetes clusters. Service Mes is infrastructure framework that handles communication between your services. It offers rich metrics and traces of how your traffic is flowing within your service mesh architecture.
-
-- In most of the cases you will be using the Kubernetes service account. How we convert your identity or service account into a certificate that will become identity of your service. Once we have the established identities assigned to each of the service, then we can start implementing authorization and authentication policies.
-
-- Istio provides two types of authentication. One is end user authentication, which you can use a JWT. The other is service to service authentication or mtls. There are multiple or multiple ways you can implement the authentication. In general, we want mtls enabled within all of our service mesh applications.
-
-- One is the slip, one is the HTTP bin, two different services. These are two different application deployed in two different namespaces. First we will try without implementing the authentication policies. Then we will implement the authentication policy and see how it behaves.
-
-- The ingress gateway will give you some IP address or public private IP address. It will accept the traffic only on port four four three. This is where you have to be very careful or be very strict what you accept or what you don't accept. And the third part is how to securely expose our application to the outside world.
-
-- Three applications running inventory Sus user, three different applications. Each application has the sidecar proxies injected. Let's look at the authorization policies. Without authorization policies, it's open. Without authorized policies, you can restrict the access.
-
 ## How to cite this talk
 
 Gufran Mirza, "Securing Kubernetes Workloads with Istio Service Mesh", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Gufran_Mirza_securing_kubernetes_istio_service_mesh

@@ -14,22 +14,6 @@ Useful links:
 * [Streamlit sample app](https://intro-to-vizzu-in.streamlit.app/)
 * [Feedback form](https://forms.gle/UjDtpW7X9SKCdkWs8)
 
-## Key takeaways
-
-- You can build animated interactive reports and dashboards within streamlit using the technology that we created, ipyvizzu. There's a repo with all the necessary links and materials you would need to follow along. We're actively looking for people who want to contribute to the success of this tool.
-
-- IPyvizzu notebooks enable users to create interactive animations. These examples show how the technology can be used to present data. You can zoom into certain areas and to grouping and rearrange certain elements. And also you can add events to override certain behaviors.
-
-- The streamlit Vizzu repository is something that we built together with Zachary. It shows how you can manipulate the configuration of the chart using the interactive elements from streamlit, and also do something with the data that comes out of the interactive chart. We have five apps altogether.
-
-- In the first example, I used the group bar chart preset, which is really easy to use. In the third example, again, built by Zachary, it's a drill down example. This is a very intuitive way for any business user to drill down and check for more details.
-
-- Vizzu Streamlit enables basic business users to explore complex data sets on their own. You can use stream as interactive elements to change the styling of the chart. There are a plethora of different styling options.
-
-- A more complicated explorer uses music history data. You can adjust revenue for inflation or change to volume. There are plenty of different opportunities for anyone actually being really interested. There were some minor issues with some of the transitions.
-
-- If you want to join our community, you'd be, as I said in the beginning, very welcome. We have a slack workspace. Just come and join us and just test our tool or contribute to it. I'm looking forward to your questions either on Discord or on the conference.
-
 ## How to cite this talk
 
 Peter Vidos, "Let them explore! Building interactive, animated reports in Streamlit with ipyvizzu & a few lines of Python", Conf42 Python 2023, March 9 2023. https://www.conf42.com/Python_2023_Peter_Vidos_reports_streamlit_ipyvizzu

@@ -10,16 +10,6 @@ Presentation of the first complete AI investment platform. It is based on most i
 
 It shows how the complex AI system which covers both supervised and reinforcement learning could be successfully used to investment portfolio optimization in real time. The architecture of the platform and used algorithms will be presented together with the workflow of machine learning. Also, the real demo of the platform will be shown. The M4 conference winning forecasting method will be presented, with the application to financial time series forecasting.
 
-## Key takeaways
-
-- Anya is senior data scientist in seven Bullscom. She is working with the time series AI forecasting methods. Pavos Kripak is a cto in the AI investments company. We will present how to use the complex AI based forecasting methods for investments portfolio optimization.
-
-- Time series forecasting is applicable for many, many applications. Machine learning based methods have significantly higher accuracy than statistical method. M four and M five competition show that machine learning methods are simply better than statistical one by significant margin of accuracy.
-
-- How can we access stock price data from Python? For just learning purposes we will use Python package y finance based on Apache software license for Yahoo Finance historical data. Time series transformation might be crucial for some of the statistical models. And finally we will try create an automatic investment strategy.
-
-- Our goal will be prediction of closed stock price. We will use daily and weekly frequency, usually stock prices. Next step will be creating a fully automatic investment strategy with reinforcement learning.
-
 ## How to cite this talk
 
 Paweł Skrzypek and Anna Warno, "Complex AI Forecasting Methods for Investments Portfolio Optimization", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Pawe_Skrzypek_Anna_Warno_ai_forecasting_methods_investments_portfolio_optimization

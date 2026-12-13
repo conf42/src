@@ -22,18 +22,6 @@ This talk will take a deep dive into the core principles of SRE thinking and how
 
 #### [Cortex](https://www.cortex.io) is Platinum Sponsor of the conference. [Visit the subpage](https://www.conf42.com/cortex)
 
-## Key takeaways
-
-- You can enable your DevOps for reliability with chaos native. Create a free account at Chaos native.
-
-- Christina is a founding engineer at Cortex. Cortex is building a tool to help teams manage their services. Christina talks about evangelizing the SRE mindset and building a culture of reliability and ownership.
-
-- Today we're going to go through best practices to enable engineering organizations to deliver reliable, performant and secure systems. Both sres and engineers emphasize a focus on efficiency, scalability and reliability. Today's leading technology companies are empowering sres to level up their engineering organizations.
-
-- What does it mean to foster a culture of reliability and ownership? The first and most important thing is ownership. People should worry about letting their customers down, not about getting yelled at by their boss. At the end of the day, it's all about the customers and your users.
-
-- Average developer spends more than 17 hours a week dealing with maintenance issues. Bad code is debt, and debt is something that all engineering, all leaders, understand. There are three ways to pay down the debt slowly over time.
-
 ## How to cite this talk
 
 Cristina Buenahora Bustamante, "Evangelizing the SRE mindset: Building a culture of reliability and ownership", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Cristina_Buenahora_Bustamante_evangelizing_culture_ownership

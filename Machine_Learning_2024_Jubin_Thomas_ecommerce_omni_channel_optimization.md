@@ -8,22 +8,6 @@ Video: https://www.youtube.com/watch?v=uZlH4cKGyVI
 
 Delve into advanced AI and analytics strategies to optimize omnichannel order fulfillment, incorporating intelligent sourcing and inventory management. Witness tangible results knowing how machine learning can analyze your historical order data, and give a near to accurate prediction.
 
-## Key takeaways
-
-- Jibind Thomas is a technical architect at Signet Jewelers. Today he will discuss about optimizing omni channel order fulfillment with AI and advanced analytics. He will speak at the Machine Learning conference of CON 42.
-
-- Omnichannel retailing is a system which takes the customer order and delivers it to multiple choices based on the customer choice. The ecommerce industry is expected to grow to $3.85 trillion by 2032. Artificial intelligence and machine learning is going to take a lot of role in this growth.
-
-- Building a central inventory visibility system using AI and predictive algorithms. Using machine learning to optimize order sourcing and routing. predictive analytics to allocate omni channel inventory dynamically. And finally, I will move on to talk about reinforcementlearning to optimize allocation across fulfillment centers.
-
-- Building a central inventory visibility system using AI and predictive algorithms. Using machine learning algorithms to identify and predict and do the forecasting. A small use case with 10,000 records for all these four scenarios.
-
-- One is predictive delivery date, and the second one is sourcing and routing. An estimated delivery date is a date which is displayed at the retailer's website or the storefront. Machine learning can help reduce this lead days so that we can have near to accurate delivery date.
-
-- Third topic, predictive analytics to allocate omnichannel inventory dynamically. In this use case, I will talk about how we can build a real time inventory visibility dashboard. Based on this data, we are going to create a model which will help us to predict what inventory status we have to maintain.
-
-- Q learning is one of the simplest reinforcement learning algorithm. It learns the optimal action selection policy for MDP by iteratively updating the q values of state action pairs. Using this learning, it will definitely help supply chain to find out the best routes for the warehouse.
-
 ## How to cite this talk
 
 Jubin Thomas, "Ecommerce OMNI Channel optimization using AI", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Jubin_Thomas_ecommerce_omni_channel_optimization

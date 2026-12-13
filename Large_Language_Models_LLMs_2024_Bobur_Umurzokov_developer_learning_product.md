@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=wDDhnQlM35A
 
 Learn how an LLM app can solve key challenges in developer learning.
 
-## Key takeaways
-
-- Babur: Large language models for better developer learning of your product. In this session we'll discuss how the developer relations meets generative AI this year. Babur builds his own applications using new AI technologies. Let me know in the comments if you find these applications useful.
-
-- Devwell can act as a bridge between your company and its technical audience. Our primary goal is to build a strong, engaged community around the product or any developer technology. Developer relations enable developer education and foster developer experience and support.
-
--  AI can help speed up the documentation process by inspecting our APIs and the code. It can also support in real time some developer requests. Imagine being able to summarize community posts, discord channels or slack channels. AI will be the accelerator of pre existing developer relations trends.
-
-- Thank you for attending my session. Feel free to ask me on LinkedIn or leave your question in the chat. I will be more than happy to address them. Take care.
-
 ## How to cite this talk
 
 Bobur Umurzokov, "LLM for better developer learning of your product", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Bobur_Umurzokov_developer_learning_product

@@ -12,26 +12,6 @@ Tammy Butow leads a walkthrough of network chaos engineering, covering the tools
 
 This talk will share how you can accelerate your understanding of how your network can break (packet loss, blackhole attacks, latency injection, and packet corruption) and impact your services.
 
-## Key takeaways
-
-- Tammy X Bryant is a principal site reliability engineer at Gremlin. She says chaos engineering is a way to proactively avoid outages and downtime. How do you create a chaos engineering scenario? Start with your top five critical services first.
-
-- What are the top five most critical services? Choose one of these critical services. Next up, whiteboard the service with your team. Then select the scenario that you'd like to run.
-
-- There are so many different ways that you can get value from chaos engineering. Inject chaos, inject real failure to then trigger real alerts to specific teams. Fourthly, get a good night's sleep. Being up at 02:00 a. m. having to resolve an incident is not good.
-
-- My personal favorite metric is MTTD and focusing on improving meantime to detection. I care about it so much that I wrote a book on it. The slower your time to detection is, the worse the impact is for the customer.
-
-- Today I want to share some demos. We're going to be using a demo web application that's an ecommerce store. Which of these services matter most to our customers? The cart service, the checkout service and the payment service. Getting out of the critical path is good.
-
-- We're going to do a black hole attack on the ad service. This means we're goingto make the adservice unavailable. Everything else still works. That's a good example of a successful chaos engineering experiment. What else could we do to make it even better?
-
-- Let's blackhole the recommended product service in Kubernetes. Leave it for 60 responds. Result was a full outage website not working to process orders and we couldn't navigate either. Really easy, quick way to test what happens if you blackhole a service.
-
-- The last one that we want to run is a packet loss attack on the cart service. This is definitely another outages situation. What happens here is gremlin is going to abort that attack because it realized there's a problem. But we did learn a lot.
-
-- Gremlin offers free bootcamps to train people in chaos engineering. Use chaos engineering more as a shift left practice. Measure the results of your chaos engineering scenario. Prepare an executive summary of what you learned and what you fixed.
-
 ## How to cite this talk
 
 Tammy Bryant (Butow), "Chaos Engineering: When The Network Breaks", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Tammy_Bryant_Butow_breaking_network

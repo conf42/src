@@ -9,22 +9,6 @@ Video: https://www.youtube.com/watch?v=bb1zekbC9hQ
 Are you looking to rapidly deploy your content? Are Docker containers in your future? Come for this demo-only presentation where we start from scratch, build up a DevOps pipeline in GitHub Actions, and deploy to Kubernetes. Once setup, commit, and watch the magic flow into place. 
 You too can automate your deployments.
 
-## Key takeaways
-
-- You can enable your DevOps for reliability with chaos native. AZ give camp brings volunteer DevOps together with charities to build free software. If you're in Phoenix, come join us for the next AZ givecamp.
-
-- Our first step in building up a DevOps pipeline for containers is to have something to include in our container. Let's start out by creating a new website. Next up, let's create a docker file.
-
-- We're using net 5.0 as our base image. We're using the 50 alpine tag that includes the build tools, the SDK, and now we have all of. Net in place. Now we need to run some build commands. Each of them is going to build a separate layer. Let's split this in half.
-
-- Now our next step is to create a Kubernetes Yaml file. And let's use those secrets to build up our GitHub actions. Here's the GitHub actions build script that will allow us to get the content into place.
-
-- We're going to build our docker image doing all of the steps inside of our docker file. We will then replace all the secrets inside of the Kubernetes yaml file. After the build we will log out. With GitHub actions hosted on GitHub they automatically purge the vm that kicked off my build.
-
-- Building a new workflow for DockerPr Yaml. This will run for pull requests. It will build on all branches that are not main and it will only do all of the build steps inside of our docker file. With that in our registry then we will push that up to Kubernetes.
-
-- Robrich shows how you can level up your DevOps for containers with Docker and Kubernetes. Thanks for joining us at Comp 42. At it comp 42 Sre 2021 conference thanks.
-
 ## How to cite this talk
 
 Rob Richardson, "Level-up Your DevOps with GitHub Actions and Kubernetes", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Rob_Richardson_levelup_DevOps_GitHub_Actions_Kubernetes

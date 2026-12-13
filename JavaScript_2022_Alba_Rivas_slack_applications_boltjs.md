@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=pEPhcoyV474
 
 [Slack](https://slack.com) is a messaging app for business that connects people to the information they need. In this talk we’ll see how to extend Slack functionality by developing a custom app. We’ll use Slack’s SDK for Node.js, Bolt.js (https://api.slack.com/tools/bolt) and Salesforce as backend. The app will let us create and manage work travel requests on Slack, avoiding context switching and maximizing productivity. Are you ready to fly??
 
-## Key takeaways
-
-- Alba Rivas talks about how to create Slack apps with Boltjs. Make a real time feedback into the behavior of your distributed systems. observing changes exceptions errors in real time allows you to respond instantly to get things working again.
-
-- Last year Salesforce acquired Slack. Third party vendors or solo developers can create custom applications over Slack to extend that native functionality. Here we show you how to create a custom Slack app using Salesforce as the backend.
-
-- Code is divided into different folders depending on what it is used for. All the code for the app is available at this URL. If you want to try out more apps, you can go to this official Slack sample URL. You can also look at Slack's new development platform which is currently in beta.
-
 ## How to cite this talk
 
 Alba Rivas, "Building Slack Applications with Bolt.js", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Alba_Rivas_slack_applications_boltjs

@@ -12,26 +12,6 @@ In this talk, I’ll share my journey of migrating the entire R&D’s codebase f
 
 I’ll share best practices for managing a technical project with a lot of takeaways you could adopt so your project will be handled smoothly and successfully.
 
-## Key takeaways
-
-- In this talk I'll show my journey of migrating an entire R D code base from BitBucket Cloud to self hosted GitLab on my own. I'll share best practices for managing a technical project with a lot of takeaways that you could adopt.
-
-- Hila Fish is a senior DevOps engineer and has 15 years of experience in the tech industry. She also help organize conferences in Israel, DevOps days Tel Aviv, and Statscraft monitoring conference. And she's a lead singer in a cover band.
-
-- This project took in total from planning to implementation and handoffs and the whole works. It took one month and a half to complete. I'm going to drill down to every aspect in this structure during this presentation.
-
-- A company is migrating from on premise to cloud. To achieve this, they need to plan ahead and set up milestones and due dates. Here's how the project was planned.
-
-- The next milestone was a second repo migration and pipeline. Everything that was really progressing towards the actual usage of GitLab was done in this phase. And the last milestone is that migration is fully done.
-
-- The most important thing in communication is hearing what isn't said. Information, when delivered properly without overbearing the recipient with details, can help ease the decision managing process. Running the project takes patience, and patience when planning things go wrong.
-
-- GitLab was totally new to me. I didn't know GitLab at all before that project. I really had to rely on documentation a lot since my tight schedule didn't really allowed me enough time to play with the system. GitHub changed their official documentation due to an issue we raised during the implementation.
-
-- GitLab was a new tool for the R D department. They didn't know GitLab at all. I wanted to give them the sense of support and know that anything that they need, we are here for them. I also created a dedicated slack channel for them to ask questions and raise bugs.
-
-- Planning is a must, especially for long term project. Collaboration matters. Documentation really is key. Change is hard when people are used to working in a certain way. You need to take that into consideration when you plan your project.
-
 ## How to cite this talk
 
 Hila Fish, "A One Woman Show of Migrating an Entire R&D SCM From Bitbucket to GitLab", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Hila_Fish_migrating_entire_rd_scmbitbucket_gitlab

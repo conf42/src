@@ -10,24 +10,6 @@ This talk teaches the attendee what state machines are, how to draw state diagra
 
 It also touches upon how we can keep complexity manageable by creating state machines that can be composed together. This is a novel technique I have rarely seen discussed before, but it's incredibly powerful.
 
-## Key takeaways
-
-- Frank Corville is an iOS corporate trainer for a company called School of Swift. We deliver interactive workshops on all sorts of iOS topics. Most workshops are only half a day. Please reach out and tell me what you think of this talk.
-
-- In this presentation, we're going to talk about state machines in Swift. They're, of course, in our code, but also in our daily lives. We'll learn how to draw state diagrams, then we'll take those state diagrams and translate them into Swift. Why should you care?
-
-- The coordinator pattern was popularized by Sarosh Kanlu. It's my go to pattern for building anything in Uikid. But it has its shortcomings. How can you tell the order of the view controllers? How are you supposed to test this?
-
-- A state machine is a pattern to represent a finite number of states and enforce known transition between those states. Loading remote content is a great example of an implicit state machine that we have in our apps.
-
-- State enums are a natural fit for a state machine. These are the events that act on our state machine to cause the state to change. What should we do with an invalid state transition? There are several ways to fix this.
-
-- Let's create a class, and we're going to call it remote content state machine. This class needs to communicate with the outside world, the rest of our app. As the state changes are communicated through the state machine, the container controller switches between different view controllers. This allows for each of these child view controllers to be completely self contained.
-
-- In some use cases, state machines tend to grow in complexity over time. If we want our state machines to remain easy to work with, they need to be composable. We need a solution that allows us to build big state machines out of smaller state machines.
-
-- Presentation ends with some examples of state machines that you may have in your application. If you want the sample code and resources for this talk, go to bitly state machines comp 42. Here are a few additional resources for learning more about state machines.
-
 ## How to cite this talk
 
 Frank Courville, "Leveraging the power of State Machines in Swift", Conf42 Mobile 2022, February 17 2022. https://www.conf42.com/Mobile_2022_Frank_Courville_swift_power_of_state_machines

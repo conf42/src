@@ -12,26 +12,6 @@ We’ll explore SQL Server’s built-in high availability features and take a lo
 
 We’ll also have some fun by looking at KubeInvaders, a chaos engineering tool for Kubernetes…using Space Invaders!
 
-## Key takeaways
-
-- Andrew Pruski is a SQL server DBA and Microsoft data platform MVP. All the slides and the code for the demos I'll be running are available on GitHub. If you have any questions after today, please feel free to reach out.
-
-- The aim of this session is to talk about how we can apply chaos engineering principles and practices to SQL Server and the systems around it. I think that being a DBA and chaos engineering really do go hand in hand. All dbas should be embracing chaosengineering principles and performing chaos engineering experiments.
-
-- How can we identify weaknesses for SQL Server and its systems that we want to test? The best way to start with this is to do a past incident analysis. Another good method is a likelihood impact map. Let's think about monitoring systems monitoring is important.
-
-- Dr. Solution: You need to be regularly testing your solutions for problems. From backups to user error, test your solutions regularly. You need a Dr. Solution in place when you have an issue in production.
-
-- You need to be regularly testing it. We want to get some actionable results from running these chaos engineering experiments. But I'm pretty sure you will find issues out there in the wild.
-
-- Andrew: Is there anything else that you haven't thought of? That's a bit of a weird question because it's Andrew. Maybe there's something there that you can test to further build confidence in your systems. Let's run a chaos engineering experiment to simulate solutions in production.
-
-- If there is more than one failure of that clustered role, the availability group in 6 hours, if another failover occurs, the clustered role will be left in the failed state. By performing this chaos engineering experiment, we've identified a setting in our availability group that could possibly cause SQL to react in a way we don't expect it to.
-
-- Kubernetes is built in high availability features. Couldn't it be great if that GuI was Space Invaders? You can nuke your pods and test your pods high availability by killing them playing Space Invaders.
-
-- At the moment we are in the middle of running a proof of concept. Is SQL server running on Kubernetes and Docker just a playground? Are we looking at something more serious?
-
 ## How to cite this talk
 
 Andrew Pruski, "Chaos Engineering for SQL Server", Conf42 Chaos Engineering 2020, January 23 2020. https://www.conf42.com/Chaos_Engineering_2020_Andrew_Pruski_sql_server

@@ -9,20 +9,6 @@ Video: https://www.youtube.com/watch?v=yoS71NGEgZU
 This talk is designed for both seasoned developers seeking to deepen their understanding of modern frontend architectures with MightyMeld.
 This talk promises to demystify the core components, offering a glimpse into a transformative approach that empowers developers to build web applications.
 
-## Key takeaways
-
-- Akwemiko Dsu to speak at conference 42 Engineering Chaos 2024. Talk will explore different technologies that works around react and different tools for accessibility with react. Talk is for you if you're looking to put out something real good for creating stuff seamlessly.
-
-- Okamiko is an 18-year-old nigerian devil. He started coding at the age of eleven and transitioned into devil at 14. Before listening to this talk, you need to have a basic knowledge of JavaScript and react libraries.
-
-- You're going to learn about the architectures of Mysmail, how it was built. Also you'd get to learn what you can actually do when using mighty mail. Like what can you build using mightymail and all that kind of stuff. And yeah, let's get to the next.
-
-- Mighty mailed is a visual development tool for building react applications seamlessly. In this context you don't have to write code, it's what you build is what you get. It's actually used by react developers or people who don't even have prior experience using react.
-
-- There are three things that makes up mighty mail. Scribe is the art of the entire, like Mightymeld mail architecture. Without describe, so many things won't work well. Without envoy, you can't even launch your application.
-
-- Mightymeld works directly with the scribe to send communication directly also to the studio. Without this, you are not seeing anything related to my email. The mighty melt plugin is attached to different technologies. It lets you do a lot of stuff without writing a single line of code.
-
 ## How to cite this talk
 
 Opemipo Disu, "MightyMeld Architecture 101: Crafting the Future of Frontend Development", Conf42 Chaos Engineering 2024, February 15 2024. https://www.conf42.com/Chaos_Engineering_2024_Opemipo_Disu_mightymeld_architecture_frontend

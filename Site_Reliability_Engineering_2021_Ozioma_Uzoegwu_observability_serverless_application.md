@@ -10,28 +10,6 @@ In this session, we will go through an introduction to observability and how to 
 
 We will cover the key services and tools and how to implement observability at both the infrastructure and application layers
 
-## Key takeaways
-
-- You can enable your DevOps for reliability with chaos native. Create your free account at Chaos native Litmus Cloud. Thanks for joining this session today.
-
-- In this session we'll be talking about observability in serverless applications. When we talk about serverless, we mean the actions of an event driven application. Key aim of a serverless web developer is to understand what is going on between services.
-
-- So let's move on to really understand what is observability. I like to use this analogy that have been used by my colleague Nathan Peck as well in AWS. Think about this magic box. It works basically by taking in a green circle and ten milliseconds layers, it spits out the Popo Pentagon. That's really where it begins to penetrate and observability can really help.
-
-- So why did you experience a lot of the things you experienced? And what must be done to make this behavior a lot more consistent? Because you want consistency so that you can keep processing those green cycles. These are kind of really what you need to be able to fully understand your whole system.
-
-- A good observability allows you to answer questions you did not know you need to ask. When a problem happens, you can assess the data in your system and be able to understand why that problem occurred. We have two key AWS services that helps you to implement observability.
-
-- We have a number of metrics for AWS lambda service and also the Amazon API gateway service. We also provide a cross service metrics dashboard. There are cases where you will need your own custom metrics. You can create custom metrics for your application using Cloudwatch.
-
--  Login is one of the key pillars of observability. We have a number of built in login mechanisms for customers across the various services. For API gateway, we support two levels of login error and info. Or you can use the embedded metric format to create a structured login into Cloud watch.
-
-- Cloudwatch embedded metric formats allows you to embed custom metrics within your log file. It can also create alarms to alert you when maybe your metrics goes outside of the threshold or when you kind of identify anomaly within your system.
-
--  AWS distlow for open telemetry, which you could use for collection. We've also got the Amazon managed service for Prometheus. And finally, Grafana is another popular open source project to help you to visualize your metrics.
-
-- Open telemetry is an open source project. It's basically an observability framework for your cloud native software. Customers can integrate open telemetry in their lambda function via one click deploys. Another tool you can use is the Lambda Power Tool to implement availability within your serverless application.
-
 ## How to cite this talk
 
 Ozioma Uzoegwu, "Observability in Serverless Application", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Ozioma_Uzoegwu_observability_serverless_application

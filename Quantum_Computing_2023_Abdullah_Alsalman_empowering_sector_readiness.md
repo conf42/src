@@ -14,18 +14,6 @@ These steps include establishing a quantum computing office, partnering with maj
 
 By the end of this talk, attendees will gain valuable insights into how consultancy and governance solutions can aid sectors in preparing for the quantum computing revolution and thriving in the quantum era.
 
-## Key takeaways
-
-- Today, we are here to talk about quantum computing and how it can shape these future of sectors across industries. We will dive into practical strategies that sectors can take to prepare themselves for the quantum era. Last thing we will share our recommendation for quantum industry that leads to quantum computing readiness.
-
-- Quantum computing offers incredible power to solve complex problems that are impossible for classical computers to solve. It's crucial for sectors to prepare for the opportunities that quantum computing brings. Consultation services provide knowledge, tools and guidance to become quantum ready.
-
-- The first method is to establish dedicated quantum computing office within the sectors. The other method is sectors can partner with establishing quantum computing or existing quantum computing companies through contractual agreements. The last available method is engaging with quantum computing organizations, both national and international.
-
-- First, the establishment of governmental standardization for quantum computing fields. Second one I recommend the creation of an international organization called the Quantum Computing Standards organizations. Despite the challenges, establishing the QCs is significant step toward effective and safe implementation of quantum computing across sectors and countries.
-
-- We discussed the importance of quantum computing readiness for sectors. It gave them competitive edge and open new opportunities. Our recommendation includes governmental standards for quantum computing field. We proposed the establishment of QCLS quantum Computing standards organizations.
-
 ## How to cite this talk
 
 Abdullah Alsalman, "Empowering Sector Readiness with Quantum Solutions", Conf42 Quantum Computing 2023, June 29 2023. https://www.conf42.com/Quantum_Computing_2023_Abdullah_Alsalman_empowering_sector_readiness

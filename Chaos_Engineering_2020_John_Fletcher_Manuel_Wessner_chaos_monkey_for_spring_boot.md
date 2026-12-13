@@ -17,28 +17,6 @@ Featuring:
 - A sneak peek into the next release.
 The talk consists primarily of live coding.
 
-## Key takeaways
-
-- Fletcher: We've got a software tool for you called chaos monkey for spring Boot. He shows you how to add a dependency to your existing application. Using Postman you can then attack different services using different latency levels. Fletcher: If you want to do real experiments, you can restart the application every time.
-
-- You can attack assault controllers, rest controllers, service repository and component. About every second request gets attacked. Let's see how it affects our endpoint.
-
-- The experiment uses chaos toolkit which talked. Ross Meyer about. It's kind of asserting like testing and now are actually testing. What we do is like first we enable chaos monkey. Then we attack every request. No matter what's happening, our system should be responding to that request with 200.
-
-- Even when the database is down we can't get the movie which the user might be recommended to the user based on his viewing preferences. If there is any exception throw, we just return our fallback movie Titanic. If you want to run that more frequently, you can run it inside of a script or build chain.
-
-- Find our demo case in this GitHub URL. Chaos chaos Monkey for spring boot. Is this thing plugged in? Yeah, it's supposed to work. Well, we can use the. Hold on. Yeah, you can use them.
-
-- The project was started by a colleague of ours called Benjamin Wilms. With the help of this plugin, he was able to test his resilience patterns. He has now gone on to start a startup about chaos engineering. If you're interested in chaos engineering, one thing you could do is have a look at our project.
-
--  Boot the roadmap. New feature was like having cron expressions to schedule attacks. On each request, you kill your app memory assault. This assault is a little bit flaky because different jvms and different versions of Java. But just be warned, it doesn't always work perfectly.
-
-- We want to attack those calls going out over the network and introduce latency or problems and things onto those calls. And the other thing is reactive. I've done a bit of work with reactive applications in spring boot. Some of the things we're doing there will work directly with reactive as well.
-
-- You don't need to install any tools to get started with chaos engineering. Even the dependency step is just optional. You can even include it in just like comment line. If you're not using Java, or if there might be other reasons where you're going to need some other tools.
-
-- Another more cooler tool is Pumbaa. Pumba attacks docker containers mostly. My personal favorite is cube invaders. Recently they published Chaos Blade. You need to have knowledge over a lot of different tools. You're trying to create resilient systems.
-
 ## How to cite this talk
 
 John Fletcher and Manuel Wessner, "Chaos Monkey for Spring Boot", Conf42 Chaos Engineering 2020, January 23 2020. https://www.conf42.com/Chaos_Engineering_2020_John_Fletcher_Manuel_Wessner_chaos_monkey_for_spring_boot

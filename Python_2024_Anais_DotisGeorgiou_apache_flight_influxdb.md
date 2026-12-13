@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=O10ZtBsAMtA
 
 In this talk, we will learn about the advantages of Apache Arrow and Arrow Flight as a data format and framework for transporting large datasets. Then, we'll explore how to leverage the Arrow Flight Python Client to build an InfluxDB Python Client, work with Pandas and InfluxDB, and create a CLI.
 
-## Key takeaways
-
-- Today we'll be talking about how we can leverage the Apache flight, Python and influxdB. We'll talk about InfluxdB's commitment to the open data architecture. I encourage you to reach out on LinkedIn. I'd love to learn about what you're doing and any questions that you have.
-
-- Time series data is any data that really has a timestamp associated with it. You can have event data too, as a type of time series data. Your time series database should be both scalable and performant.
-
--  influxDB is a time series database platform built on Apache Arrow, arrow, flight data fusion, and parquet. We believe in open architecture and open data format. When you contribute to these upstream projects, then so many other tools benefit from it.
-
-- Aeroflight is a Python client library that leverages influxDB and other databases. The arrow flight SQL client basically just wraps the arrow flight client. The return of the streams of data differ a good amount between different languages.
-
-- Aeroflight is an open source data pipelining tool for transforming and integrating data. By contributing this plugin, we provide this benefit to a number of different open source tools that leverage aeroflight. I want to encourage you too to visit the influx community organization on GitHub.
-
 ## How to cite this talk
 
 Anais Dotis-Georgiou, "Leveraging the Apache Flight Python Client and InfluxDB", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Anais_DotisGeorgiou_apache_flight_influxdb

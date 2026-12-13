@@ -8,28 +8,6 @@ Video: https://www.youtube.com/watch?v=jMnUVBo2EN8
 
 In some cases private agent pools are mandatory. How to create it without a huge amount of work? How do manage them? How do choose the best approach? This and even more, you will find in my session!
 
-## Key takeaways
-
-- Kevin Petro Givinch will talk about Azure DevOps private agents at scale. How easy you can build your private agent pools using my approach. At the end of the presentation you will obtain all the information needed to configure this private agents pool.
-
--  safe hosted and Microsoft hosted agents. First thing to compare is the maintenance. In Microsoft hosted you just use it, you do not care at all. Second thing, the integration. This is the crucial moment when you decide which agent you should use.
-
-- The first is Azure container instances which I like on that. But there is some disadvantage that you cannot build docker images on it. Of course there is another disadvantage that this agent is one instance which is constantly running. So the order in which run is really important.
-
-- Azure Kubernetes services is difficult to set up. But in my opinion this is really nice when you have a big project and long running project. And the last but not least option is Azure V two R machine's case approach. I will show you how to create virtual machines cases setup.
-
-- The first challenge will be to build a universal agent image. You need to cover different teams and application needs. So you will end up with many versions of your golden image. I will show you what tools you need to use to achieve that goal.
-
-- Packer tool is used to build GitHub runners and Microsoft hosted agents. To build that image you use Packer tool. In that process you will upload the image created from Packer into Azure image gallery. I think this is a really great approach and now I would like to show how to implement it through the demo.
-
-- So what we need to create to build your image and to create virtual machine sky set. Nextly I configure backend for the terraform in the azure. By honesty you don't need to log into these virtual machines because they are controlled by Azure DevOps. Of course it can vary but this took about 2 hours.
-
-- The demo shows how to create a private agent pools in Macari. There are several options to choose from. The last parameter is delay in minutes before deleting excess idle agents. 15 minutes is beacons small time.
-
-- Using this pool I can build the docker image. The last step will be configure Azure DevOps agent pool. In my project I run it for one month, I paid $10 pay per agent. I think this is a pretty good price as the hosted agents cost about $40 per month.
-
-- Okay. I hope you enjoyed the session. And the setup will be really smooth using my tutorial and source code. Have a nice day. Bye.
-
 ## How to cite this talk
 
 Karol Pieciukiewicz, "Azure DevOps - Easy to Build Private Agents at Scale", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Karol_Pieciukiewicz_azure_devops_private_agents

@@ -12,14 +12,6 @@ Starting with a brief introduction to GitOps and Argo CD, you will learn about t
 
 You will leave the talk with the necessary resources and knowledge on Argo CD, ApplicationSets and OpenShift GitOps, and learn how these tools can help you manage large numbers of applications through templating and automation.
 
-## Key takeaways
-
-- Dewan Ahmed: You can enable your DevOps for reliability with chaos native. Deploy n applications to n clusters using Argo City application set. Show us how Argo CD works as a Kubernetes controller.
-
-- First demo is on Argo CD. This is based on OpenShift, but if you'd like to follow a Kubernetes based demo, you can go to this GitHub repository. All we need to do is hit sync, synchronize and the application will go in sync.
-
-- In the second part of the demo we'll use argo CD application set to deploy applications to multiple clusters. To add the remote cluster, we have to add it through Argo CD Cli. Both apps are synced and healthy. If you try to delete these applications, the applications will be out of sync.
-
 ## How to cite this talk
 
 Dewan Ahmed, "Deploy N applications to N clusters using Argo CD ApplicationSet", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Dewan_Ahmed_deploy_applications_clusters_appset

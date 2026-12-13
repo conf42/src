@@ -12,22 +12,6 @@ This is bad. Production bugs cost us money. Both in engineer time and in lost re
 
 Newer tools let us skip this hellish cycle. We can debug in production without the risks of crashing the servers. We can work in a highly clustered/distributed environment without a problem. We can inject new logs dynamically, get breakpoint stacks and much more using such tools.
 
-## Key takeaways
-
-- Today we talk about debugging node js applications in production with Lightrun. We're truly at the golden age of monitoring hell. This line on one side we have developers, on the other we have ops or DevOps. We need a better solution than this hard separation.
-
-- Lightrun lets you connect securely through your own server so you physically don't have access to production. That means there's clean separation between developer and production. There's a visual studio code plugin that will look very similar to what you're seeing here. It will launch soon.
-
-- A simple express typescript hello world app. Integrating lightrun requires two steps. First is to sign up on Lightrun. com and set up an agent and IDE plugin. Second is adding this code to the top of your main file.
-
-- The ability to see logs in context can seriously shorten the amount of time spent debugging. It also means you can eliminate a lot of your redundant debugging overhead and reduce your logs cloud storage cases significantly. The savings in a large company can be very significant.
-
--  APms can tell you which entry point caused a performance issue. But what they won't tell you is which block of code took too long. We can add measurements that give us fine grained benchmarks on the code level. At this moment measurements are only available for JVM languages, but they will be coming to nodejs and Python soon.
-
-- Lightrun supports JVM languages like Java, Kotlin, Scala, etc. It supports nodejs for both Javascript and typescript and Python. Conditions run within a sandbox so they don't take up cpu or crash the system. Lightrun can be used from the cloud or using an on premise install.
-
-- Thanks for bearing with me. I hope you enjoyed the presentation. Feel free to ask questions and also feel free to write to me. If you have any questions, my email is listed here and I'll be happy to help.
-
 ## How to cite this talk
 
 Shai Almog, "Debug NodeJS Applications in Production with Lightrun", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Shai_Almog_Debug_NodeJS_Lightrun

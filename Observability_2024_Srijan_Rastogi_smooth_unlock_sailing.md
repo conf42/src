@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=penoz7N1TLk
 
 Streamline your Go development with GoFr. Its advanced logging features go beyond basics, offering customizable levels for faster debugging and seamless integration with default and custom app performance data, including metrics and distributed tracing.
 
-## Key takeaways
-
-- Observability is ability to understand the internal state of the system. It provides a holistic view of your system health, enabling us to troubleshoot problems, optimize performance and ensure application reliability. Building blocks of observability are considered to be metrics, logs and traces.
-
-- Gopher is an open source software that tracks application flow. It collects metrics which can be used to identify bottlenecks and track the health of your application. Distributed tracing helps you pinpoint the root cause of issues in complex systems. Lets explore how Gopher can empower your development and operations teams.
-
-- Gopher provides three pillars of mapsibility: metrics, logs and traces. Think of metrics as gauges on your car's dashboard. Logs capture what's happening inside your code at a different point of time. Gopher also empowers you to create custom metrics for your specific use, case and needs.
-
-- Distributed tracing is a powerful technique for monitoring and debugging applications. By tracing requests across different services, we gain valuable insights into how our application is functioning as a whole. Visualizing the request flow helps pinpointing the bottleneckness and performance issues. Overall, distributed tracing empowers developers to build robust and scalable applications.
-
 ## How to cite this talk
 
 Srijan Rastogi, "No More Flying Blind - Unlock Observability for Smooth Sailing with GoFr", Conf42 Observability 2024, June 13 2024. https://www.conf42.com/Observability_2024_Srijan_Rastogi_smooth_unlock_sailing

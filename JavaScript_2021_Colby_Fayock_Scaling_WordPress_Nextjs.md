@@ -14,18 +14,6 @@ How does WordPress fit in with a world full of modern CMS solutions and how can 
 
 We’ll walk through how we can take advantage of Next.js, utilizing its APIs, to develop a fully static WordPress website. We’ll walk through a Next.js concept Starter and how I was able to bring some of the best parts of WordPress to the static web.
 
-## Key takeaways
-
-- Colby Fayock talks about WordPress and how we can scale it with nextJs. I work with the dev community as a developer advocate. You can find me pretty much anywhere on the web by googling my name.
-
-- Almost 35% of the top 1 million sites are using WordPress. Jamstack sites are static HTML websites. Instead of spending that time rendering on a server, you serve a static file straight from storage or a CDN. That means our website is going to scale infinitely.
-
-- Next JS WordPress starter lets anybody spin up a new static WordPress site with next JS. Instead of my visitor hitting a server directly, I want them to get their request from static storage. We can couple this with WordPress plugins like Yoast and ACF.
-
-- Using graphql we can query for our WordPress data. Let's take this and use it in practice to spin up a new website. Here we're going to use GitHub's nextjs WordPress starter to easily create a new next js site with WordPress.
-
-- NextJs allows us to easily get started with a new simple blog using Wp graphql on WordPress and nextjs. We use a react component that's going to render the page exactly how we want. On top of that, we also want to render a page for every single post.
-
 ## How to cite this talk
 
 Colby Fayock, "Scaling WordPress with Next.js", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Colby_Fayock_Scaling_WordPress_Nextjs

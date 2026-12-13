@@ -8,24 +8,6 @@ Video: https://www.youtube.com/watch?v=twKb1YV-zVU
 
 Dive into the future of application development! Join me on an exhilarating journey as we unleash the magic of Hexagonal Architecture in Serverless realms with Python and AWS. Discover the art of building resilient applications effortlessly, turning complexity into simplicity.
 
-## Key takeaways
-
-- How you can implementing an exaggerated architecture in serverless application with Python. Today we'll discuss a little bit building resilient application.
-
-- Hazel Sainz is a solution architect and an AWS community builder in the serverless category. In this session we're going to go deep a little bit about what is an exagonal architecture. What is the use case that you can apply to them? And most of all, how I learned to design this application implementing it.
-
-- Hexagonal architecture is a pattern that promotes the separation of code logic of an application from its external interactions. Think about your application as a signal. Each side of the hexagon represents a port that interacts with the outside world to the an adapter.
-
-- The benefits of using an external architecture include testability, flexibility and scalability. With this architecture, your code is ready to grow. So aws your application grow, maintain and clean.
-
--  serverless architecture promotes the idea of building application as a collection of functions that responds to events. This model complements the hexagonal architecture. Use dynamodb to storage and use simple email notification to send emails to the customer.
-
-- An exciting architecture offers interchangeability, it help us to separate. By keeping the application core logic isolated, developers can focus on the business rules. The exam architecture simplified the application development and maintenance.
-
-- When you use an exaggerated architecture and you use serverless application, the main responsibility is how you design resilient applications. It is your responsibility to actually split and separate the concern in a proper way. Implementing an external architecture is not always easy.
-
-- A machine learning architecture keeps the domain part separate from the ports in the adapters, right? The separation of the concerns is really important because allowed me to grow in the future without impact each other. And what else we mentioned about the benefits they're going to have to using this architecture.
-
 ## How to cite this talk
 
 Hazel Andrea Saenz Giron, "Building resilient applications - Implementing Hexagonal Architecture in Serverless Applications with Python", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Hazel_Andrea_Saenz_Giron_resilient_applications_serverless

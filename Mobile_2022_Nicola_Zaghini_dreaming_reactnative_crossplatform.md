@@ -16,28 +16,6 @@ With a great team, in a relatively short time frame, we managed to pitch, hire, 
 
 In this talk I am sharing my experience on how to successfully do cross platform, from pitching to C-levels to forming the right team for executing and delivering top class native mobile apps that delight your customers!
 
-## Key takeaways
-
-- Nicola Zaghini is a professional mobile engineer with probably 13 years experience. Only recently I moved into cross platforms development and this know four years ago. What he wants to achieve with this talk is to stimulate your curiosity and break a little bit of skepticism on cross platform development.
-
-- A cross platform technology may save a problem which is of scalability. How can you fix and deploy thousands of apps in there with the technology that we know the native domain providers. The real killer feature was not code reuse, but it was another thing.
-
--  react native allows developers to cross platforms. Customers touch and feel the native graphic user interface component you're used to. In react native, it could be native code, or could be not native. How is that even possible?
-
-- When I say quality, I'm not talking about proof of concept. We have more than 4000 live in the store at the moment. They all change based on the branding. It's truly, truly important even that I communicate to you, my audience, developers, what is the developer experience for cross platform.
-
-- Typescript is a very beautiful language. Work with the IDE is another very important topic. Fast refresh adds dramatically to the developer experience. Another really important thing when you evaluate developer experience is the community.
-
-- Cross platform implies 50% cost reduction, 50% time to market reduction, full resource utilization and uniformity. It also implies faster lead time, rocket time, faster release frequency. Over the air updates are really a key differentiator here.
-
-- You have really two options here. You either extend what you have in a sort of a hybrid approach, sometimes called brown bag approach in react Native. My personal advice is don't plan this to be your future for too long. The other option is to rewrite why you do this.
-
-- You need to have employee happy for what they do. Be prepared for leavers, but also be prepared for new lovers. Before joining Forrest, I ran an r and D in my previous company to spike react native. They figured out what they had and moved to a company that was doing react native already.
-
-- Experienced mobile native developer in the team. Strong native background experience iOS and Android. Engineers that buy in and want to learn. Perfect mixture to make a team able to be successful in reality.
-
-- If you want talk with me, just get in touch. Here is the Twitter handle and the email. Thanks a lot. Till next time.
-
 ## How to cite this talk
 
 Nicola Zaghini, "I am only dreaming. Right?", Conf42 Mobile 2022, February 17 2022. https://www.conf42.com/Mobile_2022_Nicola_Zaghini_dreaming_reactnative_crossplatform

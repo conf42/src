@@ -13,18 +13,6 @@ In this session, we’ll discuss why and how we built Puerta and dig into three 
 - How to empower developers so they can quickly deploy their code securely 
 - How we dedicated time and resources to developing this internal CD service
 
-## Key takeaways
-
-- Today we areas going to discuss Puerta, which is a gating service that we created for our Kubernetes native continuous delivery. After that we will discuss a little bit more about our delivery pipeline and we will dig into later about our custom gates.
-
-- At Stackpulse we use fairly common infrastructure. We use GitHub as our hosting for code repositories and circle CI for the CI pipelines. Custom gates are implemented in Puerta to support internal tooling and organizational culture. Why do we need custom gates?
-
-- We believe in small code changes and prs and merging constantly. We use confirmable rollout webhook to simulate release trains. We areas queuing the releases from reaching production to certain hours. Next gate is the e two e execution. This adds another layer of protection and makes developers feel much comfortable when pushing code.
-
-- We added an event webhook in Puerta, which took every event verbosely and pushed it to a central channel. We decided to keep the channel and copy the messages to be able to audit and transparency in the organization. The feedback loop is much shorter and the DM is more curated at the developer.
-
-- At Stackpulse we create a SaaS platform for sres and for reliability. We relied heavily on our continuous deployment pipeline to do that safely and to deliver fast value for our customers. Puerta is a gating service for Kubernetes native CD.
-
 ## How to cite this talk
 
 Or Elimelech and Eldad Rudich, "How we used Open-Source tools to create Puerta, a gating service for Flagger", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Or_Elimelech_Eldad_Rudich_open_source_gating_service_flagger

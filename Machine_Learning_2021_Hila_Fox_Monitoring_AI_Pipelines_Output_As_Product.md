@@ -10,18 +10,6 @@ I am part of a squad that is responsible for taking the AI engine insights and d
 
 In this talk I will share how we improved our visibility in our products and also our quality by monitoring the output of our ML pipelines. This was an iterative process which was performed by me and the Algo team in which we added metrics, dashboards and alerts.
 
-## Key takeaways
-
-- Hila Fox is a squad leader and a backend developer at Auguri. Augury is a ten year old startup in the machine health business. It gives customers a full SaaS solution that includes avoiding unplanned downtime. This helps our customers reach resilient production lines.
-
-- We have over 50 million hour of machines monitoring 80,000 machines. We also have dozens of machine learning algorithms. 99.87% of the detections are not being passed on from the detection management layer to the customers. This helps us give our customers only the relevant information they need to handle their machines.
-
-- So we have here two main usages for detections. Green is good, red is danger. Each time a detection is being propagated out of the detection management layer, it reaches our vibration analysts, which decides if it actually caused a change in the machine's health.
-
-- The detection management layer connects the AI engine to the customer facing product. It's important because of two main reasons. We have expected changes and unexpected changes. Our motivation is to avoid product issues. From simple bugs to bad deployments.
-
-- Using graphite and Grafana we're able to visualize a lot of aggregated views on the state of our AI engine as a whole. And now we have a very full view of our entire AI engine. We are talking right about now of changing our strategy with this by maybe moving to calculating the percentage in change on these numbers instead of just monitoring absolute values.
-
 ## How to cite this talk
 
 Hila Fox, "Monitoring AI Pipelines Output As Product", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Hila_Fox_Monitoring_AI_Pipelines_Output_As_Product

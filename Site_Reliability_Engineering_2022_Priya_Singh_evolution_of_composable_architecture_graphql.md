@@ -15,22 +15,6 @@ In this session we are going to see how developers can automate the API unificat
 
 At MuleSoft, we’re helping customers go digital faster by turning every asset in the organization into reusable building blocks. These building blocks are the foundation of composability. This concept of composability is seen first-hand through MuleSoft’s API-led architecture. In fact, the API-led or “API-first” approach works so well that it has pretty much become the industry standard. However, innovation in how development teams use and interact with the application network is far from over.
 
-## Key takeaways
-
-- Priya Singh is a senior senior solutions engineer at Mulesoft. He talks about how you and your organizations can build the evolution evolution of composable architecture. In the future he would like to be a professional chef and get his private flying license.
-
-- Every organization is either building APIs or consuming APIs in one form or another. Developers need to consume data from multiple APIs all at once. That is exactly why we are talking about GraphQL today. A graph of APIs which will unlock new efficiencies.
-
-- Endpoint data Graph is Mulesoft's implementation of the GraphQL technology. It is a no code SaaS solution with an easy to use GUI to federate your rest APIs into one graphql endpoint. Anypoint data graph is not a replacement of GraphQL.
-
-- In today's session, I'm going to be showing you three core concepts. The first part is automating the unification of multiple APIs from your backend into one graphQL endpoint. And lastly, I'll show you some but of the box performance that you can get by implementing a graphQl solution.
-
-- Sana is a mobile application developer at your favorite retail organization. She has been tasked to expose the order status and the expected delivery dates to your customers on their mobile application. Sana's organization has started using anypoint data graphQL using endpoint data graph. This will make Sana's life so much easier.
-
-- Sana combines data from the sales API and the order API. Address, order status and expected delivery date are now combined into one order object. Collaboration is enabled because you want this data type to be added to other schema queries.
-
-- GraphQl allows front end developers to easily integrate APIs into a graphql query. You can use that graphQl endpoint on your postman or arc or any other API testing tool that you have. Using metrics, you can even further optimize your queries.
-
 ## How to cite this talk
 
 Priya Singh, "Build the next evolution of composable architecture using GraphQL", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Priya_Singh_evolution_of_composable_architecture_graphql

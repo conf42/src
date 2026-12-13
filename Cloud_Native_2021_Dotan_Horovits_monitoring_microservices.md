@@ -16,18 +16,6 @@ New requirements need to be considered when choosing a monitoring solution for t
 In this talk Horovits will look at the characteristics of modern systems and what to look for in a good monitoring system. He will also discuss the common open source tools, from the days of Graphite and StatsD to the currently dominant Prometheus.
 This talk will put you on the right track for choosing the right monitoring solution for your needs.
 
-## Key takeaways
-
-- Dotan Horowitz is a developer advocate at Logs IO. We provide SaaS platform for cloud native observability. We can send your logs to a managed service for storing, indexing, analytics and visualization. If you're interested, you have the link here for the conference.
-
-- Until that point, the popular combination was statsd and graphite, two popular open source tools. But then came microservices and cloud native architectures, and things started getting messy.
-
-- Microservices is one trend and the other one is the shift to cloud native architecture. With that, now we need to monitor applications spanning multiple containers, multiple nodes on multiple namespaces, deployment versions, potentially over fleets of clusters. This means a very, very diverse and dynamic environment to monitor.
-
-- Cloud native is the second paradigm shift and the next one that I would like to talk about is open source and cloud services. Monitoring systems now need to provide integration with large and dynamic ecosystem of third parts platforms to provide complete observability.
-
-- The next up is metric scraping and auto discovery. Prometheus can detect the services automatically called targets in Prometheus terms and then pull the metrics off these targets. The next requirement is core scalability. Prometheus is native integration with Kubernetes and the CNCF ecosystem.
-
 ## How to cite this talk
 
 Dotan Horovits, "Monitoring Microservices The Right Way", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Dotan_Horovits_monitoring_microservices

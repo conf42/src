@@ -8,30 +8,6 @@ Video: https://www.youtube.com/watch?v=GSteZj7Y3MQ
 
 Customers are looking for a turnkey solution to integrate LLMs with their existing applications. This session will provide an overview of the operational considerations, architectural patterns, and governance controls needed to operate LLMs at scale.
 
-## Key takeaways
-
-- Today I'll be talking about Amazon Bedrock, which is a managed service via which you can have access to different foundation models using a single API. We talk about the operational excellence best practices that you would like to consider when using Amazon bedrock.
-
-- Operational excellence is basically an ability to support the development of your workloads. One of the key principles is performing operations as a code. refining your operational procedures, anticipating failures and learning from your operational failures. Finally observability, which can help you get actionable insights.
-
-- Mlogs is basically using the same set of processes and people and technology best practices within the scheme of machine learning solutions. MLops is basically productionization of your ML solutions effectively. At its core, every solution that you are creating is going to be talking about people, process and technology.
-
-- With Llmops, there can be different types of users that you're interacting with. And basically I want to talk about the generative AI user types and then the skills which are needed. The three key aspects that you would want to consider are speed, precision and cost.
-
-- There are four ways in which customers to be using the llms. Prompt engineering, Rag, rack and continued pre training. Using rag then comes fine tuning, which is more time consuming. Do have a clear benchmarking to see how your model is performing with prompt engineering versus rag.
-
-- Now customizing, now here we talk about customizing the business responses. This is where fine tuning and continued pre training comes into picture. Be very clear on your use case as to when you would be using a rag versus a fine tuning or prompt engineering.
-
-- Amazon Bedrock is basically a way for simplifying the access to foundation models. You get access to different models which are available within Amazon bedrock. Once you have access to the bedrock API, invoking one of these models is extremely straightforward. It's still very early days and we are all just getting started.
-
-- Amazon Bedrock allows you to customize the foundation model responses with contextual and relevant company data. Another architectural pattern is the fine tuning. You can use any integration layer which can support AWS Lambda to invoke the bedrock APIs.
-
-- You can enable it at the bedrock level and all of these logs can go into Amazon s three or cloudwatch or both. This logging will be available for you directly within Cloudwatch. And then from Cloudwatch onwards you can change it to let's say s 3 or maybe use it for any kind of future use.
-
-- Talking about metrics, you have these metrics available out of the box for Cloudwatch with Amazon Bedrock. Models can be evaluated for robustness, it can be evaluation for toxicity and accuracy. You can also bring your own prompt data set or use built and curated prompt data sets for this purpose.
-
-- And finally, we want to talk about the guardrails because as we talk about generative AI, there are different challenges around undesirable, irrelevant topic responses. One open source solution that you have is with Nvidia Nemo guardraILS. And finally, how do you invoke bedrock?
-
 ## How to cite this talk
 
 Suraj Muraleedharan, "Operational excellence for your LLMs using Amazon Bedrock", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Suraj_Muraleedharan_amazon_bedrock_operational

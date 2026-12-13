@@ -9,20 +9,6 @@ Video: https://www.youtube.com/watch?v=oiFKNQFUF7I
 Organizations must be innovative to be competitive, valuable, and relevant. In you’re like many organizations today, you might be wondering how our season of widespread isolation will affect the product and service innovation in your organization. 
 Limits can encourage and inspire creativity, but there’s also proactive steps that you can take to unlock creative genius in individuals and in teams.
 
-## Key takeaways
-
-- Are actually going to start off today with a little bit of a game. I'm going to give you about 15 seconds to go around your house and find two major items. The first item is something that begins with the first letter of your first name. The second item that you're going to grab is a vinyl record. This is just a fun way to really get to know one another.
-
-- Being innovative really comes down to problem solving. It's so important in our innovation methods to first identify what type of problem that we're solving. We don't want to be innovative just for innovation's sake. That way we can be strategic and be creative.
-
-- The next balance that we can seek within our teams is to create a balance within our existing systems. Having an open framework with no constraints at all is actually limiting for creativity. True creativity actually thrives with some constraints. Finally, seek balance within your feedback loops.
-
-- It is so critical that we have a relationship with our teams and that we can truly assess our team dynamics. You can assess your team dynamics in a few different ways. Here are some activities that we use within our remote teams.
-
-- With an opportunity for ownership within your team, there's also greater opportunity for conflict. Innovation and healthy teams engage in healthy conflict. With a greater chance for conflict comes a greater opportunity to have conversations over complacency.
-
-- I challenge teams to get a piece of paper and draw eight boxes. I will give you two minutes, 15 seconds per box to draw a picture of a dog on each box. Then challenge team members to place their pictures or their a box within a slack channel or within a collaborative channel. It all comes back to relationships.
-
 ## How to cite this talk
 
 Amber Vanderburg, "The Innovation Ninja", Conf42 Site Reliability Engineering 2020, August 27 2020. https://www.conf42.com/Site_Reliability_Engineering_2020_Amber_Vanderburg_innovation_ninja

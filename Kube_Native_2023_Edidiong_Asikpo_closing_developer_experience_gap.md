@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=onIYaGTZSSI
 
 K8s development teams should have a developer experience that allows them to focus on the things that matter (e.g coding, testing, iterating) instead of things that don’t (e.g waiting for the build/push/test cycle to be completed). This talk explains how to close the Developer Experience Gap of K8s
 
-## Key takeaways
-
-- Edidiong Asikpo talks on how to close the developer experience gap of kubernetes. He says adoption of containerization has solved many challenges that businesses face today. This has motivated several people to adopt cloud native technologies.
-
-- Developer experience is the workflow a developer uses to develop, test, deploy and release software. The adoption of cloud native technologies has altered this developer experience in two ways. A slow inner dev loop impacts everyone.
-
-- Telepresence is a tool that enables teams to test and debug on Kubernetes. It does this by connecting your local machine to a cluster via a two way proxy mechanism. There are two ways to intercept traffic with telepresence, one is called global intercept, the other is called personal intercept.
-
-- Telepresence gives you that all round developer experience as it bridges the gap between local development and clusters. If you'd love to try telepresence, you can do so by visiting this link. We currently have a 30 day free trial.
-
 ## How to cite this talk
 
 Edidiong Asikpo, "Closing the Developer Experience Gap of Kubernetes Development", Conf42 Kube Native 2023, September 28 2023. https://www.conf42.com/Kube_Native_2023_Edidiong_Asikpo_closing_developer_experience_gap

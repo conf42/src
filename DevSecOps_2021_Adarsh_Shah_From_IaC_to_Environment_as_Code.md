@@ -18,18 +18,6 @@ This talk digs into these challenges to try to better understand them and then l
 * What is Environment as Code?
 * How Environment as Code can help resolve those challenges?
 
-## Key takeaways
-
-- From infrastructure as code to environment has code challenges, scaling ISE and how to resolve them. I will also introduce environments code which has helped us resolve those challenges. Some of what you will hear today around environments code is new and I would love to hear what you think about it.
-
-- Infrastructure has code helps us automate provisioning of infrastructure resources. It is one of the key DevOps practices that enables teams to deliver infrastructure rapidly and reliably. This talk is focused on teams who have already broken down their infrastructure as code into smaller runs.
-
-- From IAC to environment as code environment S code is an abstraction over infrastructure has code. It provides a declarative way of defining an entire environment. Allows teams to deliver entire environments rapidly and reliably at scale.
-
-- Code manages the state of the entire environment, including any dependencies between various components. These are infrastructure as code pieces that have their own state. terraform is responsible for provisioning resources in your cloud provider. For the tear down, it reverses the logic and starts from the leaf node.
-
-- Code environments code manages an entire environment. It should support defining that entire environment with various infrastructure components. Item potency and immutability are key principles for infrastructure as code. This simplifies the provisioning of infrastructure and reduces the chances of inconsistent results.
-
 ## How to cite this talk
 
 Adarsh Shah, "From Infrastructure as Code to Environment as Code: Challenges scaling IaC and how to resolve them", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Adarsh_Shah_From_IaC_to_Environment_as_Code

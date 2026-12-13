@@ -9,20 +9,6 @@ Video: https://www.youtube.com/watch?v=2pqv9UG0STM
 Automation: We know it'll save time in the long run.. but sometimes there just isn't enough time to create the automation.
 This is a recipe for burnout. In this talk, we'll introduce an automation library, and create new automations using an AI chatbot.
 
-## Key takeaways
-
-- Doug Sillars: I'm using an AI bot, basically Chat GPT to create DevOps runbook automations. The way he thinks about runbooks is that in DevOps, is there a checklist? You don't want people to get stuck in their runbooks or checklists.
-
-- Some Ops teams spend up to 55% of their time just doing stuff. Couldn't it be great if we could automate some of this away? That's where run books come into place. Build the runbook and then as you get time, automate more of the steps.
-
-- Our open source runbook automation is built on top of Jupyter notebooks. We have hundreds of pre built actions that you can just drag into your runbook using AWS, Google Cloud, Kubernetes. It's pretty straightforward and easy to get started with.
-
--  unskript open source so easy to use. If you create a credential, which is for AWS, a secret and a secret key. You can reuse that without knowing what the key or the secret is. Once you have actions like this created, you can just drag them and drop them into your Jupyter notebook.
-
-- Runbooks are a form of internal documentation. They're the checklists that you use when you need to provision something or when you have an outage. When you have good internal documentation, it improves the outcomes. There's hundreds of built in automations to help you get started.
-
-- I'm really happy to have been a part of the Cloud native 2023 conference. If you have any questions, feel free to reach out to me on the discord. I would be happy to help with any sort of automation DevOps runbook sort of questions.
-
 ## How to cite this talk
 
 Doug Sillars, "Pairing with a ChatBot: Building DevOps Automations with a little help", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Doug_Sillars_pairing_chatbot_building_devops_automations

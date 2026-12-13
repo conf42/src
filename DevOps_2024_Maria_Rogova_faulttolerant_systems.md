@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=KqVoKeOPATQ
 
 Resilience expert guiding you to fault-tolerant systems. Boost your stability and success!
 
-## Key takeaways
-
-- Maria: Today I'm going to talk about architecting for resilience strategies for fault tolerance systems. She says it's not enough to design the system, you also need to maintain it. So today in my talk, I will touch both those aspects.
-
-- Do we really need fault tolerance system? Because building, because in ideal world when we have unlimited amount of resources. And so we will need to prioritize what type of failures we are going to take care of first. List all the system features and prioritize them against each other.
-
-- First thing is monitoring. If we want to have fault tolerance systems, we need automatic detection. Next thing is testing. We need testing environment as identical to production as possible. And next thing is chaos engineering. Invest into your tools and invest into automation.
-
-- Make sure it is modular and that it is distributed. Another thing to keep in mind is dependency management and single point of failure. Another concept is graceful degradation and failover. When some parts of your system are failing, users still able to use it.
-
-- The next concept is diversity. Usually like running different systems, different technologies, different clouds might be a problem because it is more maintenance. But if we are talking about fault tolerance, it might be beneficial. redundancy is like duplication of the part of the system to withstand any problems.
-
-- Sometimes we need to think about very low probable problems things. On 13th August 2015, four successful lighting strikes hits Google Data center. Twitter and Instagram both had some problems on July 14, 2022. So what's the probability of this? It is pretty low, but it's happened.
-
 ## How to cite this talk
 
 Maria Rogova, "Architecting for Resilience: Strategies for Fault-Tolerant Systems", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Maria_Rogova_faulttolerant_systems

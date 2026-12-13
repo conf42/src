@@ -8,22 +8,6 @@ Video: https://www.youtube.com/watch?v=r7uO0sPQV0c
 
 If data infrastructure is evolving to a dynamic nature, why are you still using static database credentials? This talk raises some difficult questions to the audience about long-lived static access and provides a tested approach to authenticate, authorize, and audit both user and application access
 
-## Key takeaways
-
-- A national police database of a certain country was leaked. The database contained terabytes of information on a billion people. As software professionals, we might be more interested to learn how this leak happened and how to prevent this.
-
-- Devon Ahmed is a developer advocate at Ivan, a company that builds and manages your data infrastructure. 80% of data breaches are the result of poor or reused passwords. We'll talk about how dynamic credential can be a solution. The best way to understand something is by a demo.
-
-- You might have a CI server running somewhere with your database credential. Some unhappy employee left the company six months ago and they might have access to your data infrastructure. This issue is called secret sprawl. Companies are creating their own custom solutions, including custom cryptography.
-
-- The AAA model is authentication, authorization and auditing. Open source projects like Claw can help to add an audit layer on top of Apache Kafka. With Claw, it's easy to check later who requested what and when the change went live.
-
-- Hashicorp Vault is an open source secret management tool. Dynamic credentials are generated on demand to provide time bound access. Vault provides encryption as a service so that your data would be encrypted both at rest and in transit. The key to choosing the right tool is flexibility.
-
-- In this demo we are creating database secrets. We will only be able to read the weekly matrix reporting table and not the employee salary table. We can connect using the admin credentials or using dynamic credentials. This is for demo purposes. Do not use this in production.
-
-- The demo shows how you can use auditing to see who accessed your resources. Do you have a break glass procedure for data infrastructure security? You might be wanting to do the demo yourself.
-
 ## How to cite this talk
 
 Dewan Ahmed, "Who's managing the credential for your data infrastructure?", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Dewan_Ahmed_managing_credential_managed_database

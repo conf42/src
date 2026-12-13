@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=jXR47dubRW8
 
 In a multi-product company it is not uncommon to encounter difficulties managing users. At OwnBackup, we addressed these problems by developing a platform product that improved security, increased developer efficiency and enhanced customer experience. Additionally,it created new revenue streams.
 
-## Key takeaways
-
-- Amila: I'm a software engineer and a scrum master. We at on ownbackup solve these problem of managing users in multiple geographical regions with the platform. After building the platform I'm more client facing developer. That's why I'm so passionate about these platform.
-
-- The solution is the platform. If you also struggle with managing users in multiple geographical regions, this talk is for you. I will share with you my experience from building these platform best practices, principles and guidelines.
-
-- Each region is a web server hosted in an EC two machine with completely different database and distinct URL. Alice needs one global service to be responsible for the user authentication authorization. All of it will be wrapped up in modern and unified user experience.
-
-- Single login with one password and one username to access all the regions, products and SaaS providers. A successful product is a product that generates new revenue streams. Thanks to the platform, we improved our business. These is exactly the right time for you to go and implement your next generation platform.
-
 ## How to cite this talk
 
 Hila Israeli, "One Platform Product for All: A Revolution for Customers, Developers, and Sales", Conf42 Python 2023, March 9 2023. https://www.conf42.com/Python_2023_Hila_Israeli_one_platform_product_revolution_customers_developers_sales

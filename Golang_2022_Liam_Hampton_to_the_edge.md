@@ -10,18 +10,6 @@ Video: https://www.youtube.com/watch?v=xM8myEOM2yQ
 
 With IoT devices now forming a fundamental part of this world and fuelling the move forward in the technology evolution I will break down how I have become an IoT hobbyist using the language I am most fond of, Go. However, this is not the regular form of Go we are all used to, but rather an abstracted version called TinyGo. By using this, we can break down barriers and begin to unlock the potential of embedded systems and web assembly, join me and i'll show you how!
 
-## Key takeaways
-
-- Andela has matched thousands of technologists across the globe to their next career adventure. Now the future of work is yours to create. Anytime, anywhere. The world is at your fingertips.
-
-- Liam Hampton is a Microsoft regional cloud advocate here in the UK. He is also an IoT enthusiast, hence why he's doing this talk today. He will be talking about Tinygo, essentially a version of Golang, but for IoT quick agenda.
-
-- The next step for this is to have it water itself. I would like to have a sort of a self watering pump. So if I was away, then I could log in and I could press a button and it would be able to trigger the water pump for me.
-
-- Now, another one is a post notification. I want a notification where the postie comes, drops the post off, lands in the letterbox. This would then trigger the Arduino to do something for me. I'm using visual studio code and the Tinygo vs code plugin. The syntax is no different to go code.
-
-- The next one is a Lego wheel for GitHub notifications. The third is a dashboard with some youre home sensors. And if you want to give tinygo a go, you can. There is a tinygo playground much like the go playground.
-
 ## How to cite this talk
 
 Liam Hampton, "Go to the Edge", Conf42 Golang 2022, March 31 2022. https://www.conf42.com/Golang_2022_Liam_Hampton_to_the_edge

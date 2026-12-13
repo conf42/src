@@ -13,22 +13,6 @@ look at how we can use an open-source access platform like Teleport to securely 
 
 Combined with the right role-based access control (RBAC) in place, teams can drastically reduce, or even eliminate, the need for admin accounts.
 
-## Key takeaways
-
-- Travis Rodgers: The title of my talk today is replacing privileged users with automated, just in time access requests. There's going to be four parts to these ideal state. We'll talk in detail about those four parts, and then I'll move to a practical example of what this would look like using the open source solutions teleport.
-
-- The ideal scenario involves everyone having a least privileged policy. It also includes the ability to elevate privilege upon request and approval. And then finally, there needs to be automation in place to ease this workflow.
-
-- Just because you're a privileged user doesn't mean you should have blanket access to everything. As far as nonprivileged users, we can define this as users without administrative privileges. They have very specific roles assigned according to the principle of least privilege.
-
-- The ideal scenario is the ability to elevate privilege upon request and approval. This elevated privilege needs to be just in time or temporary, not perpetual. The fourth piece of this ideal scenario would be to have automation in place to ease these workflow.
-
--  teleport allows you to access all of your infrastructure in one central location. It does so by deploying this identity aware proxy. To access this proxy, you have to prove your identity. Just in time access is fully integrated with teleport.
-
-- Open source teleport allows users to request access to a Kubernetes dev cluster for a short time. The more advanced version of teleport can also be integrated with Slack. Here are two simple examples of how this works.
-
-- In these scenarios we have resource based access requests. So imagine a contractor that just needs periodic access to one of the servers. Everything that comes through this proxy is also audited with all sessions having the ability to be played back. With just in time access, you can move away from super privileged accounts.
-
 ## How to cite this talk
 
 Travis Rodgers, "Replacing Privileged Users With Automated Just-in-Time Access Requests", Conf42 Site Reliability Engineering 2023, May 4 2023. https://www.conf42.com/Site_Reliability_Engineering_2023_Travis_Rodgers_automated_justintime_access_requests

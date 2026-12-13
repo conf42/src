@@ -10,20 +10,6 @@ The term Software Composition Analysis (SCA) is relatively new to the security w
 
 These tools can also check for legal issues regarding the use of open-source software with different licensing terms and conditions. Nevertheless, how do those SCA tools work, and how can they help identify and remediate open source libraries used in a codebase? This talk focuses on and explains to the audience how these tools work and the main information that these tools rely on, such as the application manifest, vulnerability data sources, and dependency metadata.
 
-## Key takeaways
-
-- This talk is going to be about software composition analysis 101. Currently I work as a cloud security research and integrating my application security skills with cloud technologies. I also have a blog where I try to share my articles at least once a month.
-
-- We're going to talk about supply chain attacks. One of the main reasons that they happen is because of open sources, libraries and dependencies that can be compromised. And then we talk about best practices and some software composition analysis tools.
-
-- SCA is aimed at providing the open source software with governance, security and, and what does that mean? Provenance. To analyze what components are part of your software, your application and checking if they have any public known vulnerabilities.
-
-- Between 70 and 90% of your code are made of open source, starting from libraries, frameworks and everything. The attack surface of your application is much higher on the open source and on the third party code than on your custom code. Your developer and your infrastructure can be a target of those attacks.
-
-- Almost every company are migrating to the cloud. Trend Micro did a research on the supply chain attacks in the age of cloud computing. There are some risks on using online ides. And you need to be aware of that.
-
-- US executive order talks a lot about enhancing the software supply chain security. How sneak is going to look at your code and check your code repositories to understand and to collect that data to analyze the libraries. Updating is the most common thing to do. But you need to be aware of not breaking your application.
-
 ## How to cite this talk
 
 Magno Logan, "Software Composition Analysis 101: Knowing what’s inside your apps", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Magno_Logan_software_composition_analysis_101

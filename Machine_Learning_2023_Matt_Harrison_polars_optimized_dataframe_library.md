@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=BBQPeLYpdLY
 
 Get ready to revolutionize your data analysis with Polars - the newest, most highly optimized dataframe library on the market! In this talk, we'll introduce you to the power of Polars and show you how it compares to the popular Pandas library.
 
-## Key takeaways
-
-- Matt Harrison is the author of effective pandas Machine Learning, Pocket reference and illustrate guide to Python three among other books. He is an advisor to a company called Ponder that creates an enterprise version of pandas that lets you run pandas on your bigquery or on your snowflake data sets. He talks about Polars today.
-
-- The data set is vehicle data from the US government about cars and their mileage. We're going to look at the types, talk about this thing called chaining and talk about function application and we'll talk about aggregation as well.
-
-- Polar's gives us the ability to be lazy. And it actually has a query engine that will optimize what's going on there. We call this chaining, and it's also called flow programming. It can actually make your queries run faster when you do that.
-
-- Use a pivot table or a grouping if you're familiar with Excel or SQL. Now, one of the things that pullers doesn't give you that pandas does is the ability to plot. Once you've got these figured out, it's really easy to change mean for standard deviation.
-
-- Polars is a super powerful library and progressing fast. It has a lot of capabilities and is a lot faster than pandas for a many operations. Check this out if you need an option for pandas.
-
 ## How to cite this talk
 
 Matt Harrison, "Polars: A highly optimized dataframe library", Conf42 Machine Learning 2023, May 18 2023. https://www.conf42.com/Machine_Learning_2023_Matt_Harrison_polars_optimized_dataframe_library

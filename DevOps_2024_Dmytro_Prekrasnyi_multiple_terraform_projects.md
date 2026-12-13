@@ -9,16 +9,6 @@ Video: https://www.youtube.com/watch?v=R7Ias3EeIYI
 Do you have a set of projects sitting in a mono-repo and having various workspaces, structures, and Terraform versions? The pain of switching the versions and remembering all combinations? I’d share my experience in managing such projects. How is it related to Docker Compose?
 I’ll tell you…
 
-## Key takeaways
-
-- Today we will try to answer a question, how to survive that mess. I am a DevOps engineer and I used to be a software engineer. I try to automate things and I fan of clean code and open source. Our agenda for today is first I will explain prerequisites that we have. Then we will have a problem deep dive.
-
-- Docker projects have various workspaces, various structures and terraform versions. With terracompose, use cases are actually here actions that we can run. It's a very clean approach with config as a code and it has high visibility and traceability.
-
-- First demo project is a common so as I mentioned, it will create a vpcs for all our projects. Second demo project contains for speed and for readability projects. We have two environments, nonprod and production. It's very useful for development, but not out of development.
-
-- In the future plans I want to make actions customizable and also allow users to create a custom action or override default action. It's an open source and it's a simple yaml that you can create for 1 hour. I encourage you to contribute to this project.
-
 ## How to cite this talk
 
 Dmytro Prekrasnyi, "Multiple Terraform Projects in a Mono-Repo. How to Survive a Mess?", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Dmytro_Prekrasnyi_multiple_terraform_projects

@@ -10,16 +10,6 @@ If you’re thinking of starting a chaos program, you might be wondering which j
 
 This talk will look across a number of companies to determine who historically initiates chaos programs, as well as reveal new trends in this space.
 
-## Key takeaways
-
-- Joyce: This is my dog, Lucy. She's a year old, and I am in from San Francisco. So I'm going to head back tomorrow to see Lucy.
-
-- Joyce: Who owns Chaos? Who is responsible for chaos? Joyce: About third of the community comes from functions like security or ops or R D. She asks: Why aren't testers also identifying vulnerabilities, and automating these experiments. Joyce: If you think about the lifecycle of software, you should introduce chaos earlier.
-
-- Why aren't more testers doing chaos today? Have you even heard of such a thing? We're starting now to see cast experiments created by sres and then run and automated by testers. But very few people here identify solely as being tester.
-
-- Who can start a chaos program? Who gets the ball rolling on chaos? Who knows about potential vulnerabilities and how to properly structure a chaos experiment? A valuable chaos test will not only teach you about your systems, but also your team. Be prepared for failure.
-
 ## How to cite this talk
 
 Joyce Lin, "Who is responsible for Chaos?", Conf42 Chaos Engineering 2020, January 23 2020. https://www.conf42.com/Chaos_Engineering_2020_Joyce_Lin_who_is_responsible_for_chaos

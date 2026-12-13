@@ -8,24 +8,6 @@ Video: https://www.youtube.com/watch?v=9j-oDghxc30
 
 Why do you need a specialized database for time-series data? How do I know if a time series database is right for my application? These are questions on top of every developer's mind when building their applications architecture for time series data, and this presentation, we'll help answer them for you.
 
-## Key takeaways
-
-- Ana East is a developer advocate at Influxdata. Today she'll cover what is a time series database and how to use one in your application. She encourages you to connect with her on LinkedIn if you have any questions about time series, influxdB, or anything else.
-
-- Influxdata focuses on developers who build real time applications. The platform is widely adopted by open source developers and paying customers alike with over 550,000 unique deployments and over 1300 customers. Customers include Google, Cisco, SAP, Tesla, Disney, a bunch of people.
-
-- Time series data is a collection of observations obtained through repeated measurements over time. One of the most classic examples is weather stations. Another time series example is predictive maintenance. Another great example is in the healthcare space.
-
-- All time series data is represented on a two dimensional graph. The x axis is actually not an independent variable, but a dependent variable. There are often correlations between the value of something and the time. This makes time series analysis much more complicated.
-
-- There are two different types of time series. There are metrics, and metrics occur in regular time intervals. And then we also have events, and events occur at specific points in time. Both events and metrics are important time series elements that you need to monitor health.
-
-- The source of data isn't just humans anymore, it's machines and devices. DevOps and Internet of things, or IoT, has made a huge impact here. The number of devices is growing in dramatically faster than the number of people. The amount of data that each device can generate is exponentially more than one human can generate.
-
-- Time series databases are especially good at being able to handle really high ingest volumes. Because time series database records are organized by time, this means that time ranges of information are stored together. Another typical benefit of time series databases is the reduced storage size.
-
--  timeseries is definitely growing category for IoT use cases and for anything that has events and metrics. I recommend using the free tier cloud option first. I also want to make you aware of resources that you can use to learn more about influxdata.
-
 ## How to cite this talk
 
 Anais Dotis-Georgiou, "Time series database: Should I use one in my application architecture?", Conf42 Python 2023, March 9 2023. https://www.conf42.com/Python_2023_Anais_DotisGeorgiou_time_series_database_application_architecture

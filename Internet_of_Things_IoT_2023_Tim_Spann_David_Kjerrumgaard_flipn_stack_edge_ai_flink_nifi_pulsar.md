@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=iw_F0nGanL0
 
 Introducing the FLiPN stack which combines Apache Flink, Apache NiFi, Apache Pulsar and other Apache tools to build fast applications for IoT, AI, rapid ingest.
 
-## Key takeaways
-
-- Using Flink, Nifi and Pulsar together to solve really complex problems. Flink to do some processing and joining Nifi to scoop up the data and shove it into pulsar. Flipn stack or flipn pattern or flipping federation. Everything's Apache. They all work together really nice.
-
-- Apache Pulsar allows you to do things like a topic per device. It's actually 10 million now, Tim, I've updated that 10 million. Easily scalable, no data movement. Most commonly you could do any kind of code for your architecture.
-
-- Data from the edge, we get that into pulsar so we can start doing things with IoT and a lot of different options there. Once we get it out there, very easy to distribute the data for people to write apps or whatever you want there.
-
-- Nifi is the ability to listen to rest endpoints on demand. How did I get that data? Well, on that device, I have a minify agent. And then we pushed that data into pulsar and then Flink. Depends on what you're doing, really.
-
-- Latest candidate release for Apache 9520 that runs on JDK 21. New processors that'll listen to slack. Can now take groups of processors and run them as stateless. A couple of new features in the new system are pretty cool flow analysis.
-
-- David: If you're interested in seeing more on Pulsar, on Nifi, on Flink, all these are very cool ways to write apps. Setting these things up is pretty easy, especially if you use the cloud managed services for them. Thanks everyone for attending.
-
 ## How to cite this talk
 
 Tim Spann and David Kjerrumgaard, "Using the FLiPN Stack for Edge AI (Flink, NiFi, Pulsar)", Conf42 Internet of Things (IoT) 2023, December 14 2023. https://www.conf42.com/Internet_of_Things_IoT_2023_Tim_Spann_David_Kjerrumgaard_flipn_stack_edge_ai_flink_nifi_pulsar

@@ -10,18 +10,6 @@ The hexagonal architecture, or ports and adapters architecture, is an architectu
 
 AWS Lambda provided the perfect environment to work with this architecture, moreover using hexagonal architecture, allows great flexibility to change computational layer in case of porting across cloud services
 
-## Key takeaways
-
-- Luca Mezzalira proposes modular approach for structuring your serverless project using hexagonal architecture. Evolutionary architecture support guided incremental changes across multiple dimensions. Examinations allow you to drive an application from a user point of view.
-
-- We can easily use a function in order to communicate from the external world to internal worlds. What it does is literally mapping the request from the adapter to a specific function inside my business logic. We can also use a cache aside pattern to offload all requests from our application to a third party system.
-
-- With exceptional architecture, I found some use cases that I believe are interesting to think about when we want to use this architecture. The first one is testing because we are modularizing everything. We can really create different tests potentially based on tests for adapters and tests for business logic.
-
-- Another approach is web application modernization. Using a modular approach, you can extract pieces from a lambda or from a microservice very quickly. Another approach could be hired strategies. Despite it, only a new concept is evolving through different and used through different architectures.
-
-- Thank you very much for your time. If you have any questions you can draw me a line that is on the bottom left of this slide. Feel free to to contact me and I hope that you have a great rest of the office.
-
 ## How to cite this talk
 
 Luca Mezzalira, "Embracing Hexagonal Architecture with Serverless", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Luca_Mezzalira_hexagonal_architecture_serverless

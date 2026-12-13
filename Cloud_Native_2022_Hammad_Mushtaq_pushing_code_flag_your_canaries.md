@@ -16,24 +16,6 @@ In this talk you'll learn:
 
 Your reliability plan should comprise these parts. Learn the agile way.
 
-## Key takeaways
-
-- Today's talk is titled Pushing Code. In this talk we'll cover a variety of topics. We'll go into reliability, how it's most importantly about the user. At the end we'll have a quick question and answer session. Don't forget to flag your canaries.
-
-- Reliability is feature number one. It doesn't matter what shiny new feature you put into your application. As you grow into a bigger company, that reliability becomes more and more important. The practice of SRE is about bridging the gap between the dev side of things and the operational side.
-
-- How likely the login is to succeed is extremely important to the success of your application. It annoys the user when something is slow. What really matters to the overall experience of your customer is how slow is it over a period of time.
-
-- In software development, canary means releasing to a set of users over time until you've rolled out a feature to all customers. Why do we do this? One, there's less impacted liability. Two, continuous feedback from various users that you're rolling out to.
-
-- The difference in canary releases is that the deploy step is really broken up into multiple steps. So really you take every feature and repeat this process multiple times for every set of customers. And the fact that you're releasing it to small system users, meaning that your monitoring and fixes are less urgent.
-
-- For feature A, you're going to offset feature B, release it, and these do the same process as feature B independently. How does that work in a timeline or chronological fashion?
-
--  feature flags allow us to inform timing, stability and the go forward strategy. You can proactively monitor what got pushed because you can see when the feature flag was enabled and then who it got pushed to. Once everything is stable and you fix the any issues you've identified, you roll out to other users.
-
-- The best group to target is the ones that are already using youll product area or have specifically asked for a feature set. A Canary deployment is the lowest risk prone compared to all these deployment strategies because of the level of control.
-
 ## How to cite this talk
 
 Hammad Mushtaq, "Pushing Code: Don't Forget to Flag Your Canaries?", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Hammad_Mushtaq_pushing_code_flag_your_canaries

@@ -10,18 +10,6 @@ Karpenter is a cluster autoscaling solution for Kubernetes cluster. Karpenter us
 
 In this talk, I will discuss how to use Karpenter to scale up and down Kubernetes clusters.
 
-## Key takeaways
-
-- Raja Ganesan is a cloud architect at AWS. He explains why you need an autoscaling solution for your Kubernetes cluster. Some sites prefer to over provision while others prefer to have a solution in place. Reasons include resiliency, cost optimization and high availability.
-
--  cluster autoscaler is an autoscaling solution for kubernetes from the Kubernetes Special Interest group. It works along with the Kube scheduler to find a new place for pods when it becomes unschedulable. Works well for scheduling across multiple availability zone.
-
-- Karpenter is a fully open source, cloud agnostic, high performance cluster autoscaling solution for kubernetes clusters. It provisions nodes for your Kubernetes cluster based on the scheduling constraints given in the pod specifications. Carpenter avoids unnecessary API calls between your cluster and the underlying cloud provider's APIs.
-
-- Next, let's talk about node upgrades, which is one of the interesting feature or factor. The next important consideration that we're going to discuss is whether to use single provision or multiple provisioners. Another important feature supported by compender is use of bottle rocket.
-
-- Karpenter takes a fresh look at the cluster rotate scaling solution for kubernetes clusters. It aims to provide more direct control for site operators and developers to acquire new capacity for your workloads as quickly as possible. Karpenter recommends the use of topology spread constraint instead of the pod affinity.
-
 ## How to cite this talk
 
 Raja Ganesan, "Why should you bother about cluster autoscaling using Karpenter", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Raja_Ganesan_cluster_autoscaling_karpenter

@@ -8,22 +8,6 @@ Video: https://www.youtube.com/watch?v=bUYA2c3LvJk
 
 Unlock the full potential of AWS DevOps with Python and Machine Learning! Join Gustavo Amigo, Senior Software Engineer at Prime Video, as he shares real-life examples of optimizing autoscaling, alarming, and cache configurations. Elevate your cloud infrastructure game with data-driven precision.
 
-## Key takeaways
-
-- Gustavo Beveramigo is a senior software engineer at Amazon Prime Video. He will talk about how we can use data science and machine learning to work with AWS DevOps. If you manage a service deployed to AWS, this presentation is for you.
-
-- We're going to be using pandas for data manipulation, Jupyter for notebooking, locust for load testing. The target audience are software engineers, software reliability engineers, and DevOps. If you know Python and AWS, this should be enough for you to understand this presentation.
-
-- Scaling a service is really hard. It's really a lot of work to understand if your service can scale. And the other thing is that infrastructure is expensive. So you need to be really resourceful in the resources that you use.
-
-- In this talk, I'm going to present you a problem, a problem that I've seen multiple times in my career. You have a service that scales dynamically. How we can set up our infrastructure in a way that it will scale at the right velocity and using the right resources at theright time without having problems.
-
-- After 50% of cputonization, my application doesn't work. I need to keep my application below 50%. If it's go above 50%, things will not work correctly. So what can we do? We can test multiple parameters in production. It's doable, but it's risky.
-
-- The reason that the CPU station is so high is because here at this point here, we are already receiving a lot of traffic. So basically, our arp threshold of 25% and increment in one host at a time, it doesn't work. Some teams decide to abandon the outscaling the dynamic scaling strategy.
-
-- In a simulation, it seems to be a little bit slower than what happens in real life. But when I actually run the simulator against those parameters, things look a lot better. It does spin off hosts faster. And I apply those parameters to production.
-
 ## How to cite this talk
 
 Gustavo Amigo, "Empowering AWS DevOps with Python and Machine Learning: Real-Life Applications for Cloud Infrastructure Optimization", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Gustavo_Amigo_cloud_infrastructure_optimization

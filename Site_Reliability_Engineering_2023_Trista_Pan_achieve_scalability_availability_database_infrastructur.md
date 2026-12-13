@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=ITLrpJzicPo
 
 This topic will present a solution to distribute your database clusters and make them scalable, elastic, and highly available by governing the traffic among your applications and databases.
 
-## Key takeaways
-
-- Tristan will talk about how to achieve the availability capability, lack certificate around your database infrastructure kubernetes. Trista is the co founder and CTo of Sofia Yas, a startup company. Sometimes he will post some articles about the startup open source community on his linking and Twitter.
-
-- Today I will first introduce some of the background about the SRE, SLA and DBRE. Then we will talk more about your databases on the Kubernetes on the cloud. Give some solutions and ideas and architectures about the distributed databases.
-
-- DBRE's SLA is the service level indicator for our databases. We use this indicator to watch or to review that the service quality is good or not for application or for our end user. For the end user they just want to know that your database service can provide the service.
-
-- The last part I need to give the solution for you to solve all of the issues I mentioned before. First, I suggest that you can just use some distributed database vendor. The second one we can just consider to use the one stop solution. You can choose the cloud vendor.
-
-- Today I want to give a new idea about your databases architecture. This solution can help you leverage your existing databases. Can upgrade your current monolithic database infrastructure to become distributed one. And also give you some out of the box deployment way.
-
-- Sharding Sophia provides two clients for you to choose. For your Golong or rust or other language development language applications, you can choose the short and Sophia proxy. NAS part I need to introduce the out of the box deployment, especially on Kubernetes sharding Sophia on cloud.
-
 ## How to cite this talk
 
 Trista Pan, "How to achieve the scalability, high availability, and elastic ability of your database infrastructure on Kubernetes", Conf42 Site Reliability Engineering 2023, May 4 2023. https://www.conf42.com/Site_Reliability_Engineering_2023_Trista_Pan_achieve_scalability_availability_database_infrastructur

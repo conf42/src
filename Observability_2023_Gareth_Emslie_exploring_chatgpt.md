@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=EGxcQB92Zo0
 
 In today's fast-paced and complex landscape, observability has become a critical aspect of ensuring the stability of IT systems. DevOps teams are overwhelmed by the sheer amount of data being collected by their systems, in this session, we explore how we could potentially ease their pain using LLM's
 
-## Key takeaways
-
-- Gareth is talking about exploring Chat GPT for improved observability. Modern platforms like the hyperscalers make customers responsible for ensuring their solutions are architected in a way that achieves their required reliability. Let's take a look at some of the major outages which occurred in 2022.
-
-- Gartner estimated the average cost of downtime RT downtime per minute was $5,600 in 2014. Risk of iT outages are expected to increase in 2023. Customers looking for cost effective and unified observability platforms.
-
-- Large language models are a type of AI that can process and understand human language. They are trained on massive amounts of text data, such as books, articles, and websites. These models have been used to create chat bots that can hold conversations with humans. There are some concerns around the ethical implications of large language models.
-
--  Prompt engineering is a new discipline. Be specific. Leave as little to the imagination as possible. Use analogies. Provide samples, double down. Make sure the order of the prompts prioritize what you actually want. Do I think large language models are a panacea? No, I don't.
-
 ## How to cite this talk
 
 Gareth Emslie, "Exploring ChatGPT for Improved Observability", Conf42 Observability 2023, June 8 2023. https://www.conf42.com/Observability_2023_Gareth_Emslie_exploring_chatgpt

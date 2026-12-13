@@ -13,20 +13,6 @@ With over 56 million developers using GitHub globally, Git and GitHub are becomi
 - [Organization report](https://github.com/padaiyal/org_report)
 - [Additional actions for Java and Python repositories](https://github.com/padaiyal/.github/tree/main/workflow-templates)
 
-## Key takeaways
-
-- Good day. Welcome to the session on getting started with GitHub actions and some best practices along the way. Prerequisites would be that you are familiar with Git and the concept of commits, branches and remote versus local repositories.
-
-- GitHub actions can be specified as the automation platform on GitHub. These actions run on GitHub hosted runners, which are virtual machines. Once the action is triggered, it actually runs. This is the phase which distinguishes CI pipelines from other sorts of pipelines.
-
-- For each organization you could create a special repository called the GitHub repository. This repository would house templates for anything to do with our organization. For example, you could host workflow or GitHub action related templates over here. We can only use these actions in template actions that are specified within GitHub.
-
-- A GitHub workflow within a repository called report generates reports on the partial organization. You could specify the action to be triggered periodically or at a specified time. There is also a cron expression specified as a schedule to ensure that this actions is run once every day.
-
-- GitHub secrets can be used to trigger API calls or do some work. You need to be wary whenever you run GitHub actions on pull requests or changes that come from forked repositories. When you go to settings, the actions tab lets you configure only a restricted amount of things.
-
-- Three links that you could use to set up GitHub actions for your repositories. Also maybe look into using it for many other programming languages such as Go, JavaScript, and so on. Feel free to refer them, and feel free to post any questions, his comments, or reach out to me via LinkedIn.
-
 ## How to cite this talk
 
 Ranjan Mohan, "Setting up and managing GitHub actions for multiple projects in an organization", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Ranjan_Mohan_setting_up_managing_github_actions_multiple_projects

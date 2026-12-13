@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=tp_2ZTXLiM8
 
 I have been on-call numerous times in my current SRE role in the last 5 years, and I understand the true potential of guided automation. With this talk, I'll discuss a few of the solutions which have helped me in administering and remediating some of the complex issues even with the help of a single command.
 
-## Key takeaways
-
-- Pravar Agrawal is a senior engineer at IBM for the IBM Cloud Kubernetes service. We will try to understand different approaches to debugging such issues also with the help of different types of automation. What should you be really looking for in the role of an on call engineer?
-
-- Site availability engineering is more of an approach or a methodology to like for operations to use different tools in solving different set of problems. On call means for set of period of time, you are available to respond to production level issues or incidents with urgency. The main aim is to ensure the availability of our production.
-
-- Moving on to different cluster issues which are very common and we often see those. There could be issues related to multiple pods getting stuck in pending or terminating state. How we can approach towards debugging these sort of issues. Different types of automation which we might want to implement.
-
-- It's always essential to get the broader understanding of the entire architecture and the infrastructure. Keep your runbooks handy to deal with different issues, errors or warnings. If the alert auto resolves, it doesn't always mean that there is nothing wrong.
-
 ## How to cite this talk
 
 Pravar Agrawal, "Debugging cluster issues as an on-call SRE", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Pravar_Agrawal_debugging_cluster_oncall

@@ -8,30 +8,6 @@ Video: https://www.youtube.com/watch?v=-ngNReCPRLE
 
 Are you tired of the tutorials out there that try to explain hard concepts by relying only on trivial examples? If you aim to master TDD by building real-world applications, this workshop is for you. We'll build together a REST API that will make use of HTTP handlers and a database.
 
-## Key takeaways
-
-- Ivan Pesenti, 27, is a software developer working for Solintlab. This session will teach you how to apply test driven development in a real world application. You will learn how to write good, clean and idiomatic go code.
-
-- Test driven development is an ethereum iterative cycle which involves three parts. In order to be successful with test driven development, it's better to write clean tests. A clean test should follow the acronym for fast, independent, repeatable, self validating, and through test.
-
-- Code coverage is how much code is covered by tests and the code covered is the production code. There are three different kinds of code coverage, the function, the statement and the branch coverage. Test driven development is not about testing but about designing.
-
-- The demo is realized with the gene web framework that is the de facto standard when it comes to designing and building a web service. While for the test code we are going to relying on testing package which is part of the Go standard library. Let's switch to vs code and start.
-
-- All right, we are in vs code. Now let's start building our application about handling the edit route of our to do app application. Create test context only which expect a response writer as the first argument. Then run our first test and see if we got an undefined error.
-
-- Let's introduce the package SQl mock which assists us in mocking a real database. Let's get rid of these magic numbers validation error by introducing another constant. Third scenario is when we got a database error. Both of the tests are passing. It's time for refactoring.
-
-- Gorm client is an abstract client upon the underlying socket connection to the database. We need to set up the mock because we need to say to SQL mock how to behave in this particular condition. We also need to assert that the mock expectations were met. Let's fix the 500 internal server error status code.
-
-- Gogen web framework has a lot of features built in. To do this, we need to define a DTO struct. This is a struct that is meant to transport back and forth the data from the client to the server and the way around. But the test file is not yet fixed to use the new features.
-
-- All right, now let's move to the fourth scenario. The assertion here is different because in this case we would like to have the 404 status code. What we can do is do a tiny refactoring by using HTTP status not found constant. Now we can improve our working solution.
-
-- We are going to create a new package, this package, it will be called repo package. This logic will be executed only if the GormDB client will return an error. At the end we need to have something that actually run our application. Let's wire them up in a main file.
-
-- All right, now we can run some tests with Postman. One request for each scenario. In the code we can mock the database error. If you'd like, you can add me on each of them.
-
 ## How to cite this talk
 
 Ivan Pesenti, "Build a complex app with TDD", Conf42 Golang 2023, April 20 2023. https://www.conf42.com/Golang_2023_Ivan_Pesenti_complex_app_tdd

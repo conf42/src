@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=pjwmSKQpV5g
 
 Enhance your chances of success by implementing three proven practices that address the current challenges associated with building and adopting a Platform team
 
-## Key takeaways
-
-- Caillou Medeiros is leading the DevOps adoption at Citi. Today we'll review platform engineering concept, how it's connected with DevOps. Furthermore, I brought up some practices I hope will ensure you a smooth adopting of platform engineering.
-
-- I will introduce DevOps and platform engineering. Why and how they should be together. Finally, I will introduce the three practices. I promise you, I hope them ensure this smooth adoption.
-
-- The first introduction of platform engineering was in the team topologies book written by Matthew Skelton and Manuel Pais. Platform engineering is that idea where we have an internal team inside the company and they are solving and reducing the cognitive load of string alignment teams. If not, something will block the generation of value.
-
-- If you have different teams without a clear management and aligned management, for sure they will start to use different platforms to do the same thing. Platform engineering will provide these boundaries because at the end we will have an internal team trying to generate an internal product. Report from 2023 focuses 100% on platform engineering.
-
-- Adopting DevOps and platform engineering is not something that is easy to do, right? There are ways to face out the challenges we usually will have. Some of them are related to any transformation process.
-
--  platform engineering is useful to support the DevOps adoption and ensure that the whole organization the IT organization. All the different roles we have inside work together to make the organization succeed. There are some mistakes in the platform engineering adoption you can avoid.
-
 ## How to cite this talk
 
 Caio Medeiros Pinto, "3 Practices to Ensure a Smooth Platform Engineering Adoption", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Caio_Medeiros_Pinto_smooth_platform_engineering_adoption

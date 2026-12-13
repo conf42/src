@@ -10,14 +10,6 @@ How did Honeycomb have the confidence to migrate to a more efficient processor a
 
 In this talk, Shelby Spees explores how Honeycomb’s platform engineering measured the risk and ROI of moving their high-traffic ingest workloads to the new ARM-based Graviton2 processor architecture. Learn how high-cardinality observability data supported performing side-by-side comparisons of the same workloads on different processor architectures, and how to gain similar insights into your own infrastructure.
 
-## Key takeaways
-
-- Honeycomb was one of the early adopters of AWS's graviton, two instances in production. The move helped Honeycomb reduce its infrastructure spend by 40% on our highest volume service. Shelby Peace explains how to make large migrations safe in your own systems.
-
-- Honeycomb moved to Arm 64 for its dog food shepherd service. Graviton two saw a significant improvement in tail latency under load. One snag early on was spot instance availability. Honeycomb learned from the experience and reverted the change.
-
-- And so allowing time for things to simmer and encouraging people to talk about these changes can be really, really helpful for your overall reliability and resilience. We'll be posting more about it soon. That's all I have for today.
-
 ## How to cite this talk
 
 Shelby Spees, "Graviton2: How Honeycomb Reduced Infra Spend by 40% on Its Highest-Volume Service", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Shelby_Spees_graviton2_honeycomb_infra_spend_highestvolume_service

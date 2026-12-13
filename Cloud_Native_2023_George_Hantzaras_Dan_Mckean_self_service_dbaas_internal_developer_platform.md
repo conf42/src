@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=i46WnADIn6c
 
 Learn all there is to know about the difficulties of running a DBaaS at scale and how cloud-native tools can help build a reliable and scalable DBaaS offering within your platform, by leveraging MongoDB, Kubernetes Operators, and ArgoCD
 
-## Key takeaways
-
-- Presentation and demo about building a self service database as a service for your internal developer platform. Using our own Atlas developer data platform and our Kubernetes operator to demonstrate how this can work.
-
-- According to internal developerplatforms. org, 95% of internal developer platforms idps are built on top of Kubernetes. It offers highly flexible networking, including options like directly exposing pods and load balancing connections. It provides a high degree of customization and extensibility, particularly in the form of operators and custom resources.
-
-- Internal developer platforms are built to enable developer self service of platform infrastructure. Databases as a service is often one of the most critical components of an internal developer platform. But building a database as a Service is not without risk or complexity.
-
-- Both of the above items touch on the topic of balancing developer empowerment with central oversight. Self service is nearly always faster, as we haven't got to wait for someone else to become free to do what we need them to. It frees up any central teams to deal with support and improving the services of the IDP.
-
 ## How to cite this talk
 
 George Hantzaras and Dan Mckean, "Building a self service DBaaS for your Internal Developer Platform", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_George_Hantzaras_Dan_Mckean_self_service_dbaas_internal_developer_platform

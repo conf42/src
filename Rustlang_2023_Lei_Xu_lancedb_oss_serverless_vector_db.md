@@ -9,12 +9,6 @@ Video: https://www.youtube.com/watch?v=eOe3sxE_AkI
 LanceDB is an lightning fast OSS vector in-process database.
 It is backed by Lance format - a modern columnar data format that is an alternative to parquet. It's optimized for high speed random access and management of AI datasets like vectors, documents, and images.
 
-## Key takeaways
-
-- LesDB is a new vectors database in Rust. It offers blazing fast vector search, SQL search and full text search capabilities. In contrast to a lot of other vector database, we designed a vector index to be cloud native.
-
-- All of our code is using stable rust instead of unstable rust. Rust configured macros help us fine tune the small details of a code layout. LensDB is an in process database. That means there's no extra servers for you to manage. By changing the connection, NestDB can launch in a week or so.
-
 ## How to cite this talk
 
 Lei Xu, "LanceDB: A OSS serverless Vector Database in Rust", Conf42 Rustlang 2023, August 24 2023. https://www.conf42.com/Rustlang_2023_Lei_Xu_lancedb_oss_serverless_vector_db

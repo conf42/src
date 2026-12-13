@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=VL0tKhMTFw4
 
 Empower your projects with HuggingFace agents and tools! Harness the strength of transformers in multi-modal tasks. Choose from curated tools or seamlessly integrate your own. This talk equips you to hit the ground running. Elevate your AI game – your readiness starts here!
 
-## Key takeaways
-
-- A huggingface phase transformers is a popular state of the art machine learning library for Pytorch, Tensorflow and Jax. Predefined, curated tools exist. How can we create our custom tool?
-
-- An agent is a large language model or LLM, and we are prompting it to perform a specific set of tasks. If we leverage this possibility to generate a small piece of code and equip the agents with different tools, we can use it, power how you will see it.
-
-- A tool is something simple which represents a single function with a name and a description. Each tool, each function is dedicated to one very simple task. This is a great instrument to have a chained output. We can leverage the conception prompting versus coding.
-
-- Let's have a look at translation and audio generation tools. It can translate to and from over 80 languages and it can voice the text easily. Under the hood, the translation is being curated by the meta. No language left behind an LLB model.
-
-- Hagenphase provides you with several tools based on transformers. And we can have different tools. The first it's document question answering. The next is text segmentation. And also we can also create a custom tool. These tools are transformers agnostic, because they can use different models.
-
 ## How to cite this talk
 
 Darya Petrashka, "Unlock the Power of LLM: Build a HuggingFace Agent", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Darya_Petrashka_unlock_power_llm_build_huggingface_agent

@@ -10,22 +10,6 @@ Have your security needs taken a back seat to "run fast and break things"? Join 
 
 Have you struggled to get security baked into your DevOps process or have your security needs taken a back seat to "run fast and break things"? Just because we’re moving fast doesn't mean we can’t be secure. Join us for this deep dive into adding container scanning to a DevOps pipeline. We'll enumerate the security tool categories, and give you tips for adding these tools to your development workflow, build pipeline, and production monitoring setup. You can achieve a robust security posture and still release continuously.
 
-## Key takeaways
-
-- Today we're going to dig into adding container scanning to a DevOps pipeline. AZ Givecamp brings volunteer developers together with charities to build free software. Come join us for the next AZ give camp.
-
-- Kubernetes focuses on keeping Kubernetes running. It's our task to secure the process in the container. There's nothing inside Docker that keeps us secure. By default, every container can communicate with every other container. As we look at threat vectors, we can now look at all of our containers.
-
-- Unit and integration tests help us validate that updated libraries don't cause harm to our software. A good suite of tests helps us start running our build more frequently and deploying this content into production.
-
-- Next up, let's take a look at static code analysis. Static code analysis can help us avoid vulnerabilities within our system. Next up, license analysis. Grab these slides from robrich. org and click through each of these blue links. Find the software that works great for your environment.
-
--  container scanning is twofold. We inventory our software and we compare it to a list of vulnerabilities. Based on that comparison, validate if our container is vulnerable. When should we scan? There's lots of points where we can scan.
-
-- Anchor, it's free and open source. It runs as a set of microservices and it will do the inventory both of operating system packages and of app packages. It's great for container scanning for cves, but it is not fast. Let's take a look at how we might include anchor scanning.
-
-- We modified our build to include container scanning. This was really helpful in being able to get this anchor build. Let's also take a look at how we might do this with GitHub actions. If the build fails for any reason, I still want the reports.
-
 ## How to cite this talk
 
 Rob Richardson, "Container Scanning: Run Fast and Stay Safe", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Rob_Richardson_container_scanning_run_fast_stay_safe

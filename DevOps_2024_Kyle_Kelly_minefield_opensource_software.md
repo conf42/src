@@ -8,24 +8,6 @@ Video: https://www.youtube.com/watch?v=02AQKHY9smY
 
 Discover how to identify and navigate the hidden risks in open source software (OSS). With over 90% of organizations using OSS, we'll discuss crucial risks such as security and compliance and how to manage and mitigate these risks effectively in your DevOps practices
 
-## Key takeaways
-
-- Kyle Kelly is the founder of Cram Hacks, a weekly software supply chain security newsletter. He'll be covering what are software dependencies, some generalizations around their usage and risks. How to prioritize these vulnerabilities, and some easy ones that can be applied.
-
-- Software dependency is a module, library or software package that another piece of software relies on. In 2022 alone, GitHub recorded over 52 million new open source projects. Over 90% of organizations use open source software in some shape or form.
-
-- In 2023, there were just over 28,000 total cves assigned. Many cves are for commercial applications or standalone projects. Supply chain attacks are increasing at a rate of 742% per year. How can we help you prioritize which ones to remediate first?
-
-- Security staff or developers are likely to approach the problem with questions such as these. Don't spend valuable security engineering time fixing these ridiculous vulnerabilities. opensource dependencies enable impressive efficiencies. But time spent by your staff to investigate these questions takes away from that value.
-
-- Semgrep supply chain still falls under the dependency scanner category. By introducing code scanning reachability, you can narrow down from hundreds to just the tens that result in an actual vulnerable usage. Research suggests reachability reduces thousands of alerts into tens of high quality findings.
-
--  semantic versioning can be super beneficial for identifying easy wins during the remediation process. But pay closer attention to minor upgrades versus patch upgrades. Most of what I've shared in this presentation is ecosystem dependent, so breaking changes may be more common in some languages than others.
-
-- A manifest file contains all direct dependencies used by your project and what is used to generate a project's lock file. NPM looks at your manifest file, your version ranges, and then assigning specific versions to these dependencies. The potential ROI when you keep a manifest file up to date.
-
-- Transitive vones are basically the dependency vones impacting your project's dependencies. More than 90% of your vulnerabilities are caused by transitive dependencies. There's not much you can do about them anyway.
-
 ## How to cite this talk
 
 Kyle Kelly, "Mapping the Minefield of Open Source Software Risks", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Kyle_Kelly_minefield_opensource_software

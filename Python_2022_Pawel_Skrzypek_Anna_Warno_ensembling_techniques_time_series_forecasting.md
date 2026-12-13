@@ -10,18 +10,6 @@ Presentation of the advanced ensemble techniques for time series forecasting. Th
 
 The Temporal Fusion Transformer and N-Beats forecaster will be ensembled using various techniques and the results will be presented in the live session. In the conclusion we will share some suggestions regarding design of efficient and robust time series forecasting solutions.
 
-## Key takeaways
-
-- Pavos Kripek and Anna Warno will focus on advanced ensembling methods. Anya will present the advanced ensembleling method based on the machine learning algorithms neural networks. The results will be shown on real data sets.
-
-- Ensembling is just a simply used outcome from the multiple forecasters to achieve better accuracy of prediction. The real breakthrough in the time series forecasting has been achieved during the M four and M five competition. In the hands on session, Anya will tell more about other methods and show how it works live.
-
-- Real time series ensembling on cloud resources predictions. Project where we are forecasting cloud resources usage. Based on the predictions we can make a decision whether to change. Large predictions error can lead to bad decisions in cloud computing environment.
-
-- Simple visualization shows how these simple methods work on our data set. To sum up, ensembling methods achieve usually better scores than the single forecasters. However, there is no it's hard to say which of the Nsemzik methods is the best.
-
-- We train neural networks with the given input predictions, historical real values and historical errors. The best methods were conclusion neural networks and convolutional neural networks. Even simple methods can produce satisfactory results.
-
 ## How to cite this talk
 
 Pawel Skrzypek and Anna Warno, "Advanced ensembling techniques for time series forecasting", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_Pawel_Skrzypek_Anna_Warno_ensembling_techniques_time_series_forecasting

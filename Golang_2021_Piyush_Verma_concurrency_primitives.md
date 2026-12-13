@@ -19,18 +19,6 @@ To provide an example, some of the things I wish I had known:
 
 The talk is not limited to the above scenarios. It intends to cover a few of these constructs to reduce the refactoring that Golang engineers have to go through while also building a better understanding of distributed systems' design patterns.
 
-## Key takeaways
-
-- Concurrency primitives of Golang, when to and when not to use some of them. What exactly is a race? A data race? There are four aspects of concurrency control which are happening here.
-
-- The next one is sync mutex. Used for serialization by using mutexes also locks. Even synchronization primitives need to respect the principles of the language. While resolving a consensus problem, the marshals themselves are not immune to the consensus problem.
-
-- Underneath all these mutexes weight groups is the third Marshall, which is the bedrock of all synchronization. atomic has very limited applicability as such directly. It is not used for data sharing because it doesn't carry it from data like channels do. Using atomics you can create higher order primitives.
-
-- Channels are used for everything, which is other than that. Control, handoff, serialization, data sharing. It's surprising how much you can actually start doing with channels. I'm going to cover a lot of these fun mistakes.
-
-- Lockless data structures are very hard to implement. A simple solution is actually way better than a smart solution. Designing lock free data structures is relatively easier.
-
 ## How to cite this talk
 
 Piyush Verma, "Concurrency primitives of Golang - how to use and how not to", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Piyush_Verma_concurrency_primitives

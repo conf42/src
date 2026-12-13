@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=_QPC8f_B4EM
 
 In this talk, we will learn how to implement an application with only a frontend application. Through simple steps, we will demonstrate that we can implement complex applications without expensive backend solutions or competencies.
 
-## Key takeaways
-
-- We created this framework that's called crude, it's amigo backend for fast shipping application. We will talk about this today and we will try to use it in our real project. Follow us in this presentation for Discover what is good it and how we made it.
-
-- A modern app application is more complex because we have multiple component. We have multiple microservices. We can delegate the microservice development to one team or another team. But this new way of work bring with him some small issues. Who is impacted more from these small issues about the progress we have in web application?
-
-- We want with this library to accelerate the web development by reducing the amount of time we have in the back end part. We want to focus only on the business logic or write code for implementing what you need. With this small library you can do very very powerful teams.
-
-- Crude is a JavaScript library that can be used in every node JS runtime. In a low code cloudless environment can enable developer to create applications focusing on the front end. Can be used to manipulate existing data on a Mongo database easily and fast.
-
-- We want to add import from YamL and JSoN of configuration. We would like to add sports for many assets without creating an endpoint. We are open to suggestions from future implementation. Also contributions are open.
-
 ## How to cite this talk
 
 Daniele Fontani and Daniele Ciulli, "Frontend unchained: how to develop your APIs without a backend", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Daniele_Fontani_Daniele_Ciulli_frontend_unchained_develop_apis

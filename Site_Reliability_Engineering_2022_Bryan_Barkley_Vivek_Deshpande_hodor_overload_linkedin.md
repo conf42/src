@@ -12,22 +12,6 @@ As the name suggests, it is designed to detect service overloads from multiple p
 
 Hodor then maintains an optimal traffic level to prevent the service from reentering overload. All of this is done without manual tuning or specifying thresholds. In this talk, we will introduce Hodor, provide an overview of the framework, describe how it detects overloads, and how requests are dropped to provide relief.
 
-## Key takeaways
-
-- LinkedIn counts on Hodor to protect our microservices by detecting when our systems have become overloaded and providing relief. Hodor stands for holistic overload detection and overload remediation. What we'll be presenting here is all within the context of code running on the Java virtual machine.
-
-- When a service has saturated its usage of a given resource, we need to prevent oversaturation and degradation of that resource. These limits can be reached in different ways. The amount of traffic that needs to be dropped and the overall capacity can easily vary depending on the nature of these overloads.
-
-- The objective of CPU detector is to quickly and accurately detect CPU overloads. Background thread, known as the heartbeat thread, is scheduled to wake up every ten milliseconds. The algorithm flags an overload only when we have high confidence that a service is overloaded.
-
-- GC overload detector is to quickly and accurately detects increased garbage collection activity for applications with auto memory management like Java applications. Now let's move on to the next detector which focuses on memory bottlenecks.
-
-- The most effective way to limit the number of concurrent requests handled by a service is to reject some requests. When the load shedder drops requests, they're returned as five hundred and three s, and these can be retried on another healthy host if one is available. LinkedIn rolled out load shedding to hundreds of microservices.
-
--  adding overload detectors to our service has surfaced unexpected behavior that owners were generally not familiar with. We currently have over 100 success stories where Hodor engaged to protect a service and mitigate an issue to end with. I'm going to talk about some related work that integrates well with Hodor and some things that we have planned for the future.
-
-- First up is a project that has been integrated with Hodor and live for some amount of time. It's called traffic tiering, but it's also known as traffic prioritization or traffic shaping. We're working on correlating CPU or GCU overload signals with latency metrics and only dropping traffic when there's a clear degradation in performance.
-
 ## How to cite this talk
 
 Bryan Barkley and Vivek Deshpande, "Hodor: Detecting and addressing overload in LinkedIn microservices", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Bryan_Barkley_Vivek_Deshpande_hodor_overload_linkedin

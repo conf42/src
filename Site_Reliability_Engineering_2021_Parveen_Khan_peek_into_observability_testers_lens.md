@@ -22,18 +22,6 @@ Key takeaways
 * How does it help the team
 * How observability can support testing.
 
-## Key takeaways
-
-- Parveen Khan is a senior QA consultant at Thoughtworks based in London, UK. He will talk about a peek into observability from tester's lens. You can enable your DevOps for reliability with chaos native.
-
-- We are good drivers because we are making decisions based on risk. Our cars can drive much faster, but we just hold them back because we know it's bad to drive when there's no visibility. How about these planes all the time? They fly among the clouds, right?
-
-- Observability is a measure of how well the internal started of a system can be inferred from its external output. It means you can answer any questions about what's happening on the inside of the system. How can we get the data we need by adding an observable system?
-
-- If you're talking about distributed systems, we don't want to get into each different services and try to look at these logs. So rather than having, we should have them centralized at one place so it's easier.
-
-- Testers are really very curious explorers and great at asking questions. Trace is kind of like telling you a story which gives more low level details. Having access to these kind of tools allows the testers to look under the hood. It's not just about finding the information, but it could help us uncover understanding of our product.
-
 ## How to cite this talk
 
 Parveen Khan, "Peek into Observability from testers lens", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Parveen_Khan_peek_into_observability_testers_lens

@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=cU0oUbg5xsA
 
 Small, Secure & Fast: WebAssembly (Wasm) transforms distributed architectures, expanding from browsers to servers and the cloud. Learn how TinyGo and Spin create high-speed serverless apps, empowering Go developers for future-proven development. Explore serverless Wasm and stay ahead in software.
 
-## Key takeaways
-
-- Torsten is a cloud advocate with Fermion Technologies. In the upcoming 30 minutes we will take a look at what webassembly is, why it is so important, and then dive into the open source project spin. If you have any further questions, don't hesitate, just shoot me a mail after the talk.
-
-- Webassembly specifies a binary instruction format. Developers take or write code in any language that supports Webassembly. Runtimes are stack based virtual machines that can run our webassembly binaries. With webassembly we get near native performance, so apps are freaking fast.
-
-- Open source framework spin allows you to create new projects using different templates, to compile your code down to webassembly and to run apps locally. Instead of relying on core web assembly APIs, spin provides higher level APIs that make you more productive.
-
-- The spin SDK allows us to build more sophisticated apps. You can use all the goodness from the Go standard library, you can also bring in third party dependencies. We can create an encoder using JSON new encoder, and then use spin up to run the app.
-
-- A full fledged crud API is using a SqLite database to manage persisting items. The actual implementation for all the crud capabilities is encapsulated in the persistence model. We get better the dog mode which is active, full self driving capabilities and sentry mode as well.
-
-- Besides using spin cli to run your apps locally, you can also run those apps in Fermion Cloud. You can run it on Spincube which is an open source stack. Or if you want to go high density, then you can take Fermions platform for Kubernetes.
-
 ## How to cite this talk
 
 Thorsten Hans, "Go-ing Serverless with WebAssembly", Conf42 Golang 2024, April 25 2024. https://www.conf42.com/Golang_2024_Thorsten_Hans_serverless_webassembly

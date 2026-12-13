@@ -8,26 +8,6 @@ Video: https://www.youtube.com/watch?v=hzzA9HoTbBo
 
 Supply chain attacks are spreading like no other disease. This talk would be focused on the account takeover vulnerability of NPM packages of JS and prevention techniques and our scripts. - Includes research of scanning over 2.1 million packages for account takeover vulnerability (non-intrusive).
 
-## Key takeaways
-
-- Today we would be talking on supply chain attacks focused on NPM attacks and remediation of such supply chain attack vectors. Anything that is presented in this talk is not meant to be illegal, unethical or malicious in any way.
-
-- NPM packages are used by developers on a regular basis. There are maintainers of those packages who could push out updates. If the accounts of those maintainers get hacked, that NPM could get affected. Last year attacker was able to take over NPM library that had 6 million downloads.
-
-- NPM attacks vector on a global level so what we did, we did gather packages from different publicly available sources. Used our in house servers and made some scripting and did some research to find out how many of those packages are actually vulnerable. Now Hassan would come and he would present on how we did that and what we found out.
-
-- Danish, can you give me permissions so that I can share my screen? Yeah, sure. Now you can do that. 1 second. Amazing. Now let me sharing my screen so we can jump into the research.
-
-- Khan: This research was account takeover vulnerability. We used multiple technologies and multiple scripts to extract the email addresses from these NPM packages. From these packages we collected 6.7 million email addresses. When we start doing the reattribution we're going to attribute those domains with their email addresses and then we are finally going to identify vulnerable packages.
-
-- On average eleven email addresses are being used in a single NPM packages. If one domain gets expired and someone just claim it, then it's literally going to affect like 3000 plus packages. Hassan would be joining us in one or two minutes to continue with the remaining part.
-
-- We did not only research NPM. Yes, we also did a research for ruby gems as well. We scraped, we extracted the gems, and then we identified dependency confusion vulnerability on these gems. 16% of the gems were found out vulnerable at that time. How many other packages could be vulnerable right now?
-
-- So we have talked about the problem of account takeover and the vulnerability and dependency confusion. What are the solutions to these problems? MFA, MFA has been around for many, many times now. SBOM has been standing out into the market right now.
-
-- If anyone want to connect with us, they can just scan these QR codes. They can just come to our LinkedIn and ask any questions or just simply stay connected. Stay tuned for our upcoming research.
-
 ## How to cite this talk
 
 Danish Tariq and Hassan Khan Yusufzai, "Supply Chain Attacks: Focused on NPM attacks", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Danish_Tariq_Hassan_Khan_Yusufzai_supply_chain_npm_attacks

@@ -12,14 +12,6 @@ The ability to influence the SD-WAN based on microservice metadata adds even gre
 
 This talk will show how an SD-WAN controller, using Kubernetes configuration and state, can adapt the network for optimal application performance. The talk will provide a few use-cases showing what is possible today via custom tooling, as well as, go through possible future approaches.
 
-## Key takeaways
-
-- Cisco's Alberto Rodriguez Natal talks about how Kubernetes can drive SD one. SD one is a solution that allows you to build at one network in a software defined manner. The aim is to make SD one aware of Kuber netes applications and enable optimization.
-
-- Netops and DevOps are in charge of either the SD one, the NetOps team, or the Kubernetes infrastructure and the client applications on the DevOps side. How we can help these two teams to integrate better so that the network plus application perform much better.
-
-- What about a service mesh metadata? Is there anything we can do there? We believe that the answer is yes and we are trying to work on that front right now. So hopefully you should see some ideas flowing in the right direction soon.
-
 ## How to cite this talk
 
 Alberto Rodriguez-Natal, "Kubernetes drives SD-WAN", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Alberto_RodriguezNatal_kubernetes_sd_wan

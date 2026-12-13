@@ -10,20 +10,6 @@ In my session, I will show you some best practices I have discovered over the la
 In my modern approach, we utilize several open-source frameworks to maximize the best features of all. We often start with Apache NiFi as the orchestrator of streams flowing into Apache Pulsar. From there, we build streaming ETL with Apache Spark and enhance events with Pulsar Functions for ML and enrichment. We build continuous queries against our topics with Flink SQL. We will stream data into various data stores. We use Python for microservices as Functions and stand-alone apps.
 We use the best streaming tools for the current applications with FLiPN. https://www.flipn.app/
 
-## Key takeaways
-
-- Tim Spann talks on building modern data streams applications with Python. Pulsar in the middle is a hub to distribute your data wherever it needs to go. You can use a lot of different data processing and data query tools. If the application is small enough, you could do this by yourself.
-
-- Pulsar is a streaming tool that makes writing modern applications and using DevOps to put them into wherever environment you are using very easily. Over 560 continuous to the project out there, over 7000 people in the slack.
-
-- Pulsar is a great way to have your Python app talk to other apps, different systems or tools. It has support for different protocols. Recently there's been the addition for pulsar of a pulsar shell. Allows DevOps automation on the fly.
-
-- Pulsar is multi tenant, so I'm going to create a tenant for this application. Then I can create my topics. You could have millions of topics if you want here I could list them. Applications can be really simple. Full app available at the link below.
-
-- We have a free book out there for learning. Covers everything in pulsar. Scan that, get the full pDF. Or contact me through LinkedIn or through Twitter if it's still out there. Make it pretty easy.
-
-- Python app consuming data from a Raspberry PI, sending it to pulsar. Pretty straightforward, but makes for a nice way to do applications. Ask any questions to the different channels and I'll be very glad to get back to you.
-
 ## How to cite this talk
 
 Tim Spann, "Building Modern Data Streaming Apps with Python", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Tim_Spann_modern_data_streaming_apps

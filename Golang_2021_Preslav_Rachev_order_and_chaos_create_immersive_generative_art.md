@@ -14,24 +14,6 @@ Go’s syntax is easy enough that virtually anyone can learn it quickly. The lan
 
 I am hoping that my talk will give the audience a new perspective about their favorite language, and the chance to discover an artistic side they did not know thy possessed.
 
-## Key takeaways
-
-- Prasav will talk about a different side of the could language. The talk will hopefully inspire you to search for the artist within yourselves. It's a story about finding new sources of inspiration, about picking up the goal language later in my career, and last but not least, about rediscovering the joy of programming through the language.
-
--  processing took the basics of Java, but it really simplified them. Many of the processing works would occupy just a single file. Has so hooked up on the simplistic nature of the language that he started using it for other things. But how does generative art really relate?
-
-- Generative art is a balance between procedure and randomness. It's the result of simple steps multiplied many times over a complex organism. A lot of this actually applies to go, doesn't it?
-
-- As is usual for the go language, you're provided with only a bare set of basics. This allows for other libraries to build up on those basics. One of the most widely used libraries when it comes to drawing 2d graphics in Go is called GG.
-
-- Webassembly can be useful in producing graphics generators for the web. Genetic algorithms will definitely be one of my sources for future content for expansions of the book. Third one is a book recommendation for people wanting to start with graphics engineering programming.
-
-- The next portion of this talk will be a demo session in which I'm going to show one of my early sketches. In parallel I wanted to demonstrate how go applications can be compiled to webassembly and drive interactive applications on the web.
-
-- In generative art, we source random images from the Internet. On every iteration, we call the sketch update, the sketches update method. It's essentially a bunch of iterations on top of simple steps. Here's a sample output of the sketch.
-
-- The sketch is based on a concept called Perla Noise. It will imitate randomly scattered brushes. I'm looking forward to seeing more and more people taking the goal language for a spin.
-
 ## How to cite this talk
 
 Preslav Rachev, "Between Order and Chaos: Creating Immersive Generative Art With Go", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Preslav_Rachev_order_and_chaos_create_immersive_generative_art

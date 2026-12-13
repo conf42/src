@@ -10,20 +10,6 @@ SREs main task is to keep the operations up and running. An SRE dealing with Kub
 
 In this talk we will go through techniques to measure and improve resilience of Kubernetes platforms in a Cloud-Native way.
 
-## Key takeaways
-
-- Judy Nino talks about security chaos engineering with some considerations for game days when the experiments are cyberattacks now. Culture inspired by example by samurai. Japanese always recovered from adversity. If we want to face security cyber attacks, we should develop skills such as discipline, precision, attention to details and the resilience.
-
-- Cyberattacks can be defined as unanticipated and catastrophic incidents. They happen on production and can take the system down. Chaos engineering is focused on making systems more reliable and secure. Security incident management could be useful here.
-
-- We should build a culture based on security and reliability. Chaos engineering is the discipline of experiments failures in production. Security chaos engineering addresses a number of gaps in contemporary security methodologies. We need a new approach to keep pace with the evolving world of attacks.
-
-- Chaos game days are based on game days. For game days they sre an interactive team based learning exercise. The goal is to practice how your team or your supporting system team deal with the real world turbulence conditions. Human factors in cybersecurity are perhaps the biggest challenge when building an effective threat prevention strategy.
-
-- Erica is a company specialized on security case engineering continuous verification. Continuous verification is a game changer for complex software system management and complex attacks. The adoption of security chaos engineering principles across organizations is an open challenge.
-
-- It's really important to consider human factor when you are trying to experiment with security in your systems. Here are some books can be useful if you want to start with security chaos engineering. Don't fear failure in gate attempts. It is glorious even to fail. One single vulnerability is all an attacker needs.
-
 ## How to cite this talk
 
 Yury Nino, "Security Chaos Engineering: Considerations for Gamedays when the Experiments are Cyberattacks", Conf42 Site Reliability Engineering 2020, August 27 2020. https://www.conf42.com/Site_Reliability_Engineering_2020_Yury_Nino_security_chaos_engineering_gamedays__experiments__cybera

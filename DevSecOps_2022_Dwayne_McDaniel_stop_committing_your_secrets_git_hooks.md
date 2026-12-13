@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=PmZdsGJdKXg
 
 Committing secrets is a huge problem.  By the time GitHub, or other services, scans for secrets, it is far too late.  The best way to not push secrets is to never commit them.  Git provides a clean path for this and this talk will walk you through making Git your ally in keeping secrets safe.
 
-## Key takeaways
-
-- Dwayne: Stop committing your secrets. Get hooks to the rescue here at Comp 42 death sec ops 2022. I work for a company called GitGuardian. We are a security platform mostly concerned with secret detection, secret sprawl detection and remediation.
-
-- In 2021 we found over 6 million keys or credentials secrets just laying in public repos. About three out of every thousand commits contain something that shouldn't probably be in there. If you touch the software development lifecycle, you are responsible for making sure your secrets don't end up in the wrong place.
-
--  AWS labs has git secrets. It lets you triple check before you make the commit. Shuffle hog is an open source framework. All of them are straightforward to do. Pre commit hook setup is the only one that threw a little bit tricky at me.
-
 ## How to cite this talk
 
 Dwayne McDaniel, "Stop Committing Your Secrets - Git Hooks To The Rescue!", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Dwayne_McDaniel_stop_committing_your_secrets_git_hooks

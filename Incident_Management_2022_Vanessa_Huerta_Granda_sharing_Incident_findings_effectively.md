@@ -17,22 +17,6 @@ This talk is meant for anyone who is involved in incidents in any way: responder
 
 Throughout this talk I will give an overview of why sharing matters and go deep through the different ways that we can share incident learnings depending on your needs and audiences as well as provide examples with the hope that folks are able to start applying these forms of communication in their own orgs. Furthermore, I want folks who watch this talk to leave with a sense that change can happen and that we aren’t meant to keep repeating the same problems over and over again.
 
-## Key takeaways
-
-- We started focusing on not only learning from our incidents, but telling others about them. And then something magical happened. Folks started listening, and they engaged with what we were talking about. Little by little, our recommendations were making it into the quarterly plans.
-
-- Vanessa Huerta Granda talks about sharing incident findings effectively. She believes learning from incidents is the key that can help software organizations improve how we do our work. She wants to make this work more attainable and sustainable to the everyday engineering.
-
-- Last year, Jelly released a guide on how to learn from incidents. The guide explains that your work should not be completed to be filed. It should be completed so it can be read and shared across the business. Sharing timely information is also sort of marketing for the work that we do.
-
-- So going back to incidents who arent the different audiences. Within these different audiences, folks can have different purposes for wanting or needing to see the learnings from an incident. The way that you share the information with them will be different.
-
-- With all of this in mind, let's take a look at the different formats in which you can share the information. We want to make it easy for people to share their learnings. So you'll see how we do that in the next few slides.
-
-- The report is focused on telling the bigger story of what happened. The abstract is your incidents elevator pitch. The next format is to share a recording of the actual review call. Finally, a weekly update consists of all the incidents that were analyzed that week.
-
-- When it comes to incidents, I'm a fan of focusing on learning rather than having a post mortem that then becomes an action steps factory. The difference between this and an action item factory is that you're giving yourself and other folks the time to truly understand the learnings.
-
 ## How to cite this talk
 
 Vanessa Huerta Granda, "One more step in Learning from Incidents: Sharing incident findings effectively", Conf42 Incident Management 2022, September 29 2022. https://www.conf42.com/Incident_Management_2022_Vanessa_Huerta_Granda_sharing_Incident_findings_effectively

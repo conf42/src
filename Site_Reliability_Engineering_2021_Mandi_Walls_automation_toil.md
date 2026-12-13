@@ -16,26 +16,6 @@ In this talk, we’ll cover some things to keep in mind when you’re building o
 
 Build automation that works for you and gives you your time back!
 
-## Key takeaways
-
-- Mandi Walls is a DevOps advocate at Pagerduty. You can enable your DevOps for reliability with chaos native. Create your free account at Chaos native. Reach out to Mandi at any time on pagerduty, our Twitch handle.
-
-- Automation is a key component in the management of complex real time systems. To get work done and to do it right, teams rely on automation for their common tasks. Automation can take different forms. After reducing toil, we'll talk about what toil actually is.
-
-- Toil is the repetitive tactical work that increases linearly as the size of the environment increases. Leaving it neglected will definitely impact user experience sooner or later. Speed curbing mistakes, reducing toil might be some of our goals for things we are targeting for automation manual processes.
-
-- In your future, you spend most of your time refactoring your automation. Smoothing out the tasks required to get basic tasks done leaves more time for doing all the fun stuff. Instead of running manual processes, you'll be performing more value tasks on a daily basis.
-
-- Having fully automated environments can hinder skill development for junior engineers. Maintaining the automation tools for a service is part of maintaining that service itself. Learning how to maintain and test the automation and run folks is a key way to help your new team members learn about the services.
-
-- There's a wide variety of tools and platforms available to help you automate workflows across all kinds of options and ecosystems. Here's a list of requirements for good automation. We want our automation to be testable, flexible and repeatable.
-
-- Idempotency is the property of certain operations whereby they can be applied multiple times without changing the result beyond the initial application. For tasks that you want to automate, you're not going to have a human there. You'll want to add some check to your automation to determine if the change needs to be made in the first place.
-
-- You want to automate the tasks you do most often or the ones that take the most time. How comfortable your team is with any of these things being automation definitely varies. What tasks still exist in your environment that could be automated?
-
-- Rundeck is an automation tool for production teams. Can combine with pagerduty for auto remediation of issues before they become incidents. Allows teams to securely perform tasks in production and then delegate things to other teams.
-
 ## How to cite this talk
 
 Mandi Walls, "Improve Your Automation to Reduce Toil", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Mandi_Walls_automation_toil

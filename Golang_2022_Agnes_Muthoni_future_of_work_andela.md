@@ -14,14 +14,6 @@ For technologists, establishing a career path can be a difficult process. Gainin
 
 Unlock your potential with Andela - the future of meaningful, sustainable work.
 
-## Key takeaways
-
-- Andela has matched thousands of technologists across the globe to their next career adventure. Now the future of work is yours to create. Anytime, anywhere. The world is at your fingertips.
-
-- Andela is a global talent marketplace that helps companies build remote engineering teams faster. We help companies like GitHub, Goldman Sachs and Cloudfair connect with vetted remote engineers across different markets. Andela's vision of the future of work from when we were founded is now a more obvious reality.
-
-- Andela's focus is centered on helping clients find experienced software engineers. With 175,000 technologists in our community and a successful placement rate of 96%. Remote first is changing the way we work and opening up opportunities for developers in emerging markets to enter global talent marketplace.
-
 ## How to cite this talk
 
 Agnes Muthoni, "Andela: Bringing the future of work to life", Conf42 Golang 2022, March 31 2022. https://www.conf42.com/Golang_2022_Agnes_Muthoni_future_of_work_andela

@@ -12,18 +12,6 @@ In this talk I will try to show how to start Golang Development with production 
 
 On each section, there will be a mapping from other languages to have better insight.
 
-## Key takeaways
-
-- Hussain Hussain: In this session I will try to provide some best practices about Golang in theory. With Go modules you can implement modular applications plus you can manage your dependencies. At the end we will see how to build an artifact out of these Golang projects to be used inside CI and CD platforms.
-
-- There is no for each function in Golang, but you can simulate it. In golden if you define something but not use it, the compiler will start to complain about it. If you need mock related operations, you can use mockery which is a third party library. You can also use Golang mock in your system.
-
-- Golang has built in tools to generate artifacts based on our distribution. You need to know how much part of your code base production code is covered by best. When you provide dash cover profile and some file, it will put the report in this file. Let's have a look a couple of demo by using these theoretical informations.
-
-- What about functions? Let's switch to functions. Here I define another directory functions. What about testing? In my functions package I am creating a file called functions test. If sum is not equal to parameter expected, then you can say t error f. And what about coverage? Just select this one and run with coverage.
-
-- Let's try to build an artifact. In my case this will be, let's say the conf 42. When you do a build operation, you will see binary will be generated. What about using this one in the containerization? Build a docker image and then generate something.
-
 ## How to cite this talk
 
 Huseyin Babal, "Ultimate Guide to Golang Development for Beginners", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Huseyin_Babal_development_for_beginners

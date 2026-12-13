@@ -13,22 +13,6 @@ As an IBM Qiskit Advocate, and the Software Head at Quantum Solutions Launchpad,
 
 By attending this talk, you will become part of a forward-thinking community of executives driving innovation through quantum computing. Together, let's leverage this emerging technology to shape the future and unlock new possibilities.
 
-## Key takeaways
-
-- This session is ideal for executives with little to maybe no technical background and who are extremely interested in learning more about quantum computing. Vardaan Sahgal is the software head at Womanium. Womanium is a nonprofit organization based out of Washington, DC, US. The main aim of this presentation is towards a nontechnical audience.
-
-- As of this year, more than $36 billion of public funding has been allocated towards the research and innovation of quantum technologies across the globe. 97% of the industry executives already believe that quantum computing is bound to disrupt the industries in the very near future.
-
-- The next question should be essentially, what is quantum computing? I would like to introduce quantum computing in a much more, I would say, easier manner for you guys. What are the tangible benefits which my business or my organization could avail from quantum computing.
-
--  quantum computing can outperform classical computers. But is it going to replace our loving old classical computers? Every major industry is bound to get affected in some way or the other by quantum computing. But we are still a long way behind getting a realistic quantum advantage.
-
-- One of the most promising applications, like I have time and again, is organizations. Companies could use quantum computing to potentially optimize the delivery routes and reduce the traffic and transportation cost. This change in various industries could impact most of the industries we know of today.
-
-- Financial institutions could also use quantum computing to optimize their portfolio management systems and manage their risk analysis. But this comes with the risk of disrupting the existing communication and encryption protocols. Womanium offers an executive education course to make you industry ready for the quantum revolutionizing.
-
-- The quantum solutions launchpad provides full stack quantum solutions to get you started on building your first quantum project. With the launchpad, you get access to a truly global remote quantum workforce. If you're interested in any of these programs, get in touch with me ASAP.
-
 ## How to cite this talk
 
 Vardaan Sahgal, "Empowering Executives to Embrace Quantum Computing", Conf42 Quantum Computing 2023, June 29 2023. https://www.conf42.com/Quantum_Computing_2023_Vardaan_Sahgal_empowering_executives

@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=XQvSwJetf54
 
 Observability is the market buzzword, and every organization using monitoring tools wants to have an observability stack in place. Setting up the tools is only one part of the stack, but using it right is still a mystery to many, which is the primary goal of this talk.
 
-## Key takeaways
-
-- Con 42, observability 2024, the online conference about observability. Swapnil: What is the difference between monitoring the current state of observability and what it can be. Why do we need observability when we have monitoring when we get the data that we need?
-
--  observability is defined as the ability to determine a system's internal state by examining its outputs. First thing that people want to do based on this data is visualization. Challenges include the increasing complexity of software systems and cost of observability.
-
-- All the new applications, all the new infrastructure that we are adding needs to be designed for observability. This has helped into faster issue resolutions for us, because we are able to correlate the data. You can do a predictive maintenance of your system or infrastructure based on the data that you consume.
-
 ## How to cite this talk
 
 Swapnil Kulkarni, "Observability, what it is & what it can be!", Conf42 Observability 2024, June 13 2024. https://www.conf42.com/Observability_2024_Swapnil_Kulkarni_observability_what_be

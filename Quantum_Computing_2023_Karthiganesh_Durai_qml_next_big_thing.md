@@ -12,10 +12,6 @@ QML is providing techniques like QSVM, QNN, Quanvolutional NN, QTL.
 
 Thus the application of QML is helping the Quantum computing professionals to build Quantum computing solutions.
 
-## Key takeaways
-
-- Quantum machine learning is a research area that explores the interplay of ideas from quantum computing and machine learning. QML is becoming a base building block for many scientific solutions on built on quantum computing. There may be more framework or software tools available to build QML systems.
-
 ## How to cite this talk
 
 Karthiganesh Durai, "QML - The next big thing", Conf42 Quantum Computing 2023, June 29 2023. https://www.conf42.com/Quantum_Computing_2023_Karthiganesh_Durai_qml_next_big_thing

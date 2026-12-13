@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=PqE11hbWs6Q
 
 Here’s the sobering reality: Across the Internet of Things (IoT), security has been overlooked. An amazing 1.51 billion IoT devices were breached in the first 6 months of 2021, an increase from 639 million in the same time period in 2020. With the anticipated number of connected devices worldwide predicted to reach 50B by 2030, there is still a lot that needs to be done to ensure that these devices are protected from attacks, this includes ensuring the security of your connected devices and data lives up to the promise you make to your customers. The impact of your devices being compromised is a big one and can often be ignored until it is too late.
 
-## Key takeaways
-
-- Jonathan Williams is in the product manager team within the IoT and wireless business unit at Twilio. He talks about the challenges around overcoming IoT security threats from the start. We also power connectivity for millions of devices across the Internet of Things.
-
-- An amazing 1.51 billion IoT devices were breached in the first six months of 2021. With the anticipated number of connected devices worldwide predicted to reach 50 billion by 2030, there is still a lot that needs to be done to ensure that these devices are protected. Security must be considered as a necessary system component within your device or system architecture.
-
-- Microsoft identifies seven properties that they think must be shared by all highly secure network connected devices. These include a hardware based route of trust, in depth compartmentalization of code, certificate based authentication, renewable security and built in failure reporting. Other things that we should consider necessary for a secure device implementation include secure boot and secure factory provisioning.
-
 ## How to cite this talk
 
 Jonathan Williams, "Overcoming IoT Security Threats from the Start", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Jonathan_Williams_IoT_Security_Threats

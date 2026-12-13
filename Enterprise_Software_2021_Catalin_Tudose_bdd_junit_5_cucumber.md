@@ -8,22 +8,6 @@ Video: https://www.youtube.com/watch?v=6KXGJKx4WcM
 
 This presentation will demonstrate the principles, practice, and benefits of Behavior Driven Development (BDD). We'll show how to develop software that addresses the business needs and that follows the behavior of the end user: not only doing the things right, but also doing the right thing.
 
-## Key takeaways
-
-- Catalin Tudose: Developing Java applications with cucumber. You are going to find out how to use cucumber, a behavior driven development framework. This talk is also related to automated testing in Java.
-
--  behavior driven development is a developing technique that is based on BDD. It is a methodology of developing it solutions that directly satisfy business requirements. In this demonstration, we will show how the application looks like using junit five and cucumber.
-
-- When is the keyword here and some consequences are expected. It is time to introduce cucumber as behavior driven development framework. This is the first cucumber project that we introduce.
-
-- Gerkin is the language used by the cucumber framework in order to describe the features and the scenarios. All these scenarios and the features are written here in a specialized file called a feature file. In order to execute such a test, I needed to add this cucumber test.
-
-- The cucumber plugin for intellij allows you to directly execute feature files. You can immediately get feedback about the scenarios and steps to be executed. Can you write more complicated tests? Can we write some tests that need some input for their methods?
-
-- The company follows a bonus policy depending on the passenger type and on the mileage. The scenarios for these parameterized features are known in cucumber as scenario outlines. These scenarios were transposed into methods. There is one to one correspondence between the columns and the parameters from here.
-
-- The demonstration introduced the BDD concept and the core cucumber facilities. Of course, there are more features and more capabilities of cucumber that are waiting to be discovered. See you in the next presentation.
-
 ## How to cite this talk
 
 Catalin Tudose, "BDD with JUnit 5 and Cucumber", Conf42 Enterprise Software 2021, March 25 2021. https://www.conf42.com/Enterprise_Software_2021_Catalin_Tudose_bdd_junit_5_cucumber

@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=Hf5uAk8V_vY
 
 Azure Landing Zone should be a mandate in any organization's Cloud Program. It exemplifies design principles to launch a Cloud environment to drive business while adhering to best practices of security and governance. This talk provides guidance on implementing Landing Zone at the enterprise level.
 
-## Key takeaways
-
-- Only a third of enterprises are realizing their current ambitions. Cloud Reduction Framework is a comprehensive lifecycle framework to guide organizations to success in their cloud journey. The best practices aid organization in aligning technical strategies with the business value.
-
-- Azure learning zone delivers an environment that adheres to key principles across eight design areas. Azure billing and entertainent is a first design area and deals with the top two levels of alignment. For the last design area, platform automation and DevOps the cloud platform team drives automation.
-
-- There are actually two types of landing zone. Platform landing zone centralizes the shared services. Application Landing zone is where subscriptions for application workloads reside. To take the conceptual architecture of Azure landing zone to reality, Microsoft provides accelerators.
-
-- For the landing zone, the execution has been done how the landscape looks like. Notice the four high level management groups, platform, application decommission and sandbox. The subject of cloud reduction framework and azure landing zone on an enterprise scale is an expensive topic.
-
 ## How to cite this talk
 
 Atif Siddiqui, "Enterprise flight off Azure Landing Zone", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Atif_Siddiqui_enterprise_flight_azure

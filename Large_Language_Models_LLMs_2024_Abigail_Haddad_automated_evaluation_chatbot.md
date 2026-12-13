@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=OikG1kjbvP0
 
 Retrieval Augmented Generation (RAG) chatbots and other generative tools that you want to build out for narrow use cases are software and can be tested like software. In this talk, I’ll discuss how to write automated evaluations of your tools by using LLMs to assess your LLM.
 
-## Key takeaways
-
-- Last year, I spent part of a weekend making a little demo for a retrieval augmented generation. This is a chatbot that uses an LLM to answer questions about a specific set of documents. I couldn't rate its lack of usability because I didn't have an evaluation strategy. But now I've been working on LLM model evals.
-
-- Why do we ever automate testing? We automate testing because you're going to break things. But in the context of your LLM tools specifically, we also automate testing. The more your tool is doing, the less feasible it becomes to test things manually.
-
-- We test to make sure that our tools are doing what we want them to do. With generative AI, like with a chatbot, we're not talking about a classification model. How can we assess that? There are a few options which I'll go through.
-
-- You can write a specific test for what you're looking for and let your LLM or an LLM do your evaluation for you. It's not a substitute for doing user testing, but it can complement it. You're also going to want more flexible testing that can be done on the fly with new questions.
-
 ## How to cite this talk
 
 Abigail Haddad, "Automated Evaluation for your RAG Chatbot or Other Generative Tool", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Abigail_Haddad_automated_evaluation_chatbot

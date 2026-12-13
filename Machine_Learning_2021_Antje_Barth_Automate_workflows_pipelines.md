@@ -10,26 +10,6 @@ Developing high-quality machine learning models involve many steps. We typically
 
 In this session, I show you how to create, automate, and manage machine learning workflows using Amazon SageMaker Pipelines. We will create a reusable NLP model training pipeline to prepare data, store the features in a feature store, fine-tune a BERT model, and deploy the model into production if it passes our defined quality metrics.
 
-## Key takeaways
-
-- In this session I will discuss how you can take your data science and machine learning projects from idea to production by automating your machine learning workflows with pipelines. While most of the time we tend to focus on the technology, people and process are equally, if not more important.
-
-- Today we often still manually build and manage individual models. We also execute each step in the model development workflow individually. A limited cross team collaboration could lead to limited visibility and transparency. We can also look at automating tasks in each step.
-
-- Amazon Sagemaker is a fully managed service that helps you build, train, tune, and deploy your machine learning models. This demo shows how you can leverage Amazon Sagemaker pipelines to automate the individual steps of building a machine learning model.
-
-- All right, and with that I can define the official step as part of my pipeline. Now let's move on to the second steps, which is fine tuning the model with the help of a sagemaker training job. If you're interested in seeing how to do this, in particular, how to use this pretrained hugging phase model and then just fine tune it to the data.
-
-- I'm using a built in Tensorflow estimator with Sagemaker, which has optimizations to run TensorFlow on AWS. One more step actually, that I'm coding to do is activating step caching with steps caching. This will help you accelerate and run the different executions more efficient.
-
-- A sagemaker pipeline can be used to train and validate models. It can also prepare the model for deployment later. One nice thing is that you can set a model approval status. This demo shows how to do this.
-
-- In the second phase, we could automatically run pipelines and include automated quality gates. Only models that fall into acceptable performance metrics get registered in the model registry and approved for deployment. Another trigger to rerun a model training and deployment pipeline could be code changes.
-
-- Pipelines runs Sagemaker projects helps you to set up all of the automation needed in the AWS account to build a continuous integration, continuous deployed workflow. Let me walk you through the steps here.
-
-- All right, so let me show you how this automation works. Projects integrate with the developer tools and has this automation built in. This template is also set up to have a two phase deployed. Phase one is deploying in a staging environment, and second stage is deploying into a production environment.
-
 ## How to cite this talk
 
 Antje Barth, "From idea to production: Automate your machine learning workflows with pipelines", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Antje_Barth_Automate_workflows_pipelines

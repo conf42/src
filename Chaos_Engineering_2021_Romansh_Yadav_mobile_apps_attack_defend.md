@@ -10,22 +10,6 @@ The talk aims to teach attendees Android & iOS application security from basic l
 ​
 I will cover architecture, file system, security model, application components, OWASP mobile top 10, Mitigation, toolset, frameworks, techniques used to identify, analyse and exploit vulnerabilities.
 
-## Key takeaways
-
--  Romansh Yadav will talk about Android introduction and basic. We will also touch Android components, application components and security issue in Android. And in the last we will touch defensive tool and techniques for Android.
-
-- You can download directly mobile access. It will come up with all the tools that require for Android and as well as iOS pen testing. If you face any problem then please message me. We have only 40 minutes to complete this session.
-
-- There are two types of mobile pen testing approach. First, static pen testing and then dynamic pen testing. Reverse engineering is a process where we try to extract the code from APK. First job should be like understanding the Android manifest file.
-
-- App can be searched by username, password or any API key. We have to recompile the app and resign it before we can install it inside the emulator. We need to sign the APK with any Java signer. We can easily change the name of the app.
-
-- There are so many vulnerabilities lists that this application will cover. Why just write some test cases in this application. It will be very helpful and it will be a very learning experience.
-
-- Frida is a world class dynamic distribution toolkit. You can do so many things with frida even if your device is not rooted. Without even rooted your device you can use the Freeda gadgets library and then you can do runtime manipulation.
-
-- So I will show you how to intercept the traffic. And I can found access controlled vulnerability, idol token related vulnerability. So guys, try each and every vulnerability, try to understand and try to replicate these. If you face any problem, then you guys can reach out to me anytime.
-
 ## How to cite this talk
 
 Romansh Yadav, "Attacking/Defending Mobile Apps Training", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Romansh_Yadav_mobile_apps_attack_defend

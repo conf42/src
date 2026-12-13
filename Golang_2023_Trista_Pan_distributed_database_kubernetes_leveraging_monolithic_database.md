@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=ueeS2C9d93k
 
 This talk will provide you with an example case that demonstrates how to deploy ShardingSphere-Operator, create a sharding table using DistSQL (Distributed SQL), and test the Scaling and high availability (HA) of your new ShardingSphere-Proxy cluster.
 
-## Key takeaways
-
-- Jess Japan is the co founder and the CTO of Sophia ex. It's around the distributed database and around the cloud databases. Today's talk will give the introduction about the database, especially distributed database is on Kubernetes and how to solve such issues.
-
-- Last one we will talk about the Kubernetes and databases and also about the distributed database architecture. Solution can help you manage the tremendous data stored in your existing Postgres or MySQL SQL. If I have time I will give a demo show to introduce them step by step.
-
-- Cofounder CTO: How to make existing monolithic databases become the distributed one. Kubernetes was born for the stateless application or services. It can help us to automating our deployment, sharding and management for all the container application. Today we will focus on the difference between status services and stable services.
-
-- Today I want to give another solution about how to leverage your existing postgreSQl databases and put them into the Kubernetes. The distributed database system is made of two parts, two important elements. We can upgrade your favorite existing Postgres or MySQL databases to make it become a distributed one.
-
--  Apache Sharding Sophia is an open source project. Transfer any monolithic databases into a distributed one. Also provide more grateful features like I introduced before, rewrite it and auto scaling. Today I will use this sharding Sophia proxy to help you do this demo show.
-
-- Sharding Sophia on cloud is a ripple to provide the helm chart operators to help you automatically skill in, skill out and deploy this database cluster. When you use sharding Sophia proxy, actually you are using the distributed database system. Your computing nodes can directly visit your databases on the Kubernetes.
-
 ## How to cite this talk
 
 Trista Pan, "Create the distributed database on Kubernetes leveraging your existing monolithic database", Conf42 Golang 2023, April 20 2023. https://www.conf42.com/Golang_2023_Trista_Pan_distributed_database_kubernetes_leveraging_monolithic_database

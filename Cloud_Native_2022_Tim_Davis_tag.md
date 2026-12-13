@@ -10,14 +10,6 @@ This talk is about all of the benefits of resource tagging. There are so many us
 
 We will break down a lot of the uses, some tools to help make the job easier, and answer any questions you may have.
 
-## Key takeaways
-
-- Tim Davis is a DevOps advocate with M Zero. The overall arch of his career has been on the infrastructure side. He says you're not just delivering infrastructure for the sake of infrastructure, you're delivering it for the application that runs the business.
-
-- A tag is a tiny piece of metadata that is attached to a cloud resource that can help you filter when you're searching for stuff. If you're utilizing tagging, it's a lot easier to run, more complex, easier to view, and better to understand financial reports. Getting organized is a big part of DevOps.
-
-- Automating tagging these days is pretty easy, especially if you're using infrastructure as code, like terraform. Utilizing this tiny little tag thing could end up saving yourself a ton of time. Remember, work hard today to be super lazy tomorrow.
-
 ## How to cite this talk
 
 Tim Davis, "Tag! You're it!", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Tim_Davis_tag

@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=vBDkhEA-Lfs
 
 Want to learn how to build command-line interface (CLI) apps using Go? Join this talk to discover the basics of CLI development and advanced techniques for creating powerful, efficient, and user-friendly CLI apps using Go.
 
-## Key takeaways
-
-- Abhisek Pattnaik is a full stack software engineer at Impulses. He will provide the introduction to CLI app development. We will learn how to parse various types of data from the CLI arguments. Finally use all the knowledge we gained to build a CLI application to generate random data.
-
-- Go has a rich set of libraries for various tasks such as manipulating text files and data. It also has built in and third party module support for parsing commandline arguments and build CLI applications. Why do we choose go for building CLI apps? It makes it easy to build and it is fast.
-
-- Using the VAR method, we define the JSON input flag. We provide the input file as a pointer and then define the set method. Here we extract the JSON, read the JSON file and then parse the JSON. Let's see how things are implemented internally.
-
-- We can use go fake it faker library which generates various types of valid random data. We can also generate data using custom functions using the faker API. Let's see how we can embed data in the CLI app so that we can generate this embedded data later after the build based on command line flags.
-
-- We will use this to generate XML file output with random data. We will have the CLI flags for specifying the output directory and the name of the XML file. Here we also output the embedded schema file along with the XML.
-
 ## How to cite this talk
 
 Abhisek Pattnaik, "Building CLI apps using Go", Conf42 Golang 2023, April 20 2023. https://www.conf42.com/Golang_2023_Abhisek_Pattnaik_building_cli_apps

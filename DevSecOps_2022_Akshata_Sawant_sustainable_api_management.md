@@ -11,22 +11,6 @@ Are you a developer or an architect who’s curious about managing and securing 
 With an increase in the number of APIs, it complexities associated with managing the APIs increase proportionally. We need a sustainable solution to manage our entire API lifecycle efficiently. We can achieve this with the help of MuleSoft’s Universal API management. In this session, we shall learn more about Universal API management and how to manage, secure, and govern the APIs effectively throughout the lifecycle
 By the end of the presentation, you’ll have a fair idea about API Management and how to protect your API ecosystems
 
-## Key takeaways
-
-- Today in this session were mainly going to learn about sustainable API management. I'm currently working as a developer advocate at Mulesoft. Recently published a book named Newsop for Salesforce developers which is currently available on Amazon.
-
-- Today were mainly going to discuss about sustainable API management. Using universal API management, you can achieve sustainability across the entire API lifecycle. We'll also see that along with a quick demo using different developer personas.
-
-- Maxi wants to build her new APIs from the scratch and her organization is insisting on using the design first approach. She wants to implement and test these APIs as well. Using anypoint platform, universal API management, and also keeping sustainability on mind.
-
-- Using the design center, a developer can design her rest API or an asynchronous API. She can also have a guided approach which will help her throughout the process. Once she's done developing her API, she can publish it to exchange.
-
-- In exchange we have large number of templates which are provided by mulesoft. Can also use them as a case to speed up youll development if you don't want to build something from scratch. Can manage all the APIs using the anypoint Flex gateway.
-
-- The flex gateway is the fastest gateway. You can manage your API instance from using the Flex gateway. It's fast, because it's lightweight and it's super easy to configure as well. We have also seen Flexgateware using which we can manage our APIs and application on different platforms.
-
-- Mulesoft is working to make the APIs more reusable and available across different communities, both internal and external. Using the universal API managing and endpoint platform, Mulesoft can achieve sustainability. What are the next steps?
-
 ## How to cite this talk
 
 Akshata Sawant, "Sustainable API Management", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Akshata_Sawant_sustainable_api_management

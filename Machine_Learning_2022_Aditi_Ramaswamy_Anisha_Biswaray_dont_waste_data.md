@@ -10,14 +10,6 @@ Amassing large amounts of data is in the very nature of most tech companies. How
 
 The real waste, as Anisha and I discovered, lies in ignoring this data. Through using our large body of historical data and implementing a simple random forest regression, we were able to discover a method of routing Lob mailpieces which, as time will tell, could have a significant impact on our mail delivery timings.
 
-## Key takeaways
-
-- L lob. com has databases of information on the mail pieces we send. The company has conducted very little analysis on this data using machine learning tools. Sometimes it takes creative thinking and data analysis to unearth surprising improvements.
-
-- The USPS mail distribution network splits nearly 42,000 destination zip codes in the US. Millions of mail pieces move through these systems every day. Each mail piece can generate up to 105 different operations codes. The analysis focused on the mail entry and exit signals.
-
-- The project was finished in a matter of two days during a work hackathon. It takes into account historical data in a way our current routing algorithm does not. A company doesn't need to have an ML focus to make breakthroughs using machine learning tools.
-
 ## How to cite this talk
 
 Aditi Ramaswamy and Anisha Biswaray, "Don't Waste Data", Conf42 Machine Learning 2022, May 19 2022. https://www.conf42.com/Machine_Learning_2022_Aditi_Ramaswamy_Anisha_Biswaray_dont_waste_data

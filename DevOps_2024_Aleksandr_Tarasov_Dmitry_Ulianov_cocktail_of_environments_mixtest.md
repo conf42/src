@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=wNZB2QYASl0
 
 Why keep testing and development environments apart when they can seamlessly coexist? Push the boundaries and dive into innovative cloud organization, assess its merits, and understand the implications of a unified approach
 
-## Key takeaways
-
-- Alex Aleksandr Tarasov and Dmitry Ulianov Dima talk about cocktail of environments. They discuss how to mix dev and test and stay alive. When you have hundreds of microservices, it's hard to keep it stable.
-
-- Service mesh is a way to test release candidates and branch versions of developer in a cold chain. Other solutions include advanced mock or fake and get rid of external service dependency. Both are good and have their own advantages.
-
-- The main question here is who should process a message. We can use the same approach as we did for request routing. We need to create several subscriptions. To solve these issues, we need some common library that will do context propagation and message skip logic.
-
-- Let's switch to data isolation. What we cannot use, for example, one database for all our versions of services, like let's developers use the same database. We have another solution when we use separate database per branch. Looks quite good, but obviously there are some potential issues.
-
-- I think that's all. If you have any questions, you can reach us out on the social networks. Happy to answer on your questions. Thanks for joining.
-
 ## How to cite this talk
 
 Aleksandr Tarasov and Dmitry Ulianov, "Cocktail of Environments: How to Mix Test and Development Environments and Stay Alive", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Aleksandr_Tarasov_Dmitry_Ulianov_cocktail_of_environments_mixtest

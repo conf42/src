@@ -10,20 +10,6 @@ This presentation is based on my master's thesis in the field of mathematics edu
 
 Therefore, the idea is to pass on these lessons so that other educators can try to implement different experiences in their classes.
 
-## Key takeaways
-
--  Jeronimo Medina Madruga will talk about how to use Python to create better math lessons. This talk will be light hearted, it won't be very technical. If you want to go deeper in some of the topics you may contact me.
-
-- The beauty of mathematics lies first and foremost in its ability to act as a practical tool to make sense of our complex world. We need more than ever to have students that are really good with the technical side, with math, with technology. But we need to improve the quality of our education.
-
-- We have to mix practical teachers and theory teaching together in order to achieve better results. A lot of math concepts are connected and scattered around the gaming world. We can also use music creation as a topic to learn math. But there are many hiccups when we see who already tried this change in education.
-
-- Python should not be seen only as a calculator. There are other tools to create music with Python. I'm still learning how to use Jytum, but the jytom environment has a good potential.
-
-- Python is not only about the language. The ecosystem around of it has so many solutions that might help you, your class, your teachers, your community, to create better lessons. Most of the time you don't really have to create something new. You have to only understand what is the right kind of package.
-
-- The snake game isn't only about the snake game, it's about math. We have to create digital assets and make these content around of it. Every game has a lot of math concepts behind it. If we teach today as we learned yesterday, we are robbing students of these tomorrow.
-
 ## How to cite this talk
 
 Jeronimo Medina Madruga, "How to use Python to create better math lessons", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_Jeronimo_Medina_Madruga_create_better_math_lessons

@@ -17,18 +17,6 @@ We'll go over:
 
 We'll go over all kinds of things that you may or may not have even thought of yet. Get your questions ready, because I'm here to help you be successful in your IaC journey!
 
-## Key takeaways
-
-- Tim Davis talks about the pitfalls infrastructure as code code and how to avoid them. You can enable your DevOps for reliability with chaos native. Create your free account at Chaos native.
-
-- I'm currently the DevOps advocate with Mzero, an infrastructure as code automation startup. Previous to that I was with VMware and I was part of a small group of people that created the cloud and developer advocacy team. My background is in infrastructure, but I've always been focused on the application specifically.
-
-- What is infrastructure as code code? It is delivering and deploying infrastructure using code. Most of the pitfalls that come along with writing and designing and deploying code. Can be solved by bringing together the development team and the infrastructure.
-
-- Cloud formation is a great infrastructure as code framework. Pulumi will allow you to use the languages that you're already writing in. These are more of not a cloud specific framework, but a cloud agnostic or a multi cloud framework. What is your cloud going to look like in the future?
-
-- Every single time you build and test your code, you're building and testing your security policy as well. Open policy agent is great for some security, but also for some compliance. Don't repeat yourself if you are using infrastructure as code.
-
 ## How to cite this talk
 
 Tim Davis, "Pitfalls of Infrastructure as Code (And how to avoid them!)", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Tim_Davis_pitfalls_Infrastructure_as_Code

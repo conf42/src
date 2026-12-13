@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=a32OpMspmf8
 
 Are you a front-end developer that wants to build full-stack apps? You can now use the popular interface design tool Figma to create your UI styles and turn them into working React code. This is made possible by AWS Amplify, a tool that lets you easily build, ship, and host full-stack applications.
 
-## Key takeaways
-
-- Arunddeep: How to turn on easy mode for full stack app development with Figma and AWS amplify. Amplify Studio helps you to convert designs built in Figma to reusable react components. You can bridge the gap between designers, front end developers and product teams with centralized workflows.
-
-- AWS amplify is a suite of tools that are built for front end developers to build rich and performant web and mobile applications. In a demo, we'll see how you can build an end to end cat reviews application.
-
-- All right, so the first main step is to get started with building a new app in amplify studio. In the backend it is going to start setting up the resources for AWS Amplify Studio. Once that's complete, you should be able to launch Amplify studio.
-
-- The first step is to install the amplify packages and build your data model. Now in this particular cat review application, my data model consists of a reviews model. This showcases the power as to how easy it is to bind your UI components to data through the visual development environment.
-
--  AWS amplify pulls all of the code that is there in studio to your local development environment so that we can continue to function locally. Any changes that you're going to make on studio, you need to pull them locally. The same form that we designed on amplify studio is running on your local environment.
-
 ## How to cite this talk
 
 Arundeep Nagaraj, "Turn on easy mode for full-stack development with Figma and AWS Amplify", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Arundeep_Nagaraj_easy_mode_fullstack_figma_aws_amplify

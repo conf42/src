@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=15SIYRvKo0c
 
 Explore the future of shopping as I explain the changing environment of e-commerce and its impact on traditional retail. Join me for insights, trends, and forecasts on the future of traditional shopping in the digital age.
 
-## Key takeaways
-
-- Dmitry Bardysh shares his thoughts on the emergency of e commerce and the future of traditional shopping. While e commerce is growing quickly, the physical stores themselves continue playing a major role. The question remains whether in store shopping can survive and compete with the convenience of ecommerce.
-
-- The main reasons of ecommerce are a global reach, convenience and cost savings. Also, ecommerce boom gives accessibility for small businesses. The future of commerce is a dynamic interplay between digital and traditional retail realms.
-
-- In 2019, mobile ecommerce constituted only 67% of total ecommerce sales. By 2021 figure projected to rise by almost 73%. Another trend in ecommerce is the increasing importance of social commerce. Having a mobile friendly website or app is quite crucial at the moment.
-
-- Despite the conveniences of ecommerce, many still favor in store shopping for its tangible and experiential nature. Successful retailers will use online and in store experiences to define the unique and successful brand differentiation.
-
-- Future trends in retail include personalization, mobile tech and sustainability. Future success depends on defining the ideal balance between in person and digital experiences. Traditional retail's future relies on adaptable, creative brands. Retail will remain vibrant if retailers listen carefully.
-
 ## How to cite this talk
 
 Dmitry Bardysh, "E-commerce: is there any future for traditional shopping?", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Dmitry_Bardysh_ecommerce_future_shopping

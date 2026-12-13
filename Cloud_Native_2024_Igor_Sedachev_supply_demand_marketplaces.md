@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=nDqBI2sPbyI
 
 Learn how to tackle the cold-start problem in social marketplaces! Discover strategies to balance supply and demand effectively for seamless user experiences. Join me to unlock the secrets of sustaining growth and fostering engagement in your platform.
 
-## Key takeaways
-
-- Today we are going to speak about cold start problem in social marketplaces about balancing supply and demand. It's a blend of ecommerce and social media that allows fetching content and using it for ecommerce needs. If you pass through it, it's really easier to work with growth and the dominance.
-
-- Social marketplace tries to blend both content and media part with the distribution part. All the preferences can be combined and they can know the users extremely well. Everyone is trying to blend and move from the one thing to another.
-
-- Who is going to produce your content? What's their ideas, how they are going to interact with your platform. Third thing after the content is distribution. Why should they use your social marketplace? How you're going to incentivize them. Segmentations, these four major focus areas.
-
-- Usually supply more important than demand because supply sticks longer on your platform. To create a proper flywheel, you have to create multiple gross loops stacked upon each other. It's important because we have to build the network effects.
-
-- Each marketplace is a combination of isolated submarkets. The first one is a language. The second type is the thematic. And you have to understand its size. You have to measure the density on each submarket. This is the right place to focus your marketing and partnerships efforts.
-
-- When you're building the social marketplaces, there is three major things. First, find right incentives. Then increase density by these flywheels in focus submarkets. And one by one, you can close the markets. And then it started growing by itself.
-
 ## How to cite this talk
 
 Igor Sedachev, "Supply and demand in social marketplaces: how to solve cold-start problem?", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Igor_Sedachev_supply_demand_marketplaces

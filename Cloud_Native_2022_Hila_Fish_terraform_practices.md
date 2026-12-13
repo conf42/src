@@ -12,34 +12,6 @@ Since you are working with Terraform, you probably went through its documentatio
 
 In this talk, I’ll cover the good, the bad, and the ugly when it comes to Terraform. I will show best practices for working with Terraform that were put together with a lot of blood, sweat, and tears, so you’ll ultimately have a go-to approach and a paved way of working with Terraform, whether it’s an existing codebase or a new functionality altogether.
 
-## Key takeaways
-
-- Hila Fish is a senior DevOps engineer currently working for weeks. Her talk will cover telephone practices, the good, the bad and the ugly telephone is a great tool. This talk is suitable for any cloud provider that you will work with.
-
-- The good thing here is to lock the versions always of the modules, providers and the terraform. The bad thing is toLock in a way that will still allow breaking changes to break through. The ugly thing here  is to have no version lock whatsoever.
-
-- The next thing I want to talk about is tagging resources. This is a must implement practice because it allows you to filter cloud provider expenses and sort them. The bad thing here is to tag inconsistently. And the ugly thing is to have no tagging whatsoever.
-
-- By default terraform works with local state. The good thing here is to have the state remote and secured. A lot of times we have in the state sensitive information like secrets and stuff like that. You really need to make sure that these state is secured and backed up.
-
-- The first thing is using community modules versus creating them. The good thing here is to use official modules wherever possible. The bad thing is to write your own modules while official modules existing. These are things that you can do on your day to day in order to gain a lot of value out of terraform.
-
-- Unlike variable values, local values can use dynamic expressions and resources arguments. Locals also don't change values during or between terraform runs. You can enforce guidelines and practices through locals on these live side. Just remember to keep the live section as simple as possible.
-
-- Use environment variables. Use locals to these hard code names and tags which are set only once. If the main TF gets complex, if it has a lot of things, then consider break it down to sub modules. That way you will get a decent logical arrangement for faster access.
-
-- The next thing that I want to talk to you about is applying classic code best practices. Keep your telephone code in source control management like GitHub, GitLab, BitBucket. Functional programming is also another approach to writing telephone code. I really encourage you to check this road as well.
-
-- Long haul means that stuff that you should prepare for and plan ahead in order to work with terraform in a best, efficient way. Consider using telephone wrapper to avoid human errors. Workspaces isolate their state. Take that into consideration when you're considering using workspaces.
-
-- Make sure that youll always strive to remote execution. You should run apply with telephone plan file. And you should set up a telephone timeout. The ugly here is to execute locally and click control c while terraform is running.
-
-- The most important part of every module, even if it's a private module, is readability and cleanliness of the code. In order to keep things in check, you should use practices enforcement. These checks can easily remind developer to keep a high quality standard of pr.
-
-- Don't use telephone in an ad hoc mindset. Plan for your future needs. Planning ahead will allow you to enable others on their terraform journey. Even if you're a startup, you should still think about scales.
-
-- Thank you so much for listening. I want to do a quick shout out for some people from Wix that helped with the visuals of the presentation. If you want to approach me on LinkedIn or Twitter or mail and consult about telephone or other sre aspects I would be more than happy to help.
-
 ## How to cite this talk
 
 Hila Fish, "Terraform Practices - The Good, the Bad and the Ugly", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Hila_Fish_terraform_practices

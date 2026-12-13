@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=v5ukDRFwfb8
 
 Unravelling the card payment process from swipe to settlement
 
-## Key takeaways
-
-- Today we'll be exploring the various components and processes involved in card payments. We'll also look at the role of machine learning in the domain. Michael is a software engineer who has worked in several sectors of the payments industry.
-
-- There were over 600 billion transaction volumes per annum from card payments. This amounted into $4.2 trillion in spending annually. However, there's also a substantial $30 billion loss to fraud every year. Here are some of the main components and parties involved in the card payment ecosystem.
-
-- Customers interact with the card by tapping their card on the terminal or entering their card details on a website. After that, the next thing the customer says is whether the transaction is approved or declined. This includes authorization, capture, settlement, reconciliation.
-
-- The cardholder initiates the transaction when they want to pay for some goods and services. The merchant sends that request to the acquiring bank. Next step is capture, where the money is frozen from the cardholders account. If successful, the bank would then send a successful response all the way back.
-
-- In some countries, you tap your card before you buy the fuel. Also, when you go to hotels, for example, you make payments. Every merchant has a limited amount of time to send capture request. If you don't capture within seven to 15 days, then the transaction is reversed.
-
-- There's over $30 billion per year in fraud loss. Machine learning can be used for fraud detection and prevention. For customer experience, machine learning could be used to personalize the authentication experience. But there are still several challenges, including regulatory compliance.
-
 ## How to cite this talk
 
 Michael A Johnson, "Card Payments Lifecycle Explained", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Michael_A_Johnson_card_payments_lifecycle

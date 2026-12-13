@@ -12,20 +12,6 @@ Part of the job of a Developer Advocate is the ability to demo or show off porti
 
 Ideally, we’ll show our journey and the lessons we learned along the way, and as an audience member, you’ll come away with nuggets of useful tooling to make your cloud usage more streamlined, and hopefully, you’ll see the pitfalls we fell in and you can avoid them yourself. We’ll show off some bad code, some good code, and some robust code; all open source and in Go and available to allow you to leverage it too.
 
-## Key takeaways
-
-- Mophi is a software engineer and developer advocate at IBM. He mostly do container stuff, collect stickers and write go code. If you have any questions after or just want to connect, please feel free to find him at mophicodes.
-
-- Cloud is a very overloaded term. It means a lot of different things. In simplest term, cloud is someone else's computer. It's on demand and it has a way for users to access the service. As long as it has some way, it can be a cloud.
-
-- IBM has a cloud that we have a lot of workshops and other things that run. Each workshop requires about 30 of this Kubernetes cluster or openshift cluster to be spun up. The worst possible way to solve this problem would be for every request that comes in.
-
-- Kubmin is building an application that just automate a lot of these things using go. Uses the API to talk to the IBM cloud infrastructure and finally run post provisioning tasks on each cluster. Despite what's lacking, there is a huge impact of this UI makes it easy to teach anyone to create resources.
-
-- Should you build your own cloud interface? Do you often find yourself writing custom code to do things in your cloud? And do you struggle to keep the resources in check? Sometimes reinventing the wheel is the best way.
-
-- We have a react front end that sits in the cloud. Next, we needed to have some way of handling user authentication. Luckily we're already building on top of a cloud so we didn't really have to invent that wheel. We have a number of different steps we would like to finish to get to our ideal solutions.
-
 ## How to cite this talk
 
 Mofizur Rahman, "How we accidentally created a Cloud on our Cloud", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Mofizur_Rahman_cloud_cloud_native

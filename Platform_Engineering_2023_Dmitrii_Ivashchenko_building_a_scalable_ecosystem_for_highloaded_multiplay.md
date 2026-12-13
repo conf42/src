@@ -16,16 +16,6 @@ Finally, we will illuminate the benefits of setting up pipelines in GitLab, a va
 
 Upon completion of this presentation, you will have gained valuable insights into the intricacies of managing a high-volume multiplayer game and the strategies that can simplify the process. Whether you work with multiplayer games or have an interest in scalable system design, this talk will provide you with actionable information to help you succeed.
 
-## Key takeaways
-
-- Mitri Vaishinka is a software engineer at MidAF Games. He talks about the pillars of his company's development and deployment processes. He says automation is at the heart of their operations. Timcity serves as a linchpin in their CI CD architecture.
-
-- The next big part of our CI is git hooks. These client hooks system consists of several components. Each services a specific function in the version control workflow. These tools serve as proactive measures to maintain a high standard of coding practices.
-
-- Our current architecture combines various systems and components coordinated through photon cloud for real time multiplayer gaming. The gaming platform incorporates a range of specialized services to enhance user experience. The architecture consists of several key components and designed to handle specific functionalities.
-
-- Our game update system achieves zero downtime, ensuring an uninterrupted game experience for our players. Our setup involves three main elements, your client and two servers named alpha and beta. Two objective is to transition the game traffic seamlessly from alpha to beta, all while ensuring that players experience zero interruptions.
-
 ## How to cite this talk
 
 Dmitrii Ivashchenko, "Building a scalable ecosystem for high-loaded multiplayer game", Conf42 Platform Engineering 2023, September 7 2023. https://www.conf42.com/Platform_Engineering_2023_Dmitrii_Ivashchenko_building_a_scalable_ecosystem_for_highloaded_multiplay

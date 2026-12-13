@@ -8,24 +8,6 @@ Video: https://www.youtube.com/watch?v=fTZ13_rOhmU
 
 As data-intensive distributed systems become increasingly prevalent in modern computing landscapes, designing robust and efficient APIs becomes paramount. The talk addresses the challenges of scalability, fault tolerance, and performance in complex, distributed environments.
 
-## Key takeaways
-
-- What is an API? The term itself answers this question. It is used for interaction between microservices in a system. API is like an abstraction to the client, where the client uses it to fetch the resources without having to know the details of the underlying implementation.
-
-- RPC and HTTP are both communication protocols used in distributed systems. They have different design principles, communication patterns and typical use cases. RPC is focused on direct invocation of remote procedures or functions. HTTP is a more general purpose protocol for transferring data on the web.
-
-- Rest transfer representational state transfer is an architectural style for designing networked applications. Restful APIs are stateless, meaning that each request from a client or an end user coming to the server must contain all the information necessary for the server to fulfill that request. Other important feature provided by the rest architecture is in these API calls which are made through HTTP.
-
--  Apache thrift is a software framework developed by Facebook for scalable cross language services development. Thrift is primarily used for defining and creating efficient and interoperable RPC services. With thrift you can do the development for asynchronous communication between different microservices.
-
-- The good API design choice is using callbacks with these API calls. What is asynchronous API calls with callback? Let's take a use case. It doesn't give a good user experience if you have to wait for such a long time. There has to be a way to be resilient to recover from failures.
-
-- What are these events? So imagine there is slack application, like a chat application. All of this system is slack, and external partner is GitHub. Whenever there is an event on the external partner like GitHub, when that event is triggered, it sends web books. Webhooks are always asynchronous, but the callbacks can sometimes be synchronous.
-
-- Another aspect of APIs is rate limiting. It's like limiting the total number of requests coming from a client in a specific time window. Why is it needed? Obviously you want to prevent abuse. This also promotes the stability for the system and of the distributed systems.
-
-- The last aspect of the API design is idempotency. Every request should be associated with an item potency key, a unique key associated with a specific client. These are the four important design aspects that needs to be considered while designing APIs for data intensive applications.
-
 ## How to cite this talk
 
 Santosh Nikhil Kumar, "Advanced API Design for Scalable and Fault-Tolerant Data-Intensive Distributed Systems", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Santosh_Nikhil_Kumar_api_design_scalable_distributed_systems

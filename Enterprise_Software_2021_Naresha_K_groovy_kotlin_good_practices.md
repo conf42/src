@@ -10,22 +10,6 @@ If you are curious to find out how the selection of language (Groovy & Kotlin in
 ​
 Effective Java' presents the most effective ways of using language. However, the adoption of these practices among Java developers is less than satisfactory. Over the years, Java has evolved as a platform, and it hosts several languages. Since Groovy and Kotlin run on JVM, most of the suggestions from Effective Java are equally relevant for Groovy and Kotlin developers. Moreover, these languages simplify the implementation by providing out of the box constructs for many of the recommended practices which can boost developer productivity.
 
-## Key takeaways
-
-- Presentation on effective Java with Groovy and Kotlin. Java started as a platform independent technology. But later that situation changed and we had more programming languages targeting JVM. Now making the JVM a more promising place for developers.
-
--  effective Java is one of the most influential books that helped Java developers. When languages like Groovy and Kotlin were developed, they were already aware of effective Java practices. But when we try to reuse these Java implementation in groovy or Kotlin, we might end up with the certain problems.
-
-- The culprits are equals and hash code. In order to maintain consistency, they should rely on the same set of attributes. There are two approaches what you could take in Java. One is asking your ide to generate the code. Two, use a library like Apache commerce language.
-
-- In these languages, instead of for each loop, we could go on to the next level. We should favor internal iterators to external iterators, wherein you could make your code have even fewer moving parts. What helps these languages to enable that is closures or higher order functions.
-
-- Groovy and Kotlin take quite different approach for you. Instead of using the null literal, it replaced it with the null object. Using null objects for instead of null literals saved you from a lot of trouble. Life is too short for null checks. You would rather spend it wisely for solving some real business problems.
-
-- Effective Java says minimize mutability. Let's see how modern JVM languages like Groovy and Kotlin overcome this. In groovy the compiler takes care of rearranging and calling the constructor in the right order. In Kotlin the area that this really helps is the readability aspect.
-
-- Effective Java says favor composition over inheritance. Some of the effective Java suggestions are already baked into the language like Groovy and Kotlin. Compiler generated code is much better than IDE generated. Modern languages are really helping developers embrace good practices.
-
 ## How to cite this talk
 
 Naresha K, "Effective Java with Groovy & Kotlin - How Languages Influence Adoption of Good Practices", Conf42 Enterprise Software 2021, March 25 2021. https://www.conf42.com/Enterprise_Software_2021_Naresha_K_groovy_kotlin_good_practices

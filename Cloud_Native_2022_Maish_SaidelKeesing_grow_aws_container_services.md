@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=zdkSsOeuelE
 
 In this session you will learn more about the native container services available in AWS. The session will be a guided tour of an imaginary company that is just starting out and how they used App Runner to kickstart their online presence. Of course they were a huge success and as their business continues to grow, they continue to expand and use Amazon ECS and AWS Fargate to help them succeed.
 
-## Key takeaways
-
-- Mesaido Kasingh is a developer advocate with the ECS service team. We're going to go through the story of an imaginary company which is based on the stories of many real world scenarios and customers. As they continue to grow from were, we'll jump over to a demo of how they deploy the solution.
-
-- Scott wanted to solve a personal pain point that he had with his previous companies. Launching a product is hard. Why not create a service that will take you through all the checkboxes and manage it for you? That is what brought Scott to any company's mission statement.
-
-- Apprunner is a service that takes the different areas of the AWS console and folds them into one easy to use product. It is suitable for many types of applications, web applications and rest APIs that serve HTTP requests. Apprunner is still a fairly new service, but the building blocks are very, very tried and tested.
-
-- A demo shows how a company can deploy their website using docker. The demo uses a boilerplate template and customizations. It can be suitable for any company, of course, for my website. The application is then pushed to an ECR private repository.
-
-- Amazon Elastic container Services allows companies to run applications in the cloud. ECS is a fully managed control plane and AWS. Customers don't need to maintain any Amis or container host clusters. It's easy to scale to ensure better utilization and cost savings.
-
-- The second thing we touched today was serverless containers. You do not need to manage any of the underlying infrastructure underneath in order to run the container. All of that is managed and taken care of by AWS in the cloud. Before I leave you to go into your next session, I want you to put here two links to different resources.
-
 ## How to cite this talk
 
 Maish Saidel-Keesing, "Grow Your Company with AWS Container Services", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Maish_SaidelKeesing_grow_aws_container_services

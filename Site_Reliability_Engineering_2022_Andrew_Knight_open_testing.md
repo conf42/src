@@ -20,24 +20,6 @@ In this talk, we will look at ways a team could be more open about testing in se
 
 Not every team may be able to open up in all these ways, but any team could still benefit from the openings that shift-left practices can bring. Open Testing could be revolutionary. Let’s make it a reality!
 
-## Key takeaways
-
-- Andrew Knight is a developer advocate at Applitools. He is also director of Test Automation University, which offers several online courses to help you learn testing and automation. Today he introduces a somewhat new idea to you and to our industry.
-
-- Open testing can greatly improve the quality of our testing work. The benefits of open source software can be applied to testing. What are the degrees of openness in testing for which we should strive as an industry?
-
-- Software quality has a big problem with quality. Every manual test case repository and every test automation project is riddled with duplication. If we could be more open with testing, perhaps we could bring many of the benefits of open source into testing.
-
-- Another step toward open testing is living documentation through specification by example. Teams need artifacts to record designs, examples, and eventually test cases. What if test results were shared with users and customers?
-
-- We could essentially create test suites for things like login, search, shopping, and payment. Now imagine sharing those generic test suites publicly. If these kinds of test suites proved to be valuable, then prominent ones could become universally accepted bars of quality for software apps.
-
-- Open testing could take many forms. Could be openings in collaboration to build better quality from the start. Are there certain aspects of testing that should remain closed? My mind goes to security. My goal in today's talk is to inspire conversations about open testing.
-
-- How could your testing improve with radical openness? Shoot the moon. Get creative. In the world of software, anything is possible. Open testing isn't a goal unto itself, it's a means to an end.
-
-- Andy Dyte is a developer advocate at app tools and director of Test Automation University. I hope you feel inspired to pursue open testing. Enjoy the rest of comp 42 suites.
-
 ## How to cite this talk
 
 Andrew Knight, "Open Testing: What if we open our tests like we open our source?", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Andrew_Knight_open_testing

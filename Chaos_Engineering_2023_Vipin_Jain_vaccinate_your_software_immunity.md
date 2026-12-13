@@ -8,22 +8,6 @@ Video: https://www.youtube.com/watch?v=QtpeVicQy1Y
 
 Testing on Production is always considered a challenge, and mostly it's a No. It is hard to convince bosses and the risk is Huge. Chaos testing is a highly specialized testing type to test large distributed systems & in my talk I'll showcase how it can unearth bugs that couldn't be found in Staging.
 
-## Key takeaways
-
-- Vipin Jain: Testing in the production systems is covered under a new stream of testing called chaos testing. Like a vaccine, we inject harm into the system to build the system's immunity. It simulates failures before they lead to unplanned downtime or a negative user experience.
-
--  advanced principles emphasize building your hypothesis around a steady state definition. Second part of chaos testing planning is you have to vary the real world events. Engineers always have the tendency to focus on variables that reflect their experiences rather than the user's experience. Most advanced engineering takes place on the production system.
-
--  automation provides a means to scale out the search of vulnerabilities that could contribute to undesirable systematic behaviors. It also helps empirically verifying our assumptions over time. And finally the last principle, you have to keep the blast radius as small as possible.
-
-- A simple two by two matrix of known and unknowns. On the left hand side, known are the things we are aware of, and unknown are the thing we are not aware of. Let's take a real life chaos testing scenario.
-
-- If we shut down the two replicas of the cluster at the same time, it would take us to clone two new replicas. We have never tried that. We don't know how much time it will take for the primary to be cloned twice. But what is known is we have a pseudo primary.
-
--  chaos testing relies on the production identification of errors within a system. It has benefits for customers, technical people and for the business. There is an increased availability and durability of the service. The incident management system overall improves as much as possible.
-
-- There is something called as eight fallacies of distributed system. To give a user the experience of his life, a smooth network usage experience, these fallacies need to be tested continuously. These fallacies drive the design of chaos engineering experiments.
-
 ## How to cite this talk
 
 Vipin Jain, "Vaccinate your Software, Build its Immunity", Conf42 Chaos Engineering 2023, February 16 2023. https://www.conf42.com/Chaos_Engineering_2023_Vipin_Jain_vaccinate_your_software_immunity

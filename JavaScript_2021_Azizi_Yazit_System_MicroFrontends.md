@@ -10,12 +10,6 @@ I will start talking about design system and the benefits of it. And I will talk
 
 The solution is to develop your design system using Provider-Consumer approach and uses the flexible component patterns like Headless UI and Compound Component.
 
-## Key takeaways
-
-- Microfrontend ends is a technique for decomposing the front end application into smaller and simpler chunks that can be developed, tested and deployed independently. Design system unites the consumer of the design system, applications and the product around the common visual language.
-
-- A centralized design system consists of a core component developer and the developer of the component that be reused by the application across organizations. Independent design system usually use the modifierations that been provided by the webpack Phi. Is it suitable for the microfrontend? My recommendation is to use a design system called provider consumer design system.
-
 ## How to cite this talk
 
 Azizi Yazit, "Design System For Micro-Frontends", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Azizi_Yazit_System_MicroFrontends

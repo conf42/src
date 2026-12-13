@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=CAnNj-cBGxY
 
 Rust has won Stack Overflow’s most loved programming language award in its annual developer survey—7 years in a row! But we mainly considered it to be a systems language. Is it good for Serverless workloads? In my talk, I will explain how Rust’s focus on performance, efficiency, and safety.
 
-## Key takeaways
-
-- Conference for 2023. Today I'm going to talk a little bit about rusts and why I think it is the best fit for writing your serverless workloads and especially lambda functions. And we will look at how to write a lambda extension with rust.
-
-- Lambda allows you to react to different incoming events from other AWS services or external APIs. There are two different options how you can package the code and deploy it in the lambda runtime. Here comes another very important aspect is the pricing and the pricing for your lambda functions.
-
-- Rust's performance and cost characteristics applied to serverless workloads and to lambda functions. Because you use less compute resources, you can use it more efficiently. With serverless, it is already quite sustainable. applying rust toserverless will make you even more sustainable.
-
-- Another interesting application for rust is so called lambda extensions. It is additional process which runs alongside you with your main function and your main code. These extensions can impact the performance of the main function because the resources are shared. A lot of extensions are being created with rust.
-
-- Hopefully I encouraged you enough to start and to try build some lambda functions with rust. In case you will have any questions and want to communicate, feel free to reach out and ping me on Twitter with that. Thank you very much.
-
 ## How to cite this talk
 
 Roman Boiko, "Why should you use Rust for Serverless workloads?", Conf42 Rustlang 2023, August 24 2023. https://www.conf42.com/Rustlang_2023_Roman_Boiko_serverless_workloads

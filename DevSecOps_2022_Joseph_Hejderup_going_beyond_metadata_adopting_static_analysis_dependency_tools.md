@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=Ct-qukdHdj0
 
 Software supply chain threats is on the rise. Existing dependency analyzers are looking to use static analysis to reduce false positives. I will hold a design discussion with practical examples on the promises & perils of moving towards adopting static analysis in package environments.
 
-## Key takeaways
-
-- Joseph Hydrop is a researcher and software developer at Endolabs. He will talk about going beyond metadata are why we need to think of adapting static analysis in dependency tools. This talk is largely based on his PhD work.
-
-- US Department of Commerce has a management guideline to how we should do software reuse. It says reusing well designed, well developed, and well documented software improves productivity and reduces software development time, cost and risk. Here we look at some of the problems with using package managers.
-
-- Not all dependencies are runtime libraries. There are 16 times non reachable transfer dependencies. Should we use more like program analysis, or shouldn't we use program analysis when we do dependency analysis?
-
 ## How to cite this talk
 
 Joseph Hejderup, "Going Beyond Metadata: Why We Need to Think of Adopting Static Analysis in Dependency Tools", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Joseph_Hejderup_going_beyond_metadata_adopting_static_analysis_dependency_tools

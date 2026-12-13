@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=UAumYwcnxd8
 
 Python has become the most widely used language for machine learning and data science projects due to its simplicity and versatility. For this purpose, Python provides access to great libraries and frameworks for AI and machine learning (ML), flexibility and platform independence.
 
-## Key takeaways
-
-- Python has become the most widely used language for mature learning and data science project. For this purpose, Python provides access to grid libraries and frameworks for artificial intelligence and mature learning. Kosman has written a book with tips and tricks for data science projects with Python.
-
-- The machine learning lifecycle basically is the cyclical process that data science project follow. It defines each step that an organization should follow to take advantage of mature learning and artificial intelligence to derive practical business value.
-
-- Secular is an open source tool for data mining and data analysis. Psychilearn mesh filters include classification, regression, clustering, dimensionality reduction, model selection and preprocessing. Scikilear is a grid library to master for machine learning beginners and professionals.
-
-- We continue with commenting libraries we have in Python for deep learning. Tensorflow is an open source library that is based on a neural network system. Another interesting library is Pytorch. Theano is a Python libraries that allows you to define, optimize and evaluate mathematical expressions.
-
 ## How to cite this talk
 
 Jose Manuel Ortega, "Tips and tricks for data science projects with Python", Conf42 Python 2023, March 9 2023. https://www.conf42.com/Python_2023_Jose_Manuel_Ortega_tips_tricks_data_science_projects

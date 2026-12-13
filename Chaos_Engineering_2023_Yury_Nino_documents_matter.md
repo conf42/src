@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=c8umhENDV6g
 
 The software documentation is a key communication medium regarding the decisions on the project, and this includes the experiments with Chaos Engineering. Since CE is still a new discipline, there are not a framework about how we should document the discipline. In this talk I am goin to present one.
 
-## Key takeaways
-
-- Jody Nino: Why chaos engineering documents matter nice to meet you. Nino is cloud cloud infrastructure engineer Google Cloud. He says there is no framework that defines how to documents experiments. He will share benefits of documents each software development lifecycle stage.
-
-- The story began a Friday until 50 50 time ten minutes before the control chaos. A perfect recipe for the chaos in the middle of the control case. Luckily, all the characters and episodes in this story are fictional.
-
-- A meeting between the development and SRE team and no less important documentation than user is the main topic of this talk. documentation helps developers communicate with others and documents help future developers understand and maintain the code. For example, it is important these documents are important on the onboarding processes.
-
-- In the category of general, I have included team charters, production, readiness and technical designs before the chaos. After the chaos, our mission will document postmortems and reliability reports.
-
-- A policy is a guide to make decisions for achieving excellent outcomes. Playbooks contains instructions for verification, troubleshooting and escalation for each alert generated from network monitoring processes. Documents for after the chaos is a classic. As you know, I couldn't allow me to miss the postmortems.
-
 ## How to cite this talk
 
 Yury Nino, "Why Chaos Engineering Documents Matter?", Conf42 Chaos Engineering 2023, February 16 2023. https://www.conf42.com/Chaos_Engineering_2023_Yury_Nino_documents_matter

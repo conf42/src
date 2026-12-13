@@ -18,26 +18,6 @@ During this talk, I will walk you through several methods to compare inexact tex
 
 By the end of the talk, you should have a good basis to start comparing texts efficiently and elegantly in your code.
 
-## Key takeaways
-
-- Naomi is a software developer with previous experience in risk and data analysis. This lecture is inspired by various projects that I've conducted at my workplace. One of my main goals today is to provide you tools and ideas that you can apply at your day to day work.
-
-- There is no single definition for similarity or difference of strengths. A more flexible string comparison algorithm could be useful for fraud detection. By the end of this lecture, you will have a wide enough set of tools to make your next data oriented project efficient, elegant and useful.
-
-- Jellyfish is a python library that has two main sections of functions. First is of Eddie distance functions. Second section is of phonetic encoding. Under editistance, we will learn about Levinchen distance and the Marvel Levin distance.
-
-- String metric receives two strings and produces a distance score by applying some sort of magic. A step is considered as addition of a character or a replacement of one character in another. The higher the score is, the bigger the difference. Both Levenstein distance and Marl Levente distance are different types of string metrics.
-
-- The moral Levin distance counts the swap of two adjacent characters as a single step instead of two steps. When is it useful? When can we make use of that? Today we will learn more about the Faziwazi Python library.
-
-- Fuzzywazi is a library that has a few different functions. Each such function receives two strings and produces a similarity score. On a scale of zero to 1000, no match indicates no match, and 100 indicates either an exact match or something very close to that.
-
-- Now let's move on to our next function. Fuzz token sort ratio. Words the tokens practically substrings before making the comparison. It is not case sensitive and it sorts the tokens before making a comparison. Also has the added value of a set, which means it does not count duplicates.
-
-- Fuzzywazi produces similarity scores on scale of zero to 100 for pairs of strings. It also has tolerance for what we would call as typos, which is minor changes in the strings. Another thing about fuzzywazi is that it simplifies the data preprocessing step for us.
-
-- Today we learn about two python libraries. The first is called jellyfish and the second is called fuzzywazi. If you have any questions, comments, or simply want to keep in touch, I invite you to reach out to me using my LinkedIn profile. That's all for today.
-
 ## How to cite this talk
 
 Naomi Kriger, "String Comparison In Real Life", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Naomi_Kriger_data_string_matching

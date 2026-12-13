@@ -10,14 +10,6 @@ Programmers have been always been subject to feedback loops. Fast feedback liber
 
 There will be something in this talk for programmers of any language or skill level, but note that the demonstration is in JavaScript.
 
-## Key takeaways
-
-- Jamaica real time feedback into the behavior of your distributed systems and observing changes exceptions. Errors in real time allows you to not only experiment with confidence, but respond instantly to get things working again. James explains how to get fast feedback in Javascript.
-
-- John McCarthy came up with Lisp, which is a much higher level language. It has a whole bunch of features that we totally take for granted. A language missing any of these features is pretty handicapped these days. Anything that's true for Lisp is essentially true for JavaScript.
-
-- Use the repl to write a module. For every component I write, I write a demo. This is called RePL driven development. It gives you better portability. Another thing that's neat is that you get better feedback loops.
-
 ## How to cite this talk
 
 James Diacono, "Feedback and the REPL", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_James_Diacono_feedback_repl

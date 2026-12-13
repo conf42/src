@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=wGkaYfcHDfs
 
 You have to build the transcriptions feature as good as Google and Zoom but we don't have a similar budget". That was a challenge we faced and solved with hundreds of coffees and incredible hair loss, our solution is cost-effective, open-source, and fits within our Go stack.
 
-## Key takeaways
-
-- Pratim Bhosale is a developer advocate at SurrealdB. Today's talk will focus on the costs associated with speech to text transcription. We'll end the session with a live demo to show Whisper CPP in action.
-
--  Whisper is an opensource automatic recognition system developed by OpenAI. It converts spoken language into written text. Companies like Snap Inc. and Shopify are already using the Whisper API. Whisper CPP is a lightweight implementation of Whisper.
-
-- In order to use Whisper CPP in your Golang projects, we will be using go bindings. Go bindings are a way to call functions or use data structures from other programming languages within your go code. This makes sure that there is seamless integration of Whisper into your application.
-
-- Transcription services are used in a plethora of use cases like meetings, interviews, podcasts and customer support interactions. The versatility and efficiency of Whisper makes it a valuable tool for developers working on a variety of projects. Check out how you can build your own application using Whisper.
-
-- 10,000 years later, the docker image has finally built. We are now going to run the container. I've added a short YouTube link which is around 30 seconds. It has now started the transcription. This will take some time and the larger the video, the more time the transcription will take.
-
-- And with that, we come to an end of this session. If you have any questions regarding the session, please feel free to reach out to me on Twitter at Bosley pratim. Hope you have a great day and hope you like the rest of the conference.
-
 ## How to cite this talk
 
 Pratim Bhosale, "Whispering into the Future: Reinventing Speech-to-Text Transcriptions with Go and Whisper", Conf42 Golang 2023, April 20 2023. https://www.conf42.com/Golang_2023_Pratim_Bhosale_speechtotext_transcriptions_whisper

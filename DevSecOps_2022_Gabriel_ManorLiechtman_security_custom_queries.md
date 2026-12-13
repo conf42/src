@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=z9FJgndJ8AQ
 
 Static analysis is a great tool that enable developers to create rules for their code base but the native rules, sometime just make extra noise and false alarms. We will demo how to create custom queries this with the open source tool KICS, but it is also applicable to other excellent SA tools.
 
-## Key takeaways
-
-- Gabriel: I admire us as DevOps. We've taken our shoulders all the things that developers hate to do. When everything became complex, we add another layer on top of it. This layer is infrastructure as code. Today I'm going to show you one of my favorite methods to make those easier.
-
-- We love infrastructure as code because we can have all our protocol in one repository. Kix is a tool that checks your infrastructure for misconfiguration. It gives you control on the continuous operation process.
-
-- Kix is based in a very powerful framework called open policy agent. Open policy agent is a way to define policy as code. You can write your own query, your own policy rules and implement it on Kubernetes.
-
-- Kics allows you to create custom queries for your API. You can test your queries like a unit test. You need to make sure that every API endpoint has a route inspection header. Kics also gives you some test framework to run your queries.
-
-- You can create rules almost in every tool that you run automatically. Almost every security tools that you will hear of today. Think about look at your organization and think what rules you can create to make your team run much faster.
-
 ## How to cite this talk
 
 Gabriel Manor-Liechtman, "Kick Your Security Up a Notch with Custom Queries", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Gabriel_ManorLiechtman_security_custom_queries

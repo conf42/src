@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=e2ZfDrlZahc
 
 As quantum computers continue to advance, traditional encryption methods that protect our sensitive data may become vulnerable. Join us as we explore the potential threats posed by quantum computers to our digital security and how researchers are working on developing quantum-resistant encryption algorithms.
 
-## Key takeaways
-
-- Shore's algorithms is promising to break these classical encryption methods. We'll see what it's about and how it works. Finally, we're going to be reviewing some quantum resistant classical encryption. methods that are resistant to quantum attacks.
-
-- Digital security is the process of protecting devices, your data, across the Internet, and even at rest from misuse. In this presentation, we'll be focusing on cryptography. Shore's algorithms promises to cause a lot of mayhem in classical cryptography.
-
-- We're very limited by the number of qubits that we have. These machines are error prone, meaning that they get a bunch of errors. It's a very difficult task to actually remove or prevent errors in a quantum computer. This is why quantum computers are so limited in today's day and age.
-
-- NIST has held a competition to find the most efficient post quantum encryption algorithms. Crystals does key encapsulation as well as digital signature. Falcon is specifically for compact digital signatures. Sphinx is a hash based digital signature algorithm.
-
-- QuAE is an organization that I'm leading alongside a few other people here in the UAE. Our mission is to democratize and advance quantum computing education. We envision a future where quantum technologies revolutionize industries. I invite all of you guys to join us for our initiatives.
-
 ## How to cite this talk
 
 Husayn Gokal, "Quantum Cybersecurity: Securing the Future in the Age of Quantum Computing", Conf42 Quantum Computing 2023, June 29 2023. https://www.conf42.com/Quantum_Computing_2023_Husayn_Gokal_securing_future

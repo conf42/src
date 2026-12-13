@@ -10,18 +10,6 @@ Browser and Web APIs along with JavaScript have seen an incredible amount of dev
 
 By the end of the talk attendees will have a throughout understanding of Web Assembly, and why it's such a great option for extending the capabilities of the browser and JavaScript via two real life examples where one project was brought from C++ to JavaScript and the other was a brand new project simple leveraging the capabilities of Go within a JavaScript context - both to work with images on the web.
 
-## Key takeaways
-
-- Tamash is a senior developer experience engineer at a company called Cloudinary. Today he will talk about how to supercharge your JavaScript with Webassembly. There are some things that JavaScript is not good at, such as heavy processing. You need something that has lower level access than JavaScript.
-
-- Web assembly allows you to execute non web based code at a near native speed on the web. It allows us to have an application written in C Plus plus and then be able two run that inside the browser itself. JavaScript and Webassembly actually complement each other.
-
-- Webassembly allows you to compile your Go project two web assembly module. Because of the static typing, your performance is always going to be the same. All of the modern browser now support this technology. Feel free to experiment web assembly today.
-
-- One is a c plus plus port to the web using webassembly, and the other one is a Go project. C Plus plus project is able to tell us if the same two images look and feel the same based on their quality. At cloudinary we use technology to determine if quality reduction of an image is visible to the human eye.
-
-- Go allows you to further analyze the images that are returned from cloudinary. Based on the browser that you're using, we can select the appropriate image format. Take a look at the various project that are out know via Webassembly.
-
 ## How to cite this talk
 
 Tamas Piros, "Supercharge your JavaScript with Web Assembly", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Tamas_Piros_Supercharge_Web_Assembly

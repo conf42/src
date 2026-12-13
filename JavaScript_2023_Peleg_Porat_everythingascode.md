@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=E7penwmS5A8
 
 Modern development involves thousands of configurations across environments  stored in multiple systems. This hinders automation, requires tedious work and is error-prone. An exciting new approach, configuration-as-code, similar to IaC, addresses these issues. We'll demo an oss implementation.
 
-## Key takeaways
-
-- Peleg will speak at the Con 42 conference on JavaScript. Over the 15 to 20 minutes, we will uncover how configuration as code can revolutionize your approach to configuration management and software development.
-
--  Configuration as code is a powerful solution designed to streamline configuration management. It allows developers to manage configuration as code, eliminating manual errors. Wrong or outdated setting can cause problems making our software act up. The quest for efficient and secure configuration management is a shared journey.
-
-- Configure provides a structured approach to managing configuration across all different environments, systems, and technologies. With configu, you can leverage the power of configuration as code ensure streamlined and efficient configuration management for your application. Let's see some code examples.
-
 ## How to cite this talk
 
 Peleg Porat, "Everything-as-Code: It's time to fix configurations", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Peleg_Porat_everythingascode

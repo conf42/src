@@ -8,12 +8,6 @@ Video: https://www.youtube.com/watch?v=rcBZIm7YdHk
 
 Looking to explore the power of machine learning? Join me for an exciting research project where we build and train a neural network model on a heart failure prediction dataset. Resulting in a tool to improve the accuracy of heart failure predictions, aiding the field of healthcare.
 
-## Key takeaways
-
-- One out of every five deaths in the United States are caused by heart disease. There's limited accuracy for traditional methods of predicting heart failure. Machine learning can look at trends that aren't apparent with traditional methods. This is where neural networks come in.
-
-- In this demo, I'm just going to use Google Colab because it's pretty easy to follow along with. We need to convert the categorical columns into numerical columns. And then we can use sklearn functions to further preprocess the data. From here we can create a model or the neural network.
-
 ## How to cite this talk
 
 Yogesh Seenichamy, "Utilizing The Power of Machine Learning in Healthcare", Conf42 Machine Learning 2023, May 18 2023. https://www.conf42.com/Machine_Learning_2023_Yogesh_Seenichamy_ml_healthcare

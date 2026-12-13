@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=m6rEiKAkWK8
 
 You scan your images? Good. You have set policies to block bad practices? Good too. But are you sure your applications are really secured and your containers do only what they are supposed to? No? There's a solution: Falco and eBPF. Let's see how it works!
 
-## Key takeaways
-
-- Use Falco and EBPF to protect your applications. Tomana Bowsias is currently OSS and ecosystem advocate at Sysdig, the original creator of Falco. You can reach him on these social networks if you want.
-
--  Falco is a CNCF incubation level project for securing running applications. It's the most advanced threat detection engine you can run inside Kubernetes. All the code you write for your EBPF probe will be verified by the Linux kernel. It enforces stability and the security.
-
--  Falco psychic basically forwards the alerts from your Falco instances to your ecosystem. You can also trigger your own call system with Falco. Falco is also able to collect any kind of events you may have. With the plugins you can for example protect your kubernetes clusters.
-
 ## How to cite this talk
 
 Thomas Labarussias, "Use Falco and eBPF to protect your applications", Conf42 Observability 2023, June 8 2023. https://www.conf42.com/Observability_2023_Thomas_Labarussias_falco_ebpf_protect_applications

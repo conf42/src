@@ -22,24 +22,6 @@ Lastly, we will present the concept of an incident response simulator as an open
 
 This is a talk illustrated with slides.
 
-## Key takeaways
-
-- Austin King: Before we can get better at incident management incident response, there are some prerequisites. The first thing is psychological safety. We need to be more comfortable with being vulnerable. And a lot of this comes down to kind of SRE culture DevOps culture.
-
-- Psychological safety, team cohesion and aspects of incident response are the human factors of resiliency. Curiosity and problem solving are very important to incident responders. Communication, delegation and coordination are especially important for an incident commander.
-
-- Poor performance leads to longer times to recover our system. The faster, on average, we are at resolving an outage, these better. How can we grow our SRE culture, our DevOps culture, how can we improve it?
-
-- Jackbox is a collection of party games. A great place to look for these is board game arena. Asymmetrical co op games are a great one for stressing communication. ICS keep talking and nobody explodes.
-
-- In terms of delegation and communication, in terms of role based co op games, a great one here is overcooked. The way overcooked works is there's different cooking stations in a kitchen, and you're trying to make food for customers under some time pressures. A leader needs to be assigned to anticipate resource bottlenecks.
-
-- Can we play games within our teams, in our particular team, and even across the or across the company to get better at the incident management, incident response skills? First up is tabletop exercises. Next up is fire drills.
-
-- The idea of a fire drill leads us naturally into chaos testing. Netflix is famous for chaos testing their systems in production. ICS game days are typically done in production, more big scary events. I would just encourage everybody, especially if you're shifting to remote first.
-
-- Thank you so much for taking the time to join this talk with me. I'm on twitter at please follow me. My dms are open. Love to hear from you, your ideas, your thoughts.
-
 ## How to cite this talk
 
 Austin King, "Games We Play to Improve on Incident Response", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Austin_King_games_improve_incident_response

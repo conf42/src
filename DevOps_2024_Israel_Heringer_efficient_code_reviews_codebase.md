@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=pKMhlmddYXY
 
 How to master efficient code reviews to transform your codebase: best practices for ensuring maintainability, security, and efficiency in an increasingly complex digital world. Tailor a code review process to your structure and goals, and tackle challenges with legacy code while balancing time management
 
-## Key takeaways
-
-- Code reviews focus on examining and reading someone's code. There are three main approaches to code review: pair programming, live reviews and tool reviews. Israel: Code review is important and can help any team in the long term. It's implemented to stay.
-
-- Automating anything that's possible to automate. Code review is not an individual task, an individual effort. The best thing is split it into smaller and meaningful changes. Don't be bossy, don't be judgmental when reviewing the code.
-
-- First thing is to keep engineers autonomy. Avoid the gatekeeper. Also, map exceptional scenarios and workarounds. Code reviews should not be a high friction process.
-
-- So to wrap up what we said today, we talked about what and whatnot. What is not code review. Then we took a look for what we should look when reviewing code. And also I shared some ideas to help to kick off this process within the team.
-
 ## How to cite this talk
 
 Israel Heringer, "Mastering Efficient Code Reviews: A Path to Superior Codebase", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Israel_Heringer_efficient_code_reviews_codebase

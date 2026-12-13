@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=A5QrrqWa1uQ
 
 Chaos testing with the aid of Cloud emulators help increase dev-velocity while maintaining agility & cutting costs. This talk unveils shifting left in chaos testing to enable high velocity, quality, nimble test-driven development, along with sharing practical lessons to avoid production mishaps
 
-## Key takeaways
-
-- Today I will be presenting my talk on shift left cloud chaos testing on your local machine. The focus of the talk would be around local cloud chaos test and how you can leverage open source cloud emulators to make this happen.
-
-- The idea behind chaos engineering is all about how you can experiment on a system to uncover behavioral issues and make your application resilient to such conditions. Chaos testing is essentially a DevOps practice at the end. A strong DevOps pipeline should ensure that your application should remain robust.
-
-- Using cloud emulators like local stack for testing RDS failovers. Everything runs inside a single isolated docker container. Allows you to resume your database activities in the shortest amount of time. Cool demos.
-
-- Sophia: You can use local stack with other services such as FIS for actually injecting fault into your application setup. Let us actually run this whole setup on our local machine and showcase to you how you can inject fault.
-
-- Before implementing any sort of chaos testing suite, always try to establish a system's steady state. Always try to design the experiments and put them in categories of knowns and unknowns. Use cloud emulators to cut down on the cost and the time to build a better developer and testing experience.
-
-- So that was all for today. And I do believe that you can look into shift left your chaos testing suite and enable your developers to leverage chaos as much as possible. Thanks to the Conf 42 team for having me today, and I'll see you next time.
-
 ## How to cite this talk
 
 Harsh Mishra, "Shift Left Cloud Chaos Testing on Your Local Machine!", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Harsh_Mishra_shift_left_chaos_testing

@@ -8,22 +8,6 @@ Video: https://www.youtube.com/watch?v=g7SKnbeIP6M
 
 In this talk, we'll explore the unexpected intersection of fly fishing and DevOps when viewed through a sociotechnical lens, emphasizing the intertwined nature of complex technical systems and human dynamics
 
-## Key takeaways
-
-- What on earth could DevOps and fly phishing possibly have in common? How could they be related? And how does sociotechnical engineering have anything to do with flyphishing?
-
-- Brian Walter is currently building a company called Open Context. It's a platform for auto discovering and understanding your organization's sociotechnical map. Walter grew up in the Pacific Northwest and has been around DevOps for a while. Today he'll talk about the connections between phishing and DevOps.
-
-- More than half of the salmon and steelhead runs in Tillamook Bay are born here at the Whiskey Creek volunteer hatchery. Operating a fish hatchery in the northwest is extremely complicated. There are incredible politics involved, environmental concerns, policies to follow. compromise is often the answer.
-
-- DevOps has its roots in sociotechnical engineering. It underscores the intertwined nature of technology and human systems. For me, just acknowledging this and having empathy for our people goes a long way.
-
-- The essence of systems thinking is collaboration, shared knowledge, adaptability and continuous learning. Resilience through problem solving and ethics, community and sustainability. By embracing systems thinking, DevOps practitioners can optimize the flow of work and drive innovation.
-
-- In DevOps, we recognize the software development lifecycle as a holistic system. From ideation all the way through deployment, it's essential to have an endtoend view. feedback and iterative improvement are fundamental principles. We're aligning our DevOps practices with the ever evolving demands of our digital world.
-
-- Collaboration and shared knowledge are pivotal elements in the DevOps philosophy. DevOps bridges traditionally distinct worlds of development and operations by fostering a culture of collaboration. Adaptability and continuous learning in the fast paced and ever evolving world of tech ensures that DevOps teams are well equipped to respond to emerging challenges.
-
 ## How to cite this talk
 
 Brian Walter, "A River Runs Through It: What I Learned About DevOps Ecologies from Standing in Cold Water", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Brian_Walter_river_runs_through_it

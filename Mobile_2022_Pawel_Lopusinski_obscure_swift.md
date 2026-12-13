@@ -16,24 +16,6 @@ Pawel will talk about 4 such cases in Swift:
 
 Pawel believes that developers of all levels can benefit from this - newcomers will learn about language features (@autoclosure, default implementation in extension) while at the same time, together with more experienced devs, will get a chance to take a look under the hood and see what powers those features and what seemingly unexpected consequences we may encounter when using them.
 
-## Key takeaways
-
-- Pavo will show you some non obvious aspects of swift. Swift intermediate language is one of the intermediate steps that your high level code gets transformed into before it is finally compiled into binary form. We will take these four things that most of you probably have used or interfaced with already, and do some twisting and turning to try to break them.
-
-- The interoperability between swift and objective c. Shows how we can store anything in a variables in objective C. Some swift type that aren't classes can be breached into their class counterparts. There are additional checks going on under the hood.
-
-- What happens if we tried to do all that with our custom types? What do you think? The first one works. It actually has a fixit available that suggests a direct cases to any object. The compiler won't complain and will allow it.
-
-- Our custom pure swift struct became an NS object. To support interoperability between the languages, there needed to be a way to bridge those anything types between them. The way it's constructed though is quite complex since there are runtime shenanigans happening and some custom memory alignment.
-
-- Next up, autoclosure. This simple annotation is pretty powers, but also hides a small secret. Can you tell what's the problem with this code? There is a retain cycle here. Handling retain cycles and using quick features is something we do with our eyes closed.
-
--  Swift allows the possibility to provide default values in function declarations. Is this a bug or a feature? Hard to say. Should it be explicitly disallowed or improved?
-
-- Pure Swift doesn't allow us to make protocol requirements optional in the same sense as objective seeded. But we can still create an extension that will provide a default implementation of a requirement. We'll look at how the default property is synthesized and accessed.
-
-- I hope you found these cases at least half as interesting as they were for me to investigate and research. If you'd have any questions, feel free to reach out and chat. Enjoy the rest of the conference.
-
 ## How to cite this talk
 
 Pawel Lopusinski, "Obscure Swift", Conf42 Mobile 2022, February 17 2022. https://www.conf42.com/Mobile_2022_Pawel_Lopusinski_obscure_swift

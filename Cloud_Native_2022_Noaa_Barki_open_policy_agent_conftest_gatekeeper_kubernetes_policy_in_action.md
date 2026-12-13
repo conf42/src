@@ -14,20 +14,6 @@ In this session, we will do a deep-dive session into: Open Policy Agent, Conftes
 
 This talk will show real-life use cases of how to use those technologies in production in order to configure and enforce a centralized policy for Kubernetes, both from the developer and operations (DevOps) perspectives.
 
-## Key takeaways
-
-- Noaa Barki: Today we are going to talk about how to build centralized policy management at scale. What are policies? Why do we even care about policy enforcement? We will see some very cool tools that I personally like.
-
-- We always want to make sure that we set the concurrency policy to either forbid or to replace, never to allow. When a cron job gets failed, the failed job will never replace the previous one. So you'll end up with a lot of pods that just will spawn your cluster.
-
-- Nobody is immune to Kubernetes misconfiguration. How can you make sure it won't happen to you? The answer will be policy enforcement. Integrating and validating your resources in the CI using tools that can be used as a local testing library.
-
-- OPA is general purpose policy engine. You can write all your policies in it and execute it with a specific input. Conftest allows us to write tests for our Kubernetes resources with OPA as a policy engine under the hood.
-
-- As your organization grows, you would probably want to modify or to change some of your policies. This can be very challenging tasks when your policies are written both as rego files and as a constraint template for a gatekeeper. Argo CD makes life so much easier and it's specifically designed to make continuous deployment in kubernetes more efficient.
-
-- Argo CD is made just for that, to make continuous deployment in kubernetes more efficient. It does it by simply reversing the flow instead of pushing the changes to the cluster. Argo pulls those changes from a git repository. It's recommended to separate between the application source code and another repository to the application configuration.
-
 ## How to cite this talk
 
 Noaa Barki, "Deep-dive into Open Policy Agent + Conftest + GateKeeper: Kubernetes Policy in Action", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Noaa_Barki_open_policy_agent_conftest_gatekeeper_kubernetes_policy_in_action

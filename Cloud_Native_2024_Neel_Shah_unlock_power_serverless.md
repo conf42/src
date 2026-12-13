@@ -12,12 +12,6 @@ As a speaker, I will:
 * Discussing the features of Cloud Functions and how to use it to build and deploy serverless applications.
 * Sharing best practices for building and deploying serverless applications.
 
-## Key takeaways
-
-- Today we will see the power of serverless computing with cloud functions. It's cost effective, scalable, time saving, event driven and cloud agnostic. Here are some of the best use cases.
-
-- Neil: As a security person we should also consider security as one of the core major things, optimizing cloud function performance. How to optimize them, because when cloud starts and strategies are not there, it could break the like. Neil: Here are the different techniques you can use and you can also customize the thing.
-
 ## How to cite this talk
 
 Neel Shah, "Unlock the Power of Serverless Computing with Cloud Functions", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Neel_Shah_unlock_power_serverless

@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=KsJcjfU5NTc
 
 Embark on a guided journey into Kubernetes! Picture this session as your comprehensive toolkit, revealing the parallels between virtualization and Kubernetes. After all, Kubernetes comprises the essential components of compute, storage, and networking—much like a virtualization platform.
 
-## Key takeaways
-
-- Julia: My goal is to provide clarity about the principles and the concepts of kubernetes. We compare them to the virtualization world that you might be familiar with. As organizations seek for future ready infrastructure solutions, the integration of virtualization in hybrid environments will emerge as a compelling strategy.
-
-- A node comprises the physical hardware serving as the infrastructure backbone. The operating system acts as the base software layer for resource management and application execution. The worker node also has a cube proxy, which is another critical components residing on each node. This collaboration forms the bedrock of modern containerized applications deployment.
-
-- The master node is responsible for orchestrating and managing the cluster's operation. Think of deployments in Kubernetes as orchestration conductors for the pods. They simplify the application management, including config maps and secrets.
-
-- Stateful sets empower Kubernetes to orchestrate stateful workloads with efficiency and reliability. Each pod maintains a steadfast and predictable identity, irrespective of whether it's terminated or rescheduled. This feature proves indispensable for stateful applications that require both high availability and data consistency.
-
-- Kubernetes services play a crucial role in managing communication and ensuring the availability of containerized applications. Network policies in Kubernetes are application centric rules that determine how pods can communicate with different network entities. As all organizations seek future ready infrastructure solutions, there will be an integration between Kubernets and virtualization in hybrid environments.
-
 ## How to cite this talk
 
 Julia Furst Morgado, "Kubernetes for the Virtualization Admin", Conf42 Kube Native 2023, September 28 2023. https://www.conf42.com/Kube_Native_2023_Julia_Furst_Morgado_kubernetes_virtualization_admin

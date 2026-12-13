@@ -14,20 +14,6 @@ Takeaways:
 3. Career development advice for women in tech.
 4. Tips for starting an open source oriented company, from bootstrapping to raising capital.
 
-## Key takeaways
-
-- Trista is the Sophie X co founder and the CTO. Now we have our open source commercial company, Sophie Ex. Today she will focus on how to foster or develop your community. Make it become active or healthy.
-
-- What's the health and active open source tech community? And then we have the definition, we want to make our community become that. Then we need to take some actions, right? Later on I will use this mind map to introduce each of them.
-
-- Sophia is the ecosystem to help to transfer your monolithic database. It's already received more than 17,000 stars and have a lot of forks. And now if you want CTO, make your open source tech community become that or better than that.
-
-- First you need to consider the key values of your project. If you, your community or your project can really help people to solve their issues, that means people want to use it. That creates the potential for your community to become larger and larger.
-
-- Make your communication open. If you can make a community become open, that means people can have the chance to know more about it. Create a path for the people, the growing path. That will encourage you to put more efforts to maintain this community.
-
-- So how to join here or how to become the communities from the contributor. Be patient with the progress, you know that everything small from the small. And I believe if you really love open source women like the tech, technology or stem, I just want to share my experience.
-
 ## How to cite this talk
 
 Trista Pan, "N tips for growing a healthy and active community around your open source project", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Trista_Pan_n_tips_growing_healthy_community_open_source_project

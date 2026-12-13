@@ -8,12 +8,6 @@ Video: https://www.youtube.com/watch?v=N9RL8t4qmVE
 
 This session is a presentation of novel concept of time-series processing pipeline for MLOps - polars for data modelling - fast task running framework written in Deno - WASM tasks in which we do forecasting Focus on possible performance improvement in production deployments of time-series models‎ .
 
-## Key takeaways
-
-- I currently lead data science team for Infinity AI. We do mostly stuff with time series data and time series forecasting. In a software world, we have containers. And that's how I started to think about using WASM as a solution for machine learning ops.
-
-- There is potential in WASM as a runner for your forecasting code for time series data. But there are still some issues that needs to be solved before it may be really used in production.
-
 ## How to cite this talk
 
 Piotr Stepinski, "Forecasting time-series with Polars and Deno", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Piotr_Stepinski_forecasting_timeseries

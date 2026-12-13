@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=EG338xXr5JY
 
 Take a journey across the past decade, experiencing the astonishing progress of AI models and LLMs. Join me as we look at the revolutionary advances that have transformed sectors, from cutting-edge language models to the democratization of AI.
 
-## Key takeaways
-
-- Chetanya: Today I'm gonna discuss the way, how we leverage relentless marketing. How do we measure conversion rates, leverage data to do certain actions. We're gonna discuss all of this, but let me deep dive into this now.
-
-- How marketing change with AI, building your own LLM with Amazon party rock. I was able to grow the company at a good scale, generating our $9 million in about a year. Previously to that, it was mostly leading growth marketing and product marketing functions.
-
-- When you look at the layers of generative AI, you see applications fine tuning, foundation models and infrastructure applications. Technology is always evolving, and we need to adapt according to it. I would see adopting decision models would change before and after a few years.
-
-- LMSFO visual engagement uses AI to personalize market efforts. Measures things like conversion rate or analysis and customer segmentation. Uses data to understand what's working and what's not working. Then we measure this in form of ROI.
-
-- With AI, I was able to crunch numbers, create formulas, create calculations. Tools like sheets, AI, which makes this job pretty easy. There are different use cases. It depends on how we look at it and how we probably look at building it into our workflows.
-
-- Getting a buy in where we say someone is using one wants to get an open source. Navigating the privacy regulations in the customer trust is key. If you have any questions, drop them in the comments.
-
 ## How to cite this talk
 
 Venkata Sai Chaitanya Gatreddi, "Unleashing the Power of LLMs: Revolutionizing Marketing Strategies", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Venkata_Sai_Chaitanya_Gatreddi_revolutionizing_marketing_strategies

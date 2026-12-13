@@ -10,20 +10,6 @@ Chaos Engineering, failure injection, and similar practices have verified benefi
 
 Using case studies from organizations where chaos engineering has been implemented, we will explore the changes in attitude that these practices create. This talk will include a brief overview of chaos engineering practices for unfamiliar members of the audience, but the main focus will be on human elements. I will discuss successful implementations, as well as challenges faced in teams where chaos was a “success” from a technical perspective, but contained negative impact for the people involved.
 
-## Key takeaways
-
-- Maddie Stratton is a DevOps advocate for Pagerduty. She founded DevOps days Chicago, which is going to be in September. Sometimes all the things you wanted to say have already been said. The best thing about being the last talk is tying things together.
-
-- There's different perceptions around what chaos engineering is and what it provides. When you're doing change inside your organization, it's about understanding the perceptions. What you're trying to do is affect change in an organization. So perception super matters.
-
-- The components that make up chef code, one of the elements of those are called recipes. Sometimes words matter, and sometimes these don't, right? Sometimes a word matters when it affects how we think about something.
-
-- Use the word root cause when trying to affect change using chaos engineering within organizations. People get nervous about things that seem to imply additional risk. A failure experiment is a great way to normalize the practice of incident response.
-
-- The blast radius is what matters. When there's an understanding of the effects, this can actually have a really positive effect on your delivery teams. This really boils down to education being helpful. All you want to do is get in the door to talk about it.
-
-- Matt Stratton: Never surprise anybody with your chaos experiment. Know what your key business metrics are that are these. And again, we want to build resiliency. At the end of all of this, there are always people. So trying to remember the humans is what matters.
-
 ## How to cite this talk
 
 Matty Stratton, "Psychology of Chaos Engineering", Conf42 Chaos Engineering 2020, January 23 2020. https://www.conf42.com/Chaos_Engineering_2020_Matty_Stratton_psychology

@@ -8,22 +8,6 @@ Video: https://www.youtube.com/watch?v=zHdHgcOugGk
 
 My research focuses on text-to-3D scene generation via voxel grid optimization. Broadly, this means creating software that generates fully interactive 3D scenes from text prompts. I’d like to talk about generative AI, my research, and the potential of AI-powered 3D workflows at a technical level.
 
-## Key takeaways
-
-- Jay Ron Plumade is an AI researcher based in Chicago. He will discuss the capabilities of visual generative AI. He'll also discuss its future implications, its current limitations, and several ways researchers are preparing for the rise of photorealistic AI.
-
-- Diffusion models are a powerful class of generative models that are capable of producing high quality images. The most popular consumer diffusion models on the market currently are dolly three, mid journey and stable diffusion in seconds. These implementations have broad applications in art, design and related fields.
-
--  AI could very well follow the paradigm established by smartphones of the last two or so decades. What does the future look like with such powerful AI now becoming so readily available? And how does this affect the various aspects of the media we consume?
-
-- Dolly can't generate an image of ramen without chopsticks. This Dali model is highly reliant on training data. Can AI truly be creative? Or does it just rely on the creativity of its training data?
-
-- In this last scenario, I gave Dolly the task of illustrating Winograd schemas. These are basically phrases that test Dolly's ability to interpret and use context clues. Along with the rise of visual generative AI, we also see a natural increase in the spread of misinformation and fraudulent activity.
-
-- C two PA is a proposed media specification that would be able to verify the origin and edit history of any media. This would ensure that every pixel edited would leave a footprint. OpenAI has pledged it here to the C two PA standard once sora is formally released to the public.
-
-- TikTok is one of the first platforms that requires users to tag AI generated content. Quick summary diffusion models are a type of generative AI that are highly effective in creating realistic media. Within the next decade, this will likely have far creating implications in nearly every industry that relies on digital media.
-
 ## How to cite this talk
 
 Jayram Palamadai, "Decoding Algorithmic Artistry: Navigating the Technical Landscape of Visual Generative AI", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Jayram_Palamadai_visual_generative_AI

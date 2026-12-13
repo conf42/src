@@ -10,24 +10,6 @@ A brief introduction to applying the Microsoft STRIDE Threat Model to CI/CD envi
 
 Unfortunately, as STRIDE is from 1999, may contain references to Friends, Frasier and the Spice Girls.
 
-## Key takeaways
-
-- Darren Richardson: Threat modeling is a methodology used to identify, understand, communicate threats. At its core, the idea is to understand the flow of data in a system. You can apply it to software, applications, networks, systems and even business processes.
-
--  stride analysis is a threat model put out by Microsoft in April 1, 1999. It breaks threats down into these six distinct categories. It's got a good mnemonic, so I like to use it.
-
-- This section is based on wild speculation of what I assume the IT business was like in the late 90s. We're going to assume that every data handover that happened in the time was done in a 90s style coffee shop. Here is our data flow diagram circa 99.
-
-- The trust boundary is where ownership of the data changes. These are the places where data shifts and the controller, the owner of data, changes. The next or final step in this process is to apply the stride analysis. It's impossible to sum up how much security has changed over the last two decades.
-
-- Source code repository is where your dna is stored. Spoofing any kind of authentication against it might cause problems. Tampering could lead to the modification of source. The thing we don't talk about at any point here is mitigations.
-
-- Next, pipelines. Read and write access to, well, read from git to write to binary storage. Spoofing code base could lead to injected code tampering. Repudiation is the one threat that stays essentially the same. Just log everything centrally, make sure it's not editable.
-
-- If you're able to spoof the domains or download the wrong tools, this would give you a lot of power inside the pipeline. Tampering obviously this is the build step, so any tampering could lead to corrupted software. Information disclosure here might be through reverse engineering the binaries or examining the images.
-
-- Stride, in my opinion, has been built to look externally. Most of those issues are problems with configuration or some kind of mishandling. Make sure you aim the threat model internally, too. As your service evolves, you continue to visit this threat modeling.
-
 ## How to cite this talk
 
 Darren Richardson, "Threat Modelling in CI/CD environments", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Darren_Richardson_threat_modelling_cicd_environments

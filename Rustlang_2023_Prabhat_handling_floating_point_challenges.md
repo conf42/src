@@ -8,30 +8,6 @@ Video: https://www.youtube.com/watch?v=uXieRNrVqdg
 
 Dive into Rust's numeric might: Conquer floating-point challenges! Learn precision techniques, NaN handling, & real-world success stories. Unleash numeric prowess in our enlightening presentation!
 
-## Key takeaways
-
-- Prabhat: I'm just getting started in this industry. I came across lots of problems while I was working in Rustlank, specifically with floating point numbers. How we can use rust to mitigate these issues. All of these concepts would still be applicable for the other languages.
-
-- The patriot missile failure which occurred in the Gulf War, was again the result of some floating point calculations errors. This can be the significant impact if things are not fall correctly. In the next slides, we'll take a look at why the importance of floating point numbers is so much.
-
-- The point of the floatingpoint numbers is to provide a real world representation of the real numbers. floating point offers like a trade off between the precision and the range, suitably for a wide spectrum of numerical calculations. We'll try to understand mitigation strategies to manage rounding errors.
-
-- IEEE or the Institute for Electrical and Electronics Engineering seven five four standard is like the widely used specifications for how if floating point numbers should be represented. Floating point numbers are like they have a limited precision and rounding errors problems. We'll understand this in the next slides.
-
-- Every 14 point numbers have a finite number of bits to represent a significant or a mantisa. Rounding errors will happen when the real number cannot be represented exactly. To address it, we can use numbers to represent them as a scale integers to avoid precision loss.
-
-- Coming up to the another one is the rounding error. Since not real numbers cannot be expressed exactly using the limited precision here. To solve this, we have something like we can use the decimal types to work with. Another good approach to rounding error prowess is to use interval arithmetic.
-
-- The difference between rounding error and the loss of significance is that we just take in the most significant digits. Solutions for mitigating this one is again quite clever, like reordering the operations. You can use alternative formulas to rewrite your entire expressions.
-
-- Like flowing point operations are not always associative. Changing orders can lead to different results. FMA operations can paralyze certain components of the certain calculations in a way that reduces overall rounding errors. Reordering your operations can be another good way to deal with that.
-
-- Instead of using direct equality comparison, you can use epsilon based comparison for the approximate equality. Another good technique here is relative error comparison. These two methods are given to you to check if certain parts of your calculation might throw you undesirable condition.
-
-- Rust provides you with attributes that lets you control the behavior of the floating point operations. Fast math is basically something that allows you to overcome the calculations that are arising from the compilers optimization. Another thing you can use is use compiler flags directly in the phase of compilation.
-
-- Use techniques like Cahan summation to minimize accumulated errors in iterative algorithms. Use arbitrary precision libraries for critical computation of your code. thoroughly test numerical codes with diverse sets of inputs to identify adverse inaccuracies.
-
 ## How to cite this talk
 
 Prabhat, "Handling floating point challenges with rust", Conf42 Rustlang 2023, August 24 2023. https://www.conf42.com/Rustlang_2023_Prabhat_handling_floating_point_challenges

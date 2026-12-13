@@ -8,22 +8,6 @@ Video: https://www.youtube.com/watch?v=z_rNQnU1xnU
 
 Security nowadays is just a buzzword. Even so, by joining this session, we discover together what are the most important security best practices that you need to have in mind when you work inside the cloud - inside Microsoft Azure.
 
-## Key takeaways
-
-- For the next 40 minutes we'll talk about security best practices inside Microsoft Azure. Radhu von Foleya highlights the top 13 best practices that I consider relevant. It is up to us the level and the features of Azure and other technologies that we want to use to improve the security layer of our systems.
-
-- Around 80% of security breaches involved privileged credentials. 49% of the databases are not encrypted, even if we have a strong password. 25% of organization have cryptojacking activity with their environment. In cloud everything can be paid publicly if you don't have the right policies.
-
-- Radu Radhuvale is group head of cloud delivery for Endava. His journey on cloud started in 2010 with the first commercial project that went live in 2011. He enjoys home automation and playing with coffee.
-
-- There are four pillars, networking, operation, monitoring and cloud platform. On top of that we have storage, data, compute and identity and access management. It's very important to know exactly how you lock the system. If you are not having the right policy for secrets and configuration management, you can miss some things.
-
-- Git secrets allows us to scan for everything that is pushed to the repo or through a pipeline. There are a lot of tools on the market and there's not the best one that can fit everything. Spectral Ops is something that you need to consider and to take a look.
-
-- Application configuration is very sensitive. It can reveal a lot about how you are building the application. Key and secrets different from application settings is very very important. Storage desk management is one of the primary. things that is part of all cloud services of all Microsoft Azure.
-
-- Column level encryption is another core service of Azure Sql. Microsoft Defender for cloud gives us the ability to do active scanning of our cloud infrastructure. We are moving, we are externalized that security layer of building internally to an external service. The benefit? We can focus more on the business.
-
 ## How to cite this talk
 
 Radu Vunvulea, "Top 13 best security practices for Azure", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Radu_Vunvulea_top_13_security_practices_azure

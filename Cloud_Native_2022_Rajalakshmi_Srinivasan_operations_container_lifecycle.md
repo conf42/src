@@ -17,26 +17,6 @@ In such a scenario, gaining end-to-end visibility of the complete container envi
 
 [Try out Site 24x7](https://www.site24x7.com/promo-signup.html?pack=1006&utm_source=conf42_2022). Your first six months is on us!
 
-## Key takeaways
-
-- Raghulakshmi will share tips on how you optimize your operations and container lifecycle management. Most of us are having our products moving to the cloud or adopting the container model. Based on my experience, I'm here to share some tips.
-
-- From what it was 20 years ago when I started as a product software developer to what it is today. Everything revolves around application building. The transformation from monolith architecture to microservices is what the industry is moving towards. Using function as a service is something that is picking up.
-
-- There are four layers. The topmost is the application layer and underneath is your platform layer. Underneath the bottom most is your infrastructure layer. End to end visibility across all these layers is important.
-
-- 58% of people have felt that usage of kubernetes have helped them in improving the resource utilization. 46% have felt it is shortening your software development lifecycle. 28% feel that it has reduced the public cloud cost because it can be a combo. These are some of the benefits which people have seen.
-
-- Lack of expertise as the top challenge that was quoted in the survey. The other important challenge is the deployment complexities. Scalability is an advantage, but you have to do it rightly.
-
-- Most of the challenges can be taken care of with the help of tools and with monitoring needs. In metrics, availability and performance are the important metrics. The second pillar is traces. And the third pillar is logs. When anything goes wrong, we have to go for debugging.
-
-- Look for ice integration, integrability, customizability and extensibility. Site 24/7 is hosted on Zoho's data center. From end user layer to infrastructure layer, we have monitoring for all the needs.
-
-- Start with a why, why, how and what. Do I really have to move to a cloud native technology? What are the pros and cons in moving to adopting a kubernetes or any other container orchestration. If you are clear with your why and choosing the right things in how to do the result, what is the end result?
-
-- Zoho at site 24/7 we make sure that we adopt all the latest technologies and pass that benefit to customers. Keep yourself updated. This is applicable for individuals as well as for business. Feel free to reach out to us and enjoy the rest of the session in the event.
-
 ## How to cite this talk
 
 Rajalakshmi Srinivasan, "Optimizing operations and container lifecycle management", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Rajalakshmi_Srinivasan_operations_container_lifecycle

@@ -12,14 +12,6 @@ It leverages plugin architecture to support data sources. It relies heavily on d
 
 The talk is mainly about what you can solve using OME. But it also takes a concise journey of “behind-the-scenes” The need to build Openmetrics-exporter, picking a configuration language that was easily editable by humans, creating a DSL around it, and, more importantly, leveraging Golang for Data Science needs.
 
-## Key takeaways
-
-- All modern cloud components are built on complex layers before you even get to instrumenting your application code. To stay on top of it, you need instrumentation. One of the industrial ways of instrumenting and observing is metrics. But 40% of your metrics might not even be accessed ever.
-
-- An openmetrics exporter can connect to a cloud source and use it as an engine. It pulls data from Cloudwatch and from PromQL and emits it together. We want to write code once and reuse it as many times as possible. The fundamental principle is about reusability.
-
-- Openmetrics exporter was born at last nine. It allows people to ship reliable software. The first step is building a consolidated metric layer. You can club these metrics together and emit them as unified, homogeneous under the same label set.
-
 ## How to cite this talk
 
 Piyush Verma, "Building Openmetrics Exporter", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Piyush_Verma_openmetrics_exporter

@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=agNoLB67PxI
 
 How you can us GPT to improve the performance of your logging and monitoring. We'll go into the specifics of constructing prompts, enriching logs and automating the process through integration with ELK, so you can quickly build extractions in natural language and get more value from your logs.
 
-## Key takeaways
-
-- GPT is revolutionizing monitoring and logging systems. Where GPT really shines is summarizing large amounts of data into something human readable. How can we use that knowledge to improve applications that we're building?
-
-- GPT four is by wide margin the most capable large language model out today. GPT 432K is also fantastic. Always be careful when sending sensitive data to a third party. If you're looking for privacy, I highly recommend looking at stability AI's open source models.
-
-- Many large language models out there today, data sent to them is used to train future models. Sending sensitive data to a third party is always a risk. If you are very concerned about the sensitivity of your data and who has it, I highly recommend looking at stability AI.
-
 ## How to cite this talk
 
 Clay Langston, "GPT: Revolutionizing Monitoring and Logging Systems", Conf42 Site Reliability Engineering 2023, May 4 2023. https://www.conf42.com/Site_Reliability_Engineering_2023_Clay_Langston_gpt_monitoring_logging_systems

@@ -12,14 +12,6 @@ This talk will demonstrate how these experiments eventually led to key discoveri
 
 My goal is to help provide another answer to the question "why chaos engineering?". Incident response is always in need of constant improvement and refinement, and chaos engineering is a tool that can most certainly help us.
 
-## Key takeaways
-
-- Paul Marsicovetere is a senior cloud infrastructure engineer at Formidable in Toronto. Today he will talk about optimizing incident response thanks to chaos engineering. Always open to chat with anyone about anything cloud computing, SRE or DevOps related.
-
--  chaos engineering is thoughtful, planned experiments designed to reveal the weakness in our systems. The main attraction of chaos engineering for me is the idea to simply break the system and see what happens. Chaos Engineering will continue to grow organically as we depend more and more on cloud providers.
-
-- A small chaos engineering experiments led to key outcomes that were later utilized during a production incident. Experiment was designed to inject failures and observe the service response so that we could gain a sense of the service's resiliency. The outcome that was obtained from the Chaos engineering experiment was a production in MTTR for a production outage.
-
 ## How to cite this talk
 
 Paul Marsicovetere, "Optimizing incident response thanks to Chaos Engineering", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_Paul_Marsicovetere_optimizing_incident_response

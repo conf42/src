@@ -45,22 +45,6 @@ What is a smart pointer? Which smart pointer should you choose?
 
 There are a few ways to polymorphism in Rust. Generics and trait objects are well-known, but did you know that you can often get quite far with enums and the `match` keyword?
 
-## Key takeaways
-
-- The talk's title is get maximum benefit from zero cost abstractions. The aim is to get the most from rust while keeping your runtime performance extremely high. There are three guide places to look for some really useful resources after this.
-
-- Programming is a team sport, and writing software is easier than reading software. What we really want to do is enable the rest of our team to follow along with our code. We do that by maintaining the conventions of the ecosystem. Where you can, implement as much as possible.
-
-- There are linters inside the ecosystem. Clippy rust format is available via cargo format inside your crate. You can make things harder for yourself by adding a pre commit hook. Try to remember to take a reference to the borrowed version of a type rather than borrowing an own version.
-
-- The first step to kind of using modeling is actually two just write a document describing how you want the program to work. A fuzzer is a program which generates random inputs for your functions. Every time it breaks your program gets stronger because you fix the problem.
-
-- The new type pattern is very very handy and is very confusing or alien to people who come to rust. Booleans and options should really be returned from functions. Rust focuses on the idea of a zero cost abstraction.
-
-- There are very few traits inside the rust standard library that have more than one method that you need to implement. To make it smoother, there is a crate calledenum dispatch which takes a lot of that pain away. It's much, much faster.
-
-- That's everything that I have for you today. You are very welcome to say hi in the comments. Hit me up on Twitter and let's see where we can go. Take care.
-
 ## How to cite this talk
 
 Tim McNamara, "Get maximum benefit from zero-cost abstractions", Conf42 Rustlang 2022, September 1 2022. https://www.conf42.com/Rustlang_2022_Tim_McNamara_maximum_benefit_zerocost_abstractions

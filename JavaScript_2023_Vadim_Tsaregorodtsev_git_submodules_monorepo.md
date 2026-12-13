@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=9dcL-KqjBqA
 
 If you're struggling with reusing common components across teams and projects when developing applications with a shared architecture, ETG has a solution. In my talk, I'll share our experience with Git submodules. We discuss pros and cons, also technical details as well.
 
-## Key takeaways
-
-- In Pinek you need to implement feature X on Project A and release it on Project B. Half a year later, you receive a notification about a task for Project C. If such drama happens with your project from time to time, you will definitely like this presentation.
-
-- A monorepository is a way to manage code where you keep all the code for many projects in one place using one git repository. The problem of reusing common code is as old as time. What are the advantages of this solution?
-
-- Sub modules are just like regular git repositories. If you make changes to files within the sub modules, you need to execute the following code to save the changes. This way, changes related to one project won't forced an update for another project. In addition to all of this, we also get a bunch of other benefits.
-
-- Git sub modules are the same kind of dependency as other packages in your package. Components and functions beside being abstract and parameterized should be as small has possible. Documenting each of these aspects is another way to create documentation for new team members.
-
 ## How to cite this talk
 
 Vadim Tsaregorodtsev, "Git submodules: we have monorepo at home", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Vadim_Tsaregorodtsev_git_submodules_monorepo

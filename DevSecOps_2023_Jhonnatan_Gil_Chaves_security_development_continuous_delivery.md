@@ -8,22 +8,6 @@ Video: https://www.youtube.com/watch?v=MF-tEAaAC4c
 
 Discover how to merge DevOps and security in your development process to achieve reliable continuous delivery and protect your applications from the latest threats. Define the best practices for secure development in this talk.
 
-## Key takeaways
-
-- Today we talk about the adding security to development for allowable continuous delivery. We continue with this talk in comf 22.
-
-- Jonathan Gillianipon loves Linux and also love shared knowledge around for the text ecosystem. He tries to main more easily our lives when we try to develop and start deployed on cloud or on local. So continue here.
-
-- This is our agenda for today. We talk about for containerized applications. What exactly this? How do we address this using the software development lifecycle general challenges in these container best apps. And also we have a couple of benefits using containers.
-
-- The challenge here are related for image vulnerabilities, the misconfiguration supply chains attack and also the identification and access management. When companies start to generate these DevOps or DevOps move and DevOps culture that it's no easy to sell them.
-
-- In depth setups based on DevOps, we talk from one focus that is related for pipelines. That is related exactly for the security site that is taken from the CNCF. How to you add these tools for your software development lifecycle depend on the phases that you are currently have for deployed software.
-
-- So we have this repository comes 22 23 devsecops and we have here exactly the step by step for generate one image here. If you validate or try to validate your docker deployments you can start for this validation site. The second part here that is related for mass configuration detection and also we generate for the pet clinic the application.
-
-- I appreciate a lot you could take 1 minute for fill that also for today. Let me move here the top ten and you can access this and this this. Check exactly what kind of component you can drift for your container best applications. Thank you very much for access to this talk.
-
 ## How to cite this talk
 
 Jhonnatan Gil Chaves, "DevSecOps: Adding security to development for reliable continuous delivery", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Jhonnatan_Gil_Chaves_security_development_continuous_delivery

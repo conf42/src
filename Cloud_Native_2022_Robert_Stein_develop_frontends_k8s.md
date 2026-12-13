@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=EtOCTuwYdE4
 
 During this talk, a showcase will be presented on federating multiple backend GraphQL interfaces into one common interface, which is then consumed by the frontend. The services are orchestrated with Kubernetes running locally on the developer's machine. The frontend comes with a webpack development server and is built with Vue.js.
 
-## Key takeaways
-
-- Robert is a software engineer and co founder at Blue Shoe, a Munich based cloud native software development agency. Today we try to embed our learnings into tooling and processes we deliver for other developers. In his spare time he's a sourdough bread baker and a coffee nerd.
-
-- When you're developing a distributed software architecture, there is some kind of back and forth communication. You can mock the APIs on the backend side. But it's pretty hard to keep your code and your mocking service in sync. Are the costs worth the value of a mock API?
-
-- Unicube allows developers to run queries across different services within one request. It's completely open source and really makes things easier to collaborate between DevOps and front end developers. Here's a demo of how we work with our Unicube setup.
-
 ## How to cite this talk
 
 Robert Stein, "Stop mocking - develop frontends with real K8s setups", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Robert_Stein_develop_frontends_k8s

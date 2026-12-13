@@ -10,20 +10,6 @@ The 2024 Kubernetes Benchmark Report is out! Join us as we review the results of
 Key Takeaways:
 Benchmark yourself against others, see what you are doing well and what you need to improve, and get past issues that may be limiting your ability to gain the full value of Kubernetes.
 
-## Key takeaways
-
-- Fairwind's Kubernetes benchmark report for 2024. Includes more than a dozen different types of policies covering reliability, security, as well as cost efficiency. Report shows how well organizations are aligning to best practices.
-
-- Over one third of organizations need to right size their containers to improve efficiency. 78% of organizations have at least 10% of their workloads missing cpu requests. This could be a potentially easily solved problem with policy enforcement and guardrail tools.
-
-- About a quarter of organizations today are relying on a cache version for 90% of their images. Another pattern that we're seeing is that container health checks seem to be missing or ignored in some deployments. Development teams need to consider what are the changes they need to make to their application.
-
-- 30% of organizations have less than 10% of their deployments missing replicas. Sometimes this is because of what we call the copy and paste problem. And we're hoping to see even more and more organizations have fewer and fewer deployments missing these Replicas.
-
-- About 28% of organizations are running about 90% of their workloads with insecure capabilities. One positive, though trend coming out of this year's report is that we're actually seeing fewer containers set to run as root.
-
-- Almost 84% of organizations getting almost complete scan coverage of containers in their runtime. Almost a third of organizations have less than 10% of their workloads without a network policy. Fairwinds can provide guardrails to help you solve your business problems.
-
 ## How to cite this talk
 
 Joe Pelletier, "The 2024 Kubernetes Benchmark Report", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Joe_Pelletier_kubernetes_benchmark_report

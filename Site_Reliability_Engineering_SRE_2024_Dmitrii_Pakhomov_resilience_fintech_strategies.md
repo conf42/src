@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=00erK_Js9Yg
 
 Explore the forefront of fintech SRE with Dmitry Pakhomov from Tinkoff, as he shares Scala-based methodologies for crafting resilient, high-performance APIs. Learn how to leverage observability, resilience, and fault tolerance patterns to ensure your systems thrive under pressure.
 
-## Key takeaways
-
-- Resilience patterns are practices that help software survive when things go wrong. Bulkhead can be used to isolate any kind of resources. Bulkheads can help you isolate failures in teach your application to gracefully degrade in case of emergencies.
-
-- Next pattern is cache caching. Cache is a high speed data buffer that stores the most frequently used data. Caches stored in memory have zero chance of error. Unlike fetching data over the network, caching also reduces network traffic. Why would we need fast startup in the first place?
-
-- Next pattern next pattern is fallback. The idea is to have a backup data source, probably with lower quality of data, from which the data can be retrieved when the primary source is unavailable. This cache stores last successful response from the service. So now user will be able to see some data instead of an error.
-
-- Instead of caches in case of error, we simply send the request again. This is actually a pattern called retries. Circuit breaker pattern is a mechanism that detects an increase in error rate. By implementing these patterns, we can fortify our application from emergencies.
-
-- That's it. Thank you for watching. Cheers. Bye.
-
 ## How to cite this talk
 
 Dmitrii Pakhomov, "Resilience in Fintech: Scala-Powered Strategies for Building Fault-Tolerant Systems", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Dmitrii_Pakhomov_resilience_fintech_strategies

@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=eJ6sm-LLhOc
 
 For testing purposes, especially if you're building an app that uses any database technology to store information, you may need data to try out your project. In that case, you have to find a good dataset or use Faker, a Python library that you will learn how to use through this talk.
 
-## Key takeaways
-
-- Mario Garcia is a technical evangelist at Percona. Today's talk will be about how to generate data for your database project. How to use Python for creating your own data generator. Create database where we will insert the data that we will generate.
-
-- Faker has some built in providers and properties that we use for generating data. By calling one of the properties we generate ten randomly generated names. We then insert or store that data into pandas data frame.
-
-- We are going to create a multiprocessing pool for running for every cpu cord to run part of the process of generating all the data. With multi processing, we take advantage of all the CPU cores available. This is how we see all the cpu running at the same time.
-
-- Using multiprocessing to make Python code faster. Here are some resources that can be useful. If you have any questions about what I shared today, you can contact me on social media or by email or are.
-
 ## How to cite this talk
 
 Mario Garcia, "How To Generate Test Data for Your Database Project", Conf42 Python 2023, March 9 2023. https://www.conf42.com/Python_2023_Mario_Garcia_generate_test_data_database_project

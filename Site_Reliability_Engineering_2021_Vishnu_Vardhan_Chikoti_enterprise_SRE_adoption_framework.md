@@ -21,20 +21,6 @@ This talk suits various audience - who have already started their SRE journeuy, 
 What is the problem that I am trying to address?
 Currently, there is no standard framework for SRE adoption similar to the frameworks like Scrum, XP, Kanban, etc that exist for Agile Adoption. Having a standardised framework will eliminate quite a bit of upfront effort thinking about "how to adopt SRE" at enterprises.
 
-## Key takeaways
-
-- Vishnu Vardhan Chikoti is a senior manager SRE at Fanatics Inc. He has 16 years of experience across site reliability engineering, product development and business analysis. Arctic Arctic is a new SRE adoption framework that has been conceptualized by him. Can enable your DevOps for reliability with chaos native.
-
-- Arctic is a framework which tries to set the basic structure, and a framework for SRE adoption at enterprises. The two pillars of Arctic are visibility and accountability.
-
--  monitoring nowadays with very complex architectures. Observability by itself has three pillars. It has traces, logging and metrics. Also error budget policy next and incident response. Capacity planning is about how are we planning for the infrastructure needs on a normal day.
-
-- Security best practices nowadays there sre so many security incidents that are happening. To do all these practices, there is a need for having tools and platforms in place. What tools are being used and how effectively are they being used?
-
-- There is an option to actually split SRE by function. Like have an infrastructure SRE who focuses on infrastructure. And then there's a concept of embedded SRE where there can be a central SRE embedded into the product engineering teams. The whole culture principles and the policies procedures need to be standardized.
-
-- SRE is a broad role which includes knowledge from engineering and operations. Framework is agile. Design thinking can be helpful. Various personality types are required for a successful SRE transformation.
-
 ## How to cite this talk
 
 Vishnu Vardhan Chikoti, "Enterprise SRE adoption framework", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Vishnu_Vardhan_Chikoti_enterprise_SRE_adoption_framework

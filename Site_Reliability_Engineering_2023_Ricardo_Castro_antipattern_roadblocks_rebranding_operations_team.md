@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=0VHIgUMXwTw
 
 This talk will detail the anti-pattern where traditional operations are rebranded as “SRE” but everything else stays nearly the same. The same tools, processes, and interactions persist. SRE is seen as a mandate without any real change. In practice, the only change is the team’s renaming.
 
-## Key takeaways
-
-- Ricardo Castro: Today we're going to talk about SRE antipattern and one in specific, which is the rebranding the operations team. We'll briefly touch on what SRE is, where it came to be, and what it looks like today. And then we'll talk about the ant pattern itself and how to fix or avoid it.
-
-- The advent of the Internet and modern computing platforms needed a new way and different engineering approach on how to run these systems. In 2003, facing massive growth, Google needed a unique way to manage their operations. Today, site reliability engineering aims to develop robust applications in the most simple way.
-
-- The QWERTY keyboard was developed to slow down a bit writers, so that these needles didn't hit each other. But because we got so used, that pattern transformed into an antipattern that we have today. Studies have shown that for speed, this is not the preferred layout.
-
-- When an operations team is rebranded to SRE, but little else changes. How can we fix this? First and foremost, we have to educate ourselves. Always a good idea is to invest in observability.
-
-- So a brief summary of what we discussed today. We saw the why of SRE, saw its origins and what it looks like today. Antipattern are a problem for our industry. And at the end, we just saw that SRE can have monitor patterns. I hope this was informative for you guys.
-
 ## How to cite this talk
 
 Ricardo Castro, "Overcoming SRE Anti-Pattern Roadblocks: Rebranding the Operations Team", Conf42 Site Reliability Engineering 2023, May 4 2023. https://www.conf42.com/Site_Reliability_Engineering_2023_Ricardo_Castro_antipattern_roadblocks_rebranding_operations_team

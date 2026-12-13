@@ -8,24 +8,6 @@ Video: https://www.youtube.com/watch?v=ijoEIfs6XLQ
 
 Discover the power of Cloud Computing and embrace the future with Serverless Programming! Join me on a trip through cutting-edge technology and practical insights that will change the way you approach software development.
 
-## Key takeaways
-
-- Cloud computing refers to the library of computer services over the Internet. It enables user to access resources and applications on demand without the need for local infrastructure or hardware. Here is a short overview of the most popular cloud computing platforms.
-
-- Microsoft Azure is a cloud computing platform developed and operated by Microsoft. Includes over 200 products, same as Amazon and cloud services designed to easily build, run and manage applications across multiple clouds. From DevOps to business analytics to the Internet of Things, Azure offers cost effective solutions.
-
-- Google Cloud platform is a cloud computing platform used by Google to power all of the tech giants, services and products. The lineup includes a wide change of cloud services such as computing storage, machine learning and data analytics. Here we have top five for Google Cloud platform compute engine.
-
--  serverless computing is a method of obtaining on demand backend services. We only pay for actual code execution for actual function calls instead of paying for maintaining service or infrastructures. Let's talk about some real use cases of cloud computing and serverless Computing.
-
-- Kaiser Permanent, one of the largest healthcare providers in the United States, has been incorporating Microsoft Azure's cloud computing services into its operation to improve patient care and efficiency. Supercell, the developer of maybe popular mobile games such as Clash of clans, relies on cloud solutions to handle traffic spikes.
-
-- The protection of personal and sensitive data is critical in cloud computing. Vendor lock in occurs when a user loses ability to switch to a different vendor. Cost optimization is crucial for maintaining a cost effective serverless environment.
-
-- Edge computing is gaining popularity because it brings computation closer to the data source. Machine learning and AI are increasingly being integrated with cloud and serverless platforms. New applications right now and the next trend hybrid and multicloud solutions.
-
-- The rise of cloud computing is reshaping the digital world. It creates new opportunities for scalable and cost effective deployment cycles. Despite some potential security concerns and serverless architectures, these technologies have a promising future.
-
 ## How to cite this talk
 
 Artem Lebedev, "Cloud Computing and Serverless Programming", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Artem_Lebedev_cloud_computing_serverless

@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=qlP4kiwJt60
 
 Project employed MITRE's TTP-based hunting approach to develop detection analytics, tested on ad hoc machines to detect known unknowns, including reducing dwell time and single point of failure, and enhancing overall cyber defense posture.
 
-## Key takeaways
-
-- A goal without a plan is just a wish. This can be applied to anything from your daily life to your work. In general, in order to exploited the full stratanting these needs to be backed up by an organized and sound strategy or plan.
-
-- Fulgio has a master's degree in computer science with a deeper dive in cybersecurity. He will explain why threatening should be more focused on ttps and hoc. And since he is italian, he will use a wine metaphor.
-
-- Pandora project aims to be proactive towards attacks, so proactive towards threat hunting, and not just passive. Will be placed between the infrastructure and the already present defensive system. Uses methodology developed and explained by Mitre.
-
-- As we know, every day new vulnerabilities are discovered. So you need to retweak what you have already done in the past and update it. And we could even go directly and tackle apts instead of ttps. This was all from me for today. I hope you like the talk.
-
 ## How to cite this talk
 
 Fulvio Colombrino, "Detect known unknowns", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Fulvio_Colombrino_detect_known_unknowns

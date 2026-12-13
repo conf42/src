@@ -10,18 +10,6 @@ Are you curious what is the secret source of DevOps? Would you like to know how 
 
 We all know that Software Development Lifecycle can be a complicated process. We are usually good at identifying bottlenecks and we have tools like Value Stream Mapping to visualize them. We are often able to remove some of the berries by adjusting the process itself. There are also some impediments that can only be removed by building trust across teams. During my talk, I will shine the light on how to build trust between these teams, break the silos and accelerate the delivery of our product.
 
-## Key takeaways
-
-- Today I would like to talk to you about trust driven development. How this approach can help us in DevOps transformation. Let's think for a while about the world, what we operate in. It is Vuca World. Market dynamics are no requirements, complex problems and ambiguous estimations.
-
-- There are two aspects of building trust. The first aspect is cognitive aspect, and the other aspect is emotional aspect. During DevOps transformation and during DevOps practices, we need to think about those two. If we break these silos and build trust, we will succeed.
-
-- There are three aspects that we change during DevOps transformation. Team structure, process adjustment and tools review. We need to have trust in the group in order to change it. Once we have this trust, we as engineers can have the autonomy.
-
-- There are challenges in the per programming. There is a fear of being assessed. Once it's assessed, a relationship is being built and is built and trust is established. Similar with a code review process. If we will be brave enough to show ourselves, then it helps building trust.
-
-- What does it mean to be vulnerable? It means to show our weaknesses to others. In order to have meaningful conversation, we need to show ourselves as we are. To have proper numbers and to have proper meaning numbers, we must trust each other.
-
 ## How to cite this talk
 
 Tomasz Manugiewicz, "Trust Driven Development - DevOps transformation in practice", Conf42 Chaos Engineering 2023, February 16 2023. https://www.conf42.com/Chaos_Engineering_2023_Tomasz_Manugiewicz_trust_driven_development_devops_transformation_practice

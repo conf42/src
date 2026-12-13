@@ -12,24 +12,6 @@ How can developers ensure that their code is secure enough? They can scan for co
 
 Fortunately, it does not have to be this way. Organizations can leverage robust security during serverless development, automatically—if it is done properly. In this talk, we will discuss common risks in serverless environments. We will then cover existing testing methodologies and why they do not work well for serverless. Finally, we will present a new, completely frictionless way of testing serverless applications automatically—with no scripts, no tests, and no delays.
 
-## Key takeaways
-
-- Tal: Forrester predicts that one out of four of you by the end of the year will use serverless regularly. Tal: Serverless is a different architecture with many, many resources. Part of it is also security, and we'll touch that drives bottom up decision making.
-
-- Serverless is less about a synchronous flow, it's more about an event driven architecture. Where your code is could also be your mistakes. If you're making big mistakes, that could really end up in a cloud disaster.
-
-- Serverless computing trend continues to grow. Can we apply traditional application security to serverless? The biggest challenges are the provision or the policy given to the function. When you talk about serverless, you lose 90% of perimeter.
-
-- Event injection is basically someone tacking your function with arbitrary code. Broken authentications are functions that are not performing any type of authentication. Open resources are lambdas and other services that are unprotected, unconfigured, misconfigured. Insufficient logging and monitoring.
-
-- Can security scale on serverless? Well, it can, but there are some challenges. Serverless functions go to production on daily basis. Who takes care of the infrastructure? It's hard to know what's important.
-
-- How do we test security in modern CI CD pipeline? Traditional tools are not working well for serverless. All the tools are ignorant of the environment and the context. If we want to use those security testing in a cloud native environment, we're going to get more problems.
-
-- So how should we do security existing for serverless? Let's take an example. Trying to run an IST on a lambda function is really an overkill. You really need a solution that is built for your infrastructureascode as code. For cloud, we should do things differently.
-
-- There is another open source which you can deploy on your cloud with just three clicks. Just make sure you do not install it into a production or any account with sensitive information. There are videos, tutorials and you can learn how to secure and attack your serverless applications.
-
 ## How to cite this talk
 
 Tal Melamed, "Automatic serverless security testing: Delivering secure apps continuously", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Tal_Melamed_serverless_security_testing_secure_apps

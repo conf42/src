@@ -12,28 +12,6 @@ It is very important nowadays to stay up to date with all of the cyber threats t
 
 During this session, you will learn how to hunt (and automate your hunt) for active cyber threats in your environment and contain them using integrated connections to network, endpoint, and cloud products. This session is targeted at SOC management, cyber security engineers, threat hunters, and analysts. It will touch on threat detection, investigation and response. All the code will be made available after the session.
 
-## Key takeaways
-
-- Christopher van der made: You somehow need to stay ahead of hackers. There's literally too much information to consciously process. So therefore we need to automate as much of this analysis and enrichment. If you have any questions, please drop them in.
-
-- F fret hunting usually involves proactively hunting for something. This is a continuous process which you should at least be doing at all times if you have a good security operations center. There are different levels that you might have in maturity of threats hunting. And actually doing data analysts in an automated way is actually not that hard.
-
-- On demand hunting is basically more reactive. The other one is more automated, continuous hunting. This is the pyramid of pain. These first four layers, you can probably automate a lot of this stuff. The last one, if you find out what they're actually doing, how they operate.
-
-- In this session, we will use two tools, basically. Python and Securex. Securex is basically now the platform within our Cisco security portfolio. What we'll be talking about today is more the continuous automate fret hunting.
-
-- CTIM stands for Cisco threat intelligence model. This allows us to describe threat intelligence. Everything in Securex is built on top of APIs. Sightings or target sightings actually show up as a target. And finally, you can actually take actions like blocking something all from threats response.
-
-- Everything works based on the API. You can use Securex orchestration as a cloud to no code orchestrator. Securex relay modules are the most native way of integrating with Securex. Cisco has a learning lab that teaches you to work with the APIs, the orchestrator, or with the relay modules.
-
-- We're going to combine threats hunting with Securex. The first one is going to be Twitter to look for threats intelligence. Then we're coping to do automated enrichment. And I'm coping to also attempt to do a live demo.
-
-- All of it is on my GitHub here, so you can check it out. It's going to clean the tweet, find observables, find sightings, if there are any. If there are, it will then create a case in casebook and send a Webex team's message.
-
-- How can anyone keep track of and following certain hashtags and certain blog posts? How can you do that and also respond to alerts? I did a very similar script. I loop through RSS feeds and what I then do is I grab the body of a block and send that as raw text. There is a demo which you can watch.
-
-- With that, I would like to thank everyone for watching and listening. I hope you enjoyed the session and learned something new. If you do have any further questions, please feel free to reach out.
-
 ## How to cite this talk
 
 Christopher Van Der Made, "Stay ahead of the game: automate your threat hunting workflows", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Christopher_Van_Der_Made_automate_threat_hunting_workflows

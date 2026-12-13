@@ -10,26 +10,6 @@ In this session, we showcase the power of machine learning in taking a large cor
 
 This is typically the first key step in building natural language processing (NLP) solutions, such as text classification or topic modelling. You see how easy it is to apply the BlazingText algorithm built into Amazon SageMaker in order to process the entire contents of Wikipedia in this language and visualize the results. You then can apply these learnings to any language of your choice.
 
-## Key takeaways
-
-- Session on natural language mod link with Amazon, sagemaker and blazing text algorithm. We will use the language of Tamar, one of the world's longest surviving classical language. In order to get this magic happen, we need to introduce word embedding with word tovec algorithm.
-
-- Many machine learning techniques require numeric rather than text input. Words have different lengths and even written representations differ dramatically from language to language. Just randomly naming them with numerical label may not be great way of solving the problem. Typical approach is to use one, not encoding.
-
--  word to veg algorithm is trying to solve the problem of finding words that are in close relationship to the input word. The end goal is to achieve the word embeddings. How can we visualize this result high daily on a two dimensional picture?
-
-- Amazon Sagemaker is a platform that was built ground up for developers. The primary ambition was to make machine learning development easy. There are lot of services that it packs that makes the development lifecycle a lot easier.
-
-- Sagemaker allows you to build, train and deploy ML models at scale. Inbuilt algorithms take advantage of distributed computing infrastructure we have in cloud. You can kick start the training with just one line of python code.
-
--  blazing text algorithm was published back in 2017 by a couple of Amazonians. It provides highly optimized implementation of word to Vic and text classification algorithm. Can be 21 times faster and 20% cheaper than fast text on a single c four. But of course throughput is always not the only factor that you would choose to run with a particular algorithm because we also need to consider accuracy and cost.
-
-- We are going to use a large corpus of text in Tamil for data ingestion purpose. We are using a wiki extractor script to extract these information from the dump. More the data, more you could learn and actually the inferences could be a lot better.
-
-- Using the inbuilt algorithm is just one line of python code. The whole thing could be orchestrated in a CI CD fashion. There's a feature within Sagemaker that you could leverage. All of these tasks could be automated in a totally fashion.
-
-- Sage Maker could make your machine learning development lifecycle a lot simpler. Explore the natural language processing using some of the input algorithms we have within Sagemaker. Play with one of your favorite language of your choice and explore the world of machine learning within the AWS ecosystem.
-
 ## How to cite this talk
 
 Dinesh Subramani, "Natural language modelling with Amazon SageMaker BlazingText algorithm", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Dinesh_Subramani_Natural_language_modelling_Amazon_SageMaker_BlazingText_algor

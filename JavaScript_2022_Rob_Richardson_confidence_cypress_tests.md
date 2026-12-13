@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=J_l8g3J9sus
 
 Have you ever wanted to refactor mercilessly but didn't want to break the fragile tower? Or have you ever pushed to production only to spend the next few days cleaning up the regressions? You need integration tests, and Cypress is a great, fast way to build them. With a simple JavaScript or TypeScript interface, you can automate browsers to hit those critical functions in your app to prove it works as expected -- this time and every time. Join us to dive into building Cypress tests and leave with confidence to refactor your way to greatness.
 
-## Key takeaways
-
-- Comp 42 Javascript 2022 talks about gaining confidence with Cypress tests. AZ Givecamp brings volunteer developers together with charities to build free software. If you're in Phoenix, come join us for the next AZ give camp.
-
-- Cypress is a great way to do browsers based functional testing. It's built on top of mocha and chai. Different tools can be used for different types of tests. Ultimately, which tool you choose to do end to end tests is up to you.
-
-- Test using Todo MVC. The purpose of todo MVC is to create a client side MVC application in each framework. If ever you refactor your website and the pages move around, you want to make sure that you're hitting the actual page.
-
-- Use fixtures for mocking data. Use frequent commands for frequent tasks. Run cypress tests in production. Use these best practices on your website.
-
 ## How to cite this talk
 
 Rob Richardson, "Gaining Confidence with Cypress Tests", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Rob_Richardson_confidence_cypress_tests

@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=_nvpNdvqfvk
 
 Observability is crucial in Chaos Engineering. Beyond injecting faults, measuring impact, and ensuring SLA compliance are vital. Resilience Probes in Harness Chaos Engineering streamline chaos impact measurement and integrate with various data sources and observability platforms for SLA validation.
 
-## Key takeaways
-
-- This talk is on chaos validation made easy plug and play with resilience probes. Silanjan is a software engineer working at harness and Shyan is a litmus chaos maintainer. Thanks to Confortu for having us and really looking forward to you guys enjoying the talk.
-
-- A downtime has many adverse effects for an organization. Chaos engineering can help in uncovering the weaknesses in a system. It is the way to go for all those enterprises who want to prioritize resiliency and reduce downtimes.
-
-- A resilience probe is nothing but reusable pluggable checks that could be used in your experiment. There are multiple ways you can configure and use a probe in your specific application. Different modes to how you might want to execute these probes.
-
-- App harness IO allows you to test your chaos infrastructure. Features are also available in the open source litmus, so it does not matter, it's a platform agnostic. Of course you have the free trial, so definitely go ahead and check it out.
-
-- You can upload your own AML, you can create your template or you can just start from a blank canvas. And this is the section where you actually add the resilience probes. Now let's try and run an experiment and see the observation, see how it's going.
-
-- For the monitoring I actually have set up the Grafana and Prometheus integration. Once we run it, we are checking if certain rules are met or not. Then we are actually installing the chaos faults and then we'll actually do the pod delete. The aim is to determine the resilience percentage of an application.
-
 ## How to cite this talk
 
 Neelanjan Manna and Sayan Mondal, "Chaos Validation Made Easy: Plug & Play with Resilience Probes", Conf42 Chaos Engineering 2024, February 15 2024. https://www.conf42.com/Chaos_Engineering_2024_Neelanjan_Manna_Sayan_Mondal_chaos_validation_resilience_probes

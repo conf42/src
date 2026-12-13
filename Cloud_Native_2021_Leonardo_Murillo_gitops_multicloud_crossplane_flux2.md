@@ -20,22 +20,6 @@ You will learn to:
 
 This talk is all about code! A couple of slides in the deck to give a brief intro of GitOps and the two projects we'll be using, and then it's all live code!
 
-## Key takeaways
-
-- Today we're looking at two revolutionary technologies we're using to learn about Gitops. We'll apply Gitops patterns across multi cloud resources by using crossplane. Most of this talk is gonna be a live demonstration to see these cool technologies in action.
-
-- Leonardo Murillo is founder of Cloud Native Architects, a consulting firm specializing in continuous and progressive delivery slides, reliability and continuous security. Find him on LinkedIn, Twitter, or look me up on my personal blog.
-
-- Gitops is an operating model for the continuous delivery of cloud native applications. It's driven by four principles including the principle of declarative desired state. Once new versions of state are committed, there should be a continuous process of state reconciliation.
-
-- Flux allows us to use two different technologies to deploy applications. We can either use helm or we can use customize. Before we can install crossplane, we want to create a namespace for it. You can effectively control the state across a fleet of clusters by modifying files in a single location.
-
-- We need to create two providers, one for GCP and one for AWS. We need to configure these providers and as part of that configuration we need secrets. Those secrets include the credentials that we're going to be passing to the provider so that they can authenticate as us.
-
-- Crossplane gives us different APIs for the different types of services that are for every cloud provider. We are now ready to deploy some cloud resources intro AWS and GCP using crossplane crds. It's super efficient whenever you create resources.
-
-- The repo is available for you to look at the code that we worked with today. I'd like to say big thanks to conf 42 for giving me the trinity. How GitHubs and Crossplane and Flux can work together to really revolutionize how we manage multicloud resources.
-
 ## How to cite this talk
 
 Leonardo Murillo, "Doing GitOps for multi-cloud resource management using Crossplane and Flux2", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Leonardo_Murillo_gitops_multicloud_crossplane_flux2

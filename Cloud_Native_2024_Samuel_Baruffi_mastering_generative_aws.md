@@ -8,42 +8,6 @@ Video: https://www.youtube.com/watch?v=2awCEVyi_Lc
 
 Unlock the power of Generative AI with AWS GenAI! Dive into Amazon Bedrock, Trainium, Sagemaker, and more. Discover how to build, scale, and optimize your AI applications efficiently, cost-effectively, and at scale. Don't just keep up with the AI revolution, lead it!
 
-## Key takeaways
-
-- Samuel Baruffi will present a session called Mastering Generative AI, harnessing AWS Genai for your solutions. He will talk about the solutions within the AWS platform that allows you to run, create and operate vector databases. And he always like to end the session with a demo.
-
-- In order for this generative AI explosion and evolution, what is actually powering them behind the scenes is what we call foundational model. The good thing about those models is they are generic and general on their own. And we are going to talk about how AWS will help you choose different models for your use case.
-
-- Another thing that a lot of companies are doing now is customizing foundational models for their own data. There are different strategies. You can use retrieval, argument generation, or you can use agents to actually retrieve the data. On top of having foundational models, you can also customize those to even be more expert on the data that you have control of.
-
-- Companies are building use cases to enhance customer experience, boost employee productivity, or optimize business processes. In order to run those models, those models require a lot of computational, specifically parallel computational. AWS is also in the front of innovating our own chipsets.
-
-- Amazon Sagemaker is the AWS machine learning AI platform. Once you run those models, you can actually deploy those machine learning models at scale. Sagemaker Jumpstart also has the capability for fine tuning. It's kind of pay as you go, but for the whole instance that it requires.
-
-- Most customers are nodding to the exercise of training large language models or fine tuning. They really have use cases that they want to boost customer experience or increase employee productivity. How can they keep the data that they're going to be running through those models? Secure and private, right.
-
-- AWS have introduced last year a service called Amazon Bedrock. It is the easiest way to build and scale generative AI applications with foundational models. There are different pricing modes on bedrock, but you start with which is the most.
-
-- We currently have seven model providers available for you on Bedrock. The very important thing to keep in mind with bedrock is we are democratizing the ability for people to consume different models for a specific use case. And that is really important because you can decide how you want to build your applications.
-
-- Entropic is one of the top leading research AI companies in the world. They have shocked the industry with very performant and set of models of three different models called cloud tree. Claw three models are already available on bedrock as we speak right now.
-
-- Bedrock has a feature called knowledge base that makes all this process of running retrieval augmented generation very simple. Another functionality is the ability to enable generative AI applications to execute steps outside your model.
-
-- On bedrock we have a functionality that is currently in preview, but it's called guardrails. It allows you to create consistently safeguards, including on your models. You can create filters for harmful content both on the input that you're sending to bedrock and also the output that bedrock will tell you.
-
-- Bedrock's batch mode allows you to efficiently run inference on large volumes of data. One last nice feature about Bedrock is model evaluation. Thousands of customers are using bedrock to build generative AI on top of pretty much every single industry.
-
-- AWS has a wide variety of different databases that support vectors. Depending on the use case, you might choose one versus the other. Very soon Aurora, Amazon, Aurora and MongoDB are going to be made available as well.
-
-- AWS has a service called code Whisper which is AI powered code suggestion. You receive real time code suggestions for a variety of programming languages. Some features are only for enterprise, but most features are available for free.
-
-- You can actually get started and play around and test some of the models by just going to the playground. On the chat AWS, well, we can compare models. If you want to generate images, you can actually generate images quickly. Few more things I want to show you.
-
-- How can I call those models on bedrock using a programmatic way. Each model have a specific body and format that the model providers have configured. And then I wait for the response. I parse the response into JSON and then I print a response. Now there might be applications that you're trying to build that require streaming.
-
--  AWS bedrock is amazing because with very simple API calls, I can call different models with different configurations with different I parameters. All what I've done here is probably less than a penny because it's all on demand. Last thing is I'll recommend if you want to look for some of the code that I've used.
-
 ## How to cite this talk
 
 Samuel Baruffi, "Mastering Generative AI: Harnessing AWS GenAI for Your Solutions", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Samuel_Baruffi_mastering_generative_aws

@@ -10,14 +10,6 @@ In this talk, I'll dive into how sandbox.bio was built, with a focus on how WebA
 
 Along the way, I'll discuss how to get started with WebAssembly, along with its benefits and pitfalls (it's a great technology but not always the right tool for the job!).
 
-## Key takeaways
-
-- Webassembly is another language that you can use in the browser. It's a compilation target, meaning that you write code in another language and then compile it to webassembly. The reason webassembly has been really powerful so far is three things: reusing code, performance and versatility.
-
-- Webassembly lets you run commands in the browser without reaching out to the server. It's also more secure to execute arbitrary commands within the sandbox of the browser. The advantages of using webassembly are cheaper and more responsive. But there are disadvantages.
-
-- Finally, I wanted to share some resources with you that I thought could be useful. sandboxbio is primarily focused on bioinformatics, but also has interesting command line tutorials. And this obviously also uses Webassembly, another resource. And finally, there's also my book levelupwasm. com.
-
 ## How to cite this talk
 
 Robert Aboukhalil, "Interactive command-line tutorials with WebAssembly", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Robert_Aboukhalil_interactive_commandline_tutorials_webassembly

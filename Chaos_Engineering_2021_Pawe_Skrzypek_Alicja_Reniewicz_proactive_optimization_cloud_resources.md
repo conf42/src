@@ -10,22 +10,6 @@ Novel concept of advanced adaptation of cloud resource using predicted demand fo
 
 The presentation, with the practical examples of the novel approach to proactive optimization of cloud resources based on dynamical and anticipated use of resources. The prediction of application workload is provided as input to the advanced, machine learning based solvers which calculate the optimal deployment plan for the application to anticipate the future needs. The latest state of the art methods are used for forecasting, like ES-Hybrid and advanced Monte Carlo Tree Search based solvers are used to find the optimal solution.
 
-## Key takeaways
-
-- Melodic is a single universal platform for two things. One is the deployment, automatic deployment of the application to the multi cloud. Second one is the optimization of the usage of the resources. We will show some use cases so how it can be used for the AI based application.
-
-- Melodic is the simplest and easiest way to use the multi cloud approach. It's probably the only one unified way to deploy virtual machines, containers, serverless and big data frameworks automatically to the different cloud providers. Melodic monitors the application and reconfigure the application to optimize that deployment.
-
-- First user of the melodic is AI investments. AI investments is working on the time series forecasting and also portfolio optimizations. Melodic is very well fit for the scaling machine learning training. It increased reliability and higher availability of the application. For the AI investments, the savings are quite significant.
-
-- How to automatically deploy own application by melodic platform. I will perform deployment of spark based application. We will monitor application metrics and observe reconfiguration process. Here is also possible to run application in simulation mode.
-
-- Genome is a big data application which performs some calculations and safe results in AWS. Genome's performance is managed by Spark. Melodic creates proper number of spark workers as virtual machines. Spark divides all calculations named tasks between available workers to optimize application performance and cost.
-
-- The next step in process deployment is deploying. Here melodic performs operations based on calculated solution. This solution is deployed for each application component. When I successfully deployed spark application by melodic I can go to Grafana.
-
-- Melodic is fully open source release under the Mozilla Public License 20. Follow us on the LinkedIn, Twitter, Facebook and please visit melodic site www. Melodic Cloud. If you have any questions, please do not hesitate to contact us.
-
 ## How to cite this talk
 
 Paweł Skrzypek and Alicja Reniewicz, "Forecasting based proactive optimization of cloud resources", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Pawe_Skrzypek_Alicja_Reniewicz_proactive_optimization_cloud_resources

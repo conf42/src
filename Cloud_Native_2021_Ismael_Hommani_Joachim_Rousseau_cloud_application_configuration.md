@@ -17,18 +17,6 @@ Questions that predate the cloud era but that have been exacerbated by the cloud
 
 In this session we would like to introduce you with a Cloud-Native pattern called “Configuration layer”. Through theory and practice, we would like to demonstrate the elegance of the approach in a Cloud-Native environment to industrialize your configuration management.
 
-## Key takeaways
-
-- Welcome to our session about the cloud native configuration. We will introduce a specific pattern that will help you to think your configuration in a cloud native context. Aside from the theory we will introduce you with practical cases and also a demo.
-
-- At Wescale we are a community of 50 experts on the cloud. We are not bound to any cloud provider nor any tools. We advise clients on the best platform, the best tool that we fit your own needs. We also provide training on those different tools and platforms.
-
-- In the cloud native application, we in fact deals with hundred if not thousands of instances. The challenge is to get an automatic way to guarantee that each spawn instances for a given version of given application version will spawn with the right application configuration version. The configuration layer pattern is this path.
-
-- Then our third layer will be the application runtime. For this one we will profit from standard behavior of Lisben config. You can specify a path or a URL for this file as a system properties. If the configuration is not consistent, we won't start.
-
-- Lightbane is advising us to always have an object model for our configuration. It will make the code using simple objects that are safe without side effects. Once the configuration is load and validated, your application can start without any risk of inconsistency in the configuration.
-
 ## How to cite this talk
 
 Ismael Hommani and Joachim Rousseau, "The Cloud: Application and Configuration", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Ismael_Hommani_Joachim_Rousseau_cloud_application_configuration

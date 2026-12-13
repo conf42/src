@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=fMAINcpXlIQ
 
 In my technical session & demo, let's go through the full development flow: we scaffold a web front-end app, push it to the GitHub, set up Azure Static Web App service, enjoy the fully automatic build, and deploy to global high-availability hosting - all in a few minutes!
 
-## Key takeaways
-
-- Maxim Salnikov is a developer engagement lead at Microsoft Norway. Also a hobby music producer and hobby DJ. Has created a tool that analyzes audio stream right in the browser. Has a wish list from an individual web frontend developer to the cloud provider.
-
-- You can use all the benefits of Azure static web app. Create static web apps and then follow some mini wizards to complete the steps. From building your code to having the new version deployed globally.
-
-- BPM techno which counts BPM. To make it working with azure static web apps we just need to provide build command. GitHub actions will do on every push to the source code repo and it basically builds your application. Learn where you will find guides from scratch on how to build your Azure static web app.
-
 ## How to cite this talk
 
 Maxim Salnikov, "Azure cloud for the web frontend developers", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Maxim_Salnikov_Azure_cloud_web_frontend

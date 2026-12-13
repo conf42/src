@@ -32,18 +32,6 @@ After the session you'll be able to:
 * Understand how to create a strategy for monitoring different world areas that applies to the realities of their own company
 * Understand what tools they can use to achieve that
 
-## Key takeaways
-
-- You can enable your DevOps for reliability with chaos native. Create your free account at Chaos native Litmus Cloud.
-
-- Andre shares his story about scaling up in 2021. One of the challenges is having your product available throughout different regions of the world. As a company that wants to grow and scale, we need to prepare our platform.
-
-- It is not really feasible to really monitor each tiny location from the globe. Some locations are finally a bit more important than others. Using your company's priority system can help you. Should this monitoring system create an alert each time a failure is generated?
-
-- If there is an availability problem in a specific world area, who should fix it? In an ideal DevOps environment it would be definitely the platform owning that particular part of your system. Starting small is better. A good practice here is to keep it simple.
-
-- As a scaling organization, you need to look at things differently. Check availability in different world areas today, but also from the perspective of near future. Choose a tool that can help you a bit more than just today. I like to hear what you love and hated about my session today.
-
 ## How to cite this talk
 
 Andrei Danilov, "Go global or go home! Monitoring your platform from multiple locations", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Andrei_Danilov_go_global_monitoring_platform_multiple_locations

@@ -8,22 +8,6 @@ Video: https://www.youtube.com/watch?v=QMjNMqyYKfk
 
 Join me as I unveil the strategies and insights behind Product Management for Enterprise Generative AI. Learn from my experiences at Microsoft and Meta to navigate the complexities of AI product development and drive innovation in enterprise solutions.
 
-## Key takeaways
-
-- Genaida is a relatively new trend in the field of artificial intelligence. It is a system that learns from existing data and produces realistic versions of it. The most useful aspect is the one that doesn't require a lot of technical knowledge to interact with Genai. For product managers, we will understand what the risks are with Genaii.
-
-- Gartner predicts that Genai will reach this stage called the plateau of productivity in five to ten years. By 2026 it is predicted that at least 100 million people will be interacting with robo colleagues. This signals that Genei is here to stay.
-
-- Genei can be used for drug discovery, clinical trial design and patient data analysis. In the field of engineering, Chennai can help with product design. For aerospace and defense, there are lots of flight simulations and optimizing and autonomous systems that can be benefited from the use of Genei.
-
-- Genei can help enterprises create new product offerings within their core product by incorporating Genai to the customers. Employees can get intelligent insights reports without having to do a lot of number crunching. The main value of Genai is to create new products entirely.
-
-- You can think about Genai capabilities into two categories. Top line means that these are use cases where you can integrate Genai into your products. Bottom line is integrating Genaii into your internal company processes. There are a few risks that you must be aware of.
-
-- First, evaluate the LLM model that you have selected. Always good to think about accuracy and bias. Next, define the use cases and user journeys very clearly. Deploy Genei in a responsible fashion in a way that ensures transparency, accountability and user control.
-
-- When using Genei in your experiences, you have to make sure that you're not actually logging the user's sensitive information. You should also provide controls for the admins of your customers. This has been a high level introduction about product management in the Genai space.
-
 ## How to cite this talk
 
 Pramod Nammi, "Unleashing Innovation: Mastering AI Product Management for Enterprises", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Pramod_Nammi_unleashing_innovation_mastering

@@ -8,28 +8,6 @@ Video: https://www.youtube.com/watch?v=PXiE6AE30nM
 
 Unlock the power of event-driven architectures in the cloud! Join me on a journey through orchestrating seamless workflows, leveraging the latest cloud-native tools and strategies. Revolutionize your approach to building scalable and resilient systems.
 
-## Key takeaways
-
-- Event driven architectures orchestrating cloud native workflows. Mustafal Mahmoud is a software engineer at Brain station 23. Will discuss some key factors to keep in mind when designing your own event driven systems. Will share some pro tips for building robust and scalable eventdriven.
-
-- Modern applications are inherently event driven. Event driven architecture place events at the core of application development. This shift unlock some amazing benefits like independent feature development, effortless feature integration, loose coupling, and modularity.
-
-- EDF promotes loose coupling. Higher components communicate through events instead of direct calls. This approach offers a significant advantage which we will explore in the next slide. By incorporating item potency, you ensure data consistency and reliable operations in your event even architecture.
-
-- Event streaming involves continuous flows of events or data providing a way to abstract producers and consumers. Choreography and orchestrating are the two models for how distributed system distributed application services communicate with each other. Many applications use a combination of both choreography and orchestration.
-
-- B bounded context is a fundamental concept in the domain driven design. In the choreography pattern shines the communication between bounded context. Every bundle context has the multiple microservice multiple services. This approach fosters loose coupling, scalability and flexibility as well.
-
-- Ostrating is another key pattern in the event event architectures. It's a particularly well suited for scenarios within bounded contest. By strategically combining choreography and orchestration, we can gain a powerful toolkit for building scalable, loosely coupled and adaptable event, even architectures.
-
-- Step functions can be used to model a KYC workflow, promoting an event driven approach with loose coupling and low code integration via event. Utilizing eventdriven simplifies integration between the KYC service and other domains requiring minimal custom code.
-
-- AWS state functions is a serverless orchestrating service that can seamlessly integrate with eventdriven architecture. There are two types of workflows in the functions, I mean standard and express. To choose the right workflow type depends on the specific needs.
-
-- State functions allows you to incorporate decision making into your workflows. In the human integration can even integrate human integration. Mappyset empowers us to process collections of items in the parallel using lambda functions. It works with Mapistet.
-
-- Event storming helps us visually map out a system behavior. Best practice is the OHS, I mean shared language for communication. Some scenarios require a guaranteed order for events to be processed correctly. Here are some helpful resources to keep your planning journey on event event architectures going.
-
 ## How to cite this talk
 
 Md. Mostafa Al Mahmud, "Event-Driven Architectures: Orchestrating Cloud Native Workflows", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Md_Mostafa_Al_Mahmud_eventdriven_architectures_orchestrating

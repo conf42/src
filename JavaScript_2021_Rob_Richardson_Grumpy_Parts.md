@@ -8,26 +8,6 @@ Video: https://www.youtube.com/watch?v=ibNyKisDalM
 
 We love JavaScript, but we must admit: it's weird. Why does `this` behave as it does? How does variable scope work? Why do we have such comical behavior when comparing mixed types? Let's pull back the covers of these scenarios, and learn how it truly works. You may find a new reason to fall in love with JavaScript.
 
-## Key takeaways
-
-- Conf 42: Why is it so weird and how can we demystify it? AZ Giftcamp brings volunteer developers together with charities to build free software. If you're in Phoenix, come join us for the next AZ give camp.
-
-- This talk is kind of an extension of the conversation that we had. Let's explore comments and concerns and dig into those things that you want to learn about. And let's see, can we stump me? That'll be fun.
-
-- Brendan Ike wrote JavaScript 25 years ago in ten days. The code that he wrote 25 years later is powering the majority of the Internet. The language itself has been copied amazingly well, including the bugs. Let's take a look at some of the weird JavaScript parts.
-
-- The Javascript two parts compiler uses function scope, not curly brace scope. If we think like the compiler and we understand that two phase process, then variable hoisting is a lie. It's a convenient lie and it works for us, but it's an artifact of this two parts compilation.
-
-- Let's set Baz to bam and log it. And then leaving the function, we will log it again. Now we did end up with a global variable. Javascript tries to correct whenever it can, and it can create new variables. But it can't read from variables that aren't defined.
-
-- Instead of VAR, let's switch these for let is new in es five and allows us to create functions or create variables that are scoped to curly braces, not to functions. Now flip over from let to const.
-
-- Use these slides from roberts. org to learn more about defining and not defining scopes in interesting ways. Let's see how we can create variables from functions. Next up, let's use this call to try and fix our set timeout bug.
-
-- Let's use arrow functions. It defines a function in a really these syntax, but it also sets this at the point where the function is created. When we look at the event loop, we can see some really interesting things. This site is a great way to be able to visualize mechanisms.
-
-- Async and await is really neat, and it's a pattern clearly stolen. Inspired by c sharp. Parallel library and JavaScript uses async and await over the top of promises and generators. We have a great interop story between promises and await.
-
 ## How to cite this talk
 
 Rob Richardson, "JavaScript the Grumpy Parts", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Rob_Richardson_Grumpy_Parts

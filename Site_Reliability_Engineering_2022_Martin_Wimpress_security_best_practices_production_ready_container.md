@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=TDm-EN_afuY
 
 No developer wants to be part of the morning news due to a security breach, but most application developers would rather write great code and ship cool new features than patch security issues. Thankfully, with simple best practices, developers can significantly reduce the attack surface of their containers before shipping them to production. At Slim.AI, we analyzed hundreds of container images accounting for billions of pulls annually to better understand the risks facing developers today. This talk provides highlights of our investigation and simple steps developers can take to address security issues in their containers BEFORE they get to production.
 
-## Key takeaways
-
-- Slimai SaaS platform allows developers to optimize their containers. By increasing efficiency and decreasing the attack surface, Slim AI ensures you're only shipping into production what you need to. Martin Wimpress presents five security best practices for your production ready containers.
-
-- Docker builds can be slow, so we use layer caching to reuse build steps from prior builds. Caching can lead to insecure images for most Docker file commands. Using docker build pulls no cache to ensure you have all the security updates. Knowing what's inside your container is critical to securing your software supply chain.
-
-- Docker slim is a free and open source software available from GitHub. It can automatically optimize your containers. Slimmed containers can be up to 30 times smaller than fat containers. Has Slimming also improved the vulnerability assessment? Let's find out.
-
 ## How to cite this talk
 
 Martin Wimpress, "5 Security Best Practices For Production Ready Containers", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Martin_Wimpress_security_best_practices_production_ready_container

@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=J6nTNp3Q0Is
 
 In the fast-paced digital landscape, businesses are increasingly looking to leverage the true potential of cloud technology through digital modernization. This speech will focus on Application Modernization on the Cloud and how it is closely tied to Infrastructure Modernization and Data Modernization
 
-## Key takeaways
-
-- Businesses are seeking ways to leverage modern technology g's to enhance efficiency and stay competitive. A pivotal aspect of this transformation is digital modernization. The landscape of modernization extends beyond a simple relocation. It encompasses three essential elements, application, infrastructure and data.
-
-- Digital modernization is the process of harnessing advanced technologies and platforms to transform IT infrastructure, data management and application development. Google Cloud provides powerful solutions for data modernisation as well for data warehousing, data lakes, analytics and machine learning.
-
-- Application modernization is the process of updating and refactoring existing applications to take advantage of new technologies and cloud platforms. Google offers a range of tools that can help businesses to modernize their application. Here are the three main ways to migrate to the cloud.
-
-- Application modernization and cloud migration have distinct focuses and scopes. From a focus perspective, application modernization enhances application architecture. Cloud migration primarily involves shifting your application from on premises to the cloud. By understanding infrastructure modernization, data modernization and application modernisation as interconnected components, businesses can embark on a comprehensive journey to transform their applications.
-
 ## How to cite this talk
 
 Anupam Phoghat, "Demystifying Modernisation: True Potential of Cloud Technology", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Anupam_Phoghat_demystifying_modernisation_cloud

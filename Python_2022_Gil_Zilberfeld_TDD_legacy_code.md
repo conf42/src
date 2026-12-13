@@ -20,20 +20,6 @@ Key points
 -        Use test-first principles to add new features and fix bugs
 -        Refactor before and after adding code
 
-## Key takeaways
-
-- Gil: We're going to talk about TDD, test driven development in legacy code. Basically we have three steps. Red, green refactor, we call them. This is the Java thing and we mostly in Python today. The main thing to remember from this talk is that good software processes don't matter.
-
-- Two examples of how you can use TDD. The first one is a bug fix and the second one is adding a feature. The application that I'm going to show you is something that I've taken from my workshops. It's a messy calculator.
-
-- A characterization test is not a unit test or integration test. It's something that tells you how the system is working. The first thing I'm going to do is a bug fix. And now I know what works and what doesn't. What works still needs to work at the end.
-
-- So my solution only works here. So I probably need to duplicate it in the things of oil. But I'm not just going to copy it. Because we're doing it in a better fixed way. Now that I've done this, I can refactor. It's not a major refactoring. But a lot of the times a bit of refactororing is okay as well.
-
-- So we currently have a behavior that if you press a number and then the operation. But we don't have minus yet. So I'm going to take a couple of refactoring patterns that make things simpler. How do you make an arrow less of an arrow?
-
-- So I want to summarize what we did and the principles behind them. You don't want to break whatever else worked until now. Second thing is like you focus on what you want to do, where you want it. Final thing, the refactoring. Write a test, fix a bug, do it over and over.
-
 ## How to cite this talk
 
 Gil Zilberfeld, "How to TDD in legacy code", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_Gil_Zilberfeld_TDD_legacy_code

@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=u3Hwu8mw_E8
 
 How you respond to production outages can affect both team morale and development velocity. With the proper Incident Response processes in place, it can reduce this stress, and make it easier to ramp up new teammates, and the focus on reducing TOIL. This talk will look at Incident Management at its core, covering Incident Command and how to scale it with a growing organization sustainably. We’ll go over common areas of pain for Incident Responders and how to ease them to reduce friction between Product and SRE teams such as best practices for playbooks, on-call rotations, error budgets, postmortems and incident communication to streamline incident resolution.
 
-## Key takeaways
-
-- Ajuna Kyaruzi talks to you about sustainable instant management for happy SRE teams. You can enable your DevOps for reliability with chaos native. Create your free account at Chaos native litmus cloud.
-
-- The process that you take to solve what's going on and to figure out what's happening is what we call instant management. It's a process that can be reused or done again and again without depleting the natural resources. How do we make this sustainable?
-
-- A point where things can get really hard is just the process of being on call. Finding out ways to cut down the time that you're on call so it's not interfering in the rest of your life can make it more sustainable for instant responders.
-
-- Something else that we can think about to make things sustainable is the idea of instant severities. Something that's more severe of an incident means it just needs more resources. Escalating and having can environment where it's easy to escalate makes a process where the team feels supported.
-
-- For a team, the onboarding of being a new instant responder can be an area of a lot of stress. Trying to make this process as easy as possible for folks can really help increase the sustainability and help them see themselves grow within the system.
-
-- Another area that's a huge pain point for people is just communication. Having a unified channel of information makes this a lot easier. Automating for instant management is really important for the postmortems process. If you think of a few more, please reach out to me.
-
 ## How to cite this talk
 
 Ajuna Kyaruzi, "Sustainable Incident Management for happy SRE teams", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Ajuna_Kyaruzi_sustainable_incident_management_happy_SRE_teams

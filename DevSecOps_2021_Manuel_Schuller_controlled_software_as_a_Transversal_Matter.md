@@ -13,16 +13,6 @@ In this session we will present and discuss:
 * How this level of control is defined not by the projects, but by transverse teams who make sure all controls are compliant with the state of the art
 * How these controls become company-wide best practices, so that these transverse groups are meant to disappear after the Culture and Best Practices are disseminated within the organization
 
-## Key takeaways
-
-- Manuel has been working in these DevOps world since long time, even before the term DevOps did exist. Today, modular means microservices oriented architecture, and it brings a little bit more of complexity in the release process itself. Manuel will talk at Conf fourty two this year on the DevOps tracks.
-
-- DevOps team has defined a security pipeline made of several stages. Security pipeline will be used by an application pipeline. They can change anytime, even between two deliveries. They are flexible enough to cover all the cases for the technologies.
-
-- The bill of material describes all the artifacts that are used or that has been generated to deploy the application. It's used for automation, for compliance, for security. But since it's an extension, the content of the material may change over time.
-
-- A couple of lessons learned. Do implement DevOps processes, DevOps controls, automated bill of material. Follow the state of the art company wide, because the competitors do. With the automation that we've implemented, it's very easy that the best practices will get disseminated within the organization.
-
 ## How to cite this talk
 
 Manuel Schuller, "Controlled Software as a Transversal Matter: Every Software Released Automatically Complies with Control Standards", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Manuel_Schuller_controlled_software_as_a_Transversal_Matter

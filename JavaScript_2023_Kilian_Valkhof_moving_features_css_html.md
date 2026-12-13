@@ -8,26 +8,6 @@ Video: https://www.youtube.com/watch?v=7Anf2Sk9vaA
 
 We'll walk through common patterns that you might think can only be done with JS but actually now have native CSS and HTML equivalents that you can use, or will soon be able to use.
 
-## Key takeaways
-
-- Today I'm going to show you how to use less javascript in your website. I prefer HTML and CSS over JavaScript. But just because something needs Javascript doesn't necessarily mean it's still true in modern browsers.
-
-- Using appearance none, we can tell the browser to not replace our form controls. Modern browsers ship something called focus visible. We need to provide a different indicator for keyboard users. That way we can have a fully interactive toggle using CSS and native browser APIs.
-
-- Data list is the browser's built in way to show a list of match suggestions as a user types into an input. Because the browser has more rights than you as a web page, they can even offer more functionality. You can have native form elements but still adhere to whatever color scheme your user prefers.
-
-- When moving from one section of the page to another, browsers jump by default. It will be much nicer to scroll the user to the new location so they have a sense of where they are now on the page. With just a single line of CSS scroll behavior, browsers can always scroll smoothly.
-
-- With scroll snap we can create sliders that snap to their parent elements in different ways while accepting scroll input like normal. There's a whole range of cool tricks you can do with this, like animations, overscroll effects, and other things. We can also just use HTML for an accordion and a modal.
-
-- The dialog element in HTML is like a better alert or a confirm or a prompt. It implements a modal dialog for you. It helps keep focus inside of the dialog so you can't tap out of it. Container queries are going to replace a ton of custom settings on all of your components.
-
-- Masonry layout will apply a masonry layout to grids like the Pinterest layout. Select list has all the logic and semantics of a regular select, but every part is completely stylable. It's still very early days for this element and it's still under development.
-
-- Hash selector allows us for the first time to style elements based on their relation to other elements. At this moment it's available in Chrome and Webkit, but it's in Firefox's nightly. It's easy to follow CSS and there's no javascript needed.
-
--  scroll driven animations are now available in chromium. They let you link animations in CSS to scroll positions. So those are the things you can do in modern browsers that no longer need JavaScript. I think we have a great future ahead of us once these features land in browsers.
-
 ## How to cite this talk
 
 Kilian Valkhof, "Stop using JavaScript for that: moving features from JS to CSS and HTML", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Kilian_Valkhof_moving_features_css_html

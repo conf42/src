@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=JsiwcZkH75c
 
 Collecting and maintaining quality data is at the heart of data engineering. Before we can perform data science or data analytics, we need data to begin with and using Python, we can automate the data collection process and keep data up-to-date. Data engineers are high in demand as they lay the foundation for data-driven enterprises. If you're interested to build up your portfolio of data engineering projects, watch my talk :)
 
-## Key takeaways
-
-- Data engineering helps to ensure consistent data flow for data data scientists or data users. It enables large scale data mining, analytics and also for reporting purposes. If youre also thinking of collecting more data on your own for your own data science projects, this talk might also be useful for you.
-
-- A good starting point is to make use of Google sheets. The Google sheets API is free and also Google data studio is so free. If you are considering of starting your own data engineering projects, this can be something you can consider.
-
-- How to use Google API. Set up a new Google sheet first. Then scrape the data from the website. Some parts of the website require some interaction in order for it to load. This is in a way not done by me, manually done by the script.
-
-- From this Google sheet we can actually use Google data studio to connect to the Google data sheet and then create nicer looking interface for user to play around. From here, if youre interested, you can make use of the data to do some text mining to identify what are some of the more popular domains within data science at the moment.
-
-- Second use case on creating a blended face based on multiple images. In this case also we are getting data, in this case image of the Internet. What I did after that was to make use of open source library hosted on GitHub. There is no one single rule when it comes to data engineering.
-
-- I maintain a data science block called data double confirm. Over here I cover a lot of other things related to various data science tasks. Web scraping is one big component related to data collection. From there, with the data we have, we can perform data visualization or statistical analysis.
-
 ## How to cite this talk
 
 Hui Xiang Chua, "Beginning your own data engineering projects", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Hui_Xiang_Chua_data_engineering_projects

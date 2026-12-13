@@ -16,22 +16,6 @@ This talk includes:
 
 - Applying the Philosophy outside of Remix
 
-## Key takeaways
-
-- Ken Snyder shares his journey of using Remix in his web app application. First, why I chose it for my project. Second, I'll introduce you to remix by creating a small app. And finally I'll talk more about remix philosophies and approaches and how they can be applied outside remix.
-
-- Ken Snyder: This presentation is on Remix, which is a meta framework. He says it doesn't replace react or code, but sits on top of both of them. Snyder: Let's go ahead and create a remix app.
-
-- App allows you to really organize your code when it comes to parent child relationships. If you're interested in doing more with this particular code, you can try it on GitHub. outlets can be representing kind of your series of URLs. It's a very simple and nice little app with just very few lines of code.
-
-- We are working with web foundations. The way to write server and client code is very simple. We'll also talk a little bit later about how these kinds of applications can work without javascript. And we'll talk about the roadmap and the future flags.
-
-- A remix application is able to grab the data, generate the HTML and return that in the initial response. What will be at the bottom is this client bundle, and its purpose is to hydrate the page. There are 116 repositories right now of stacks that people have created.
-
--  remix uses both server side and client side, the same fetch API as of node 18. We also saw how you can use form data to serialize forms. remix also takes advantage of some prefetching and caching that's built intro the web and built into browsers.
-
--  remix recently came into version two. It allows you to get new features faster and allows you a lot of freedom in terms of when you want to update these breaking changes. When I write remix route, I don't have to worry where my code runs.
-
 ## How to cite this talk
 
 Ken Snyder, "The Remix Philosophy is not Just for Remix", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Ken_Snyder_remix_philosophy

@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=luDKzk56EF4
 
 To protect our primary resource, water, we need to maximize its usage. Kando will discuss how, through methods like proprietary sensors and the utilization of Data Science & Machine Learning, it can continuously monitor the quality of wastewater and encourage safe reuse processes.
 
-## Key takeaways
-
-- Kando is presenting what we do today with data, science and algorithms, kando machine learning, in order to generate intelligence in the wastewater. Industries everywhere use water just like we do, and some of them use water in their processes. pollutants can be potentially very detrimental to processes.
-
-- Kando is a machine learning technology that collects data from wastewater. The goal is to tell wastewater treatment facilities what to do to mitigate pollution. With global warming, climate change, et cetera, water is important.
-
-- For that, we combine information about the wastewater network and a lot of open source data. Once we figure out where we need to be and we trade it off, the resolution versus the cost of deployment, et cetera, we start monitoring. In real time, we're able to classify events to belong to different sources of pollution.
-
-- The next point I'd like to get to, of course, is localization. At those locations, we typically have distribution of our sensors such that we have very broad coverage closer to the wastewater treatment facility. Kando, get to the point where we're able to point the specific or most likely source of our pollution to our user.
-
 ## How to cite this talk
 
 Alex Smolyak, "Data science and machine learning in wastewater intelligence", Conf42 Python 2023, March 9 2023. https://www.conf42.com/Python_2023_Alex_Smolyak_data_science_machine_learning_wastewater_intelligence

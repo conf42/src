@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=bME9Yux-z-0
 
 I discovered MeteorJS when I was a co-founder/CTO of an early-stage startup and we desperately needed to develop quickly and be very flexible (180 degrees pivot over the weekend) upon the needs of clients. MeteorJS is a full-stack JS framework that helps build quickly. I will explain how MeteorJS works and how to utilize it in the best way. Also, will talk about the tradeoffs of using MeteorJS (vs traditional stacks) and the strategy for future migration to different more popular stacks.
 
-## Key takeaways
-
-- Jamaica make on them real time feedback into the behavior of your distributed systems. observing changes exceptions errors in real time allows you to not only experiment with confidence but respond instantly to get things working again. Today I will be talking about MeteorJs as a framework for hyper prompt development.
-
-- Armand: I was a co founder and a CTO of a successful software as a service company where we were using meteorjs as our main stack, main framework. To demonstrate how quickly it is possible to develop meteorjs, I prepared a little demo.
-
--  Meteor has already set up MongoDB for us and in order to use that database. We will render the tasks using react function component and the hook called use tracker. By the way, I will leave a link to this tutorial so you can later do the same thing on your own step by step.
-
-- We receive branches first of all it prevent fault first. If there is no text we don't need to save it. Otherwise we can insert it directly to our database. Later we will use this field for arranging.
-
-- Let's take a look on how we can update and remove tasks by interacting by the UI. Since we are building a to do list, we need our checkbox to check the tasks that we have done that are completed. Here we can successfully read from our collection and insert documents.
-
-- First of all let's create a filter. This would be extra logic for the filtering height height completed filter. Let's also quickly implement our hide completed button that would hide completed task and show. I skipped the methods and publications you can read on the tutorial or in the documentation.
-
 ## How to cite this talk
 
 Arman Murzabulatov, "MeteorJS as a framework for hyper prompt development", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Arman_Murzabulatov_meteorjs_framework_hyper_prompt_development

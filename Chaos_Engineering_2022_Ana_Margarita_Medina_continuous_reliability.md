@@ -10,20 +10,6 @@ As engineers we expect our systems and applications to be reliable. And we often
 
 One of the ways we can go about this is by implementing solutions like CNCF's sandbox project Keptn. Keptn allows us to leverage the tooling we already use and implement pipelines where we execute chaos engineering experiments and performance testing while implementing SLOs. Ana will share how you can start simplifying cloud-native application delivery and operations with Keptn to ensure you deploy reliable applications to production.
 
-## Key takeaways
-
-- Jamaica make up real time feedback into the behavior of your distributed systems and observing changes exceptions. Errors in real time allows you to not only experiment with confidence, but respond instantly to get things working again. As our systems get more complex, that means that our failures are also more complex.
-
-- Ana Margarita Medina is a senior chaos engineer at Grumlin. She focuses on empowering others to learn more about chaos engineering. Medina also sits on the advisory board for Captain project. Representation is something that really matters to her.
-
-- Captain is a control plane for DevOps automation of cloud native applications. It uses a declarative approach to build scalable automation for delivery and the operations of these services. Captain is also part of the CNCF foundation and it sits in as a sandsbox project.
-
-- Service level objectives and service level indicators are key to building reliability. Captain allows for you to take these concepts known as SLOs and SLOs, and have standardization. A lot of that SRE operation work now gets to be defined and done in a way that we actually have pass and failures based on these metrics.
-
-- Captain has three stages: Development, staging and production. You can also do chaos engineering alongside performance testing. Captain allows for you to define these as their own Yaml files. This allows for continuous reliability.
-
-- We have to remember that we can't just build reliability overnight. The way to do that is by establishing processes, automating them, and continuous reliability. If you're interested in taking the next step in your learning journey, check out Gremlin certification.
-
 ## How to cite this talk
 
 Ana Margarita Medina, "Continuous Reliability. How?", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_Ana_Margarita_Medina_continuous_reliability

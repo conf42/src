@@ -14,24 +14,6 @@ I'll cover topics such as:
 4. Resiliency & Security
 5. General development tips
 
-## Key takeaways
-
-- AWS CDK allows you to write infrastructure as code to describe your resources in the cloud. It's a very powerful tool, but with great power comes great responsibility. We're going to talk about best practices so you don't make mistakes.
-
-- Ron Eisenberg: Usually when you go ahead and start your first service, you start with CDK application. Usually it should be around one business domain and it should have one stack, not several. The balance is the key here because there is a complexity added when you have multiple repositories.
-
-- Cyberark has created an open source Lambda handler cookbook project. It allows you to create an API gateway lambda that writes to a dynamodb table. It has the CI CDK pipeline and observability and all the best practices for writing lambda functions. It really helps to reduce the cognitive load from the developers and accelerate development.
-
--  Constructs and constructs are really easy to share between teams. Usually I see them as a microservice or a nanoservice. But when upgrading and writing, you should be careful when you're changing logical ids.
-
-- How do we take an application and split it into constructs? I think that it should be by business domain driven. You still should create the aurora as its own construct because it's a very complicated construct. It makes it easier to maintain and the readability of the code.
-
-- Different environments have different configuration and that's okay. CDK needs to know how to make these configuration changes into your environment. Never ever write secrets hard coded in plain text in CDK or config files. Don't use in the lambda functions for storing secrets.
-
--  AWS is really thinking about security. Make sure that all your configurations are really use the best security best practices. Use CDK security tests that you run prior to deployment. Write your own IM policies.
-
-- CDK is very powerful, but you need to be responsible for all the constructs. You should always backup your resources. Tags are super important because you can use tags on the stack level and they're added to all the resources. We talked about resilience and security and how to share constructs.
-
 ## How to cite this talk
 
 Ran Isenberg, "AWS CDK - Best Practices From The Trenches", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Ran_Isenberg_aws_cdk_best_practices

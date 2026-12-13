@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=_fc0ww_dVE8
 
 In your organization's journey to adopting chaos engineering, do you face challenges such as developers' lack of understanding about the infrastructure, limited usage of observability tools, and their unfamiliarity with Chaos Engineering? Come and listen to the story of how we address them!
 
-## Key takeaways
-
--  Electrolux has a highly complex system and by this I mean IoT. All of our developer teams use different tools for monitoring. We decided to consolidate everyone into one observability platform. The first step towards gamification was when we created a game.
-
-- We want to make it fun using chaos engineering for our developers to learn and to improve troubleshooting shooting capabilities. We decided to conduct seven experiments in total, which are all related to troubleshooting. If you want to adopting chaos engineering in your organizations, we are super happy to share more about this journey.
-
-- For Chaos game day, the goal is to bring infrastructure knowledge and also to enable developers to do troubleshooting using one observability platform. There are lots of nice chaos engineering frameworks in the world. Many operations or the experiments can be automated.
-
 ## How to cite this talk
 
 Long Zhang and Kristina Kondrashevich, "Bring Chaos Engineering to Your Organization in a Fun and Continuous Way", Conf42 Chaos Engineering 2024, February 15 2024. https://www.conf42.com/Chaos_Engineering_2024_Long_Zhang_Kristina_Kondrashevich_organization_fun_continuous

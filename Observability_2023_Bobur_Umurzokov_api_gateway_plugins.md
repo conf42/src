@@ -8,22 +8,6 @@ Video: https://www.youtube.com/watch?v=V8x4R6z2bAM
 
 Instead of spending time integrating your services with other many tools, SDKs, and technologies to improve observability, you can easily manage all work with API Gateway Plugins. This session explains to you how to achieve this without any code changes and rearchitecting your existing system.
 
-## Key takeaways
-
-- Babur is a developer advocate for Apache API six. He will discuss how to absorb your APIs with API gateway and it is plugins. We will also dive into some of the API observability three pillars like logging, tracing and metrics. At the end we'll have a small demo on the usage of this API gateway plugins for observability.
-
-- In increasingly API centric world, every service used today either uses an API or we can assume that it's API itself. API lets you dive into the unknown unknowns of your APIs by observing how they work internally. The easiest way to make your API observable is by using API gateway.
-
-- The core observability breaks down into three key areas. Like structured blocks, metrics and traces. Let's break down each pillar of this API observability and learn how Apache basics plugins can simplify these tasks.
-
--  HTTP Logger and Zipkin and Prometheus plugin. Together we apply this plugin for our existing ESP net the core web API with API six. We're going to run matt container app with back end. All these code samples you can find on my repo API net Docker on GitHub.
-
-- Apache API six provides admin API to interact with all these upstreams. We can enable HTTP logger plugin so that each time the request receive it, we log this request and send to mockwin. org. Next step is enabling Prometheus plugin which collects metrics.
-
--  Apache Ps six zipkin plugin can collect the trace information. You can run multiple plugins for the given role just by defining inside the plugins object all the plugins you would like to enable. Is it possible to use three plugins together?
-
-- On the top of observability plugins you can use some of the plugins API six provides. Feel free to check out other available plugins on the Apache API six official website. If you have any questions, feel free to ask. You can leave in the chat.
-
 ## How to cite this talk
 
 Bobur Umurzokov, "Observe your API with API Gateway Plugins", Conf42 Observability 2023, June 8 2023. https://www.conf42.com/Observability_2023_Bobur_Umurzokov_api_gateway_plugins

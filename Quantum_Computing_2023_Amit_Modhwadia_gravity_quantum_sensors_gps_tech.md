@@ -8,10 +8,6 @@ Video: https://www.youtube.com/watch?v=dQ2ao_kJrXw
 
 Quantum Gravity and Quantum Sensors, particularly in the context of revolutionizing Global Positioning System (GPS) technology. We explore how advancements in both fields hold the potential to enhance the accuracy, sensitivity, and reliability of GPS systems, enabling a new era of navigation and positioning capabilities.
 
-## Key takeaways
-
-- Quantum sensors are an advanced sensor technology that detects the change in motion, force, electric and magnetic field by collecting data at atomic level. The UK's first quantum accelerometer for navigation has been demonstrated. A prototype of quantum sensors built at Imperial will be applicable in GPS free navigation.
-
 ## How to cite this talk
 
 Amit Modhwadia, "Gravity and Quantum Sensors: Revolutionizing GPS Technology", Conf42 Quantum Computing 2023, June 29 2023. https://www.conf42.com/Quantum_Computing_2023_Amit_Modhwadia_gravity_quantum_sensors_gps_tech

@@ -12,20 +12,6 @@ But what is coming next ? What’s beyond devops, containers and serveless ?
 In this session we will explore new emerging models for software development which aim to boost productivity and reduce time to market. 
 Warning: this talk might contain code
 
-## Key takeaways
-
-- Jamaica real time feedback into the behavior of your distributed systems and observing changes exceptions. Errors in real time allows you to not only experiment with confidence, but respond instantly to get things working again. Domenico: How did we get from Argo to the cloud?
-
--  traditionally you had the development, the developers, kind of software engineers on one side, and the operational engineers on the other side. Docker came in and I think this was the most significant shift in terms of reducing the distance between development and operation. The distance between the two worlds is still there even in function as a service.
-
-- Two emerging patterns that I see more and more when talking to people and companies implementing. One is platform code and the other one is infrastructure as code. The two things are kind of going to be merged together. Think more about systems over differentiating infrastructure and infrastructure and application.
-
-- The first pattern we're going to be talking about is platform has code. From a deployment perspective, it's kind of an atomic system. And you deploy the system has a whole in a single CI CD pipeline. Pulumi has some interesting, I guess, metaprogramming characteristics which allow us to meet the three.
-
-- Pulumi lets you create an application in a single language. You need to tell Pulumi on which cloud provider I want this application to be created. Then you need to install the AWS NPM package. Finally, you can actually deploy the application.
-
-- Next pattern I want to talk about is infrastructure from code. The idea here would be that the system whats I built, it's decoupled from any cloud provider. And that infrastructure just becomes a sub resource of the application.
-
 ## How to cite this talk
 
 Domenico Musto, "Development productivity in a post serverless world", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Domenico_Musto_development_productivity_post_serverless_world

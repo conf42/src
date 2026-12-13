@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=8bUiFaPqRj8
 
 Chaos Engineering has been helping SREs in improving resilience for a while. The adoption has been growing so much that we are now seeing more patterns of usage of Chaos Engineering and one of them is use of chaos experiments across the board in the software delivery process. In this talk, I introduce the details and best practices of the pattern of developing and using chaos experiments in CD pipelines and Production by both developers and SREs through a collaborative that gives rise to a new concept in DevOps called Continuous Resilience. With the continuous resilience pattern in place, there is an opportunity to resolve the traditional issues in the implementation of chaos engineering such as low chaos coverage, dependency on developers by SREs etc.
 
-## Key takeaways
-
-- Uma Mukara is head head of Chaos engineering harness. Co founder of Litmus Chaos CNCF project which is at incubating stage at harness. Talks about how can we innovate more in the space of reliability or resilience.
-
-- In the world today, we have about 20 million software developers costing 100k average on annual basis. This leads to a total spend of about $2.7 trillion on software development. How can we reduce that toil and increase innovation in different, different sres?
-
-- The adoption of chaos engineering, though it's increasing in the recent years, is rapidly. Modern chaos engineering is driven by not necessarily to reduce the outages, but also the need to increase developer productivity. These needs are leading to a new concept called continuous resilience.
-
-- In the traditional developer spectrum, resilience coverage is being applied for resilience and chaos experiments. But continuous resilience does not limit yourself just to pipelines. You can automate the chaos test on the production side as your maturity improves. This leads to greater adoption itself overall.
-
-- In continuous resilience, you are talking about multiple teams across different pipeline stages. These chaos hubs are generally a way to share the experiments across teams. How are you supposed to achieve continuous resilience during the deployment stage?
-
 ## How to cite this talk
 
 Uma Mukkara, "Continuous Resilience with Chaos Engineering", Conf42 Chaos Engineering 2023, February 16 2023. https://www.conf42.com/Chaos_Engineering_2023_Uma_Mukkara_continuous_resilience

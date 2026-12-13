@@ -8,10 +8,6 @@ Video: https://www.youtube.com/watch?v=JnGvxySjylE
 
 An instinctive reaction is to close the security hole or fix the bug. Instead, you should be isolating the problem and restoring service! This talk is based on hundreds of incidents and years of operations experience.
 
-## Key takeaways
-
-- This is a collection of hard won learnings from hundreds of software incidents. Key takeaways are clear communication and ownership. An incident is a coordinated response to mitigate an issue. Focus must be on preventing things getting worse and mitigating the existing issue.
-
 ## How to cite this talk
 
 Richard Finlay Tweed, "Why repair a burning house? A guide to incident management", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Richard_Finlay_Tweed_repair_burning_house

@@ -14,18 +14,6 @@ I will be talking about developing a custom Load Balancer using Envoy and Go:
 * WASM support in Envoy and it's usages and implementation examples
 * Conclude with working load balancer
 
-## Key takeaways
-
-- Sandip Pat will be talking about developing a custom load balancer using go and envoy that is both scalable as well as fault. Currently I work as a staff software engineer at Harness. Harness is a company that operates in the DevOps space and is focused on cloud cost optimization.
-
--  load balancing is a key concept in a distributed computing. It is primarily about routing incoming traffic across multiple different application servers. Key features of load balancing would be high reliability and availability and the flexibility to scale.
-
-- Envoy is a reverse proxy that operates in the layer seven. It has a filter based mechanism wherein you can change multiple filters. The primary goal is to distribute traffic amongst multiple back end targets. It should be cloud agnostic in the sense that we should be able to easily run our custom load balancer across multiple different different domains.
-
-- We are able to bring up our custom load balancer using cloud init. We can distribute traffic among multiple different back end targets by orchestrating one and dynamically without any downtime. And we can be cloud agnostic by using cloudinit and in terms of scalability customization.
-
-- Thus, I would like to conclude my demo. Hope you had as much fun as I had while doing this. Thanks for listening.
-
 ## How to cite this talk
 
 Sandeep Bhat, "Developing custom Load Balancer using Envoy", Conf42 Golang 2024, April 25 2024. https://www.conf42.com/Golang_2024_Sandeep_Bhat_custom_load_balancer_envoy

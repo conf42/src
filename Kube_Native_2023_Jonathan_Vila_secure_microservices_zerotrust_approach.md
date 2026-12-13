@@ -8,24 +8,6 @@ Video: https://www.youtube.com/watch?v=wfBsTbfuU28
 
 Let's see how to secure K8s and VMs clusters following the ZeroTrust approach, covering concepts like Zero Trust security, SSL transport, Observability, Authz and Authn, without touching a single line of our Java ( Quarkus ) microservices.
 
-## Key takeaways
-
-- More than 4000 data breaches occurred in 2021 and that implied 22 billion records being exposed with private information. I'm going to talk about zero trust and why you should not trust anyone in your system and validate everyone. And finally I will give you an example with a live demo with istio, quarkus Java and local cluster.
-
-- Jonathan Vila is a Java champion and developer advocate for Sonar. Sonar is a company that has few products about clean code. It analyzes your code and gives you hints issues of some things that you can solve. Three main products: sonarlint, sonarcube and sonar cloud.
-
-- The zero trust approach aims to enforce identity validation in every service, not on two services that are crucial, but in everyone. We are going to set several policies to allow or reject connections to the outside world or even services that cannot talk to other services.
-
-- Using istio service mesh using an external identity and access management control. First we use no security approach and see that everything goes fine from anywhere. Then we move to a security approach where we are going to replicate exactly the same steps.
-
-- Let's see how we can implement the zero trust architecture using istio. We have two services doing exactly the same with two different names. From one service to another, and then from one services to the outside world. Now let's implement the security for that.
-
-- Also I wanted to show you another tool called Kiali that can help us in order to inspect our cluster and see how connections are working. It's very easy to install kiali using Hull. Regarding the demo with istio service, mesh well, well, it's veryeasy to handle all this configuration.
-
-- Zero Trust is definitely the way to go in order to minimize security issues. It can be well costly to implement because you need to modify your applications. Using service mesh adds another layer of complexity to your system.
-
-- And that was it. If you are not already using zero trust approach and whatever question you have or if you want to comment anything about zero trust, definitely I will be more than glad to answer them. Use my Twitter handle, my email nil and you can see even some posts about this in my blog.
-
 ## How to cite this talk
 
 Jonathan Vila, "Don't Trust anyone... Secure your Microservices with ZeroTrust approach", Conf42 Kube Native 2023, September 28 2023. https://www.conf42.com/Kube_Native_2023_Jonathan_Vila_secure_microservices_zerotrust_approach

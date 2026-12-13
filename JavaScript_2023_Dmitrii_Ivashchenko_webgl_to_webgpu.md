@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=KOuzoUQhhrE
 
 We'll explore the transition from WebGL to WebGPU, demonstrating how these changes affect game development. The talk will include practical examples and code snippets to illustrate critical differences and their implications on performance and efficiency.
 
-## Key takeaways
-
-- There has been a growing interest in new graphics API that offer developers more control and flexibility. These include Vulcan, direct, these to twelve, and Metal. Together, these three APIs create a foundation for Web GPU. Learn how to prepare your projects for this transition.
-
-- WebGL and WebGPu are two distinct methods for managing and organizing the graphic pipeline. WebGpu encapsulates more aspects of rendering into a single object. By following these steps, developer can create optimized and efficient graphics for the web with ease.
-
-- With the advent of WebGL, two developers are now able to group uniform variables into buffers. Using uniform buffers, all uniform data can be transmitted to the GPU advance, leading to reduced API calls and superior performance. Transitioning from WebGL to WebGPU involves modifying both API and shaders.
-
-- When you migrate, you may come across an unexpected issue where u images are flipped. WebGL and WebGPu have different definitions of the depth range of the clip space. One useful way to make adjustments to a code is to ensure that the projection matrix generates outputs from zero to one.
-
-- The more pipelines you use, the more states which you have and the less performance it result. Render bundles are prerecorded partial reusable render passes. So transitioning to web GPU is more than just switching graphic APIs. It is a step towards the future of web graphics.
-
 ## How to cite this talk
 
 Dmitrii Ivashchenko, "Migration from WebGL to WebGPU", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Dmitrii_Ivashchenko_webgl_to_webgpu

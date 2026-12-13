@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=I_UaaqJrxT8
 
 Learn how we optimized a distributed SQL database engine, focusing on benchmark-driven improvements, and pivotal testing strategies.
 
-## Key takeaways
-
-- Alexey Ozeritskiy will talk about performance optimization of distributed SQL engine. He will discuss background information about YDB engine itself and where it is used. The final part of his talk will be about containerization and performance.
-
--  distributed SQL engine used by Yandex Cloud. This is 600,000 queries per day and eight petabytes data per day. Even small improvement of our distributed square engine even on 1% could give big value.
-
-- Wakel consists of four main components. Parser parses query and constructs abstract syntax tree. Execution plan is graph. Each stage is divided into tasks. To see improvements in performance of our engine we should set up continuous integration or CI.
-
-- With the help of these tools you can collect performance metrics from running processes. Also I used these two utilities, stack count and mem leak. And as you can see query 29 was improved from 15 seconds to 7 seconds. And I think this is very big improvement.
-
-- The most fast IPC in Linux is memory mapped files. With the help of new VEm splice call, you can read and write two pipes very fast. Next we will work on TPCh of terabyte scales. And we are going to work on tpcds benchmark. For this benchmark plan level optimizations will be important.
-
 ## How to cite this talk
 
 Alexey Ozeritskiy, "Enhancing a Distributed SQL Database Engine: A Case Study on Performance Optimization", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Alexey_Ozeritskiy_distributed_sql_database_optimization

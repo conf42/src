@@ -10,22 +10,6 @@ The field of system observability has been greatly enhanced by the application o
 
 The amalgamation of machine learning and system data generation in real-time would open the doors to a plethora of applications like system state prediction, preventive replacement of system components aided by ML. This talk will take the attendees through an idea of how this could be done.
 
-## Key takeaways
-
-- Reliability Engineering Conference presentation on system state clustering using EBPF data. You can enable your DevOps for reliability with chaos native. Create your free account at Chaos native Litmus Cloud.
-
-- EBPF programs are event driven and are run when kernel or application passes a certain hook points. Hook points include system calls, function entry exits, kernel trace points, network events, and several others. Program can pass data back to the use space via some data structures called maps.
-
-- We are going to talk about a simple use case of machine learning called clustering. Clustering is an algorithm that can help cluster different data points into classes. EBPF can help us understand the basic characteristics of a system behaving.
-
-- Next we'll talk about some of the existing open source software that actually use EBPF. Very good software at providing full system view related to system reliability engineering or site reliable engineering.
-
-- Pixie adds EBPF probes to provide access to metrics, event stresses and logs. Like cilium, Pixie also has a CLA and a live UI. We use both of these software to understand the observability aspect of the site reliability engineering.
-
-- XDP is the earliest in the system that an interception of a network packet can happen. If you're able to filter your traffic at that point itself, that means you are going to save a lot of load on your system later in allocating socket power. This is one of those use cases that we are trying to explore a lot more in almost all our systems.
-
-- So that brings us to the end of this particular session. I hope it has triggered some sort of thinking as to how EPPF machine learning and SRE can work together. Now I'm open for questions.
-
 ## How to cite this talk
 
 Sujith Samuel, "System State Clustering using eBPF data", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Sujith_Samuel_System_State_Clustering_eBPF_data

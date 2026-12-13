@@ -8,26 +8,6 @@ Video: https://www.youtube.com/watch?v=Muj_xY3So28
 
 In a complex, multi-layered, distributed computing environment with so many interdependencies that is impossible to keep track of, full-stack observability enables organizations to find needle in the haystack, by identifying and responding to systems issues before they affect customers.
 
-## Key takeaways
-
-- The session on beyond monitoring the rights of observability, which is around the observability domain. I'll walk you through what the open telemetry framework is. And then there are the KRAs and the KPIs that are impacted by this particular platform. So this is basically what I want to cover in this session.
-
-- System unavailability and under performance in a landscape, they negatively impact the user experience and also the customer satisfaction. And then we have observability provides the stakeholders with multiple actionable insights into the distributed infrastructure. These are solutions that are deployed.
-
-- In a modern complex infrastructure, on a modern IT landscapes, there are tons and tons of lecture solutions that are run. What's required is a system that ensures that it gathers the insights from these endpoints. It tries to deliver actionable insights in a way that will make sure that the system uptime and availability is maintained.
-
-- In the earlier times, monitoring was more reactive than data driven. Now, observability consolidates data from various infra applications. It then analyzes that data to find insights, to find correlations. This is the next generation of monitoring, says Gartner.
-
-- It is basically an open telemetry architecture which is arrived by CNCF. The three elements are telemetry tribes, metrics, logs and traces. All the isvs and open source tools and the hyperscalers are the ones which more or less have to abide by it.
-
-- Aiops combines observability with aiops, machine learning and automation. It improves reliability, it improves availability based on the overall goals and objectives. Then comes the predict issues based on system behavior. This is basically nothing but making sure that you have the artificial intelligence built into it.
-
-- The observability platform architecture basically has six different elements, or six different, let's say, data elements that are captured. This is what is leveraged to find insights and patterns and do the root cause analysis. With these kind of complexities, I think there is no way but to leverage automation.
-
-- The more concrete and focused solutions you have, there's more capability and features in it. But definitely I think that's something that needs to be analyzed on a case to case basis. This is the open source stacks that are typically leveraged for various tiers.
-
-- Aiops is the next stage of your solutioning or your platform. It includes your itsm and automation around that. And it also includes the things that you will basically leverage to have a kind have an autonomous architecture. I hope you have found this presentation insightful and informative.
-
 ## How to cite this talk
 
 Sameer Paradkar, "Beyond Monitoring: The Rise of Observability Platform", Conf42 Observability 2023, June 8 2023. https://www.conf42.com/Observability_2023_Sameer_Paradkar_beyond_monitoring

@@ -10,16 +10,6 @@ We can improve the reliability of services by decoupling dependencies, using hea
 
 We’ll take some lessons learnt from the AWS Well-Architected framework and from the Amazon Builder’s Library, showing some of how Amazon builds and operates it’s software.
 
-## Key takeaways
-
-- Andrew Robinson: We're going to be talking about how we can improve reliability using health checks and dependency management within our applications and our workload. The workload that we're looking at for the purpose of this is a web application. Each one of these is running in a separate availability zone.
-
-- In the event of a network failure in one of our availability zones, we can still route traffic through another Nat gateway in another availability zone. This helps give us a smaller fault domain or a smaller blast radius for errors that may occur. Finally making sure that we're using loosely coupled dependencies.
-
-- Next we'll have a look at dependencies. When component dependencies are unhealthy, the component should still function. If you can't provide a dynamic response, use a predetermined static response. We should continuously monitor all components that make up our workload to detect failures.
-
-- If you've heard anything in today's session that interests you, I'd recommend going and having a look at the Amazon Builders Library. The actual architecture is all available as part of a series of AWS well architected labs. The labs are all open sourced on GitHub.
-
 ## How to cite this talk
 
 Andrew Robinson, "Improving reliability using health checks and dependency management", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Andrew_Robinson_improving_reliability_health_check_dependency_management

@@ -8,22 +8,6 @@ Video: https://www.youtube.com/watch?v=EgSt47s8tFo
 
 While Reactive Programming is very different from the usual Imperative way, there's no denying it fits "the Cloud", as every bit of resource is used to its fullest. Let's see how to migrate from the latter to the former using a Spring Boot web app as an example.
 
-## Key takeaways
-
-- Nicola Frankel: How you could migrate to reactive? I work for a company called Hazelcast. We have two products. The first one is an in memory data grid. The other one is Haslko's jet and it allows to do stream processing in memory.
-
-- The reactive manifesto lets four properties of a system to be considered reactive. The most important characteristic is it's message driven. Non blocking is at the roots of reactive and reactive streams. There are probably good reasons to go reactives but not so good reasons.
-
-- Project Reactor has no dependency on spring. On the opposite, spring depends on Project Reactor. Spring Webflox allows you to use annotations. It's much easier to say we will use spring webflox with the functional app.
-
-- In this demo I want to show you how you can easily cache your data from the database. The first step is to move to web MVC FN. At some point we will lose the automatically configured caching. We will need to add it explicitly.
-
-- What we can do is just add an additional dependency and remove the spring MVC dependency. We move from spring webmbc to spring webflox and we kept the same data access pattern. Next step would be to move away from GPA in a hibernate towards a project called r two DBC.
-
-- Instead of using the repository directly, my person handler will be using the caching service. What we want to do is to have everything asynchronous, nothing blocking. And as you can see, it might be a bit hard to get used to a reactive API.
-
-- If you need to migrate your spring boot application, I would advise you to migrating to functional APIs. Don't use reactive annotations with reactive engine. Use blockhound to migrate to reactive. If you are using Kotlin, really really advise to look at coroutines.
-
 ## How to cite this talk
 
 Nicolas Frankel, "Migrating from Imperative to Reactive", Conf42 Enterprise Software 2021, March 25 2021. https://www.conf42.com/Enterprise_Software_2021_Nicolas_Frankel_imperative_reactive

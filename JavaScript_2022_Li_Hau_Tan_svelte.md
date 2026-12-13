@@ -10,24 +10,6 @@ Inspired by talks such as build your own react, we are going to build our own Sv
 Svelte is a compiler-based frontend framework that compiles your code into optimised JavaScript.
 In this 40-min talk, we will write a Svelte compiler from scratch, and learn everything about designing a compiler.
 
-## Key takeaways
-
-- Lee Hao: Today I'm going to talk about build your own svelte. Svelte allows you to describe your view as a function of data. Today we're going to learn how to create a spelt based framework like Astro.
-
-- Today we're going to talk about how you can create a compiler. It takes your code, parse it, analyze it, and finally generate an output. Let's look at an example of a counter component. Any feature that you see on here will be used.
-
-- Min: How do you pass a string into ast? Well, Min, all things in programming there's always a technique to do it. First of all, we need to describe how our code should look like. This is like the design document, like the PRD, describing how your syntax should look.
-
--  syntax of svelte is a fragments, which is made up of a fragment or multiple fragments without any space with the fragment. fragment itself can be a script, an element, or expressions or text. Now we're going to define the syntax of a script.
-
-- The core idea of a parser is to match the characters where I is currently pointing at. Based on the syntax rule we can decide whether to advance or to read the value out. We use a library called econt to import library for JavaScript.
-
-- To analyze our code, this is our JavaScript code. These are the variables that be top level and be able to be used in your template. We use a library called Esri Walker to traverse through the tree. How do I tell if there's multiple scope?
-
-- The idea of generating each code will be as simple as going through each node. Figure out what are the instructions that we need to insert for creating and destroying the elements. Then analyze and parse and then analyze our code.
-
-- We figure out how to write a compiler within a span of maybe 40, 50 minutes. All the codes that you saw just now is available on GitHub called Minisvelt. I have also recorded some of this talk and subsequent following up content in my YouTube channel. Do subscribe to his YouTube channel and I shall see you and hope you enjoy the rest of the conference.
-
 ## How to cite this talk
 
 Li Hau Tan, "Build your own Svelte", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Li_Hau_Tan_svelte

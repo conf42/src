@@ -9,14 +9,6 @@ Video: https://www.youtube.com/watch?v=uar5n0HsU-s
 Kubernetes Secrets by default aren't secure. In fact, some Kubernetes documentation itself even recommends taking a look at a third-party utility. In short it's because secrets are stored in plain-text by default.
 In this session, you'll learn how to fix that issue by combining Kubernetes and Vault
 
-## Key takeaways
-
-- All right, so let's go ahead and break into this PowerPoint a little bit. Really quick theory, just because like we all know youll need the theory to understand the hands on piece. So let's just go through it, but I promise it won't be too much PowerPoint hell.
-
-- Kubernetes does have the ability to create secrets. But they are unencrypted by default. They are stored in plain base 64 text. You should probably go with a third party if possible.
-
--  hashcore vault can be implemented in Kubernetes. Here's how to get it installed in your environment. And now we're ready to start injecting secrets.
-
 ## How to cite this talk
 
 Michael Levan, "Kubernetes Secret Management The Right Way With Vault", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Michael_Levan_kubernetes_secret_management_vault

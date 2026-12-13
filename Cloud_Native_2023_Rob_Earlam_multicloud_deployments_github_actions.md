@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=f4xCMCPI8yg
 
 We recently completed a project - migrating and rebuilding several sites to all run from a single repository and deployment process. All the sites are headless, though built with a variety of technologies – however all leverage the same Headless CMS backend to allow for content and asset sharing.
 
-## Key takeaways
-
-- Rob URL is presenting at Conf 42 Cloud native. He will talk about how you can run multicloud deployments using GitHub actions. If you have any questions or if you just want to say hello, feel free to reach out after this.
-
-- Sitecore has unify all of its sites into a single headless CMS. The project involved migrating from two separate monolith solutions. A new SaaS version of Sitecore's CMS was released. This allowed the team to complete the migration.
-
-- How do we configure the CI CD pipelines to deploy to all these different cloud architectures? Well, we ended up choosing GitHub actions to power this. We created our own custom set of reusable workflows which are designed to make this more easy.
-
-- In here we're just deploying net six code so we can use the net CLI. Once that's completed, we'll then go to production. Here we only have two deployment phase, which is for preview and production. In Azure we have two different web apps which is what we saw before.
-
-- GitHub actions itself as a platform is super flexible. The ability to use shared templates within these YAML definitions hugely reduced the actual amount of code that we wrote to deploy each of these sites. Finally, the ability to create shared templates makes it a much more nicer way of building out your CI CD.
-
 ## How to cite this talk
 
 Rob Earlam, "Multi-Cloud Deployments with GitHub Actions", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Rob_Earlam_multicloud_deployments_github_actions

@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=j_jpvkSjzhg
 
 Explore how auto-scaling transforms cloud computing efficiency and performance! Dive into real-world success stories from AWS, Netflix, and Airbnb, uncovering strategies that cut costs by 50% and enhance system responsiveness. Discover future trends like AI-driven scaling.
 
-## Key takeaways
-
-- Today in my talk, I'm going to talk about dynamic resource allocation and how it is the most cost efficient tool for cloud computing. And also we'll talk about the future trends, which is regarding the serverless computing.
-
--  dynamic resource allocation is a great technique which would help the cloud providers efficiently manage resources. Most of these techniques can be broadly categorized into two categories. One is predictive scaling and the other one is reactive scaling. How do we configure these auto scaling systems?
-
--  Serverless computing is a new paradigm in the cloud computing world. Services can be put on various servers as per the need or replicated across various servers. With the future going to a serverless computing, auto scaling is only going to grow in importance.
-
-- The biggest research opportunity, in my opinion, in this area of dynamic resource allocation and auto scaling is around these multi cloud or hybrid cloud initiatives. A great collaboration is required between the industry and academia to drive further innovation.
-
-- Auto scaling is going to be the fundamental feature or aspect of cloud computing going forward. This unlocks an unprecedented levels of efficiency and scalability. Thank you everyone for attending the talk and I hope you have a great day.
-
 ## How to cite this talk
 
 Preetham Vemasani, "Dynamic Resource Allocation and Cost Efficiency in Cloud Computing: Empirical Insights and Future Directions", Conf42 Observability 2024, June 13 2024. https://www.conf42.com/Observability_2024_Preetham_Vemasani_dynamic_resource_allocation

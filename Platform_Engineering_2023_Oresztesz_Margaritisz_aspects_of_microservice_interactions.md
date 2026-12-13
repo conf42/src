@@ -8,36 +8,6 @@ Video: https://www.youtube.com/watch?v=Y3exQA1iY7k
 
 What are the recent challenges of microservice interactions? Have you ever had any issues with service-to-service calls which were especially hard to manage? Were you wondering about the reasons? Unfortunately, there are some rules we can not bend. But luckily some problems are easily solvable.
 
-## Key takeaways
-
-- Today I'm going to talk about the aspects of microservice interactions. This is coming from these complex interaction diagrams that were generated in well known microservice infrastructures. Having this huge amount of network communications has its own implications. It's very important to understand the upcoming challenges of a network communication at such a large scale.
-
-- Microservices are independently deployable. A single feature often is mapped to a single microservice. For this to work perfectly, we need one single ingredient, namely network calls. We need to deep dive into these network calls and understand how we can optimize them.
-
-- These network calls have driving forces, I think we have around five of the most important ones. These are, namely latency, availability, reliability, queuing theory, and Conway slow. Let's go through each them, each by each, and understand how they affect microservice communications.
-
-- Most important use case is a single client server communication. Mapping reliability statistically to more requests. Two phase commit was not really working on a larger scale. Another paper is this fallacy of distributed computing.
-
-- In practice, I think queues are everywhere in a modern architecture at large scale, also in small scale. What happens when the arrival rate is much larger than the departure rate? This something is called back pressure or rate limiting. We will talk about it more in the second half.
-
-- For each queue you can provide its own quality of service. By splitting my workload into smaller chunks and introducing more queues, processing them in smaller units. latency did not change, but throughput increased. This can be done in a couple of ways in microservice.
-
-- In the next section, we will talk about practical examples and situations that I faced. And I would like to guide you how we improved situations each by each. You can be conscious about your technology choices. Auto scaling has a positive effect on throughput, but not on latency.
-
-- The technique called rapid read protection works in distributed databases. Instead of waiting for the request, the coordinator node fires a backup request. The overall availability for this simplified scenario for the simplified query is increased. Overall at large scale, statistically we are still better, still performing better.
-
-- We introduced a distributed in memory cache solution with hazelcast that was also replicating between each read node. This helps keep the cache warm with multi writes, with using replication as well. This simplifies your architecture overall even further.
-
-- Client libraries are a double edged sword. Not all the features can be turned off in this specific client library. Another issue with client libraries was that it often messed up the deployments. We just simply shift things on the left side during delivery, during deployment.
-
-- Another technique that I want to talk about is what I call region pinning. We flag the originating region for each user by using a cookie. When moving certain users who need their shopping cart to the right side, we pay a latency penalty. This keeps the game consistent.
-
-- Designpoint optimizing a single service in a couple of iterations. For some reason the memory consumption of the services were increasing and the container orchestrator started killing the services themselves. Solution was to create a separate thread that had a separate queue that is processing requests.
-
-- You can define your prefetch settings by queues that you can see on the top right corner. Each worker connected to all the queues at the same time and have their own auto scaling group. With five workers, we were able to reach our goals with higher throughput.
-
-- So that's all I wanted to say and present to you. If you have questions related to the things I talked about, just feel free to reach out to me by using either Twitter or LinkedIn. I hope you had a great time and learned something new.
-
 ## How to cite this talk
 
 Oresztesz Margaritisz, "Aspects of Microservice Interactions", Conf42 Platform Engineering 2023, September 7 2023. https://www.conf42.com/Platform_Engineering_2023_Oresztesz_Margaritisz_aspects_of_microservice_interactions

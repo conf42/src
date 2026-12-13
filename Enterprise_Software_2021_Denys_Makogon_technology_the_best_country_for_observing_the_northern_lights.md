@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=9r5_L0vpIPc
 
 Having a background in data analysis, a bit of machine learning, I decided to solve this problem as a software engineer - define a problem, find consumable data sources and do some code for the sake of "The Best Country for observing Northern Lights".
 
-## Key takeaways
-
-- Denys Makogon is a software engineer responsible for Java development at Oracle. On his spare time, he does landscape photography as a hobby. How these two skills aligned to create the northern lights hunt.
-
-- The neural lights phenomenon is something that can be described as a set of measures. The fact of the neural lights presence in the sky is a coincidence of multiple factors. Visibility of northern lights is very dependent on when season matters and what are the weather conditions.
-
-- The winning technology for me is yeah, Java for data science. One of the greatest things that happened to Java collection framework was the introduction of streams API. As long as the data can be effectively distributed with a parallel stream, the workload could be divided within a consumable amount of threads.
-
-- A new HTTP API framework. provides asynchronous and asynchronous request mechanics. Project loom will help to reduce the overhead of threads for an IO bone operation. Java has a lot to offer to data science and the data analysis. The ecosystem of Java is still growing.
-
 ## How to cite this talk
 
 Denys Makogon, "The technology behind "The Best Country for observing the Northern Lights”", Conf42 Enterprise Software 2021, March 25 2021. https://www.conf42.com/Enterprise_Software_2021_Denys_Makogon_technology_the_best_country_for_observing_the_northern_lights

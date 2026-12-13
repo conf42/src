@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=eWOOH_QMcok
 
 The Zero Tolerance model in cybersecurity refers to a strict and proactive approach where any security vulnerability or threat is not tolerated and is immediately addressed. It is a code of practice or standard in cybersecurity
 
-## Key takeaways
-
-- Antoinette: You need prevention for scalability to increase savings and massively decrease costs for profitability. Reliability is the third one. How do you make sure that device keeps on working as intended? All of those three things, scalability, profitability and reliability, will lift a burner for us.
-
-- The first cyber attack took place almost 200 years ago. IoT devices require prevention, preventative security controls rather than detective security controls. We have seen IoT devices being utilized to start the cyber kill chain. Here is an overview of the threat landscape 2023.
-
-- There are three types of data. That's data on the device itself, data in transit and data in use. I'm advocating for zero tolerated architecture. It's also building trust in IoT devices, and it gives you ease of operation with improved profitability.
-
-- I would like to conclude with a quote of Robert Mueller, the former director of the FBI. There are only two companies, those that have been hacked and those that will be hacked and checkpoint. Thank you so much for attending this session. Feel free to reach out if you have any questions.
-
 ## How to cite this talk
 
 Antoinette Hodes, "Why IoT Devices Mandate a Zero Tolerance Security Architecture. Saving Our Toasters, and Possibly the World!", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Antoinette_Hodes_iot_devices_saving_toasters

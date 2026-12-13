@@ -10,16 +10,6 @@ It's easy to lose track of which changes gave you the best result when you start
 
 In this talk, you will learn how you can use the open-source tool, DVC, to increase reproducibility for two methods of tuning hyperparameters: grid search and random search. We'll go through a live demo of setting up and running grid search and random search experiments. By the end of the talk, you'll know how to add reproducibility to your existing projects.
 
-## Key takeaways
-
-- Using reproducible experiments to create better machine learning models. Throughout this talk, youll need Python three. If you have any questions, or if you want to get in touch with the whole DVC team, feel free to reach out to us on twitter.
-
-- There are a few common issues when it comes to machine learning projects. Finding the best combination of hyperparameter values, algorithms, data sets, environment configurations. How do you manually keep track of that many different experiments? When you're ready to deploy to production, it becomes a lot more consistent.
-
-- DVC is a tool that helps us manage all of this experiment. It works on top of git so that you're able to bundle your code, your data, and any hyperparameters together for each experiment you run. With DVC, there's no API calls to slow down your training.
-
-- DVC shows how youll experiments should guide your model training. With something like DVC, you're just able to do this kind of whimsical experimentation without worrying about taking notes every 2 seconds. That is just this awesome thing you need to get out to production right now.
-
 ## How to cite this talk
 
 Milecia McGregor, "Using Reproducible Experiments To Create Better Machine Learning Models", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_Milecia_McGregor_reproducible_experiments_better_ml_models

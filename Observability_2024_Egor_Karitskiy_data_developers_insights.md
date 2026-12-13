@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=CkXgKuPtHZI
 
 Unlock the secrets of data center engineering! Join me at Observality to demystify complex systems, optimize performance, and bridge development with operations.
 
-## Key takeaways
-
-- Today I will talk on the topics that is not commonly covered on such conferences. Well discuss core infrastructure and data centers infrastructure in particular. Of course, all engineering topics are very complicated and deep and it's impossible to cover them all.
-
-- Developers, IT architects, and other field professionals often lack a solid understanding of core IT infrastructure. This gap in knowledge can be fatal, especially for critical systems. The more critical system is, the deeper infrastructure awareness should be.
-
-- The three pillars of any data center are electricity, cooling, and connectivity. Without a reliable power supply, servers and other hardware cannot function. In 2023, data centers consumes around eight gigawatts of power.
-
-- Data centers consume huge amount of electricity. Electricity is 100% transformed into heat and to nothing else. Cooling techniques fall in two main air based and non air based. Free cooling is my favorite cooling methods.
-
-- Freecooling is one of the most efficient cooling technologies. It provides the highest power usage effectiveness, or pue value. Pue is a ratio that describes how efficiently a data center uses energy. Ideally it equals one, but achieving this perfect scenario is impossible in real world.
-
-- The three pillars of any data centers are electricity, cooling and connectivity. Today we have a virtual tour of the data center electricity infrastructure. We also shortly covered data center servers including GPU's. The more critical your system is, the deeper your infrastructure awareness should be.
-
 ## How to cite this talk
 
 Egor Karitskiy, "Understanding Data Center Engineering Systems: A Concise Guide for Developers. Key Insights to Consider", Conf42 Observability 2024, June 13 2024. https://www.conf42.com/Observability_2024_Egor_Karitskiy_data_developers_insights

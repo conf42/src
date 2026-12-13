@@ -20,12 +20,6 @@ The main operational questions, when things go bad:
 
 Getting a good night's sleep is within arm’s reach...
 
-## Key takeaways
-
-- Erez Berkner, CEO and co founder of Lumigo, talks about observability monitoring and what should we do when things go wrong. Uses the concept of distributed tracing and takes it to the next level and creates a virtual stack trace.
-
-- Lumigo is a tool that focuses on cloud native applications. It allows you the ability to drill down and actually troubleshoot to find the root cause. The main point is to see and understand what you should be aiming for.
-
 ## How to cite this talk
 
 Erez Berkner, "What happens when DynamoDB explodes? A practical guide for developers", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Erez_Berkner_dynamodb_explodes_guide

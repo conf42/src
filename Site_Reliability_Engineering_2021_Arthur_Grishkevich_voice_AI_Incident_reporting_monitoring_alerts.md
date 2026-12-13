@@ -10,18 +10,6 @@ From this talk you'll learn how to automate incident reporting, monitoring, esca
 
 Collect incident information, do follow-up calls, acknowledgement, escalation and more in 30 mins.
 
-## Key takeaways
-
-- Today's session is on how you can use conversational voice AI to handle incidents in the site reliability engineering line of work. I'll do a live demonstration of a Dasha AI conversational AI application. You can enable your DevOps for reliability with chaos native.
-
-- Conversational voice AI is a set of technologies that lets youll create automated conversations powered by machine learning and artificial intelligence services. There are a few use cases. One is notifying you about incidents. Another is resolving these incidents over these phone. Third is handling incidents on the go.
-
-- Dasha Studio is an extension to VS code. Takes inbound webhooks from betteruptime and activates these Dasha application from the node JS code. Then calls me, talks to me, helps me to resolve these issues in real time.
-
-- There are three parts. The Dasha studio is where you write out the conversation flow. The second part is the Dasha SDK which lets you integrate with APIs. And the third is the cloud which gives you the AI as a service component. Let's now look at the actual code that makes these conversational AI applications work.
-
--  AI conversations can either acknowledge, resolve, or ignore the event. The resolve, the acknowledgement and the ignore nodes are all labeled not as a node, but as a digression. This is a way to give the dachshare apps that human like feel.
-
 ## How to cite this talk
 
 Arthur Grishkevich, "How To Use Voice AI For Incident Reporting, Monitoring and Alerts", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Arthur_Grishkevich_voice_AI_Incident_reporting_monitoring_alerts

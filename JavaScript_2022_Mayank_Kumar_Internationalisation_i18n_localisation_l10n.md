@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=2UAqgSEtfyc
 
 From this talk the audience will get to know what exactly internalisation and localisation is, how are they related to or different from each other. How i18n can help them upscale their app and increase their user base. They will know how an application can be created to support multiple locales so that the users from different parts and origin around the globe can use their apps in their native locales (language). They will also learn about the common challenges around supporting i18n and how to address those challenges. They will also get to know about the browser support in the context of i18n and l10n. We will also touch base around the Right-to-Left language based app rendering. The audience will also get to know that i18n, l10n are not specific to the textual content but they also deal with images, numbers, currency etc.
 
-## Key takeaways
-
-- We will be covering multilingual software and apps, internationalization and localization. We'll also touch base upon RDL and the browser support available while building multilingual apps. If there are some gaps, probably in next few slides we'll identify those gaps.
-
-- Multilingual software is something that can be rendered into multiple languages. This process require two phases, internationalization and localization. It's the future of app development because whatever you are building today, you want all the users to use your application.
-
-- Next topic is localization. Target based localization means it's not like we just have to translate our content. Not everything can be localized. Why do we need internationalization and localisation like we have seen in the first slide? Every business needs an expansion.
-
-- To make your application internationalised, you have to take out all the textual content to some config. The same config has to be translated into the destination language. The challenges include contextual translation and conditional rendering. Third one is the translation cost.
-
-- Some users, they don't understand English. So that means I have to translate my application to their native language. How can I do this partial translation? Either you segregate your resources into multiple files. These are some of the interesting challenges which you will face when you try to start within internationalizing your application.
-
-- This raises an interesting concept called as right to left. Some languages, such as Arabic, Hebrew, urdu, Farsi, are written and read from right toleft. Should those application be also rendering from left to left? There are different ways to achieve this.
-
 ## How to cite this talk
 
 Mayank Kumar, "Internationalisation(i18n) & Localisation(l10n)", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Mayank_Kumar_Internationalisation_i18n_localisation_l10n

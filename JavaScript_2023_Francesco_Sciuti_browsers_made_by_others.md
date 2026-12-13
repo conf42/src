@@ -8,24 +8,6 @@ Video: https://www.youtube.com/watch?v=IOBWv_pavRE
 
 We know how much effort a browser puts into rendering a simple webpage and how many challenges it has to face? Knowing it better will help us create a better web, build interfaces with significantly better and scalable performance, and, maybe, make the browser life easier.
 
-## Key takeaways
-
-- Francesco: Let's take a quick ride through the tool we use the most, our trusty browser. How many times have you gotten frustrated with your browser not responding? How often have you seen or closed the page with laggy animations or a bad user experience?
-
-- Browsers are the most widely used software ready to run any kind of application. Everything today is web based. As web developers we must understand some of the mechanics of browsers so we can make better decision.
-
-- A multiprocess architecture is commonly used where each process handles specific task or logic. Processes must communicate with each other. sandboxing is like a security bubble that isolates processes and underlaying the operating system. Consider this a way to spot processes that are consuming too much resources.
-
-- The rendering process needs to handle parsing, style, calculation, layout, painting and composing. Here is the entire journey that the rendering process has to do to render a single frame fira.
-
-- During the layout phase, the browser calculates the size and position of element in the box tree. This has considers factors such as viewport dimensions, browser windows resizing, and other variables. The video gives a good sense of how much work is required to position element by element on the page.
-
-- Paint is the process in which the browser draw pixel on the user device screen based on the calculated layout and web page content. The compositing phase is the next step after the painting phase. It's crucial for the browser to render about 60 frames per second to ensure smooth animation.
-
-- Web application use main thread to execute most application logic and user interface tasks. Event loop is basically an infinite loop responsible for selecting a task from the task queue and placing it on the main thread for execution until completion. It's essential to grasp how much work the browser has to do frame by frame. How to make their job more manageable.
-
-- Francesco Shudi is a Google developer expert at Microsoft MVP. He specializes in front end mobile development and provides training in this field. Here are some links to reach out to him or his company. And now it's feedback time.
-
 ## How to cite this talk
 
 Francesco Sciuti, "We are all good with browsers made by others", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Francesco_Sciuti_browsers_made_by_others

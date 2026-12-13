@@ -15,12 +15,6 @@ In a traditional native mobile app, the UI layout and presentation is created by
 
 User interfaces in these applications become dynamic by separating the UI from the data it displays. Although the UI is part of the application binary, the data is typically fetched from a server and embedded in the UI, so the user interface is built into the application, making it inflexible and difficult to update. In an SDUI implementation, the responsibility for describing screens is removed from the application, so when the application makes a request to the server, it returns not only the data but also the application's UI.
 
-## Key takeaways
-
-- Lucas Onseca is a developer advocate at Zoop Innovation. He talks about how to predate apps and perform rollouts without going through stores from a single code. Uses the concept of server driven UI to bring all of the dynamism found in the back end to the front end.
-
-- All of those companies are native companies. So I had the same power of the native to use on my back end. So all of the power that I had in my mobile I can use on the back end to make the application more powerful. If you want to make contact you can get this QR code to connect.
-
 ## How to cite this talk
 
 Lucas Cesar Nogueira Fonseca, "How to update apps and perform rollouts without going through stores from a single code?", Conf42 Mobile 2022, February 17 2022. https://www.conf42.com/Mobile_2022_Lucas_Cesar_Nogueira_Fonseca_update_apps_perform_rollouts_no_going_through_stores__singl

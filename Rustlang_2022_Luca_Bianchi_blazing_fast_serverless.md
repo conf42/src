@@ -8,12 +8,6 @@ Video: https://www.youtube.com/watch?v=HS-BSZcyZIA
 
 In this talk a brief introduction to Rust language will be provided, with a focus on its parallel processing capabilities, then a sample machine learning inference project is presented which pulls records from AWS Kinesis Serverless to perform customer churn prediction, then save the result back in a queue. Rust capabilities in parallel data processing and fast runtime execution are compared to standard Javascript and Python approaches solving the same problem. Some details are provided also about how to use AWS SAM to set up and deploy serverless lambda in Rust.
 
-## Key takeaways
-
-- Luca Bianchi is chief technology officer at Neosperience and AWS Hero. He explains how to use rust to build super fast serverless functions. Says serverless is serviceful because you can focus directly on what is providing added value for your customers.
-
-- AWS released a template for the serverless application model, SAm for short. SaM is a CLI tool that can help you to get started configuring your first project. In the best case scenario rust is more than 1000% faster than node.
-
 ## How to cite this talk
 
 Luca Bianchi, "Blazing fast serverless with Rust", Conf42 Rustlang 2022, September 1 2022. https://www.conf42.com/Rustlang_2022_Luca_Bianchi_blazing_fast_serverless

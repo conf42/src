@@ -12,24 +12,6 @@ We will talk about how to use Python with different tools and services to perfor
 
 While discussing these concepts, tools, frameworks, and techniques, we will provide several examples and recipes on how these ML workflows and systems solve different business requirements (e.g., finance, digital transformation, automation, sales).
 
-## Key takeaways
-
-- Joshua Arvin Lat is the chief technology officer of Nuworks Interactive Labs. He is also the author of a machine learning and machine learning engineering book on AWS called Amazon Sagemaker Cookbook. Today, we will talk about ten things to do when designing and building complex intelligent systems with Python.
-
-- The goal here is for us to count the number of apples in this slide. If you guess it correctly, I may give you a price. Sometimes when we are dealing with technical requirements, we become too focused on what we're doing. Being able to listen to the needs of the customers is the number one priority as a professional.
-
-- There's different ways CTO use Python. The second topic would be on knowing when to write production level Python code. The third one would be to enforce practical Python coding guidelines for your team.
-
-- This is very important for ML engineering managers or maybe data science leaders. Having rules allow people and professionals in your team to have some sort of way to accomplish their work. The fourth one would be writing testable Python code.
-
-- The next one would be on utilizing continuous integration and deployment pipelines. Number six would be making the most out of ML frameworks and ML platforms. These are actually three options, not just two. Being familiar with one or two or three or more ML platforms would help your company accomplish its goals in a much faster way.
-
-- You can also make the most out of, let's say, sagemaker clarify to automate bias detection. The same way with ML explainability. The more we are able to explain a model better, the more we can get an organization to use that model.
-
--  automated hyperparameter optimization. Hyperparameters are configuration parameters that you can set before the training job. Having transient ML instances to run your training jobs is super important when managing cost. When securing machine learning environments, it's critical that you take care of both process and tech side of things.
-
-- This can also be used when dealing with resources in the cloud. If you were to use a model from an untrusted source, and that model may run, let's say, arbitrary malicious code. These can be solved by limiting the permissions for that set of resources loading this model.
-
 ## How to cite this talk
 
 Joshua Arvin Lat, "Machine Learning Engineering Done Right: Designing and Building Complex Intelligent Systems and Workflows with Python", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Joshua_Arvin_Lat_machine_learning_ai__engineering__metaprogramming__deep_learning_data_s

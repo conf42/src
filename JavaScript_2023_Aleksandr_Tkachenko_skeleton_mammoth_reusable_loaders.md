@@ -9,18 +9,6 @@ Video: https://www.youtube.com/watch?v=OFuPyFoiD9o
 After investigating the topic of skeleton loaders in details, I've decided to create by myself a very simple, flexible, reusable, customizable solution.
 In this speech, I will describe the process and approach of creating this solution and turning it into a library, as well as the difficulties.
 
-## Key takeaways
-
-- Alexander Tskochenka is the creator of the skeleton Mammoth open source CSS library. He will talk about how he solved the problem of reusable skeleton loaders.
-
-- A skeleton loader is a user interface design pattern used to enhance the user experience during content loading in web and mobile applications. There are several alternatives to using skeletons, looking ahead and answering whether they are really alternatives.
-
-- Skeletons must be versatile and reusable. They must be lightweight and free from third party dependencies. Since every project and every case can be very different, my skeleton needed to be able to be configurable. For demo purposes I will use react and take some base card markup.
-
-- Using an attribute selection, we match elements that have an explicitly specified attribute and its values. This allow us to apply different style depending on the given attribute values. Most of the animation settings could be overridden with the same approach. Advanced usage each project and case is unique.
-
-- I have created a library called skeleton mammoth. It starts a GitHub repository. You can introduce new users to the library by sharing information about its unending platform. I warmly welcome new contributors and any suggestions for improvement.
-
 ## How to cite this talk
 
 Aleksandr Tkachenko, "Skeleton Mammoth - or how I've been solving the problem of reusable Skeleton Loaders", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Aleksandr_Tkachenko_skeleton_mammoth_reusable_loaders

@@ -8,10 +8,6 @@ Video: https://www.youtube.com/watch?v=WdpWdyGtLdY
 
 This topic will cover Citi's journey to adopting Chaos Engineering and the benefits and challenges encountered. Additionally, a very lightweight guideline model touching on industry tools versus Citi’s in-house products and the value proposition factoring costs, compliance, SDLC, support, etc.
 
-## Key takeaways
-
-- Charles Acol: Chaos engineering really is a discipline of experimenting on a system in order to build confidence in the system's capability to withstand turbulent conditions in production. It's a common practice in the industry across tech giants like Google, LinkedIn, also the banking industry across.
-
 ## How to cite this talk
 
 Charles Akl, "Chaos Engineering at Citi Bank", Conf42 Chaos Engineering 2024, February 15 2024. https://www.conf42.com/Chaos_Engineering_2024_Charles_Akl_citi_bank

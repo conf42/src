@@ -8,10 +8,6 @@ Video: https://www.youtube.com/watch?v=vkefS7WQ9oc
 
 Leverage the power of gamification for industrial safety! Join me as we look at how gaming aspects may transform disaster preparedness, promote proactive safety cultures, and save lives in plant environments. It's more than simply a game; it's a lifesaving strategy!
 
-## Key takeaways
-
-- Bruce Lanzaribev presents the concept of safety crowdsourcing. He says conventional risk management is based on past statistics. Risk Hunter aims to engage and focus people on finding safety issues in the enterprises. Says the hunting season allows us to focus attention on certain problems.
-
 ## How to cite this talk
 
 Ruslan Zaripov, "Integrating Gamification Into Daily Plant Practices", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Ruslan_Zaripov_integrating_gamification_practices

@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=UE0kRWODmOQ
 
 In most 90s movies the nerds and the jocks were depicted as polar opposites. In reality, however, these two groups of people have more in common than most. Lets take performance for example. Most would describe athletic performance as a more or less straight line showing improvement over time. Most devs would also argue that they are quite consistent with how effective their output is. Neither of these is true. Join us to see how software development can learn from sports and how data science is revolutionising both fields.
 
-## Key takeaways
-
-- Alex Harris is the founder of Adelaide. com dot. com. He says developers have a lot in common with athletes. He explains how you can use data to help developers and also become a better developer yourself.
-
-- There's about 60 billion of engineering productivity wasted in the US alone yearly. Data is really king in understanding performance, but also driving said performance. If we use data to revolutionize the athletic field, why not the development field?
-
-- The ADA dot platform has three pillars of data. We have work, we have collaboration, and we have well being. The system will create recommendations per developer and per team. There are three different levels of difficulty.
-
-- New feature called lead time helps teams to understand what are the best ways to become faster. Created by a causal AI model which was first published in 2022. If you click generate model, this creates a completely personalized model for each team.
-
 ## How to cite this talk
 
 Alex Harris, "Strokes vs Keystrokes: Using Causal AI to help uncover the similarities between athletic and developer performance", Conf42 Quantum Computing 2024, June 27 2024. https://www.conf42.com/Quantum_Computing_2024_Alex_Harris_strokes_keystrokes

@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=x50kgLSLAYI
 
 Leo loves to build open-source tools, applications, etc. He doesn't have enough time to build complex applications or projects. He decides to move his old project from Lerna to .NET projects. He selects .NET because it has more support for Cloud and Containers. It's easy to integrate with CI.
 
-## Key takeaways
-
-- Bervianto Leo Pratama talks about why im moving Dana projects to the tech project. He wants to create a simple service to manage my personal passwords or secrets. And for the last he wants to easy to manage.
-
-- Why monolithic? Maybe most of you will say I think better using microservices, but for myself with a limited time it will hard to manage microservices. So I will choose monolithic and two tier web applications. Feel free to contribute or give feedback in the repository.
-
-- Clean architecture is mixed between infrastructure, the few or the business context. Always step by step to migrate to be more modular. If you want to rescoping your project, it's completely fine.
-
-- All right, that's all from me. Feel free to connect with me in LinkedIn and in dev two the same name befriend. Thank you everyone for joining this session.
-
 ## How to cite this talk
 
 Bervianto Leo Pratama, "Why I'm moving Lerna projects to .NET projects?", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Bervianto_Leo_Pratama_lerna_net_projects

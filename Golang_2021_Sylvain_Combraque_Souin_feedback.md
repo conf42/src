@@ -20,20 +20,6 @@ Then I was on Træfik github repository when I decided to write it in Go. Anothe
 So I started the project and called it [Souin](https://github.com/darkweak/Souin)  
 This talk will be a feedback on Go learning, issues, tips and tricks to start on this awesome language.
 
-## Key takeaways
-
-- Steve Combrak is creator of a cache system called Swan Reader in Go. He is also traffic ambassador and active open source contributor. Today we'll talk about corning and specify in my case the project called Swap.
-
-- Go started on 2003 at Google but open sourced on 2009 by Francis McCabe and case Clark. The advantages of Go is you have one binary file as output. It's really easy to learn. But Go is not really for Ops. And you can do some web app using Go.
-
-- Golang is normalized through some variable environment variables like the Gopath. You have bin folder, PKG folder and SRC one. You can combine it with the goarch to tell Go to build compile for a specific arch with a specific OS.
-
-- Learn to develop in Go with our live demo. Let's see together how to do our first Edward. Then we will deep dive into the language, complexity and concepts in go.
-
-- A channel is like a pipe between your main function and your goutins. You can push and pull data inside it. To block the main thread we can do that.
-
-- The next step would be the testing. While discovering Golang, I discovered the unit testing and go is really well, it embed the test inside the language itself. Just run using an ide, because I'm a nerd, not really a nerd.
-
 ## How to cite this talk
 
 Sylvain Combraque, "Go learning by project: Souin (rex)", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Sylvain_Combraque_Souin_feedback

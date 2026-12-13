@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=1aKjHVjQEfc
 
 Let’s kick off by examining how AI is reshaping the world of IoT, expanding it into the ‘Internet of Everything.’ Next, we’ll dive into the transformative impact of Artificial Intelligence (AI) on DevOps and explore how AI is revolutionizing development and operations processes, optimizing software development, and streamlining deployment methods, especially in AIoT. Then we’ll shift our attention to AI security, more focus on AIoT, where we’ll unravel the challenges and strategies needed to safeguard this interconnected landscape. We’ll examine how AI plays a pivotal role in ensuring the Information security and the security of IoT devices and data.
 
-## Key takeaways
-
-- Susiesu is a DevOps manager and software operations architect at signify formerly Philips lighting. His strength is in Iot lighting industry. Today's talk will focus on the transformation of diverse and information security in AIoT.
-
-- We definitely need to jump into what I say, the AGI era. Is artificial general intelligence era. Here are the ten roles that AI is most likely to replace. Second part we will discuss how AI and AIot affect our DevOps roles.
-
-- It's not like if it's just a machine, just because of your test, can understand what you really mean. It also like leadership and being the influencer to affect others and problem solving. And for example, like maintaining the work ethic this AI cannot do.
-
--  AI security will grow up gradually, not just so far, but it definitely is coming very soon. Let's focus on the IoT industry first. If AI hacked IoT industry is so horrible, it means it will kill someone. It will affect individuals directly.
-
--  AI has been exploited by malicious purpose. Bias and fairness security. Streamlining this machine and also fairness aware learning. Lifecycle security. Stipend the regular updates. And then regulation or regulatory compliance.
-
-- Yeah. So here IoT is. I hope all of you can get a little bit inspiration from my today's talk and anything practical you gained. I will feel really grateful and you enjoy today's talks. Thank you.
-
 ## How to cite this talk
 
 Susie Su, "The Transformation of DevOps and InfoSec in AIoT", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Susie_Su_revolution_iot_workforce

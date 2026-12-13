@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=AXdmwIcdeNo
 
 Discover how AI transforms resource management in DevOps! Join us to explore groundbreaking AI strategies for optimizing infrastructure efficiency, reducing costs, and automating operations. Unveil the future of intelligent, self-adjusting IT environments with us!
 
-## Key takeaways
-
-- Con 42 is the DevOps Summit 2024. Saurav Panda is the founder and CEO of Cloud Code AI. The company is building an AI enabled DevOps platform which automates resource management. Feel free to connect with me on any of the social media platforms and let's dive in.
-
-- DevOps combines development and IT operations for better collaboration. It aims to increase the speed, efficiency and quality of software delivery. By 2016, most of the high performing companies began adopting DevOps as the new norm. convergence of AI and DevOps is a game changer.
-
--  infrastructure as code is a process of automating, provisioning and configuring infrastructure using code and script. AI has revolutionized this process by allowing us to generate IAC code through simple natural queries. AI acts as a vigilant overseer, helping site reliability engineers ensure quality and security of their DevOps pipeline.
-
--  AI can step in in revolutionizing IAM. By analyzing the usage pattern, behavior and connection between the services, AI can generate dynamic IAM policies. This not only tightens the security, but also enhances the operational efficiency of your product.
-
--  AI can be used for error detection and self healing systems. These systems are designed to detect and resolve issues as they arise automatically. AI is going to be a big game changer when it comes to it resource management.
-
 ## How to cite this talk
 
 Saurav Panda, "AI as a Catalyst: Redefining Resource Management in DevOps", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Saurav_Panda_catalyst_resource_management

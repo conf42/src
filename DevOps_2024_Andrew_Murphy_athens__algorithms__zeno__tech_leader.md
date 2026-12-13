@@ -8,22 +8,6 @@ Video: https://www.youtube.com/watch?v=zI4_WOGbbok
 
 Leadership calls for more than just technical prowess. It requires a mastery of self. So, where might we find this kind of wisdom? Would you believe it if we told you that the secret lies in the ancient philosophy of Stoicism, born in the heart of Athens over two thousand years ago?
 
-## Key takeaways
-
-- Jim Murphy: What the ancient greek philosopher Zeno can tell us about tech leadership in the 21st century. Murphy: How stoicism can be tied into technology leadership. Murphy likes to start his presentations with a story that humiliates him.
-
-- Andrew Murphy has been a coder and a programmer for as long as he can remember. By the time he was 24 years old, he was running a team of ten people. Now he runs his own company, tech leader's launchpad, which focuses solely on helping new tech leader understand their roles better.
-
-- Zeno was an ancient greek philosopher. He was born on the island of Cyprus. He taught a whole idea around stoicism. He also was fundamental in a concept called cosmopolitanism. As somebody who was born in northern Europe and now lives in Australia, he loves the freedom to travel.
-
-- The first concept is applying the stoic dichotomy of control. Focus on what we can control. What is not in our control are the team dynamics. What we can do is constantly develop our team, their skills.
-
-- Technology leaders can't control user and client decisions. But they can control the emotional responses that those events trigger. This dichotomy of control means we can focus our efforts where they are most effective.
-
-- Living with stoicism is constantly improvement as a leader. Living up to your full potential through empathy and constant learning and development. In doing this, we're setting an example for others to follow.
-
-- So I want to end with a quote from Zeno themselves, which is that man conquers the world by conquering himself. One of them that Zeno himself would advocate, is by living with the principles of stoicism. If you've got any questions, feel free to reach out to me.
-
 ## How to cite this talk
 
 Andrew Murphy, "Athens to Algorithms: Zeno as a Tech Leader", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Andrew_Murphy_athens__algorithms__zeno__tech_leader

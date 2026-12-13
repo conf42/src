@@ -8,26 +8,6 @@ Video: https://www.youtube.com/watch?v=UnWnSYiGtTE
 
 REST is great, except you can not ask what you really want. You get what the server gives you. Find out how to make your API queryable allowing your consumenrs to get exactly what they what. MicroProfile GraphQL fix the over and under fetch problem that exist in today's APIs, and it's easy to write!
 
-## Key takeaways
-
-- During the talk we will then build this example using jaxrs. That should show us the problem of overfetching and underfetch. And then we will convert that application to a graphQl application to show howgraphQl solves that.
-
-- In graphql you can actually call multiple requests. The problem comes in with something like get people where you might have thousand people. Now I have a list of ids which I can much more efficiently call the back end service. And then I also want to get weather, which is now separate API.
-
--  graphql solves over and under fetching by using a query and by using the source to add fields onto it. We've looked at batch, multiple requests and asynchronous. Let's dive a little bit deeper into graphql and see what else can we do with graphql.
-
-- Next I want to show transformation and mapping. Up until now we've basically used the default mapping that graphql gives us out of the box. But you can actually control that. Can change it either with JSON V date format, or with the built in profql one called date format.
-
-- Email is actually a complex object here in this system. And you know that this can be represented as a string. For marshalling to string, it will just use two string. You need to make sure that your two string is implemented for creating an input from astring.
-
-- Next, I want to talk about mutations. Mutations is basically the rest of the crud operations. When data is going to change, it mutates. And then we'll go on to security. What I'm going to demo is just plain old JWT.
-
--  context allows you to inject the context of this query anywhere in your code. This will allow you to inspect the original request and do a better query on the back end. The other way is to use events.
-
-- We have quite a lot of integrations already with microprof on GraphQl JSONB. We've also integrated with metrics and tracing and both of those you don't have to do anything but include the extension in your application. Your methods can use genetics and that will work.
-
-- We are nearly ready with a client, or the client is actually already ready, but pulling them into caucus. The other interesting thing we're working on is subscriptions, which is one of the outstanding features that the GraphQL specification has. One of the other things that's high on our priority list is to make paging and filtering easier.
-
 ## How to cite this talk
 
 Phillip Krüger, "Writing queryable APIs with MicroProfile GraphQL", Conf42 Enterprise Software 2021, March 25 2021. https://www.conf42.com/Enterprise_Software_2021_Phillip_Krger_queryable_apis_microprofile_graphql

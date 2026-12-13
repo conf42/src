@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=mIX_TU-7kP4
 
 AWS AI services are putting Machine Learning in the hands of every builder. In this talk we will explore how services like Amazon Comprehend could speed-up customers in getting insights from text and deliver value to their business.
 
-## Key takeaways
-
-- Matteo Gabrielli is a solution architect at Amazon Web Services. He explains how you can empower your business use cases by getting insights from text. Garner research claimed that the organization worldwide record a 25% growth in usage of paper each year. We will look at how AWS can help mitigate these challenges.
-
-- The challenges in processing documents are time consuming, error prone and most of the time expensive. How AWS can help? Well, let's focus on this use case of understanding documents. Who is going to help in implement this workflow? It will be AWS EI services.
-
-- Amazon texttract is a service that extracts text form and table from document. Comprehend is the service that will help us in discovering insights and relationship in text. Amazon Kendra is an intelligent search service powered by machine learning. We will see how this compares to lexical search and intelligent search in the demo.
-
-- Amazon augmented AI allows us to easily implement human review of machine learning prediction. So we want to incorporate our reviews right inside our machine learning workflow. This allow us to reduce the time in order to build all of this.
-
-- The document understanding demo solution was deployed inside my AWS account. It includes OCR form extraction, intelligent search table extraction, entity detection, medical entity detection and reduction controls. Later on I will tell you more about how and where you can find this cloudformation template just to launch and to deploy it.
-
-- The document understanding solution is also really nice to demonstrate the value of intelligent search. The code is open source so you can find the solution and also tweak it and maybe adapt it to your specific use case. If you want to explore more about machine learning on AWS, just click on your URL bar.
-
 ## How to cite this talk
 
 Matteo Gabrielli, "Empower your business use cases by getting insights from text", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Matteo_Gabrielli_Empower_business_insights_text

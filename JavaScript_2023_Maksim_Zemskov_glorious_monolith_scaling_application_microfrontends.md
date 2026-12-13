@@ -8,22 +8,6 @@ Video: https://www.youtube.com/watch?v=d56HS4iQAtM
 
 Microfrontend is not the only way to scale a project. In this talk, we will discuss how to build a monolithic application that is easy to understand and allows for quick implementation of new functionality, without suffering from a growing codebase.
 
-## Key takeaways
-
--  Maximskov is a lead microfrontend engineer at Yan X. He says monoliths are often compared to microfrontends, giving the impression that this is the best way to build large scale applications without turning development process into a nightmare. Next, we will delve into the topic of building an effective and scalable monolith.
-
-- Yandex Direct's code base is over 20 years old, and a massive amount of code has been written. The main contribution to the system complexity is high coupling between different parts of the system. As a result, the project becomes difficult to move forward and the development process slows down.
-
-- Micro front end is the idea of dividing an application into several smaller applications. This separation provides us with several advantages. Making change to smaller applications is easier, resulting in a less significant decrease in the team's productivity over time.
-
-- Microfrontend architecture offers great advantages, scales better than manoliths. But adapting microfrontends brings important benefits, but also comes at a cost. To connect all micro front end applications into a unified application, a complex infrastructure is required.
-
-- Software architecture is mostly about rules and constraints that lead to the creation of flexible and scalable system. To create a good monolith, modules need to meet certain requirements. These requirements are all about how modules structured and how they are isolated from each other.
-
-- When it comes to data isolation, things can get a bit trickier. Each module should have its own data storage. If one module needs some data from another module, it should only obtain it through a public API. This overall isolation allows us to avoid any unexpected visual breaks in an application.
-
-- A good monolith is built on three key principles: highly isolated modules, runtime for convenient module development, and rules for predictable decomposition of the system into modules. Developing a monolith like this requires some additional effort, but it's still a lot less effort compared to adapting a microfrontend architecture.
-
 ## How to cite this talk
 
 Maksim Zemskov, "Glorious Monolith: Scaling an application without microfrontends", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Maksim_Zemskov_glorious_monolith_scaling_application_microfrontends

@@ -10,16 +10,6 @@ Planet needs action, your IT holds the key!
 
 SRE can define, monitor, and enforce Carbon budgets and push IT teams to cut emissions, save cash, and avoid greenwashing traps.
 
-## Key takeaways
-
-- Pina Resnick is CEO and co founder of Resing. We are a startup and building carbon reduction platform. Today he will talk about carbon reduction in context of it and SRI specifically. The world is still emitting more and more carbon equivalents, which is 56 billion tons a year.
-
-- EU recently released new directive against greenwashing. Follow the sun is like in support. Migrating our loads after greener energy. And collecting data about carbon emissions. SRE is a process of maturing.
-
-- The next level of tooling is profiling. There are many ways to reduce the emissions. Auto scaling is always very important because otherwise we tend to over provision. It's not just about energy consumption, it's also about embodied carbon.
-
-- Bananas generate about 110 grams of CO2 each a spoon bowl. Cloud is about quarter of a percent of global electricity and quarter percent of total carbon footprint. I would recommend you to read the building green software to get a feel for how the carbon footprint is calculated.
-
 ## How to cite this talk
 
 Pini Reznik, "From Error Budgets to Carbon Budgets: Empowering SREs for Eco-Efficiency", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Pini_Reznik_error_carbon_empowering

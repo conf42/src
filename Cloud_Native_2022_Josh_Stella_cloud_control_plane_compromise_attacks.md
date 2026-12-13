@@ -18,18 +18,6 @@ You’ll walk away from this session with an understanding of:
 - What questions you should be asking about the security of your cloud environment
 - Why cloud security is a design problem, and what secure cloud design looks like
 
-## Key takeaways
-
-- Josh Stella is a chief architect here at Snyk. The topic today is understanding cloud. Cloud cloud control, plane compromise attacks to prevent these. A methodology of how to think about the problem.
-
-- The cloud fundamentally changed computing security, and it did this because it is software defined. It's programmable, so you can fully automate things. It is dynamic and ephemeral, particularly if you are using truly cloud native patterns.
-
-- Hackers also started acting differently concurrently with the rise of cloud. The much more common methodology of the hacker these days is to first look at public facing endpoints for vulnerabilities. Youll need to be using it in its most effective and rapid way and correct way to build systems, compete, and stay safe.
-
-- Five fundamentals of cloud security. Policy is code. Because the cloud is software defined, is programmable. We can express security not in Excel spreadsheets but literally as code. This is a massive leap forward for security.
-
-- The only way you're going to get in front of cloud security issues is by changing the way you build software. You need to be using policy as code to check things like infrastructure as code. This has to be integrated into the CI CD pipeline for prevention and to educate the people building things.
-
 ## How to cite this talk
 
 Josh Stella, "Understanding Cloud Control Plane Compromise Attacks", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Josh_Stella_cloud_control_plane_compromise_attacks

@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=u-odNsW5qvI
 
 A story about a girl, who moved to Bengaluru to explore her career. That landed her into DevOps world. Yes, that’s me. I started as electronics engineer where I was managing an entire production floor that manufactures electronics product. With no prior experience in IT firm, I quit my current electronics job and started discovering options to join IT firm. That’s when I got to know about DevOps world that made me curious and wanted to know more about this world and how it actually works. I started searching about DevOps lifecycle, slowly I got to know about various DevOps tools that are used. My talk is all about my journey towards DevOps. Also I would like to share some insights on things to know before starting your DevOps career.
 
-## Key takeaways
-
-- Megha Kadur will be presenting at Kube native 2022. Her talk is all about her journey into DevOps world. She will talk about things that you should know before starting your DevOps career.
-
-- DevOps in simple term is an integration of development and operation team. It tries to improve the collaboration and productivity. Next concept is DevOps automation with code infrastructure. Top most demanding cloud platform are AWS, GCP and Azure.
-
-- Containers are packages of software with all its dependencies and libraries together to run in any environment. Kubernetes is popularly known as container orchestration tool. It manages the availability, scaling and networking of containers.
-
-- CI CD is the backbone of DevOps continuous integration and deployment. It helps in improving the developer efficiency, faster software build, easy to find bugs and improve collaboration. Here are some things I wish I knew before starting my DevOps career.
-
 ## How to cite this talk
 
 Megha Kadur, "How Did I Become Devops Engineer!", Conf42 Kube Native 2022, October 20 2022. https://www.conf42.com/Kube_Native_2022_Megha_Kadur_become_devops_engineer

@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=6DsJ01gEkQc
 
 Manually performing security operations and auditing procedures on a regular basis take a lot of skill, time, and discipline. In this session, we will talk about how to design and build different security tools and DevSecOps pipelines to automate different security tasks and responsibilities.
 
-## Key takeaways
-
-- Joshua Arvin: Today we'll be talking about pragmatic security automation and devsecops in the cloud. For today, our talk will be composed of three parts. A variety of security automation strategies would be useful for you and your career.
-
-- A lot of business owners often would deprioritize security and compliance. A lot of devsecops and even engineers dealing with the applications and systems hosted in cloud environments are often not trained to handle and mitigate different types of security risk and challenges. The way the defenders think and the way the attackers think are generally different.
-
-- A lot of us are unaware that Kubernetes, especially when not configured properly, can also be prone to attacks. It's important for us to understand what attacks are possible in our own system. Best practices from an engineering end may not really be best practices, especially if proven wrong by real attacks.
-
--  serverless services allow developers and engineers to build applications without managing servers. Attacks there would focus mainly on code injection, and it may include SQL injection as well. A well crafted input can easily take advantage of the weaknesses in your implementation. This would affect data privacy and model privacy.
-
-- Do we need to automate everything? The answer to this one is whenever it makes sense. It may be a good idea to automate certain parts of your processes. But as mentioned, make sure that we automate the right stuff.
-
-- Is it a good idea to use automated pipelines, especially when trying CTO secure the output of the development team? A lot of companies forget that automated pipelines need to be secured. An attacker will take advantage of the weaknesses of the CI CD pipelines.
-
 ## How to cite this talk
 
 Joshua Arvin Lat, "Pragmatic Security Automation and DevSecOps in the Cloud", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Joshua_Arvin_Lat_pragmatic_security_automation_cloud

@@ -9,18 +9,6 @@ Video: https://www.youtube.com/watch?v=n9Q-LONGcec
 Observability is the ability to measure the internal states of a system by examining its outputs. Observability is about bringing visibility into a system - turning the lights on, to see and understand the state of each component of the system, with context to aid with debugging and performance tuning. In essence, it’s a method for learning about what you don’t know from what you do know. Today’s cloud-native applications must be developed with observability at the core of their design. **Observability is no longer a 'neat' practice that only superstar engineering teams incorporate but a clear day 1 developer concern.**
 Finding tooling that helps you bridge the correlation between logs, metrics and traces into a perfect concoction is crucial, thus building an efficient observability system might seem like a daunting and expensive task to many teams only recently venturing into the world of reliability. However, setting up a Day 1 observability structure can be much simpler than anticipated with the right insights and tooling, and can even be achieved solely with Open Source Solutions. **In this talk, I'll aim to acquaint the listeners to how observability is being achieved in organisations of different scales and how they can establish an efficient microservice observability system using just open source tools.**
 
-## Key takeaways
-
-- Shubham talks about observability of microservices using open source tools. It's the ability to measure the internal states of the system by just examining its outputs. It gives engineers a proactive approach to optimizing the system. Why now? Software complexity is increasing at an exponential rate.
-
-- Kind is a tool for running local Kubernetes clusters using docker container nodes. If you have go 1.17 plus and Docker installed, all you have to do is run this command. I'll be sharing all links, snippets and resources I mentioned in the talk in a gist.
-
-- In this tutorial, we will deploy three different databases and the visualization tool. The observability control plane will automatically instrument our applications. There are two ways to select which applications audiogo should instrument. We'll use the simple way, but which is opt out and instrumenting everything.
-
-- Audigo can now see and correlate metrics to traces to logs in order to dive deeply into how our application behaves. We can also generate traces, metrics and logs from an application within minutes. Most importantly we have all the data we need to quickly detect and fix production issues on target applications.
-
-- An appropriately observable system is definitely a must for quick resolution. But make sure that you don't lose the war against time due to human errors or miscommunication. Consider whether your organization could benefit from an incident response tooling like Zend.
-
 ## How to cite this talk
 
 Shubham Srivastava, "Observability of Microservices using Open Source Solutions", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Shubham_Srivastava_observability_microservices_open_source

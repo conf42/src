@@ -16,18 +16,6 @@ How can we easily catch these bugs? Visual component testing! In this talk, we w
 
 We will use [Applitools Eyes](https://applitools.com/products-eyes/) as our visual testing tool. After this talk, you will be better equipped to test your apps. All example code will be provided in a GitHub repository for you to clone and extend as well!
 
-## Key takeaways
-
-- Andy Knight shows you how to run visual tests for your storybook components across different browsers. Tools like storybook enable developers to build and maintain libraries of reusable components. Appletool's Eyes Storybook SDK automatically creates tests for each story it finds.
-
-- We'll need to add Applitools Eyes storybook package to the project. The only other thing you need to do this kind of testing is an Appletools account. It'll be much, much better to have our visual testing automated.
-
-- Appletool's eyes SDK will run visual tests on storybook components. The results are uploaded to the app tools dashboard. Seven of the tests have passed, but two are marked as unresolved. unresolved means that app tools has identified a visual difference, and it needs you to determine if that's good or bad.
-
-- Two of our tests are unresolved this time both of these the header component. The shifting of the buttons is a pretty bad thing. We should go back to the code and update it to make sure that things will pass again. Using visual testing, we can quickly make the improvements and fixes.
-
-- What I recommend is to run your visual component tests from some sort of CI process. I actually created a GitHub action in this example repository so that I could run them. All you need to do is add the app tools eyes SDK to your project, declare some config, and run the tests.
-
 ## How to cite this talk
 
 Andrew Knight, "Visually Testing Your Components", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Andrew_Knight_visually_testing_components

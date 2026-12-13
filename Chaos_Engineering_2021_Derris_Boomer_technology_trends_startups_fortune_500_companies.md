@@ -10,26 +10,6 @@ Talk will review hot jobs and skills to acquire. Lastly talk will cover how star
 
 Technology such as Artificial Intelligence (AI), Internet of Things(IoT), Machine Learning, Software-as-a-Service(SAAS) and Big Data. Talk will review hot jobs and skills to acquire. Lastly talk will cover how start-ups and corporate workers can use these technologies.
 
-## Key takeaways
-
-- Today I will present to you five technology trends and how they can affect you for startups and for companies that are in these Fortune 500. I'm going to talk about AI, AI, IoT machine learning, software as a service, and I'll also talk about big data.
-
-- The last thing I'm going to cover is the topic of big data. And we're going to kind of go into why that's really big in a hot job market. Cloud technologies, AI, machine learning, and NLP are definitely growing.
-
-- How does AI affect your life today? And it probably does in more ways than you think about it. Think about AI within your other parts of your life. It will continue on these consumer side as well as on the business side in regards to coding languages.
-
-- I'm going to move on to IoT and in regards to Internet of things. Having these devices enabled through the Internet lets these companies be able to manage these things a lot easier and be more proactive. The hot jobs in these space would be Iot hackers.
-
-- I'm going to move on to machine learning as the next topic here. This is about having an AI that can spot a trend. And then think about how it's going to tell you to make this a better trend or in a better experience. The hot jobs in this space would be the following.
-
-- SaaS is the model that we're all seeing, where I can now purchase a certain software package. Whether it's be business to consumer or business to business, this trend will continue. The hot jobs in this space are software developers, SaaS specialists, software engineers.
-
-- Our last topic in my speech for tonight is big data. Think about if you were a company that was collecting data since 1924 and now it's 2021. You want to have that skill set to take this data and pull out certain KPIs. These are hot jobs and you're going to see this continually happening.
-
-- There are companies who were consulting companies across the globe that are the big five or the big six. A data scientist, report writers, trainers, project managers, QA analysts, solution architects are going to be in hot demand. Don't be afraid to work with these kinds of companies and get up your skill set a little bit better.
-
-- Derek Boomer: I thank all of you for your time and your efforts, for listening to me for the last few minutes. Enjoy your time on the conference. Take it easy.
-
 ## How to cite this talk
 
 Derris Boomer, "5-Technology Trends and Opportunities for Start-ups & Fortune 500 Companies", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Derris_Boomer_technology_trends_startups_fortune_500_companies

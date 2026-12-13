@@ -8,22 +8,6 @@ Video: https://www.youtube.com/watch?v=FqJfXaAGogI
 
 Consumer IoT devices manifest in many forms, including fitness bands. We deep-dive into the wireless protocol of choice for wearables -Bluetooth Low Energy (BLE), and its impact from a security perspective. We'll perform a live demo on stealing info from a fitness tracker using standard Android app.
 
-## Key takeaways
-
-- Today we'll ble discussing about attacking Bluetooth, le design and implementation in mobile and also wearing Lego system. After the demo we'll be also providing the recommendation for this ecosystem security.
-
-- The typical Iot wearable ecosystem has four components. There's a backend services that is nothing but a cloud, and there's a smartphone and there are protocols. Based on the requirement, there can be multiple nodes and multiple gateways.
-
-- Everybody would want to buy us fitness tracker like nothing but smartwatches. The main reason is because they're very comfortable. Also they're smart enough to take user commands and also give the required output to the user. This overall improves the quality of a user.
-
-- These variable advisors are prone to attacks like the many attacks that has been taken place on these kind of wearable devices. Along with hardware part, we need to also protect cloud and mobile applications as well. There's no much research made on IoT security.
-
-- Bluetooth and ble are protocols for short read data exchange. BLE is nothing but Bluetooth low energy. Popular use cases include wearables devices, smartphone system. All are maintained and governed by Bluetooth Special interest group.
-
--  Bluetooth security mainly depends on pairing mechanism. There are like four of them, four methods. Once the pairing is done, the network traffic between the two will be encrypted via AdS 128 algorithm. The fourth one and the most important one is the app on the fourth.
-
-- We are going to attack wearables device with the help of mobile ecosystems. For today's demo we'll be using Mi bands. The problem mainly occurs when we have a malicious application residing on our phone. The root cause of this issue is app trust.
-
 ## How to cite this talk
 
 Meghana Rao and Ananya M Gowda, "Attacking Bluetooth LE design and implementation in mobile + wearables ecosystems", Conf42 Web 3.0 2022, December 15 2022. https://www.conf42.com/Web_30_2022_Meghana_Rao_Ananya_M_Gowda_bluetooth_mobile_wearables_ecosystems

@@ -10,26 +10,6 @@ It has become increasingly difficult & time consuming to start working on a new 
 
 Using several patterns & developer containers we can create an amazing developer experience that will allow anyone to instantly deep-dive into coding on any machine
 
-## Key takeaways
-
-- Shai: I led the development of an open source solution for feature flagging and mode configuration. Most developers in the company were struggling to run and build and run the project. The onboarding was way too difficult for Can Akiton. How we can make it much more easier to run a project and do the onboarding.
-
-- Livecycle is building the next generation of collaboration tools for development teams. It's based on the idea of consuming playground environment and it designed to bridge the gap between coders and non coders. You can try it on lifecycle IO.
-
-- In many cases we don't have the right operation system or we have missing or conflicting SDK or programming language. Development workflows today are much more difficult to set up. The dream is developing environments that are consistent.
-
--  vs code allows us to have our own local ide running on our computer. But the environment itself is running set a container. In terms of experience we still have the native UI that is running. All the tools using this position are open source and free to use project. Going to show a demo.
-
-- Sops is a tool that designed for encrypting and decrypting secrets. It can also connect to other encryption solutions such as kms or Hashicorp vault. We can run the application inside the dev container and have great experience. But how can we access it on my machine?
-
-- The next project I'm going to show is a step up in complexity. It's tweak, the open source feature flag management solution. We are going to use not just dev container but also docker compose and tilt. These allow us to have a good development feedback loop.
-
-- Docker and Docker is much more stable and if it works well in terms of performance you should consider using it. We saw watching rebuilding on every code change, remote debugging. Also in Wikipedia mock cloud dependencies. Things can get slower but it's definitely worth it.
-
-- The last project I'm going to show is a protocol cost model, is a tool to manage Kubernetes cost. Deployments can really be complex. Using dev container maybe we use a single kubernetes distorted version and it can make the life much more easy.
-
-- In the future every repository will be self contained. Everything will be controlled with source history. The time to onboard new developers so far is less than 3 hours. Do we have alternative to vs code when using dev containers?
-
 ## How to cite this talk
 
 Yshay Yaacobi, "Using development containers for instant developer onboarding", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_Yshay_Yaacobi_instant_selfcontained_development_environments

@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=SJGfZ3RU_3Y
 
 You will learn how to implement your SaaS product with Go and handle the remaining parts with automation. Static code analysis, vulnerability scanning, infra, application deployment, etc... will be all automated by default.
 
-## Key takeaways
-
-- In this session we will talk about how to build a software as a service including infrastructure management, payment system, these kind of scenarios. We will check how to do infrastructure as code management and at the end we will see the payment system.
-
-- Go releaser helps you to build cross platform artifacts, windows, Linux, whatever you need. In quality check we will be using Golang CI lint. Whatever you are doing in CI system you can do that in GitHub actions.
-
-- In order to charge your customer, first you need to understand your customer and then youneed to track your usage. In stripe there is three important models in stripe, let's say the domain model. All the remaining parts will be handled by stripe itself deployment.
-
-- ArgoCD lets you create secrets in your Kubernetes environment by using secret manager providers. Like with external secret like Argo CD, you need to deploy the external sort manager. You can use sort manager to integrate your resource with third parties.
-
-- In Quizzer I want to start from CMD folder. Using Yaml Parser here there is a default config file which is config yaml. Now I will try to connect to a database. Using fiber for rest endpoint. And here I am registering an endpoint metrics endpoint. The application is running right now.
-
-- In terraform cloud I created a workspace and in workspace I just connected this workspace with my repository. It simply creates a Kubernetes cluster. If I have them in my code base I can easily sync everything to my production with single push or single tag.
-
 ## How to cite this talk
 
 Huseyin Babal, "Swiss Army Knife for SaaS Products Build with Go", Conf42 Golang 2023, April 20 2023. https://www.conf42.com/Golang_2023_Huseyin_Babal_swiss_army_knife_saas_products

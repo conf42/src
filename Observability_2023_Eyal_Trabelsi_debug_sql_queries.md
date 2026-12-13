@@ -8,12 +8,6 @@ Video: https://www.youtube.com/watch?v=XvulxlK7EYE
 
 It's pretty challenging to perfect SQL queries. Unfortunately, duplications, wrong joins, and other issues are pretty common. Most of the time, we developers don't even know about those, and even if we do, it's tough to eliminate those issues. Don't you wish there was an easier way?
 
-## Key takeaways
-
-- Today we explore fascinating aspects of SQL queries that you may have not been aware of. SQL queries are prone to errors and bugs. With an execution plan we can understand what's happening beneath the surface. Using buzzword alert using execution plans will allow us to debug those system tough tracing.
-
-- Most of current tools focus on the performance part, which is critical. But we want our query to be actually correct. So I wrote a tool called queryflow that is not that mature and not that ready to be used. But I want to show you how easy it can be.
-
 ## How to cite this talk
 
 Eyal Trabelsi, "Apparently, you can "debug" your SQL queries", Conf42 Observability 2023, June 8 2023. https://www.conf42.com/Observability_2023_Eyal_Trabelsi_debug_sql_queries

@@ -12,18 +12,6 @@ The answer is BuildKit. BuildKit is an OCI image builder and it is behind every 
 
 In this talk, I will explain how BuildKit works. We will learn it is a compiler and like many compilers, it has a frontend, a backend, and an internal representation (IR). As we will learn about this hidden gem we will also learn a little bit about compilers and containerization.
 
-## Key takeaways
-
-- Adam Gordon Bell: I'm going to talk about how container images are made. I'm a developer advocate at Earthly where we are trying to improve builds. I have a podcast about software engineering. Check it out.
-
-- In this talk I'm going to talk about container images, OCI images. All of these container runtimes can run OCi images. How do we get that executable? To get the executable we use a compiler. And there's a number of other projects that use buildkit.
-
-- Whenever you have a new machine, it means you need a new compiler. The trick is to get all the back ends speaking the same language. With modern LLVM, you can have multiple front ends as well. This will all relate to docker images, trust me.
-
-- Let's programmatically build a front end. All we need to do is build up this LLB and then send it. And up here in our main program all we're doing is just writing it to standard out. If you wanted to build a more robust solution you might want to have this application running.
-
-- I built my own front end for Dockerfile, which I'm calling an IC file. It uses intercal style keywords, such as using stash for copy or using please for run. These examples are just proof of concept, but you can do real things with this.
-
 ## How to cite this talk
 
 Adam Gordon Bell, "Compiling Containers", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Adam_Gordon_Bell_compiling_containers

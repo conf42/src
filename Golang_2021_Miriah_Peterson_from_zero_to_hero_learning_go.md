@@ -90,20 +90,6 @@ I am sure I will have more once the tutorial is more fleshed out.
 # Additional Resources
 Other places to go learn pulled from the doc
 
-## Key takeaways
-
-- Mariah Peterson talks about how to go from zero to hero when learning how to code using go. Currently works as a data engineer at a software company based out of Lehigh, Utah. Best place to reach out to her is Twitch where she streams anything she has learned.
-
-- My first programming language was Go, which is very, very uncommon. Go is a compiled language and it's not super accessible to people who have never programmed before. I'm a huge proponent of open source learning. I put together a nice little tutorial that's currently available on my GitHub.
-
-- The first section is just can essential intro to programming. You need to know just the basics, removing all of the necessities of go and just going into it. The next thing is types. These are all things that people are familiar with.
-
-- The next thing we want to kind of dive into for somebody who's never programmed before now is how it's structured. Talk about putting logic inside the function and then calling that function inside a main function so that it can be used efficiently.
-
-- You have to understand the idea of conditions. This is where we start to really make our programs dynamic or smart. Like using your terminal, using your command line, and becoming comfortable with the developer environment. We're trying to lower the barrier of entry.
-
-- Go modules are really easy to navigate and start up to use. Using libraries that aren't part of the standard library. The next important thing is this idea of checking your code. Get familiar with linting and unit testing. And the idea of deploying is not hard but not trivial.
-
 ## How to cite this talk
 
 Miriah Peterson, "Go from Zero to Hero: Learning Go when you don't know how to code", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Miriah_Peterson_from_zero_to_hero_learning_go

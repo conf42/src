@@ -12,20 +12,6 @@ They generate an overwhelming amount of data that you have to ingest, transfer, 
 
 We will walk you through the approach we took to deploy the ML model on K8s, moving data from edge-to-core using kafka, creation of data aggregation pipelines, and demo of real-time and batch analysis etc. Our overarching goal was to possess the ability to re-deploy the entire stack with a single command, for which we used Ansible and we lived happily thereafter. By the end of this session, you should get a better understanding on how to architect and develop data engineering workflows, and how to automate the deployment of the entire stack using Ansible.
 
-## Key takeaways
-
-- Karan Singh will explain how to deploy and use edge to core machine learning data pipelines on kubernetes for a smart city use case. We will also learn how to automate everything using ansible it.
-
-- Ansible will do the heavy lifting in the background, but I'm going to take you over to a few more journey, like what I'm doing in this actual implementation. This process will take close to ten to 15 minutes. Meanwhile, we'll go and explore how the overall solution looks like.
-
-- Ansible can allow you to write and build distributed queries across heterogeneous data sources. Superset is basically the dashboard and reporting part of it, which will show you in real time the reports. And Grafana. To manage this system, we would need cool developers like you.
-
-- Ansible is basically automating and doing all the heavy lifting here. 36 pods up and running at the moment right now, which is making happen this demo. Show us how the end result will look like. dashboard for the bird's eye view of the city.
-
-- So ansible is completed. It has taken 15 minutes to deploy the entire setup that we have shown. The only thing I want to show you here is if I go to network and see routes. ODF is pretty cool.
-
-- The topic name is LPR license plate decode recognition. We are doing inferencing at the edge, detecting the vehicle, capturing the license plates in real time. And then once the data is in the core we are doing analysis on top of the data.
-
 ## How to cite this talk
 
 Karan Singh, "Edge-to-Core Machine Learning and Data Pipeline on Kubernetes for Smart City use case", Conf42 Machine Learning 2022, May 19 2022. https://www.conf42.com/Machine_Learning_2022_Karan_Singh_edgetocore_data_pipeline_kubernetes_smart_city

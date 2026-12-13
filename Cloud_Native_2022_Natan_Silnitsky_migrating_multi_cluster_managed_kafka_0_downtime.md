@@ -18,14 +18,6 @@ These lessons include:
 4. Cleanup first - avoid migrating unused topics or topics with too many unnecessary partitions
 5. Adapt to Confluent Cloud APIs - e.g. lag monitoring
 
-## Key takeaways
-
-- For most of last year, my team at Wix worked on migrating Wix's 2000 microservices from self hosted Kafka clusters. Migrating multi cluster managed Kafka platform was the most challenging project I have ever led. Today we'll see how we decided to split our cluster into multiple clusters and how developers choose which cluster to work with.
-
-- Migration to a multicluster and managed environment. Migrating with traffic incoming to producers and consumers must be seamless. If in case some rollback is needed these should be readily available and really easy to do.
-
-- Our replicator service started replicating more and more topics. Something completely unexpected happened. Kafka records started getting deleted from the Kafka brokers much faster than expected. Now we have the migration infrastructure in place, we knew that this can actually help us in a lot of non migrating related features.
-
 ## How to cite this talk
 
 Natan Silnitsky, "Migrating to Multi Cluster Managed Kafka with 0 Downtime", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Natan_Silnitsky_migrating_multi_cluster_managed_kafka_0_downtime

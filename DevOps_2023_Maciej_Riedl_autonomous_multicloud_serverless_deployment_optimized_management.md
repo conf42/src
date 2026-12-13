@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=07xrPFjb3Go
 
 This presentation describes how to implement Multi-Cloud native strategies using advanced an open source framework that allows for Cloud-agnostic Multi-Cloud deployment and optimized management of the serverless applications based on flexible monitoring, context-aware maximization of the application owner’s utility of the deployed serverless components, and autonomic reconfiguration based on the application’s current execution context.
 
-## Key takeaways
-
-- Open source framework that enables full deployment of your app using different cloud providers. The platform itself is called melodic, yet I will today also use the word morphemic. Morphemic gives some additional features to melodic that I will describe later.
-
-- The app is called genome. It is a real case scenario that was developed with collaboration of University of Belistock. There are multiple large data sets of both genomic and genetic type. The first step is fetching offers from cloud providers. The next step is deploying all the virtual machines.
-
-- Grafana enables us to see the details of the app that we have deployed. Here in genome we have six metrics that I will later discuss in the different views in Grafana. Based on those metrics, melodic would increase the number of workers to make sure that the computations are done on time.
-
-- Melodic is an extension of morphemic. One of the additions is called forecasting model. Using forecasting model, we can predict the values of metrics. With such a tool, how you can improve your application.
-
 ## How to cite this talk
 
 Maciej Riedl, "Autonomous Multi-Cloud Serverless Deployment and Optimized Management", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Maciej_Riedl_autonomous_multicloud_serverless_deployment_optimized_management

@@ -22,16 +22,6 @@ Here are the key points we will explore:
 
 6. Enhancing Incident Reaction: Lastly, we'll explore how a data-driven approach can revolutionize our incident reaction strategies. Armed with insights, we can respond faster and more effectively when incidents do occur.
 
-## Key takeaways
-
-- Andre works for Sporting Tech as an incident team leader. His presentation focuses on unlocking sites through incident management reports. Incident management team lead mining, insights from incident data, fueling platform improvements.
-
-- Incident management team lead can have a role, a purpose and key metrics that they can differ company to company. These key metrics include severity of the case, MTTR, time to resolve the case and slos. And then my favorite part is visualize.
-
-- Moving on how also incidents reports can give you more insights on other areas. Resource allocation. With best resource allocation, people feel less stress, they work better, they areas happier at work. This only brings benefits to the company.
-
-- By leveraging our past, we can prevent or predict till an extent the future. This will lead to increase of the revenue that can be translated into more investment into the platform. I hope I was able to waken up a little bit of curiosity in yourselves about reporting.
-
 ## How to cite this talk
 
 Andre Carvalho, "Unlocking Insights through Incident Management Reports", Conf42 Incident Management 2023, October 19 2023. https://www.conf42.com/Incident_Management_2023_Andre_Carvalho_insights_through_reports

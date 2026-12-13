@@ -10,30 +10,6 @@ Do you write Python Code or Pythonic Code? What is the difference between the tw
 
 What tools are available to measure the quality of code and help you in writing pythonic code? Why writing pythonic code is important and what are the helpful tools available to guide programmers? I will try to answer all these questions along with tips, for writting idiomatic python, in this talk.
 
-## Key takeaways
-
-- Amara from Pakistan has been working with Python for more than six years. She will discuss why it is important to write pythonic code and how it relates to the quality of the code. In the end she will share some common pythonic idioms.
-
-- Any program, function or block of code that follows style guidelines and make use of Python's unique capabilities is said to be pythonic code. Code quality is important because of the following reasons. The third and most important attribute of a good quality code is that it is readable, maintainable and extendable.
-
-- Zen of Python are basically 20 amorphisms written by a python. Simple is better than complex and complex isbetter than complicated. Errors should never pass silently unless explicitly silenced. Flat is better. than nested. If your code is written beautifully and it's not cluttered, then it will improve the readability of your code.
-
-- Pep eight is a set of guidelines which your code should be following. These include stylistic guidelines and naming conventions. It also includes guidelines for the commenting and doc strings in our Python code. Let's look at some of the aspects of web eight.
-
-- Another aspect of style guidelines is naming conventions for different constructs of the language. packages and modules should be named all lowercase, and you should use short names. Underscore can be used for readability, but using the underscore is discouraged.
-
-- Lint is a tool which collects the small particles or small defects from your code base to make it more readable, more maintainable, and more extendable. In programming languages or in programming projects, we have two kinds of lints. Some are implicit and some are explicit.
-
-- When to check or when to apply the linters to our code basis. Usually developers check in their codes at the end of the day. The last option is when running your tests. The best choice is to use the option of when it's checked in.
-
-- An idiom is a phrase that doesn't make literal sense, but makes sense once you are acquainted with the culture in which it arose. idioms are certain language constructs, language features, or language rules which all the programmers working in that language follow. Here are some common Python idioms.
-
-- We should use dot starts with and dot ends with instead of slicing for prefix or suffix checking. These are the beautiful python language constructs. These objects make resource management more explicit and safer. It separates business logic from administrative logic and make the writing business logic made more easy.
-
-- In idiomatic python you can use the Python list static operator to create simple and nested lists of the same value. List comprehensions provides a concise and easy way to create transform and filter lists. Use the list comprehension to create the whole list from scratch.
-
-- Dictionaries dictionaries are also an important data structures in Python. For these we have some common idioms. These are powerful constructs and should be used wherever they are required. These constructs should not be used for the sake of using them.
-
 ## How to cite this talk
 
 Ammara Laeeq, "Idiomatic Python: Tools and Tips", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Ammara_Laeeq_tools_tips

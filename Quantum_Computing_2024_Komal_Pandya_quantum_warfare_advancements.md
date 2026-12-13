@@ -8,28 +8,6 @@ Video: https://www.youtube.com/watch?v=fk6u-vdgiWw
 
 The talk signifies the progress in quantum techs in the military. It covers the breakthroughs and applications of quantum technology in warfare, highlighting how these advancements are transforming military strategies and operations, and their potential impact on national security and defense mechanisms.
 
-## Key takeaways
-
-- This talk will be about how different quantum technologies can assist modern warfare in improvising their performance. I will start with the definition followed by the main components of the quantum technology. Then I will discuss different warfare mechanisms followed by later section on global progress.
-
-- Quantum technology can be classified into three main components, quantum computing, quantum communication, and quantum sensing. Governments and defense organizations are exploring these technologies for secure communication, advanced sensing and navigation systems. There are still major challenges.
-
-- Quantum computing will be increasingly used for specialized applications such as optimization problems, complex simulations, and machine learning in academia industry. In next ten years, quantum computers with hundreds to thousands of qubits could emerge and are being more complex. In the next ten to 20 years, fully fault tolerate quantum computers could become a reality.
-
-- Quantum sensei is one of the replica advance in quantum technology and making it to the real world. Quantum clocks provide unprecedented accuracy in time measurement, essential for navigation systems such as gps. The reliability and longevity of quantum clocks are paramount for military applications.
-
-- The quantum radar operates similarly to classical radar by sending a signal towards a target and waiting for the reflected signal. Quantum radar can potentially detect stealth aircraft and submarines that are designed to be invisible to conventional radar systems. But quantum radar systems currently have limitations in range and power.
-
-- Quantum imaging uses quantum optic principles to enhance imaging capabilities beyond the limits of classical systems. These advancements allow quantum imaging systems to perform tasks such as behind the corner imaging, low light level detection, and high resolution 3d mapping. Ensuring the security and reliability of quantum images systems is paramount for military use.
-
-- Shor's algorithm threatens public key encryption methods like RSA, DH and ECC. Classical hacking and physical attacks on quantum equipments or other equipments. PQC implementation is also critical and should be prioritized. Developing and designing quantum resilient algorithms is crucial to withstand quantum computing.
-
--  quantum technologies can be utilized for space and underwater warfare. Quantum technologies can also significantly enhance classical electronic warfare systems. Overall, quantum tech still significantly enhance eye star intelligence surveillance target acquisition reconnaissance capabilities.
-
-- China and the United States are heavily invested in quantum technologies. Technology has potential to transform industries and enhance national security. The quantum Horford market is expected to grow significantly over the next decade. There are 3000 key players in global quantum warfare market.
-
-- Many quantum technologies are still in the experimental development stages. Strategic planning and prioritization are required to maximize the impact of investment in military applications. The next few decades will be critical for advancing these technologies.
-
 ## How to cite this talk
 
 Komal Pandya, "Advancements in Quantum Warfare", Conf42 Quantum Computing 2024, June 27 2024. https://www.conf42.com/Quantum_Computing_2024_Komal_Pandya_quantum_warfare_advancements

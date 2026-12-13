@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=EkF-wapfsY0
 
 Ten common organizational problems that virtually guarantee a less-than-successful DevSecOps adoption.
 
-## Key takeaways
-
-- Almost every organization has managed to sabotage their own transformation or get in their own way. Here are ten policy that I run into time and time again that doom a DevOps effort. The next doom is using the cloud instead of leveraging the cloud.
-
-- Metrics should measure desired outcomes. Too many metrics in a complex system leads to management. Focus on one metric or a few metrics at a time. Don't be trying to measure many, many metrics at once. And the last doom is unrealistic expectations.
-
-- In summary, the ten ways to doom your DevOps slow onboarding using the cloud. Having change control board change advisory boards being afraid to fail. unchanging culture having unchanging policies. Setting unrealistic expectations. Let me know on the conference 42 discord if you've seen these or other common problems when you've been adopting DevOps.
-
 ## How to cite this talk
 
 Gene Gotimer, "Ten Ways to Doom Your DevSecOps", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Gene_Gotimer_doom_devsecops

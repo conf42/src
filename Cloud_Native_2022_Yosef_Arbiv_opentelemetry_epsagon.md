@@ -15,14 +15,6 @@ This talk will cover:
 - How to become a part of OpenTelemetry
 - Pitfalls to avoid when using OpenTelemetry (and open source in general)
 
-## Key takeaways
-
-- Yosef Arbiv: Today we are a part of Cisco and we build a new product that supports Opentelemetry natively. He explains how we got from where we started to where we are today on the mistakes that we made along the way. If you want to use open source projects as part of your solution, this talk is for you.
-
-- We managed to create a good solution for customers using serverless frameworks. But the market was too small for us and we couldn't build a big business on it. forks are really hard to maintain. There are much better ways to use open source than forks. Growing the tech debt without control over it can be a problem.
-
-- Cisco joined the open telemetry community and joined Cisco. Joining the community was a great experience. Being a part of a growing open source community brings lots of value to the developers in my team. In the future, we hope to be a significant part of the Opentelemetry community.
-
 ## How to cite this talk
 
 Yosef Arbiv, "OpenTelemetry and Epsagon - A Love Story In Three Acts", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Yosef_Arbiv_opentelemetry_epsagon

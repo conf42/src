@@ -12,14 +12,6 @@ During a Chaos experiments, the system might withstand the injected failure cond
 - Best practices to handle the identified weakness
 - Knowledge sharing with the results from the Chaos experiments
 
-## Key takeaways
-
-- Vishnu Vardhan Chikoti has 17 years of experience across it labeled engineering. This includes chaos engineering, product development and business analysis. Currently he's a senior manager SRE at Fanatics. He will talk about his learnings from chaos experiments.
-
--  chaos engineering is about experiments on a system and then the second part is building confidence. Third part is about the turbulent conditions in production. What turbulent conditions can actually occur in production? There are various tools available, open source or from a vendor.
-
-- There can be various fixes, various things to look at based on what the problem has been identified. Other things that can be considered are like observability, like when these kind of errors are actually happening. And then error budgets, now, when these errors are happening.
-
 ## How to cite this talk
 
 Vishnu Vardhan Chikoti, "Learnings from Chaos experiments", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_Vishnu_Vardhan_Chikoti_utilising_results_from_chaos_experiments

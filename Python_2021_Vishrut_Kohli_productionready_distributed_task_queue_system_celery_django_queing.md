@@ -10,18 +10,6 @@ We hear a lot about queuing technologies like Redis, RabbitMQ etc., but building
 
 In this talk, we will see how we can take advantage of Celery to build a Highly efficient, Resilient, transparent, and scalable set up to run at scale.
 
-## Key takeaways
-
-- In this talk we are going to see how to build productionready distributed task queue system queue management system with celery. We will cover what are task queues and why we need them, what is and why celery building a distributed task queuing system. And most importantly, bad jokes.
-
-- There are a bunch of brokers available like RabbitMQ, redis, etc. They all are great pieces of software, but works best for their own specific use cases. Use pipelines to scale smaller components of the system instead of the whole system.
-
-- In tech terms we call it horizontal scaling. To solve this problem, we can introduce batching. It is always better to benchmark before moving to any further optimization. Next optimization would be always split your task into iobound and CPU bound tasks.
-
-- The most basic version of resiliency is to enable autoretries in times of failure. You can also add circuit breaking elements. To make it more resilient, we can add exponential backup.
-
-- Celery provides two thresholds, max memory per child and max task per child. With the help of these commands, you can set thresholds either on the number of tasks executed by a process or the amount of memory being used by the process. When you're running something in production, you should always have the capability to keep an eye on it.
-
 ## How to cite this talk
 
 Vishrut Kohli, "To build a production-ready distributed task queue system with celery", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Vishrut_Kohli_productionready_distributed_task_queue_system_celery_django_queing

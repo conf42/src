@@ -10,18 +10,6 @@ Have you ever worked in an environment where servers were just sitting around un
 
 This talk is all about how you can optimize resources for Kubernetes clusters utilizing various tools and platforms.
 
-## Key takeaways
-
-- Why should engineers care about saving money? Don't we have unlimited resources? Well, yes and no. A lot of it already works with finance teams. But even though we want to save money, we should not do that if performance is degradating.
-
-- On prem, we know that we don't have unlimited resources. There are limits in regions, there are caps. From a resources optimization perspective, you want to ensure that what you're using actually makes sense in your environment.
-
-- Scalability can come into play for both overutilizing and underutilizing. Don't spend if you don't have to. Ensure that your resources are optimized.
-
-- There are various tools in this space for cost and resource optimization. One is more of a managed service, like a SaaS in a sense, and the other is you're actually managing it yourself. Let's see how both of those work here and we'll dive into our Kubernetes cluster.
-
-- All right. Now the next tool is Stormforge and this is going to be a tool that's more SaaS based. We have everything from what's currently being used, what we can optimize our cluster information. And those are two tools that we can use in cost and resource optimization to ensure that our environments are running as expected.
-
 ## How to cite this talk
 
 Michael Levan, "Cost and Resource Optimization In Kubernetes", Conf42 Kube Native 2023, September 28 2023. https://www.conf42.com/Kube_Native_2023_Michael_Levan_cost_resource_optimization

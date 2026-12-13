@@ -10,20 +10,6 @@ This session aims to identify the tools that help us build secure applications a
 
 It’s a hands-on session, limited to 10 slides and a lot of demos.
 
-## Key takeaways
-
-- Covid-19 is a cloud security catalyst. In the next 40, 45 minutes, we'll talk about security, about cloud security and how the last one year, one year and a half impacted the way. How cloud and how security is taken into consideration by organizations moving to cloud.
-
-- From 2020 to 2021, cloud security become very important. Working from home increased the phishing scam with 45%. Around half a million people globally were affected by security breaches.
-
-- Cloud workloads increased in the last one year, 83% was on chemical manufacturers. Even if you don't protect your data with strong username and passwords, especially passwords, they can be very easily broken. Find the right balance between premium security that each cloud vendor is offering.
-
-- Developers should never have access directly for long periods of time on environments, testing or pre production where customer data are used or sensitive data. Remember that segregation of teams, roles and responsibilities is very, very important.
-
-- The first thing that we can do is limit the use of the cloud preview services and features. The most stronger thing is to educate all the organization about cloud security. Try to educate at a minimal level.
-
-- Using Azure site access signature or AWS signature together with them we can have the power to limit the access to anonymous users to our storage. This combined with firewall rules can create a system that is more robust, more secure. How can we ensure that default security features of cloud services are active all the time?
-
 ## How to cite this talk
 
 Radu Vunvulea, "COVID-19 is a cloud security catalyst", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_Radu_Vunvulea_covid19_cloud_security_catalyst

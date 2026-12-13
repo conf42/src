@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=JtLrlDNdJzg
 
 Practicing Chaos Engineering and reproducing outages have taught us that the culture of postmortems must be open and blameless. That is difficult, in part, due to the social stigma associated with publicly acknowledging the contributions of persons to outages.
 
-## Key takeaways
-
-- The title of my talk is postmortem culture learning from failure. According to the survey applied to 45 engineers in my country, software engineering don't practicing postmortems. I will explain why we can use chaos engineering, a chaos game days to promote this practice in companies.
-
-- A survey found that 55% of people don't know what a postmortem is. Lack of accountability is related with a blameful culture. How can we change this culture? Using chaos engineering. Planning a Chaos game day.
-
-- Gaweta at this moment is a web application, provides the functionalities as a service. In the top bar we have four options to manage the event. In a second option we have the possibility to define or to provision the infrastructure required to run the Chaos game day. And in a final option we can see the postmortem and the actions provided by your team.
-
-- Sidney Decker told us to see the world with a different view. If something goes wrong and a human is involved, it is a symptom of a deeper trouble. Notice a cause of them. Thanks for listening.
-
 ## How to cite this talk
 
 Yury Nino, "Postmortem Culture: Learning from Failure", Conf42 Chaos Engineering 2020, January 23 2020. https://www.conf42.com/Chaos_Engineering_2020_Yury_Nino_postmortem_culture

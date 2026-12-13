@@ -8,28 +8,6 @@ Video: https://www.youtube.com/watch?v=Mn4eqXiZoHI
 
 Unlock the power of AWS in conquering observability challenges. Learn how tools like CloudWatch and X-Ray offer structured solutions for efficient log, metric, and trace management, aligned with business objectives for enhanced system reliability.
 
-## Key takeaways
-
-- More than 64% of organizations believe they should effectively start monitoring their endpoints. 44% of the organizations believe learning from failures are important. But close to one fourth of them still have contractual breaches happening regular intervals.
-
--  Indigo Immelsuria: I'm going to walk you through why I truly believe AWS is your ally or the best friend when it comes to implementing observability. As part of my presentations I will discuss these anti patents and how leveraging AWS will help you in your journey.
-
-- Indik Uma Soory has 18 years of experience working in industry. His expertise are predominantly on site reliability engineering, observability, AI, Ops, DevOps and generative AI. Currently working at Virtusa.
-
-- Microservices, observability, cloud has resulted in tons of data introducing multiple failure points. Observability is very important in this complex distributed system architecture. Why? Because we want to be on top of performance.
-
-- In distributed systems, cloud microservices, observability is key. Observability is a friend in enabling reliability systems. It's built on top of our infrastructure, monitoring, network monitoring, security and cost optimization.
-
-- One of the challenge we have is sometimes you have more locks. This is the place where AWS has done lot. The Cloudwatch has the ability of integrating with logging. You are able to use these cloud watch capabilities to overcome some of these anti patterns.
-
-- While metrics are good, there are a lot of anti patterns as well. Sometimes we are coming up with lot of unclear misaligned metrics. By using Cloudwatch, special cloud metrics, what you can do is you can focus on very easily the availability of metrics.
-
-- By leveraging AWS x ray or using open telemetry smartly, you are able to get your traces in front. And finally, when you look at end to end big picture some observability problems. All those things will help you in overcoming some of these challenges.
-
-- One big anti pattern I have seen is in observable implementation, is not having a plan. Having a plan means having an observability maturity model. So you are able to take your observability from reactive to proactive and predictive to autonomous.
-
-- With this I thank you for taking time to listen. I hope you found this session useful. If you have any questions, send a note in LinkedIn there are lot of nice thought provoking videos presentations happening. Part of observability 2024.
-
 ## How to cite this talk
 
 Indika Wimalasuriya, "AWS: Your Ally Against Observability Anti-Patterns", Conf42 Observability 2024, June 13 2024. https://www.conf42.com/Observability_2024_Indika_Wimalasuriya_ally_antipatterns_aws

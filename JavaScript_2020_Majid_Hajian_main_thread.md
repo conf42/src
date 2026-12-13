@@ -10,16 +10,6 @@ The main thread, on the web, has a lot of responsibilities. At the same time, we
 
 In this talk, we will go through the possibilities in browsers such as WebWorker, Worklet, and WebAssembly by introducing practical tools that allow us to boost our user experiences.
 
-## Key takeaways
-
-- Majid Hajian: Today I'm going to talk about performance. How we can to reduce the pressure on the main thread and make it more reliable to work with our application. We're going to explore three different possibilities. Web workers, webassembly and worklets.
-
-- We are adding a lot of complex tasks to main thread. Budget is shrinking down because we want to deliver more frames. One of the options is stable on many browsers, like almost all browsers, is web workers. And the way that we work with that is via post messaging.
-
-- Webassembly is a compiler that has a strict set of subset of typescript. It compiles to web ASM or webassembly. The measurement is quite difficult, but it might be even faster. However, we want that run in a different thread, not because it's faster. It makes my application more usable.
-
-- We have new APIs called worklet. In worklet it's similar to like web workers, you have a different thread. It gives us a low level access to the rendering pipeline, audio or video, graphic. By doing that we can actually let our main thread breathe.
-
 ## How to cite this talk
 
 Majid Hajian, "Let the main thread breathe!", Conf42 JavaScript 2020, September 30 2020. https://www.conf42.com/JavaScript_2020_Majid_Hajian_main_thread

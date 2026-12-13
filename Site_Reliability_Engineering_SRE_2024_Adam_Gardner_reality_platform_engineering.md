@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=poy6W3ULKPA
 
 How we embarked on a platform engineering journey & used a product management mindset to scale to almost every team in Dynatrace.
 
-## Key takeaways
-
-- My session is all about platform engineering at Dynatrace. The journey that we've been on and continue to be on from up to a thousand developers. We'll talk about some of the discoveries and lessons learned. Where are we going next as an organization?
-
-- Adam Gardner is a CNCF ambassador and a developer relations expert at Dynatrace. He put together a hands-on platform engineering demo for the perform conference in Las Vegas. Everything is available for you to spin up in a GitHub code space. The demo also included 360 feedback for the platform team.
-
-- In platforms, we're talking about bloat. It leads to security, performance, compliance and maintenance issues. The smaller you can keep the product, the better your outcomes. Keep it simple. Avoid gold plating. Don't repeat yourself.
-
-- The MVSP is minimal viable, secure product. It goes through all the things that it means to develop an enterprise ready, secure products. We're using this activity as a testing ground to scale this across our organizations. Where do we go next in Dynatrace?
-
 ## How to cite this talk
 
 Adam Gardner, "The reality of Platform Engineering at Enterprise Scale", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Adam_Gardner_reality_platform_engineering

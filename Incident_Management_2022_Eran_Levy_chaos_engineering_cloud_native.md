@@ -12,18 +12,6 @@ In order to enhance engineers' cloud native knowledge and best practices to deal
 
 In this talk I will share how we got there, what we are doing and how it improves our engineering teams expertise.
 
-## Key takeaways
-
-- Iranian engineer: How do we utilize chaos engineering to become better cloud native engineers and improve incident responding. It's a series of workshops I composed of Tyrone which at the beginning was meant to bring more confidence for engineers. But later on it became great playground to train knowledge around it.
-
-- The evolution of the cloud native technologies and the need to scale engineering is leading organizations to restructure their teams. Engineers these days are closer to the product than the customer needs. Make an impact and as a result you will have happy customers. We should embrace these changes.
-
-- As part of transitioning into being more cloud native distributed, engineers face more challenges. Deep systems are complex and you should know how to deal with them. Being cloud native engineer is fun, but also challenging. We utilize chaos engineering to cope with these challenges.
-
--  workshop sessions are composed into three parts. We have the production and the goal setting. You should try keep the people focused and concentrated. Overall session time shouldn't be longer than 60 minutes. If you walk hybrid it's better to do these session when you are in the same workspace.
-
-- Our Nkolaki King workshops sessions are usually trying to be as close to real life production scenarios as possible. Such real life scenarios enable engineers to build confidence while taking care of real production incidents. The discussions around the incidents is a great place for knowledge sharing.
-
 ## How to cite this talk
 
 Eran Levy, "On Call Like a King - How we utilize Chaos Engineering to improve incident response", Conf42 Incident Management 2022, September 29 2022. https://www.conf42.com/Incident_Management_2022_Eran_Levy_chaos_engineering_cloud_native

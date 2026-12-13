@@ -12,18 +12,6 @@ Developers track unit tests coverage to track how well unit tests match applicat
 
 In this talk, we will show how minor infrastructure drift can cause issues. We will then introduce various ways to track IaC coverage, and how we can use them to bring visibility into the state of infrastructure and anticipate common drift issues. We will also show how measuring IaC codebase also benefits IaC adoption.
 
-## Key takeaways
-
-- GitHub's platform to support infrastructure as code. Almost everyone experienced infrastructure drift recently. drifts can have major consequences, including security. That's the reason why we built this open source tool called drift control. Live demos and stories from the trenches.
-
-- Stephane Jourdan: What happens when the reality and the expectations don't match. He says misconfiguration can lead to security issues you don't even know about. The major causes of drift are manual changes on the AWS console and authenticated lambdas. Only then can you fix the issues.
-
-- I will share a few stories. They are simplified for the talk. And I'll show as well how our open source answer drift control helped in this case to find vulnerabilities in a configuration. Now it's time for the stories, for the fun part, the live part.
-
-- Third and final story for this talk is the AWS s free terrible story. A team in the UK in London, reported to me a few months ago. This kind of mistake can cost a lot as well. Real life also includes different ways of managing that kind of drift.
-
--  drift control has support for this file, drift ignore. It's pretty much like the git ignore file that you already know. Once you have your initial reports cleaned, you can deploy drift control in your CI pipeline. More is to come.
-
 ## How to cite this talk
 
 Stephane Jourdan, "Why you should take care of infrastructure drift", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Stephane_Jourdan_infrastructure_drift

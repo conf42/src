@@ -16,16 +16,6 @@ bol.com is the largest online retailing platform in the Netherlands and Belgium.
 
 This is the story of a scrappy team of Site Reliability Engineers trying to shift a large enterprise (about 3000 employees) to think SRE.  Our successes, but far more interestingly, our failures and learnings.
 
-## Key takeaways
-
-- Sre@ball. com is a large online retailing platform in the Netherlands and Belgium. We've been experimenting with SRE for about the last two years now. In this presentation, I want to go into our learning so far.
-
-- Bolocom's journey to SRE kind of started in 2009 when we had our agile transformation. With that migration, we also started to move towards a product driven organization. In 2020, Bolocom started with a dedicated, full time SRE team.
-
-- Bolcom's SRE team helps develop the tooling and the practices to enable all other teams to find this balance between reliability and innovation in the right way. SRE really is a way to get DevOps right.
-
-- So yeah, that doesn't come quickly and you really need to engage with all the levels of the organization. It's really important to celebrate your successes, otherwise you're not going to have the stamina to ride it out to actual success. Have lots of fun with 42 chaos engineering and I'm looking forward to any kind of questions.
-
 ## How to cite this talk
 
 Bart Enkelaar, "One year of SRE failures", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Bart_Enkelaar_sre_failures

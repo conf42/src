@@ -8,34 +8,6 @@ Video: https://www.youtube.com/watch?v=yarjb_O7fBw
 
 Zero trust security is one of the critical mandates for engineers. However, while implementing security in the network using service mesh, architects often struggle to optimize resource consumption. But with the new open-source Istio Mesh, the security goals can be met without high cloud bills.
 
-## Key takeaways
-
-- Mohammed Azmil is the founding engineer of imesh. I help enterprise adopt Istio into their large scale production workloads. Since past few years I've worked on various cloud native applications.
-
-- Today I'll be discussing on ambient mesh, which sync is the new sidecarless and faster istio for zero. In today's session, we'll look at understanding what is istIO service mesh. What are the security and other benefit that it comes with.
-
-- A service mesh is a dedicated infrastructure layer that helps you add capabilities like observability, traffic management and security without adding them to your code. There are two components to it. One is the ztunnel, another is the waypoint proxy.
-
-- The ambient mesh can be used without modifying an existing workload. There is zero downtime. It is very minimal in terms of cost because you're not deploying sidecars for every particular workload. So that makes it really cheap.
-
--  demo will be using aks cluster with two nodes. We'll be deploying workloads in different namespaces. We will also be installing Istio with the ingress gateways. Let's hope everything goes well.
-
-- Okay, and while we are here, we might also need to execute into the Z tunnels as well, so I'll be doing that. Let's log the ztunnels cubectl log. Now let's run this command. Nice. We are having a response back. It's coming from v two. Let it come from wherever it is coming.
-
-- We have already enabled ambient mesh. Next we'll be having a look at the authorization policies. By default, by default we'll block all the requests. In the next, we will be specifically allowing ns one sleep, ns one to talk to echo ns two.
-
-- We'll allow Ingress Gateway, which is the Istio ingress gateway, to communicate with Echo NS one. We'll see how to generate the waypoint proxies.
-
-- We are allowing that from this particular cluster to echo server, just allow methods, that is get request. Now if I try to do the same thing, I'm getting a successful response. Let's try it with post request. And we are getting an access denied. This is the l seven network policies in action.
-
-- Next we'll be having a look at traffic management. We'll be doing canary release here we have already seen from sleep ns one. 90% of traffic should be ending up at v one and the 10% at v two. After traffic management, let's look at the observability and debugging capabilities of istio.
-
-- Let's have a look at Grafana as well. You can however choose to create your own dashboard. Go to the control plane dashboard and see what kind of metrics we are getting. Let's go to some other dashboard, maybe the mesh.
-
-- You can use istio CTL proxy status to get the status of all the proxies deployed. You can also use proxy config to have a deeper understanding of the consumption of these particular envoy proxies. That's all for the observability and debugging.
-
-- MD Azmal: We have successfully added ambient imesh to our cluster. If you have any questions related to it, feel free to reach out to me on LinkedIn. Once again, thank you to conf 42 for having me.
-
 ## How to cite this talk
 
 Md Azmal, "Ambient Mesh: The new sidecar less & faster Istio for zero trust", Conf42 Kube Native 2023, September 28 2023. https://www.conf42.com/Kube_Native_2023_Md_Azmal_ambient_mesh_sidecar_zero_trust

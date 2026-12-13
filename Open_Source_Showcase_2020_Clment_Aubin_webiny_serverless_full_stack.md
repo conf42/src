@@ -11,18 +11,6 @@ After an introduction to XWiki, we'll focus on how ActivityPub can help you supe
 
 ActivityPub is an open, decentralized social networking protocol which provides a federated server-to-server API for delivering notifications and content. The integration of such protocols greatly ease platform intercommunication, allowing content to flow through different platforms over a structured protocol.This talk aims to provide a glimpse at the possibilities offered by the integration of ActivityPub within knowledge-oriented platforms, focusing particularly on XWiki, which recently developed its own ActivityPub integration.
 
-## Key takeaways
-
-- Clem Oba will talk about bringing ActivityPub to knowledge management with X wiki. We'll talk about the features that we currently provide as part of this project. And in the end, I will give some resources about how to further experiment with this integration.
-
--  activitypub is a decentralized social networking protocol which we saw the first activity around 2016. The idea behind this protocol is to help create social enabled federated applications. One big milestone of the activitypub protocol is of course that it was recommended by W three C in early 2018.
-
-- Xwiki is a wiki engine that can contain structured data. Currently we have around 700 extensions that are provided by the community. This makes it so that X wiki is used for many different applications.
-
-- The project was funded by the NLNet foundation. It's developed the integration between Activitypub and X wiki. The main goal of this project is to enable decentralized knowledge sharing. In a demo, we can see how this works.
-
-- The activitypub application allows administrators to follow a whole wiki. With the possibility to share documents between wikis, what we are trying to do is really to help the collaboration and the sharing of information between two sources of information. The next steps of this implementation are to integrate with third party platforms.
-
 ## How to cite this talk
 
 Clément Aubin, "Bringing ActivityPup to knowledge management with XWiki", Conf42 Open Source Showcase 2020, June 25 2020. https://www.conf42.com/Open_Source_Showcase_2020_Clment_Aubin_webiny_serverless_full_stack

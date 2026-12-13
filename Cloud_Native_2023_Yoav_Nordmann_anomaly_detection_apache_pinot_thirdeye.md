@@ -10,16 +10,6 @@ Do you remember the last time you faced a data anomaly in your data and could no
 In this session, I will talk about the problems of anomaly detection and how you can mitigate this problem by implementing Apache Pinot with the ThirdEye add-on. Thirdeye monitors your data in near real-time, detects anomalies, and gives insights and interactive root-cause analysis into why they are happening. I will explain the technology and what makes it unique and show a quick demo at the end of the lecture using live data.
 I wish to show other professionals in the data engineering field how you can leverage this Open Source technology to your advantage in order to achieve a high standard of data integrity and validation.
 
-## Key takeaways
-
-- Yoav Nordmann talks about anomaly detects with Apache, Pinot and Thirdeye. A problem went unrecognized for 12 hours, after which we lost about $10,000 of billing data. What I'm actually talking to you about today could have saved all of this mess.
-
-- Startree is offering Apache pinot and thirdeye as a SaaS solution. Third eye is an anomaly detection, monitors and interactive root cause analysis platform. Apache Pinot is a real time distributed OLap data store, purpose built to provide ultra low latency analytics.
-
-- Thirdeye uses an alerting template to create alerts. Alert is an anomaly detection rule configuration, right? There are multiple detector algorithms which can be used. Thirdeye is also a root cause analysis platform.
-
-- Apache Pinot and Star Tree third eye are running on a Kubernetes cluster. Thirdeye queries the data sent by Pinot every minute. It tries to see whether there is an anomalies in the data which I'm sending. Let's take a look at the anomalies.
-
 ## How to cite this talk
 
 Yoav Nordmann, "Anomaly Detection with Apache Pinot & ThirdEye", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Yoav_Nordmann_anomaly_detection_apache_pinot_thirdeye

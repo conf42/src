@@ -8,24 +8,6 @@ Video: https://www.youtube.com/watch?v=743kj-xCoQI
 
 Developers must think about security for their container before exposing it the rest of the project. Adrian Gonzalez discusses how security covers container image definition, scanning images, storing images and using CI/CD pipelines to automatically scans allows for automation of container security.
 
-## Key takeaways
-
-- Adrian Gonzalez is a principal software engineering lead at Microsoft. Today we're going to cover the four phases that I've experienced when working with security around containers. In this section we'll cover four topics and outline some examples.
-
-- Make sure that you're running the latest versions or most relatively recent versions of the OS and as well as the container environment. The next best practice is ensuring to use non root users. Make sure that when defining images that they are as lean as possible.
-
-- A private registry is nothing more than just a regular public registry. It is segmented by having stronger network security policies in place. Another important concept when working with registries is affiliating a concept called digital signatures to that registry.
-
-- Another best practice is around identity access management, item and role based access management. Always consider minimizing highly privileged accounts and only grant permissions that are required per each account minimal privileges.
-
-- The next phase is around container devsecops operations. Consider creating as many account keys for different teams or individuals. The most highly privileged key is CI agent number one. It may be useful for a Devsecops team to perform to fully automate the provisioning and main management of future repositories.
-
-- Next is talking about the CI stages involving containers and devsecops. Step two is running tests. Think of this as unit tests for your container. Everything is based on a container code change or code commit.
-
-- Tox talks is a virtual environment management and test CLI that relies on Pytest. Next step is around scanning for vulnerabilities at the container level. In my experience, it's worthwhile to publish even the images that failed previous tests.
-
-- The next phase and last phase in our cycle is around best practices when securing the production environment that uses containers. There's three pieces to that environment, hardening, vulnerability assessment, and runtime threat protection for nodes.
-
 ## How to cite this talk
 
 Adrian Gonzalez, "How to Contain Security in your Containers", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Adrian_Gonzalez_contain_security_containers

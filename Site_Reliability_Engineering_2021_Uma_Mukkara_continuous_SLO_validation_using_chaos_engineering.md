@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=sbR0zEDZYGY
 
 In this session, Uma Mukkara will talk about how Site Reliability Engineers can use Chaos Engineering to do continuous validation of Service-level Objectives and thereby improve the resilience of the systems they are operating on.
 
-## Key takeaways
-
-- Chaos native provides chaos engineering solutions for improving the reliability around cloud native and hybrid services. You can enable your DevOps for reliability with chaos native. Create your free account at Chaos native Litmus Cloud.
-
-- In the cloud native space, reliability is a bigger challenge. What is chaos engineering? It's about breaking things on purpose. Practice chaos engineering as an extension to your existing development or DevOps processes. The end result would be you are building a complete digital immunity to your services.
-
--  Chaos engineering is used to guarantee that no matter what, your service is okay. The best practice of chaos engineering is not just to do it only in Ops, but try to introduce chaos as a culture into your entire DevOps.
-
-- Litmus has been adopted by some of the big enterprise DevOps teams. You can use litmus to do real practical chaos engineering in your DevOps. Use it in any of the following use cases, SLO validation or management.
-
-- Litmus Chaos again is a popular open source chaos engineering platform. It's conveniently hosted for free at Chaos native Cloud. The entire set of experiments or suite of experiments are available on Chaos native cloud, or you can host it on your on premise.
-
 ## How to cite this talk
 
 Uma Mukkara, "Improving resilience through continuous SLO validation using chaos engineering", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Uma_Mukkara_continuous_SLO_validation_using_chaos_engineering

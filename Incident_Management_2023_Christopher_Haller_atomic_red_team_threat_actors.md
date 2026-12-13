@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=Cazu31PAxBs
 
 Do you know if your expensive MDR tools will actually work when you need them to? The Atomic Red Team is a project from Red Canary which simplifies identifying the gap between threat actor activities and MDR detections. Knowing how threat actors attack will keep your organization ahead of threats.
 
-## Key takeaways
-
-- We are going to be talking about the atomic red team and closing the gap with threats actors. We'll talk a lot about the mitreattack framework and then know launching atomics. It's very professionally rewarding to me in particular whenever we can proactively reduce a risk.
-
-- Chris Haller is the offensive security practice lead at strong crypto. He has been doing offense specifically full time for a little over three years now. He is also the red versus blue coach for the US cyber team, which he's very excited about.
-
-- The average breakout time is now 79 minutes. One particular area that I was concerned to see as well is the 312% increase in remote monitoring and management tools. A lot of this comes down to some of the commoditization of cybercrime.
-
-- There are known knowns and known unknowns. These are the things that we neither are aware of or understand. The unknown unknowns are the ones that really keep me up at night. One way to measure response effectiveness is to emulate known attacks.
-
-- The atomic red team has created individual tests for each of the 750 miter attack ids. It is an open source project so anyone is able to contribute or modify any of the tests. There are over 1500 tests available right now.
-
-- A lot of organizations may not have either the expertise, the time or the funding to be able to pay for a full red team and penetration testing assessment. What we can do is use the atomic Red team and read intelligence reports and find out where these things map up with each other. And then we can identify the gaps inside our own organization.
-
 ## How to cite this talk
 
 Christopher Haller, "Atomic Red Team - Closing the Gap with Threat Actors", Conf42 Incident Management 2023, October 19 2023. https://www.conf42.com/Incident_Management_2023_Christopher_Haller_atomic_red_team_threat_actors

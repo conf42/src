@@ -8,12 +8,6 @@ Video: https://www.youtube.com/watch?v=MJFy3gucdIs
 
 Many of the quantum circuits used in the NISQ era, and beyond, can be understood visually as a collection of gates in circuits placed according to some pattern. Hence, the use case for designing circuits visually using an editor is a strong one. However, most of the existing circuit editors are rather basic. Uranium is an open-source platform that intends to fill this unoccupied space: https://uranium.transilvania-quantum.org/. At its core, it comprises an advanced circuit editor which is easy to use and versatile, and a high-performance simulator written in Rust that can run in your browser or offline. It features a large collection of one and two-qubit gates, many of which are not available elsewhere, plus several larger gates.  Circuits can be composed and reused, this way large, complex circuits can be easily created. The editor is easy to use, productive, and supports export to external formats. Circuits with up to 27 qubits can be simulated in your browser. We also provide support for offline simulation for up to 32 qubits.
 
-## Key takeaways
-
-- Many of the quantum circuits used in the niscar and beyond can be understood visually as a collection of gates placed in a circuit. Circuits running one algorithm are often reused in more complicated ones. Uranium is a platform that intends to fill this unoccupied space.
-
-- In the future, we want to scale our editor to hundreds of, even perhaps thousands of qubits. Another interesting feature that we might try to add support for is running semi classical quantum algorithms like VQE and QA using our simulator. If you have any feedback, questions or feature requests, please contact us on Discord.
-
 ## How to cite this talk
 
 Radu Marginean, "Uranium - a visual quantum computing platform", Conf42 Quantum Computing 2022, June 30 2022. https://www.conf42.com/Quantum_Computing_2022_Radu_Marginean_uranium_visual_platform

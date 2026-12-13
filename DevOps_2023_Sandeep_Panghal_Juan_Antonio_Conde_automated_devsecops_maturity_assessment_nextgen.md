@@ -17,18 +17,6 @@ Flexible to hook to any Business intelligence tool (based on customer needs)
 Moreover, Existing tools prevailing in the market are SURVEY/QUESTIONAIRE based on the annual entries.
 Juan and Sandeep will explain the challenges, opportunities, and benefits identified when introducing this DevSecOps assessment practice implemented at the enterprise level around the globe and the set of KPIs calculated automatically by the tool.
 
-## Key takeaways
-
-- Tata Group is a global it services consulting and business solution provider. With a market capitalization of 144 billion with a revenue of 25 plus billion dollars in FY 2022. The company has spreaded its wings across all the industries ranging from BFSI, retail, manufacturing. Today we are going to explain you a bit about our case.
-
-- An automated continuous dashboard with neo human error. There are no standard setup developed matrices which can be applied across the business units. There isn't any harmonization of the Devsecops adoption view of the organization. Here we have Juan who will be talking about the solution.
-
-- Data hoop is a tool that provides the application team, the business units it heads, but also the group leaders information about how we are doing developed in our corporation. The benefits that data hoop brings to organization include faster agile adoption.
-
-- More than 200 applications from twelve business units has been assessed. Monthly onboarding ratio is about 20% plus 20%. Lead time to market KPIs decreased by 9% over the last nine months. More to come within the next months and years.
-
-- Thank you very much for listening us and if you are interested to know a bit more about data hook. Here you have our email address. Feel free to reach out. I will be more than happy to get in contact with you.
-
 ## How to cite this talk
 
 Sandeep Panghal and Juan Antonio Conde, "Automated DevSecOps maturity Assessment using Next-gen Technologies", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Sandeep_Panghal_Juan_Antonio_Conde_automated_devsecops_maturity_assessment_nextgen

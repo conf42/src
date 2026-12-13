@@ -12,18 +12,6 @@ We are working on time series forecasting for over 4 years and want to make a re
 
 We will provide also tips and tricks for forecasting difficult, noisy, and nonstationary time series, which can significantly improve the accuracy and performance of the methods. The complete time series forecasting methodology will be presented as well, along with the most efficient supporting tools.  Also, a brief introduction to the ensembling of predictions will be done.
 
-## Key takeaways
-
-- Most advanced and most efficient machine learning time series forecasting methods. Breakthrough was in the 2018 when the results of the M four competition was announced. Real time real hands on session how to forecast different time series using these methods.
-
-- The complete framework called glue on TS is the complete framework for the time series forecasting. It includes various models, also the most advanced neural networks architecture like transformer and different method of data transformation. You can download and compile it by yourself and start using.
-
-- Time, time series forecasting methods method. Based on the stohastic learning automata invented by the russian scientist. Can be used for both machine learning and also for the reinforcement learning. Having the more accurate method gives a significant edge in many areas.
-
-- I would like to present how we struggle with time series data on a daily basis. I will talk shortly about the data processing models, choice models, evaluation, boosting accuracy and explainable AI which can be used with such data.
-
-- Ensembling even models with the same architecture trained with different loss function, input length training, hyperparameters or transformation can contribute to score improvement in assembling. Both TFT and nbeats aim to give explainable predictions.
-
 ## How to cite this talk
 
 Pawel Skrzypek and Anna Warno, "Advanced machine learning time series forecasting methods review", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Pawel_Skrzypek_Anna_Warno_Time_Series_Forecasting_Methods

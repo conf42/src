@@ -8,26 +8,6 @@ Video: https://www.youtube.com/watch?v=HARyWxc6TZg
 
 We will learn about how to create your own blockchain distribution with GO, learn about the differences between a Database and a Decentralized Database, also explain when, why and how to implement a blockchain using a Microservices architecture with GRPC, and have fun creating or own genesis cube and streaming services.
 
-## Key takeaways
-
-- We're going to be talking about building blockchains on the go using GrPC. Luis Cardoza Bird is a mobile developer and go developer. Also the co founder of this software technology company named Devotion. If you have any doubt of want to ask me something, please feel free to contact me in any way possible.
-
-- We're going to do a little example about how to create our own blockchain distribution using microservice with GrPC. Why are we choosing go as our main language to develop a blockchain distribution? And finally, we definitely aren't going to be doing a code session.
-
-- Blockchain is living aside all that complex theory that most of the blogs or web or website or even videos talk about. It has three layers. The data layer, the hash layer and the encryption layer. These three components are needed to build a single block.
-
-- Golan is a language that is easy to learn, if I can say the easiest language that we can learn. Golang is a static and strongly typed language. The go routines can be combined with any kind of other threads. The most used solution is going to be always the correct one.
-
-- The GrPC is a combination between HTTP two remote procedural call and also protocol buffer. The mission is to develop a blockchain distributor using GRTC and go. Here is a simple code example.
-
-- Now that we have our RPC, we need to generate that information. How are we going to be generating the information or the skeleton? Well, in my case I prefer to use a bash. So please be careful and please be advised that if you do any kind of change inside this file when you rerun the generate sh, it will delete everything.
-
-- We need to create a new blockchain. How are we going to be doing that? We need the previous hash and the data. But still there's something that is missing. We don't have a function to link those blocks rather quickly. Once we finish this project, you can basically copy chainer and paste it whatever you desire on a new project.
-
-- Main logic of the blockchain resides on this file name Chainer Go. We need to create a new structure to handle requests inside on a custom structure. There are missing methods to be implemented. To solve that issue it's just needed to add proto and automatically detect the changes.
-
-- Start streaming is basically a copy and paste. We have an implementation of a custom implementation using GRPC and a custom streaming service to fetch data. However, the information is being updated as you can see, and the hash is being retrieved by the client.
-
 ## How to cite this talk
 
 Luis Cardoza Bird, "Building Blockchains on the Go", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Luis_Cardoza_Bird_building_blockchains

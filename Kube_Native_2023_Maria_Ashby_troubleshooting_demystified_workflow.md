@@ -11,18 +11,6 @@ Remote Collaboration w/ Botkube for an easier Troubleshooting workflow
 Simplify Kubernetes Issue Resolution: 5 Botkube Best Practices
 Maria showcases Botkube's features via live demo and tutorial
 
-## Key takeaways
-
-- In today's session we'll be talking about Kubernetes troubleshooting demystified. Maria will be presenting your five best practices to level up your troubleshooting workflow.
-
-- Botcube is an open source collaboration Kubernetes troubleshooting tool. It works with Slack, Microsoft Teams, Discord and Mattermost. Today we'll be talking about how Botkube works well with Microsoft Teams and Azure.
-
-- With Bachube, you're able to receive real time updates in your communication platform. You're also able to get insights about your team's performance and potential issues. And finally, you want to streamline your automation and developer empowerment. A strategic approach to Kubernetes troubleshooting is vital for multiculture environments.
-
-- How to get started with Bachube it's very easy. You can either install Bachube via the web hosted app, or you can go to our GitHub and install the manual way in your cluster with helm. I will show you how to get configured with Botkube and teams and aks in a moment.
-
-- Bachube allows you to build out commands using buttons instead of having to manually type them out. You can add or remove functionalities like this in the Botkube cloud web hosted app. Here's the demo, and you can scan the QR code to get started with Bachube.
-
 ## How to cite this talk
 
 Maria Ashby, "K8s Troubleshooting Demystified: Five Best Practices to level up your troubleshooting workflow", Conf42 Kube Native 2023, September 28 2023. https://www.conf42.com/Kube_Native_2023_Maria_Ashby_troubleshooting_demystified_workflow

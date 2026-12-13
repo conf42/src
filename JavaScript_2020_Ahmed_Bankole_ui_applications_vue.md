@@ -10,18 +10,6 @@ I build solutions for the average US elderly citizen. I have been into web devel
 
 This talk is aimed at how developers can build better and awesome UI web applications using Vue. It breaks down how Vue works and why it is useful for frontend developers who use Vue or interested in learning Vue.
 
-## Key takeaways
-
-- Ahmed Bankole will be talking about building awesome UI applications with viewjs. He works at ambiantic AI where we provide remote care services for the elderly. Don't forget to follow him on Twitter at geeky Ahmed.
-
-- View JS is a popular JavaScript framework for building modern and interactive web interfaces. It provides reactive data binding and composable view components with an API that's easy to understand. Also provides a minimal project structure when we talk about lean and small.
-
-- Viewjs provides a lot of UI libraries that you could be able to integrate. Beautify is one of the most popular vue JS UI library. View Sachs allows you to make uis that are already crafted. But the mistake most people make is actually putting your pages into the components.
-
-- Lazy loading is an optimization technique that delays the loading time of objects aligned. It is one of the things that caused imposter syndrome among frontend developers. It's going to make your experience with UI and Ux more easy to understand.
-
-- Lazy loading in route in view js in view JS you could do lots of techniques to lazy loading. load the component first before loading the entire application. Rather than making your application load all at once, you make your application loading bit by bit.
-
 ## How to cite this talk
 
 Ahmed Bankole, "Building Awesome UI Applications With Vue", Conf42 JavaScript 2020, September 30 2020. https://www.conf42.com/JavaScript_2020_Ahmed_Bankole_ui_applications_vue

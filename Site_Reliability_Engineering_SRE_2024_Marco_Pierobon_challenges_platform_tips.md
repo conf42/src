@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=zKnW0FkP0EQ
 
 If you are a platform engineer or a platform manager and you want to improve the efficiency of your team, this talk is for you.
 
-## Key takeaways
-
-- Marco has been working for the last three years in a consultancy company called Fluttworks. His true passion lies in animal rights activism. Today we will discuss the challenges platform teams face on their day to day operation. Also discuss the tips and tricks on how those challenges can be overcome.
-
-- Developers need to be put at the center all new product development. Categories that are tied together are simplicity and usability. A product should be both simple and usable. A common problem writing software for developers is their traditional lack of feedback.
-
-- There can be a common distrust of platform technologies, especially from senior stakeholders. Using so many different technologies means that platform teams need to spend a significant amount of their time keeping up to date with this changing landscape. How can we overcome these challenges?
-
--  platform teams should make sure that the internal platform roadmap is aligned with a roadmap of the product they serve. It's important to build a platform product as an ecosystem where different solutions integrate. evaluation techniques should be in place and should be approved by the organization at large.
-
-- We talked about the most common challenges that platform team face on their day to day operations. We analyzed how those challenges can be addressed and even how platform team can shift their mindset into a more agile and product driven mindset. Thank you very much for attending.
-
 ## How to cite this talk
 
 Marco Pierobon, "The challenges of Platform teams (and a few tips & tricks to overcome them)", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Marco_Pierobon_challenges_platform_tips

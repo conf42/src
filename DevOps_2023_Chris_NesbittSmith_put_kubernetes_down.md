@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=6-UTY50pGx8
 
 Chris will explores how Kubernetes is the new pet in town and the consequences that presents. How to know you've got a pet, and what to do about it.
 
-## Key takeaways
-
-- Chris Nesbittsmith explains how to use Kubernetes in production. Like the physical servers, your workload failures can be detected and replaced seamlessly. With more and more features being kind of out of tree, these are optional add ons.
-
-- The open source community is awful at packaging things up in this way for consumption, introducing needless abstractions. The kids doing kubernetes seem to have not learned from the past. Everything, literally everything that exists around us depends upon it.
-
-- Make your cloud vendors do more than just provide compute. Keep it stupid simple, or keep it simple stupid. And embrace the shared responsibility model on offer. Is it time to put your Kubernetes cluster down? Yes, it is.
-
-- Chris Nesbittsmith is the host of CNS me. Since I'm awful at self promotion especially on social media. CNS me contains this and other talks and they're all open source. Questions are very welcome on this or anything else.
-
 ## How to cite this talk
 
 Chris Nesbitt-Smith, "Is It Time To Put Your Pet Kubernetes Down?", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Chris_NesbittSmith_put_kubernetes_down

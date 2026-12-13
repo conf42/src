@@ -15,20 +15,6 @@ Chris Webber, Engineering Director, IT and Operations at Open Raven, will cover 
 - Essential data context attributes for security
 - Three things you can do right now to improve your data security
 
-## Key takeaways
-
-- Christopher Weber: There is just so much data in the cloud. He says it's important to think through all of the breaches in these environments. Weber: We have to think about how we protect these environments a bit better.
-
-- The first thing we're going to do is add ourselves some security tooling. CSPM is cloud security posture management. We'll apply the AWS CIS benchmark policy. We all have this data from customers that we need to protect.
-
-- Security of S three buckets, as in the AWS Chris benchmark policy. Ensure all s three buckets employ encryption at rest. Ensure the s three bucket policy is set to deny HTTP requests. What can we focus on to really drill into?
-
-- You can use tools like open raven or AWS Macy to go and classify the data that's inside the buckets. It becomes a lot more critical to understand who can write to the bucket. When you understand how data can get in the bucket, you can start from there.
-
-- Don't protect data that doesn't need protecting, right. If it isn't there, you don't have to do anything with it. Use intelligent tiering to save money. The next thing is applying lifecycle rules. This ties really closely with using data retention rules.
-
-- Manage your riskiest buckets first. Look for broad write permissions. Focus on large numbers of small files. Classify your data, go figure out what you've got. Ultimately, that's really going to be what is the game changer for you going forward.
-
 ## How to cite this talk
 
 Chris Webber, "Staring into the data abyss: Achieving a higher level of cloud security so you can sleep better", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Chris_Webber_data_abyss_cloud_security

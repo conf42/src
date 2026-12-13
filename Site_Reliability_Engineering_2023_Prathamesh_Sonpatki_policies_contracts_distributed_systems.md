@@ -10,14 +10,6 @@ As companies adopt micro-services and distributed systems architecture, maintain
 
 But manageable for whom? Consumer or the Service owner or the Business? The answer lies in SLOs as runtime promises!
 
-## Key takeaways
-
-- Prathamesh: There are three axes to every software or any other system. On one side you have the boundary of economic failure. At the same time, there is a boundary of unacceptable workload. With all of these and human contracts involved, we always have these knock star objectives. But is it always possible?
-
-- Boundaries are nothing but something which limits or puts an extent to a criteria. These include perfection, cost, pricing of the software, time to market, and so on. These negotiations effectively lead to contracts, which is a written or spoken enforceable agreement.
-
-- When we talk about these runtime interfaces in the real world, they are effectively the objectives that we were talking about so far. Using service level objectives, we basically define the criteria for a particular indicator, health indicator of a service or an API or a function over a period of time. These help in setting right expectations on what's possible.
-
 ## How to cite this talk
 
 Prathamesh Sonpatki, "Policies and Contracts in Distributed Systems", Conf42 Site Reliability Engineering 2023, May 4 2023. https://www.conf42.com/Site_Reliability_Engineering_2023_Prathamesh_Sonpatki_policies_contracts_distributed_systems

@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=4-6vspDuyMI
 
 Large language models (LLMs) present new opportunities for software while also introducing new AI safety and security risks. AI security expert explains how LLMs expand the attack surface and open doors for malicious actors.
 
-## Key takeaways
-
-- Today we will explore the fascinating world of security risks in large language models. With great power comes great responsibility, so llms should be safe and secure. This presentation is based on my work as an AI security expert.
-
-- Developers of LLM based chat applications implement safety measures and content filters. But malicious prompts can still bypass these safeguards. This vulnerability in LLM guardrails opens the door for an attack known as jailbreaking. Such vulnerabilities can lead to severe consequences.
-
-- With the proliferation of open source ecosystems, LLM developers heavily rely on public models, datasets, and libraries. Vulnerable software packages of machine learning frameworks or standard libraries can introduce new vulnerabilities and enable attacker control. My primary advice here is to consider the security of the entire system.
-
 ## How to cite this talk
 
 Eugene Neelou, "Gentle Introduction to LLM Security", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Eugene_Neelou_gentle_introduction_llm_security

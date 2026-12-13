@@ -10,20 +10,6 @@ Plasmic is a novel visual builder for React and the web generally. It enables su
 
 Design tools are fast and amazing tools for thought, but for a host of reasons are limited to creating drawings rather than production assets. Developers must instead re-create surfaces from scratch, by hand, using code (often heavily using tools like the Devtools CSS inspector, the closest thing developers have to a design tool). This inevitably leads to discrepancies and back-and-forth with the design team, and ultimately two sources of truth that are never truly in sync.
 
-## Key takeaways
-
-- On the web today, the status quo is to write everything in code. Now there are visual creation tools that let developers actually build production uis. There are also website builders. How can a rethought development experience look like for the web?
-
-- This brings us to the last category, which is UI builders for web apps. These are all about bridging design and development, but they all have very different takes. The idea is to start with rough, exploratory designs and refine it into something that's robust.
-
-- We really try to streamline and simplify a lot of layout in CSS. The way that state and variations of a component are all modeled in plasmic is through this unifying concept called variance. You can actually switch between my base appearance and my completed appearance.
-
-- Todo app is just a skeleton starter that's generated for your convenience. But you can actually do whatever you want with this file. You can flexibly wire up any props that you want on them. Plasmic watch will live stream any edits I make in the editor into my code base.
-
-- Plasmic is a client application with a lot of complex state that is constantly changing. What makes this application tricky is the combination of latency with scale. This is where tools like state management frameworks come into play.
-
-- Another imported feature of plasma is one that I haven't shown in this demo, is code components. This is about the ability to bring in your existing react components, maybe from your own code base or maybe from a library like material UI. The goal is really to automate away and do as much as possible of the grunt work of translating designs into web standards.
-
 ## How to cite this talk
 
 Yang Zhang, "Building React frontends visually", Conf42 JavaScript 2020, September 30 2020. https://www.conf42.com/JavaScript_2020_Yang_Zhang_react_frontend

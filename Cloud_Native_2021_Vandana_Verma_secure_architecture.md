@@ -14,26 +14,6 @@ This talk will cover the following aspects around Cloud Services.
 3. How is it useful?
 5. What the developers or admins have to keep in mind
 
-## Key takeaways
-
-- Today I'm going to talk about building secure architecture in the cloud. Why do we need to have an architecture review for cloud when we are thinking about moving to cloud? What are the considerations that we should have? And then we will sum up all of that.
-
-- 90% of the data and analytics would be there in public cloud by 2022. Over 98% people, 98% organizations which have moved to cloud. More than 1.3 trillion it spending will be affected by this shift.
-
-- Recent trends in cybersecurity statistics reveal a huge increase in the cybersecurity space. Most companies have unprotected data poor cybersecurity practices in place. There are teams working towards securing in organizations where there's so much data still lying out there.
-
-- Another shift that I've heard that people are moving their legacy applications to containers or to cloud. But think about legacy applications already have an overhead. Another concern is the hybrid cloud kind of an environment or multicloud. How are we going to attain that?
-
-- Managing data on the cloud is a function, actually a task that is co owned and co managed by the cloud. Secure architecture review is to identify and highlight those cloud security weaknesses and strengths. If we don't do the right architecture design, we could be in trouble.
-
-- The first thing that we have to understand is that our network is hostile, completely hostile, before even moving to the cloud. The most important thing is to have a proper plan to address the security components that are part of our architecture. It's important to understand the basics of public, private and hybrid cloud.
-
-- Threat modeling is crucial, as it sounds, or it help teams to proactively understand and develop a strategy for identifying the potential threats early. When we are doing the threat modeling, we need to create data flow diagrams. If we don't have the right kind of training around these data Flow diagrams, it can lead us to the wrong way.
-
-- In public cloud, there is a shared responsibility model wherein how cloud security provider and we are going to manage it and security for things like data classification, network controls, physical security and whatnot. Making cloud security more important than ever.
-
-- Casp is cloud access security broker which can be there at cloud edge. Another thing would be data user behavior and activity monitoring within and across the authorized and unauthorized SaaS cloud providers. Building a security in the cloud is not an easy task, but not a difficult task.
-
 ## How to cite this talk
 
 Vandana Verma, "Journey towards Secure Architecture in the Cloud", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Vandana_Verma_secure_architecture

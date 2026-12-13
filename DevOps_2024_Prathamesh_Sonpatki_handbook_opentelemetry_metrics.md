@@ -9,24 +9,6 @@ Video: https://www.youtube.com/watch?v=4k2WHfq_OF0
 You have heard of OpenTelemetry in the context of traces. But did you know OpenTelemetry also supports metrics with a forward-looking data model?
 This talk will demystify everything about Otel Metrics, the data model, and the differences between Otel Metrics and Prometheus
 
-## Key takeaways
-
-- Today I'm going to talk about the complete handbook to open telemetry metrics. We'll discuss about Prometheus and opentelemetry metrics, the key differences between both. What are the roadmap for supporting hotel metrics natively in Prometheus?
-
-- Opentelemetry is a collection of APIs, sdks and tools. You can use hotel to basically generate instrument, collect all your telemetry data, and even export it to different storage backends. The key difference here is that Otel supports all three signals and another key difference is that there is no storage backend.
-
-- Opentelemetry metrics project was basically being able to connect metrics to other signals. Hotel collector can receive data in different formats, including Prometheus and OTLP format. Otel collector also can scrape metrics from slash metrics. It's a drop in replacement for your Prometheus to scrape your services.
-
-- There are two Prometheus that are applicable to metrics and there are default Prometheus. The first one is batch, which basically ships these metrics in batches to a storage backend. The second one is a memory limiter processor which does memory analysis. Things are not that straightforward when it comes to shipping metrics to Prometheus.
-
-- There are different metric types in hotel and Prometheus. Some of them are compatible. Other metrics can't be converted. They are basically not supported when you're shipping those metrics to Prometheus.
-
-- There are pros and cons of cumulative versus delta temporality. Some backends like datadog recommends using delta because it can improve certain performance things. In case of cumulative, the naming conventions are also different. Consider these when choosing otel metrics versus Prometheus metrics.
-
--  Prometheus is also working on adding lot of other capabilities for hotel support and making it first class for hotel metrics. Some of these issues are also slated to be completed by Prometheus 3.0.
-
-- So, to recap, what we discussed was we touched upon how they are different from Prometheus. What are the plans of Prometheus project to make the experience of using opentelemetry metrics in a more seamless and native way. Check out levitate which is our hotel and Prometheus compatible TSDB to manage high cardinality workloads.
-
 ## How to cite this talk
 
 Prathamesh Sonpatki, "The Complete Handbook to OpenTelemetry Metrics", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Prathamesh_Sonpatki_handbook_opentelemetry_metrics

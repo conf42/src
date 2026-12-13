@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=uv8CnN9lcpc
 
 Join me as I share insights - from Financial Technology at Bloomberg to leading projects at Palantir Tech. Explore the pivot to LLMs, with a focus on Mechanistic Interpretability. Learn how Python, with its versatility, is the key to unraveling the potential of AI in shaping the future of humanity.
 
-## Key takeaways
-
-- Bolu will talk about using Python for large language models research. Specifically, he'll be speaking on the insights Python library that enables mechanistic interpretability research. Any effort to understand how these models work will definitely continue to be increasingly important in the future.
-
--  mechanistic interpretability is a field of research that tackles this problem starting at a very granular level of the models. For today's talk, we're going to be picking one item out of the mechinterp toolkit, which is that of causal interventions.
-
-- Recent research uses this kind of intervention to try to understand how a model achieves some outcomes. The question is, is it possible to have some functional components of large language models? The topic of interest today is that of function vectors.
-
-- The insights package came along with an effort called the NDIF initiative, which is basically a national deep inference facility. This is a compute cluster that is available to researchers for doing work that cannot afford the financial burden of actually running these large models. For today's work, we're going to focus on insights.
-
-- We have to explicitly tell the model to save any value that we want to read outside of the context. This is just one of the examples where we have to remind ourselves of the difference between running the model locally and just simply using, building an intervention graph for a remote resource.
-
-- The paper decides to say beyond just averaging h. Can we drill specifically into what component in layer eight is contributing? If you're interested in learning more on doing mechanistic interpretability, I hope you've had as much fun going through this as I have.
-
 ## How to cite this talk
 
 Boluwatife Ben-Adeola, "Use of Python for Cutting edge Language Model research", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Boluwatife_BenAdeola_python_cutting_edge_language_model_research

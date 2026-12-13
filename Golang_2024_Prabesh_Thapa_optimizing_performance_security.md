@@ -8,26 +8,6 @@ Video: https://www.youtube.com/watch?v=SaU7skLcpUQ
 
 Join us for an insightful journey into the realm of web development as we explore the power of Go in crafting resilient and efficient APIs. In this talk, we'll uncover the secrets to optimizing performance and enhancing security in your API architecture.
 
-## Key takeaways
-
-- Today I'll be presenting on optimizing performance and security and building a robust API in go. We'll look into different ways how we can make our API much more performant, fast and secure.
-
-- It's best to use token based authentication as it is more secure. The other thing that we can make our API more secure is use a proper course configuration. I like to create an audit trail of user activity. validate and sanitize all the inputs coming in.
-
-- Next thing that we could do to implement is implement rate limiting. People get confused like how limiting actually helps in security. But it helps us to prevent abuse and protection using DDoS attack. This is where staying on top of your patch management is a must.
-
-- Next thing that we can do to make our API fast is implement caching. If the same thing is being repeated again and again without being changed, it's good to cache it. leveraging CDN for static contents like images binaries is also a good idea.
-
-- The next thing that we can do to improve our API performance is pagination. If your application is too large, it's good to break it into smaller services. However, microservice is also a double edged sword like sword.
-
-- The one thing that I follow is fail early, fail fast approach. This helps to reduce cascading failures and also helps us quickly identify different issues issues before they become a major concern. The other thing which we can do to make our API more robust is use appropriate status code based on the situation.
-
-- Passing request id on each request helps in tracing and debugging here. It helps you to correlate between different logs. And also you can pass it with the tools like JQ. It's your integration with tools like Sentry, Jaeger and in general maintain idem potency.
-
-- The other thing that we can do to make our API more robust is make it acid compliant. Our database transaction from our API should be either all or nothing. Using context and transaction makes the operation more asset compliant. Making API asset compliance is important when you are working with multicultural collection updates.
-
-- The next thing that we could do to make our application more robust is implement health check. Also exposing time series metrics of your application. Making versioning our API makes our like makes it more maintainable, stable and flexible.
-
 ## How to cite this talk
 
 Prabesh Thapa, "Optimizing Performance and Security: Crafting Robust APIs with Go", Conf42 Golang 2024, April 25 2024. https://www.conf42.com/Golang_2024_Prabesh_Thapa_optimizing_performance_security

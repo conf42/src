@@ -8,12 +8,6 @@ Video: https://www.youtube.com/watch?v=3uEWNBpJd1k
 
 In this topic, I'll show one of the most sophisticated techniques that hackers can use to gain access to individual IoT devices in order to steal the confidential data of the user. This technique will include the use of steganography ( hiding stuff behind images ).
 
-## Key takeaways
-
--  Raid Asan is Pakistan's youngest rsecurity expert. Also a threat researcher and a certified purple teamer. Available on LinkedIn for connections. Feel free to ask me any questions or any doubts.
-
-- Steganography is the art of embedding data behind media files. Basically, IoT is to keep your confidential data safe from any unauthorized third party access. In today's session we will see how adversaries are able to intercept your request of steganography.
-
 ## How to cite this talk
 
 Raed Ahsan, "Steganography and Hackers", Conf42 Internet of Things (IoT) 2023, December 14 2023. https://www.conf42.com/Internet_of_Things_IoT_2023_Raed_Ahsan_steganography_hackers

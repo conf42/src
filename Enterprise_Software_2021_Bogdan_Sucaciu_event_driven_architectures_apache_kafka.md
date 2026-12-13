@@ -8,24 +8,6 @@ Video: https://www.youtube.com/watch?v=xi6q2FLL2S8
 
 What makes a system an "Event-Driven" one? Adding a Message Broker ?! Using FaaS ( Function-as-a-Service ) ?! Or maybe, using Reactive APIs ?! Can anything be modeled to an Event-Driven Architecture? Join my sessions to find out the answer to these questions and many more others.
 
-## Key takeaways
-
-- Bogdan Sucaciu: Together we'll demystify event driven architectures with Apache Kafka. Only a couple of use cases really require event architectures. Most of them are related to real time analytics, fraud detection, sensor readings. But Kafka is an important piece of technology in the event driven world.
-
-- Demonolit is one of the most powerful architecture patterns. Each microservice gets a different piece of the business domain. This way separate teams can work on separate applications. By using microservices, we now have to solve a different set of problems related to data access.
-
-- An event driven architecture promotes production, consumption and reaction of events. Producers send data to an event streams and consumers retrieve it from the same event stream. An event stream can be represented by many things, such as logs, topics, queues, websockets or even reactive APIs.
-
-- In Apache Kafka we have a producer and a consumer. There are two types of events that a producer can send. Events represent actions that have happened or have been triggered sometime in the past. The producer doesn't care about getting back a response from its consumers.
-
-- The next type of event is event carried state transfer. It is all about the changes that occur in the current state. All consuming parties should avoid querying back to the source system.
-
-- One other problem that we frequently encounter while using microservices is the distributed source of truth. Our data doesn't reside in a single place, but it is distributed across multiple data stores. How can we make sure the data is in sync?
-
-- Event sourcing works by always appending new records to the log instead of updating an existing row in a relational database. Kafka consumers also have the ability to rewind and consume events from the past. That's why it is such a powerful option when it comes to event driven architectures.
-
-- Step of all of this I would like to thank you for joining this session. Feel free to connect with me on Twitter or LinkedIn. I'm always open for interesting discussion. Have fun.
-
 ## How to cite this talk
 
 Bogdan Sucaciu, "Demystifying Event-Driven Architectures with Apache Kafka", Conf42 Enterprise Software 2021, March 25 2021. https://www.conf42.com/Enterprise_Software_2021_Bogdan_Sucaciu_event_driven_architectures_apache_kafka

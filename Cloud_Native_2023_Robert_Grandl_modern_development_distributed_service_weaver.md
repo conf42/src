@@ -9,12 +9,6 @@ Video: https://www.youtube.com/watch?v=IucrT-g1OxI
 Cloud dev is complicated: app logic+cloud integration; many repos; hard to define microservice boundaries; deploy, test-a nightmare. Performance-an afterthought.
 Weaver-focus on the app logic; same experience to develop for laptop and cloud; 2x better app latency and 3x reduction in the cloud bill.
 
-## Key takeaways
-
-- Service weaver is a new programming framework for writing distributed applications in go. Teams usually organize their applications into microservices. But splitting into an application into microservice is challenging. Service Weaver enables writing high performance applications and enables portability.
-
-- Service Weaver provides integrated login with service weaver. Each component comes with an associated logger. Service Weaver also provides integration with various monitoring frameworks. And finally, if you want to test whether your application still works in the presence of multiple application versions running, you can run Weaver GKE local.
-
 ## How to cite this talk
 
 Robert Grandl, "Modern Development of Distributed Applications With Service Weaver", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Robert_Grandl_modern_development_distributed_service_weaver

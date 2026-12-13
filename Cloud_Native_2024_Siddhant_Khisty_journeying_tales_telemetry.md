@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=OKxdF1syG3g
 
 In the vast landscape of modern computing, understanding the inner workings of our systems is paramount. Observability and telemetry play pivotal roles in this quest for insight, enabling us to unravel the mysteries within software and infrastructure.
 
-## Key takeaways
-
-- Folks at CoN 42, thanks so much for joining into my talk today. What is the importance of having observability in your system and some of the key pillars about it. Also going to talk to you about opentelemetry and how it works.
-
-- Siddhant is a developer advocate at Siglens and a co organizer at cloud native community groups nasic. He says if a server goes down, it can lead to a cascading number of other errors. This is going to cause a lot of unhappy users and cost business value and revenue.
-
--  observability allows you to get deep insights into your system. It's also useful for debugging issues and predicting any sort of future issues. There are three main pillars of observability: logs, metrics and traces.
-
-- Opentelemetry is simply a framework which you can use for implementing observability within your systems. A lot of the existing standards have all pretty much been merged into OpENTelemetry. There's also a really useful feature which is compatible with just a few languages. It tries and automatically instrument all of your code.
-
 ## How to cite this talk
 
 Siddhant Khisty, "Journeying through the Tales of Telemetry - A Dive into the OpenTelemetry Framework", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Siddhant_Khisty_journeying_tales_telemetry

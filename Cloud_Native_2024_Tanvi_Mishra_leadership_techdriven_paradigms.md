@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=FBV7wahXjTI
 
 Embrace Leadership 2.0! Join me in exploring the crucial shift in leadership demanded by the tech revolution. Learn how to navigate the dynamic tech landscape with agility, adaptability, and a forward-thinking mindset. Elevate your leadership game for the digital age!
 
-## Key takeaways
-
--  Tanvi Mishra is a senior product manager at Amazon. She explains what a product manager does to drive success. Product managers create a strategic plan or roadmap for the development of evolution of products. Stakeholder management is the key important part of actually delivering any kind of product.
-
-- There are essentially seven phases to product development. The first one is idea generation, followed by market research and design and planning. The final step is the launch and the post launch monitoring. The most important part is monitoring the product's performance after launch.
-
-- As a product manager, there are a couple of key things that you need to be very, very successful at. Clear and effective communication to articulate vision, strategy expectations, fostering collaboration across team is imperative. Embracing change and swiftly adapting and adapting existing strategies to ensure success.
-
-- There are three key challenges of developing and managing product lifecycles. Communication challenges can happen between multiple stakeholders. Managing conflicting priorities within the team can be complex. Embracing agile methodologies like scrum promotes iterative development. fostering a culture of innovation is crucial for sustained development.
-
-- As a product manager, developing teams and managing development roadmaps can be tricky. Three key challenges include business impact assessment, strategic alignment and user feedback. Amazon works on a very customer centric approach. This helps us always go back and pivot our approach whenever required.
-
-- Data is the coolest tool and absolutely it is a non negotiable tool for developing great products. Once the launch has been completed, there are multiple techniques for managing the product lifecycle. All of these strategies revolve around developing and evolving products post launch.
-
 ## How to cite this talk
 
 Tanvi Mishra, "Leadership 2.0: Adapting to Tech-Driven Paradigms", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Tanvi_Mishra_leadership_techdriven_paradigms

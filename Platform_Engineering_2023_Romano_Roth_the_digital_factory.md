@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=czBslOClK1E
 
 We are entering the age of the industrialization of software development. The Digital Factory together with Platform Engineering will help industrialize digital product development across teams to efficiently develop products and improve the lives of our staff, time to market, quality, and alignment
 
-## Key takeaways
-
-- Romano Roth is chief chief of DevOps and partner partner at Zirke. He talks about how we can industrialize our product development. He says DevOps is about bringing people, process and technology together to deliver value.
-
-- Scaling DevOps is already quite difficult. It's not only about tools, it's also about these technical practices. Can you scale DevOps? Is that really possible?
-
-- The platform engineering is the foundation of the digital factory. It enables the teams to do DevOps. And here again, it's very important, they need to love the platform. When you want to deliver complex products, you need a holistic approach.
-
 ## How to cite this talk
 
 Romano Roth, "The Digital Factory", Conf42 Platform Engineering 2023, September 7 2023. https://www.conf42.com/Platform_Engineering_2023_Romano_Roth_the_digital_factory

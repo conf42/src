@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=sIvMnQeDxAs
 
 In a world where data is the lifeblood of businesses, 'Securing the Skies' offers a comprehensive blueprint for safeguarding your organization's data in the cloud. We explore the latest techniques to protect your cloud infrastructure against cyber attacks.
 
-## Key takeaways
-
-- Sena is senior cloud security engineer at Lirabar Studio. He talks about why cloud security is a nightmare for developers and DevOps engineers. There are lots of attack surfaces in the cloud, he says. Securing the cloud and security of the cloud are really important for us.
-
-- Do not use public resources unless you really really need. Reading the documentation ensures that security features are configured and configured correctly. maximizing protection against threats is important for us. Alerting is most important in the most important thing in the cloud.
-
-- Do not isolate teams because everyone needs the security, marketing needs of security. Each team brings unique skills and perspectives to the table. Dive ongoing security enhancements and updates with your team. Always think like what if scenarios.
-
-- So that's it for my session. Again, this is a recording session, so I cannot get questions. If you want to connect me, you can search from the LinkedIn. You can follow me from here. Thank you for joining me today and see you soon.
-
 ## How to cite this talk
 
 Sena Yakut, "Securing the Sky: Strategies for Protecting Against Cloud Hacking", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Sena_Yakut_securing_sky_cloud

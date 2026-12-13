@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=dmuKqOI_nw8
 
 Uncover the fundamentals of Advanced Driver Assistance Systems (ADAS), the different functions of ADAS and Autonomous Driving, Dive Deep into their revolutionary impact on road safety and transportation. Key takeaways include understanding the core components of ADAS, the evolution towards autonomous vehicles, and the advances of this transformative technology.
 
-## Key takeaways
-
-- Think of adas as your car's superpower, which enhances safety and makes driving lot easier. We'll explore the key components that power these technologies and how we are steering towards fully autonomous vehicles. Beyond this tech talk, it's all about making our roads safer and transportation more efficient.
-
--  ADAS stands for advanced driver assistance systems. It's a suite of technologies designed to enhance vehicle safety and driving experience. From collision avoidance systems to adaptive cruise control, ADAS represents a digital copilot seamlessly integrating technology with driving.
-
-- Most important for ADAs and Ad which is the computing for machine learning and inferencing offload. Today we see socs that reach something beyond 100 kd mips. The market is responding rapidly and aggressively to the increase in the capabilities for ADas and Ad.
-
--  cutting edge chipsets like this play a pivotal role in meeting the computational demands. Their optimized designs support tasks such as sensor fusion, real time perception, and decision making. These chipsets collectively address the intricate needs of adas and autonomous driving.
-
-- The software elements can be broadly classified into, like fusion, perception, planning, middleware, and components for safety. These elements collectively form the robust software backbone for adAs. We need to ensure that these ADAS software components adhere to rigorous safety standards.
-
-- There are five levels of autonomy, from l zero to l five. Each representing a distinct step towards vehicles that can navigate the roads without human intervention. The combined influence of ADAs and AD marks a revolutionary shift in the future of transportation.
-
 ## How to cite this talk
 
 Rajesh Reddy, "Introduction to ADAS and Autonomous Driving", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Rajesh_Reddy_computing_software_vehicles

@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=uqZ10obNqDo
 
 Did you know that Kubernetes is one of the most complex pieces of machinery that’s used in the modern day? Its distributed nature makes it even more challenging to understand. What if we told you that you encounter such a complex piece of machinery daily? This machinery is a country
 
-## Key takeaways
-
-- We will be understanding the architecture of Kubernetes in respect of an analogy of a country. Recently I've also gotten into fitness and health, so if you want to chat about that or just tech in general, feel free to hit me up on Twitter.
-
-- Kubernetes is the de facto container orchestration solution. It's also a really great distributed system. You can use it using multiple computers. But it's also very complicated and it's easy to get wrong.
-
-- We can't build a country without a land, right? Then we need some authority who will actually govern all the actions that is being taken place in the country. And we need homes so that those people can stay. All of this requires a communication set up.
-
-- The Kube API server is your entry point to a Kubernetes cluster. The components that pretty much govern the entire cluster. Each one of these nodes is a dedicated server or a dedicated computer within itself. And the containers are consistent like it's inside a pod.
-
-- The job of building all these pods and running the containers is handled by a component called the Kubernetes. The Kube proxy essentially handles all your networking related activities within the cluster. If you want to learn more about kubernetes then we've made a GitHub repository with a couple of resources.
-
 ## How to cite this talk
 
 Siddhant Khisty and Aakansha Priya, "Kube-Nation: Exploring the Land of Kubernetes", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Siddhant_Khisty_Aakansha_Priya_kubenation_exploring_k8s

@@ -8,22 +8,6 @@ Video: https://www.youtube.com/watch?v=Zmj9xbY2OSY
 
 Do you know what your lambda is doing? How long it is connecting to DynamoDB, for example? No? Do not wait, join me and learn how to make these information visible!
 
-## Key takeaways
-
-- We will talk about observability for serverless. How good is your monitoring? Are you happy with it? Do you know how to improve it? That's the questions we need to answer, right?
-
-- Pawel Piwosz is DevOps Institute ambassador, AWS community builder and CD foundation ambassador. Says we have less and less places where we can observe and understand what our system is doing. This is the problem which came with agile in his opinion.
-
-- Decoupling of the system microservices, serverless, is bringing more and more complexity, at least in the communications pattern, right? We need to think not only about the communication between the components themselves, but also between the teams. To have full structure log, we need to go into observability.
-
-- Three elements of observability: logs, traces and metrics. They need to be consistent throughout the whole system. They should be constructed again for automated systems and collected consistently. And very important element, they need tobe relevant for the business.
-
--  context is a clue, right? It's the heart of everything. I built something, what I called very creatively, meal. Meal contains four elements, not free, like observability logs, events, metrics, and also actions. And these action can be automated.
-
-- Using x ray, we can see what is the impact of cold start on each invocation. We can measure cold start with lambda insights. We go into our API stage logs, tracing, and enable x ray tracing. We see how many invocations suffer from cold start.
-
-- Open source project from AWS, which is very close to the open telemetry. It is ready for Python, typescript, Java and Net. Best use of it is using AWS Lambda power tools. Who is monitor your monitoring server is a quote from DevOps Borat.
-
 ## How to cite this talk
 
 Pawel Piwosz, "Use the Observability, Luke!", Conf42 Observability 2023, June 8 2023. https://www.conf42.com/Observability_2023_Pawel_Piwosz_use_the_observability__luke

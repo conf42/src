@@ -12,22 +12,6 @@ In this session we are going to focus on protecting stateful workloads in your c
 
 If we have time, we can also touch on the ability to add this to your continuous deployment process to ensure that your data service is also protected before any code change.
 
-## Key takeaways
-
-- Michael Cade is a senior global technologist at Kasten by Veeam. He focuses on data management around kubernetes. He wants to debunk some of those myths as we go through some of this. Any questions, please let me know either in the chat function or find me on social media.
-
-- Data is the new lifeblood of everything that we're doing. Regardless of where your workload resides, data is probably the most important thing. None of these platforms have gone away. We still have the requirement for physical systems, for virtualization, for cloud and containers.
-
-- Kubernetes is focusing on that storing and protecting your data via backup and restore. Another key area is disaster recovery. How can we move that data wherever we want?
-
-- The first demo uses a three node cluster with a web application and a database. The next demo will talk about data outside of the Kubernetes cluster that still needs to be protected. In my opinion, you're going to want to be able to capture that whole application.
-
--  Kubernetes leveraging persistent Persistent Persistent volumes. Can bring Pacman, that whole application in a consists fashion over into my EKS cluster with all of the transformation that I need to get it over there. Can also transform what that looks like.
-
-- Using config maps and secrets, we can marry up the Kubernetes cluster with RDS. This gives our node JS application access to that database. We can then use that data to recover from like we saw in the previous demo. There's a freedom of choice when it comes to where you want to run your workload.
-
-- I think another misconception is around that stateful workloads within Kubernetes are the only ones that need to be protected. Many of the different applications that you maybe consider to be a stateless workload still have some sort of data that you would still like to retain. And finally how to get hands on with casting k ten.
-
 ## How to cite this talk
 
 Michael Cade, "It's all about the Data", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Michael_Cade_all_about_the_data

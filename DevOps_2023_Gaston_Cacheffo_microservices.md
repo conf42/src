@@ -8,26 +8,6 @@ Video: https://www.youtube.com/watch?v=cZCbfHBqzlQ
 
 How to plan your CICD automation, what inputs, triggers and configuration practices to consider. Avoid falling into high complex operability scenarios where deployment involves excessive planification. A quick start and help guide for your application delivery planification.
 
-## Key takeaways
-
-- Gaston Cacheffo is a tech manager at Globant. Globant is a digitally native company. In this presentation we will introduce the concepts of microservices and DevOps. We will discuss about its challenges and how to get the most from them.
-
-- What are microservices and why use them? What is DevOps and its relation? What are the challenges? Where to start or CI CD planification? What to consider and where to go?
-
-- DevOps is a set of practices that combine software development and it operations. It aims to shorten the system development lifecycle and provides continuous delivery with high software quality. Your team will have to deal with the microservices the more components in your architecture.
-
-- From a cultural perspective everyone have to embrace DevOps, mostly in multi repository. Retro compatibility is a must, a way to code your change. Next quality assurance the main challenge with this is constant validation. You will need your QA team and tools available on demand.
-
--  branch strategy the base for automation something that you have to consent with your team lightweight microservices remove from microservices whatever role you can. Centralize CICD strategy tips to automate your software delivery lifecycle configuration. Feature flux possible the same grail with Microsoft.
-
-- The more branches, the more automation complexity or worst and extremely amount of dedication for getting your changes ongoing. Use git tags for versioning. Build validation is a key feature you have to look into. Finally, version your APIs.
-
-- Keep your microservices as the word suggest, remove whatever role you have the ability to centralize authentication and app roles. Getting an external IDP, which nowadays isn't costly at all. Automate as much as possible. Avoid duplication for governance of distributed architecture.
-
-- Distinguish between business detailed features validations over the need for code changes validation. Don't mix your roles during QA and UAT QA as near to developers and test automated as possible. Insert business traces into software like APM for executive business dashboards.
-
-- I want to again give the thanks to Luis for his collaboration. I also want to thanks conf fourty two and globant for this invitation and finally to all of you for attending. Hope this will help in some way to make your DevOps life easier.
-
 ## How to cite this talk
 
 Gaston Cacheffo, "Microservices from a DevOps perspective", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Gaston_Cacheffo_microservices

@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=kmaaeJSuhHQ
 
 Webhook help improves applications' communication with third-party services but it is one of the most challenging services to build. Using Go one can create lightweight, secure, and scalable webhooks but how? In this talk, I discuss how to secure and build scalable webhooks with Go
 
-## Key takeaways
-
-- Marvin Collins: Webhooks was coined by Jeff Lintney back in 2007. We use webbooks to eliminate the polling process. When using webhooks, you can help conserve resources for client application. Security concerns and security approaches and webhook scalability.
-
-- Making webhook secure is different from the normal web application security. Webhooks is a URL which is accessible on the Internet. Without such verification, an attacker can fake a request again and send that to that URL. At what point do we start securing our webhook?
-
-- The next web book security method is verification of token. This simply means there's a secret token that is shared between the client and the provider. Ash based message authentication code is one of the most popular. Another method is just whitelisting IP on both servers for client or provider.
-
-- The best way to use ash based authentication code with a timestamp. The data that is being shared should be dataless. Webhooks do not require continuous polling for data. But at some point we need to make our business more effective, like more scalable.
-
-- The number one rule of thumbs when dealing with the book security is authenticate. Number two is encrypt all data, okay, provide less data. Perform logging and tracing for webbooks. Provide documentation to help developers implement your webhooks.
-
 ## How to cite this talk
 
 Marvin Collins Hosea, "Art of building secure and scalable Webhooks", Conf42 Golang 2023, April 20 2023. https://www.conf42.com/Golang_2023_Marvin_Collins_Hosea_building_secure_scalable_webhooks

@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=u8AaNr4HKWk
 
 Are you an avid cloud user, and are now contemplating Kubernetes for your project? Did you already start to play with clusters, controllers, pods and anything K8s? In both cases, stop what you are doing right now, and let me help you in your  container orchestration journey by introducing you to GitOps. I know, I know… you barely jumped the DevOps wagon, and there is already this new kid in town. Worry not my friend, because this talk will set you on the path to success for implementing Continuous Deployment (CD) for cloud native applications. You’ll learn what the hell is GitOps, and how it will help you better collaborate with your team, deploy & iterate faster within a more secure environment, while saving some costs on the road. In the end, you’ll leave with concrete steps to implement best practices to get shit done, the GitOps way!
 
-## Key takeaways
-
--  Frederic Harper is a principal developer advocate at Cube first. He will talk to you about getting stuff done the GitHub's way. When you watch the video, please feel free to ping me on Twitter.
-
-- Gitops really help you to manage cloud native systems with Kubernetes. Now we think about infrastructure as code. We're splitting the CI and CD pipeline. Instead of having the git repository that push things, the CD part will grab information, and it becomes your source of truth.
-
--  Cube uses a GitHub repository structure that we're using at Cube. It's the source of truth of my Kubernetes cluster right now. And we manage different secrets using Ashicorp vault that are all connected together to the application. I'm going to share a little more about the pros and cons of using that method.
-
-- The GitHubs principle is that everything should be in the git repository. Software agents automatically pull the desired state declaration from the source. From my point of view it really brings greater collaboration, auditability and simplification of access control. There's some, maybe not costs, but you may see some part of it that may not be as beneficial.
-
-- Argo CD is a tool that helps you manage your Githubs and your CD pipeline. The demo shows how it works on a local clusters on key 3d right now. The applications would be exactly here. But flappy is being out of sync. But after a couple of seconds everything should be good.
-
-- The open GitHubs slash project is a good place to start to learn more about the GitHubs principle. We have an open source product that is free. You can also, if you don't want to go on the cloud right now, pay for resources to learn about Githubs.
-
 ## How to cite this talk
 
 Frederic Harper, "Git Sh*t Done, the GitOps Way", Conf42 Kube Native 2023, September 28 2023. https://www.conf42.com/Kube_Native_2023_Frederic_Harper_git_sht_done

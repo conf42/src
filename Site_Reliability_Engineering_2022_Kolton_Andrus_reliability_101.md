@@ -12,18 +12,6 @@ Imagine a world where outages are a myth. Where a failure occurs, but there is n
 
 In this 101 talk, I will share the basics every team should know to start their reliability journey off on the right foot.
 
-## Key takeaways
-
-- Kolton Andrus is CTO of a chaos engineering company, name Gremlin. He worked at Amazon and Netflix, where he was responsible for ensuring reliability. He says the key to building reliable systems is to expect failure and keep it simple.
-
-- In the cloud, hosts can fail, and we have to be able to handle that contingency. Every time we add a new dependency to our service, is a great opportunity to ask ourselves, is this a critical dependency? Can I gracefully degrade? Do I really need it?
-
-- There's more than just the services we rely on when it comes to the dependencies. Do we know what we rely upon? The second piece is knowing what's critical. In many cases, this is often a bit of a guess. This is a great place where failure testing comes into play.
-
-- James Hamilton: If we're unwilling to do testing and to validate our recovery mechanisms, then likely those recovery mechanisms won't work when needed. We have to debug, diagnose and fix at the same time. We want to make sure they work and have confidence in them.
-
-- Go hit redundancy. Graduate to being able to lose a zone or a data center. Turn your disaster recovery plan from an academic paper exercise into a real live exercise. Lastly, and not to be understated, we need to be able to train our teams.
-
 ## How to cite this talk
 
 Kolton Andrus, "Reliability 101", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Kolton_Andrus_reliability_101

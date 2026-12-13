@@ -8,24 +8,6 @@ Video: https://www.youtube.com/watch?v=N85lZ5GwEDg
 
 Harness AI/ML to revolutionize observability and threat detection in DevOps environments. Explore intelligent anomaly detection, automated root cause analysis, threat modeling, and vulnerability management. Gain insights into integrating AI/ML into DevOps for secure, observable software delivery.
 
-## Key takeaways
-
-- Prateek Dhantra Day is an active researcher in the field of DevOps, artificial intelligence, machine learning and security. Today he will discuss the important topic of forging secure and observable DevOps using AI ML.
-
-- As the system scale and it becomes more distributed, the traditional DevOps practices are being stretched to their limits. This is where the power of artificial intelligence and machine learning comes into picture. By harnessing this AI ML, we can elevate our observability and threat detection capabilities.
-
-- In today's DevOps world, we are generating lot of data in terms of logs, matrices, traces from the countless services. Machine learning models can identify these patterns and go correlations that human analysts would miss. Imagine quickly pinpointing this database. That's the power of AI driven observability.
-
-- In DevOps, speed cannot come at the cost of safety. Machine learning becomes a DevOps security multiplier. Another game changer is AI driven threat modeling. In this world of continuous deployment, your attack surface is always changing.
-
--  genetic algorithm inspired by the natural selection which are the powerful tool for the optimizing problem. This genetic algorithm truly shine in the optimizing our vulnerability detection tools. Results show a 30% reduction in false positive and a 25% improvement in detecting the noble vulnerabilities compared to old solutions.
-
-- The future is intelligent monitoring, where AI doesn't just watch, but understand and act. This engine uses the deep learning techniques to understand the narrative of your system operations. It also uses the gen AI, just like GPT-3 to create the responses.
-
-- As we embrace like AI in the DevOps, we must navigate challenges thoroughly. Like ML models are only as good as their training data. biased or incomplete data set can lead to missed threats or false positive. ethical consideration also loom large here.
-
-- The fusion of AI ML with the DevOps is not just promising, it's becoming essential. There are some challenges that we need to navigate like data quality, model interpretability and ethical use. But potential rewards are immense.
-
 ## How to cite this talk
 
 Pratik Thantharate, "Forging a Secure and Observable DevOps Frontier with AI/ML", Conf42 Observability 2024, June 13 2024. https://www.conf42.com/Observability_2024_Pratik_Thantharate_secure_observable_devops

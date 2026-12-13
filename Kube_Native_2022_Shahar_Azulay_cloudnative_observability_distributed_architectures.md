@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=YofLXDGn2KI
 
 Gaining affordable, in-depth insights is always the first observability task of engineering teams. When you take a conventional, monolith-friendly monitoring architecture and try to graft it onto a distributed, cloud-native app problems arise - you can no longer have both.Centralized architectures, where raw data is being trucked all the way to the observability provider before being digested for insights (such as metrics), have started to weigh heavy on their teams - usually by way of immense burdening costs. Suddenly to get the desired logs, metrics and traces, teams had loads more data to collect, since a monolithic single app now gave way to a complex array of microservices. A new breed of observability architectures are out there and it’s time we all get acquainted. These architectures collect and digest raw data in a distributed manner, where the data actually lies. They break the link between the data volume monitored and the volume of data being sent, handled, and stored to support in-depth monitoring insights - reducing costs, network usage and irrelevant data collection. We’ll delve into a real life  implementation of such an approach, showing how it can redefine modern observability today, and allow sustainable scale in the future.
 
-## Key takeaways
-
-- Application monitoring, or APM, is clearly under adopted with only 22% of the population actually using an APM solution of some kind. Shakar: APms don't scale well with modern architectures. Monitoring so much data basically turns cost to be unbearable.
-
--  centralized architectures is being replaced today by something which we call edge observability. The weight of the decision making is being moved from these observability vendor side to the actual agent or SDK, running at the edge. And that's the future as we see it.
-
-- EVPF is a technology that's basically a revolutionary technology. It allows you to run complex business logs inside the Linux kernel. It's a very interesting technology for many different use cases, from networking to security, to monitoring and observability.
-
-- This may sound like theory of trying to take the centralized approach into the edge observability approach. But this is current reality and this is the current reality of ground cover. The industry is definitely shifting from one approach to a completely new modern approach. We would love to answer any questions or keep talking about it in different discussions.
-
 ## How to cite this talk
 
 Shahar Azulay, "Cloud-Native Observability at Scale: Why Distributed Architectures are Here to Stay", Conf42 Kube Native 2022, October 20 2022. https://www.conf42.com/Kube_Native_2022_Shahar_Azulay_cloudnative_observability_distributed_architectures

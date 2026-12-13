@@ -11,18 +11,6 @@ One way this is manifested through the notion of self-healing systems, that is, 
 
 Through the use of intelligent error monitoring and feature flags, we can start to see applications that can do just that.
 
-## Key takeaways
-
-- Nick Hodges is the developer advocate at Rollbar. He talks about building self healing systems. Rollobar's mission is to help developers build software quickly and painlessly. Our values are honesty, transparency, pragmatism, and dependability.
-
-- Self healing systems is the idea that a system can recognize that it's not working right and fix itself without any internal, I'm sorry, external assistance. With SaaS software, you have control over the entire application. The requirements for a system to be self healing are three.
-
-- For a self healing system to work, it needs the ability to deploy to a cattle based system. The ability to accurately track and report errors is critical to self healing systems. Finally, you need to be able to predict a future and take actions based upon your knowledge of the future.
-
--  errors are everywhere. They occur in every application. Sometimes they're a problem, sometimes they're not a big deal. A better metaphor for a self healing system is the notion of a circuit breaker. This allows you to respond quickly and algorithmically to the particular problem.
-
-- Rollbar allows you to track errors by grouping them and seeing them as they occur in very specific patterns. Instead of limiting change, we fix the bugs that matter the most first, and achieve fast iterations with automated releases. This is the method and the means by which automated systems are possible.
-
 ## How to cite this talk
 
 Nick Hodges, "Self Healing Systems", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_Nick_Hodges_self_healing_systems

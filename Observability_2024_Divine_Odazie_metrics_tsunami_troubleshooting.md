@@ -8,24 +8,6 @@ Video: https://www.youtube.com/watch?v=SeH45vvAAfY
 
 We've all been there: drowning in a sea of database metrics, struggling to find a needle in the haystack during an investigation. This talk breaks free from the "more data, more graphs" mentality. We'll explore how to move from information overload to actionable insights in database troubleshooting.
 
-## Key takeaways
-
-- Divine Odaz eight: How you can go from metric tsunami to actionable insights to simplify your database troubleshooting. He talks about the limitations of legacy database monitoring tools. And then we'll talk about how you can simplify troubleshooting with cluster control.
-
--  Cluster control empowers organizations to standardize the full life cycle operations of their databases. Features include holistic dashboards, performance monitoring, operational reports for detection, query node balancer monitoring and activity center.
-
-- Reports can also be shared, it can be emailed. And all this gives you that assurance that your database is well performing. With less cognitive load, with less manual intervention. And you get better customer satisfaction and also developer satisfaction, the developer productivity.
-
-- Closer control can help you observe your cluster and simplify database troubleshooting. From the onset you get a full single pane of gas overview of all your clusters. Other dashboards give you a complete overview of your closet.
-
-- And make changes. So now I see, okay, this is a variable with threshold one in 90. So I can change this to okay, let's say two unless compile and run and see what happens. You can edit stuff from your needs, right?
-
-- So in order for us to get an alarm, let's simulate a long running query. You get a full overview on like what actually happened. And recommendation is to tune the query. Now let me show you how cursor control handles for detection.
-
-- Closing module can help you simplify database troubleshooting and see what's happening in your cluster in real time. Can also perform actions immediately and how for you to have a well performing and highly available database.
-
-- Two case studies for organizations that use cluster control specifically. They adapted cluster control majorly for like observability and monitoring. If you're looking to like adopt us to control, you can easily reach out to me.
-
 ## How to cite this talk
 
 Divine Odazie, "From Metrics Tsunami to Actionable Insights: Simplifying Database Troubleshooting", Conf42 Observability 2024, June 13 2024. https://www.conf42.com/Observability_2024_Divine_Odazie_metrics_tsunami_troubleshooting

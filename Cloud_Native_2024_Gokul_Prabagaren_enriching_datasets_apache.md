@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=3FzZGpZyZCc
 
 Spark is known for its in-memory computation. But in-memory computation, particularly inner-join on large datasets, causes issues with backtracing on how data got filtered out in each stage. This talk highlights lessons learned from production and how we pivoted towards one over the other.
 
-## Key takeaways
-
-- Capital loan is the first US bank to exit out of legacy on premise data centers to go all in cloud. Capital loan also contribute really into open source projects. The company stays true to its mission of change banking for good.
-
-- First we are going to really see the loyalty use causes in capital. Then we will go through a databased approach for the same which enables us to compare two different approaches. Finally we will conclude and leave some time for the Q A.
-
-- Capitalone is a pioneer in credit card and this platform is the one which pretty much any of our credit card products gets processed through. This is the platform built on top of Apache Spark which processes millions of transactions. And this is our brewing ground for comparing these two design patterns in Apache Spark.
-
--  filtering the data approach is done using Spark's inner join. What happens is the non matching ones naturally get filtered out at each stage and only the ones which are eligible or which are matching is what really makes it to the end. When we put this in production, there has been some challenges we really faced.
-
-- Hope you all had some details about me. I'm a capital engineering manager. As Apache Spark I regularly give presentations based on big data NoSQL. Hope you all have great conference.
-
 ## How to cite this talk
 
 Gokul Prabagaren, "Enriching the data vs Filtering in Spark", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Gokul_Prabagaren_enriching_datasets_apache

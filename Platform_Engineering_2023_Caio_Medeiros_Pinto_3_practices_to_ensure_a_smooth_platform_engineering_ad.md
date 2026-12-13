@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=9AsrE_iAO7U
 
 Increase your chances of success with just 3 proven practices that will help you meet the current challenges behind building and adopting a Platform team.
 
-## Key takeaways
-
-- I have prepared today for you a talk about three practices that will ensure the success behind platform engineering adoption. All the things I will talk for you today will be based on my experience. If you have questions or doubts, just reach me out in the LinkedIn or you can write me an email if you want.
-
--  platform engineering is a discipline of designing and building toolchains and workflows. It aims to enable self services capabilities for software engineering organizations in the cloud native era. Why companies are looking for platform engineering first of all is the standardization and control. Where are the challenges behind platform engineering adoption?
-
--  Platform engineering is something for medium and big companies, it's not for small companies. The main challenges are lack of time and ways of working and thinking. Adoption is the second possibility of failure. How to keep people aware, keep people motivated is another problem.
-
-- The customer centric leadership. The other practice is form champions. Form experts by tool and delegate to them that they should lead that specific tool. Use metrics to measure how teams are using platforms. This will reinforce a community focused approach.
-
 ## How to cite this talk
 
 Caio Medeiros Pinto, "3 Practices to ensure a smooth Platform Engineering adoption", Conf42 Platform Engineering 2023, September 7 2023. https://www.conf42.com/Platform_Engineering_2023_Caio_Medeiros_Pinto_3_practices_to_ensure_a_smooth_platform_engineering_ad

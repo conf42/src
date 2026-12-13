@@ -10,16 +10,6 @@ Everyone wants to use observability because it can reduce time between a problem
 
 In this talk, Narmatha will share her experiences in instilling Observability best practices with engineers who use best utilize observability in applications versus engineers that think they do. She will cover why actionable failures are a good thing in system design, how to best define Service Level Agreements and Objectives (SLAs, SLOs), and where monitoring fits into the process. This talk is best suited for intermediate practitioners who want to improve their chaos testing by improving their observability practices.
 
-## Key takeaways
-
-- Narmatha Balasundram is a software engineering manager with a commercial software engineering team at Microsoft. In today's talk, we will see how to increase confidence as you're doing your chaos testing. Having good observability can help take the chaos out of the chaos testing, he says.
-
--  chaos testing is about deviating what the normal looks like. For an SRE engineer coming in, what are the key metrics that they should be aware of? Creating a dashboard for that particular stakeholder or for the SRE teams makes much more sense than just throwing everything into a combined dashboard.
-
-- Slas are service level agreements between two parties about what the services are going to be. Error budget is the maximum amount of time that a technical system can fail. It identifies before the chaos testing even starts. Monitoring and alerts are a great place to get an overall view of how the system is doing.
-
-- As we wrap this up, here are a few closing thoughts with observability. Always have distributed logs that have information correlated with each other. And secondly, iterate instrumentation. As long as we do these as an iterative process, we learn stuff.
-
 ## How to cite this talk
 
 Narmatha Bala, "Confidence in Chaos - How properly applied observability practices can take the ‘chaos’ out of chaos testing", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_Narmatha_Bala_observability_confidence_observability_practices

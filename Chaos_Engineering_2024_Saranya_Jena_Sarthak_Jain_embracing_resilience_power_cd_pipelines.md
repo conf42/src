@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=E7olMKjETFY
 
 Unlock resilience in your CD pipeline! Join our talk on Chaos Engineering—proactively injecting controlled failures to fortify systems, identify vulnerabilities, and foster a culture of continuous resilience. Elevate your software delivery game with chaos.
 
-## Key takeaways
-
-- Come to the session on unleashing the power of chaos engineering in CD pipelines. Sarthak and Saranya are senior software developers at harness. Sarania will show a demo on what are the strategies that we follow. I hope the agenda is interesting enough to keep you with us till the end.
-
-- Chaos engineering involves intentionally injecting controlled disruptions into the systems. This process allows teams to identify weakness and vulnerabilities before the system reaches the production environment. Adding Ko step in the CD pipeline ensures continuous validation of your system's resilience and reliability.
-
-- Saranya: I'm going to explain how we can add chaos as pipelines as a step in. This is an online booty cat shopping application which has a microservice based architecture. For the demo purpose, I have just added sleep of ten minutes, 10 seconds. You can add your own commands as per your own requirements.
-
--  booty cat cpu hog experiment puts a load on cpu in the target cluster where the application is deployed. This is the expected resilience course. What is the minimum resilience code that we expect the application to have. After multiple runs, we can improvise based on like after multiple runs.
-
-- We have this cure step, but where is the rollback step? That means what strategy to adopt when this particular step fails. Here also you have other options like mark as access, retry and all other things. You can also add other steps in parallel or in serial.
-
-- Kyostep can be easily done with natively using the harness kiosk and harness CD pipelines. Instead of manual intervention, it can also be triggered using the webhooks. And I hope we have convinced you enough to add one more chaos step into your pipelines and ensure the continuous resilience of your application.
-
 ## How to cite this talk
 
 Saranya Jena and Sarthak Jain, "Embracing Resilience: Unleashing the Power of Chaos Engineering in CD Pipelines", Conf42 Chaos Engineering 2024, February 15 2024. https://www.conf42.com/Chaos_Engineering_2024_Saranya_Jena_Sarthak_Jain_embracing_resilience_power_cd_pipelines

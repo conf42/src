@@ -10,32 +10,6 @@ Not too long ago, a reactive variant of the JDBC API was released, known as Reac
  
 In this session, we’ll briefly go over the fundamentals that make R2DBC so powerful. Then we'll take a pragmatic look at the recently released R2DBC driver from MariaDB to shed some light on how you can take advantage of crucial concepts, like event-driven behavior and back pressure, that enable fully-reactive, non-blocking interactions with relational databases.
 
-## Key takeaways
-
-- Session on building applications with r two DBC. New fullyreactive database connectivity specification used to connect with relational databases in a fully reactive manner. If you have any questions or maybe just some input on the session itself, please feel free to reach out to me.
-
-- Now let's dive into reactive programming with relational databases, specifically relational databases. What does that mean? As you increase memory usage, you can have other side effects like decreasing throughput. This is where reactive programming methodologies or thinking reactively has really stepped in to help alleviate some of these problems.
-
-- As we talk about reactive development and reactive solutions with relational data sources. We've got a declarative programming paradigm concerned with data streams in the propagation of change. What we're keying into is how we can use data streams combined with declaratives programming to really help with the propagation or the spread ofchange.
-
-- What is a data stream? We know that it has to start at some point. But what becomes more interesting is what we're sending. Data gets sent along this stream, and ultimately, it can run one of two paths. We can use all of these parts to create standards that really help us with reactive development.
-
-- Back in 2013, a group of individuals from places like Netflix and Pivotal and Lightbend got together and created a specification. Called reactive streams, it allows you to take advantage of the anatomy of a data stream. The specification is in the specification to be able to use across a variety of different libraries.
-
-- R two DBC stands for reactive relational databases, connectivity. The goals and design principles of this specification are pretty simple and straightforward. One of the goals for the specification of RDBC to be completely open. If you want to contribute to RTDBC, please do that.
-
-- The R two DBC SPI comes with two levels of compliance. URL parsing is one of the first things on that list. The idea really was to take the advantage of hindsight within RDBC and kind of strip down or simplify things as possible.
-
-- R two DBC is really just a collection of mostly interfaces. It's mostly interfaces that have to be implemented from a driver. Like fullyreactive streams, it is used directly.
-
-- The R two DBC specification provides a very broad standardized approach for running reactive interactions with the underlying database. How can I specifically dive in and start to take advantage of RTwo DBC for the relational databases that I'm using?
-
-- A demonstration of how to use r two DBC within a Java application. Using an integrated development environment known as visual Studio code. The application is going to be run inside of a single file. We're using asynchronous data streams because we're using it.
-
-- Using spring data RDBC, we really want to take advantage of the idea of repository. A repository allows us to communicate in a very simple way to a repository of information underneath. This information is actually going to be tied directly to our task table.
-
--  RDBC IO is now a part of the. reactive foundation of the R two DBC. It's expected to be completely. implemented in GA or one year. If you'd like to check out the code for mariadb. com's implementation, please go and check out more examples.
-
 ## How to cite this talk
 
 Rob Hedgpeth, "Getting Reactive with Relational Databases and R2DBC", Conf42 Enterprise Software 2021, March 25 2021. https://www.conf42.com/Enterprise_Software_2021_Rob_Hedgpeth_relational_databases_r2dbc

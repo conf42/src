@@ -8,30 +8,6 @@ Video: https://www.youtube.com/watch?v=KcEDAMHvpis
 
 Are you new to the JVM? Did you just run your Java programs but never cared what the JVM does with your code under the hood? Want to learn about JVM internals, how to (not) write a Java benchmark test or are you simply curious about JVM performance? Then this talk is for you!
 
-## Key takeaways
-
-- Frank Kriegl will talk about benchmarking the warmer performance of hotspot VM, crawl VM and OpenJ nine. The goal of the talk is to motivate you to start with java micro benchmarking on your own.
-
-- Warmup is defined as the number of iterations the JVM needs to increase the speed of method execution between the first and the nth invocation. There is a difference and what it looks like between JIt compilers and Aot compilers, and the code they produce.
-
-- The Java heap is separated into several parts. Young generation consists of Eden space and two survivor spaces. There are seven garbage collection algorithms. garbage collection can have unwanted side effects in performance testing. Luckily, there's the Java enhancement proposal 318, a no op garbage collector.
-
-- Next, it's about JIT versus Aot compilation. Java code is pre compiled to Java bytecode, which will then be run on any JVM. Head of time compiler will just directly compile all the bytecode to machine code when JVM starts up. For the jig compiler since JDK eight, there are five levels of compilation.
-
-- Writing a good benchmark is not easy. There are conceptual flaws when designing a micro benchmark. But there is JMH to the rescue, so these flaws can mostly be avoided. I tried several different approaches to write some good benchmark tests.
-
-- JMH uses a configuration of 5gb of heap and also provided the flag heap dump on out of memory error. Last line, I specify the number of iterations, which is 21,000 per fork. I run 20 forks and the timeout is just set to 360 minutes.
-
-- Both GraalVM and hotspot have this sudden decline at around 100 executions where the execution time significantly drops. The scatter shade is tightly following the median curve and also narrowing over time. If you have any guess what this bump is about, please let me know.
-
-- There are spikes in the execution time for single iterations of openj nine. I thought maybe these spikes could be cared by the missing pretouch option, which is not available in open gen nine for Linux. But in my test setup, fetching actual memory from the operating system had only minor or even no effect on the measurement series.
-
-- Opengen nine, hotspot and GraalVM, all in JIT compiler mode. One interesting thing to observe is the amount of time it takes to speed up the method execution from five milliseconds to 0.5 milliseconds. Why is the warm up as it is, and what's causing it?
-
-- The benchmark measurements were done for JDK version eleven for all the mentioned jvms. Opengenine's benefit is definitely its Aot mode. Many other JVM also deserve to be benchmarked on warmup performance.
-
-- It was the first talk I ever held in public. You can find many more details on my blog post about that topic. If you have any questions about my measurements, my talk, my learnings, or want to discuss something, just send me an email.
-
 ## How to cite this talk
 
 Frank Kriegl, "Benchmarking the Warm-Up Performance of HotSpot VM, GraalVM and OpenJ9 -- A Learner's Journey", Conf42 Enterprise Software 2021, March 25 2021. https://www.conf42.com/Enterprise_Software_2021_Frank_Kriegl_hotspot_vm_graalvm_openj9

@@ -10,30 +10,6 @@ Incidents are the pits. They're frequently unexpected and many of us scramble to
 
 Today I'll be talking about how to do just that - by adding formalized structure to your process.
 
-## Key takeaways
-
-- You can enable your DevOps for reliability with chaos native. Create your free account at Chaos native. Litmus cloud everyone. I hope you're having a great conference.
-
-- An incident is any unplanned disruption or event that requires immediate attention or action. The main goal of incidents response is to replace chaos with calm. Even with disorganized response, you'll likely still find a solution. Automation is also very important.
-
-- The incident command system was developed as part of wildfire response in southern California. In 2004, the National Incident Management system, or NIMS, was established by FEMA and is now the standard for all emergency management by public agencies in the United States.
-
-- When defining incidents, it's important to codify what constitutes a major incident similar to an incident. It needs to be defined in a way that can be used across teams in your organization. You might want to have a metric or two that you tie to that.
-
-- Timing is a surprise, so there's little to no warning and that the time of the response matters. It also requires mobilizing a team of the correct responders to resolve. Anyone needs to be able to trigger an incident at any time. We need to switch from peacetime to wartime.
-
-- The lifecycle of an incident or its steps are you have triage, mobilize, resolve, and prevent. In order for these steps to happen relatively smoothly, you want to make sure you have some roles defined.
-
-- The incident commander is basically running the incident. The deputy might help with other tasks like liaisons, or the scribe. And then there are all the subject matter experts. These are the people with the relevant expertise for whatever the latency, outage, breach is.
-
-- A typical sequence of events is something is triggered either by monitoring or by human that goes to a subject matter expert. The role scale down. Maybe your incident commander and other roles can be rolled up in a way that's relatively effective. If you notice that a pairing isn't working, don't keep using it.
-
-- The incident commander role ensures the incident response is calm and organized because they're making the calls. Incident commander also makes sure to assign tasks to a specific person. Making a wrong decision in this situation is better than making no decision.
-
-- Some tips before new incident commanders introduce yourself on the call with your name. Avoid acronyms because you don't know what different type teams are doing. Speak slowly and with purpose on the calls. Kick people off if they're being disruptive. In summary, for the incidents commander, everyone is focused.
-
-- How do I prepare to manage incident response team? Step one, ensure explicit processes and expectations exist. Step two, practice running a major incident as a team. Don't neglect the post mortem when things are fresh.
-
 ## How to cite this talk
 
 Quintessence Anx, "Don't Panic! Effective Incident Response", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Quintessence_Anx_dont_panic_effective_incident_response

@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=D2x5pJLiv14
 
 By leveraging Python+rosbridge and VueJS+Three.js, it becomes straightforward to create a ROS-based Digital Twins system. Through the integration of WebRTC and IP cameras, this system allows the operation and training of physical robotic arms on a cloud-based webpage, with Dockerization deployment.
 
-## Key takeaways
-
-- Ivan: I will introduce the topic implementing a virtual physical environment system based on rust using Python and threejs days Twins was created from my previous company Paia focusing on educational system. Here are tools and skills we use in our project.
-
-- Three JS is useful APIs and developed by the Webgro specification. We use Figma tool to design our markup. It's really helpful to use generative artificial intelligence. After many steps of the kind of prompt message by generated AI, you get this kind of markup with cyberpunk style.
-
-- So let's see how we put a scene here in our virtual environment. How far the camera can see is decide by the two clear plans here. Only between the near clear plan and far clear plan objects here we can see and display on our web page. How we achieve the synchronization of virtual and physical.
-
-- Open source tool is open source and already someone create docker files. We can easy to start this service by WebRTC streamer this GitHub project. In production our main system digital twins and also the web artist tumor API server all deployed on cloud simultaneously.
-
-- ROS cluster connect virtual and physical environment through Rosebridge library. We use Python language connected with c sharp language to control the physical robotic arm. In the end we use DevOps skills to containerize our applications to make them easy deploy.
-
 ## How to cite this talk
 
 Ivan Chiou, "Implementing a Virtual-Physical Environment Manipulation System based on ROS using Python and Three.js", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Ivan_Chiou_virtualphysical_ros_python_threejs

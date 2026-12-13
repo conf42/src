@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=RXZ46Ury5sw
 
 In this talk, I will provide an overview of how we handle large processes on the client side (WebApp Applications) using a web API called Web Worker. We will create a simple application using vanilla JS, and I will introduce you to this feature
 
-## Key takeaways
-
-- Seth from change engineer in Brazil is here at Conf 42 DevOps 2024. This is his first international talk and his first english talk. He is talking about web workers and how we can handle with have processing on the client side.
-
-- Kevin Uehara is Stefan Change engineer at iFut. Ifood is the most big tech food delivery in Brazil. Work in two chains, location areas and location gel. We work with gel processing, geolocation, partner delivery areas, deliver routes.
-
-- Web workers is an API provided by the browser. I want to show some application that I built and see how we can use webworkers. After that we will refact the entire application using web workers and compare the results and the performance.
-
-- Web worker are mechanisms that allow operations, usually large populations or huge operations to be executed from the main thread. Here is an example of an application without using web worker.
-
-- Let's start our application, use the live server. Let's refact our application. If I start the large process we can interact with our page while our large process is being executed on the web worker. Main thread is free to the user interact with your page. This is our example and how we can use the webhook worker.
-
 ## How to cite this talk
 
 Kevin Uehara, "Web Workers: Handling Heavy Processing on the Client Side", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Kevin_Uehara_webworkers_heavy_processing

@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=XQywClfDEJw
 
 Web Application Firewalls give a false sense of security and add new costs and risk. I’ll tell some stories showing why not to use WAFs, and when you should, anyway. I will use various Cloud Armor to illustrate some use cases of an actually useful WAF.
 
-## Key takeaways
-
-- No, wafs don't use a web application firewall, and when you should anyway. In this talk I will mention a few different web application firewalls. What is a waf? It's a service that tries to protect your web application. Later on I'll get into detail on how it does it.
-
-- Some drivers for getting a web application firewall are a hacker attack fire drill or a penetration test. Another driver for WAF is outside requirements, which often expresses itself as an audit. To understand what a Waf is supposed to protect against, let's look at some potential threats.
-
-- The worst type of threats are application level in your application, broken access control, incorrect authorization of page. How does cloud armor work how does it protect your system?
-
-- The first reason is that you may be blocking your own application. Anybody could write some string that looks a bit like an attack string. You get false positives in certain cases. The only way to handle this is with a security mindset.
-
-- You can create your own rules. But the WAF is not just imperfect, it may make things worse. The more rules to run, the more of a risk to performance. The biggest risk though is complacency as the temporary becomes permanent.
-
-- You pay for each rule you define, each policy you add, or for a very, very large number of requests. When you go big, you can get an enterprise system in which you pay a monthly fee and not pay on demand. The minuses of of are first and foremost complacency.
-
 ## How to cite this talk
 
 Joshua Fox, "No WAFs: Don’t use a Web Application Firewall, and when you should, anyway", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Joshua_Fox_wafs_web_application

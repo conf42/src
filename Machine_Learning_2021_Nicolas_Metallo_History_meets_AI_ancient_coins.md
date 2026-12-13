@@ -12,24 +12,6 @@ Preserving these assets requires great care. In this talk, we will review how AW
 
 This talk will show recent work related to the new AWS Case Study titled “University of Oxford introduces a sector leading Machine Learning prototype to augment Digitisation in Numismatics”.
 
-## Key takeaways
-
-- History meets AI, unveiling the secrets of ancient coins. Second part of this session dedicated to hands on examples. Show you some ways that you can build your own application to solve challenge similar to this.
-
-- The University of Oxford houses 21 million objects in the collections of its gardens, libraries and museums. To optimize the access to these collections for digital teaching and research, Glam asked the question, can we maybe use machine learning to help us?
-
-- Asmonian Museum has built the world's largest digital collection of roman provincial coinage that is open to anyone to browse online for free. Getting an item into this collection requires expert input from curators. What we wanted to do is not automate this task, but augment the humans behind it.
-
-- There is a new open source solution that is in the works. It's not going to be restricted only to coins, but rather any collections object. Anything that is released will be added in the comments below this video.
-
-- Using aws for dash, volunteers can easily digitalize large collections of coins. The process is very quick and easy experimentation. You can build your own algorithm. This improves the workflow and productivity and adds value for the public.
-
-- Sagemaker Studio is an end to end platform for machine learning from AWS. You can directly train it from this screen. Once this is trained, you can deploy it as an endpoint and use this model for inference.
-
-- With only three lines of code you can save maybe from 60% to 90% of the cost. The task that we want to solve for is saliency detection. We use custom library that is called Ice vision. It uses both things for training. Think about spot as a way for going into an auction for unused compute capacity.
-
-- Building a visual search application with Amazon, sagemaker and elasticsearch. Using an open source data set from clothes fashion. Running a convolutional neural network against these images. Once we tested that, this actually works.
-
 ## How to cite this talk
 
 Nicolas Metallo, "History meets AI: Unveiling the secrets of ancient coins", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Nicolas_Metallo_History_meets_AI_ancient_coins

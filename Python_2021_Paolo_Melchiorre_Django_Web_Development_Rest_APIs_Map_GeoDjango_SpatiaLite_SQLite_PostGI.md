@@ -22,16 +22,6 @@ Through this intervention you can learn how to add a map on your
 website, starting from a simple map based on Spatialite/SQLite up to a
 more complex and interactive map based on PostGIS/PostgreSQL.
 
-## Key takeaways
-
-- In this talk we see together how to build various types of maps from sketch using Django. These maps show mountains, peaks and spot elevation location. I built this maps with Django using the free natural herd geography map data set.
-
-- Paolo Merci is the CTO of 20 tab, a photonic software company based in Rome. He decided to build a map where he can put all the points he has reached. He used Django, his preferred web framework to create the map.
-
-- Django added the geographic functionality a few years ago in the country GIS module. To use Geodjango correctly, we need to change our database engine and use one of the compatible database backend. To easily insert new markers in the map, we use the Django admin interface.
-
-- The first one is read the documentation in the Django website. To find out more about my personal work with Python and Django, use all my contacts using this QR code. You can download this presentation from my website. Enjoy the tool in the conference.
-
 ## How to cite this talk
 
 Paolo Melchiorre, "Maps with Django", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Paolo_Melchiorre_Django_Web_Development_Rest_APIs_Map_GeoDjango_SpatiaLite_SQLite_PostGI

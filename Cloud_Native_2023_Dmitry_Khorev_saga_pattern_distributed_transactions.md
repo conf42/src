@@ -9,14 +9,6 @@ Video: https://www.youtube.com/watch?v=v7LMAKTNXik
 The Saga Pattern is a powerful technique for ensuring data consistency in a distributed system with multiple microservices. By breaking down a large transaction into smaller sub-transactions, each of which can be independently committed or rolled back, the Saga Pattern allows for more granular control over the transaction process.
 In my talk, I want to review Saga Pattern’s benefits, drawbacks, and when it’s applicable to use.
 
-## Key takeaways
-
-- Saga design pattern is a way to manage data consistency across microservices in a distributed transactions scenarios. Modern databases will have a mechanism to commit and roll back transactions automatically. Cross service data consistency requires a cross service transaction management strategy.
-
-- Choreography saga pattern is good for simple workflows that require few participants and don't need a coordination logic. It doesn't introduce cyclical dependencies because orchestrator depends on the saga participants. drawbacks are that additional design complexity requires an implementation of coordination logic and integration testing can be difficult.
-
-- So with the new knowledge, let's refactor our scenario to use saga pattern with the choreography first approach. Let's review a possible failure scenario and how our saga pattern can roll back across this distributed application. Some things to care about when implementing saga pattern.
-
 ## How to cite this talk
 
 Dmitry Khorev, "An Introduction to Saga Pattern for Distributed Transactions", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Dmitry_Khorev_saga_pattern_distributed_transactions

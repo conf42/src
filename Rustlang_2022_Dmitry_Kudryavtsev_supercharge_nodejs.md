@@ -14,22 +14,6 @@ JavaScript is not great at heavy computations, and the nature of Node.js being a
 
 But there are two solutions to introduce high performance into JavaScript and Node.js: Native Modules and WebAssembly. And what better language than the 2-year-in-a-row-most-loved-language-by-stackoverflow than Rust we can use for that? Join me on an exciting journey into high performance Node.js using Rust Native Modules and WebAssembly, and learn when it better to choose each of them.
 
-## Key takeaways
-
-- Dmitry Kudryavtsev talks about how you can supercharge your nodejs and Javascript experience using Rust. We will get into rust code in just a minute.
-
-- Neon is a library in the toolchain for embedded rust into JavaScript. Neon is a glue layer between the JavaScript world and the rust world. In a minute we will see how we can use it in JavaScript.
-
-- Webassembly is a portable binary format, and it's a corresponding text format. Webassembly is actually a compilation target for other languages. It's way, way faster, in some instances around 60% faster than the JavaScript solution. Always run your own benchmarks against the real case scenarios.
-
--  native libraries can be reused in other languages through foreign function interfaces. The same binary can be shared between the web application using WebAssembly, for example, or the native model. It's a but complicated with both of these.
-
-- The amount of code we need with the neon wrapper is relatively big. Webassembly on the other hand is typed. With the bus and binding and function, all you need to do is just macro the function. Add the macro and you get a webassembly output.
-
-- You can't access files from webassembly because Webassembly does not have access. If you need to have access to the standard library, your only solution today is to use native modules. For native models it's always important to recompile to the target architecture.
-
-- Native modules can't be used in the browser because JavaScript has no support for foreign function interface. Webassembly is meant to replace non performant Javascript code. I hope you learned something.
-
 ## How to cite this talk
 
 Dmitry Kudryavtsev, "🚀 Supercharge your Node.JS with Rust", Conf42 Rustlang 2022, September 1 2022. https://www.conf42.com/Rustlang_2022_Dmitry_Kudryavtsev_supercharge_nodejs

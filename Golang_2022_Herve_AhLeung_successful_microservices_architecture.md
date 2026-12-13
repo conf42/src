@@ -19,24 +19,6 @@ What will be shared:
 - which blockers did we face?
 - what are the next steps for us?
 
-## Key takeaways
-
-- Jerve will talk about successful Go for successful, successful microservices architecture. Jerve is a senior software engineer at a telecommunication company. Andela has matched thousands of technologists across the globe to their next career adventure. Now the future of work is yours to create.
-
-- The trend is more into microservices for some reason, for agile and so on. Usually a microservice is like an autonomous, meaningful service representing business unit. It usually translates into a faster release deployment or a better dev experience overall. But obviously I'm here to talk about the caveats of this pattern.
-
-- We had call start problem with our serverless functions with Scala. The duration, the length of a call start depends on three factors. Some languages take longer than others, these the package size. How do we make the most of go to tackle them?
-
-- Go is quite a well designed language. All the standard libraries built in when you download go. You don't have to download any external dependency or this kind of stuff. In Go, if you want to test your code straight away, you have a ready two be used library dependencies management.
-
-- When you're writing microservices you have a lot of common parts used by your different services. The solution for that is to write common library that you can share between your services. A very quick special mention to Golan. This GraphQl server generator. It really smooth the experience, the dev experience and really help us to deliver value quicker.
-
-- For a person new to go, or maybe his or her first language or second, Golang is quite easy to learn. You have very few keywords and the syntax is quite explicit. It means that for a junior point of view, you don't spend much time on struggling.
-
-- Go offers advantages but also limitations. The first limitation with go is how to organize our folders and packages. It really help us by organizing those packaging in meaningful context.
-
-- Go is an efficient language which brings so much high quality to the services. What else could we do with go in order to have even better successful Microservices architecture?
-
 ## How to cite this talk
 
 Herve Ah-Leung, "Successful Go for microservices architecture", Conf42 Golang 2022, March 31 2022. https://www.conf42.com/Golang_2022_Herve_AhLeung_successful_microservices_architecture

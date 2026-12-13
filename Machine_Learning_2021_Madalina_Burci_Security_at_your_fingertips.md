@@ -11,18 +11,6 @@ Attend this session if you want to find out about typing biometrics and how they
 
 The session will have a theoretical part, covering some basics of Multi-Factor Authentication and deep-diving into Typing Biometrics. The second part will be practical, seeing a live demo of how any user could easily leverage one of the most advanced keystroke dynamics recognition algorithms, through the TypingDNA API and Postman.
 
-## Key takeaways
-
-- The way that you type is unique, and it can be used for various purposes. We believe typing biometrics to be the winner in terms of adding two factor authentication. By the end of this presentation, you'll find out how you can win some limited edition swag from typing dna.
-
-- The typingdna. com website. All of our accounts are for free so you don't need to pay for any of the solutions. I'll show you how you can test out basically with the authentication API that we have available. Next we're going to use the auto endpoint that does everything for you.
-
-- Every time you're trying to perform authentication, so create the typing profile of the user and verify it like authenticate based on it. Same text works better with short but identical text every time. Any text is more flexible, but it requires the user to write more.
-
-- There are various startups and companies around the globe which are investigating and researching into how you can apply type in biometrics for e health purposes. Focus is an app for improving your productivity. I'm looking forward to see where this will go in the future.
-
--  Typingdna. com conf 42. Here we're going to find demos, contests, challenges. With every contest that you're participating in, you are closer to winning some limited edition cool flag. We are always available for questions, so don't hesitate to write to us.
-
 ## How to cite this talk
 
 Madalina Burci, "Security at your fingertips: from Theory to Practice!", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Madalina_Burci_Security_at_your_fingertips

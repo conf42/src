@@ -10,16 +10,6 @@ Understandability is the most important concept in software, that most companies
 
 As a result of increasing system complexity, developers are spending too much time firefighting and fixing bugs. In recent surveys, most devs say they spend at least a day per week troubleshooting issues with their code (sometimes, it can be a couple of days up to a full week trying to fix an elusive bug). This is hurting developer productivity and business results. It also creates a tough choice between flying slow or flying blind; as developers, we are too often making decisions without data in order to maintain velocity.
 
-## Key takeaways
-
-- Liran Haimovitch is the CTO and co founder of Rookout, a platform for live data collection and debugging. Today he will talk about software understandability and what it means for software engineers.
-
--  Understandability is closely related, but it's not complexity. By improving complexity, readability and observability, we're going to improve understandability. Practice agile and DevOps. Build a software step by step.
-
-- Third on our list, we have development environments. Nothing allows us better to understand things than being able to take them apart and put them back together. You have to replicate your tech stack. Use high quality test data. Environments drift as you introduce new databases to production. It can take a lot of effort, but it's a great tool.
-
-- Traditional debuggers have always been about enabling us to understand our software. Next generation debuggers such as rookout allow you to take the debugger experience and use it anywhere. I hope this talk has been beneficial for you.
-
 ## How to cite this talk
 
 Liran Haimovitch, "Why you’re getting understandability wrong", Conf42 Enterprise Software 2021, March 25 2021. https://www.conf42.com/Enterprise_Software_2021_Liran_Haimovitch_understandability_wrong

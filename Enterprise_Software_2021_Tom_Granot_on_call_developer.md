@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=hbfBvjzPyus
 
 A walk through a close-to-real life incident from the perspective of the on-call developers. We will discuss practical and technical steps developers can take to increase observability while on-call (even when a serious, hard to debug issue arises).
 
-## Key takeaways
-
-- Tom Granot is a developer advocate working for Lightrun. Previously worked as a site reliability engineer for Actix in Munich, Germany. Talk focuses on getting back to sleep as soon as possible for the on call developer.
-
-- Jamie is a Java developer with about five years of experience working for the enterprise application company that produces Oasis. Jamie works on the transaction system inside the application that is in charge of allowing users to purchase various things. On call always brings new challenges. The best situation with a running system is a situation of observability.
-
-- There's another subset of tooling called exception or error monitoring and handling tooling. These tools enable you to get a better grasp when things go bad. But the more interesting part is talking about what our tools don't tell you. Examples include incorrect application state and races.
-
-- A customer complained about an error in a small application. It took the engineer a few minutes to investigate. The problem was how to make a system observable. The best way to define this new practice is continuous observability.
-
-- A good postmortem is composed of information from all the different teams. Having them enables you to solve the problems much quicker. There's also this kind of humility that developers should take here. If there's something that relates to the underlying infrastructure, ask questions.
-
-- I'm really happy you guys joined me. Feel free again to reach out to me over Twitter over GitHub. Please make sure to check out Lightrun. I think you would be pleasantly intrigued by everything we have to offer. See you again soon.
-
 ## How to cite this talk
 
 Tom Granot, "Getting back to sleep as soon as possible for the on-call developer", Conf42 Enterprise Software 2021, March 25 2021. https://www.conf42.com/Enterprise_Software_2021_Tom_Granot_on_call_developer

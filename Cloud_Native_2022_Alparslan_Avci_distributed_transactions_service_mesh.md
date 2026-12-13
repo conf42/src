@@ -10,14 +10,6 @@ As we go deeper into cloud-native applications, microservices are becoming a par
 
 In this talk, we will discuss distributed transaction methodologies, talk about real-life scenarios, and provide a hands-on resolution in the Istio service mesh using the Hazelcast application platform. The attendees will easily understand the distributed saga pattern, backend architecture, and the topology of the solutions with live demonstrations.
 
-## Key takeaways
-
-- Mark Personavji will talk about distributed transactions service mesh search mesh. Service mesh is an infrastructure layer application and enables the security secure communication among services. As the number of Microsoft increase then you will need new tools.
-
-- Two phase commit and distributed sagas are two approaches to solving the dual right problem. The advantages of the two phase commit are consistency and read write isolation. The disadvantages are blocking and scalability. The first approach is choreography and the second is orchestration.
-
-- We will have user service and product service and banking microservices in these pods. We will have the envoy proxies provided by the istio service meshes. These filters will be communicating to our own application which will be calling propeller app. Propeller app will store the transaction information on a hazelcast cluster.
-
 ## How to cite this talk
 
 Alparslan Avci, "Distributed Transactions in Service Mesh", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Alparslan_Avci_distributed_transactions_service_mesh

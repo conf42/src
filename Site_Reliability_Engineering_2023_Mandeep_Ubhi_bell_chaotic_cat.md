@@ -22,22 +22,6 @@ We are not going to talk about SRE concepts, much. We are going to focus on HOW 
 
 In a way, we are going to talk about shifting the SRE to the left! We will look at the top 3 themes that induce unintentional chaos - speed, toil, and lack of monitoring.
 
-## Key takeaways
-
-- How to use SRE to address unintentional chaos in your development lifecycles. Without the defined number of deployments, teams are constantly chasing an undefined target. Is this really healthy? Is it really efficient way of looking at the continuous improvement?
-
-- Next theme of unintentional chaos is dependencies. I refer to the dependencies within the organization across multiple teams, or the dependencies on the vendor products or the vendor APIs. It's a lot of time back and forth that teams spend to ensure that the right team is engaged.
-
-- We can measure almost everything. But the question is, should we? And if not, how do we know what not to measure? The dashboards and monitoring systems can get really complicated. Where do you draw the line? Which data to capture and which data to discard?
-
-- One of the reasons is the differentiation between product and service. A service is really a running instance of a product. SRE doesn't really have to be an operations thing. How do we integrate SRE practices right into the design and development lifecycle?
-
-- One of the core tenets of SRE is service level objectives, slos. It's providing a common objective or a common goal to the development as well as the operations team. It basically bridges the gap, brings a common language between product and service paradigms.
-
-- The time teams spend working out the dependencies, waiting on other teams basically falls into a bigger bucket. Toil cannot be eliminated, it can only be reduced. As the team start focusing more and more on automation and engineering, toil tends to reduce.
-
-- In terms of resolving dependencies with data. You can create probes to the downstream dependencies, you can get data from the downstream applications. This is one of the approaches that we can consider to resolve the dependency bell. On measuring and monitoring everything like I discussed, we can fine tune the monitoring and measuring strategies to be more focused on slos.
-
 ## How to cite this talk
 
 Mandeep Ubhi, "Bell the “Chaotic Cat” with SRE", Conf42 Site Reliability Engineering 2023, May 4 2023. https://www.conf42.com/Site_Reliability_Engineering_2023_Mandeep_Ubhi_bell_chaotic_cat

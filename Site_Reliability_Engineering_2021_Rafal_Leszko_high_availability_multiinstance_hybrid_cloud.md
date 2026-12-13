@@ -23,22 +23,6 @@ In this session you'll learn:
 * What are the trade-offs when choosing between high availability and strict consistency?
 * What are the best practices for deploying consistent systems in Hybrid Cloud?
 
-## Key takeaways
-
-- You can enable your DevOps for reliability with chaos native. Rafael's talk is titled five levels of high availability from multi instance to hybrid cloud. While I'll be talking about these levels, I will always focus on the solution, but also on the trade offs.
-
-- In the center, I mean everything now is a service. This part of the system with which you communicate is usually stateless. Stateless thing contains the business logic and it's usually can easy part of your system. But the data, we can say that the data is the problem.
-
-- Single instance means no high availability at all, just look at the diagram. Multi instance means that if one machines is down, the system is still available. There are multiple things that becomes very easy when you deploy everything on a single instance.
-
-- The problem, what we are trying to solve right now is called data replication. Most, like NoSQL databases, abstract this replication way. But should these backups, no matter if they are clustered, be done synchronously or asynchronously?
-
-- There is a difference between multiinstance and multizone. Hazelcast groups the partitions by zones and it will keep the backups always in a different availability zone. But please make sure that your data store is zone aware or supports like zone aware feature.
-
-- Multicloud means that if a cloud provider is down, the system is still available. The main reasons for going multicloud is like avoiding vendor lock in. Also, sometimes it's also about low latency.
-
-- Hybrid cloud means if all cloud providers are down, your system will still be available. There are different reasons for hybrid cloud. It's usually about data requirements, regulations, data security. And it's also sometimes about cost reduction.
-
 ## How to cite this talk
 
 Rafal Leszko, "5 Levels of High Availability: from Multi-instance to Hybrid Cloud", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Rafal_Leszko_high_availability_multiinstance_hybrid_cloud

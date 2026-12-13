@@ -14,30 +14,6 @@ In a clear “how-to” tutorial, learn what’s needed for Development and DevO
 - Find & fix configuration errors. Diff local vs remote resources vs clusters before deployment
 - Leverage easy-to-use editors and templates to ensure best practices, security & consistency across Dev and DevOps teams
 
-## Key takeaways
-
-- Welcome to this talk about Kubernetes manifests and everything you can do with them. Going to walk you through a bunch of things that are important to understand and know when you're working with kubernetes and manifests. Some best practices at the end to round things off.
-
-- Any object that you want to create in your Kubernetes clusters, you have to specify a manifest that defines the state of that object. These manifests are either in JsON or YAml format. A file can contain multiple objects defined, and then kubernetes will create corresponding objects for you.
-
-- The manifest specifies the actual properties for the objects that I want to create. API version and kind are used to kind of define the content of the manifests. This shouldn't be confused with the version of Kubernetes itself. Always try to use the latest version.
-
-- Many of these objects in Kubernetes don't live by themselves, right. They refer cto other objects. Three most common types of references are just by name. Also good to be aware of, obviously the status of your object.
-
-- Super important to validate your manifests, obviously syntax validation. You want to make sure that your manifests are valid YamL or JSON schema validation. Another step of validation is around links. This is a common cause of spending a lot of time figuring out why things didn't work.
-
-- Policy validation policies are another kind of rule set on top of the first three. This can be policies related to performance, to resource allocation, to security, networking, et cetera. These policies can be applied either before you deploy or later. There's a lot of them available online on GitHub.
-
-- Using Kubectl or helm or customize, we can create a simple NgInx deployment. We can then validate it before deploying it to a Kubernetes cluster. Eventually we'll look into automating that using CI CD or even a Gitops approach.
-
-- Next step is to talk a little bit about templates. Templating is a common need that you'll run into when you start working with multiple clusters or target environments. They just help you do those in different ways. And whatever works for you and your team and what you think is best is always a good start.
-
--  Helm uses a more custom templating language based on go templates and then packages those into what's called a helm chart. Use helm to package your application and then use customize to overlay any runtime configurations. It's a very powerful concept because it makes the most of both the tools.
-
-- Always try to use the latest stable API version for your manifest. Keep them simple. Don't add a bunch of default values unnecessarily. Validate manifests before you deploy.
-
-- Then finally, I really didn't talk a lot about Gitops, something I urge you CTO adopt when you've come for a new journey. Gitops is similar to maybe like adopting agile. The entire team has to do it, and it does impose some constraints on your workflows. Hopefully this was helpful.
-
 ## How to cite this talk
 
 Ole Lensmar, "Edit, Debug, and Secure K8s Manifests: Why is it important and how can you get it right?", Conf42 Kube Native 2022, October 20 2022. https://www.conf42.com/Kube_Native_2022_Ole_Lensmar_edit_debug__secure_k8s_anifests

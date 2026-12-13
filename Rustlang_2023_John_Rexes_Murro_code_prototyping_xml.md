@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=lhk4cSHtduU
 
 Inspired by Google Protocol Buffers, I created an experimental project that generates Rust code from XML prototype or modeling. I will discuss about the project, the concepts and usages. This includes how the XML is formatted. I will also present the demo code with test assertions.
 
-## Key takeaways
-
-- RustxmL Proto's main objective is to create a tool or library that can auto generate rust code from struct traits,enum, and other object definitions by modeling them through XML. XmL proto is inspired by Google protocol buffers. I made this tool to generate rustcode easily from XML data.
-
-- Next, let's discuss the attributes of prototype element. This will be also used to name the module itself. For members and functions you have the child elements. Visibility describes the visibility of our object. All objects in the imported module can be used independently.
-
-- For macros we have first derive, so it defines new inputs for the derived attribute serdi. If you have created customized macros or other macros other than derive and serde, you can define them under custom XML element. In procedural macros you can also indicate a set of traits.
-
 ## How to cite this talk
 
 John Rexes Murro, "Rust Code Prototyping using XML", Conf42 Rustlang 2023, August 24 2023. https://www.conf42.com/Rustlang_2023_John_Rexes_Murro_code_prototyping_xml

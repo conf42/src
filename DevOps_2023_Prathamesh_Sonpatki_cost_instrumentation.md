@@ -10,14 +10,6 @@ The path to Observability starts with instrumentation. But no lunch is free! The
 There are many different ways of instrumenting applications and components that affect observability, such as log aggregation, distributed tracing, application performance management, and synthetic monitoring. Each method has its own pros and cons.
 In order to determine the best way of instrumentation for the observability of software systems, it is important to consider the specific requirements of the system and the cost/benefit of each monitoring method. Different solutions may be more appropriate for different systems depending on the size, complexity, and budget of the organization.
 
-## Key takeaways
-
-- Prathamesh Sonpatki talks about the hidden cost of the instrumentation at Conf 42 DevOps 2023. Modern software systems definitely need some sort of instrumentation to know that things are working fine. The pillars of observability are logs, metrics and traces.
-
-- The most important point that generally happens in case of instrumentation is the explosion of cardinality or the churn of the metrics and logs information. This results into constant tuning of monitoring data, instrumentation data and results into a lot of engineering toil. What is the most hidden cost? It is actually the distraction.
-
-- Prathamesh Sonpatki is a software engineer at lastio end IO. We also have a discord where we hang out with other SRE and DevOps folks. I would highly encourage to check it out and join if you're interested.
-
 ## How to cite this talk
 
 Prathamesh Sonpatki, "The Hidden Cost of Instrumentation", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Prathamesh_Sonpatki_cost_instrumentation

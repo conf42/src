@@ -8,24 +8,6 @@ Video: https://www.youtube.com/watch?v=tMow4OAWkwY
 
 In Cloud Native world, bare metal servers are critical for performance & security related applications. Tinkerbell solves the problem of provisioning and lifecycle management for bare metal. Starting with bare metal concepts, we will cover provisioning from small IOT devices to big rack servers.
 
-## Key takeaways
-
-- Aman Parauliya is a senior software engineer at Infracloud Technologies. Tinkerbell is an open source project developed by Packet team. We will be talking about bare metal concepts. First we'll talk about what makes a server, what is a network. And then we will move to tinkable as soon as possible.
-
-- A bare metal should have a network support, storage and boot environment. The second important thing is data security. The existing infrastructure still want to use bare metal things instead of the cloud things.
-
-- Tinkable is an automated bare metal provisioning engine. It consists of five microservices. First is Tink, another one is boot, Hegel, Aussie and TBNJ. Third thing is workflow which defines a user's own template.
-
-- The basic template which is required to run a workflow. The template should have a version and the name of the template, the global timeout. In a particular template, in a particular task there can be multiple actions. Let's see what is the workflow.
-
-- Tinkable should have boots it should have heagle boots for DHCP and TFTP, hegel for providing metadata of machine tink server. The private docker registry should have the image of tink worker. And the network network should have interface. UEFI is not required now.
-
-- You have tink hardware, tink template and tink workflow. These are the three main clis. The basic requirement of action is like the name of the action. And we also support volume levels, volumes at particular action level.
-
-- Tinkerbell. org has functionality of create, delete, get list and update. Demo shows how to start a new virtual machine with the help of virtualbox. Shows the progress of the workflow creation part.
-
-- Tinker YG and GitHub. com. These are the two links. Let's go to the sites back again. This is all about the demo.
-
 ## How to cite this talk
 
 Aman Parauliya, "Tinkerbell: An Automated Bare Metal Provisioning Engine", Conf42 Site Reliability Engineering 2020, August 27 2020. https://www.conf42.com/Site_Reliability_Engineering_2020_Aman_Parauliya_tinkerbell_provisionning_engine

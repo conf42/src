@@ -8,26 +8,6 @@ Video: https://www.youtube.com/watch?v=Mu-jFhAPITA
 
 In the ever-evolving landscape of large-scale data systems, ensuring robust security measures alongside efficient handling of data manipulation, retrieval, and system resilience are paramount. This abstract encapsulates a comprehensive exploration of critical aspects: Security, Pagination and Filtering, Caching, Error Handling, and Resilience.
 
-## Key takeaways
-
-- Today I'll be talking about some of the architectural best practices for large scale data systems. What is storage architecture? Ultimately the data has to be stored in the form of data structure. What storage we need to pick depends totally on the data structure or the back end implementation.
-
-- B trees are hierarchically organized. What it means is it's efficient for lookups, like reading. It enables us to search through the right trees and pruning the other irrelevant or not needed branches. Why disk? Because disk based storage is always cheaper than the SSDs.
-
-- Some databases use quarteries to represent the data. The top node represents the entire map, like a two dimensional map. Each node has a value, and the higher the value, the more important the place is. So that's why you need to consider using quad trees for any service.
-
-- LSM trees are the data structure in the storage systems used for write heavy applications. The incoming writes first are buffered in a small cache, like a mem cache. Once that is full, the data is asynchronously flushed to the disk.
-
-- Inverted index is again used to search in a DB. You create a map with a keyword and then having the reference like say, id of a document. With that ID you refer to some content. More for faster search in the backend or in the database.
-
-- The data is always distributed with large scale, large data intensive systems. In each partition there is something called secondary index. The querying process across multiple partitions is known as scatter and gather. What we need is not local for this particular use case, but a global secondaryIndex.
-
-- Multileader replication is needed in distributed systems for several reasons. First and foremost, high availability. Another big important use is the write scalability. This enables the system to handle large volumes of write operations by parallelizing writes across multiple nodes.
-
--  replication involves copying data from one data center to the other asynchronously so that they are all consistent. How can you resolve such conflict during the multilider data replication? We need to use some data types, specific data types called conflict free replicated data types.
-
-- When considering the end to end design of a system, there are two types, inside out and outside in. Inside out architecture can be say monolithic to microservices decomposition. Outside in architecture example can be product driven or user driven.
-
 ## How to cite this talk
 
 Santosh Nikhil Kumar, "Architectural Best Practices for Large-Scale Data Systems", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Santosh_Nikhil_Kumar_architectural_largescale_data

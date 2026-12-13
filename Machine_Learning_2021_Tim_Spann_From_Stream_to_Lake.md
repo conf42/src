@@ -14,26 +14,6 @@ In this talk we will utilize Apache NiFi, Apache Pulsar, Apache Flink and MiNiFi
 
 I will teach you how to fish in the deep end of the lake and return a data engineering hero. Let's hope everyone is ready to go from 0 to Petabyte hero.
 
-## Key takeaways
-
-- Timothy Span: I'm a develop or advocate. I work mostly in streaming and in open source. I'll show you a lot of different things you might not have thought of before. Let's just get that data, run it as fast as possible, and do it in a way that's scalable and easy to use.
-
-- Timothy Stanley: I'm going to show you different ways that you could work with data lakes. Also any other source or sync of data. If you're missing something or going, I wish Tim would do this or that. Drop me a line.
-
-- The primary use case is to populate a data lake. With the open sources, I can have visibility on everything going on in the stream. There could be a lot of challenges around that. Things need to be open accessible, and a community with everything else.
-
-- Pulsar Pulsar is a great way to do distributed messaging regardless of what cloud it's running on or on premise. It's very scalable out to millions of events. Hundreds of pre built components for you to drag and drop and build your flows.
-
-- Flink SQl lets you write massively distributed real time pipelines for machine learning. This is amazingly scalable, used by some of the largest companies in the world. And then you can write analytics on it. Whether it's a continuous sql, some kind of decisions, whatever it may be.
-
-- We are done with the slides. Let's show you real code running. Right now I am in Apache Nifi. There is a GUI environment that lets you build, monitor, deploy this. And if you see here, I've got a real time stream of data.
-
-- The NOAA puts out a zip file of every weather reading in the country every 15 minutes. I convert that to a whole bunch of JSON, very easy to read. That same data is also flowing through my messaging system so that I can write more advanced analytics on here.
-
-- Flink SQl is going to be pretty familiar. Uses Apache Calcite which is used in many open source projects like Phoenix. Can be used to do data analysis on different data streams. Shows some of the results of my continuous SQL.
-
-- Pazdev: I'm always interested in talking about streaming and getting data to a data lake. He says it's easy, even if it's for machine learning or deep learning. If you're looking to learn a little more, definitely follow me.
-
 ## How to cite this talk
 
 Tim Spann, "Hail Hydrate! From Stream to Lake", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Tim_Spann_From_Stream_to_Lake

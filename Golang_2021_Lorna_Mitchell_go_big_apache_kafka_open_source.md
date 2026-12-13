@@ -12,28 +12,6 @@ This session will show you around the basics of Kafka, explain the problems it i
 
 We'll also show how you can use Kafka from your Go applications, and showcase the integrations such as Kafka Connect that can really take your systems to the next level. This session is recommended for engineers, data specialists and tech leaders alike.
 
-## Key takeaways
-
-- Lorna: I'm going to talk about how you could use Kafka from your go applications. We'll talk about data formats and schemas, and then I'll also introduce you to async API.
-
-- Kafka is an opensource distributed event streaming platform. It's designed for data streaming. I see it very widely used in real time or near real time data applications. The maximum payload size for a message will be one meg.
-
-- Go is a really good fit with Kafka. What we've really got is partitions within topics. One consumer per consumer group per topic partition. Replication works at the partition level. The more precious your data is, the higher the replication factor.
-
-- Let's talk about using Kafka with go with our go applications. One of the points of Kafka is that it's an ideal decoupling point in our distributed and highly scalable systems. We should be using different producers and consumers with whatever the right tech stack is for the application.
-
-- Kafka cat is a single command line tool that does a bunch of different things. Cafdrop is a web UI that is super simple to get started, give it some configuration. If you are using a cloud hosted solution, probably they have something.
-
-- A lot of applications will use Kafka with no schema at all. Sometimes you will need a schema. They allow us to describe and then enforce our data format. I see it as particularly useful where there are multiple people or teams collaborating on a project.
-
-- The best way to evolve schemas is to do it in a backwards compatible way. Every time you make a change, even a backwardscompatible change, it is a new schema. And we can use this schema then to create a struct using the Gogen Avro library.
-
-- I want to talk a little bit more about building on that idea of enforcing structure. We don't so often publish our streaming integrations publicly to third parties. But in a large enough organization, having even an intel team integrating with you is equivalent to a third party. So what can make that easier?
-
-- Async API is an open standard for describing event driven architectures. It works for all the streaming type platforms, like messagey things, qish things. Once you have that description, then you can go ahead and do all sorts of things. You can generate code, you can do automatic integrations and generate documentation.
-
-- If you have data flowing between components, especially if it's eventish or there's a lot of it, Kafka can be a really good addition to your setup. Most common in the banking and manufacturing industries. It's an opensource project. There's plenty of room for more contributions.
-
 ## How to cite this talk
 
 Lorna Mitchell, "Go Big with Apache Kafka", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Lorna_Mitchell_go_big_apache_kafka_open_source

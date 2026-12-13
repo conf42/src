@@ -8,24 +8,6 @@ Video: https://www.youtube.com/watch?v=TA9Vh7Ug3vw
 
 Discover the power of observability in machine learning systems! Learn how real-time monitoring and debugging enhance reliability and performance, driving better decisions and customer satisfaction.
 
-## Key takeaways
-
-- Software engineer with over five years experience developing digital banking solutions for financial institutions in West Africa. Personally, I founded two companies in Nigeria. One is a waste management company called Dustbin Boy and the second is a music company.
-
-- Model observability is the practice of validating and monitoring MM model performance and behavior. It involves measuring critical metrics, indicators, and processes to ensure model work as expected in the production environment. Why is model observability important?
-
-- Model observability enables engineer to perform root cause analysis, identify the reasons behind specific issues. Benefits of this obviously is continuous performance improvements. It ensures expected behavior in production and streamlined machine language workflow.
-
-- In this presentation, I will talk about data drift, performance degradation and data quality. Data drift occurs when the statistical properties of the training data change over time. Maintaining consistent data quality in production is challenging.
-
-- Large language modules, otherwise known as LLMs, face some unique issues. A tailored model observability strategy can help address challenges and improve evaluation. Common techniques include user feedback, embedding, visualization, prompt re engineering, retrieval systems, and fine tuning.
-
-- So now let's go to challenges in computer vision. Here we have the image drift, which is changes in image properties over time. Also we should ensure high quality labeling with automation and regular reviews. Lastly domain adaptation. We should indicate when to fight two models based on data divergence.
-
-- So let's talk about explainability techniques in standard ML systems. Explainability is the capability of observability tools to provide clear, understandable insight into system behavior and performance. There are two techniques one can use to interpret the models decision making process.
-
-- We talked about model observability, which is the validation and, you know, measuring and ensuring the performance of our models. And we also talked about the degree to which our model can be explained and to which insights can be gotten from the model. And this brings us to the end of the presentation.
-
 ## How to cite this talk
 
 Omotayo Alimi, "The Next Frontier: Observability in Machine Learning Systems", Conf42 Observability 2024, June 13 2024. https://www.conf42.com/Observability_2024_Omotayo_Alimi_machine_frontier_systems

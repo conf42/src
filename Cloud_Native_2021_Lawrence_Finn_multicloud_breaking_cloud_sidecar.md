@@ -12,16 +12,6 @@ Cloud providers offer numerous services that abstract away common problems from 
 
 Cloud Sidecar solves the problem of vendor lock-in by converting requests from one cloud's API to another cloud's API.  So if your applications use Amazon Web Services' S3 and SQS, you can easily deploy Cloud Sidecar next to your application and now it automatically uses Google Cloud's GCS and Pubsub.  Learn about Cloud Sidecar, how it works, how easy it is to modify your software to use it, and how you can deploy it.
 
-## Key takeaways
-
-- Larry Finn: All successful companies need to be multi cloud. Multicloud and cloud migration is just not easy. Finn: As you use a cloud provider, you start using more and more services. Cloud sidecar can help you take your existing or new software and make it work on multiple clouds.
-
-- For some notable companies, being able to go multi cloud or to switch clouds is a way that you could actually optimize your bills. Being multicloud is an exceptional level of redundancy. There's the infrastructure problem and the software problem.
-
-- An image uploading system using cloud sidecar to handle multiple clouds. Both s three and gcs support file conversion. Both support AWS to GCP conversion. How can you actually use this at your company or your company?
-
-- For big data on AWS we use redshift, which is somewhat related to postgres and has a postgres interface. Cloud sidecar uses this config to realize if you actually want to connect to AWS as a destination or Google Cloud Bigquery's destination. We're constantly improving this functionality of cloud sidecar.
-
 ## How to cite this talk
 
 Lawrence Finn, "Enabling multi-cloud and breaking vendor lock-in with Cloud Sidecar", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Lawrence_Finn_multicloud_breaking_cloud_sidecar

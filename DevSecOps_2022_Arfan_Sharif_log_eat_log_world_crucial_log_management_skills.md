@@ -8,26 +8,6 @@ Video: https://www.youtube.com/watch?v=f67kscTQrYY
 
 The coupling of security operations and software delivery offers a wonderful use case for logs — both to unify developers and security engineers behind a single source of truth, and to surface possible security issues at every stage of the development lifecycle. Learn how centralized log management is crucial in DevSecOps during this instructive session from a technical engineer.
 
-## Key takeaways
-
-- Arfan Sharif is a technical marketing engineer at Crowdstrike. We'll talk through the fundamentals of logging and then tie the two together. We can then go into data types and data sources which may be relevant for Devsecops. Finally, we'll wrap up on why log management is important for DevSecops teams.
-
-- With the rise of cloud technology as well as containers and microservices, this has really changed the way that software is developed. Organizations need to embrace cloud native application development securely and make security an equal consideration alongside the development and operations.
-
-- In a DevsecOps approach, security is built into every part of the DevOps lifecycle. Log files make it easier for developers, DevOps,sysadmins and secops to get insights. Logs are also useful when systems behave normally.
-
--  log management provides insight into the health and the compliance of your systems, platforms and applications. Log management is especially important for cloud native applications because of their dynamic, distributed and ephemeral nature. And log management solutions bring in data from many different areas behind the use cases.
-
-- Most common and core log management use case is a software application and infrastructure troubleshooting. Having a good log management tool really helps to reduce the meantime to recovery. Security and log analysis is really at the heart of any log management or SIEM solution.
-
-- More and more applications are deployed in containers, containers and applications running inside them. Unlike traditional applications and servers, they're quite promiscuous. There are ways to get that data in and move them into a central log management solution. Security has a large role to play in all of this data.
-
-- Security testing should be incorporated throughout the development cycle. Many teams enable a devsecops mindset by including a security champion within their development teams. Organizations can work with their cybersecurity partners to develop a curriculum or training to advance with this process.
-
-- Logs provide excellent visibility into potential security considerations. Logs from production environments can help in the detection of security issues. You can't practice devsecops if your developers, IT engineers and security engineers lack shared visibility into the state of each application release.
-
-- CrowdStrike's log management solution allows you to bring in data from your entire estate. It helps across use cases such as DevOps, it operations, security and compliance, as well as business analytics. Crowdstrike also offers an all in one cloud native platform.
-
 ## How to cite this talk
 
 Arfan Sharif, "It’s a log eat log world. Crucial Log Management Skills for DevSecOps", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Arfan_Sharif_log_eat_log_world_crucial_log_management_skills

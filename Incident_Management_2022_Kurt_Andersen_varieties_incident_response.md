@@ -12,14 +12,6 @@ There have been a variety of approaches to organizing people and teams over the 
 
 The talk will also look at incident response from a more abstract, task/intent-focused perspective to give a framework against which processes can be examined and adjusted to be more enabling, less burdensome. (And no, this is not a lite beer commercial ;-))
 
-## Key takeaways
-
-- A concept called the Ooda loop involves observing, orient, decide, and act. With a multitude of people involved, even if it's just three or four, there is coordination needed. How do you organize this functional approach to responding to incidents?
-
-- There's another model that has come into the tech industry maybe about ten years ago, adapted from emergency response. The incident commander and the communications lead end up being a wrapper or a protection for the technical teams. This doesn't really fit well with an agile, everybody takes responsibility, engineering culture.
-
-- OodA loop: Observe, orient, decide and act. This is the functional side of incident response. No one size or structure is correct all the time. All hands on deck can be the right scenario, depending on or the right approach in particular scenarios.
-
 ## How to cite this talk
 
 Kurt Andersen, "Varieties of Incident Response", Conf42 Incident Management 2022, September 29 2022. https://www.conf42.com/Incident_Management_2022_Kurt_Andersen_varieties_incident_response

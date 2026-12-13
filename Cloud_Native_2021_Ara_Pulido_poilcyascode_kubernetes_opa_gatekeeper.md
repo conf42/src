@@ -14,18 +14,6 @@ Kubernetes provides a native Role based access control (RBAC) authorization sche
 
 In this talk we will demo Gatekeeper for Kubernetes environments. You’ll learn how to adopt policy-as-code techniques and how you can integrate Gatekeeper with your existing tools.
 
-## Key takeaways
-
-- Arapulid will introduce using a project called Gatekeeper and how you can use it to embrace policy as code in kubernetes. In case you want to reach out after the conference, feel free to do so.
-
-- OPA is a cloud native project, it's completely open source. The idea of OPA is that you are going to decouple the policy decision making from policy enforcement. Not only can you create policies for your kubernetes cluster, but also for all of your cloud native resources.
-
--  gatekeeper comes with out of the box observability. It comes with a lot of metrics like constraint templates and constraints. We also at Datadog has an out of these box integration. So you will get all your metrics back into datadog.
-
-- In this demo, we are going to use some of these templates for the gatekeeper library. The reason why I'm doing this is because I wanted to show you again how easy is to reuse these things that are already coming out of the box. Let's see if everything is running here.
-
-- Gatekeeper uses two things to answer policy inquiry. It uses these policy in Rigo, but it also have the ability to have some data about that. So how am I able to in gatekeeper to add new data that is going to be used for that decision making? Let's go to the examples.
-
 ## How to cite this talk
 
 Ara Pulido, "Embracing change: Policy-as-code for Kubernetes with OPA and Gatekeeper", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Ara_Pulido_poilcyascode_kubernetes_opa_gatekeeper

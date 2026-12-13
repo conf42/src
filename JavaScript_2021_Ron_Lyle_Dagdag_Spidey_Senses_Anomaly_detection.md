@@ -8,24 +8,6 @@ Video: https://www.youtube.com/watch?v=0SwoPWehkSo
 
 Anomaly detection is the process of identifying unexpected items or events in data sets. It’s about detecting the deviation from expected pattern of a dataset. It’s like having “spidey senses” for your apps that can detect when there’s danger or something is not right. Attend this session and learn about using anomaly detection in javascript and Cognitive Services API, become a superhero and save the day.
 
-## Key takeaways
-
-- Anomaly detection for Javascript application. What is this spidey sense? Most likely you've heard about Spider man. It's that stingling sensation on back of Peter Parker's skull. If you're a new web developer and JavaScript developer, we're here to help you understand.
-
-- What is this anomaly detection? It's that gut feel and vibe or intuition that you learn through time. We'll do anomaly detection specifically for time services. And then we'll do some demos and some takeaways.
-
-- Anomaly detection is identifying unexpected items and events which is different from what is normal. There are two causes of outliers: artificial or non natural or natural cause. Sometimes it could be rule based systems, sometimes it's statistical techniques. Sometimes you would use machine learning.
-
-- Internet of Things has a lot of time services data because of whatever data you collect from sensors. There are different time series anomaly types. It could be outlier spike and level shift, pattern change and seasonality. These systems are becoming more and more critical day to day.
-
-- Azure cognitive services is AI for every developer without the need or expertise for machine learning expertise. Today we're focusing on decision capability and there's this anomaly detector which identifies potential problems early on.
-
-- In order to call the anomaly detector API, you need to use this anomaly detector client. Before I can use anomaly detector, I need to create an instance of anomaly detecting through Azure ClI. And what I want to do is force it to be anomalous in this case.
-
-- It has C sharp JavaScript or Python SDK clients. There's docker containers. You can actually integrate it with power Bi or Azure databricks if you want streaming data. There is also another Azure cognitive service called Metrics Advisor. It can diagnose anomalies and help with root cause analysis.
-
-- Ron Dagdag: The best superpower that you can give to your project is anomaly detecting. Can API to detect anomalies automatically adapts and learn from new data sets without needing training data. Feel free to test out your new superpowers that you just learned today.
-
 ## How to cite this talk
 
 Ron Lyle Dagdag, "Developing Spidey Senses: Anomaly detection for Javascript apps", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Ron_Lyle_Dagdag_Spidey_Senses_Anomaly_detection

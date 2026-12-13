@@ -8,10 +8,6 @@ Video: https://www.youtube.com/watch?v=xd_P5BsHwGk
 
 Discover how AI and advanced data engineering revolutionize fraud detection in banking! Our research showcases cutting-edge techniques boosting detection rates up to 90%, reducing false positives by 25%, and enhancing operational efficiency. Learn from success stories at top banks.
 
-## Key takeaways
-
--  AI and data engineering is setting new standards in fraud management. Leading financial institutions have seen remarkable success with the integration of our AI driven systems. Integration of AI into banking security is not just a trend, but a necessity in today's digital age.
-
 ## How to cite this talk
 
 Giriprasad Manoharan, "Enhancing Banking Security: Leveraging AI and Data Engineering for Effective Fraud Detection and Prevention", Conf42 Observability 2024, June 13 2024. https://www.conf42.com/Observability_2024_Giriprasad_Manoharan_ai_fraud_detection

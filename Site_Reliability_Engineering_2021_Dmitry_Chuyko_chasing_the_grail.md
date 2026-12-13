@@ -11,16 +11,6 @@ The GraalVM licensing model is changing, and alternatives appear fast. In his ta
 
 The future is now. Don't miss it!
 
-## Key takeaways
-
-- You can enable your DevOps for reliability with chaos native. Create your free account at Chaos native Litmus Cloud. We will be talking about reaching effectiveness for modern Java applications and still keeping them reliable in modern deployments.
-
-- Alpine Linux is based on a special C library called muscle. In 4 seconds on 100 megabytes network you get working OpenJDK in a container. The key here is having debug symbols. This is not a debug build of JDK, but debug symbols can be included with release build.
-
-- JDk eleven and JDK eight are still actively maintained long term supported releases. Few vendors provide ports of alpine muscle support to that older releases. Bellsoft also put some custom builds and container images for customers there.
-
-- There is an interface to plug in a special kind of dynamic compiler that helps to produce native images. The interface is called JVMCi that's an interface for Java based compilers. To support Alpine we had to support both GraalVM native image tool and also support for generated native images to work again in the alpine environment.
-
 ## How to cite this talk
 
 Dmitry Chuyko, "Chasing the Grail", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Dmitry_Chuyko_chasing_the_grail

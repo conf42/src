@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=K6oQ6v3pgZk
 
 In this talk, you will learn how to create an LLM-powered chatbot in Python from scratch with an up-to-date RAG mechanism. The chatbot will answer questions about your documents, updating its knowledge in real-time alongside the changes in the documentation, enabling the chatbot to filter out fake news.
 
-## Key takeaways
-
-- Learn how to write your real time LLM app with pathway. How to create your chatbot, make it learn on real time data, and in particular how to forget incorrect data in real time. See how to do a rag pipeline with pathway with a live demo at the end.
-
-- Today we have the chance to have access to really powerful LLM model really easily through APIs. Everything is model agnostic. We're going to use LLM models for two operations. The first one is fine tuning and the second one is prompt engineering.
-
-- Most popular hack use cases are chatbots over your own data. A good fit for real time data and also to correct, to provide context to queries. Can easily remove incorrect data or confidential data using HAC. Main characteristic you want is to be reactive.
-
 ## How to cite this talk
 
 Olivier Ruas, "Make your LLM app sane again: Forgetting incorrect data in real time", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Olivier_Ruas_llm_app_forgetting

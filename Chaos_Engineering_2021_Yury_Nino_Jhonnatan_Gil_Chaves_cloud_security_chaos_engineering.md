@@ -18,22 +18,6 @@ Methodology:
 * Show how democratizing security between software developers has shown us the benefits from the distributed, immutable and ephemeral, or DIE, model.
 * Show some of the experiments that we are trying in ADL for promoting a culture based on security using SCE."
 
-## Key takeaways
-
-- Yury Nio and Jonathan Hill talk about security the cloud empowering developers to practice security chaos engineering. Cloud platforms are facing security issues that are frequently a matter for security engineers, not for developers. Jonathan is going to show us how democratizing security between software developers.
-
-- Jonathan: You need to know about how to work the security in everything that you need to adopt. From AWS to GCP, talk about the infrastructure protection defined equals. Automate deployment of safety tasks in all cloud providers. And with that you generate best practice for all your model.
-
-- Survey: 14% of engineers don't show interest in security issues. 23% of developers don't have security steps enabled in pipelines. The first and the most important step is to educate develop.
-
-- A 2019 study found out of 32 web applications, 82% of vulnerabilities were located in the application called itself. Security should be front of mind both security engineers and developers. Organizations must offer training and sculpture internally. Use security chaos engineers.
-
-- So let me talk about some examples for practicing security chaos engineering in a game day. One experiment for it is introduce laryncy on security controls. How to this practices cloud be generate more value in your teams. These objectives with using chaos and what could be generate this impact in our teams.
-
-- First focus obviously is the customers and the new features that generate with the value from the customers. Second focus that generates for this team is the security how to the security play a big important part of this SCE. An opportunity to involve business.
-
-- Use algorithm that use highest encryption keys, not 256 keys, could be in 1000. Don't leave clear data in logs. Use MFA for critical application actions. Enable CI and CD steps from security.
-
 ## How to cite this talk
 
 Yury Nino and Jhonnatan Gil Chaves, "Securing the Cloud: Empowering Developers to practice Security Chaos Engineering", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Yury_Nino_Jhonnatan_Gil_Chaves_cloud_security_chaos_engineering

@@ -11,20 +11,6 @@ Economists generally struggle to quantify the impact of policies at the ground l
 The alarming speed with which the COVID19 global pandemic spread across the world and the subsequent quarantine & work-from-home (WFH) measures initiated by various governments has created an unprecedent situation. There has been a sharp decline in economic activity and the global GDP is projected to contract by 3% (IMF projections April 2020) That is equivalent to $3tn of lost economic output & precious jobs.  World Bank believes that the pandemic will also push the poorer section of the society into extreme poverty. However the pandemic has also given us an opportunity to observe the impact - EO/ Satellite data is being used to quantify the impact on the global economy. 
 We discuss the various methods with which economic activity can be measured. As an example we will also illustrate how, NO2 data can be extracted from multi-spectral satellite imagery. And highlight changes in pollution levels across major industrial belts.
 
-## Key takeaways
-
-- In this talk we'll discuss how we can use earth observation data or satellite images to quantify and measure economic activity. During this talk I will try to simplify the concepts but if you have doubts, drop me a mail and I will be happy to answer your queries.
-
-- Economic activity causes pollution, especially manufacturing activities like steel production, steel or cement production. Measuring pollution can be a very good measure of identifying ongoing economic activity. This is very useful for countries like brazil, which are struggling between having economic activity and protecting the environment.
-
-- Abha Purval is an intern at thinkevolve consulting. He wants to research about machine learning in defense and remote sensing. Using open earth observations to find the change in economic activities. Using a Python library named Xcube to provide earth observation data and an analysis ready form.
-
-- OpenStreetMap has an API for fetching and saving rodzeo data from or to the OpenStreetMap database. With the help of Python library and the plugin xcubessage, we are going to make and configure a cube. This will be very helpful in the pandemic like Covid to analyze the lockdown situation.
-
-- April is a computer science engineering student from Kerala. He is working on a project to monitor surface water using Google Earth engine. Using the NDWI metric to calculate the surface water area. Could be used to monitor the change in water area during any period of time.
-
-- Most important of them is the availability of data. You may notice a large gap during revisit times and you may not get an image for the period of interest. Sometimes the sensors do not work properly. Cloud cover can cause problems, especially around the equatorial belts or over rainforests. Local laws and regulations may differ from region to region.
-
 ## How to cite this talk
 
 Aakash Gupta and Abha Porwal & Apsal K, "Using Open Earth Observations for measuring economic indicators", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Aakash_Gupta_Abha_Porwal__Apsal_K_earth_observations_measuring_economic_indicators

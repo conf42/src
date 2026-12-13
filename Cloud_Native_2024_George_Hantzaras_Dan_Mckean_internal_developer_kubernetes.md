@@ -8,28 +8,6 @@ Video: https://www.youtube.com/watch?v=ogGYa_6Usd0
 
 In this presentation, we will dive deep into the world of Kubernetes operators and how they can be leveraged to empower platform engineering teams and extend Kubernetes as the platform of platforms.
 
-## Key takeaways
-
-- MongoDB is responsible for enabling customers and users to run MongoDB on or through Kubernetes. In this presentation, we'll talk about the advanced in internal developer platforms. And finally, we're going to see how by extending Kuber netes, we can build platform capabilities.
-
-- The term internal developer platform has sprung up as a new term to take things further. CNCF says it should reduce the cognitive load on developers and product teams. It aims to provide a consistent experience for developers, which can improve productivity. And lastly, it can be designed with the user in mind.
-
-- The majority of IDPs are built on Kubernetes. It excels at managing containerized applications. But it hasn't always been ready to be the platform of platforms. Standardization and abstraction have played a big part.
-
-- The control plane acts as the brain of the operation. It manages the worker nodes and applications running on them. There are multiple components on the control plane. These components work together to automate and manage the lifecycle of containerized applications.
-
-- The controller manager is a collection of controllers that together ensure that the state of the cluster matches the desired state. The control loop is the core principle behind each controller. It's a continuous iterative process that ensures the cluster state remains aligned.
-
-- Custom controllers are user defined programs that extend the capabilities of kubernetes. They work in conjunction with custom resource definitions to manage custom resources specific to your needs. There are several key benefits of custom controllers.
-
--  operators package up custom controllers and a few more components to make it easier to deploy and manage applications. Kubernetes operators can be broadly categorized into two types based on the resources they manage. Both internal and external operators offer the advantages associated with operators in general.
-
-- We're going to demonstrate how you can build a database as a service into your IDP. We're also going to use the Atlas Kubernetes operator to manage Atlas. This gives us a highly automated and standardized Gitops workflow.
-
-- An operator generally can be installed in a few different ways through Kubectl helm charts automation scripts. In this case, we'll use an automated way. We consider having installed the Atlas CLI and this makes installation and configuration super simple. Let's see now an operator in action and how managing external resources really works.
-
-- We'll be using a new custom resource called Atlas database user in order to manage database access. In the next slide, Dan will show you a QR code where we can help enable you build an IDP through operators. Or you can even take the next step and build your own IDP database as a service using MongoDB Atlas.
-
 ## How to cite this talk
 
 George Hantzaras and Dan Mckean, "Building Internal Developer Platforms with Kubernetes Operators", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_George_Hantzaras_Dan_Mckean_internal_developer_kubernetes

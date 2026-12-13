@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=Q046xX-dagI
 
 The best way to minimize the impact of incidents is to prepare to respond ahead of time. But it is difficult and expensive to prepare for every possible symptom or cause. This talk will cover how to test the reliability of your system, evaluate your incident readiness, and prioritize future preparation.
 
-## Key takeaways
-
-- This session is titled get ready to recover with reliability management. Jeff Nickoloff has worked with mission critical business critical systems for 20 years. It really comes down to preparation. Preparation is important, but it's important not to minimize the level of effort.
-
-- The other side of this is getting your team on autopilot. Bringing a high degree of consistency into your incidents response. A fairly deterministic and consistent set of remediation options. The question is what to spend on each side of these things.
-
-- The relationship between incident management and incident response and reliability, reliability of your systems and running a reliability program. These two things are definitely separate efforts, but there's an inherent relationship between the two.
-
-- There's a tool called failure mode and effect analysis, effects analysis. This is a pretty robust framework. It's rare that I've seen it implemented in SaaS and software space in a deep way. It helps you identify all sorts of risks in your system.
-
-- I want to talk for a moment about failure modes and your detective controls. This goes directly to your incident preparedness. If you can't detect whether or not a failure mode has happened, you're going to have poor response time. It's important to regularly create failure conditions in whatever environment.
-
-- The real big question is, well, where's our biggest risk? And when I say risk here is like probability of failure, but also multiplied by the severity of the failure. Consistency in measurement, consistency in those metrics that you're using to drive, prioritize decisions.
-
 ## How to cite this talk
 
 Jeff Nickoloff, "Get Ready to Recover with Reliability Management", Conf42 Incident Management 2022, September 29 2022. https://www.conf42.com/Incident_Management_2022_Jeff_Nickoloff_reliability_management

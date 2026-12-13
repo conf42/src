@@ -10,26 +10,6 @@ You’ve moved to the cloud-native space. You now have multiple Kubernetes and/o
 
 In this talk, I’ll be walking through (a strong possibility of your situation) why GitOps has become the de facto way to maintain your cluster(s), advantages and struggles going down this path, and strong suggestions on “fastest time to dopamine” paths. You should know that you can take bits and pieces from this talk and build this up piecemeal, but the sooner you leverage this, the sooner you can start focusing on what makes your business win instead of losing time with administration.
 
-## Key takeaways
-
--  JJ Asghar: Taking a step back and leveraging Gitops to wrangle your clusters and projects. And again, JJ, developer advocate. If you have any questions or thoughts, never hesitate to reach out directly to me.
-
-- If you're at this talk, you've probably made your adventure into cloud native. I'm here because I'm slow but surely taking over more and more stories inside of IBM around Gitops. It's becoming a de facto way to do work with our cloud native space.
-
--  CI stands for continuous integration and CD stands for Continuous delivery. CI is pretty much industry standard now across the board. Continuous delivery is a rather robust, mature process. Gitops is basically the other half of CI.
-
-- Gitops is a way to leverage the typical git workflow in configuration of one or many kubernetes. Clusters can also be openshift. It leverages something called a pull mechanism instead of a push. I genuinely believe this is going to become the de facto way that we are going to maintain more than one cluster.
-
-- Gitops is a pull based mechanism instead of a push based mechanism. This means that main is always deployable, right? Like again, CD continuous deployment. There's multiple different ways of making this happen. The first one we need to talk about is pull versus push.
-
-- One's Argo CD, the other one's Jenkins X. The one that kind of grabbed me and really made me understand the beauty of Gitops is Argo. If you're already in the Jenkins ecosystem, Jenkins actually is a natural progression and more power to you.
-
-- You can leverage Argo CD to maintain some level of consistency through all of your different Openshift clusters, or Kubernetes clusters. The idea is to add a link to Google to every single cluster. You can do this through multiple different ways.
-
-- The idea is that now I have my configuration inside of my GitHub repository, which could be any git repository, and be able to change that now if I have enough time. That moment that you see everything go from out of sync and then back to sync all of a sudden makes Argo CD makes so much more sense.
-
-- I genuinely believe this to be the next generation of how we're going to maintain our Openshift or Kubernetes clusters. People do say that Gitops is DevOps two or 3.0 or whatever you want to call it. But DevOps is still encompassing so much more than just maintaining infrastructures.
-
 ## How to cite this talk
 
 JJ Asghar, "Taking a step back and leveraging GitOps to wrangle your clusters and projects", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_JJ_Asghar_leveraging_gitops_wrangle_clusters_projects

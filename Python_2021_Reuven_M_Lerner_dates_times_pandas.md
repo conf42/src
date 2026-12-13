@@ -10,22 +10,6 @@ Pandas has become extremely popular over the last few years, offering people the
 
 But it also offers a powerful set of tools for working with time and dates. Using this functionality opens the door to new types of analysis.
 
-## Key takeaways
-
-- Ruben Lerner will talk about dates and times in pandas. He will use Jupyter to do so. Lerner is a full time Python trainer. You can learn more about him at learner Co. Il.
-
-- There are two different ways to measure time in programming. We can talk about a date time, aka a point in time, and a time interval,aka a time delta. It took a long time to understand that when we talk about time as people.
-
-- When we're working with pandas, we actually deal with a lot of dates and time dates. These are taxi rides from New York City from 2015. Data science courses for individuals and corporations use this kind of data.
-
-- Python allows you to parse dates and time. You can perform all sorts of calculations on them. Can provide a custom function that will read in the date and then spit out a daytime object based on its parsing.
-
-- What about days of the week? Can we do that? Once again the distribution is totally wacky. You can't really make any sorts of serious decisions based on the data here. Or if you do make decisions, you'd better go check them based on actual more representative data.
-
-- We can retrieve things based on an index. This might sound weird, but it means I can pull out all of the trips that took place on the 2 June 2015 at 1119 and 29 seconds. This allows me to really sort of find stuff based on those dates and times with a lot of flexibility.
-
-- Reuven Lerner: I hope that you enjoyed this talk. If you have comments or questions about this talk, I can also send you a copy of the Jupiter notebook. My newsletter, better developers, goes out every week to about 20,000 developers. Enjoy the rest of the conference.
-
 ## How to cite this talk
 
 Reuven M. Lerner, "Working with dates and times in Pandas", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Reuven_M_Lerner_dates_times_pandas

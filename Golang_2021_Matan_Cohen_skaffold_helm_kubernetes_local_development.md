@@ -15,22 +15,6 @@ Talk agenda:
 - Skaffold (+demo)
 - real use case - Golang + skaffold + helm + Bazel
 
-## Key takeaways
-
-- Matan Cohen is software development team lead lead at the production platform in Wix. The agenda for today is that we're going to discuss about Skaffold and Scaffold is this amazing tool made by Google for local Kubernetes development.
-
-- Skaffold is a local development Kubernetes tool that you are using in order to run your services. Every change that you make it's going to continuously deploying to your local cluster. This concept is called continuous development. Let's see the first demo.
-
-- With Skaffold you can do a remote debug inside the Kubernetes cluster. It gives you the ability to do a debugging cross microservices. Scuffled is very pluggable, which you can use it in different places, in different teams in other ways.
-
--  Helm is the Kubernetes package manager that is commonly used. Now we're going to discuss how we can use helm to integrate with Skaffold in order to help us in the deployment phase.
-
-- Scuffled integration with helm can help us a lot in the way we are working with external stuff. What can actually reduce is actually connecting to this very easily. And for example, if we want to have a few other stuff, let's say for example that I'm using Kafka, you can do this easily.
-
-- Bazel in general is agnostic build tool and also by google. What actually Bazel gives us is this very efficient way that it builds the artifacts. We are using Basel a lot in wix. It changed the time that they are doing the CI of building all the artifacts from hours to minutes.
-
-- Skaffold and Basel integrate with Bazel. Bazel knows which packages and services I should build in the local development. This has improved dramatically the local experience of the way that I'm working. With Skaffold, it feels like you're writing coin production.
-
 ## How to cite this talk
 
 Matan Cohen, "Go development on local k8s with Skaffold", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Matan_Cohen_skaffold_helm_kubernetes_local_development

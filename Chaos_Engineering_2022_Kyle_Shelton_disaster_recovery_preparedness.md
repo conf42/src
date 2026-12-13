@@ -14,16 +14,6 @@ How to use chaos engineering to help with DR Planning
 How to identify critical asset and create RPO/RTO
 Fire drills and DR plan Confidence
 
-## Key takeaways
-
-- Jamaica make up real time feedback into the behavior of your distributed systems. Errors in real time allows you to not only experiment with confidence, but respond instantly to get things working again. We'll talk about resiliency with chaos engineering.
-
-- High availability is when you improve your uptime and resiliency by removing single points of failure and redundancy. Disaster recovery is your set of plans and policies that recover your workloads when things go down. Increasing availability and practicing restoration consistency helps you build Resiliency.
-
-- Using chaos engineering to prepare better your resiliency posture. Testing in a non production environment should always be performed regularly. Always assess your risk for appetite and make sure to isolate failures at all times. Having a blameless culture is something that really needs to be in place.
-
-- You can run recurring experiments, right? Machine led processes like unit tests, regression tests, integration tests, and load tests. It's important to consider the scope and the duration of the recurrent fault injection experiments. Make sure you put them in the later stages of your CI CD pipeline.
-
 ## How to cite this talk
 
 Kyle Shelton, "Disaster Recovery preparedness using Chaos Engineering", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_Kyle_Shelton_disaster_recovery_preparedness

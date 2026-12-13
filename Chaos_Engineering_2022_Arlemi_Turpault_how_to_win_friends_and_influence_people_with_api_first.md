@@ -8,22 +8,6 @@ Video: https://www.youtube.com/watch?v=LI8ZBjGT0YA
 
 Ever got into a (virtual) fist fight with your development team? Unclear requirements, repeated rework, and other miscommunications can really tax your working relationships. Learn how an API-first development approach can salvage your working relationships and increase the velocity of your development process. API-first design and development is an industry standard, and in this presentation, we will review tactics for using mock servers in designing, integrating, and sharing your applications.
 
-## Key takeaways
-
-- Senior developer advocate at Postman to talk about winning friends. Postman is an API collaboration platform used by 17 million people. The talk will go all the way from thinking about your API to implementing it. The aim is to show the benefits of different ways to do it.
-
-- The benefits of API first, practical tools and workflows. We also want to reduce the number of issues that can come up later on in your production app using API first. You might be wondering what this has to do with chaos engineering.
-
-- What does API first mean to you? It can mean different things. There's defining and designing APIs and schemas before beginning development. Some companies have transitioned from that to API first. It's a workflow that may well be very familiar with you.
-
-- There's a few companies that are known for the API first approach. Twitter is very famous at the moment for handling everything using apifirst. Chaos engineering is a disciplined approach to identifying failures before they become outages. Different tools and workflows can help you achieve API first within your company.
-
-- There's three things that I'm going to talk about here, API specifications, mock savers and consumer driven contract testing. The last one is probably going to be one of the most relevant here because it involves testing things against production.
-
-- Mock servers are basically generating some mock endpoints for all your API endpoints, but they're live, anyone can call them. A good practice is to have your front end team use the mock server while you develop the backend in parallel. Once the back end is ready, you can swap the URL of the mock servers with the one from production.
-
-- Consumer driven contract testing is what stops your app from breaking at the last minute. Benefits of it include earlier validation, decoupling dependencies, faster growth and freedom from constraints. Is it apifirst for you or is API first for everyone?
-
 ## How to cite this talk
 
 Arlemi Turpault, "How to Win Friends and Influence People with API First", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_Arlemi_Turpault_how_to_win_friends_and_influence_people_with_api_first

@@ -18,20 +18,6 @@ The survey analyzes topics such as:
 - Who is responsible for ensuring observability? 
 - How do enterprises handle shared services? And much more.
 
-## Key takeaways
-
-- Dotan Horowitz is the principal developer advocate at Logs IO. He'll talk about the state of DevOps and observability in 2022. Use the data from DevOps Pulse, a questionnaire that people like you answer.
-
-- AWS has increased its market share from 66% last survey to 71 this time around. Azure and Google Cloud have significantly bumped up their adoption. But still, they're still behind AWS quite significantly. Perhaps vMware is showing some strong signs.
-
-- Over 50% of startups said that more than half of their apps are containerized. 30% said that over three four of their Apps are containerization. Not just young startups, but also enterprises with 5000 employees or more. It's definitely happening across the board.
-
-- People reported challenges across the board. The top difficulties were with security and with monitoring and troubleshooting. People also reported issues with networking and cluster management and storage. In short, everyone's moving to containers, but still don't know how to manage them.
-
--  Logging metrics are still the most common. Nearly half of the companies doing something with distributed tracing. One fifth of the people use all of the above. 70% are planning to start using distributed tracing in the coming one or two years.
-
-- Survey: 68% say they're getting better with MTTR, the meantime to resolution or meantime to recovery. But the actual MTTR numbers are less optimistic. Nearly two thirds of the people take more than an hour to reach the full recovery. Top challenges were with security and with monitoring and troubleshooting.
-
 ## How to cite this talk
 
 Dotan Horovits, "The State of DevOps and Observability in 2022", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Dotan_Horovits_devops_observability_in_2022

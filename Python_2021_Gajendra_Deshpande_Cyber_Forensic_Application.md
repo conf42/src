@@ -20,18 +20,6 @@ Outline
 7. Code walkthrough of sample forensic application
 8. Conclusion and Next steps
 
-## Key takeaways
-
-- Gajendra Deshpande: Today I will be presenting a talk on build your first cyber forensics application using Python. He will discuss introduction to digital crimes, digital forensics, the process of investigation and the collection of evidence.
-
-- The next setting up Python for forensics application development is installation. The next concept is forensic indexing and searching. You need to use the appropriate version of Python. Are you interested in using graphical tools or just these shell commands?
-
-- Hash functions are very very important. They are used for basically validation purpose. You cannot perform forensics analysis on the original data. You need to perform forensic analysis on a copy of the data. If there's a difference, then that means that something has been altered.
-
-- PIL is the Python imaging library used for image processing tasks. PI screenshot module allows to take Pysc screenshot without installing third party libraries. Mutagen is a Python module to handle audio metadata. Performance is not the target for this library or in any case of cyber forensics activities.
-
-- The next is PE file. PE file is a multiplatform Python module to argparse and work with portable executable files. The next one more important concept is using natural language tools or NLP packages in Python. In today's talk we have seen how we can create small cyber forensic applications.
-
 ## How to cite this talk
 
 Gajendra Deshpande, "Build Your First Cyber Forensic Application using Python", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Gajendra_Deshpande_Cyber_Forensic_Application

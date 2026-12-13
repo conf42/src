@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=-OeCrQNpaYI
 
 The talk will focus on the considerations while designing a scalable and reliable streaming data platform and how it is different from batch data platforms. Unbounded datasets present very different challenges from bounded data processing, and this session would focus on addressing those.
 
-## Key takeaways
-
-- All right, let's look at some terms that are used in streaming. Event time is the time at which the event actually occurred. Watermark indicates when the processing of a given chunk of streaming data is considered complete. These challenges form the fundamentals of how we look at streaming.
-
-- The accumulation mode is you do not accumulate the results, you just give me the final result. Let's talk about some real examples of how streaming at scale has some challenges. How we can sort of solve them using infrastructure and code considerations.
-
-- The first one is auto scaling. You need capabilities to be able to auto scale your existing machines. Dynamic work rebalancing in the world of batch and streaming. Window processing decoupling is a very important one. These are some of the nuanced considerations.
-
 ## How to cite this talk
 
 Ankit Virmani, "Designing streaming data pipelines: Best Practices and Considerations", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Ankit_Virmani_streaming_data_pipelines

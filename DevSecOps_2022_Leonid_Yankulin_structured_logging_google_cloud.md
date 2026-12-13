@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=E4LlxRY9Vgg
 
 A look into the problem of handling PII, PHI and other sensitive information captured in the application logs under DevOps lenses. Make a journey to the solution of log anonymization while comparing a software engineering approach with DevOps way that does the same without changing a single line of application code. And then see how it works in practice using Data Loss Protection algorithms.
 
-## Key takeaways
-
-- Leonard: Logs anonymization is one of the tasks in an implementation of the data compliance. Data should be compliant to standards and regulations existing in the industry. The data in the logs can be applied into two processes: log ingestion or logs generation and the second logs access.
-
-- First I would like to review basic implementations that can be done for the logs anonymization. The first solution is engineering oriented solution. This solution basically delegates the actual work to a third party or standalone implementation. It is better fit for scaling and for running in multiple geographic locations.
-
-- A lot of applications run in the cloud and when speaking about the maintenance cost, one of the possible solutions is to leverage the cloud. I would like to show you a reference architecture that will work and help you implement this solution in the Google Cloud.
-
 ## How to cite this talk
 
 Leonid Yankulin, "Anonymize application logs in DevOps way", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Leonid_Yankulin_structured_logging_google_cloud

@@ -32,14 +32,6 @@ In this spirit, some thoughts of where we should be heading:
 •	TTP’s 
 •	Bonus – contributors' reputation
 
-## Key takeaways
-
-- Everybody is using open source. It helped developing product faster and anybody can contributors code to an open source project. Do attackers contribute code as well? Well, the short answer is yes. Supply chain attacks are on the rise.
-
-- Attack on popular NPM packages affect tens of thousands of organizations worldwide. Chain alert is an early warning system offered free to everyone in the open source community. Created to raise developer awareness and analyze account takeovers.
-
-- Most of what we are doing today is more of a reactive approach, meaning we wait until somebody else to flag those attacks and then we react to them. We need to have a central repository of malicious packages and their full metadata so researchers like me and other can hunt for OSS hackers and keep our ecosystem clean.
-
 ## How to cite this talk
 
 Tzachi Zornstain, "Why attackers in Code packages are getting a Pass", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_Tzachi_Zornstain_attackers_code_packages

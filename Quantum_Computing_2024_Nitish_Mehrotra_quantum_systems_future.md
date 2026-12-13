@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=0F-Y2qsz6z8
 
 Explore the future of adaptive systems in the era of quantum computing! Learn how quantum algorithms and modern design principles transform performance and scalability.
 
-## Key takeaways
-
-- Presentation explores a multidisciplinary approach to designing reusable UI modules that dynamically adopt. We leverage modern web technologies to optimize visual hierarchy, information density and layout capabilities across devices and networks. Nearly 60% of developer teams now prioritize responsive design to boost revenue.
-
-- Achieving responsive universal web experiences requires architectural shifts from client side scripting to universal delivery. Modern web development trends such as server side rendering and static site generation are becoming more popular. Incorporating usability research and usage analytics is key to elevating fragmented experiences.
-
-- The best practices to adopt a design system are a collection of reusable components guided by clear standards. Another best practice is to ensure cross browser compatibility. Key to successful responsive design lies in understanding users, embracing new technologies, and continuously iterating on your designs.
-
 ## How to cite this talk
 
 Nitish Mehrotra, "Quantum Computing: Building Responsive and Adaptive Systems for the Future", Conf42 Quantum Computing 2024, June 27 2024. https://www.conf42.com/Quantum_Computing_2024_Nitish_Mehrotra_quantum_systems_future

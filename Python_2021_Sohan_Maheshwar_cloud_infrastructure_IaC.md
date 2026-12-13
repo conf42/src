@@ -10,18 +10,6 @@ Infrastructure as code (IaC) is the process of managing and provisioning compute
 
 This talk will show how you can build cloud infrastructure using Python and serves as a good introduction to what IaC is.
 
-## Key takeaways
-
-- Sohan Maheshwar is a dev advocate with AWS. Today, we will be talking about infrastructure as code. This talk is aimed at a beginner to intermediate level.
-
--  AWS CTO: All the code you ever write is business logic. How do you create pieces of cloud infrastructure using code? The lowest level of actually doing this is to create this infrastructure by hand. A layer above that is something that organizations have been using for a fair amount of time. This is imperative infrastructure as code.
-
-- Using the AWS CDK toolkit, you can create a simple virtual private cloud. When you do deploy, it's actually pushed to your cloud provider so you can actually see what's happening. Here's a demo to show you how easy it is.
-
-- CDK gives you something with the project structure that you can start with. For each module that you want to install within your CDK app, you need to install it into your project first. It converts that one line of code into a cloud formation template, which you can push.
-
-- The base one is called an l one construct is a cloud formation resource that's automatically generated. Layer three plus is purpose built constructs. These constructs are much simpler than cloud formation and require very little input. And I think this new paradigm will be very common in the near future.
-
 ## How to cite this talk
 
 Sohan Maheshwar, "Build Cloud Infrastructure using Python", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Sohan_Maheshwar_cloud_infrastructure_IaC

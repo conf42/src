@@ -19,16 +19,6 @@ Lectures
 7. All open and published
 8. Online classes
 
-## Key takeaways
-
-- In education, how can we teach in a better way using games mechanics? To talk a little bit about Python. Of course, English is not my main language. I apologize in advance if I make any mistakes.
-
-- Use the Python language to teach objectoriented programming to difficult found pedagogical approach. One of the biggest problems found here in Brazil in technology courses is the high level of evasion. A drop rate of 69% among technology curses students. Even more considering the number of slots available for work here and around the world.
-
-- A new survey shows academic performance as a possible source of evasion from the curses. To learn you need to effectively do and experiment. The teacher is still the central role in the teaching and learning process. Starting always started on a simple way and gradually increasing the challenge.
-
-- Chiago Baschi teaches object oriented programming at a Brazilian college. He uses tools and practices that are used in companies around the world. The classes were recorded and made available through YouTube channel. Students from other states also followed the project.
-
 ## How to cite this talk
 
 Tiago Bacciotti Moreira, "Python as an OOP teaching tool in the Information Systems course at the State University of Minas Gerais (Brazil)", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_Tiago_Bacciotti_Moreira_oop_teaching_tool_in_the_Information_systems_course

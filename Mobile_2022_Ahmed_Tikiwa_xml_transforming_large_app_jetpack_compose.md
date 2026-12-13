@@ -10,20 +10,6 @@ After Jetpack Compose was finally released, creators of new Android apps were no
 
 This talk will highlight that journey, Ahmed's learnings and advice for developers looking to migrate their existing Android apps to Jetpack Compose.
 
-## Key takeaways
-
-- Ahmed Tikiwa talks about transforming an existing Android app to jetpack compose. Your views are now defined in the Kotlin code, meaning you now describe your UI. Once people start seeing compose in action, it really becomes a delightful thing to program.
-
-- Jetpack compose makes it possible for Android views to coexist with compose UI in the same XML file. There are still paths that still need to be migrated to compose, such as the compose navigation. Once the app makes use of compose navigation, then the need for compose view will become redundant.
-
-- The search screen represents an entire screen. Composables rely on state in order for them to be composed or built on the screen or compose. These are events that are invoked by the caller of search area to decide what to do. Make sure that composables are as stateless as possible.
-
-- The search screen consists of smaller composables that all then help build up the whole screen as a whole. Try to make your composables as small as possible so that you can then reuse them to build a whole screen.
-
-- Up next, tv series manager is now available as an open source project. You can view the code I mentioned within this entire presentation and more. If you'd like to contribute to this open Source project, please feel free to do so.
-
-- Ahmed Tekua is a senior software engineer specializing in Android at Luno. He shows you how to create composables in your apps. Remember to take things step by step. The community is available for any questions or queries that you might have.
-
 ## How to cite this talk
 
 Ahmed Tikiwa, "From XML to Compose, my journey of transforming an existing large app to Jetpack Compose", Conf42 Mobile 2022, February 17 2022. https://www.conf42.com/Mobile_2022_Ahmed_Tikiwa_xml_transforming_large_app_jetpack_compose

@@ -14,14 +14,6 @@ In this talk, Antoni will go over how to adopt the best DevOps practices in the 
 Those are challenging questions, and the data engineering space does not have a good answer yet.
 Antoni will demonstrate how a new open-source project [Versatile Data Kit](https://github.com/vmware/versatile-data-kit), answers those questions and helps introduce DevOps practices in data engineering.
 
-## Key takeaways
-
-- DevOps revolutionized software engineering by adopting a lot of agile limb practices post recuperation. And we know the same needs to happen in data engineering. What we can learn from DevOps and how we can adapt and adopt it for data and make data ops.
-
-- Data Ops promise to ensure the most efficient creation of business value from data. If we're going to talk about data Ops, we should mention DevOps. The goal is to ensure most efficient software development from an idea to a reality to a software product. We will show how we do that today.
-
-- There is no clear separation often clarity between the team's responsibility. We need to start treating data as a product and not just aas a side effect from those source to the end. Westar data kit is a framework aimed to help both the data teams. It aims to abstract the DevOps journey and the data journey.
-
 ## How to cite this talk
 
 Antoni Ivanov, "DataOps as a Service", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Antoni_Ivanov_dataops_aas

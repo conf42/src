@@ -12,10 +12,6 @@ In the talk, Ivan will address the following:
 - What is the difference between private schools and public courses?
 - Is it worth it to be an iOS dev?
 
-## Key takeaways
-
-- Ivan: I'm going to tell you how to kickstart your IELTS career. He says there are three steps: education, GitHub and first job. Ivan: Record your interview to get back to any question at any time. It's important to have a good supervisor.
-
 ## How to cite this talk
 
 Ivan Besarab, "How to kickstart as iOS developer", Conf42 Mobile 2022, February 17 2022. https://www.conf42.com/Mobile_2022_Ivan_Besarab_iOS_background_modes_timeframes_availability

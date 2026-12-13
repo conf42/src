@@ -8,26 +8,6 @@ Video: https://www.youtube.com/watch?v=wdp1PSunTiw
 
 The internet of things (IoT) covers billions of interconnected devices reachable through the internet from any location and device. Too often, “reachable” can include unauthorized entities as well as intended users.
 
-## Key takeaways
-
-- Syed Rehan Armasi, IoT developer evangelist within AWS IoT service team. You can connect to me using LinkedIn or twitter. Ask me any questions related to AWS or WSIO IoT or zero trust.
-
-- In this session we will look at zero trust and its protection principles. Also look at NIST and NCSC zero trust design principles. We will also look at AWS IoT security best practices. Within this demo we will basically look at how to secure these devices using AWS IoT policies.
-
-- Make sure your device is actually capable to run offline. Design lean data enriched in the cloud. Personalization, for example, you need to handle each device differently. Also look at device security holistically.
-
-- You need to look at the complete holistic view of the identity of lifecycle management. Secure device credentials is trust. Each category should be personalized differently. Use machine learning where you can, unless the devices are not capable to. Use AWS IoT device defender.
-
-- You can use AWS IoT, greengrass and AWS Iot device client to show AWS IoT or IoT things. You can look at device policies and permissions by applying lease privileges. Finally, we will look at security hub, which is one of the security services we have in AWS. Giving you a complete holistic view in a single pane of glass.
-
-- We also have something called AwSiot device finder audit feature. It will block the policy, making sure that this is not overly permissive. And we can basically run this mitigation action to say go ahead, do this.
-
-- The difference between rule based and machine learning based is here. We basically just take the data points for us to trigger the alarm. And when we should basically clear the alarm, rest of it is basically taken care of by machine learning. Let's dive into the profile policy here.
-
--  AWS security hub allows you to create integrations to many, many different services. In here, you have chatbot card Iot, firewall, detective health. You can basically look at all of these in a single pane of glass to have a single security view.
-
-- On the right hand side, you will see a YouTube channel. There are three distinctive workshops which I wanted to mention. If you want to learn IoT, then we have security focused workshop, AWS Iot. And then finally we have Greengrass Workshop. Finally, thank you very much from me for listening to me and AWS.
-
 ## How to cite this talk
 
 Syed Rehan, "Zero Trust Security with IoT", Conf42 Web 3.0 2022, December 15 2022. https://www.conf42.com/Web_30_2022_Syed_Rehan_zero_trust_security_iot

@@ -21,24 +21,6 @@ Attendees will leave this session with an understanding of:
 If you are in a space that requires real-time processing of data and want to use Go as the choice of programming language to develop your application, then this talk is definitely
  for you!
 
-## Key takeaways
-
-- Andela has matched thousands of technologists across the globe to their next career adventure. We're going to be talking about gopher in an event driven playground. We'll showcase the new solace pubsa plus messaging API for Golang. Now the future of work is yours to create.
-
-- Event driven architecture involve asynchronous communication between applications via publishing and subscribing to events over an event broker using a messaging protocol. A real world use case of an event driven architecture involves several applications, multiple protocols, and different form factors of deployment.
-
-- MQTT is a lightweight messaging protocol based on the pubsub model. Using the Paho Go mqtt library, we can create a simple pub sub application in go. From there we can connect to an MQtT broker, subscribe to a topic, publish messaging on a topic and show what message handlers are all about.
-
-- An event driven architecture framework is in go. These are go libraries that abstract the underlying implementation of an event driven technology via APIs. Sometimes you want to achieve protocol and multilanguage EDA microservices. This is where we would have to look into advanced message brokers that support multiple languages and protocols.
-
-- Use the solace go API through Gogetsollas Devgo messaging. Create a direct message builder that publishes messages to a solace broker. Run forever until an interrupt signal is received.
-
-- How Go can fit in an event driven architecture system. Whether you're using Go or any other programming languages. There are a lot of things that are involved. It's a lot to think about. It can feel daunting at first, but it's all necessary to do this well.
-
-- We have a live coding event on API twelveth. It will be live streamed on YouTube and LinkedIn and I'll probably also be live streaming it on Twitter. We have an Easter egg hunt event that is starting very soon. There's an EDA summit coming up on May 4 at edasummit. com.
-
-- So that is pretty much it, folks. I am more, more than happy to take any questions. If anybody has any questions, feel free to ask on the Discord channel. Feel free to reach out to me on Twitter at tweet to Tamimi or at solace devs.
-
 ## How to cite this talk
 
 Tamimi, "Gopher in an Event-Driven playground", Conf42 Golang 2022, March 31 2022. https://www.conf42.com/Golang_2022_Tamimi_eventdriven_playground

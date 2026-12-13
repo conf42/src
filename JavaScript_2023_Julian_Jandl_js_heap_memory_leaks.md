@@ -9,24 +9,6 @@ Video: https://www.youtube.com/watch?v=8c7c9_aa8fY
 Memory leaks or high memory consumption are the number one reason for crashing browser sessions.
 With this talk I will point out the theoretical concepts of javascripts memory consumption, the garbage collection process, the memory heap and memory leak identification.
 
-## Key takeaways
-
-- This talk will be about JavaScript memory consumption and how to identify JavaScript memory leaks. There are three main contributors that contribute to the amount of memory of our application. Just drop with the new chrome where the chrome browser can tell you by hovering over your tab how much memory it uses.
-
-- The memory heap is an interconnected graph. It not only stores objects but also their references to other objects. The retained size gives us information about everything this node will release when we remove this specific object from the memory. Distance is telling you the distance the garbage collection collector needs to travel.
-
-- The memory tab of the chrome browser allows you to inspect the memory of our JavaScript applications. If you select one of the nodes in the heap snapshot, you will be given a retainers list. This will tell you objects that still rely on this specific node. We will go over memory leak detection afterwards.
-
-- There is a tool in the chrome devtools which says layers. Select your layer via the layer tool and it will give you the reason why it was composited into a new layer. This is a nice tool to inspect how much memory your layers are consuming and how much layers your application actually have.
-
-- Memory leaks are something that is stored and used, stored but not used anymore by your application. Worst case is when you repeatedly allocate memory without cleaning up. What causes memory leaks? Console logging and leftover subscriptions.
-
-- We will use again the performance monitor to observe memory consumption over time. We should never forget to trigger the garbage collector before we analyze our heap. It totally depends on your system load and your system set up whatsoever.
-
-- Microsoft Edge browser added a new tool to their devtools called the detached elements tool. It is dramatically helping in finding memory leaks based off component oriented frameworks. By clicking this line of code we will go directly to the source where this click listener is coming from.
-
-- So let's go to our final demo for this. This is now the edge browser. And it looks like that we also leak Dom nodes. Let's transform our anonymous function into something we can afterwards destroy with the remove event listener. Afterwards let's check that the leaks are actually gone.
-
 ## How to cite this talk
 
 Julian Jandl, "Analyze the JS Heap and detect Memory Leaks", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Julian_Jandl_js_heap_memory_leaks

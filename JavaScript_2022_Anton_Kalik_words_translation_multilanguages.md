@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=aEaRQaSEP20
 
 This is the story of my experience about application from scratch till fully workable service using React and Node JS. You will find how to setup the project, how to handle the session, how to build the interface, where to start and what to take into account in the development process for your first startup. You will see the whole infrastructure of the project with diagrams. You will get some code of communication between server and client using GraphQL and Apollo. You will see the appliance of algorithm training words, creating collections on MongoDB. Security part of protecting routes. All tools in one for simple startups just in one speech.
 
-## Key takeaways
-
-- Anton Kalik talks about translator words application on JavaScript. Talks about what kind of tools it's necessary to have in order to bring up the startup. How to connect, communicate and make alive your startup idea.
-
-- Communication with database through the models and models app. Apollo server applies as models and communication with the models through the resolvers. All of structured data which is going to the clients has to be alignable for the graphQL schema.
-
-- Nice to struct all of your components views in the same structure. I want to show my own personal rule how to struct independent components. atomic components which you can use across the all application on the react applications.
-
-- Using everybody Amazon web services for sure now is a really big benefit to serving your data services databases. It's just very easy and very fast to build up your application over there. Very important to keep good structure in your applications. Price is actually for the starting 65 $70 month for the application.
-
 ## How to cite this talk
 
 Anton Kalik, "Translator Words App on Javascript", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Anton_Kalik_words_translation_multilanguages

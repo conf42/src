@@ -14,18 +14,6 @@ When you choose cloud-agnostics, there are costs involved for the orchestration 
 
 It’s true, nothing in the world of technology is perfect or might even meet your particular needs. As with anything, there are some downsides to cloud-agnostics. After this talk we are confident that you’ll discover the benefits of cloud-agnostic technologies far outweigh the drawbacks for most organizations.
 
-## Key takeaways
-
-- Handoyo Sutanto is the CEO of Lyrid. He talks about how to seamlessly integrate and deploy cloud infrastructure using cloud agnostic technology while breaking any reliance on any one cloud vendor. If you learn anything interesting, please tag me at hondus Twitter and use the Con 42 hashtag.
-
-- Cloud agnostic is a strategic process of using two or more public cloud for your workload. With Cloudagnostic, you're in control of all your tools, making, tailoring and feature pairing seamless for all your business needs. There are many reasons cloud agnostic can be great for your business.
-
-- Consider your executions, compute, storage, database and network as the lifeblood of your application infrastructure. Pick the right technologies and as an engineer, your goal is to deliver a timely solution to the stakeholder within budgets.
-
-- Use abstraction library as much as possible for cloud solution deployment. Can this same code or API run on another cloud platform? If not, why is that? And for the last keys engineering decision that we made to be a cloud agnostic company is to build and keep up with your migration plan.
-
-- Cloud agnostic is seen by many as the future for cloud computing. While there are benefits, you should also consider these drawbacks. By gaining flexibility and features, your solution can become more complex and require more management. There is a slightly higher upfront cost that youll may incur in your development.
-
 ## How to cite this talk
 
 Handoyo Sutanto, "The Power of Freedom & Flexibility: 4 Keys To Going Cloud Agnostic", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Handoyo_Sutanto_freedom_flexibility_going_cloud_agnostic

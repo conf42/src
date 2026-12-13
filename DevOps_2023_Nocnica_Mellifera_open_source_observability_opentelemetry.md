@@ -18,18 +18,6 @@ The massive Observability industry is shifting to OpenTelemetry, we'll talk abou
 * the magic bullet
 We'll also cover justifying the deploy time, what's supported out of the box, and how OpenTelemetry helps with root cause analysis
 
-## Key takeaways
-
-- Open source observability with open telemetry. Noshanika Meyerflare. It's possible to have a fix without understanding the problem. Much better to have some understanding of what's going on.
-
-- In the era of the monolith, only a few people understood the whole system. With microservices, someone understands each of the interconnected dots completely. But nobody understands the map that covers all of these microservices. With observability and any kind of understanding of can outage, in almost all cases, microservices are going to be a dead weight loss.
-
-- Distributed tracing is a hybrid between metrics and logging. The vast majority of trace data is never viewed. The goal of tracing is to show us the components that are hit by a request. But storage and management are their own challenge.
-
-- Open telemetry is a standard for the communication of metrics, trace and logging data. The collector is where a lot of this magic happens. It can do things like filtering, batching, attributing, and so on. Support for open telemetry in Ruby is a lot better than you think.
-
-- Go check out telemetryhub. com for a really nice, cheap, efficient way to go ahead and report up open telemetry data. I want to thank you so much for joining me again. Have a great conference.
-
 ## How to cite this talk
 
 Nocnica Mellifera, "Open Source Observability with OpenTelemetry", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Nocnica_Mellifera_open_source_observability_opentelemetry

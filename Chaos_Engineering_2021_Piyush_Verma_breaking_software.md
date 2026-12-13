@@ -25,20 +25,6 @@ The real ambition was to prevent *similar* such Incidents from repeating. I will
 
 In this section, I will showcase some of the in-house frameworks and technologies (easy to replicate) built to turn the prevention/alert section of RCAs into lines of code rather than lines of the blurb of text. This section aims to advertise and advocate the need to build/adopt toolchains that promise early-detection and not just faster-resolution.
 
-## Key takeaways
-
-- Most of the failures, the flavors, come in form of software, human network, process and culture. A software failure is the easiest to identify. A culture failure, on the other hand, is something that you identify pretty late.
-
-- Software is a byproduct of practices and cultures that we follow. If something is failing at some place, there's a very high likelihood that it fails in another place as well. Unlike product, reliability cannot be improved as one feature at a time.
-
-- A DevOps person had manually altered a security group, accidentally deleting the 443 as well. The real root cause here is that we do not have this culture, or we allow exceptions of things to be edited manually. Real impact was larger CTO, a degree where we can't even tell how much the outage was.
-
-- Around 25 hours before a new country launch that we're supposed to do, payer duty goes off. The most important question that we ask when something fails is who change what? What's the real root cause here?
-
-- Outage number three is typically about a distributed lock which was going wrong in production. We were using ETCD for clustered clock maintenance. We replaced it with an entirely new cluster solution which is based on consensus.
-
-- What we have built is a lastio nine graph. All these systems are actually connected, just like the World Wide web is. It goes through the system and builds these components and those relationships so that any cascading impact is understood. We haven't yet open source this thing but we are more than happy to.
-
 ## How to cite this talk
 
 Piyush Verma, "Software won't make a noise when it breaks", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Piyush_Verma_breaking_software

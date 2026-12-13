@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=A5l-K5IunIA
 
 At SreCON19, Todd Underwood from Google gave a presentation with the title “All of Our ML Ideas Are Bad (and We Should Feel Bad)”. Let’s see a few ML ideas implemented in the open-source Netdata that may not actually be that bad.
 
-## Key takeaways
-
-- The data is a monitoring tool that was born out of a need, out of frustration. In order to have a meaningful monitoring solution, you have to learn query languages. Netdata has 800 integrations to collect data from and actually auto discovers everything. Today we'll talk about machine learning in observability.
-
-- A similar methodology happens for logs. For logs, we rely on systemdjournal. Systemdate Journal itself has the ability to create multiple centralization points across the infrastructure. From this point you can have fully automated multi node dashboards and fully automated alerts for the whole infrastructure.
-
-- Google asked engineers what they expect from machine learning to do for them. None of their ideas worked. Machine learning is the simplest solution for learning the behavior of metrics. But noisy anomaly rates are triggering for a short period of time across multiple metrics. How can we use this to help troubleshoot problems more efficiently?
-
-- One query does everything, both samples and anomalies. Needle stands for nodes, instances, dimensions, and labels. You can change the aggregation across time. The same information is available as a tooltip.
-
-- Netdata also has a scoring engine. A scoring engine allows Netdata to traverse the entire list of metrics on a server and score them based on anomaly rate or similarity. This allows you to see the spread of an anomaly across your systems.
-
 ## How to cite this talk
 
 Costa Tsaousis, "Practical AI with Machine Learning for Observability in Netdata", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Costa_Tsaousis_practical_ai_machine

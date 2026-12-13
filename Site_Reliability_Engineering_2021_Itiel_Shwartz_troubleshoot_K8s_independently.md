@@ -15,14 +15,6 @@ Join us as Itiel Shwartz, co-founding CTO at Komodor, discusses:
 * What culture and mindset changes are needed to succeed
 * The link between chainge management and troubleshooting
 
-## Key takeaways
-
-- You can enable your DevOps for reliability with chaos native. Create your free account at Chaos native Litmus cloud. How to empower your developers to troubleshoot Kubernetes independently.
-
-- Itiel Shwartz is the CTO and co founder of Commodore, the first Kubernetes native troubleshooting platform. He believes in the shiftlab movement in dev empowerment. He talks about the challenges of troubleshooting and how to overcome them.
-
-- I think one thing that good operation and developers love to do is to automate themselves out of the process. Having the developer as a critical part of the troubleshooting process is a must for every organization that want CTO move fast. Over the long term it's worth your time.
-
 ## How to cite this talk
 
 Itiel Shwartz, "How to Empower Developers to Troubleshoot K8s Independently", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Itiel_Shwartz_troubleshoot_K8s_independently

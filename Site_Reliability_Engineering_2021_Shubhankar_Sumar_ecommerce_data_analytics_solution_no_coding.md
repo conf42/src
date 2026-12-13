@@ -16,30 +16,6 @@ In this session, we’ll discuss and demo on how you can leverage AWS stack to c
 * seamless integration with AWS Services
 * pay for what you use
 
-## Key takeaways
-
-- In today's session I am going to talk about a streaming and near real time analytics. Building a futuristic solution is not only time consuming, but costly. In this session we'll discuss and demo how you can leverage AWS producing and services to create aNear real time analysing solution with minimum to no coding.
-
-- Companies must drive the real time insights from a variety of data sources. Gartner in 2019 emphasized that, saying data integration requirement. These days demands more of a real time streaming, replication and virtualized capabilities. To achieve a better customer experience, organs need to work with the freshest data possible.
-
-- World is moving towards stream based, which is near real time or real time stream based interaction across systems. As a result, we are seeing customers replace message queues with data streams to provide an immediate boost in the capability of their architecture.
-
--  organizations face many challenges as they attempt to build out real time data streaming capabilities. The AWS solution is easy to set up and use, has high availability and durability default being across three regions. With AWS, you only pay for what you use, making the solution very cost effective.
-
-- Data streaming technology lets customer systems ingest, process and analyze high volumes of high velocity data from variety of sources in real time. Kinesis services work together and provide flexibility and options to tailor your streaming architecture to your specific use cases.
-
-- Kinesis data stream is massively scalable and durable real time data streaming service. It's continuously capture gigabytes of data per second from hundreds of thousands of sources. Data collected is available in milliseconds to enable real time analytics use cases. You only pay for the resources you use for as little as zero point $15 per hour.
-
-- Data firehose captures transfer and load streaming data into s three redshift elasticsearch splank. It enables near real time analysing with existing business intelligence tools. Fully managed service that automatically scales to match the throughput of your data. All can be done within the demo time of 20 minutes.
-
-- Every time user clicks on something, action HTTP request goes to the cloud front. Information is streamed through the Kinesis data stream. Data then consumed by kinesis firewalls. Everything is serverless, few clicks away from actual data coming through the quicksight.
-
-- Conf fourty two website demo. It basically asks you what is the capacity of your kinesis data stream. And then it will calculate how many shards do you need. Now let's move on to cloud front.
-
-- Real time basically takes the click stream, which whatever request goes through the cloud front, it can capture that. We have decided to go with 100% subliminates every request we considered coming in. And of course it is getting delivered to this kinesis data stream. Now let's go to the architecture bank and see how much you have covered.
-
-- In Athena, you can get data from different sources. You can create a workflow, and then use the workflow to create a real data set for your analytics tools to pick up. Every time the workflow runs, your s three data lake will get populated with the latest data. And then you can pull it from the quicksight.
-
 ## How to cite this talk
 
 Shubhankar Sumar, "Building Near Real-time Fully Managed Analytics Solution with Minimum to No Coding on AWS", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Shubhankar_Sumar_ecommerce_data_analytics_solution_no_coding

@@ -12,16 +12,6 @@ In this talk we will focus on five critical security controls that will be integ
 
 Code examples & demos will be showcased as part of this session.
 
-## Key takeaways
-
-- Avi Ram is co founder and chief product officer at JIT, a continuous security platform for developers. We have researched and tried hundreds of tools to choose the best ones for our needs. Here are the five categories that we will focus at.
-
-- JS, OS dependency check and NPM audit detect code vulnerable dependencies. Secret detection detects hard coded secrets like password, API keys and tokens. We chose Gitlix over other tools because of its ease of use.
-
-- The mission here is to detect security vulnerabilities, cloud misconfiguration issues and all that by analyzing the infrastructure as code. Matwizi decided to go with Kix for two reasons. Each of the tools has above three k stars so they do their job and they are popular.
-
-- The mission here is to detect vulnerabilities from all sorts in container images. We decided to go with Trivy due to its efficacy and easy integrated with the CI. At JIT, we enable users to manage a security plan and fully automate it with a continuous security mindset.
-
 ## How to cite this talk
 
 Aviram Shmueli, "5 Open Source Cloud Native Security Tools All Devs Should Know About", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Aviram_Shmueli_5_open_source_security_tools

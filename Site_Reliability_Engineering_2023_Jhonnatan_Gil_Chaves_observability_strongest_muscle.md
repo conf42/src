@@ -8,36 +8,6 @@ Video: https://www.youtube.com/watch?v=lbT9aA0aLBo
 
 All literature about SRE mentions about, what is the most important thing around SRE implementations and you can found in this the team or tools, it’s the greatest muscle of that, but you forget look quick how to looking in a big picture you IT components
 
-## Key takeaways
-
-- Jonathan Jill: Today we're talking about observability, one of the strongest muscle for SRE. Talk about the observability and how we can use for the speed up in our teams.
-
-- Today we're talking about Si ray. Also continue with Dora. How we can use Dora and continue observability, the golden triangle. Why observability for us, the CNCF landscape and a little demo.
-
-- Si Ra is exactly the cyberbullying engineering. The objective for SRE exactly is for error the reliability. While DevOps focuses on getting code to production, SRE ensures that code running in production works properly.
-
-- The Dora metrics come from the DevOps research and assessment. This is a very huge patch for DevOps and also applies to SRE because with these capabilities for this research have four metrics. Identifying what happened inside of your company is the biggest challenge behind of that.
-
-- Observability is a property that I have in my system to degree to which the system can generate actionable insights. There are specialized tools locally observability tools. How do we sell to the managers that SRE is the right path for us if we have DevOps?
-
-- The APM is the capability to observe, to SRE, to obtain, but not for generate exactly the impact for the organization. Traces capture timing and context information for each interaction, allowing developers and operation to identify bottlenecks and performance issues. How do you enable the traces?
-
-- So why observability? That is the main part of this session because we talk about observability. How do you can see could be the archive or database or load balancer or firewall or cloud provider is wrong. When you enable observability you observe and alerting for that.
-
-- The CNCF landscape is very huge tools about the observability and monitoring. Here we have also every tool that every cloud provider has enabled for day. You can enable depends for your expertise or could be you need to take a look more in depth about this landscape for define the current stack for your company.
-
-- For that part we enable the capabilities for Docker. You need to install Docker first. Don't ruin this in production because it's not for production environment just for locally it's for your POC. So we deploy first the C advisor second Prometheus and theoregraphana.
-
-- So the first part is install Docker, sorry install C advisor. C advisor is a proxy for obtain metrics from the current Docker installation and sends to you and export that metrics. Next we enable Prometheus and enable the per 90 and mount the Prometheus conf for the container. We then deploy Grafana for see what happened for Prometheus.
-
-- The next step is enable exactly the new dashboard that we need to take a look for for day. How do you can import that dashboard? Move for the three lines, move for the dashboard here in the new section. Then load. That's the page that load you select exactly your data source, that is Prometheus.
-
-- With Grafana and also with Prometheus you can move here very quick and generate the alerting. Also you can drop every rule here in the contact points. You have a lot of ways to deliver that information for using alert manager or communication with another ticket manager.
-
-- Observability is a hidden muscle for SiD success. We need to enable observability for our companies. Include investing in the right tools, prioritizing data quality and embracing collaborative and data drive approach.
-
-- That is all for this session. Please feel free for drop in the comments or contact me here with jtan 24 for GitHub or YouTube or or Twitter. I hope you have enjoyed this session and see you.
-
 ## How to cite this talk
 
 Jhonnatan Gil Chaves, "Observability: one of the strongest muscles for SRE", Conf42 Site Reliability Engineering 2023, May 4 2023. https://www.conf42.com/Site_Reliability_Engineering_2023_Jhonnatan_Gil_Chaves_observability_strongest_muscle

@@ -10,14 +10,6 @@ In this talk, we will demonstrate through low-overhead profiling tools for user-
 
 This talk will walk through CPython internals and will then dive into PyPerf. It will then present a comparison to traditional profiling methods and will review the benefits of basing on eBPF vs. user-land, system-calls-based profilers, and how eBPF provides unique seamlessness and full transparency for Python applications.
 
-## Key takeaways
-
-- Yonatan Goldschmidt talks about low overhead Python application profiling with EBPF. Even in production environments, you gain visibility on which parts of your code consume the most resources. This helps you to expose interesting performance improvement opportunities.
-
-- EBPF is a technology that has evolved from the old Berkeley packet filters. It can be attached to virtually any logical point in the kernel. This makes EVPF the most capable tracing or observability infrastructure on Linux. Pyperf is a lowoverhead sampling profiler that can sample at high frequency.
-
-- Pyperf is a part of gprofilo, which is our system wide, contains profilers for production environments. It supports numerous times not only Python, but also Java and go rust. Feel free to DM or connect on LinkedIn, GitHub, whatever, and please try.
-
 ## How to cite this talk
 
 Yonatan Goldschmidt, "Low Overhead Python Application Profiling using eBPF", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_Yonatan_Goldschmidt_low_overhead_application_profiling_using_ebpf

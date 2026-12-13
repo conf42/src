@@ -10,14 +10,6 @@ Even with high availability, things can fail. Migrating legacy services running 
 
 What steps must we take to get to a real 99.99% uptime?
 
-## Key takeaways
-
-- Even with high availability, there is a chance that a whole region fails. But if we have a fault tolerance setup with a multi region approach, disaster can be avoided. Here are some pointers to go with multiregion in a complex service.
-
-- S three has multiregion replication. For non relational databases like DynamoDB, it has a global structure. Third, but not last, we have application management. This means that that bigger part side of the service that has to be taken into account.
-
-- Each cloud has similar resources and alternatives to build a fault tolerant multiregion service. It's hard, but it's possible. The outcome of the peace of mind it brings when disaster happens is something to take into consideration when designing or updating a service or an application.
-
 ## How to cite this talk
 
 Ana Van Straaten, "Preparing for disaster: going Multi-Region", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Ana_Van_Straaten_going_multi_region

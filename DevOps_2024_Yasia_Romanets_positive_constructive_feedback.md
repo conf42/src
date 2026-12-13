@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=jHJiHQ_STrQ
 
 People struggle with giving feedback, both in positive and negative terms. In this talk, I present insights on the topic from Harvard Business School professors and personal experience being a manager of 30+ engineers. I reframe the issue in terms of positive reinforcement and constructive advice
 
-## Key takeaways
-
-- Yasir will talk about positive and constructive feedback and how you had it all wrong. He will introduce the concept of the standards devotion matrix. Afterwards, he will summarize the learnings from this talk and send you off on your way with some homework to put those learnings into practice.
-
-- The standards devotion matrix helps you find yourself in relation to the people around you. It shows how high your standards are and what you expect from them, and in terms of your devotion to them. Normally people oscillate between these two categories, oscillating between severity and fidelity.
-
-- So when you want to reveal your devotion, you essentially are going to ask people questions. More and more and more questions you ask, the more they feel that you truly deeply care about them. And remember, the currency of love is attention. Before we move on to talking about feedback, I want to say a few words about the cultural aspect.
-
-- We're going to divide feedback into two categories. There's positive reinforcement and there's constructive advice. There is a specific ratio of these two between these two that is needed to make this successful. The ratio is five to one.
-
-- The first task is to find yourself on the standards devotion matrix. The second is to reveal your devotion. The third is to practice giving constructive advice. I hope you enjoy the rest of the talks at Con 42 DevOps 2024.
-
 ## How to cite this talk
 
 Yasia Romanets, "Positive and Constructive Feedback - How You Had It All Wrong!", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Yasia_Romanets_positive_constructive_feedback

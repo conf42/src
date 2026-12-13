@@ -10,16 +10,6 @@ Performance plays and important role in engineering. After looking for contribut
 
 I've been working on implementing the URL parser, currently written in C++, in Rust and WebAssembly. I want to share my experience working on it, and benchmarking with the native implementation. The first talk will cover implementing it in Rust and WebAssembly, which I wrote it on https://www.yagiz.co/implementing-node-js-url-parser-in-webassembly-with-rust/, and then I'll focus on implementing it using JavaScript and releasing it under github.com/anonrig/url-js.
 
-## Key takeaways
-
-- Close today I'm going to be talking about implementing a performance URL parser from scratch. Nizipli is the creator of URL state machine and fast query string. Real time feedback into the behavior of your distributed systems.
-
-- Every single network request uses URL parser, and it basically creates the baseline of benchmarks with any network request. URL parsers are a very significant component, but it's too complex and leads to bugs.
-
-- Can we write a fast URL parses using Javascript? Dipli: Today I'm going to talk about the road fast URL parser for nodejs. URL state machine mpm package rise is available through GitHub.
-
-- The JavaScript based parser was 566 66% faster compared to the other JavaScript implementation. If you want to make things faster, you need to find shortcuts. The current implementation is 99.9 perfect spec compliant.
-
 ## How to cite this talk
 
 Yagiz Nizipli, "Implementing a performant URL parser from scratch", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Yagiz_Nizipli_performant_url_parser

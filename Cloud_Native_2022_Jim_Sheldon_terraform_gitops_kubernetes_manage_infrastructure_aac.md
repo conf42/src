@@ -10,16 +10,6 @@ Everyone agrees that infrastructure as code is vital to managing cloud resources
 
 Jim will cover git repository structure and layout, as well as when it makes sense to split configuration into multiple repositories. Once the structure is created, Jim will go over how to best test and apply the configuration changes from development to production.
 
-## Key takeaways
-
-- Jim has been working in the software world for over 16 years. Currently he is a developer advocate with harness. Our mission is to enable every software engineering team to deliver code reliably, efficiently and quickly. Check out our website at harness IO.
-
-- Today I'll share two approaches that I've seen development teams adopt and be successful managing code from development to production. One uses a terraform TFR file, one per environment and then another that uses directories. Each has its own benefits and potential drawbacks.
-
-- There is now a Gitops dev, which is created by a working group comprised of members of various companies. Open Gitops is a set of open resources standards, best practices and community focused education. Four principles: declarative, versioned and immutable, pulled automatically and continuously reconciled.
-
-- Can we follow Gitops without flux or Argo? Kubernetes is great, but there are a lot of other ways that we can run software in 2022. It's very easy to get started running your own drone CI right on your laptop. If this sounds interesting to you, we are hiring.
-
 ## How to cite this talk
 
 Jim Sheldon, "Terraform, GitOps and Kubernetes: How to manage your infrastructure and applications as code", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Jim_Sheldon_terraform_gitops_kubernetes_manage_infrastructure_aac

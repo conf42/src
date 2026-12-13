@@ -10,16 +10,6 @@ Reliability is key to adoption and scale of cloud native systems. Chaos Engineer
 
 This session describes the importance of Chaos Engineering and best practices around them specifically to Cloud Native environments.
 
-## Key takeaways
-
-- Uma Mukara: What is reliability and what it means in cloud native environments. How can cloud native developers and sres can take control of reliability? What are the good practices for both sres and developers? And I will also touch upon Litmus chaos, which is the Chaos engineering project for achieving reliability in cloudnative.
-
--  reliability is very important because there are many applications that you're dealing with in cloud native. How do you achieve such a reliability for your cloud native? One answer is to implement chaos engineering from beginning and do it at scale.
-
--  Chaos engineering can accelerate the journey to containerization. You can benchmark and measure and scale your service. There are many sectors where chaos engineering is proven helpful. As an SRE, you have to start believing in chaos engineering.
-
-- Litmus Chaos is a project that we started a few years ago with the core goal of this Chaos engineering principles. The latest release of Litmus supports Gitops and open observability as well. Litmus is well adopted, stable, but also ready for enterprise adoption.
-
 ## How to cite this talk
 
 Uma Mukkara, "Chaos Engineering for Cloud Native", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Uma_Mukkara_reliability_cloud_native_systems

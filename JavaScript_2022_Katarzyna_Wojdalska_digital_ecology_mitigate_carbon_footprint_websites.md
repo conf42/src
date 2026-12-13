@@ -17,14 +17,6 @@ An article with tips written by me: https://www.linkedin.com/pulse/change-your-o
 An article about digital ecology written by me: https://www.linkedin.com/pulse/have-you-ever-wondered-how-much-carbon-emissions-your-wojdalska/
 Our GitHub: https://github.com/ec0lint/ec0lint
 
-## Key takeaways
-
-- Digital ecology is a field of study about the interdependence of digital systems like the Internet and the natural environment. Everything we do online and what we do offline with our devices generates carbon footprint. What can we do about it? Simple techniques that you can be using in your daily life.
-
-- Every day 250,000 new web pages are being published. Each of them generates 1.8 grams of co2, what sums up to 216 annually. What can we do to create more sustainable websites? Using plain JavaScript or lighter libraries.
-
-- Eclint proposes possible code improvements to mitigate the carbon footprint of websites and makes them basically more sustainable. We hope to reduce with eclint the emissions even by 88%. And as this is an open source tool, it's completely free to use.
-
 ## How to cite this talk
 
 Katarzyna Wojdalska, "Digital ecology - Can you mitigate the carbon footprint of websites?", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Katarzyna_Wojdalska_digital_ecology_mitigate_carbon_footprint_websites

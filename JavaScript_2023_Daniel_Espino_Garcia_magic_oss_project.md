@@ -9,16 +9,6 @@ Video: https://www.youtube.com/watch?v=nIbJ6NnkAio
 How many external libraries do you use in your app? Have you ever wondered how they are there for you for free? Have you ever realized you can dive into the code and see what they do? And that you can patch them to make them do exactly what you want?
 Learn more about this in this talk!
 
-## Key takeaways
-
-- Daniel Espino Garcia is a software design engineer at Mattermost. He talks about how the magic of open source helps our project. Wouldn't it be great if you could see how the program was made? Wouldn't that be like magic?
-
-- Most of the open source code that is out there you can get for free. But the free world is about freedom, not about the cost. How can you sell something that is free? Among other things, it's the whole product or sometimes a service.
-
-- Open source is great, and it will be great to use it on our project. But how do we do that? That is where package managers come into place. NPM tracks all your dependencies and helps you install all the different things you need to make your code work.
-
-- When you decide to become open source, you open the door to a community that will help your project to improve in many ways. Being open source helps you to achieve better security and security contributions. The next best thing is to go out there and contribute.
-
 ## How to cite this talk
 
 Daniel Espino Garcia, "How the magic of open source helps our project", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Daniel_Espino_Garcia_magic_oss_project

@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=LekPIu5h3QM
 
 The operation and control of Nuclear Reactors is highly regulated and controlled making innovation difficult. Learn how we successfully used Rust to build a functional digital twin of a live nuclear reactor and how we've introduced and incorporated Rust in our digital engineering efforts.
 
-## Key takeaways
-
-- John Darrington is the lead architect for the digital engineering department at the Idaho Idaho National Laboratory. His talk is called nuclear rust fission powered code for the modern world. He talks about our experience with the rust programming language.
-
-- In every industry, there are accidents, and hopefully we learn from those accidents. No industry is immune from accidents, but all industries learn from them. And that's kind of where we get with rust.
-
-- Inl is very risk averse in the nuclear industry. Change is slow. It has to go through committees for even running simple reactors. Trying to get data scientists to use a new programming language can be really difficult.
-
-- Rust has a steeper learning curve, but it has a lot of powerful features. The interop with other languages is excellent. Right now we are in a massive refactor of deep links where Rust is going to drive our new tabular and time series data support.
-
-- Drive your innovation. Have a game plan, but leave wiggle room for all the people that you have working for you working in rust to experiment and try their own things. Let them prototype early and quickly and often, and you'll be amazed about what you can develop with Rust.
-
 ## How to cite this talk
 
 John Darrington, "Nuclear Rust", Conf42 Rustlang 2023, August 24 2023. https://www.conf42.com/Rustlang_2023_John_Darrington_nuclear_rust

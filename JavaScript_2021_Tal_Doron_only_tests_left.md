@@ -12,34 +12,6 @@ I remember saying it over and over again, and always feeling like something is j
 In this session I'll be showing the solution to the conflict above, which requires a shift of mindset towards TDD.
 I'll be live coding the famous Bowling Kata while letting the tests(use cases) drive my design and implementation so that once the code is written and working, the task is actually done.
 
-## Key takeaways
-
-- Tal Doron: Today I'll be speaking about the complex relationship between software developers and test code. I'm also going to suggest and mainly demonstrate with live coding. Today we're actually going to focus on testable code, valuable tests and TDD.
-
-- About 55% of developers say that they don't like writing tests. There are two main things that affect this relationship. The afterthought effect and the univ effect. Testing should not be a second cases citizen.
-
-- The unit effect has its own downside. Usually people talk about the testing pyramid that you probably know. This testing pyramid is a bit problematic because it says several things. It actually adds like four other angry emojis to the picture.
-
-- If I need to test lots of units of code in isolation, I should spend lots of my time in writing mock objects. Second thing, the quantity of test rises. Refactor the code if needed, before you continue. Here are some of the main reasons developers don't like writing tests.
-
-- In order to demonstrate TDD, I want to do a code kata. A kata is a sequence of movement that a martial artist does over and over again. Dave Thomas took this idea to the programming world. The bowling kata tells us how to calculate the result of a bowling game.
-
-- Using TDD, we can test for business flows. The first test in TDD needs to describe something very easy, right? I don't want to take the hardest scenario possible because then I will need to implement lots of code in order to adhere to it. Here's how we test.
-
-- Test code is as important as production code in TDD, meaning whenever I'm doing refactoring. Instead of using a module here, I will actually use a class. This is the idea of red green refactor.
-
-- Webstorm doesn't recognize code application replace them by their own. They have actually promised that they will fix it soon. I want to do some refactoring here in order to meet the new requires, which will be calculating something from the next frame.
-
-- When doing TDD tests, please start from green. In this way I will know that my refactoring didn't break anything. Instead of iterating over roles, I want to iterate in the context of frames. Let's see if that's working.
-
-- Check if this is spare. Comments are actually not that good practice. We need to comment things only that we are unable to express via readable code. Instead of this comment, I would actually take this entire condition, extract it to its own method. Now it's much more readable.
-
-- Refactoring causes me to refactor my code over and over again. I'm always keeping my code tight and clean. Every test that we're going to add here is going to pass. Should I add more tests if I don't need to change any code?
-
-- I think it's very concise. It's very, very expressive. And very readable. So when the number of possibilities is closed, so we're actually good. But I would say that the bowling game has never changed, at least not that I know of.
-
-- I highly recommend on practicing on code cutters such as the one that I've just did. The effect of muscle memory actually works when you go later on to production. Try to go for business flows instead of unit test. Feel free to contact me on any platform.
-
 ## How to cite this talk
 
 Tal Doron, "I've finished, it's working... only tests left..!?", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Tal_Doron_only_tests_left

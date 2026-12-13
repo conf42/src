@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=39lxJEWFf1U
 
 Artificial intelligence is revolutionizing fintech, reshaping online payment methods and optimizing operational efficiency. With a compound annual growth rate (CAGR) of 23.7%, the AI fintech market is booming.
 
-## Key takeaways
-
-- Adhikar is a senior product manager at Worldpay. Today he'll be talking about aification of financial services. There's lots of information to absorb. I'll try to keep it short, simple and hopefully sweet.
-
-- The future is going to be general intelligence or auto generative AI. Even financial services are curious to understand what could be the repercussions or benefits for them. The potential is huge. It has use cases panning over industries. Three key archetypes for companies who can truly unlock the power of AI.
-
-- I see AI playing a huge part in this. We are already seeing this happening on the b two z side with bnpls leveraging AI for real time credit decisioning. This is going to really be a game changer for larger financial organizations. Potentially you will see in the future this becoming omnipresent.
-
-- With AI, there are certain challenges. The AI hallucinations are real, are a problem. Second is the data integrity or the data quality. Third is governance controls in terms of monitoring what AI can and cannot do. Fourth is overengineering. AI should be a means to a problem and not the opposite way.
-
-- I thank you for taking this time to hear my talk. You can find me on X or Twitter or you can just do message me on LinkedIn. Thanks for your time.
-
 ## How to cite this talk
 
 Adhikar Babu, "A Product Manager’s Take on the “AI-fication” in the World of Fintech", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Adhikar_Babu_product_manager_aification

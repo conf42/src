@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=PZbznVnPKqY
 
 In this demo, we shall see how to set up a Production-Ready Kubernetes Cluster using an extendable framework built around Argo CD. With many cloud-native solutions popping up daily, it can be pretty daunting for engineers to select the right technology stack. So shall we make it easy for them?
 
-## Key takeaways
-
-- Kubernetes Bootstrapper is an extendable framework to set up production grade kubernetes cluster. Project combines terraform and Argo CD to build an infrastructure automation and application delivery platform.
-
-- So let's head to our vs code. So you have the infrastructure directory and you have terraform. Click readme and give it a preview. It's going to spin up a Kubernetes cluster and then automatically install Argo CD. Once it's successfully done, you will have your cluster id in the terminal.
-
-- Argo is used to bootstrapping Kubernetes. There is a strict Gitops workflow here. Whatever is in git is going to be synchronized with your cluster. All that's remaining now is to install our observability stack.
-
-- Robusta is an open source Kubernetes monitoring automation platform. You also have Grafana dashboards and it also has seamless integration with slack. If anything goes wrong in your cluster, you get slack notifications.
-
-- Let's head back to our project. This is the end state of our architecture. It's really simple and straightforward to set up such can infrastructure. Do try it out. Give us a star. If you have some suggestions on adding different apps to it, let us know.
-
 ## How to cite this talk
 
 Abhimanyu Selvan, "Set Up a “Production-Ready” Kubernetes Cluster in 10 Minutes", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Abhimanyu_Selvan_productionready__kubernetes_cluster_in_10

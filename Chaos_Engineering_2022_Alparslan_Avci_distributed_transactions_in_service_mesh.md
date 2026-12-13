@@ -10,16 +10,6 @@ As we go deeper into cloud-native applications, microservices are becoming a par
 
 In this talk, we will discuss distributed transaction methodologies, talk about real-life scenarios, and provide a hands-on resolution in the Istio service mesh using the Hazelcast application platform. The attendees will easily understand the distributed saga pattern, backend architecture, and the topology of the solutions with live demonstrations.
 
-## Key takeaways
-
-- Jamaica make up real time feedback into the behavior of your distributed systems. Exceptions errors in real time allows you to not only experiment with confidence but respond instantly to get things working again. Alpersanavji will talk about distributed transactions in service.
-
-- In the modern ecosystems, application ecosystems, they are most likely in a containerized environment. Since you have multiple services and multiple system of records, you will most likely end up with dual write problems. New tools will include some kind of service meshes.
-
-- Two phase commit and distributed sagas are two different approaches. The advantages of the two phase commit are consistency and read write isolation. The disadvantages are that it is a blocking approach. The other approach is a more suitable approach.
-
-- So let's talk about our solution. We will have user service and product, service and banking services. In these pods we will have the envoy proxies provided by the istio service mesh. These filters will be communicating to our own application which will be calling propeller app. Let's see in action.
-
 ## How to cite this talk
 
 Alparslan Avci, "Distributed Transactions in Service Mesh", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_Alparslan_Avci_distributed_transactions_in_service_mesh

@@ -13,20 +13,6 @@ In order to enhance engineers' cloud native knowledge and best practices to deal
 
 In this talk I will share how we got there, what we are doing and how it improves our engineering teams expertise.
 
-## Key takeaways
-
-- How do we utilize chaos engineering to become better cloud native engineers? It's a series of workshops that are composed in Siren. Originally meant to bring more confidence to engineers during their own call shifts. But later on it became a great playground to train the cloud native engineering practices.
-
-- The evolution of cloud native technologies and the need to scale engineering is leading organizations to restructure the teams and embrace new architectural approaches. Engineers these days are closer to the product and the customer needs. But there is still a long way to go and companies are still struggling.
-
-- As part of transitioning to being more cloud native distributed, engineers face more challenges. Deep systems are complex and you should know how to deal with them. Cyren is holding workshops to train engineers on cloud native practices.
-
-- A bit on our call procedure before we proceed. We have weekly engineering shifts and ANOC team that monitors our system 24/7. Alert playbooks that assist these on call engineer while responding to an event. First priority is to get the system back to a normal state.
-
-- The workshop sessions are composed into three parts. The session starts with a quick introduction and motivation. Make sure that the audience are aligned on the flow and the agenda. The overall session shouldn't be longer than 60 minutes.
-
-- Our oncology being workshop sessions are usually trying to be close to real life production scenarios as possible. By simulating real production scenarios, such real life scenarios enables the engineers to build confidence while taking care of real production incident. The discussions around the incidents is a great place for knowledge sharing.
-
 ## How to cite this talk
 
 Eran Levy, "On Call Like a King - How do we utilize Chaos Engineering to become better cloud native engineers?", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Eran_Levy_chaos_engineering_enhance_cloud_native_practices

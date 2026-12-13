@@ -13,22 +13,6 @@ So you’ve had an incident. Restoring service is just the first step—your tea
 * Learn how to run a postmortem meeting effectively
 * Understand the difference between “blame” and “accountability”
 
-## Key takeaways
-
-- Julie Gunderson, DevOps advocate at Pagerduty, talks about postmortems, continuous learning and enabling a blameless culture. Postmortems provide a peacetime opportunity to reflect once an issue is no longer impacting users and organizations. Delaying the postmortem delays key learnings that will prevent the incident from reoccurring.
-
-- For the postmortem process to result in learning and system improvements, the new view of human error must be followed. The tendency to blame is hardwired through millions of years of evolutionary neurobiology. Another pervasive bias is the tendency to favor information that reinforces existing beliefs.
-
-- Ask what and how questions rather than who or why. Asking what questions grounds the analysis in the big picture of the contributing factors to the incident. When in crying about human action, abstract it to an inspecific responder.
-
-- The inclination to blame individuals when faced with a surprising failure is ingrained deeply in all of us. Punishing individuals for causing incidents discourages people from speaking up when problems occur. Organizations can rapidly improve the resilience of their systems by eliminating the fear of blame. Culture change doesn't happen overnight.
-
-- For action items to get done, they have to have clear owners. Engineering leadership helps clarify what parts of the system each team owns. We've also seen improved accountability for completing action items by involving the leaders. The most important outcome of a post mortem meeting is to gain buy in for the action plan.
-
-- You want to document the facts of what happened during the incident. Avoid evaluating what should or should not have been done and coming to conclusions about what caused the incidents. The goal in analyzing the incidents is not to identify a root cause but to understand the multiple factors that created an environment where failure became possible.
-
-- The external postmortem is a summarized and sanitized version of the information used for the internal postmortem. After you've completed the written postmortem, follow up with a meeting to discuss the incident. The purpose of this meeting is to deepen the postmortem analysis through direct communication.
-
 ## How to cite this talk
 
 Julie Gunderson, "Postmortems, Continuous Learning and Enabling Blameless Culture", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Julie_Gunderson_postmortem_continuous_learning_blameless_culture

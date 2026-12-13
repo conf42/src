@@ -8,24 +8,6 @@ Video: https://www.youtube.com/watch?v=TeiLhP54hfU
 
 Unleash Large Language Models in AWS! Join "AWS LLMs Observability: Foundation to AIOps" Boost LLM performance, troubleshoot precisely, stay ahead. Dive into a comprehensive maturity model for immediate impact, creating value for GenAI applications. Innovate now! Elevate your insights.
 
-## Key takeaways
-
-- Welcome to LLM 2024 organized by conferred tour. Indika Vimalasurier will discuss how you can leverage observability maturity model to improve end user experience of the apps you are going to develop using LL lens. And then we'll wrap this up with some of the best practices and the pitfalls I think you should avoid.
-
--  Indigo Emilasuri is a solution architect with specialize in SRE observability, AI ops and generative AI working at Vergisa. He is mainly focused on llms especially deployed in and been accessed through AWS.
-
-- We combine user input as well as retrievals we receive from the vector database. This is typically a workflow of generative AI and this is the way we want to kind of like enable observability. Finally we can send it to after customization to end user.
-
-- What is observability? So observability is nothing but ability to intercept or understand the system's internal state by looking at its external output. In indirect LLM observability, we are mainly looking at the applications or the systems which have developed connecting with LLM.
-
-- Generative apps being developed using llms also require observability because we need observability. Sometimes the models can create some biasness, which is again, you know, bad. Can create some bad customer experiences. So implementing observability for LLM is very important.
-
-- So one of the key things is I'd like to split into few parts. One is that LLM specific metrics. Here we track the LLM inference latency. And one other important thing is LLM prompt effectiveness. We will have to ensure that our generative AI apps are 100% safe.
-
-- At level three we are looking at advanced LLM observability with AI Ops. The next step is, you know, taking system more proactive, like be proactive. So the AI kind of thing is, can give you a full control of predictability of your generative AI application.
-
-- So here I have taken AWS as example, especially AWS bedrock. From here we have look at what is a general architecture of workflow of generator application. And then we have looked at some of the best practices and the pitfalls and more importantly how we can look at this from ROI perspective. With this, thank you very much.
-
 ## How to cite this talk
 
 Indika Wimalasuriya, "LLMs in AWS: Observability Maturity from Foundation to AIOps", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Indika_Wimalasuriya_aws_observability_maturity

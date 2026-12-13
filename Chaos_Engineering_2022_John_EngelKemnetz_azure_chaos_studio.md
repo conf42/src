@@ -10,20 +10,6 @@ Resilience of cloud applications requires collaboration between the cloud provid
 
 In this session, we’ll discuss how Chaos Studio is being used by both Microsoft cloud service teams and Azure customers to improve resilience and share some key learnings from putting chaos engineering into action at enterprise scale.
 
-## Key takeaways
-
-- John Engelkemnetz is principal program manager on the Azure Chaos studio team. He talks about the concept of resilience and what it means to establish and maintain quality in the cloud. Building quality into the entire service development and operation lifecycle is the right way to tackle this challenge.
-
-- There are two interesting aspects of cloud applications that make building resilience a little bit more challenging than it may have been on premises. Using cloud native applications can increase resilience by virtue of the fact that these are built to be resilient to failure. There is a shared responsibility between the cloud provider and the cloud consumer.
-
-- Azure Chaos Studio is what we're using within Azure across Microsoft cloud service teams to enable us to improve our availability. Microsoft's approach to chaos engineering fits very well with the models and approach that are out in the industry. Chaos engineering can be used in a wide variety of scenarios.
-
-- Azure Chaos Studio enables you to do chaos engineering natively within Azure. One of our aspirational goals is to provide experiment templates for the most severe Azure outages. Having this be fully managed means you can focus on the outcomes rather than the implementation.
-
-- Microsoft has been using chaos engineering for several years to improve the resilience of our own cloud services. The company is investing heavily in failure scenarios over adding specific faults. Over 50 teams at Microsoft, 50 cloud services are using Chaos studio today.
-
-- Chaos engineering really needs to start with maturing your tooling and processes before you go to introduce any amount of chaos. A great way to understand where to apply chaos engineering is to quantify and analyze past outages. It is important to build confidence in pre production before heading into production.
-
 ## How to cite this talk
 
 John Engel-Kemnetz, "Chaos engineering at Microsoft with Azure Chaos Studio", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_John_EngelKemnetz_azure_chaos_studio

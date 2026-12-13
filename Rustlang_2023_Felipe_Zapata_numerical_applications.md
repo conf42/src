@@ -9,26 +9,6 @@ Video: https://www.youtube.com/watch?v=4MKQmnfWAzs
 Do you wish there was a better way to harness the power of modern hardware without sacrificing development speed? Would you rather sell kombucha than using CMake again? Look no further!
 In this talk we will explore the world of Rust for numerical applications and its flourishing ecosystem
 
-## Key takeaways
-
-- In this talk I will give you some guidelines to develop efficient Rust code for numerical application. Together with its ownership model, Rust makes a superb language for numerical applications. But what I think is Rust's killer feature is the tooling.
-
-- Writing numerical applications to deal with the real world is difficult. I firmly believe that intelligence is just a robust methodology to recursively improve upon my stupidity. Before optimizing we would like to profile and benchmark, and I will discuss those two things in the next slides.
-
-- The development of the MVP is going through baby steps. Focus on writing correct and easy to read code. Then we can work into optimizing the code. Finally, I totally recommend you to use a battle test library. It is up to your applications to know whether it's fast enough.
-
-- Perf is a performance analysis tool for Linux. We can visualize perf output using flame graphs. Flame graphs are used to visualize where time is spent in our program. Once the profiling is done, we would like to do some benchmarking. The perfect tool for that is criterion.
-
-- There are three complementary strategies that we can use for testing. You can ask your large language model to generate unit tests for you. Other thing that you can try is a property testing framework, something like protest. Just look for edge cases.
-
-- In computing a round of error or random error is the difference between the result provided by a given algorithm. Floating points cannot represent all real numbers accurately, so they are always running errors. If you are into numerical applications, it is really important that you have a look into what numerical analysis says about the algorithms that you are going to use.
-
-- For other than trivial algorithms, other than three lines algorithm, we should use a third party library. If we are talking about really well known algorithms, I think it is much better to join forces with another community. Try to maintain the most efficient algorithm that is available.
-
-- Some libraries that are using every day are fantastic for numerical applications. They are used for array manipulation, statistics, linear algebra, for array. With that I think that I have covered some of the perks that I consider in Amus Health for the medical applications.
-
-- Most of the numerical algorithms are going to be implemented in Python. Materin is a tool that facilitates the creation of python models that wrap ras code. By exposing our APIs, our libraries to the Python community, we're going to accelerate calculations. I think this is a win, a win situation for us and python communities.
-
 ## How to cite this talk
 
 Felipe Zapata, "Using Rust for Numerical Applications", Conf42 Rustlang 2023, August 24 2023. https://www.conf42.com/Rustlang_2023_Felipe_Zapata_numerical_applications

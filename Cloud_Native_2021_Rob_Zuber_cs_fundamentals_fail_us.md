@@ -10,16 +10,6 @@ At the core of most software incidents is a misalignment of data and algorithms,
 
 Join CircleCI’s CTO, Rob Zuber as he uncovers a few instances when CS fundamentals didn’t pan out as they do in textbooks, and how to avoid them.
 
-## Key takeaways
-
-- I joined my first startup in 1998. The first thing they wanted me to look into was a performance issue. Not understanding how tools are implemented can ultimately lead CTO degradation for your users.
-
-- At Circleci, we use Mongo. We've used Mongo for a very long time. But our initial choices ultimately caused issues based on how those things were implemented. Bigger is better in storage, bigger is worse. latency and throughput are both concerns when moving large volumes of data.
-
-- In 2015, Circleci switched to using EBS as the disk storage. EBS is elastic block store within AWS. Throughput is unbelievable inside of EBS, and the latency was good enough. Also, backups got a lot easier by using snapshots.
-
-- Concurrency has always been hard from a programming perspective. And the great news is distributed systems are also very hard, and these days we are piling them together. Here's an example of how Circleci has dealt with its own challenges while building out in a cloud native way.
-
 ## How to cite this talk
 
 Rob Zuber, "Low-Level Computing in a Cloud Native World", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Rob_Zuber_cs_fundamentals_fail_us

@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=miBgmjh_9TI
 
 This talk proposes methods and resources to leverage LLMs for technical writing. It results from 5 years of experience writing blogs, creating video content, and editing multiple ebooks as a full-time technical writer.
 
-## Key takeaways
-
-- Tommy is a technical writer at Semaphore. He will talk to you about technical writing in the era of AI. If you have any questions, here's my contact information.
-
-- Is technical writing a worthy career path to pursuit? I think the answer is yes. It depends on what type of writing we do and how much we are willing to learn and adapt. There are many reasons why technical writers will be around for a while.
-
-- There's so much more to editing than writing. You have to interview people, you have to talk to SMEs, to developers, to product managers. Until we have a language model that can have a creating with a developer and ask the right questions, I think we're safe.
-
-- It depends on the type of writing you do. Do you need the human touch? I think you do in all writing, even on technical writing. And if we do, I think technical editing is a very fulfilling and worthy career.
-
 ## How to cite this talk
 
 Tomas Fernandez, "Technical writing in the age of AI. Is still a worthy career path?", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Tomas_Fernandez_technical_writing_ai_career_path

@@ -10,16 +10,6 @@ Gall’s Law states that all complex systems that work, evolved from simpler sys
 
 Sharing how we identified the hints for improvement, the techniques to support it, and the tools that aided through this path. Both cases going from tiny experiments to millions of transactions processed per hour.
 
-## Key takeaways
-
-- Fabricio Buzeto will talk about building the Stonehenge using Gauss law. He's been working with startups since 2011 and this has been his love since then. What he'll share today is a bit of his past experience and what he's learning about building this type of products.
-
-- Galls law states that a complex system that works is invariably found to have evolved from a simple system that also worked. Galls law also states that this simple system may or may not work. Knowing what works or not is key when you're selecting that simple system.
-
-- A software that works is a software that fulfills its purpose. Galls law states that a complex system designed from scratch never works. That's why we should start over with a working simple system. Monoliths are simple to develop, simple to test and simple to deploy.
-
-- The Stonehenge is a distributed systems strategy just like the others. It's a simple, self sufficient, context focused, service enabled application. What I'm trying to avoid here is not complexity as per se, but that code. The simplest solution is usually the best.
-
 ## How to cite this talk
 
 Fabricio Buzeto, "Building the Stonehenge using Gall’s law", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Fabricio_Buzeto_stonehenge_galls_law

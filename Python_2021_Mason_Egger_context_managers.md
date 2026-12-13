@@ -10,22 +10,6 @@ Have you ever opened a file using the with keyword in Python? That little keywor
 
 This talk will cover all things Context Manager, from what they are, how to build them, when to use them, and more.
 
-## Key takeaways
-
-- The enters and exits of Python's context managers. Mason Egger is a developer advocate at Digitalocean focusing on DevOps cloud infrastructure and Python. If you have any questions about this talk or anything else, feel free to tweet at me or email me at Mason at dot co.
-
--  context managers are a tool built into Python that guarantee that some operation is performed after a block of code. It was designed to give you that try, finally pattern that we're used to seeing in other programming languages. It results in cleaner code and it's considered more pythonic.
-
--  context managers essentially allow us to spin up and tear down resources in a safe way. They're very useful for file management. Also good for locking, mocking and testing. Python networking libraries use context managers all over the place.
-
-- There's an infinite amount of things that you could use context managers for. Let's talk about how you actually build a context manager. There's multiple implementations. Keep an original copy of anything system related that you modify so that you can change it back.
-
-- The exit context managers method is executed after the body of the width statement. It returns a boolean flag indicating if there is any exception that should be occurred or suppressed. The exception will continue to propagate up until it's either caught or it crashes the entire program.
-
-- So let's talk about context managers that take parameters. If you don't want to use a class, you can implement them using context lib as functions. These can be created by using generators, by using the yield function and decorators.
-
-- Mason Egger: This is an overview of context managers. Every example that's on this presentation is on GitHub. I hope that you'll start to incorporate them into your python code. Thank you very much for attending my talk and I hope you enjoy the rest of the conference.
-
 ## How to cite this talk
 
 Mason Egger, "The Enters and Exits of Context Managers", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Mason_Egger_context_managers

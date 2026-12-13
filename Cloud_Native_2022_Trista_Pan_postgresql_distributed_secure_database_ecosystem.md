@@ -19,20 +19,6 @@ To link databases and applications, it uses traffic and data rendering and parsi
 
 ShardingSphere uses a pluggable kernel architecture for Database Plus. That means there's modularity, which provides flexibility for the user. Demos and notable use cases in production environments that are from the Asia equivalents of FAANG (Facebook, Amazon etc.) will be used to introduce the use and implementation of these functions for PostgreSQL databases.
 
-## Key takeaways
-
-- Chester will give a talk about how to create your postgresQl PostgreSQl distributed secure database ecosystem postgresql instance. Talk will focus on how to use Apache sharding Sophia. If you have some question about my talk, you can contact me on the linking or GitHub or Twitter any channel you like.
-
-- Apache sharding Sophia is a project to transfer any database into a distributed database system. The project has a very active community on GitHub. If you want to learn more about this project, it has a website, Twitter linking any channel you can pick up.
-
-- Project has many features around your database. Today we just focus on sharding and data encryption. You can pick up some features and group these features into a complete new solution.
-
-- Sharding safe proxy like the gateway or like the proxy. The second part here is the sharding SaFi proxy. These end plus your postgres instance, they can group and become a distributed database. Another product is sharding Sophia GDBC. It's a lightweight GDBC driver.
-
-- Sharding Sophia proxy helps you manage all of the sharding of this distributed system. Data encryption can help to decrypt or encrypt your privacy information automatically or internally. How to create this solution or how to create that cluster?
-
-- These next one that you need to learn and use distributed SQL. It can help you to communicate with sharding Sophia. That means distributed SQL advanced feature, advanced understanding capability. Here I give the complete test example or demo for you to create this architecture.
-
 ## How to cite this talk
 
 Trista Pan, "PostgreSQL Distributed & Secure Database Ecosystem Building", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Trista_Pan_postgresql_distributed_secure_database_ecosystem

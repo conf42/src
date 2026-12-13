@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=_h4IhB6KCHs
 
 Dive into the future of privacy-enhancing technologies! Join me on a thrilling exploration of Next-Gen PeT, unveiling the Python-powered innovations shaping the evolution of Multi-Party Computation. A must-attend for Python devs eyeing the forefront of privacy tech!
 
-## Key takeaways
-
-- Peter Bloom is CEO at Bloom, where we are researching multiparty computation protocols and applying them to different tasks in fintech. We'll talk about data privacy and how we can enhance it.
-
-- Security measures protect your data from being stolen. It protects you from bad guys. But not everyone who wants to get access to your privacy data is bad. Most of them just want to create better services for you. So data privacy is a wider concept.
-
-- MPC is based on quite famous cryptographic primitive called secret sharing. The idea is simple. Take a secret number and break it up into pieces so that each individual piece has no offense. Today we take a close look at the most promising of them, secure multiparty computation.
-
-- Secure multiparty computation is a great technology. But as always, there are some limitations. It requires infrastructure that can cost more than the one you need for commodity computations. The truly secure and efficient protocols you can use in the real world are way harder.
-
-- Security considerations include randomness, modular arithmetic and maliciousness. Modern MPC protocols are more practical and efficient than other previously preserving methods. I hope my talk encourage you to investigate with topic on your own contributing to a more secure digital world.
-
 ## How to cite this talk
 
 Petr Emelianov, "Next-Generation PeT: Exploring the Future of Multi-Party Computation Software", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Petr_Emelianov_nextgeneration_multiparty_computation

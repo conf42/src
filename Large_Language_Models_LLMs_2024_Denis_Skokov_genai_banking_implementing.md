@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=AIg1cvT9ahs
 
 Unlock business potential with LLMs! Learn strategic use case selection, navigate proprietary vs. external models, build a dynamic PoC team, deploy, refine with customer feedback, and scale success across cases. Embrace an agile, iterative development approach for impactful results.
 
-## Key takeaways
-
-- Welcome everybody to the talk about implementing of GnEi in banking context. I will be speaking from practical and business perspective because I am chief product officer of the company which created geneae solution for the bank. And in the end, we'll speak about the team which is required to create such kind of solution.
-
-- The potential market of software for the banks is more than $4 billion. We launched a system which is talking to customer in chat. It is AI powered chatbot. It collects documents, it extracts data from documents, does all the checks which are required and prepare compliance report. Benefits for banks is of course cost reduction on burden speeds.
-
-- Most people believe that OpenAI use client's data to develop new models. Many people still believe that chat boxes are not reliable. It is mix of chat and hard coded logic. We started integrations with the large CRM and compliance case management systems.
-
-- A few mission critical roles are necessary for the success of such product. Data scientists, QA engineer with prompt engineering experience and back end developer. If you need high quality environment for the banks, your infrastructure should be really great.
-
-- It is a huge use case for ginia in the banks and it is a great potential of implementation. The main pain for the banks is working with a large volume of different documents and different processes. Most of the banks do not fully understand the opportunities.
-
 ## How to cite this talk
 
 Denis Skokov, "Implementing GenAI in a banking context: A hands-on approach", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Denis_Skokov_genai_banking_implementing

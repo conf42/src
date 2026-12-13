@@ -10,12 +10,6 @@ Incidents happen. The runbook process to deal with them is broken, so incident r
 
 Generative AI offers an exciting new path to quickly create and edit up-to-date runbooks using copilot techniques. We’ll show you how to do it safely.
 
-## Key takeaways
-
-- Shoreline aims to solve the problem of runbook automation. Even for a complex issue, you have all the diagnostics before a human has to come to the machine to take an action. Shoreline makes it easy to create runbooks, and that's what we're talking about here today.
-
-- Shoreline manually curates the runbooks that we create or are created by our customers. For me, the core problem with runbooks is that they don't actually run. Once you have these things in an environment that is controlled, you can apply fine grained access control.
-
 ## How to cite this talk
 
 Anurag Gupta, "How to use generative AI to finally fix out-dated runbooks", Conf42 Incident Management 2023, October 19 2023. https://www.conf42.com/Incident_Management_2023_Anurag_Gupta_generative_ai_fix_runbooks

@@ -14,20 +14,6 @@ Together we will discover another way of coding your front-end with Elm, a langu
 
 Let's see how this wonderful language – specifically designed to build web applications – can make us happier when doing front-end code and more importantly more confident about our releases!
 
-## Key takeaways
-
-- When you want to do front end development today, you have to use JavaScript. The biggest advantage of JavaScript is that it's backward compatible. But for me it's also its biggest disadvantage. It's hard to optimize as a language.
-
-- Elm is a type functional language, create fast and reliable web applications. It's a language that is by design really safer for your production. Elm has a very strong emphasis on simplicity, ease of use and quality tooling.
-
-- In elm the errors will guide you to working code, so it's pretty nice. To declare a function, you just have to write the name of the function. Custom types are very much like in typescript or Java.
-
-- In elm we have something that is called nothing. The main difference with Javascript is that the compiler knows because of the type of the variable that it's can be nothing. To go further, we will build a really simple application in elm, which is head of tail.
-
-- In Elm, HTML is created by using n function, taking two arguments. The view function receives the model, the model that we have declared right here. But here, as you can see, we are always returning the safer model. So our application cannot do anything because the update is not doing anything. We need to implement a second screen.
-
-- Elm is a functional programming language, meaning there is no side effect. In elm you don't execute side effects, you let the runtime execute them. In the update function you can return a command. Once the coin is flipped, the compiler will return a new message that we need to end up.
-
 ## How to cite this talk
 
 Jordane Grenat, "Highway to Elm, a safer and funnier front-end world!", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Jordane_Grenat_Elm_frontend

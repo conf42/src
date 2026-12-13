@@ -9,26 +9,6 @@ Video: https://www.youtube.com/watch?v=b9JjkNdbhUA
 Building apps is tough and involves lots of languages to reach multiple platforms - unless you build with Go and let the tools do the hard work!
 This talk covers the joy I experienced when starting to build graphical apps using Go and how any developer can feel the same with the Fyne toolkit.
 
-## Key takeaways
-
-- Andrew Williams talks about how Go taught him to love building applications again. He founded the fine project when he started being a Go developer early in 2018. Now he is also the CEO at Finelabs, where he builds products to help businesses get more out of their applications.
-
-- Most graphical systems that you see now have a fairly substantial C heritage in them. There are modern alternatives available, but they are typically platform specific. Go is providing a great way to lower the barrier of entry to building graphical applications.
-
--  find toolkit aims to deliver the simplest way for developing beautiful and user friendly native graphical applications for desktop, mobile and beyond. Give us a little star and try out your first project after finishing the video today.
-
-- Let's start by setting up our new project. We're using modules like all good go programs do. Next we're going to write some code. That's the first application written. What do we do next? Well, we want to run it.
-
-- A markdown editor has an adaptive grid that has an entry for the input and a rich text widget for the rendering. We can rotate the device and have that adaptive grid change the orientation. The same code can be used to build a mobile application instead.
-
-- Go has unit test support baked right in. We'll edit some code and then we'll just run the test runner and see the output. The test runner is able to execute a fine application in memory without requiring those input and output devices. So they run really fast as well.
-
-- There's a really helpful command line tool also called fine. It can help us with our local packaging of a graphical app. We also have the ability to cross compile to other systems. We have a release sub command which is aiming to help you get your applications up to marketplaces.
-
-- App toolkit includes graphical capabilities. Uses OpenGL and various hardware acceleration capabilities to make sure it's always super fast. As you might expect from a widget toolkit, there's lots of widgets available. Allows you to get all sorts of different kinds of data input into your application.
-
-- Working with files in a platform agnostic way is a little more complex. You can open a file with the dialogue package we'll call show file open. In fact, you can use data binding as well. This means that you can have your data separate from your user interface.
-
 ## How to cite this talk
 
 Andrew Williams, "How Go taught me to love building apps again", Conf42 Golang 2024, April 25 2024. https://www.conf42.com/Golang_2024_Andrew_Williams_love_building_apps

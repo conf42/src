@@ -10,26 +10,6 @@ SREs main task is to keep the operations up and running. An SRE dealing with Kub
 
 The number of micro services in a Kubernetes environment can grow into hundreds easily. Continuous upgrade of these micro services and the Kubernetes platform itself will need a system to measure resilience of the deployment. SREs need to practice chaos engineering in a cloud native way in such a way that it is easily manageable, reuses as many as chaos experiments and workflows. This talk is intended for those SREs that would like to practice or are already practising chaos engineering in their environments. In this talk, we will introduce chaos hub for SRE and discuss how to construct complex chaos workflows using Litmus and Argo projects. A live demo will take the audience through the construction of a end-to-end chaos workflow involving Kubernetes node failure, a CPU hog, a network slowness in a ecommerce application and how resilience is measured and monitored during this process.
 
-## Key takeaways
-
-- Uma Mukkara is CEO at Chaos native and a maintainer of Litmus Chaos CNCF sandbox project. He has been doing a lot of entrepreneurial stuff in the last decade. Recently we spun off from my data to focus on litmus chaos and cloud native chaos engineering.
-
-- Cloud native is about achieving resilience for operations using chaos engineering. In effect, cloud native is nothing but microservices being delivered faster. Why is it different, what it is? And how do you do that?
-
-- Traditional chaos engineering is all about avoiding expensive downtimes. It's supposed to be a standard, and it has been limited to experts and enthusiasts. Large deployments typically follow chaos engineering. There are no certain defined ways of doing chaos engineering till 2019 or 20.
-
-- There are two reasons why we should look at chaos engineering differently. One is more dynamism the other is the way DevOps has changed with respect to infrastructure provisioning. How do you do this differently in cloud native ecosystem?
-
-- Litmus is a complete tool set for doing cloud native chaos engineering. It comes with a simple helm chart where you will be installing and doing chaos workflows. We are releasing Litmus 20 very soon with GitHubs and open observability features.
-
--  litmus chaos workflow consists of multiple chaos experiments. You can arrange them in sequence or in parallel, or a combination of them. These chaos workflows can be run against multiple targets. It's basically a multi cloud chaos engineering ecosystem.
-
-- Litmus has created Litmus CI library, Chaos library. Can execute experiments on various clouds, such as various different clouds. Experiment management and monitoring everything remains on kubernetes. Many more examples of doing chaos for non Kubernetes resources coming later this year.
-
-- So other one that I want to touch upon is what about CNCF projects and Litmus? What are the integrations that are available? And we have recently integrated both with these workflow. Here is the quick summary of the Litmus roadmap.
-
-- The idea of v spinning off from my data is to provide more resources to the success of Litmus project. Acceleration of enterprise adoption of litmus is really by building a stronger community around Litmus. And I'm encouraging you to go ahead and give Litmus a try.
-
 ## How to cite this talk
 
 Uma Mukkara, "Increasing Kubernetes Resilience for an SRE", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Uma_Mukkara_cloud_native_at_scale

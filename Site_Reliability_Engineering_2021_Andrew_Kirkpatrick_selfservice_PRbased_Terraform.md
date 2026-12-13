@@ -10,22 +10,6 @@ Maintaining your whole infrastructure using Terraform and reusable modules makes
 
 However what if you could offload the execution of those changes to a centralised tool and just review both the code and output being submitted for review? Atlantis, Terraform Cloud or env0 can act as a PR-based feedback loop for a hosted Terraform executor to make self-service a little bit easier.
 
-## Key takeaways
-
-- You can enable your DevOps for reliability with chaos native. Create your free account at Chaos native Litmus Cloud afternoon, morning or evening. Hope you're having a good conference so far.
-
-- Andrew Kirkpatrick talks about self service pr based automated terraform. Can offload the execution of those changes to a centralized tool and just review both the code and output being submitted for review. Atlantis or m zero can act as a pr based feedback loop for a hosted terraforming executor to make self service easier.
-
-- Remote state is key to working with multiple engineers. How does that hook into self service infrastructure? Can you collaborate using pool based workflows for some projects, but continue to use a local workflow for others. How do these requests typically come in?
-
-- Atlantis has a concept of project locking, and this is separate from terraform state locking. Atlantis has a couple comment commands which you essentially comment on the pr, and it will trigger Atlantis plan and Atlantis apply. How does this relate to pull request workflows?
-
-- In cloud solutions like terraform cloud and n zero with Atlantis, you're going to have to figure but how to inject them. You can either fetch these from vault, given the correct integration, or say you could use Kubernetes external secrets. But otherwise it runs pretty much as you run it on the desktop.
-
-- A PR based workflow allows people to dip in and out of making infrastructure contributions. It also adds a proper peer review process before execution, which is nice. Some of the disadvantages though is that feedback cycle can be slow.
-
-- If anybody's interested in engineering at Partnerstack, please take a look at our job vacancies. If you have any questions I'm at magic, but on the Internet, just come and ping me and ask me a question.
-
 ## How to cite this talk
 
 Andrew Kirkpatrick, "Self-service PR-based automated Terraform", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Andrew_Kirkpatrick_selfservice_PRbased_Terraform

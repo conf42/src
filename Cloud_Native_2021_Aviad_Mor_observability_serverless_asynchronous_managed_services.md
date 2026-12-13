@@ -18,22 +18,6 @@ In this session we will discuss:
 
 Let’s have an async observability discussion, to be continued on Discord.
 
-## Key takeaways
-
-- We're going to talk about observability in services applications with a special focus on those asynchronous parts which are much harder to observe. There's different solutions that you can use for services observability and we'll go over them so you can decide what's best for your own usage.
-
-- Lumigo is a serverless monitoring platform, serverless observability platform. Serverless is not only lambda in the meaning that it can also be function as a service from other cloud vendors like Google or Azure. Almost any application uses some third party. You need to know what's going on there.
-
-- Going serverless means that you have nanoservices in your environment. This allows you to decouple your services. The challenge is identifying and resolving issues. The third impact is the change in the cost paradigm. This brings with it new challenges.
-
-- When we troubleshoot serverless, what are those challenges that we talked about, how they are implemented and how we can solve them? First thing you want to know is how this lambda impact your customers. What do you need in order to debug it?
-
-- Cloudwatch is actually a number of different services which you can use, metrics, logs, insights. There's also x ray allowing you to do some distributed tracing. The cons is it's complicated to use and it has only partial asynchronous support.
-
-- So now let's talk about option number two, homebrewed solutions. These solutions are the ability to add to your own code different data points. In the end this will allow you to correlate all that information on your own.
-
-- Third option is serverless monitoring platforms. These are SaaS platforms focused on these kinds of solutions. Instead of doing all of this on your own, you get it just integrating to these platforms. It automates the distributed tracing.
-
 ## How to cite this talk
 
 Aviad Mor, "Observability across serverless asynchronous managed services", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Aviad_Mor_observability_serverless_asynchronous_managed_services

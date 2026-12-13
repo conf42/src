@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=aRsea6FFAyA
 
 Most apps work with DB. Repository pattern hides complexity working with DB, but most implementations aren't GoLang and show simple examples. I want to demonstrate a complex sample with transactions, nested use cases with multi-table entities, and share used approaches with pros and cons.
 
-## Key takeaways
-
-- Goa is a young programming language and there are no ready libraries to build an enterprise application. The repository has a simple interface and hides saving, getting and mapping data from the database that help us to concentrate on business domain instead of database.
-
-- We should explicitly pass the transaction to the repository and publish method. Passing the transaction in the repository complexity the code with additional knowledge. Third is supporting nested use cases. With great business logics comes great legacy.
-
-- That gives us the ability to use context to store a transaction inside the context. However, we have a problem with closure, which is difficult to test. We need to rewrite use cases to add a new closure or replace the current one. Let's try to use generic decorator.
-
-- The solution works only on the Go 1.13 version which was released in the 2019. The drawbacks include passing context everywhere and not being able to do long business transactions. The first benchmark shows that the difference with and without the solution is about 3.4%.
-
-- Martin Fowler defines a pattern as maintaining a list of objects affected by a business transaction. The unit of fork pattern gives batch changes in the database, which can be significantly faster than sending each change individually. The drawback is complexity. Fortunately, we can simplify it to the interface.
-
 ## How to cite this talk
 
 Ilia Sergunin, "Transaction Management and Repository Pattern", Conf42 Golang 2023, April 20 2023. https://www.conf42.com/Golang_2023_Ilia_Sergunin_transaction_management_repository_pattern

@@ -9,24 +9,6 @@ Video: https://www.youtube.com/watch?v=Yx1iL8NBpJM
 Most developers I have worked with throughout my career have two things in common.
 First, they agree that unit testing is important. Second, they HATE unit testing or even fear it. What is it really for? How can we make it a pleasure, not a pain? It's a lot easier than you think!
 
-## Key takeaways
-
-- Joe Skeen: This is going to be a really intense talk, but I hope that you walk away with a lot more appreciation for unit testing. Everything that I talk about are universal principles that you can adapt to any programming language or unit testing framework. If you'd like to follow along with the slides, I have them posted out here.
-
-- Unit testing is the process of aligning requirements with reality. It should be the basis of your automated testing strategy. The higher you go up the pyramid, the more tests you have to write to validate all use cases. This is why we don't want to have AI write our tests for us.
-
-- Use this thought exercise to test your software. Find the smallest piece that can be interacted with and test that. Write sentences that first define the thing, the what that we are testing. Then explain the when we are doing something to it, we want this result to happen.
-
-- What if the door is locked, but it's open, and someone tries to close the door. What if the user exerts way too much force on the knob? Should it break? These are things that you should at least be aware of.
-
-- In Pester, which is the unit testing framework of choice for Powershell, you have this really great describe context it structure. When you're able to basically use these given when, then type statements and turn them into tests. But there's some patterns and gotchas that we're going to cover.
-
-- Pester has gone from eight to twelve lines per test case. Sometimes the scope between these different script blocks can get kind of weird. In the latest versions of pastor, this will basically be completely invisible to your tests.
-
-- You should test empty string as kind of a test boundary case. Make sure that performance wise, it doesn't have problems. You can also throw in a string with complex unit code characters like emoji or other languages. Don't over test, making superfluous test cases that don't add any actual value to your confidence level.
-
-- What I really wanted to do today was help you to understand how unit testing can actually be an exciting and fun thing to do. Just keep on practicing and you'll get better and your code will get better. Again, thank you for Conf 42, for letting me speak here.
-
 ## How to cite this talk
 
 Joe Skeen, "Falling in love with Unit Testing!", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Joe_Skeen_love_unit_testing

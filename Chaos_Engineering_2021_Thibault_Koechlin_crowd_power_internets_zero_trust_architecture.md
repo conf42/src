@@ -14,16 +14,6 @@ Even though worldwide spending on cybersecurity is predicted to reach $1 trillio
 
 Join us for this talk so we can explore why a collaborative approach to security could contribute to solving the problem and how we could make the Internet safer together."
 
-## Key takeaways
-
-- CrowdSec is an open source security engine that can help detect and respond to attacks in real time. The project then aims at building a global crowdsourced reputation system around it. How you react to a given attack will vary a lot depending on your environment.
-
-- We're trying to create a CsCTI crowdsourced cyber threat intelligence. Having thousands of real users exposing real services and facing real attacks every days is going to significantly increase the efficiency. And so how do we mix all this information together?
-
-- CrowdSec never ever sends your log to the platform. Your logs are never exported to us. People that want to be able to access the reputation database without contribute to it. And most of all, and this is the corner case here, it's API access.
-
-- Thank you very much for your time. Hope you enjoyed the presentation and hope to see you soon. Either hop into the GitHub on its course on GitHub. com. See you, bye.
-
 ## How to cite this talk
 
 Thibault Koechlin, "Leveraging the crowd power to regain faith in Internet’s zero trust architecture", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Thibault_Koechlin_crowd_power_internets_zero_trust_architecture

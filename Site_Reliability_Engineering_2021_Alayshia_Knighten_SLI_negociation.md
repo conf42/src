@@ -12,22 +12,6 @@ As Engineers, we have our own SLIs, which are Survival Level Indicators, that me
 
 In this session, I will review different strategies to identify human burnout versus company personal objectives.Engineers share the same importance as customers and we should provide technical love to them as well.
 
-## Key takeaways
-
-- You can enable your DevOps for reliability with chaos native. Create a free account at Chaos native.
-
-- Alicia Nyton is an engineering team lead at Honeycombio. Today we will discuss SLI negotiation tactics for engineers. Service level indicators are quantitative measures of a service, which in turn are measured by slos. This talk is specifically designed to address engineers.
-
-- The me factor is basically core values plus what intrigues you, your mantra, and your tolerance levels. The me factors are the good parts of you and what you stand for. If at any point in time, your me Factor is compromised, then the best parts of your cannot be brought to the table.
-
-- What are valid moments? Valid moments are things that you've considered to be justifiable for you. My tolerance on invalid, non justifiable moments is pretty low nowadays. It's all about your survival, and you should always keep your survival in mind.
-
-- As dynamic as life is, so are adults. We have needs, whether it's wanting to be a part of leadership or having more technical challenges at work. It's not cool to force someone into leadership, yet it's totally cool to encourage them.
-
-- The next thing I want to talk about is calibrating no meeting Wednesdays. This is the time to think about yourself and fine tune that me factor myself. Being healthy for yourself also requires those around you to be healthy as well. Nudge your friends.
-
-- There are many ingredients in the me factor that define a person. Use your experiences and feedback to add a little salt to your recipe. Check yourself before you break yourself. Life is hard but challenging and rewarding. Let's make sure we're all surviving.
-
 ## How to cite this talk
 
 Alayshia Knighten, "SLI Negotiation Tactics for Engineers", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Alayshia_Knighten_SLI_negociation

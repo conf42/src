@@ -19,20 +19,6 @@ Golang gRPC Server (Runs with server-certificates)
 
 NodeJs gRPC Client (possesses its own client-certificates)
 
-## Key takeaways
-
-- Mahindra Bagul: Today we are going to play with kind kubernetes in Docker, Nginx Ingress controller and secured GrPC server. The presentation has been divided into two parts, theory and demo.
-
-- Kubernetes in Docker is a tool for running local Kubernetes clusters. As part of my demos I have GRPC server and client as well. Our main motive of this presentation is to achieve mtls between these two components.
-
-- We are here going to create kind cluster and install Nginx ingress controller. We are going to need client certificates as well as server certificates. And also there will be CA component also. Let's move on to the first demo.
-
-- A kind based Kubernetes cluster is a three node cluster. The next step will be to install the NgInx ingress controller. It takes some time to get all the pods up and running.
-
-- Let me walk you through the Golang GrPC server. In the protobops folder I have employee proto, okay, so this is the way to define the contract. The next thing would be the Kubernetes folder. Here I have two config maps to store the server data. And in the deployment I have just one container running.
-
-- Golang server is up and running inside a Kubernetes cluster. Now we will move to node JrPC client and we will try to run it. It will talk to the Golang GrPC server running behind the ingress. Let's walk through the code.
-
 ## How to cite this talk
 
 Mahendra Bagul, "Play with KinD, nGinx Ingress Controller and Secured gRPC server", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Mahendra_Bagul_KinD_nGinx_Ingress_Controller_Secured_gRPC_server

@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=j5ELYy0GClo
 
 Good leadership invest in dev centric culture, giving SW engineers the ownership on their services from inception to full production. *Great* leadership promote a positive and effective on-call culture to empower the engineers. This session will provide all information on how to do it successfully.
 
-## Key takeaways
-
-- Maynath Mahat is an R D group leader at Payoneer. Has been an encore hero since 2012 and a mentor to emerging champions in the field since 2016. Explains how a blend of strategies, onco practices, and nurturing culture can mold encore heroes out of engineers.
-
-- In the challenging journey of oncall duty, sidekicks are indispensable in navigating through the technological chaos. Being oncall means standing vigilant ready to respond to the summons. On call superheroes go a step further, scouting for potential pitfalls and resolving them before they escalate.
-
-- Now it's our collective mission to forge our own league of Guardians. Visualize your team as a robust league of heroes. Cultivate practices that uplift your engineers. Forge alliances within your ranks and share your war stories. The adventure to craft a league of extraordinary encore heroes begins now.
-
 ## How to cite this talk
 
 Einat Mahat, "Creating On-Call Heroes: Strategies for Effective On-Call Practices", Conf42 Incident Management 2023, October 19 2023. https://www.conf42.com/Incident_Management_2023_Einat_Mahat_oncall_heroes_effective_practices

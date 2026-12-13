@@ -10,34 +10,6 @@ The unique and innovative DevSecOps process with supporting tools will be presen
 
 All the tools are created within the PIACERE project which aims to deliver the complete DevSecOps pipeline for devops and cloud developers.
 
-## Key takeaways
-
-- Piacere is a research and development project founded by the European Union. It is all about DevsecOps, all about automating devsecops. This presentation has been prepared by me and Pablo Schibeck.
-
-- Gartner claims Devsecops is the integration of security into emerging, agile it and DevOps development as seamlessly and as transparently as possible. Piacere aims to make it easier for companies who struggle with adding security to their DevOps pipelines.
-
-- Piacere is a horizon 2020 project in software developers call our consortium consists of twelve organizations. Pichera is actually programming trustworthy infrastructure as code in a secure framework. Seven Bluescoscom is responsible for the integration part.
-
-- First and foremost is obviously to develop, build and deploy applications. Then again, as I mentioned, this heterogeneity, so we are moving towards the cloud. With that goes the optimization of the usage of resources.
-
-- The final goal is what usually butchers the security in DevOps, in infrastructure in general. The concept of snowflakes is a server that was specifically crafted for some purpose. Anything that you are not expecting that has drifted from the great standards may affect your actual security.
-
-- The development and the actual deployment as operations agile approach without losing security level. sandboxing guide to test the dynamic properties to be deployed infrastructure. Access control, accountability of that procedure is probably one of the most important points to take from this presentation.
-
-- Another key feature already mentioned as well regarding the multi cloud approach, cloud agnosticism. The infrastructure as code is actually designed using an intermediary language called Dumml DevOps modeling language. Information about what is being deployed, what has been deployed is stored in the infrastructural elements catalog.
-
-- The project is going to be extensible. Unified way to build and deploy into the multi cloud environments. Automatic optimization of cloud resources. And finally the embracement of Githubs with a single source of truth and streamlined access control.
-
-- As for why to go pitcher with your devsecops and the key elements, those will be now described in much more detail on the different slides that are coming. All this is integrated together in the Piazza framework. So for the performance and security as well as this infrastructure optimization platform.
-
-- The Domal, the devsecops modeling language is cloud agnostic. To achieve that we offer multiple layers of modeling and presentation. Application modeling is minimal. The target act generation is possible and it's into multiple languages.
-
--  static analysis of the domino and the generated IAC to verify the correctness according to select criteria. This again for the time being focuses on ansible and terraform. Made to be extensible to support other languages for single domain IAC repositories and runtime controller.
-
-- IAC executor manager is all about the execution of IAC. To be able to save this information to the infrastructure admins catalog that something has been deployed. Other tooling that we are working on is the mock cloud. This is for testing of the dynamic aspects of the deployment.
-
-- If you want to reach out to us, this is our website. Our company name is our domain, so you can find us there. Thank you very much again and see you.
-
 ## How to cite this talk
 
 Radoslaw Piliszek, "PIACERE - DevSecOps automated", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Radoslaw_Piliszek_Piacere_DevSecOps_automated

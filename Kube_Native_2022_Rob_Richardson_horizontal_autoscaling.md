@@ -8,22 +8,6 @@ Video: https://www.youtube.com/watch?v=r-tVKhb1W98
 
 Now that the app is running in Kubernetes, how do we scale it to meet demand? What metric should we use? CPU? Requests? something else? Let's dig into why we auto-scale, and how we auto-scale with lots of examples. Finally we'll look at potential pitfalls and gotchas like how to scale to 0 and how to avoid scaling too big for your budget. Come learn how to scale with Kubernetes.
 
-## Key takeaways
-
-- I get to share with you horizontal auto scaling with Kubernetes. The slides are online right now. AZ Givecamp brings volunteer developers together with charities to build free software. If you're in Phoenix, come join us for the next AZ give camp.
-
-- When we talk about scaling, we can talk about both horizontal autoscaling and vertical scaling. Utility billing with clouds allows us to scale easily and quickly to meet the demand. When the demand eases, then we can give those resources back and stop paying them.
-
-- Today we're going to talk about scaling the workload in kubernetes. It depends a lot on the workload and what metric you're using to measure it. Vertical scaling is about changing resource limits on our pods to match increased demand. horizontal scaling involves increasing the count of pods to meet demand.
-
-- We have a deployment that we will build out. Notice that we've set our resource limits so that we can auto scale based on those limits. Let's generate some load on our system and see if that changes things.
-
-- We have three different APIs we have resource metrics, APIs, we have custom metrics and we have external metrics. We can use that to make external decisions about how many pods we need. Let's take a look at how we might use that with Prometheus.
-
--  Kubernetes scales based on pods. How might we look to other metrics? There are lots of different adapters that we can look at. These best practices will help us to make good scaling decisions.
-
-- Next up, we may scale too slow. What if when we deploy a new version, it always resets to one pod and then scales back up? Kubernetes will automatically block additional scaling operations until our system has reached stability. How do we overcome this?
-
 ## How to cite this talk
 
 Rob Richardson, "Horizontal Autoscaling with Kubernetes", Conf42 Kube Native 2022, October 20 2022. https://www.conf42.com/Kube_Native_2022_Rob_Richardson_horizontal_autoscaling

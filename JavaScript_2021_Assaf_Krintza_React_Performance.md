@@ -16,14 +16,6 @@ But sometimes, using React's state and prop updates is not the best choice to ha
 
 In this talk we will learn all about the reconciliation algorithm. What triggers it, and more importantly when and how to avoid it.
 
-## Key takeaways
-
-- React is used to basically write complex web applications in a declarative way. But it has to do some work behind the scene at runtime. And even if this work is very efficient, it exists. It can sometimes hurt us if we don't know how it works.
-
-- We shouldn't really optimize every single thing ahead of time. The better approach is to maybe keep in mind that those stuff happens, but only optimize it when they cause a problem. Sometimes optimizing stuff can actually hurt you.
-
-- Using react memo can cause bugs in your uI. Another thing we can do is not mutating prop values. Find which component needs to be memoized and wrap it with react memo. Instead of that we can actually decouple the child from its parents.
-
 ## How to cite this talk
 
 Assaf Krintza, "React is Killing your Performance and it's Your Fault", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Assaf_Krintza_React_Performance

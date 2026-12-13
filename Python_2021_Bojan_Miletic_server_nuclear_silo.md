@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=fHxHsfVUk8o
 
 Over my career I made lots of mistakes, lots of them very stupid but I got some cool anecdotes. My hope is that you walk away amused and wiser for this experience :)
 
-## Key takeaways
-
-- I'm going to be sharing a bunch of anecdotes from my last decade of development. First anecdotes in the series is how I learned to do Linux administration. You should always try to be the smartest person in the room, no matter how insane it is.
-
-- You need to talk with your clients before sending them proposal to figure out what's important to them. Sometimes clients just want to try making something and sometimes the project they're wanting to build requires expertise from their side. Sometimes it pays to talk to friends of the clients that are giving them awesome advice.
-
-- One thing I realized pretty quickly is that I have no idea how to do design. Learn your limitations. Have a set work time. Personal life is more important than your programming skills.
-
 ## How to cite this talk
 
 Bojan Miletic, "Don't put your server in a nuclear silo", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Bojan_Miletic_server_nuclear_silo

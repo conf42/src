@@ -12,28 +12,6 @@ This presentation, the topic is another child of curiosity, an intersection betw
 
 The presentation will dive into the field exploring Quantum Gravity and how Quantum Computing can be a boon to the research going on in the field. We'll explore the research done and the current works going on in, and around globe and the potential this topic has which will help open a completely new world of possibilities and potentially leading us to the Theory of Everything.
 
-## Key takeaways
-
-- Archit Srivastava talks about how quantum computers can be helpful in the fields of astrophysics. Currently works as full stack data engineer at Hewlett Beckert Enterprise in Bangalore.
-
-- There is can increase in the need to spread awareness about the various topics related to quantum computing and astrophysics. A very niche area where quantum computers can become a big asset is the area of astrophysics and gravitational wave astronomy.
-
--  quantum computing and astrophysics. Scientists believe that if we are able to combine and unify these two extreme fields, then we'll be able to explore the unknown. It is a very niche area of research, which has infinite possibilities.
-
-- A lot of buzz and hype is going on around quantum computing and the industry. Companies like IBM, Google, Microsoft, Amazon, along with several other companies, are providing access to these quantum computers via cloud. They are being used in supply chain optimization, portfolio optimization problems by the companies in various domains.
-
-- Gravitational waves are ripples in the spacetime fabric predicted by Einstein's general theory of relativity. Scientists are currently working on different projects to reduce the arm length disadvantage. They are setting up satellites and coming up with projects in space.
-
-- The gravitational waves that are being sent because of black hole mergers that are happening, they cross us almost every time. These massive detectors are used to detect the small slightest of the variation in the intensity of the laser light that is there. And all these detectors and various other detectors across the globe are being developed.
-
-- The noises are significant when the gravitational wave detections are being made. These noises come into picture because we are dealing with lasers. Quantum wave fluctuations are used to reduce these short noises. It helps in detecting the faint gravitational waves, wave signatures and various machine learning problem statement.
-
-- A quantum equivalent of the selina post processing steps could be developed. Quantum machine learning can be used as one of the steps of the quantum signal post processing. Post processing may increase the processing speed, and thus increase the accuracy of the signal isolation.
-
-- A 16 meters setup is being tested out at these Geo 600, by the GeO 600 team, along with the advanced lIgo. Could lead into the development of an experimental setup to prove the quantum gravity and the existence of gravitons. These developments could lead to advantages in various fields.
-
-- The conclusions that we can drive out of the talk will be so these methods and researchers can help us explore the unknown area of the quantum gravity. They have potential to hypothesize a method to experimentally prove the existence of gravitons. And the explorations may help in the development in the field of gravitational wave detection.
-
 ## How to cite this talk
 
 Archit Srivastava, "In Ignotis : An introduction to Quantum Computing & Astrophysics", Conf42 Quantum Computing 2023, June 29 2023. https://www.conf42.com/Quantum_Computing_2023_Archit_Srivastava_in_Ignotis_introduction_astrophysics

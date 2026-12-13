@@ -14,20 +14,6 @@ Solution: We can enable them manually (only Angular CLI helps to do so automatic
 
 Audience takeaway: strict options are here to help us write better code, but without stricter linter options and/or understanding it, many issues have still doors open
 
-## Key takeaways
-
-- Daniel will walk you through types those compile options. The strict rules are mostly around in those highlighted red zone. If you'd like to discuss a little bit more, you can just scan the QR code Andor connect with me via LinkedIn.
-
-- TS config is of course in the compile options. You can set up extra checks to make your typescript to be more strict. The first rule we'll touch upon is not implicit Annie. Follow up with other examples to hotspot which part of the code was problematic and how we fix it.
-
-- No unused locals it's about not unused local variables. Stricter note checks so that's one of the reasons why I skipped this very simple flags simple options. There are some compile options which are more essential I would say, for this presentation.
-
-- There no fall through cases in switch. Propertymessage does not exist on type unknown, which means error. To fix this we need to put this in an if statement. We also need to enable strict nutrition before. Most of the code bases are without this.
-
-- Ustrick makes sure that your javascript is in a strict mode, not in a sloppy mode. Strict enables wide range of type checkings. There are many other rules which are not enabled. It's recommended no implicit use stricter.
-
-- The compile option is about improving code quality. Allows synthetic default imports. Force consistent casing in file names. Allows you to create react apps. At the end of the presentation I will go through single page application frameworks and how they integrate with strict.
-
 ## How to cite this talk
 
 Daniel Danielecki, "TypeScript's Strict Compiler Options", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Daniel_Danielecki_TypeScripts_Strict_Compiler

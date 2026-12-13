@@ -8,24 +8,6 @@ Video: https://www.youtube.com/watch?v=FD16_oZ65Ug
 
 In this talk, we'll discuss how to use Apache NiFi, Apache Kafka, RisingWave, and Apache Iceberg to process and analyze stock data. We demonstrated the ingestion, processing, and analysis of stock data. Additionally, we illustrated how to use an LLM to generate predictions from the analyzed data.
 
-## Key takeaways
-
-- Kareem Wallach has a consulting company called Project Elevate. He does developer relations, community stuff. He will talk about a portion of some of our presentation with Tim.
-
-- Stream processing is basically a approach dealing with data where you're. ingesting data as it's happening. It allows you to do real time analysis on the data as you're bringing it in. downstream side, stream processing is used to extract valuable insights in real time.
-
-- There's different kinds of queries you can do inside stream processing. The first one is filtering. This involves a selection of specific data from a stream based on predefined conditions. Pattern recognition is used a lot like with anomaly detection related stuff. Attempt stateful processing. Maintain state information to analyze data over time.
-
-- Rising wave is a stream processing database. It allows you to pull in data as you're ingesting the stream. The storage and computation side of things are separate. It's easy to use because it's all SQL and postgres.
-
--  streaming ETL is basically the practice of extracting, transforming, and moving data within different systems. It allows you to ingest the data from a wide range of data sources and transform that data in real time and then sync the process data to downstream systems. Real time analytics can provide business with valuable insights and actionable information real time.
-
-- Tim Spann: With generative AI, now you need a lot of data. He says tools like Apache, Nifi and Python let you get that data into the pipeline. A lot of it's enabled by Python.
-
-- Python can be used to process documents and different stock APIs. It's easy to send data from Python to Kafka. Something to think about while you're learning, trying things out.
-
-- I want to show you a couple of different things in Nifi. One of them is I could read data from Slack. There's a lot of different thing I could do within Nifi with Python. Another talk has more in depth on Nifi and working with the various Python processors.
-
 ## How to cite this talk
 
 Karin Wolok and Tim Spann, "Using Apache NiFi, Apache Kafka, RisingWave, and Apache Iceberg with Stock Data and LLM", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Karin_Wolok_Tim_Spann_nifi__kafka_risingwave_iceberg_llm

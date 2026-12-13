@@ -12,24 +12,6 @@ Python does a shockingly good job at handling multiple inheritance. In this emoj
 
 In the second half of this talk, you'll learn how to actually USE multiple inheritance, in the form of mixins, to make your code easier to maintain.
 
-## Key takeaways
-
-- How does Python handle multiple inheritance? It's not as scary as it sounds. The explanation is coming out of my book, dead simple Python. This knowledge can be really helpful for writing Python code as Python code.
-
-- A calzone inherits from both pizza and sandwich. We need to merge in the superclass linearizations of both of those objects. The order that we inherit from is very important. It can clear up a lot of surprises regarding which method is being called in multiple inheritance.
-
-- Multiple inheritance can be tricky, but there's a simple solution. The order of inheritance matters. Instead of inheriting from sandwich and then pizza, we can inherit from pizza and then sandwich on the pizza sandwich class. This can come in handy when dealing with complex multiple inheritance.
-
-- This is where mixins come in handy. A mix in is a class that contributes methods and or attributes. It can rely on the attributes and methods of the class that's using the mix in. Let's do a little bit of live coding here. Use click to write a command line interface.
-
-- A coffee shop is going to want to know, know what drink you want first. And then they'll ask you about what you want to eat. Once again, we're using this brew and cook methods. Where are these going to come from?
-
-- You should be documenting everything, really, but especially mix ins because it's both going to provide methods and attributes potentially, but it also has expectations. Get in the habit of documenting your mix ins.
-
-- A short order cook mix can be imported from restaurant employees. The mix has to have a self dot ready attribute on the class using it. Then we need to actually brew the particular order for the customer. This can be done in a virtual environment.
-
-- Short order cook mix in and barista mix in don't inherit from each other. Solution is to explicitly call brew on the method that we want. Multiple inheritance and abstract based classes get really kind of interesting.
-
 ## How to cite this talk
 
 Jason C. McDonald, "Whose Method Is It Anyway?", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Jason_C_McDonald_Whose_Method_Is_It_Anyway

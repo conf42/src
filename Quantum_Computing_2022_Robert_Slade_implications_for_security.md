@@ -14,16 +14,6 @@ On the other hand, there are some very interesting applications that are much cl
 
 This presentation will provide a brief outline of the realities and limitations of quantum computing, and then look at a wide variety of applications and implications in all domains of security.
 
-## Key takeaways
-
-- This is security implications of quantum computing. Quantum computers deal with qubits. A qubit can be one and zero at the same time until we determine what it's ultimately going to be. Quantum technology can aid us in producing traditional computers.
-
--  quantum cryptography is not cryptography. It is basically just key exchange. It's going to be a long time before we see decent quantum computing proof algorithms for cryptography. Let's get into specific applications and what we can do with quantum computing in terms of security.
-
-- In terms of security, the news here is probably all bad. This is going to give us new architectures. It's going to introduce new vulnerabilities. The pattern matching capabilities of quantum computers. Is it going to be worth investing or not in quantum computing?
-
-- Business impact analysis and business continuity planning. Disaster recovery planning. The least path analysis part of quantum computing capabilities is definitely going to assist us there. Security testing of increasingly complex applications is a nontrivial task.
-
 ## How to cite this talk
 
 Robert Slade, "Quantum Computing: Implications for Security", Conf42 Quantum Computing 2022, June 30 2022. https://www.conf42.com/Quantum_Computing_2022_Robert_Slade_implications_for_security

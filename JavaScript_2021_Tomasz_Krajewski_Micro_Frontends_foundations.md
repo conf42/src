@@ -10,14 +10,6 @@ Let's talk about Micro Frontends. Why is the topic useful? It gives a different 
 
 First I will speak about software architecture and present two approaches - the monolith and the distributed one. I will tell what it is all about and show their pros and cons. Then I’m going to speak about micro frontends (what exactly they are, popular micro frontend frameworks), and discuss why we might use them (issues: independent development teams, technology migration, reusable micro apps, unified design system across platform). I will also present some big brands that are using micro frontends. At the end I will summarize everything and I hope you will enjoy the whole show.
 
-## Key takeaways
-
-- Tommy Kay: We are going to speak about software architecture. Monolith approach, distributed approaches, micro frontends. Tommy Kay: At the end, we will quickly summarize everything what I was talking about.
-
-- Micro frontends are the adaptation of the distributed architecture for the web applications. Each module is a separate self contained app with on ecosystem. Modularization makes it easy to scale. Independent development teams can collaborate on the front end app easily performance optimization opportunities.
-
-- The separate development teams can work on different areas of our platform, each specialized in a different technology. One of the benefits is that we can easily compose the new apps by reuse of the currently existing modules or adding a new one. Some big players also trust in the micro frontends architecture.
-
 ## How to cite this talk
 
 Tomasz Krajewski, "Micro Frontends - foundations", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Tomasz_Krajewski_Micro_Frontends_foundations

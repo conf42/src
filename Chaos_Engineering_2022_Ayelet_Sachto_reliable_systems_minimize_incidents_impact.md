@@ -9,14 +9,6 @@ Video: https://www.youtube.com/watch?v=u24KSshT2js
 Incidents are expensive to the business, especially if customers leave us if we are perceived as unreliable. But failures will happen, it's not an issue of IF, but a question of when. So how can we reduce the impact on our users?
 In this talk, I will review the production incident cycle, the time that we are not reliable and our users are not happy which includes the time to detect, time to repair and time between failures.  I'll share a few methods to tackle each one of those parts in order to minimize incident impact both from technical and people aspects, expending on incident response and postmortems to know what is the most important thing for us, and we want to be data driven in those decisions.
 
-## Key takeaways
-
-- Jamaica make up real time feedback into the behavior of your distributed systems. Errors in real time allows you to not only experiment with confidence, but respond instantly to get things working again. Today I'll share a few things that can make the life of an SRE or an on call a bit easier.
-
-- What is an incidents? Incidents are issues that are escalated as they are too big for you to handle on your own. To reduce the impact, we can reduce the time to detect, time to repair, a time between failures. How can we make failures hurt less?
-
-- Reducing the time to repair is mostly about the human side. Unprepared on callers lead to longer repair times. Having clear incident management processes can reduce that stress. Third part is time between failures, which begins from the end of one outage to the beginning of the next.
-
 ## How to cite this talk
 
 Ayelet Sachto, "Maintaining Reliable systems: How to minimize Incident's impact?", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_Ayelet_Sachto_reliable_systems_minimize_incidents_impact

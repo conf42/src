@@ -18,12 +18,6 @@ Participants will learn:
 - strengths and applicability for learning teams,
 - how to foster a more humane and effective workplace by appreciating the importance of "work as done" above _work as imagined_.
 
-## Key takeaways
-
-- A case study of a situation that occurred a number of teams ago when I was working at LinkedIn. We came up with an idea of going with a Holt winters seasonality. If we can predict, trend wise at greater detail, what should be happening, then that should give us a better insight as to what might be going wrong.
-
-- A learning team brings resilience to high-reliability organizations. Frank Frankly, having talent for resilience is our most important priority at LinkedIn. The tooling took three or four years to come into play.
-
 ## How to cite this talk
 
 Kurt Andersen, "Implementing a Learning Team: A real-world case-study", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Kurt_Andersen_learning_team_casestudy

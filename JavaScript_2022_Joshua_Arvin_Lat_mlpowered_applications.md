@@ -10,24 +10,6 @@ When dealing with machine learning (ML) requirements, most teams generally start
 
 In this talk, we will discuss how to use different techniques to build machine learning powered apps ranging from fully abstracted to fully customized solutions with JavaScript
 
-## Key takeaways
-
-- Joshua Arvin Lat is the chief technology officer of Newworks Interactive Labs. He is also an AWS machine learning hero. He will share with you the different strategies on how to build machine learning applications with JavaScript.
-
-- The machine learning process involves utilizing data to build and train a machine learning model, which can be used to perform inference or predictions on new data. Why use JavaScript for machine learning? There are different advantages when using machine learning.
-
-- Can we build a machine learning powered application using JavaScript? Is it a yes or is it a no? There are some scenarios where it might make sense to use JavaScript for machine learning. The second possible reason why people should use JavaScript is that they can also perform machine learning references on the browser.
-
-- In some cases you will be able to train your machine learning model in the browser directly. There's better latency, better performance from a network standpoint and there no servers are needed. It also helps with data privacy because your customers or users data do not need to be sent to the server.
-
-- We can also deploy mobile apps, deploy machine learning models in the mobile apps itself. This means that the data of the user which will be used during inference no longer needs to be sent to a server. It helps with data privacy, it works offline, no servers are needed, and it's faster.
-
-- When working on more complex machine learning models, there will be a big chance. If we need a stronger computer, which is significantly bigger and faster and stronger than what we have in our local machine, then we can utilize the cloud for it. One of the advantages of using the cloud is that you're able to spin up and delete resources as needed.
-
-- There is of course an SDK available for JavaScript. Using JavaScript, we can load the trained model and use it for inference. Some services also allow us to utilize docker containers. Choosing the right solution starts by knowing what's possible.
-
-- CTO: It is crucial that we always start first with the business requirements. Depending on the resources needed for training, training may be performed in the server or closer to the user. But everything that you do will always be a function of time.
-
 ## How to cite this talk
 
 Joshua Arvin Lat, "Building Machine Learning-powered Applications with JavaScript", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Joshua_Arvin_Lat_mlpowered_applications

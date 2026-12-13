@@ -10,30 +10,6 @@ Promises are the standard approach to handling asynchronous operations in JavaSc
 
 In this talk, we will be learning how to use functional programming and some alternative asynchronous computations like TaskEither, ReaderTaskEither, and Futures to show how we can handle side effects and create more robust applications.
 
-## Key takeaways
-
-- Jamaica real time feedback into the behavior of your distributed systems. Errors in real time allows you to not only experiment with confidence, but respond instantly to get things working again. We are going to be talking about promises and some functional programming alternatives.
-
-- When Javascript is running asynchronously, instructions are not necessarily executed one after the other as synchronous operations. Some of the examples of how to handle or create asynchronous code can be callbacks, promises, or a simple weight. But there are some things that can be better and some others that we might forget to handle.
-
--  functional programming is the process of building software by composing functions, avoiding shared states, mutable data and side effects. It is a mindset, but technically is a programming paradigm. And Javascript is a multi paradigm language, so we can apply it to it.
-
-- Here are some functional alternatives to promises. These options come from the FPTs library, functional programming typescript. Flutter that we are going to be checking remote data also comes from the library. And we also have this alternative that is effects that we will be talking about a little bit later in the demo.
-
-- A task is basically a promise that can never fail. The main benefit of a task is that it is lazy. Lazy means that the task is going to be run only when it is needed. This is the main difference between a task and a promise.
-
--  Composable means that we can combine functions, simple functions, to create a more complicated one, or function that can resolve something or care. Let's check the difference between composing if it's possible, in a promise, and a task. It is not lazy and is not referential transparent.
-
-- We are going to be using not only a task, but a taskeither. This is an algebraic data type. It is a much more strict way of error handling. It obligates you to tell if the operation or whatever you are creating is either an error or a successful type and task.
-
-- In the case, if it's not initialized, we might have to set here all the user states to handle those possible cases. Instead, here we already have them thanks to the taskeither. Not only useful, but also restricts the developer on how to handle things.
-
--  remote data is a library that is completely compatible with fpts. It divides the request or whatever asynchronous operation that we are doing into four different types or states. What happens on pending, what happens on failure, on success.
-
-- Flutter has a library for functional programming called futures. It has the same advantages of a task either of functional programming. It is also cancellable, which means that you can cancel a promise. This is super useful for systems like react or view or something that is reactive.
-
--  Effects is library that allows you to build software in a purely functional manner. Once you get the concept and the mindset of functional programming, it's going to be easier for you to use any of this. Use these libraries with caution because as everything you can start implementing them without the good practices can overkill into your application.
-
 ## How to cite this talk
 
 Naty Rocha, "Are promises our only choice?", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Naty_Rocha_promises_our_only_choice

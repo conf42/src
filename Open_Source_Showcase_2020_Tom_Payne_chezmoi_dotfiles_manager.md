@@ -10,12 +10,6 @@ Another dotfile manager? chezmoi aims to solve the dotfile management problem On
 
 In just 10 minutes, we'll quickly justify the problem that chezmoi tries to solve, and then dive in to a fast demonstration of its key features to help you decide if chezmoi is useful to you. We'll do a quick comparison with other dotfile managers, and spend one slide on chezmoi's technical choices, before leaving you with clear next steps to get started with chezmoi yourself.
 
-## Key takeaways
-
-- Tom Payne talks about Shamewa, a dot file manager. A dot file is a generic term for your personal configuration files. Shamewire is extremely flexible and runs on Linux, macOS, even Windows. It has great support for maintaining secrets on different machines.
-
-- Shaynoir is very easy to install. Allows you to share dot files between multiple machines. Can also integrate with all different password managers. Has loads of variables you can use to switch behavior from machine to machine.
-
 ## How to cite this talk
 
 Tom Payne, "chezmoi: Manage your dotfiles across multiple machines, securely", Conf42 Open Source Showcase 2020, June 25 2020. https://www.conf42.com/Open_Source_Showcase_2020_Tom_Payne_chezmoi_dotfiles_manager

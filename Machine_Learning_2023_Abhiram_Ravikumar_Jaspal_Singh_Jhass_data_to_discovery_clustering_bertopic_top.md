@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=_a-mtDSpRYo
 
 Want to learn how you can process huge amounts of open data available on websites like Google Reviews and Amazon to build intelligent topic models and understand what customers are talking about your products and services? BERTopic to the rescue!
 
-## Key takeaways
-
-- Session on data to discovery, unveiling, clustering in birth topic modeling. Presented by Abhiram and as well as my co presenter Jaspal. Both of us are reachable at Twitter and our handles are mentioned below.
-
-- People buy Alexa Echo Dot mostly online and also in offline stores and leave reviews on websites like Amazon Reviews and also the Twitter website. Topic model link comes into play, where it can process millions of reviews and intelligently pick out topics of interest for organization like Amazon to process and take action.
-
-- Bird topic modeling has to work on unstructured data. It is capable of taking advantage of transformer models like Bert and other embedding related models. Dimensionality reduction is another process followed by clustering. All these processes can easily be interchanged by the most advanced algorithm.
-
-- Abhinam: Let's pick up the Amazon Alexa review data set, which is available on Kaggle. And then we install build topic and again check our reviews data frame. These code snippets and notebooks are available on GitHub for your reference. I will now pass it on to Jaspal for a detailed overview on httpscan.
-
-- HDB scan is a hierarchical density based spatial clustering of applications with noise. It helps us to find high density regions inside a data set. Distance between two clusters is defined by another distance called mutual reachability distance. This helps to identify the dense regions.
-
-- The assumption here is basically every document contains one topic. There are a lot of cloud vendors that provides this build topic and you can do it using really simple architecture. Hope you took some of the material with you, which might be useful for you in the future for your further research.
-
 ## How to cite this talk
 
 Abhiram Ravikumar and Jaspal Singh Jhass, "From Data to Discovery: Unveiling Clustering in BERTopic Topic Modeling", Conf42 Machine Learning 2023, May 18 2023. https://www.conf42.com/Machine_Learning_2023_Abhiram_Ravikumar_Jaspal_Singh_Jhass_data_to_discovery_clustering_bertopic_top

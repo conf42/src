@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=UI4rQc-VOxE
 
 What is it & why IT will be the most pressing topic as it's where the future is created. It's what Einstein was working on when he died. More on the latest with Bohr, Susskind (lately), Schroedinger...etc. It's where many future discoveries will come from. Is it what links us all together?
 
-## Key takeaways
-
-- The agenda today is, first look at the economic potential of Gen AI and robots, and then what is entanglement, why it'll matter, and the effect on quantum computers. We're going to look at how accelerating GenAI and robots is what's going to change things. Then we'll look at entangler may change life as we know it in a very accelerated manner.
-
-- Quantum computing is going to make AI faster than we'll ever need. It will make securing data more secure than we ever need, but a few things. Einstein called spooky action at a distance because it does it instantaneously.
-
-- Quantum computing is unbelievable and is fast enough for AI. University of Chicago said by quantum tech, will change our future. How is it going to be regulated? Are we ahead of that in time?
-
-- There's a symbiotic relationship coming with you and a robot, the physical and the digital. Robots look a little bit different than what we had in the past. They have expressions. They can do dangerous jobs for us. But it is time for workers to worry about it.
-
-- Are you leveraging the database AI, virtual reality, or mixed reality to help people see how that product's gonna look on the shelf? What about black mirror? Is there a potential dystopian future with technology hated in the nation?
-
-- With quantum entanglement, it's no longer spooky action at a distance. It may give you time to build some cool things with AI that are accelerated with quantum computers. But things to still worry about robots like Sophia. AI is going to help you make a bigger difference.
-
 ## How to cite this talk
 
 Rich Niemiec, "Entanglement and a Quantum Computing Future", Conf42 Quantum Computing 2024, June 27 2024. https://www.conf42.com/Quantum_Computing_2024_Rich_Niemiec_quantum_entanglement_future

@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=4SZfN52ymmE
 
 In Agile development, CI/CD is crucial. Engineers collaborate for rapid, high-quality product delivery. The CI/CD pipeline is considered mission-critical infrastructure, facilitating rapid, quality-driven releases to meet evolving consumer demands and stay competitive in the market.
 
-## Key takeaways
-
-- Siddhartha Khare: Why we need observability in Ci CD pipelines. Opentelemetry is an incubating project in CNCF umbrella. With observability you will be able to monitor your CI CD pipeline more effectively. This is followed by a short demo on how these things can be implemented.
-
-- The process is very simple here. What we have leveraged is opentelemetry. Once you install the plugin, go back to manage Jenkins inside system. You will see the information about the response time throughput, the error rate of the application. Here are the errors, which potential errors due to which the anomaly detection engine has occurred.
-
-- I'll end my session in for observability in Ci CD pipeline. I hope you have enjoyed this session and please give it a try. If you face any problems feel free to reach out to me on my LinkedIn. Happy learning.
-
 ## How to cite this talk
 
 Siddhartha Khare, "Tracing Triumph: O11Y in CI/CD", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Siddhartha_Khare_tracing_triumph_o11y

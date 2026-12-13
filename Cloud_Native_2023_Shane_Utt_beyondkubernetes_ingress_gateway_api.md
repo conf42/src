@@ -8,26 +8,6 @@ Video: https://www.youtube.com/watch?v=c-w-WbRrQ9s
 
 Kubernetes has provided basic controls for ingress traffic to your applications for some years with the Ingress API, but that's just the beginning of the story. In this talk we'll discuss Gateway API, the upcoming successor to Ingress with deep and rich controls and configuration options for traffic and operations. We'll also dive into some of the ongoing and upcoming aspects of the project, including service mesh support and our available tooling and show some practical examples. Attendees should walk away from this talk with a clear idea of what's coming on the Kubernetes SIG Network roadmap for Gateway API, and should know where to start if they would like to contribute and/or join into the community.
 
-## Key takeaways
-
-- Today we're going to talk about Ingress and going beyond ingress in kubernetes with Gateway API. We'll discuss upcoming features for the project and talk about subprojects. What's coming next in Gateway API in the coming years.
-
-- Ingress has been around for five plus years. There have been historically many limitations with Ingress. Extensibility, multiprotocol support, and conformance were the impetus for change.
-
--  Gateway API is the next generation of Kubernetes routing and load balancing APIs. New features are not being developed for Ingress, they arent being developed in Gateway API. It's designed to be expressive and extensible. There are three conformance levels, core, extended and custom.
-
--  Gateway class is similar to ingress class. Your gateways basically are going to attach to a gateway class. It's possible with Gateway API to have multiple gateways. And then HTTP route, which is one of many routes, has rules.
-
-- Kong consider ourselves the cloud native API platform. We currently maintain three separate implementations of Gateway API. These include Kong Gateway and Ingress, and Kong Mesh, which is our service mesh offering. Let's do a brief demo of this and show it in action.
-
-- All right, so now that you've seen just the basics of using HTTP route and gateway, let's go a little bit beyond HTTP. Let's talk about the other APIs available, and we'll also talk about what's coming next.
-
--  Gateway API is one of the most active subprojects within SiG network. General availability GA is kind of the big next thing. Another project upcoming which is relevant to GA is conformance profiles.
-
-- One of the things that we're kind of interested in doing is being a replacement for Kubernetes service. We'd like to see gateway itself be a possible replacement for load balancer type services in the future. We want to keep its scope clean.
-
--  Gateway API has 20 plus implementations and there's like three integrations. There are multiple subprojects within Gateway API. There's a lot of things going on in the ecosystem. We would love to have you join our community.
-
 ## How to cite this talk
 
 Shane Utt, "Beyond Kubernetes Ingress (with Gateway API)", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Shane_Utt_beyondkubernetes_ingress_gateway_api

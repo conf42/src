@@ -8,22 +8,6 @@ Video: https://www.youtube.com/watch?v=HMME5H4VH2Y
 
 Come discover my personal journey in the native compilation of a JVM-based application. We will see the good things, as well as the pains, the struggles, and some of the ways I've found to be effective to solve difficult moments.
 
-## Key takeaways
-
-- Gregorio Palama is a DevOps and cloud engineer in Finwave. He is a Google Cloud innovator champion and also a community manager in GDG Pescara. You can find him on Twitter or on LinkedIn.
-
-- Cloud native technology is related, strictly related to innovation, and that's important. What does it mean in terms of cloud native efficiency? We have scalability. Cloud native applications make the most of modern infrastructure's dynamic distributed nature. They achieve greater speed, agility, scalability, reliability and cost efficiency.
-
--  gralvm native image will help us to optimize memory and CPU consumption. What makes Java portable is the JVM technology. It allows us to use a single bytecode everywhere where the same JVM is present. The more we say okay, the less we can scale and share resources.
-
-- On GralvM we have a gral compiler instead of a C two compiler. We also have a native image compilation. The ahead of time compilation can't execute our application, so it has to perform a static analysis of our code. After our build phase, and our output will be the native executable.
-
-- We wanted to achieve a smaller memory footprint and we also wanted to have less CPU consumption and a lower startup time. All of these achievement helps us to have a better scalability, to lower the costs and to have higher availability.
-
--  native image generates metadata performing static analysis. Some dynamic features require additional configuration. To be sure that everything is collected we have to manually create those metadata and give them to the native image generation.
-
-- Using ralbm native image we have to remember to use the tracing agent. And test the native executable or perform native tests. Everything that we've seen with the demo application using spring is exactly the same and is valid for every microservices framework built with a language on the JVM.
-
 ## How to cite this talk
 
 Gregorio Palama, "The good, the bad, the native", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Gregorio_Palama_good_bad_native

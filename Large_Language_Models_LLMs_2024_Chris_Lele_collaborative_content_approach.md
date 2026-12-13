@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=3LT9pB4IB5U
 
 Discover a new paradigm in content creation: collaborative AI. Learn how leveraging multiple LLMs in an iterative feedback loop led to outputs surpassing the original human-created content—all in mere minutes. Unlock the transformative potential of collaborative AI to achieve content perfection.
 
-## Key takeaways
-
-- Collaborative AI harnesses multiple llms in order to achieve a high quality output. The bar for creating educational content is usually very, very high when it comes to factuality. With AI, we are now able to get content out much faster, but not without potential pitfalls.
-
-- Next, we wanted to define criteria that we were looking for in good writing. And then the second pre step was to ask it to generate a sample as close to a ten out of ten as possible. Finally, we asked cloud three and chat GPT four to identify characteristics of the original sample and score it.
-
-- Both versions were much better than the first versions. Both market improvements simply by using just one round of collaborative AI. The human in the loop agreed with them in terms of the improvement. But at times they were maybe trying to be a little too engaging, a little bit too fun.
-
--  Collaborative AI can be a huge addition to whatever AI they're currently using. Quality of content and speed is vital. High quality and engaging content that will really help people learn something.
-
-- A 9.5 out of ten for one article isn't quite the same as a corpus or a body of articles. One way around this is to feed models with high caliber human text for inspiration. To use AI speak in a world where the possibilities are limitless, collaborative AI could be a game changer.
-
 ## How to cite this talk
 
 Chris Lele, "Transforming Content Creation with Collaborative AI: A Groundbreaking Approach", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Chris_Lele_collaborative_content_approach

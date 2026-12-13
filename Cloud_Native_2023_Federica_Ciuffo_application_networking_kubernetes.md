@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=ViJi1MYViP8
 
 Learn how the Kubernetes ecosystem evolved to manage the traffic of increasingly complex applications. We will discuss how Kubernetes Gateway API is becoming the new standard interface for defining application networking in Kubernetes, sharing all the lessons learned from ingress and service mesh.
 
-## Key takeaways
-
-- Federica Chufon is a specialist solutions architect for container technologies at Amazon Web Services. She talks about how Kubernetes has evolved to answer to more complex application patterns from a networking standpoint. How do we handle service to service communication and client traffic?
-
-- The Kubernetes Gateway API is a sig network project. It took the lesser learned from the ingress project and implemented a new way of doing networking. A nice feature to the gateway API is that it is role oriented.
-
-- Amazon VPC lattice is a networking service that we have in preview. It implements a layer seven fabric layer within the application VPC fabric. Can enable service to service communication without sidecar proxy. Works across all the compute options and enables you to deploy complex security.
-
 ## How to cite this talk
 
 Federica Ciuffo, "Application Networking on Kubernetes, where are we now?", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Federica_Ciuffo_application_networking_kubernetes

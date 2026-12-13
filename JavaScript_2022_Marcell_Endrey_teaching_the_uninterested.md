@@ -10,14 +10,6 @@ For a couple of years, I taught beginner programming to high school and universi
 During these times I went through multiple iterations of my course materials and changed many of its details including the language being taught, the editor being used, and the storage of the resulting programs. I kept the parts that worked well in the previous semester and threw out the ones that did not. I had some very positive feedback along the way, along with some total failures.
 In this talk, I am sharing my learnings from these classes and invite the audience to help me improve the material even further with their feedback.
 
-## Key takeaways
-
-- Jamaica real time feedback into the behavior of your distributed systems. In the fall of 2016, I had the interesting challenge of teaching beginner programming to a class of university students. My basic goal was to give them a sneak peek into the world of coding and an experience and feeling of success.
-
-- The course was designed to teach programming to hungarian students. It was based on a port of processing which was written in Java and p five js written in JavaScript. Javascript is much more concise and expressive than Java. Curly found that understanding variable scope was a big hurdle.
-
-- I fired up JS being, which is an online coding sandbox, like JS fiddle and some others. This was the one that fit the purpose the best. It's stupid easy and stupid streamlined. I am somewhat sorry of using a floppy icon for saving.
-
 ## How to cite this talk
 
 Marcell Endrey, "Teaching JavaScript to the uninterested", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Marcell_Endrey_teaching_the_uninterested

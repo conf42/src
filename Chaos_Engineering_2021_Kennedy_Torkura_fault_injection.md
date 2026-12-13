@@ -25,18 +25,6 @@ provided by CloudStrike. Therefore, we opine that our approaches are suitable fo
 cloud security issues.
 "
 
-## Key takeaways
-
-- Kennedy Torkura is a cloud security engineer at Mattermost and also a PhD student. His PhD is on cloud security. Today he will share knowledge about part of the things that he researched on and some of the theorems he proposed.
-
-- Security chaos engineering aims to identify security control failures and defend against malicious conditions. On the other hand, security case engineering addresses availability also, and a slightly different kind of availability. Today we live in a cloud native world, and our systems are getting more and more complex.
-
-- Cloud native security is about securing cloud native infrastructure. 99% of attacks against cloud infrastructure are going to be caused by users faults. Traditional security mechanisms are struggling to catch up with these recent trends. Security in a cloud native world has to be set up at every layer.
-
-- Riskdriven fault injection is about employing security case engineering from a risk perspective. Risk helps us to measure security, that we can communicate this whatever strategy we are trying to propose in more clearer and more sensible ways. The idea here is how we can take security based engineering and push towards it.
-
-- Cloud strike lets you chain various attacks to form an attack scenario. The third stage is about analyzing. Even if you had to stop these experiment, it's critically important to understand why it failed. The knowledge gained from these experiments can be used for training security teams.
-
 ## How to cite this talk
 
 Kennedy Torkura, "Risk-Driven Fault Injection: Security Chaos Engineering for the Fast & Furious", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Kennedy_Torkura_fault_injection

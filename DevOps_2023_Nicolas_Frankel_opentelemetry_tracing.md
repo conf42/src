@@ -11,18 +11,6 @@ Tracking a request's flow across different components in distributed systems is 
 Observability is built on three pillars: logging, metrics, and tracing. OpenTelemetry is a joint effort to bring an open standard to them. Jaeger and Zipkin joined the effort so that they are now OpenTelemetry compatible.
 In this talk, I'll describe the above in more detail and showcase a (simple) use case to demo how you could benefit from OpenTelemetry in your distributed architecture.
 
-## Key takeaways
-
-- Nicola Frankel gives an introduction to opentelemetry tracing. There are three main pillars of observability. The first is metric, the second is logging and the third is tracing.
-
-- Opentelemetry allows you to trace this business transaction across many different components, not only web ones. It's a merge of the open tracing and open census project. It has become a CNCF project, which is good, meaning that it has support.
-
-- Use case is simple for a real application, but a bit more involved for a demo. Using the Apache API six gateway. It forwards the request to my main application. Afterwards you can do more precise, more fine grained calls through manual instrumentation.
-
-- Kotlin spring boot ports. Everything is on GitHub. I've created my application on Springboot staller start spring IO. Now I assemble everything through Docker compose. And at the end I create a product with details.
-
-- Let's start this architecture. The idea is to check the traces, so I'm now on like the Jaeger web Ui. In case you misconfigure something, you can check it through the traces. It gives you insight into your architecture as well.
-
 ## How to cite this talk
 
 Nicolas Frankel, "Practical introduction to OpenTelemetry tracing", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Nicolas_Frankel_opentelemetry_tracing

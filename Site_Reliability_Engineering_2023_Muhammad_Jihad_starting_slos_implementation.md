@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=Pgx9Y0VwdUU
 
 Based on Goolge SRE Workbook, SRE will be driven by SLO, its like the core value of implementing SRE culture for improving company’s products or services. This talk will guide the audience how they can start to implementing it starting from the SLI, SLO definition and calculating it
 
-## Key takeaways
-
-- There is a confusions on down definitions between your operations team and product or engineering team. Product team should be very agile, very dynamic, it should be tolerable with the change. Operations teams in the other hand want to be very safely, very carefully, very stable to operate the software. So SLO is coming to help you.
-
-- What is the SLI? It is a carefully defined quantitative measure of some aspect of the level of service that is provided. The metrics can be everything, like surface latency, non error response of your services, and then your saturations of your instances or surfers. Follow these four golden signals to start implementing the SLO.
-
-- You should choose your Slo time window when you want to evaluate your target. After you visualize it, you should find the average movement of your SLI. Put the boundaries below the minimum point or average movement. If you put the boundaries on top of your average movement, then your system was breaching the SLO.
-
-- To build your first SLO, you should build your SLI specifications. Set the boundaries below the average movement of your SLI. It is okay for error as long as the SLI metrics stay on top of the slO. For next topics, I will talk about error budgets and error policy.
-
 ## How to cite this talk
 
 Muhammad Jihad, "Starting the SLOs Implementation", Conf42 Site Reliability Engineering 2023, May 4 2023. https://www.conf42.com/Site_Reliability_Engineering_2023_Muhammad_Jihad_starting_slos_implementation

@@ -8,12 +8,6 @@ Video: https://www.youtube.com/watch?v=ezF9ASaCfA8
 
 Since HTTP 1.1, we have the Cache-Control HTTP header to manage the cache flow mechanism. During the HTTP/2 and HTTP/3 developments, there was a lot of draft RFC to add more standards on the servers. See together the improvements and the new features that can be used to deal with the HTTP cache.
 
-## Key takeaways
-
-- Silver Kombrak: How to accelerate your APIs or your web writes using only the HTTP features. RFC 20 616 or also known as HTTP 1.1 was the first RFC to really standardize things. Caching would be useless if it didn't significantly improve performances.
-
--  RFC 724434 2014 sorry as known as the HTTP one one caching will add more context and more details and more use cases to the previous caching RFC and will invalidate them. In June 2022 I was in Greece, but Mark Notingham released two rfcs to the cache status RFC and the targeted cache control HTTP Eater.
-
 ## How to cite this talk
 
 Sylvain Combraque, "What’s next in the HTTP caching world", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Sylvain_Combraque_http_caching_world

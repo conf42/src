@@ -10,18 +10,6 @@ Currently, we see several cases of security breaches that caused a loss of milli
 Betting on information security guarantees quality and helps prevent these headaches, in addition to avoiding scandals that could make a software project unfeasible.
 The company and its team are aware of the importance of safety and prevention; it is necessary to develop a DevSecOps culture. In this talk, you will learn more about this working model and how to prevent you or someone on your team from being responsible for the next security disaster.
 
-## Key takeaways
-
-- Otavio Santana: Why should a move to cloud and why should I keep it? He talks about how we can increase our experience in the cloud. Everything is around cloud. Why not move to the cloud right now?
-
-- Cloud computing is a model for enabling builders convenient on demand network. The main goal here is to focus more infrastructure where cloud native is more about infrastructure than soft development. Success is faster innovation without impacting stability.
-
-- Right now we have 1000 of definition of cloud native. To me cloud native is a set of good practice to optimize an application in the cloud through three steps, containers, orchestration and finally automation. It's an engineering approach and everything is about trade off.
-
-- And finally let's talk about the survival guide. How can we handle with cloud Java and how we can move our application to the cloud. These survival guide today is a flight plan. And basically the idea and the analogy with the flight plan is exactly like that.
-
-- The first level or none. We are not using cloud yet, but we'd like to use the first point on that moment is to understand the methodology to move our application far as possible. Make it more observable and modifiable to go to optimization through hybrid cloud.
-
 ## How to cite this talk
 
 Otavio Santana, "Survival Guide for Java Architect in the Cloud Era", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Otavio_Santana_responsible_security_disaster

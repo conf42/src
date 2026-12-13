@@ -9,24 +9,6 @@ Video: https://www.youtube.com/watch?v=rhUwyieqdi8
 Container technologies have an impact on cloud computing and software architecture. It is considered simple when we think about service-oriented, or microservice, software architectures and the way they can be used to get benefits of cloud and container-based environments. She will explain the microservices-based applications development and managing them using containers. she will discuss the different architectural design and implementation approaches using .NET Core and Docker containers. She will focus on development and architecture guidance based on two technologies: Docker and .NET Core. She will showcase some architectural patterns and container design principles and finishing by deploying a container as a Docker image in Azure.
 You will learn: How to build a .NET Core solution container ready and aware, understand the difference between monolithic and microservices and architectural changes in .NET Core based solutions for cloud container hosting and they will get an overview of container technology using Docker.
 
-## Key takeaways
-
-- Hamidarabay will talk about architecting dotted microservices in Docker ecosystem. We will see the difference between Docker, container, Docker image. Will set up our development environments to be able to test some demonstrations.
-
-- In microservices architecture, services are small, independent and loosely coupled. Each service is separate code base which can be managed by a small development team. Services communicate with each other by using welldefined APIs. Developers consider microservices as an architectural style.
-
-- Containers combine an Apple plus, its configuration and dependency into a single, independently deployable units. Containers are an excellent fit for bundling and deploying independent microservices. The microservices architecture offer tremendous benefits, but it's not a silver bullet.
-
-- Docker container is virtualized runtime environment used in application developments. You might want to use Docker containers just to simplify deployments. Workflow with Docker containers can give you better isolated test environments. Let's prepare our environment for running containers locally.
-
-- We will see two methods, the first one using visual studio and the second using Docker command liner. After we will tag and pull the image locally and in the end we will build and store images using Azure container registry docker app. After installing Docker desktop we will open it.
-
-- First demo consists on building a docker image. We will use the official. Net SDK image that already has all the tools and packages that we need to build a. Net application. The web application that we created we will use also visual studio core. Let's see what happens.
-
-- Docker tags are just an alias for an image id. We can add more tags using Docker extension. To build and store our docker images we will use Azure container registry. We will use here visual studio to publish our application in this registry.
-
-- We have also Azure Kubernetes service that is a great option for more complex scenario in which full container orchestration, automatic scaling and service discovery are required. If you need two, learn more about building modern application using microservices containers.
-
 ## How to cite this talk
 
 Hamida Rebai, "Architecting .NET Microservices in a Docker Ecosystem", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Hamida_Rebai_net_microservices_docker_ecosystem

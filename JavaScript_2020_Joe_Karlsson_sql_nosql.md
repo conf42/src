@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=Y9qSp8kd1u4
 
 When you need to model data, is your first instinct to start breaking it down into rows and columns? Mine used to be too. When you want to develop apps in a modern, agile way, NoSQL databases can be the best option.
 
-## Key takeaways
-
-- The two main bottlenecks for any web application tend to be either network speed or databases execution speed. The easiest thing that we can control is actually increasing our database performance speed.
-
-- Joe Carlson: MongoDB saves data in documents. How would we model the same data using a traditional SQL database? Four reasons why you'd want to be selecting a NoSQL database like MongoDB over a traditional RDBMS.
-
-- MongoDB is actually a flexible schema. At a database level, you can enforce schemas for your data. You can be as flexible or inflexible as you possibly want. Also, MongoDB actually supports multi document asset transactions.
-
-- MongoDB uses a data structure analogous to objects, dictionaries or hash maps. It converts easily to most major programming languages. It allows you to program faster and pivot easier. It also lets you to query your data faster and scale cheaper.
-
-- If I've inspired you at all, I highly recommend breaking out university mongodb. com. It's a totally free and open training source developed by MongoDB. Other thing I'd recommend too is just get out there and do it right.
-
 ## How to cite this talk
 
 Joe Karlsson, "From SQL to NoSQL: A Gentle Introduction For Developers", Conf42 JavaScript 2020, September 30 2020. https://www.conf42.com/JavaScript_2020_Joe_Karlsson_sql_nosql

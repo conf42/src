@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=ihgSwKq2OXY
 
 Meet Hono, a web framework making it possible to run the same code on different serverless cloud providers like AWS Lambda and Cloudflare Workers, and different runtimes like Node.js, Deno, and Bun. We'll explore Hono itself, Web Standard APIs, and WinterCG making this interoperability possible.
 
-## Key takeaways
-
-- Nikolay Pryanishnikov is a full stack engineer at Station Labs. Recently he stumbled upon a really cool new web framework called Hono. Today he'll explain to you how it's able to run on different runtimes and different cloud services. Why you should consider building your next project with Hono!
-
-- An engine is a software that executes your code. A runtime is the environment in which code is being executed. Most popular engine is V eight, which powers Chrome. Your service needs at least one runtimes to execute yourcode.
-
-- One service does not actually equal one runtime. Modern runtimes potentially can have web standard APIs only. You can write your code once and run it everywhere. Windows G came along to increase the interoperability of runtimes.
-
-- Hono is a new web framework built on the latest web standard APIs. It's able to run on multiple runtimes and on multiple cloud services. One of my favorite features of Hono is that it's completely type safe.
-
-- Hono has a very simple API for middleware. Includes everything you want to do with authentication, caching course headers, logging and so on. You can get even very complex middleware done with Hono in a very easy way.
-
-- Another one of the most important features of API libraries is validation. Hono provides a zod validator for you. It's very easy to get going or even migrate your existing projects. Because API is so simple, it's easily extendable.
-
 ## How to cite this talk
 
 Nikolay Pryanishnikov, "Hono: Multi-Runtime Web Framework for the Edges", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Nikolay_Pryanishnikov_hono_multiruntime_framework

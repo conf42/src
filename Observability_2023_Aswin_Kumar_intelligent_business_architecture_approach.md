@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=fomtRk2I3kc
 
 Industry considers Observability as a Monitoring Tool configuration program. We have developed an in-house reference architecture that takes a Business Architecture approach to derive a strategic solution blueprint that combines Monitoring, DevSecOps, ITSM, AI/ML Analytics and SRE principles.
 
-## Key takeaways
-
-- Setting up intelligent observability business architecture approach today in the agenda. Trends and shifts in observability, the need of multilayered observability and the proposed business Architecture approach. What are recent trends and shifts we see in the intelligent observable area?
-
-- There is an integration happening with the systems of records. Data has like data on customers, transactions, data on systems. All are giving multiple transactions and thanks to the cloud environments, it's getting into hyperscaling. What is required is afresh with this architecture approach.
-
-- Business architecture approach where we can correlate the end user experience with performance. When we bring it together, it becomes really end to end observability. Once this architecture is set up, then it gives you lot of patterns, lot of insights which can be used to plan automation.
-
 ## How to cite this talk
 
 Aswin Kumar, "Setting up Intelligent Observability: A Business Architecture approach", Conf42 Observability 2023, June 8 2023. https://www.conf42.com/Observability_2023_Aswin_Kumar_intelligent_business_architecture_approach

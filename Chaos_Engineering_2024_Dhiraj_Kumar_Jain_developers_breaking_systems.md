@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=v_jSTMcoWvU
 
 This talk explores developer techniques to run controlled experiments that build confidence. It will discuss why chaos engineering is not just an SRE thing and how developers should incorporate chaos into software development, making it a practice in their day-to-day work.
 
-## Key takeaways
-
-- Dheeraj: This talk is about chaos engineering for developers. He says even software developers could think chaos while designing or writing writing code. Says this helps us build real silence through chaos. Survey shows 47% of companies after adopting chaos engineering AWS have seen increased availability.
-
-- We are still lacking the awareness that how chaos engineering can help. The biggest inhibitor to adopting or expanding this chaos engineering is lack of awareness and experience. There are two major modes of chaos experimentation. Start in a pre prod environment before your changes roll out in production.
-
-- For every dollar spent in failure, you learn a dollar's worth of lesson. Here are some of the few popular open source tools which you can use for Chaos engineering. Not one kind of tool is suited for everyone.
-
-- How developers can benefit from chaos engineering. Think about external dependency failures. What if the database on which I am relying, it goes bad or it goes down. How will I react to it? Will I be able to give a consistent customer experience?
-
-- Always test using real world conditions. Always conduct post incident analysis after each experiment. If you run regular experiments, you'll be able to increase your resiliency scores.
-
-- Chaos engineering is the way 63% of like 400 plus IT professionals say that they have performed chaos experiments. 30% claim that they run it in production. GitHub has like over 200 plus Chaos experiments related projects with like 16k plus stars. Build your resilience score, increase your nines and inculcate chaos engineering as a habit.
-
 ## How to cite this talk
 
 Dhiraj Kumar Jain, "Chaos Engineering for Developers: Breaking Systems for Resilience", Conf42 Chaos Engineering 2024, February 15 2024. https://www.conf42.com/Chaos_Engineering_2024_Dhiraj_Kumar_Jain_developers_breaking_systems

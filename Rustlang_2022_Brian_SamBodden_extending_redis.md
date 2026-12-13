@@ -15,30 +15,6 @@ In this session, we'll live-code a Redis Module in Rust that implements a Finite
   * Creating a new data structure/data type in Redis
   * Adding commands to manage our FST - one at a time
 
-## Key takeaways
-
-- Welcome to extending Redis with Rust. I am a developer advocate with Redis. You can reach me at bsb@redis. com. And you can also check out my GitHub repos.
-
-- Redis stands for remote dictionary server. In Redis it's really an in memory first full blown database with optional persistence. Redis provides many data types. You can extend Redis by adding new data types and new commands. We promote seven different modules that extend redis.
-
-- Let's take a quick tour of redis by starting a Redis server. The most basic data type in Redis is a string. We also have hashes. Pretty much any binary piece of data can be stored in a redis key.
-
-- Redis has been developing a Redis modules API bridge in rust. Why rust? Because it shares the philosophy of extreme carefulness in memory management and performance. Any memory leak can compromise the health of these redis server. So safe memory management is a must.
-
-- All right, so we're going to kick off our demo by creating a new library using the cargo new command. I'm going to name my library Redis FSM for redis finite state machine. Let's CD to that folder and use these tree command to quickly inspect what we have.
-
-- We're going to create a dynamic system library to be loaded in red FSM module. First we'll tackle the FSM create command. Now let's start the redis server and load our newly created module.
-
-- FSM intro takes a context instead of redis arguments, these redis strings and returns a result. Now let's see if our redis command FSm info works correctly so I can pass the key that we just created and we get our XMl back.
-
-- Brian: When a new hash matching the given prefix, it's added to Redis. We want to intercept that and set the initial state field given a state machine that matches the prefix of the hash. With that in place, we can now test the event functionality.
-
-- So back on the CLI, let's reload our final state machine, finite state machine JSON. Let's actually inspect the hash of mappings. Notice that we have two events, one on the redis hash, but that one doesn't match our prefix. And then for the actual data one, the job one.
-
-- Now we can move on to implements the FSM allowed command. This method allows us to check whether an event can be applied to an object to transition to a different state. We are also going to register that command in our Redis module command declaration.
-
-- A simple toy state machine implemented as a Redis module. All the source code for today's demo can be found under my GitHub repositories. To learn more about Redis, visit us at Redis developer.
-
 ## How to cite this talk
 
 Brian Sam-Bodden, "Extending Redis with Rust", Conf42 Rustlang 2022, September 1 2022. https://www.conf42.com/Rustlang_2022_Brian_SamBodden_extending_redis

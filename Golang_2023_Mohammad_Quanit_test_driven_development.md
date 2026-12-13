@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=mLuqyFSyBaU
 
 Test Driven Development is a process to convert software requirements into test cases first. In this session, I'll be sharing some ways to write test cases in Golang along with some best practices, that you can use within your company's project or even if you're just started to learn TDD in Golang.
 
-## Key takeaways
-
-- In this session we are going to learn about test driven development using Golang. We will be looking some best practices of it and how we can start working on TDD on our company's project. After that we will be uploading our talk.
-
-- TDD is a software development process that involves repeatedly writing test cases first and then write actual code. By writing tests first, developers can catch errors early in the development process. Best driven development approach also helps engineer to write better code and reduce time on debugging.
-
-- Go testing package is a built in by default testing package that comes with go environment. It is basically a companys line tool that automates the process of running tests. Comes along with testing coverage tool as well. Can actually generate and visualize the coverage of your actual test cases.
-
-- The main purpose of this HTTPs basically we basically use the new recorder. The new recorder is basically like we get all the properties and methods which comes in response writer when we create some API HTTP API. So that's how you can actually write HTTP and test cases.
-
-- Table driven testing allows you to test your features or function with multiple inputs and expected outputs. There are some testing frameworks already provided by Go community. The main thing to follow is whenever you are working with TDD.
-
-- All right guys, so thank you very much. You can follow me on Twitter at mkhan, GitHub, LinkedIn where I'm mostly active on. Let me know if you have any questions. And thank you.
-
 ## How to cite this talk
 
 Mohammad Quanit, "Test Driven Development & Golang", Conf42 Golang 2023, April 20 2023. https://www.conf42.com/Golang_2023_Mohammad_Quanit_test_driven_development

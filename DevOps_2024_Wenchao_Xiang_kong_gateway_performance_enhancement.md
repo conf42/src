@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=K8RtsZE6A0A
 
 Kong Gateway is a robust and flexible open-source API gateway that empowers organizations to efficiently manage, secure, and optimize their APIs. Join us as we uncover the key aspects of Kong in this presentation, exploring the core platform’s capabilities, performance improvements and extended features that can revolutionize your organization. Navigate through our latest enhancements in core functionalities and components to witness how Kong significantly improves scalability and boosts overall efficiency. Engage in this enlightening session that goes beyond the basics, we offer in-depth insights into Kong’s continuous evolutions. Whether you’re new to Kong or looking to maximize its potential, this talk delivers actionable insights for leveraging Kong’s capabilities and achieving transformative results.
 
-## Key takeaways
-
-- Core Gateway is an open youre, scalable and high performance API gateway product. Kong also provides enterprise evolutions which may offer advanced features. Presentation will be divided into three parts, each focusing on different aspects of our enhancements and innovations.
-
-- The plumsus plugin has seen significant improvements in p 99 latency and RPS. The red limiting plugin for traffic control has also seen a notable increase in performance. The enhancement is mainly attributed to the introduction of a batch queue.
-
-- Since version 3.0, we introduced a new rotor implementation, which is called ATC rotor. New rotor empowers users to set roads with expressions. Configuring roads using expressions allows for more flexibility and better performance. The new rotor can reduce review time when routes change. It increases runtime performance when routing requests.
-
-- From version 3.0, we handle configuration by introducing LMDB as the back end for corn, which is an in memory transactional database. LMDb significantly improves rps during rebuilds with constant config push. We observed a remarkable 50% to 70% additional job in rebuild time.
-
-- Core utilizes request buffer to hold the payload and when the payload exceeds the buffer size, the ink results to use the disk to buffer the request. Although buffering can increase performance, some cases are not suitable to enable it.
-
-- Due to the limitations of the slides, some topics may not have been fully discussed. If you have any question, please feel free to reach out to me. I will be glad to help you.
-
 ## How to cite this talk
 
 Wenchao Xiang, "Elevating Excellence of Kong Gateway: Performance Enhancement and Best Practices", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Wenchao_Xiang_kong_gateway_performance_enhancement

@@ -8,22 +8,6 @@ Video: https://www.youtube.com/watch?v=2Wr3n7lnre8
 
 SBB is an open-source initiative by Bosch, consisting of modular blocks that enable the system to securely boot, update, process data, and communicate. This security layer can be utilised across multiple domains, such as embedded systems, IoT, and automotive.
 
-## Key takeaways
-
-- Rust is a new language for embedded system development and by extension, automative software security. It is very fast because there's no gc. It also has a memory and concurrency safety. Along with that we have excellent tooling.
-
-- Rust guarantees memory and concurrency. Memory corruption vulnerabilities are impossible apart from compiler or a hardware malfunction. How can rust help in automated systems or cybersecurity? Some compiler releasing October which will make rust a suitable software for embedded software development and a security team.
-
-- Next Iot security. We follow something called asymmetric as symmetric cryptography. The private key is used to sign a digest of firmware image. The signature is available on your firmware or on a piece of paper. Integrity is important, not confidentiality.
-
-- Rust boot is a standalone bootloader written entirely in rust, designed to run anything from microcontroller to system on chip. Features like predictability or performance, zero dynamic memory location and rust safety and type state programming. How do you make sure that your bootloader is updated?
-
-- The design is based on a simple idea. A bootloader handles only a bare essentials and offloads the rest of the system that is better suited for a job. In our architecture we have two main stages. One is called pre handover stage, other is called as post handover stages.
-
-- How do you make a signed firmware? This is a technique, so you have your firmware. The next is rust crypto. So basically optional software based crypto library. In post handover stage you're going to have the firmware complete control. Rust boot provides a tiny API to trigger updates.
-
-- Yashwanth Singh: Today's talk is mainly focused on rust boot and how do you sign the firmware and from where do yousign it and how the execution goes. You can always reach out to me via my LinkedIn. This SBB is can open source project.
-
 ## How to cite this talk
 
 Yashwanth Singh M, "SBB - Secure Building Blocks", Conf42 Rustlang 2023, August 24 2023. https://www.conf42.com/Rustlang_2023_Yashwanth_Singh_M_sbb_secure_building_blocks

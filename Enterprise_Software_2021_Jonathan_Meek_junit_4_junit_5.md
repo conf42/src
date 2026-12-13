@@ -10,26 +10,6 @@ When it comes to our software, we talk very adamantly about upgrading the packag
  
 Of course! Some could argue even more so than the application libraries and the JVM versions. In the application of Test-Driven-Development (TDD), the first toolset that one touches is the testing framework and it would make sense to upgrade it often, given this is where TDD developers start.
 
-## Key takeaways
-
-- Jonathan Meek talks about making the jump to Junit five from Junit four using the spring framework. Meek is married to the most talented agile coach Baker known to him. Currently training for his first half marathon.
-
-- Test frameworks are usually the last thing to be upgraded into those code base. Junit five represents a major version shift and reorganization effort by the Junit team. Can't I use Junit vintage? You could.
-
-- With spring framework, you want to make sure you have Java eight or higher. And I want to show off some of the features that are new to junit five. Now you're able to do many extensions where in the past you had to choose between a singular runner. And parameterized test allows you to write programmatic tests.
-
-- The application is a simple rest endpoint that allows us to be able to do a couple of things. We're using mock MVC. The first place we're going to start is with the controller test. Then we'll work into the service and whatnot. At this point it's probably going to scream about a lot of different things.
-
-- Move from junit four to junit five. What you have to do instead is actually a lambda function. So right now you can see on line 34 should return all coffees when hitting default resource with get. Everything again works.
-
-- With this app I have this Testdata CSV, right with those CSV file source. It returns a single copy by the coffee's id. Instead of nine tests you should see eleven tests when we run this. We added two more tests by being able to use the parameterized test.
-
-- Thanks to my teammates on the tax commons at the Home Depot. Jeff Anderson who gave a lot of feedback on this talk. Jonathan Davis helped me with Obs and getting this all pulled together. Lastly, and not least, I wanted to give a shout out to dinner bursary. Without him I would definitely not be doing this today.
-
-- All right, give me a second here and I will actually pull together my twitter handle as well as where you can find the code behind all this awesome work. As far as the GitHub repo, if you go to GitHub. com 61, you'll find me.
-
-- All right, so GitHub. com ehoc 61 migrating four junit five so you can find the code for all this. Feel free to reach out if you have any questions, concerns. Be safe out there and looking forward to when we're all able to be back together and in person.
-
 ## How to cite this talk
 
 Jonathan Meek, "Making the Jump to JUnit 5: A walkthrough of migrating code from JUnit 4 to JUnit 5", Conf42 Enterprise Software 2021, March 25 2021. https://www.conf42.com/Enterprise_Software_2021_Jonathan_Meek_junit_4_junit_5

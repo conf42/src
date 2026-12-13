@@ -9,16 +9,6 @@ Video: https://www.youtube.com/watch?v=CWiSUO-ymp4
 Quantum Talent is one of the biggest problems inside the Quantum Industry. Moreover, Quantum Winter is coming and companies are undecided whether to hire people. So, how can you work in the QMarket?
 Come and see a clear example on how to grow in the Quantum Market till become a Quantum Leader!
 
-## Key takeaways
-
-- Alberto Garcia Garcia is based now in Madrid at Accenture. He studied physics in university and specialized on quantum information. Now he's leading the quantum computing team here in Spain. developing real proof of concept, real use cases for the industry.
-
-- In third year of his degree, I realized that I really love quantum mechanics. Since September 2017, till now, I've been working on quantum computing. With another mate, we founded the quantum computing department in Iberia.
-
-- Since 2022, I moved to the global quantum computing department. My dream became really, I'm now spending 100% of my time working on quantum technologies. I really want to specialize on life science for problems like drug discovery or protein folding. For quantum technologies, talent is going to be a must.
-
-- Quantum computing is going to be the following continuous technology that will disrupt at all the business. All businesses needs to know how this technology will impact their business. Understanding the technology is not only training and reading papers, it's also experimenting with it.
-
 ## How to cite this talk
 
 Alberto Garcia Garcia, "Quantum Computing career: start and grow in the Quantum Market", Conf42 Quantum Computing 2023, June 29 2023. https://www.conf42.com/Quantum_Computing_2023_Alberto_Garcia_Garcia_start_grow_market

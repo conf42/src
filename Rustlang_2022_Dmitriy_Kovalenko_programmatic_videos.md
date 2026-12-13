@@ -22,14 +22,6 @@ Here is a list of things you will know after attending this talk:
 
 And also you will have everything to start making videos programatically with Rust. Gonna be 🔥
 
-## Key takeaways
-
-- Mitri: Today, video are the most popular type of content on the Internet. People are using really weird software today to create videos. Rust is probably the only correct way to work with audio or video, he says. Mitri explains how you can work with videos in rust.
-
-- Today, surprisingly, browser is still the most popular way to render any kind of static content. We are trying like ive been trying to find a way to make the frames and the image rendering more efficient. To do this, we need a format that is dived.
-
-- You can render SVG in rust directly without any kind of problems. The most amazing part of this project is a completely from scratch created GPU renderer. It's still not 100% working, but it's amazingly fast.
-
 ## How to cite this talk
 
 Dmitriy Kovalenko, "The art of programmatic videos with rust", Conf42 Rustlang 2022, September 1 2022. https://www.conf42.com/Rustlang_2022_Dmitriy_Kovalenko_programmatic_videos

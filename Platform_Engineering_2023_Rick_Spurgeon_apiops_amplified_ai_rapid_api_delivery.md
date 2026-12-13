@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=rDtTWuSqZrs
 
 APIOps is the process of applying the proven principles of DevOps and GitOps to the API and microservice lifecycle. Looking for a way to put it into practice? In this hands-on session, we’ll leverage chat-based Artificial Intelligence (AI) tools to swiftly build a new API and deliver it using modern Kong declarative automation workflows.
 
-## Key takeaways
-
-- Use some API to build a new API and an API Ops work flow and showcase how API Ops helps you deliver APIs to production. With Kong, we can use a declarative tool called Dec to bridge these technologies. practical API Ops requires more complex behaviors to enable federated API ops.
-
-- Chatblade allows you to interact with the chat GBT API directly on the command line. Just by asking chat GbT a question API first, as I said at the beginning, is really important. We want to specify APIs using a specification. How would we run that? Well, everyone loves docker.
-
-- Today I'm going to show you Kong connect. Kong connect is Kong's SaaS product that proven, among many things, a host of control plane. We want to deploy a Kong gateway into this hosted control plane, connect them together. Using GitHub actions, we can then build out API ops workflows.
-
-- You can ask the API systems for help in building these GitHub action workflows. Once the workflows are in the repository, they will start to be evaluated by the GitHub action CI CD system. There's three GitHub action workflow files that I'm going to show you.
-
-- Kong Connect provides a suite of APIs and all of that is available to you on developer comhq. com. This is where we're building out our API ops capabilities for Dec. If you want to contribute or help us build out these capabilities, we would love that.
-
-- Kong Connect chat GBT. GitHub GitHub actions in the GitHub Cli. And again, I would like to go back to the front, and if you'd like to reach out to me, discuss this or any of the other topics about Kong or APIs API gateways.
-
 ## How to cite this talk
 
 Rick Spurgeon, "APIOps Amplified: Harnessing AI for Rapid API Delivery", Conf42 Platform Engineering 2023, September 7 2023. https://www.conf42.com/Platform_Engineering_2023_Rick_Spurgeon_apiops_amplified_ai_rapid_api_delivery

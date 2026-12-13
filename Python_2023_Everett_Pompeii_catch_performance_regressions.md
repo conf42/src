@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=smbrrBTAMVg
 
 For the same reasons that unit tests are run in CI to prevent feature regressions, benchmarks should also be run in CI to prevent performance regressions. During this presentation, you’ll learn how to implement continuous benchmarking in your Python project.
 
-## Key takeaways
-
-- In order to catch a performance regression, you have to first detect it. More often than not, that ends up being in production. So that's what we're going to start off talking with today, is about how to detect those performance regressions using benchmarks.
-
-- Fizzbud Buzz fibonacci is a new notification feature for the Vzor calendar app. It adds a Fibonacci sequence to the fun notification function. But three weeks later, production was on fire and the feature wasn't working properly.
-
-- Pytest benchmark is a very popular benchmarking suite within the Python ecosystem. We're going to be working with Pytest benchmarks here because it works and integrates so well with Python. A little note on micro versus macro benchmarks.
-
-- It would be great to be able to catch your performance regressions before they make it to production and impact your customers. In CI, continuous benchmarking is the thing that we're going to talk about next. How does this happen?
-
 ## How to cite this talk
 
 Everett Pompeii, "Run Fast! Catch Performance Regressions in Python", Conf42 Python 2023, March 9 2023. https://www.conf42.com/Python_2023_Everett_Pompeii_catch_performance_regressions

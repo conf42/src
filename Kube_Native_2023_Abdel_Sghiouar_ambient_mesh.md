@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=WOKrH52xXBs
 
 Ambient Mesh is a new mode in istio. The talk is an intro to this new architecture
 
-## Key takeaways
-
-- Abdel is a cloud developer advocate with Google. He works on Kubernetes and service mesh. Today he will talk about ambience mesh.
-
-- Istio is a service mesh tool. It's essentially a deployment that runs in the istio system. It can be scaled up and down depending on traffic. Service mesh is a way to implement service discovery and load balancing.
-
-- The concept of service mesh is not really new. It used to be implemented through proxies. Ambient mesh should have compatibility with existing sidecar based networks. It requires restarting workloads in order for the proxy to be injected and used.
-
-- Hbond takes the CNI and makes it work better with the ztunnel. It can tunnel through the connection through a single MTLs connection using HTTP connect. It's actually better performance than sidecars.
-
-- Kubernetes community has worked on a new API, a new open source API called the Gateway API. The Gateway API is essentially a set of APIs that are going to be the next generation ingress. It will eventually replace Ingress as an API. One of the key implementation details of the gateway API is the fact that you can do cross namespace routing.
-
 ## How to cite this talk
 
 Abdel Sghiouar, "Introduction to Ambient Mesh", Conf42 Kube Native 2023, September 28 2023. https://www.conf42.com/Kube_Native_2023_Abdel_Sghiouar_ambient_mesh

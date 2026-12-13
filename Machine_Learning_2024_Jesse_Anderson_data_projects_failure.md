@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=m-VNtU9uzvk
 
 Unfortunately, the majority of data projects fail. Yet, they fail for the same reasons. This talk will explore the most common reasons data projects fail and how to avoid them. We will do this by introducing the who, what, when, where, and how of data projects.
 
-## Key takeaways
-
-- 85% of data projects fail, according to Gartner. Technology is just one small piece of your success with data. Why can't more companies create more value with data?
-
-- We need data scientists, data engineers, and operations engineers. Who is the right people at the right ratios? All three of these teams are necessary for success.
-
-- Oftentimes a company's data strategy sometimes is just AI. What we have to do is say, what is the business value? Projects that take too long to generate value are going to get canceled. Be careful how you set yourself up for failure.
-
-- It's always important to have clear data on, or clear information or clear numbers on what is the value of what you're doing. Not all gaps are technology. Sometimes gaps are people and technology. These gaps are part of what are going to make you fail in your projects.
-
-- Sometimes what I like to do is turn a situation upside down. What happens if all of our plans go wrong? What would have happened? How good is a data engineer at a data science task? Don't overengineer and don't copy.
-
-- My book is called a unified management model for successful. What we need is all three teams working together to create value from data. Only once we have all three of these things that we can truly be successful with our data teams.
-
 ## How to cite this talk
 
 Jesse Anderson, "Why Most Data Projects Fail and How to Avoid It", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Jesse_Anderson_data_projects_failure

@@ -8,22 +8,6 @@ Video: https://www.youtube.com/watch?v=Dxt1SjUtCDk
 
 Now that stakeholder approval for something as outrageous sounding as "chaos engineering" has been granted, a new challenge arises. This talk is a high-level guide on how to prepare and what to expect from the first months of (deliberate) chaos in your organisation. In other words, the “before, during and after” of making chaos successful.
 
-## Key takeaways
-
-- Carolina has been speaking to teams looking into chaos engineering almost on a daily basis. He compiled some of the answers, common questions, success stories, and cautionary tales into a short guide for anyone that's interested in onboarding the practice.
-
--  chaos engineering is a scientific method to uncover failures in our system before they actually happen. Through controlled use of attacks, we test how a system responds under various conditions. It works very similarly to a vaccine. Here are some of the considerations to be made before onboarding chaos engineering.
-
-- If your company's profitability is dependent on the underlying systems, the short answer is yes, you will benefit from chaos engineering. The average cost of downtime is currently estimated to average at around $100,000 an hour. The immediate benefit for chaos testing legacy systems is the same as any other.
-
-- A successful chaos engineering practice is characterized by its scientific approach. Monitoring is so, so important while running a chaos engineering test. The efficiency of chaos engineering as part of your incident response would be meantime to detect, meantime to recovery, and meantime between failures.
-
-- Should we build or buy our chaos engineering tools? In house build tools are configured in line with your application or environment's exact needs. The biggest argument for buying is, ironically, its cost effectiveness.
-
--  Chaos engineering is a practice and is meant to be repeated. The knowledge that our systems will withstand a particular failure is just as valuable as discovering an issue and fixing it. One of the most fruitful chaos engineering practices are game days.
-
-- Thank you very much for watching my talk on how to onboard chaos engineering. I really wanted to showcase how straightforward introducing chaos engineering to an organization can be. There are more depth talks from amazing speakers this year, so please make sure you check those out.
-
 ## How to cite this talk
 
 Karolina Rachwał, "Onboarding Chaos Engineering", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Karolina_Rachwa_onboarding_chaos_engineering

@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=ktVVdJB306U
 
 Let's build streaming pipelines that convert streaming events into prompts and call LLMs and process the results.
 
-## Key takeaways
-
-- Tim Spann: My talk is enriching generative AI as events in real time streaming pipelines. There's a lot of different types of data. Fortunately there's some tools out there in the open source to make this a little easier.
-
-- There lots of different compute types, and we'll see these expand as more types of GPU's, more advanced compute come out there. One thing that we've been doing is real time data pipelines. Being able to query your database with audio is pretty awesome.
-
-- So I have a medium and I have some data there and very fortunately they'll give you an RSS feed of your latest couple of articles. Then I convert that into a format to be parsed because it's HTML and then from there parse it out into small chunks. Optimizing those chunks is always a fun exercise.
-
-- We've got a universal slack listener tied to my slack group here, which is open to all. If you want to ask questions of my bots, one of these is me. There are plugins and things you could add to chat, GBT and other things.
-
 ## How to cite this talk
 
 Tim Spann, "Enriching Generative AI as Events in Real-Time Streaming Pipelines", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Tim_Spann_enriching_generative_events

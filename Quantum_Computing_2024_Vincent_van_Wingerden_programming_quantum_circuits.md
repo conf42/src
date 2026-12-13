@@ -8,10 +8,6 @@ Video: https://www.youtube.com/watch?v=v9g8NbC6Bbw
 
 In this pitch, I will talk about the benefits of programming a quantum program with a high level instead of a traditional gate-based approach. This method will allow higher productivity and more efficient quantum circuits.
 
-## Key takeaways
-
-- Zinfan: The challenge that we're trying to fit is creating efficient and large scale quantum circuit. Instead of writing quantum circuits on a gate level, in classic you write a higher level description of what you want to achieve. Our compiler can inadvertently optimize the quantum circuit for that specific machine.
-
 ## How to cite this talk
 
 Vincent van Wingerden, "High level programming for quantum circuits", Conf42 Quantum Computing 2024, June 27 2024. https://www.conf42.com/Quantum_Computing_2024_Vincent_van_Wingerden_programming_quantum_circuits

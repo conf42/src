@@ -8,24 +8,6 @@ Video: https://www.youtube.com/watch?v=IZSGBQd702A
 
 Explore the detection of AI-generated text! Learn from scratch how AI text generation works. Discover classifier systems, black/white box models, watermarking, and manual techniques for detection. Uncover the tricks to bypass these systems by diving into the world of detection of AI-generated texts!
 
-## Key takeaways
-
-- Hi, are you ready to answer the question that everyone's a bit too afraid to ask? Let's find out how to use chat GPT without getting caught. We're just gonna try to understand how the systems to attack AI generated text work. The key to know how to get around them.
-
-- Presentation will help us understand the common techniques that exist to detect generated text. We're going to be speaking about four techniques, but actually just three. The first of them is a classifier. We should be aware that classifiers tend to make mistakes.
-
-- Ghostbuster is just another system to detect generated text. It's better than the OpenAI classifier, which could be accessed anyway. And it's state of the art. If you want to use a classifiers, this is the one you should probably consider.
-
-- We're going to be speaking about not four but three systems for detecting generated text. The first type of analysis is a thing that we call black box analysis. Let me skip over this part to speak about white box analysis, which works like this.
-
-- Chat GPT will be more surprised to see a human text than a machine text. If something can be surprising, what we do is normalize the thing by the expected surprise of an LlM on that text. It's a great idea, and this system can be tried online.
-
-- The fourth technique is watermarking. Watermarking is a system of two lists, a red list and a green list. These are the four techniques that will allow us to understand how the detection of AI texture works. Here are some tips on how to attack the thing just using your common sense.
-
-- Deeper. write allows you to just select what you want us, your rewritten version interactively. Also, it's nice to use the active voice. Don't let the system choose for you. If you tell the system everything that you want and are very specific, it will pick up that way.
-
-- But I'd love to leave you with something which is a QR code to rate the session. If you could give me some positive feedback, I really appreciate it. And if you have things that you think that I could improve, that's also very helpful.
-
 ## How to cite this talk
 
 Aldan Creo, "How to use ChatGPT without getting caught", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Aldan_Creo_chatgpt_without_caught

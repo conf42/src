@@ -10,20 +10,6 @@ In this talk, we will focus on the data perspective when building machine learni
 
 The goal is to give you a better understanding of what data options you have for building machine learning pipelines (whether for classification or extraction). The ideas and concepts are based on research results from the Hasso Plattner Institute and three years of experience in consulting AI projects.
 
-## Key takeaways
-
-- In data labeling, you don't only need raw data, but labeled data. In Greenfield labeling, we basically want to start from scratch. In Brownfield labeling we already have existing training data. You can then improve on it continuously during brownfield labeling.
-
--  weak supervision is a perspective from a machine learning point of view on integrating information. The basic concept is quite easy, but you can build really cool applications using weak supervision. You can combine several heuristics to create sophisticated weekly supervised labels.
-
-- The main idea is that you label to build, whereas for building a classifier do this for real inference, real time. In labeling you can have access two data that potentially is not available at runtime. There's a trade off and you decide for the confidence in data labeling.
-
-- Even in greenfield labeling, manual labeling still matters a lot. You not only want to automate, but you also want to explore your data. For automatic labeling, needs some reference data so that you know how good your automation actually is.
-
-- I'm first jumping into neural search. You can compute embeddings for data using for instance, pretrained transformer models. Can also be used to find very representative data. Greenfield labeling is really a good usage to automate your labeling.
-
-- In real world, we mostly have messy data, and that is why in brownfield we want to improve on the data quality. This is where technologies like confident learning come into place. It essentially helps to estimate how large the error rate is. How training is an integral part of machine learning applications.
-
 ## How to cite this talk
 
 Johannes Hotter, "Greenfield vs. Brownfield Data Labeling to improve AI performance", Conf42 Machine Learning 2022, May 19 2022. https://www.conf42.com/Machine_Learning_2022_Johannes_Hotter_greenfield_brownfield_data_labeling

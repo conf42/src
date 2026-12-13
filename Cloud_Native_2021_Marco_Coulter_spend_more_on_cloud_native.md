@@ -12,18 +12,6 @@ It seems common sense. Today, you pay for a server with a full stack. Tomorrow, 
 
 By stepping through IT's history of sprawl and consolidation cycles and weaving 'Jevon's Paradox' into the lessons learnt, this session prepares you for the surprise Cloud Native microservices appearing in your cloud invoices. Learn what to prepare for and which will not work in the microservice ecology.
 
-## Key takeaways
-
-- Today you pay for a server with a full stack, tomorrow you run just a microservice. Jevon says that you are likely to end up spending more and that you will probably be glad that you did. Learn what to prepares for and which will not work in the microservices ecology.
-
-- Marco is an ex CTO who has worked for one of the top 50 international banks. He will focus on what happens after you've written microservices and are using them in production. This topic comes in sort of two volumes of three chapters each.
-
-- There are several benefits of moving to cloud native of moving from a monolith to a microservice. With the efficiency and agility that cloud native provides, people's increased usages will exceed the cost savings. This is a paradox about efficiency increasing investment.
-
-- Microservices are ephemeral. They only run when they're needed. The nature of microservice sprawl is different. Service mesh offerings seem the best approach here. Think of a service mesh as a specialized layer seven network for microservice APIs.
-
-- From controlled sprawl comes happiness about cost. Leading a happy life is not about avoiding hard times. It's about being able to respond to adversity in a way that allows us to grow from the experience.
-
 ## How to cite this talk
 
 Marco Coulter, "Get ready to spend more on Cloud Native than you expect and be happy about it", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Marco_Coulter_spend_more_on_cloud_native

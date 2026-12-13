@@ -10,20 +10,6 @@ When adopting serverless technology, we eliminate the need to develop a server t
 
 The OWASP Serverless Top 10 project recently launched. In this talk, I will examine how the original Top 10 stack up for serverless apps. In particular, we’ll examine the differences in attack vectors, security weaknesses, and the business impact of successful attacks on applications in the serverless world, and, most importantly, how to prevent them. As we will see, attack vectors and prevention techniques are completely different from the traditional application world.
 
-## Key takeaways
-
-- Tal is the head of security research of cloud Native technologies at contrast security. He co founded Cloud Essence, a company that created a serverless testing solution. Tal has been doing serverless for the last couple of years and is here to talk about it.
-
-- Forrester predicted that 25 of developers are using serverless regularly already. What is a serverless environment is can event driven architecture. However, there are many security challenges when dealing with such environment.
-
-- With serverless we kind of lost the perimeter. Never trust, pass or make any assumption regarding input. Broken authentication with all the resources connected to each other. To create a serverless top ten, you're more than welcome to contribute to it.
-
--  functions tend to use many permissions that are not required. Using vulnerable dependencies can be insecure if you're importing dependencies with security vulnerabilities. insufficient logging and monitoring. The difference between small mistakes and big mistakes.
-
-- Hacker sends a malicious file into the CFP system. The vulnerability causes the function to run malicious code and change the security configuration of the bucket, as well as submit emails to other destinations. Here is a demo of how the attack works.
-
-- Tal: We've covered six of the top ten. We have four more. One is open resources. The next is denial of service versus denial of wallet. And the last one is insecure secret management. Tal: Use DVSH to learn more about security in serverless environment.
-
 ## How to cite this talk
 
 Tal Melamed, "Serverless Security Top 10", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Tal_Melamed_serverless_security

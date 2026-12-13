@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=jSWvsZt0qNA
 
 DevOps is all about the orchestration of the developing and deploying of a pipeline, and in order to orchestrate your pipelines you need to secure your agent. Which option is best to choose, V-Net vs. Public Network? V-net takes more upfront work but offers customization. Public Network requires less to implement, but has limits when applying to individual projects. In this talk, Hong Bu will discuss the pros and cons of securing an agent with V-Net or a Public Network, and when you might want to go with one over the other. Every security agent has limitations, but with this guide you will be able to choose what is best for you.
 
-## Key takeaways
-
-- In a customer project we are using the Azure DevOps to orchestrate the automatic developing and the deployment or CI CD. However, our Microsoft hosted agent which is running all the pipelines for the automation orchestration is located in the public network. How can we solve this problem?
-
-- Microsoft Healthset agent provides so many virtual machine images that you can choose. But the Microsoft hosted agent is running on the public network. Solution was to use a self hosted agent which is built by ourselves. But something unexpected happened during the middle of the project.
-
-- Use this customized image to satisfy my running pipeline request. Next, use this created image to build my virtual machine or virtual machine skill site. In order to build this virtual machine on Azure I need to publish the image to a place.
-
-- Instead of using the by default Microsoft agent, I'm going to create a new agent pool and link that to the virtual machine skill site I just created. Let's see how the result will be and before run the pipelines.
-
-- Security is always the first thing we should consider in any project. Cloud security is definitely a shared responsibility. Building a self hosted agent is definitely more complicated than using the Microsoft hosted one. But thinking about in the Hong Bu we can avoid big asset loss in the long run.
-
 ## How to cite this talk
 
 Hong Bu, "V-Net Vs. Public Network: How to Choose What's Right For You", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Hong_Bu_vnet_public_network

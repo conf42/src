@@ -23,30 +23,6 @@ Video: https://www.youtube.com/watch?v=p_QBnEC-5o0
 * Find and react to issues before the user does
 * Measure SLIs throughout the product stack (from client to service)
 
-## Key takeaways
-
-- You can enable your DevOps for reliability with chaos native. Create a free account at Chaos native.
-
-- Pranjal is an SRE program manager at Google. This talk is going to be about an article he co authored called Engineering Reliable mobile applications. Besides work, Pranjal also loves traveling, especially solo.
-
-- I'll cover the basics of traditional SRE and compare and contrast it with what it means to be SRE for mobile. Then I'll go into high level strategies for developing resilient native mobile apps. In the end I'll summarize some key takeaways to evaluate the reliability of your current and future mobile applications.
-
-- A mobile app is a distributed system that has billions of machines. Things we take for granted in the server world are difficult to accomplish for mobile, if not impossible for native mobile apps. Managing changes in a safe and reliable manner is one of the most critical pieces of managing a reliable mobile app.
-
--  availability is one of the most important measures of reliability. To understand how available these apps are, we need on device client side telemetry. Real time metrics also help us sre the results of our fixes and get feedback on product changes.
-
-- There are other precious shared resources like cpu, memory, storage, network. No application wants to misuse any of these resources and get negative reviews. Efficiency is particularly important on lower end devices and in markets where Internet or data usage is high cost. The platform needs to place restrictions to ensure common standards.
-
-- Change management is extremely important in mobile ecosystem. A new single faulty version can erode users trust and they may decide to never install or upgrade your app again. The first strategy here is a stage rollout. Second way to do it is experimentation.
-
-- The power to update apps still lies with the user. This means that as new versions keep releasing, older versions will continue to coexist. Making client changes to an app can have server side consequences as well.
-
-- In this section, we address topics covered in previous sections through several concrete examples of client side issues. The slides also note practical takeaways for each case study, which you can then apply to your own apps.
-
-- Mobile apps must not make service calls during upgrade time, and releases must prove that they haven't introduced new service calls purely as a result of the upgrade. Avoid upgrade proportional load in terms of release management and uptake rates for installation.
-
-- A modern product stack is only reliable and supportable if it's engineered for reliable operation, all the way from server backends to the app's user interface. Engineering reliability into our mobile apps is as crucial as building reliable serverside.
-
 ## How to cite this talk
 
 Pranjal Deo, "Engineering Reliable Mobile Applications", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Pranjal_Deo_reliable_mobile_applications

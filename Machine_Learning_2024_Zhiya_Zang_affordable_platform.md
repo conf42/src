@@ -8,24 +8,6 @@ Video: https://www.youtube.com/watch?v=-d0ekeOv7sU
 
 Building an end-to-end ML platform requires vision, strategy, and execution. From data acquisition to model deployment, it's about seamless integration, robust infrastructure, and scalable workflows. Let's empower innovation with a comprehensive ML ecosystem.
 
-## Key takeaways
-
-- Vivi will present an affordable machine learning platform where data is becoming the new oil. These platforms democratize success to machine learning capabilities. They are designed to lower the barriers, enabling you to turn your data into actionable insights regardless of your budget.
-
-- We will start with an overview of what an affordable machine learning platform is. We will identify the key stakeholders and user groups who benefit the most from affordable machinelearning platform. Then we will dive deeper into the technical aspects that make an affordableMachine learning platform efficient and powerful.
-
-- An affordable machine learning platform is generally designed to work effectively with a single or few GPU's. The key point of affordability is GPU sharing. Here we discuss why sharing GPU's is crucial in creating an affordable machinelearning platform.
-
-- High performance gpu's which are necessary for running complex machine learning tasks come with a press tag. Consider that GPU's are often idle out of regular working hours. Increasing GPU utilization is key to reducing costs and building an thermal machine learning platform.
-
-- The key for startups and small businesses is to respond flexible to market demands at a low cost. An affordable machine learning platform can significantly benefit various groups. It can help them maintain flexibility and scalability in their operations.
-
-- A typical machine learning platform can be divided into action application layer, infrastructure layer, and hardware layer. To create an affordable version platform, we have decided not to include the data components at this date. The answer is to introduce OpenStack to further illustrate our needs for scalable container environments.
-
-- Machine learning tasks use Nvidia GPU's. MIG allows two parallelism for multiply multiple tasks on the same GPU. NP's merges multiple tasks into a single GPU contest. Cost of using MnG can be very high as only Nvidia's high performance professional GPU support this technology.
-
--  GPU type sharing immediate time slashing is a feature that allows a single GPU to be shared by multiple processes or users. Many third party vendors have proposed their own GPU sharing solution. I believe that GPU sharing and scalable container environments are among the most critical packs.
-
 ## How to cite this talk
 
 Zhiya Zang, "Affordable ML Platform", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Zhiya_Zang_affordable_platform

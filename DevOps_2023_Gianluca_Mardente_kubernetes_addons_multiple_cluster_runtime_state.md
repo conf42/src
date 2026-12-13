@@ -35,10 +35,6 @@ So sveltos can be set in DryRun mode. While in DryRun mode, we can make any chan
 After reviewing if fine with the change, Sveltos can be switched back to continuous mode and only then it will propagated changes to managed cluster.
 Sveltos also supports taking snapshots and rollback of the configuration.
 
-## Key takeaways
-
-- Sveltos is a lightweight application that can be installed in the management cluster. It can manage kubernetes add ons in any cluster that is directly reachable from the managed cluster. Sveltos comes with built in support for cluster API.
-
 ## How to cite this talk
 
 Gianluca Mardente, "Manage Kubernetes addons for multiple cluster using runtime state", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Gianluca_Mardente_kubernetes_addons_multiple_cluster_runtime_state

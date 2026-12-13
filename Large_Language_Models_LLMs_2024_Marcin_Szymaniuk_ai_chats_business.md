@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=kmVB_-NmEkw
 
 Explore the intricacies of integrating ChatGPT into business systems with data privacy challenges, cost implications, and the strategic analysis required for successful integration. Learn about direct API integration, cost optimization, and customizing privately hosted models to fit your resources and needs.
 
-## Key takeaways
-
-- Today I am going to share with you some of the lessons learned from multiple AI chatbot projects. By the end of the presentation you will have a list of what to pay attention to. And at the end ill briefly describe privacy issues related to llms.
-
-- Martin will share lessons learned from some of our projects. Be aware that the entire area of Genai is moving incredibly fast. Some of the tools I'm referring to might be outdated by the time you listen to it. After the presentation, I would be really happy to hear from you about your findings.
-
--  vector embeddings and vector databases are good in natural language problems. The idea is that the vectors are close to each other if the text has similar meaning. Here are some examples of when they do not work that well and what we can do.
-
-- So far we've been focusing on how we can improve the vector search by splitting the documents. But what else we can do in order to improve the. vector search, you can use something else instead of vector search. Last technique I wanted to mention, and it's actually quite simple but still quite powerful, is preprocessing using large language models.
-
-- Even if you provide it with very, very relevant information, it's still can make a mistake. There is no guarantee that the information produced by the chatbot is correct. Here is one technique which you could use in your project to prevent the hallucination.
-
-- Another important consideration when starting a project and deciding which LLM to use is cost. Cloud is cheaper for input but more expensive for output. Be prepared for extra effort if you want to tune specific use case with open source LLM.
-
 ## How to cite this talk
 
 Marcin Szymaniuk, "AI Chats: What Nobody Told You - The Conundrums of Business Integration", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Marcin_Szymaniuk_ai_chats_business

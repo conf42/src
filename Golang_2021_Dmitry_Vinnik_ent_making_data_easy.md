@@ -12,14 +12,6 @@ At Facebook, we tend to think about data modeling in graph concepts and as we we
 Ent is an entity framework built for Go programming language. This framework provides developers with a Graph-based, Object Relational Mapping. 
 In this talk, we will learn how to use Ent when dealing with data schemas, including types, relations and constraints. It’s a hands-on talk, so get ready to follow along!
 
-## Key takeaways
-
-- Today we'll talk about a project EnT and how it can make it easier for you to deal with data when working with go programming language. Mitrivinik is a developer advocate on the Facebook open source team.
-
-- Ent was originally open sourced by Facebook and it's Orm for go programming language. Orm is object relational mapping. It's a technique for converting data between incompatible type systems. Everything is about data, big or small. Most applications are data driven.
-
-- I hope that you will experiment with tools. Join these ent community. Don't just use it. More importantly, try to contribute back. That's the very nature of open source. Follow me on Twitter, go to my blog LinkedIn or email me direct.
-
 ## How to cite this talk
 
 Dmitry Vinnik, "Ent: Making Data Easy in Go", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Dmitry_Vinnik_ent_making_data_easy

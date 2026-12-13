@@ -18,18 +18,6 @@ The focus of this talk resides in helping to diminish the anxiety of those worki
 
 The most crucial point here is to allow the audience to have a healthy discussion about the uncertainty of results. I'll cover how our brain works, lay down the basic frameworks that enable us to not freeze in front of the choices ahead of us. And so, move forward, adapting and learning with the outcomes we face.
 
-## Key takeaways
-
-- Fabrizio is the CTO at Bxblue. He talks about how to overcome the choice paradox. Most of what on his talk will be based in the Paradox of Choice by Barish Watts. How can you avoiding CTO end up in these paradox of choice?
-
-- Our brain is very plastic, so it can adapt to its shape. The first component is our prefrontal contexts. The second part of our brain is the hippocampus. These two parts work together to help you make decisions. The best way for you to help is to make these two parts of your brain feel safe.
-
-- There is not always a clear choice and you have to work with other people to model your problem. You weight your choices and choose using one or more methods. There are hundreds of methods of choice or choosing. The modeling of these three criterias is what will help you guide you and choose in the end.
-
-- Remember to always store your information, take notes and always have a slot of time saved. Evaluate different methods of choosing and in the end, don't overthink. If you're overthinking, you are not choosing. It's better sometimes to make a choice and go with it.
-
-- Thanks a lot and I hope, hope you can reach me out and talk about your choice. I'm free to receive any comments. Reach me out on Twitter. Would be fun.
-
 ## How to cite this talk
 
 Fabricio Buzeto, "Learning to overcome the choice paradox", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_Fabricio_Buzeto_learning_to_overcome_the_choice_paradox

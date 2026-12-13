@@ -9,16 +9,6 @@ Video: https://www.youtube.com/watch?v=BuZ85d0w58c
 The most difficult part of any idea, and making it a reality, is the very effort of getting it started. With the Quantum Ecosystem getting exponentially interesting each day, new advancements being made in the early years of Quantum Computing, for any economy it is very much important to have a head start. With the session, we will dive into the concepts surrounding Quantum Hardware, what are the different architectures.
 Different quantum architectures cater to different areas and problems that they can solve, and also they govern what type of quantum based approach a country can take commercially based on the availability of materials to build them. 'Principium', means 'The Beginning' in Latin is a talk, condensed on what is Quantum Hardware, what is the current ecosystem and landscape looking like, and how the future looks, potentially how different quantum hardware can govern which problem statements can be tackled, the dependencies of one nation to the other to sustainably build various quantum computers, how and where is India currently in the Global Quantum Landscape. We will also try to explore the potential ways in which different quantum architectures can be utilised to solve various different problems prevalent in astrophysics, finance & supply chain and how can the commercialization of quantum hardware might look for India.
 
-## Key takeaways
-
-- Architect Shavastava: Today we are going to look into the quantum hardware picture that is there and what quantum hardware means. What the current and the future of indian quantum ecosystem looks like and what are the different use cases. There is a lack of knowledge about quantum hardware ecosystem and the need for growth in the domain.
-
-- The whole picture is what the quantum computer comprises of. It is not just the dilution refrigerator or the picture that we generally see of a quantum computer. There are quantum algorithms and applications, logic level compilation, circuit optimizations, hardware optimizations, and various stuffs happening.
-
-- The current global quantum computing market is approximately valued as at $500 million, which was in 2021. It is expected to reach nearly $1.7 billion by 2026. India is coming out as a key player in the strategic investments for quantum computing.
-
-- I tried to touch very slightly on how quantum computing can be used in the area of astrophysics. If interested, just reach, reach out to me on LinkedIn. And I hope that this talk gave you some information about how the quantum hardware ecosystem looks like.
-
 ## How to cite this talk
 
 Archit Srivastava, "Principium : Diving into the Quantum Hardware Ecosystem", Conf42 Quantum Computing 2024, June 27 2024. https://www.conf42.com/Quantum_Computing_2024_Archit_Srivastava_principium_hardware_ecosystem

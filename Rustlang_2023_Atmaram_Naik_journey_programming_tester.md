@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=BdD8RcNayps
 
 There are so many programming languages out there, yet i felt need for writing another one, specially for catering Testing needs. And then I chose rust which I had no idea about. And it turned out as successful choice as the language is being consumed for testing needs by my past clients.
 
-## Key takeaways
-
-- Atmaram will talk on the topic of journey of journey programming language written in rust by tester. He will talk about all his experiences in writing this language in rust. Don't forget to subscribe to Atmaram's blog.
-
-- Journey programming language allows you to create commands for multiple or repetitive use. Program which core compiler requires can be written in journey programming language. These commands could be created for multiple tasks or automating multiple activities like test data creation or creation of mock server.
-
-- A lazy tester wanted to automate mundane activities. He decided to write the tool in a different programming language. He chose three systems programming languages: C plus plus, Rust and Go. The tool can be easily distributed across various platforms.
-
-- I added CI CD pipeline to automatically create platform specific installables like Homebu, formula, windows installers and debian installers. Throughout this all writing journey of this tool I had really good experiences with Rust. Writing unit integration and end to end test provided necessary safety net to modify features regularly.
-
-- Writing a programming language in rust was a very rewarding experience. The tool created has been used by my past employers and present for service virtualization test data creation load testing. The whole rust ecosystem is a great place for experiments, tools and projects like this.
-
 ## How to cite this talk
 
 Atmaram Naik, "A journey of Journey Programming Language written in Rust by Tester", Conf42 Rustlang 2023, August 24 2023. https://www.conf42.com/Rustlang_2023_Atmaram_Naik_journey_programming_tester

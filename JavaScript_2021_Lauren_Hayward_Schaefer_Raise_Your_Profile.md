@@ -12,26 +12,6 @@ In order to advance your career in tech, you will likely need to raise your prof
 
 The worksheet is available [here](https://www.slideshare.net/LaurenHaywardSchaefe/how-to-raise-your-profile-worksheet)
 
-## Key takeaways
-
-- In order to get promoted, you need to raise your profile internally at your company. Your profile consists of things like who you are, what you can do, and what you're known for. Take a moment to jot down some notes about your profile in a worksheet.
-
-- Take a moment and think about what you can do. These could be technical skills or soft skills. Write down what you're known for internally at your company and externally in the broader tech community. Now you have an idea of what you want your profile or your personal brand to be.
-
-- For a lot of software engineering roles, raising your profile is part of the promotion requirements. As you move up the engineering levels, your influence is expected to increase both inside and outside the company. Here are four reasons why you should raise your profile.
-
-- Khan Academy's engineering career development document has an emphasis specifically on evangelism and public artifacts. It's a common theme to see in the higher ranks of software engineers and developers. Raising your profile opens doors.
-
-- Become the go to person for a particular language like Python or a technology like kubernetes. contribute to open source projects. Report the news for your team. Give tech talks. Many people have a fear of public speaking. Don't let that fear stop you.
-
--  Capture any compliments you get and make sure your management team sees them. If possible, find a manager who is good at advertising your work. When you meet someone new, be ready with your elevator pitch.
-
-- Raising your profile will probably feel uncomfortable at first, and that's okay. I encourage you to make a plan, take baby steps as you step out of your comfort zone. Write down a specific action youll can take to acquire a new skill or modify what you're known for. Also consider how you will hold yourself accountable.
-
-- One of the tips for raising your profile is to become the Goto person. contribute to open source or public projects. Write blog posts or articles. Lead an employee networking group. Answer questions publicly online. And advertise your work.
-
-- All right, I hope you've made a plan. You're ready to start taking small steps to raise your profile. How are you going to evaluate success and how will you hold yourself accountable? I cannot wait to hear about you in the coming weeks and months.
-
 ## How to cite this talk
 
 Lauren Hayward Schaefer, "How to Raise Your Profile as a Developer (And Why You Should Bother!)", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Lauren_Hayward_Schaefer_Raise_Your_Profile

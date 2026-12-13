@@ -12,30 +12,6 @@ The tech industry went from the IT to DevOps, and now we are in the era of Platf
 It requires a special abstraction level on top of Cloud provider (AWS, Azure etc.) and tooling (K8S, Terraform..), including specific app types (Express, Spring Boot, Flask etc.) and CI/CD pipelines (GitLab, Github) + observability and security enablement, to move the cognitive load from the product delivery teams.
 Picking the right tooling, foster the culture, solution and approaches is complex, but there is a common set of patterns and tools, so this talk is to describe both the reasons why Platform Engineering is a must, and which tooling and approaches will help you to start.
 
-## Key takeaways
-
-- Sergei: Today I'm going to speak boot platform engineering. In my career I went from a developer to technical leader and architect and managed a small team. With grow into the engineering management, director of engineering and global head of engineering. How to achieve this.
-
-- What is DevOps? DevOps as you see is methodology. Platform engineering can be applied as platform engineering. Data shows the direct impact on development velocity from platform engineering was highly, highly, just like measured and improved.
-
-- Make sure that main customers, it's your internal developers and your main metrics are customers net promoter score and adoption. Here is typical steps you need to do to come to platform engineering.
-
-- The most important at this point will be your pilot customer. Security and Ops are your customer because through platform they will deliver something to whole organizations. At some point you will start having sub teams inside of your platform in infrastructure, front and back end common services authentication.
-
-- In childhood is very first point, make sure that you have a simple developer portal discoverability. When you grow slowly but surely you will have more adoption, more support from executives and but in from product and other architects. At this point you need to use something like backstage to provide a scalable developer portal.
-
-- For front end, typical playground is a storybook. It's also free tool and example of implementation. And of course you might provide your own templates for react applications view next. Here are some links which you can use to define the different type of applications for your internal customer teams.
-
-- Jhipster is an open source tool which allow you to also define your application templates and do a lot of integrations with CI, CDCM and other parts. Show us how you migrate an application. You need to integrate these applications, not with different cloud providers.
-
-- Backstage is a simple UI application. Allows you to create your own to have your portal with integrated applications. Can be easily integrated with CI CD system. Publishing to CDA to cloud from and I want to see all this in action.
-
-- A repository, this created list of these tools and blogs and actually different informations and links related to platform engineering. Make sure that you go in here and just find the best tools which you want to create your platform.
-
-- Treat your platform as a product as soon as possible. You need to deliver business value business. Make sure that you solving the business problem. From the top down you have ability to enable bottom up. Deliver this to all your customers internal and external.
-
-- The best day to start is always today. Make sure that you start in your journey. It will really take thousand miles, but you will get to your mountain. Good luck. Now do it.
-
 ## How to cite this talk
 
 Serg Hospodarets, "Platform Engineering: Why and How to start", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Serg_Hospodarets_platform_engineering

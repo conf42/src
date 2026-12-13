@@ -17,18 +17,6 @@ In this session you'll see:
 - Pros and Cons of each solution
 - The future of caching in container-based environments
 
-## Key takeaways
-
-- Rafael's talk is titled Architectural caching patterns for kubernetes. He will walk through all possible caching patterns that you can use in your system. While he's talking, think about two things: which of this pattern you use and if it makes sense to change to any other.
-
-- Where is the right place to put your cache? Is it inside of each microservice? Or maybe as a separate thing in your infrastructure. Or maybe we should put cache in front of each service. The first topology that you can use is embedded cache.
-
-- Client server is kind of database style, database style. We will deploy our caching server separately and then use cache client to connect to the server. This is a common strategy in this microservice world. You can even move this managing part outside our organization and move it into the cloud.
-
-- Last caching topology will be reverse proxy sidecar caching. Application will be not even aware that such a thing as a cache exists. Nginx is a good solution but has some problems. You can do it in a declarative manner at the functionality of caching.
-
-- A simple decision tree can help you decide which caching pattern is for you. Do my applications need to be aware of caching? If no, use reverse proxy with Nginx. If yes, use sidecar caching. Last question is is my deployment cloud and if no run your own on premises client server?
-
 ## How to cite this talk
 
 Rafal Leszko, "Architectural Caching Patterns for Kubernetes", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Rafal_Leszko_architectural_caching_patterns_kubernetes

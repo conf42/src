@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=Lxtr9h0Xkqc
 
 We all agree reliability is one of the most important features of any application. Then, why are we not routinely including reliability as part of the testing process? Why have we “shifted it to the right” relying (maybe too much) in chaos testing in production? Can we shift it back to the left?
 
-## Key takeaways
-
-- Pablo Chacin is the Chaos engineering lead at Casey's Grafana Labs. He will talk about how organization can build confidence in their ability to withstand failures by shifting left chaos testing. Will also discuss some of the obstacles organization may face when trying to adopt chaos engineering.
-
-- Modern applications follow a microservices architecture that leverage crew native technologies. Under these conditions, applications frequently fail in unpredictable ways. Chaos engineering is a discipline that emerged as a response for this need. But obstacles still remain for chaos engineering to be adopted by most organizations.
-
-- The main challenge of the modern distributed applications is their unpredictable behavior. Is it valid to ask what benefits can we expect from testing known faults in controlled development environments? Will this really contribute to improve the reliability of the applications or will it only create a sense of force confidence?
-
-- A load of functional tests can be reused to test the system under turbulent conditions. The KC disruptor extension adds fork injection capabilities to kcs. Chaos testing can be democratized by promoting adoption of the technology.
-
 ## How to cite this talk
 
 Pablo Chacin, "Shifting left chaos testing", Conf42 Chaos Engineering 2023, February 16 2023. https://www.conf42.com/Chaos_Engineering_2023_Pablo_Chacin_shifting_left_chaos_testing

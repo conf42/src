@@ -14,16 +14,6 @@ Poly-repo setups present their own challenges: synchronizing merges when changes
 
 This talk will feature a distillation of various merge strategies that help teams scale, and their associated developer-productivity trade offs.
 
-## Key takeaways
-
-- Ankit is cofounder CEO Aviator. We are building developer workflow automation platform. Previously I've been an engineer in several companies including Google, Adobe and Shippo. Today we will talk about how to automate merges to keep your builds healthy.
-
-- There are several reasons why your mainline builds may fail. For instance, there could be still dependencies between different changes that are merging. These kind of failures increase exponentially as your team size are growing. The solution is merge automation, where many companies have launched their own merge queue.
-
-- Instead of thinking of merges kind of like happening in a serial world, you think about this as like parallel universes by parallel universes. One way to improve on this is combining some of the strategies we've discussed before.
-
-- At aviator we do automatic merging as well as many other capabilities, many automated workflows for developers. Also have a system to manage flaky test. If you have any questions, you can always reach out to me.
-
 ## How to cite this talk
 
 Ankit Jain, "Automate merging to keep builds healthy at scale", Conf42 Incident Management 2022, September 29 2022. https://www.conf42.com/Incident_Management_2022_Ankit_Jain_automate_merging_keep_builds_healthy

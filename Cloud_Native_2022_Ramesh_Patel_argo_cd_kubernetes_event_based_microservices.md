@@ -10,10 +10,6 @@ As a small firm starting up we relied heavily on aws resources at first to get o
 
 We would like to walk you through the hurdles we faced and what our current design looks like using Argo CD and kubernetes.
 
-## Key takeaways
-
-- Ramesh Patel is the director of Cloud and DevOps at Oak nine. Oak nine is a SaaS based product which facilitates cloud security. The company has gone from event based to microservices using Kubernetes and Argo CD.
-
 ## How to cite this talk
 
 Ramesh Patel, "Argo CD and Kubernetes from event based to microservices", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Ramesh_Patel_argo_cd_kubernetes_event_based_microservices

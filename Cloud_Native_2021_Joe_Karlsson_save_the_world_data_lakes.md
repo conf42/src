@@ -12,16 +12,6 @@ In this live coding session, I will show you how to archive your cold MongoDB da
 
 You walk away from this session with a clear understanding of data lakes, their features and capabilities. Join this session and be equipped to save the world.
 
-## Key takeaways
-
-- Joe Carlson is a developer advocate for MongoDB. He talks about how to scale data lakes faster than ever before. These data demands on our system require power and money to keep the lights on. Any opinions in this piece are my own and don't reflect the opinions of my employer.
-
-- MongoDB has an amazing new service called the Data lake. The data lakes allows you to save MongoDB data. It can auto archive it into an AWS s three blob storage. This saves money and the planet all at once.
-
-- Joecarlson dev mdb datalike all right, cool. Now we want to set up our data lakes so that we can connect it and query all this data and auto archive our data that we need in there. You can also auto archive it too with our serverless functions with realm.
-
-- Joe: We have an always free dev tier with MongoDB Atlas, which is our cloud hosted database as a service. Join our community if you have any other questions, that's at community mongodb. com. And lastly, just want to say my name is Joe and please follow me on Twitter wherever else.
-
 ## How to cite this talk
 
 Joe Karlsson, "Save The World And Money with MongoDB Data Lakes", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Joe_Karlsson_save_the_world_data_lakes

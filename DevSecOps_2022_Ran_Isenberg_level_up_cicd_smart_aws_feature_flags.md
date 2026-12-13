@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=3IT4UzN9Jds
 
 In this talk, I present the added value of using feature flags as part of your CI/CD process and showcase a feature flags rule-based open-source SDK I donated to AWS Lambda Powertools. The talk also covers feature flags best practices across the entire CI/CD process, from development to production.
 
-## Key takeaways
-
-- Run Isenberg: How you can level up your CCD pipeline with AWS smart feature flags. Canary deployments, gradually deploying a new feature and changing the behavior of your service. Another use case is a b testing. We're going to discuss the best practices for using feature flags from development to testing to production.
-
-- Feature flags are a type of configuration. A configuration is a collection of settings that influence and change the behavior of your service. We have dynamic and static configurations that we can use for feature flags. Since it allows for really quick changes in service behavior, this is a winner.
-
-- We're going to use dynamic configuration for our feature flags implementation. Why did I choose AWS app config? What's so great about it? It's an AWS integrated service. It's fully managed. It has great features that answer many of my requirements.
-
-- Edible Lambda Powertools defines best practices for AWS Lambda logging, tracing, input validation. It has a support for regular and smart feature flags. The feature flags will change value according to your input. It allows you to do a b testing.
-
-- The feature flags best practices that we're going to use across all the stages of our pipeline of our development. From the build to the testing to deployment and production. At some point we want to retire the features and remove the code.
-
 ## How to cite this talk
 
 Ran Isenberg, "Level Up Your CI/CD With Smart AWS Feature Flags", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Ran_Isenberg_level_up_cicd_smart_aws_feature_flags

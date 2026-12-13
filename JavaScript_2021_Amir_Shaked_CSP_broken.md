@@ -22,22 +22,6 @@ Attendee takeaways include:
 2.  Skimmers are a new breed of APT
 3. Checklist for your own site
 
-## Key takeaways
-
-- Amir Shaked: Today we're going to talk about CSP. How is it broken? What can we do to fix it? Or at least just demystify some of it?
-
-- Even though you have CSP you don't usually have it all the way and where are gaps and problems with that. We see cases where even though that should have been in place and CSP in some cases was in place, still the attack vector succeeded.
-
-- CSP adds another layer of security to the site, mostly to protect from XSS and data injection. Once you go into specifications, the problem is they're not fully defined. Implementation itself may be lacking in different browsers.
-
--  content security policy is on the rise as more or lets about 10% of the websites. But only 17% out of 620. domains actually implement CSP. Here are some of the reasons for the difficulties in implementing the concept.
-
-- You will get violations from a lot of stuff which are unrelated to the website. Different browsers do different things. If the number of reports per incident per domain is low or too low, it might be a good indication that it's noise. And these last is browser misalignment.
-
-- A very strict policy, a very good policy, might also protect you from potential bugs in the browser's implementation. Once you have a safe list, nothing really protects you from sending different kinds of information. The next these was let's try to protect it, maybe by query programs.
-
-- Skimmers are those using the javascript to inject content and steal data from the website. CSP is not a silver bullet and you should have a checklist for your own site. These are the three things I want you to take from this session.
-
 ## How to cite this talk
 
 Amir Shaked, "CSP is broken, let’s fix it", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Amir_Shaked_CSP_broken

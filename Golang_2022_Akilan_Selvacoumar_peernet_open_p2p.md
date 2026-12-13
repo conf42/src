@@ -24,26 +24,6 @@ More information on the project:
 - [Whitepaper](https://peernet.org/dl/Peernet%20Whitepaper.pdf)
 - [Website](https://peernet.org)
 
-## Key takeaways
-
-- Andela has matched thousands of technologists across the globe to their next career adventure. Now the future of work is yours to create. Anytime, anywhere. The world is at your fingertips.
-
-- Peernet is a peer to peer protocol designed for file sharing. The whole protocol is purely in pure go. It can run completely cross platform. And also another benefit is it's easy to extend your application on top of Peernet.
-
-- Every peer in Peernet has their own blockchain and they share it with each other's peers. This will help using during search specifically. The packet structure includes random numbers and sequence. We want to find an efficient way to send packets and send them over for file transfers.
-
-- Peernet is a peer to peer network that stores files in a warehouse. When you search a file, how you get the results of your files in the network. We can do three simple actions from our warehouse. The next step is something interesting. It's called a decentralized search.
-
-- UDT protocol is basically making UDP more reliable. Most of the transport layer or most of the implementation is on the application layer. Having all this at an application layer ensures that it's cross platform. We can really optimize it to utilize most amount of bandwidth available.
-
-- All you have to do is clone this repository. All you do is go build and that's it. Once you're done building you can just run that binary and you have right here. These are basically public IP addresses of all nodes in a network. We can get more information.
-
-- For example, if you want to test out and see how your file transfers, you can use something called probe file transfer. We will get the basic functionality like add remove files soon so that you can directly talk with your friends peer from any creating system just using a few command line instructions.
-
-- The peony browser uses the punt protocol itself. If you hover over your peer, you can find out from which country it's been uploaded from. Eventually it's going to be great for streaming videos as well.
-
-- Peernet is a completely decentralized network with no intermediaries. How do you contribute to Peernet? You can join our Discord channel or forums on our website. You can also create a pr at our GitHub repository. We love to see the ideas you like us to implement next.
-
 ## How to cite this talk
 
 Akilan Selvacoumar, "Peernet - an open p2p network standard/implementation", Conf42 Golang 2022, March 31 2022. https://www.conf42.com/Golang_2022_Akilan_Selvacoumar_peernet_open_p2p

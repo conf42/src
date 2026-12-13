@@ -8,28 +8,6 @@ Video: https://www.youtube.com/watch?v=cGftcKbG6lc
 
 Beyond Traditional Testing: Cloud infrastructure adds an additional layer for testing in our traditional application landscape. We will demonstrate how to run Chaos Experiments at the Cloud Infrastructure Layer, using the AWS Fault Injection Simulator (Demo). Audience: engineers/architects.
 
-## Key takeaways
-
-- We are going to talk about chaos engineering in the cloud. We will talk about the AWS fault injection simulator. Then we're going to share some best practices on working with the forge injection simulator and architecting for resiliency in general.
-
-- What is chaos engineering and why do we do it? We generally talk about kind of a loop, stressing a system, observing how it reacts, and then improving the system. And we do that to improve resiliency and performance.
-
-- So chaos engineering locally on your local machine, on your server, versus in the cloud. Why would we want to move chaos engineering into the cloud? We believe that using cloud services we gain a more holistic monitoring view of how our system works.
-
-- A region is made up of multiple availability zones, abbreviated as AZ. Each AZ is madeup of one or more data centers. As you distribute an application across AZ, it will become resilient against single AZ fiduciary failure.
-
-- The AWS fault injection simulator is our fully managed chaos engineering service. It lets you reproduce real world failures, whether they are very simple like stopping an instance, or more complex like swapping APIs. Service fully embraces the idea of safeguards so you can make sure that a running chaos experiments does not impact your productive deployment.
-
--  default injection simulator injects faults into supported resources. There's a host of targets and actions supported across the categories of compute, storage, networking databases and management service services. Show us a demonstration of how the fault injection simulator works in practice.
-
-- The first one is about cross region connectivity disruptions. Another new scenario is around availability zone power interruptions. We will take you through a journey of testing an application and improving its resiliency when it comes to availability zones failures.
-
-- We are going to set up a load testing tool to send frequent requests against our application to inspect some metrics like the availability and also the response time of our request. Then we are setting up the fizz to introduce some chaos in our application. And then we are revisiting our load test tool to see the impact of our chaos experiment.
-
-- So now let's delete the old deployment and apply the updated deployment. Let's configure the same amount of users being simulated and run the load test. Give it some seconds here to create some stable requests per second. And as we can see here with this update, our application now reacted way better to the outage.
-
-- I want to share some best practices to get started with chaos engineering for your own applications. Always try to test as close as possible to production as possible, maybe even in production. To start with collecting your first hands on experience, I can recommend this workshop.
-
 ## How to cite this talk
 
 Bent Krause and Oliver Steenbuck, "Chaos in the cloud", Conf42 Chaos Engineering 2024, February 15 2024. https://www.conf42.com/Chaos_Engineering_2024_Bent_Krause_Oliver_Steenbuck_chaos_cloud

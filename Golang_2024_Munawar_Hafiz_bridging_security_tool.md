@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=CwFoTEZEZAY
 
 This talk introduces OpenRefactory's Intelligent Code Repair (iCR) tool which provides support for Go along with Java and Python. iCR finds bugs that other tools miss, finds bugs with low false warnings, and synthesizes fixes. iCR fills in the gap in Go language's tool support.
 
-## Key takeaways
-
-- Munawar Hafiz: Over 150 security vulnerabilities are reported every week. Current static analysis tools fall short of detecting these bugs in time. Open refactories intelligent code repair, or ICR, addresses these challenges head on. ICR finds bugs that other tools miss with dramatically low false positives.
-
-- ICR is a suite of Docker containers that control access to your code repositories. It analyzes your projects, and allows you to review and accept the results. Using ICR is simple and effective in finding critical security vulnerabilities.
-
-- Sonar cloud identifies 33 security bugs, six reliability bugs, and 257 maintainability bugs in the code. ICR was able to synthesize a fix for one of the bugs. We are still searching for a tool that can identify the critical security problems.
-
-- I've shown that only ICR on intelligent code repair was able to deliver the promises that was made by it. Consider using ICR as opposed to another tool that was reporting over 200 issues, but all of them were false positives. If you have any questions, feel free to reach us@infoenpenrefactory. com.
-
 ## How to cite this talk
 
 Munawar Hafiz, "Bridging the Security Tool Gap for Go", Conf42 Golang 2024, April 25 2024. https://www.conf42.com/Golang_2024_Munawar_Hafiz_bridging_security_tool

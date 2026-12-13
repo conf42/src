@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=upRhNddddbA
 
 SRE teams can prevent the decay of processes by creating high-quality documentation, but the most important keeping them updated. In this talk I am going to describe the various types of documents SREs create during the life cycle of the services and how they could keep updated automatically.
 
-## Key takeaways
-
-- Yury Nino is cloud infrastructure engineer at Google Cloud. Describes a non extensive list of SRE documents. Site reliability engineering is a job function, a mindset and a set of engineering approaches for making web products and service run reliable.
-
-- According to stack overflow 2022 developer survey, the most important resource for people to know how to code is technical documentation. But the same participants rank documentation as the number two challenge facing developers. Missing incomplete or out documentation hurts development, velocity, software quality.
-
-- SRE documents can be classified in these categories. Documents for running a service, documents for new service onboarding documents for reporting services. Also documents for service decommissioning, and documents for running SRE teams.
-
-- SRE teams need to have a cohesive set of reliable, discoverable documentation to function effectively as a team. SRE teams invest in training materials and processes for new sres. Here are some recommendations from Google to keep documents.
-
-- Thank you so much for listening to this presentation. I really hope that it will be useful for you. Have a good day.
-
 ## How to cite this talk
 
 Yury Nino, "Avoiding the death of SRE documents that matter", Conf42 Site Reliability Engineering 2023, May 4 2023. https://www.conf42.com/Site_Reliability_Engineering_2023_Yury_Nino_avoiding_dead_documents

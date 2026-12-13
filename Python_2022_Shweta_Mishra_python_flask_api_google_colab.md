@@ -10,10 +10,6 @@ While working on a project, if you want to create an API for your portfolio site
 Google Colab on other hand, provides a virtual machine with unlimited computational capacity. However, while using it we cannot access the localhost as we do on our local machine.
 We can build and get the URL of a complete flask application on Google Colab.
 
-## Key takeaways
-
-- Flask is a python framework that allows you to build web application. To use flask you have to install a lot of libraries and dependencies in your local system. Instead of deploying this code in a local host, I'm going to deploy this in Ngrok server.
-
 ## How to cite this talk
 
 Shweta Mishra, "Building Python Flask API in google colab", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_Shweta_Mishra_python_flask_api_google_colab

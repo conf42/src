@@ -18,14 +18,6 @@ We'll then talk about how to get the best value from the incidents which you do 
 
 Finally, we'll discuss how to make this part of the culture of an organisation: as part of the leadership team, what can you do to encourage this across your teams?
 
-## Key takeaways
-
-- One of my first coding jobs was at a company called Gocardless. Our API, which was basically our entire product, had slowed to a crawl. A particular endpoint was sending a bad query to our large postgres database. We made a subtle change to the query, which made the database revert to the good query plan.
-
-- Lisa Karlin Curtis joined incident IO as employee number two last year. She says incidents have accelerated her career by making her a better engineer. Incidents teach you to build systems that fail gracefully. They also help forge strong relationships along the way.
-
-- Using an incident management platform really does help with this. If this information is accessible, you're enabling everyone to learn from your experience. Watch out for anyone playing the hero. If you get a lot of recognition for resolving incidents, imagine how much you'll get for leveling up your whole team.
-
 ## How to cite this talk
 
 Lisa Karlin Curtis, "Using incidents to level-up your teams", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Lisa_Karlin_Curtis_incidents_levelup_teams

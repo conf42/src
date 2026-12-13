@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=cypbZZdsX0E
 
 I am a data engineering professional and have helped companies like AWS manage streaming data at scale and support analytics over it. My solution helped organisations convert batch processing pipelines to real time pipeline and hence reduce data freshness from 75+ hours to less than 40 minutes.
 
-## Key takeaways
-
--  Topic for today's talk is topic modeling for text documentation using NLP techniques. AWS UK is a government bank fund which help organization by providing more funding to execute their projects. Jain will share his journey how we are trying to solve some of the use cases.
-
-- We have four kind of use cases right now to solve. The first use case is how we can identify the entities name within the documentations. The second is to clean the application data and identify the similarity between the documents. The fourth use case we have is to support a kind of ecosystem. Some of the use cases are still undergoing appropriation.
-
-- We basically use a two kind of methodology. The first methodology is to use inbuilt functionality of a specific kind of library. The next use case is to identify the similar documents. The score is something that can be used further to identify things at a particular level.
-
 ## How to cite this talk
 
 Akshay Jain, "Topic modelling for text documents using NLP techniques", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Akshay_Jain_topic_modelling_text

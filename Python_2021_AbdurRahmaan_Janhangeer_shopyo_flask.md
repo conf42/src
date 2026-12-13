@@ -16,16 +16,6 @@ This talk is an advanced one. It requires the user to have knowledge of common p
 ## Why should you waste your time attending this presentation?
 I decided to present the conclusion of years and years of Flask development as a framework which allows you to stand on the shoulders of giants from day one.
 
-## Key takeaways
-
-- Conf 42 Python is a yearly event which hosts some nice talk. This talk is about version three nine four of Shopyo. Shopyo is a web framework for Flask. We just moved from a personal repo to an organization repo.
-
--  Flask and Django unsurprisingly come up as the top most popular web frameworks. Why do people use Django? What factors do they consider before using Django? It's also because of the wide range of apps available.
-
-- Shopyo allows you to combine the power of flask with the flexibility of Django. A Shopyo app is an app which has different modules. You can share modules between projects. There are also docs, hands tests included.
-
-- Shopping also comes with a theming system. It has module related utilities, migration, set management. Why use Shopview? Like why a new framework that is built on top of flask?
-
 ## How to cite this talk
 
 Abdur-Rahmaan Janhangeer, "Shopyo: Your Mega Flask Machine", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_AbdurRahmaan_Janhangeer_shopyo_flask

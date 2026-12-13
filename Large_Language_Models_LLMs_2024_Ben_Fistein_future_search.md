@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=lDUMDr4gL_U
 
 Vector databases and semantic search have been around for a while, but the rise of LLMs opened up new horizons in the field of search. In this talk, we'll explore a project codenamed SeSeDB, which allows searching through databases, text, and documents using human language (any language and even images).
 
-## Key takeaways
-
-- Ben: In this talk, we're going to dive deep into semantic search and how to set that up. The building block of semantic search is vector databases. Gartner predicts that by 2026, roughly 30% of all businesses will have implemented this.
-
-- There are a lot of pitfalls when you set this stuff up. The most important aspect of them all by far is how to handle large datasets. You have to choose the one that fits your use case best.
-
--  semantic search is a database that has roughly 100 bmws. You can search in it using human language. Here, cheap car is suitable for my dog. What about extravagant cars for successful managers? That's the idea behind semantic search.
-
 ## How to cite this talk
 
 Ben Fistein, "The future of search", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Ben_Fistein_future_search

@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=qkyoMCV9PwU
 
 Kubernetes security is still hard, and it is possible to get a better understanding of your security and risk posture, and take measures to improve it with open source tooling.
 
-## Key takeaways
-
-- 96 of the organizations are using Kubernetes and we see it's growing over the years. The person who is responsible for security when it comes to secure your cluster is the DevOps. The second one is the runtime protection. Kubescape is an open source solution.
-
-- 63% of clusters have workloads that are exposed outside the cluster without any ingress block. 23% of the cluster had like application running with dangerous Linux capabilities. 46 of container had one or more critical vulnerabilities specifically. If you have any critical vulnerability is mandatory to fix.
-
-- Most of companies already run like Kubernetes clusters and security is a big pain, but no one really wants to deal or handle it. And as I said, DevOps are the new security personas. And we are overwhelmed with misconfiguration and vulnerabilities.
-
 ## How to cite this talk
 
 Rotem Refael, "What We've Learned from Scanning 10K+ Kubernetes Clusters", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Rotem_Refael_scanning_10k_kubernetes_clusters

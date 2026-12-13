@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=wRNLnADbXBA
 
 Quantum Computing Technology represents many opportunities in every field of life. These opportunities become real with material science. How about developments in materials science regarding quantum computing technology?
 
-## Key takeaways
-
-- In every field of science, engineering or others we use material science. Quantum computing technology is the most advanced technology today. How can we apply quantum computing technology for material science?
-
-- IBM has more than thousands of qubits, giving it unimaginable calculation capability. The pharmaceutical industry stands out as the important area where quantum computers and material science are combined. Quantum computing's primary value for pharma lies in research and development.
-
-- The development of material science directly affects computer technologies. Electrical properties of materials emerge as the most important property for current computers. Two dimensional materials is important to achieve more and more stable photos. How can we apply the materials in the quantum computing technology.
-
 ## How to cite this talk
 
 Baran Ozdemir, "Quantum Computing Technology for Material Science", Conf42 Quantum Computing 2024, June 27 2024. https://www.conf42.com/Quantum_Computing_2024_Baran_Ozdemir_quantum_computing_technology

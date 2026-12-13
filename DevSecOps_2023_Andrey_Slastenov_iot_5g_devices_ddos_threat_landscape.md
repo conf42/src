@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=cQs6JZbSClA
 
 The threat landscape of IoT-driven DDoS attacks is escalating, turning innocent gadgets into cyber weapons for massive DDoS attacks. Learn why the proliferation of poorly secured IoT devices is fueling a new generation of botnets capable of launching devastating attacks, and what strategies organizations like Gcore are employing for mitigation. Explore critical insights into the anatomy of these attacks, discover alarming future trends, and understand current best practices to fortify your digital ecosystem against this looming threat.
 
-## Key takeaways
-
-- Andrey Slastenov is the head of security at Gcore. He says the escalating scale of DDoS attacks is linked to increasing number of IoT devices. We need a complex security strategies that recognize and effectively counters the risk of IoT and 5G technologies.
-
-- Botnets periodically scan the Internet for vulnerability. Once a vulnerability device is identified, the attacker exploits these vulnerabilities to gain control. After device is compromised, it becomes part of the attacker's botnet. This underscores the critical importance of securing the IoT devices.
-
-- In the first half of 2023 alone, we have witnessed a huge over 300% increase in IoT driving these DDoS attacks. These attacks have far reaching and often devastating consequences for businesses and organizations.
-
-- Effective protection measures are not just an option, they are necessity in this rapidly evolving digital landscape. It's crucial to protect against IoT driving botnet attacks with specialized DDoS protection solution. The role of sophisticated analytics cannot be overstated.
-
 ## How to cite this talk
 
 Andrey Slastenov, "The Role of IoT and 5G Devices in DDoS Attacks: A Growing Threat Landscape", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Andrey_Slastenov_iot_5g_devices_ddos_threat_landscape

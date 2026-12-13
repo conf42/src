@@ -10,16 +10,6 @@ Today's success of businesses depends on their systems' stability and reliabilit
 
 Waiting and hoping an outage will not occur is not a strategy. Benjamin how to deal with todays conditions in a proactive manner to improve your reliability and keep your customers happy.
 
-## Key takeaways
-
-- Benjamin is the co founder and CEO of Steadybit. He talks about reliability in the face of uncertainty. If you would like to reach out to Benjamin after the talk, please feel free via Twitter or LinkedIn.
-
-- What is reliable? One very important characteristic is reliability in our system. What's behind a software system is gliable if it's consistently good in quality and performance. All of us here have a common goal and we work on it every day. Happy and satisfied customers who use our software.
-
-- Today's systems what are the systems we need to build today to meet our customers expectations? Let's take a look at today's system. The complexity and the system is increasing and therefore the number of incidents as well. Engineering is necessary to improve our systems and train them to deal with failures.
-
-- Lisa: To be honest, happy pass testing is not enough. We need to test under real conditions, early as possible. This is the true reason why chaos engineering exists, to check what's going on under normal conditions in production. We will run an experiment in a preproduction environment to test how our system behaves under such conditions.
-
 ## How to cite this talk
 
 Benjamin Wilms, "Reliability in the Face of Uncertainty", Conf42 Chaos Engineering 2023, February 16 2023. https://www.conf42.com/Chaos_Engineering_2023_Benjamin_Wilms_reliability_uncertainty

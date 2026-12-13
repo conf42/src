@@ -10,26 +10,6 @@ Managing infrastructure resources in the cloud becomes more challenging once we 
 
 In this session, we will discuss the different solutions when dealing with production SRE requirements for Kubernetes in the cloud.
 
-## Key takeaways
-
-- Joshua Arvin Lat will talk about pragmatic site reliability engineering for kubernetes in the cloud. He is also the author of the book Machine Learning with Amazon Sagemaker Cookbook. You can enable your DevOps for reliability with chaos native.
-
-- When dealing with pragmatic site reliability engineering Kubernetes, how fast would we be able to detect and manage that issue? The stability of the entire system depends on both the software engineers and the site reliability engineers. The number one thing that comes into mind would be time.
-
-- Joshua: Let's play a quick game. Let's let everyone count the number of apples in this slide. For the winners, we'll give a 25% discount and we'll provide a promo code. Later, Joshua will share nine tips that would help us do SRE properly.
-
-- Not everything needs to be stored inside the Kubernetes cluster. There may be tools, there may be open source tools that can easily be installed. Instead of storing data inside kubernetes, maybe we can use an RDS instance outside of the cluster.
-
-- The goal of SRE is to make sure that our customers are happy and the system is up almost 100% of the time. It's critical that we know who the target users are and we need to understand their behavior. There are specific days in the year where you really have to plan ahead and prepare the infrastructure.
-
-- The next one in our list involves managing the overall cost of storing, managing and searching the logs. Having good collaboration between the application development team and the SRE team is crucial to get that to work. Next in the list would be understanding the weakest links in your system.
-
--  understanding the common failure modes when using Kubernetes is critical. The best assumption would be that things will fail and the goal is to prepare a layered plan. It's about managing that balance between availability, resilience and cost.
-
-- Kubernetes is like any other tool. If it's not configured properly, then it can be attacked and compromised. Knowing the weakest links of your system when it becomes CTO security is critical. It's important that we plan when there is minimal pressure.
-
-- Joshua Arvin Lat talks about pragmatic site reliability engineering for kubernetes in the cloud. If you have any questions, feel free to reach out to me. I hope you learned something today.
-
 ## How to cite this talk
 
 Joshua Arvin Lat, "Pragmatic Site Reliability Engineering for Kubernetes in the Cloud", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Joshua_Arvin_Lat_Pragmatic_Site_Reliability_Engineering_Kubernetes

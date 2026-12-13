@@ -8,22 +8,6 @@ Video: https://www.youtube.com/watch?v=w31oh7ulXwI
 
 The combination of Golang GQLGen (focus on schema-first design) and AWS Lambda (serverless infrastructure) provides an effective platform for building serverless applications that can meet the scaling needs of any organization. with easy-to-maintain and manage infrastructure.
 
-## Key takeaways
-
-- Presentation on unleashing the power of serverless for building scalable and cost solution using AWS Lambda and GQGen. Serverless computing allows developer to focus on writing code and building application rather than managing infrastructure.
-
-- For this presentation I'm going to use serverless application model AWS SAM for the deployment. We are able to kind of share the code between our local thing and AWS Lambda. There are various options but this SAM will be much easier for some sort of PoC.
-
--  GraphQL is a query language for Apan that was developed in 2012 by Facebook. It was mostly designed to improve the efficiency and flexibility of API. It can be used in any programming language and backend technology. In our graphql GQl generation we will see how these things are getting linked.
-
-- Gql Gen is a go library for building a graphql API. It generates typescript server code based on the GraphQL schema and resolver functions that you define. We'll go in more details about how we are going to integrate with AWS lambda.
-
-- GQGen and juque and gen support a playground. We can use the same playground again or we can use something else. I'm going to show you one more chrome extension that you can use and you can play around with the playground. I am going to run this information on AWS cloud.
-
-- And the code is deployed on AWS lambda. So this is kind of a different variation of playground. We can use the GQN generator for creating the resolvers and how we can kind of deploy this thing on AWS.
-
-- Before I sign off I just want to give some information about my current company. I'm working in take nine and this is the fastest growing company in the world. We have offices in US, India and Latin America and you can reach out us on LinkedIn.
-
 ## How to cite this talk
 
 Durgaprasad Budhwani, "Unleashing the Power of Serverless: Building Scalable and Cost-Effective Applications with GQLGen and AWS Lambda", Conf42 Golang 2023, April 20 2023. https://www.conf42.com/Golang_2023_Durgaprasad_Budhwani_serverless_scalable__costeffective_apps_gqlgen_aws_lambda

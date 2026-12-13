@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=MgaXliEYVCU
 
 Want to finally graduate from "learning" Rust to really "building" cool things? These exercises and examples allow you to explore the language in a low-stakes setting where you can accomplish your goals quickly and add skills to your Rust tool box.
 
-## Key takeaways
-
-- Learn Rust by building CLI tools. Use these small exercises as a way to practice not just writing the rust code, but also to practice writing automated tests to make sure your rust code works. There's lots of good books on rust, and I'd recommend checking them out.
-
-- You can build your own rust toolbox with these examples. Each exercise will have a title, an imaginary real world situation of where this could be useful. Feel free to use this code for whatever personal or commercial projects. I would love to have some other faces on the repo of people who have contributed.
-
-- Use rust argparse since we're building a command line tool. Take input from the user not through arguments, but by waiting. Create, read, update, and delete functions with the database. Have fun with these exercises.
-
 ## How to cite this talk
 
 Jim Lynch, "Learn Rust By Building CLI Tools", Conf42 Rustlang 2023, August 24 2023. https://www.conf42.com/Rustlang_2023_Jim_Lynch_building_cli_tools

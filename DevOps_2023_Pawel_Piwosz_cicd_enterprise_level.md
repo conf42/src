@@ -9,24 +9,6 @@ Video: https://www.youtube.com/watch?v=Iv4QJCGDCRA
 CI/CD seems to be simple. But let's take a step back, and look at it from a helicopter view.
 Let's think about the design CI/CD processes for the project, team, even the whole company. Let's go through "architecture of CI/CD". What areas should we cover? How to talk with Stakeholders about CI/CD when we design the backbone of DevOps driven Organization?
 
-## Key takeaways
-
-- Let's talk about CI CD, but a little bit differently than just usually we do. We will not talk about the tools, pipelines, integrations, at least not about the specific tools and integrations. So let's get started.
-
-- Pablo Pivosch is DevOps Institute ambassador, AWS community builder, and also CD foundation ambassador. Today we will look at CI CD from a different perspective, from the helicopter view. We will look on the topic from the organization, not from the pipeline perspective.
-
-- The design of the system is a mirror of the communication structure inside the organization. If two components in our application have to be very close together, have to very closely and very intensively communicate with each other. This leads us to some great book and some great concept called Tim Topologies.
-
-- As DevOps is emerged somehow from lean, the value streams should be in our blood all the time. And last but not least, the security. Most often it is the last topic, last element.
-
-- The branching strategy means generally what we do with the code in our version control system. If you are not familiar with this approach, please think about git flow and multiply it by number of your environments. This also will somehow influence how we code.
-
-- Do we use continuous delivery on continuous or continuous deployment? What kind of testing strategies do we have? In between somewhere we have artifact management. Do you use agile waterfall? What is the approach? Is this approach valid for your CI CD lifecycle?
-
-- So your business type can be constraint. Your CI CD probably will look a little bit differently than just new part of the code. What prepares us to act quickly and effectively, let's say this way releases. Here we talk about composition of the DevOps part.
-
-- Security is really important, right? And we can use this mind map to talk about the CI CD on the organization level and to see all elements which are needed to be taken into consideration. This is not about ordering all teams to use Jenkins. It is about to think how we can improve the collaboration in terms of tooling.
-
 ## How to cite this talk
 
 Pawel Piwosz, "Plan CI/CD on the Enterprise level!", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Pawel_Piwosz_cicd_enterprise_level

@@ -10,20 +10,6 @@ Hear from the CTO of Zeti about how he is building an entire FinTech startup com
 
 Zeti is a pay-per-mile green vehicle financing platform, accelerating the move to zero emission transport. We have a network of Internet of Things devices in vehicles tracking their usage. We monitor and retrieve the data from these devices using a serverless system built on Azure. You'll hear about how we designed and built that system, and the key challenges it solves - particularly those brought about by rolling lockdowns. You'll also hear about how Serverless benefits the environment compared to other techniques, and how it's excellent security profile makes it a good fit for Financial organizations.
 
-## Key takeaways
-
-- Daniel Bass is the CTO of Zeti. His background is in financial technology. He has written two books on serverless architecture. He also maintains a serverless blog.
-
-- Zeti is a paypermile digital financing platform to accelerate the adoption of zero emission vehicles. The real key innovation there is the pay per mile aspect. We're making it easier and more efficient for asset operators to shift to zero emission cars. And then weve also making sure that the investors who are funding that switch get a reasonable return on their investment.
-
--  Serverless is more than just function as a service. It should include all services that I think of as being utility like. A serverless mindset can be used to minimize waste and undifferentiated heavy lifting. Why is serverless supposed to be a good fit for startups now?
-
-- Zero is the beating heart of Zeti. It tracking thousands of vehicles in real time, and in future is going to track hundreds of thousands to hopefully millions. One of the key things it can also do is it informs investors of the performance of their investment inreal time. Built entirely from serverless components.
-
-- To scale any sort of web application, what you generally start to look at doing is separating out the front and the back end. Scaling so far has been good, I've not noticed any problems at all. For a serverless, for a startup that's very, very cheap.
-
-- Speaking of growing our business, we are hiring and we'd love to have applications through for c sharp developers and front end generally react. And yeah, any questions, please get in touch with me on Twitter or email me dambass at zeti co. UK.
-
 ## How to cite this talk
 
 Daniel Bass, "Building a Serverless FinTech Startup on Azure", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Daniel_Bass_serverless_fintech_startup_azure

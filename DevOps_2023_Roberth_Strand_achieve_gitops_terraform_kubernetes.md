@@ -9,26 +9,6 @@ Video: https://www.youtube.com/watch?v=uWpE_rKilM8
 GitOps might sound like a self-explanatory term, but it is not as easy as it sounds. Many think this just means to store your Infrastructure-as-Code in Git, then have pipeline run the code, but it is actually much more complicated than that. True GitOps takes the deployment out of CI/CD, and the most popular solutions are using Kubernetes controllers to do all the heavy lifting.
 So if we can't just store our HCL files in a repository and have that trigger a pipeline, how can we use Terraform in a true GitOps fashion? Let me take you through your options, but also show you how we at Amesto Fortytwo have implemented our Terraform-based GitOps workflow.
 
-## Key takeaways
-
-- Robert is a principal cloud engineer at Amesto 42. He is very active in the cloud native computing foundation. Cloud native Norway is one of the newest ones. The aim here is to do Kubernetes community days here in Norway.
-
-- I'm trying to put something interesting here, like talk about myself. But my interest is in music. I'm a former musician and I'm into the metal and progressive music space. Also gaming, like retro gaming, rhythm games and film buff. If any of those things interest you as well, feel free to reach out.
-
-- Gitops is a description of can actual operational model. It's about the continuous deployment part of this. We want it stored in some place that is versioned and immutable. This is best done in the world of kubernetes because of these principles.
-
-- Argo CD works slightly different than flux. Both of these are in the CNCF and both of them are actually a graduated project. That doesn't mean that you cant do terraform with Argo CD. It just means that the tools that I'm showing off here is probably not going to work.
-
-- Speaking of Argo about flux, this is a high level drawing that I just stole from the flux cud website. This just shows all the different components of flux. There's also a helm controller. These are basically what we're going to be using.
-
--  terraform works with basically everything that has an API. Everything's a module. root modules and resource modules take inputs and outputs. It's also stateful. It also does a lot of lifecycle management. For testing and demo like I'm doing now, this is perfect.
-
-- The idea here is that we'll bootstrap this cluster with flux, and TF controllers will also be part of the deployment. We're going to override those with actual inputs. This is just like a simple test to make sure that everything works. The idea behind Git is that deployment should be continuous.
-
-- So when you're doing a terraform plan, if you don't output that into a plan files, you could potentially have a different result the next time you're running. What we want to do is put in a new, to show off a little bit more capabilities we're using, is a new customization.
-
-- But one of the main things why I really like this way of doing terraform is because I'm building platforms on kubernetes. We as platform engineers can kind of facilitate this automation in a more proper fashion. There's plenty of things that you can do with this.
-
 ## How to cite this talk
 
 Roberth Strand, "How to achieve (actual) GitOps with Terraform and Kubernetes", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Roberth_Strand_achieve_gitops_terraform_kubernetes

@@ -10,18 +10,6 @@ Today, Chaos Engineering is becoming more and more prevalent, aiming for stronge
 The questions about its implementation, integration and automation are numerous and arouse the interest of all!
 In this conference, i am  going to show you how to integrate chaos engineering using Litmus 2 within jenkins pipeline and test process in order to promote a resilient  built application image to production and get notified by its chaos results via slack.
 
-## Key takeaways
-
-- Jamaica make up real time feedback into the behavior of your distributed systems. Errors in real time allows you to not only experiment with conference, but respond instantly to get things working again. I'm so delighted to be part of the Conf 42 ks engineering 2022 as speaker.
-
-- Akram Riahi: Litmos is an SRE and the Chaos engineering at scale. This event aims at Cloud native community in France. We will see how we use case engineering easier with litmus for developers and SRE to improve their resilience.
-
-- So to do that we are going to present the infrastructure which is based on AWS eks. It has been cooked via terraform for the sake of demo as KS engineering requirements. It will interface slack with the Qatas and the chaos, such as the chaos report. If it fail, it means that a chaos experiment fail.
-
-- Netmas chaos workflow is a very simple code. It can be easily integrated to GitHub. The demo shows how it works. We can run experiments to test different workflows. And we can scale it.
-
-- Starting chaos injection is a must in order to improve our app resilience. And also we have to keep enhancing one of the most requirements of the chaos engineering, which is the alerting systems. All of that will reveal a lot of failures and it will expose many things.
-
 ## How to cite this talk
 
 Akram Riahi, "Chaos Engineering alongside Litmus and Jenkins", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_Akram_Riahi_chaos_engineering_alongside_litmus_and_jenkins

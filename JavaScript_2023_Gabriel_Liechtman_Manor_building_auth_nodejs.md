@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=L1XZgoKOImY
 
 This talk will provide best practices for building authorization with Node.js. To do so, he will show how to use existing tools in the ecosystem: OPA, OSO, OPAL, Zanzibar, and others.
 
-## Key takeaways
-
-- There are two terms in access control that usually confuse developer, authentication and authorization. But authentication has also many advanced features. For developers is simple because there are many, many software as a service providers. But authorization also require some features, right?
-
-- Gabriel: Today I'm going to talk about how can we do better authorization in JavaScript application. He says a more clean way to code authorization is using middleware. Gabriel: We need more granular level of permissions to make sure a user is allowed to do some action.
-
-- Before we are doing authorization, we need to model the permission model. What is the easiest way to model is think about three principles. The way that we are exposing to the user the application logic and the data itself. Second point is the level of authorization applications stack built.
-
-- Let's talk about four common permission model. Why and when and where use each. First is the access control list. In this kind of permission model it's hard to scale. ABAc is the most complex way to model policies yet.
-
-- Policy languages is a trend that coming by for the last years. Every couple of months you see a new policy language release. Today we are going to talk about three policy language. There are agents. Another option is to have your authorization service with some UI.
-
-- Opal is a Docker compose that has Opal and also some infrastructure that we create running it locally. The policies sit in a git repository that I'm launching in another docker container. In production you can scale this opal client again and again for every application that you need and you will always get the same decision.
-
 ## How to cite this talk
 
 Gabriel Liechtman Manor, "Building Authorization with Node.js: Dos and Don’ts", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Gabriel_Liechtman_Manor_building_auth_nodejs

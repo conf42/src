@@ -24,34 +24,6 @@ Attendee takeaways:
 ●        Employ tactics to improve your IoT security and communicate their status to stakeholders
 ●        Restate key findings derived from the interrogation of two million production IoT devices
 
-## Key takeaways
-
-- Brian Contos: XioT security sucks, a story of 2 million interrogated devices. IoT is a combination of three disk but overlapping areas. The first is what we might consider enterprise IoT, or Internet of things. The second is the OT or industrial control system side SCADA devices.
-
-- We have about 5 million cameras. We have over a quarter million voiceover IP phones, printers, about 83,000. Over 13,000 ups systems connected. IoT devices don't need to be Internet accessible to be attacked and manipulated.
-
-- The easiest way to get into a lot of these devices are, number one, is it Internet accessible. And number two, does it run the default creds? That's all the hacking is involved. Nation states are taking interest in these types of tools. In the United States, weve actually passed a law that prohibits the use of many of the devices.
-
-- The Marai botnet was kind of the Godfather, or the grandfather, if you will, of Xiot attacks. Even though they started with cameras, this expanded was past cameras and started including printers and phones and other devices as well. We still see devices today that are still vulnerable to these.
-
-- US, UK, Germany, Netherlands, and other countries working together took down a botnet. Primarily targeted in the IoT realm, the OT devices, those PLC skated devices. Could they have been used for more nefarious things like blowing up a pipeline?
-
-- A lot of these devices operate with no authentication. Siemens came out with some suggestions to fix this attack. Patch your firmware, set a username and password, and get rid of services that you don't need. Security today is kind of like iT security was like back in 1995.
-
-- About half of Xiot devices operate with default passwords. 26% of the devices operating with end of life firmware. The remaining 74% of devices on average is six years old. This is really making things easy for the bad guys.
-
-- These devices are super vulnerable and they're being exploited at a very, very high rate. KVM switches, server cabinets and racks are among the worst offenders. Physical access controllers suck. These are simple areas to attack.
-
-- Another one are printers. Everyone's got them. They're super promiscuous. If they're all or possibly a great majority of them can be compromised and used to attack you. That's a huge attack surface.
-
-- Security cameras often run operating systems like busybox and other forms of Linux. There's exploits to take advantage of them, like we saw with the Hikvision camera. Most people don't have in the enterprise a handful, they have thousands. Nobody wants to take responsibility.
-
-- Beyond the enterprise, things actually has a global impact, right, on cities and counties and states and countries and regions. Everything everywhere always is going to be connected with these devices, and hopefully we can get them beyond 1995 security.
-
-- In hardening, you might say, you know what, I only want to run wired. Now I get into credentials and certs. These enterprise XioT security platforms can talk to all these devices. You can be very fine grained in how you push it out.
-
-- Brian Contos: Organizations don't know what they have, so discovery is so important. The XioT problem is growing exponentially. It's a much larger footprint than traditional endpoint devices or cloud combined. There are solutions now. Take a look at your IoT environment.
-
 ## How to cite this talk
 
 Brian Contos, "Cameras, CACs & Clocks: Enterprise IoT Security Sucks - A Story of Two Million Interrogated Devices", Conf42 Incident Management 2022, September 29 2022. https://www.conf42.com/Incident_Management_2022_Brian_Contos_cameras_cacs_clocks_enterprise_iot

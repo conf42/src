@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=oN5SkGPmMwc
 
 In our tech-driven world, engineers often deal with alert overload due to complex & distributed systems. This talk explores the fundamental ideas of O11Y & OTel, which are important in modern engineering. The industry is actively embracing and contributing to standardised telemetry practices.
 
-## Key takeaways
-
-- Siddharthakhare Khari is working as a technical account manager with Newrelic. After joining new Relic, he's more focused on mobile app observability. How industry is adopting opentelemetry and what is the future of openelemetry.
-
-- Opentelemetry is an incubating project of CNCF. It is formed by merging opensenses and opentracing. It has multiple set of APIs, libraries and integrations available. By 2025, 70% of the cloud native application monitoring will use open source instrumentation.
-
-- Open telemetry collector is perhaps one of the most exciting tools in opentelemetry. It's meant to be running as a standalone process, providing a central place to receive, process and export the data which we are collecting. It is completely vendor agnostic and support many common open formats for telemetry data.
-
-- Let's talk about how the industry is adopting opentelemetry. All the major cloud providers are adopting and contributing to the project. Only collecting the telemetry data is not useful. The instrumentation should be including the contextual data to make more sense.
-
 ## How to cite this talk
 
 Siddhartha Khare, "The Road Ahead: OpenTelemetry's Path to Observability's Future", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Siddhartha_Khare_opentelemetry_path_observability

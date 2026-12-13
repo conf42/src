@@ -16,18 +16,6 @@ We will discuss Functions, Sinks, Sources, Pulsar SQL, Flink SQL and Spark SQL i
 
 After this session you will be able to build simple real-time streaming and messaging applications with your chosen language or tool of your choice.
 
-## Key takeaways
-
-- Tim Spann: Pulsar is a unified messaging platform. He says it unifies multiple messaging protocols, messaging styles. With the underlying architecture, you can scale out as big as you need to, he says. Free training is available.
-
-- We support functions. These let me run basically know in Amazon you have lambda or database triggers. Get support for Java, Python and go use any kind of libraries in there. This makes it very easy to have a scalable architecture for how are you going to run all these different functions.
-
-- You need the pulsar library. You just install that with Pip and the one for schema. All the source code is here. Makes it very easy for you to run these things. But let's look at some real code.
-
-- Apache pulsar and Flink are easy to use. Connecting into and out of pulsar is easy. Flink can connect to lots of different data stores. Please join the community if you're interested or have some more questions.
-
-- Pulsar makes everything easy, regardless of what type of streaming or messaging you intend to do. Start coding today with pulsar and python. Anybody who could speak websockets or someone could speak MqtT or Kafka, please start codings.
-
 ## How to cite this talk
 
 Tim Spann, "Cloud Native Apache Pulsar Development 101 with Python", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Tim_Spann_apache_pulsar_development_101_python

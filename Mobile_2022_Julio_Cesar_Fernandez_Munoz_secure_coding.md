@@ -10,34 +10,6 @@ You are an iOS developer, but do you know how exactly your device protects the i
 
 In this talk, we will learn more about how iOS security works and how to improve your app making it more secure.
 
-## Key takeaways
-
--  Darwin kernel is the kernel of all Apple operating systems. Was created in 2000 by Apple based on BSD and match with parts from OpenStep. This is the core of the iOS ten operating system. To understand the security of the iPhone, we are going to talk in a brief, secure history of the first iPhone.
-
-- The first iPhone model was far from the current ones. It was way less secure than the actual iPhones. When asked for apps, Apple's answer was web app. The iPhone was totally closed in system and kernel. For now they speak about to use web apps.
-
-- IPhone runs OS ten. That's the key. Why would we want to run such a sophisticated operating system on a mobile device? Well, because it's got everything we need. Apple think about third party software from the beginning.
-
-- First iPhone has a cryptographic coprocessor. It needs to validate the digital signature of the software. Only the password elements were encrypted, were encrypted. The other was open in plain text. If you make a brute force attack, you could extract the key.
-
-- Apple's Secure Enclave is a black box responsible for encrypting and decrypting any data. Only the chip finger is able to access the contents of the chip memory. Sand hackers and security investigators try to read this memory.
-
-- An entitlement allows the app to use certain functions or obtain specific permission to run some services or features on the system. For example, access to user information, extensions, services, or even iCloud is controlled by digital signed entitlements.
-
-- ATS ETS is a set of requirements for securing network communications. It force the exclusive use of your session and URL connection even for third party network APIs. All these things are mandatory standards since the end of 2016. We must know all these rules to ensure the security of our app.
-
-- Data encryption is free to use but with recommendations for Apple. For encryption you must use AesGCM or Chacha 20. NS file protection complete is the higher security code. IOS files are encrypted and inaccessible until the device is unlocked.
-
-- Swift is strictly typed, value oriented language. Data is self initialized to data types and isolates them by default. Code compiled in Swift is not readable, is not accessible. Also, obfuscation is when you change the name of the variables.
-
-- Any data recorded in flat persistent is visible by anyone. Sometimes they are very sensitive data that either should not go on the device. It's a best practice to make a transparent ledger between your database. With code data you must create a transparent layer for encryption and decryption.
-
-- IOS cryptographically secure random numbers are built in arrays of bytes in a data type and not with numbers. For example, when you have to store a password, you must store not in plain text but in hash. How can you validate a password?
-
-- Next step, we are trying to make encryption, okay. AES 2056 GCM encryption. It requires two keys, a cryptographic key as well as an encryption authentication data. GCM can take full advantage of parallel processing if we have many threads.
-
-- Next step, swiftui code security best practices. Try not to show any sensitive data when your app goes to background. Avoid backup copies of key files. Being responsible for security, data and good development practice will make our developments better and more efficient.
-
 ## How to cite this talk
 
 Julio Cesar Fernandez Munoz, "Secure coding in iOS", Conf42 Mobile 2022, February 17 2022. https://www.conf42.com/Mobile_2022_Julio_Cesar_Fernandez_Munoz_secure_coding

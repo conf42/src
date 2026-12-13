@@ -10,24 +10,6 @@ Businesses are increasingly shifting their applications to microservice based ar
 
 Similarly too, when it comes to security, it's not enough to secure an interconnection, but also containers, pods, clusters and even APIs. This requires security to be embedded early and pervasively into the entire CI/CD pipeline, and not simply as an after-the-fact consideration. In this session we’ll lay out some of the key problem areas, industry best practices and demonstrate solutions to meet these new and complex requirements.
 
-## Key takeaways
-
-- This session is all about reimagining application networking and security. I'm going to introduce some new solutions in this space specifically oriented around cloudnative application networking as well as cloud native application security. And finally, I'll summarize everything and just call out some key takeaways.
-
-- Traditional application has been very tightly coupled to hardware. An improvement was made here by virtualizing not the hardware, but the operating system itself. This was the approach used by containers, and it's far more efficient, far more effective.
-
-- Service meshes present some great advantages, but these, at the same time, as we continue to push these envelope, are presenting challenges themselves. Challenges include the lifecycle management of the mesh itself, observability challenges, as well as multicluster challenges.
-
-- A second area of challenge that we want to touch on is observability. We see that when managing a service mesh, your management solution has a number of requirements. We're the only ones that support multi gateways per service mesh per cluster. And these also have support for asynchronous microservices.
-
-- Service Mesh manager is an istio distribution that enables you a lot of additional features. Features include mesh management, integrated observability and advanced use cases like traffic management circuit breakers or canary deployments. Show us a demonstration of Cisco service mesh manager.
-
-- Cisco secure application cloud provides needed capabilities, visibility, policy enforcement, shifts security left. The earlier in the development process, specifically the continuous integration, continuous delivery process, that we can identify security risks or threats, these more efficient and more cost effective and the better for everyone.
-
-- Cisco application cloud allows users to see top security risks from pods or APIs or vulnerabilities or permissions. The software is available for free. We want everyone to take it for a test drive to see containers, serverless, API and service mesh security in action.
-
-- Cisco service mesh manager and Cisco secure application cloud are free to try. These solutions come from cloud native application networking and cloud application security. We really want people to try and adopt and then see the value.
-
 ## How to cite this talk
 
 Tim Szigeti, "Reimagining Application Networking and Security", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Tim_Szigeti_application_networking_security

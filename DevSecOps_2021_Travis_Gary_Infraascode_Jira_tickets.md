@@ -10,18 +10,6 @@ Jira tickets are often seen as a necessary evil in order to satisfy compliance a
 
 Learn how Teleport utilizes Terraform to make developers, auditors and the security team happy!
 
-## Key takeaways
-
-- Travis Carey: How you can get rid of Jira tickets in your organization by embracing infrastructure as code. Pass your compliance audits the developers way and improve your security too. This advice primarily applies to a Sock two type two certification.
-
-- No amount of Jira tickets is going to actually improve your security. GitHub is a fully featured tool for both planning and change management. We should stay native using the tools that where developers already are, and that's GitHub.
-
-- Change management often happens in Jira because that's maybe where your business people are but not your developers. But change management works way better in GitHub. It's all about automation here. Every team that you include in the process slows the process down dramatically.
-
-- It's a different world now. We can roll back entire data centers worth of infrastructure just by doing a revert. A lot of people don't think about the SaaS apps that are really controlling this. You can apply these principles to all the things in your tech stack.
-
-- Get rid of all your GitHub admins. You can do it to terraform itself and all sorts of SAS apps. As you do, your ticket count will reduce. No changes outside of code, no tickets. I hope this talk helps empower you at your organization to apply these lessons.
-
 ## How to cite this talk
 
 Travis Gary, "Using Infra-as-code, not Jira tickets to pass security and compliance audits", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Travis_Gary_Infraascode_Jira_tickets

@@ -10,18 +10,6 @@ JavaScript is not single-threaded anymore. And there is much we can learn from i
 
 Let's have a look on how we can do it better. By leveraging multi-threads we can ensure the User Experience will not ever be jeopardized by any computing and processing we perform, since as blocking as each task could be: they will still be contained within their own thread. Therefore, rendering performance will never drop  below the idea rate.
 
-## Key takeaways
-
-- I'm a lead web developer at SAP. I'm based in Berlin and my website is achilla IO. Feel free to mention me as well on Twitter.
-
--  multithreading and parallelism are not synonyms. We can have concurrent multiple threads, and we can have, of course, parallel multiple threads. Ux love web workers in the sense that things happening in a worker thread do not interfere with the UI.
-
-- Web workers deal with data transfers and don't take this word lightly. Data is copied through the structured clone algorithm. Workers interact with the main threads through posting messages. Developers need to be careful with thread safety.
-
-- There's this library called comlink. It's going to leverage the proxy API and just a disclaimer, it's only I eleven plus. Let's see if we put some x ray spices in our code to get a better developer experience. This demo is available if you just look at Achilla IO demo 42 and the code is in GitHub.
-
-- There's nothing preventing a worker to spawn another worker. Make sure that the resource is accessible. Otherwise, be sure to handle the network error. There are few to none bottlenecks associated with using a web worker.
-
 ## How to cite this talk
 
 Atila Fassina, "Multi-Thread demystified", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Atila_Fassina_MultiThread_demystified

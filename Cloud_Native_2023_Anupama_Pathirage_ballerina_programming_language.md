@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=3ZjD6yiBVpA
 
 This talk will discuss code-to-cloud aspects of the everyday developers using the [Ballerina](https://ballerina.io/) programming Langauge. It is a fully open-source language with community support. This talk will be done with a real-time demo of language usage.
 
-## Key takeaways
-
-- Ballerina programming language is an open source programming language. It makes it very easy to write network based application for the cloud. WSO two is a leading technology provider in the domains like integration, identity and access management.
-
-- Ballerina is a general purpose programming language. It is specializing in the domain of integration and cloud based problems. It provides the right set of abstractions and tools to make it easy for the developer. The current major version is Son Lake. We released it in 2022.
-
-- Ballerina is a data oriented programming language. It provides different support for different protocols and especially different data types. The language makes it easy for application developers to write services. Developers must focus on the business logic, not anything else about the network.
-
-- Every ballerina program is automatically observable by any open telemetry tool. You can connect to external systems like Prometheus, Grafana, Yeager or any other login platforms. Ballerina is designed carefully not to have tight coupling with the Java or JVM. It has support for many cloud connectors and cloud deployment capabilities.
-
-- So in today's session I covered in detail about features of the language. There are so many capabilities that you can try out. My request is try the language and try to use it in your applications and share your feedback with us.
-
 ## How to cite this talk
 
 Anupama Pathirage, "Ballerina - A Cloud Native Programming Language", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Anupama_Pathirage_ballerina_programming_language

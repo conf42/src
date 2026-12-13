@@ -10,26 +10,6 @@ Taking care of the overall security of systems and applications running in cloud
 
 In this session, we will make our lives easier by using **Python** to automate different security tasks and responsibilities and use it with different security tools and services. We will talk about the tips and tricks on how to design and build your own custom security tools to solve real-world requirements. These include **Infrastructure as Code** solutions, code design patterns, data engineering techniques, and even basic penetration testing techniques.
 
-## Key takeaways
-
-- Today we're going to talk about pragmatic security automation in the cloud with Python. Joshua Arvin Lat is the chief technology officer of Nuworks Interactive Labs. He is also the author of the book Machine Learning with Amazon Sagemaker Cookbook. The topic will be on security and security automation.
-
-- If we are planning to secure an environment, it's critical that we know how hackers would attack an existing system. The attack vectors do change and the ways an attacker would attack your systems would change depending on how your system is implemented. It's also possible for internal employees of a company to perform the attack.
-
-- Use Python to integrate Nmap, a network assessment tool with another tool, or maybe another set of tools. The other way to utilize your Python scripting skills is to do a demo. If people do not understand the importance of security, it would be hard for you to enforce certain processes.
-
-- Make use of Python context managers. The advantage with these very basic approach is in addition to automatically making your program or script easier to understand, it's much easier to debug. Other things that I've done in the past is also colorizing the logs.
-
-- When writing custom scripts which, let's say perform a certain security task, one of the things that I do in Python is I create utility classes. These allow you to separate configuration from the actual code logic. There are different ways CTO do this.
-
-- Next, we're going to talk about automated data integrity layer. Being able to detect any sort of data integrity issues inside your application would help you identify if your system has been attacked.
-
-- The next topic would be on automated vulnerability management. It should be critical for security teams to know the different ways to secure an environment. Instead of having a security team run scanners manually regularly, you can depend on tools which run automatically when a set of changes happen.
-
-- The last one would be on secure infrastructure as code. With this approach you'll be able to easily secure environments in a layered fashion. You can use Bodotree, python and cloud automation to perform this kind of implementation.
-
-- Being able to use Python properly when writing automated scripts will allow you to perform security automation in the cloud. Hope you learned something from my talk and have a great day ahead.
-
 ## How to cite this talk
 
 Joshua Arvin Lat, "Pragmatic Security Automation in the Cloud with Python", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_Joshua_Arvin_Lat_pragmatic_security_automation_cloud

@@ -10,18 +10,6 @@ AWS Transit Gateway (TGW) is the protagonist in SDN space to implement network s
 Multi account strategy with network segmentation allows for partitioning env e.g dev vs prod.
 This talk will demonstrate why this Defense in Depth tactic is essential.
 
-## Key takeaways
-
-- Last year, the average cost of a data breach was a staggering $4.35 million. This represents a 2.6% increase from the previous year. These findings are from IBM's cost of data breach report. The serve as a reminder on the importance of secure architecture.
-
-- The term zero trust dates all the way back to 1994. The next topic will be network segmentation and how AWS transit Gateway is a key enabler. The third and the last session will do a walkthrough on the cloud design coupled with traffic inspection.
-
-- Inline is traffic traversing from one AWS account to another. Egress is outbound connectivity to the Internet. All traffic crossing a VPC boundary must be inspected. Implementation details for on prem connectivity have also not been discussed.
-
-- Instead of a single spoke route table, design will extend to four transit gateway route tables, Devspoke QA spoke, UAT spoke, and prod spoke. What if there is a new incremental requirement to have separate inspection appliances production firewalls being separate from nonproduction firewall appliances? The design remains extensible for this requirement.
-
-- There is a rising cost of data breach. Even more impactful is the hit to the brand reputation and a loss of customer confidence when data breach occurs. Importance of security architecture cannot be overstated. Zero Trust provides an excellent reference architecture that allows organizations to incrementally improve their enterprise architectures.
-
 ## How to cite this talk
 
 Atif Siddiqui, "Cloud Network Segmentation in pursuit of Zero Trust", Conf42 Platform Engineering 2023, September 7 2023. https://www.conf42.com/Platform_Engineering_2023_Atif_Siddiqui_cloud_network_segmentation_in_pursuit_of_zero_trust

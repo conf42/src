@@ -10,16 +10,6 @@ The transition into more complex systems is accelerating, and chaos engineering 
 
 In this session, we'll look at how automated chaos experiments help us cover a more extensive set of experiments than we can cover manually and how it allows us to verify our assumptions over time as unknown parts of the system change.
 
-## Key takeaways
-
-- You can enable your DevOps for reliability with chaos native. Chaos engineering is the process of stressing an application in testing or production environment. It's not just about improving the resilience of your application, but also its performance. Use cases include game days and frequent deployments.
-
-- Multiple services that do different things within our application. There are dependencies between these services and different parts of our system. frequent deployments are hard to cover manually with chaos engineering experiments. Systems are becoming more complex. It's hard to keep and create a mental model of how the systems works.
-
--  automation helps us cover a larger set of experiments than what we can cover manually. Automated experiments verifies our assumptions over time as unknown parts of the system are changed. Three ways that we can automate our chaos engineering experiments.
-
-- Continuous integration and continuous delivery encourages frequent deployments. By adding chaos engineering experiments as part of our delivery pipelines, we can continuously verify the output or behavior of our system. Stop condition that watches your application behavior and then stops an experiment if an alarm is triggered.
-
 ## How to cite this talk
 
 Gunnar Grosch, "Improve Resilience with automated chaos engineering", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Gunnar_Grosch_resiliency_performance_automated_chaos_engineering

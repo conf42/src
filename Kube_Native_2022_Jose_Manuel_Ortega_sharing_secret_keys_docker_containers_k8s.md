@@ -18,12 +18,6 @@ These could be the main talking points:
 
 4.Other tools for distributing secrets in containers like Hashicorp Vault and KeyWhiz
 
-## Key takeaways
-
--  BSDR have written public is this book with Italy implemented Docker and Kubernetes. Show how to manage secrets, keys in Docker containers and kubernetes in different environments. Also comment best practice for saving and securing distribution of secrets using specific tools.
-
-- Within the Kubernetes ecosystem we can find other projects that allow the management of secrets. Some popular secrets management alternatives include Hashicorp, Kweeth, Achilles, Bolt. You can also consider third party secret restoration solutions.
-
 ## How to cite this talk
 
 Jose Manuel Ortega, "Sharing secret keys in Docker containers and K8s", Conf42 Kube Native 2022, October 20 2022. https://www.conf42.com/Kube_Native_2022_Jose_Manuel_Ortega_sharing_secret_keys_docker_containers_k8s

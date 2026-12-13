@@ -14,18 +14,6 @@ In this session you will learn:
 - Who is the PPM? why is he important? How do I convince my head of product we need one?
 - Practices you can use to build a successful platform, and pitfalls to avoid.
 
-## Key takeaways
-
-- Gal Bashan: Today I want to convince you all that platform engineering is all about product. He says that only around 3% of the organizations were able to achieve the DevOps ideal. Bashan asks how do we avoid this in two years from now?
-
-- Epsagon was a company that was building a lot with serverless technologies. Its entire backend was based on Lambda, and we had a lot of kinesis streams. A senior developer wanted to build a tool that will help developers in our company. But it wasn't adopted because this wasn't a real problem.
-
-- The platform has to solve a problem that your developers has. Just because we can solve something doesn't mean that we should solve something. Our developers know what troubles them in their day two day. When you're building the solution, you should focus on value.
-
-- The takeaway here is that agile is still valid. Even when we're building a platform and not a user facing product. We should always build an MVP and let the user try it before building the next has.
-
-- In order to build a good IDP, we need to first validate the problems that our developers have. Because it is a product, we should have a product manager that leads it and makes sure that it is valuable and for our internal users. This product manager has to be measured against the success criteria.
-
 ## How to cite this talk
 
 Gal Bashan, "Platform Engineering is all about product", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Gal_Bashan_platform_engineering_product

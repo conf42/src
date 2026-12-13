@@ -8,10 +8,6 @@ Video: https://www.youtube.com/watch?v=mMg1gmmIYLQ
 
 Langchain is a framework for LLM using with python or javascript, but now have a port to golang, where you can use every power of Go for create chats Bot, any more.
 
-## Key takeaways
-
-- Langchango is a part or fork of LangChain. Can use vector, stars, properties, document loaders for Reggie agents, LMS, exchanges, link have integrations with OpenAI, Polyama, Mix, Row, Google AI. When used lengthango you can do integration on other APIs like OpenAI.
-
 ## How to cite this talk
 
 Alexandre Evangelista de Souza, "Langchain with Golang", Conf42 Golang 2024, April 25 2024. https://www.conf42.com/Golang_2024_Alexandre_Evangelista_de_Souza_langchain

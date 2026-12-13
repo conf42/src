@@ -13,18 +13,6 @@ As modern applications move toward microservices based architectures the importa
 
 This session will feature an introduction to the technology and also give a demo showcasing key capabilities a service mesh platform brings to connect, secure, and observe microservice based applications.
 
-## Key takeaways
-
-- Jason Dudash is a chief architect at Red Hat. He focuses on modern application development and cloud technologies. Today he will talk about the introduction to service mesh. At the end he will demonstrate a lot of the key concepts.
-
-- Distributing your software across multiple systems is advantageous, but it also brings a lot of challenges. The challenges are inherent to distributing software capability across networks. These challenges have existed for a long time, but they're even worse today because we're transitioning monolithic systems into microservice architectures.
-
-- Kiali is like the main dashboard for the service mesh. It lets you create boards and add little items to boards. In this particular example I've introduced some problems so that we can explore the observability features in action.
-
-- In Grafana, we can see that this user profile service is causing us long delays. We can also see that same information via trace bands in this distributed tracing dashboard. You can see how quickly you can fix a problem with routing by just changing the dynamic rules behind the scenes.
-
-- Another traffic management capability I want to showcase is called circuit breaking. If the network has detected failures that are happening at a certain threshold, we'll trip that circuit, and we'll prevent further calls from being made. Security wise, you can also have the services verify web tokens for trust.
-
 ## How to cite this talk
 
 Jason Dudash, "An Introduction to Service Mesh in Action", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Jason_Dudash_service_mesh_in_action

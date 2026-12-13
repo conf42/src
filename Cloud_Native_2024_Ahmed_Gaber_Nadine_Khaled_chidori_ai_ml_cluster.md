@@ -8,12 +8,6 @@ Video: https://www.youtube.com/watch?v=vpZxngx0lwg
 
 Kubernetes cluster management platform's role in speeding up development, scaling AI infrastructure, and lowering computing costs will be discussed.
 
-## Key takeaways
-
-- Ahmed Gaber and Nadine Khaled talk about Chidori AI and ML cluster management. They talk about how spark operates in Kubernetes and did five summit challenges involve it. And also we prepare a good demo for you.
-
-- Nadine Khaled from Incorta Cloud team demonstrates how to install Shizuri on your environment and put it into action. Through Chidori you can submit your spark jobs through any spark master. You can also see the status of these jobs and share them with others.
-
 ## How to cite this talk
 
 Ahmed Gaber and Nadine Khaled, "Chidori - AI/ML Cluster Management Platform", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Ahmed_Gaber_Nadine_Khaled_chidori_ai_ml_cluster

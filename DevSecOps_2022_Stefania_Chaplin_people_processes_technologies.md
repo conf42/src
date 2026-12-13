@@ -12,16 +12,6 @@ First we must look internally, changing culture and breaking down silos. Then, l
 
 This will bring benefits to security, development and the entire DevSecOps pipeline. Gitlab, the DevOps platform, allows collaboration, transparency and results that can drive true business value.
 
-## Key takeaways
-
-- Stefania Chaplin is a solutions architect at GitLab. She talks about implementing true devsecops with people, processes and technology. What we're looking for is software delivery performance and organizational performance. If you're lacking scale, innovation or automation, people are probably potentially getting burnt out.
-
-- You can combine development, security and operations on the same page. You can have all of that within a pipeline before a developer has even committed the code. Security as well can have visibility of this if they choose to. And compliance, this can be very important for a number of companies.
-
-- GitLab. wants to empower developers, we want to lower our overall security exposure. Scan results, allow developers give them their security information and do it when they're committing code. You end up with predictable costs with all your security scanning within the pipeline and also integrated within as well.
-
-- When you have people, process and technology, that's when you can drive true business value. You can improve your operational efficiencies, reduce your security and compliance risk and fundamentally deliver better software faster. Thank you everyone for listening and look forward to catching up in the future.
-
 ## How to cite this talk
 
 Stefania Chaplin, "Implementing True DevSecOps with People, Processes, and Technologies", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Stefania_Chaplin_people_processes_technologies

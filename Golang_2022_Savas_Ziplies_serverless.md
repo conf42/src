@@ -22,22 +22,6 @@ Scale endlessly? No problem! Need additional libraries? Dockerize it!
 
 Everything is possible, without caring about scaling on a Cloud level, while being able to develop locally the way we used to.
 
-## Key takeaways
-
-- Andela has matched thousands of technologists across the globe to their next career adventure. Now the future of work is yours to create. Anytime, anywhere, the world is at your fingertips.
-
-- Savas Ziplies is founder, managing director at Ellipsis. Show you how to leverage your daily go environment and just deploy it serverless. By the end of this presentation you will know for yourself if serverless is good for you or even not.
-
-- What we will talk about today is not caring about the infrastructure. No dedicated servers for you, no dedicated instances for you. You just think about the functions and the functionality that you want to deliver to your app. What we deploy only runs when we need it. And we just focus completely on the development.
-
-- Single purpose functions might be a little bit too microservice for some development. You want to develop an app and not think already from the start in the single functions. If you start creating 50 functions, 100 functions, it might become very tedious to develop locally.
-
-- Our goal is to reuse existing frameworks and libraries that we already have in our go environment. This we want to deploy to AWS with AWS client SaM, and building, testing and deploying can be done via Docker. All our serverless applications live in the command area and are fully fledged applications.
-
-- Everything that AWS offers you can configure in a cloud formation based template. Everything is handled by AWS Sam and also injected accordingly. So you're now deploying apps instead of functions. And this is the important part is you can have multiple deployments.
-
-- But with memory size you again pay more money. You are forced to optimize your application to reduce the memory and execution time. I cannot give you a decisive answer if you should go serverless. The only thing I could say is just go, just try it out.
-
 ## How to cite this talk
 
 Savas Ziplies, "Go Serverless!", Conf42 Golang 2022, March 31 2022. https://www.conf42.com/Golang_2022_Savas_Ziplies_serverless

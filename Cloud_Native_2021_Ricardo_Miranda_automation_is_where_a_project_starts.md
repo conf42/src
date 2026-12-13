@@ -10,10 +10,6 @@ Cloud native is all about speed, time from merging a PR to have this feature in 
 
 This strategy as the side effect of incrementally hardening the automation layer, testing in prod the automation layer.
 
-## Key takeaways
-
-- Ricard Miranda talks about moving from monolith to services. Each service should be loosely coupled. It should be possible to develop, maintain and test and deploy independently each service. The amount of code that you need to develop for your application increases much more than the functional requirements.
-
 ## How to cite this talk
 
 Ricardo Miranda, "Automation is where a project starts", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Ricardo_Miranda_automation_is_where_a_project_starts

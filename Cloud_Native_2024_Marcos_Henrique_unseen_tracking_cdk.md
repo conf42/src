@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=zPK5fKXzgl0
 
 CDK dives into the core of Amazon SES. Crack the code of non-intrusive email tracking. Let’s do it together by disclosing the unknown, and creating CloudWatch metrics and alerts that will give you timely information. Elevate your email game! 🚀✉️
 
-## Key takeaways
-
-- Today we are going to talk about tracking says with CDK and typescript. CDK is a framework that allows developers to define cloud infrastructure. Using CDK you can abstract your cloudformation complexity. You can integrate everything with AWS ecosystem.
-
-- SES says is like your digital postman. Ensure your emails reach their destination safely and on time. There are ses of rules you can apply to your verified identities to make sure your emails hit all the right notes. Configuration set let you call the shots and keep your email game on point.
-
-- Users should regularly review bounce rates, complaint rates and other metrics to improve email deliverability and engagement. These metrics help email senders understand how recipients engage with their email and identify areas for improvement.
-
-- In this talk we're going to get our hands dirty. Here we have basically an echoic structure. In there you can create stacks of many kind of resources and put everything together. After that we have the creation of alarms. And here welbe care, trying to notify our workforce.
-
 ## How to cite this talk
 
 Marcos Henrique, "Discover the Unseen: Tracking SES with CDK and TypeScript", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Marcos_Henrique_unseen_tracking_cdk

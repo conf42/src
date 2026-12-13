@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=BVtSM68B6Vk
 
 The multi-cloud is the new standard of the cloud. You will learn how to do comprehensive and simple management of multi-cloud workloads. I will teach you how to choose and provision one or more cloud providers in a few clicks, using the best cloud providers (AWS, GCP, Azure, OVH…), and multiple regions. How to manage all your suppliers from a single console, compare costs, and integrate dynamic failover. This will allow you to de-risk your cloud resources, monitor your architecture, improve performance, scale or downgrade quickly, and free yourself from the cloud locked-in.
 
-## Key takeaways
-
-- Jill Bear is the CEO and founder of Scaledynamics, a startup where we provide container managed platform. 97% of companies are requires to do multicloud and hybrid management. Why? Because each application requires has different requirements. Today developers wants to do containers.
-
-- We have defined a new container managed platform where you will be able to provision cloud resources, public cloud resources and on premise resources to the hybrid. An SDK will provide you a way to deploy and manage day to day your containers by the developers.
-
-- The move button is able to move across multicloud, multi cloud regions and is very flexible internally. According to the metrics of your container running on top of the resource, you can decide what to do. The other metric we provide is carbon footprint estimation in real time.
-
-- So thank you for having, let's say following this talk. As you can see, I show you how we can really do multicloud and workflow container management. Using our platform scale, Dynamicsmix. Feel free to visit our website or send me an email if you want more information.
-
 ## How to cite this talk
 
 Gilbert Cabillic, "Instant provisioning and hot migration in a multi-cloud environment", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Gilbert_Cabillic_instant_provisioning_hot_migration_multicloud_environment

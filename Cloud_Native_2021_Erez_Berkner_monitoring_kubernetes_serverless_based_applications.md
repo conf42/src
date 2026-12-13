@@ -17,16 +17,6 @@ Methods to efficiently troubleshoot serverless based applications
 
 Join the session and start enjoying the great benefits of serverless computing.
 
-## Key takeaways
-
-- Erez Berkner: We're going to talk about monitoring Kubernetes and how serverless changes everything. When we talk about the evolution of transportation as an example, we can see different things that evolve over time. And serverless is really about upload your code to the cloud and we got you covered.
-
-- Five layers of Kubernetes that we need to monitor. We have the infrastructure, the actual hardware where we have a vital sign. And we have the application itself where we see application logs. Use these tools to really understand what's going on across hardware, infrastructure and application.
-
--  Serverless is a variety of services from lambdas to containers to manage containers. In order to monitor serverless the right way, you need to make sure that you have the right tools. Lumigo takes metrics, tracing and logs, and we connect the dots to understand when things are going wrong.
-
-- If you want to try out Lumigo, we have a free trial and a free tier. No code changes and everything is automated so you can have a full view of your environment with this. And wish you a great week.
-
 ## How to cite this talk
 
 Erez Berkner, "Monitoring Kubernetes VS Serverless-based applications", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Erez_Berkner_monitoring_kubernetes_serverless_based_applications

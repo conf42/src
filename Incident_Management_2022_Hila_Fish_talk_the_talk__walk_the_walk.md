@@ -14,24 +14,6 @@ I will also show the best practices I've finalized over the years that helped me
 
 Embracing the tips I'll give you will guarantee you'll not only talk the talk but also walk the walk when it comes to incident management.
 
-## Key takeaways
-
-- Hila Fish is a senior DevOps engineer. She has 15 years of experience in the tech industry, which means a lot of production incidents. She will show you how to take a proactive approach to managing incidents.
-
-- Incidents management is a set of procedures and actions taken to resolve critical incidents. Business mindset is needed to grasp the overall impact of incidents and mitigate damages. A structured process can lead to incidents production, improved, meantime to resolution and eventually to cost reduction.
-
-- During an incident you should really keep calm and ask yourselves, and I'm also going to address the keep calm further on in the presentation. The next pillar is investigation and diagnosis. The last pillar is resolve and recovery. Choose the fastest solution without compromising system's health and stability.
-
-- Next up is are there any action items needed after the issue got resolved? Is a relevant incident runbook in place? If it's outdated, maybe it needs to be updated. Could I help prevent similar incidents from happening again?
-
-- War room is when you have more than three, four people handling an issue. We should really have an incident manager that really divides the work and tell people what to do. This person should be calm and collected and see things clearly. It should be kept minimal and dynamic.
-
-- There are a lot of qualities that you should have when you handle an incident. Think on your feet, differentiate between relevant and non relevant information. Be humble. If you're stuck, ask for help. A methodical walk will help you gain faster incident resolution.
-
-- The proactive approach after the fact, after an incident took place, looks something like that. Document it in an on call shift handoff, which is a summary that I will post in my team's channel. Postmortem notes. Open a jira or a Monday ticket and fix it to prevent the next incident.
-
-- Identifying services, escalation points on a day to day basis will save time and money on incident management. Learning application flows is very, very important. Be a go to person as they say. Less downtime means business success.
-
 ## How to cite this talk
 
 Hila Fish, "Incident Management - Talk the Talk, Walk the Walk", Conf42 Incident Management 2022, September 29 2022. https://www.conf42.com/Incident_Management_2022_Hila_Fish_talk_the_talk__walk_the_walk

@@ -10,26 +10,6 @@ Already got bored of those using those default graphics libraries like Canvas? W
 
 This talk will show how to create a graphics library from scratch and how to best use the latest tools in Javascript to best add on to make it a ready-to-use product!
 
-## Key takeaways
-
-- Reinaldi is a founder of GrEs Studio and a developer advocate in the tech community. His personal field of interest is in penetration testing, intrusion and other security related best practices. He also is a VR tech enthusiast, so he loves exploring developments in new VR applications.
-
-- When we create graphics libraries, we need to ensure that the libraries we have can portray clear message. Clear, concise visuals is a must. Second off, provide novel elements. Third, follow the errors guideline.
-
-- I'm going to be showing a bit about how I implemented my own library directly for my own use case. In this particular context, I'm implementing it for being able to record data based on data that I've collected from my sensors. Define core functions for the graphics library. Finally execute, put into motion, draw it on your website.
-
-- All right, the first step of the whole process, initialize variables. This is because we have eight different kinds of data that we are obtaining and eight different graphs we want to draw. And the other functions will be talked about later as we go along these implementation.
-
-- The code starts off with a getaxml HTTP request object function. This can be used to recognize if the browser that is being used is an Internet Explorer browser or if it's another browser. Next we need to draw basic graphic drawing background. This is not making as much sense right now, but I'm going to show the visualization at the end.
-
-- So some of these functions include stuff like getobserver data, got web server data and get web server all data. And afterwards we then have a display all data function. This will display data in those form of rows and that's for another segment of the website. This is part of the adaptability feature that the graphics library aims to have.
-
-- We define a function called draw line graphics. What we do is basically based on the graphics libraries. We then round up the timestamp period for the data which is still within a particular period of time. And this will help us to portray the data in a much more efficient way.
-
-- We start with our customs graphic library. We've finished making our graphics library specific functions. Now we just have to start putting it all together and making the Ajax requests. And this can be then put into motion in HTML, which I will show in the next slide.
-
-- Thank you so much for listening to my talk. Remember to connect with me if you have any questions, or if you would like to talk to me about anything else I mentioned before. I hope you enjoy the rest of the talks at the conference.
-
 ## How to cite this talk
 
 Renaldi Gondosubroto, "Using Our Own Custom Graphics Library to Show Them Analytics!", Conf42 JavaScript 2020, September 30 2020. https://www.conf42.com/JavaScript_2020_Renaldi_Gondosubroto_custom_graphics_library

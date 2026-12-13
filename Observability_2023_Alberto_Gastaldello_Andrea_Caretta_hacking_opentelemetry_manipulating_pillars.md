@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=aKgOt3rG8lo
 
 Thank to OpenTelemetry, you're allowed to welcome data from different platforms and/or applications those are different in logic and working point of view. Become agnostic from every type of source thanks to collection, manipulation and re-transmission capabilities of OTel Collector.
 
-## Key takeaways
-
-- Hacking opentelemetry is a two-hour session on open telemetry. We will mainly focus on distributed traces, one of the three observability pillars. We'll see later and transform the collected data, showing also a little demonstration.
-
-- Open telemetry was stated as a standard de facto for observability. Traces instead are able to correlate user behavior with the last query performed on the DB. The open telemetry collector is one of the most important artifacts in the project. These kind of solutions are important to understand where the market is going.
-
-- A trace is composed of spans that are like a measure unit in this field. Each span represents a step in the request timeline. Can we make the system observable in some way? Fortunately, the answer is yes. We use Otel collector for those Andor how it can be manipulated.
-
-- Opentelemetry allows you to define pipelines and move data wherever you prefer. Become agnostic from every type of data. For any question about this session or our offer, feel free to reach us through socials or via email.
-
 ## How to cite this talk
 
 Alberto Gastaldello and Andrea Caretta, "Hacking OpenTelemetry: manipulating the observability pillars", Conf42 Observability 2023, June 8 2023. https://www.conf42.com/Observability_2023_Alberto_Gastaldello_Andrea_Caretta_hacking_opentelemetry_manipulating_pillars

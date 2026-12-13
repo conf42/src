@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=xax7Dt7MauA
 
 Learn how to connect the living DOM to your React codebase for a seamless, powerful dev experience. Bridge the gap, unleash AI, and elevate your UI game.
 
-## Key takeaways
-
-- The question of why browser devtools don't understand your code. The experience that I think is the best in this regard is what I've experienced with the Unity game engine. Mighty Meld aims to close that gap.
-
-- Dreamweaver was a really successful product in terms of as maybe the first no code tool. It didn't achieve its aim of making an environment where you could go back and forth between a Photoshop like visual experience and real code editing. Now, we might have not had these tools in the past, but the time is right for dev tools.
-
-- Mightymeld gives you a way of inspecting your app that's code aware. Everything is component aware and also sort of JSX aware. Super useful for hopping into a new project and trying to understand what component drives what.
-
-- The envoy is a tool that sits next to your app on your local machine or wherever your development environment is, and basically runs your app. Studio uses information provided by scribe to show this nice JSX tree and styles. And so we can have some very standardized functionality in that app, even though you can run it in a myriad of different ways.
-
 ## How to cite this talk
 
 Steven Schkolne, "Why don’t browser dev tools understand your code?", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Steven_Schkolne_browser_dev_tools_code

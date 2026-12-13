@@ -10,18 +10,6 @@ There have been multiple discussions in observability communities whether to use
 
 In this talk, we will look into ways to scale OpenTelemetry Collectors and the pros and cons of approaches based on our experience maintaining high-scale observability backends at SigNoz
 
-## Key takeaways
-
-- Today I am talking about how do you scale open telemetry collectors using Kafka? I am one of the founders and maintainers at SigNos. And today I'll be talking about our experience with signos cloud and underneath we use open Telemetry collector and how we scaled it.
-
-- Open telemetry is a CNCF projects, it's a vendor neutral standard for sending telemetry data from your applications. This is now becoming the default standard for instrumentation. At Signos we are natively based on open telemetry. And I'll talk about how we leverage is for a signos cloud product.
-
-- Open telemetry collectors are the key components in open telemetry. We use Kafka to scale our signals cloud service. We are both multi tenant and single tenant architecture. It seemed imperative that there should be a queuing system in front of the after the gateway or kettle collectors.
-
-- Kafka enables very fast ingestion, it can handle spikes in loads from workload customers. One of the key factor which we use for scaling is to scale based on consumer lag. There are few areas where I think there could be improvements which we are working on currently.
-
-- We are actively growing community in using open telemetry. We are a complete authority stack so you can check out all signals repo. Feel free to create an issue or participate in our slack community. Looking forward to hear more from you.
-
 ## How to cite this talk
 
 Pranay Prateek, "Scaling Opentelemetry Collectors using Kafka", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Pranay_Prateek_scaling_opentelemetry_kafka

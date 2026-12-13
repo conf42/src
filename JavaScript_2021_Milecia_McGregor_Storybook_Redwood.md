@@ -10,20 +10,6 @@ There are times when you need to see what your components will look like outside
 	
 In this talk, attendees will learn how the Redwood framework includes Storybook to do component-driven development from the start. You will learn how to implement components in Storybook and how that helps you with the long-term maintenance of a project. The techniques we'll cover in this talk can also be applied to other frameworks or existing projects.
 
-## Key takeaways
-
-- Melisha is a developer advocate at iterative AI. She talks about using storybook to maintain your components in Redwood. If you have any questions about this talk, feel free to reach out to me on Twitter at flipped coding.
-
--  component driven development helps you model your systems better. Instead of building each page in isolation where you have all of the components self contained, you're actually building modular components that can handle pretty much any state you throw at them. Storybook lets you develop your components in isolation.
-
-- Redwood is a full stack JavaScript framework. When you create a new Redwood app, you have a fully functional full stack app from front end to database. There are a lot of commands that you can use to generate code that really makes development oddly fast.
-
-- We have this sample test, we have our story, and then we have the component itself. Based on the type of button, we'll change some colors. Now we're going to get into where storybook and component driven development actually matters.
-
-- How to add storybook to an existing project. You just run this command in the root of your project and it'll set up the storybook configs for you. This is how storybook is so useful with component driven development.
-
--  Components driven development really does make long term maintenance easier. There are so many new tools out here that it's kind of crazy. Sometimes you don't have to stick with everything you try. Keep trying new stuff.
-
 ## How to cite this talk
 
 Milecia McGregor, "Using Storybook to Maintain Components in Redwood", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Milecia_McGregor_Storybook_Redwood

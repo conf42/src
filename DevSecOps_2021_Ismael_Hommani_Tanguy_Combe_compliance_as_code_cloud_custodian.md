@@ -16,22 +16,6 @@ Cloud Custodian is an open source solution that enables Policy As Code with AWS,
 
 Through the example of a common Finops problem, this session will demonstrate the benefits of such an approach and its straightforwardness compared to an empirical and manual approach filled with copy-pasted boilerplates.
 
-## Key takeaways
-
-- Compliance is all about managing the risk. By exploding the notion of compliance into policies as code, we can apply already proven solutions. The question really becomes how to implement this compliance into the platform.
-
-- Cloud custodian is an open source initiative launched by Capital one. It mainly consists of a Python library based on YaML files. Can be interfaced with the three main public cloud providers, AWS, Azure and Google Cloud platform. Since it's written in Python, it can run everywhere.
-
-- There is about three filter types you can filter on. And there is also specific filters to do more complex filtering. Let's see a little example that use those three types of filters. All our RDS DB clusters must have continuous backup backup retention period enabled to its maximum time, which is 35 days. Any resources wrongly configured will be remediated.
-
-- Cloud custodian is open source by nature. If you identify a specific need, it's up to you to develop a new feature and give it back to the community. Main goal here for compliance is to help you leverage on cloud custodian to bake your own rule of compliance into your cloud platform.
-
-- Cloud custodian allows you to forbid the creation of compute instance with public ip. The policy is made of four different policies, each with a different trigger. Tangi shows you how to use it with a concrete case.
-
-- When we want to batch operation on the cloud platform, we usually go through scripts. But cloud custodian through the filtering and the action is able to really to batch your action. Here I have a policy to filter on GCP instance labeled Devfest in order to delete them.
-
-- Wescale is a company that have built a community of 50 experts who helps you to become cloud native. We are currently CNCF service providers and also Azure Corp, AWS and GCP partners. We actively hiring in France in and remotely. If you have any questions, feel free to contact us.
-
 ## How to cite this talk
 
 Ismael Hommani and Tanguy Combe, "Compliance As Code with Cloud Custodian", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Ismael_Hommani_Tanguy_Combe_compliance_as_code_cloud_custodian

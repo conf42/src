@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=ImMph1w04ho
 
 When diagnosing an illness, a team of doctors will iteratively catalog symptoms, possible explanations, and a plan of action. If your team needs to troubleshoot software failures, this simple diagnostic framework can move mountains.
 
-## Key takeaways
-
-- Dan Slimmon: Clinical troubleshooting is a scientific procedure for collaborative diagnosis. He says it allows groups of people to troubleshoot problems much more effectively. Slimmon says if you use it consistently, you will experience shorter incidents and less stressful incidents.
-
-- The throughput of the flower service drops by 40% right in the middle of the business day. Another service breaks, the honeybee service. Two independent teams now coordinate to troubleshooting the issue. Devon Devon: It's a mess because every new person who joins the call has to get context.
-
-- Barbara and Alice use a shared Google Doc to look at the problem. They come up with three hypotheses to rule out or fortify any of them. They look at everything from the same point of view. That is so powerful during an incident when you're under time pressure.
-
-- When we talk about symptoms and hypotheses, you want your symptoms to be meaning that they are statements of fact about the observed behavior of the system. You want them to be quantitative as possible. And then finally you want to make sure you have no supposition in your symptoms.
-
-- You want your hypotheses to be explanatory, meaning that they explain one or more of the symptoms. And you want them to be falsifiable, which is a little tricky concept, but essentially means testable. It's really all about ruling things out, not proving things.
-
-- You can take rule out actions which rule out one or more of the hypotheses. You can also take research actions which don't rule anything out precisely. Finally, you should try wherever possible to use diagnostic interventions. If you practice clinical troubleshooting, you'll have shorter incidents.
-
 ## How to cite this talk
 
 Dan Slimmon, "Clinical troubleshooting: diagnose production issues with scientific precision", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Dan_Slimmon_clinical_troubleshooting_diagnose

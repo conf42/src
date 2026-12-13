@@ -16,16 +16,6 @@ Plan:
 6. What problems Redux Toolkit resolves and how to start to use it.
 7. Testing of the duckses
 
-## Key takeaways
-
-- Sergio will talk about modular approaches of structuring react and redux apps. We will check what is dax and reducks, what is redux toolkit, and a little bit about testing of Daxis. What is wrong with common approaches in redux applications?
-
-- State management in modern front end applications is quite a common problem. One of the reasons why we have the state management problem in react is because we have different types of state. Today we will be talking about redux. Do we really need redux today?
-
-- Dax was the first attempt, as for me, to change the rules of the game. After that redux appeared. The difference between DaX and Redux is that Dax's modular approach is nice, but it doesn't work. With Redux, we can easily add tests directly in the DAX folder.
-
-- Redux toolkit is a logical continuation of this saga with Daxis. They use the same pattern or approaches for improving the structure of the redux application. How do you structure your Redux app? Please share by the way.
-
 ## How to cite this talk
 
 Sergii Zhuravel, "Ducks, Re-ducks, Redux-tools - modular approaches for structuring React/Redux apps", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Sergii_Zhuravel_Reduxtools_ReactRedux_apps

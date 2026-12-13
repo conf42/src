@@ -10,14 +10,6 @@ Security is… well… complex. When it comes to accessing cloud resources, VPN�
 
 Speaker bio: Nicholas currently works as a solutions engineer at Teleport, helping companies solve their access management questions for cloud infrastructure. Nicholas also has experience managing various network hardening and information security projects for the United States Army, where he continues to serve.
 
-## Key takeaways
-
-- Nick Bergam is a solutions engineer at Teleport. Today's talk will focus on zero trust, particularly zero trust accessing and why we should consider implementation. At the end, he'll give some recommendations for implementation of zero trust access in your own infrastructure.
-
-- With the introduction of cloud native technologies, a new frontier is opening up before us. Government organizations such as NASA, NSA, and DoD are making this transition to zero trust frameworks a real priority. But this perimeter security model and the technologies associated pose a significant challenge for remote and cloud computing.
-
--  Teleport goes deep into the OSI model to provide you authentication, authorization and audit. I hope that this talk empowers you to take some of the practices we covered today and implement them in your own cloud environment. The benefits you'll see once you move over to a zero trust approach are truly worth it.
-
 ## How to cite this talk
 
 Nick Bergam, "Trust by verify - how to provide secure access to your team", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Nick_Bergam_trust_by_verify_provide_secure_access

@@ -10,28 +10,6 @@ My favorite things in life are cats 🐈, computers 🖥 and crappy ideas 💩, 
 
 Together, we will go through how I setup my IoT Litter Box from start to finish. Including how to setup Node.js on a Raspberry Pi and how to connect sensors to a Raspberry Pi and how to read the sensor inputs with Node.js.
 
-## Key takeaways
-
-- This is a gentle introduction to the Internet of things or like how to get started with programming with hardware. If you want to follow along with any of the resources, include the slides, recording of this video, any resources, and the code I use in this deck. If I say anything controversial today, just know that those opinions are my own and not my employer.
-
-- Joecarlson: Why you should be considering JavaScript and node for your next IoT project. He says his favorite part of IoT is the stupid stuff. There is a new wave of art coming about from Internet connected devices, he says. And then he makes wild speculations about the future of IoT.
-
-- 58% of IoT developers self identify as node JS developers. A lot of developers are coming out of boot camps and colleges are learning node and JavaScript. It's a great language to learn. You can build IoT devices, servers and full service web pages on top of that.
-
-- With JavaScript all I have to do is do a git pull and NPM install and boom, it's done. Internet's already speaking JavaScript, this is my opinion. There's actually a vibrant ecosystem of JavaScript tools, libraries and APIs available to make hardware projects.
-
-- At its core is an event driven app programming language. JavaScript and Nodejs core structure directly translates how we develop applications with hardware and sensors. If it's your first project, just do what you know, just go out there and try it.
-
-- People are spending up to $500 on Internet connected smart kitty litter boxes. It takes a passive measurement of my cat's weight and a timestamp of when that bathroom event happens. But it turns out this actually might Iot be a bad idea.
-
-- We're requiring our Johnny five package. Johnny five works a bunch of different chips and cards and hardware. All we're saying is there's an Led on the 13th pin. Make it blank easy. That's all it took.
-
-- Using the spongehold. Process nodejs function. We have a web application that shows you a real time stats of my cat's bathroom behavior over time. We're also using an IoT time series data. Using that spawn child process and mixing languages to get this actually work.
-
-- We're using to see smaller and more powerful hardware devices. I think this is going to mean that we're going to see additional compute power on the edge. The batteries are and will continue to be the bottleneck.
-
-- The best way to learn how to do something is to program and actually get your hands dirty. Also, if you are planning on using a project, you should totally check out MongoDB. Best way to get a hold of me is on Twitter, so I'd love to see you there and resources.
-
 ## How to cite this talk
 
 Joe Karlsson, "An Introduction To IoT (Internet of Toilets 🚽); Or How I Built an IoT Kitty Litter Box Using JavaScript", Conf42 JavaScript 2020, September 30 2020. https://www.conf42.com/JavaScript_2020_Joe_Karlsson_internet_of_toilets_iot_kitty_litter_box

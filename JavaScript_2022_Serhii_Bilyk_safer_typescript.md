@@ -12,18 +12,6 @@ You will learn how to write safer typescript:
 - permutations and combinations of argument types
 - type inference on function arguments
 
-## Key takeaways
-
-- Jamaica real time feedback into the behavior of your distributed systems. observing changes exceptions errors in real time allows you to respond instantly to get things working again. After typescript 4.8 you are able to use lowercase with regular with common type with general type string. This is an unknown feature, but very useful.
-
-- So let's create our utility types to accomplish this task. filter property by object and type. It iterates through object and checks whether object value extends some type. How we can write our code more safer we can carry it so we can make a function.
-
-- Using interfaces in typescript is more safer than using types. It is not a matter of preference whether you want to use interface or type. Mutating when people are using types leads to some runtime errors or production bugs.
-
-- In previous typescript versions, you were not allowed to compute range of numbers. Currently, after optimization of tail recursion, you are allowed to create up to 1000 numbers. How to create repeated string which matches some pattern?
-
-- A valid hex value can consist of either three chars or six chars. It is from zero to nine and from a to f, uppercase and lowercase. You need to write a function in Javascript which will validate it. For bit validation, let's just stick with raw string.
-
 ## How to cite this talk
 
 Serhii Bilyk, "Safer TypeScript", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Serhii_Bilyk_safer_typescript

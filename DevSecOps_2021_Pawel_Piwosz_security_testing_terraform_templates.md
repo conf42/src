@@ -13,28 +13,6 @@ Do we really care about it?
 
 In this talk we will explore a few Terraform scanners and we will try to answer to one question: are these tools good enough to be security scanners?
 
-## Key takeaways
-
-- Paolo Pivots is a lead system engineer at IPAM, Poland. Also, I am DevOps Institute ambassador and AWS community builder. We will talk a little bit about infrastructure as code, but not Infrastructure as code itself. If it is secure, and if not, what we can do to make it a little more secure.
-
--  terraform is an infrastructure as code tool. It is a fast, dynamic, programmable way to deploy hidden misconfigurations everywhere. One fifth of all breaches because of the cloud misconfiguration. Average time to identify and contain the breach is 280 days.
-
-- In 2019, Imperva had a breach where they lost customer records like API keys, TLS certificates. Another example of misconfigurations, capital one. And these second, very important and very tricky really, is configuration drift.
-
--  drift is unmonitored, undocumented change in the configuration done manually in most of the times. 90% of organizations allow users to make changes without proper process. Even go so high that you disallow or prohibit access to business accounts for users.
-
-- 36% of professionals suffered a serious breach because of cloud misconfiguration. Almost 50% of teams had more than 50 misconfigurations per day. The main goal should be to have as less permissions as possible.
-
-- Many teams spend 100% of time working with infrastructure as code security issues. The importance of this environment is exactly the same from the security perspective, like production. What we should do is control everything before we deploy. Use dedicated tools to prevent deployments with misconfigured resources.
-
-- I have very fresh installation of arm. We will go to EC two. Let's use AWS Linux for it. I need to use default setting. Now what I want to do is to install terra scan. Something wrong happened here with this ubuntu. Please work for me.
-
-- TfSec is the last tool to be tested. How to execute checkoff? It's very simple. I will clone a curix test templates and we will see how they work. Results said that I should have three of them in my pipeline to be like 90% sure what I'm doing right.
-
-- All free tools allow us to use junit to have proper reporting. All free tools can fail your pipeline. TFSeC is only one tool which is much more happier if terraform is installed. It can work without but it's definitely more happier.
-
-- Drifts have to be controlled continuously and there is always someone who has elevated privileges. Drift Ctl acquired by SNC recently Kubediv for Kubernetes SaaS offerings like bridge crew akurix. We should go into new level just even before, beyond just scanners, we should have everything as code.
-
 ## How to cite this talk
 
 Pawel Piwosz, "Security testing for Terraform templates", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Pawel_Piwosz_security_testing_terraform_templates

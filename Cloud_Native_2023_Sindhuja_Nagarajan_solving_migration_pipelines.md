@@ -9,20 +9,6 @@ Video: https://www.youtube.com/watch?v=m7REpUKRRTM
 Migration project often involves a two and fro system that means you will need 2x infrastructure to maintain 2x operational problems to solve.
 There are industry wide standards that can be opted for any Migration but how would you waive that into your specific Migration problem.
 
-## Key takeaways
-
-- Migration is a process of transferring one data from the source system to the target system. How to think about a migration project is what we'll be focusing on. Whenever this kind of migrations happens, it is pure chaos. So how to solve those problems ahead of time?
-
-- There are a lot of types of migrations out there. You will know database migration directly. New type of migration is business process migration. And the last but not the complicated one, is the storage migration. All the migration has same type of problems.
-
--  assess first assess what you have and then plan for the next plan end to end. Have a plan for CI CD pipelines. Test in phases, test for all personas and have a foolproof testing mechanism for even if it is a storage. Every migration should be followed with an audit to make sure everything is done correctly.
-
-- Most fundamental problem that you run into in a migration project is can data capture. How will you make sure your source system and target system are almost on par. Two solutions are log based and query based. Think about that and design your system accordingly.
-
-- In database migrations, the key things you are looking at are the data has to be transferred completely. Then your database will not come up, of course, and duplicate free. You have plenty of ETL tools out there you can choose from.
-
-- Cloud migrations, of course is a relatively new thing for enterprise scale. But for a startup, if you are not developing in cloud, where are you developing? In cloud migrations you have to think about a lot of things. Everything comes from your six odds.
-
 ## How to cite this talk
 
 Sindhuja Nagarajan, "Solving Migration Pipelines", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Sindhuja_Nagarajan_solving_migration_pipelines

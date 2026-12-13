@@ -8,12 +8,6 @@ Video: https://www.youtube.com/watch?v=2SkwBnChnhA
 
 I am a data engineering professional and have helped companies like AWS manage streaming data at scale and support analytics over it. My solution helped organizations convert batch processing pipelines to real-time pipelines and hence reduce data freshness from 75+ hours to less than 30 minutes.
 
-## Key takeaways
-
-- Akshay: The topic for today's talk is best practices for a streaming data pipeline using an AWS. He says the challenge was most in terms of a pattern in which we used to get a data. How we have managed our infrastructure to meet those kind of requirements.
-
-- The validation technique which we have used to say that whatever data we are passing to our consumer, that data is getting passed in a reliable manner. If you want to talk more about the streaming solutions or the things around it, feel free to reach out to me on LinkedIn or some social media platform.
-
 ## How to cite this talk
 
 Akshay Jain, "Best practices to manage AWS streaming data pipeline at scale", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Akshay_Jain_aws_streaming_pipeline

@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=-oGG-pYPWOg
 
 In this talk I'll talk about the influence of Product Management in SRE and the future of SRE. We've come a long way from Ops to DevOps to SRE, what will the next step in this path?
 
-## Key takeaways
-
-- Jayaganesh Kalyanasundaram is a software engineer at Google. In this talk he'll be speaking about product management in SRE. Will be going over the generic SRE principles. How we benefited as a team in each of these aspects by having a dedicated product manager.
-
-- Service level objectives are not confined for microservices. We want to be able to have a larger picture in mind. In our CI CD platform, we have a simple action of doing a rollback. We were also able to measure the product quality with this framework.
-
-- An error budget policy which enforces us to work on the product more. This is yet another aspect where we benefited a lot from the product manager because they were able to help us navigate these discussions with the stakeholders. The feature work or the more shiny work to focus on the reliability of the product are difficult discussions.
-
-- Next, let's look at the shared responsibility model. SRE ideally needs to be involved from business to development to also operations. You want to ensure that the product is built to scale at the initial time. This requires a big leadership buy in.
-
-- A lot of these SRE practices can be put into four major themes. Monitoring, capacity planning, incident management and blamelessness. Automating these centrally helps us reduce the cost overall.
-
 ## How to cite this talk
 
 Jayaganesh Kalyanasundaram, "Product Management in SRE", Conf42 Site Reliability Engineering 2023, May 4 2023. https://www.conf42.com/Site_Reliability_Engineering_2023_Jayaganesh_Kalyanasundaram_product_management

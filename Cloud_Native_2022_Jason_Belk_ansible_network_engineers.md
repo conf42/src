@@ -10,16 +10,6 @@ When getting started with network automation, Ansible is a super useful tool to 
 
 Ansible was originally designed for compute and cloud engineers, so this session is focused on how to learn it from a network engineer’s perspective, assuming no previous knowledge
 
-## Key takeaways
-
-- Ansible is a free and open source command line tool that does runbook style automation. It works for all different types of infrastructure resources, not just for network devices. The power of Ansible is that the playbooks are easy to read, easy to share with others.
-
-- Ansible works with templates and variables. This is really where the huge productivity increases, just skyrocket for network engineers. Last major part of Ansible is facts. Ansible facts parse through the run config, parse through other operational data from the different devices that you're working with.
-
-- Ansible Playbook iOS XC configure interface using the cLI config yAML. Using the YAML format and it has just one device, sandbox iosxe recommended one, cisco. com. Now we're going to execute the ansible playbook that is going to configure those loopback interfaces.
-
-- All this code is going to be freely available on GitHub. And Cisco's learning certifications also has a lot of neat resources for you to help your network automation journey. Well, thanks a lot and I hope you really enjoyed this session.
-
 ## How to cite this talk
 
 Jason Belk, "Introduction to Ansible for Network Engineers", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Jason_Belk_ansible_network_engineers

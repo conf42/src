@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=Q1NF_vC2m1w
 
 After a decade of writing code, I moved to the security team. At the job, I discovered the most useful AppSec theory ever - the CIA triad. The triad - Confidentiality, Integrity and Availability - is a powerful tool that can transform the way we approach security.
 
-## Key takeaways
-
-- Victoria Dalach has been working tech for over a decade. Two years ago, she transitioned to the security team in her company. She shares a piece of security theory that will completely transform the way you approach security.
-
-- Security is a huge topic. There is application security, cloud security, infrastructure security. The lingo security people use is difficult to understand. But there are many layers where security is just overwhelming. But I bring you hope, because I have something very exciting to share.
-
-- The CIA triad let us put the whole ocean into three buckets. Confidentiality, integrity and availability. How can the CIA of your project be broken? It's so powerful because it works for everything.
-
-- Shift security left is this new way of thinking about security. It means shifting security, thinking aboutSecurity, approaching security to the design phase. Security cannot be just an ad hoc action. It needs to be part of your process. I hope the CIA triad will help you create more secure software.
-
 ## How to cite this talk
 
 Wiktoria Dalach, "Great Security Is One Question Away", Conf42 Python 2023, March 9 2023. https://www.conf42.com/Python_2023_Wiktoria_Dalach_great_security_one_question_away

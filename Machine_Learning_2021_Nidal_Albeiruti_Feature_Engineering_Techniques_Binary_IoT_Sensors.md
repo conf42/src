@@ -10,26 +10,6 @@ Binary and simple sensors are widely used in IoT and IIoT worlds. These sensors 
 
 This session will focus on data preparation and feature engineering techniques to extract additional features from binary sensors specifically.
 
-## Key takeaways
-
-- Our topic is about one of the important concepts in machine learning, which is feature engineering. With a special focus on how to extract more from a specific type of sensors, which are binary sensors. Finally, we will introduce Amazon Sagemaker data wrangler as an efficient tool to make feature engineering tasks easier.
-
--  AWS IoT solutions build on data received from the deployed sensors. The received data will then be analyzed to act on the different outcomes found in this data. Qualified devices get listed in the AWS partner device catalog. This helps you discover qualified hardware that worlds with AWS IoT services.
-
-- Binary sensors report the state of the monitored entities back to the IoT solutions. They can be only one of two mutually exclusive values, hence the name binary. Here are the examples of binary sensors that are widely used in IoT environments.
-
--  feature engineering is part of the process to get data ready for machine learning modeling. Once data is collected, it needs to be transformed into a usable format. What makes a good feature? A good feature must be informative, describes something that makes sense to a human. Better features usually means simpler models.
-
--  feature engineering is the process of representing a problem domain to make it amenable for learning techniques. It involves the initial discovery of features and their stepwise improvement. There are well defined procedures in future engineering. What are these suggested feature engineering techniques?
-
-- Feature feature feature engineering techniques binary IoT sensors now into the related features engineering techniques that we use with sensors. Technique binary sensors can detect the presence or absence of a particular target in their sensing regions. They can be used to partition a monitored area and provide localization functionality.
-
-- When detecting activity using passive infrared sensors, PIR sensors here are some examples of the features that can be extracted. For example, these activity level within a region can be one of the extracted features. No sensors events can also be considered a features, which helps behavioral modeling.
-
-- Amazon Sagemaker data Wrangler is the fastest and easiest way to prepare data for machine learning. Sagemaker Data Wrangler gives you the ability to use a visual interface to access data, perform EDA exploratory data analysis and feature engineering. These steps can be iterated on in whole or in part to improve the performance and quality of your machine learning models.
-
-- Binary sensors are not about zeros or ones, only much more can be extrapolated and extracted to help your machine learning models. Use these additional features to enhance your models and get more accurate results depending on the selected ML algorithm.
-
 ## How to cite this talk
 
 Nidal Albeiruti, "Feature Engineering Techniques for Binary IoT Sensors", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Nidal_Albeiruti_Feature_Engineering_Techniques_Binary_IoT_Sensors

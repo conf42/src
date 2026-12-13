@@ -10,18 +10,6 @@ In the ideal development practice, we secure, shape, and observe traffic between
 
 In this session, you dive into why and how a service mesh can alleviate the management complexity of shaping, securing, and observing traffic across multiple platforms and environments. First, I'll provide a short introduction to the session's setup, which uses HashiCorp Consul and Envoy proxy on Kubernetes. Then, you will learn how to implement and debug traffic shaping and certificate management in the mesh. Finally, you will configure tracing and metrics collection for your service mesh application and examine the telemetry in Prometheus and Jaeger. We'll compare the experience of using a service mesh to various programming language implementations and discuss how to extend the mesh across different workloads.
 
-## Key takeaways
-
-- Service meshes rely on something called proxies. It's not just about securing and encrypting the communications between services. There are a lot of pieces to how applications connect to each other. This is a rapid introduction into all of the different ways a service mesh affects your application.
-
-- Service mesh is mapping that interface to the proxy configuration. Security requires a couple different abstractions when it comes to loading a certificate or doing API authorization. In spring, it's really easy to build yourself a global security method.
-
-- The circuit breaker sets the maximum pending and current connections for the upstream services. Outlier detection does the circuit breaking and ejects the service instance once certain number of failures reach a threshold. There are some nuances to this so you can implement this again as an abstraction in service mesh.
-
-- There's two sources of telemetry, and that's for metrics and for traces. You must have both application and service mesh. Not all the information in the service mesh metrics and traces will help unless you have the application side set up to do that.
-
-- Service discovery, balance, cloud balancing, security, traffic management, and telemetry. You can do this within an application, but you can also abstract some of these functionalities away into a service mesh. If you have any questions about what the appropriate configurations are, you're more than welcome to reach out to me.
-
 ## How to cite this talk
 
 Rosemary Wang, "A Developer’s Introduction to Service Mesh", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Rosemary_Wang_introduction_service_mesh

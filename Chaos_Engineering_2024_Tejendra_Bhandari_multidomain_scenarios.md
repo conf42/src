@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=Re9sA6aW5iE
 
 Multi-domain impacts of chaos theory and its implementation are currently the real challenge among SREs. We tend to apply the same theory in different contexts but fail to understand the business gains. I will emphasize benchmarking chaos tools and gauging the business importance of chaos cases.
 
-## Key takeaways
-
-- Tejendra Bhandari will present the business impacts of multidomain use chaos engineering use cases. This is his second presentation for Con 42. Many organizations are finding it difficult to gauge the impacts of chaos engineering experiments.
-
-- Today I'm going to present an introduction about chaos engineering and myself. Then we'll focus upon the session details and then last question and answers. You can post the questions and answers on the Slack channel and I'll be happy to take up them.
-
-- The use cases could be from open source use cases, from your learning use cases. There would be multiple ways you can try these experiments and create a value using these experiments. Which open source or which license cases tool would be helpful for me or for my organization? It solely solely depend upon your experiments.
-
-- A prediction of these experiments and outcomes will help you to reduce the outages and issues which you are facing in your landscapes of chaos engineering. Revenue realization is the most important part. converting your use cases into revenues. Easy use for any user across organization which can take your chaos engineering experiments without any pain.
-
 ## How to cite this talk
 
 Tejendra Bhandari, "Chaos multi-domain scenarios and its business impacts", Conf42 Chaos Engineering 2024, February 15 2024. https://www.conf42.com/Chaos_Engineering_2024_Tejendra_Bhandari_multidomain_scenarios

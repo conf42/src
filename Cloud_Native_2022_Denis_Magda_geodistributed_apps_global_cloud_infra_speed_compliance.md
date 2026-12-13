@@ -14,28 +14,6 @@ Come and learn how to design geo-distributed applications that achieve low laten
 *   Serving user requests with microservices closest to the user location.
 *   Using a combination of synch and async communication channels to replicate data and exchange events between cloud regions of different proximity.
 
-## Key takeaways
-
-- In this session, we are going to talk about high level architectural design patterns. This session is not tailored to any specific programming language. You will decide how to take these design patterns and considerations and implement with your favorite language.
-
-- We are going to talk about different resources, about regions and zones. After that, we will do an introduction to geodistributed applications. The latency will depend on how far each regions are located from each other. The components of those applications will span across the globe.
-
-- Every region consists of zones and zone is a separate physical location within a regions. The latency between the zones is extremely low. All the resources within the zones are interconnected through a high performance network. With this architecture you can tolerate cloud failures.
-
-- A geodistributed application is the application that spans across multiple geographic applications. For what reasons? For high availability, compliance and performance needs. Multi region deployments come into play from the resilience system point.
-
-- Most of you have heard about Slack or use this messenger daily. Slack is A-J-O distributed application. Like our application, our messenger will be comprised of four microservices. Data layer that needs to deploy and span across multiple regions.
-
-- Yugabyte DB is a distributed postgres compliance SQL database. Under the pluggable query layer, we have the storage layer. Your data will be sharded and partitioned automatically for you across your zones and regions. Messages will be transactional regardless of how far the nodes of your database are located.
-
-- The messaging and profile microservices are mission critical for the success of our application. They have to remain highly available events if regions go down. We are going to deploy a single cluster of yugabyte that spans multiple continents.
-
-- There are two primary deployment modes. You have a multizone deployment for your data layer, or you have multiregion. The other deployment mode is the primary cluster with read replicas in distant location. Keep this in your toolbox as well.
-
-- How exactly do you deploy your microservice instances? It's up to you. You can use app engine of Google Cloud platform or a similar service in AWS or Microsoft Azure. Or you can deploy everything in Kubernetes. Use a communication pattern that works best for your deployment.
-
-- Geodistributed applications are becoming a new norma, new normal when we are building cloud native applications. My suggestion would be to have a look and benefit from the global cloud load balancers. Also, if you are curious about the data layer component, about the yugabyte, how it works.
-
 ## How to cite this talk
 
 Denis Magda, "How Geo-Distributed Apps Use Global Cloud Infra for Speed and Compliance", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Denis_Magda_geodistributed_apps_global_cloud_infra_speed_compliance

@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=6WguTfdHV3A
 
 In an era where firmware security and distribution is of utmost importance, this talk sheds light on the a potential of blockchain technology in safeguarding firmware or software updates, ensuring trust, integrity, and the highest level of protection.
 
-## Key takeaways
-
-- There will be a lot more rise in security attacks cybersecurity attacks into these devices. Currently there are 15 billion IoT devices connected IoT devices as per 2023 report. We will see how you can use blockchain into your OTF firmware distribution infrastructure to make it more secure.
-
-- You can either go with public blockchains or private blockchains. You can use Hyperledger or polka dot substrate to create your own private network. Depending on your use case and your needs, you have to choose your consensus mechanism. Let's see how strong it is when somebody tries to attack into the infrastructure.
-
-- The project my team is working on for a hackathon for the similar use case of securing OTA updates using blockchain. First the binary file will be uploaded to decentralized storage which is ipfs. Watch just to see the transaction happening inside the chain.
-
 ## How to cite this talk
 
 Swapnil Shinde, "Leveraging Blockchain for Secure and Immutable Firmware Updates", Conf42 Internet of Things (IoT) 2023, December 14 2023. https://www.conf42.com/Internet_of_Things_IoT_2023_Swapnil_Shinde_blockchain_immutable_firmware

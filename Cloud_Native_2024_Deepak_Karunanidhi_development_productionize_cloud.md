@@ -8,26 +8,6 @@ Video: https://www.youtube.com/watch?v=YE1YzpKZXE8
 
 Discover the secrets of creating and deploying AI/ML algorithms in the cloud! Join me in examining the complexities of producing cutting-edge models, leveraging my 15 years of experience. Let's look at the future of AI in the cloud, optimizing development workflows for maximum efficiency and impact.
 
-## Key takeaways
-
-- Deepak is an associate director for data science and machine learning at Novartis. Today he will talk about development of an machine learning model and productionizing the ML algorithm in cloud environment.
-
-- Before starting any machine learning algorithm development, we define the problem statement. What we are going to solve here is natural language processing tasks. When we take a model training process, we divide the data set into training, testing and validation. Then how do we deploy and operationalize or industrialize the model in cloud environment?
-
-- When it comes to natural language processing, machine has to understand the language. Similar way we are building a machine learning or AI platform or AI machine to perform a specific job. Now what is the response I have to make which would be in human readable format?
-
-- Hugging face is a framework or library to solve most of the NLP problems. It has around 4000 models or which can be deployed in cloud. Ideally we use a transformer based architecture models to develop our models. How do we fine tune the model?
-
-- ML Flow is a platform or is an API library which can be injected into your model development process to perform all the model tracking and model experiments. This really helps in performing in multiple iteration of experiments and to get the tracking of the models.
-
--  ML flow tracking is ideally used to track all the experiment results. Everything get stored in a database, ideally in cloud environment. ML flow comes with a default UI where all the model experiment can be visualized.
-
-- Our idea is to define a framework, do a model training and productionize the model, or deploy the model in cloud. Once the training has been performed with the train data, we can use evaluation or validation data set to evaluate the model.
-
-- How do we take the model to production? That is another interesting problem which can be solved by using Pytorch serving. This has an architecture where you can have multiple model can be served in a single python serving instance. For more questions please feel free to reach out to me after the event.
-
-- Once a model has been built, all the models will get stored under model store. From there via inference API we can pick the model. This is a holistic step involved in creating the model or developing the machine learning algorithm or deploying the model in cloud environment.
-
 ## How to cite this talk
 
 Deepak Karunanidhi, "Develop and Productionize the AI and ML algorithm in Cloud Environment", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Deepak_Karunanidhi_development_productionize_cloud

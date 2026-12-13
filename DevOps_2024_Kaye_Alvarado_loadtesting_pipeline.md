@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=Hm1Ygav56zw
 
 Load test as code is a type of performance test checking the upper limits of your system by subjecting it to extreme load conditions. Using automated pipelines, a load test can be further improved to simulate real-world scenarios, as traffic can be forced upon multiple servers (with different IPs)
 
-## Key takeaways
-
-- Using load testing tools, we can build load test codes and simulate multiple user requests sent based on a specific load and timeline. In choosing a tool, we consider the following in making a decision on the tool that we will use.
-
-- Gatling is commonly coded in Scala, but it's now available with Java. Simulations contain your load tests. The load test will produce an HTML report that shows various metrics. With these data, you can easily confirm whether something needs to be tweaked in your infrastructure.
-
-- Gatling can be used to simulate load testing from a lot more clients. The GitHub actions code of running Gatling is pretty straightforward. A solution doesn't have to be complicated. If you know different tools used in DevOps, maybe combining them can be all ready.
-
 ## How to cite this talk
 
 Kaye Alvarado, "Load Testing from Multiple Clients with a Pipeline", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Kaye_Alvarado_loadtesting_pipeline

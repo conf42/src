@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=cjkQeoQKxsM
 
 [Zenroom](https://zenroom.org), is a cryptographic virtual machine programmable in an English-like DSL. Zenroom performs a range of cryptographic flows (different signatures, zero knowledge proof, quantum proof crypto) and can produce a raw transaction for Ethereum and Bitcoin.
 
-## Key takeaways
-
-- Xandrum can do a lot of blockchain interoperability for Ethereum, bitcoin and more. Zenroom can also do advanced cryptography such as xeonology proof. It can be programmed in can English like domain specific language inspired by BDD. Features that you can use to create microservices using the Xenrome ecosystem.
-
-- Zentsworm is a project within the EPSI project. EPSI stands for european blockchain service infrastructure. We have developed a swarm of blockchain oracles technology. For example for blockchain interoperability or feeding the blockchain with data from the Internet.
-
-- Zantmo storage is a distributed key value storage for caching and sharding. All the code you've seen is open source. The last thing I want to show you is our w three CD method.
-
 ## How to cite this talk
 
 Andrea D'Intino, "Zenroom: cryptographic VM for blockchain interop", Conf42 Web 3.0 2022, December 15 2022. https://www.conf42.com/Web_30_2022_Andrea_DIntino_zenroom_cryptographic_vm_blockchain_interop

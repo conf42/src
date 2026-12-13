@@ -9,18 +9,6 @@ Video: https://www.youtube.com/watch?v=OdioqPcklag
 Unlock the full potential of Apache Airflow with 4 game-changing tricks. From CSV-based DAGs to event-driven workflows, Aliaksandr reveals the keys to supercharge your data engineering experience.
 Don't miss out!
 
-## Key takeaways
-
-- For tips that help you leverage your airflow pipelines. Today I'm going to tell you for real world cases is how I curatively solved for nonstandard data engineering tasks with airflow.
-
-- You don't need to create separate pipelines for all of them. We can auto generate the pipelines for them using some configuration. Having a single deck allow you to have more control over a single pipeline. Cons it may require some additional understanding of airflow.
-
-- In my case my client wanted to add configuration add pipelines on his own. I grab data via Google Sheet API and create pipelines based on this data. There are only two cons. It's probably a lot of validation work for this option. Overall, good option may save you a lots of time.
-
-- How to generate decks based on your airflow entities. All the configuration is already in the MySQL in your metadata DB. Pros no need to handle external API calls. Cons Configuration can be lost.
-
-- Do not rely on schedule. Create airflow entities. In case you need your results of your pipelines as soon as some event was triggered, you can make your airflow pipelines event driven. If you have any questions, add me to the social network.
-
 ## How to cite this talk
 
 Aliaksandr Sheliutsin, "4 Tricks That Help You Leverage Your Airflow Pipelines", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Aliaksandr_Sheliutsin_leverage_airflow_pipelines

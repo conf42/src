@@ -12,16 +12,6 @@ With most tools for Infrastructure as Code, we describe our infrastructure in a 
 
 This talk gives an overview of this alternative approach to IaC and answers some of the most burning questions: Can we finally get rid of tons and tons of YAML and JSON files? What are the pros and cons of coding instead of configuring? What tools can we use, what are their differences? And most importantly, do they help us to build infrastructure like a boss without 30 years of experience?
 
-## Key takeaways
-
-- Robert is a solutions architect from AWS. He talks about how coding infrastructure helped him to deal with his yaml phobia. Declaring infrastructure and its configuration declaratively with things like cloudformation or terraform.
-
-- Cloud development kit is an open source multilanguage software development framework. It lets you model your infrastructure with general purpose programming languages. Because you're now using code, it's easier for you to manage infrastructure and code together.
-
-- For the next part we are actually creating the auto scaling group. That is the group of instances that can even scale, hence the name and represent my web servers. This is based on types and enums or however you want to call them. Basically it's very familiar for a software developer to set this up.
-
-- CDK is an open source framework that can also deal with AWS. You can really tell a story by code if you write good code. In total, we created less than 30 lines of code, which is awesome. It's down to these built in, same defaults and best practices.
-
 ## How to cite this talk
 
 Robert Hoffmann, "Stop configuring infrastructure, start coding it!", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Robert_Hoffmann_configuring_infrastructure_coding

@@ -16,16 +16,6 @@ That’s the bit we’ll focus on in this talk: how do you
 (b) Help your API consumers to build integrations that are resilient to these kinds of changes
 (c) Release potentially breaking changes as safely as possible
 
-## Key takeaways
-
-- Lisa Karlin Curtis is a software engineer at Gocardless. She talks about how we can help stop breaking other people's things. She explains how easy it is to accidentally break someone else's thing.
-
-- A breaking change is something where I, as the API developer, do a thing and someone's integration breaks. This happens because an assumption that's been made by that integrator is no longer correct. It may indeed be their fault, but it's often your problem.
-
-- As an integrator you want the engineers who run the services you use to be constantly improving it. But in a way you also want them to not touch it at all so that you can be sure its behavior won't change. If we want to stop breaking other people's things, we need to help our integrators stop making bad assumptions.
-
-- A change isn't just either breaking or not, almost anything can be breaking. Try to empathize with your integrators about what assumptions these might have made. You want to be able to scale your release approach depending on how many integrators have made the bad assumption.
-
 ## How to cite this talk
 
 Lisa Karlin Curtis, "How to avoid breaking other people's things", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Lisa_Karlin_Curtis_breaking_things

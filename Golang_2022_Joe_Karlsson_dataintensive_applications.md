@@ -13,26 +13,6 @@ Let's face it, learning how to build scalable applications can be hard. Join Joe
 
 You will leave this talk a clear understanding of what makes an application “data-intensive” and see that by leveraging modern data infrastructure, you can scale seamlessly as user numbers grow.
 
-## Key takeaways
-
-- Building data intensive applications is a little bit like SpongeBob squarepants. Knowing how to do this is critical for building applications that can scale in the future. Andela has matched thousands of technologists across the globe to their next career adventure. Now the future of work is yours to create.
-
-- Joe Carlson: Today we're going to be introducing concepts about data intensive applications. We'll be going into the fundamentals of how to design and build a scalable data intensive application. Three key tenants are reliability, scalability and maintainability.
-
-- We live in a world of dataintensive applications. Data intensive applications is where data is the main constraint or bottleneck. One of the things that we're going to be struggling with the most is designing applications to scale up with their data intensity, not with the compute cycles.
-
-- Single stored is the single database for data intensive applications. We scale better, we're faster, we have lowest latencies, and we handle the most data models and most parallelism than any other database. Single stored makes it easier to build these applications.
-
-- What does an architecture for a data intensive application look like? They tend to be pretty complicated. Single store does make that a lot easier. Lets of users are coming and using us to replace lots of different aspects of their data intensive applications. It can handle that scale and simplify their architectures.
-
-- The three big ideas are reliability, scalability and maintainability. These are the three things that make up a scalable, data intensive application. Let's dig into all three of them and kind of explore each one with some real world examples.
-
-- Golang: The majority of our software cost is actually not from the development of the initial product. It's the ongoing maintenance. He says it's important for us to build systems that are maintainable long term. Golang: Make sure your systems are built to evolve and change.
-
-- Next step I would recommend you checking out designing data intensive applications by Martin Kletman I also recommend setting up your own project. The best way to learn something is to build it yourself.
-
-- Joe Karlsson is a software engineer and he works at single store. If you want to follow me, check me out at Joe Karlsson one on Twitter. All right, I'm ahead out. Talk to you later.
-
 ## How to cite this talk
 
 Joe Karlsson, "A Gentle Introduction to Building Data-Intensive Applications in Go", Conf42 Golang 2022, March 31 2022. https://www.conf42.com/Golang_2022_Joe_Karlsson_dataintensive_applications

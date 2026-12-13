@@ -8,30 +8,6 @@ Video: https://www.youtube.com/watch?v=u2qRKFbSKYE
 
 What do successful AI teams have in common? They possess technical skills and critical soft skills. Those talents fuel the delivery of successful AI products, including innovative solutions that address real-world challenges and have a positive impact on the world. Attend this talk to learn more!
 
-## Key takeaways
-
-- Artificial intelligence has emerged as a transformative force, advancing innovation and revolutionizing how we live, work, and interact. This talk is about the skills that fuel the delivery of successful AI solutions. Most slides I'll be either summarizing or elaborating on the on screen content.
-
-- Of the 111 skills, one is paramount and one is common amongst successful AI teams. The category is soft skills. What exactly within soft skills do successfulAI teams have in common? Well, it's the team. This talk will dive into team development.
-
-- Scott Rafis: Dr. Bruce Wayne Tuckman published his model of team development in 1965. This talk is based on 117 sources, most of which were published in the last ten years. To introduce and navigate models like those one on team development, interesting visuals and practical examples can be extremely helpful.
-
-- Across the five phases of teams development, development forming, storming, norming, performing and adjourning, there's a graph. What it depicts is the general level of performance or productivity. I wanted a visual also to represent a team because this is about people.
-
-- During forming, people are displaying eagerness and socializing. The leader can facilitate those behaviors and provide as much information as possible. Icebreakers aren't just for people who have never worked together before. Quick response times are particularly helpful.
-
-- Next up is storming and what happens during storming. Storming can be a business day or less, or it can be the entire length of the project. Here are the strategies to help those team grow in advance. Request and encouraging feedback.
-
-- Building trust by honoring commitments. The most powerful thing you can do to build an advanced trust is to honor commitments. That doesn't mean you can't ever change your mind or cancel a meeting. But honoring your commitments goes a real long way to building trust.
-
-- Next up is the norming phase. It is the second highest level from a performance or productivity standpoint. Here purpose and goals are more well understood, which can translate to higher levels of confidence and commitment. Here's what you can do to help the team grow in advance.
-
-- From norming to performing rather. This is those highest level of productivity and performance. According to the literature, this is correlated with happiness and success. Celebrating successes has different meanings of different organizations.
-
-- When teams disband, there can be sadness. But there's things that you can do about this for everyone's benefit, for the individual, the team and the company's benefit. Here, I'll talk about strategies to help the team grow.
-
-- Scottgraphis. com has created a simple Google feedback form with your name, your email and what did you think? Successful AI teams have in common the five phases of team development. I look forward to hearing your feedback and talking with you further at the conference.
-
 ## How to cite this talk
 
 Scott M. Graffius, "What Successful AI Teams Have in Common", Conf42 Quantum Computing 2023, June 29 2023. https://www.conf42.com/Quantum_Computing_2023_Scott_M_Graffius_successful_ai_teams

@@ -8,26 +8,6 @@ Video: https://www.youtube.com/watch?v=IUcc9zAekLs
 
 Explore critical aspects of data governance, compliance, and development in the evolving data landscape. Learn how robust data governance addresses challenges and ensures compliance with global regulations. Join us for a concise and insightful session.
 
-## Key takeaways
-
-- Antonio and Francesco are data architects at Agilelab, an italian consulting firm specializing in large scale data management. Today we will talk about data privacy and GDPR, why this european regulation is so important and we should design systems to be compliant with it.
-
-- Data is the fuel for innovation. Machine learning, artificial intelligence and analytics simply can't be possible without data. Data breaches are very similar to oil spills. Like environmental damage, data breaches can severely impact brand trust and loyalty.
-
-- From 2004 to 2020, 117 billion records were compromised. The web sector was the hardest hit, accounting for nearly 10 billion records lost. This growing trend underscores the critical need for robust data security measures. European Union came up with the General Data protection Regulation.
-
-- Data minimization principle is foundational to responsible data handling and privacy protection. Organizations should only collect and process the personal data that is absolutely necessary. By adhering to this principle, we not only streamline our data management practices, but also enhance security and compliance.
-
-- Data anonymization is one of the techniques that organizations can use in order to adapt restrict data privacy regulation. For each strategy we evaluated three main secrecy, privacy and utility. And for each capital strategy factor we assigned a rating ranging from poor to best.
-
-- Homomorphic encryption allows the ability to compute on data while the data is encrypted. Synthetic data generation is a critical and very complicated for two main reasons, quality and secrecy. Using real data increase stakeholder confidence in the testing process and the reliability of the development lifecycle.
-
-- Anonymized data with encryption reduce the risk of exposing personal information. Using anonymized data helps organization to comply with GDPR, CPI and so on. Working with encrypted data, especially in the case of AE's algorithm, can complicate development phase and also testing activities.
-
-- We leverage the medallion architecture for our storage layer. Data at each stage get richer by increasing the intrinsic value. The encryption process becomes a mandatory step in the data lifecycle. This is going to simplify the data movement and the orchestration process between environments.
-
--  crypto shredding is the practice of deleting data by deleting or overdriving bankruptcry. This is going to require that the data have been encrypted from deleting. This approach is very useful when you have multiple copy of data. Thank you everybody and let's get in touch from any question and answer.
-
 ## How to cite this talk
 
 Antonio Murgia and Francesco Valentini, "GDPR and Beyond: Demystifying Data Governance Challenges", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Antonio_Murgia_Francesco_Valentini_gdpr_beyond_data

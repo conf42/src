@@ -8,12 +8,6 @@ Video: https://www.youtube.com/watch?v=XFFvwcKvByo
 
 Building software is a complex process in which compilation is one of many steps that can occur. In this presentation, you’ll learn how Bazel can help orchestrate your build process beyond "go build" to provide a consistent experience that is both Fast and Correct.
 
-## Key takeaways
-
-- Yershi Khabarov: Today we will be talking about build process and dependencies. Then we will talk about Bazel open source build and test tool. Let's talk about what Bazel can do in parallel.
-
-- With Bazel, we'll have just one invocation Bazel run followed by the label. Label is a unique name for a build target. Let's look at another demo. I'm going to build all the binaries, container images and kubernetes manifests with one command and deploy them into Kubernetes cluster.
-
 ## How to cite this talk
 
 Eugene Khabarov, "When "go build" is not enough: Introduction to Bazel", Conf42 Golang 2024, April 25 2024. https://www.conf42.com/Golang_2024_Eugene_Khabarov_build_enough_bazel

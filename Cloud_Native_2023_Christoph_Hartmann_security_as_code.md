@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=KkbWQKzc2Xw
 
 The talk will discuss the implementation of Security as Code in a large-scale DevOps environment, covering benefits of automating security testing and its challenges for larger teams.
 
-## Key takeaways
-
-- Security as code is the practice of integrating security controls and tools into the software development process. In the last year, we had over 25,000 vulnerabilities that are known there. This combined with a lot of ransomware stuff, is something that should concern us. Code can help us with security as code going forward.
-
-- The development team mostly spends time with the source code, local development and git, while the security team focus on the production environment. The testing tools that work for cloud don't help developers and that's why the feedback process is really slow. To implement security as code properly you need something that helps you smoothen the process.
-
-- Security starts with local development, is applied in source code, CI CD. The next part that we are looking at is package vulnerabilities from container perspective, but also from runtime perspective. We need to really focusing on securing every layer and every phase.
-
--  GraphQl can query the whole infrastructure, ranging from Windows, Linux, AWS, Kubernetes, and even terraform. CN spec is essentially securing everything from development to production. Open source policies and query packs available that really like you can apply it.
-
 ## How to cite this talk
 
 Christoph Hartmann, "How to implement Security as Code?", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Christoph_Hartmann_security_as_code

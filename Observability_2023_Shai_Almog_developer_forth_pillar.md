@@ -9,14 +9,6 @@ Video: https://www.youtube.com/watch?v=GMMlSgerzwA
 In the old days, production was the machine we could kick. We could all check what was going on, debug, fix and observe. This was problematic and DevOps, SRE, etc. took the front stage. That's good.
 But it also has negative implications and Developer Observability is here to fix that.
 
-## Key takeaways
-
-- Shirel Moog: Today we'll talk about developer observability. I've worked in this industry for decades, in many companies and as a consultant. I have another book about Java coming out. In a couple of months it will cover Java eight to 21.
-
-- Most of us know the three pillars of observability. They are logs, which are mostly written by the developer but ingested and managed by Ops traces. But they all have a few drawbacks. Logging seriously impacts application performance. Another limitation is the heavy focus of these tools on DevOps.
-
-- As developers we don't access production. The developer observability backend is accessible to the developers like any other observability server. The most important feature for security is block lists. With these tools we can block a developer from logging or adding metrics to sensitive files.
-
 ## How to cite this talk
 
 Shai Almog, "Developer Observability - the Forth Pillar", Conf42 Observability 2023, June 8 2023. https://www.conf42.com/Observability_2023_Shai_Almog_developer_forth_pillar

@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=mV8LIhCz9D4
 
 This talk is about how we built a real-world data pipeline in Go to migrate Gigabytes of data from MongoDB to PostgreSQL in a streaming fashion. You'll learn how to use Go's concurrency features to build and scale such a system. If you want to see Go's concurrency in action, attend this talk.
 
-## Key takeaways
-
-- Today I am going to talk about go concurrency powering a gigabyte scale real world data pipeline. I'm a founder at one two n where we help companies with backend and reliability engineering. I also write stories on pragmatic software engineering based on our work that we do on Twitter and LinkedIn.
-
-- We wanted to move data from Mongo to postgres. How do we map MongoDB documents, tables and rows? There are two types of transfer. One is a bulk one time transfer and the other is streaming data transfer.
-
-- Our idea is to migrate data from MongoDB on one side to postgres on the other. How can we improve the performance of the system? Can we add more worker pools? Where can we use some concurrency?
-
-- So essentially what we are doing is we are segregating per database. If we have n databases, we are typically going to have twice the number of Go routines. What if we create go routines per database collection combination? That will be a truly concurrent and massively parallelized solution.
-
-- So always like consider Amdahl's law, and also consider its sort of variant and even more broader law, which is universal scalability law. Keep things simple may be more valuable for the maintenance and runtime of the program. And then premature optimization. So finally we ended up with a performant concurrent implementation.
-
 ## How to cite this talk
 
 Chinmay Naik, "Go Concurrency powering a Gigabyte scale real-world data pipeline", Conf42 Golang 2024, April 25 2024. https://www.conf42.com/Golang_2024_Chinmay_Naik_concurrency_gigabyte_realworld

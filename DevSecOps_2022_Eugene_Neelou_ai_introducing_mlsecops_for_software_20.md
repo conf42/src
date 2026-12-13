@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=JHc2An3a0Ws
 
 AI algorithms are vulnerable by design and companies are catastrophically unprepared to defend their AI products from cyber threats. AI security expert reveals how to protect the AI development lifecycle and prevent the AI Apocalypse in the near future with many tech companies becoming AI companies.
 
-## Key takeaways
-
-- In the next five to ten years, most tech companies will become AI companies. Adversa was the first commercial company researching AI vulnerabilities. What are the security threats to large scale AI systems and how to implement security in AI pipelines.
-
-- The first stage is planning, and here you collect all types of requirements to understand what you are building. What is often overlooked during the planning stage is understanding of risks and security requirements. Not knowing your data and business requirements can get you into big trouble, especially in regulated industries.
-
-- Production level machine learning is a new area for many teams. One of the most unique problems to the security of AI is a non robust training of models. The most common problem in productizing and protecting AI systems is that they're barely tested.
-
-- Most common problems here are lack of monitoring in the first place. What you should start with is activity login with some usable and actionable dashboards. Finally, the most advanced step is automated detection and one possible automated response.
-
-- Every AI system is vulnerable by design and it expands the attack surface of software. Traditional security solutions cannot protect AI systems. You should think about securing the entire AI system, not just an AI algorithm. Start building this internal infrastructure and best practices sooner.
-
 ## How to cite this talk
 
 Eugene Neelou, "DevSecOps for AI: Introducing MLSecOps for Software 2.0", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Eugene_Neelou_ai_introducing_mlsecops_for_software_20

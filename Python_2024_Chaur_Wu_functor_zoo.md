@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=3rT-tkETzkM
 
 Leverage the abstractions and composability of functors. Do you want to use covariant or contravariant functors to lift regular Python functions and compose them without side effects? Interested in building highly extensible and composable data pipelines with pro-functors? This talk will show you how.
 
-## Key takeaways
-
-- In this talk, we will look at functions and how to use them in Python programs. This talk requires no prior knowledge of functions or category theory. The talk is for Python programmers and is designed for ease of understanding.
-
-- To visualize the code, we can draw types as dots and functions as arrows. A diagram like the one we are seeing here represents a category in category theory. Let's move on to see how functions are related to categories.
-
-- In python, we can combine categories and functions to create new functions. With the I O function, we are able to keep the kernel of our code free of side effects. This solution can turn a partial function into a total function while retaining composability.
-
-- Next, let's turn our attention to a kind of functions called functors in Python. In python code, a functor class takes only one type argument, whereas a profunctors class takes two type arguments. A perhaps very helpful way for visualizing how aprofunctors works is through a diagram.
-
-- In summary, we've introduced the concept of categories. Then we covered variant contravariant closed applicative functions as well as functors and profunctors. Hope you all enjoyed the talk.
-
 ## How to cite this talk
 
 Chaur Wu, "Functor Zoo", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Chaur_Wu_functor_zoo

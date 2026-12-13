@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=Fu6uaxwWVic
 
 Addressing isolation levels and partial failures in distributed systems with LLMs requires careful consideration of system architecture, fault tolerance mechanisms, and concurrency control strategies to ensure consistent and reliable operation despite the complexities of distributed environments.
 
-## Key takeaways
-
-- Most of my talk in this particular session will be covering the non functional aspects of distributed systems like consistency, isolation, concurrency, performance, availability and reliability. Why they're important and what problems are we trying to solve.
-
-- Database isolation defines the degree to which a transaction must be isolated from the data modifications made by any other transaction. How much degree of isolation is needed for either reading or writing is called this isolation level. The goal is to prevent reads and writes of temporary, aborted, or otherwise incorrect data written by concurrent transactions.
-
-- Read committed isolation level makes sure any transaction that reads data from row blocks any other writing transactions from accessing the same row. Repeatable read typically results in lower concurrency compared to read committed because it holds locks for the duration of the transaction. This prevents non repeatable reads, but it may still allow phantom reads.
-
-- Snapshot isolation provides the strongest consistency guarantees among all the three isolation levels. It ensures that transactions see a consistent snapshot of the database. Concurrency snapshot isolation typically allows for higher concurrency because it doesn't hold locks on read operations. But it requires additional storage space.
-
-- Partial failures are situations where only a subset of components or nodes within the system experience failures. This can result in inconsistencies, degraded performance, or temporary unavailability of services. Various replication strategies are employed in distributed systems to handle these partial failures.
-
 ## How to cite this talk
 
 Santosh Nikhil Kumar, "Isolation levels and partial failures in distributed systems with LLMs", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Santosh_Nikhil_Kumar_Isolation_levels_partial_failures

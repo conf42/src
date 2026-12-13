@@ -10,24 +10,6 @@ This talk will introduce the audience to an exciting framework that leverages Mi
 
 I’ll illustrate via some examples and implementation options and discuss Backend for Frontend(BFF), sync and async services, event bus, federated modules, and other opportunities for decoupling your front-end architecture.
 
-## Key takeaways
-
-- Jamaica real time feedback into the behavior of your distributed systems and observing changes options errors in real time. This talk will take you through a list of microfrontend strategies. How this new framework helped in building an application that can run on various distributed systems.
-
-- Red Hat had a certain use case where we had to migrate one of our legacy product. We came up with a new framework on top of microfrontend. This multiplying architecture helped in solving some of the problems. The upcoming slides will take you through the list of learnings.
-
-- Web technology is totally dominating the software development at this point. One can run the web components anywhere, wherever you have the browsers. These are the list of platforms that we were targeting for our use case.
-
-- A micro frontend is an architectural style where independently deliverable frontend applications are composed into a greater whole. The goal of microfrontends is to decouple your monolith application. Each microfrontend can be accessed or developed by a separate autonomous team.
-
-- Micro frontend is connected to its own BFF, and that BFF connects to the microservice. There is no direct communication from the micro frontend to the back end. All the communication happens between via the BFF.
-
-- There are two main strategies that exist. One is runtime integration. The other one is built time integration. Both have their own pros and cons. The downside of this application integration strategy is the setup time or setting up.
-
-- We wanted to abstract our web components and we wanted to present to the various platforms that we have. So that's when we introduced a new framework called the multiplying architecture. Channel, envelope, view and editor are the core components. abstraction is being considered as the utmost priority for our use case.
-
-- The main highlighted issue that we were facing across both the strategies are the duplication of libraries that we're loading. To overcome this issue, Federated modules came to our rescue. This gave us solution to share dependencies across the microfrontends. And this also allowed us to implement the runtime integration.
-
 ## How to cite this talk
 
 Saravana Balaji Srinivasan, "Platform freedom with Micro-frontends", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Saravana_Balaji_Srinivasan_platform_freedom_microfrontends

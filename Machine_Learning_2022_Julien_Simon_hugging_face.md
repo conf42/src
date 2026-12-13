@@ -12,22 +12,6 @@ This is the exact challenge that Hugging Face is tackling. Founded in 2016, this
 
 In this session, we'll introduce you to Transformer models and what business problems you can solve with them. Then, we'll show you how you can simplify and accelerate your machine learning projects end-to-end: experimenting, training, optimizing, and deploying. Along the way, we'll run some demos to keep things concrete and exciting!
 
-## Key takeaways
-
-- A few years ago, deep learning exploded onto the stage. You need a lot of data to train deep learning models. Over 80% of data science projects don't make it into production. Only a fraction of companies today say they get business value and adoption on deep learning.
-
--  neural networks are being replaced by a new type of neural architecture called transformers. Instead of building data sets, practitioners now rely more and more on technical transfer learning. Now tools have become friendlier. You don't need to be an expert to get good results.
-
-- Transformers is both a new model architecture, but it's also an open source libraries. They started for NLP, but now they're expanding into computer vision, speech and audio and reinforcement learning. Transfer learning is much, much faster than training from scratch.
-
-- The app uses off the shelf models, no training involved. It does voice queries on financial documents. Process the speech and find sentences based on the text. Imagine what you would have to do to build everything yourself.
-
-- The next planet that's aligning is machine learning hardware. We see companies like Habana, graphcore, intel, Qualcomm, AWS, and a few more building specialized chips for training or inference. And these last planet is basically putting everything together with developer tools.
-
-- Find a pretrained model that fits the task and the business problem we're trying to solve. Identify a business KPI that will show success. For many workloads, you need to pay attention to prediction latency. If you're new to transformers, join our community at Huggingface Co.
-
-- Okay, hope this was useful. Hope you has a good time too. And I hope to see you maybe on the road at some point. All right, have a great day.
-
 ## How to cite this talk
 
 Julien Simon, "Machine Learning 2.0 with Hugging Face", Conf42 Machine Learning 2022, May 19 2022. https://www.conf42.com/Machine_Learning_2022_Julien_Simon_hugging_face

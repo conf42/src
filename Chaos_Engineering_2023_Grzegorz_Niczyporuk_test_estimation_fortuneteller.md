@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=qwXpqlq40iE
 
 Test estimation is often perceived as some sort of fun fact. But it is a core activity for understanding QA. You don't know why and how to estimate, and even when you do, no one cares? Test estimation not only can be done, it has to be done if we would like to be professional in what we do.
 
-## Key takeaways
-
-- Gregoruk: I have over twelve years of experience in the test or the quality assurance area. I would like to talk to you about the test estimation. Second title to this presentation is how did I become a fortune teller?
-
-- In Poland, 56% of citizens of Poland actually uses fortune tellers. QA engineers are not giving the test estimation anymore. Why is it worth a while to even estimate the testing effort? There are four key things that make test estimation worth awhile.
-
-- When or asking when we should estimate the testing effort. You need to think about many, many factors here. Whether my testing environments are stable. How stable is our application? Maybe we recently had issues with the performance of the application. All these factors will influence the test estimation.
-
-- The biggest sin about the test estimation or about the activities which we actually perform as a QA is the fact that we are not talking about this or we not communicate this. The sooner person who is supervising our project knows about the issues, the better. While thinking about who is doing test estimation, you should also think about the company itself.
-
-- So I know that it will just take that much time. It's simple as that. And I will highly recommend this method because it will also build your own image as a person who knows what he's doing.
-
-- Test estimation is one of the key activities which will influence the entire process. As much as important as the test estimate, is to communicate the estimate. If you have any additional questions, feel free to ask them.
-
 ## How to cite this talk
 
 Grzegorz Niczyporuk, "Test estimation - how did I become a fortune-teller", Conf42 Chaos Engineering 2023, February 16 2023. https://www.conf42.com/Chaos_Engineering_2023_Grzegorz_Niczyporuk_test_estimation_fortuneteller

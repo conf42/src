@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=34LgjCjWoy4
 
 Inclusive design is crucial for accessible web applications. Accessibility (a11y) testing during development is necessary, but manual testing can be slow and ineffective. This presentation introduces Playwright.js, an open-source testing framework, to perform a11y testing in a CI/CD pipeline.
 
-## Key takeaways
-
-- Taslan Graham presents a talk on automated web accessibility testing. Accessibility refers to the design and development practices that make digital applications, website and software interfaces usable and navigable by individuals with diverse abilities and disabilities. We will also look at the web content accessibility guidelines WCAG.
-
-- A common accessibility issue is missing alternative text on images. Poor color contrast makes it difficult to read content on your website. Not having a mobile responsive design is also a form of accessibility issue.
-
-- Accessibility testing deals with testing the features of a web application in a way that ensures that all users, irrespective of most disabilities, will be able to interact with the software to its full potential. It is important to note that automated accessibility testing is not a replacement for manual test, but it should be used in conjunction with manual testing.
-
-- Axecore is an accessibility testing engine for web applications. Playwright is a framework for web test and automation. We can integrate playwright with Axecore to perform automated accessibility testing. And then we can introduce that accessibility testing as a part of our CI CD pipeline in GitHub.
-
-- We are going to implement the automated accessibility testing as a part of our test suite in the application. The tools we will be using are Axecore and playwright JS. Let's walk through the steps to get that set up.
-
-- Taslan Graham discusses automated web accessibility testing using playwright, JS and Axcore. This will result in the accessibility test being executed on our pr as a part of our CI CD process. After resolving all the accessibility issues, we could eventually configure our repository to require these tests to pass.
-
 ## How to cite this talk
 
 Taslan A. Graham, "Automated Web Accessibility testing with playwright.js and axe-core", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Taslan_A_Graham_web_accessibility_testing_playwrightjs_axecore

@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=9mkNEazCtfY
 
 Terraform has taken over the world in the space of infra as code. It has become a key part of building a reproducible infrastructure. This talk will show some features of terraform which you can use to implement functionality like feature flag in your terraform code.
 
-## Key takeaways
-
-- Today we will be discussing about feature flags in Terraform. Feature flags are a software engineering technique which allow you to enable or disable feature without additional code. Using feature flag in infrastructure as code it helps to improve scalability.
-
--  demo shows how to provision a load balancer and a database using configuration file. If I run terraform plan again you can see it added four resource to change. So that's all for the demo.
-
-- Feature flag is a very powerful technique which has been implemented in software engineering for a long time. I think it's time we start using it as part of our infrastructure as code. It helps in adding flexibility, scalability and maintainability to our infrastructure. I hope this talk was useful.
-
 ## How to cite this talk
 
 Prabesh Thapa, "Feature flags in terraform", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Prabesh_Thapa_feature_flags_terraform

@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=Dg8JuIzPUvI
 
 Revolutionize IoT: Preventive Maintenance & Anomaly Detection with Ruby! Witness language-driven magic as we showcase live demos of Ruby-powered IoT devices detecting anomalies and ensuring optimal performance. Join us to discover how Language and AI empower IoT with preventive maintenance.
 
-## Key takeaways
-
-- I am a principal engineer at simply smart Technologies, private limited. Simply smart is an end to end water management tool. We have taken a simple thing, simple as water and we have made it smart. The talk name is connecting with dots.
-
-- The first challenges that we faced dealing with all the maintenance related stuff. The second part is abnormal utilization or usage. Now you can see like if there is abnormal usage, then everybody will be as frightened and as surprised. And we actually want to save water.
-
-- Is it really possible to perform machine learning sort of application using Ruby? Rover is one of the most optimized one and predominantly written in Ruby itself. Now comes the part how to handle the huge data.
-
-- The solution is anomaly detection. IoT can be related to a maintenance related problem. Also related to abnormal utilizations and all those things. Using this simple solution, we can easily solve the proctimal maintenance related problems in a huge IoT systems. Now comes the part how to detect abnormal utilization.
-
-- I urge people to do look at these solutions. If you are a ruby developer and a budding ruby developer as well, you can do look out these packages and do contribute to it. Con 42 Internet of things to speak and to share my knowledge and whatever I have. Thank you.
-
 ## How to cite this talk
 
 Vishwajeetsingh Desurkar, "Connecting the Dots: Unleash the Magic of Machine Learning in IoT with Ruby!", Conf42 Internet of Things (IoT) 2023, December 14 2023. https://www.conf42.com/Internet_of_Things_IoT_2023_Vishwajeetsingh_Desurkar_dots_magic_ruby

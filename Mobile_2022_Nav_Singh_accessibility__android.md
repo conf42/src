@@ -12,20 +12,6 @@ What we will learn:
 * Analysis tools ( Accessibility scanner, and talkback)
 * Demo the sample code on how to write an Espresso test which will test the accessibility of User-Interface
 
-## Key takeaways
-
-- Nav is software engineer at Manulife, also GDG organizer at GDG Montreal and Google developer expert for Android. Today we will talk about the accessibility in Android and we will see how we can implementing it. If you have any questions you can just ask me on any of the social channels like Twitter or LinkedIn.
-
--  accessibility is to making sure that everyone who is having any kind of disabilities, to make sure that they can also access applications. It's not just about disability, it also covers the versatility part of your application. We will see how Android enables accessibility.
-
-- Next one is the labeling of interface controls. Fourth one is enabling the focus based navigation. Those are the basic parts of the navigation or accessibility.
-
-- Some properties that you can add to your XML components, for example to image view for your minimum size. We will see how we can add those properties to our XML components to make sure that our application is accessible for everyone.
-
-- Is there automation available? We have espresso for UI testing and agent for unit testing. And then we will see what are the manual tool or the analysis tools that we can use to make sure that our application is accessible for everyone.
-
-- Next is the accessibility testing using the espresso. So there is some views that still missing the content description or not clickable. So this is how you can add like a one line of code which will helps you to find out the issues related to the accessibility in your application.
-
 ## How to cite this talk
 
 Nav Singh, "Accessibility in Android", Conf42 Mobile 2022, February 17 2022. https://www.conf42.com/Mobile_2022_Nav_Singh_accessibility__android

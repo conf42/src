@@ -8,12 +8,6 @@ Video: https://www.youtube.com/watch?v=m5n7SrYs_9I
 
 Join my talk and learn the ins and outs of building fault-tolerant, scalable microservices architectures, ensuring your applications stand resilient in the face of challenges. Elevate your understanding of service mesh dynamics and empower your development journey with the insights shared.
 
-## Key takeaways
-
-- Service mesh is a popular solution for managing communication between individual microservices. Envoy proxy is a high performance proxy server that can be used to take care of these capabilities through a configuration. With these features and capabilities, service mesh improves the application's resilience and make it high performant.
-
-- A european government initiative aims to build a common framework and technical practices for the design of reusable and interoperable operable digital components. The proposed solution that we are suggesting is built around the envoy proxy.
-
 ## How to cite this talk
 
 Manik Kashikar, "Architecting Resilient Microservices: A Deep Dive into Building a Service Mesh with Envoy", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Manik_Kashikar_architecting_resilient_microservices

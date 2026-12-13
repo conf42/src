@@ -10,24 +10,6 @@ After the text, image, and video, there has not been a new format of content tha
 
 With Generative AI at the forefront, tools are emerging to revolutionize interactive content creation. Imagine a future where stories come to life through interactive interfaces.
 
-## Key takeaways
-
-- By the time my talk will be over on, almost 10,000 hours of content will be uploaded on YouTube, almost 6 million stories will be posted on Instagram. What is an interactive interfaces or what is interactive between physical and digital world? Secondly, the landscape of generative AI and finally crowdsourced. How does a human to human interaction or communication?
-
-- Next cofounder could be one that combines forward and nonverbal signals to enable natural modality of communication between human to computer. And it acts as a foundation for collaboration or cooperation between people and AI systems.
-
-- SDK another under research to different types of interfaces and brain computer interfaces and haptic interfaces. People can interact with the machine from their thinking, from directly from their brain without doing any verbal or nonverbal gestures. It's about a connected world.
-
-- Generative adversarial network was developed by Jan Gottfellow and his colleagues in 2014. The major purpose was to generate realistic images. Generative, AI can be broadly distinguished into two different stories. I'll come into the much more depth of it.
-
-- In large language models or language models, objective function is based on maximizing likelihood of the next word in the sequence. How creativity is an iterative process. We are going towards the direction where GNS can augment the human creativity.
-
-- If these two are combined together, it has enormous potential to generate actually multimodal interfaces. This will in turn lead to creating interactive content and changing the way how human beings are actually interacting with the content. People are working towards generating more improved training techniques.
-
-- So where all we are thinking about crowdsourcing interactivity, one is definitely for idea generation. Experimentation is definitely one of the areas of crowdsourced interactivity through generative for sure. Refinement is definitely another very important area.
-
-- Generative AI has a potential to democratize creation of text, video, images, audio, everything put together to create a multimodal immersive experience. Future of content is going to be adaptive and personalized based on how people are interacting with it.
-
 ## How to cite this talk
 
 Gaurab Patra, "Generative AI will enable crowdsourced interactivity", Conf42 Machine Learning 2023, May 18 2023. https://www.conf42.com/Machine_Learning_2023_Gaurab_Patra_generative_ai_crowdsourced_interactivity

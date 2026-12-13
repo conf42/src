@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=UonbyILnlSo
 
 Are you ready to take your cloud and containers security to the next level? Join us to learn the latest best practices for protecting your infrastructure and workloads. We will take you on a journey through the latest tools and strategies for identifying and mitigating vulnerabilities in DevSecOps.
 
-## Key takeaways
-
-- In 2021, about 40% of containers images are pulled from public resources. Running containers as a non root user is a recommended best practice in container security. We'll explore what these statistics mean for your security posture.
-
-- Fouadmulla is a seasoned cloud security architect and the lead consultant. He worked with many multinational companies to secure their workloads and infrastructure. Feel free to connect with him on LinkedIn.
-
-- Cloud containers, vulnerabilities and container security in the terms of devsecops. By using containers wisely and many lines under wisely, you can really enhance your application security. Using containers without thinking about security is a recipe for a disaster.
-
-- You can use any technology here. Always use trusted paste images. Regularly scan for vulnerabilities. Manage the secrets securely. Use the identity and access management on your cloud setup. Find the right balance between developer flexibility and the security.
-
 ## How to cite this talk
 
 Fouad Mulla, "Cracking the Code of Cloud Security: Protecting Containers Infrastructure and Workloads", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Fouad_Mulla_cloud_security_containers_infra_workloads

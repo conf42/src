@@ -10,14 +10,6 @@ The MySQL Shell is an advanced command-line client and code editor for MySQL and
 
 The Python mode allows you to use your favorite libraries directly with your database, provides a  and you can write your own scripts in Python to check on server status. When MySQL Shell is connected to the MySQL Server through the X Protocol, the X DevAPI can be used to work with both relational and document data (NoSQL), or both.
 
-## Key takeaways
-
-- Dave Stokes gives a presentation on using the new MySQL Shell with Python. The new shell is much more advanced in that it allows you to process queries in structured query language. In Q-A-I might very often some new functionality coming in future releases.
-
-- If you write functions or programs in either JavaScript or Python, you can run them under different sessions. Also, something we can offer for you is JSON schema validation. Our new API is very straightforward, very easy to use, very similar between all three languages.
-
-- Also we can have utilities for importing tables. By the way, if you're using a lot of JSON with MySQL, please buy a copy of my book. If you want to run the MySQL shell under our new MySQL database service, you can get $300 in credits. This is a great thing if you are a startup.
-
 ## How to cite this talk
 
 Dave Stokes, "Python and the New MySQL Shell", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Dave_Stokes_MySQL_shell_sql_nosql_JSON

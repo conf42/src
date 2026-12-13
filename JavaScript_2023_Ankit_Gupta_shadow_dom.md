@@ -8,10 +8,6 @@ Video: https://www.youtube.com/watch?v=zHAIGpVwRF0
 
 The Shadow DOM isolates the styling and markup of a component from the rest of the page. This improves maintainability, and performance, and reduces styling conflict. By using Shadow DOM, developers can build more consistent and scalable web applications by creating reusable and modular components.
 
-## Key takeaways
-
-- Shadowdom is a fundamental web technology that helps you encapsulate your web components and styles, making them immune to global scope. It has been embraced by some of the most popular web applications including YouTube, Google Maps and even material UI. How you can implement Shadow Dom in popular web developers frameworks like React and angular.
-
 ## How to cite this talk
 
 Ankit Gupta, "Unlocking the Power of Shadow DOM", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Ankit_Gupta_shadow_dom

@@ -9,16 +9,6 @@ Video: https://www.youtube.com/watch?v=VKl51fi2gm0
 During my presentation, I will go into detail about why monitoring is important and how it enhances the infrastructure workflow. This talk will also explore why sometimes monitoring becomes challenging in the Kubernetes world. We’ll also explore how can we implement Prometheus, Alertmanager - an open source monitoring system and Grafana - an open source analytics platform in our clusters.
 You’ll leave this talk with a better understanding of how can a Kubernetes cluster be made more powerful by adding monitoring tools within it.
 
-## Key takeaways
-
-- Twinkll Sisodia, software engineer at Red Hat, talks about why monitoring is so important. In the demo, he walks you through how an application is deployed on Openshift and how it can be monitored efficiently. Also looks at how Grafana can be used to visualize metric data.
-
-- Using Prometheus and alert manager to send alerts to slack. Now let's see how we use that data to turn it into insightful graphs and visualizations using Grafana.
-
-- We deployed an app, we deployed observability operator which installed Prometheus and alert manager. Then we deployed Grafana operator and its components. And lastly we imported custom dashboards to see insightful graphs us.
-
-- So here I would like to thank everyone. I hope you all enjoyed it. If you want to get connected, I'm there on LinkedIn and if anyone wants to do like a hands on you can visit my GitHub repository.
-
 ## How to cite this talk
 
 Twinkll Sisodia, "Let's talk about Kubernetes Cluster Monitoring", Conf42 Kube Native 2022, October 20 2022. https://www.conf42.com/Kube_Native_2022_Twinkll_Sisodia_kubernetes_cluster_monitoring

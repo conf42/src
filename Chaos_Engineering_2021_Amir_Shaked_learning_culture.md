@@ -11,16 +11,6 @@ Building and marinating a five 9s system isn’t just about the tools and techno
 A healthy learning culture, supporting the development, not repairing mistakes, and identifying weak points is another tool in the engineering toolbox.
 In this talk, we will discuss how to create a learning culture using debriefs, what to avoid, and how to instill change in an engineering organization.
 
-## Key takeaways
-
-- Amir Shaked: Perimeterx is a software as a service company providing solutions to protect modern web apps at scale behind the scenes. He talks about creating a healthy and supportive learning culture by taking failures and building on those. A good DevOps culture can be the differentiator and act as a competitive edge for your company.
-
-- When do you debrief? Every time you think the process and or the system did not perform well enough. It helps to convey a message to your entire engineering team. Lack of trust could be in the process. This can be completely resolved if you do properly and consistently.
-
-- There are four main things I would want you to take from this session on how to conduct a debriefs. The first would be avoid blame altogether. If you see blame starting to happen within a meeting, within VRIF meetings, you need to interfere and stop it politely. Always be calm.
-
-- We need to fix the process, not trying to fix people that will not work. Establishing crisis mode process also a very important one feature flagging. Treating config has code was also a crucial element in how how we do things. Feel free to ping me on any of these mediums and ask questions.
-
 ## How to cite this talk
 
 Amir Shaked, "Creating a learning culture", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Amir_Shaked_learning_culture

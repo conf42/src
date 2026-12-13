@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=g9fiU7lIEso
 
 Use AI for bulk image personalization, including smart crop and resize, background customization, object detection & captioning. For instance, dynamically determine orientation (profile or landscape) based on content, add sunglasses to faces & overlay captions matching the image's predominant color.
 
-## Key takeaways
-
-- Cloudinary's Sharon Yelenik talks about personalizing your images with aipowered features. AI can help you manage your images by analyzing the image and returning all the information for you. It can also automatically moderate your images so that everything that you're showing on your website is appropriate.
-
--  AI can be used to handle our images better in our websites and apps. Let's take a look at a sample app, a little demo, to see how to put those concepts into practice.
-
-- How do we use AI to handle our images better on our websites and apps? The solution that I want to talk to you about today is with cloudinary. Cloudinary handles your images from end to end, meaning from uploading, analyzing, storing, managing, editing, all the way to delivering your images and videos.
-
-- The upload preset enables me to upload all of the images from the client side without any signatures. The parameters that I'm passing are actually activating the analysis. On success I'm going to display the images that were uploaded and then the next button that will bring me to my output.
-
 ## How to cite this talk
 
 Sharon Yelenik, "Personalizing Your Images with AI-Powered Features", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Sharon_Yelenik_personalizing_images_aipowered_features

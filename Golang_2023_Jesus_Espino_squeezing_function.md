@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=R3eqwG8wfeE
 
 Performance is great, right? But sometimes, knowing what is consuming my memory or CPU is hard. Sometimes it is obvious, but sometimes it is subtle. In this talk, I want to introduce you to some examples of micro-optimizations and the reasons behind them.
 
-## Key takeaways
-
-- Today we talk about how to squeeze the performance out of your go functions. Optimizing is about finding the right ocean for you. One of the most important lessons about optimizing is guessing is not good. Measure everything.
-
-- Small optimizations for reducing the cpu usage is basically doing less. Another interesting thing is reducing allocations. Let's talk about packing. I want you to learn about the different microoptimizations that I'd be using here.
-
-- Another interesting thing is function inlining. The compiler is going to take care of the inlining by analyzing the complexity of the function. If the function is simple enough, it's going to inline that automatically. And if I run a benchmark here, we are saving a whole nanosecond there. That is not important at all.
-
-- Escape analysis is something that the compiler does to decide if something goes to the heap or the stack. If you combine escape analysis and inlining, you get something very interesting. This small optimization in the constructors can lead to save a lot of allocations.
-
-- One go routine per job is going to be the slowest option here. Everything is wrong with trying to do cpu bound workloads in unbounded number of go routines. This is more or less the idea of how you optimize a go function.
-
 ## How to cite this talk
 
 Jesus Espino, "Squeezing a go function", Conf42 Golang 2023, April 20 2023. https://www.conf42.com/Golang_2023_Jesus_Espino_squeezing_function

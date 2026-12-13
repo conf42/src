@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=wKJv3TEljZ0
 
 Different organisations (private, public and international) are starting to develop AI and Quantum computing codes of ethics, through a policy statement that formally defines the role of AI /QC as it applies to the continued development of the human race.
 
-## Key takeaways
-
--  quantum computing offers promise of paratic mishifting computational capacity with significant ethical consequences. The four area that we are going to explore is safety, security, privacy, and fairness. Without a top down mandate for ethical development of quantum computing, technologists might meet business objective.
-
-- NIST has selected four solution for general encryption and for digital signature. General encryption is used to protect information exchanged across a public network and digital signature is used for identity authentication. Transition to quantum safe standards will be a multiyear journey as standards evolve.
-
-- The power of quantum computing can be leveraged for bad purposes as well as good. When training a quantum system, there can be potential biases in the data used. To prevent perpetuating biases and inequities, it is crucial to promote diverse and inclusive development processes.
-
-- Quantum computers have the potential to revolutionize computing capabilities. But they also come with significant energy requirements and potential environment impacts. Research and development efforts should focus on improving the energy efficiencies of quantum computing. By focusing on energy efficiency, renewable energy integration, lifecycle assessment, recycling, and policy initiative, we can work toward ensuring quantum computing technology aligns with global sustainability goals.
-
-- European Artificial Intelligence act focuses on artificial intelligence but will have effect also in quantum computing use for specifically application. Goal is to enable Europe to lead a correct approach to any kind of artificial intelligence and identify prohibited high risk areas. Risk of obsolete given the speed of technology innovation is high.
-
-- There are existing ethical frameworks for understanding the impact of technology. Enterprises should convene internal leaders and experts to determine trigger events. Quantum computing promises to be extremely powerful. Now is organization's opportunity to potentially avoid the kind of ethical pitfalls.
-
 ## How to cite this talk
 
 Roberto Magnani, "Ethics for Quantum Computing and Artificial Intelligence", Conf42 Quantum Computing 2023, June 29 2023. https://www.conf42.com/Quantum_Computing_2023_Roberto_Magnani_ethics_artificial_intelligence

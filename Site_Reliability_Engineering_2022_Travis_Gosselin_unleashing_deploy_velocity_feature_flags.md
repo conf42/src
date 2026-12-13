@@ -10,28 +10,6 @@ A lot of development teams have built out fully automated CI/CD pipelines to del
 
 In this talk, we'll get started with some of the feature flagging basics before quickly moving into some practical feature flagging examples that demonstrate its usage beyond the basic scenarios as we talk about UI, API, operations, migrations, and experimentation. We will explore some of the hard questions around "architecting feature flags" for your organization.
 
-## Key takeaways
-
-- Today we're talking about feature flags. Feature flags enable faster deployments to production. You might call them toggle switches or flippers. We'll explore them in a couple different ways today.
-
-- Travis Goslin is a principal software engineer for SPS Commerce. SPS commerce is the world's largest retail network with over 4200 retailers. The company has been on this DevOps and agile paths over the last decade and beyond. Goslin shares some of the takeaways he's had from his journey.
-
-- SPS commerce follows more pure CI practices around continuous integration. When we're ready to go to production and replace our existing release one 10 there we get blocked in a lot of cases. This is a big problem in many of our teams.
-
-- A feature flag allows teams to modify system behavior without changing code. Martin Fowler also defines four types of feature flags to be aware of. Features give us a ton of flexibility. At SPS commerce, we had five environments at one point in time. Now we have that down to two.
-
--  progressive delivery is defined by launchdarkly as a modern software development lifecycle. It builds upon the core tenets of continuous integration and continuous delivery. Feature flags can help us achieve some of these key metrics.
-
-- A feature flag is just setting up a new user, maybe in an identity system or platform of your choice. Our feature flag then is going to check if Sendgrid email is enabled. With feature flags, it's not just simply a new piece of behavior being added. It's actually an augmentation.
-
-- A lot of engineering goes into building a fully aware user contextual feature management provider. From a cost perspective, there might be other good options that you want to consider. Should you purchase one, should you build one?
-
-- You can use feature flags in many different ways inside APIs. On the UI you have to evaluate and change the flags very dynamically. Having a live websocket or long polling connection that can update that in real time could be very essential.
-
-- How you want to target it is critical. You got to think about from a delegation of that flag will downstream delegation of it want to use first name and last name or email in order to target users. You can also sunset features with it in an interesting way.
-
-- The value that that provides in terms of velocity, true CI decoupling, testing and production is just very high. It's not free, right? There's a price to pay for some of these things. But I do believe that it is absolutely worth it for the value you're going to get.
-
 ## How to cite this talk
 
 Travis Gosselin, "Unleashing Deploy Velocity with Feature Flags", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Travis_Gosselin_unleashing_deploy_velocity_feature_flags

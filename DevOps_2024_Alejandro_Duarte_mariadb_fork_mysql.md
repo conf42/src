@@ -8,24 +8,6 @@ Video: https://www.youtube.com/watch?v=B7FGGACjoVI
 
 MariaDB is MySQL with a different name... or is it? Learn the history of MySQL and MariaDB, and explore technical topics such as storage engines, data masking, SQL and NoSQL, HA, automatic failover, and more. This talk widens the perspective on database usage, management, and deployment
 
-## Key takeaways
-
-- Alejandro Duarte is a software engineer at MariaDB plc. He is working on a new book right now called MariaDB for developers. The talk will touch on the present and future of MariaDB and migration.
-
-- It all started in the 60s with General Electric and the integrated data store ids. Edgar code proposes the relational model, which is like tables. Now IBM DB two, Oracle and database, the main market started to adopt this language. Even though it is spelled as SQL, you still pronounce it SQL.
-
-- In the late 80s, open source was established with the General Public License. Today, Oracle owns not only the Oracle database, but also the most popular open source database, MySQL. This could maybe even hide the project or maybe stop innovation or reduce it.
-
-- MariaDB comes with several storage engines. Ironically, you have horizontally column store right in the middle for analytical workloads. You can optimize on the cloud with s three and many others. Here's a short video to explain what makes MariaDB unique.
-
-- MariadB Enterprise is made for production. Built on top of open source software. Offers more larger maintenance window, up to eight years. Also offers possibility to run non blocking backups.
-
-- Max scale is a database proxy that sits between a client and a database. It can make decisions on, for example, where to send a query if it's a cluster of multiple database servers. It also understands Kafka. Can combine data from multiple applications in a single query.
-
-- Today you can deploy MariadB anywhere. You can deploy in the cloud, obviously any cloud. Looking into the future, the teams are working a lot on kubernetes, deployments and orchestration and AI capabilities.
-
-- Migrating to MariaDB is actually very easy if you for example do it from MySQL. 75% of the Fortune 500 companies use MariaDB. More than 1 billion downloads on Docker hub. Mariadb is much more than a fork of MySQL. Try it out.
-
 ## How to cite this talk
 
 Alejandro Duarte, "The MariaDB Evolution: Just a Fork of MySQL?", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Alejandro_Duarte_mariadb_fork_mysql

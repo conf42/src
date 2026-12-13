@@ -10,34 +10,6 @@ In this talk, we will go through several options for high availability and disas
 
 This session explains those options in the context and Cloud deployments, pros and cons of each, and what other possibilities emerge in a modern Cloud platform, that otherwise would have been unthinkable when on-premise
 
-## Key takeaways
-
-- You can enable your DevOps for reliability with chaos native. Create your free account at Chaos native Litmus Cloud. Good morning, good afternoon wherever you are.
-
-- Asif Mujawar: In today's session, we'll look at the introduction of SQL Server on AWS. We'll look into the HADR options on AWS for Microsoft SQL Server. And we'll also look at how to reduce a way to reduce the SQL server license cost on Amazon.
-
-- There are multiple options when it comes to habibability and disaster recovery. HADR can be categorized into three areas: simple, standard and machine critical. We'll dive into each option in a deep as we go through the slide deck.
-
-- If the hardware goes down, the hyperwiser has an issue or the VM fails, then the VM will move v motion to the other side. This is what currently we do onpremises. How about if I bring it to AWS, we have a single AZ deployment. It can scale as the demand grows.
-
-- There are two major types of backups. Server level backups are usually the hardware assisted. The other type is a native SQL server capability and does not need any special hardware. When it comes to backup and restore on premises versus AWS.
-
-- RDS supports both types of backups server level as well as SQL server DB level backups. Apart from automated backups, you could also create user initiative backup. This is especially useful if you have compliance requirements that mandate retention of backups for longer than 35 days.
-
-- In AWS, several backups translate to EBS volume snapshots. Fast restore snapshot enables you to get full performance immediately after restoring volume. You could also create an AWS level SQL server backups. AWS gives you a way to efficiently do such tasks at any scale.
-
-- FCI is something that Microsoft introduced since SQL 2008. It gives you resilience against OS and SQL server instance failures. Multi AZ architecture provides higher resilience as compared to on premises. For mission critical databases, these databases should be deployed in a multi AZ deployment.
-
-- Storage Space Direct STD allows you to build and deploy software defined NAS across multiple instances. With log shipping, it doesn't matter whether your secondary instance is in the cloud or onpremises. Dr. Cloud enables you to spin up the apps configured with the desired data in your region.
-
-- There is something called ability groups which Max have introduced in SQL Server 2012 to take over the mirroring. With the basic ability groups you can only have one database in that availability groups. Compared to these advanced availability groups you have the multiple databases that can be added in the single ability groups.
-
--  availability groups come into play when it comes to protecting my SQL server workloads. FCI gives instance level protection for H and Ag Ag. Whereas Ag gives you devs level protection in terms of replication. We'll dive into the mission critical HaDR options.
-
-- Multi-AZs have a single point of failure if an instance goes down. It will fail over from your primary role to a secondary instance which is sitting in AZP. Application will continue to work without noticing that instance has been replaced. HADR and RDS options available for work on EC two with backup restore.
-
-- Cloud enables to optimize licensing cost. How we can help optimizing the licensing cons when it comes to SQL server deployment. In previous model you are using twelve cores. Now you have an option of downgrading in an instance edition from enterprise to standard.
-
 ## How to cite this talk
 
 Asif Mujawar, "Microsoft SQL Server HA/DR on AWS", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Asif_Mujawar_Microsoft_SQL_server_HADR

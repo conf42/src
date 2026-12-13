@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=0eiRkXjmCog
 
 With every commit, the threat landscape increases. Vulnerabilities have multiple sources. Plan to secure each potential risk vector and identify vulnerabilities early. Join me to discuss how you can practically deploy defensive coding techniques to identify vulnerabilities as early as possible.
 
-## Key takeaways
-
-- Joylynn Kirui is senior cloud security advocate advocate in Microsoft. 44% of developers are actually not trained on coding securely. Damage is usually exponentially greater when it is found in production than in development. 62% of enterprises have yet to integrate security into the development phase.
-
-- Each stage of the development lifecycle has unique security components that when used together help prevent threats at all critical junction. For the commit stage, it's important to focus on threat modeling and understanding the threat landscape. Make sure that for every organization you have secure architecture and design that all developers follow.
-
-- You can use CodeQL on your IDE to scan for code security vulnerabilities. You can also use it as part of GitHub advanced security in GitHub. It's also important to have regular security training for the developers. Get to know some of the solutions available on Azure as well as GitHub for your complete end to end Devsecops journey.
-
 ## How to cite this talk
 
 Joylynn Kirui, "The Art of Defensive Programming", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Joylynn_Kirui_defensive_programming

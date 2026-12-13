@@ -12,18 +12,6 @@ In this session, we cover how to optimize the availability and performance of en
 
 The session is targeted for cloud teams who are looking to build performant and resilient multi region architecture on AWS for their end users including those in regulated industries where security and reliability are critical such as Financial Services and Healthcare.
 
-## Key takeaways
-
-- Christian Elsen is a specialist solutions architect for networking. Previously worked in other networking roles for about 15 years. Work spans areas of data center switching, network virtualization, global continuity, distribution networks.
-
-- Today we are going to talk about optimizing end user connectivity for multiregion architectures. First is performant to connect end users to application endpoints in multiple regions. Second is maximizing availability in case of disaster recovery.
-
-- AWS Global Accelerator improves the availability and performance of your applications through AWS edge locations in the AWS backbone. In global accelerator we have ability to set traffic dials for fine grained traffic control. How do these features help us with bluegreen deployments?
-
-- Next, Chris is going to show a demo on bluegreen deployments for multi region applications. In this demo, we will look at AWS global accelerator for a multi region blue green software deployment scenario. Let's take a look at disaster recovery in multiregion architectures.
-
-- Route 53 application recovery controller routing controls are like a circuit breaker. With this, we can open the circuit breaker for the US east one region and thereby initiate a failover to the US west two region. Consider manual failover mechanisms by using route 53 applications recovery controller as a big red emergency button.
-
 ## How to cite this talk
 
 Christian Elsen and Lerna Ekmekcioglu, "Optimize end user connectivity for multi-region architectures", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Christian_Elsen_Lerna_Ekmekcioglu_reliable_multiregion_arch

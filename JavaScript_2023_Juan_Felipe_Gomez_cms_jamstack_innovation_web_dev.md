@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=v8l2wwveOOI
 
 Discover the dynamic evolution of CMS, from early technologies to WordPress dominance, and explore the groundbreaking JAMstack approach. Gain practical insights and resources to supercharge your web projects. Don't miss this journey of web development innovation!
 
-## Key takeaways
-
-- CMS stands for content management system. It allows non technical people like content creators to manage their content without advanced technical skills. Headless CMS allows content to be consumed through an API. It would be available for a smartwatch, a gaming console or even IoT devices.
-
-- And finally I want to share some resources with you if you are starting with this approach of building application. You can go to the repository which is incredible because you can download this code, you can run it locally and start to analyze the code.
-
-- NextJs is considered the react framework and it's powered by Bursell. You're going to find a lot of resources here. Building e commerce sites with next JS and Shopify. This one is with headless WordPress and net JS. All those things are following this jam architecture.
-
 ## How to cite this talk
 
 Juan Felipe Gomez, "CMS and JAMstack: A Tale of Innovation in Web Development", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Juan_Felipe_Gomez_cms_jamstack_innovation_web_dev

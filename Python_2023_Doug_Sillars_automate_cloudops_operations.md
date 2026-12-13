@@ -9,18 +9,6 @@ Video: https://www.youtube.com/watch?v=eilVdQQgo9Q
 Studies show that DevOps teams spend as much as 55% of their time on system and operational tasks.
 In this talk, we'll use Pythonic Jupyter Notebooks to automate common DevOps tasks, and introduce a repository with hundreds of prebuilt Connectors and Actions to get started immediately.
 
-## Key takeaways
-
-- Today I'm going to be speaking about automate your cloudops so that you can spend less time doing operations and more time building the things you need to build. Let's take a quick step back and talk about documentation. Application support and operations takes up to 55% of your developer time. Lower that time, mean time to resolution.
-
-- Unscript is an open source cloudops automate platform. It's built on top of Jupyter notebooks that walk through your Python code. Because it's Python, we can automate each one of those steps. You can easily document what you're doing.
-
-- There are hundreds of actions built into unscript. You can have a working runbook in just a matter of minutes. Show us how easy it is to start from scratch and have something running in almost no time.
-
-- Unscript is an open source tool that can be used to automate DevOps tasks. It can help you organize your internal documentation. There are hundreds of automations built in and it's easy to create new ones. If you're so interested, you can contribute it back to open source.
-
-- Doug Sillars talks about managing site reliability for some of the world's busiest gambling sites. He runs developer relations at Unscript. The easiest way to get a hold of him is on Twitter.
-
 ## How to cite this talk
 
 Doug Sillars, "Automate your CloudOps and Spend Less Time Doing Operations", Conf42 Python 2023, March 9 2023. https://www.conf42.com/Python_2023_Doug_Sillars_automate_cloudops_operations

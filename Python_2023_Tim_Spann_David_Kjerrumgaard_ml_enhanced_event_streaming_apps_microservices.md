@@ -8,24 +8,6 @@ Video: https://www.youtube.com/watch?v=ptjRobC1FSw
 
 The easy way to build and scale machine learning apps.
 
-## Key takeaways
-
-- Kim: I'm a principal developer advocate for all the major streaming technologies. When you're building these type of real time applications, you need a team. So I thought I would pull in one of the top experts in Apache Pulsar to cover that section.
-
-- Over 1000 organizations worldwide are using Apache Pulsar to solve their event streaming and messaging use cases. Why is Apache Pulse growing in popularity? It really comes down to the feature set that it offers and some of its architectural differences.
-
-- Pulsar is the first and only messaging system that supports multiple messaging protocols natively. This allows you to natively take your existing Kafka applications using a Kafka library and switch it to Pulsar. And last but not least, tiered storage offload.
-
-- Pulsar functions have a very simplistic programming model. There's three languages supported, Java, Python and go. You can still leverage the full power of any third party libraries you want to use inside this code itself. We're going to leverage these and Python library to do some cool machine learning models with Python.
-
-- You import pulsar, create a client, connect to your cluster on your port, then create a producer for that particular topic. Most topics persist the data for as long as it needs to be. Once you're in production, you probably want someone to control who creates those schemas and topics.
-
-- Pulsar is a good way to have different protocols as part of your ML stream. Standard websockets and base 64 encoding. Great way to get your data into pulsar. Also a great way to communicate with say a front end client which could be pure javascript.
-
-- Now we could use a lot of different ways to deploy things. One way is command line and that could be interactive. This could also be done through rest endpoints or through different cloud uis. Great way to communicate between systems. Do that asynchronously and apply ML in different pieces.
-
-- Tim Spann: Nifi is a great way to get data in, apply some machine learning, get data between different systems. New features coming out in the next release that lets you integrate Python and extend Nifi using Python apps.
-
 ## How to cite this talk
 
 Tim Spann and David Kjerrumgaard, "Build ML Enhanced Event Streaming Apps with Python Microservices", Conf42 Python 2023, March 9 2023. https://www.conf42.com/Python_2023_Tim_Spann_David_Kjerrumgaard_ml_enhanced_event_streaming_apps_microservices

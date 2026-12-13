@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=2WpA3z0m3yE
 
 Unlock the power of real-time collaboration in your JS apps. In this talk you will discover how top-performing apps like Figma and Notion have harnessed the power of technologies like CRDTs, and learn how to make your apps collaborative with a lean and open-source tech stack.
 
-## Key takeaways
-
-- Top performing apps like Figma Notion have leveraged the power of real time collaboration. Vladi explains how you can also make your Nodejs apps collaborative very quickly and with a lean and open source tech tag.
-
-- We consider an application to be real time collaborative when it has these four functionalities. A change made by one user must propagate to all other users instantly. With data and changes coming in from multiple people at once, there is a risk of conflict. Preventing data loss from conflicts is both a UX and a backend challenge.
-
--  handling concurrent editing in a multi user environment gracefully is very challenging. There are some great technologies that come to the rescue. Operational transformations ots, the second one conflict free replicated data types crdts. You could still use websockets, but it's just a lot more work and time.
-
-- We chose a popular OSS CRDT implementation called js. It provides data structures like docs maps and arrays that map easily to regular JavaScript data types. We have opted to have our CRDT peer sessions managed by a central peer, the collaboration service. We didn't implement all of the possible real time collaboration features, only those that make sense for multiplayer.
-
--  Multiplayer supports branches, chain sets and views of the platform architecture and API. Be selective on where and how we use real time collaborative features. JS can lift a lot of the overhead of implementing collaborative features, but it doesn't do everything for you.
-
 ## How to cite this talk
 
 Vladi Stevanovic, "Every Node.js app should have real-time collaboration features", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Vladi_Stevanovic_nodejs_app_realtime_collaboration

@@ -10,26 +10,6 @@ Reliably deploying and maintaining machine learning applications is complex. The
 
 To apply SRE skils to ML, we need to understand the specific challenges of ML build-deploy-monitor workflows. We'll use reference examples to understand the cycle in terms of data prep, training, rollout and monitoring. We'll see that some key challenges relate to training models from slices of large and varying data domains - a problem alien to the mainstream DevOps world.
 
-## Key takeaways
-
-- This session is an introduction to running machine learning in production. The MLops scene is complex and new. It's distinct from mainstream DevOps. Challenges vary by use case. Some use cases have especially advanced challenges.
-
-- Machine learning is different from DevOps because it captures patterns from data. This makes machine learning more applicable to problems that center on data. These differences have implications for how we can best build, deploy, and run machine learning systems.
-
-- A machine learning build journey starts with some data and maybe a question. Get data, clean it, experiment with it, train a model, package the model into something that can serve predictions. There are tools pitched at each stage of this lifecycle for data storage and prep. Platforms can save time and effort stitching together several different tools.
-
-- An ML workflow starts with data. It can be very large and typically needs to be cleaned and processed. That model can be integrated into a running app to serve real time production. Monitoring can need more than one metric depending on the use case.
-
-- In many organizations right now, the complexity is enhanced by challenges from organizational silos. There are special challenges for mlops that are not a normal part of DevOps, at least not right now. This is new territory.
-
-- First into training, then serving, finally rollout and monitoring. There's tools that are pitched, particularly at the training space. Serving solutions often come with support for rollout and some support from monitoring as well.
-
-- This idea of taking the live request and asynchronously sending it elsewhere can also be useful for some monitoring use cases. One thing we might need to detect is an outlier. This is when there's the occasional data point which is significantly outside of the training data distribution. If your use case has risk associated with those, then you might want to detect and track outliers.
-
-- These monitoring and prediction quality concerns also feed into governance for machine learning. Detection for data drift and outliers another thing detectors might be applicable for is adversarial attacks. This relates to the topic of explainability.
-
-- MLOPs enables ML workflows. It provides tools and practices for enabling training runs and experiments that are very data intensive. There are tools and approaches for monitoring models running in a production environment. That's my perspective on the field of mlops right at least as it is right now.
-
 ## How to cite this talk
 
 Ryan Dawson, "Machine Learning in Production: An Intro to MLOps", Conf42 Site Reliability Engineering 2020, August 27 2020. https://www.conf42.com/Site_Reliability_Engineering_2020_Ryan_Dawson_machine_learning_in_production

@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=IgVj74_bNKQ
 
 We'll use an example application to describe how to define SLIs and SLOs, including an overview of architecture, a how-to for developing SLOs, and suggestions for implementing SLOs. We-ll also focus on how to identify CUJs and recommendations for implementing metrics to use as SLI and SLO targets.
 
-## Key takeaways
-
-- Ramon Medrano is a cyber reliability engineer at Google. He will talk about how we measure reliability in production. We are going to be doing a small workshop of creating a small SLO in a distributed system.
-
-- Most important feature of any system or service is the reliability it has towards its customers and clients. This includes security as well, because any system will have to convince users to trust them with their data. SRE is when you treat an operations problem like running a system as a software problem.
-
-- Slice. They are service level indicators that describe what the user experience is. Slos are the lingua franca that we use across the whole business cycle of a product or service. If everything goes through slos, it's like how we are going to go to create an slO.
-
-- In this case, your user is going to be the product that is calling you as an infrastructure service. We need to have metrics as simple as possible, but sufficiently rich so they capture exactly what the user are expecting us to provide them.
-
-- To create appropriate slos, you need to list the user journeys and order them by business impact. You also need to determine what are the indicators that describe the successfulness of these Cujs. Finally, you're going to have to deploy some alerts.
-
 ## How to cite this talk
 
 Ramon Medrano Llamas, "Measuring Reliability in Production", Conf42 Site Reliability Engineering 2023, May 4 2023. https://www.conf42.com/Site_Reliability_Engineering_2023_Ramon_Medrano_Llamas_reliability_production

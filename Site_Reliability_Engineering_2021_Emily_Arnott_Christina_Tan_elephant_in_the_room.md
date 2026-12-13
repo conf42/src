@@ -15,22 +15,6 @@ How do you reconcile the ideals of blamelessness with a demand for blame? When i
 
 #### [Blameless](https://www.blameless.com) is Platinum Sponsor of the conference. [Visit the subpage](https://www.conf42.com/blameless)
 
-## Key takeaways
-
-- You can enable your DevOps for reliability with chaos native. We wanted to reconcile the idea of being totally blameless, but still holding personal accountability. And we're really excited to share what we found today.
-
-- Christina: You can't underestimate the importance of being blameless. Emily: Show that there is business value in having a blameless culture. What starts to dissolve conflict is when you start to see commonalities between the parties.
-
-- Leaders might assume that punishment will deter others from making the same error. How can we skillfully address it so that we challenges their mind without triggering their defense mechanisms? Ask questions when both the leader and you are in a calm state of mind.
-
-- Trying to create empathy between the leader and the engineer that was involved. It's possible that the engineer doesn't fully understand the business impact. Are there other ways to rebuild trust with stakeholders besides retribution?
-
-- The best way to respond to an incident is to be direct and succinct. Focus on common ground and creating psychological safety. Having shared goals is extremely important. Follow up investigation could look like. systemic changes that can prevent incidents like this.
-
-- When is it fair to hold someone accountable in the traditional sense where you are actually letting someone go? Have you accounted for all other contributing factors? This is a very distinct and separate process from incident resolution. This is performance management.
-
-- Twitter learned that accountability faces forward. Team that is accountable will take full ownership of improving reliability. There's no trade off between blameless culture and accountability. Leadership is critical in fostering a psychologically safe culture. It takes incredible empathy, stress tolerance and critical thinking to get blamelessness and accountability working together in harmony.
-
 ## How to cite this talk
 
 Emily Arnott and Christina Tan, "Elephant in the Blameless War Room - Accountability", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Emily_Arnott_Christina_Tan_elephant_in_the_room

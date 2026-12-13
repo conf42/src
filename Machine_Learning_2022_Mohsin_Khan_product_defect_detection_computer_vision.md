@@ -12,18 +12,6 @@ Amazon Lookout for Vision is a machine learning (ML) service that spots defects 
 
 This session will walk through Amazon Lookout for Vision, and how it can be integrated with other AWS Serverless services to automate defect detection, get real-time alerts and visualize business insights from the process.
 
-## Key takeaways
-
-- Mohsin Khan is a solutions architect at Amazon Web Services. Computer vision can be utilized across the various stages of industrial processes. In this session, I'll be focusing on the quality management aspect of the industrial process.
-
-- Amazon Lookout provision allows you to detect or spot product defects using computer vision. In 2018, us based manufacturing are estimated to spend about $26 billion in total claims. Amazon lookout for vision can help you train machine learning models in diverse conditions. Finally, your process engineers and quality managers can provide feedback in real time.
-
-- Next, we move on to the image ingestion and storage part. It's a completely serverless solution and you can get started by deploying it with a one click cloud formation deployment. From a monitoring and alerting standpoint, we use Amazon Cloudwatch to create alarms and dashboards.
-
-- In this demo, we're going to simulate the process of a camera taking images and then uploading them to Amazon S three. From there which triggers the step functions which will detect whether that image is defective or normal. And based on that it's going to show the results as well as send email notifications.
-
-- Now moving on to the lookout provision dashboard in quicksight. Allows you to create a number of visualizations like bar charts, pie charts, line charts. Also supports edge inferencing. There are a few more resources blog posts that you can also review.
-
 ## How to cite this talk
 
 Mohsin Khan, "Serverless Architecture for Product Defect Detection Using Computer Vision", Conf42 Machine Learning 2022, May 19 2022. https://www.conf42.com/Machine_Learning_2022_Mohsin_Khan_product_defect_detection_computer_vision

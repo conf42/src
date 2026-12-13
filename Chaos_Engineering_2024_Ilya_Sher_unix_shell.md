@@ -8,14 +8,6 @@ Video: https://www.youtube.com/watch?v=J4_DGkKGWIo
 
 Unix shell is powerful, but it's stuck in the telegraph style communication paradigm. We can do better now. Actually, we could have done better since the 70s. This talk is about how we got here, what's wrong, and how to fix it.
 
-## Key takeaways
-
-- Ilya Sher: What's wrong with the shell? Well, shell is basically two things. That's a programming language and a user interface. The problem is syntax. Error handling is afterthought, not very good, and lack of structured data. And that's what I'm focusing on today.
-
-- Semantic recording and not literal recording. If tomorrow another pipeline fails, you will be looking at the failed pipeline. And to do all of that semantic understanding and semantic work with objects. We are looking at pretty much symmetrical feature, which will be roughly the same amount of work.
-
-- The more your program understands the data that it works with, the more powerful this program can be. All the power comes from semantic understanding of the data. Second big thing that should be in a shell, in the UI of the shell is capturing.
-
 ## How to cite this talk
 
 Ilya Sher, "Unix shell - We can do better now", Conf42 Chaos Engineering 2024, February 15 2024. https://www.conf42.com/Chaos_Engineering_2024_Ilya_Sher_unix_shell

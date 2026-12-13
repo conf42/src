@@ -12,18 +12,6 @@ GitOps software agents (e.g. ArgoCD, Flux and Jenkins X) can alert on any diverg
 
 This talk will include a demo of ArgoCD/Flux/Jenkins X on how to configure and use it to accelerate and simplify application deployments.
 
-## Key takeaways
-
-- You can enable your developers for reliability with chaos native. We're going to see Gitops implementation in terms of software agents focused on delivery of applications to Kubernetes agents. We'll see a demo of one of those agents in practice.
-
-- A Kubernetes cluster suddenly vanished. What is Gitops and how will it help us in these kinds of situations? The idea for Gitops is that the entire system is described, declarative. This means that the configuration is guaranteed by facts instead of instructions.
-
-- Flux is a tool for keeping Kubernetes clusters in sync with sources of configuration. Argo is a declarative Gitops continuous delivery tool. Jenkins X is the next evolution of Jenkins, built with cloud in mind. These are just three tools that we can use to quickly get up to speed on a Gitops automation workflow.
-
-- So here we're going to bootstrap flux. So flux is connecting to GitLab, it has already cloned the repository, it's installing components in flux namespace. We can see that it's already trying to apply front end and front end application. Just by pointing flux at a particular cluster, we actually deployed namespaces inside a Kubernetes cluster.
-
-- A question that usually arises is about secrets. Another question is Gitops versus infrastructure s code. While infrastructure as code is usually used to manage only infrastructure, it doesn't manage the whole cloud native stack Gitops. I hope this tasks was informative for all of you.
-
 ## How to cite this talk
 
 Ricardo Castro, "GitOps: yea or nay?", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Ricardo_Castro_GitOps

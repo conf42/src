@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=eY6NguDGuo0
 
 SREs main task is to keep the operations up and running. An SRE dealing with Kubernetes has many challenges to keep resilience is at the desired level and improving over time. In this talk we will go through techniques to measure and improve resilience of Kubernetes platforms in a Cloud-Native way.
 
-## Key takeaways
-
-- Uma Mukara, co founder CEO of my data, speaks at SRE 2020. Talks about increasing Kubernetes resilience. What we need right now is more complete solutions around kubernetes.
-
-- R resilience is system's ability to adopt to a chaos load. Whenever there is a fault happens, it recovers automatically without affecting any service user facing services. 90% of resilience of your application really depends on the components that you are not developing or you don't own. How do you check resilience?
-
--  litmus Chaos is a complete framework for finding weaknesses in Kubernetes platform. Using this, developers and sres should be able to automate chaos in a cloud native way. At the moment there are about more than 10,000 installations of Litmus.
-
-- Scale it is being able to run multiple chaos experiments in either a sequential manner or in parallel, or a combination of both. The Argo workflow goes very well with the has workflows. You can scale this to hundreds of experiments in a system where there are hundreds or even thousands of kubernetes nodes.
-
--  litmus can inject chaos into any application because the service account has the permissions to do that. The idea here is you'll be able to schedule the experiments and thereby achieve higher resilience. Litmus portal that is under development will have more detailed views for chaos itself.
-
-- Litmus has slack on Slack channel and Kubernetes slack their litmus channel. Have a great time with Litmus has. Do try it out.
-
 ## How to cite this talk
 
 Uma Mukkara, "Increasing Kubernetes Resilience for an SRE", Conf42 Site Reliability Engineering 2020, August 27 2020. https://www.conf42.com/Site_Reliability_Engineering_2020_Uma_Mukkara_kubernetes_resilience_sre

@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=3RzT-Yk8Hzg
 
 Endpoints are crucial for today's organizations. Join us to discover how osquery and Fleet revolutionize endpoint data collection and management. Enhance trust, integration, and reliability in your DevSecOps practices!
 
-## Key takeaways
-
-- This talk is a reinterpretation on devsecops, which is commonly focused on bringing security practices to developers. What I'd like to do at this talk is do a little bit of bringing developer practices and DevOps practices CTO security.
-
-- An endpoint is basically a computing device. Any sort of end user computing device could be considered an endpoint. And the strategies and techniques that we talk about using here can potentially be applied to any of these environments.
-
-- An osquery enables non developers to access and aggregate data from disparate sources across these systems. It supports macOS, Linux, and Windows, which covers a lot of the computing environments. And we'll talk a bit about how it uses SQL to do that.
-
-- Fleet is a system that allows us to package, deploy and manage OS query at scale. Fleet can run live queries, detect vulnerable software, detect compliance with organizational policies, and trigger automations. Everything that I'll talk about in this talk is available on the fully open source MIT license portion of fleet.
-
-- Fleet is typically deployed in AWS via terraform that fleet the organization provides. It can also really be deployed to any suitable infrastructure and suitable means. For OS query, the deployment essentially looks like generating the installation packages via the fleet control command line tool.
-
 ## How to cite this talk
 
 Zach Wasserman, "Securing the endpoint with open software", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Zach_Wasserman_securing_endpoint_open_software

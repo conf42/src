@@ -10,16 +10,6 @@ There's a lot of confusion in the infrastructure operations world regarding emer
 
 We'll wrap up with some real code examples of what ghost assets looks like, when you should be concerned - from the cost to the security implications, as well as how to fix them and prevent any ghosts in your closet in the future. Boooo!
 
-## Key takeaways
-
-- From ghost assets to infrastructure drift don't get spooked. We'll cover what Ghost assets are and the top five ghost assets according to more than 100 AWS production accounts. What you can do to prevent some nasty stuff from happening to your cloud.
-
-- Noor Paz is director of product management at Firefly, the cloud asset management platform for DevOps. He explains how infrastructure drift starts when the infrastructure drifts away from the code. These assets can hurt cloud reliability by causing downtime or production issues.
-
-- The ultimate prevention option is to looks your cloud, meaning disallowing any non read click offs through the AWS console. Click looks is an open resources solution that helps you detect and alert any clickops actions someone made in your cloud accounts. Still, the cost is relatively high and it's definitely worth a try.
-
-- Ghost assets are dangerous. They have to be detected and fixed. This way or another, we can prevent redundant costs, reliability issues and security exposure. May your infrastructure never drift.
-
 ## How to cite this talk
 
 Naor Paz, "From Ghost Assets to Infrastructure Drift - Don't Get Spooked", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Naor_Paz_ghost_assets_infrastructure_drift

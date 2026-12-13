@@ -10,20 +10,6 @@ In this age of fast-growing advancement in cloud implementations, there is a gre
 
 First off, you should understand that Vector is a high-performance, end-to-end (agent & aggregator) observability data pipeline that puts you in control of your observability data. It directly orchestrates the operation of collecting, transforming and routing all your logs, metrics, and traces to any vendors you want today or tomorrow. Vector enables dramatic cost reduction, novel data enrichment, and data security where you need it, not where is most convenient for your vendors. Additionally, it is open source and up to 10x faster than every alternative in the space.
 
-## Key takeaways
-
-- There are a couple of ways to play around moving log metrics to Prometheus. We're going to highlight some of the best practices today. By the way, welcome to conf 42. I'm an infrastructure engineer.
-
-- In this age of fastgrowing, advancement in the cloud, there is very serious need for us to understand how logs and metrics works. Observability or log metric study gives an opportunity to transition between vendors without disrupting the real workflow of the application or the service.
-
-- Running another use case is enhancing data quality and improving insights. This is about consolidating agents and eliminating agent fatigue. Observability is about insights looking given an outlook of your application.
-
-- Logs has it in itself to be able to provide the communication between services in a server. The last line of its crash could tell you exactly what is wrong with that service or the server. Viewing metrics in SRE, each metric should serve a purpose.
-
--  vector is a product that makes it easy for you to ship logs to Prometheus. Prometheus does not accept logs, it accepts metrics. Before vector does the transformation to metrics, you need to find a way to pass the logs. Explore the Prometheus script to view on the dashboard.
-
-- A well defined alerting strategy can help you achieve effective performance monitoring. Setting up a threshold when you are sending an alert is very important. Set actionable alerts that require actions. A good monitoring system pays dividends.
-
 ## How to cite this talk
 
 Samuel Arogbonlo, "Exposing Log-Metrics To Prometheus With Best Practice", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Samuel_Arogbonlo_logmetrics_prometheus

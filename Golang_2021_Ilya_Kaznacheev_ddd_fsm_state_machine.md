@@ -15,14 +15,6 @@ The participant will learn:
 - how to make error handling in complex processes fault-tolerant;
 - how to use this technique in distributed systems with synchronous, asynchronous, and event-driven communication.
 
-## Key takeaways
-
-- Ilya Kaznacheev is a technical lead leader at container managed Kubernetes service in MTS cloud. He will talk about how we implemented complex and long running processes using the domain model and finite state machines. If you want to move to the cloud or to design a suitable architecture and set up processes, feel free to contact me.
-
-- A state machine is a behavior model. It consists of finite number of states and transition rules between them. As a cloud provider, we need much more control over the process to ensure speed and resilience. We decided to dive deeper into domain driven design.
-
-- For each domain, we add its own state machine, which describes the logic for that particular domain. The logic that affects multiple domains is propagated within the domains. As soon as parts of processes become parallel, there is a danger of race condition. Another problem is inconsistency in asynchronous messaging.
-
 ## How to cite this talk
 
 Ilya Kaznacheev, "DDD and FSM: tackling complexity with state machines", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Ilya_Kaznacheev_ddd_fsm_state_machine

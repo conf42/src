@@ -8,26 +8,6 @@ Video: https://www.youtube.com/watch?v=Qzq52ADcBD8
 
 If you are building Cloud Native Apps with Go, you need a Cloud Native Streaming and Messaging platform to supercharge your apps. Go is a first class citizen in the Apache Pulsar world. From clients to functions, Go with Pulsar.
 
-## Key takeaways
-
-- David Kjerrumgaard is a developer advocate at Stream Native. He is also a committer on the Apache Pulsar project. He will discuss how to develop cloud native pulsar applications in Go. After we've developed and tested the application locally, he will walk you through the deployment process.
-
-- Apache Pulsar is a cloud native messaging and event streaming platform. It takes full advantage of the capabilities unique to cloud environments. Data is stored in a separate layer based on another Apache project called bookkeeper. Two tiered architecture enables elastic scalability on both tiers.
-
--  Apache Pulsar supports multiple protocols and is the first messaging system to do so. It allows you to easily administrator a pulsar cluster by having the concept of namespaces. Four subscription types support either streaming or messaging delivery semantics.
-
-- Go is one of the three supported languages for pulsar functions. Pulsar functions provide an easy way for you to develop stream processing applications with just a few lines of code and a configuration file. Let's explore why Go is a good fit for cloud native pulsar application development.
-
-- Now let's turn our attention to the consumer application. Just like the producer application, we import the pulsar go client. The consumer topic is again public default purchases. We've added a separate function called get consumer configuration. This includes two new constants, one for the consumer topic, the name of the topic and a unique subscription name.
-
-- To deploy a cloud native application, we must first containerize it. The most common technology used for containerization is docker. In this talk, I'm going to use a different technology known as buildpacks. This technology eliminates the need for a Docker file entirely.
-
-- Go producer and go consumer are now built. Now we can use these docker images. We can test them locally by running docker to run them locally. This is a great indication that our docker images have been built successfully using the build packs library.
-
-- Now that we've created the config maps, the final step is to deploy the application itself. We will do this by using the Kubecontrol apply command and specifying the deployment manifest. Let's start looking at what has happened underneath the covers.
-
--  Apache Pulsar is a cloud native messaging and event streaming platform that's designed for cloud native environments. Go is a good fit for developing cloud native applications. All the code available for this demonstration is available at the GitHub repo shown here.
-
 ## How to cite this talk
 
 David Kjerrumgaard, "Let's Go Build Cloud Native Pulsar Apps with Go", Conf42 Golang 2023, April 20 2023. https://www.conf42.com/Golang_2023_David_Kjerrumgaard_cloud_native_pulsar_apps

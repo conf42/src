@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=L5fnmRG9zdw
 
 Many organizations set up an automation server, build a few pipelines and advertise they’re doing CI/CD, failing to capitalize on its real value.
 
-## Key takeaways
-
-- Ricardo Castro talks about CI CD and build deploy automation. What is CI? What is CD? We're going to talk about regular development workflow. What are some of the alternatives that we can find to employ CI CD within our organizations.
-
-- CI CD is the combined practices of continuous integration and more often continuous delivery. Some people distinguish between continuous delivery and continuous deployment. In practice, what does that mean? CI CD.
-
-- Most companies have some form of main branch or master branch from which they do feature branches. Pull requests are usually tied with code reviews. Trunk based development predicts higher throughput and better stability. You can also use pair programming.
-
-- CI CD is not about a tool, it's about a practice. The why of CICD is for us to build better software. What can we do to achieve faster feedback is to have build servers, pipelines, et cetera. Before I leave you, I'll leave you with some reading material.
-
--  CI is the idea that we merge changes from all the engineers into some sort of branch, at least daily. CD is the process that we get those changes in front of our users and iterate quickly. CI CD is a lot more powerful than just having build and deploy automation.
-
 ## How to cite this talk
 
 Ricardo Castro, "CI/CD > Build/Deploy Automation", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Ricardo_Castro_cicd_builddeploy_automation

@@ -8,24 +8,6 @@ Video: https://www.youtube.com/watch?v=q4sLggLcytc
 
 The area where data is being processed and held in memory is nearly always unencrypted and may be at higher risk of cyberattacks. This talk will share how engineers can deploy functions containing proprietary algorithms, models, and secrets while keeping your intellectual property confidential.
 
-## Key takeaways
-
-- Justin will talk about protecting sensitive data and machine learning models. He'll show a couple of demos with our Python SDK called Pycape. You can pick up Pycape right now and try Cape out. We're looking for feedback on all aspects.
-
-- Confidential computing is a broad set of technologies that allows data to be protected while in use. It is important to keep encryption and key management as essential primitives when developing a confidential computing platform. It can still be quite complicated to do these things in a seamless way.
-
-- Cape is primarily built upon AWS nitro enclaves nitro enclave is a service that allows users to deploy code to a lockdown. Through an attestation process, the person who is triggering the code to run inside the enclave can confirm that they are in fact talking to an enclave. Everything is fully auditable.
-
-- Kate Kate has been working on the bleeding edge of confidential computing for over four years. Our platform helps developers easily protect their data and their users'data. Cape provides many sdks for encrypting data and interacting with the cape system. We plan on supporting as many languages as possible.
-
-- Pycape is the Cape SDK written in Python. It provides all the core functionality of encrypting data and deploying and running the function. At Cape we hope to write all common features of our SDK in rust. Building common components helps reduce the service area of potential bugs.
-
-- Today we're going to use this image classification model, Onyx model, to help with our examples. It uses a Resnet model pre trained on imagenet. We'll be using the Onyx runtime today to run our machine learning model. The first step is to deploy our script.
-
-- Next up we can deploy with the experimental CLI package of Pykeep. It currently wraps the Golang CLI command to easily be able to deploy directly from Python. Let's see what the model thinks. So we just need to run python run prediction py.
-
-- Next up, I'll show you a demo over in quiver functionality. This can be used as standalone or we can use it to call a cape function. One last example here of how to encrypt for someone else. Hope I inspired you to give Cape a try and see how this could be helpful.
-
 ## How to cite this talk
 
 Justin Patriquin, "Protecting Sensitive Data and Machine Learning Models", Conf42 Python 2023, March 9 2023. https://www.conf42.com/Python_2023_Justin_Patriquin_sensitive_data_machine_learning_models

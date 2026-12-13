@@ -8,24 +8,6 @@ Video: https://www.youtube.com/watch?v=vR3rtHkIX74
 
 Going through a DevOps transformation, engineers seek CTOs' support. Working alongside other C-level executives, I observed they also look for help from engineers. In my talk, I will tell engineers how CTOs think and how to become a CTO advisor and gain personal benefits
 
-## Key takeaways
-
-- Tomasz Manugiewicz: DevOps is actually the mindset and the tool chain. DevOps for me is a development plus operations, development people, programmers and operations people coming together. What's difficult is who will be using which tool, what are the standards, how will communicate together and collaborate together.
-
--  transformation is about changing the way we work. This is not just about transforming our technology stack, it's about transforming away ways of working. Three steps that Kurt Levin described is unfreeze the organization, change the organization and freeze.
-
-- All right. And our talk today is about clevel view or CTO view on DevOps transformations. You need to understand that there will be broader context for you. As a specialist, as engineers, we are very narrow in the focus. But generalists have a zoom out and have a broader view.
-
-- The organization is going through change. We need to transform technology. At the same time, we need to change our mindset, ways of thinking about ourselves. There are two ways or two buses, the mindset bus and the technology bus. And the last but not least organizational behavior.
-
-- As an engineers, trust for me was a little bit fuzzy word. There's one effect connected with trust, the iceberg of the ignorance. Sometimes we are afraid of talking about problems. We need to build a trust to bubble up the problems.
-
-- There are more than 100 biases over there that people are biased. I divided into four sections as we talked about organizational behavior, strategy, structure, the collaboration. CTO need to build trust with you. There are some biases that CTO guys can be led by.
-
-- Ask for meetings with your CTO and propose your solutions and drive a tagboat. Build trust between your team and CTO. Engineers need to look behind the horizon of the business side. Drive the group towards new destination.
-
-- I would like to leave you with this quotation. The wind and the waves are always on the same side of the ables navigator. Be brave and thank you very much. It was a pleasure to speaking with you today. Cheers.
-
 ## How to cite this talk
 
 Tomasz Manugiewicz, "CTO View on DevOps Transformation", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Tomasz_Manugiewicz_cto_view_transformation

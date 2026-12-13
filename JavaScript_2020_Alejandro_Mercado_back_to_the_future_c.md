@@ -10,16 +10,6 @@ C / C++ is known to be a very powerful language, due to its performance is often
 
 Back to the old school days, I remember writing a lot of C/C++, as my primary language, for a lot of academic projects. C /C++ is known to be a very powerful language. Thanks to C/C++’s performance, it is often used to develop game engines, embedded systems, desktop apps, etc. Nowadays, It sounds a little weird to do web development with languages like C/C++, Prolog, Perl, and many other good languages that are not considered web languages.
 
-## Key takeaways
-
-- Alejandro Mercado is a web and mobile developer, adding some DevOps tools under his belt. It's about having some c plus plus code in web. Something a little weird I can say, but pretty fun.
-
-- This article is back to the future, from C Plus plus to angular. The idea is this bridge between these all languages and the web browser that is everywhere. For this experiment I find that it's pretty easy to do.
-
-- Using webassembly to communicate with was in graphics programming 101. To do this, you need to include an external C block around the methods. Mcscript provides a number of hepard methods that make interactions between the model and JavaScript easier. It's pretty useful if you are learning about Webassembly.
-
-- The C Plus plus code run in angular. The angular component as a service. I hope that it gives you a lot of ideas of crazy things that you can achieve with this combination of technologies with Webassembly. You are going to see more and more of these examples.
-
 ## How to cite this talk
 
 Alejandro Mercado, "Back to the Future! From C++ to JS", Conf42 JavaScript 2020, September 30 2020. https://www.conf42.com/JavaScript_2020_Alejandro_Mercado_back_to_the_future_c

@@ -8,24 +8,6 @@ Video: https://www.youtube.com/watch?v=IhV04iRGbks
 
 The Open-Source community worked on a standard called OpenTelemetry. The project provides libraries producing metrics and traces. But in event-driven architecture, tracing could be done in various ways. Observability is not a science but an art, where we need to understand our system to observe it
 
-## Key takeaways
-
-- This session is all about open telemetry, but in a specific context, the even driven architecture. Henry Greg is a cloud native advocate within Dynatrace. He also produces content for a YouTube channel podcast called Perf Bytes. The 42 conference is dedicated to observability.
-
-- We look at the various components involved in open telemetry, how to produce traces. Then we're going to jump into our topic of today, which is event driven architecture. We'll explain what is span links and how you can utilize them.
-
-- Observability is not a science. You basically see things and then you start visualizing this. So you need a couple of tools like pencils, pastels, you need various colors. What are the pillars that we have to basically build the art of observability?
-
-- A trace is a transaction. To make the traces, we will need a context. Context have the trace id and a span id. This is how we attach all the spans together to make a trace. Once we have defined this, we can create our spans and our child spans.
-
-- In a traditional microservice architecture, distribute traces is just fantastic. How can I make sure that the context will be sent over to service b and the trace will continue? It's called trace propagation. What's the relationship with event driven architecture?
-
-- The great examples is my second example, using span links. What is a span link? Well, in the case where you have a long transaction, in our case was not two minutes, but four minutes. At the end I have three traces, much more easier to consume.
-
-- Using spannings is great because at least it keep track properly on the consumers. But the major disadvantage that you lose is the connection between the consumer and the publisher. Depending on, on your implementation, you will have to decide if you need an end to end trace or the user of Spannings.
-
-- All right, so just a small teaser of the YouTube channel isn't observable. There's plenty of content covering opentelemetry and other observability framework or agents. By looking at it, it will help me to be more efficient in the way I'm producing new content. Thanks for watching, see you soon.
-
 ## How to cite this talk
 
 Henrik Rexed, "The Art of Event Driven Observability with OpenTelemetry", Conf42 Observability 2023, June 8 2023. https://www.conf42.com/Observability_2023_Henrik_Rexed_event_driven_observability_opentelemetry

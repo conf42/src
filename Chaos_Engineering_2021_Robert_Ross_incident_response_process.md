@@ -16,14 +16,6 @@ This talk will share how to leverage best practices to break, mitigate, resolve,
 2. How you communicate an incident - internally and externally
 3. When and if you should escalate an incident to your stakeholders
 
-## Key takeaways
-
-- Robert Ross is the CEO and co founder of Fire Hydrant. The company is an incident management platform. Ross talks about chaos engineering and how to run a chaos experiment, but for incident response. He also talks about how to add process that doesn't weigh down teams.
-
-- Think of each technique as an individual lego brick. When someone knows how to use a single break in multiple situations, they can mitigate different incidents more effectively. How can you practice the techniques, then break it on purpose?
-
-- You need to identify the core techniques people use during incidents. Break your system and watch people fix it. You need to practice the individual techniques all the time. If you're looking for an incident can management tool, firehydrant. com is a great place and resource.
-
 ## How to cite this talk
 
 Robert Ross, "Incident Ready: How to Chaos Engineer Your Incident Response Process", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Robert_Ross_incident_response_process

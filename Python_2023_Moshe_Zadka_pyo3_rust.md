@@ -9,14 +9,6 @@ Video: https://www.youtube.com/watch?v=Z3dZ-LzS8Gc
 Rust is great at low-level zero-overhead abstractions. Python is great for quick prototyping.
 With PyO3, get the best of both worlds. Migrate code to Rust when you need to without changing its external interface and without violating DRY.
 
-## Key takeaways
-
-- Moshe Zadka: I live in Belmont in the San Francisco Bayer peninsula, which is the ancestral homeland of the raw Tusholoni people. Today I want to talk to you about Pyo three and how Python loves rust.
-
-- Rust is a low level language which supports zero cost abstractions, abstractions that don't have any one time cost. This combination is rare, and that's what makes rust useful. Use a rust example to show us how to use these features in Python.
-
-- Using rust in Python is surprisingly easy. Rust is very high performance. Python is almost the opposite. But if you combine them, you get the best of all worlds. You can prototyping in Python and then move the performance button next to rust.
-
 ## How to cite this talk
 
 Moshe Zadka, "PyO3: Rust <3 Python", Conf42 Python 2023, March 9 2023. https://www.conf42.com/Python_2023_Moshe_Zadka_pyo3_rust

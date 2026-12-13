@@ -10,18 +10,6 @@ Have you ever worked with code that you can easily refactor without being scared
 
 This talk is a journey finding best way to write software, and how it can be one of the secret sauce to create awesome software. This talk we will cover how enjoyable it is writing software in Frontend world using Elm, and how we can do the same in the Backend and system world using Eta - Haskell in JVM. The portability and adoption of JVM + the type safety of language like Haskell will be a good combination to create robust software system for your app.
 
-## Key takeaways
-
--  Mapuji: There is a lot of opportunity in using functional programming in the JVM world. He talks about what FP really is and what are the benefits of using it. And it leads him to the Ada, how I use Ada as one of the example of pure FP language.
-
--  FP is like old concept. It's already there since 1978. It can help you code better. If you choose the right FP languages, it can make your code easy to change and it's very enjoyable. Building reliable software needs a lot of effort. Is it possible to make like refactoring?
-
-- The other feature it's provided is something that's really rare in web UI or web development or friend development is runtime exception. By using Elm, you can basically minimize the error to almost zero. People now really interested in immediate feedback.
-
-- Ada is basically Haskell for the JVM. EDA is there because it has a very robust interrupt. It offers wide range of strategy for handling and currency. The downside is Ada is not really actively maintained. But I think it is interesting idea to have Haskell with the interact of Java.
-
-- Ada is not that maintained anymore. Please think about it when choosing Ada in your production and managing compatibility with Haskell ecosystem is hard. I hope that you can be a better John by maybe learning more about FP languages.
-
 ## How to cite this talk
 
 Abdu Códigos, "Enjoy Typesafe Web Development with Eta", Conf42 Enterprise Software 2021, March 25 2021. https://www.conf42.com/Enterprise_Software_2021_Abdu_Cdigos_typesafe_web_development_eta

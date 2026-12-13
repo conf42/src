@@ -12,26 +12,6 @@ In this session, we do a deep dive into how to deploy infrastructure using Terra
 
 The session is targeted for cloud teams who provision resources using Terraform in AWS including those in regulated industries where security and reliability are critical such as Financial Services and Healthcare.
 
-## Key takeaways
-
-- Jack Yu is a senior solution architect with AWS. For the past 15 years he's been in financial services infrastructure. We'll talk multi multi region terraform deployments with Terraform built CI CD on AWS.
-
-- AWS cloud spans 84 availability zones within 26 gigabyte region worldwide. Customers want to achieve extreme resiliency for their workload. Multiiregions come with a cost, especially when it comes to infrastructure deployment. In this talk, Lerna and I is going to give you some prescriptive guidance to actually manage your multi region terraform code.
-
-- So let's talk about the terraform deployment workflow. We have four simple steps in our deployment. First, we'll talk about infrastructure AWS code and git tag. At the end it's going to deploy those resources into the target account.
-
-- So let's zoom into different pipelines stages. In the resources stage we have two pieces of information. One is the terraform code that describes the target state infrastructure. Next we want to look it into the infrastructure as code linting stage. It's very crucial to have this security scan in this early stage.
-
-- Lerna: We are following multi account best practice and we have a central tooling account. We have a target workload account that contains the sample workload. We are using the cell architecture principle for pipelines per environment. We integrate security scanning in the very early stages of development.
-
-- We are storing our terraform state files in Amazon s three buckets. And we also use dynamodb tables for the terraforming state locks. This is so that in case there is concurrent write attempts against the state files that these are prevented. We are following the cell architecture principle, ensuring that we're isolating and minimizing this impact scope per environment.
-
-- Let's take a look at the terraform code structure for our sample infrastructure code. The pipeline parses the git tag and is able to get the value of the account number to target. Our provider is parameterized by region. We try to reuse as much of the existing well tested code as possible.
-
-- All right, so let's take a look at the resources in our accounts. Here you're seeing the code repository. Inside the build stage we have a terraform plan action that generates the plan. The next stage is a Tf lint of the terraforming code. And that report will be presented in a manual approval action.
-
-- The most important takeaway about multi region deployments is that we should be consistent with our deployments. It helps to structure our infrastructure as code and architect our pipelines such that we maximize code reuse. Thanks for joining us.
-
 ## How to cite this talk
 
 Lerna Ekmekcioglu and Jack Iu, "Multi Region Terraform Deployments with Terraform Built CI/CD on AWS", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_Lerna_Ekmekcioglu_Jack_Iu_multi_region_terraform_deployments_with_terraform_b

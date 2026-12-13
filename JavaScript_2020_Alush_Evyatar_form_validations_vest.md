@@ -10,16 +10,6 @@ Vest is a framework for form validation inspired by style and syntax of unit tes
 
 We will take a deep dive and together implement Vest in an existing form, and learn how to use some of its most useful features.
 
-## Key takeaways
-
-- Vest is a library intended for use with form or input validations in JS apps. Vesp tries to suggest a structure for formulation that's also separate from a feature code. It supports most of the features you would expect from a validation library.
-
-- Vest lets you integrate vest into an existing form and an existing feature without all the hassle. Here's how to create a validation suite from scratch. Inside our input component, it's a simple react component.
-
-- Vest only gives us a way to only validate a specific field and which field we want to validate. Let's see now, this is kind of a weak password. We want to suggest the user to add a number to make the password stronger. But I cant it to be orange. I don't want it to fail form validations.
-
-- Vest supports async validations. What if we wanted to test that the username is already present or already taken? Vest gives us a way to pick into the uncompleted validation to the intermediate validation result and get validations that already failed or passed.
-
 ## How to cite this talk
 
 Alush Evyatar, "It can't be this easy. Form validations with Vest", Conf42 JavaScript 2020, September 30 2020. https://www.conf42.com/JavaScript_2020_Alush_Evyatar_form_validations_vest

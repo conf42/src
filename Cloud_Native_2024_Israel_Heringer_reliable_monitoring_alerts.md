@@ -8,22 +8,6 @@ Video: https://www.youtube.com/watch?v=BNhxxkNiUU8
 
 Learn to ensure your cloud apps stay afloat! My talk covers everything you need to know: From selecting metrics to setting up robust dashboards and alerts for reliable monitoring, including how to leverage eventual failures for improvement. Don't miss out on mastering cloud app resilience!
 
-## Key takeaways
-
-- Today we'll be talking about reliable monitoring and alerts. Everything you need to know of how to set up your dashboards and alerts for your cloud applications.
-
--  metrics is all about what do we want to monitoring. So we have two types of metrics. First, the business metrics. And on the other side, not detached from it, we have the technical metrics. You can set up dashboards and alerts that affect both.
-
-- Dashboards are a visual representation of key metrics, indicators, trends that we want to observe, insights into the current state of the system. It provides us with continuous monitoring and analysis. Let's take a look at an example to understand better what's a dashboard.
-
-- Time series to display trends over time, and it's easy to spot and see spikes and seasonalities. Important about dashboards is like plot useful guidelines. Another very important thing is that dashboards need to be actionable.
-
-- The idea of alerts is that they prompt immediate attention. It's usually targeted to specific individuals or teams. Usually we want to be alerted only by critical metrics. Similar to dashboards, we want alerts to be actionable and clear.
-
-- How can we learn from failures? How can we investigate, make the right questions, and improve our system. This is the art of asking why problems happen. Every error, everything that happens that is significant enough to be a problem, should be investigated.
-
-- So to wrap up, we talked about metrics why we should select metrics. We looked at some examples what we should look how to set up use for visualizations. We talked about alerts, setting up good practices for alerts escalations. Some tips to investigate and improve failures. I hope it was good for you.
-
 ## How to cite this talk
 
 Israel Heringer, "How to set up reliable monitoring and alerts for cloud applications", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Israel_Heringer_reliable_monitoring_alerts

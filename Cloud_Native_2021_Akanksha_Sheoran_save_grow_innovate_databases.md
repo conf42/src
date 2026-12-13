@@ -8,22 +8,6 @@ Video: https://www.youtube.com/watch?v=TbVJD1qUtQk
 
 In this session, you will learn how AWS databases help you save cost, increase agility and innovate faster. We will also look into our NO-SQL database portfolio and Managed open source DB's
 
-## Key takeaways
-
-- There is an explosion of data from all of the connected devices. The second trend that we are seeing is microservices. Third trend is a transition to DevOps models. These are like three trends that are driving the new requirement and need for purpose build databases.
-
-- Self managing your database is a tedious, time consuming and expensive task. By AWS we handle all the fundamental operation. You get the patching, minor upgrades without downtime, automated backup failover. This allows customers to scale faster, innovate faster, build new features faster.
-
-- Amazon RDS includes supports for seven different relational database engines. If you're using a non relational database, AWS offer multiple options there too. Amazon Elastic Cache provides support for both Redis and Memcache. Amazon Keyspace is an Apache Cassandra compatible database with serverless scaling.
-
-- Most straightforward and simple solution for customers who are struggling to maintain their own relational databases at scale is to move to a managed database service like Amazon RDS or Amazon Aurora. Customers can migrate workloads and applications without needing to rearchitect their applications.
-
-- DynamoDB is a key value and document database that delivers single digit, multi second performance at any scale. It can handle more than 10 trillion requests per day and can support peaks of more than 20 million requests per second. Hundreds of thousands of AWS customers have chosen DynamoDB as their key value document database.
-
-- DocumentDB is compatible with MongoDB 3640 drivers and tools. Customers can easily migrate their MongoDB databases on premises or from on premises to either EC two or to document DB. Now database Freedom is an AWS database and analytics modernization incentive focused on accelerating enterprise migrations.
-
-- So in combination of playbook dms, it is very easy to migrate your databases to AWS. We recommend looking into our partners that can help you to do any proof of concept or actually can do migrations for you as well. More information, contact us.
-
 ## How to cite this talk
 
 Akanksha Sheoran, "Save, Grow and Innovate using AWS Databases", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Akanksha_Sheoran_save_grow_innovate_databases

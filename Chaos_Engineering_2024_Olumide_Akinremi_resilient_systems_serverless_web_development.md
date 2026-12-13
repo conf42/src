@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=IqKFTe4U-u0
 
 Embark on a journey through the serverless frontier! Join my talk to uncover the power of serverless web development, exploring resilience, fault tolerance, and Chaos Engineering. Discover best practices for building robust applications in this paradigm shift.
 
-## Key takeaways
-
-- Olumide Akinremi will walk you through building resilient systems with serverless web development. In this discussion, we are going to talk about chaos engineering. All systems are bound to fail at any point. But what is important is building confidence in your system when a failure happened.
-
-- Front end poses greater challenges compared to every other environment. Adding additional features to your front end or your code generally doesn't make it resilience. It's important to building with chaos engineering in mind and trying to catch and fix issue before they arise.
-
-- So let's talk about handling failures and building resilient systems in a serverless web development. If your authentication service goes down, for example, you need to think about how your system is going to work. We will talk about some tools that can be used to implement this chaos engineering.
-
-- Next, let's take a deep dive into a LinkedIn use case. The most important part of this application is this user profile. Focus on what to fail and how it should fail. These are tools that we can use to create chaos.
-
 ## How to cite this talk
 
 Olumide Akinremi, "Building Resilient Systems with Serverless Web Development", Conf42 Chaos Engineering 2024, February 15 2024. https://www.conf42.com/Chaos_Engineering_2024_Olumide_Akinremi_resilient_systems_serverless_web_development

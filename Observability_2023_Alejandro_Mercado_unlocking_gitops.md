@@ -9,18 +9,6 @@ Video: https://www.youtube.com/watch?v=yjpbdhiDVRE
 Git is the source of truth for the system’s intended state, observability the source of truth for actual state.
 Internal observability allows the GitOps controller to identify configuration drift; external observability allows operations staff and other systems to identify changes in the cluster.
 
-## Key takeaways
-
-- Alejandro Mercado, currently living in Mexico City. Proud member of the DevOps Institute as ambassador for Mexico. GitLab Hero and Dev Network advisory board member. Talk is an holistic approach by reference to the whole. If you wish to connect, be my guest.
-
--  observability is a management strategy focused on keeping the more relevant and important and core issues at or near to the top of an operations process flow. Metrics, traces and logs are the three pillars of observability.
-
-- Gitop uses git repositories as a single source of true to deliver infrastructure as code. In the middle you have the reconciliation loop. Why GitHub is important and web companies are adopting Githubs. We have improved security and compliance, increased collaboration and productivity. Faster deployments and increase reliability.
-
-- You have to install Argo CD in the Kubernetes cluster. Of course you can sync manually. But for demo purposes I just wanted to sync it by clicking this button to synchronize. If something is going wrong, you are going to see it pretty, visually, it's going to put in red.
-
-- GitHubs is currently in the stage of its germination. A lot of companies are adopting the Githubs way to do their releases and to manage our Kubernetes clusters. It's unlikely that GitHub will become something bigger than DevOps, it's complement DevOps.
-
 ## How to cite this talk
 
 Alejandro Mercado, "Observability: the Key to Unlocking GitOps", Conf42 Observability 2023, June 8 2023. https://www.conf42.com/Observability_2023_Alejandro_Mercado_unlocking_gitops

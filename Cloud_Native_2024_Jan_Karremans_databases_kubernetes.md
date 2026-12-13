@@ -8,22 +8,6 @@ Video: https://www.youtube.com/watch?v=CnlvlA5jnh0
 
 You are not really crazy, are you? Running your beloved database in Kubernetes? This infrastructure is built to break, and my database should not break! What actually is this Cloud Native nonsense? The latest and greatest marketing gig, let’s get out our buzzword-bingo cards!
 
-## Key takeaways
-
-- We'll just stick with postgres in Kubernetes in the next 30 minutes or so. I want to take you through some of the considerations that we have when we look at postgres. New ways of developing applications and incorporating data processing.
-
-- Jan Karremans: Let's look at postgres and cloud. He says postgres is the most transformative technology since Linux. Running data management solutions like postgres in Kubernetes is really the way that in the next decade or so, he says.
-
-- How does agile, how does microservices help you deliver more value for your company? And when it comes to cloud, cloud native and that mindset part of it. These are really four elements that have matured over time and are now part of the way we look at operations.
-
-- Dora is for me at least a report, research and capability that Google Drives that really focuses on the KPI part of things. How do you start measuring your success as a cloud native inspired organization?
-
-- What are cloud made of? Well, mostly Linux servers these days. Looking at deconstructing the application piece by piece, defining very nice specific parts of the application specific function. These kind of developments is what cloud enables us to do.
-
-- The cloud native PG project was created, now part of CNCF. It's run postgres, the Kubernetes way. How can we start bringing data management in this cloud native mindset? Become part of the project again, a community governed open source project.
-
--  Kubernetes and postgres together gives you two very strong tools that allow you to take your journey exactly there where you need it to go. We would love to hear, come back and get in touch with you and hear your thoughts.
-
 ## How to cite this talk
 
 Jan Karremans, "Just don’t do it – Databases in Kubernetes", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Jan_Karremans_databases_kubernetes

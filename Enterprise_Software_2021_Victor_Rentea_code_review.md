@@ -10,16 +10,6 @@ Code Reviews shouldn't hurt. They shouldn't be depressing or dissapointing. Inst
  
 Teaching one another and looking for issues along the way. Whenever regular Pair Programming is not feasible for your project, this talk gives many tricks you can use the next day.
 
-## Key takeaways
-
-- Victorenta is deeply in love with refactoring, sequential design and unit testing. He founded a community in which to share his passion about this. Feel free to join us if you want. The easiest way to reach him out is on Twitter.
-
-- The only way we ever learn to program is by locking ourselves up in our room and begging our head on the keyboard. This is how education builds us, basically, we learn programming alone. The best code review I ever saw that I ever took part in was amazing.
-
-- The goal of a code review is to understand. You shouldn't start off reviewing code with this attitude of finding some terrible bug in there. One typical idea is to include those topics in a team design meeting.
-
-- Be kind and be humble on both sides. Don't take it personal, never take it. Always focus on learning. More important to keep a team straight than to have the best coding style. Do find me on the social media.
-
 ## How to cite this talk
 
 Victor Rentea, "The Perfect Code Review", Conf42 Enterprise Software 2021, March 25 2021. https://www.conf42.com/Enterprise_Software_2021_Victor_Rentea_code_review

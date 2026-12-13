@@ -23,22 +23,6 @@ Walk away with?
 - See API contract testing in action!
 - Know where to go, to get involved or learn more!
 
-## Key takeaways
-
-- How can we promote features through our APIs and evolve our APIs safely? We'll look at the relationship between the provider and the consumer in the modern API landscape.
-
-- Frank Kilcommins is an API technical evangelist at Smartbear. He'll explore how bidirectional contract testing can help us safely evolve APIs. Hopefully you'll leave this talk with some takeaways and a good understanding around bi directional contract testing.
-
-- Microservices are the main catalyst for the continued growth across the API landscape. As much as 50% of microservices will not be managed by traditional API management tooling by 2025. That means there's a high risk that they will become zombie APIs. Strong design practices are key to ensuring long living APIs.
-
-- If we're over relying on integration testing and into in testing, the testing pyramid is not really in hits optimal setup, especially for microservices. It's expensive to set up and maintain all of the underlying components and infrastructure. So delivering new value with the appropriate return on investment will be hard to achieve.
-
-- How can you manage the dependencies between all of the provider components, all. of the consumer components, and manage those across the different environments? It can become quite a headache. If you multiply this by more environments, by many more components, you will get to a situation that can be difficult to manage.
-
-- Bi directional contract testing is a way of testing microservices. It captures the interaction expectations between software component pairs. It supports a design first provider workflow, so it's well suited to starting on the provider side. It can help avoid many of the pitfalls that we have discussed up until now.
-
-- Bi directional contract testing can reduce your need for end to end testing and integration testing. It can significantly rebalance your costs with regards to testing and enables you to really safely evolve microservices. Hopefully you enjoyed my talk.
-
 ## How to cite this talk
 
 Frank Kilcommins, "Let's Make a Pact - Don't Break my API!", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Frank_Kilcommins_dont_break_my_api

@@ -21,16 +21,6 @@ In this phase, you will learn how to set up a Weaviate vector database, how to m
 3: Advanced search with the vector database Weaviate.
 Finally, we will cover other functionalities of Weaviate: multi-modal search, data classification, connecting custom ML models, etc.
 
-## Key takeaways
-
-- Laura Ham is a machine learning product researcher at semi technologies. At semi technologies we build the vector search engine Weaviate. Today she will talk about vectors search and vector databases. She will also show you how it works in live demos.
-
-- Unstructured data is what I call data, what you find in the wild. It's like longer text documents with a lot of unstructured text in there. In a traditional search engine, on structured data, it's really easy. But if you have un Structured data on the right it's difficult to find the information that's hidden.
-
--  vector databases are slightly different from graph databases. Data is not stored in traditional rows and columns, but data is stored in models or classes. By adding these vectors, you add some context or some meaning to your data. This allows you to also search through it semantically.
-
-- Near text is a function that we defined which uses the semantic search principles. You can also use machine learning models which uses multimodal search. This means you can mix media types within VV eight. And yeah, there's also these complete english Wikipedia index.
-
 ## How to cite this talk
 
 Laura Ham, "Build your own search application with vector search engine Weaviate", Conf42 Machine Learning 2022, May 19 2022. https://www.conf42.com/Machine_Learning_2022_Laura_Ham_build_search_application_vector_search_engine_weaviate

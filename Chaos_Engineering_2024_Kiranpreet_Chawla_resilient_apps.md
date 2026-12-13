@@ -8,12 +8,6 @@ Video: https://www.youtube.com/watch?v=nkEIsHJuWmo
 
 Well-architected applications are built to be secure, high-performing, and resilient. In this session, you will learn how to apply chaos engineering using AWS Fault Injection Simulator, stress your application, simulate disruptive events, and observe the system response.
 
-## Key takeaways
-
-- Wellarchitected applications are designed and built to be secure, high performing, and resilient. Chaos engineering is the process of stressing an application by creating disruptive events, observing how the system responds. As you gain confidence, you can begin running experiments in production.
-
-- Next, let's learn how to run experiments in AWS fault injection simulator. After running the first experiment on single EC two instance architecture, we can clearly see that having a single instance is a liability for the resilience and reliability of that application. After the improvements, our application now uses multiple EC two instances to help withstand turbulent conditions.
-
 ## How to cite this talk
 
 Kiranpreet Chawla, "Resilient and well-architected apps with chaos engineering", Conf42 Chaos Engineering 2024, February 15 2024. https://www.conf42.com/Chaos_Engineering_2024_Kiranpreet_Chawla_resilient_apps

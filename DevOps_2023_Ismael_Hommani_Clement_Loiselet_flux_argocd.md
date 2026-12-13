@@ -8,24 +8,6 @@ Video: https://www.youtube.com/watch?v=IDIzO55Mz5g
 
 GitOps pattern has taken a next dimension in term of adoption with the rise of Flux and ArgoCD, two GitOps tools for the Kubernetes platform. Although documentation thrives for each one of these tools, we think that the internet lacks of objective comparaison. The reason is, usually, people use one or the other, but not both. At Wescale we operate both in production and have some insights to share. It is not about opposing both tools, but rather having an overview of pros and cons of each to help you to choose the right tool according your constraints.
 
-## Key takeaways
-
-- GDE Wescale presents a comparison between Argo and Flux, two GitHub's tools in the Kubernetes landscape. Comparison will go beyond a simple benchmarking. It will give you the right insight when it comes to make the choose between those two tools. Last but not least, we strongly discourage you to install both on Kubernets cluster.
-
--  Kubernetes is a platform that allows you to industrialize the deployment of your application through different entities like pod deployment, job services and so on. With the operator pattern you are able to define your own custom resource with an associated controller. That is two say KuberNETes is now able to understand your own logic.
-
-- ArgoCD model is a very different one from the flux model. In this model we only care about one central CRD called application. Application represents the synchronization part of the GitHub's approach. ArgocD provides you with a new model that renders kubernetes as a detail of implementation.
-
-- Multi clustering has the capacity to synchronize application on several clusters while using a single tool application for flux. We can emulate the multiclustering approach by creating a central flux installation root repository that would contain the installation source of each flux installation. Now we are going to see the user experience which will be presented by Clement.
-
-- We have two kinds of users for GitHub tools. Administrator team in charge of deploying and maintaining the infrastructure. User team mostly composed of developers who are not expected. Before installing or using or even choosing our GitHub tool, we must first talk about different things we need to implement.
-
-- Flux is a tool that synchronizes between a git repository and a cluster. You can add multiple applications to the cluster using flux. If developers want to modify one of the applications, flux will detect the change and apply it on the cluster. If there is an issue with the deployment, the administrator can go and check what is happening.
-
-- ArgoCd is quite easy to install using standard Kubernetes tools. To configure, it is a little bit more complex since its customer source has a lot of options that will modify its behavior. But that can be simplified when you're using the web UI provided with AgoCD.
-
-- Both angle CD and flux would handle a medium sized cluster of 200 deployments. In terms of deployment speed, both ArgoCD and Flux are fast. ArgOCD is a better tool if you want to protect your production. Two recap OCD will be better suited for you.
-
 ## How to cite this talk
 
 Ismael Hommani and Clement Loiselet, "Flux or ArgoCD, which one to choose ?", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Ismael_Hommani_Clement_Loiselet_flux_argocd

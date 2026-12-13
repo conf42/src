@@ -17,24 +17,6 @@ Attendees will walk away being able to:
 * Understand the value of embedding UX in their existing team structure
 * Take concrete steps towards happier users and improved success online
 
-## Key takeaways
-
-- Jessica Wirt is a UX strategist or user experience strategist at UX consulting firm Truematter. Her job is to make sites and apps and Internet, whatever digital products easy for real people to use. It sounds simple in theory, but it is a little more complicated in practice.
-
-- A lot of companies hear about the amazing metrics and results that UX is producing for their users and for their competitors. Truematter jokingly calls these new sites and these individuals UX unicorns. But they do not actually exist in practice. No one person can handle all of the aspects and experiences and disciplines involved in producing excellent user experience all by themselves.
-
--  UX is not a band aid, not a quick fix. It's not something that you can tag on at the end of a project. UX is actually involved in every project where it is truly thoroughly implemented. producing any truly excellent digital product is going to take a team.
-
-- The five disciplines involved in a fully fledged project team. Within each of these disciplines there is a smaller group of people that are considered UX professionals. Where you'll find the most value in hiring a UX professional is someone who comes from a specific discipline but also really knows UX.
-
--  UX people in each discipline think a little bit differently than their counterparts that are not UX professionals. User researchers are more of a traditional UX role. Information architects are thinking of functional but human understandable interfaces. These are the people that uncover all sorts of fun, unexpected things when it comes to UX.
-
-- To hire a UX professional, you need to understand your current product team's strengths and weaknesses thoroughly. Use their know how and their skill sites to bolster the strengths that your team already is producing with the disciplines that it already has. If you don't have the budget and approval to actually incorporate UX know how into your team in every single individual, that's okay.
-
-- A lot of companies misstep and start treating their new hire like a UX unicorns. Always put your UX professional inside of an existing team structure. Use their skills to share UX knowledge with the rest of your team. Creating a UX happy team.
-
-- What the heck is ux? We have additional reading@truematter. com slash ideas. We just put but educational materials so that people can learn about ux. Design any discipline or area that you're interested in.
-
 ## How to cite this talk
 
 Jessica Wirt, "UX Unicorns Do Not Exist: The Myth of the One-Person Usability Team", Conf42 Mobile 2022, February 17 2022. https://www.conf42.com/Mobile_2022_Jessica_Wirt_ux_unicorns_myth_of_oneperson_usability_team

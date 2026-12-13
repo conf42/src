@@ -8,24 +8,6 @@ Video: https://www.youtube.com/watch?v=WlqD_-HZYgI
 
 Ever wondered why Oracle Analytics is rated the best in the critical data storytelling capabilities for Analytics and BI platforms? This session takes you through all the best-in-class features of Oracle Analytics that combine the ML & AI feature sets integrated into this powerful application.
 
-## Key takeaways
-
-- Uncle Aze is a principal consultant with Ritman Mead, a global oracle data and analytics consultancy. When not working or speaking in conferences, he finds time to explore his passion as an artist. Join him for a chat about anything analytics and also art if you are interested.
-
-- Data storytelling is an approach that transforms abstract data into meaningful narrative. By framing data within a narrative structure, we not only make it more interesting, but also more impactful. Unless we can improve the communication, we'll also see a poorer insight to value conversion rate.
-
-- A well crafted story can evoke emotions, spark curiosity, and hold audiences attention far better than raw data. Data stories influence people's thoughts and actions at critical points in history. By making our data relatable and providing the right context, we help our audience really get it and act on it.
-
-- Oracle analytics is a comprehensive solution that covers every step of the analytics journey. The embedded machine learning brings advanced analytics capabilities to every user. With both centralized and governed reporting and self service options, you can trust that your data is consistent and reliable.
-
-- The transform editor and the recommendations is another interesting or very, very useful feature which is powered by machine learning. It gives you the capability to add information based on existing data which is not already there. Once you're happy with your data, you can create a workbook out of it.
-
-- We have taken the timeline between February 2017 to December 2020 and try to understand how sales has been varied across this timeline. These are all ways to visually understand how exactly the sales performance has been. I want to further ask a question about per product sales performance.
-
-- So you can see how exactly this data story is going to be presented to the external stakeholders. There's lots more that you can do with the help of Oracle analytics in terms of analysis or predictions or sentiments. So, so much can be done.
-
-- What makes a great data story? The first thing that you have to take into account is identifying your audience. It is possible with oracle analytics that you can transform data into compelling stories. We have a new course coming up which is data data storytelling.
-
 ## How to cite this talk
 
 Ambili T, "The Art of Data Story Telling, Powered by Oracle Analytics", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Ambili_T_art_data_story

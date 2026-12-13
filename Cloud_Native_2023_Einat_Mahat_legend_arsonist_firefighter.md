@@ -8,12 +8,6 @@ Video: https://www.youtube.com/watch?v=ipwX39e6xMc
 
 I will share my vast experience, from over a decade of fighting production incidents/fires to provide several ways to prevent fires/production incidents. Yes, in this talk will use "production incidents" and "fires" interchangeably.
 
-## Key takeaways
-
-- Einat Mahat is an R D group leader at Sky Fighting Production incidents. He says monitoring is a crucial component of incident prevention. In push, not pull, alerts can be a powerful tool for incident production and response. Here are some ways developers can help prevent the next fire.
-
-- Have an incident communication plan. Keep all stakeholders informed about the status, technical people, management, customers and others. Use clear and concise language. Don't be an arsonist firefighter, be a true hero.
-
 ## How to cite this talk
 
 Einat Mahat, "The Legend of the Arsonist Firefighter", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Einat_Mahat_legend_arsonist_firefighter

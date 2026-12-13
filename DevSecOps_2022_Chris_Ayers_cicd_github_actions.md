@@ -9,24 +9,6 @@ Video: https://www.youtube.com/watch?v=dZrberU3FEQ
 Learn about building and deploying applications using Github Actions. We will learn diverse ways to trigger our builds and build different of types of applications. 
 After this session you'll be able to build and deploy your software from GitHub.
 
-## Key takeaways
-
-- Chris Ayers is a senior customer engineer at Microsoft. He talks about CI CD with GitHub Actions. Actions are event driven, so there's a large number of events that can trigger if a workflow runs. He also shows some demos and has a fun time playing with them.
-
-- There's no manual way to trigger a workflow. You have to add workflow dispatch if you want to manually trigger a workflows. Using hosted agents, you can run and do lots of things very quickly across a wide range of languages.
-
-- GitHub actions and the workflows are an amazing toolkit that lets us kind of automate and trigger our workflows. The GitHub marketplace is where we have all of those great actions that are built by the community. Any action in the marketplace needs to be in a public open source repo.
-
-- GitHub secrets exist in GitHub under settings. Conditionals are really a form of expression. Some of our actions and expressions are essentially a type of context. The way you access your secrets is relatively simple when you're looking at the workflow.
-
-- The secrets come from the environment or from the individual actions. It makes it much easier for me to reuse my jobs or to copy and paste them. And I know Linux environment, shell environment versus environment, a little bit of reuse.
-
-- Matrices are a really cool feature that is available in workflows where maybe you're a library builder or you're building an application. Youll want to be able to test it on multiple versions of software or multiple OSS. Not everybody does, but it's a good to have.
-
-- Like net, I do similar patterns to what I've done in other pipeline CI CD platforms. I'm a big fan of separating out my build and my deploy jobs stages. These are cool actions that you can look at on GitHub.
-
-- In GitHub actions, you can log into Docker Hub or ACR for Azure, the Azure container registry. GitHub also provides a superlinter, which looks at all of your code base in pretty much every language you can think of. How do these actions work?
-
 ## How to cite this talk
 
 Chris Ayers, "CI/CD with Github Actions", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Chris_Ayers_cicd_github_actions

@@ -10,14 +10,6 @@ Neural networks are great for complex data sets, but some sets have more feature
 
 In this talk, you will learn some use cases for CNNs, how they work under the hood, and how you can create a CNN in Python. You’ll be able to see how convolutions and max-pooling help decrease the amount of pre-processing you have to do. By the end of the talk, you should have a good understanding of the basics of CNNs and how to implement them.
 
-## Key takeaways
-
-- Melissa McGregor is a developer advocate at iterative AI. Today she'll talk to you about convolutional neural networks in action. We'll walk through the code that you would use to make a CNN in Python. And we'll run one quick training experiment with DBC.
-
--  neural networks are basically just algorithms that can be used to make predictions. They're made of these multiple layers of nodes. The goal of a neural network is to take advantage of deep learning to try and imitate the way our brain works. There are a lot of different types of CNNs.
-
-- You don't have to use visual studio code to do any of the things that I'm doing. You can even run all of these commands in a regular old console. Let's break down this convolutional neural net. Pretty much much all of this is making a machine learning model.
-
 ## How to cite this talk
 
 Milecia McGregor, "Convolutional Neural Networks in Action", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Milecia_McGregor_Convolutional_Neural_Networks

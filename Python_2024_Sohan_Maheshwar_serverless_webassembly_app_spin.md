@@ -8,28 +8,6 @@ Video: https://www.youtube.com/watch?v=GIs01hFdzko
 
 Unlock the future of cloud computing with WebAssembly! Spin is the open-source framework to build serverless applications using Wasm. This talk is an introduction to how WebAssembly works, what makes it great, and how you can get started by building your first Wasm app using Python (+ a live demo!)
 
-## Key takeaways
-
-- Next wave of cloud computing will be powered by webassembly, says Sohan Maheshwar. Show us how you can build a serverless webassembly app using Python with this open source framework called Spin. Stay tuned till the end for two hands on demos.
-
-- Webassembly is just another bytecode format. Any webassembly module could run anywhere, right? Any architecture, any OS, any system. The theory behind webassembly is it's secure by default or it's sandboxed by default. We'll talk about serverless computing soon.
-
--  spin is the open source tool for building webassembly and serverless apps. You can create a new serverless app with just three commands. It's built with open standards supported by the Bytecode alliance. If you'd like to contribute to open source? Go ahead and do so.
-
-- In three commands we went from nothing to creating app that is running locally. And it's a serverless webassembly app written in Python. With the fourth command I can deploy this to the fermion cloud.
-
-- Webassembly is lightweight, and it's designed to be so startup times are comparable with natively compiled code. It's portable, which means you can build this once and run it anywhere. And like I mentioned, it's Designed to be security sandboxed by default.
-
-- Next wave of cloud computing will be powered by webassembly. With serverless, you can focus only on your business logic and your app. How that changes cloud computing, well, we won't see any more clunky containers.
-
-- Webassembly could potentially fix serverless as well. serverless in the public cloud has a cold start problem. With Webassembly you can cold start a module on every execution in just about two milliseconds. These are a couple of ways that the cloud will potentially change with the adoption of webassembly.
-
-- This time the usage of serverless again, but again, using AI. You can run this program locally, but talk to a large language model that's running in the cloud. You saw the speeds, the scale up and scale down, and this is just the tip of the iceberg.
-
-- The one thing that I'm super excited about in the webassembly and serverless webassembly world is something called the component model. The idea is all of these languages convert to a webassembly module. You can theoretically have an app composed of different modules in different languages.
-
-- I think I just about made time. Feel free to join our Discord server or get started with spin. I'd love to see what you're building with Webassembly. We do a lot of cool stuff on YouTube and Discord, so join us there.
-
 ## How to cite this talk
 
 Sohan Maheshwar, "Build a Serverless WebAssembly App in Python using Spin", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Sohan_Maheshwar_serverless_webassembly_app_spin

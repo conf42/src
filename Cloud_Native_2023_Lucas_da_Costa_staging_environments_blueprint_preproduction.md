@@ -9,14 +9,6 @@ Video: https://www.youtube.com/watch?v=mcsXn-mWvjk
 In this action-packed talk, I'll show why today's "staging" is less than ideal and teach you simple yet effective strategies for smooth rollouts.
 From setting up stable pre-production environments to nailing testing, managing state, and collaborating with PMs and QA, I've got you covered!
 
-## Key takeaways
-
-- Lucas is the founder of Ergomake where he works with preproduction and staging environments. Previously he was a senior software engineer at Elastic who does elasticsearch. Lucas is also an author who has written testing JavaScript applications.
-
-- Most people use staging for three reasons. The first is to ensure that features match specs. The second is to perform representative tasks and catch bugs before they get to preproduction. The third is for sharing context among technical and non technical team members. But there are better ways to get all of these benefits than what we currently do.
-
-- It is important to allocate a resource pool for teams that not only prevents you from worrying about excessive costs, but also empowers the team to use the resources. Depending on what you're doing, you can have lighter weight environments, like when developing or validating the product. For testing, infrastructure equivalents is important.
-
 ## How to cite this talk
 
 Lucas da Costa, "Designing Staging Environments: A Blueprint for Pre-production", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Lucas_da_Costa_staging_environments_blueprint_preproduction

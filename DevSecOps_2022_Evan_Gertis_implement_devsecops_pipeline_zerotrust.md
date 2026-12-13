@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=si5IgdpJy-U
 
 The purpose of this talk is to discuss how to implement a full scale Developer Security Operations into a DevOps pipeline secured with a zero-trust network.
 
-## Key takeaways
-
-- Evan Gertis: How you do anything is how you do everything. Proper leadership comes down to planning, accountability and commitment. There is a high demand for infosec leaders who can pass the torch. Here's how to implement a developer security operations program.
-
-- A process and a team make a better dream. The weakest element in any process is the human. Passion, accountability, clear communication, execution. These are the four things that make an effective team.
-
-- We implemented full scale cloud security coverage for a mid sized organization. We used a free compliance framework in terraform infrastructure as code. This exercise is perfect for a new security engineer. We want to influence team accountability, and using this process, we can show progress.
-
-- Our process leverages x ray vulnerability reports in a simple way that can be used by any organization. The specific way that we use x ray reports influences accountability. Real leaders show they don't tell. Using this process we can show progress.
-
-- With consistent scanning, what we noticed was the vulnerabilities in the application went down because the results were so overwhelming. Do you want to save time and money by implementing this program? For more information, please reach out to me.
-
-- Evan Gertis is a Devsecops engineer. He graduated from the University of North Carolina at Chapel Hill with a bachelor's in science and physics. He also has a master's in computer science from Georgia Southern University. He is a certified security plus information security professional.
-
 ## How to cite this talk
 
 Evan Gertis, "How to implement a DevSecOps pipeline with zero-trust", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Evan_Gertis_implement_devsecops_pipeline_zerotrust

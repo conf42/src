@@ -11,16 +11,6 @@ Well, in most cases you will not!
 
 In this talk, we'll identify sources of non-determinism in most build processes and look at how Bazel can be used to create reproducible, hermetic builds. We'll then create a reproducible Flask application that can be built with Bazel so that the Python interpreter and all dependencies are hermetical.
 
-## Key takeaways
-
-- A build is reproducible if given the same source code, build environment and build instructions. To achieve a reproducible build, you must remove all sources of nondeterminism. Internal randomness is an issue you have to tackle before you can achieve a reproduced build.
-
-- Today we will apply the concept of reproducible build in Python. We will use Python rules to tell Bazel how to create an executable Python program. Later on we will create a flask application and this will allow us two understand how to manage dependencies in Python in an aromatic way.
-
-- Use Bazel to build Python from scratch. Use HTTP archive to fetch and build from scratch python. For writing tests in Python, we will need Pytest. You don't need to create any virtual environment. Dependency management in Bazel is very straightforward.
-
-- Bazel allows you to compile a flask application in a reproducible way. The build is not fully reproducible, but there are solutions for that. From now on, don't take for granted that your build is reproducible.
-
 ## How to cite this talk
 
 Gaspare Vitta, "Reproducible Builds with Bazel", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Gaspare_Vitta_Reproducible_Builds_Bazel

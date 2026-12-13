@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=wjcWbRczujw
 
 This talk is about building Highly Scalable Self Serve Data Platform to support Data Mesh Revolution by leveraging CNCF technologies. Will share the challenges and mistakes we faced while building the platform which ingrates with every single data point( event stream, API, SFTPs, Files etc).
 
-## Key takeaways
-
-- Dojo is the fastest growing fintech in Europe by net revenue. We power face to face payments for around 15% of card transaction in the UK every day. We are highly, highly data driven and value the insights in our decision making. This talk will be around file processing.
-
-- There were three generation of data processing. Current generation is mostly centralized data platforms. Domains can be independent and create new data sources by themselves. This approach brings a set of benefits.
-
-- Adhering to PCI standard is one of our prime concerns given we own the end to end payment stack. Most of our workloads and most of our processing power runs on GKE. We have very strict slas and scaling of the platform to meet those slas is a critical part of our architecture.
-
-- A bit more about auto scaling. Auto scaling is a crucial part of our platform. There are two types of scaling available, right? High level two types. Vertical auto scaling means assigning more resources to the pods that are already running. Multiple ways to trigger this auto scaling you can trigger based on resource usage.
-
-- We use Kubernetes cluster autoscaler to scale the size of kubernetes. It works by automatically scaling up or down by adding or removing nodes. Files processing can become very scalable all of a sudden. This is where it becomes more like a self serve data platform.
-
 ## How to cite this talk
 
 Sandeep Mehta, "Building a business-critical data platform to process over £34bn in card transactions", Conf42 Kube Native 2023, September 28 2023. https://www.conf42.com/Kube_Native_2023_Sandeep_Mehta_businesscritical_data_platform_process_card_transactions

@@ -18,20 +18,6 @@ Top three themes to be covered in this presentation include:
 >> The Power of Mentorship
 >>> Bootstrapping My Tech Startup
 
-## Key takeaways
-
-- Humaira Ahmed is the founder and CEO of locale which is a mentorship platform created for women in the workplace. We focus on one to one matching with industry leaders for mentorship as well as guidance on the go.
-
-- In Pakistan, engagements are as serious as marriages. The fear of regret drives us forward, unlike the fear of failure that holds us back. I'll share three of my life stories to give you more insight and to help you understand the difference.
-
-- Shemera got into one of the best schools for software engineering in Pakistan. But her parents didn't want her to go to school for three reasons: She'll lose her complexion, have affairs and not work after marriage. Her parents recommended three things she should do to improve her looks.
-
-- Only 5% of ceos in tech are women. Over 90% of the tech startups fail in the first year. Locelle is on a mission to create equitable workplaces for women. "I challenge status quo every single day"
-
-- So with all these three stories, I want to share. the common three lessons. One, challenge the status quo. Two, persevere. Persevere with all your might for the right things in your life. And the last lesson that I can share with you today is to commit to yourself.
-
-- And today, I also want you to think of something you really, really want for yourself. Write it down and focus on it. Something you'll regret in life if you don't go for your dreams. Do not let the fear of failure stop you from shaping your life.
-
 ## How to cite this talk
 
 Humaira Ahmed, "Embracing the Fear of Failure", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Humaira_Ahmed_fear_failure

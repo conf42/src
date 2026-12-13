@@ -12,14 +12,6 @@ CloudFormation that had its own set of limitations, opened the door for the wide
 
 In this talk, we'll dive into why CDK is a game changer for AWS-based deployments. How it works with your existing developer flows and favorite programming languages - from NodeJS to Golang and even Python, and brings the inherent benefits from using your programming language of choice.  We'll also dive into what the migration looks like from your existing IaC tools - whether CloudFormation, Terraform or Pulumi, when others tools are a better for fit for your use case, and will wrap up with code samples based on CDK and Golang.
 
-## Key takeaways
-
-- The AWS CDK is the successor of cloud formation in AWS. It uses the cloudformation stacks to deploy your code into the AWS resources. All cloudformation users should use CDK because it's super easy to migrate into. Any other enthusiast of infrastructure can start working with CDK.
-
-- AWS CDK supports multiple languages if it's typescript. It doesn't require any DSL or config such as JSon or YAMls. You can create complex yak projects with it. Also lastly, it's AWS oriented. It's going to be the best experience on AWS cloud if you're going to do infrastructure as code at all.
-
-- Roy: CDK is a rising technology. I recommend you to use the CDK now instead of later on. Migrate your project and make your life much better when using AWS, CDK and the other one. I'd like to keep in touch for any questions you have.
-
 ## How to cite this talk
 
 Roy Tal, "Go CDK! What this Means for the World of IaC", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Roy_Tal_cdk_iac

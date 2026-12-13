@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=zSb2KiDKtZY
 
 Environment as a Service (EaaS) is about giving developers the ability to spin up production-like environments for development, preview and testing, so that developers can focus on direct productive activities, like designing and implementing the code, or spend more time on testing activities.
 
-## Key takeaways
-
-- Environments as a service is about empowering developers to create production like environments. The purpose is to allow developers to concentrate on direct, productive activities. In this talk, we'll discuss about current challenges faced by engineering teams. Then we'll take a look at possible solutions.
-
-- Time is the most precious resource that we have. Having a small number of environments, often that small number is actually one. Decoupling the dependency on developers engineers for pre productive systems is truly a must. On demand environments and preview environments unlock the ability to test features in isolation.
-
-- Shortening the feedback loop means you have real time feedback while developing. Real time feedback also has a performance component attached to it. Performance of cloud machines is far superior to even the best of local computing power. This allows engineers to truly focus.
-
-- To demonstrate the value of environment as a service, I will next deploy an application starting from a Docker compose file. Afterwards I will start a development session to demonstrate how it actually works.
-
-- With environment as a service, you can have real production like environments for development, for staging, for UAT. The concept can truly revolutionize how engineering teams work. I hope you found the demo clarifying and things are much more clear for you now.
-
 ## How to cite this talk
 
 Sorin Dumitrescu, "Environments as a Service: Increase developer productivity and improve DX", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Sorin_Dumitrescu_environments_aas_improve_dx

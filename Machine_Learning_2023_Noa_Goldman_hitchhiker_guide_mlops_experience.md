@@ -8,24 +8,6 @@ Video: https://www.youtube.com/watch?v=BAfR1Mx5DPs
 
 The ML engineering landscape is data-driven and constantly evolving, presenting challenges such as scaling model deployment, team collaboration, and managing large data sources. This talk explores how to create effective and user-friendly MLops tools to overcome these challenges.
 
-## Key takeaways
-
-- Noa Goldman: This talk is all about getting into the mind of an ML engineer. He tries to understand their challenges and think of approaches that will help them in their day to day jobs. Goldman: The main challenge is just keeping everything up to date.
-
-- Noah Goldman is the lead product manager at Dagshub, a platform that manages and hosting experiments, code, data annotations, and models all in one place. Favorite thing in the world would be to take complex technologies and create simple, easy to use tools for tech savvy people.
-
-- Mlops is just a set of practices and technologies that supposed to help ML engineer, develop, deploy, and manage their models. And it's here to ensure that those models are reliable. With this constantly evolving world, mlops approach will help you to constantly adapt.
-
-- The main challenge is to keep track and manage and organize all this constantly collected data from various sources. To improve your model, you have to be data centric. Data versioning can help ML engineers with their daily challenges when it comes to data. Another thing that's supposed to help is visualization.
-
-- The challenge just with experiments, again, there are a lot of challenges there. ML engineers have to experiment fast and they have to keep track of those changes. They have to communicate the result for non ML engineers or for just their stakeholders. We need to think of the approach that will make it easy for them.
-
-- Experiment tracking is the most standard way to go for non ML stakeholders. Like data, it's all about display and comparison and just visual output. Find a way to help ML engineers convince bosses that the job that they were doing up until now paid it off.
-
-- Final thing is models and the approach spoiler alert is pretty similar to data and experiments. You have to keep track of your models, you have to be able to access your model really easily. Also to reproduce to production easily and without having to involve anyone else in this.
-
-- That's it. Feel free to tell me about your mlops experience and how you overcome those challenges. What are the challenges of your ML engineers on their daily job. Thank you so much.
-
 ## How to cite this talk
 
 Noa Goldman, "A Hitchhiker's Guide to the MLOps Experience", Conf42 Machine Learning 2023, May 18 2023. https://www.conf42.com/Machine_Learning_2023_Noa_Goldman_hitchhiker_guide_mlops_experience

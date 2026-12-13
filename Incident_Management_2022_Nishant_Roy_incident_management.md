@@ -23,30 +23,6 @@ By the end of this talk, the audience should be able to answer the following que
 3. How can we build a healthy culture around learning from our mistakes and growing together?
 4. How to measure and track improvements to our incident management process?
 
-## Key takeaways
-
-- Nashant is the engineering manager for the ad services platform team at Pinterest. Through his involvement with our various incident manager on call rotations, he learned a lot about incident management. Nashant hopes these learnings can be of use to others who are in similar positions and help you run an effective incident response process of your own.
-
-- An incident is an event that is not part of the regular operations of a service that are causing an interruption in availability or a reduction in its quality. This is also what differentiates an incident from a bug, which typically will also have an SLA for response.
-
-- There's typically five main phases. First of all, detection. After that, triage the situation, identify which component is responsible. Finally, remediation. What are the follow up action items that we need to make sure our systems are more resilient to such situations in the future?
-
-- We should create incidents when we need immediate support. Who should be declaring the incident? Anybody who notices the impact should be empowered to declare an incident. Make it easy to refer to and understand the incident criteria so they can do so.
-
-- The scope of how many people are expected to respond may vary greatly based on the impact. Every team, component, or service within your company's architecture needs some customized criteria for incidents. You'll come up with different thresholds to define what an incident is.
-
-- When declaring an incident, the first thing to do is open up your communication channels. Next, we need to define and assign some critical roles. The incident runner is responsible for helping drive this incident to a resolution. The other role is the incident manager, responsible for coordinating the incident response.
-
-- The first priority of the incident response process here is always to stop the bleeding first. The next step is to resolve the root cause, understand what caused the system to get into a state of an incident. Finally, ensure that all your systems are restored to regular operations.
-
-- Postmortem involves describing the impact, what happened and the root cause. It also provides a detailed timeline of events, including when the incident began. Make sure you're never identifying a person or team as a root cause in a postmortem.
-
-- It's really important to destigmatize incidents within your team and within your organization. We should empower our employees to speak up when they see some impact. Employees who spend these long hours could receive rewards. False positives are significantly better than false negatives.
-
-- The guiding principle for an incident manager to follow is to minimize risk and drive resolution. A key part of this is being confident. It's also important to remember that it's okay to ask for help.
-
-- So to wrap up, we answered four questions here today. We established a clear definition for incidents and how they're different from bug. We discussed ways to measure and improve on our incident handling. And lastly, ways to reward and motivate our teams to take this work seriously.
-
 ## How to cite this talk
 
 Nishant Roy, "Running an effective incident management process", Conf42 Incident Management 2022, September 29 2022. https://www.conf42.com/Incident_Management_2022_Nishant_Roy_incident_management

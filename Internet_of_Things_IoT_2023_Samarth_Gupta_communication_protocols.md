@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=Chikclfi0tU
 
 IoT is all about devices talking to each other and server. In this ecosystem the communication protocols plays a vital role as they are back bones of this communication. I will talk about various Wired and Wireless protocols along with exciting things and startups coming around these protocols.
 
-## Key takeaways
-
-- In this talk, we will be talking about protocols which are used to enable IoT systems. These protocols are wired as well as wireless. Many new protocols are coming up every other week for the wireless Internet of things. In things session we will see which all protocols are needed.
-
-- Wired protocols or wired Internet of things protocols are enabled through physical cables. These protocols are generally used to make connection between sensors and the microcontrollers. One advantage of wired IoT protocols is they are much more reliable. But the range is something which may fluctuate for different protocols.
-
-- UArt is the most basic protocol which is being used. Second one is like I two c. Another important protocol for enabling wired Internet of things systems is SPI. It works on very high speed communication, and IoT requires more wires.
-
-- Modbus protocol is widely used in manufacturing and other industrial grade IoT systems. OPC, UA is a unified architecture which was formed by the consortium of many companies who work on Iot. Let's move on to wireless IoT protocols and see how that scenario is coming up.
-
-- One important protocol for IoT is Zigbee. Zigbee is mostly used in home automation and offers a decent amount of range with very less electricity. Another protocol, like in wireless protocols, there is always a fight between two protocols. According to me, Zigbee has already won that war.
-
-- Wireless protocols offer long range with low power consumption. With IoT, you have to go with the network providers. Most of the time we prefer to use wired protocols. We cannot say like wired or wireless is the winner.
-
 ## How to cite this talk
 
 Samarth Gupta, "Communication Protocols for IoT Systems", Conf42 Internet of Things (IoT) 2023, December 14 2023. https://www.conf42.com/Internet_of_Things_IoT_2023_Samarth_Gupta_communication_protocols

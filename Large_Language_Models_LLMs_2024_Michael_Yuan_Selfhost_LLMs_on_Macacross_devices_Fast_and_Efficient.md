@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=O0TRkjrDh78
 
 Fast and Portable Llama2 Inference on the Heterogeneous Edge: An alternative to Python. Compared with Python, Rust+Wasm apps could be 1/100 of the size, 100 times the speed, and, most importantly, securely run everywhere at full hardware acceleration without any change to the binary code.
 
-## Key takeaways
-
-- The title is self hosted arms across all your devices and GPU's. We're going to primarily use three open source projects. Lama Edge is open source project that build upon was matched. Gaia Net. Gaynet further builds upon Lama Edge to provide what we call a rag application server.
-
-- Using Lama H in this demo I'll show you the easiest way to run a large language model on your own computer. You can actually run any large language models that you find on hugging face. And you can use that as an API server to do a lot of things with it.
-
-- The lamo edge application server supports over 6000 large language models. It also provides enough flexibility to run multiple models in the same server. It is not really designed to be, to be a standalone server to run large language model. You can write your own code to extend it and build your own applications on top of it.
-
-- Using webassembly or wasm to run ARM applications. A binary application that is directly portable across different operating systems, hardwares and drivers. What WASM does is that it provides abstraction for those applications so that it can run smoothly across all different platforms.
-
-- Lama Edge is a developer platform for Python. It allows applications to talk to a large language model using a knowledge base. Here's a demo showing the easiest way to run an API server for such a model.
-
-- All right, so that brings the end to our talk. We have done three different demos, from the easy to the most sophisticated. And I hope you would have time to at least install Lama edge on your own computer and install large language models so you can play with it. There are a lot more that we can get into.
-
 ## How to cite this talk
 
 Michael Yuan, "Self-hosted LLMs across all your devices and GPUs", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Michael_Yuan_Selfhost_LLMs_on_Macacross_devices_Fast_and_Efficient

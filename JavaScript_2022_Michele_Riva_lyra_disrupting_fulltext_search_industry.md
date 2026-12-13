@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=A5raon-jtTU
 
 How can a JavaScript-based search engine retrieve millions of records in a matter of microseconds? Why is JavaScript the right language to implement a true isomorphic application to be deployed everywhere, from mobile applications to edge networks? In this talk, we will see how Lyra, a full-text search engine written in JavaScript, is challenging the search industry with an incredible combination of performance and developer experience.
 
-## Key takeaways
-
-- Michele lira disrupting full tech search industry with javascript. real time feedback into the behavior of your distributed systems. He wanted to learn more about how full text search engines work. Has no competition in his opinion right now, but has some problems.
-
-- Lira is a full text search engine written in typescript. It targets every single JavaScript runtime. You can run lira on cloudflare workers or netrify functions. It is also capable of running on edge networks.
-
-- We also wanted to give support from multiple languages. We use a stemming algorithm that right now it's supporting in 23 different languages. If you want to have fun, you can create your own stemming algorithm.
-
--  plugin data persistence allows you to export the index from one lira instance and re import it somewhere else. This only works on can and node JS. If there's anyone wanting to implement this on Dino, I'd be super happy to help.
-
-- And before I end my speech, I'd like to thank Nearform. We are a professional service company specializing node JS DevOps react native. We maintain a lot of open source software. And we are hiring so worldwide for remote. If you are interested, please feel free to reach out.
-
 ## How to cite this talk
 
 Michele Riva, "Lyra: Disrupting the full-text search industry with JavaScript", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Michele_Riva_lyra_disrupting_fulltext_search_industry

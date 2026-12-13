@@ -8,28 +8,6 @@ Video: https://www.youtube.com/watch?v=ZCbKZpG_rNs
 
 Generative AI brings both, great opportunities and new security challenges. This talk shows how to innovate with AI while protecting systems. Learn practical strategies to apply guardrails, ensure observability, evaluate security measures, and mitigate risks from ideation to production.
 
-## Key takeaways
-
-- Generative AI brings both great potential but also complex security challenges. In this presentation, we will provide you with a practical roadmap for securing your generative AI application without sacrificing innovation and customer experience.
-
-- We are at a tipping point when it comes to generative AI. Generative AI models have more capabilities than ever. This enables us to build new use cases, but also introduces new security challenges. Security should always be considered from the start of building an application.
-
-- Within AWS, we defined responsible AI as being made up of six dimensions. By protecting your data, your model, from data loss or manipulation, you are also helping to ensure the integrity and the accuracy and also the performance of your AI system. We discuss some risks, vulnerabilities, and also some controls that you can implement.
-
--  AI systems must be designed, developed, deployed and operated in a secure way. AI systems are subject to novel security vulnerabilities. Let's introduce a sample generative AI application to discuss some vulnerabilities and also mitigations that you can apply.
-
-- An attacker could try to manipulate the LLM by using crafted inputs. This could risk data leakage or also unauthorized access. On the business logic side, we need to think about things like insecure output handling. There's also a list of the top ten most critical vulnerabilities seen in llms alternative AI application.
-
-- Manuel: Let's look into what types of solutions can help us to measure the risks that we saw. We have five different categories that I would like to show a little bit more in detail. We will start with prompt engineering, the simplest way to steer the behavior of LLM through instructions content moderation. And finally also how we can leverage observability to get more transparency about the performance ofLLM with real users.
-
-- We can use machine learning models to detect automatically PII and PHI. You can also think of building a multi step self guarding. We will look into content moderation to detect toxicity. And we will also have measures in place to detect if a user is trying to apply jailbreak mechanisms.
-
-- Fmevil is an open source library that you can use with different data sets. With each dataset you have also a set of different metrics per task. When it comes to jailbreaks, I would also like to show you two benchmarks which you can using.
-
-- For some use cases, we just can't only rely on the existing knowledge of a large language model. We also need to load data from our own data sources and combine it with the user's request. And for that we need of course a logging mechanism. Now let's look into observability a little bit deeper.
-
-- You can use different virtual machines and infrastructure based solution to build and import your own large language models through Sagemaker and EC two. You can also use through Amazon batch log rates in combination with these largelanguage models. And if you want a ready to use LLM application with your own chat button, just easily connect it to your own data sources.
-
 ## How to cite this talk
 
 Manuel Heinkel and Puria Izady, "Generative AI Security: A Practical Guide to Securing Your AI Application", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Manuel_Heinkel_Puria_Izady_generative_ai_security

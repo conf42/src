@@ -12,20 +12,6 @@ Much more efficient ML and Data Engineering can be achieved by
 - automating and abstracting data infrastructure and DevOps processes as much as possible 
 And we will demo how.
 
-## Key takeaways
-
-- Antoni Ivanov: Today we talk about applying DevOps practices in spatial data and data as a service. Have you watched Moneyball? This is a really great movie and a book about out Oakland athletics baseball team. Now analytics and data being actively used by all successful teams.
-
-- Data is actively useful and being used to create data applications. A data application is also applications. How do multiple applications communicate between each other? API is the standard between which any application communicates.
-
--  API is communicating between two applications. We need an API between our data application and downstream applications like BI or other software applications and services. There are no tools, there are no customs for creating API for data.
-
-- This APIs for data could be also thought about as creating a data contract. How do we map the data journey to the DevOps cycle? It's fairly intuitive, right? Once the data has been stored, ingest and transform. It's ready to be deployed for using reports.
-
-- Wastal data kit is an open source framework for data engineers to create end to end data part points. It allows you to plug in between data infrastructure and the data applications, allowing a lot of control over the DevOps cycle. Now let's look at more of the operations and monitoring and deployment part.
-
-- In summary, what do we think about by DevOps for data? One spec is API for data. The whole pipeline from sources to insights should be automated using the best DevOps practices. This is really direction that we need a lot of more research and more work to do in Versaille data kit.
-
 ## How to cite this talk
 
 Antoni Ivanov, "Applying DevOps practices in Data and ML Engineering", Conf42 Kube Native 2023, September 28 2023. https://www.conf42.com/Kube_Native_2023_Antoni_Ivanov_devops_data_ml_engineering

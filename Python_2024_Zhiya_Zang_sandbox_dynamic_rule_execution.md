@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=2uAVQxYeSgo
 
 Unlock business rule potential with a Python sandbox! Isolate, secure, and optimize performance. Forget Docker complexities. Choose thread/process wisely. Employ AST, Linux security, ulimit, Time Guard. Speed up with dependency preloading. Reuse the sandbox, reduce IO. Elevate your rule execution game!
 
-## Key takeaways
-
-- Building a Python sandbox for dynamic rule execution. Our session will uncover not just the theoretical underpinnings, but also practical technologies and codes.
-
-- We will discuss the advantage and potential drawbacks between Docker virtual machines and customized solutions. This section is divided into three crucial components, isolation, security and performance. Our sandbox is designed to be isolated, secure, and with high performance.
-
-- Our sandbox that leverage the power of AIST analysis combined with a block list to filter out potential malicious code at both the module and function level. In the sandbox environment, we also strike a balance between transparency for the user and the stability for the service.
-
-- Achieving isolation in a sandbox environment presents a set of unique challenges. With only 20 to 30 requests per second, the sandbox will exhaust the disk bandwidth. To tackle this performance issue, we established a Python interpreter pool for interpreter reuse. Our Python sandbox four dynamic rule execution offers a robust and secure environment for running user defined rules.
-
 ## How to cite this talk
 
 Zhiya Zang, "A Python Sandbox for Dynamic Rule Execution", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Zhiya_Zang_sandbox_dynamic_rule_execution

@@ -10,12 +10,6 @@ As a beginner myself (not so long ago) trying to learn this language, it always 
 
 This talk, I'll discuss "channels" and "go-routines" with an example of MergeSort to demonstrate the power of this language for beginners.
 
-## Key takeaways
-
-- Jay Jayaganesh Kalyanasundaram is a software engineer in Google. This lightning talk will cover his journey of venturing into and understanding concurrency in Golang. He discovered the go keyword, which is basically a magic to do multithreading in a very easy manner. Also came across the channels which he never heard before in any other language.
-
-- We now use channels instead of a slice, so that we get the stream of the data as and when they are ready. We are benefited by directly transferring the data with channels to improve the concurrency. That's pretty much it for the small lightning overview of how I learned to use concurrency in Golang.
-
 ## How to cite this talk
 
 Jayaganesh Kalyanasundaram, "Concurrency for beginners", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Jayaganesh_Kalyanasundaram_concurrency_for_beginners

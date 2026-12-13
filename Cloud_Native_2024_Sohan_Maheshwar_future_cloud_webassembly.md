@@ -11,18 +11,6 @@ This talk illustrates the hype behind WebAssembly and why it may be the future o
 * What Wasm is, how it works and why its suited for Serverless - How one can get started with Wasm using open source frameworks
 * Live Demo
 
-## Key takeaways
-
-- Sohan Maheshwar is a dev advocate at Fermion. He talks about why the future of the cloud is webassembly. He says containers are just too expensive and over consume resources. He also says serverless does have a cold started problem.
-
-- The next wave of cloud compute will be powered by webassembly, specifically serverless webassembly. Webassembly was developed in the mid 2010s by a bunch of companies working in the browser and front end space. Another cool thing about webassembly is it's security sandboxed by default.
-
--  Spin is the open source tool for building webassembly serverless apps. It supports 15 plus languages. With three commands, we can build and test spin app locally and with the fourth command we will also deploy it to the cloud.
-
-- 2023, everyone said, is going to be the year of Webassembly. You can really pack and have dense workloads with multiple functions running in the same piece of hardware. The key to success for cloud computing is multitenancy.
-
-- Spincube is a completely open source project with contributions from companies like Microsoft, Liquid Reply, souser and Fermion. It gives you hyper efficient serverless on kubernetes, completely powered by Webassembly. With this, you can actually run 5000 serverless apps in one Kubernetes node.
-
 ## How to cite this talk
 
 Sohan Maheshwar, "The Future of the Cloud is WebAssembly", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Sohan_Maheshwar_future_cloud_webassembly

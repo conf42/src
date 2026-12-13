@@ -10,24 +10,6 @@ All Enterprises across different Industries have begun to rely on Data to enable
 
 Encryption is the de-facto mechanism to protect data from malicious users. Encrypting Data at Rest is a fundamental requirement for many Organizations. This talk will introduce you to the different patterns for achieving Data encryption at rest, the relative merits and de-merits of the approaches, challenges and solutions. Attendees will benefit from this talk by gaining a good understanding of the different techniques and which ones to use for different use cases.
 
-## Key takeaways
-
-- In cloud native applications, data at rest refers to data that resides in some sort of a storage. Today several applications make use of a huge amount of data. It is very vital from a security standpoint to encrypting the data.
-
-- My primary job is to architect and develop cloud native AI ML platforms. These are platforms used for running different types of machine learning models. Many of the machine learning applications rely on huge amount of data. When data is stored, data needs to be encrypted in order to protect these sensitive information.
-
-- What exactly is cloud native? Is it just a jargon or does it has any real meaning? Cloud native applications are typically developed as decoupled microservices. They are also containerized applications because of the benefits containers offer.
-
-- The entire cloudnative apps application is divided into four layers. At the topmost layer we have the microservice, which encapsulates the business logic of the application itself. The third layer is actually the volume, these volume on which the database is running. The fourth layer is the actual infrastructure layer, which consists of the disks themselves.
-
-- There are four different layers at which you can implement encrypting at rest. Data can be encrypted by the microservice itself before it is stored in the database. And finally, these last layer for doing the encryption is the disk itself. There are benefits, merits and demerits of each of these layers.
-
-- The patterns of encrypting at the microservice level has the least attack surface. The next pattern is encryption by the database itself. This requires the database containers to be run in privileged mode. It is highly a plug and play solution if at all you find the right fit of database solution.
-
-- The third pattern that I want to present is volume level encryption. Public cloud providers invariably provide you with volume services which have inherent capability of encrypting. The final pattern that you should consider is the disk level encryption, which has the highest attack surface.
-
-- I hope you will be able to choose what is the right type of data encryption at rest. With that, I come to the end of this presentation. If you have any questions, you can reach out to me on Twitter itself.
-
 ## How to cite this talk
 
 Senthil Raja Chermapandian, "Patterns for Encrypting Data at Rest in Cloud-native Applications", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Senthil_Raja_Chermapandian_Encrypting_Data_Rest_cloudnative_apps

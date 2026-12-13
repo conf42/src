@@ -10,18 +10,6 @@ Outages leads to degradation or unavailability of service or entire distributed 
 
 Reach out to [Ravi Bellam](https://www.linkedin.com/in/ravi-teja-71819946), [Chris Ashton](https://www.linkedin.com/in/chris-ashton-3336bb4/) & [Rohith Gundreddy](https://www.linkedin.com/in/rohith-gundreddy-61586a74/)
 
-## Key takeaways
-
-- Chris Ashton: Use chaos engineering practices to ship left and prevent outages. Service outages and disruptions can happen at any time and this impacts your overall application unavailability. More than ever, applications must be designed to handle these failures. Add chaos engineering to your CI CD pipeline, test in a pre production environment.
-
-- Azure Chaos Studio has faults and actions that kind of make up our library. We have what we call service direct faults, no agent required. This allows us to do things like shut down or kill gracefully or abruptly. Over time we want to have much more robust capabilities to do a full unavailability zone down exercise.
-
-- Chaos Engineering is a discipline that focuses on creating and managing systems with a high reliability. The successful adoption of Chaos engineering can be challenging. Ravi Belam shares the key steps that we have learned to scale Chaos engineering adoption proactively.
-
-- Rohit Gundadi: The expected outages of investing in chaos engineering are twofold. First, to enhance the customer experience by accelerating the delivery of top quality features. Second, to continuously test chaos scenarios across the entire application stack. By following these steps, we were able to implement chaos engineering in a methodical and controlled way.
-
-- We have developed some nominal and disaster scenario standards. These standards are stack specific but we have tested combination of these stacks. By incorporating technology and processes with standards and nominal disaster scenarios, we have initiated a journey of continuous verification of our services secrets and reliability resiliency.
-
 ## How to cite this talk
 
 Ravi Bellam, Chris Ashton & Rohith Gundreddy, "How Microsoft Shift left using Chaos Engineering practices to prevent outages and improve services quality?", Conf42 Chaos Engineering 2023, February 16 2023. https://www.conf42.com/Chaos_Engineering_2023_Ravi_Bellam_Chris_Ashton__Rohith_Gundreddy_certificate_outages_resilient_dist

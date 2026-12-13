@@ -13,28 +13,6 @@ Learning for audiences:
 * Design high throughput reliable systems
 * Scaling CPU-intensive applications
 
-## Key takeaways
-
-- Hi everyone. First of all, I would like to give a big shout out to all the organizers of Conf 42. It has been a very fantastic, fantastic experience for me. Amazing job, guys.
-
-- In this talk, I'll be talking about experimentation platform at scale. I'll walk you through my experience of building a b testing platform at Gojek Tech. The new scale, which is right now is around 2.1 or 2.2 million rpm.
-
-- A B testing is a randomized experimentation process wherein two or more versions of features are shown to different segment of users at the same time. Data helps us determine which version leaves the maximum impact and drive the business metrics. We will talk about the current scale or the scale, how the number of experiments, number of clients, the adoption experimentation has increased.
-
-- These days a lot of companies are investing in experimentation. Not only big giants, even small startups are also doing experimentation on daily basis. Whatever apps which you are using right now, these days, must be running at least few hundreds of experiments on each app. This decision is backend by data, right?
-
-- Litmus is basically the name of experimentation platform at Gojek Tech. It has two core features. One is a b testing, which we call experiment. Second one is a staggered rollout. Third one is that it also supports the targeting rules.
-
-- Litmus server is basically a b testing platform. Clients talks to the Litmus server and litmus server fetches all the valid experiments and return those to clients. There are a couple of limitations here. We will talk about those limitations in the next slide.
-
-- The read throughput is around six to seven x larger than the write throughput. Decoupled deployment the deployments will be faster. Not horizontally scalable because the underlying database is a postgres.
-
-- The number of clients, number of experiments or the number of religious has changed over the course of time. Each client can have different requirements. Response time is proportional to the numbers of experiments running for a client. Changes in the architecture needs to be done to support the new scale.
-
-- Every year Litmus is receiving a new scale. We adopted a sidecar pattern to optimize the latency. By doing sidecar, if you are running the sidecars on the client server, you are distributing the resources. It is designed with the availability and consistency.
-
-- So this brings us to the last section of the talk. Basically how the throughput and response times look like right now. Currently we are focusing mostly on the building analytics systems. Please reach out to me on Twitter or LinkedIn for any questions you have.
-
 ## How to cite this talk
 
 Riteek Srivastava, "A/B testing platform at scale", Conf42 Chaos Engineering 2023, February 16 2023. https://www.conf42.com/Chaos_Engineering_2023_Riteek_Srivastava_ab_testing_platform_at_scale

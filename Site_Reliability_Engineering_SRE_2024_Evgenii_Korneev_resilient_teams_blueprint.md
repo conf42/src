@@ -8,20 +8,6 @@ Video: https://www.youtube.com/watch?v=Zjht3YcdF08
 
 Learn from Eugene Korneev, CTO at MyGig, as he unravels the secrets to building resilient systems and teams. From educational platforms to cloud gaming, discover a leader's approach to SRE, blending architecture, security, and team dynamics for unbeatable system reliability.
 
-## Key takeaways
-
-- Evgeny Korniv: How to assemble and organize a development team in the way that enhances both the resilience and the quality of your product. We will discuss whether SRE is necessary for small and medium sized teams. Talk is addressed more to engineering team leaders than engineers themselves.
-
-- SRE is not about creating a team of on call engineers. It is a set of fundamental principles that can be implemented right from the start. Understand what level of availability suits your product. Adopt modern approaches to DevOps. Try to automate the processes of code compilation and deployment.
-
-- As your product grows, so does the number of the different subsystems and components. With increasing complexity, the amount of time required to identify and resolve failures also increases. One obvious solution is to appoint on call developers from existing teams. But to prevent a week of on call duty from becoming atonement, don't overload them.
-
-- For SRE, there is no strict criterion, but I can highlight several points that you should evaluate. How strict are the availability requirements for your product? How heavy is the load of the service or how popular is it? Can you afford to have a staff member whose peak activity occurs only during major outages?
-
-- Communicate in shared chats. Try to ensure your employees discuss work related things as little as possible in private messages. Organize all team meetups. Document at least the most important and complex part of the system.
-
-- Every team should have at least one specialist who has significantly stronger than the average market level senior. An experienced and skilled developer not only completes more and better tasks, but also has extensive problem solving experience. It's important to understand that achieving high availability for your product requires efforts in all directions.
-
 ## How to cite this talk
 
 Evgenii Korneev, "Resilient Systems, Resilient Teams: A CTO’s Blueprint for SRE Excellence", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Evgenii_Korneev_resilient_teams_blueprint

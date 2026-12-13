@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=anVYWRi7JL8
 
 Step into the world of innovation as I unveil our SRE team's strategy for Cisco's 'Resource Connector.' Witness how we integrate GitHub Actions, Packer, Ansible, Python, Golang, and bash, revolutionizing multi-cloud delivery. Real-world examples highlight our commitment to efficiency and reliability.
 
-## Key takeaways
-
-- Building secure and flexible multicloud image with multiple a comprehensive CI CD approach. In this session what we will see is why we choose the approach, our solution, some overview of the CI and the reason behind all of this approach.
-
-- But we choose GitHub action for because then has efficient Ci CD pipelines. The developers can easily extend or create nice features. You can create the whole end to end automation. Packer is very quickly to build image with parallelization. We support different clouds and different types of boots.
-
-- For each hardened image in each cloud we create a product based image. And for each image that was created, was built we triggered a deploy sanity test and then a chair down machine. We need to guarantee that any change in any stage is fully tested. Once we merge this image will be used for further testing.
-
-- Three different components. Why three? Because we want to have separated components that we can use in different times. The reusable workflow. Each job has steps or groups of steps that you can have many composite actions. Very simple to implement.
-
 ## How to cite this talk
 
 Ederson Brilhante, "Building Secure and Flexible Multi-Cloud Images with Multi-Boot Mode: A Comprehensive CI/CD Approach", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Ederson_Brilhante_building_secure_flexible

@@ -20,14 +20,6 @@ In this talk, I will talk about:
 - How known theoretical models map to real world workloads e.g. streaming services, high frequency trading applications etc.
 - The science that goes behind choosing and calculating the right SLOs for different SLIs and sending out early warnings and how to measure and improve leading and lagging indicators pertaining to system health.
 
-## Key takeaways
-
-- 15 years ago, there were no auto scaling applications, no Kubernetes clusters and more importantly no yaml to write. Today, applications are spread across the world. Newer problems and variants of the older problems keep on occurring, breaking the systems in ways that prove difficult to diagnose and debug.
-
-- For an ecommerce site, 1 second is too slow and might lead to frustrated customers. Context pertaining to the nature of the systems is paramount. It is imperative that we need to have some kind of dynamic alerting in place that gives us information about leading indicators.
-
-- The size of the time frame under consideration depends on how predictable the traffic pattern is. Detecting loss of metrics is just as important as detecting anomalies in the metrics. Having this algorithmic toolbox at hours disposal gives has great power to detect issues faster and resolve them.
-
 ## How to cite this talk
 
 Abhijeet Mishra, "Smoke detectors in large scale production systems", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Abhijeet_Mishra_smoke_detectors_large_scale_production_systems

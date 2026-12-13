@@ -11,20 +11,6 @@ Service Ownership can mean a lot of things in a growing engineering organization
 Before you begin failure injection or chaos engineering, it's important to have clear Service Ownership defined within your organization ... else an even greater level of chaos can ensue in your infrastructure and between your teams.  In this talk, Joey Parsons from effx will share recipes for defining Service Ownership within your engineering organization and why it's critically important for chaos engineering and your overall engineering success.
 With stories from his new startup effx, and previous companies Airbnb, Flipboard, and others, he'll share strategies and stories from what's worked well and what hasn't.
 
-## Key takeaways
-
-- Joey Parsons is a longtime veteran in the infrastructure and reliability space. He's led engineering and operation teams for the last 20 teams at a handful of companies. These days he's building a platform to help engineering teams better operate and use microservices. He'll talk about how recipes for service ownership can overcome those challenges.
-
-- Service ownership is more of a mindset of responsibility that gives you freedom as well as autonomy. It means that teams are fully autonomous and responsible for the delivery of their service component or piece of functionality. Service uptime matters, so the on call part of ownership is naturally critical.
-
-- What happens when service ownership doesn't go right? Organizational chaos. Before you can even think about running failure injection or setting up game days, you need to know who to involve in a world of microservices.
-
-- No unowned services ever. Everything needs to have an owner. It's important to defining can owner for each service and keep it up to date and maintained. Without service ownership maintained, this sort of thing that's funny is bound to happen.
-
-- A service cannot be owned by two teams. You need the single team to contact. Every engineer of a team is part of the ownership, not just the sres or the ops. You should be tracking production operational readiness constantly.
-
-- A goal for every reorg should be to reassign, assign, or reassign every service or piece of software in existence. Always think about how to do service ownership. The folks on your team are the most precious part of your organization and company. Don't forget them.
-
 ## How to cite this talk
 
 Joey Parsons, "Organizational Chaos and recipes for Service Ownership", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Joey_Parsons_service_ownership_organizational_chaos

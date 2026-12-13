@@ -8,30 +8,6 @@ Video: https://www.youtube.com/watch?v=4Beo1mTmFpA
 
 In this talk, Audrey will share how she and her team have been working to develop tools and techniques for disseminating strong security practices to all the developers across Microsoft, how to bake security into the pipelines to halt vulnerabilities at the door, and the benefits of pre-commit hooks
 
-## Key takeaways
-
-- Audrey Long is senior security software engineer engineer at Microsoft. She talks about keeping your enemies close and your secrets closer. Some fun facts about me: I'm a moderator for korean food forum and I think a hot dog should absolutely be classified as a sandwich.
-
-- There are around 30,000 attacks on websites per day. Many of these are easily preventable by introducing secure code hygiene into pipelines. Not practicing secure development can also generate more openings for adversaries. Credential scanning could be a potential solution.
-
-- Security engineers need to make security easy to use and easy to understand. We also need to integrate security practices at the beginning of the project lifecycle. In the long run, baking in security is more cost effective than tacking it in at the end.
-
-- Devsecops is the addition of a security layer over the normal DevOps pipelines. It allows for continuous enforcement of good security practices throughout development. There is no single tool that can handle all security scenarios in any kind of DevOps pipeline.
-
-- We wrapped Yelp detect secrets with an Azure DevOps open source visual studio marketplace extension. The aim was to make it easier to integrate a credential scanner into a DevOps pipelines. Too many times a security engineer will unbox a tool and just let the default configuration do the job.
-
-- My team and I have created a reusable foundation to plug and play command line scanning tools that are needed throughout many projects. The need to be scalable is very important, especially dynamic. And then another thing that we did that's really novel and interesting in this talk is to easily introduce those findings into the Azure DevOps backlog.
-
-- The detect secrets credential scanner can be easily ingested into Azure developers pipelines. Right now, the tool is not available for anyone to download publicly, but that will be changing soon. I would highly recommend using this to do any kind of security tooling testing.
-
-- We like to use more inclusive language such as allow list, disallow list. So we can skip over some of those false positives that any kind of tool will find. We also gave an option to treat warnings or treat findings as warnings instead of failures. I think it's really important that we make our tooling available for anyone to use.
-
-- For OWASP, we have about 150 secrets that are contained into this repository. We ingested the reporting from the command line into this Azure DevOps dashboard. And this is really interesting and cool to kind of see it like this, because we could go ahead and make bugs as well.
-
-- Advanced entropy engines to better generate streams which closely resemble secrets. Machine learning models are also very significant to reduce the number of false positives detected. Also, secure code pipelines would be integrated by default. Adding more tools to our security toolbox is also going to be very forward looking.
-
-- Software and security need to continue to become a union, both on the development side of the house and the security side. There needs to be better integration between security and software at all levels of development. Security landscape is always changing, and we need to be dynamic in our security practices.
-
 ## How to cite this talk
 
 Audrey Long, "Keep Your Enemies Close and Your Secrets Closer", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Audrey_Long_enemies_close_secrets_closer

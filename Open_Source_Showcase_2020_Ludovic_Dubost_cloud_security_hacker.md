@@ -13,18 +13,6 @@ Is there any way we can be more in control of our data ?
 
 The CryptPad project is being build based on a new approach, end-to-end encryption, raising the bar of data security and privacy, while providing a high usability and many collaboration features, including real-time collaboration.
 
-## Key takeaways
-
-- Ludovic Dubas is the CEO of Xwiki SAS, an enterprise wiki. Cryptpad is an encrypted collaboration suite. Dubas says the software is guided by privacy and security principles. Handling real time collaboration is the first challenge of this type of technology.
-
-- In Cryptpad, we're doing an authentication that is based on cryptography. All these documents are encrypted, including the data, the titles, the metadata tags. The safest way and more secure way to share a pad in cryptpad is actually having the other person in your contact.
-
--  cryptpad uses a unique key to secure documents. All documents are encrypted using the key of the document. Algorithms are used to handle concurrent changes without the server being involved. More advanced applications could be built on top of crypt storage.
-
-- Most of our roadmap is built today on the fundings we were able to get for the project. Right now we have received funding from NLNeT and trust. Since the cryptpad crisis, we've reached about 50,000 users per week and 350,000 pads open in a week. We need to continue to sustain the growth of usage.
-
--  cryptalfr is a pain service, and for us it's really important to build it right away as a paid service. As users have increased, we've increased subscribers, and we've reached now 170 subscribers. Still ten weeks away from being able to completely fund the team only based on revenue.
-
 ## How to cite this talk
 
 Ludovic Dubost, "CryptPad: The Encrypted Collaboration Suite", Conf42 Open Source Showcase 2020, June 25 2020. https://www.conf42.com/Open_Source_Showcase_2020_Ludovic_Dubost_cloud_security_hacker

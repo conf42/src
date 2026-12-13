@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=z_CuM68jIHM
 
 Zero trust is hard but important; part of the answer is shifting security left into the application lifecycle. Sounds good in theory but devs have their own challenges. All is not lost though, as I will explain in this talk about Zero Trust, Kubernetes, automation and the rise of the Platform Team.
 
-## Key takeaways
-
-- Steve Judd, chief architect at Jetstack, talks about zero trust within Kubernetes. What it is, the principles behind it, the challenges and what kind of tools are available. To sum up then in a bit more of a concise manner, never trust, always verify every single time.
-
-- Key principles that underpin zero trust include the principle of least privilege. For each request that's made, you need to establish the identity of the requester. And this has to be done on a per request basis. All of these principles are designed so that if a malicious actor does manage to gain access to one of your servers.
-
-- There are challenges with introducing a zero trust approach into any environment. How do we solve these in a containerized world? Kubernetes has a bunch of native features that will help with this. Who's responsible for defining these policies, making sure that they're implemented and enforced?
-
-- Security teams deeply understand what security policies need to be introduced. But they probably don't have the right expertise in terms of Kubernetes knowledge. It's really the platform engineers folk that are going to be the ones responsible for implementing and probably enforcing these policies.
-
 ## How to cite this talk
 
 Steve Judd, "From zero to hero: how platform engineers are Zero Trust rainmakers", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Steve_Judd_zero_to_hero_platform_engineers

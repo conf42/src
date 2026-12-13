@@ -10,10 +10,6 @@ With the introduction of Core Web Vitals into Google Search Ranking, it is high 
 
 In this talk, I want to explore what is Incremental Static Generation (ISG), the benefits, the drawbacks, how ISG can be implemented with Nuxt.js and Layer0, extend that idea to different frameworks and finally showcase an awesome example with Nuxt.js.
 
-## Key takeaways
-
-- Rishi will talk about incremental incremental static regeneration, ISG and ISR layer zero. With ISG you can create pages on demand, and that's pretty much ISD. With layer zero you can choose into opt but of preserving the cache between deployments.
-
 ## How to cite this talk
 
 Rishi Raj Jain, "Generate pages on demand: Incremental Static Generation (ISG) With Layer0 and Nuxt.js", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Rishi_Raj_Jain_Incremental_Static_Regeneration_ISG_and_ISR_Layer0_Nuxtjs

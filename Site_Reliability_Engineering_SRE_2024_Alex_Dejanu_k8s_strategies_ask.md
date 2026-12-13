@@ -8,16 +8,6 @@ Video: https://www.youtube.com/watch?v=0aEwa8KI8D8
 
 It's 2024 and everybody has used or at least heard about Kubernetes… If you're at the start of the journey into Kubernetes, or you'd like to understand why Kubernetes is a compute abstraction and a platform for building platforms, then this talk is for you.
 
-## Key takeaways
-
-- Today's presentation is entitled I don't know kubernetes and at this point I'm too afraid to ask. We're gonna touch upon Kubernetes API, Kubers controller and operator pattern. And last but not least, we're gonna talk about Kubers importance in today's landscape.
-
-- Kubernetes is a container orchestration system. Operator is a design pattern for extending Kubernetes API. Most times operators need some, some custom resources. Let's see it in action.
-
-- Kubernetes API operators are custom controllers which allows us to have opinionated resources on top of Kuberneted. Now this enables us to build various things ontop of Kuobernetes. It's easy to extend its API and it's almost almost a platform for building platforms.
-
-- That was it. Don't forget, if you have any questions with regards to this presentation, this is my handle. Have a nice one. Thank you.
-
 ## How to cite this talk
 
 Alex Dejanu, "2024: I Don't Know K8S and at This Point, I'm Too Afraid To Ask", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Alex_Dejanu_k8s_strategies_ask

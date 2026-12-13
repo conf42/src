@@ -14,20 +14,6 @@ We’ll review the concepts of Static and Dynamic security testing, and how the 
 
 At the end of the talk, you’ll have a clear understanding of the landscape of tools you can use today to help you secure your infrastructure, an understanding of why they can be valuable, and how to explain the business value of them to a non-technical leadership team.
 
-## Key takeaways
-
-- How to keep your startup's cloud secure when your security team is just you. Application security, infrastructure security and other as well as some best practices. So let's jump right into it.
-
-- Ryder Damon is a developer advocate at Indeni Cloudrail. Before that he was a DevOps engineer for a number of different startups. It's important to keep a growth mindset in DevOps, he says.
-
-- As DevOps engineers, we're going to be asked to do a number of different things. Some of that involves security. Now, you might be from a security background, but I am not. And that's okay.
-
-- For application security, you're going to want to implement tools into your deployment pipeline. Also, penetration testing. You've got to set aside time in your sprint and I would recommend creating an ad hoc team. On that deadline, fail the pipeline no matter what.
-
-- First, implement infrastructure as code and configuration management. You can also incorporate infrastructure vulnerability scanning tools. An infrastructureulnerability scanning tool identifies issues before they're going into production. Consider initial implementing.
-
-- Other security is pretty much anything that's not application or infrastructure. Get involved with some SoC security tools. Use managed services wherever possible. Use infrastructure as code. And finally shift some of the other responsibilities onto the engineers.
-
 ## How to cite this talk
 
 Ryder Damen, "How to keep your startup’s cloud secure when your security team is just you", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Ryder_Damen_keep_your_startups_cloud_secure_solo

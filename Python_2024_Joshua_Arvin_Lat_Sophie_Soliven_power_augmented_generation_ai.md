@@ -8,18 +8,6 @@ Video: https://www.youtube.com/watch?v=A-CVWM4P8Sw
 
 More companies globally have started to utilize Retrieval Augmented Generation (RAG) to significantly enhance their AI-powered applications. In this session, we will take a closer look at how RAG works, and we will demonstrate how to implement a RAG-powered chatbot using Python.
 
-## Key takeaways
-
-- For today we'll be discussing how to unleash the power of retrieval augmented generation to enhance aipowered applications. There are a lot of different possible applications of generative AI. You'll be surprised with how the recent innovations and findings have helped this field progress further.
-
-- We can categorize and group AI into artificial narrow intelligence, artificial general intelligence, and artificial superintelligence. From deep learning comes generative AI, where models can generate new text or data. There are numerous limitations under llMs, but I'll share just a couple of them.
-
--  foundation models have a capability to generate output encompassing multitude of applications and cases. These models are trained using unstructured data in an unsupervised manner. You could build on top of foundation models too. For certain scenarios, you could provide a sentence and ask a question.
-
-- RAG is about retrieving relevant context from external knowledge bases and then augmenting it with your original query. There are three different types of rag. Advanced rag was created to solve some of the shortcomings of naive rag. Moderal rag provides greater versatility and flexibility.
-
-- The Sagemaker Python SDK can be used to deploy a self hosted large language model in its own inference endpoint. Can we build a generative aipowered application in 24 hours? Definitely yes. But once we have to implement a rag powered generative AI application, it may take a bit more time.
-
 ## How to cite this talk
 
 Joshua Arvin Lat and Sophie Soliven, "Unleashing the Power of Retrieval Augmented Generation to enhance AI-powered Applications", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Joshua_Arvin_Lat_Sophie_Soliven_power_augmented_generation_ai

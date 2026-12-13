@@ -19,20 +19,6 @@ In the second part of the talk, we want to stimulate a discussion of what is a g
 
 This talk is for Pythonista at all levels who are interested in starting to design a package in Python, no matter if the audience has published a python library or not. By attending this talk, audiences will learn about how to design a Python package that will be useful to Pythonistas and hopefully encourage more people to publish open-source packages online.
 
-## Key takeaways
-
-- Chuck talks about his journey of designing a query language in Pythonista. He works full time for TerminusDB, which is an open source graph database. Also do streaming online on twitch.
-
-- Pythonista means that the code is correct, it runs, but usually there's more than one way of doing it right. If it's done in a way that is accepted by the python community, that is easy to understand code then is pythonic. Whether something is beautiful or something is better is subjective.
-
-- Wacopy is the Python client of terminusDB, a graph database. It uses a query language called Waqwo. Sometimes the data itself is more natural to present it in a graph format. Wacopy thinks it's a good idea to create a client for Python.
-
-- For example, the method n in pythonista, some of you may know that n because it's a keyword, it can be used. Now you have to add the waco underscore prefix to it. But we may change the design in the future. Never know.
-
-- This is about the extra things that we float in for the Python client. The integration with Jupyter notebook. The schema checker. What we still want to do, but not quite there yet. We just want to make life much more easier for pandas user.
-
-- TerminusDB Pythonista. There's more to explore, of course, if you're interested in how we created the python client. We heres planning to organize more workshops for people to learn how to do the model build. Join our discord server.
-
 ## How to cite this talk
 
 Cheuk Ting Ho, "How to be Pythonic? Design a Query Language in Python", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Cheuk_Ting_Ho_how_to_be_pythonic_query_language
