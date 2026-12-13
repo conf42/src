@@ -599,6 +599,9 @@ for _slug, _why in blog_dropped:
 # TOPIC HUB PAGES
 print(DIVIDER)
 generate_topics(env, context, topic_hubs, BASE_FOLDER, register_url)
+# KEY TAKEAWAYS HUB (build/takeaways_pages.py): /takeaways + /takeaways/<event> + takeaways.md
+from .takeaways_pages import generate as generate_takeaway_pages
+generate_takeaway_pages(env, context, BASE_FOLDER, register_url)
 
 # BRANDS (conf42.com/brands, Marek 2026-09-28): brands.yaml + live numbers from the sister sites (build/brands.py)
 print(DIVIDER)

@@ -748,6 +748,12 @@ def write_llms(context, posts, base_folder):
               "- [Every post as JSON](%sblog.json): title, Markdown URL, event, speakers, talk page, video, topics" % SITE,
               "- [Every post as Markdown links](%sblog.md)" % SITE]
     lines += ["- [%s](%s): %s" % (p["Title"], p["canonical"], p["description"]) for p in posts if not p.get("ExternalURL")][:60]
+    tk = context.get("takeaway_groups") or []
+    if tk:
+        lines += ["", "## Key takeaways",
+                  "- [Key takeaways from Conf42 talks](%stakeaways): what each talk teaches in 3-5 sentences, by event (%d talks)"
+                  % (SITE, sum(len(g["talks"]) for g in tk)),
+                  "- [All key takeaways as Markdown](%stakeaways.md)" % SITE]
     hubs = context.get("topic_hubs") or []
     if hubs:
         lines += ["", "## Topics", "- [All topics](%stopics): every Conf42 talk grouped by subject" % SITE]
