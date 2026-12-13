@@ -33,7 +33,8 @@ from .shared import (
     conventional_slides_name,
 )
 from .events import get_enriched_metadata
-from .blog import video_jsonld, released_on, site_jsonld, speaker_jsonld, event_jsonld
+from .blog import video_jsonld, released_on, site_jsonld, speaker_jsonld, event_jsonld, cite_line, talk_seconds
+from .meta import site_facts, talk_meta, event_meta, speaker_meta, podcast_meta, static_meta
 
 DIVIDER = "#"*80
 BASE_FOLDER = "./docs"
@@ -121,6 +122,12 @@ def talk_thumbnail(talk, event):
 env.filters["talk_thumbnail"] = talk_thumbnail
 # "December 3 2026", not "December 03 2026" (Marek 2026-10-12)
 env.filters["long_date"] = lambda d: "%s %d %d" % (d.strftime("%B"), d.day, d.year)
+# "How to cite this talk" (AEO 2026-12-12): the talk page prints the same line as its .md twin
+env.filters["cite_line"] = cite_line
+env.filters["talk_seconds"] = talk_seconds
+# a speaker's own "# Heading" in an abstract would be a second h1 on the talk page: abstract headings start at h4
+import re as _re
+env.filters["demote_md"] = lambda text: _re.sub(r"(?m)^\s{0,3}(#{1,3})(?!#)", "####", text or "")
 
 
 # SPONSORSHIPS
@@ -177,7 +184,8 @@ except Exception as e:
 for subpage in context["sponsor_subpages"]:
     with open(BASE_FOLDER + "/" + subpage.get("Sponsor")  + ".html", "w") as f:
         template = env.get_template("sponsor_subpage.html")
-        f.write(template.render(sponsor=subpage, secret_mode=True, **context))
+        f.write(template.render(sponsor=subpage, secret_mode=True, meta={"title": "%s at Conf42: %s" % (subpage.get("Sponsor"), subpage.get("Title") or ""),
+                                                                           "description": subpage.get("Title") or ""}, **context))
 
 
 print(DIVIDER)
@@ -274,6 +282,9 @@ for speaker, talks in speakers.items():
 #context["speakers_list"] = sorted(speakers.keys(), key=lambda x: str(len(speakers.get(x))) + "_" + x, reverse=True)
 context["speakers_list"] = sorted(speakers.keys())
 print(f"Found {len(speakers)} speakers")
+# site facts (events held, talks published, speakers): computed once, printed the same everywhere (build/meta.py)
+context["facts"] = site_facts(context)
+print("Site facts:", {k: v for k, v in context["facts"].items() if k != "sentence"})
 
 # stats for videos
 print(DIVIDER)
@@ -350,7 +361,7 @@ print(f"Matched {len(premieres)} premieres to stats")
 print(DIVIDER)
 print("Loading blog posts")
 # the living blog (build/blog.py): only rows that are due, not hidden and whose Ref still exists in the repo
-from .blog import load_posts, write_feed, write_robots, write_llms, write_indexnow, write_markdown, write_blog_index, FEED_FILE
+from .blog import load_posts, write_feed, write_robots, write_llms, write_indexnow, write_markdown, write_blog_index, FEED_FILE, write_blog_search, blog_periods
 posts, blog_dropped = load_posts(context, BASE_FOLDER)
 context["posts"] = posts
 context["blog_feed"] = FEED_FILE
@@ -394,6 +405,7 @@ for event in context.get("events"):
         with open(BASE_FOLDER + "/" + talk.get("short_url").replace(".html","")  + ".html", "w") as f:
             template = env.get_template("talk.html")
             f.write(template.render(event=event, canonical=get_canonical_url(talk.get("short_url")), talk=talk, prev_talk=prev_talk, next_talk=next_talk,
+                                    meta=talk_meta(talk, event),
                                     markdown_alt=get_canonical_url(talk.get("short_url")) + ".md" if (talk.get("Name1") or "").strip() else None,
                                     talk_video=video_jsonld(talk, event, get_canonical_url(talk.get("short_url"))) if event.get("released") else None, **context))
             register_url(talk.get("short_url").replace(".html",""), lastmod=released_on(event))
@@ -406,12 +418,13 @@ for event in context.get("events"):
         elif event.get("secret_url"):
             with open(BASE_FOLDER + "/" + event.get("secret_url") + "_" + talk.get("short_url").replace(".html","")  + ".html", "w") as f:
                 template = env.get_template("talk.html")
-                f.write(template.render(event=event, canonical=get_canonical_url(talk.get("short_url")), talk=talk, prev_talk=prev_talk, next_talk=next_talk, secret_mode=True, **context))
+                f.write(template.render(event=event, canonical=get_canonical_url(talk.get("short_url")), talk=talk, prev_talk=prev_talk, next_talk=next_talk, secret_mode=True,
+                                        meta=talk_meta(talk, event), **context))
 
     # template the main event page
     with open(BASE_FOLDER + "/" + event.get("short_url").replace(".html","") + ".html", "w") as f:
         template = env.get_template("event.html")
-        f.write(template.render(event=event, canonical=get_canonical_url(event.get("short_url")), event_ld=event_jsonld(event), **context))
+        f.write(template.render(event=event, canonical=get_canonical_url(event.get("short_url")), event_ld=event_jsonld(event), meta=event_meta(event), **context))
         register_url(event.get("short_url").replace(".html",""), lastmod=released_on(event))
     # renamed events (old_short_urls, e.g. ce2025 -> chaos2025, Marek 2026-11-12): the old page redirects to the new
     # one and the old .ics stays a valid calendar file
@@ -429,7 +442,7 @@ for event in context.get("events"):
     elif event.get("secret_url"):
         with open(BASE_FOLDER + "/" + event.get("secret_url") + ".html", "w") as f:
             template = env.get_template("event.html")
-            f.write(template.render(event=event, canonical=get_canonical_url(talk.get("short_url")), secret_mode=True, prefix=event.get("secret_url")+"_", **context))
+            f.write(template.render(event=event, canonical=get_canonical_url(talk.get("short_url")), secret_mode=True, prefix=event.get("secret_url")+"_", meta=event_meta(event), **context))
 
 # SPEAKER PAGES
 print(DIVIDER)
@@ -439,6 +452,7 @@ _extras = speaker_extras(speakers, topic_hubs)
 context["speaker_dir"] = speaker_directory(speakers, context["speakers_list"], _extras)   # for speakers.html, rendered with the main pages
 from .hall_of_fame import build as build_hall_of_fame
 context["hof"] = build_hall_of_fame(context, speakers, {c["name"]: c for c in context["speaker_dir"]["cards"]})   # hall-of-fame.html
+_cards = {c["name"]: c for c in context["speaker_dir"]["cards"]}
 for speaker, items in speakers.items():
     #print(f"Templating out {speaker}")
     url = generate_speaker_url(speaker)
@@ -447,7 +461,7 @@ for speaker, items in speakers.items():
         f.write(template.render(speaker=speaker, canonical=get_canonical_url(url), items=items,
                                 speaker_ld=speaker_jsonld(speaker, items, get_canonical_url(url)),
                                 expert_in=_extras[speaker]["expert"], peers=_extras[speaker]["peers"],
-                                photo=_extras[speaker]["picture"], **context))
+                                photo=_extras[speaker]["picture"], meta=speaker_meta(speaker, items, _cards.get(speaker)), **context))
         register_url(url, lastmod=max((d for d in (released_on(i["event"]) for i in items) if d), default=None))
 
 
@@ -492,7 +506,7 @@ for podcast in podcasts:
     # write out the template for the podcast episode
     with open(BASE_FOLDER + "/" + podcast.get("short_url").replace(".html","") + ".html", "w") as f:
         template = env.get_template("podcast_episode.html")
-        f.write(template.render(podcast=podcast, canonical=get_canonical_url(podcast.get("short_url")), **context))
+        f.write(template.render(podcast=podcast, canonical=get_canonical_url(podcast.get("short_url")), meta=podcast_meta(podcast), **context))
         register_url(podcast.get("short_url").replace(".html",""))
 
 
@@ -560,7 +574,7 @@ generate_topics(env, context, topic_hubs, BASE_FOLDER, register_url)
 print(DIVIDER)
 print("Loading the brands page data")
 from .brands import brands_context
-context["brands"] = brands_context("./brands.yaml", context.get("events") or [])
+context["brands"] = brands_context("./brands.yaml", context.get("events") or [], context["facts"])
 
 # Sponsorship page carousel (Marek 2026-10-12): only companies that sponsored at least one event at a paid level -
 # media, newsletter and podcast partners (and sponsors.csv rows no event uses) are left out.
@@ -573,13 +587,63 @@ print("Paid sponsors for the sponsorship page: %d of %d" % (len(context["paid_sp
 # MAIN PAGES
 print(DIVIDER)
 print("Generating main pages")
+# /blog and /speakers were one 2 MB and one 1.2 MB page (AEO 2026-12-12): /blog keeps the newest BLOG_INDEX_POSTS and
+# links an archive by period (/blog/<period>), /speakers keeps the top speakers and links one page per letter
+# (/speakers/<letter>); both search everything through a small JSON fetched on the first search
+BLOG_INDEX_POSTS = 48
+_blog_live = [p for p in posts if not p.get("ExternalURL")]
+context["blog_periods"] = blog_periods(posts)
+context["bl_list"] = _blog_live[:BLOG_INDEX_POSTS]
+SPEAKER_LETTERS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+def _letter(name):
+    c = (name[:1] or "#").upper()
+    return c if c in SPEAKER_LETTERS else "other"
+_by_letter = {}
+for _c in context["speaker_dir"]["cards"]:
+    _by_letter.setdefault(_letter(_c["name"]), []).append(_c)
+context["speaker_letters"] = [{"key": l, "label": l if l != "other" else "#", "slug": l.lower(), "n": len(_by_letter.get(l, []))}
+                              for l in list(SPEAKER_LETTERS) + ["other"]]
 for page in ["index.html", "podcast.html", "sponsor.html", "sponsorship.html", "code-of-conduct.html", "blog.html", "seradio.html", "hall-of-fame.html", "speakers.html", "stats.html", "testimonials.html", "support.html", "about.html", "panels.html", "brands.html", "404.html"]:
     with open(BASE_FOLDER + "/" + page, "w") as f:
         print("Writing out", page)
         template = env.get_template(page)
-        f.write(template.render(page=page, canonical=get_canonical_url(page), this_month=datetime.datetime.now(datetime.timezone.utc).strftime("%B %Y"), **context))
+        f.write(template.render(page=page, canonical=get_canonical_url(page), this_month=datetime.datetime.now(datetime.timezone.utc).strftime("%B %Y"),
+                                meta=static_meta(page, context, context["facts"]), **context))
         if page not in ["index.html", "stats.html", "seradio.html", "sponsorship.html", "404.html"]:
             register_url(page.replace(".html",""))
+
+# BLOG ARCHIVE PAGES (/blog/<period>) and SPEAKER LETTER PAGES (/speakers/<letter>)
+os.makedirs(BASE_FOLDER + "/blog", exist_ok=True)
+os.makedirs(BASE_FOLDER + "/speakers", exist_ok=True)
+_tpl = env.get_template("blog.html")
+for _y in context["blog_periods"]:
+    for _pd in _y["periods"]:
+        _url = "blog/" + _pd["slug"]
+        with open(BASE_FOLDER + "/" + _url + ".html", "w") as f:
+            f.write(_tpl.render(**dict(context, page="blog.html", base_root=True, canonical=get_canonical_url(_url), archive=_pd, bl_list=_pd["posts"],
+                                       this_month=datetime.datetime.now(datetime.timezone.utc).strftime("%B %Y"),
+                                       meta={"title": "Conf42 blog archive: posts from %s" % _pd["label"],
+                                             "description": "All %d Conf42 blog posts from %s: talk write-ups, conference roundups, sponsor keynotes and webinar recaps." % (_pd["n"], _pd["label"])})))
+        register_url(_url)
+print("Blog archive: %d pages" % sum(len(_y["periods"]) for _y in context["blog_periods"]))
+_tpl = env.get_template("speakers.html")
+for _l in context["speaker_letters"]:
+    if not _l["n"]:
+        continue
+    _url = "speakers/" + _l["slug"]
+    _what = "names starting with %s" % _l["label"] if _l["key"] != "other" else "names starting with another character"
+    with open(BASE_FOLDER + "/" + _url + ".html", "w") as f:
+        f.write(_tpl.render(**dict(context, page="speakers.html", base_root=True, canonical=get_canonical_url(_url), letter=_l,
+                                   letter_cards=_by_letter[_l["key"]],
+                                   meta={"title": "Conf42 speakers: %s" % _what,
+                                         "description": "The %d people with %s who gave a talk at Conf42, with their roles, companies and talks." % (_l["n"], _what)})))
+    register_url(_url)
+# the speakers search's data (/speakers-search.json): one short record per speaker
+with open(BASE_FOLDER + "/speakers-search.json", "w", encoding="utf-8") as f:
+    json.dump([{"n": c["name"], "u": "/" + generate_speaker_url(c["name"]), "p": webp_small_url(c["picture"]) if c["picture"] else "",
+                "f": c["picture"] or "", "c": c["company"] or c["job"], "k": c["n"],
+                "q": " ".join([c["name"], c["company"], c["job"]] + c["topics"]).lower()} for c in context["speaker_dir"]["cards"]],
+              f, ensure_ascii=False, separators=(",", ":"))
 
 # TEASERS (conf42.com/<event>/teasers - unlisted: noindex, never passed to register_url): one card per talk of every
 # upcoming event, the PNGs drawn after the deploy by build/render_teasers.py (Marek 2026-10-09)
@@ -677,6 +741,7 @@ write_robots(BASE_FOLDER)
 write_llms(context, posts, BASE_FOLDER)
 write_markdown(context, posts, BASE_FOLDER)
 write_blog_index(context, posts, BASE_FOLDER)
+write_blog_search(posts, BASE_FOLDER)
 write_indexnow(posts, BASE_FOLDER, lastmod=SITEMAP_LASTMOD)
 
 print(DIVIDER)
