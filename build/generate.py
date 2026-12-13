@@ -646,7 +646,7 @@ context["speaker_letters"] = [{"key": l, "label": l if l != "other" else "#", "s
                               for l in list(SPEAKER_LETTERS) + ["other"]]
 # /sponsor is gone (Marek 2026-12-13): the form and the calendar live on the home page; the old address redirects there
 with open(BASE_FOLDER + "/sponsor.html", "w") as f:
-    f.write(redirect_page(context["base_path"] + "#sponsors"))
+    f.write(redirect_page(context["base_path"] + "#sponsor"))
 for page in ["index.html", "podcast.html", "sponsorship.html", "code-of-conduct.html", "blog.html", "seradio.html", "hall-of-fame.html", "speakers.html", "stats.html", "testimonials.html", "support.html", "about.html", "panels.html", "brands.html", "404.html"]:
     with open(BASE_FOLDER + "/" + page, "w") as f:
         print("Writing out", page)
