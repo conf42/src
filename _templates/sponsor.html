@@ -1,9 +1,11 @@
 {% extends "base.html" %}
 
-{# Sponsor page (reworked 2026-09-20): same split hero as blog / podcast / panels, three benefit cards built from
-   the original copy, an inline Calendly booking calendar (button instead on phones); the logo wall is the original one.
-   Styles: "SPONSOR PAGE" block in assets/css/various.css. #}
-{% set calendly_url = "https://calendly.com/mark-conf42/30-sponsor-partner" %}
+{# Sponsor page (Marek 2026-12-13): the flow of the SREday / LLMday / PLATFORMday / PEC home pages - one row of sponsor
+   logos going around, the "Email us" lead form, the Calendly calendar (button instead on phones). The form never asks
+   which conference: it always sends Conf42, and the page names no sister brand. Same backend as the in-person brands
+   (lead_form_url in metadata.yml, llmday/_build/lead-form.gs, brand "conf42"). The main menu's "Sponsor" lands here.
+   Styles: "Sponsor page" block in assets/css/various.css. #}
+{% set calendly_url = "https://calendly.com/sreday/sponsor-conf42" %}
 {% block content %}
 
     {% with hero_title="Small team. Big events.",
@@ -13,48 +15,76 @@
             hero_img_alt="Illustration of a partnership handshake",
             hero_buttons=[
               {"href": "#book", "label": "Schedule a meeting", "icon": "calendar", "cls": "btn-success", "blank": False},
-              {"href": "mailto:mark@conf42.com?subject=Sponsoring Conf42", "label": "Get in touch", "icon": "send", "cls": "btn-outline-light", "blank": False}
+              {"href": "#enquiry", "label": "Email us", "icon": "send", "cls": "btn-outline-light", "blank": False}
             ] %}
     {% include "_page_hero.html" %}
     {% endwith %}
 
-    <!-- WHY SPONSOR -->
-    <section class="pt-8 pt-md-10 pb-6">
+    <!-- TRUSTED BY: one row of paid sponsors going around, as on the SREday / LLMday / PLATFORMday home pages -->
+    <section class="pt-8 pt-md-10 pb-0" id="sponsors">
       <div class="container">
-        <div class="row justify-content-center">
-          <div class="col-12 col-md-10 col-lg-8 text-center">
-            <h2 class="mb-3">Sponsor our events</h2>
-            <p class="lead text-muted mb-7">
-              Reach thousands of software engineers, SREs, engineering managers, testers and more.
-              Statistics are available on request.
-            </p>
+        <h2 class="text-center mb-0">Trusted by {{ (paid_sponsors | length) // 10 * 10 }}+ companies</h2>
+        <div class="c42-carousel shadow-light-lg">
+          <div class="c42-carousel-track">
+            {% for copy in [1, 2] %}
+            {% for sponsor in paid_sponsors | sort(attribute="name") %}
+            <div class="c42-carousel-item"{% if copy == 2 %} aria-hidden="true"{% endif %}><img src="{{ sponsors_path }}/{{ sponsor.id }}.png" alt="{{ sponsor.name }}" width="300" height="300" decoding="async"></div>
+            {% endfor %}
+            {% endfor %}
           </div>
         </div>
-        <div class="row">
-          <div class="col-12 col-md-4 d-flex">
-            <div class="card shadow-light-lg mb-5 sponsor-benefit">
+      </div>
+    </section>
+
+    <!-- EMAIL US: the lead form of the in-person brands, with the conference fixed to Conf42 (no brand or region picker) -->
+    <section class="pt-8 pt-md-9 pb-6" id="enquiry">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-12 col-md-10 col-lg-8">
+            <div class="card shadow-light-lg c42-lead">
               <div class="card-body">
-                <div class="sponsor-benefit-icon"><i class="fe fe-users"></i></div>
-                <h3 class="h4">Build leads</h3>
-                <p class="text-muted mb-0">Meet the practitioners who pick and run the tools: engineers, SREs, managers and testers.</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-12 col-md-4 d-flex">
-            <div class="card shadow-light-lg mb-5 sponsor-benefit">
-              <div class="card-body">
-                <div class="sponsor-benefit-icon"><i class="fe fe-award"></i></div>
-                <h3 class="h4">Promote your brand</h3>
-                <p class="text-muted mb-0">Put your name next to the talks people come for, and distribute goodies to the audience.</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-12 col-md-4 d-flex">
-            <div class="card shadow-light-lg mb-5 sponsor-benefit">
-              <div class="card-body">
-                <div class="sponsor-benefit-icon"><i class="fe fe-mic"></i></div>
-                <h3 class="h4">Come to our podcast</h3>
-                <p class="text-muted mb-0">Tell your story on <a href="./podcast">Conf42Cast</a>, in a relaxed conversation with our hosts.</p>
+                <form id="lead-form" novalidate>
+                  <h2 class="h3 mb-1">Let's talk!</h2>
+                  <p class="text-muted mb-5">We'll email you and share the Conf42 prospectus.</p>
+                  <div class="row">
+                    <div class="col-12 col-md-6 mb-4"><label class="form-label" for="lead-name">Name</label><input class="form-control" type="text" id="lead-name" name="name" autocomplete="name" required maxlength="80"></div>
+                    <div class="col-12 col-md-6 mb-4"><label class="form-label" for="lead-company">Company</label><input class="form-control" type="text" id="lead-company" name="company" autocomplete="organization" required maxlength="120"></div>
+                    <div class="col-12 mb-4"><label class="form-label" for="lead-email">Work email</label><input class="form-control" type="email" id="lead-email" name="email" autocomplete="email" required maxlength="254"></div>
+                  </div>
+                  <div class="c42-group" data-group="interests">
+                    <div class="form-label">We'd like to <em>(one or more)</em></div>
+                    <div class="c42-chips">
+                      {% for i in ['Sponsor', 'Partner'] %}
+                      <label class="c42-chip"><input type="checkbox" name="interests" value="{{ i }}"{% if i == 'Sponsor' %} checked{% endif %}><span>{{ i }}</span></label>
+                      {% endfor %}
+                    </div>
+                    <div class="c42-hint">Pick at least one</div>
+                  </div>
+                  <div class="c42-group" data-group="budget">
+                    <div class="form-label">Budget</div>
+                    <div class="c42-chips">
+                      {% for m in ['No budget', 'Under $1K', '$1K-5K', '$5K-10K', '$10K-25K', '$25K+'] %}
+                      <label class="c42-chip"><input type="radio" name="budget" value="{{ m }}"><span>{{ m }}</span></label>
+                      {% endfor %}
+                    </div>
+                    <div class="c42-hint">Pick one</div>
+                  </div>
+                  <div class="c42-group" data-group="consent">
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" name="consent" value="yes" id="lead-consent" required>
+                      <label class="form-check-label" for="lead-consent">I agree to share all the information above with the organizer</label>
+                    </div>
+                    <div class="c42-hint">Required</div>
+                  </div>
+                  {# honeypot: real people never see or fill this #}
+                  <div class="c42-hp" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+                  <div class="d-flex flex-wrap align-items-center mt-2">
+                    <button type="submit" class="btn btn-primary lift me-4" id="lead-submit">Send</button>
+                    <a href="mailto:mark@conf42.com?subject=Sponsoring%20Conf42" class="text-muted small" id="lead-mailto">use mailto instead</a>
+                    <div class="c42-error small w-100 mt-3" id="lead-error" role="alert" hidden></div>
+                  </div>
+                </form>
+                <div class="c42-done" id="lead-done" role="status" hidden></div>
               </div>
             </div>
           </div>
@@ -63,40 +93,30 @@
     </section>
 
     <!-- BOOK A CALL -->
-    <section class="py-8 py-md-10 bg-gradient-light-white" id="book">
+    <section class="pt-4 pb-8 pb-md-10" id="book">
       <div class="container">
-        <div class="row align-items-center">
-          <div class="col-12 col-lg-4 mb-6 mb-lg-0">
-            <h2 class="mb-3">Let's talk</h2>
-            <p class="text-muted mb-5">
-              Pick a 30-minute slot that works for you and we'll walk you through the options, the audience and the dates.
-            </p>
-            <p class="mb-2"><i class="fe fe-check-circle text-success me-2"></i>No commitment</p>
-            <p class="mb-2"><i class="fe fe-check-circle text-success me-2"></i>Packages tailored to your goals</p>
-            <p class="mb-5"><i class="fe fe-check-circle text-success me-2"></i>Audience statistics on request</p>
-            <a href="mailto:mark@conf42.com?subject=Sponsoring Conf42" class="btn btn-primary-soft lift">
-              <i class="fe fe-send me-2"></i>
-              Prefer email? mark@conf42.com
-            </a>
-          </div>
-          <div class="col-12 col-lg-8">
+        <div class="row justify-content-center">
+          <div class="col-12 col-lg-10 text-center">
+            <p class="lead text-muted mb-5">or schedule a call below</p>
             <!-- phones get a button (the calendar needs more room than a phone has), tablets and up the inline calendar -->
-            <div class="d-md-none text-center">
+            <div class="d-md-none">
               <a href="{{ calendly_url }}" target="_blank" rel="noopener" class="btn btn-success btn-lg shadow lift">
                 <i class="fe fe-calendar me-2"></i>
                 Schedule a meeting
               </a>
             </div>
-            <div class="d-none d-md-block sponsor-calendly shadow-light-lg">
-              <div class="calendly-inline-widget" data-url="{{ calendly_url }}?hide_gdpr_banner=1&hide_event_type_details=1&primary_color=335eea" style="min-width:320px;height:680px;"></div>
-            </div>
-            <p class="d-none d-md-block text-center text-muted small mt-3 mb-0">
+            <div class="d-none d-md-block sponsor-calendly shadow-light-lg" id="calendly-inline" style="min-width:320px;height:700px;"></div>
+            <p class="d-none d-md-block text-muted small mt-3 mb-0">
               Calendar not loading? <a href="{{ calendly_url }}" target="_blank" rel="noopener">Open it in a new tab</a>.
             </p>
             <script>
-              // load Calendly only where the inline calendar is shown (tablet and up)
+              // sales first: the booking iframe goes in while the page is still parsing, never lazy (tablet and up)
               if (window.matchMedia('(min-width: 768px)').matches) {
-                var s = document.createElement('script'); s.src = 'https://assets.calendly.com/assets/external/widget.js'; s.async = true; document.body.appendChild(s);
+                var calF = document.createElement('iframe');
+                calF.src = '{{ calendly_url }}?hide_gdpr_banner=1&hide_event_type_details=1&primary_color=335eea&embed_domain=' + encodeURIComponent(location.host) + '&embed_type=Inline';
+                calF.title = 'Select a Date & Time - Calendly'; calF.loading = 'eager';
+                calF.style.cssText = 'width:100%;height:100%;border:0;';
+                document.getElementById('calendly-inline').appendChild(calF);
               }
             </script>
           </div>
@@ -104,46 +124,96 @@
       </div>
     </section>
 
-    <!-- SPONSORS -->
-    <section class="py-8 py-md-10" id="sponsors">
-      <div class="container">
-        <div class="row justify-content-center">
-          <div class="col-12 col-md-10 col-lg-7 text-center">
+    <script>
+    (function () {
+      // carousel: start only when the real widths are known; too few logos to fill the pill = a still, centred row
+      window.addEventListener('load', function () {
+        var track = document.querySelector('.c42-carousel-track');
+        if (!track || !track.children.length) return;
+        var wrap = track.parentElement, half = track.children.length / 2;
+        if (track.scrollWidth / 2 <= wrap.offsetWidth) {
+          while (track.children.length > half) track.removeChild(track.lastElementChild);
+          track.lastElementChild.style.marginRight = '0'; track.style.margin = '0 auto';
+          return;
+        }
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { wrap.style.overflowX = 'auto'; return; }
+        track.style.animation = 'c42-scroll ' + (track.scrollWidth / 2 / 30) + 's linear infinite';   // 30 px a second
+      });
 
-            <!-- Heading -->
-            <h2 class="mb-7">
-              We've been trusted by
-            </h2>
-
-          </div>
-        </div> <!-- / .row -->
-
-        {# the original logo wall (Marek 2026-09-20: the equal-tile grid made the logos too small to read) #}
-        <div class="row">
-
-          {# sponsors_active: retired sponsors left out (build/generate.py) #}
-          {% for sponsor in sponsors_active %}
-          <div class="col-4 col-md-2 lift">
-            <div class="img-fluid img-fluid text-center">
-              <a href="{{ sponsor.url }}" target="_blank" class="img-fluid img-fluid">
-                <img src="{{ sponsors_path }}/{{ sponsor.id }}.png" alt="{{ sponsor.name }}" loading="lazy" />
-              </a>
-            </div>
-          </div>
-          {% endfor %}
-        </div> <!-- / .row -->
-
-        <div class="row justify-content-center">
-          <div class="col-12 text-center">
-
-            <!-- Text -->
-            <p class="text-muted small mt-6 mb-0">
-              We do not own or claim copyrights to any of the logos above, those are displayed to list our dear Sponsors and Partners.
-            </p>
-
-          </div>
-        </div> <!-- / .row -->
-      </div> <!-- / .container -->
-    </section>
+      // lead form: same payload as the in-person brands' form (llmday/_build/lead-form.gs), conference fixed to Conf42
+      var URL_ = "{{ lead_form_url | default('') }}", MAILTO = "mailto:mark@conf42.com";
+      var form = document.getElementById('lead-form');
+      function collect() {
+        var fd = new FormData(form);
+        return { name: (fd.get('name') || '').trim(), email: (fd.get('email') || '').trim(), company: (fd.get('company') || '').trim(),
+                 interests: fd.getAll('interests'), brands: ['Conf42'], regions: [], budget: fd.get('budget') || '',
+                 consent: fd.get('consent') === 'yes', website: fd.get('website') || '', brand: 'conf42', page: location.href };
+      }
+      function mailto(d) {
+        var map = { Sponsor: 'Sponsoring', Partner: 'Partnering' };
+        var what = d.interests.map(function (i) { return map[i] || i; }).join(' and ') || 'Sponsoring';
+        var body = 'Hi Mark,\n\n' + d.name + ' from ' + d.company + ' would like to learn more about ' + what + ':\n\n' +
+                   '- Name: ' + d.name + '\n- Email: ' + d.email + '\n- Company: ' + d.company + '\n- Conference: Conf42\n- Budget: ' + d.budget + '\n\nThanks!';
+        return MAILTO + '?subject=' + encodeURIComponent((d.company || 'Sponsorship inquiry') + ' <> Conf42') + '&body=' + encodeURIComponent(body);
+      }
+      function validate(d) {
+        var firstBad = null;
+        ['name', 'email', 'company'].forEach(function (k) {
+          var el = form.elements[k], bad = !d[k] || (k === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d[k]));
+          el.classList.toggle('is-invalid', bad);
+          if (bad && !firstBad) firstBad = el;
+        });
+        ['interests', 'budget', 'consent'].forEach(function (k) {
+          var group = form.querySelector('.c42-group[data-group="' + k + '"]');
+          var bad = Array.isArray(d[k]) ? d[k].length === 0 : !d[k];
+          group.classList.toggle('is-invalid', bad);
+          if (bad && !firstBad) firstBad = group.querySelector('input');
+        });
+        if (firstBad) firstBad.focus({ preventScroll: true });
+        return !firstBad;
+      }
+      // "No budget" = no sponsorship: untick + switch off the Sponsor chip, back on for any real budget
+      function budgetGate() {
+        var b = form.querySelector('input[name="budget"]:checked'), none = !!b && b.value === 'No budget';
+        var sp = form.querySelector('input[name="interests"][value="Sponsor"]'), chip = sp.closest('.c42-chip');
+        if (none) sp.checked = false;
+        sp.disabled = none;
+        chip.classList.toggle('is-off', none);
+        if (none) chip.setAttribute('data-hint', 'no budget = no sponsorship'); else chip.removeAttribute('data-hint');
+      }
+      form.addEventListener('change', function (ev) {
+        var group = ev.target.closest('.c42-group');
+        if (group) group.classList.remove('is-invalid');
+        ev.target.classList.remove('is-invalid');
+        if (ev.target.name === 'budget') budgetGate();
+      });
+      form.addEventListener('submit', function (ev) {
+        ev.preventDefault();
+        var d = collect(), err = document.getElementById('lead-error'), btn = document.getElementById('lead-submit');
+        err.hidden = true;
+        if (!validate(d)) return;
+        if (!URL_) { location.href = mailto(d); return; }
+        btn.disabled = true; btn.textContent = 'Sending...';
+        var ctrl = ('AbortController' in window) ? new AbortController() : null;
+        var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 12000) : null;
+        fetch(URL_, { method: 'POST', body: JSON.stringify(d), signal: ctrl ? ctrl.signal : undefined })
+          .then(function (r) { return r.ok ? r.json() : Promise.reject(new Error('HTTP ' + r.status)); })
+          .then(function (res) {
+            if (!res || !res.ok) throw new Error((res && res.error) || 'rejected');
+            var first = d.name.split(/\s+/)[0].replace(/[<>&"]/g, '');
+            var done = document.getElementById('lead-done');
+            done.innerHTML = '<strong>Thanks ' + first + '!</strong> Check your inbox and spam, we\'ll be in touch soon. To talk sooner, <a href="#book">pick a slot below</a>.';
+            form.hidden = true; done.hidden = false;
+            if (typeof gtag === 'function') gtag('event', 'lead_form_submit', { brand: 'conf42' });
+          })
+          .catch(function () {
+            btn.disabled = false; btn.textContent = 'Send';
+            err.innerHTML = 'Hmm, that didn\'t go through. <a href="' + mailto(d) + '">Email us directly</a> instead.';
+            err.hidden = false;
+          })
+          .then(function () { if (timer) clearTimeout(timer); });
+      });
+    })();
+    </script>
 
 {% endblock %}
