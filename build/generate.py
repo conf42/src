@@ -87,11 +87,13 @@ env.filters["speaker_url"] = generate_speaker_url
 # "./assets/css/x.css" -> "./assets/css/x.css?v=<content hash>": a file gets a new URL only when its
 # bytes change, so browsers keep CSS/JS/fonts across daily deploys (the git sha changed every push)
 _asset_hashes = {}
+ASSET_SALT = b"2026-12-13"
 def asset_url(path):
     if path not in _asset_hashes:
         try:
             with open(os.path.join(BASE_FOLDER, path.lstrip("./")), "rb") as f:
-                _asset_hashes[path] = hashlib.sha1(f.read()).hexdigest()[:10]
+                # ASSET_SALT: change it to give every CSS/JS file a new address (2026-12-13: the CDN held empty copies)
+                _asset_hashes[path] = hashlib.sha1(ASSET_SALT + f.read()).hexdigest()[:10]
         except OSError:
             _asset_hashes[path] = context["asset_version"]
     return f"{path}?v={_asset_hashes[path]}"
