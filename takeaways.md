@@ -1,6 +1,6 @@
 # Key takeaways from Conf42 talks
 
-> What each Conf42 talk teaches, in 3-5 sentences, written from the talk's transcript. 2987 talks from 97 events, newest first. Every talk links to its page with the video, abstract and full transcript.
+> What each Conf42 talk teaches, in 3-5 sentences, written from the talk's transcript. 2988 talks from 97 events, newest first. Every talk links to its page with the video, abstract and full transcript.
 
 ## Conf42 Chaos Engineering 2026 (2026-12-03)
 
@@ -17084,6 +17084,16 @@ By Andrey Makarov.
 - wasm-pack builds npm-compatible packages with JS wrappers and TypeScript .d.ts types, while js-sys and web-sys give Rust access to JavaScript and browser APIs such as the DOM.
 - Shrink binaries with wasm-opt to strip unused code and with the wee_alloc allocator, which cut the example file size roughly threefold; Twiggy helps analyse what takes the space.
 - Calls across the JS-Wasm boundary are costly, so batch them, pass data in one go or via shared buffers, and use web workers for multithreaded tasks.
+
+### [Rust Unlinked - A Journey Through Rustc, Symbols, and Static Libraries](https://www.conf42.com/Rustlang_2024_Shriram_Balaji_unlinked_rustc_symbols)
+
+By Shriram Balaji.
+
+- Linking can take roughly half of the build time in large Rust projects, so understanding the linker is a practical way to diagnose slow compiles.
+- Rustc lowers code step by step from tokens to an AST, then HIR, THIR and MIR, where the borrow checker and monomorphization run, before LLVM IR is produced for code generation.
+- Monomorphization makes generics zero-cost at runtime, but heavy use of generics moves that cost into compile time.
+- Since May 2024, nightly Rust on Linux uses rust-lld, the LLVM linker, which sharply cuts link times compared with older system linkers.
+- Linking rustc object files by hand with ld fails because the core crate ships as an rlib, so build static libraries with the staticlib crate type and link them through a Cargo build.rs script instead.
 
 ### [AI-Driven Productivity Enhancements in Enterprise Engineering: Transformative Impacts and Future Outlook](https://www.conf42.com/Rustlang_2024_Vinay_Puri_ai_enhancements_productivity_enterprise)
 
