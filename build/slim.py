@@ -20,7 +20,14 @@ def _squeeze(text):
     return _BLANK.sub("\n", text)
 
 
+# Logos, event covers and favicons have no version in their address. On 2026-12-13 a deploy published them empty for a
+# few minutes and the CDN kept the empty copies for hours; "?r=N" gives them a new address. Raise N if it happens again.
+_UNVERSIONED = re.compile(r"""(assets/(?:splash|sponsors|favicon)/[^"'?\s)>]+\.(?:png|jpe?g|webp|svg|ico|webmanifest))(?=["'\s)])""")
+ASSET_REFRESH = "?r=1"
+
+
 def slim_html(html):
+    html = _UNVERSIONED.sub(lambda m: m.group(1) + ASSET_REFRESH, html)
     parts = _KEEP.split(html)
     out = []
     i = 0
