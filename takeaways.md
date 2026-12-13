@@ -1,6 +1,6 @@
 # Key takeaways from Conf42 talks
 
-> What each Conf42 talk teaches, in 3-5 sentences, written from the talk's transcript. 2988 talks from 97 events, newest first. Every talk links to its page with the video, abstract and full transcript.
+> What each Conf42 talk teaches, in 3-5 sentences, written from the talk's transcript. 2990 talks from 97 events, newest first. Every talk links to its page with the video, abstract and full transcript.
 
 ## Conf42 Chaos Engineering 2026 (2026-12-03)
 
@@ -14502,6 +14502,16 @@ By Rajesh Guggilla.
 - Integrating with terminal invoicing cuts reconciliation time by 60 percent and invoice processing time by 70 percent.
 - At a refinery processing 250,000 barrels per day, inventory reconciliation dropped to about 30 minutes thanks to real-time visibility.
 
+### [Building the Largest Raspberry Pi Kubernetes PostgreSQL Cluster](https://www.conf42.com/Internet_of_Things_IoT_2024_Guillermo_Ruiz_raspberrypi_kubernetes_postgresql)
+
+By Guillermo Ruiz.
+
+- The cluster runs 63 Raspberry Pi 3B boards on K3s with Ubuntu 24.04, network-booted via PXE with overlay file systems instead of individual SD cards.
+- Naming each Pi after its switch port and IP octet, and pulling MAC addresses and serial numbers from the switch table and dnsmasq logs, avoids touching 63 boards by hand.
+- A Raspberry Pi 3B with under 1 GB of RAM cannot run the Kubernetes control plane, so the control plane, etcd and NAS were offloaded to two AMD64 desktops.
+- StackGres deployed a Citus-sharded Postgres cluster of 20 workers with replicas from about 30 lines of YAML, after recompiling Envoy for ARM.
+- On a shared 300 Mbps network, standard exporters were impossible, and even compressed custom metrics batched to a gateway for CloudWatch saturated bandwidth and CPU.
+
 ### [The Future of IoT and CRM Integration: Enabling Proactive Customer Service for SMEs](https://www.conf42.com/Internet_of_Things_IoT_2024_Elena_Budnik_crm_service)
 
 By Elena Budnik.
@@ -26811,6 +26821,16 @@ By Radoslaw Piliszek.
 - A verification tool statically checks both the DOML model and the generated IaC for correctness, known vulnerabilities and security best practices before anything is deployed.
 - Keeping all infrastructure config in a Git repository as the single source of truth, with access controlled through repository permissions and merge requests, is the main defense against snowflake servers and config drift.
 - A Canary sandbox environment, with a one-click OpenStack or Kubernetes provisioner and mocked cloud APIs, tests the dynamic behavior of IaC that static analysis cannot observe.
+
+### [Improve the identification of vulnerabilities in your project with just few commands](https://www.conf42.com/DevSecOps_2021_Filipi_Pires_identification_of_vulnerabilities_in_your_project)
+
+By Filipi Pires.
+
+- SAST is white-box scanning of source code, DAST is black-box scanning of a running endpoint or container, IAST mixes both with a human driving the tests, and RASP protects the application at runtime.
+- Horusec is an open source static analysis tool that covers many languages and tools, including Java, Kotlin, Python, Ruby, Go, JavaScript, Terraform and Kubernetes files.
+- Besides SAST, Horusec checks for leaked credentials, private keys and hard-coded passwords, and audits third-party dependencies in the project.
+- The Horusec Visual Studio Code extension scans a project in one click and shows each finding on the vulnerable line with its engine, such as GoSec, and a CWE reference like CWE-78 for OS command injection.
+- Running horusec start with the -a flag and a workspace token sends CLI or GitHub Actions results to the Horusec web manager, which tracks vulnerabilities per team and repository and lets you mark them as risk accepted or false positive.
 
 ### [A Deep Dive Into Kubernetes Schema Validation](https://www.conf42.com/DevSecOps_2021_Eyar_Zilberman_kubernetes_schema_validation)
 
