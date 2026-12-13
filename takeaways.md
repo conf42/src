@@ -1,6 +1,6 @@
 # Key takeaways from Conf42 talks
 
-> What each Conf42 talk teaches, in 3-5 sentences, written from the talk's transcript. 2979 talks from 97 events, newest first. Every talk links to its page with the video, abstract and full transcript.
+> What each Conf42 talk teaches, in 3-5 sentences, written from the talk's transcript. 2985 talks from 97 events, newest first. Every talk links to its page with the video, abstract and full transcript.
 
 ## Conf42 Chaos Engineering 2026 (2026-12-03)
 
@@ -17115,6 +17115,26 @@ By Abhinav Chunchu.
 - Near-term NISQ devices work best in hybrid models where a classical computer orchestrates the workflow, and frameworks like Qiskit, Q# and Cirq let developers write quantum code without deep physics.
 - Error correction is the main hurdle: the surface code needs about 1,000 physical qubits per logical qubit, and probabilistic results call for verification methods like randomized benchmarking.
 
+### [A New Way to Build for the Web](https://www.conf42.com/Rustlang_2024_Andreas_Moller_web_build_design_development)
+
+By Andreas Moller.
+
+- Visual programming does not require reinventing compilers: keep the abstract syntax tree, optimization and code generation, and replace only the text source code with a visual editor that edits the AST directly.
+- Past visual languages such as Grail, Visual Basic and Scratch failed to reach mainstream developers for three reasons: limited flexibility, single-player collaboration, and performance orders of magnitude slower than text languages.
+- Toddle splits front-end work into separate editors: a visual canvas for HTML and styles, a formula editor for pure side-effect-free computations, and a workflow editor for actions that change application state.
+- Binding an input's value to a variable, updating it on the input event and feeding it into an API query parameter with a 300 ms debounce gives live search without hammering the API.
+- Toddle has its own package system, like npm or Cargo, and the Toddle editor itself is built in Toddle, showing that anything buildable as a React front end can be built visually.
+
+### [Building Adaptive Web Components with Rust: Responsive Design for Multi-Device Environments](https://www.conf42.com/Rustlang_2024_Nitish_Mehrotra_web_adaptive_components_design)
+
+By Nitish Mehrotra.
+
+- Responsive layouts rest on CSS3 media queries plus Flexbox and Grid, so a multi-column desktop layout can collapse gracefully into a single readable column on a phone.
+- Rust compiled to WebAssembly brings near-native speed to performance-heavy browser work, such as rendering large data sets in real-time visualizations, where JavaScript alone falls short.
+- Use srcset and sizes for responsive images, and compressed formats like WebP, caching and minification to cut load times for mobile users on slow networks.
+- Progressive enhancement builds in layers: a base of readable text and basic navigation that works everywhere, then animations and richer layouts for capable devices.
+- Test continuously on real devices with BrowserStack and Chrome DevTools, automate cross-browser checks with Selenium or Cypress, and catch accessibility issues with Axe, Lighthouse and WAVE.
+
 ## Conf42 Quantum Computing 2024 (2024-06-27)
 
 ### [Quantum Advances in Pharma: Bridging AI and Quantum Computing for Drug Discovery](https://www.conf42.com/Quantum_Computing_2024_Amit_Taneja_quantum_advances_pharma)
@@ -20193,6 +20213,16 @@ By Vipin Jain.
 - Replace hardware with mocks: instead of dipping a glucose probe into test liquid, intercept the sensor read call and return simulated values so the rest of the system can be tested automatically.
 - For server-side parts, use simple Node.js stubs for basic responses and service virtualization to record and replay real traffic or stand in for human steps such as a medical consultation queue.
 
+### [Accelerate Enterprise Technology with IoT](https://www.conf42.com/Internet_of_Things_IoT_2023_Mayank_Aggarwal_accelerate_enterprise_technology)
+
+By Mayank Aggarwal.
+
+- Enterprise apps like Salesforce, Oracle ERP or Jira cannot sense the physical world on their own; adding IoT sensors lets them automate physical processes and collect better data for analytics and forecasting.
+- Integrating IoT does not require replacing legacy systems: plain API calls from the device added new functionality to Salesforce, Slack and Azure DevOps without changing any existing features.
+- A demo smart energy meter built from a Wi-Fi NodeMCU and a current sensor pushes readings to a custom Salesforce Apex REST resource that stores each value as a usage record.
+- A sensor reading dropping below a threshold (an analog value under 40) signals hardware failure and triggers a Slack incoming webhook alert plus an Azure DevOps work item through its REST API.
+- Use a sent flag on the device so a failure alert is posted only once, and expect most ongoing maintenance on the hardware side rather than the software integration.
+
 ### [Communication Protocols for IoT Systems](https://www.conf42.com/Internet_of_Things_IoT_2023_Samarth_Gupta_communication_protocols)
 
 By Samarth Gupta.
@@ -21411,6 +21441,16 @@ By Yashwanth Singh M.
 - RustBoot keeps the bootloader minimal, with only UART, GPIO, flash and crypto peripherals and no network stack or heap, because every extra feature widens the attack surface.
 - Firmware is signed by hashing the image and its metadata into a digest and signing it with an elliptic curve private key, while the ROM code holds the public key as the root of trust.
 - Updates land in a separate update partition, are verified by the bootloader and then swapped with the boot partition, with rollback if power fails or authentication does not pass.
+
+### [Rust for Java Programmers - a Personal Perspective](https://www.conf42.com/Rustlang_2023_Ovidiu_Ionescu_java_programmers_personal_perspective)
+
+By Ovidiu Ionescu.
+
+- What Rust has that Java and Kotlin lack is affine types: a value can be used at most once, which the language expresses as ownership that moves on assignment or when passed to a function.
+- Ownership errors are caught at compile time, so using a moved string or writing to a file after passing it to a function that drops it fails to compile instead of failing at runtime.
+- Rust borrowing allows many read-only references or exactly one mutable reference at a time, removing whole classes of bugs, especially in multithreaded code.
+- Enterprise Java productivity comes from Spring annotations that add logging, security and other cross-cutting concerns for free; Rust has no equivalent yet, so these layers must be built by hand.
+- Rust web frameworks still break between versions, as an Actix app that stopped compiling showed, so the lower-level Hyper library is a steadier base for long-lived enterprise services.
 
 ### [Deta.Space and Shuttle.rs](https://www.conf42.com/Rustlang_2023_Peter_Kehl_detaspace_shuttlers)
 
@@ -22681,6 +22721,16 @@ By Sorin Dumitrescu.
 - Bunnyshell can build a full environment from an existing Docker Compose file, Helm chart or Kubernetes manifests, and caches builds to speed up redeploys.
 - Availability rules, such as running environments only 9:00 to 18:00 on weekdays, keep on-demand environments cost friendly.
 - Remote development syncs local files into the Kubernetes pod with Mutagen and forwards the debugger port, so you keep your usual IDE and breakpoints.
+
+### [Platforms aren't tools, they are experiences. And Kubernetes isn’t a platform, it’s a foundation](https://www.conf42.com/Cloud_Native_2023_Abby_Bangser_platforms_tools_experiences_kubernetes_foundation)
+
+By Abby Bangser.
+
+- Platform engineering is a nuanced improvement rather than a brand new idea: its real addition over DevOps is self-service capabilities that give teams access to infrastructure without owning how it works.
+- Heroku, public since 2009, showed the value of platform as a service, but it covers only a thin slice of what organizations need, such as incidents, testing environments, compliance, support and onboarding.
+- Kubernetes is not a platform but a foundation: it offers primitives like RBAC, services and custom resource definitions, plus Helm and operators for managing complex applications.
+- A platform is an internal product made of self-service APIs, tools, services, knowledge and support, following the definition by Evan Bottcher, not just a set of Helm-installed tools.
+- Platform engineers deserve frameworks just like application developers, and Kratix is an open source framework for defining bespoke as-a-service offerings across Kubernetes clusters, SaaS and on-prem hardware.
 
 ### [Ballerina - A Cloud Native Programming Language](https://www.conf42.com/Cloud_Native_2023_Anupama_Pathirage_ballerina_programming_language)
 
@@ -26741,6 +26791,16 @@ By Eyar Zilberman.
 - Offline tools kubeval and kubeconform validate against JSON schemas converted from the Kubernetes OpenAPI spec, so CI machines and developers need no access to production clusters.
 - Prefer kubeconform over kubeval: it supports CRDs, schemas up to Kubernetes 1.22 for checking deprecated APIs before an upgrade, and is actively maintained.
 - Shift validation into pre-commit hooks, and fill the server-side gaps with custom rules or a local kind or minikube cluster kept in sync with the real environment's namespaces.
+
+### [Securing and hardening containers hosts](https://www.conf42.com/DevSecOps_2021_Mathieu_Tortuyaux_Sayan_Chowdhury_securing_hardening_containers_hosts)
+
+By Mathieu Tortuyaux & Sayan Chowdhury.
+
+- Linux audit rules, such as watching executions of the Docker binary, turn kernel events into journal logs so you can see what happens on a container host.
+- Avoid disabling SELinux: switch it off only briefly to confirm it causes an issue, then ask your distro maintainers to fix the shipped policy.
+- Replace setuid root binaries with single Linux capabilities, for example run ping with only NET_RAW after dropping all others, to shrink the attack surface.
+- Docker's default seccomp BPF profile blocks around 44 system calls, and a custom profile passed with --security-opt can open or tighten that list.
+- Flatcar Container Linux ships no package manager, a read-only /usr and trimmed packages via Gentoo USE flags, because the less you ship the less you must secure.
 
 ### [Manage secrets across cloud on Kubernetes](https://www.conf42.com/DevSecOps_2021_Jhonnatan_Gil_Chaves_secrets_cloud_kuberentes)
 
