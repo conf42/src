@@ -1,6 +1,6 @@
 # Key takeaways from Conf42 talks
 
-> What each Conf42 talk teaches, in 3-5 sentences, written from the talk's transcript. 2985 talks from 97 events, newest first. Every talk links to its page with the video, abstract and full transcript.
+> What each Conf42 talk teaches, in 3-5 sentences, written from the talk's transcript. 2987 talks from 97 events, newest first. Every talk links to its page with the video, abstract and full transcript.
 
 ## Conf42 Chaos Engineering 2026 (2026-12-03)
 
@@ -17085,6 +17085,16 @@ By Andrey Makarov.
 - Shrink binaries with wasm-opt to strip unused code and with the wee_alloc allocator, which cut the example file size roughly threefold; Twiggy helps analyse what takes the space.
 - Calls across the JS-Wasm boundary are costly, so batch them, pass data in one go or via shared buffers, and use web workers for multithreaded tasks.
 
+### [AI-Driven Productivity Enhancements in Enterprise Engineering: Transformative Impacts and Future Outlook](https://www.conf42.com/Rustlang_2024_Vinay_Puri_ai_enhancements_productivity_enterprise)
+
+By Vinay Puri.
+
+- Combining a CNN for image recognition with NLP to extract invoice data cut manual data entry costs by 35 percent in one case study.
+- A recurrent neural network used for time series forecasting improved forecast accuracy by 25 percent over earlier predictive analytics.
+- Hybrid recommendation systems that combine collaborative filtering with deep learning models give more accurate personalized recommendations.
+- Fairness-aware machine learning such as adversarial debiasing, plus explainable AI techniques, helps reduce bias and make model decisions transparent.
+- Protect AI data with a governance framework built on AES-256 encryption, anonymization, access controls and secure multi-party computation.
+
 ### [Cybersecurity Awareness for Small and Medium Enterprises (SMEs)](https://www.conf42.com/Rustlang_2024_Nkorom_Ezekiel_cyber_awareness_small_enterprises)
 
 By Nkorom Ezekiel.
@@ -17104,6 +17114,16 @@ By Venukumar Chirlawar.
 - Rust gives memory safety without a garbage collector and catches data races at compile time, avoiding the manual memory management of C++ and the GC latency of Go.
 - For secure edge communication use the rustls crate for TLS and the ring library for encryption and integrity checks, and compile to WebAssembly for resource-constrained devices.
 - Share sensor data safely across threads with Arc and Mutex, and lean on async runtimes like Tokio for efficient edge services, as Cloudflare and Dropbox did in production.
+
+### [Software Performance Optimization and Scaling](https://www.conf42.com/Rustlang_2024_Reetha_Vadakkekkara_software_optimization_scaling_performance)
+
+By Reetha Vadakkekkara.
+
+- Prefer horizontal scaling over vertical scaling: spreading load across many nodes keeps the application running when one node fails and lets instances spin up and down with demand.
+- Layer caching at every level: in-memory caching for sessions and configuration, database query and object caching, CDN caching with edge servers for static assets, and browser caching.
+- Asynchronous processing offloads time-consuming work to background tasks so requests never block the execution thread, improving responsiveness and throughput.
+- Splitting an application into microservices isolates failures: in an e-commerce site a broken payment service still lets users search and fill their carts.
+- Find bottlenecks with profiling and continuous monitoring, then fix slow database queries with better schema design, indexing and caching.
 
 ### [Quantum Leap: Revolutionizing Rust Software Development with Quantum Computing](https://www.conf42.com/Rustlang_2024_Abhinav_Chunchu_quantum_software_development_computing)
 
