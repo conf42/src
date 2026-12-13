@@ -157,7 +157,8 @@
               }
               function onPlayerReady(event) {
                 console.log("Player ready");
-                var sec = Number(location.href.split("#")[1]);
+                // #<sec> (Link at current time) or ?t=<sec> (the chapter Clips in the VideoObject JSON-LD)
+                var sec = Number(location.href.split("#")[1]) || Number(new URLSearchParams(location.search).get("t"));
                 if (sec){
                   player.seekTo(sec, true);
                 }
@@ -267,10 +268,15 @@
                   </button>
                 </span>
               </div>
-              <p class="transcript-para">
+            {# chapters (build/takeaways.py): a stamp + title before the cue each chapter starts on, same seek() as the cues #}
             {% for elem in talk.transcript.chunks %}
-            {% if elem.para_break %}
+            {% if not loop.first and (elem.chapter or elem.para_break) %}
               </p>
+            {% endif %}
+            {% if elem.chapter %}
+              <p class="transcript-chapter"><button type="button" class="transcript-btn" onclick="seek({{ elem.chapter.s }})" title="Play from {{ elem.chapter.at }}">{{ elem.chapter.at }}</button> <b>{{ elem.chapter.title }}</b></p>
+            {% endif %}
+            {% if loop.first or elem.chapter or elem.para_break %}
               <p class="transcript-para">
             {% endif %}
             <span id="chunk-{{ loop.index0 }}" class="transcript-chunks" title="{{ elem.timestamp.split(',')[0] }}" data-s="{{ elem.timestamp_s }}" onclick="seek({{ elem.timestamp_s }})">

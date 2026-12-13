@@ -16,6 +16,9 @@ from .assemblyai import (
 from .srt import (
     read_srt_transcript,
 )
+from .takeaways import (
+    apply_takeaways,
+)
 from .about import (
     load_about_config,
     build_about,
@@ -266,12 +269,12 @@ def get_enriched_metadata(base_folder):
 
             # check if transcript exists
             transcript = read_transcript(talk["YouTubeId"])
+            if not transcript:
+                transcript = read_srt_transcript(talk["Name1"], event["short_url"])
             if transcript:
                 talk["transcript"] = transcript
-                continue
-            transcript = read_srt_transcript(talk["Name1"], event["short_url"])
-            if transcript:
-                talk["transcript"] = transcript
+                # written key takeaways + chapters (build/takeaways.py, _db/takeaways/) replace the machine bullets
+                apply_takeaways(event, talk)
 
         # "About the conference" panel (companies + topics), needs talk["short_url"] from the loop above
         build_about(event, about_config)

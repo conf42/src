@@ -462,6 +462,15 @@ def video_jsonld(talk, event, url):
     text = re.sub(r"\s+", " ", " ".join((c.get("text") or "") for c in chunks)).strip()
     if text:
         data["transcript"] = text[:TRANSCRIPT_LD_CHARS]
+    # chapters (build/takeaways.py) -> key moments: one Clip per chapter, linking the video at its start
+    chapters = ((talk.get("transcript") or {}).get("chapters") or []) if isinstance(talk.get("transcript"), dict) else []
+    end = int(talk_seconds(talk) or 0)
+    if chapters:
+        # url = this page at the chapter start (?t=<sec> seeks the player, talk.html onPlayerReady)
+        data["hasPart"] = [dict({"@type": "Clip", "name": c["title"], "startOffset": c["s"],
+                                 "url": "%s?t=%d" % (url, c["s"])},
+                                **({"endOffset": c["end_s"] or end} if (c["end_s"] or end) else {}))
+                           for c in chapters]
     return data
 
 
