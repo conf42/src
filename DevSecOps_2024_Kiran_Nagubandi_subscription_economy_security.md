@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=nwazzCdTWdQ
 
 Discover how to thrive in the booming subscription economy while staying secure and compliant! Learn key strategies, models, and metrics, and explore DevSecOps practices to protect customer data and drive growth. Gain actionable insights on secure billing.
 
+## Key takeaways
+
+- Security is a retention issue for subscriptions: 62 percent of customers voice privacy concerns and 54 percent are likely to cancel after a data breach.
+- Align with GDPR for consent and breach notification, CCPA for transparency, deletion and opt-out rights, and PCI DSS for card data, backed by regular audits and a data protection officer.
+- Core defenses are encryption at rest and in transit, regular penetration testing, AI-driven threat detection, phishing training for staff and multi-factor authentication on every access point.
+- Secure automated payments with PCI DSS compliance, 3D Secure authentication and gateways with fraud detection, which cut chargebacks by about 40 percent in 2023.
+- Transparent terms, easy cancellation and customer education through emails and in-app MFA reminders build loyalty and cut account takeovers by about 20 percent.
+
 ## How to cite this talk
 
 Kiran Nagubandi, "Navigating Security in the Subscription Economy: Strategies, Metrics, and Compliance for Sustainable Growth", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Kiran_Nagubandi_subscription_economy_security

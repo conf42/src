@@ -10,6 +10,14 @@ When it comes to our software, we talk very adamantly about upgrading the packag
  
 Of course! Some could argue even more so than the application libraries and the JVM versions. In the application of Test-Driven-Development (TDD), the first toolset that one touches is the testing framework and it would make sense to upgrade it often, given this is where TDD developers start.
 
+## Key takeaways
+
+- JUnit 5 is a reorganization rather than a drop-in swap: the JUnit Platform holds the engine API, Jupiter the implementation, and Vintage runs old JUnit 3 and 4 tests, which merely postpones the migration.
+- Annotations were renamed for clarity: @BeforeClass becomes @BeforeAll, @Before becomes @BeforeEach, @After becomes @AfterEach, @Ignore becomes @Disabled, and assertions move to the org.junit.jupiter.api package.
+- With Spring, migrating needs Java 8 or higher and Spring Framework 5 or higher; @RunWith(SpringRunner) becomes @ExtendWith(SpringExtension), and several extensions such as MockitoExtension can now be combined.
+- JUnit 4's expected attribute on @Test is gone; use assertThrows with the exception class and a lambda that calls the method under test.
+- @DisplayName gives tests human-readable names, and @ParameterizedTest with @CsvFileSource runs one test per CSV row, which grew the demo suite from nine to eleven tests.
+
 ## How to cite this talk
 
 Jonathan Meek, "Making the Jump to JUnit 5: A walkthrough of migrating code from JUnit 4 to JUnit 5", Conf42 Enterprise Software 2021, March 25 2021. https://www.conf42.com/Enterprise_Software_2021_Jonathan_Meek_junit_4_junit_5

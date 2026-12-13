@@ -12,6 +12,14 @@ Most authors defines software architecture as a set of important decisions which
 
 This talk is about Arch-Go, a testing tool which provides a simple way to document the architectural guidelines and checks if our Go code complies with those rules as part of a continuous integration pipeline. We will review why we need to check architecture quality and how Arch-Go can help us to automate it.
 
+## Key takeaways
+
+- Architectural guidelines kept in Confluence or a wiki drift away from the code, so Arch-Go keeps them as a YAML file in the project root and checks them on every run.
+- Arch-Go supports five rule types: dependency rules, content rules, function rules, naming rules and cycle rules.
+- Dependency rules use keywords like shouldOnlyDependsOn, shouldNotDependsOn and shouldOnlyDependsOnExternal to allow or forbid imports between internal and external packages.
+- Function rules can cap parameters, return values, lines of code and public functions per file, pushing teams to wrap many parameters in structs.
+- Because running Arch-Go is a single command, it fits easily into GitHub Actions, CircleCI or Bitbucket pipelines, and the describe option prints the rules in plain language for non-developers.
+
 ## How to cite this talk
 
 Francisco Daines, "Using Arch-Go to continuously test the quality of our architecture", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Francisco_Daines_archgo_architecture_tooling_test_guidelines_automation

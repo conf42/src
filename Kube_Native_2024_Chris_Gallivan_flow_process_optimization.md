@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=F8j-6U4KfoM
 
 I will talk about the corporate world’s efficiency obsession, and how it has caused us to lose track of what really matters when trying to deliver faster value to customers.  Just like Johnny Lee was searching for love in all the wrong places, we've been searching for flow in all the wrong places.
 
+## Key takeaways
+
+- Most of a request's lead time often sits before development starts, so measure the whole value stream from customer request to delivery, not just the part Agile and DevOps already optimized.
+- Feature-only roadmaps pile up debt, risk and toil until delivery slows to a crawl; escaping the debt spiral can mean pausing feature work for months or even years of modernization.
+- Developer productivity dashboards miss the point when 90 percent of software cost is maintenance; making code easier to understand and giving teams a say over their work does more.
+- Flow is lost in the seams between roles such as product, engineering, release and support, so scheduling, handoffs, unplanned work and quality must be solved together.
+- Favor sequencing over prioritization: finish started work before starting new work, track dependencies, signal and remove unplanned work, and look past average flow time to its variability.
+
 ## How to cite this talk
 
 Chris Gallivan, "Looking for Flow in All the Wrong Places", Conf42 Kube Native 2024, September 26 2024. https://www.conf42.com/Kube_Native_2024_Chris_Gallivan_flow_process_optimization

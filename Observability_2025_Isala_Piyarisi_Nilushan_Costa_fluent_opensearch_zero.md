@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=DswnTMsGk1E
 
 We rebuilt our platform's observability using Fluent Bit, OpenSearch & Prometheus, improving user experience with <5s log latency and ~70% cost savings. This talk explores our migration, achieving zero-instrumentation telemetry via eBPF and lessons building a faster, cheaper OSS stack.
 
+## Key takeaways
+
+- Replacing Azure Log Analytics, whose ingestion delay ranged from 20 seconds to 3 minutes, with Fluent Bit and OpenSearch brought log latency down to 2 to 3 seconds.
+- Run OpenSearch as a distributed deployment with separate master and data nodes via the OpenSearch operator, spreading replica shards across availability zones and keeping snapshots.
+- Hubble from Cilium uses eBPF and a per-node Envoy to extract HTTP status codes and latencies with zero user instrumentation, while cAdvisor and kube-state-metrics add resource usage and labels.
+- Prometheus metrics are aggregated, so request counts can show 13.8 for 15 requests; exact counts for billing must come from logs, not metrics.
+- Avoid NFS storage such as EFS for Prometheus and OpenSearch, as it caused corrupted blocks and slow performance; block storage like EBS fixed both.
+
 ## How to cite this talk
 
 Isala Piyarisi and Nilushan Costa, "Faster, Cheaper, Smarter: Lessons from Building Zero-Instrumentation Observability with Fluent Bit OpenSearch & Prometheus", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Isala_Piyarisi_Nilushan_Costa_fluent_opensearch_zero

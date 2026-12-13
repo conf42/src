@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=soHRQVeZTDI
 
 Imagine you are hosting a private event and you want to create a website to invite all your guests. Of course, you'd like to have an easy way to just share a URL with every guest and they should be able to access all the details of the event. Everyone else should not be allowed to see the page. Even nicer if the website is customized for every guest and if you could use the same website to collect information from the guests (who is coming and who is not). Ok, how do we build all of this? But, most importantly, how do we build it quickly? How do we keep it simple and possibly host it 100% for FREE? I had to do something like this recently so, in this talk, I am going to share my solution, which involves a React SPA (built with Next.js & Vercel) and AirTable as a backend! In the process, we are going to learn some tricks, like how to build a custom React Hook and how to protect our app from AirTable query injection (yes, it's a thing)!
 
+## Key takeaways
+
+- Next.js on Vercel deployed from GitHub, with Airtable as a spreadsheet-like database that friends can edit, gives a small invite-only site that runs within free plans.
+- The single page app reads the invite code from the query string and calls a Next.js API route that looks the code up in Airtable, showing the personalised page or an access-denied error.
+- A custom useInvite hook hides the fetch lifecycle and returns the invite, error, an updating flag and an updateRsvp function, so components only render the loading, error or success state.
+- Never hard-code sensitive details such as venue and date in JSX, because they ship in the JavaScript bundle; return them from the API only after the invite code is validated.
+- Airtable formulas built from user input are open to injection that can match any record, so escape the code yourself, and note the free plan allows only five requests per second.
+
 ## How to cite this talk
 
 Luciano Mammino, "Let's build a 0-cost invite-only website with Next.js and Airtable!", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Luciano_Mammino_0cost_website_nextjs_airtable

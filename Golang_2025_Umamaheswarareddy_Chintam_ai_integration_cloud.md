@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=rpL4thkqjss
 
 Discover how Golang powers AI-enhanced cloud integration, reducing deployment time by 25% while improving reliability by 30%. Learn practical code patterns that create intelligent integration ecosystems delivering measurable business value in complex enterprise environments.
 
+## Key takeaways
+
+- Go-based integration microservices cut deployment cycles by 25% and produced 30% fewer critical incidents compared with legacy integration platforms.
+- AI-driven data mapping reuses existing mapping patterns at each data node to cut manual integration effort by about 25%.
+- In benchmarks against SAP CPI, MuleSoft and Apache Camel, Go-based integration showed up to 32% higher performance and 34% better resource efficiency.
+- Four Go integration patterns cover most needs: API gateways, event-driven pipelines built on channels, sidecars that add capabilities beside legacy code, and the strangler fig pattern for gradual replacement.
+- Roll out by assessing bottlenecks, piloting one well-bounded Go microservice on a visible integration, standardizing reusable connectors, then scaling with ROI metrics.
+
 ## How to cite this talk
 
 Umamaheswarareddy Chintam, "Golang-Powered AI for Cloud-Native Integration: Enterprise Application Integration Reimagined", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Umamaheswarareddy_Chintam_ai_integration_cloud

@@ -33,6 +33,14 @@ To safeguard data in the quantum era, hybrid encryption methods are being consid
 ## Conclusion
 With continued research, international collaboration, and strategic planning, the shift toward quantum-safe encryption is both necessary and achievable. Ensuring secure digital infrastructure in the face of quantum advancements is essential for the future of cybersecurity.
 
+## Key takeaways
+
+- RSA relies on the difficulty of factoring large prime products and ECC on discrete logarithms over elliptic curves, and Shor's Algorithm on a quantum computer solves both exponentially faster than classical methods.
+- Post-quantum cryptography families include code-based schemes built on syndrome decoding, hash-based signatures that rely on hash function hardness, and lattice-based cryptography built on hard problems in high-dimensional vector lattices.
+- Post-quantum algorithms run on current hardware but bring larger keys, higher processing and memory costs, and bandwidth and storage pressure compared with RSA and ECC.
+- Quantum Key Distribution detects eavesdropping because any interception disturbs photon states and raises error rates, but it is limited by distance, slower key generation and costly specialized hardware.
+- NIST selected CRYSTALS-Kyber for encryption and CRYSTALS-Dilithium, Falcon and SPHINCS+ for signatures in July 2022; organizations should adopt hybrid classical and post-quantum encryption now to counter harvest-now-decrypt-later attacks.
+
 ## How to cite this talk
 
 Vishnuvardhana Reddy Veeraballi, "Quantum Computing Encryption: Trends in Cybersecurity & the Race for Quantum-Safe Solutions", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Vishnuvardhana_Reddy_Veeraballi_cloud_security_cspm

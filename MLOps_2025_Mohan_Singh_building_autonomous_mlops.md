@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Fostk7boNTA
 
 End 3AM infrastructure alerts forever! Watch AI predict failures, auto-scale systems, and cut ops overhead 80%. Live demos of self-healing ML platforms already transforming production. The autonomous future starts here
 
+## Key takeaways
+
+- Autonomous MLOps rests on three pillars: self-healing infrastructure, intelligent predictive scaling, and AI-driven code modernization.
+- A self-healing loop has four parts: ML-based anomaly monitoring, root-cause diagnosis across logs and dependencies, resolution through automated playbooks, and feedback that improves with each incident.
+- Predictive scaling collects telemetry including request patterns and business metrics, forecasts demand with time-series models, and executes allocations through infrastructure as code, scaling down as well as up.
+- AI-driven code evolution covers performance fixes validated by A/B tests, autonomous dependency upgrades and architecture recommendations, cutting one AWS team's maintenance overhead by about 30%.
+- Reaching autonomy takes 18 to 36 months in four phases: observability and infrastructure as code, AI-augmented monitoring with humans in the loop, autonomous remediation, then self-improving systems.
+
 ## How to cite this talk
 
 Mohan Singh, "Building Autonomous MLOps: Self-Healing Infrastructure and AI-Driven Code Evolution", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Mohan_Singh_building_autonomous_mlops

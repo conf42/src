@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=I1Y5iEYwYOM
 
 Learn how to build streaming data pipelines with serverless infrastructure from day 1.
 
+## Key takeaways
+
+- Batch and stream processing differ mainly in time interval, so one real-time pipeline of source, transformation and destination can replace separate systems for each.
+- A first design using Debezium and Kafka for a car price recommender hit self-managed Kafka pain: unclear ownership, cluster sizing, broker upgrades and monitoring, with some teams taking nine months to reach production.
+- Managed Kafka services such as Confluent, Redpanda, Aiven or WarpStream still need dedicated expertise, risk over-provisioning, and often charge separately for transformation compute.
+- Python stream processing frameworks let data engineers and scientists use pandas or any Python library without a JVM, cluster setup or Kubernetes knowledge, even from a Jupyter notebook.
+- GlassFlow runs Python transformations on serverless infrastructure built on NATS and Kubernetes; the demo sends Supabase inserts via webhook to an OpenAI price prediction and on to a webhook destination.
+
 ## How to cite this talk
 
 Bobur Umurzokov, "No JVM, no Kafka: Shape the future of streaming data pipelines", Conf42 Kube Native 2024, September 26 2024. https://www.conf42.com/Kube_Native_2024_Bobur_Umurzokov_jvm_kafka_streaming_data

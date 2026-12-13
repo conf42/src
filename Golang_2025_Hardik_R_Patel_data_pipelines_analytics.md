@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=d_Ly6fXtApk
 
 Harness Golang to create fast, scalable multi-hop data pipelines for real-time analytics! Learn to process large datasets with low latency, optimize performance, and integrate machine learning for dynamic decision-making, boosting business success in finance, healthcare, and e-commerce!
 
+## Key takeaways
+
+- A multi-hop data pipeline typically runs extraction with data quality checks at intake, transformation that cleans and enriches data, near real-time analysis, and finally automated actions plus optimized storage.
+- Kafka handles over 100,000 messages per second with partitioning and replication, Spark covers SQL, ML and graph workloads, Flink adds exactly-once event-time processing, and Lambda scales elastically.
+- Columnar and binary data formats, caching of frequently accessed data, and strategic partitioning cut I/O and data transfer overhead across pipeline stages.
+- Data skew is tackled with adaptive partitioning and dynamic rebalancing, while state management limits are eased with fault-tolerant distributed state stores, tiered caching and eviction policies.
+- Back pressure from fast producers overwhelming slow consumers is handled with rate limiting, priority-based buffering queues and adaptive throttling to avoid instability and data loss.
+
 ## How to cite this talk
 
 Hardik R Patel, "Designing High-Performance Multi-Hop Data Pipelines for Real-Time Analytics with Golang", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Hardik_R_Patel_data_pipelines_analytics

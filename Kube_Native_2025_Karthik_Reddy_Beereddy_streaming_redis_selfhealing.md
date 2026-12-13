@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ZONIocLvQss
 
 Learn proven patterns to build self-healing Kubernetes-based streaming systems with Redis Streams & Azure Event Hub. Recover from failures quickly, scale on demand, and ensure zero data loss in high-throughput environments.
 
+## Key takeaways
+
+- Redis Streams act as an append-only, replayable event log that buffers downstream outages, and consumer groups let a failed consumer resume from its last acknowledged message.
+- Circuit breakers move between closed, open and half-open states to stop cascading failures, and idempotent handlers with partition keys and sequence numbers make event replay safe.
+- Each Azure Event Hub partition is an independent ordered log, so tune partition count to throughput to gain parallelism and isolate failures to one partition or consumer group.
+- KEDA scales consumers on Event Hub consumer lag instead of CPU, adding pods as the backlog grows and removing them as it drains, alongside liveness and readiness probes for self-healing.
+- Baseline message throughput, consumer lag, error rates and resource use in Prometheus, and use Grafana heat maps to spot hot spots and uneven load across the pipeline.
+
 ## How to cite this talk
 
 Karthik Reddy Beereddy, "Self-Healing Patterns for Cloud-Native Streaming: Resilient Architectures with Kubernetes, Redis Streams & Azure Event Hub", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Karthik_Reddy_Beereddy_streaming_redis_selfhealing

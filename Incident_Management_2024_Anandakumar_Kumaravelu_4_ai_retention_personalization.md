@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=-bnNOBGmaoY
 
 Unlock the future of incident management with AI-powered personalization! Discover how leading e-commerce platforms boosted customer retention by 22% and coupon redemption by 37%. Learn actionable strategies to enhance customer satisfaction, drive loyalty,.
 
+## Key takeaways
+
+- Generic store-wide coupons often miss what a shopper needs, while personalized coupons built from a loyalty member's purchase history make each offer relevant.
+- Personalization models draw on one to three years of purchase history and frequency, plus age, location, browsing, and contextual signals, to predict what a customer will buy next.
+- Four algorithm families drive coupon personalization: collaborative filtering, content-based filtering, deep learning for future preferences, and NLP on reviews and feedback.
+- Personalized promotions can lift customer retention by about 22% and coupon redemption by roughly a third, while cutting wasted generic marketing and overstock.
+- Guardrails are essential: protect sensitive data like health conditions, block age-restricted offers to minors, check for algorithmic bias, and be transparent about data collection.
+
 ## How to cite this talk
 
 Anandakumar Kumaravelu, "Leveraging AI-Driven Insights for Incident Management: Enhancing Customer Retention through Strategic Personalization", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Anandakumar_Kumaravelu_4_ai_retention_personalization

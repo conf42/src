@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=hk3MWTMEb6E
 
 Tired of password chaos and security gaps? Discover how Identity Federation revolutionizes digital security with seamless Single Sign-On, slashing password issues and fortifying defenses. Learn to harness protocols like OAuth 2.0 and overcome DevSecOps challenges.
 
+## Key takeaways
+
+- Users juggle about 100 passwords, 66 percent reuse them and 61 percent of breaches involve compromised credentials, which is the case for single sign-on through identity federation.
+- Identity federation rests on four ideas: single sign-on, standardized identity attributes per industry, user consent management, and industry trust frameworks that set rules for participants.
+- A technical design extends OAuth 2.0 and OpenID Connect with industry-specific scopes, lets each institution act as both identity and service provider, signs and encrypts attribute exchange, and keeps a central federation registry.
+- Organizations adopting federation report about 50 percent fewer password-related support incidents, and banks see onboarding time drop by up to 80 percent.
+- A central identity system is an attractive target, so pair it with multi-factor or biometric authentication, privacy controls that give users control of their data, and regulatory alignment from the start.
+
 ## How to cite this talk
 
 Mahesh Vankayala, "Identity Federation: Enhancing Digital Security and Efficiency Through Single Sign-On in DevSecOps", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Mahesh_Vankayala_identity_federation_security

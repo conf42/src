@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=bE9tpLYmKhk
 The environmental pressure on software, mainly security, has dramatically changed in few years.
 Sticking to the Technical Debt category, will crush IT, and the business. So let's introduce a new term: Technical Inflation, and change how we plan, budget, manage changes and implement automation.
 
+## Key takeaways
+
+- Every execution environment has three layers that patch independently: the operating system roughly every three to four weeks, runtimes from biweekly for Chrome to quarterly for Java, and libraries constantly.
+- Technical debt needs will, a principal and interest, so a deliberate shortcut fits it, but security patches forced by the environment do not.
+- Technical inflation describes continuous updating better than technical debt: working software loses value over time because of outside forces, at a rate that varies.
+- Containers and immutable infrastructure bundle all layers, so any patch means rebuilding and redeploying the whole image, even with no code change.
+- Automate continuous update by joining the SBOM with configuration items, bumping references in build files, Dockerfiles and IaC, and using an expedited approval path backed by strong tests.
+
 ## How to cite this talk
 
 Giulio Vian, "Is Technical Debt the right metaphor for Continuous Update?", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Giulio_Vian_technical_debt_right_metaphor_continuous_update

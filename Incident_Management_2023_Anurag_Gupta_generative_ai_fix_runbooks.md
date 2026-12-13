@@ -10,6 +10,14 @@ Incidents happen. The runbook process to deal with them is broken, so incident r
 
 Generative AI offers an exciting new path to quickly create and edit up-to-date runbooks using copilot techniques. We’ll show you how to do it safely.
 
+## Key takeaways
+
+- Most teams lack runbooks or have stale ones, so generating them with an LLM from real ticket data removes the main barrier to runbook automation.
+- Clustering PagerDuty tickets with lightweight machine learning plus LLM semantic matching groups look-alike issues, such as a full disk and a full persistent volume claim.
+- Ranking ticket clusters by aggregate MTTR, MTTA, and responder count shows which runbooks to build first, such as an Apache server being down.
+- Because LLMs hallucinate, a manually curated and tested library of around 300 runbooks gives teams a safe starting point before an issue strikes.
+- Notebook-style runbooks that combine markdown with executable actions remove copy-paste across nodes and support fine-grained access control and full audit of output.
+
 ## How to cite this talk
 
 Anurag Gupta, "How to use generative AI to finally fix out-dated runbooks", Conf42 Incident Management 2023, October 19 2023. https://www.conf42.com/Incident_Management_2023_Anurag_Gupta_generative_ai_fix_runbooks

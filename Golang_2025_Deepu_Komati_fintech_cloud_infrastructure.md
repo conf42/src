@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=6RhpopNOzOc
 
 Discover how Go is revolutionizing FinTech! Learn to build cloud-native financial systems that process millions of transactions with minimal latency. Real-world implementations that slash costs while enhancing security, scalability, and developer productivity—all powered by Go.
 
+## Key takeaways
+
+- Go microservices with goroutines handle thousands of financial requests per second, and automatic rerouting to backup nodes keeps 99.99 percent uptime through Black Friday style spikes.
+- AI fraud models trained on past fraud cases cut false positives by 78 percent, so legitimate card purchases are not blocked, and reduced fraud losses by about 63 percent.
+- The API layer serves over 15 million requests a day through both REST and GraphQL, letting banks and fintech partners integrate in weeks instead of months.
+- A zero-downtime migration of a bank's systems to serverless and multi-cloud infrastructure cut cost by 40 percent and moved settlements from next day to real time.
+- Automated compliance reached 99.7 percent accuracy in AML screening, onboarded customers through KYC in about 40 seconds, and cut manual compliance work by 98 percent.
+
 ## How to cite this talk
 
 Deepu Komati, "Scaling Financial Decision Systems with Go: Building High-Performance FinTech Infrastructure in the Cloud", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Deepu_Komati_fintech_cloud_infrastructure

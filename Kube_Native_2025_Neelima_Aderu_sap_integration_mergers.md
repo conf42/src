@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=NqmZZ-37KIo
 
 Discover how Kubernetes-native AI transformed SAP M&A integration, achieving 40% faster timelines, 30% cost reduction, and 99.8% uptime through containerized automation and cloud-native orchestration architecture.
 
+## Key takeaways
+
+- Treat SAP M&A integration as a cloud-native workload: deploy AI modules as Kubernetes microservices for data mapping, validation and code analysis so tasks run in parallel.
+- Different models handle different jobs: transformer networks find master data patterns, CNNs analyze ABAP code for business logic, and graph neural networks optimize SAP dependencies.
+- Run AI data quality checks built from functional consultants' rules before loading master data, and get a preload sign-off so errors surface before go-live rather than in operations.
+- AI-driven mapping and continuous validation caught 93% of potential issues before they affected operations and cut integration timelines from 12 to 18 months down to four to six.
+- Design integration logic, such as EDI purchase order mappings, as reusable long-term capability that new customers can adopt, rather than a one-off project.
+
 ## How to cite this talk
 
 Neelima Aderu, "Kube Native AI-Powered SAP Integration: Transforming M&A", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Neelima_Aderu_sap_integration_mergers

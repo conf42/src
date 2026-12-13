@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=RHsgnNjkiLE
 
 In 2026, Large Language Models have commoditized raw code syntax, transforming hours of boilerplate writing into seconds of prompt execution. However, this rapid generation has introduced a dangerous industry-wide delusion: mistaking "compiled and working" for "good engineering." As software engineers shift from code typists to system reviewers, reading and critically auditing code has officially become the primary engineering act. This talk explores why the explosion of AI-generated output demands an absolute, uncompromising return to Computer Science fundamentals. Attendees will discover the dangers of cognitive muscle atrophy, confront the production-born "Autopsy Problem," and learn how to transition from a passive consumer of AI output to a rigorous "Managing Editor" capable of securing and scaling modern software architectures.
 
+## Key takeaways
+
+- Compiled and working is not good engineering: shipping AI-generated code you do not fully understand adds technical debt and hidden security gaps you did not choose.
+- Replace skim-and-accept with read-and-verify: trace generated logic line by line, test its behavior and question its trade-offs before merging.
+- The autopsy problem: when unread generated code fails under load, nobody has a mental model of it, yet the incident still belongs to the engineer who shipped it.
+- The fundamentals that matter now are data structures and algorithmic complexity, concurrency and memory management, and system design with secure coding, because LLMs often introduce race conditions, leaks and deprecated APIs.
+- Act as a managing editor of AI output, auditing, securing and scaling it, and keep practicing problem-solving so debugging intuition does not weaken from over-reliance.
+
 ## How to cite this talk
 
 Petras Bazdaras, "Reading is the New Writing: Why the AI Era Demands Absolute Mastery of the Basics", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Petras_Bazdaras_reading_new_writing

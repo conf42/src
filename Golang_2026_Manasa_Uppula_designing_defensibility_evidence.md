@@ -16,6 +16,14 @@ The session further explores auditability and traceability as first-class archit
 
 The talk concludes by addressing governance and change-control practices that preserve compliance integrity over time. By identifying compliance-critical components early and applying risk-based review and release strategies, teams can modernise and innovate without eroding existing controls.
 
+## Key takeaways
+
+- Treat each consent as a system event, not a checkbox: record the exact disclosure version, the presentation timestamp, the user's explicit response and the system state, in a strict disclose, acknowledge, act order.
+- Keep disclosures as versioned, never-overwritten artifacts and write consent events once to an append-only store such as Apache Kafka plus AWS S3 with Object Lock.
+- Carry the identity assurance level as a typed value in the auth context, for example JWT claims, and validate it at every service boundary instead of assuming it was checked upstream.
+- Handle interrupted onboarding with Saga orchestration and compensating transactions, such as with Temporal or AWS Step Functions, and log every failure, compensation and resolution like a success path.
+- A practical auditability test: if auditors cannot pull the evidence themselves without an engineer, you have logs, not auditability; start with your single highest-risk customer interaction.
+
 ## How to cite this talk
 
 Manasa Uppula, "Designing for Defensibility: Evidence-Centric Compliance Architecture in Customer-Facing Financial Platforms", Conf42 Golang 2026, May 21 2026. https://www.conf42.com/Golang_2026_Manasa_Uppula_designing_defensibility_evidence

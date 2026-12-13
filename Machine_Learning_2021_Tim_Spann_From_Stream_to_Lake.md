@@ -14,6 +14,14 @@ In this talk we will utilize Apache NiFi, Apache Pulsar, Apache Flink and MiNiFi
 
 I will teach you how to fish in the deep end of the lake and return a data engineering hero. Let's hope everyone is ready to go from 0 to Petabyte hero.
 
+## Key takeaways
+
+- The FLiP and FLaNK stacks combine Apache NiFi, Apache Pulsar and Apache Flink to fill a cloud data lake with streaming data using little or no code.
+- Apache NiFi ingests almost any format, from XML and JSON to PDFs and images, with drag-and-drop processors, back pressure, guaranteed delivery and data provenance that shows full lineage for every record.
+- NiFi record readers infer or apply a schema, so JSON can be upserted into a database or written as ORC or Parquet files on S3 without hand-written SQL or mapping code.
+- Apache Pulsar offers geo-replicated pub-sub with tiered storage that offloads topic data to S3, plus support for Kafka, MQTT and JMS style workloads.
+- Flink SQL runs continuous queries, windowed aggregates and stream joins on live topics, and materialized views expose the results as a REST endpoint returning JSON.
+
 ## How to cite this talk
 
 Tim Spann, "Hail Hydrate! From Stream to Lake", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Tim_Spann_From_Stream_to_Lake

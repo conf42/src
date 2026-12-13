@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=mMg1gmmIYLQ
 
 Langchain is a framework for LLM using with python or javascript, but now have a port to golang, where you can use every power of Go for create chats Bot, any more.
 
+## Key takeaways
+
+- LangChainGo is a Go port of LangChain with LLM clients, vector stores, document loaders, agents and memory, though its documentation is still incomplete.
+- The OpenAI client in LangChainGo can target any OpenAI-compatible API such as Groq or NVIDIA just by setting the model, token and base URL options.
+- Messages with system and human roles plus options like max tokens, temperature and a streaming function give finer control than a single prompt call.
+- A RAG flow loads a PDF, splits it into documents, stores the embeddings in Qdrant, then retrieves matching chunks as context for a conversational agent.
+- Create the embeddings once and reconnect to the existing Qdrant collection for queries, because adding documents on every run stores duplicates.
+
 ## How to cite this talk
 
 Alexandre Evangelista de Souza, "Langchain with Golang", Conf42 Golang 2024, April 25 2024. https://www.conf42.com/Golang_2024_Alexandre_Evangelista_de_Souza_langchain

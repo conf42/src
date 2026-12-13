@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=gLCwrgJR1PI
 
 Adding new functionality to Terraform can be daunting: it’s written in Go (which you might not know) and requires understanding the architecture and navigating less-than-welcoming documentation. I’ll provide a walkthrough from my experience, guiding you from zero to publishing a provider.
 
+## Key takeaways
+
+- Anyone can write a Terraform provider for a system with a public API; the provider talks to Terraform Core over RPC and to the infrastructure through a Go client library.
+- Go has no exceptions, so check every returned error explicitly or the provider will panic; the Tour of Go is a good starting point.
+- Start from HashiCorp's provider scaffolding repo with the Plugin Framework, implementing Create, Read, Update and Delete plus schemas whose descriptions become registry documentation.
+- Test locally without publishing by using dev_overrides in a CLI config file, and debug by running the provider with -debug=true and exporting TF_REATTACH_PROVIDERS.
+- Publish by adding a GPG key to GitHub secrets, pushing a semantic version tag that triggers the release GitHub Action, and connecting the repo in the Terraform Registry.
+
 ## How to cite this talk
 
 Harel Safra, "When Infrastructure as Code Ends: The Practical Guide to Creating Terraform Providers", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Harel_Safra_terraform_providers_guide

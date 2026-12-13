@@ -17,6 +17,14 @@ This talk is meant for anyone who is involved in incidents in any way: responder
 
 Throughout this talk I will give an overview of why sharing matters and go deep through the different ways that we can share incident learnings depending on your needs and audiences as well as provide examples with the hope that folks are able to start applying these forms of communication in their own orgs. Furthermore, I want folks who watch this talk to leave with a sense that change can happen and that we aren’t meant to keep repeating the same problems over and over again.
 
+## Key takeaways
+
+- Postmortem reports should be written to be read and shared across the business, not filed in a drive where only the review attendees ever benefit from the learnings.
+- Match the format to the audience: a narrative report for responders, a one-to-two paragraph abstract for executives, and a summary that tags the people it affects.
+- When sharing a review recording, add timestamps for key moments like impact, themes, and action items, since few people will watch a full hour.
+- A weekly update listing each analyzed incident with its abstract, impacted teams, and technologies lets managers in large organizations skim for what matters to them.
+- Macro trends across many incidents justify structural changes, like letting anyone declare an incident, when pitched with who approves, the evidence, risks, and a trial period.
+
 ## How to cite this talk
 
 Vanessa Huerta Granda, "One more step in Learning from Incidents: Sharing incident findings effectively", Conf42 Incident Management 2022, September 29 2022. https://www.conf42.com/Incident_Management_2022_Vanessa_Huerta_Granda_sharing_Incident_findings_effectively

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=plB_WOmLlNw
 
 Discover how cloud-native architectures revolutionize crisis response. Learn strategies to build resilient systems that scale instantly, integrate AI and edge, and ensure continuity when it matters most. Turn infrastructure into a cornerstone of national resilience.
 
+## Key takeaways
+
+- Crisis-ready infrastructure rests on three pillars: 99.99% availability for essential services, scaling to absorb tenfold demand surges within minutes, and seamless data sharing between agencies.
+- Microservices, Kubernetes orchestration and version-controlled infrastructure as code give self-healing, dynamic scaling and repeatable deployments in any region.
+- Circuit breakers, timeouts on hung requests, retries with exponential backoff and bulkhead resource partitioning stop one failing service from cascading through the system.
+- Multi-region active deployments with data replication and cross-region traffic steering turn disaster recovery into zero-downtime failover, while edge sites keep critical functions running under 100 ms when the central cloud is unreachable.
+- Zero trust with continuous verification, least privilege and encryption everywhere replaces perimeter security, and migration should run in phases from assessment and pilots to core services and integration.
+
 ## How to cite this talk
 
 Dhruvesh Talati, "Resilient by Design: Cloud-Native Architectures for Crisis Response and Recovery", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Dhruvesh_Talati_resilience_design_recovery

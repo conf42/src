@@ -10,6 +10,14 @@ For a couple of years, I taught beginner programming to high school and universi
 During these times I went through multiple iterations of my course materials and changed many of its details including the language being taught, the editor being used, and the storage of the resulting programs. I kept the parts that worked well in the previous semester and threw out the ones that did not. I had some very positive feedback along the way, along with some total failures.
 In this talk, I am sharing my learnings from these classes and invite the audience to help me improve the material even further with their feedback.
 
+## Key takeaways
+
+- For students who never plan to code, the goal is a feeling of success, so drop exams, insist there are no stupid questions, and show that even professionals write code by trial and error.
+- Simple helper functions and course-only conventions are worth the trade-off against widely used patterns, because confidence and core concepts transfer even when the syntax does not.
+- p5.js beat the Java-based Processing because JavaScript can skip type names, declarations and semicolons, and special characters are hard to type on a Hungarian keyboard.
+- The p5.play sprites replaced coordinate-heavy drawing with actors that move, rotate and collide, an idea borrowed from Logo turtle graphics, and the browser console served as a REPL for giving them commands.
+- An online sandbox, JS Bin, replaced pen drives and GitHub Desktop, keeping code versioned, reachable from any machine and shareable by URL, including on phones.
+
 ## How to cite this talk
 
 Marcell Endrey, "Teaching JavaScript to the uninterested", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Marcell_Endrey_teaching_the_uninterested

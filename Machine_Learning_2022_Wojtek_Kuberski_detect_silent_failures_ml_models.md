@@ -10,6 +10,14 @@ The objective of the talk is to build understanding on why and how you need to m
 
 We'll cover the taxonomy of failures based on use cases, data, characteristics of systems they interact with, and human involvement. You'll learn the tools (both statistical and algorithmic) used in dealing with these failures, their applications, and their limits. Fact is, the world changes and data drift and concept drift lead to model degradation and losses to the business. We'll leverage real-life use cases to showcase the importance of ML monitoring in one of the biggest industries. Finally, we'll show you how to address this by by monitoring ML performance
 
+## Key takeaways
+
+- Data drift is a change in the joint distribution of model inputs and may not hurt performance, while concept drift changes the true input-to-target pattern and almost always degrades the model.
+- Monitoring data drift alone floods teams with alerts, so monitor performance directly, since it is what the model was optimized for and the best proxy for business impact.
+- Ground truth is often delayed, like a year for loan default, incomplete for rejected applicants, or never available in automation use cases, so performance must be estimated.
+- With calibrated probabilities, confidence-based performance estimation turns score distributions into an expected confusion matrix, and it closely tracked the real ROC AUC on the California housing data set.
+- Univariate tests like Kolmogorov-Smirnov and chi-square miss correlation shifts, so track multivariate drift as PCA reconstruction error, where a rise means the learned data structure no longer fits.
+
 ## How to cite this talk
 
 Wojtek Kuberski, "How to detect silent failures in ML models", Conf42 Machine Learning 2022, May 19 2022. https://www.conf42.com/Machine_Learning_2022_Wojtek_Kuberski_detect_silent_failures_ml_models

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Q4iyw1miXaY
 
 Traditional metrics like BLEU and ROUGE fall short in capturing advanced LLM capabilities. In this talk, discover modern methods—from benchmarks like MMLU and TruthfulQA to real-world evaluations and human-in-the-loop insights—that better assess AI performance. Join us to rethink AI evaluation—now!
 
+## Key takeaways
+
+- BLEU and ROUGE reward n-gram overlap, so a correct one-word chatbot answer scored 0.016 BLEU and an accurate paraphrase of an HR policy scored zero.
+- FactScore splits a response into atomic facts, checks each against a trusted source, and reports the share supported, giving a granular view of factual accuracy.
+- BERTScore compares contextual BERT embeddings with pairwise cosine similarity, so paraphrases like cold and freezing are credited where n-gram metrics fail.
+- Human pairwise comparisons aggregated with Bradley-Terry or Elo rankings, as in Chatbot Arena, catch tone and clarity differences that automated scores miss.
+- LLM-as-judge methods such as G-Eval with chain-of-thought and score probabilities correlate best with human ratings, and RAG systems need separate retriever and generator metrics.
+
 ## How to cite this talk
 
 Alok Ranjan and Saurabh Suman, "Beyond BLEU and ROUGE — Modern Approaches to Evaluating LLMs and AI Systems", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Alok_Ranjan_Saurabh_Suman_modern_approaches_bleu

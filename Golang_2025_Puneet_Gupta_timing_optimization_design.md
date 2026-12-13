@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Z-PseqqAi64
 
 Unlock the secret to faster, more efficient timing closure! Our slack-aware post-routing cell legalization method minimizes timing violations and optimizes resource use, achieving better QoR with fewer iterations. Say goodbye to delays and hello to faster, more reliable chip design workflows!
 
+## Key takeaways
+
+- Default ECO legalization places cells by wire length and ignores slack, so cells pushed far away in congested regions create new setup, hold or crosstalk violations.
+- Slack-aware legalization runs timing first, tags nearby cells by slack and sorts them into four groups: critical cells hard fixed, moderately critical hard fixed, minor negative slack soft fixed and non-critical cells free to move.
+- Moving the least critical cells first by relative displacement, then iteratively unfixing higher groups with incremental timing updates, legalizes ECO cells without introducing new violations.
+- On a 7 nm mobile SoC this approach improved worst negative slack by 15%, roughly halved the number of ECOs needed and cut ECO cycle time by 40 to 50%.
+- The method fits existing flows through Tcl scripts that export cells and slacks to a CSV, sort them and feed the priority order back into the place and route tool.
+
 ## How to cite this talk
 
 Puneet Gupta, "Enhancing Timing Closure with Slack-Aware Post-Routing Cell Legalization in ECO", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Puneet_Gupta_timing_optimization_design

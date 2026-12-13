@@ -14,6 +14,14 @@ We walk through the DevSecOps practices that made this deployment safe to ship: 
 
 Attendees will leave with a concrete blueprint for threat-modeling AI integrations into core ERP systems, practical ABAP-side guardrail patterns, and a replicable security architecture for teams under pressure to adopt AI without compromising the financial controls their business depends on.
 
+## Key takeaways
+
+- Keep the AI pricing engine stateless with zero write access to sales, billing or financial objects: the AI recommends, SAP validates and decides, and only SAP commits the transaction.
+- Integrate through secured HTTP APIs and SAP BAdI extension points instead of modifying standard SAP objects, preserving clean core, upgrade safety and an extension that can be audited and replaced on its own.
+- On the ABAP side, reject recommendations outside configured price ranges, validate the response schema, enforce hard timeouts, and fall back to rule-based SAP pricing through a circuit breaker when the model misbehaves.
+- Enforce security at the API boundary with authentication, least-privilege access, strict request and response schemas and gateway rate limiting, rather than trusting the AI model to protect the ERP.
+- Log every AI-influenced pricing decision with input context, raw recommendation, validation outcome, final applied price, SAP document, timestamp and service identity so auditors can reconstruct any price.
+
 ## How to cite this talk
 
 Sirisha Ayyagari, "Securing the AI Perimeter: Building Zero-Trust Integration Patterns for AI-Driven Pricing in SAP", Conf42 DevSecOps 2026, October 1 2026. https://www.conf42.com/DevSecOps_2026_Sirisha_Ayyagari_zerotrust_sap_pricing

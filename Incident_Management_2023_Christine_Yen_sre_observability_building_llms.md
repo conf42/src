@@ -10,6 +10,14 @@ Building on LLMs is magical—but maintaining LLM-backed code is tricky: how do 
 
 It's like building on any black box (eg APIs/DBs). We'll cover instrumentation techniques, uses for observability best practices, and even using SLOs early in dev.
 
+## Key takeaways
+
+- LLMs are black boxes like any API, but their free-form inputs, upstream model drift, and prompt sensitivity make them neither mockable nor reproducible, so unit tests and staging fall short.
+- Instrument the whole request path in one trace, from user input through dynamic prompt building and RAG context to the LLM call, response parsing, validation, and execution.
+- Capture qualitative feedback such as yes, no, and not sure buttons alongside trace metadata so any single bad answer can be traced back to its input and prompt.
+- Honeycomb set its Query Assistant SLO on requests completing without error at a 75% baseline at launch and iterated it to roughly 95% compliance.
+- Duolingo found most LLM feature latency came from its own prompt-building and context work rather than the model call, a finding only rich telemetry revealed.
+
 ## How to cite this talk
 
 Christine Yen, "Leveraging SRE and Observability Techniques for the Wild World of Building on LLMs", Conf42 Incident Management 2023, October 19 2023. https://www.conf42.com/Incident_Management_2023_Christine_Yen_sre_observability_building_llms

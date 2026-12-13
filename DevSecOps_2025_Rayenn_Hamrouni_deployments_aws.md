@@ -12,6 +12,14 @@ We’ll explore how Lambda@Edge can be used to meet this need for a web applicat
 
 This is a hands-on field experience, illustrated by the technical decisions made and the challenges encountered along the way.
 
+## Key takeaways
+
+- Route 53 DNS switching is the simplest blue/green option, but DNS caching makes the switch never instant and gives no per-request control by cookie or header.
+- Lambda@Edge can do blue/green routing at CloudFront by rewriting the origin to the blue or green load balancer, or the S3 prefix, based on a release cookie such as the commit hash.
+- A sticky version cookie keeps users on one release while they navigate, and a developer override cookie that always wins lets QA pin any version for testing.
+- Storing the active release in SSM Parameter Store with a short in-memory cache avoids redeploying Lambda@Edge, whose code takes time to propagate to every edge location.
+- Because origin request and response triggers only fire on cache misses, assign the release cookie at origin response and invalidate the cache whenever the active release changes.
+
 ## How to cite this talk
 
 Rayenn Hamrouni, "From Blue to Green Without Seeing Red: Mastering Deployments on AWS", Conf42 DevSecOps 2025, December 4 2025. https://www.conf42.com/DevSecOps_2025_Rayenn_Hamrouni_deployments_aws

@@ -10,6 +10,14 @@ Plasmic is a novel visual builder for React and the web generally. It enables su
 
 Design tools are fast and amazing tools for thought, but for a host of reasons are limited to creating drawings rather than production assets. Developers must instead re-create surfaces from scratch, by hand, using code (often heavily using tools like the Devtools CSS inspector, the closest thing developers have to a design tool). This inevitably leads to discrepancies and back-and-forth with the design team, and ultimately two sources of truth that are never truly in sync.
 
+## Key takeaways
+
+- Recreating Figma or Sketch designs by hand in code leaves two sources of truth that are never fully in sync, which visual UI builders for web apps aim to fix.
+- Plasmic models component states such as completed or hover as variants, stored as overrides on the base look that can be combined dynamically.
+- Generated code splits into a presentational Plasmic component that is regenerated and a wrapper file the developer owns for state and behaviour.
+- Running plasmic sync pulls components into a React codebase, and plasmic watch streams design edits into the running app live.
+- To stay within a 16 ms frame budget on large canvases, re-renders are chunked and prioritized: the artboard being edited first, off-screen ones last.
+
 ## How to cite this talk
 
 Yang Zhang, "Building React frontends visually", Conf42 JavaScript 2020, September 30 2020. https://www.conf42.com/JavaScript_2020_Yang_Zhang_react_frontend

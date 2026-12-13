@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=0fHQl40fdcg
 
 React Server Components have been a trending and often misunderstood concept. In this talk, we will look under the hood of Server Components and understand how they work and when to use them.
 
+## Key takeaways
+
+- React Server Components are an architecture that brings the server to any level of the tree, so a single card or a heavy markdown formatter can render on the server while its parent stays a client component.
+- Server components send serialized React elements, plain objects with type and props, not HTML, so both the browser and a server renderer can consume the output.
+- Building RSC from scratch means recursively awaiting async components into a JSX object tree, replacing the React element symbol with a marker during JSON serialization and reviving it on the client.
+- Client-side navigation that fetches only the next page's JSX tree and calls root.render keeps state and animations alive, giving SPA experience with server-rendered performance.
+- Prepare for server components by fetching data as early as possible, moving interactive pieces like buttons with onClick handlers into their own small components, and replacing React context with a server-side cache.
+
 ## How to cite this talk
 
 Tejas Kumar, "React Server Components: A Deep Dive", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Tejas_Kumar_react_server_components

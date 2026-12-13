@@ -14,6 +14,14 @@ Drawing from enterprise implementation studies and modernization initiatives, th
 
 This session is intended for AI engineers, software developers, architects, platform teams, and technology leaders interested in practical approaches to building scalable and reliable AI-driven decision systems.
 
+## Key takeaways
+
+- A real-time decision system needs four layers: streaming ingestion with Kafka, Kinesis or Flink, an LLM reasoning layer with retrieval, a decision engine that checks outputs against business rules and confidence thresholds, and observability.
+- Fix data foundations first: the same SKU or transaction under different schemas, batch reference data mixed with live events, and unclear data ownership all lead to confused or biased LLM recommendations.
+- Choose a governance tier per decision type: assisted, where humans decide; supervised, where AI acts and humans review exceptions; or autonomous with full audit trails.
+- Decouple inference from orchestration, cache deterministic outputs, use async patterns for non-critical decisions, set hard latency budgets, and add circuit breakers so LLM calls cannot run forever.
+- Design for safe failure with deterministic fallback engines and graceful degradation to simpler models, and cut cost with semantic caching and hybrid routing that sends only edge cases to large LLMs.
+
 ## How to cite this talk
 
 Mohanraj Varatharaj, "Building Real-Time AI Decision Systems with Large Language Models", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Mohanraj_Varatharaj_realtime_decisions_llms

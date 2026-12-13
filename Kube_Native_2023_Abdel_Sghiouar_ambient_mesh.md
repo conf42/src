@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=WOKrH52xXBs
 
 Ambient Mesh is a new mode in istio. The talk is an intro to this new architecture
 
+## Key takeaways
+
+- Sidecar-based Istio is invasive: adding existing apps to the mesh means labeling namespaces and restarting every workload to inject the Envoy proxy.
+- Each sidecar costs roughly 0.35 to 0.4 vCPU and about 50 MB of memory at 1,000 requests per second, which adds up when the mesh doubles the container count.
+- Ambient mesh replaces sidecars with ztunnel, a per-node Rust proxy for mTLS and layer 4 policy, plus optional per-namespace Envoy waypoint proxies for layer 7 policy.
+- Ztunnels tunnel all traffic between nodes over a single mTLS connection using the HBONE protocol on HTTP CONNECT, while keeping each pod's service account identity.
+- Istio and Linkerd now support the Kubernetes Gateway API, with GatewayClass, Gateway and HTTPRoute objects, for traffic management instead of mesh-specific CRDs.
+
 ## How to cite this talk
 
 Abdel Sghiouar, "Introduction to Ambient Mesh", Conf42 Kube Native 2023, September 28 2023. https://www.conf42.com/Kube_Native_2023_Abdel_Sghiouar_ambient_mesh

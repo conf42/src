@@ -10,6 +10,14 @@ Apps break. It's what they do. Everyone has seen skewed layouts, missing buttons
 
 If we can train an AI model to look for important visual differences between app snapshots, then we can automate visual testing! In this talk, I'll show how how to apply AI-backed visual comparisons to end-to-end test automation. We'll transform traditional tests into much simpler scenarios that save time for both development and execution. You'll see how to make visual comparisons between baselines and updated snapshots. A picture is truly worth a thousand assertions. Ultimately, visual testing like this enables you to spend more time on proper test coverage and less time on automation implementation!
 
+## Key takeaways
+
+- Testing is interaction plus verification, and traditional locator-based assertions keep passing when a logo or button changes appearance, because they only check that elements exist.
+- Pixel-to-pixel comparison is fragile: a few pixels of shift flags the whole image, while visual AI in Applitools flags only meaningful differences a human would notice.
+- Replacing explicit assertions with one-line visual snapshot calls in a Selenium WebDriver Java test cut verification code dramatically while covering layout, color, size and styling.
+- Because a snapshot captures the DOM, CSS and JavaScript rather than pixels, one local test run can be re-rendered on ten browser and device configurations, which finished in 46 seconds in the demo.
+- Teams new to automation should start with a smoke test that visits key pages and captures snapshots, getting most of the value for little work, then add functional assertions later.
+
 ## How to cite this talk
 
 Andrew Knight, "How Visual AI Makes Testing a Breeze", Conf42 Machine Learning 2022, May 19 2022. https://www.conf42.com/Machine_Learning_2022_Andrew_Knight_visual_ai_testing

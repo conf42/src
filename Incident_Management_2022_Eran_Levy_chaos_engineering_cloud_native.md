@@ -12,6 +12,14 @@ In order to enhance engineers' cloud native knowledge and best practices to deal
 
 In this talk I will share how we got there, what we are doing and how it improves our engineering teams expertise.
 
+## Key takeaways
+
+- Cloud native engineers now own the full lifecycle, so on-call work needs platform knowledge such as availability zones, pod affinity, scheduling status and cluster events, not just the service code.
+- Chaos engineering experiments can double as training: the On Call Like a King workshops replay recent production incidents in a load test environment so engineers practice investigating them live.
+- Keep each workshop to at most two incident simulations and under 60 minutes, ideally in person, since engineers lose focus in longer sessions.
+- Start each challenge with minimal evidence, such as the alert and its Grafana dashboard, give engineers time to investigate alone, then discuss customer impact and workarounds.
+- Begin with manual simulations before adopting a tool like Litmus Chaos, record every session for onboarding, and feed what engineers share back into the alert playbooks.
+
 ## How to cite this talk
 
 Eran Levy, "On Call Like a King - How we utilize Chaos Engineering to improve incident response", Conf42 Incident Management 2022, September 29 2022. https://www.conf42.com/Incident_Management_2022_Eran_Levy_chaos_engineering_cloud_native

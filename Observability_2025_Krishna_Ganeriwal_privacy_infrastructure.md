@@ -20,6 +20,14 @@ Drawing from real-world experience at Meta and insights from building privacy-aw
 
 Attendees will walk away with a blueprint for embedding observability into their privacy stack—enabling accountable, auditable, and ethically sound data systems.
 
+## Key takeaways
+
+- In privacy infrastructure, observability means reconstructing who touched a user's data, why, and whether they were allowed to, which regulations like GDPR, CCPA and DPDP demand.
+- Consent propagation must reach every system in real time: when a user revokes location sharing, that data must also be removed from models trained on it, since one lagging cache breaks compliance.
+- Privacy observability must work at billions of events per day, sub-second latency and per-user granularity, without leaking PII from the telemetry itself.
+- Key patterns are event-driven lineage over Kafka or pub/sub, consent-aware purpose tagging of payloads, embedded runtime policy engines and cryptographic audit trails such as Merkle trees.
+- Real-time lineage with consent status and policy enforcement across thousands of data sources cut audit preparation time by 40 to 50% for internal teams.
+
 ## How to cite this talk
 
 Krishna Ganeriwal, "Observability in Privacy Infrastructure: Building Trustworthy and Compliant Software Systems at Scale", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Krishna_Ganeriwal_privacy_infrastructure

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=7JyQsPXh-uU
 
 Developers do not need to deal with strenuous debugging cycles and slowed feedback loops due to rebuilds, redeployments, and network overhead in environments like Kubernetes anymore thanks to Remocal development
 
+## Key takeaways
+
+- In microservice systems every change repeats the build, containerize, deploy and integrate cycle across many services, so the inner dev loop grows far longer than developers want.
+- Local environments give fast iteration and familiar debuggers but rely on stale mocks, limited laptop resources and works-on-my-machine incompatibilities across processor architectures.
+- Remote environments keep mocks current and laptops light, but every change still needs a container build, registry push and deploy, and per-developer clusters drive up cloud costs.
+- Remocal development runs only the service you are changing locally while it talks to real databases and services in a shared cluster, giving a production-like environment at lower cost.
+- mirrord pairs a layer in the local process with a temporary agent pod in the target's network namespace, can steal the target's traffic, needs no root access, and removes the agent when debugging ends.
+
 ## How to cite this talk
 
 Anita Ihuman, "Mirror Mirror on My local machine", Conf42 Kube Native 2024, September 26 2024. https://www.conf42.com/Kube_Native_2024_Anita_Ihuman_local_machine_mirror_dev_environment

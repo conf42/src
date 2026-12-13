@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=FzbgXHv1SI0
 
 From load combinations to digital twins, this talk bridges classical structural engineering with modern data analytics. Discover how structured engineering data and ML-ready workflows help future-proof telecom towers at scale.
 
+## Key takeaways
+
+- Many US towers were designed in the 1980s and 1990s for much lighter antennas, so 5G equipment loads make accurate structural analysis critical for network uptime.
+- Tower analysis follows a code hierarchy: IBC as the umbrella, ANSI/TIA-222 for antenna structures, ASCE 7 for environmental loads, AISC 360 for steel and ACI 318 for foundations.
+- Wind usually governs tower design, and wind on antennas and appurtenances can exceed wind on the structure itself, while ice, seismic and thermal loads matter in specific climates.
+- Store analysis results such as stress ratios, deflections and digitized inspection records in structured databases instead of isolated PDF reports to enable portfolio-wide trends and predictive maintenance.
+- Follow the maturity curve from traditional analysis to digital models, data integration, analytics and prediction, because ML cannot skip clean engineering data; extending tower life 5 to 10 years saves major capital.
+
 ## How to cite this talk
 
 Sudarshan Kasera, "Data-Driven Structural Intelligence for Telecom Towers in the 5G Era", Conf42 Machine Learning 2026, February 19 2026. https://www.conf42.com/Machine_Learning_2026_Sudarshan_Kasera_monitoring_drift_models

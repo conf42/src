@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=j5ELYy0GClo
 
 Good leadership invest in dev centric culture, giving SW engineers the ownership on their services from inception to full production. *Great* leadership promote a positive and effective on-call culture to empower the engineers. This session will provide all information on how to do it successfully.
 
+## Key takeaways
+
+- Good on-call engineers are proactive: they watch dashboards in tools like Datadog or New Relic and review recent deployments to catch trouble before alerts fire.
+- During an incident, prioritize triage and service restoration through a workaround, rollback, or direct fix, and leave root cause investigation until customer impact is minimized.
+- When an issue belongs to another team, do a warm handover and stay on the scene to lend expertise until the incident concludes.
+- After each incident, run a postmortem with a timeline, five whys, and owned action items with ETAs, then add runbooks, tests that replicate the scenario, and better alerts.
+- Leaders protect on-call engineers from burnout by setting severity levels, SLAs, and escalation policies, and by standing the team down at night for non-critical issues.
+
 ## How to cite this talk
 
 Einat Mahat, "Creating On-Call Heroes: Strategies for Effective On-Call Practices", Conf42 Incident Management 2023, October 19 2023. https://www.conf42.com/Incident_Management_2023_Einat_Mahat_oncall_heroes_effective_practices

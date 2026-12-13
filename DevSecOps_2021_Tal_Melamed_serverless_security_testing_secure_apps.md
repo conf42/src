@@ -12,6 +12,14 @@ How can developers ensure that their code is secure enough? They can scan for co
 
 Fortunately, it does not have to be this way. Organizations can leverage robust security during serverless development, automatically—if it is done properly. In this talk, we will discuss common risks in serverless environments. We will then cover existing testing methodologies and why they do not work well for serverless. Finally, we will present a new, completely frictionless way of testing serverless applications automatically—with no scripts, no tests, and no delays.
 
+## Key takeaways
+
+- AWS reuses Lambda execution environments for performance, so files left in /tmp by one invocation can be read by the next, and the function code and its permission keys sit inside the environment.
+- Grant each function least privilege at action and resource level, such as only the DynamoDB PutItem action on one named table instead of every action on every table, so injected code is blocked by the cloud itself.
+- Serverless removes the single perimeter: functions are triggered by file uploads, queues, database changes and logs, so input validation must live inside each function rather than at a gateway.
+- Traditional SAST, IAST and DAST fit serverless poorly: SAST sees each Lambda as a separate app because flows are wired in configuration, and DAST can only reach the few functions that expose an API.
+- The Damn Vulnerable Serverless Application (DVSA) is an open source, deliberately vulnerable app for learning to attack and secure serverless; never install it in an account with sensitive data.
+
 ## How to cite this talk
 
 Tal Melamed, "Automatic serverless security testing: Delivering secure apps continuously", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Tal_Melamed_serverless_security_testing_secure_apps

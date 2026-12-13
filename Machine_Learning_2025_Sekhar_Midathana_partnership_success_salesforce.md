@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Lf0nCYUHVIA
 
 Unlock the power of Salesforce’s ecosystem! Learn how AppExchange, Trailhead, and the Trailblazer Community fuel innovation, accelerate partner success, and reshape the future of enterprise software. Don’t miss the chance to see how collaboration drives $3B+ in partner revenue and market leadership!
 
+## Key takeaways
+
+- AppExchange hosts over 8,000 apps with more than 90 million installs, used by 80% of Fortune 500 companies, letting customers extend Salesforce with prebuilt solutions instead of custom builds.
+- Trailhead teaches Salesforce skills through role-based learning paths, hands-on sandbox challenges and gamified badges, with about 1,200 hours of content and 35 million badges earned.
+- The Trailblazer Community runs user groups in over 90 countries plus online forums and recognition programs, building a talent pipeline that partners and customers draw on.
+- The partner ecosystem spans consulting partners, ISVs, technology partners, system integrators, managed service providers and Trailhead partners, each covering a different part of delivery.
+- Collaboration produced industry clouds such as Financial Services Cloud and Health Cloud; one insurer using a Vlocity solution cut policy processing time by 50%.
+
 ## How to cite this talk
 
 Sekhar Midathana, "Catalyzing Innovation and Partnership: How Salesforce’s Ecosystem Drives Collaborative Success", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Sekhar_Midathana_partnership_success_salesforce

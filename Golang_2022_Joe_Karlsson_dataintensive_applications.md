@@ -13,6 +13,14 @@ Let's face it, learning how to build scalable applications can be hard. Join Joe
 
 You will leave this talk a clear understanding of what makes an application “data-intensive” and see that by leveraging modern data infrastructure, you can scale seamlessly as user numbers grow.
 
+## Key takeaways
+
+- An application is data-intensive when data, not CPU, is the main constraint: large volumes, fast streams, low-latency queries, complex joins or heavy concurrency.
+- Scalable data-intensive systems rest on three tenets from Martin Kleppmann's Designing Data-Intensive Applications: reliability, scalability and maintainability.
+- Humans cause most outages, so well-designed admin interfaces, automated testing, sandbox environments and bringing databases into DevOps reduce failures.
+- Twitter's home timeline moved from expensive join queries to fan-out writes into per-user timeline caches, then to a hybrid that skips fan-out for accounts with tens of millions of followers.
+- Maintenance costs more than initial development, so design for operability, simplicity and evolvability, for example by consolidating several databases into fewer services.
+
 ## How to cite this talk
 
 Joe Karlsson, "A Gentle Introduction to Building Data-Intensive Applications in Go", Conf42 Golang 2022, March 31 2022. https://www.conf42.com/Golang_2022_Joe_Karlsson_dataintensive_applications

@@ -10,6 +10,14 @@ This past summer, I worked with two undergraduate students (Alyssa Zhang and May
 
 ####[Check out the GitHub repo](https://github.com/Algorithmically-Generated-Artwork/Drawing-Program)
 
+## Key takeaways
+
+- Nine JavaScript algorithms, inspired by mathematical concepts, natural phenomena and art trends, generate visual designs by drawing lines and basic shapes onto an HTML canvas step by step.
+- Each algorithm exposes parameters, so one procedure such as geometric patterns or wrapping paper yields very different images from different parameter sets.
+- The open-source framework requires each drawing algorithm to implement initialize, start, pause, reset and drawOneStep, and a front-end app runs it and shows the image in real time.
+- Small code changes create new designs: tracking a brush position with wraparound draws lines, Math.random adds noise and stripes, cosine of a step-based angle makes waves, and a growing radius produces a spiral.
+- The project gathered over 1,000 generated artworks for reviewers to rate, aiming to link parameter choices to how appealing people find the images.
+
 ## How to cite this talk
 
 Michael Wehar, "Algorithmically Generated Visual Designs", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Michael_Wehar_algorithmically_generated_visual_designs

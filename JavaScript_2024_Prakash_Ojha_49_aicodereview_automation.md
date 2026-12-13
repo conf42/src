@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=JEpYsIyEhpA
 
 Discover how AI is revolutionizing JavaScript development! This talk unveils cutting-edge AI tools that slash code review time, enhance bug detection, and supercharge testing. Learn how to integrate these intelligent solutions into your workflow to build faster, better, and more innovative software.
 
+## Key takeaways
+
+- Traditional manual code review finds only about 60 to 70% of defects, and fixing the missed ones grows exponentially more expensive the later they surface, especially after release.
+- Reported results of AI-assisted review include bug detection rising from 70% to 95%, review time dropping from 8 to 2 hours per 1,000 lines, and test coverage rising from 75% to 95%.
+- AI in QA generates test cases from code changes, self-heals UI test scripts when the interface changes, and prioritizes tests by predicted bug likelihood.
+- Amazon CodeGuru helped cut application downtime by 50%, and AI static analysis in CI/CD pipelines has been linked to around 60% fewer deployment failures.
+- Adopt AI gradually: start with simple tasks like linting or small test generation, pick tools that learn from more data, and keep human oversight in a hybrid review process.
+
 ## How to cite this talk
 
 Prakash Ojha, "AI-Enhanced Code Review and Quality Assurance in JavaScript: Accelerating Development with Intelligent Automation", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Prakash_Ojha_49_aicodereview_automation

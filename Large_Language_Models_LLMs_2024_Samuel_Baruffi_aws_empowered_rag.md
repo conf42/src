@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=2xhalsIDYco
 
 Dive into AWS' innovative toolkit for Retrieval Augmented Generation (RAG) systems. Harness the power of vector databases, SageMaker JumpStart, and/or BedRock to supercharge your Large Language Models (LLMs) and reshape your GenAI landscape!
 
+## Key takeaways
+
+- Foundation models lack private and domain-specific knowledge and can hallucinate confidently, so RAG retrieves relevant text chunks from a vector store and adds them as context.
+- Aurora and RDS for PostgreSQL store vectors through the open-source pgvector extension, which supports HNSW and IVFFlat indexes, over 1 billion vectors and up to 16,000 dimensions with no driver changes.
+- Choose the AWS vector store by fit: OpenSearch for hybrid keyword plus semantic search, DocumentDB for JSON workloads, MemoryDB for single-digit millisecond latency, Neptune Analytics for graph traversal.
+- Knowledge Bases for Amazon Bedrock automates RAG: drop files in S3, pick an embedding model such as Titan Embeddings and a vector store, sync, then call one retrieve-and-generate API that returns citations.
+- In the demo, Claude Instant could not say how many features AWS launched in 2022, but with a knowledge base over Amazon shareholder letters it answered over 3,300 and cited the source chunk.
+
 ## How to cite this talk
 
 Samuel Baruffi, "Vectoring Into The Future: AWS Empowered RAG Systems for LLMs", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Samuel_Baruffi_aws_empowered_rag

@@ -12,6 +12,14 @@ How we can manage our state? Why is it necessary?
 
 Let's get the answers of these questions from Abishek's talk!
 
+## Key takeaways
+
+- In Flutter the properties of a widget are its state, and state management keeps that state consistent so the UI rebuilds when needed without crashes or memory leaks.
+- State management lets data reach any screen directly, for example from page one to page five, instead of passing it through every page in between.
+- BLoC (Business Logic Components) builds on InheritedWidget and streams; the flutter_bloc package wraps streams and sinks so the UI sends events to the bloc and the bloc sends states back.
+- Use BlocBuilder to rebuild UI from a state, BlocListener for one-off actions like navigating after a successful sign-in, and BlocConsumer when both are needed.
+- Wrapping MaterialApp in a BlocProvider shares one bloc instance with the whole widget tree; wrap an individual page instead when you need separate instances of the same bloc.
+
 ## How to cite this talk
 
 Abhishek Doshi, "Manage the blocks of your app with BLoC - Flutter", Conf42 Mobile 2022, February 17 2022. https://www.conf42.com/Mobile_2022_Abhishek_Doshi_Manage_blocks_of_your_app_bloc__flutter

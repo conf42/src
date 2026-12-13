@@ -10,6 +10,14 @@ In this session, we will demonstrate how common vulnerabilities in the Java eco-
  
 By exploiting them and showing you how you can be attacked, before showing you how to protect yourself, you will have a better understanding of why and how security focus and DevSecOps is essential for every developer.
 
+## Key takeaways
+
+- The Equifax breach came from an unpatched Apache Struts 2: a malformed Content-Type header triggers OGNL evaluation that can spawn a ProcessBuilder and run arbitrary shell commands on the server.
+- Most shipped code is dependencies: a 222-line Spring serverless app with five direct dependencies pulled in 54 in total and over 400,000 lines of code, and most vulnerabilities sit in indirect dependencies.
+- Zip Slip shows why archive extraction must check the canonical path: a crafted zip with ../ entries overwrote the JDK's native2ascii binary and changed application behaviour.
+- An old Spring Data REST version let a crafted PATCH request evaluate Spring Expression Language and read /etc/passwd, proving remote code execution is not limited to Struts.
+- Fix it with culture, process and tooling together: scan dependencies in the IDE, CLI, pull requests and CI, then monitor deployed snapshots daily, since vulnerabilities take a median of about two and a half years to be discovered.
+
 ## How to cite this talk
 
 Brian Vermeer, "Live hacking: Breaking into your Java web app", Conf42 Enterprise Software 2021, March 25 2021. https://www.conf42.com/Enterprise_Software_2021_Brian_Vermeer_live_hacking_breaking_java_app

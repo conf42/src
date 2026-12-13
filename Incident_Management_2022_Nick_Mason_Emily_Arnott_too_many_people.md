@@ -10,6 +10,14 @@ When something goes wrong, it can be tempting to gather as many people as you ca
 
 Blameless is drawing! Participate in a raffle to [win Beats Solo Wireless](https://info.blameless.com/raffle-conf42-incident-management)!
 
+## Key takeaways
+
+- Overcrowded incidents cause redundant work, hours of excess chat to scroll through, and stress, and catching a newcomer up can take 10 to 15 minutes each.
+- Define incident types and severity levels up front, weighted by customer impact, so a SEV3 may need one responder while a SEV0 calls for all hands.
+- Replace rigid linear escalation with a network of comfortable, available contacts, such as an incident buddy for a quick sanity check before escalating further.
+- Assign incident commander, communications lead, and technical lead roles with checklists so people trust nothing will fall through the cracks and stay out.
+- Automate stakeholder updates and use retrospectives with psychological safety so managers and curious colleagues trust the process instead of joining the room.
+
 ## How to cite this talk
 
 Nick Mason and Emily Arnott, "Too many people in the room?", Conf42 Incident Management 2022, September 29 2022. https://www.conf42.com/Incident_Management_2022_Nick_Mason_Emily_Arnott_too_many_people

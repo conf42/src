@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=9udzTIuzZ4c
 
 Unlock the potential of AI in marketing while mastering ethical practices! Discover how to balance innovation with integrity, address privacy concerns, and combat algorithmic bias. Learn actionable strategies to enhance customer trust and compliance. Transform your marketing approach responsibly!
 
+## Key takeaways
+
+- AI-powered recommendations lifted conversion rates by 40 percent and cut customer acquisition costs by 30 percent in one retail case study.
+- Personalization that nudges people into purchases without their understanding undermines consumer autonomy, so persuasive AI needs clear ethical limits.
+- 78 percent of consumers worry about AI marketing and their privacy, and models can infer political views from social activity, so data collection needs real consent.
+- Proactive bias mitigation reduced ad targeting disparities by 45 percent on a major advertising platform, and human oversight should stay until AI systems mature.
+- Counter echo chambers and filter bubbles with algorithmic diversity and user-controlled content curation.
+
 ## How to cite this talk
 
 Sravan Yella, "Ethical AI in Marketing: Balancing Innovation and Integrity in Incident Management", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Sravan_Yella_45_ethical_marketing_innovation

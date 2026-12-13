@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=QOC6-a80EHs
 
 Learn how to utilize monitoring and observability for any Kubernetes environment in production. Explore the tools that you’ll need, including DataDog, Prometheus, Grafana, and OpenTelemetry. Understand the “why” behind monitoring and observability, along with the key differences in using them.
 
+## Key takeaways
+
+- Monitoring is about graphs, alerting and seeing what is happening, while observability is about taking action on that information.
+- Installing kube-prometheus with Helm deploys Prometheus and Grafana together with a set of Kubernetes dashboards out of the box, which separate installs do not give you.
+- Community Grafana dashboards, such as the Argo CD one, can be imported by ID instead of building your own from scratch.
+- For full logs, traces and metrics on the open source stack, add Tempo for traces and Loki for logs alongside Prometheus.
+- Open source is never free: you pay for engineers and infrastructure to run it, while a SaaS like Datadog puts metrics, logs, APM and Kubernetes views under one roof for a fee.
+
 ## How to cite this talk
 
 Michael Levan, "Kubernetes Monitoring and Observability", Conf42 Observability 2024, June 13 2024. https://www.conf42.com/Observability_2024_Michael_Levan_kubernetes_monitoring_observability

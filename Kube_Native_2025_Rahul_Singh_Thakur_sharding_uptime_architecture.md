@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=j5un96J72ME
 
 Practical guide to implementing multi-zone sharded microservices architecture achieving 99.99% uptime. Covers real-world Kubernetes deployment patterns, intelligent request routing, and operational strategies for fault-tolerant cloud-native systems.
 
+## Key takeaways
+
+- Deploy shards of a service across independent cloud availability zones so a full outage of one zone leaves the service available and limits the blast radius.
+- A metadata service maps each customer to a shard and zone, assigns new customers, tracks zone health and acts as the intelligent router and load balancer.
+- Use consistent hashing for shard placement because the number of zones changes over time, and keep data within its zone to minimize cross-zone traffic.
+- When availability is the goal, prefer eventual consistency across zones over synchronous writes to every zone, resolving conflicts with last-write-wins or a custom algorithm.
+- Use pod topology spread and zone-aware autoscaling so surviving zones can absorb redirected traffic, and offset duplicated infrastructure costs with rightsizing and reserved instances.
+
 ## How to cite this talk
 
 Rahul Singh Thakur, "Kube-Native Sharding: Multi-Zone Service Architecture for 99.99% Uptime", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Rahul_Singh_Thakur_sharding_uptime_architecture

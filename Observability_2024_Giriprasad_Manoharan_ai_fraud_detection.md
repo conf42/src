@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=xd_P5BsHwGk
 
 Discover how AI and advanced data engineering revolutionize fraud detection in banking! Our research showcases cutting-edge techniques boosting detection rates up to 90%, reducing false positives by 25%, and enhancing operational efficiency. Learn from success stories at top banks.
 
+## Key takeaways
+
+- Traditional rule-based fraud detection suffers from weak detection rates and false positive rates of around 30%, which strains resources and erodes customer trust.
+- Real-time data pipelines that process large transaction volumes are the foundation that lets AI models catch fraud as it happens.
+- Advanced feature engineering that reduces data dimensionality improves input quality enough to push fraud detection accuracy up to about 90%.
+- Optimized models cut false positives by up to 25% while keeping detection sensitivity high, and banks adopting them reported about 40% fewer fraud cases.
+- Fraud models in banking must be interpretable for regulators and scalable to growing data volumes, not just accurate.
+
 ## How to cite this talk
 
 Giriprasad Manoharan, "Enhancing Banking Security: Leveraging AI and Data Engineering for Effective Fraud Detection and Prevention", Conf42 Observability 2024, June 13 2024. https://www.conf42.com/Observability_2024_Giriprasad_Manoharan_ai_fraud_detection

@@ -14,6 +14,14 @@ How does WordPress fit in with a world full of modern CMS solutions and how can 
 
 We’ll walk through how we can take advantage of Next.js, utilizing its APIs, to develop a fully static WordPress website. We’ll walk through a Next.js concept Starter and how I was able to bring some of the best parts of WordPress to the static web.
 
+## Key takeaways
+
+- WordPress still powers almost 35% of the top 1 million sites, so using it as a headless CMS keeps a familiar editing experience for non-technical users.
+- Static Jamstack sites served from storage or a CDN are fast, scale through traffic spikes and cost far less than servers that render every request.
+- The WPGraphQL plugin adds a GraphQL endpoint and an explorer to WordPress, making related data such as authors and categories easy to query.
+- Next.js getStaticPaths lists the post routes to build and getStaticProps fetches each post's data at compile time, so visitors never wait on WordPress.
+- Search can stay static by generating an index of post titles at build time with a webpack plugin and querying it on the client.
+
 ## How to cite this talk
 
 Colby Fayock, "Scaling WordPress with Next.js", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Colby_Fayock_Scaling_WordPress_Nextjs

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=lJxnRw4T8pY
 
 Discover how our AI systems predict cardiac events days before symptoms appear, cutting emergency visits by 32% and saving millions. I'll reveal the exact data architecture that makes this possible and how we solved the explainability problem blocking clinical adoption.
 
+## Key takeaways
+
+- Predictive healthcare models trained on EHR, wearable, genetic and lab data can flag cardiac risk about a week before symptoms, cutting emergency visits by roughly a third.
+- Data harmonization is essential: units like milligrams per deciliter versus millimoles per liter and coding systems like ICD versus SNOMED must be aligned before any model training.
+- A data quality framework of cleansing, normalization, record linkage and validation catches errors such as a missing decimal in a temperature or a male patient listed as pregnant.
+- Low-latency inference close to the data source matters, because a sepsis alert that takes 20 minutes to reach a nurse can cost a life.
+- Clinicians adopt AI only when it explains itself, through feature attributions, visual dashboards, links to medical knowledge and confidence scores for each prediction.
+
 ## How to cite this talk
 
 Darshan Patel, "From Data to Diagnosis: Engineering AI-Powered Predictive Healthcare Systems", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Darshan_Patel_diagnosis_predictive_healthcare

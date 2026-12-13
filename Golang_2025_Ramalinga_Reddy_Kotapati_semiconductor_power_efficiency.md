@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=_rmxRErGpN4
 
 Backside Power Delivery Networks (BSPDN) are transforming semiconductor design! Discover how advanced nano-Through Silicon Vias (nTSVs) enhance performance, reduce power use, and unlock the future of high-performance computing, offering improved power efficiency and design flexibility.
 
+## Key takeaways
+
+- At 5 nm and below, front-side power delivery can consume around 40% of routing resources, leaving too few metal tracks for signals and driving up IR drop.
+- Backside power delivery moves the power network under the transistors, connecting it through a thinned silicon substrate with nano through-silicon vias a few hundred nanometers wide.
+- Freeing the front-side metal for signals shortens interconnects, cuts crosstalk and lets the same design use fewer metal layers, while IR drop falls to roughly 40% of a conventional network.
+- Intel PowerVia reports about 30% better power delivery efficiency, and TSMC and Samsung are bringing their own backside power schemes to 2 nm-class nodes.
+- Backside power raises wafer cost by roughly 18 to 22%, so the payoff is clearest in high-performance computing and data center chips where power and performance gains matter most.
+
 ## How to cite this talk
 
 Ramalinga Reddy Kotapati, "Unlocking the Future of Power Efficiency in Semiconductor Design with Backside Power Delivery", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Ramalinga_Reddy_Kotapati_semiconductor_power_efficiency

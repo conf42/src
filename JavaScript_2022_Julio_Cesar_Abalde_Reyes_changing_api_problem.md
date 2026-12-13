@@ -14,6 +14,14 @@ automatically create code in javascript or typescript, both for client and serve
 automatically create a mock server, which allows the front team not to have to wait for the API to be finished
 check that an API meets the indicated OpenAPI specifications, which allows us to test within the development flow for early detection of changes in the API
 
+## Key takeaways
+
+- Broken front ends after unannounced API changes are a communication problem, so front-end and back-end teams should negotiate the API contract before either side starts coding.
+- Writing the agreed contract as an OpenAPI specification lets both teams work in parallel, and checking it in the CI/CD pipeline catches a contract break before integration day.
+- Most OpenAPI tooling runs on the Java virtual machine, so a Node.js CLI was built that front-end developers can install from npm without the Java toolchain.
+- openapi-nodejs-cli generates client code, an Express server scaffold with stub endpoints, and shared interfaces from one OpenAPI YAML file in JavaScript or TypeScript.
+- A companion tool starts an in-memory mock server from the spec in about two seconds and validates POST and PUT bodies, rejecting missing mandatory fields and fields the spec does not define.
+
 ## How to cite this talk
 
 Julio Cesar Abalde Reyes, "The changing API problem", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Julio_Cesar_Abalde_Reyes_changing_api_problem

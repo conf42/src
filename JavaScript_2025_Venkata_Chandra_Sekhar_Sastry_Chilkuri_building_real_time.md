@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=XdnqS2X9tZs
 
 Unlock JavaScript's AI superpowers! Build intelligent web apps that adapt in real-time. Learn to create scalable feature pipelines, integrate ML inference, and deliver personalized experiences. From Node.js to browser AI, transform how users interact with your applications
 
+## Key takeaways
+
+- Consume user events from Kafka in Node.js, compute rolling counts and session stats, and keep transforms idempotent and windowed so retries and back pressure do not corrupt results.
+- Cache computed features in Redis with sensible TTLs for sub-millisecond reads, and push updates over WebSockets instead of polling.
+- Run lightweight models in the browser with TensorFlow.js or ONNX on cached features to cut latency, protect privacy and lower serving costs.
+- Prevent training-serving skew by shipping isomorphic feature modules, testing them with the same fixtures in Node and the browser, and locking schemas with TypeScript or JSON Schema.
+- Track p50, p95 and p99 latency, cache hit ratio, feature freshness and skew, and roll out in stages: cached offline features first, then Kafka streaming, then client-side inference.
+
 ## How to cite this talk
 
 Venkata Chandra Sekhar Sastry Chilkuri, "Building Real-Time Feature Pipelines: JavaScript's Role in Modern Data-Driven Applications", Conf42 JavaScript 2025, October 30 2025. https://www.conf42.com/JavaScript_2025_Venkata_Chandra_Sekhar_Sastry_Chilkuri_building_real_time

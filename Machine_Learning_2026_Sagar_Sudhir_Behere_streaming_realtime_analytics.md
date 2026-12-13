@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ri4E0oHXph8
 
 From unstructured documents to early-warning signals, discover how machine learning reshapes third-party risk management into a scalable, data-driven intelligence system built for complex ecosystems.
 
+## Key takeaways
+
+- Calendar-based reviews, one-size-fits-all questionnaires and manual evidence reading make third-party risk management a structural mismatch for ecosystems of thousands of vendors.
+- Train NLP models to extract control evidence from SOC reports and policies, keeping traceability from every risk conclusion back to the exact source sentences.
+- Use semantic similarity to merge questions that ask for the same control across SOC, ISO and regulatory frameworks, adapt follow-ups to answers, and route each question to the right expert.
+- Score risk with ensembles of independent models: agreement raises confidence and moves the workflow forward, while disagreement or low confidence sends the case to a human.
+- Replace periodic assessments with event-driven monitoring of threat intelligence, security advisories, financial indicators, public disclosures and behavioral changes to spot risk before incidents.
+
 ## How to cite this talk
 
 Sagar Sudhir Behere, "Machine Learning–Driven Third-Party Risk Management at Scale", Conf42 Machine Learning 2026, February 19 2026. https://www.conf42.com/Machine_Learning_2026_Sagar_Sudhir_Behere_streaming_realtime_analytics

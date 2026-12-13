@@ -10,6 +10,14 @@ Understandability is the most important concept in software, that most companies
 
 As a result of increasing system complexity, developers are spending too much time firefighting and fixing bugs. In recent surveys, most devs say they spend at least a day per week troubleshooting issues with their code (sometimes, it can be a couple of days up to a full week trying to fix an elusive bug). This is hurting developer productivity and business results. It also creates a tough choice between flying slow or flying blind; as developers, we are too often making decisions without data in order to maintain velocity.
 
+## Key takeaways
+
+- Understandability is how easily an engineer can comprehend a system, covering not just source code but configuration and state, runtime environment, service dependencies, and the real inputs and outputs.
+- A system is understandable when information about it is complete, concise, clear and organized, letting engineers move from short summaries down to source code, input samples and production configuration.
+- Understandability differs from complexity, readability and observability: the same jar is far easier to grasp with source, docs and input examples, and observability shows whether a system works rather than how and why.
+- For legacy systems you cannot simplify, build a body of knowledge by learning from colleagues and past engineers, documenting what you find, and sharing it through talks and tutorials.
+- Development environments should replicate the production stack, including the same Java version, database and realistic test data, and must be maintained as production drifts; live debuggers with non-breaking breakpoints extend this to Kubernetes and serverless.
+
 ## How to cite this talk
 
 Liran Haimovitch, "Why you’re getting understandability wrong", Conf42 Enterprise Software 2021, March 25 2021. https://www.conf42.com/Enterprise_Software_2021_Liran_Haimovitch_understandability_wrong

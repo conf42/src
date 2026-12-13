@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=XxKi8BNwA5w
 
 Unlock the future of healthcare payor operations! Discover how real-time data integration, advanced middleware, AI, edge computing, and microservices can transform claims processing, improve accuracy, reduce costs, and revolutionize claims management and fraud detection!
 
+## Key takeaways
+
+- Manual claims processing can take up to 30 days, and data silos across payer systems cause eligibility errors and delayed claim resolution.
+- Real-time integration through middleware such as Dell Boomi delivered 40% faster claims processing, 60% fewer denials and half the integration development time.
+- An event-driven architecture publishes every claim status change through message brokers, cutting status updates from three to four hours to about 0.5 seconds and prior authorization from 48 hours to seconds.
+- Edge computing at hospitals and clinics processes simple eligibility checks locally, reducing bandwidth for rural sites and keeping operations running during network outages.
+- In the first six months, deploy middleware connectors for high-volume transactions and cloud message brokers for eligibility checks, then move to AI-assisted adjudication of routine claims.
+
 ## How to cite this talk
 
 Suman Neela, "Revolutionizing Payor Operations: Leveraging Real-Time Data Integration for Enhanced Claims & Eligibility Processing", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Suman_Neela_payor_claims_integration

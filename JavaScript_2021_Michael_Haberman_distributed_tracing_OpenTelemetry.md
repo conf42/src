@@ -10,6 +10,14 @@ Tracing and observability are becoming very popular as microservices are getting
 
 In this talk, we will review the concept of tracing by examining the opensource project OpenTelemetry and specifically its node.js version. We will also cover how to utilize opensource solutions, along with commercial products, to get the most out of tracing data OpenTelemetry collects.
 
+## Key takeaways
+
+- Logs point to a line of code in one service and metrics show overall system health, but traces tell the story between services, so microservice incidents need all three.
+- OpenTelemetry, a CNCF project, injects trace context into outgoing calls so each span reports its trace ID and parent span ID, building the parent-child tree a tracing backend renders.
+- Setting up tracing in Node.js takes one tracer file: a Jaeger exporter, a service name and the instrumentations to load, such as HTTP and Express, imported at service startup.
+- Instrumentations exist for Kafka, MongoDB, Redis, the AWS SDK and more, so messaging flows can correlate producers and consumers just like HTTP calls.
+- Add events to the active span as in-trace logs, and print the trace ID in error logs so you can jump from an exception in Kibana straight to the trace in Jaeger.
+
 ## How to cite this talk
 
 Michael Haberman, "Distributed tracing for Node.js using OpenTelemetry", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Michael_Haberman_distributed_tracing_OpenTelemetry

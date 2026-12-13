@@ -12,6 +12,14 @@ First we must look internally, changing culture and breaking down silos. Then, l
 
 This will bring benefits to security, development and the entire DevSecOps pipeline. Gitlab, the DevOps platform, allows collaboration, transparency and results that can drive true business value.
 
+## Key takeaways
+
+- People plus process lets you scale, people plus technology lets you innovate, and process plus technology lets you automate; true DevSecOps needs all three together.
+- Finding 10,000 vulnerabilities at the end of the lifecycle is far worse than letting each developer fix issues at the point they are introduced in their own feature branch.
+- NIST figures show remediation cost rises sharply from requirements to coding to testing to production, which is the business case for shifting security left.
+- Run SAST, DAST against an ephemeral review app, dependency scanning, license scanning and secret detection in every merge request pipeline so developers see results before merging.
+- Avoid tools priced per scan or per app, because that leads to fewer scans; scanning all code on every change makes new vulnerabilities visible immediately.
+
 ## How to cite this talk
 
 Stefania Chaplin, "Implementing True DevSecOps with People, Processes, and Technologies", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Stefania_Chaplin_people_processes_technologies

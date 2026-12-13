@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=_QPC8f_B4EM
 
 In this talk, we will learn how to implement an application with only a frontend application. Through simple steps, we will demonstrate that we can implement complex applications without expensive backend solutions or competencies.
 
+## Key takeaways
+
+- Microservice architectures bring specialized teams and parallel work, but for low-budget projects and startups the many components, skills and handoffs make development costly and slow.
+- A roughly 100 KB JavaScript library mounted in an Express app on a serverless runtime such as Vercel edge functions exposes REST CRUD over MongoDB Atlas with only a database configuration.
+- By default each user gets their own database and the request path picks the collection, so POST, GET, PUT and DELETE work per user without leaking data between tenants.
+- Custom endpoints add login or business logic, validator.js rules scoped by database and collection regex reject bad data, and blocking before-save hooks can call third-party checks.
+- One-time mutations migrate existing documents per database or across all tenants, but the approach does not fit highly relational data, asset storage or complex business logic.
+
 ## How to cite this talk
 
 Daniele Fontani and Daniele Ciulli, "Frontend unchained: how to develop your APIs without a backend", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Daniele_Fontani_Daniele_Ciulli_frontend_unchained_develop_apis

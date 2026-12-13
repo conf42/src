@@ -14,6 +14,14 @@ A key component is SKU and inventory profiling through velocity-based segmentati
 
 The session also covers labor modeling, translating operational volumes into workforce requirements using engineering standards to ensure accurate planning in labor-intensive environments. Equipment and facility investments are derived directly from these models, enabling transparent and defensible cost structures. Finally, the framework emphasizes customer validation and data continuity, ensuring alignment before submission and a smooth transition from proposal to implementation.
 
+## Key takeaways
+
+- 3PL proposals built on assumptions copied from other businesses create a gap between quoted price and real operations that surfaces during startup and strains the partnership.
+- Build the solution in layers: throughput, order profile, SKU profile and layout first, then derive labor, equipment and system workflow from those inputs.
+- Order size distribution drives pick type: single-line orders suit batch picking with sorting at staging lanes, while multi-line orders suit zone or wave picking.
+- Segment SKUs into fast, medium and slow movers and place fast movers closest to staging lanes to cut picker walking distance.
+- Model labor with MTM or MOST engineering standards for every function including peaks and supervisor ratios, and reserve automation like AMR or ASRS for high-volume, multi-shift operations where the ROI holds.
+
 ## How to cite this talk
 
 Vivek Sander, "Data-Driven Warehouse Design for Scalable, Risk-Resilient 3PL RFPs", Conf42 Golang 2026, May 21 2026. https://www.conf42.com/Golang_2026_Vivek_Sander_data_driven_warehouse

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=5Kt9ZEZfcHU
 
 Discover how to architect secure, event-driven trading systems that scale to millions of messages per second. Learn proven DevSecOps patterns, cloud-native strategies, and real-world case studies powering the future of high-frequency trading.
 
+## Key takeaways
+
+- In high-frequency trading every security check adds a latency tax: a service mesh sidecar adds about 150 microseconds, while in-process security libraries keep it near 5 microseconds.
+- Kernel-bypass networking with DPDK or RDMA plus Aeron messaging with Raft consensus gives sub-microsecond order matching, while Kafka handles high-volume, less latency-critical work.
+- eBPF lets teams observe every packet and system action for compliance by hooking into the kernel without adding latency.
+- Event sourcing with immutable events makes trading deterministic and replayable, which supports forensics and gives regulators proof of best execution.
+- The next step is moving firewalls, risk checks and encryption into FPGA bump-in-the-wire hardware so bad packets never reach the CPU.
+
 ## How to cite this talk
 
 Janardhan Chejarla, "Securing High-Frequency Trading at Scale: Event-Driven, Cloud-Native Order Management Systems", Conf42 DevSecOps 2025, December 4 2025. https://www.conf42.com/DevSecOps_2025_Janardhan_Chejarla_trading_cloud_scale

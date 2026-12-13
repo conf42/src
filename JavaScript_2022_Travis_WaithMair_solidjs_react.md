@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=cEbEYSN8o1U
 
 Solid.js has an API that feels very familiar to React developers, but under the hood is completely different. Solid.js has a suite of "fine-grained reactive primitives." It is these primitives that we will explore and learn how to use coming from the perspective of a React.js Developer.
 
+## Key takeaways
+
+- Solid.js shares React's JSX, components and props but has no virtual DOM: components run once and fine-grained reactivity updates only the DOM nodes that depend on a changed value.
+- Everything in Solid.js reduces to signals, memos and effects, and createEffect and createMemo track their dependencies automatically, so no dependency array is needed.
+- Do not return early or derive values outside JSX or reactive primitives in Solid components; use control flow components like Show, or wrap derived values in a function.
+- Never destructure props in Solid.js, since reactive props are getters that behave like signals; use splitProps and mergeProps when you need to split or merge them.
+- Because components run only once, Solid needs no useRef or useCallback, hooks can be called conditionally, and a signal moved to module scope works as shared global state.
+
 ## How to cite this talk
 
 Travis Waith-Mair, "Intro to Solid.js for React Developers (or anyone else)", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Travis_WaithMair_solidjs_react

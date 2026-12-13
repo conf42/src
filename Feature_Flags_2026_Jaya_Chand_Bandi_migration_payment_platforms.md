@@ -14,6 +14,14 @@ The presentation introduces a taxonomy of migration patterns built around featur
 
 Finally, the session discusses common challenges such as false decomposition, shared-database dependencies, over-fragmentation, and organizational alignment influenced by Conway's Law, along with the discipline required to manage flag lifecycle and technical debt as migrations progress. Attendees will gain practical insights into using feature flags to plan safer, reversible domain-driven modernization strategies that improve maintainability, service ownership, and long-term architectural evolution in enterprise payment platforms.
 
+## Key takeaways
+
+- Domain-Driven Design defines the seams and flags enforce them: identify bounded contexts such as authorization, settlement, disputes, loyalty and reporting before routing any traffic across a boundary.
+- Ambiguous words reveal hidden coupling; transaction means different things in authorization, settlement, disputes and loyalty, so context mapping should replace one shared model with explicit contracts.
+- Percentage rollouts, cohort targeting by merchant, transaction type or region, and kill switches control migration traffic, but redirecting traffic does not undo completed payments, so reconciliation plans are needed.
+- Sequence extraction by readiness rather than ambition, starting with reporting and analytics, then loyalty, hosted checkout and disputes, and leaving authorization and settlement for last.
+- Every migration flag needs an owner, purpose, expected lifetime and removal task, because reaching 100% rollout only means traffic moved, not that legacy code and data dependencies are gone.
+
 ## How to cite this talk
 
 Jaya Chand Bandi, "Feature Flags as a Migration Engine: De-risking Domain-Driven Decomposition of Monolithic Payment Platforms", Conf42 Feature Flags 2026, October 15 2026. https://www.conf42.com/Feature_Flags_2026_Jaya_Chand_Bandi_migration_payment_platforms

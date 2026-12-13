@@ -12,6 +12,13 @@ Have you ever modified something in your Kubernetes cluster and forgotten about 
 GitOps practices help to eliminate some of these challenges as all the configuration is stored in Git....in other words, Git is the single source of truth.
 In this talk, we will take a brief look at GitOps and ArgoCD and what they can do for you as a Cloud Engineer
 
+## Key takeaways
+
+- GitOps keeps infrastructure and application configuration in Git as the single source of truth, giving faster, safer deployments, easy rollbacks, traceability and no configuration drift.
+- Push deployments give a CI server like Jenkins credentials to the cluster, so a compromised CI server exposes the cluster; pull deployments avoid that.
+- ArgoCD runs as a Kubernetes controller that watches a Git repository, compares it with what runs in the cluster and syncs changes manually or automatically.
+- ArgoCD renders Kustomize, Helm, Jsonnet and plain YAML, deploys to multiple clusters from one installation, supports SSO and can roll back to any committed state.
+
 ## How to cite this talk
 
 Utibeabasi Umanah, "GitOps, Kubernetes and ArgoCD", Conf42 Kube Native 2022, October 20 2022. https://www.conf42.com/Kube_Native_2022_Utibeabasi_Umanah_gitops_argocd

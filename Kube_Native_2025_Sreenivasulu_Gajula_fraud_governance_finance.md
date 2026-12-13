@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=GXXxZUzhnoE
 
 Discover how cloud-native enterprise architecture can revolutionize financial risk governance—unifying data, automating compliance, and unleashing AI to combat fraud. Learn how to build secure, scalable, real-time platforms that thrive under pressure.
 
+## Key takeaways
+
+- When customer, trading and compliance departments each keep their own datasets, nobody sees the full risk picture, which slows risk detection and lets rule breaches slip through.
+- Resilient risk governance rests on three pillars: an integrated data ecosystem, adaptive compliance with embedded controls, and AI-driven fraud defense.
+- Build compliance rules directly into systems so transactions are checked continuously, reports are generated automatically and alerts fire immediately instead of relying on manual review.
+- AI fraud defense combines machine learning pattern recognition and real-time analysis with legacy system integration, while humans keep the final call on ambiguous cases.
+- Adopt in four phases: data governance foundation, critical system integration, AI enablement, then continuous optimization, which delivered 60% faster compliance reporting and 40% cost savings.
+
 ## How to cite this talk
 
 Sreenivasulu Gajula, "Cloud-Native Enterprise Architecture for Financial Risk Governance: Integrating Data, Compliance, and AI-Powered Fraud Detection", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Sreenivasulu_Gajula_fraud_governance_finance

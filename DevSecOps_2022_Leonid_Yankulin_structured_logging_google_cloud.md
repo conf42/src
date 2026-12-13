@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=E4LlxRY9Vgg
 
 A look into the problem of handling PII, PHI and other sensitive information captured in the application logs under DevOps lenses. Make a journey to the solution of log anonymization while comparing a software engineering approach with DevOps way that does the same without changing a single line of application code. And then see how it works in practice using Data Loss Protection algorithms.
 
+## Key takeaways
+
+- Logs are themselves subject to regulations such as GDPR, HIPAA and PCI DSS, not just a tool for meeting them, so sensitive data in logs needs its own compliance controls.
+- Obfuscating logs must sometimes preserve properties of the data, such as a masked identifier staying unique and consistent across entries so engineers can still trace a transaction.
+- Anonymizing logs inside application code burdens R&D, consumes application resources, needs redeploys when rules change and misses infrastructure logs such as load balancer logs.
+- Routing all application and infrastructure logs through a data loss prevention service in the cloud lets the DevOps team own anonymization without changing a single line of code.
+- On Google Cloud, Cloud Logging routes logs to Pub/Sub, a Dataflow pipeline batches entries and sends them to Cloud DLP, then writes redacted logs back; batching cuts API cost and quota use.
+
 ## How to cite this talk
 
 Leonid Yankulin, "Anonymize application logs in DevOps way", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Leonid_Yankulin_structured_logging_google_cloud

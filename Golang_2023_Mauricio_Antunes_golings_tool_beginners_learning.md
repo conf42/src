@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=58JCFkE8BqQ
 
 I am the author of the golings (https://github.com/mauricioabreu/golings/), a golang version of the very famous rustlings (for the Rust programming language). Designing the tool and the exercises has been a cool journey. How to better teach a programming language interactively?
 
+## Key takeaways
+
+- Golings is a Go version of Rustlings that teaches the language through small broken programs and failing tests you fix, giving beginners fast feedback instead of long reading.
+- Install it with go install or a release binary, then golings run next compiles the next unsolved exercise and shows compiler errors, and golings hint shows the exercise's hint.
+- Exercises are listed in a TOML index ordered from easiest to hardest, and golings verify runs them all in order and stops at the first one not yet fixed.
+- An exercise only advances once the I AM NOT DONE comment is removed, so learners confirm they are finished even after the code compiles.
+- Golings works with any folder of exercises plus its own TOML file, and adding one means writing the broken program, a hint and an index entry, with comments describing the expected output.
+
 ## How to cite this talk
 
 Mauricio Antunes, "golings - a tool for beginners learning golang", Conf42 Golang 2023, April 20 2023. https://www.conf42.com/Golang_2023_Mauricio_Antunes_golings_tool_beginners_learning

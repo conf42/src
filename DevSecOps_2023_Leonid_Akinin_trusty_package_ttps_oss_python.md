@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=2QhVf5JAXfM
 
 What can be better than another talk on supply chain attacks? A talk with a live demonstration of TTPs. Attacks on OSS are not new and they will stay with us, so why not to learn a bit more? In this talk we not only reiterate on what is known, but how it works and how to protect ourselves.
 
+## Key takeaways
+
+- Starjacking lets a brand-new PyPI package display thousands of GitHub stars and forks simply by pointing its project URL at someone else's repository, so check that names, authors and history match.
+- Malicious Python packages hide payloads with reversed base64, Unicode code point lists, keys fetched from Pastebin, precompiled bytecode or embedded binaries; Semgrep caught the exec calls but missed bytecode and binaries.
+- Payloads usually run from __init__.py on import, from custom install steps in setup.py, or from droppers that fetch the real malware from services like Pastebin, Discord or Telegram.
+- Pin exact dependency versions, develop in isolated sandboxes, run SCA in pre-commit hooks, keep antivirus or EDR on, and give build agents least privilege.
+- Route installs through a private interim PyPI mirror that scans new packages before promoting them to the production mirror, which caught about a dozen real typosquatted packages.
+
 ## How to cite this talk
 
 Leonid Akinin, "Your trusty Python package: TTPs of attacks on OSS in Python", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Leonid_Akinin_trusty_package_ttps_oss_python

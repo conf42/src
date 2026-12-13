@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Muj_xY3So28
 
 In a complex, multi-layered, distributed computing environment with so many interdependencies that is impossible to keep track of, full-stack observability enables organizations to find needle in the haystack, by identifying and responding to systems issues before they affect customers.
 
+## Key takeaways
+
+- Monitoring is reactive, situational and built on data silos and sampling, while observability is proactive, predictive and data driven, with all data in one place and everything instrumented.
+- OpenTelemetry defines three telemetry types: metrics as numeric values over time, logs as timestamped event records, and traces as the end-to-end journey of a request across services.
+- An observability platform directly moves KPIs such as customer experience, MTTR, MTBF, availability targets like three or four nines, performance and scalability.
+- The reference architecture is a pipeline from ingestion of logs, APM, metrics, synthetic, uptime and user experience data, through aggregation and machine learning, to alerts, dashboards and self-healing.
+- AIOps is the next maturity stage after observability, adding ITSM and automation so systems observe, engage and act with less manual intervention.
+
 ## How to cite this talk
 
 Sameer Paradkar, "Beyond Monitoring: The Rise of Observability Platform", Conf42 Observability 2023, June 8 2023. https://www.conf42.com/Observability_2023_Sameer_Paradkar_beyond_monitoring

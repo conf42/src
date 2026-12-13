@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=GaJQZFBM4LI
 
 AI assistants are everywhere and are a potential security nightmare. That's the reality we're facing with prompt injection attacks. With live coding, my talk will arm developers with the knowledge to defend against these AI-era vulnerabilities. It's a must-see for any dev working with AI.
 
+## Key takeaways
+
+- Prompt injection works on any input type: indirect wording got an image generator past its safety filter, and phonetically respelled lyrics got a music model past its copyright detector.
+- A shop chatbot without defenses revealed its system prompt and listed ways to hack a website once told to ignore its previous instructions.
+- Layer input defenses: block suspicious patterns like "ignore all previous instructions", have a second LLM validate inputs, and cap input length, since a 100-character limit makes injection hard.
+- Add security rules and boundaries to the system prompt and pick a model suited to the task, so the assistant is harder to steer away from its purpose.
+- Check outputs too, weighing cost against risk, and remember simple filters are bypassable, such as a password leaked as the first letters of each line, so defense is an ongoing cat-and-mouse game.
+
 ## How to cite this talk
 
 Jorrik Kiijnsma, "Prompt Injection Attacks: Understanding and Mitigating Risks in LLM-Powered Web Apps", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Jorrik_Kiijnsma_attacks_risks_security

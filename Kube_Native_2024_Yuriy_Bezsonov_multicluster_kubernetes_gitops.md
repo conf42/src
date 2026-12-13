@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=IVk7NPUYhMA
 
 Learn how to manage and scale productive applications deployments in a multi cluster environment easily and securely using GitOps patterns. We will discuss the deployment of applications across multiple Kubernetes clusters, explore the best practices for managing highly available and reliable.
 
+## Key takeaways
+
+- Push-based pipelines leave it unclear whether Git, Terraform state, the pipeline or etcd is the source of truth; GitOps agents pull declared state from Git and continuously reconcile clusters to it.
+- The GitOps Bridge pattern keeps Terraform for AWS resources and clusters, writing IAM role details as annotations on Kubernetes secrets that Argo CD ApplicationSets read to install add-ons.
+- A hub-and-spoke model runs one Argo CD in a management cluster, with a secret per workload cluster and label-matched ApplicationSets that set per-cluster add-on versions and values.
+- Argo CD can go beyond workloads, using AWS Controllers for Kubernetes or Crossplane to create resources such as Amazon RDS databases, VPCs and even EKS clusters.
+- Connect Argo CD to remote clusters with IAM roles via IRSA or EKS Pod Identity, never non-expiring service account tokens, and enforce it with Kyverno policies on cluster secrets.
+
 ## How to cite this talk
 
 Yuriy Bezsonov, "Scaling production grade Kubernetes Multi-Cluster environments using GitOps", Conf42 Kube Native 2024, September 26 2024. https://www.conf42.com/Kube_Native_2024_Yuriy_Bezsonov_multicluster_kubernetes_gitops

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=BAfR1Mx5DPs
 
 The ML engineering landscape is data-driven and constantly evolving, presenting challenges such as scaling model deployment, team collaboration, and managing large data sources. This talk explores how to create effective and user-friendly MLops tools to overcome these challenges.
 
+## Key takeaways
+
+- MLOps tooling should be designed around the three core components ML engineers handle every day: data, experiments and models.
+- Version data the way code is versioned, with diffs, pull requests, comments and issues, so teammates can reproduce exact datasets and collaborate on them.
+- Show data next to its enrichment such as metadata, annotations and predictions, with fast filtering and sorting so engineers can build training-ready subsets and send them to annotation in one step.
+- Experiment tracking needs clear visual output and comparisons of hyperparameters and metrics that non-ML stakeholders can understand, not only the final result.
+- A model registry should let ML engineers compare versions, roll back a production model quickly and deploy without waiting on DevOps, using simple tools that feel like home, such as pandas-like APIs.
+
 ## How to cite this talk
 
 Noa Goldman, "A Hitchhiker's Guide to the MLOps Experience", Conf42 Machine Learning 2023, May 18 2023. https://www.conf42.com/Machine_Learning_2023_Noa_Goldman_hitchhiker_guide_mlops_experience

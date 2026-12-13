@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=STx7Sy9PujE
 
 Revolutionize urban landscapes with our 5G automation framework. We slashed network deployment time while enabling real-time applications that improved traffic flow, energy usage, and citizen satisfaction. Discover how DevOps created the backbone for connected cities.
 
+## Key takeaways
+
+- Treating 5G network gear as infrastructure as code, with Terraform plans for clusters, Helm charts for edge services and pipelines that auto-test latency and failures, cut deployment time by 85%.
+- Smart city use cases need sub-10 millisecond latency, which means small cells on light poles and buses, fiber backhaul and edge nodes processing data locally instead of in a distant cloud.
+- AI video analysis that adapts traffic lights in real time, creates green waves and opens emergency corridors reduced commute times by about 25% and halved idle time.
+- IoT smart meters balancing solar, EV charging and battery-powered street lights led to a 35% energy reduction and a 28% drop in carbon output.
+- Rolling out in phases, from mapping every pole and duct to a dense downtown pilot and then parallel citywide rollout, let each deployment validate itself before scaling.
+
 ## How to cite this talk
 
 Anil Thimmapuram, "5G Infrastructure Automation: Building the Foundation for Data-Driven Smart Cities", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Anil_Thimmapuram_automation_infrastructure_smart

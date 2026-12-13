@@ -10,6 +10,14 @@ Jira tickets are often seen as a necessary evil in order to satisfy compliance a
 
 Learn how Teleport utilizes Terraform to make developers, auditors and the security team happy!
 
+## Key takeaways
+
+- A merged pull request is a better change request than a ticket: it approves the exact change, passes automated tests, needs a second reviewer, rolls back with a revert and leaves a full audit trail for a SOC 2 audit.
+- Manage powerful SaaS consoles such as GitHub and Okta with Terraform too, since a compromised GitHub or Okta admin effectively owns all the infrastructure behind it.
+- For access requests, create one Okta group per app plus role groups filled by attribute-based rules such as department, so granting access becomes a reviewed pull request instead of a Jira ticket.
+- Remove console admin rights for Terraform-managed groups and alert in the SIEM, or via Okta webhooks and Zapier, on any change not made by the Terraform service user.
+- At 100% Terraform coverage keep a break-glass super admin whose credentials raise an incident alert whenever accessed; tickets remain only for changes made outside code.
+
 ## How to cite this talk
 
 Travis Gary, "Using Infra-as-code, not Jira tickets to pass security and compliance audits", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Travis_Gary_Infraascode_Jira_tickets

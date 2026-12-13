@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=cnhOavZxXnM
 
 As artificial intelligence and machine learning continue to reshape the business landscape, organizations have a unique opportunity to elevate their customer experience (CX) strategies through data-driven innovation. This session explores how forward-thinking companies are leveraging advanced analytics and AI/ML to design more personalized, efficient, and impactful customer interactions. Drawing from real-world implementations, attendees will gain practical frameworks and actionable insights for launching and scaling data-driven CX initiatives. With AI driving a paradigm shift in how businesses engage with their customers, this talk offers timely and valuable guidance for organizations looking to stay ahead of the curve.
 
+## Key takeaways
+
+- Fragmented, siloed customer data is the main blocker to personalization, so the first step is consolidating every touch point into one unified 360-degree customer view.
+- Integrate behavioral, feedback, profile, contextual and transactional data at customer grain, so you can answer questions like what a customer bought in the last 30 or 60 days.
+- Turn data into value in four steps: refine and structure raw data, recognize patterns, generate business-relevant insights, then act on them, since acting is what moves CSAT and NPS.
+- Apply AI through virtual assistants, personalized recommendations, proactive service alerts and NLP sentiment analysis that routes unhappy customers to the right agent early.
+- Prepare for CX transformation with executive support, data governance, cross-functional teams, empowered frontline staff, and KPIs such as CSAT, NPS, effort score and revenue.
+
 ## How to cite this talk
 
 Mohan Krishna Mannava, "From Insights to Impact: Revolutionizing Customer Experience Through AI & Data Analytics", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Mohan_Krishna_Mannava_insights_impact_ux

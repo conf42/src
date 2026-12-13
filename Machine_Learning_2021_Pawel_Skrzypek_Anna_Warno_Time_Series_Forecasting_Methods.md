@@ -12,6 +12,14 @@ We are working on time series forecasting for over 4 years and want to make a re
 
 We will provide also tips and tricks for forecasting difficult, noisy, and nonstationary time series, which can significantly improve the accuracy and performance of the methods. The complete time series forecasting methodology will be presented as well, along with the most efficient supporting tools.  Also, a brief introduction to the ensembling of predictions will be done.
 
+## Key takeaways
+
+- The M4 competition was won by the ES-Hybrid method, which pairs Holt-Winters exponential smoothing with dilated LSTMs with residual connections and heavy ensembling, and M5 was dominated by pure machine learning methods.
+- N-BEATS uses stacks of blocks with residual connections and ensembles over 100 models, and it beat ES-Hybrid on the M4 data sets while staying interpretable for trend and seasonality.
+- Always train naive baselines such as last-value or same-hour-yesterday repetition first, because a model with good-looking metrics can still lose to a naive predictor.
+- Before modeling, study missing-value patterns, split series at very long gaps instead of imputing, and encode cyclical features like hour and day on a unit circle.
+- Ensembling Temporal Fusion Transformer and N-BEATS models that differ only in loss function improved mean absolute error by over 15 percent over the best single model on an hourly air pollution data set.
+
 ## How to cite this talk
 
 Pawel Skrzypek and Anna Warno, "Advanced machine learning time series forecasting methods review", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Pawel_Skrzypek_Anna_Warno_Time_Series_Forecasting_Methods

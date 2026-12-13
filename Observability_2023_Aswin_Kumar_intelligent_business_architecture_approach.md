@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=fomtRk2I3kc
 
 Industry considers Observability as a Monitoring Tool configuration program. We have developed an in-house reference architecture that takes a Business Architecture approach to derive a strategic solution blueprint that combines Monitoring, DevSecOps, ITSM, AI/ML Analytics and SRE principles.
 
+## Key takeaways
+
+- Observability is moving from configuring monitoring tools to correlating system health with business metrics such as sales, manufacturing output and customer experience.
+- Generative AIOps applies large language models and deep learning to operations data such as alerts, logs and hardware events to produce correlated insights.
+- Multilayer observability ties front-end channels, cloud integrations and the systems-of-record data layer together for end-to-end visibility of business transactions.
+- The proposed business architecture has three levels: dev, QA and production teams, the events they generate, and end-to-end business observability across a process like procure-to-pay.
+- Persona-based views for teams such as DevOps, ITSM, SRE and network operations, combined with the patterns found, make it possible to plan self-healing automation.
+
 ## How to cite this talk
 
 Aswin Kumar, "Setting up Intelligent Observability: A Business Architecture approach", Conf42 Observability 2023, June 8 2023. https://www.conf42.com/Observability_2023_Aswin_Kumar_intelligent_business_architecture_approach

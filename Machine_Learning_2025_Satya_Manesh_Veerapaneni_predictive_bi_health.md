@@ -26,6 +26,14 @@ Attendees will gain actionable strategies to:
 - Optimize **preventive care** delivery - Address **healthcare disparities** - Drive improved **population health outcomes**
 By leveraging the power of data and AI, healthcare organizations can transform patient care, reduce costs, and advance equity at scale.
 
+## Key takeaways
+
+- Build a 360-degree patient view by joining EHR clinical data, claims utilization and cost data, and social determinants of health through ETL pipelines and HL7 FHIR-compliant APIs.
+- Random forest and gradient boosting models trained on 8.5 million records with over 3,000 variables predicted hospitalization within six months at 87 to 92% accuracy, beating logistic regression.
+- Patients are bucketed into high-risk, rising-risk, low-risk and healthy tiers, each with its own intervention plan, from intensive care management to wellness education.
+- GIS catchment area modeling and isochrone maps found healthcare deserts and improved clinic placement efficiency by over 40%.
+- A regional diabetes program tracking HbA1c trends, medication adherence and social data cut diabetic admissions by 42% over 18 months, saving 3.2 million dollars a year.
+
 ## How to cite this talk
 
 Satya Manesh Veerapaneni, "Transforming Population Health with Predictive BI, Risk Stratification & Geospatial Insights", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Satya_Manesh_Veerapaneni_predictive_bi_health

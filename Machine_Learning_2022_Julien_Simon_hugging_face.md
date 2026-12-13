@@ -12,6 +12,14 @@ This is the exact challenge that Hugging Face is tackling. Founded in 2016, this
 
 In this session, we'll introduce you to Transformer models and what business problems you can solve with them. Then, we'll show you how you can simplify and accelerate your machine learning projects end-to-end: experimenting, training, optimizing, and deploying. Along the way, we'll run some demos to keep things concrete and exciting!
 
+## Key takeaways
+
+- Over 80 percent of data science projects never reach production, and Machine Learning 2.0 tackles this with transformers, transfer learning, ML-specific hardware and developer-friendly tools.
+- Start from a pretrained model on the Hugging Face Hub, test it on real-life data, and fine-tune only if accuracy falls short, which needs one or two orders of magnitude less data than training from scratch.
+- The transformers pipeline object builds translation, token classification or semantic search in a few lines with no training, and a voice query app over SEC filings took about 100 lines of code.
+- The Optimum library swaps a few objects in Trainer API code to accelerate training and inference on hardware from Habana, Graphcore, Intel and others.
+- On Amazon SageMaker, the Hugging Face estimator fine-tunes a DistilBERT sentiment model from a vanilla script in script mode and deploys it to an endpoint in one line, even straight from the Hub.
+
 ## How to cite this talk
 
 Julien Simon, "Machine Learning 2.0 with Hugging Face", Conf42 Machine Learning 2022, May 19 2022. https://www.conf42.com/Machine_Learning_2022_Julien_Simon_hugging_face

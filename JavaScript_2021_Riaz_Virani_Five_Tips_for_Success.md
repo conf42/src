@@ -14,6 +14,14 @@ During this talk, we'll go through 5 tips that are crucial for getting through t
 * Don't Put Your Teammates on a Pedestal
 * Pseudocode is Your Friend
 
+## Key takeaways
+
+- Ask for help intelligently: say in standup what you are trying, give yourself a time limit, and ask a teammate to help you get unstuck rather than to do the work for you.
+- Expect to write mediocre code while you learn and keep going after a heavily commented PR; reviewers give leeway to people who visibly improve on feedback.
+- Go deep, not wide: become productive in one area your team needs, such as cleaning up CSS on a backend-heavy team, and the rest will follow.
+- Senior developers are peers, not oracles: raise friction with their suggested approach early, since waiting days turns a misunderstanding into a political problem.
+- Write pseudocode in comments first to work out the logic, then translate it into syntax, splitting one hard task into two simpler ones.
+
 ## How to cite this talk
 
 Riaz Virani, "Five Tips for Success: How To Thrive At Your First Dev Job", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Riaz_Virani_Five_Tips_for_Success

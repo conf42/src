@@ -12,6 +12,14 @@ It is very important nowadays to stay up to date with all of the cyber threats t
 
 During this session, you will learn how to hunt (and automate your hunt) for active cyber threats in your environment and contain them using integrated connections to network, endpoint, and cloud products. This session is targeted at SOC management, cyber security engineers, threat hunters, and analysts. It will touch on threat detection, investigation and response. All the code will be made available after the session.
 
+## Key takeaways
+
+- There is too much threat intelligence for SOC analysts to read, so automate enrichment and cross-referencing and leave people only the findings that match their own environment.
+- Per the Pyramid of Pain, hashes, IPs and domains cost attackers almost nothing to change; automate detection and blocking at those lower levels so analysts can focus on tactics, techniques and procedures.
+- Cisco SecureX aggregates APIs instead of storing data like a SIEM, pulling telemetry from products on demand and translating it into the Cisco Threat Intelligence Model of observables, judgments, verdicts and sightings.
+- A Python script polls a security research hashtag on Twitter, extracts observables with the SecureX Inspect API, checks them for sightings in the environment, opens a casebook entry and flags hits as high priority in Webex Teams.
+- The same pattern works on RSS feeds from Talos, FortiGuard and Unit 42 blogs, using feedparser and stored last-modified markers so each new post with indicators of compromise is checked only once.
+
 ## How to cite this talk
 
 Christopher Van Der Made, "Stay ahead of the game: automate your threat hunting workflows", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Christopher_Van_Der_Made_automate_threat_hunting_workflows

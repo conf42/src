@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=OjhJ7Ox_W_s
 
 Multi-cloud requires optimizations in real-time. In this session in 15 minutes, let's see how IoT data and AI meet to drive effective, efficient, low-cost cloud infrastructure management.
 
+## Key takeaways
+
+- Hyperscaler multi-cloud tools such as AWS Control Tower, Azure Arc and Google Anthos are built for their own ecosystems, leaving room for AI-driven cross-cloud optimization.
+- Running IoT workloads on Kubernetes with a service mesh like Istio lets processing move between AWS, Azure and GCP based on cost and latency.
+- Edge platforms like AWS IoT Greengrass or Azure IoT Edge preprocess data sent over MQTT or CoAP before cloud analytics, keeping latency low.
+- AI-triggered runbook automation can scale Kubernetes pods up or down based on edge data volume, processing demand and cost.
+- A manufacturer using vibration sensors over MQTT with agentic AI alerts cut downtime by about 84 percent, saving 12 percent in costs and adding 8 percent production.
+
 ## How to cite this talk
 
 Nandakumar Ramachandran Pezhery, "IoT and AI-Powered Real-Time Optimization Across Multi-Cloud", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Nandakumar_Ramachandran_Pezhery_ai_multicloud

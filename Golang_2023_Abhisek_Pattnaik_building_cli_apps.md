@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=vBDkhEA-Lfs
 
 Want to learn how to build command-line interface (CLI) apps using Go? Join this talk to discover the basics of CLI development and advanced techniques for creating powerful, efficient, and user-friendly CLI apps using Go.
 
+## Key takeaways
+
+- Go's built-in flag package parses strings, integers, booleans, floats and durations with defaults and usage text, and binding two flag names to one variable gives a short alias.
+- Custom types can be parsed from a flag by implementing the flag.Value interface with String and Set methods, or with flag.Func for a one-off parser.
+- A JSON input flag can unmarshal a field into any and then normalize it, so a value given either as a comma-separated string or as an array ends up as a slice of strings.
+- gofakeit fills structs with random data, and struct tag hints such as street, city or zip make the generated values realistic.
+- Generating records with goroutines and a WaitGroup speeds up output, and a buffered channel caps how many goroutines run at once.
+
 ## How to cite this talk
 
 Abhisek Pattnaik, "Building CLI apps using Go", Conf42 Golang 2023, April 20 2023. https://www.conf42.com/Golang_2023_Abhisek_Pattnaik_building_cli_apps

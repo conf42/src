@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=OUDfmsQCQFE
 
 Unlock the secrets to securing Kubernetes clusters in a rapidly evolving threat landscape! Discover cutting-edge strategies for protecting control planes, nodes, and workloads with real-world insights into RBAC, encryption, and runtime protections. Elevate your Kubernetes security game
 
+## Key takeaways
+
+- Secure the control plane with OIDC or OAuth authentication for the API server, RBAC with least privilege per group, and etcd encryption at rest even in proof-of-concept clusters.
+- Use network policies enforced by Calico or Cilium to block traffic between unrelated namespaces and limit lateral movement inside the cluster.
+- Harden nodes with minimal distributions and CIS benchmarks, confine containers with AppArmor or SELinux, and require TLS certificates for kubelet API access.
+- Replace deprecated pod security policies with Pod Security Admission, watch runtime behaviour with Falco, and keep secrets in Vault or AWS Secrets Manager with rotation, never in ConfigMaps.
+- A 2021 incident where weak API server authentication let an attacker steal secrets and break workloads shows why regular automated security audits and monthly patching matter.
+
 ## How to cite this talk
 
 Manpreet Singh Sachdeva, "Securing Kubernetes: Best Practices and Strategies for the Modern Era", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Manpreet_Singh_Sachdeva_26_kubernetes_security_practices

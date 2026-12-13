@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=KOuzoUQhhrE
 
 We'll explore the transition from WebGL to WebGPU, demonstrating how these changes affect game development. The talk will include practical examples and code snippets to illustrate critical differences and their implications on performance and efficiency.
 
+## Key takeaways
+
+- WebGPU builds on the ideas of Vulkan, Direct3D 12 and Metal; a single GPU device can render to many canvases or none, unlike a WebGL context tied to one canvas.
+- WebGPU replaces WebGL's shader programs and global state with pipeline objects that bundle shaders and render state, making rendering more predictable and less error-prone.
+- WebGPU works only with uniform buffers, so pack uniforms into one large buffer and use dynamic offsets in setBindGroup instead of many small uploads; moving to WebGL 2 first eases migration.
+- Shaders move from GLSL to the more strictly typed WGSL, and the Naga library can convert GLSL to WGSL, even in the browser through WebAssembly.
+- Watch for convention changes: texture origin is top-left, so flip y with 1 minus y, and clip-space depth runs from 0 to 1, so adjust the projection matrix with functions like perspectiveZO.
+
 ## How to cite this talk
 
 Dmitrii Ivashchenko, "Migration from WebGL to WebGPU", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Dmitrii_Ivashchenko_webgl_to_webgpu

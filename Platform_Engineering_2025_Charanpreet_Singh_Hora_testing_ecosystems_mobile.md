@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=TxmU2ElaWK4
 
 From 73% deployment failures to bulletproof mobile releases! Discover how platform teams slash testing costs 47% while scaling to millions of users. Live demos: K8s automation, AI-powered testing, GitOps magic. Real data from 500+ enterprises. Your infrastructure will never be the same!
 
+## Key takeaways
+
+- Treat mobile test infrastructure as a self-service, API-driven product rather than a siloed QA service, defined as code and deployed through GitOps like application code.
+- Give each tenant team its own Kubernetes namespace, resource quotas, network segmentation and role-based access tied to the enterprise directory.
+- Use ML on historical test runs to predict capacity and pick the minimum test suite that validates a given change, avoiding both contention and over-provisioning.
+- Cloud device farms with real devices and emulators let teams test across iOS and Android models, network conditions and regions, with visual regression catching UI differences.
+- Pair feature flag rollouts and canary comparisons of crash rates and performance with automated rollback triggers that revert a bad mobile release immediately.
+
 ## How to cite this talk
 
 Charanpreet Singh Hora, "Platform-First Mobile Automation: Engineering Resilient Testing Infrastructure Across Enterprise Ecosystems", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Charanpreet_Singh_Hora_testing_ecosystems_mobile

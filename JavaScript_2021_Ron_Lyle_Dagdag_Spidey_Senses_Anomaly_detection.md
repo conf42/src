@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=0SwoPWehkSo
 
 Anomaly detection is the process of identifying unexpected items or events in data sets. It’s about detecting the deviation from expected pattern of a dataset. It’s like having “spidey senses” for your apps that can detect when there’s danger or something is not right. Attend this session and learn about using anomaly detection in javascript and Cognitive Services API, become a superhero and save the day.
 
+## Key takeaways
+
+- Outliers come from data entry, measurement, sampling, processing or intentional errors as well as natural causes, so check how data was collected before trusting it.
+- Rule-based thresholds need domain experts and do not adapt as patterns change, statistical methods such as moving averages are easy to explain, and machine learning covers complex cases.
+- Use anomaly detection when positive examples are rare, as in fraud, machinery, data centers and IoT, and supervised learning when both classes are plentiful, as in spam filtering.
+- Time series anomalies include outliers, spikes and level shifts, pattern changes and seasonality, such as higher pizza sales around the Super Bowl.
+- The Azure Anomaly Detector API needs no labeled data and picks a model per call; it takes 12 to 8,640 points, and the demo flagged a spike in Raspberry Pi temperature readings sent from Node.js.
+
 ## How to cite this talk
 
 Ron Lyle Dagdag, "Developing Spidey Senses: Anomaly detection for Javascript apps", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Ron_Lyle_Dagdag_Spidey_Senses_Anomaly_detection

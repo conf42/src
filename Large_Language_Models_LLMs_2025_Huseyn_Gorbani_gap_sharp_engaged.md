@@ -10,6 +10,14 @@ The introduction of advanced AI-assisted coding tools, namely GitHub Copilot, Ch
 This talk focuses on how businesses and developers can deal with the “AI gap”—the disparity between human-created value and the value created with the assistance of AI. At the end of the session, participants will have in hand a plan of action that ensures the use of AI enabled coding software tools without diminishing or losing the abilities of software development. 
 The intended audience is engineering managers, AI scientists, and computer programmers who seek to use AI but want to avoid the absence of the reasoning faculties and imagination necessary for original work.
 
+## Key takeaways
+
+- Over-reliance on AI coding assistants causes metacognitive laziness and gradual skill atrophy, much like pilots who lean on autopilot lose manual flying skill.
+- Try solving a problem yourself before asking AI, and read the terminal error first, then reflect on how you would have solved it without AI.
+- Treat AI like a junior developer: review every generated snippet to understand why and how it works, through code reviews and pair programming where someone questions the AI's code.
+- Keep skills sharp through hands-on practice: LeetCode or HackerRank challenges, hackathons as participant or judge, project rotation across codebases, and mentorship of juniors.
+- McKinsey found developers finish coding tasks up to twice as fast with AI assistants, so use that time for meaningful work and invest in upskilling, as Amazon and AT&T have.
+
 ## How to cite this talk
 
 Huseyn Gorbani, "Managing the Gap AI Brings: Keeping Developers Sharp and Engaged", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Huseyn_Gorbani_gap_sharp_engaged

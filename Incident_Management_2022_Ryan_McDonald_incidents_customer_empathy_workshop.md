@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=vgneAnJCcl4
 
 Organizations are focusing on incidents more than ever but failing to leverage them to their full potential. But by framing incidents and post-incident reviews as customer empathy-building opportunities, we can facilitate more creative technical problem-solving, unlock improvements to your response process, and enable organizational agility that otherwise might have gone unnoticed. This talk will deliver actionable methods to increase customer empathy before, during, and after an incident.
 
+## Key takeaways
+
+- Engineers build customer empathy by using the product themselves, riding along with support or customer success, and even using the app in a degraded state during chaos tests.
+- Split early incident effort so one responder investigates the backend while another documents customer impact, and keep that impact prominently displayed to drive urgency toward mitigation.
+- Set clear expectations and a regular update cadence for support and stakeholders, saying when the next update will come even if nothing is known yet, to avoid frustrated interruptions.
+- Bring support behind the curtain as responders: they can test cases from a customer view, relay customer reports that rule out red herrings, and verify mitigations.
+- For large incidents, hold several retrospectives on technical, process, and customer communication themes, and capture non-technical improvements like error messages and graceful degradation.
+
 ## How to cite this talk
 
 Ryan McDonald, "Incidents: the customer empathy workshop you never wanted", Conf42 Incident Management 2022, September 29 2022. https://www.conf42.com/Incident_Management_2022_Ryan_McDonald_incidents_customer_empathy_workshop

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=abO2XM3KzlM
 
 Discover how we engineered a resilient 10TB+/day analytics pipeline across Azure and AWS with 99.95% uptime, robust failure handling, and incident-aware orchestration ideal for reliability engineers managing critical data platforms at scale.
 
+## Key takeaways
+
+- Set explicit freshness SLOs, such as p95 under 15 minutes and p99 under 30, with error budgets that pause non-critical enrichments when the seven-day rolling freshness drifts.
+- Retries only work with idempotent writes: commit offsets after keyed merges succeed, checkpoint every stage, and add exponential backoff with up to three seconds of jitter.
+- Trip circuit breakers at integration seams when error rate exceeds 10 percent for five minutes or freshness breaches budget on three consecutive checks.
+- Choose Delta Lake Z-order keys by mining query logs for frequent high-cardinality multi-column filters, validate with A/B runs, and compact files when average size drops below 128 MB.
+- During an S3 cross-region replication lag, the playbook paused downstream joins, served the last consistent slice with a stale-data banner, then validated and burst-scaled to clear the backlog.
+
 ## How to cite this talk
 
 Sruthi Erra Hareram, "Resilient Cross-Cloud Analytics Pipelines with Azure Databricks: A 10TB+ Scale Reliability Engineering Case Study", Conf42 Incident Management 2025, October 2 2025. https://www.conf42.com/Incident_Management_2025_Sruthi_Erra_Hareram_databricks_analytics_reliability

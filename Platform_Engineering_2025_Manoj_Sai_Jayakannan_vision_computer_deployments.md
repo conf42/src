@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=s35rksKHhyI
 
 Tired of ML deployments Discover how we engineered a self-healing AI platform handling massive scale with zero downtime. GPU orchestration, automated rollbacks, and bulletproof monitoring - the complete playbook for platform engineers who want to sleep at night.
 
+## Key takeaways
+
+- Split computer vision pipelines into separate containers for ingestion, preprocessing, training and inference, using the NVIDIA Docker runtime and Kubernetes device plugins for GPU scheduling.
+- Blue-green, canary and shadow deployments each suit a different risk tolerance for rolling out new model versions without disrupting live predictions.
+- Batching inference requests, keeping hot models warm in memory and serving with TensorRT, Triton Inference Server or TorchServe gave three to five times more throughput and cut latency from 200 to 15 milliseconds.
+- Observability for AI platforms needs three layers: infrastructure metrics, pipeline health, and model metrics such as prediction drift and fairness, tracked with Prometheus, Grafana, OpenTelemetry and drift tools like WhyLabs or Arize AI.
+- Liveness and readiness probes, cluster autoscaling, Chaos Mesh experiments and geo-redundant clusters delivered 99.9% uptime and 20 to 40% cost savings through better GPU scheduling.
+
 ## How to cite this talk
 
 Manoj Sai Jayakannan, "Building Resilient AI Platforms at Scale: Engineering Infrastructure for Real-Time Computer Vision Deployments", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Manoj_Sai_Jayakannan_vision_computer_deployments

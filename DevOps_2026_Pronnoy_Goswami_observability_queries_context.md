@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=a97Sa5nonZ8
 
 Drowning in logs, metrics, and traces? Learn how to build structured, queryable observability using MCP, which is an open protocol that embeds context directly into telemetry. We'll walk through a practical architecture that cut our MTTD by 40% and reduced alert fatigue.
 
+## Key takeaways
+
+- Observability rarely lacks data; it lacks shared context, since only about a third of organizations have a unified view across metrics, logs and traces.
+- Enrich every signal at generation time with the same core fields, such as request ID, order ID, user ID, service name and version, so correlation is automatic during incidents.
+- An MCP server over telemetry storage like InfluxDB or Prometheus gives AI models a structured interface to index, filter and aggregate signals by context field and time window.
+- With context enrichment and z-score anomaly analysis, average resolution time dropped from about 45 minutes to 8, with 65% less alert fatigue and 3.2x faster detection.
+- Start small: enrich one high-traffic service, wrap existing tools in simple query APIs, and let real incidents show which context fields to add or drop.
+
 ## How to cite this talk
 
 Pronnoy Goswami, "From Signal to Insight: Building Queryable Observability with the Model Context Protocol", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Pronnoy_Goswami_observability_queries_context

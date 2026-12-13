@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=MF-tEAaAC4c
 
 Discover how to merge DevOps and security in your development process to achieve reliable continuous delivery and protect your applications from the latest threats. Define the best practices for secure development in this talk.
 
+## Key takeaways
+
+- The four main security challenges for containerized apps are image vulnerabilities, misconfigurations, supply chain attacks, and identity and access management.
+- Common misconfigurations include exposing unneeded ports such as SSH on 22, leaving secrets in images, and unsecured registries that let attackers replace tagged images.
+- Multi-stage Dockerfiles that copy only the built JAR shrink the image, but a demo with Spring PetClinic showed the same vulnerabilities remain when both stages share an Ubuntu-based Temurin image.
+- Run Docker Bench for Security against the host, which flagged a daemon port opened without TLS, and scan images with tools such as Snyk in the pipeline.
+- Enforce least privilege, centralized IAM and continuous audit, and invest in team security training, because tools alone do not create a security culture.
+
 ## How to cite this talk
 
 Jhonnatan Gil Chaves, "DevSecOps: Adding security to development for reliable continuous delivery", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Jhonnatan_Gil_Chaves_security_development_continuous_delivery

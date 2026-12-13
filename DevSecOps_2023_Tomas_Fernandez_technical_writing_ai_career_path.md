@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=miBgmjh_9TI
 
 This talk proposes methods and resources to leverage LLMs for technical writing. It results from 5 years of experience writing blogs, creating video content, and editing multiple ebooks as a full-time technical writer.
 
+## Key takeaways
+
+- Forrester's 2023 forecast lists technical writers among the jobs most exposed to AI, yet the role still has a future for writers willing to adapt.
+- Unedited language model text falls into an uncanny valley: readers sense no voice behind it, which breaks the connection technical writing needs.
+- The best spot on the AI adoption spectrum is the middle: direct the model paragraph by paragraph or use it for outlining, research, summaries and editing.
+- Keep writing about half of the text by hand so you do not become over-dependent on AI and lose your own skills.
+- Writing is only about 20% of the job; interviewing developers and product managers and prioritising for users remain hard for language models.
+
 ## How to cite this talk
 
 Tomas Fernandez, "Technical writing in the age of AI. Is still a worthy career path?", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Tomas_Fernandez_technical_writing_ai_career_path

@@ -16,6 +16,14 @@ Most MLOps pipelines end at a cloud endpoint. When the target is a phone, the pi
 
 Attendees leave with a reference pipeline for taking models from training to production on consumer mobile devices.
 
+## Key takeaways
+
+- Right-size models for tabular edge tasks: an 8-32-16-1 multilayer perceptron with 833 parameters compiles to an ExecuTorch PTE file of about 8 KB and forecasts readiness on a phone in under 5 ms.
+- Exporting PyTorch to ExecuTorch takes three ahead-of-time stages: torch.export to an ATen graph, lowering to the Edge dialect, and to_executorch with static memory planning, written out as a PTE file.
+- In edge MLOps the phone is the feature pipeline: compute personalized baselines on device, such as HRV against a 14-day rolling baseline and sleep debt, because raw biometric values differ per person.
+- Ship a dual-path forecaster that loads the ExecuTorch runtime reflectively and falls back to a pure Kotlin linear model, so JVM unit tests and apps without the native library never crash.
+- Pair the neural forecast with deterministic, unit-tested heuristic rules so every health recommendation stays auditable and no raw health data leaves the device.
+
 ## How to cite this talk
 
 RanjithKumar Ragavan, "Edge MLOps: Building a Pipeline from PyTorch Training to On-Device Inference with ExecuTorch", Conf42 MLOps 2026, November 19 2026. https://www.conf42.com/MLOps_2026_RanjithKumar_Ragavan_executorch_pytorch_edge

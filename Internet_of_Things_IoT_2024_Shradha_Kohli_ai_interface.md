@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=4QlclkePPHQ
 
 Discover how Explainable AI (XAI) is transforming chatbot interactions in IoT! Learn how cutting-edge techniques like LIME, SHAP, and counterfactuals boost trust and usability, making connected devices smarter and more transparent.
 
+## Key takeaways
+
+- LIME explains single chatbot responses with local linear approximations, SHAP gives global and local feature importance from game theory, and counterfactuals show the minimal input change that flips an answer.
+- A study with 150 users across retrieval, transformer generative and hybrid chatbots evaluated explanations on faithfulness, stability and comprehensibility.
+- With explanations, user comprehension rose 48 percent, error tolerance 40 percent and overall trust 35 percent, and use of chatbots for complex tasks like healthcare or finance grew 27 percent.
+- Explanations must be generated without adding noticeable latency to real-time chats and pitched at a level non-technical users can follow.
+- Transparency has to be balanced against privacy so explanations never expose sensitive details about the underlying model or its training data.
+
 ## How to cite this talk
 
 Shradha Kohli, "Leveraging Explainable AI for Trustworthy Conversational Interfaces in IoT Ecosystems", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Shradha_Kohli_ai_interface

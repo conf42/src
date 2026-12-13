@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ig9HvwHxD-s
 
 Fully automated "customer enterprise reference architecture" deployed to 3 AWS regions from scratch using Terraform and EKS.   Teams can run existing automated demo apps immediately or request a new custom app across all clusters in <15 minutes.
 
+## Key takeaways
+
+- The demo environment is fully infrastructure as code on EKS across North America, EMEA and Japan, with Istio, Kiali, Grafana and Prometheus; only the domain purchase and initial IAM role are manual.
+- Terraform modules are layered: a global layer for DNS and IAM, a region core for EKS clusters, networking and certificates, and a region platform for Vault, Nexus and per-demo app namespaces.
+- A shared multi-tenant cluster was chosen over one environment per engineer because it costs less and matches how enterprise teams already share platforms.
+- Secrets stay out of developers' hands: SSO for operators, OIDC web identity for pipelines, Vault auto-unsealed with a key in AWS KMS, and Vault policies loading credentials only when needed.
+- Replacing hard-coded IDs and paths with parameters and documenting provisioning let the same architecture serve customer POCs, sandboxes and full trials.
+
 ## How to cite this talk
 
 Eddie Webbinaro and Moo Olaniyan, "How CircleCI's Field Engineer team use custom Terraform modules and K8s to deliver globally distributed & highly tailored enterprise demos", Conf42 Kube Native 2024, September 26 2024. https://www.conf42.com/Kube_Native_2024_Eddie_Webbinaro_Moo_Olaniyan_terraform_kubernetes_enterprise_demos

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=JUVZXO9swIY
 
 Unlock the secret to AI security mastery: learn how top companies slash security incidents by 47% while deploying AI 3.4x faster. Protect your innovation, outpace competitors, and build stakeholder trust—all with proven strategies you can implement tomorrow.
 
+## Key takeaways
+
+- AI introduces new threats beyond classic ones: training data and model poisoning, adversarial probing to reverse-engineer model weaknesses, privacy leaks from chatbots, and personalized deepfake attacks on executives.
+- Secure model deployment means protecting models against DDoS and prompt injection, encrypting data in transit and at rest, and preventing sensitive data leakage.
+- Zero trust architecture authenticates every request, adds multi-factor authentication and least privilege, and micro-segmentation stops malware from moving laterally.
+- Runtime protection with continuous traffic monitoring is still needed because unknown flaws like Log4j, which sat in software for over seven years, slip past patching.
+- Security must be designed in from day one and maintained with pen testing, vulnerability assessments, backups and human oversight, while tracking rules like GDPR, HIPAA and the EU AI Act.
+
 ## How to cite this talk
 
 Chintan Udeshi, "Beyond the Hype: Implementing Robust AI Security for Enterprise Innovation", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Chintan_Udeshi_security_enterprise_innovation

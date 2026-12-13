@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Ai6fODH9UFw
 
 Discover how AI is revolutionizing incident response dashboards, cutting MTTR by 35%, automating visual insights, and enabling real-time decision-making. Learn from a $650B case study where smart visualization led to $42M in annual impact.
 
+## Key takeaways
+
+- Static dashboards were built for monitoring, not crisis response: 20 charts updating every few seconds create cognitive overload and force manual correlation across tools.
+- AI alert prioritization learned from past incidents can turn 500 alerts into a ranked list of the five that matter most.
+- Automated visual recommendations pick the right view for the problem, such as a topology map with affected nodes in red to show the blast radius of a network outage.
+- NLP-generated plain-language summaries save responders from spending 15 minutes every hour writing stakeholder status updates.
+- Run AI recommendations in shadow mode alongside human decisions first, and measure detection time, recovery time and responder productivity before and after rollout.
+
 ## How to cite this talk
 
 Priyanshi Deshwal, "Reimagining Incident Response with AI-Powered Visual Interfaces: From Static Dashboards to Real-Time Intelligence", Conf42 Incident Management 2025, October 2 2025. https://www.conf42.com/Incident_Management_2025_Priyanshi_Deshwal_visual_interfaces_intelligence

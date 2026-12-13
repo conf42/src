@@ -13,6 +13,14 @@ If you're a JavaScript developer, chances are, you've heard about TypeScript. In
 - Integrating TypeScript into CI/CD Pipeline
 - Generating Type Definitions for Open-Source Libraries
 
+## Key takeaways
+
+- VS Code already runs the TypeScript language engine, so adding a // @ts-check comment at the top of a JavaScript file turns on type errors with no install at all.
+- JSDoc comments such as @type, @param, @returns and @typedef add types inside ordinary comments, so the code stays plain JavaScript that runs anywhere without a build step.
+- Type checking for a whole project is switched on with checkJs in a tsconfig.json, or for one person through the implicit project config Check JS setting in VS Code.
+- In CI, install the TypeScript compiler as a dev dependency and run tsc with allowJs and noEmit as a required step, so type errors block the deploy.
+- Library authors can set declaration and emitDeclarationOnly in tsconfig and point the types field in package.json at the output folder to ship type definitions generated from JSDoc.
+
 ## How to cite this talk
 
 Austin Gil, "JSDocs: It's like TypeScript but without all that TypeScript", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Austin_Gil_jsdocs_typescript

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=QH7uUDXcmyk
 
 Discover how AI is transforming finance and why cloud-native adoption brings hidden risks. Learn real-world attack vectors, cutting-edge defenses like XAI and anomaly detection, and a practical roadmap to secure AI-driven systems without slowing innovation.
 
+## Key takeaways
+
+- Adversarial attacks craft transactions that look legitimate but fool fraud detection models, and black-box variants now succeed even with limited knowledge of the model.
+- Data poisoning slips malicious records into training sets, so a credit scoring model can quietly discriminate against a group while still appearing accurate.
+- Misconfigured Kubernetes RBAC, vulnerable public container images and weak network policies let attackers move laterally and compromise AI pipelines in financial systems.
+- Build resilience on four pillars: zero trust across the AI pipeline, model governance with versioning and security checks, data lineage and integrity, and defense in depth for infrastructure.
+- Correlate anomalies across layers, such as network spikes with model drift and data shifts, and use explainable AI to separate benign glitches from coordinated attacks and reduce false positives.
+
 ## How to cite this talk
 
 Manisha Sengupta, "Securing AI-Driven Finance: Navigating Risks in Cloud-Native Modernization", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Manisha_Sengupta_finance_risks_modernization

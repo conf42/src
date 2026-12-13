@@ -10,6 +10,14 @@ You can start making VR apps right now with JavaScript. Once you have your VR ap
 
 If you are familiar with JavaScript, you can start making VR applications right now. These can be web apps, mobile apps, or even games and you can build it all within the JavaScript ecosystem. Once you have your VR app ready to go, you can go a step further and add Brain.js to start getting insights about how users interact with your app and make real-time updates to the UI.
 
+## Key takeaways
+
+- A-Frame builds VR scenes from HTML tags such as a-scene, a-box and a-plane, with assets loaded first and all sizes and positions measured in meters.
+- Custom A-Frame attributes attach event listeners to entities, for example moving a found object back to home base when the player clicks it.
+- Brain.js trains a neural network from plain arrays of objects, and creating the model with three hidden layers takes a single line.
+- The demo game predicts whether a player will finish from position, items found and step count, then moves objects closer or farther to keep the player engaged.
+- Choose machine learning features by the prediction users will actually care about, and handle personal data such as location and movement ethically.
+
 ## How to cite this talk
 
 Milecia McGregor, "Making VR More interesting with JavaScript and Brain.js", Conf42 JavaScript 2020, September 30 2020. https://www.conf42.com/JavaScript_2020_Milecia_McGregor_vr_brainjs

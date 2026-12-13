@@ -17,6 +17,14 @@ We’ll explore:
 
 We’ll also present a reference architecture and real-world failure scenarios, showing how poor memory design leads to hallucinations, cascading agent errors, and cost blowups—and how to fix them.
 
+## Key takeaways
+
+- Most agent failures are memory failures disguised as reasoning failures: stale facts, signals buried under tokens, and context that grows until generation becomes slow and costly.
+- Split agent memory into three layers with separate jobs: working memory for the current context window, retrieval memory for relevant facts on demand, and persistent memory that stores everything.
+- Send the model compressed state instead of the full transcript, such as a belief map, valid actions and remaining budget; this cut tokens by 97 percent and improved decisions.
+- Keep probabilities in a belief map updated outside the LLM and pass only the top candidates, because structured state costs a handful of tokens while language history costs thousands.
+- Route by uncertainty: use heuristics when entropy is low, compressed memory when medium, and richer retrieval only when high, which cut latency by 75 percent, cost by over 80 percent and doubled the win rate.
+
 ## How to cite this talk
 
 Anannya Roy Chowdhury, "Make Agents Remember the Right Context at the Right Time", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Anannya_Roy_Chowdhury_memory_agents_context

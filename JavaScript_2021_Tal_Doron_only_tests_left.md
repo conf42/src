@@ -12,6 +12,14 @@ I remember saying it over and over again, and always feeling like something is j
 In this session I'll be showing the solution to the conflict above, which requires a shift of mindset towards TDD.
 I'll be live coding the famous Bowling Kata while letting the tests(use cases) drive my design and implementation so that once the code is written and working, the task is actually done.
 
+## Key takeaways
+
+- In a survey of several hundred developers, about 45% said they like writing tests, 50% dislike it but see the value, and 5% hate it, so most developers do not enjoy something they do daily.
+- Writing tests after the code forces rework and turns test code into a second-class citizen, and skipping tests under deadline pressure feeds a cycle of defects and stress.
+- Testing every small unit in isolation means heavy mocking and hundreds of tests to change on each refactor; test business flows instead and mock only external boundaries such as databases, I/O and other services.
+- Follow Kent Beck's red, green, refactor cycle: write a failing example, add just enough code to pass, then improve the design while staying green, and refactor test code too.
+- In the bowling kata, once a gutter game, all ones, a spare, a strike and a perfect 300 game pass, the code is done; keep the test suite small but powerful rather than adding redundant tests.
+
 ## How to cite this talk
 
 Tal Doron, "I've finished, it's working... only tests left..!?", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Tal_Doron_only_tests_left

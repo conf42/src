@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Dw8zO4qk6Qc
 
 What if your transaction systems could predict performance issues before they happen? Learn how machine learning models use real-time telemetry to optimize scaling, reduce latency, and build self-adapting microservice platforms for high-volume workloads.
 
+## Key takeaways
+
+- Static scaling rules such as adding capacity when CPU crosses 70% are reactive, so latency and downtime have already hit users by the time scaling happens.
+- System telemetry such as CPU, latency, thread utilization, queue depth, concurrency and transaction volume becomes the training data for models that forecast load spikes.
+- LSTM models predict time-series load patterns, anomaly detection flags unusual behavior, and regression models estimate resource requirements.
+- ML-driven optimization covers predictive autoscaling, dynamic caching and real-time tuning of timeouts, batch sizes, connection pools and retry policies.
+- Start small with focused use cases and a feedback loop where telemetry feeds the model, predictions trigger scaling, and results feed back, as AWS predictive auto scaling already does.
+
 ## How to cite this talk
 
 Vivek Kumar, "Applying Machine Learning to Performance Optimization in High-Volume Transaction Systems", Conf42 Machine Learning 2026, February 19 2026. https://www.conf42.com/Machine_Learning_2026_Vivek_Kumar_responsible_ethics_ai

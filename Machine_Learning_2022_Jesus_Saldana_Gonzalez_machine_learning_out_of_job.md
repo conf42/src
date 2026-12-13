@@ -10,6 +10,14 @@ No one can deny that artificial intelligence is all the rage. After a cold winte
 
 But in this uncertain landscape, one thing is clear: machine learning won't put you out of a job, although you may never work the same way again.
 
+## Key takeaways
+
+- AI is driving a new industrial revolution, and like earlier ones it displaces jobs toward new tasks rather than destroying them, as machines take over repetitive and tedious work.
+- Curiosity, creativity and empathy remain human strengths: machines answer questions well, but people choose the right questions and are the ones others trust on the other end of a call.
+- Code generators like GitHub Copilot still need a programmer who understands what the customer actually wants, and they save time and lower the barrier for newcomers.
+- Image generators like DALL-E and AI video editing tools need a creative person to drive them, so they speed up designers and editors instead of replacing them.
+- Augmented intelligence means using AI to extend your own abilities, and knowing how to communicate with these tools will become a core professional skill, much like learning to use a calculator.
+
 ## How to cite this talk
 
 Jesus Saldana Gonzalez, "Machine learning won't put you out of a job (but it will change yours)", Conf42 Machine Learning 2022, May 19 2022. https://www.conf42.com/Machine_Learning_2022_Jesus_Saldana_Gonzalez_machine_learning_out_of_job

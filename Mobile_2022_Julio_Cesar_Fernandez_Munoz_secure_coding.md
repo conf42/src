@@ -10,6 +10,14 @@ You are an iOS developer, but do you know how exactly your device protects the i
 
 In this talk, we will learn more about how iOS security works and how to improve your app making it more secure.
 
+## Key takeaways
+
+- Use NSFileProtectionComplete for most sensitive files, written with the atomic and completeFileProtection options, so data stays encrypted and inaccessible whenever the device is locked.
+- Encrypt with AES-GCM or ChaCha20 through CryptoKit, available from iOS 13, and avoid RC4 and 3DES, which are compromised.
+- Never store passwords in plain text: hash them with HMAC-SHA256 using a key made from cryptographically secure random bytes from SecRandomCopyBytes, and validate by recomputing the hash.
+- Hide sensitive screens in the app switcher snapshot with the SwiftUI privacySensitive modifier, or by covering the window on willResignActive and removing the cover on didBecomeActive.
+- Exclude key files from iTunes and iCloud backups with the isExcludedFromBackup resource value, encrypt local databases, and prefer native APIs over third-party libraries you cannot vouch for.
+
 ## How to cite this talk
 
 Julio Cesar Fernandez Munoz, "Secure coding in iOS", Conf42 Mobile 2022, February 17 2022. https://www.conf42.com/Mobile_2022_Julio_Cesar_Fernandez_Munoz_secure_coding

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=qw1pubdZ6i8
 
 This talk shows how composable components act as a shared language between devs, non-tech teams, and AI, enabling systems where AI builds features by understanding product intent, and keeping humans in the loop as systems scale and evolve.
 
+## Key takeaways
+
+- Programming history moved from punch cards to semi-natural language prompts, with ever larger building blocks; components are the next unit, representing whole product features.
+- Components hide implementation, tests and configuration behind an API and docs, so AI gets exactly the context it needs without implementation noise and without exposing internal IP.
+- A component dependency graph acts as a live map of all product functionality that both people and AI can search before building, which prevents duplicate code.
+- Hybrid generation works top down then bottom up: the model plans a component architecture, reuses or modifies existing components, then generates only the missing ones for human review.
+- Modular components keep humans in control by giving AI granular permissions and isolating changes, so a misbehaving piece can be reviewed or replaced without risking the whole system.
+
 ## How to cite this talk
 
 Laly Bar-Ilan, "Speaking the Same Language: How Components Let AI (Finally) Understand You", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Laly_BarIlan_language_components_understand

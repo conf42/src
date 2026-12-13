@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=FYfEZ9302P0
 
 Observability is changing drastically with wide use of Opentelemetry in modern applications. Now it helps to direclty derive predictions using ML algorithms, finding anomalous logs, using LLM observability and many such things.
 
+## Key takeaways
+
+- Observability 2.0 moves teams from reactive firefighting to prediction, with AI flagging growing risks and explaining incidents before an outage.
+- The OpenTelemetry Collector has three parts: receivers fetch data, processors transform it and exporters send it to the chosen backend.
+- Machine learning detects anomalies and incident patterns and ranks incidents by severity, while LLMs summarise incidents in readable language.
+- eBPF adds kernel-level data such as open ports, packet routes and request details, extending observability into security.
+- Cut telemetry costs driven by high-cardinality metrics, log volume and trace oversampling with dynamic sampling, filtering, deduplication, aggregation and edge processing.
+
 ## How to cite this talk
 
 Neel Shah, "Observability 2.0 - Much more than just logs,metrics and traces", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Neel_Shah_logs_metrics_traces

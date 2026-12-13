@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=r-tVKhb1W98
 
 Now that the app is running in Kubernetes, how do we scale it to meet demand? What metric should we use? CPU? Requests? something else? Let's dig into why we auto-scale, and how we auto-scale with lots of examples. Finally we'll look at potential pitfalls and gotchas like how to scale to 0 and how to avoid scaling too big for your budget. Come learn how to scale with Kubernetes.
 
+## Key takeaways
+
+- Pick the scaling metric that matches how the workload behaves: scaling an I/O-bound app on CPU never triggers, while scaling a queue worker on queue length tracks real demand.
+- The Horizontal Pod Autoscaler needs the metrics server, resource limits on pods and no hard-coded replicas in the deployment, or every rollout resets to that count.
+- By default the autoscaler checks metrics every 15 seconds and waits five minutes after a change; raise the stabilization window for slow-starting apps to avoid flapping.
+- Custom metrics from Prometheus via the Prometheus adapter, or external metrics such as SQS queue length, let the autoscaler scale on application-specific signals.
+- Always set max replicas to a budget-based limit so an attack or bug cannot run up the cloud bill, and use Knative or KEDA when you need to scale to zero.
+
 ## How to cite this talk
 
 Rob Richardson, "Horizontal Autoscaling with Kubernetes", Conf42 Kube Native 2022, October 20 2022. https://www.conf42.com/Kube_Native_2022_Rob_Richardson_horizontal_autoscaling

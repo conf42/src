@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=3v0HBn70M3Q
 
 Your ML models train slowly because of data skew, not bad code. Learn three proven Spark optimization techniques that cut pipeline times by 40% and reduce costs—battle-tested in production at scale.
 
+## Key takeaways
+
+- A Spark stage finishes only when its slowest task does, so one executor handling 10 times more shuffle data can turn a 40-minute ML job into a three-hour one with no code change.
+- Data skew comes from power-law user behavior and events like the Super Bowl, from hot join and aggregation keys, and from computational skew such as variable-length NLP inputs.
+- Repartition on a column for moderate skew, aiming for two to three times the total core count and 100 to 200 MB partitions; it gave about 30% faster preprocessing but cannot fix extreme hot keys.
+- Salt hot keys with a small random value to split them across partitions, then aggregate again; one large partition shrank from 8 GB to 600 MB and training runtime fell by nearly 50%.
+- Broadcast small lookup tables to every executor to avoid shuffling the large dataset, keeping them within about 20 to 25% of executor memory; one enrichment stage dropped from 90 to about 10 minutes.
+
 ## How to cite this talk
 
 Srihari Godleti, "Taming Data Skew in Production ML Pipelines: Practical Apache Spark Optimization Techniques", Conf42 Machine Learning 2026, February 19 2026. https://www.conf42.com/Machine_Learning_2026_Srihari_Godleti_fairness_bias_mitigation

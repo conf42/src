@@ -14,6 +14,14 @@ Attendees will learn how this decoupled architecture powers database-agnostic da
 
 Through real-world architectural lessons, this session will discuss implementation tradeoffs, scalability considerations, security implications, and operational outcomes observed while building and evolving the system. Participants will leave with actionable insights into designing resilient, observable, and AI-compatible compliance infrastructures that reduce engineering friction while improving transparency, responsiveness, and decision-making across complex enterprise environments.
 
+## Key takeaways
+
+- Cross-database joins for compliance reporting starve production connection pools and risk dirty reads, so emit structured application logs as the primary intelligence layer instead of polling databases.
+- A wrapper library added as a single JAR dependency instruments methods to log requests, responses, errors and business identifiers in one schema, with no changes to business logic.
+- Keep logging off the transaction path with a pre-allocated lock-free ring buffer, background worker threads and decoupled ingestion, adding under one microsecond per request.
+- Tag every event with business correlation IDs such as account, transaction or case ID, so the ingestion layer can group and sort events into a full compliance journey without any database join.
+- Structured, ordered logs make LLM investigations trustworthy: mask PII at the field level before ingestion, retrieve only relevant masked logs for the model, and use private on-premises models for the most sensitive data.
+
 ## How to cite this talk
 
 Prem Anand, "Log-Centric Intelligence: Enabling Real-Time Compliance Observability with LLM-Ready Architectures", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Prem_Anand_observability_logging_compliance

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=xX9mWwYbKP0
 
 Unlock the power of Generative AI to revolutionize healthcare claims and fraud detection. Discover how a multi-layered AI architecture boosts speed, accuracy, and fraud prevention while tackling real-world challenges in compliance, scalability, and intelligent automation.
 
+## Key takeaways
+
+- A five-layer GenAI architecture for claims covers data ingestion and pre-processing, clinical NLP, validation against medical standards, risk detection and decisioning, and workflow orchestration.
+- Claims arrive as PDFs, HL7 messages and DICOM images, so ingestion must clean, deduplicate and enrich them into structured data before any model can be trusted.
+- Clinical NLP adds context that affects billing accuracy, such as telling a diabetes follow-up visit apart from a new diabetes diagnosis.
+- Multimodal fraud detection combines graph neural networks over claim-provider networks, temporal pattern analysis, document authenticity checks and anomaly scoring, instead of static rules.
+- Roll out fraud models in shadow mode next to existing systems with explainability tools and A/B testing before integrating them, and use synthetic fraud scenarios to stress test detection.
+
 ## How to cite this talk
 
 Amala Arul Malar Umakanth, "Generative AI for Claims and Fraud: Reshaping Healthcare Insurance Workflows", Conf42 JavaScript 2025, October 30 2025. https://www.conf42.com/JavaScript_2025_Amala_Arul_Malar_Umakanth_clamis_fraud_healthcare

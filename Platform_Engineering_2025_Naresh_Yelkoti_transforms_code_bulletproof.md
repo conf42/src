@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=B3JDyvm4ARs
 
 Stop firefighting security! Learn how Fortune 500 teams slash vulnerabilities 65% while shipping 50% faster using Security as Code. Live demos: serverless scanning, IaC validation, secrets detection. Walk away with blueprints that cut security costs 35% in year one.
 
+## Key takeaways
+
+- Organizations adopting security as code report 65% fewer vulnerabilities reaching production, 50% faster time to market and 45% better compliance scores.
+- Automated security scanning in the pipeline catches about 85% of critical vulnerabilities before release, compared with 23% for manual end-of-cycle sign-offs.
+- Policy as code frameworks prevent around 92% of common cloud misconfigurations, and scanning AWS Lambda or Azure Functions during deployment catches serverless issues before production.
+- Contextual risk scoring cuts alert noise by 60%, and secret scanning with tools like GitGuardian piped into a ServiceNow workflow stops hardcoded secrets while prioritizing critical exposures.
+- Roll out security as code in four phases: pipeline scanning and baselines, then policy as code and secrets detection, then risk dashboards and automated remediation, then threat modeling and chaos engineering.
+
 ## How to cite this talk
 
 Naresh Yelkoti, "Building Bulletproof Pipelines: How Security as Code Transforms Platform Engineering at Scale", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Naresh_Yelkoti_transforms_code_bulletproof

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=HARyWxc6TZg
 
 We will learn about how to create your own blockchain distribution with GO, learn about the differences between a Database and a Decentralized Database, also explain when, why and how to implement a blockchain using a Microservices architecture with GRPC, and have fun creating or own genesis cube and streaming services.
 
+## Key takeaways
+
+- A block needs three fields, data, hash and previous hash, and a blockchain is a list of blocks where each one stores the hash of the one before it.
+- The first block, the genesis block, has no predecessor, so it gets a hard-coded previous hash and seeds the rest of the chain.
+- Moving or changing any block breaks the hash link with its neighbours, which is what makes tampering easy to detect.
+- In Go, each block's hash can be computed with SHA-256 over the previous hash plus the new data, then hex-encoded into a string.
+- A protobuf service with AddBlock, a server-streaming GetBlockchain and a unary GetChain call lets a gRPC client add blocks every second while another client streams the whole chain.
+
 ## How to cite this talk
 
 Luis Cardoza Bird, "Building Blockchains on the Go", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Luis_Cardoza_Bird_building_blockchains

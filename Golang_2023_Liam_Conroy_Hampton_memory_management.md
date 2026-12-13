@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=xDrvwMK9BmQ
 
 Memory management will always be a contention point for certain projects when working in cloud native environments. The aim of the game is to be as low cost as possible but this is hard with poorly written code. Managing memory correctly is key and in this talk Liam outlines how to do exactly this.
 
+## Key takeaways
+
+- The stack holds short-lived local variables and call frames in last-in, first-out order, while the heap holds dynamically allocated long-lived data that is slower to manage and is reclaimed by Go's garbage collector.
+- Use new to allocate a zero-valued variable of a type and make to create slices, maps and channels that are ready to use straight away.
+- Common Go memory leaks come from goroutines that never terminate, large global variables that stay referenced, and unbounded loops or recursion.
+- Defer the Close of files, sockets and database connections right after opening them so they are released even when the function fails.
+- Importing net/http/pprof and running go tool pprof against the heap endpoint, then the top command, quickly shows which function holds most of the memory.
+
 ## How to cite this talk
 
 Liam Conroy Hampton, "Memory Management in Go: The good, the bad and the ugly", Conf42 Golang 2023, April 20 2023. https://www.conf42.com/Golang_2023_Liam_Conroy_Hampton_memory_management

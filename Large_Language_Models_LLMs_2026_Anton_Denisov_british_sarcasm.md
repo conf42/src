@@ -12,6 +12,14 @@ This talk covers the design and deployment of a sentiment analysis system that p
 
 The session focuses on dataset design, labeling, prompt engineering, LLM-based classification, and the lessons learned from running the system in production.
 
+## Key takeaways
+
+- Off-the-shelf sentiment models score polite British complaints such as a little disappointed or when you get a chance as positive, so they miss the landlords most likely to leave.
+- Split classification into two steps: a cheap, deliberately sensitive negative detector on every message, then Claude Sonnet structured extraction of severity, topic and intent only on the 6 to 7 percent flagged, at about a third of a cent per message.
+- Write severity labels as mechanical rules, such as amber needs one explicit signal, orange two strong signals and red literal termination language, so humans and the model agree and false reds disappear.
+- Communication failure, meaning unanswered emails and calls, made up about 36 percent of negative interactions, and a landlord switching from email to phone was a leading indicator of escalation.
+- Map every detected intent to an owner and response time, such as a manager call within 24 hours, and feed in every channel, because missing call data made one agency look far better than it was.
+
 ## How to cite this talk
 
 Anton Denisov, "Teaching and LLM to Catch British Sarcasm", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Anton_Denisov_british_sarcasm

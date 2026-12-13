@@ -12,6 +12,14 @@ Synchronization across these platforms presents additional complications. Timing
 To address these challenges, I will present a structured integration framework focused on schema mapping, semantic reconciliation, synchronization conflict resolution, and data security enforcement. Enterprises adopting this approach report fewer data consistency issues than those relying on point-to-point integrations. We’ll also cover phased implementation strategies that deliver early business value and reduce risk compared to large-scale monolithic rollouts.
 This session is designed for enterprise architects, integration engineers, and IT leaders looking to enable seamless operations while preserving the unique strengths of each platform in their cloud ERP stack.
 
+## Key takeaways
+
+- Best-of-breed stacks combine Oracle Cloud ERP, Workday, Salesforce and Blue Yonder, but their divergent schemas and semantics make integration hard; semantic reconciliation takes about 43% of development effort.
+- The same business partner is a supplier in Oracle Cloud ERP, an account in Salesforce and a vendor in Blue Yonder, each with different attributes, so a canonical data model is needed.
+- About 6 to 8% of records in bidirectional sync hit update conflicts; resolve them with timestamp precedence, domain-owner rules, manual reconciliation, or CRDTs.
+- Platform features help synchronization: Oracle BICC simplifies extraction, Salesforce change data capture cuts sync volume by about 97%, and Kafka streaming carries high-volume events.
+- Implement in phases: data profiling and mapping, canonical model design, integration pattern selection, synchronization, then monitoring, with automated schema drift detection.
+
 ## How to cite this talk
 
 Srinivasan Pakkirisamy, "Mastering Multi-Cloud ERP Integration: A Framework for Data Normalization and Synchronization", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Srinivasan_Pakkirisamy_multicloud_erp

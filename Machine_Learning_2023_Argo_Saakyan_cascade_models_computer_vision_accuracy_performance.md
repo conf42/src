@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=9PD0zdxTfDo
 
 Hi! I was following your events and I would be thrilled to give a talk about my favourite sphere - Computer Vision. I have experience in real tasks, articles, lectures, hackathons and I would love to share that experience, especially because some low cost techniques can really boost up performance
 
+## Key takeaways
+
+- A cascade of a fast detector followed by a classifier on its crops raises precision without losing speed, because the classifier sits idle about 99% of the time.
+- Tune the first-stage detector for high recall on a downscaled 640x640 frame, and let the second-stage classifier reject false positives using the full-resolution crop.
+- Train the classifier on real detector crops with extra classes for common look-alikes such as cell phones, umbrellas and bags, plus an other class for everything else.
+- Collect detector training data as close to inference as possible: the same kind of cameras, mounting angles and realistic object distances.
+- Convert models to TensorRT for a two to five times speedup and lower VRAM, serve them with Triton, TorchServe or TensorFlow Serving, and start from YOLOv8 plus EfficientNetV2.
+
 ## How to cite this talk
 
 Argo Saakyan, "Cascade models in computer vision to boost accuracy and performance", Conf42 Machine Learning 2023, May 18 2023. https://www.conf42.com/Machine_Learning_2023_Argo_Saakyan_cascade_models_computer_vision_accuracy_performance

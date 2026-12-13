@@ -8,6 +8,13 @@ Video: https://www.youtube.com/watch?v=zHAIGpVwRF0
 
 The Shadow DOM isolates the styling and markup of a component from the rest of the page. This improves maintainability, and performance, and reduces styling conflict. By using Shadow DOM, developers can build more consistent and scalable web applications by creating reusable and modular components.
 
+## Key takeaways
+
+- Shadow DOM encapsulates a component's markup and styles so global CSS cannot break it and its styles cannot leak out, which is how YouTube protects its video player.
+- Create a shadow root with attachShadow using mode open or closed; page-level CSS such as a button background rule does not reach inside either one.
+- An open shadow root can still be reached from JavaScript through element.shadowRoot and querySelector, while a closed one returns null, keeping it inaccessible to other code.
+- Shadow DOM works in plain web components, in React by calling attachShadow on an element ref, and in Angular through the encapsulation property of the component decorator.
+
 ## How to cite this talk
 
 Ankit Gupta, "Unlocking the Power of Shadow DOM", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Ankit_Gupta_shadow_dom

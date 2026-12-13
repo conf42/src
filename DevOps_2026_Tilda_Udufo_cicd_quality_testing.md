@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=1-vUdEJpvvU
 
 You rely on CI/CD, but passing tests don't guarantee quality. Drawing from open source at scale and incidents like XZ Utils, learn what automation misses and how to design review practices and cultural safeguards that work alongside your pipelines.
 
+## Key takeaways
+
+- The XZ Utils backdoor passed tests, review and a green pipeline; it was found only because SSH logins took a few hundred milliseconds longer, showing that CI checks rules, not intent.
+- CI/CD answers whether code meets the rules you defined, not whether a change is safe in production, so passing CI is a necessary condition for shipping but never a sufficient one.
+- Trust breaks as projects grow: personal trust works at 5 contributors, strains at 50 and fails at 500, where overloaded reviewers rubber-stamp PRs and access is granted on contribution velocity.
+- Require two expert sign-offs for auth, payments and infrastructure, rotate reviewers so no one reviews the same author twice in a row, and split PRs into fast and slow lanes by risk.
+- Run a pre-merge risk checklist ending with what could go wrong if we are wrong, and extend CI with 1% canaries, post-deploy smoke checks, release markers, dependency anomaly alerts and automatic rollback triggers.
+
 ## How to cite this talk
 
 Tilda Udufo, "Green Checkmarks, Red Flags: What CI/CD Can't Catch", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Tilda_Udufo_cicd_quality_testing

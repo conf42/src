@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=u7lk2zrXZhs
 
 Build bulletproof AI systems handling 10M+ HR interactions! Learn battle-tested MLOps patterns, zero-downtime deployments & drift detection that saved enterprises millions. Real architectures, real code, real impact. Transform your ML from prototype to production powerhouse!
 
+## Key takeaways
+
+- HR AI at 10 million monthly interactions runs on Kubernetes-orchestrated containers with A/B and canary rollouts backed by statistical significance tests, plus scheduled retraining to keep accuracy above 92%.
+- Drift detection and HR-specific metrics such as chatbot response accuracy and resolution time caught degradation 73% faster, and feeding failed interactions back into retraining raised accuracy by 28%.
+- A feature store with point-in-time correctness and sub-10 ms serving, versioned with Spark and Flink, cut inference latency by 65% and compute cost by 40%.
+- Align autoscaling with the HR calendar: onboarding, performance reviews and benefits enrollment spike traffic up to 10x, while spot instances and right sizing keep quiet periods cheap.
+- Automated bias detection on training data and every retraining cycle reduced discriminatory outcomes by 89% without losing model performance.
+
 ## How to cite this talk
 
 Ramprasad Reddy Mittana, "MLOps at Scale: Production-Ready AI Systems for HR Transformation in Enterprise Shared Service Centers", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Ramprasad_Reddy_Mittana_mlops_scale_production

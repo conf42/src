@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=97ugw8qXkis
 
 Large enterprise customers are on a journey to modernisation of products and platforms and depends heavily on DevOps practices for deploying reliable and resilient and secure product features. SREs plays crucial role in shifting security left along with visibility, control and automations.
 
+## Key takeaways
+
+- Reliability includes protecting systems from attacks and data leaks, so SRE teams naturally implement DevSecOps principles such as shared security responsibility and automated security monitoring.
+- Reliability and security trade off: redundancy raises reliability but widens the attack surface, and verbose logging speeds up MTTR but gives attackers a target.
+- Embed SREs in development teams so security and reliability are considered at design time, instead of slow late security reviews that teams try to sidestep.
+- Validate Kubernetes YAML in the pipeline for security context flags such as running as non-root, read-only root file system and allowPrivilegeEscalation set to false.
+- Run security chaos experiments, such as random port changes or S3 bucket ACL changes, and verify that the security center actually raises alerts.
+
 ## How to cite this talk
 
 Kalyan Dhokte, "Role of SRE in DevSecOps", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Kalyan_Dhokte_role_of_sre

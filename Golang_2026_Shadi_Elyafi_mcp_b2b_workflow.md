@@ -16,6 +16,14 @@ I’ll also explain how I approached testing with TDD, including mock GraphQL cl
 
 Attendees will receive a concrete path for building Go-based MCP services that connect real business systems, along with lessons on GraphQL integration, AWS authentication, and production-friendly testing patterns.
 
+## Key takeaways
+
+- Treat the MCP server as a contract-enforcing layer: validate and normalize tool arguments, never pass raw user input to GraphQL, and return flat records instead of raw nested backend responses.
+- Authenticating to AWS AppSync with an OIDC token that carries the user's identity lets backend authorization, audit trails and data scoping work as if the user called the API directly.
+- Block mutations by default: write tools get an explicit allowMutations flag, and a TDD test asserts the mock GraphQL client is never called when the flag is off.
+- Bound searches over a million company profiles with a default limit of 10, a hard cap of 100 and normalized country codes, and rate-limit expensive tools such as AI search at five requests per minute.
+- Mock tests that capture the actual GraphQL variables catch normalization bugs, but real-backend validation through MCP Inspector is still needed; it exposed a Lambda null pointer that kept one tool unregistered.
+
 ## How to cite this talk
 
 Shadi Elyafi, "Building an MCP Server in Go for a Real B2B Workflow", Conf42 Golang 2026, May 21 2026. https://www.conf42.com/Golang_2026_Shadi_Elyafi_mcp_b2b_workflow

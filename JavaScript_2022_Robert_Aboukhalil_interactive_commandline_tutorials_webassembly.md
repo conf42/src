@@ -10,6 +10,14 @@ In this talk, I'll dive into how sandbox.bio was built, with a focus on how WebA
 
 Along the way, I'll discuss how to get started with WebAssembly, along with its benefits and pitfalls (it's a great technology but not always the right tool for the job!).
 
+## Key takeaways
+
+- sandbox.bio compiles real C tools such as awk, grep, jq and coreutils to WebAssembly, so every command runs in the user's browser and the server only ships static assets behind a CDN.
+- Emscripten's emcc wraps the C compiler, bundles common libraries like zlib through flags such as USE_ZLIB=1, and emits a JavaScript glue file with an in-memory virtual file system.
+- Running commands client-side is cheaper, more secure and more responsive than server-side workers, and file system state can persist across reloads in IndexedDB.
+- Threads, SIMD beyond 128 bits, inline assembly and sockets make WebAssembly compilation hard, and browsers cannot handle very large datasets or heavy compute.
+- Skip WebAssembly for trivial UI code, reuse ready ports like sql.js and Pyodide, and outside the browser use it for sandboxing user code and edge computing rather than replacing containers.
+
 ## How to cite this talk
 
 Robert Aboukhalil, "Interactive command-line tutorials with WebAssembly", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Robert_Aboukhalil_interactive_commandline_tutorials_webassembly

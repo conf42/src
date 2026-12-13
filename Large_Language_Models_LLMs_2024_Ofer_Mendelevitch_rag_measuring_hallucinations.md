@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Iif64GuH5m4
 
 Developers building RAG applications want to overcome the inherent problem of hallucinations in LLMs. In this talk, I'll explain why hallucinations occur, how RAG supports them, and why the HHEM (Hallucination Evaluation Model) can help.
 
+## Key takeaways
+
+- Hallucinations are convincing but wrong answers; GPT-3.5 denying that Will Smith ever hit anyone shows how authentic a false response can look.
+- RAG reduces hallucinations by retrieving relevant chunks from your own data and putting them in the prompt, with no training or fine-tuning step.
+- Chunking strategy, whether a page, a few paragraphs or two sentences, significantly affects how well a do-it-yourself RAG pipeline performs.
+- RAG answers can carry citations back to source documents, and retrieval can filter documents by user permissions, such as HR files only for HR staff.
+- Vectara's open-source HHEM model takes retrieved facts plus an LLM response and scores whether the response is a hallucination; a leaderboard ranks LLMs by hallucination rate.
+
 ## How to cite this talk
 
 Ofer Mendelevitch, "Measuring hallucinations in RAG", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Ofer_Mendelevitch_rag_measuring_hallucinations

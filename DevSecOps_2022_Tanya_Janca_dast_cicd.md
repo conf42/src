@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=iMAWioCq80k
 
 Everyone wants to put tests into the release pipeline, but no one wants to wait hours for them to finish. In this talk we will discuss multiple options for adding dynamic application security testing (DAST) to your CI/CD, in ways that won’t compromise speed or results.
 
+## Key takeaways
+
+- Security tests in a DevOps pipeline must be fast, accurate and automated; a DAST scan that turned a 1-minute build into 9 minutes was a 900 percent slowdown nobody accepts.
+- Feed the DAST scanner a HAR file recorded for the feature being released, for example from Selenium QA scripts, so it tests only that scope.
+- In the release pipeline test only for the must-never-reach-production vulnerabilities, and run the full scan in a separate pipeline or overnight that nobody waits on.
+- Uncheck scanner tests for technologies you do not use, such as WordPress or SQL Server checks on a Ruby app with MongoDB, for roughly a 10 to 15 percent speed gain.
+- Not all security testing belongs in CI/CD: weekly scheduled scans of every app, manual scans and pen tests are still DevOps-friendly, alongside SAST, SCA, IAST and secret scanning.
+
 ## How to cite this talk
 
 Tanya Janca, "Adding DAST to CI/CD, Without Any Losing Friends", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Tanya_Janca_dast_cicd

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=2OjKr2LJDqg
 
 Learn how sharding, intelligent request routing, and multi-zone deployment create resilient, scalable cloud architectures. Ensure high availability, fault isolation, and seamless scaling—minimizing risks and maximizing performance. Don’t miss this game-changing session!
 
+## Key takeaways
+
+- Splitting a service into several independent shards, each serving a fraction of customers, removes the single point of failure: with five shards, losing one cuts availability by only 20%.
+- A metadata service keeps routing consistent, sending each request to the same shard by IP or customer credentials, and caching its shard map keeps the extra lookup cheap.
+- Shards enable staged rollouts that release to one shard first and validate before the rest, plus per-shard scaling and fault isolation across availability zones.
+- Dynamic provisioning and a configuration service let each shard instance be created and tuned with its own runtime properties as the product grows or shrinks.
+- Move a customer between stateful shards with dual writes to old and new shards until data is in sync, then switch reads and rely on retention-based cleanup of the old shard.
+
 ## How to cite this talk
 
 Rahul Singh Thakur, "Enhancing Cloud Scalability and Fault Tolerance: Sharding Strategies for High Availability", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Rahul_Singh_Thakur_sharding_availability_scalability

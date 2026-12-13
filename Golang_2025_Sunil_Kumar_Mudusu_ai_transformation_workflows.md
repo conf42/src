@@ -8,6 +8,13 @@ Video: https://www.youtube.com/watch?v=6epPhwd1PH8
 
 power of Golang to streamline data transformation in AI workflows. With its high-performance concurrency and speed, Golang accelerates the preprocessing of large datasets, enabling faster, more efficient AI model training and real-time data processing boosting productivity.
 
+## Key takeaways
+
+- Go's compiled speed, goroutines and low memory use make it a strong fit for real-time NLP, where latency and scalability are the main challenges.
+- Go NLP libraries such as spaGO and prose, plus the TensorFlow Go API for serving pretrained models, let teams run NLP inside Go services.
+- Consuming text streams from Kafka in Go and fanning messages out to goroutines over channels builds high-throughput NLP pipelines for chatbots, sentiment analysis and content moderation.
+- Go beats Python on speed, concurrency, memory and scaling for NLP serving, but Python still has a far richer NLP library ecosystem.
+
 ## How to cite this talk
 
 Sunil Kumar Mudusu, "Optimizing Data Transformation with Golang in AI Workflows", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Sunil_Kumar_Mudusu_ai_transformation_workflows

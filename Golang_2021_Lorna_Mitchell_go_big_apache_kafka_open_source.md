@@ -12,6 +12,14 @@ This session will show you around the basics of Kafka, explain the problems it i
 
 We'll also show how you can use Kafka from your Go applications, and showcase the integrations such as Kafka Connect that can really take your systems to the next level. This session is recommended for engineers, data specialists and tech leaders alike.
 
+## Key takeaways
+
+- Kafka is a distributed, append-only log rather than a database or queue, built for very large volumes of small messages with a typical payload limit of 1 MB.
+- Messages with the same key land in the same partition, which preserves their order, and each partition serves only one consumer per consumer group, so more partitions allow more parallel consumers.
+- Avro with a schema registry such as Karapace strips repeated field names and compresses payloads, and gogen-avro generates Go structs that serialize themselves.
+- Evolve schemas only in backwards-compatible ways, adding optional fields or a new field instead of renaming, and register every change as a new schema version.
+- AsyncAPI describes Kafka brokers, topics and payloads, can reference existing Avro schemas, and generates documentation and code from one file.
+
 ## How to cite this talk
 
 Lorna Mitchell, "Go Big with Apache Kafka", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Lorna_Mitchell_go_big_apache_kafka_open_source

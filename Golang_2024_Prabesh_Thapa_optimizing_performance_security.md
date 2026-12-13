@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=SaU7skLcpUQ
 
 Join us for an insightful journey into the realm of web development as we explore the power of Go in crafting resilient and efficient APIs. In this talk, we'll uncover the secrets to optimizing performance and enhancing security in your API architecture.
 
+## Key takeaways
+
+- Store tokens in cookies with Secure and HttpOnly flags and a strict SameSite policy in production, and re-authenticate users before critical changes like email or password updates.
+- Return generic errors to prevent user enumeration, hash passwords with bcrypt, and reject passwords found in a list of common passwords or reusing parts of the user's email.
+- Pass secrets through a permission-locked config file injected as a dependency rather than environment variables, which any code can read with os.Getenv.
+- Select only needed columns instead of selecting every column, add indexes for hot columns, cache with Redis and ETag or Cache-Control headers, and paginate responses to cut latency.
+- Make APIs robust by failing fast on bad config, passing request IDs for idempotency and log correlation, exposing liveness and readiness checks, and returning 429 or 503 with Retry-After.
+
 ## How to cite this talk
 
 Prabesh Thapa, "Optimizing Performance and Security: Crafting Robust APIs with Go", Conf42 Golang 2024, April 25 2024. https://www.conf42.com/Golang_2024_Prabesh_Thapa_optimizing_performance_security

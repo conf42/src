@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=UiccZxu-YQQ
 
 In a world where cybercriminals evolve faster, AI is revolutionizing digital forensics, uncovering evidence, helping investigations, and automating analysis. Discover how AI-driven forensics enhances accuracy, speeds up case resolution, and reshapes future cybersecurity investigations.
 
+## Key takeaways
+
+- AI triage that scans seized phones, laptops and USB devices on ingestion and ranks artifacts by relevance has cut some agencies' forensic turnaround from three to four weeks to a few days.
+- Deep learning models can pre-screen child abuse material with accuracy above 95%, so investigators see only triaged content and face less emotional trauma.
+- Neural-network file recovery can rebuild fragmented or partially overwritten files where traditional pattern-based file carving fails, with up to 85% accuracy.
+- NLP extracts names, locations and transaction details from SMS, WhatsApp and email, maps collaborator networks, and flags deception signals such as sudden sentiment shifts.
+- AI findings must be validated against raw data, with explainable, auditable workflows, because black-box outputs and hallucinations can be challenged in court.
+
 ## How to cite this talk
 
 Victor Agboola, "How AI can enhance digital forensic analysis and evidence collection", Conf42 DevSecOps 2025, December 4 2025. https://www.conf42.com/DevSecOps_2025_Victor_Agboola_forensic_ai_analysis

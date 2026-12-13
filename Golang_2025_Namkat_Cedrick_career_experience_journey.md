@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=JAOAEGMVK9k
 
 "The only easy day was yesterday. ”, Revisiting your past Programming Fears/Challenges/Experiences with a Different perspective and Mindset.
 
+## Key takeaways
+
+- Revisiting an old programming fear with a new language can change the outcome: pointers that felt like black magic in C became simple once learned through Go.
+- Go was designed for simplicity and fast builds after its Google creators grew frustrated with long C++ compile times, and knowing why a language exists helps when learning it.
+- Go ships with formatting, testing and an HTTP server package in the standard toolchain, so a newcomer can start building without installing or configuring extra packages.
+- Learning a language by asking what business problem it solves helped a junior developer ship an online ticketing system in Go after one week of preparation.
+- Perseverance, building many small projects and joining communities such as the official Go Slack help developers grow, especially where local Go communities are small.
+
 ## How to cite this talk
 
 Namkat Cedrick, "How Golang Changed My Life", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Namkat_Cedrick_career_experience_journey

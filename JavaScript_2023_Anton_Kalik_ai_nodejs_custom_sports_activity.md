@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=mRSTh1Oaisc
 
 Unravel the intriguing combination of AI and Node.js in creating a personalized sports application. Discover how we've used OpenAI and Node.js to craft a service that suggests tailored workout and dietary plans.
 
+## Key takeaways
+
+- The service combines Express, Knex with Postgres for users, indicators and activity history, Redis for sessions and JWT auth, and the official OpenAI Node.js package version 4.
+- Each suggestion request loads the user's age, weight, height and lifestyle plus their last activity, builds a prompt from them, and asks OpenAI for the next workout.
+- The system prompt fixes the response as JSON with activity type chosen from a predefined list, duration in minutes, description, water intake in milliliters, explanation and a step-by-step plan.
+- Chat messages carry roles: system sets instructions and output format, user carries the indicators and last activity, and assistant holds the model's own replies.
+- Temperature controls how creative replies are, with 0.9 used here, max_tokens caps response length, and GPT-3.5 Turbo was picked as a cheaper, stable model.
+
 ## How to cite this talk
 
 Anton Kalik, "AI Meets Node js With Crafting a Custom Sports Activity Service", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Anton_Kalik_ai_nodejs_custom_sports_activity

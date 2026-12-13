@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=uua3MMSTCzk
 
 Predicting road emergencies saves lives. In this session, learn how IoT and data science combine to forecast incidents, optimize responses, and enhance road safety. Explore how sensor data, real-time analytics, and ML models can create smarter, safer transportation systems.
 
+## Key takeaways
+
+- The freight car derailment model combined 78 parameters on track condition, weather, locomotives and wagons with sensor data and 30 engineered features like average cargo weight and time between repairs.
+- Derailments made up only about 1 percent of the data, and SMOTE synthetic oversampling outperformed both no resampling and random oversampling.
+- A random forest reached an ROC AUC of 0.91, and PR AUC was checked as well because it focuses on how well the rare minority class is predicted.
+- The probability cutoff threshold can be tuned to inspection capacity, so limited resources go to the highest-risk freight cars first.
+- Feeding random forest probabilities into a decision tree produced readable risk profiles, and the system cut accidents by 80 percent and saved about 12 million a year.
+
 ## How to cite this talk
 
 Maksim Kariagin, "Predicting and Mitigating Emergency Situations on the Roads: A Data-Driven Approach", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Maksim_Kariagin_data_road_emergency

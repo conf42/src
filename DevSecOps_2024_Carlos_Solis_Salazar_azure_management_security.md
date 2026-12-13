@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Ka4E6WrjTTw
 
 Discover Azure Arc—an innovative solution for extending management and security beyond Azure’s boundaries. Learn through practical examples how Azure Arc transforms the management of hybrid and multi-cloud environments.
 
+## Key takeaways
+
+- In Azure Virtual Desktop, Microsoft runs the gateway, web access and connection broker, while you manage session hosts, images, apps and users.
+- Users reach AVD over HTTPS with Entra ID authentication, so session hosts need no public IP and port 3389 never has to be opened.
+- Layer security with Entra ID conditional access and MFA, Microsoft Defender for Endpoint on session hosts, and Intune or GPOs for configuration.
+- Terraform keeps dev, QA and production identical from one codebase and flags out-of-band changes by comparing the state file with the live environment.
+- A Terraform module can deploy a full AVD environment with Entra ID-joined hosts and least-privilege role assignments, then remove it all with terraform destroy.
+
 ## How to cite this talk
 
 Carlos Solis Salazar, "Azure Virtual Desktop with Terraform: Infrastructure as Code for a Secure Experience", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Carlos_Solis_Salazar_azure_management_security

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=R-DoJx6AfOg
 
 [Quick App](https://quick-app-initiative.ow2.io/page/whitepaper/#what-is-a-quick-app) is a framework that implements the [W3C MiniApp specifications](https://w3c.github.io/miniapp/white-paper/), a new concept of hybrid light applications that do not require installation and offer native user interfaces. This talk presents Quick Apps as a platform for mobile application development, based on the widely known front-end web technologies (i.e., HTML, JS, CSS) and an MVVM architecture. It enables developers to __create "light" applications__ more efficiently, using built-in components and advanced access to a host devices' native resources like the calendar or running the app in the background. Quick apps help deliver products and services with an accelerated time-to-market process and tools for product lifecycle management, including promotion, user acquisition, monetization, and user retention… All packaged in __less than 1MB__.
 
+## Key takeaways
+
+- Mini apps run without installation inside a host such as WeChat, which has more than 3.2 million mini programs, and the W3C MiniApp work aims to standardize the fragmented formats.
+- Quick Apps implement the W3C MiniApp specifications on Android using an MVVM model like Vue.js, with template, script and style sections per page and Less or Sass preprocessing built in.
+- Users open a quick app by scanning a QR code or tapping a link, and it needs an estimated 20% of the code lines of an equivalent native app.
+- The JavaScript engine (V8) and the rendering engine run in separate threads, linked to native APIs such as calendar, contacts and notifications through a JavaScript bridge.
+- The platform covers the full lifecycle: discovery through search and deep links, one-click login, payments and rewarded ads, and home screen shortcuts for retention.
+
 ## How to cite this talk
 
 Martin Alvarez-Espinar, "Quick Apps: easy coding, frictionless UX", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Martin_AlvarezEspinar_Quick_Apps_frictionless_UX

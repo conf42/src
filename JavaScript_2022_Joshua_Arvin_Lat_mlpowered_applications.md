@@ -10,6 +10,14 @@ When dealing with machine learning (ML) requirements, most teams generally start
 
 In this talk, we will discuss how to use different techniques to build machine learning powered apps ranging from fully abstracted to fully customized solutions with JavaScript
 
+## Key takeaways
+
+- A team that already works in JavaScript can build ML-powered apps without learning Python, using libraries such as TensorFlow.js and ONNX Runtime Web.
+- Running inference in the browser or on the device works offline, cuts the network round trip and keeps user data off servers, but the downloaded model can be copied, so check model security first.
+- Keep browser-deployed models small, because a page that takes minutes to load a large model is worse than calling a server-side endpoint.
+- In the cloud, the SageMaker SDK for JavaScript can deploy a trained model to a real-time or serverless endpoint in a few lines, versus days spent building a custom inference server.
+- Lambda functions in JavaScript, with container image support for heavier dependencies, can serve models behind API Gateway, GraphQL APIs or streaming pipelines, and cloud hyperparameter tuning runs many training jobs in parallel.
+
 ## How to cite this talk
 
 Joshua Arvin Lat, "Building Machine Learning-powered Applications with JavaScript", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Joshua_Arvin_Lat_mlpowered_applications

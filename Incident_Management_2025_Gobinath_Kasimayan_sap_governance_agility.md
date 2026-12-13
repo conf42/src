@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=_1QTklKZZuk
 
 Discover how AI-powered Master Data Governance in SAP can revolutionize incident detection and resolution. Learn proven strategies to cut response times, boost data accuracy, and drive operational resilience turning data governance into a proactive enabler of agility and business success.
 
+## Key takeaways
+
+- Poor master data costs enterprises about 13 million dollars a year on average and wastes 41 percent of data professionals' time on corrections.
+- Rule-based, batch-driven traditional MDM only catches problems after failures, such as a duplicate vendor surfacing as failed payments, while cognitive MDM flags them in advance.
+- Cognitive MDM rests on three pillars: machine learning for anomaly detection, NLP for unstructured data and conversational governance, and predictive analytics for early incidents.
+- Roll out AI in SAP MDG modularly, starting with high-priority, high-severity use cases, keeping data stewards in the loop and investing in change management.
+- Reported results include 75 percent less cleansing effort, 90 percent ML classification accuracy, 60 percent less manual work and up to 80 percent of data incidents prevented.
+
 ## How to cite this talk
 
 Gobinath Kasimayan, "AI-Driven Master Data Governance for Agile Incident Management in SAP", Conf42 Incident Management 2025, October 2 2025. https://www.conf42.com/Incident_Management_2025_Gobinath_Kasimayan_sap_governance_agility

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=WoLBnlvcaeo
 
 Unlock the future of IoT development with AI-powered tools that supercharge productivity! Learn how AI assistants, like GitHub Copilot, can accelerate your coding and optimize real-time IoT systems. Discover strategies for leveraging AI to innovate faster and solve complex IoT challenges.
 
+## Key takeaways
+
+- Developers spend nearly 30 percent of their time debugging, resolving tech debt and fixing errors, time AI coding assistants can win back.
+- Developers using GitHub Copilot have reported completing tasks up to 55 percent faster by offloading boilerplate and syntax.
+- Sharing repository context and package dependencies from npm or NuGet with tools like GitHub Copilot or Cursor yields suggestions matched to the exact library versions in use.
+- Embeddings and retrieval augmented generation let assistants reference project-specific functions and patterns, helped by clear comments and consistent code style.
+- Always review and understand AI-generated code before merging, audit outputs for bias, and protect proprietary code with access controls or on-premises AI.
+
 ## How to cite this talk
 
 Kartheek Medhavi Penagamuri Shriram, "Enhancing IoT Development with AI-Powered Tools: Revolutionizing Productivity and Innovation", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Kartheek_Medhavi_Penagamuri_Shriram_ai_development

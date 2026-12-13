@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=FQAQfx8effs
 
 Discover how ML transforms cloud architectures into intelligent systems that learn and adapt. I'll reveal strategies to accelerate innovation, automate decisions, and build self-optimizing systems that deliver remarkable ROI. The future belongs to those mastering this synergy.
 
+## Key takeaways
+
+- Cloud architecture evolved from monoliths through lift-and-shift to microservices and containers, and embedding ML lets these systems learn and adapt.
+- Distributed cloud-native ML enables 10 to 20 times faster training through parallel pipelines, elastic scaling and pay-per-use petabyte-scale processing.
+- Predictive scaling, self-optimizing parameters and automated threat response are reported to bring 45 to 60% less downtime and 30 to 40% better resource efficiency.
+- Model drift, black-box models, distributed data quality and adversarial attacks are the main hurdles, addressed by MLOps platforms, SHAP or LIME explanations, and federated learning.
+- Make the platform truly cloud native with containers, microservices and infrastructure as code before layering ML on top, and tie every ML initiative to business metrics.
+
 ## How to cite this talk
 
 Tejaswi Katta, "Machine Learning as a Catalyst for Cloud-Native Digital Transformation", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Tejaswi_Katta_transformation_digital_cloudnative

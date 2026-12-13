@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=BK23mqbgGG4
 
 Database performance issues are always a concern. If you're asking, "How do I optimize MySQL for big data?" or struggling to achieve and maintain high performance on your MySQL instances, this talk is for you. We will also cover bugs in MySQL discovered by the Lukas.
 
+## Key takeaways
+
+- Stay on InnoDB and tune parameters such as innodb_buffer_pool_size and innodb_log_file_size; MyISAM is only useful for exact row counts kept in its metadata.
+- Load large datasets with LOAD DATA INFILE instead of INSERT statements, and back them up with SELECT INTO OUTFILE, since mysqldump files become huge and slow to restore at billions of rows.
+- ALTER TABLE copies the whole table on disk, so a 200 GB table can exhaust free space; use DEFAULT values, ALGORITHM=INSTANT for new last columns, or deduplicate externally with sort -u.
+- Use utf8mb4 rather than MySQL's utf8, which stores only 3 bytes per character and can make queries error out on 4-byte data.
+- Full-text queries in Boolean mode can hit unexpected bugs and time out, and runaway queries can be found with SHOW PROCESSLIST and stopped with KILL.
+
 ## How to cite this talk
 
 Lukas Vileikis, "Billions of Records in MySQL: Lessons Learned", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Lukas_Vileikis_mysql_records_lessons

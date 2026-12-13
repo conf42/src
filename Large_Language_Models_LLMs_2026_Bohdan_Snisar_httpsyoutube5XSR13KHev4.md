@@ -14,6 +14,14 @@ We then extend LTS from one Thinker into a multi-agent sidecar architecture. Sta
 
 The user hears one agent. Internally, multiple LLM workflows reason in parallel while the conversation unfolds.
 
+## Key takeaways
+
+- A voice agent must listen, understand, reason, act and speak within about 500 milliseconds, so every stage of the STT, LLM and TTS cascade has to stream chunks instead of waiting for the previous stage.
+- Voice activity detection only answers whether someone is speaking; a separate endpointing and turn detection step decides whether the user finished the thought, and Silero is a balanced default for VAD.
+- Never let a 500 millisecond to five second tool call block the conversation: cover it with filler speech, run it asynchronously and inject the result back when it is still relevant.
+- The LTS-VoiceAgent architecture separates a disposable foreground Speaker from a durable background Thinker that a semantic trigger starts and that injects a delta-state table to steer the reply.
+- Parallel sidecars for intent, retrieval and policy can feed a reducer that predicts the next action, but guard state freshness with TTLs and turn matching, because late guidance is worse than none.
+
 ## How to cite this talk
 
 Bohdan Snisar, "Voice Agents That Think While They Talk: From STT–LLM–TTS Pipelines to Realtime Parallel Reasoning", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Bohdan_Snisar_httpsyoutube5XSR13KHev4

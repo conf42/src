@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=_a-mtDSpRYo
 
 Want to learn how you can process huge amounts of open data available on websites like Google Reviews and Amazon to build intelligent topic models and understand what customers are talking about your products and services? BERTopic to the rescue!
 
+## Key takeaways
+
+- BERTopic turns unstructured reviews into topics in a modular pipeline: transformer embeddings, dimensionality reduction such as UMAP or PCA, clustering such as HDBSCAN, and c-TF-IDF topic representations.
+- Each BERTopic stage can be swapped for a newer algorithm, so improvements in clustering or embeddings plug in without changing the rest of the pipeline.
+- On the Amazon Alexa reviews data set from Kaggle, BERTopic surfaced topics such as music, smart home hubs, Fire Stick streaming and buying the device as a gift, with distance maps and hierarchies to explore them.
+- K-means forces every point into a spherical cluster, while HDBSCAN finds density-based clusters of any shape, marks outliers as noise and needs no preset number of clusters.
+- HDBSCAN uses core distance, mutual reachability distance, a minimum spanning tree and a condensed hierarchy pruned by minimum cluster size, then keeps the most stable clusters, with cuML offering GPU acceleration.
+
 ## How to cite this talk
 
 Abhiram Ravikumar and Jaspal Singh Jhass, "From Data to Discovery: Unveiling Clustering in BERTopic Topic Modeling", Conf42 Machine Learning 2023, May 18 2023. https://www.conf42.com/Machine_Learning_2023_Abhiram_Ravikumar_Jaspal_Singh_Jhass_data_to_discovery_clustering_bertopic_top

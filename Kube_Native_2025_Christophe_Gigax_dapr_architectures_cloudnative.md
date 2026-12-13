@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=avKQI0V9rGg
 
 Building distributed microservices is tough. Dapr, an open‑source app abstraction layer, streamlines microservice development by exposing features like state management, pub/sub, and more via standard APIs. Tech‑agnostic and Kubernetes‑friendly, it simplifies orchestration and delivery.
 
+## Key takeaways
+
+- Dapr, the Distributed Application Runtime, runs as a sidecar next to each service, so all external interactions such as service invocation, state, pub/sub and secrets go through standard HTTP or gRPC APIs.
+- Application code calls Dapr by component name only, while YAML component files decide whether state lives in Redis or Cosmos DB and messages flow through RabbitMQ or Service Bus, so backends swap without code changes.
+- Locally, dapr init installs Redis containers as default state store and pub/sub broker, and dapr run with an app ID starts a service with its sidecar, as shown with a Node.js order API called from a Python client.
+- On Kubernetes, Dapr installs four system services, placement, sidecar injector, sentry and operator, and the injector adds a sidecar to every application pod.
+- Dapr emits OpenTelemetry data, so tracing tools such as Datadog or Prometheus can be swapped freely, and it became a graduated CNCF project in November 2024.
+
 ## How to cite this talk
 
 Christophe Gigax, "Shaping next generations of architectures with Dapr", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Christophe_Gigax_dapr_architectures_cloudnative

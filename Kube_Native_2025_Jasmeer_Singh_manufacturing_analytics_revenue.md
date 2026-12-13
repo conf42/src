@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=pKpuYYUvwk0
 
 Transform manufacturing with Kubernetes! Learn how cloud-native architectures scale predictive CRM analytics from reactive repairs to proactive profit drivers. Real case studies show massive downtime reduction and revenue growth through container orchestration magic.
 
+## Key takeaways
+
+- Traditional monolithic CRMs were built to track customer interactions, not billions of IoT signals, so manufacturers stay reactive and miss aftermarket service revenue.
+- A real-time pipeline ingests sensor streams through containerized collectors, combines them with service history, and runs ML models in Kubernetes pods that push predictions into CRMs and dashboards via APIs.
+- Use Helm for ML deployments, Jobs for batch analytics, CronJobs for recurring tasks, custom operators for ML workflows, and StatefulSets with persistent volumes so model state survives scaling.
+- Set resource requests and limits plus affinity rules so pods do not starve each other, keep model artifacts on persistent volumes, and use ephemeral storage for temporary work.
+- Monitor model accuracy, drift, latency and data quality alongside pod resources and scaling events, and build resilience with multi-zone deployments, circuit breakers and backups.
+
 ## How to cite this talk
 
 Jasmeer Singh, "Scaling Predictive Manufacturing Analytics: Kubernetes-Powered CRM for 3x Revenue Growth", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Jasmeer_Singh_manufacturing_analytics_revenue

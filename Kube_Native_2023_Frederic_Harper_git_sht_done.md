@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=u8AaNr4HKWk
 
 Are you an avid cloud user, and are now contemplating Kubernetes for your project? Did you already start to play with clusters, controllers, pods and anything K8s? In both cases, stop what you are doing right now, and let me help you in your  container orchestration journey by introducing you to GitOps. I know, I know… you barely jumped the DevOps wagon, and there is already this new kid in town. Worry not my friend, because this talk will set you on the path to success for implementing Continuous Deployment (CD) for cloud native applications. You’ll learn what the hell is GitOps, and how it will help you better collaborate with your team, deploy & iterate faster within a more secure environment, while saving some costs on the road. In the end, you’ll leave with concrete steps to implement best practices to get shit done, the GitOps way!
 
+## Key takeaways
+
+- GitOps splits CI from CD: an agent inside the cluster pulls the desired state from Git instead of a pipeline pushing deployments, so the CD system needs no cluster credentials.
+- The OpenGitOps principles are declarative desired state, versioned and immutable storage, automatic pulling by software agents, and continuous reconciliation of actual against desired state.
+- Because every change goes through Git and pull request review, manual SSH fixes on production servers disappear and cluster drift is eliminated.
+- A GitOps repository can hold Argo CD application manifests plus Terraform for repos, users and Vault secrets, making Git the single source of truth for the whole cluster.
+- GitOps has a steep learning curve, adds approval layers, is Kubernetes-centric and does not fix bad practices on its own.
+
 ## How to cite this talk
 
 Frederic Harper, "Git Sh*t Done, the GitOps Way", Conf42 Kube Native 2023, September 28 2023. https://www.conf42.com/Kube_Native_2023_Frederic_Harper_git_sht_done

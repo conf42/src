@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=rX8yI3FRGYs
 
 Unlock full observability for serverless apps using generative models in Amazon Bedrock. Learn to collect logs, visualize key metrics in CloudWatch, implement OpenTelemetry traces, and track model response performance to optimize reliability, efficiency, and costs.
 
+## Key takeaways
+
+- Generative AI applications are probabilistic: the same input can produce different outputs, so quality, performance and cost must be measured continuously rather than assumed.
+- Balance three objectives when choosing models: output quality, response speed and cost, using cheaper models for simpler tasks and larger ones only where needed.
+- Build observability in four layers: component metrics such as invocation errors and latency, traces, Amazon Bedrock Guardrails metrics, and end-user feedback.
+- Model invocation logging in Amazon Bedrock is off by default; once enabled it records the model, prompt, response and token counts, which lets you compare cost and latency between models.
+- Instrumenting Lambda functions with AWS X-Ray shows how long the model call takes versus the rest of the function, and CloudWatch offers a ready Bedrock dashboard for invocations and tokens.
+
 ## How to cite this talk
 
 Hazel Andrea Saenz Giron, "Measuring the Performance of Serverless Applications with Generative Models in Amazon Bedrock", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Hazel_Andrea_Saenz_Giron_serverless_bedrock_generative

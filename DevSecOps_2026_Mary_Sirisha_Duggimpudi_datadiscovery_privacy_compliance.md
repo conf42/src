@@ -12,6 +12,14 @@ The presentation explores, through practical engineering scenarios, how engineer
 
 Attendees will gain practical, reusable patterns for building continuous sensitive-data visibility, integrating discovery into delivery and operational workflows, and improving privacy risk detection without relying solely on manual audits. The session ultimately concludes with lessons for evolving toward intelligent, automated governance and stronger operational resilience across distributed systems.
 
+## Key takeaways
+
+- Start discovery with metadata before sampling content: column names, schema fingerprints, catalog tags, lineage and access patterns show where deeper scanning is worth its cost.
+- Combine deterministic rules for structured values like SSNs, card numbers and IBANs with ML classifiers for context and NLP for free text, instead of choosing AI or rules.
+- Runtime telemetry from API traces, query logs and application logs catches data in motion, such as a dependency change that silently disables log masking.
+- Every finding should show its evidence and confidence: very high confidence can auto-remediate, medium confidence goes to human review, and that feedback improves the classifier.
+- Wire discovery into delivery with pre-commit hooks, PR schema-diff classification, deployment gates via OPA or Sentinel, and post-deployment drift detection that opens Jira or GitHub issues.
+
 ## How to cite this talk
 
 Mary Sirisha Duggimpudi, "AI-Driven Sensitive Data Discovery for Secure DevSecOps and Privacy Compliance", Conf42 DevSecOps 2026, October 1 2026. https://www.conf42.com/DevSecOps_2026_Mary_Sirisha_Duggimpudi_datadiscovery_privacy_compliance

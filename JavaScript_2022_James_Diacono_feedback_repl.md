@@ -10,6 +10,14 @@ Programmers have been always been subject to feedback loops. Fast feedback liber
 
 There will be something in this talk for programmers of any language or skill level, but note that the demonstration is in JavaScript.
 
+## Key takeaways
+
+- A typical web feedback loop mixes doing steps with waiting steps such as rebuilds and reloads, and as a project grows the waiting can exceed the doing.
+- Slow feedback breaks concentration, pushes developers to batch many changes at once, which hides mistakes, and leaves the day without a sense of accomplishment.
+- Interactive programming traces back to John McCarthy, whose 1960s timesharing and Lisp introduced the read-eval-print loop along with conditionals, recursion, first-class functions and garbage collection.
+- The browser console is already a REPL for testing language quirks, such as getYear returning years since 1900, but it cannot load your own modules with import statements.
+- With an editor plugin sending code to Replete, a module can hold its specification, a demo as its test, and its implementation, evaluated in a browser, Node or Deno with no build or reload step.
+
 ## How to cite this talk
 
 James Diacono, "Feedback and the REPL", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_James_Diacono_feedback_repl

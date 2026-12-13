@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=9WMzs4UCyyY
 
 Discover how we're building an AI-powered system to detect and moderate harmful content like CSAM in near real time. Learn how it works, how it can serve as a trust and safety tool for customers, and the vision for deploying scalable, privacy-conscious AI moderation.
 
+## Key takeaways
+
+- Harmful content is so rare that a naive model can be 99.999% accurate by calling everything safe, so class imbalance must shape design, training and monitoring.
+- Smart triggers such as random sampling, metadata signals and customer events decide what to scan, cutting cost and protecting privacy instead of scanning everything.
+- A Celery task queue prioritizes urgent jobs like five-second live stream segments over batch scans, retries failed steps and shards work by vision, audio and temporal models.
+- An ensemble of frame CNNs, Whisper-based transcription with keyword spotting and GRU or 3D CNN temporal models feeds a fusion layer that beats any single model.
+- Privacy-first moderation discards media after scanning, keeps only tags and scores when flagged, respects GDPR by region and audits models for bias such as skin tone.
+
 ## How to cite this talk
 
 Georgina Tryfou, "Fighting Harmful Content with AI: Scalable Moderation for Real-World Safety", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Georgina_Tryfou_moderation_scalable_safety

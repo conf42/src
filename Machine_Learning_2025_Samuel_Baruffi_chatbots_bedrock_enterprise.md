@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=w-pyY7sLVLM
 
 Amazon Bedrock Agents aren’t just chatbots—they're fully managed AI orchestrators that can transform enterprise operations. By automating complex decision-making, securely accessing business data, and integrating with APIs, Bedrock Agents enable scalable and intelligent applications.
 
+## Key takeaways
+
+- AI agents differ from chatbots by planning multi-step tasks, acting through tools and knowledge bases, observing results and re-planning until the human's goal is met.
+- Gartner expects 33% of enterprise software to include agentic AI by 2028, up from under 1% in 2024, with 15% of day-to-day work decisions made autonomously.
+- Amazon Bedrock Agents bundle action groups for APIs, managed knowledge bases, code interpreter, memory, guardrails and full step-by-step traces, so teams skip building orchestration and observability themselves.
+- Multi-agent collaboration lets a supervisor agent plan and delegate to specialist agents; an investment research demo took 43 traced steps across news, quantitative and summary agents from a single API call.
+- Production agents need continuous evaluation: log every step, keep test cases, use LLM-as-a-judge and human review dashboards, and feed results back into agent updates.
+
 ## How to cite this talk
 
 Samuel Baruffi, "Beyond Chatbots: How Amazon Bedrock Agents Drive Enterprise AI", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Samuel_Baruffi_chatbots_bedrock_enterprise

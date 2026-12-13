@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=MPu-kywAhqs
 
 Discover how Reinforcement Learning is transforming security assessments in DevSecOps! Learn how AI-driven, adaptive assessments boost engagement, enhance skills retention, and strengthen your team’s defense against emerging threats.
 
+## Key takeaways
+
+- Reinforcement learning maps onto adaptive assessment as an agent tracking learner performance, an environment of knowledge state, actions that adjust content and rewards for progress.
+- Real-time difficulty adjustment simplifies questions or offers hints when a learner struggles and raises the challenge when they excel.
+- RL-driven systems improve long-term retention by revisiting weak topics at spaced intervals while advancing areas where the learner is strong.
+- In certification prep and corporate training, RL prioritizes weak topics such as security protocols and aligns learning modules with organizational goals.
+- Key limits are algorithmic bias across diverse learners, the complexity of modeling human learning, learner data privacy and the infrastructure needed to scale.
+
 ## How to cite this talk
 
 Vijay Kumar Valaboju, "Leveraging Reinforcement Learning for Adaptive, AI-Driven Security Assessments in DevSecOps", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Vijay_Kumar_Valaboju_reinforcement_learning_assessments

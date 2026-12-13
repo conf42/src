@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=QGb2ropKcXo
 
 Building great front-end experiences is just the beginning — real success comes from understanding how users interact with them. In this talk, we’ll explore how front-end analytics with Amplitude can unlock smarter product decisions, faster debugging, and real growth. You'll learn how to set up meaningful event tracking, run experiments, and use real user behavior data to prioritize features, fix bottlenecks, and drive engineering efficiency. Through practical examples and actionable strategies, we’ll move beyond basic dashboards into a world where every click, scroll, and hesitation tells a story. Whether you’re a developer, product manager, or tech lead, you’ll leave with a clear playbook for turning Amplitude data into real-world impact — creating products that are not just used, but truly loved.
 
+## Key takeaways
+
+- Most users never report bugs or confusion, they just leave, so front-end analytics on clicks, scroll depth, time spent and rage clicks catches these silent failures.
+- Combine four kinds of analytics: behavioral for what users did, technical for load times and JavaScript errors, experimental for A/B tests, and session replays for watching real struggles.
+- Break signups into a funnel such as signup start, email entered and signup success; if 70% start but only 20% finish, test a shorter form with an Amplitude experiment.
+- Plan tracking before logging: define a clean event list with consistent names and useful properties, and attach the user ID at login to connect anonymous and logged-in behavior.
+- When conversion drops after a release, filter analytics by browser or version, correlate with the deployment, and use session replays to see exactly where users got stuck.
+
 ## How to cite this talk
 
 Raju Dandigam, "Turning Data into Action: Front-End Analytics for Smarter Products and Engineering Growth", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Raju_Dandigam_action_smarter_products

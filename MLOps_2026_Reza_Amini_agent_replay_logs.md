@@ -14,6 +14,14 @@ Demo: a failed multi-step agent run. We rewind to the bad step, fork a fix, and 
 
 You leave with: how to treat a failed agent run like a replayable artifact next to logs, traces, and re-runs.
 
+## Key takeaways
+
+- Rerunning a failed agent is not the same test: live tools may return changed state, the model may decide differently, and side effects like duplicate warehouse reservations happen again.
+- Record every model and tool call with its input, output, error and timing to a local cassette file by wrapping each LLM and tool once, without a proxy or changes to the agent logic.
+- Replay runs the agent locally against the cassette for free and with no side effects, and stops at the first call whose request no longer matches the recording.
+- Fork from the earliest wrong call: earlier calls come from the cassette and only later calls run live, so a changed result comes from the fix rather than from a different path.
+- A fork does not undo what the original run did, so clean up its side effects, and confirm a fix by running the fork several times and across an eval set of other inputs.
+
 ## How to cite this talk
 
 Reza Amini, "Your Agent Failed Mid-Run. Logs Won't Replay It.", Conf42 MLOps 2026, November 19 2026. https://www.conf42.com/MLOps_2026_Reza_Amini_agent_replay_logs

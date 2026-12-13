@@ -10,6 +10,14 @@ In this talk, we will focus on the data perspective when building machine learni
 
 The goal is to give you a better understanding of what data options you have for building machine learning pipelines (whether for classification or extraction). The ideas and concepts are based on research results from the Hasso Plattner Institute and three years of experience in consulting AI projects.
 
+## Key takeaways
+
+- Greenfield labeling starts from raw data and aims for training quantity to prove a concept fast, while brownfield labeling improves the quality of existing training data to lift model performance.
+- Weak supervision combines many imperfect heuristics, such as labeling functions, distant supervision, active learning and zero-shot classifiers, into probabilistic labels using methods from majority vote to precision and conflict analysis.
+- Embeddings from pretrained transformers enable neural search: diversity sampling surfaces outliers, and sampling a few points per cluster finds representative records to label first.
+- Confident learning uses a trained model's predicted probabilities to estimate the share of mislabeled records, then sorts by lowest confidence so reviewers check the likeliest errors first.
+- Manual labeling still matters for reference data, measuring human performance and inter-annotator agreement, and debugging heuristics by filtering the records each labeling function hits.
+
 ## How to cite this talk
 
 Johannes Hotter, "Greenfield vs. Brownfield Data Labeling to improve AI performance", Conf42 Machine Learning 2022, May 19 2022. https://www.conf42.com/Machine_Learning_2022_Johannes_Hotter_greenfield_brownfield_data_labeling

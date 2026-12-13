@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=e8t_hME_mlc
 
 Supply chain disruptions cascade into critical incidents within hours. I'll show how AI transforms reactive firefighting into proactive prevention using ML to detect anomalies, predict failures, and automate responses before incidents escalate.
 
+## Key takeaways
+
+- A single failing node such as a regional fulfillment center cascades into stockouts and missed delivery promises, so supply chain incident response must shift from reactive to predictive.
+- Combine supplier metrics, transportation timelines, inventory flows, weather and geopolitical risk into one data stream so machine learning can baseline normal behavior and flag anomalies.
+- IoT sensors tracking conveyor performance, temperature and vibration, plus computer vision for wear, enable predictive maintenance on sortation equipment before breakdowns.
+- Reinforcement learning can tune alert routing from past responses, cutting noise and alert fatigue while predictive escalation triggers mitigation before SLA breaches.
+- Federated learning lets supply chain partners share disruption intelligence without exposing sensitive data.
+
 ## How to cite this talk
 
 Krishna Chaitanya Yarlagadda, "AI-Powered Incident Prevention: Supply Chain Monitoring & Automated Response", Conf42 Incident Management 2025, October 2 2025. https://www.conf42.com/Incident_Management_2025_Krishna_Chaitanya_Yarlagadda_supplychain_automation_prevention

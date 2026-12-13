@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=NkVnghYhp_Q
 
 Discover how we built lightning-fast security microservices with Go! Learn practical techniques for handling 1000+ requests/second across multi-cloud environments while slashing latency by 70%. Code examples included—walk away ready to supercharge your own cloud-native security architecture.
 
+## Key takeaways
+
+- The identity orchestration framework splits work into four zero trust components: request ingestion, policy resolution, token management and access enforcement.
+- Goroutines, channels and a custom scheduler for goroutine lifecycles let the authorization service run thousands of policy evaluations at once with sub-millisecond responses.
+- The Go services integrate with Open Policy Agent, Kubernetes operators and service meshes, expose Prometheus metrics, and shut down gracefully during updates.
+- At a financial institution with 30+ cloud environments, the rollout took 12 weeks and reached 99.9997 percent availability, 72 percent fewer security incidents and 65 percent lower identity infrastructure cost.
+- Profile before optimizing, prefer channels over locks for goroutine coordination, and pass context everywhere so cancellation propagates and resources do not leak.
+
 ## How to cite this talk
 
 Aditi Mallesh, "Go-Powered Identity Orchestration: Building High-Performance Security Microservices for Multi-Cloud Environments", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Aditi_Mallesh_identity_security_microservices

@@ -10,6 +10,14 @@ If you are curious to find out how the selection of language (Groovy & Kotlin in
 ​
 Effective Java' presents the most effective ways of using language. However, the adoption of these practices among Java developers is less than satisfactory. Over the years, Java has evolved as a platform, and it hosts several languages. Since Groovy and Kotlin run on JVM, most of the suggestions from Effective Java are equally relevant for Groovy and Kotlin developers. Moreover, these languages simplify the implementation by providing out of the box constructs for many of the recommended practices which can boost developer productivity.
 
+## Key takeaways
+
+- Groovy's @EqualsAndHashCode AST transformation and Kotlin data classes generate consistent equals and hashCode from one definition, avoiding the stale IDE-generated code and duplicated builder field lists common in Java.
+- For entities, base equality on a business key such as SKU rather than an auto-generated ID that changes on save; in Kotlin, keep equality fields in the primary constructor and declare the rest in the body.
+- Favour internal iterators over loops: Kotlin's map and fold and Groovy's collect and inject reduce moving parts, the modern reading of Effective Java's advice to prefer for-each loops.
+- Groovy avoids null pointer crashes on collections with a null object that iterates as empty, while Kotlin's type system refuses to compile a null return unless the type is declared nullable with a question mark.
+- Groovy's @Immutable and @Delegate and Kotlin's data classes and by delegation make immutability and composition over inheritance cheap, showing that compiler-generated code beats IDE-generated code because it updates whenever the class changes.
+
 ## How to cite this talk
 
 Naresha K, "Effective Java with Groovy & Kotlin - How Languages Influence Adoption of Good Practices", Conf42 Enterprise Software 2021, March 25 2021. https://www.conf42.com/Enterprise_Software_2021_Naresha_K_groovy_kotlin_good_practices

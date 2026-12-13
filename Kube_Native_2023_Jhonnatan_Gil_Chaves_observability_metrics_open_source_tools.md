@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=zfDRV1yGh1M
 
 Dive into Kubernetes' Observability Ecosystem: Explore metrics, logs, and traces for holistic insights into your clusters. Enhance performance and troubleshooting with real-time data.
 
+## Key takeaways
+
+- Observability rests on three signals: logs as unstructured application output, metrics as numbers on CPU, memory and disk, and traces that follow one request across services.
+- The CNCF landscape lists 98 monitoring tools, 21 logging tools and 18 tracing tools, so picking a small open source stack matters more than surveying every option.
+- OpenTelemetry offers auto-instrumentation, a one-line or sidecar setup in Kubernetes, plus manual instrumentation for teams with more observability maturity.
+- A practical open source stack is OpenTelemetry for instrumentation, Filelog for logs, Jaeger for traces, Prometheus for metrics and Grafana for dashboards.
+- Because the OpenTelemetry Collector's receivers, processors and exporters are just configuration, a backend like Jaeger or Prometheus can be swapped without changing application code.
+
 ## How to cite this talk
 
 Jhonnatan Gil Chaves, "Observability Ecosystem in Kubernetes: Metrics, Logs, and Traces with open source tools", Conf42 Kube Native 2023, September 28 2023. https://www.conf42.com/Kube_Native_2023_Jhonnatan_Gil_Chaves_observability_metrics_open_source_tools

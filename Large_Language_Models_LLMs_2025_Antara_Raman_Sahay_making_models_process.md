@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=8myEkqEs_iU
 
 4 robots are being trained by different parents, but whose training method is like THE BEST. One learns only human language, another tackles code, a third mixes both, and the fourth taps into multilingual insights. Which robot outsmarts them all? Cohere’s research reveals that the secret sauce.
 
+## Key takeaways
+
+- Even models not built for coding, such as PaLM, Gopher and BLOOM, include code in pre-training, and Llama 3 uses more code data than Llama 2.
+- In Cohere's ablations, a mix of 25% code and 75% text gave the best natural language reasoning, while world knowledge scores fell as the code share grew.
+- Adding code during the cool-down phase, when the learning rate drops and high-quality data is prioritized, was the most beneficial point to include code.
+- Including code improved natural language reasoning by 8.2% and world knowledge by 10.1%, and code-heavy models outperformed text-only models 12 times on code tasks.
+- Recommended recipe: a balanced mix of code and text from the start, synthetic code data to lift both code and language tasks, and code in the cool-down phase.
+
 ## How to cite this talk
 
 Antara Raman Sahay, "What goes into the making of LLMs", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Antara_Raman_Sahay_making_models_process

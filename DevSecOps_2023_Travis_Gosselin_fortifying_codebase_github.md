@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=8ERlgs_P2TM
 
 In a time where security tool sprawl is out of control, centralizing your security processes becomes not just a convenience but a necessity. GitHub's integrated toolset not only bolsters security but also significantly enhances the developer experience.
 
+## Key takeaways
+
+- Over 90% of CVEs are absent from the most recent dependency versions, so keeping packages continuously updated is the single best supply chain practice.
+- Enable the GitHub dependency graph for a free SBOM, then Dependabot alerts and security updates, but roll security updates out carefully across thousands of repos to avoid build storms.
+- Configure Dependabot version updates in dependabot.yml with schedules, private registries, ignore rules and grouped updates so related packages land in one pull request.
+- GitHub secret scanning push protection blocked over 17,000 credentials in a year on public repos and can validate whether a detected secret is live.
+- Code scanning centralizes results from CodeQL and any tool that outputs SARIF, annotating only newly introduced issues on pull requests and failing checks when needed.
+
 ## How to cite this talk
 
 Travis Gosselin, "Fortifying Your Codebase with GitHub", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Travis_Gosselin_fortifying_codebase_github

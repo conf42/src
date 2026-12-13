@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=kFX9E5PkqLo
 
 I have all my infra in the cloud, so it does not emit CO2. Yes, it does. And you will need to take care of it. I'll show you why and how you can measure it, and how you can make your infra carbon-aware.
 
+## Key takeaways
+
+- Cloud workloads still emit CO2: the cloud emits over 300 megatons a year, about the footprint of France or the UK, and public cloud usage falls into a company's scope 3.
+- The Green Software Foundation's SCI formula estimates grams of CO2e per hour as energy used times the data center PUE times grid carbon intensity, plus a share of embodied hardware emissions.
+- Cloud Carbon Footprint reads your cloud bill to estimate daily emissions, Scaphandre measures real CPU power on hardware you control, and Carbonifer estimates emissions from Terraform code before deploying.
+- Region choice matters a lot: on Google Cloud in Europe grid intensity ranges from about 70 g CO2 per kWh in Paris to over 700 in Europe Central 2.
+- Carbon-aware systems shift batch jobs like AI training to greener hours, shape demand such as video quality or CI workers, and route traffic to greener data centers, cutting one footprint by 21 to 51 percent.
+
 ## How to cite this talk
 
 Olivier Bierlaire, "Your cloud emits CO2", Conf42 Internet of Things (IoT) 2023, December 14 2023. https://www.conf42.com/Internet_of_Things_IoT_2023_Olivier_Bierlaire_your_cloud_emits_co2

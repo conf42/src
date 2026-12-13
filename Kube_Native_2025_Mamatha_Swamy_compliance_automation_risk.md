@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=78cgsLmBzv4
 
 Discover how hyperautomation meets Kubernetes in financial services like think AI-driven fraud detection, regulatory automation, and real-time risk scoring all containerized, scalable, and production-ready. Learn how to bring intelligence to your Kube-native pipelines.
 
+## Key takeaways
+
+- Hyperautomation combines machine learning, NLP, RPA and computer vision, with Kubernetes as the orchestration layer that scales and secures every component from inference engines to workflow bots.
+- Run each KYC verification step, such as document validation, facial matching and behavioral analysis, as an independent containerized microservice so Kubernetes can process them in parallel and return a risk score in seconds.
+- Manage compliance rules as code through GitOps so regulatory logic is version controlled, auditable and deployed in hours instead of the months typical of spreadsheet-based processes.
+- Containerized model serving enables A/B testing of credit risk models in production, but bias detection, explainable AI and continuous monitoring are needed to avoid discriminating on protected characteristics.
+- Start with high-impact use cases like KYC, roll out gradually with canary deployments, and build audit trails, circuit breakers and model retraining into the architecture from the design phase.
+
 ## How to cite this talk
 
 Mamatha Swamy, "Hyperautomating Compliance and Risk Intelligence in Cloud-Native Finance", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Mamatha_Swamy_compliance_automation_risk

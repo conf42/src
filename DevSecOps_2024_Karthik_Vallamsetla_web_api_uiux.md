@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=2NfLqX2szrk
 
 Discover how to supercharge your web applications using cutting-edge APIs while ensuring airtight security! This talk reveals strategies to boost engagement by 50%, optimize performance, and safeguard user data—all using Web APIs and Explainable AI. Stay ahead in DevSecOps and revolutionize UI/UX!
 
+## Key takeaways
+
+- Explain why location is needed before asking for Geolocation API consent, use encrypted connections, avoid storing location, and offer a manual zip code fallback, which kept 15 percent of users who declined.
+- Web Notifications work best when users choose type and frequency; a cap of three per day cut opt-outs by 15 percent and an abandoned cart reminder after 24 hours recovered 18 percent of carts.
+- Lazy loading images with the Intersection Observer API cut page load times by 35 percent for a fashion retailer and lifted mobile conversion by 12 percent.
+- Combining Geolocation, Web Notifications and Intersection Observer for in-store promotions drove a 30 percent rise in foot traffic.
+- Handle uneven browser support with feature detection and clear fallbacks, and control overhead with optimized API calls, caching and a modular architecture.
+
 ## How to cite this talk
 
 Karthik Vallamsetla, "Leveraging Modern Web APIs for Secure and Transparent UI/UX Enhancements", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Karthik_Vallamsetla_web_api_uiux

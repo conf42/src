@@ -22,6 +22,14 @@ Scale endlessly? No problem! Need additional libraries? Dockerize it!
 
 Everything is possible, without caring about scaling on a Cloud level, while being able to develop locally the way we used to.
 
+## Key takeaways
+
+- Single-purpose cloud functions lock you into one vendor's handler style and get tedious to develop and test locally once you have dozens of interdependent functions.
+- An existing Go web framework such as Fiber can run on AWS Lambda through the aws-lambda-go-api-proxy adapter, with an environment variable choosing between the Lambda handler and a normal local server.
+- A project layout with one folder per deployable app under cmd plus shared common code lets you start with one service and split out an endpoint later when it needs different memory.
+- AWS SAM's template.yaml defines functions, API proxy events, memory, timeouts and resources like RDS or SQS as code, while samconfig.toml keeps dev, staging and production deployment profiles.
+- Serverless costs can explode through long timeouts and large memory on failing calls, and on Lambda CPU only grows with memory size, so set limits, monitor and optimize.
+
 ## How to cite this talk
 
 Savas Ziplies, "Go Serverless!", Conf42 Golang 2022, March 31 2022. https://www.conf42.com/Golang_2022_Savas_Ziplies_serverless

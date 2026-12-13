@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=utBgBSpKLVI
 
 Database schema migrations are a ubiquitous part of managing modern apps. But they can be complex and unreliable, making them dreadful for developers and operators. This talk explores strategies for detecting and mitigating migration risks using "Database Schema-as-Code" tools such as Atlas.
 
+## Key takeaways
+
+- A ten-line Sequelize migration adding a value to a MySQL enum forced a full table rewrite under lock on a busy table, causing a 100 percent error rate that rollback could not stop.
+- Automate schema changes before anything else: manual changes on production databases are error prone, unauditable, the slowest step in delivery, and highly stressful for engineers.
+- Database schema as code with Atlas works like Terraform: declare the desired state and let the tool diff the live database, plan the migration and run diagnostics before applying.
+- Atlas lets teams unit test database logic such as functions and triggers, and test data migrations by migrating to the prior version, seeding rows, running the backfill and asserting results.
+- Run migration analysis in CI to flag destructive drops, backward-incompatible renames and table locks, and add pre-migration checks for data-dependent risks like duplicates before a unique constraint.
+
 ## How to cite this talk
 
 Rotem Tamir, "Strategies for Reliable Database Schema Migrations", Conf42 Kube Native 2024, September 26 2024. https://www.conf42.com/Kube_Native_2024_Rotem_Tamir_database_schema_reliable_migrations

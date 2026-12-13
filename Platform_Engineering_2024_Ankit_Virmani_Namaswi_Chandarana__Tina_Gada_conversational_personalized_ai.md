@@ -10,6 +10,14 @@ Revolutionize immigration with AI! Discover the EB1A Xpert BOT's cutting-edge te
 
 Connect with [Namaswi Chandarana](https://www.linkedin.com/in/namaswi-chandarana/) & [Tina Gada](https://www.linkedin.com/in/tina-gada/)
 
+## Key takeaways
+
+- Grounding an LLM with Retrieval Augmented Generation over curated, accurate EB-1A documents cut the hallucinated answers seen in early testing.
+- The RAG flow retrieves relevant passages for the user query, augments the prompt with them, and only then sends it to the language model.
+- The iOS client was built natively in Swift and SwiftUI with the TCA architecture, backed by a Node.js server that handles auth and prompt engineering.
+- Adding exponential backoff to LLM requests avoided per-minute token limit errors and cut response time from 10-15 seconds to about 5-7 seconds.
+- The first screen offers the most common questions found in user research, and answers come as a summary plus bulleted action items.
+
 ## How to cite this talk
 
 Ankit Virmani and Namaswi Chandarana & Tina Gada, "Intelligent Conversational System for Personalized EB-1A Guidance and Self-Discovery Using AI", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Ankit_Virmani_Namaswi_Chandarana__Tina_Gada_conversational_personalized_ai

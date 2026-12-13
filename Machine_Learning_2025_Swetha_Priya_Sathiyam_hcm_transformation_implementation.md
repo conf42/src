@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=QHYXrluOS-I
 
 Unlock the future of HR with global HCM systems! Learn strategies to optimize digital transformation, boost efficiency, and drive employee satisfaction. Explore how AI, cloud solutions, and smart change management can propel your organization—don’t miss this game-changing session!
 
+## Key takeaways
+
+- About 93% of companies plan to overhaul HR systems within three years, and around 82% are moving to cloud-based HCM platforms.
+- Win executive sponsorship by framing global HCM as strategic value, operational efficiency and data-driven talent insights, not just cost cutting.
+- Set up a clear governance structure and responsibility matrix across finance, IT and regional HR, plus a shared platform for decisions and issue resolution.
+- AI helps reduce implementation risk through predictive risk identification, real-time anomaly monitoring and automated data validation during migration.
+- Standardize outcomes globally while giving regional teams controlled autonomy, and keep data residency compliant, often with hybrid private and public cloud.
+
 ## How to cite this talk
 
 Swetha Priya Sathiyam, "Leveraging Global HCM Systems for HR Digital Transformation: A Strategic Implementation Approach", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Swetha_Priya_Sathiyam_hcm_transformation_implementation

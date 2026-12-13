@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=v6am64xyEeA
 
 Discover how to deploy production ML models that turn messy IoT warehouse data into real-time intelligence. Learn the MLOps, feature engineering, and deployment strategies that actually work at scale.
 
+## Key takeaways
+
+- Traditional ML fails in warehouse production for three main reasons: poor sensor data quality, hard integrations between devices and databases, and performance that degrades as conditions change.
+- Turn raw IoT data into ML features with rolling windows instead of static lead times, time-since-event tracking, time series imputation for gaps, and edge computing for low latency.
+- Handle missing data and sensor failures with time-series-aware imputation, multi-sensor fusion and metadata features that also reveal equipment health patterns.
+- Reduce deployment risk with shadow mode first, then canary releases and A/B tests, keeping versioned containerized models that can be rolled back in minutes.
+- Run time-critical tasks such as AGV navigation and collision avoidance at the edge, use the cloud where accuracy matters most, and pilot the highest-value use case first.
+
 ## How to cite this talk
 
 Dinesh Garg, "ML-Powered IoT: From Warehouse Data to Production Intelligence in Real Time", Conf42 Machine Learning 2026, February 19 2026. https://www.conf42.com/Machine_Learning_2026_Dinesh_Garg_evaluation_benchmarks_metrics

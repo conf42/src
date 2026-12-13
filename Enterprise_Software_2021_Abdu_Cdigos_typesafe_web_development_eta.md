@@ -10,6 +10,14 @@ Have you ever worked with code that you can easily refactor without being scared
 
 This talk is a journey finding best way to write software, and how it can be one of the secret sauce to create awesome software. This talk we will cover how enjoyable it is writing software in Frontend world using Elm, and how we can do the same in the Backend and system world using Eta - Haskell in JVM. The portability and adoption of JVM + the type safety of language like Haskell will be a good combination to create robust software system for your app.
 
+## Key takeaways
+
+- Strict functional languages built on pure functions and immutable data make refactoring safer: once the code compiles it usually works, and concurrency bugs from mutable state largely disappear.
+- Elm shows the payoff on the frontend, with near-zero runtime exceptions in production and friendly compiler errors that guide even wide-reaching refactors to a working app.
+- Eta is Haskell on the JVM, offering a strongly typed foreign function interface for Java interop, global type inference, and concurrency options such as STM and fibers.
+- A typed web API in Eta declares the endpoint, its query parameters and JSON response as a type, and the compiler checks the handlers against that type, as shown with Fibonacci and hello endpoints.
+- Eta is no longer actively maintained and Haskell dependency compatibility is hard to manage, so it is better suited to learning functional thinking than to production systems.
+
 ## How to cite this talk
 
 Abdu Códigos, "Enjoy Typesafe Web Development with Eta", Conf42 Enterprise Software 2021, March 25 2021. https://www.conf42.com/Enterprise_Software_2021_Abdu_Cdigos_typesafe_web_development_eta

@@ -14,6 +14,14 @@ Unlike deterministic automation common in many Go testing pipelines, AI-driven s
 
 The session also explores how adaptive execution and learning-based defect prediction can reduce maintenance overhead while improving test effectiveness. Attendees will gain a research-grounded, practical framework for responsibly introducing AI-assisted execution into modern Go-centric engineering ecosystems—balancing efficiency, scalability, and trust.
 
+## Key takeaways
+
+- Use AI test agents as an augmentation layer above Go table-driven tests, benchmarks and integration harnesses; go test stays the source of truth.
+- Context-aware locators survive DOM and identifier changes, shifting maintenance from fixing locator drift to validating genuine behavior changes.
+- Drive actions by confidence: high confidence proceeds automatically, medium triggers engineer review, low escalates or blocks the release, and deterministic Go scripts remain the fallback.
+- In regulated industries test artifacts are compliance evidence, so keep decision logs, requirement-to-execution traceability and replayable sessions for every AI action.
+- Adopt in phases starting with observation mode, and use learning-based defect prediction to run high-risk tests earlier in CI and cut time to first failure.
+
 ## How to cite this talk
 
 Rejenish Kiran, "AI-Assisted Test Execution for Scalable Go Quality Engineering", Conf42 Golang 2026, May 21 2026. https://www.conf42.com/Golang_2026_Rejenish_Kiran_assisted_test_execution

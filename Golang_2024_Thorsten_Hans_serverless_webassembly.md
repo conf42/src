@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=cU0oUbg5xsA
 
 Small, Secure & Fast: WebAssembly (Wasm) transforms distributed architectures, expanding from browsers to servers and the cloud. Learn how TinyGo and Spin create high-speed serverless apps, empowering Go developers for future-proven development. Explore serverless Wasm and stay ahead in software.
 
+## Key takeaways
+
+- WebAssembly modules run in a strict sandbox with no file system access by default, so every capability such as reading a temp folder must be granted explicitly.
+- A Wasm binary ships only the app itself, without a bundled web server, which keeps distributables far smaller than container images and runs the same on x64 and ARM64.
+- Spin covers the inner loop with spin new from templates, spin build that calls TinyGo targeting WASI, spin up to run locally, and spin watch for hot reload.
+- Spin Go handlers use familiar net/http primitives, and the Spin SDK router adds route parameters plus built-in SQLite access, while third-party modules like sqlx and Google's uuid still work.
+- The same Spin app can be deployed to Fermyon Cloud with spin cloud deploy, or pushed as an OCI artifact and run next to containers in Kubernetes via SpinKube's scaffold command.
+
 ## How to cite this talk
 
 Thorsten Hans, "Go-ing Serverless with WebAssembly", Conf42 Golang 2024, April 25 2024. https://www.conf42.com/Golang_2024_Thorsten_Hans_serverless_webassembly

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=HcNXlC1bjvI
 
 In this talk, I will show how you can leverage the powerful Nix package manager to create consistent development environments, for Golang projects. Allowing for superfast setup for onboarding new developers into projects. Then also how we can have more consistent development and CI environments.
 
+## Key takeaways
+
+- A tools.go file with blank imports pins Go tools via go modules, but cannot handle non-Go tools or different versions per project in one GOPATH bin.
+- A Nix flake with a devShell built by mkShell lists the tools a project needs, and nix develop loads exactly those versions, such as golangci-lint 1.56.2.
+- direnv with use flake in a .envrc loads the dev shell automatically on entering the directory and unloads it on leaving, after a one-time direnv allow.
+- Nix can install pre-commit hooks through the shell hook, running the linter and tests only on changed files for fast feedback before CI.
+- flake.lock pins nixpkgs to a revision so local and CI environments match, and caching the Nix store in GitLab CI cut one pipeline from about 22 to 11.5 minutes.
+
 ## How to cite this talk
 
 Haseeb Majid, "Using Nix to create reproducible Golang development environments", Conf42 Golang 2024, April 25 2024. https://www.conf42.com/Golang_2024_Haseeb_Majid_using_nix_reproducible

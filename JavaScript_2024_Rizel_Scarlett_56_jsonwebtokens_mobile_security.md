@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=4lfxK00yAjQ
 
 Explore the rise of digital wallets, mobile driver's licenses, and contactless payments. Learn how to build your first Verifiable Credentials; cryptographic methods represented as JSON Web Tokens are revolutionizing identity verification.
 
+## Key takeaways
+
+- A JSON Web Token has three dot-separated parts: a header naming the token type and algorithm, a payload carrying the data, and a signature that proves the data was not changed.
+- JWTs are tamper evident rather than tamper proof: editing an encoded token in a decoder breaks the payload and signature, so changes are visible but not prevented.
+- Verifiable Credentials, a W3C standard, are digital versions of IDs, diplomas or licenses, and many of them are cryptographically signed JWTs, while others use CBOR.
+- Selective disclosure lets a holder prove only what a verifier needs, such as being over 21, without revealing address, full name or other fields on the ID.
+- With the Web5 credentials SDK, a developer creates a decentralized identifier, builds a credential with type, issuer, subject and expiration, then signs it to turn it into a JWT.
+
 ## How to cite this talk
 
 Rizel Scarlett, "No Wallet, No Problem: How JSON Web Tokens Define the Future of Mobile Driver's License", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Rizel_Scarlett_56_jsonwebtokens_mobile_security

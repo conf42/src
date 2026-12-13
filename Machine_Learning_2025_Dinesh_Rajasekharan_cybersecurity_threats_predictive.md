@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=cfnCGTx69LM
 
 Discover how AI is transforming cybersecurity from reactive to predictive. Learn how machine learning identifies threats before they strike, reducing false positives by 60% and cutting detection time from days to seconds. Future-proof your security strategy with AI-driven defense
 
+## Key takeaways
+
+- Signature-based security is reactive and blind to zero-day tactics, while ML learns patterns from firewall logs and user behavior to catch threats it has never seen.
+- Anomaly detection builds a baseline of who logs in when and what they do, flags deviations like a full database access at 3 AM, and keeps adapting the baseline to cut false positives.
+- Supervised models learn from labeled past attacks such as phishing, unsupervised clustering spots new outliers, and deep learning handles high-volume cloud logs.
+- Pattern recognition mines logs for attack fingerprints like a login anomaly followed by privilege escalation, and graph analysis exposes coordinated campaigns across systems.
+- Limits remain: models need clean labeled data, black-box alerts are hard to justify for compliance, and frequent false positives cause alert fatigue.
+
 ## How to cite this talk
 
 Dinesh Rajasekharan, "From Reactive to Predictive: AI-Powered Cybersecurity in the Age of Advanced Threats", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Dinesh_Rajasekharan_cybersecurity_threats_predictive

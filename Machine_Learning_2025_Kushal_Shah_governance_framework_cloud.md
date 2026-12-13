@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=RJWhcN-a2KQ
 
 Master multi-tenant cloud contract management! Learn to design a scalable, secure data governance framework ensuring compliance, protecting sensitive data, and boosting efficiency. Discover strategies to reduce risks and drive success in today’s cloud-first world!
 
+## Key takeaways
+
+- Multi-tenant governance must solve three problems at once: isolating tenant data while allowing shared analytics, tracking GDPR, HIPAA and CCPA across regions, and keeping access fast.
+- Isolate tenants with row-level security in shared stores, per-tenant encryption keys that keep data unreadable even to privileged users, and ownership metadata on every data element.
+- A continuous compliance engine monitors for violations in real time and triggers corrective workflows automatically, documenting every action instead of waiting for audits.
+- Route data by jurisdiction with region-specific retention and deletion policies, and log every access with who, what, when and why for full traceability.
+- After a phased rollout, compliance violations fell 40%, operational efficiency rose 30%, audit cycle time dropped 65% and uptime held at 99.9%.
+
 ## How to cite this talk
 
 Kushal Shah, "Designing a Scalable Data Governance Framework for Multi-Tenant Cloud Contract Management", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Kushal_Shah_governance_framework_cloud

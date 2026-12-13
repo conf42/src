@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Zgdf3Zhfmf8
 
 I built a HIPAA-compliant mobile platform serving 450+ cancer patients across 12 centers. Learn my DevSecOps approach: zero-trust architecture, compliance automation, and secure CI/CD that achieved 92% completion rates.
 
+## Key takeaways
+
+- Healthcare apps face layered regulation, with HIPAA as the baseline plus FDA oversight for clinical trials, state rules and GDPR for international institutions.
+- A zero-trust mobile design combines MFA at enrollment, cryptographic device binding, biometric authentication and short-lived tokens that end idle sessions.
+- Patient data is encrypted on the device, in transit with certificate pinning and at rest with hierarchical key management, decryptable only on authorized devices.
+- Compliance as code makes infrastructure tooling refuse to provision storage or networks without the encryption HIPAA requires, explaining which rule was violated.
+- Offline-first health apps need application-level encryption with keys derived from patient credentials, vector clocks for conflict resolution and full audit trails.
+
 ## How to cite this talk
 
 Mahendar Ramidi, "Securing Healthcare at Scale: DevSecOps for Critical Patient Platforms", Conf42 DevSecOps 2025, December 4 2025. https://www.conf42.com/DevSecOps_2025_Mahendar_Ramidi_health_cloud_scale

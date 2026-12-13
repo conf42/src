@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=OlwF7CUHmSs
 
 Learn how real-time data powers fraud detection, personalization, and instant insights! This talk dives into the tools, architectures, and battle-tested strategies behind high-speed, scalable systems. If you care about performance, this is where speed meets engineering mastery.
 
+## Key takeaways
+
+- Apache Kafka suits high-throughput ingestion with ordering per partition, while AWS Kinesis offers managed auto scaling with lower operational overhead; Flink gives exactly-once stateful streaming and Spark Structured Streaming uses micro-batches.
+- A fraud detection pipeline ingests transactions through Kafka in about 10 milliseconds, enriches them in flight, scores risk with lightweight models within 50 milliseconds and decides in 80 to 120 milliseconds end to end.
+- Each network round trip adds one to five milliseconds and serialization can eat 20 to 30 percent of processing time, so colocate compute with storage and prefer Avro or Protobuf over JSON.
+- Use strong consistency for financial transactions, eventual consistency for analytics and recommendations, and quorum-based tunable consistency when importance varies per request.
+- Bring real-time data to the UI with WebSockets, server-sent events or GraphQL subscriptions, and normalize streaming state in Redux, MobX or Zustand to avoid needless React re-renders.
+
 ## How to cite this talk
 
 Lakshmi Bhargavi Mullapudi, "Real-Time Data Systems: Engineering for Speed, Scale, and Resilience", Conf42 JavaScript 2025, October 30 2025. https://www.conf42.com/JavaScript_2025_Lakshmi_Bhargavi_Mullapudi_real_time_engineering

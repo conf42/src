@@ -16,6 +16,14 @@ A key focus will be limiting the blast radius of failures. Feature flags can hel
 
 Designed for cloud engineers, DevOps professionals, SREs, platform engineers, and infrastructure architects, this session provides practical architectural guidance for building cloud systems that detect problems, recover automatically, contain failures, and remain manageable during operational change.
 
+## Key takeaways
+
+- Feature flags can act as infrastructure controls, selecting routing policies, caching strategies, fallback dependencies or processing paths that can be disabled without redeploying the service.
+- Split self-healing into five layers, observability, detection, decision, recovery and validation, so an alert never turns into an action automatically and every action is checked against an expected outcome.
+- Flag changes should emit telemetry so monitoring can correlate a latency rise with a recent activation and disable that path automatically, while guarding against reversing healthy changes during unrelated incidents.
+- Safe automated remediation needs triggers that ignore transient spikes, a narrow scope, validation of each action, a stop after repeated failures with escalation to an engineer, and an audit record.
+- Automate certainty and escalate ambiguity: start in detection-only mode with runbooks, automate low-risk cases like pod restarts first, and regularly test the recovery mechanism itself.
+
 ## How to cite this talk
 
 Prateek Jindal, "Building Self-Healing Cloud Infrastructure with Feature Flags", Conf42 Feature Flags 2026, October 15 2026. https://www.conf42.com/Feature_Flags_2026_Prateek_Jindal_cloud_infrastructure_flags

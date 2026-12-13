@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=S-lQL8drAyU
 
 Discover how NLP revolutionizes incident management! Learn to harness Sentiment Analysis for real-time insights and Language Generation for automated, accurate responses. Boost your incident response speed and accuracy—unlock the potential of AI to elevate your incident management game
 
+## Key takeaways
+
+- Sentiment analysis pipelines run in three steps: preprocess and standardize text, extract linguistic features, then classify tone with models such as BERT.
+- Transformer models like GPT-3 and GPT-4 power language generation for chatbots, automated reporting and content summarization.
+- Named entity recognition extracts people, places, organizations and dates using rule-based, machine learning or LSTM-based deep learning approaches.
+- Key NLP challenges remain language ambiguity, scarce training data for low-resource languages, and bias and privacy concerns in language models.
+- The next wave of NLP focuses on smaller, faster green AI models, multimodal text, image and audio understanding, and more explainable systems.
+
 ## How to cite this talk
 
 Vishal Khadake, "Leveraging NLP for Enhanced Incident Management: Sentiment Analysis and Language Generation", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Vishal_Khadake_49_nlp_sentiment_language

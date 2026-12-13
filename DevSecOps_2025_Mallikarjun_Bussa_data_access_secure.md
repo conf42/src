@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=jP5dW9j_Zlw
 
 Unlock the power of secure self-service BI! Discover how AI, NLP, and augmented analytics can deliver rapid insights while embedding DevSecOps principles of governance, automation, and trust. Learn to democratize data without sacrificing security or compliance.
 
+## Key takeaways
+
+- Self-service BI lets marketing, HR, finance and operations answer their own questions in minutes instead of waiting days for reports.
+- About 70% of BI projects fail from missing governance, untrained users and access that is either too open or too restricted, not from bad technology.
+- AI and natural language querying let users ask questions like this month's revenue or top churn reasons without writing SQL, which raises the need for security.
+- Secure self-service BI rests on least-privilege access, masking sensitive data, multi-factor authentication, session timeouts and audited access.
+- Data lineage that records where each number came from and who touched it builds leadership trust and keeps auditors satisfied.
+
 ## How to cite this talk
 
 Mallikarjun Bussa, "Secure Self-Service BI: Democratizing Data Access in the DevSecOps Era", Conf42 DevSecOps 2025, December 4 2025. https://www.conf42.com/DevSecOps_2025_Mallikarjun_Bussa_data_access_secure

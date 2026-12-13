@@ -14,6 +14,14 @@ The presentation will cover the engineering considerations behind implementing a
 
 Attendees will gain practical insights into how machine learning can be applied to build scalable risk detection systems that improve governance, reduce manual effort, and strengthen operational processes. This session demonstrates how automation and intelligent monitoring can help teams create more reliable, secure, and efficient enterprise workflows.
 
+## Key takeaways
+
+- Combine a rules engine for known policy violations with anomaly detection for patterns that are hard to encode, such as unusual start times or repeating gaps that are individually valid but suspicious together.
+- Clean and normalize time data before modelling, fixing time zones, duplicates and missing or conflicting records, because otherwise the model flags pipeline problems as employee anomalies.
+- Compare behaviour against each person's own historical baseline plus context like leave, travel and shift changes, rather than one global definition of normal.
+- Prefer anomaly detection over classification when confirmed violations are rare, and favour interpretable models, since investigators stop trusting alerts they cannot explain.
+- Treat anomaly scores as signals, not verdicts: prioritize alerts to avoid fatigue, show contributing signals, mark analysis incomplete when a feed fails, and diagnose drift before retraining.
+
 ## How to cite this talk
 
 Vinay Puri, "Building ML-Based Compliance Monitoring for Automated Risk Detection", Conf42 DevSecOps 2026, October 1 2026. https://www.conf42.com/DevSecOps_2026_Vinay_Puri_ml_compliance_monitoring

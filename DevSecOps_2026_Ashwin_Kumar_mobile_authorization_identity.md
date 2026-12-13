@@ -14,6 +14,14 @@ A central challenge addressed is securing cross domain data integration, reconci
 
 Finally, the talk looks at the security implications of push based, AI augmented insight delivery and natural language querying on mobile, where extending conversational, retrieval augmented access to operational data introduces new questions around query scoped authorization and data exposure. Attendees will leave with a concrete blueprint for building mobile analytics platforms where identity, access control, and low latency performance are treated as one design problem rather than three separate concerns.
 
+## Key takeaways
+
+- Identity, authorization and performance for mobile analytics are one design problem; splitting them between identity, data and app teams leaves seams that attackers find.
+- Unmanaged phones can be trusted without MDM enrollment by layering hardware-backed device attestation, federated SSO with certificate-backed tokens, and risk re-evaluation on every request.
+- Cache the permission decision, not the data: pre-compute role resolution at the edge with strict TTLs, force revalidation on policy change, and fail closed on cache misses.
+- Enforce access policy where cross-domain data is joined rather than hiding fields in the UI, and revalidate scope at every drill-down level from enterprise summary to individual records.
+- For natural language and RAG queries, authorize the query itself by mapping the identity token to permitted data domains before retrieval, including at the vector search layer.
+
 ## How to cite this talk
 
 Ashwin Kumar, "Securing Real Time Mobile Analytics: Identity Binding and Low Latency Authorization for Distributed Enterprise Data", Conf42 DevSecOps 2026, October 1 2026. https://www.conf42.com/DevSecOps_2026_Ashwin_Kumar_mobile_authorization_identity

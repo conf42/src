@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=NlnxbcQ69jE
 
 Having trouble processing large datasets of images? Want to achieve lightning-fast image processing without breaking the bank? Let me walk you through creating data pipelines that are lean, mean, and optimized for speed and cost.
 
+## Key takeaways
+
+- Pick image formats by trade-off: JPEG balances size and quality for photos, PNG is lossless for logos and transparency, and AVIF compresses better than WebP and HEIC.
+- Adaptive compression analyses image content and compresses smooth backgrounds harder while keeping faces and edges sharp, saving storage and bandwidth.
+- Serverless AWS Lambda suits on-demand resizing, thumbnail generation and format conversion, while managed APIs like Rekognition avoid building your own vision models.
+- Cut cloud costs with spot instances, right-sized and reserved instances, usage pattern monitoring and budget alerts for when spending exceeds limits.
+- Split image work into independent subtasks run in parallel with Apache Spark, Dask or Ray, and cache or memoize repeated transformations.
+
 ## How to cite this talk
 
 Anna Heng Chi, "Building Efficient and Frugal Image Data Processing Pipelines", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Anna_Heng_Chi_image_data_processing

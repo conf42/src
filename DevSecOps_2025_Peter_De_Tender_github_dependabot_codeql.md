@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=PHmnkhLZWj0
 
 Like any other development process, security should be at the forefront of the dev cycle. That's where GitHub provides built-in solutions with Dependabot, CodeQL and several others. Learn in this session how to enable security features to protect code from vulnerabilities, full demos, no slides...
 
+## Key takeaways
+
+- Protect branches with GitHub rulesets that block deletions and force pushes, targeting both the default branch and main by pattern, since the default branch can be changed.
+- Store credentials as encrypted GitHub Actions secrets rather than plain variables, and add a SECURITY.md file so contributors find your security policy.
+- Secret scanning flags tokens like GitHub personal access tokens in commits, and push protection blocks a push from VS Code before the secret ever reaches the repo.
+- Dependabot scans dependencies against CVE records and the GitHub Advisory Database, suggests fixed versions, and enables a dependency graph with SBOM export.
+- CodeQL treats code as queryable data in an Actions workflow, and its VS Code extension or CLI lets developers run queries locally before code is merged.
+
 ## How to cite this talk
 
 Peter De Tender, "A lap around GitHub Dependabot, CodeQL and other built-in security features", Conf42 DevSecOps 2025, December 4 2025. https://www.conf42.com/DevSecOps_2025_Peter_De_Tender_github_dependabot_codeql

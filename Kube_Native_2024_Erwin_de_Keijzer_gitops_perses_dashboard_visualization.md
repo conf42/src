@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=sw7e0TExJJg
 
 Perses is to Prometheus as what Grafana was for graphite. And even though Grafana has become so much more, Perses is an extremely interesting new entry into the dashboad/visualisation space. This talk will have an up to date demo and some of the unique advantages Perses offers over alternatives.
 
+## Key takeaways
+
+- Perses, now a CNCF sandbox project, aims to be the standard dashboard tool for Prometheus, with a Kubernetes-style data model, static dashboard validation and reusable NPM visualization packages.
+- Variables, data sources and secrets can be defined globally or per project, and dashboard variables can be populated directly from Prometheus label values.
+- The percli tool applies projects, data sources and dashboards from files and pulls UI edits back as code, so dashboard changes can be reviewed as diffs and committed to Git.
+- Dashboards as code works through CUE or the Go SDK; CUE loops and conditionals let one dashboard definition be deployed across development, acceptance and production.
+- Current gotchas include edits lost unless explicitly saved, missing units such as currency or kilowatt-hours, no Kubernetes operator yet, ephemeral dashboards unsupported in percli, and thin documentation.
+
 ## How to cite this talk
 
 Erwin de Keijzer, "A deep dive into Perses, the GitOps Native dashboard visualization tool", Conf42 Kube Native 2024, September 26 2024. https://www.conf42.com/Kube_Native_2024_Erwin_de_Keijzer_gitops_perses_dashboard_visualization

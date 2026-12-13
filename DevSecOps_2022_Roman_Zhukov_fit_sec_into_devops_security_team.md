@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ZM58CbLxICw
 
 It could be hard for DevOps engineers to learn all that vulnerability handling and Security tools. Based on my and industry-leading experience I will explain how DevOps team can implement cheap and useful tools and automation practices to address 80% Security concerns related to development pipeline
 
+## Key takeaways
+
+- With continuous security in the pipeline, a Log4Shell-style event takes two to three days to a fix instead of three days just for inventory plus a week for an out-of-cycle release.
+- Without a security team, four practices cover most pipeline risk: static analysis, software composition analysis, secret scanning and vulnerability scanning.
+- Turn on the security features your platform already has, such as CodeQL, Dependabot and secret scanning in GitHub, before buying external tools.
+- Pick language-specific free tools such as Bandit for Python and Semgrep, OWASP Dependency-Check or Dependency-Track for SCA, Intel's CVE Binary Tool for binaries, and Gitleaks for secrets.
+- For containers, choose minimal base images, lint Dockerfiles with Hadolint and scan with Trivy; for supply chain trust, reach SLSA level 2 with signed provenance using in-toto and cosign.
+
 ## How to cite this talk
 
 Roman Zhukov, "How to fit Sec into DevOps without Security team", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Roman_Zhukov_fit_sec_into_devops_security_team

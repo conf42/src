@@ -10,6 +10,14 @@ As machine learning models transition from experimental notebooks into critical 
 
 This intermediate-level talk dives deep into SecMLOps (Security in Machine Learning Operations), exploring how vulnerabilities manifest across the entire ML pipeline. Attendees will learn how to secure data ingestion pipelines against data poisoning, protect model registries from unauthorized tampering, mitigate supply chain risks in Python dependencies, and defend deployed endpoints against adversarial and extraction attacks. Through real-world architectural patterns and practical toolchains, this session provides actionable strategies to build resilient, secure, and compliant AI systems without stalling developer velocity.
 
+## Key takeaways
+
+- Treat every model file as untrusted code: Python pickle runs arbitrary instructions on load, so scan models with ModelScan before loading them.
+- Make the data pipeline a security boundary: validate every record with Pydantic or Great Expectations, quarantine failures, and watch label distributions for signs of label flipping.
+- Lock the supply chain with hashed requirements from pip-tools, continuous scanning with pip-audit and Safety, an SBOM, and artifact signing verified with Sigstore cosign before deploy.
+- Harden inference endpoints with per-client authentication, rate limiting, strict input schemas and minimal outputs, since returning full probability vectors helps model extraction and inversion attacks.
+- Put security gates in ML CI/CD: policy as code with Open Policy Agent or Checkov, secret scanning with GitLeaks, least-privilege short-lived credentials, canary rollouts and instant rollback to a known good model.
+
 ## How to cite this talk
 
 Jose Manuel Ortega, "Defending the AI Factory: Practical Security Strategies for MLOps", Conf42 MLOps 2026, November 19 2026. https://www.conf42.com/MLOps_2026_Jose_Manuel_Ortega_security_factory_mlops

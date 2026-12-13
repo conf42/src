@@ -10,6 +10,14 @@ How well tested is your system? How do you measure it? Code coverage can give yo
 
 Mutation testing is a method to check the quality of your unit tests and show more reasonable code coverage reports. In this session I will describe the idea of mutation testing and show a live example with the use of PIT Mutation Testing framework.
 
+## Key takeaways
+
+- Code coverage only proves a line was executed, not tested: a test with no assertions can still reach 100% coverage while checking nothing.
+- Mutation testing injects artificial bugs such as flipping plus to minus or changing boundaries; a mutant killed by a failing test shows the tests work, a surviving mutant shows a gap.
+- PIT runs from the command line, Maven, Gradle or an IntelliJ plugin and produces an HTML report showing which mutants were killed or survived per line.
+- PIT stays fast by first measuring normal coverage and running only the tests that touch the mutated code, and disables mutators likely to produce equivalent mutants by default.
+- Rather than enforcing a coverage threshold, which teams game with assertion-free tests, run PIT in CI, publish the report and review it with the team every week or two.
+
 ## How to cite this talk
 
 Rafał Leszko, "Mutation Testing with PIT", Conf42 Enterprise Software 2021, March 25 2021. https://www.conf42.com/Enterprise_Software_2021_Rafa_Leszko_mutation_testing_pit

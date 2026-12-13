@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=YofLXDGn2KI
 
 Gaining affordable, in-depth insights is always the first observability task of engineering teams. When you take a conventional, monolith-friendly monitoring architecture and try to graft it onto a distributed, cloud-native app problems arise - you can no longer have both.Centralized architectures, where raw data is being trucked all the way to the observability provider before being digested for insights (such as metrics), have started to weigh heavy on their teams - usually by way of immense burdening costs. Suddenly to get the desired logs, metrics and traces, teams had loads more data to collect, since a monolithic single app now gave way to a complex array of microservices. A new breed of observability architectures are out there and it’s time we all get acquainted. These architectures collect and digest raw data in a distributed manner, where the data actually lies. They break the link between the data volume monitored and the volume of data being sent, handled, and stored to support in-depth monitoring insights - reducing costs, network usage and irrelevant data collection. We’ll delve into a real life  implementation of such an approach, showing how it can redefine modern observability today, and allow sustainable scale in the future.
 
+## Key takeaways
+
+- APM is under-adopted: about 70% of teams use log management and 60% infrastructure monitoring, but only 22% use application performance monitoring.
+- Classic APMs use simple in-code SDKs that ship raw spans to the vendor backend, so teams pay to store huge volumes of data just to derive golden signals like latency and error rate.
+- Centralized collection stores data at equal depth for every request, forcing a trade-off between deep visibility into rare failures and storage cost.
+- eBPF agents run out of band in the Linux kernel, capturing application data without code changes or overhead, which allows smarter decisions at the edge.
+- Edge observability computes metrics on the node and varies capture depth: full payloads and nearby logs for a 500 error, concurrent load and CPU for slow spans, and about 1% sampling of healthy traffic.
+
 ## How to cite this talk
 
 Shahar Azulay, "Cloud-Native Observability at Scale: Why Distributed Architectures are Here to Stay", Conf42 Kube Native 2022, October 20 2022. https://www.conf42.com/Kube_Native_2022_Shahar_Azulay_cloudnative_observability_distributed_architectures

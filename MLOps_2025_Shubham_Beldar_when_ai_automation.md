@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=IzIwSGEHA3Y
 
 Million-dollar AI warehouse disasters reveal critical MLOps blind spots. Learn from 4 catastrophic failures and discover battle-tested strategies that prevent crashes, save budgets, and turn disasters into wins
 
+## Key takeaways
+
+- Robotic picking that scores 95% in the lab can drop to around 60% on a real warehouse floor because of shrink wrap, irregular products and dust on vision sensors, so validate in real conditions.
+- Demand forecasting models failed under market volatility because there was no drift detection, outdated ground truth, no human checkpoints and no fallback plan.
+- Warehouses running seven or eight middleware systems saw latency cascade under peak traffic, so test the whole integrated system at peak load, not only components.
+- A parts distributor abandoned a roughly $7 million system after operators stopped trusting it, showing that AI must be designed to augment workers and include their feedback.
+- Phased deployment with shadow mode alongside existing operations reduced integration risk by nearly 40% compared with big bang launches.
+
 ## How to cite this talk
 
 Shubham Beldar, "When AI Automation Goes Wrong: Real-World MLOps Lessons from Warehouse Deployment Disasters", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Shubham_Beldar_when_ai_automation

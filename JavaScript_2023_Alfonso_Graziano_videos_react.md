@@ -8,6 +8,13 @@ Video: https://www.youtube.com/watch?v=bbn7qJfOWLs
 
 I bet you've always used React to build websites and applications, right? What if I told you that we can also edit a movie with it! Learn how a simple render engine built in React and Node.js works to make videos using React components.
 
+## Key takeaways
+
+- Remotion builds videos from React components: Puppeteer screenshots the viewport frame by frame, and FFmpeg stitches the images together with the audio tracks.
+- Describing a video as a JSON timeline of video and audio tracks with assets lets a small render engine map each asset to Remotion Sequence components with start frame and duration.
+- A Zod schema for composition props lets Remotion Studio edit parameters such as a player name or score and render new parameterized videos without touching code.
+- Remotion Lambda renders long videos in minutes through parallel AWS Lambda functions and stores results in S3, but is limited to about 30 minutes per video, so longer ones need a machine pool.
+
 ## How to cite this talk
 
 Alfonso Graziano, "Creating videos... with React!", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Alfonso_Graziano_videos_react

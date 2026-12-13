@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=64FY0yIW3lk
 
 OpenTelemetry is an easy way to get instant observability in your system. But, it is not available for everything. What if it were and it was as simple as calling a service? With our new OpenTelemetry REST service, it is now as simple as calling a couple of endpoints!
 
+## Key takeaways
+
+- OpenTelemetry SDKs cover popular languages, but legacy tech like ActionScript, no-code tools, CI pipelines and manual approval processes have no easy way to emit traces.
+- Sending data straight to the OpenTelemetry ingestion API means handling protocol buffers and keeping schemas updated, so the team hid that behind a simple REST trace service.
+- With the REST service, anything that can send an HTTP request starts a trace, opens and closes spans with attributes, and ends the trace to push it to the observability backend.
+- The one requirement is passing the trace id everywhere; in GitLab CI it is written to a file shared between jobs so build and test stages become spans of one pipeline trace.
+- Before rolling this out widely, standardize what deserves a trace and which attribute names to use, so the APM tool does not fill up with inconsistent custom keys.
+
 ## How to cite this talk
 
 Justin Scherer and Justin Snyder, "Tracing For Everything - RESTifying OpenTelemetry Traces", Conf42 Observability 2024, June 13 2024. https://www.conf42.com/Observability_2024_Justin_Scherer_Justin_Snyder_restifying_traces_tracing

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=VsiaUdMes3k
 
 Streamline your integration tests with Dockerized services using Testcontainers. This session covers how to programmatically manage databases, queues and more directly from your test code. Ensure consistent environments in both local development and CI pipelines, all without manual config hassles.
 
+## Key takeaways
+
+- Testcontainers for Go gives tests programmatic access to the Docker engine, so each test starts the database, cache or broker it needs instead of relying on services configured in CI.
+- Containers get random host ports for well-known ports such as 5432 for Postgres, which lets many instances run in parallel with isolated test data and a clone-and-run setup that needs only Docker.
+- Ready-made modules for Postgres, Redis and Redpanda expose a connection string, and LocalStack can run a zipped Go AWS Lambda locally so its HTTP endpoint is tested for real.
+- Wait strategies for log lines, ports, HTTP responses, health checks or SQL queries replace fragile time.Sleep calls when waiting for a container to be ready.
+- The Ryuk container automatically removes containers, networks and volumes created by tests, and lifecycle hooks plus copied files let a database start in a known state.
+
 ## How to cite this talk
 
 Manuel de la Pena, "Delightful integration tests in Go applications", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Manuel_de_la_Pena_testing_go_integration

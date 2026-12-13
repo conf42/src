@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=QiqItGyy_iw
 
 Digital transformation demands robust, scalable, and flexible platforms that can adapt to ever-changing business needs. This presentation will demystify platform engineering by highlighting its pivotal role in driving digital transformation initiatives.
 
+## Key takeaways
+
+- Platform strategy splits into four tiers that build on each other: an engineering platform for developers, a business capabilities platform, a data platform for data products, and a customer experience platform.
+- Digitization converts analog to digital, digitalization automates existing workflows, and digital transformation reimagines how the business creates and delivers value with technology at its core.
+- A paper-heavy medical invoicing flow handling over a million documents weekly was rebuilt around a shared ingestion portal, OCR and NLP extraction, and deep learning for signature and stamp detection.
+- Keeping a human in the loop for signature and stamp verification, alongside shared AI fraud detection, guards against fraudulent claims while the rest of the workflow is automated.
+- Measure transformation on three aligned dimensions: customer metrics, business value such as fraud reduction and cost to serve, and operational metrics like uptime, accuracy and throughput.
+
 ## How to cite this talk
 
 Manik Kashikar and Prachita Kashikar, "Platform Engineering and Digital Transformation: Bridging the Gap", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Manik_Kashikar_Prachita_Kashikar_gap_bridging_digital

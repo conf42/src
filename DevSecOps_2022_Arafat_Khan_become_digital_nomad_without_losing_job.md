@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=MhPQxelA2v4
 
 Have you ever wanted to take the full advantage of your remote job by traveling and exploring different places around the world? Come take a listen to the wild journey of a digital nomad traveling all across the best parts of Canada while still working full time as an engineer at Shopify.
 
+## Key takeaways
+
+- Negotiate monthly stays directly with hostels, hotels and Airbnb hosts: a ski hostel listed at about 3,600 dollars a month online agreed to 1,200 dollars when asked for a direct rental.
+- Places that earn mainly on peak weekends often give 50 to 60 percent off for a reliable month-long tenant, because it saves them filtering a new guest every weekend.
+- Pair a cheap place to sleep with a coworking membership instead of paying for an expensive remote-work resort that tries to satisfy every need.
+- Treat an apartment search as a constraint list, such as rent range, furnished, decent wifi and month-to-month terms, and reuse it as a template message to landlords.
+- Stay legal: many countries allow 90-day visits but not working, so check visa, tax and employer rules with embassies before working from abroad.
+
 ## How to cite this talk
 
 Arafat Khan, "How to become a digital nomad without losing your job!!", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Arafat_Khan_become_digital_nomad_without_losing_job

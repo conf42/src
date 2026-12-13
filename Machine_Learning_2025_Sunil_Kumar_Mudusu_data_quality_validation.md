@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=4fNHeQWpRYg
 
 In machine learning, data quality isn't just a nice-to-have—it's make or break. Bad data can silently derail your models, leading to poor predictions, wasted resources, and lost trust. In this talk, we’ll explore how to bring data validation into your ML pipelines using three powerful open-source tools: Great Expectations, Deequ, and TensorFlow Data Validation. We'll look at how each tool helps catch issues like missing values, schema drift, and unexpected data distributions before they become bigger problems. You'll see how they work, where they shine, and how to choose the right one for your workflow—whether you're building batch pipelines, streaming systems, or end-to-end ML platforms. If you care about building reliable, production-ready ML systems, this session will give you the practical tools to keep your data in check.
 
+## Key takeaways
+
+- Common data problems that silently hurt models include missing values, numbers stored as text, formats changing over time, extreme values and duplicate rows.
+- Great Expectations is a Python tool for writing readable data rules over Pandas, SQL and Spark with clear reports, best for small to medium datasets.
+- Deequ, built by Amazon on Apache Spark, suits large and fast-changing data and can track data quality metrics over time.
+- TensorFlow Data Validation checks data automatically before training and fits TensorFlow production pipelines, but not other ML stacks.
+- Validate data early and automatically in the pipeline, picking the tool that matches the team's stack and data volume.
+
 ## How to cite this talk
 
 Sunil Kumar Mudusu, "Data Quality and Validation in ML Pipelines", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Sunil_Kumar_Mudusu_data_quality_validation

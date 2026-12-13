@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=QJqS0k1h6Dk
 
 Are you a frustrated developer who feels like they know enough. However, the success you thought you would have is out of reach. You see others who make better strides but why? Come learn how to set yourself apart as a developer and learn the skills of influence and collaboration.
 
+## Key takeaways
+
+- Coding skills get you the job, but influence and collaboration get you the career.
+- Delegate even when doing the task yourself is faster; holding work because only you can do it limits both you and the team.
+- IT teams should act less like bank tellers who process requests and more like financial planners who build relationships and anticipate needs.
+- Reduce dependence on a coding hero through regular knowledge transfer sessions, as one team did before its key developer took three weeks off.
+- Use the LUCK model: listen and seek clarity, understand the other person's interests, connect at a personal level, and apply the knowledge.
+
 ## How to cite this talk
 
 Tom Henricksen, "Humans are hard, code is easy", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Tom_Henricksen_humans_hard_code_easy

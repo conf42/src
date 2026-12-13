@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=XvulxlK7EYE
 
 It's pretty challenging to perfect SQL queries. Unfortunately, duplications, wrong joins, and other issues are pretty common. Most of the time, we developers don't even know about those, and even if we do, it's tough to eliminate those issues. Don't you wish there was an easier way?
 
+## Key takeaways
+
+- SQL queries fail silently with missing records, duplicates, nulls or wrong business logic, and most databases offer no debugger, but the execution plan shows what really happened.
+- In PostgreSQL, EXPLAIN shows what the planner intended, while EXPLAIN ANALYZE adds actual row counts and timings per node, with options such as FORMAT JSON and BUFFERS.
+- Compare planned rows with actual rows per node, and remember that actual time and rows are per loop and must be multiplied by the loop count.
+- An empty result can be traced to the exact scan whose filter removed every row, and a join producing far more rows than its inputs reveals unintended duplication.
+- Fixing duplicates with a DISTINCT at the end of a pipeline hides the bug from other consumers; rules applied to parsed execution plans can flag zero-row and duplicating joins automatically.
+
 ## How to cite this talk
 
 Eyal Trabelsi, "Apparently, you can "debug" your SQL queries", Conf42 Observability 2023, June 8 2023. https://www.conf42.com/Observability_2023_Eyal_Trabelsi_debug_sql_queries

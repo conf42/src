@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=KNCPuOAlyq8
 
 Explore how scalable AR-VR solutions are revolutionizing user engagement. Learn about designing resilient, adaptable systems for seamless, immersive experiences that evolve with technology, enhancing industries from gaming to education.
 
+## Key takeaways
+
+- XR headsets need refresh rates of 90 Hz or more and very low latency, since even small delays between head movement and visuals cause motion sickness.
+- Game engines like Unity and Unreal provide the rendering, physics, spatial audio, input handling and cross-platform support that XR apps depend on.
+- Foveated rendering, which draws only the area the user looks at in full detail, saves processing power and battery on standalone headsets.
+- Level of detail and texture compression keep 3D content smooth across hardware, and predictive tracking algorithms hide latency by anticipating the user's next move.
+- AI can speed up XR work through automated asset creation, procedural world generation and automated testing that finds interaction bugs humans miss.
+
 ## How to cite this talk
 
 Gunjan Agarwal, "Shaping Tomorrow: Designing Scalable AR-VR Solutions", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Gunjan_Agarwal_ar_vr_scalable

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=GoOk5RQk1aA
 
 Turn design chaos into automated infrastructure! See how Zscaler cut 240kB bundles & boosted performance 18% by treating design tokens like code. Live demos of GitOps workflows, automated theming, and zero-runtime overhead magic that scales across platforms.
 
+## Key takeaways
+
+- Treat design tokens as programmable, versioned infrastructure organized in a hierarchy from raw values to global, semantic and finally component tokens.
+- A build pipeline turns one token definition into many platform targets such as CSS variables, Swift code and Android XML, and generates multi-brand, light, dark and accessibility themes without duplication.
+- Consolidating repositories around tokens in Zscaler's Nimbus design system cut the bundle size by 240 kB and improved First Contentful Paint by about 18%.
+- Governance with schema validation, automated contrast testing for WCAG compliance, peer approval and a formal lifecycle ending in structured deprecation keeps tokens evolving without chaos.
+- Roll out tokens in phases: audit and set standards, build the foundation, run a focused pilot, then scale with automated pipelines and codemods for legacy code.
+
 ## How to cite this talk
 
 Pallav Laskar, "Design Tokens as Platform Infrastructure: Architecting Scalable Multi-Platform Design Systems", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Pallav_Laskar_design_tokens_multi

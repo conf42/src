@@ -12,6 +12,14 @@ In this talk I will try to show how to start Golang Development with production 
 
 On each section, there will be a mapping from other languages to have better insight.
 
+## Key takeaways
+
+- Start every project with go mod init plus your repository path; the go.mod file then tracks dependencies, and go list -m all shows them including transitive ones.
+- In Go, a function whose name starts with a lowercase letter is private to its package, while a capitalized name is exported.
+- Table-driven tests, a slice of structs holding inputs and expected outputs looped over in one test function, let you check many cases with little code.
+- Run go test with -cover and -coverprofile to get a coverage file that CI tools such as SonarQube can read and enforce thresholds on.
+- Set GOOS and GOARCH to cross-compile, and use a multi-stage Docker build that copies the binary into a scratch image for a container of only a few megabytes.
+
 ## How to cite this talk
 
 Huseyin Babal, "Ultimate Guide to Golang Development for Beginners", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Huseyin_Babal_development_for_beginners

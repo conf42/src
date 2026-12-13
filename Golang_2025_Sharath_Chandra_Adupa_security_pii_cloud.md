@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=yfGqFxUxxPs
 
 Learn advanced security strategies to protect PII in the cloud, reduce compliance burdens, and ensure data privacy. Discover encryption, tokenization, and anonymization techniques that reduce security incidents by 60% and increase efficiency by 40%. Join us for actionable insights!
 
+## Key takeaways
+
+- Customer-managed keys and bring your own key let organizations keep control of encryption keys in their own vaults and meet data residency rules in shared cloud infrastructure.
+- Layer encryption at rest at the application, volume or file, and database levels, and keep keys in region-specific storage to preserve data sovereignty.
+- Data masking irreversibly replaces sensitive values for uses like testing, while tokenization stays reversible and can shrink the scope of compliance audits by up to 70%.
+- Anonymization removes identifiers permanently, pseudonymization swaps them for artificial IDs that can be re-linked, and differential privacy adds mathematical privacy guarantees for large-scale analytics.
+- Match the technique to the sector: healthcare research pairs anonymization with differential privacy, market analysis can use pseudonymization, and financial services combine pseudonymization with encryption.
+
 ## How to cite this talk
 
 Sharath Chandra Adupa, "Advanced Security Strategies for Protecting PII in Cloud Environments: Best Practices and Implementation Guidelines", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Sharath_Chandra_Adupa_security_pii_cloud

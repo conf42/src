@@ -19,6 +19,14 @@ What will be shared:
 - which blockers did we face?
 - what are the next steps for us?
 
+## Key takeaways
+
+- Moving AWS Lambda functions from Scala to Go cut cold starts from 1 to 2 seconds down to milliseconds, which mattered for latency-sensitive telephony fraud prevention.
+- Microservices bring communication complexity, cognitive load, chained latency and the chore of patching a shared library across every service.
+- Go's standard library covers crypto, JSON encoding, errors, time, sync and testing, and Go modules since Go 1.13 gave the team dependency management without extra tools.
+- Organizing packages by business context such as order or customer, with at most two levels of nesting, worked better than MVC-style controller and service folders.
+- After a pointer misuse broke production, the team avoids pointers in structs unless needed and favors a more functional, non-mutating style.
+
 ## How to cite this talk
 
 Herve Ah-Leung, "Successful Go for microservices architecture", Conf42 Golang 2022, March 31 2022. https://www.conf42.com/Golang_2022_Herve_AhLeung_successful_microservices_architecture

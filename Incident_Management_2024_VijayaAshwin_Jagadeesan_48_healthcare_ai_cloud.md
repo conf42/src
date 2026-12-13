@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=2ATQsXei_jg
 
 Discover how AI, predictive analytics, and cloud solutions are revolutionizing incident management in healthcare IT! This talk will show you how to prevent system failures, boost operational efficiency, and ensure secure, seamless care.
 
+## Key takeaways
+
+- AI can predict acute kidney injury in hospitalized patients up to 48 hours before onset with 92 percent accuracy, giving clinicians time to intervene early.
+- A major hospital used predictive analytics to cut emergency department boarding hours by 20 percent and raise early discharges by 21 percent.
+- FHIR-based standardized data exchange can reduce healthcare data integration time by up to 75 percent when connecting legacy systems to AI and telehealth tools.
+- A blockchain pilot syncing provider data between two healthcare chains cut administrative costs by 50 percent by eliminating data discrepancies.
+- Investing in staff digital training brought a 23 percent productivity boost, and better data management can cut errors by 30 percent.
+
 ## How to cite this talk
 
 VijayaAshwin Jagadeesan, "Transforming Incident Management in Healthcare IT: Leveraging AI, Data Analytics, and Cloud Solutions", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_VijayaAshwin_Jagadeesan_48_healthcare_ai_cloud

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=zaTXjWIa0e0
 
 Ensuring reliability in LLM predictions is challenging due to their probabilistic nature. This talk presents a fast, mathematically sound approach to evaluate model confidence in real-time using C++ compile-time numerical integration, optimizing AI inference reliability with minimal overhead.
 
+## Key takeaways
+
+- When true labels are missing, prediction quality can still be judged indirectly by checking whether an aggregate, such as the share of hot methods predicted for an Android app, is statistically probable.
+- Confidence is defined as twice the smaller of the CDF value and one minus the CDF at the observed value, giving 1 at the middle of the distribution and near 0 in the tails.
+- The distribution can be a normal fit or a normalized cubic spline of experimental data, so the method adapts to real ratio distributions from training sets.
+- Precomputing the CDF on an even grid with the trapezoid rule turns each confidence query into a constant-time table lookup.
+- C++ compile-time generation of the lookup table catches errors before runtime, and a custom constexpr exponent built from a Taylor series plus binary power works around C++17 limits.
+
 ## How to cite this talk
 
 Andrei Stroganov and Andrei Visochan, "Fast Confidence Estimation for Classification and Regression models", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Andrei_Stroganov_Andrei_Visochan_estimation_regression_confidence

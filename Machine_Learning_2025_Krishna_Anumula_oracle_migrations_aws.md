@@ -21,6 +21,14 @@ By examining the **critical strategies for migration readiness**, including the 
 Organizations that adopt these strategies are well-positioned to:
 - Gain a **competitive edge** - Drive **operational efficiency** - Foster **long-term technological transformation**
 
+## Key takeaways
+
+- 62% of enterprises struggle with data complexity during migration and 47% see failures from unmapped system dependencies, so workload analysis and dependency mapping come first.
+- Amazon RDS for Oracle automates backups, patching and scaling and can cut database management overhead by about 45%, while EC2 with bring-your-own-license suits complex custom requirements.
+- Secure the migration with encryption at rest and in transit, AWS Direct Connect or VPN tunnels for private connectivity, and VPC subnets and security groups to isolate databases.
+- Homogeneous Oracle-to-Oracle moves carry the least risk, heterogeneous moves such as Oracle to MySQL need schema conversion first, and a phased hybrid approach lowers risk further.
+- Keep optimizing after cutover: right-size underused resources, autoscale to real demand, and track performance in Amazon CloudWatch, which can cut compute costs by up to 60%.
+
 ## How to cite this talk
 
 Krishna Anumula, "Strategic Framework for Successful Oracle Migrations to AWS: Navigating the Future", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Krishna_Anumula_oracle_migrations_aws

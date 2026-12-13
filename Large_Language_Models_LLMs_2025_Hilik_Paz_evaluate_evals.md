@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=osQLWrcE1Kw
 
 In this session you'll learn what makes a good eval, how to define it, what are the best practices for building a test dataset, and most importantly how to make sure you can get all the way to production.
 
+## Key takeaways
+
+- Good evals are measurable, repeatable and actionable, replacing pass-or-fail tests with scores across aspects such as accuracy, relevancy and structure, since LLM output is non-deterministic.
+- Derive each eval from a business requirement: for a support bot that means content similarity to expected answers, the JSON format the code expects, grounding in context documents, and politeness.
+- Use deterministic checks such as regular expressions for format where possible, since they are fast and cheap, and LLM-as-judge only where needed, remembering the judge is non-deterministic too.
+- Build the test dataset from realistic user inputs plus edge cases and unexpected inputs, turn the prompt into a template, and run every version against the same evals.
+- In the demo, a more detailed response format example and stronger instructions raised eval pass rates to 100% on two models, showing the prompt mattered more than the model choice.
+
 ## How to cite this talk
 
 Hilik Paz, "How to evaluate your Evals?", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Hilik_Paz_evaluate_evals

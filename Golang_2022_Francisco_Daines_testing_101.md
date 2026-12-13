@@ -15,6 +15,14 @@ The focus of this talk is to present some way to testing our apps in Go, describ
 This talk includes topics like: Why testing is important, where we should create our tests, how to mock dependencies, how to stub behaviors, use of standard testing libraries and checking for code coverage.
 The final part works as an introduction for Behavior Driven Development, checking for some modules that help us to implement acceptance tests in an idiomatic way (for example, ginkgo+gomega).
 
+## Key takeaways
+
+- Go ships the go test tool and the testing package in the standard library: test file names end with the _test suffix, test functions start with Test and take a testing.T pointer, and t.Errorf gives clearer failures than t.Fail.
+- Table-driven tests replace copy-pasted test functions with a slice of structs holding inputs and expected values, run in a loop with t.Run so each case gets its own name.
+- Example functions with an Output comment run as tests and also appear as package documentation on the Go doc pages.
+- Depending on interfaces instead of concrete types makes stubs and mocks easy; testify's mock package can return set values per input and fails the test on unexpected calls.
+- Putting tests in a separate package_test package limits them to the public API, while Ginkgo and Gomega let acceptance criteria be written as readable BDD tests.
+
 ## How to cite this talk
 
 Francisco Daines, "Testing in Go: 101", Conf42 Golang 2022, March 31 2022. https://www.conf42.com/Golang_2022_Francisco_Daines_testing_101

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=NiJ3KtbZjG8
 
 Learn how to manage Oracle & SQL Server across AWS, Azure, and OCI with confidence! Discover best practices for automation, monitoring, and disaster recovery to build secure, resilient, and cost-optimized multi-cloud database environments.
 
+## Key takeaways
+
+- Pick the database platform per workload, not by vendor loyalty: Oracle Autonomous Database for self-management, Azure SQL Database for intelligent tuning, Amazon RDS for enterprise reliability.
+- Azure SQL Database Hyperscale lets a database grow to 100 terabytes, while Amazon RDS for SQL Server offers Multi-AZ, point-in-time recovery and Always On availability groups.
+- Take cross-cloud backups at low-impact times and restore them regularly to prove they work, and design failover with automated health checks and DNS-based routing.
+- Define database infrastructure in Terraform and script snapshots, scaling and patching through the AWS, Azure and OCI CLIs to cut human error.
+- Use machine learning anomaly detection on automated performance baselines with predefined remediation to shorten mean time to resolution.
+
 ## How to cite this talk
 
 Adithya Sirimalla, "Mastering Multi-Cloud Database Resilience: Oracle & SQL Server in a Cloud-Native World", Conf42 Incident Management 2025, October 2 2025. https://www.conf42.com/Incident_Management_2025_Adithya_Sirimalla_multicloud_databases_resilience

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=R3eqwG8wfeE
 
 Performance is great, right? But sometimes, knowing what is consuming my memory or CPU is hard. Sometimes it is obvious, but sometimes it is subtle. In this talk, I want to introduce you to some examples of micro-optimizations and the reasons behind them.
 
+## Key takeaways
+
+- Optimize the architecture, I/O and queries before Go functions, never guess, and measure with go test benchmarks, -benchmem allocation counts and pprof CPU and memory profiles.
+- Preallocating a slice of 1 million integers with make cut a benchmark from 39 allocations and about 10 ms to one allocation and under 1 ms, and a fixed-size array avoided heap allocations entirely.
+- Reordering struct fields from largest to smallest reduces padding; one struct went from 24 to 16 bytes, saving 8 MB per million elements and some CPU time too.
+- Returning a pointer makes a value escape to the heap, so keep constructors trivial enough to inline and move complex setup into an Init method to keep objects on the caller's stack.
+- One goroutine per job suits blocking I/O but is the slowest and most memory-hungry choice for CPU-bound work, where one goroutine per CPU performs best.
+
 ## How to cite this talk
 
 Jesus Espino, "Squeezing a go function", Conf42 Golang 2023, April 20 2023. https://www.conf42.com/Golang_2023_Jesus_Espino_squeezing_function

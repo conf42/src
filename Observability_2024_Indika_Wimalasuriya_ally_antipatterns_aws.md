@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Mn4eqXiZoHI
 
 Unlock the power of AWS in conquering observability challenges. Learn how tools like CloudWatch and X-Ray offer structured solutions for efficient log, metric, and trace management, aligned with business objectives for enhanced system reliability.
 
+## Key takeaways
+
+- Despite about two thirds of organizations running two to five monitoring tools, roughly a quarter still had a contractual breach in the last twelve months, so more tools alone do not fix reliability.
+- Excessive, unstructured logging creates noise; CloudWatch Logs features such as log anomaly detection and natural language queries help extract signal from messy logs.
+- Metric anti-patterns include misaligned metrics, poor sampling and too many metrics that give false comfort without matching user experience or SLOs.
+- Missing instrumentation and inconsistent trace ids break distributed tracing; AWS X-Ray or OpenTelemetry fixes this, and X-Ray on Lambda is a one-click setting.
+- Plan observability with a maturity model from reactive to proactive, predictive and autonomous, and track progress with MTTD, MTTR, time between failures and customer satisfaction.
+
 ## How to cite this talk
 
 Indika Wimalasuriya, "AWS: Your Ally Against Observability Anti-Patterns", Conf42 Observability 2024, June 13 2024. https://www.conf42.com/Observability_2024_Indika_Wimalasuriya_ally_antipatterns_aws

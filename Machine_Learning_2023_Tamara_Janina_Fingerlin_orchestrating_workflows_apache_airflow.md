@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=wzA310fy0u8
 
 Automate MLOps and data pipelines in one data-driven, tool agnostic workflow with Apache Airflow and the Astro Python SDK. See how Airflow orchestrates the ingestion of brain tumour MRI data into DuckDB, as well as fine-tuning a HuggingFace classifier, all in one dynamic workflow!
 
+## Key takeaways
+
+- Airflow datasets let a task raise a flag when it updates data, so downstream DAGs such as preprocessing, training and testing run on new data instead of a cron schedule.
+- The continuous schedule in Airflow 2.6 keeps a DAG always running, and deferrable sensors like the async S3 key sensor wait in the triggerer process, freeing worker slots.
+- Dynamic task mapping creates one task per incoming file at runtime, so a run can handle 1 or 1,000 MRI images with per-file success tracking and no code changes.
+- An Airflow pool with a single slot serializes every task that writes to DuckDB, and the Astro Python SDK makes file and SQL tasks portable across storage backends by changing only the connection id.
+- Wrapping Hugging Face fine-tuning and testing in custom operators kept DAGs clean; fine-tuning ResNet-50 on glioma vs meningioma images lifted AUC from near chance to 0.844.
+
 ## How to cite this talk
 
 Tamara Janina Fingerlin, "Orchestrating data and ML workflows with Apache Airflow", Conf42 Machine Learning 2023, May 18 2023. https://www.conf42.com/Machine_Learning_2023_Tamara_Janina_Fingerlin_orchestrating_workflows_apache_airflow

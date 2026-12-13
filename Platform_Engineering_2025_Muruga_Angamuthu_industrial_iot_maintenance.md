@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=VvaDixj9MYU
 
 Transform your platform engineering skills! Learn how to build cloud-native AI/ML platforms that process massive IoT data streams, reduce downtime, and deliver game-changing ROI using Kubernetes, CI/CD, and real-world architecture patterns from 20+ years of experience.
 
+## Key takeaways
+
+- AI-driven predictive maintenance gives 8 to 12 days of advance warning with about 89.7% prediction accuracy, and adopters report around 50% less downtime.
+- Scalable industrial IoT platforms combine edge processing for real-time decisions with cloud analysis, event-driven ingestion, Kubernetes autoscaling and hot and cold storage tiers.
+- A loosely coupled stack ingests sensor data over OPC-UA, MQTT and Modbus into Kafka or Pulsar, stores it in time series databases and data lakes like Snowflake or Databricks, and orchestrates models with Kubeflow or MLflow.
+- Edge computing handles critical alerts 75 to 80% faster and keeps working through connectivity drops, but needs remote updates, mutual authentication and edge-cloud data consistency.
+- A manufacturer with 37 facilities and 12 equipment vendors used a hybrid AWS and Azure platform with Snowflake and Kubeflow pipelines to cut downtime by 42% and save 4.3 million annually.
+
 ## How to cite this talk
 
 Muruga Angamuthu, "Building Scalable AI/ML Platforms for Industrial IoT: A Cloud-Native Approach to Predictive Maintenance Infrastructure", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Muruga_Angamuthu_industrial_iot_maintenance

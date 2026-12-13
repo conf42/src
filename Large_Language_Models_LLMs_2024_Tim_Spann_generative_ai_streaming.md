@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Yeua8NlzQ3Y
 
 Let's build streaming pipelines that convert streaming events into prompts, call LLMs, and process the results.
 
+## Key takeaways
+
+- Apache NiFi handles the work around an LLM call: ingesting events, parsing and chunking documents with Unstructured, vectorizing into Pinecone or Chroma, formatting prompts per model, and routing results.
+- Pre-process prompts before calling a model: a question like the current Amazon stock price is answered faster and cheaper by extracting the company name and calling a stock API.
+- Filter inputs before they reach the model, for example with a Hugging Face not-safe-for-work text classifier, and keep NiFi data provenance to see exactly what prompt was sent and what came back.
+- Publishing cleaned prompts and results to Kafka lets other systems share them instantly without tight coupling, and Flink SQL can call a model through a function inside a real-time query.
+- Keeping the pipeline model-agnostic lets you switch between GPT-3.5, Mixtral or Mistral on Ollama, and Google Gemma by cost or use case with little change.
+
 ## How to cite this talk
 
 Tim Spann, "Adding Generative AI to Real-Time Streaming Pipelines", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Tim_Spann_generative_ai_streaming

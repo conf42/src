@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=WMwD5UHoREs
 
 How do you plan for unplanned incidents? You practice with Chaos Engineering. Strong incident response doesn't just happen, you have to build the skills and train your team. Practicing for major incidents gives your team insight into how your applications will behave when something goes wrong as well as how the team will interact to solve problems. Combining your Incident Response practices with Chaos Engineering roots your response practice in real-world scenarios, helping your team build confidence.
 
+## Key takeaways
+
+- Game days such as PagerDuty's Failure Fridays give teams a low-stakes place to practice incident response, from alerting and escalation to incident commander and scribe roles.
+- Start chaos experiments with a specific goal and written hypotheses, such as a black hole test on a backend dependency, rather than randomly pulling cables or deleting resources.
+- Before running game days, have basic monitoring, a defined response process, a fix workflow, and a plan to feed findings back into the product backlog.
+- Record charts, graphs, and commands during the exercise and write a post game day review so lessons like better timeouts or log messages become production work.
+- Avoid surprise game days until practices are well honed, and skip testing right after a reorg, before the busiest season, or when the error budget is already spent.
+
 ## How to cite this talk
 
 Mandi Walls, "Plan for Unplanned Work: Game Days and Chaos Engineering", Conf42 Incident Management 2022, September 29 2022. https://www.conf42.com/Incident_Management_2022_Mandi_Walls_game_days_chaos_engineering

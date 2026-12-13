@@ -10,6 +10,14 @@ Type systems like TypeScript are the next thing when developing JavaScript appli
 
 Structure: With (live) code examples I will show how to combine TypeScript and GraphQL into a fully functioning application that is based on a secure type system.
 
+## Key takeaways
+
+- TypeScript is a typed superset of JavaScript that compiles to plain JavaScript, catching undefined values and wrong shapes at build time instead of in the user's browser.
+- GraphQL is a typed query language with a single endpoint that returns only the requested fields and can resolve nested data, such as a tweet's author, in one request.
+- TypeScript fields are required by default while GraphQL fields are optional by default, and GraphQL splits numbers into Int and Float where TypeScript has only number.
+- GraphQL Code Generator introspects the schema and your operation documents to generate TypeScript types and typed Apollo hooks, treating the schema as the single source of truth.
+- Migrate a JavaScript codebase to TypeScript gradually, file by file, because renaming every file at once surfaces a flood of errors that breaks the project.
+
 ## How to cite this talk
 
 Roy Derks, "Web applications of the future with TypeScript and GraphQL", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Roy_Derks_web_apps_future_typescript_graphql

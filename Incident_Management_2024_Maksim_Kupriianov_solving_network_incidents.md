@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=sOQPuBzefIU
 
 I’d like to share some insights on how to better prepare for and manage incidents arising from network infrastructure issues. Network-related disruptions often trigger a cascade of service outages, making them challenging to troubleshoot and resolve. These situations can be confusing and time-consuming, especially when you lose access to critical monitoring and diagnostic tools, or even to all services simultaneously. While there's no one-size-fits-all solution, there are several key strategies that can help minimize the impact of such incidents, both in preparation and during the event itself.
 
+## Key takeaways
+
+- Failures in critical network services such as DNS, routing, VPN and directory or authentication services cascade into outages of everything that depends on them.
+- Retry storms make network incidents worse: failing operations retried at every layer can flood underlying services and exhaust their resources.
+- Build an out-of-band management network and keep a subset of monitoring, dashboards, playbooks and documentation reachable outside the main network, and check that access regularly.
+- Run regular drills, for example switching off a DNS server in one location, and keep network and geographic redundancy, failover systems and off-site backups.
+- During an incident, stay calm, appoint an incident manager to coordinate and update stakeholders in plain language, use a pre-agreed backup chat channel, and never lower security to fix things faster.
+
 ## How to cite this talk
 
 Maksim Kupriianov, "Network Incidents: What to Know Before the Chaos Strikes!", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Maksim_Kupriianov_solving_network_incidents

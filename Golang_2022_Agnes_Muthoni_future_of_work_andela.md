@@ -14,6 +14,14 @@ For technologists, establishing a career path can be a difficult process. Gainin
 
 Unlock your potential with Andela - the future of meaningful, sustainable work.
 
+## Key takeaways
+
+- Andela runs a talent pipeline of sourcing, screening, onboarding, matching to client requirements and placement to help companies build remote engineering teams faster.
+- The Andela network spans more than 90 countries and 175,000 technologists, with a reported successful placement rate of 96%.
+- Andela's developer report found that more than 80% of developers are keen to work remotely, mainly for flexibility over where they live and work.
+- In an Andela survey, 74% of engineers reported a better quality of life, 65% said they could save more, and 81% of those with over a year of tenure saw higher take-home pay.
+- The Andela Learning Community gives engineers in-demand technology courses through partners such as Google, Microsoft, Facebook and Salesforce.
+
 ## How to cite this talk
 
 Agnes Muthoni, "Andela: Bringing the future of work to life", Conf42 Golang 2022, March 31 2022. https://www.conf42.com/Golang_2022_Agnes_Muthoni_future_of_work_andela

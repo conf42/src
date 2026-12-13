@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=StONGVJ9yTQ
 
 Learn from the world’s leading memory skills expert! In this very fun & interactive presentation, U.S. Memory Champion, Chester Santos – “The International Man of Memory” will help you to develop life changing skills for professional and personal success.
 
+## Key takeaways
+
+- Three principles make almost anything easier to remember: turn the information into a visual, involve more senses such as sound, smell, touch and taste, and make the scene strange or extraordinary.
+- The story method links items into one vivid chain, so a 15-word list like monkey, iron, rope, kite can be recalled forwards and backwards after about three minutes.
+- Simple images work as mental note cards for complex facts, such as machines smashing gold and silver for the UK's top exports: machinery, precious metals, vehicles, pharmaceuticals and oil.
+- Memory follows use it or lose it: heavy reliance on phones and GPS weakens recall, while regular memory exercise and language learning build cognitive reserve at any age.
+- To remember names, repeat the name at once, ask an early question using it, link it to something you know, tie a visual to a distinctive feature, and say goodbye using it.
+
 ## How to cite this talk
 
 Chester Santos, "Instant Memory Training for Business Success", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Chester_Santos_instant_memory_training

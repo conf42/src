@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Cazu31PAxBs
 
 Do you know if your expensive MDR tools will actually work when you need them to? The Atomic Red Team is a project from Red Canary which simplifies identifying the gap between threat actor activities and MDR detections. Knowing how threat actors attack will keep your organization ahead of threats.
 
+## Key takeaways
+
+- Average attacker breakout time from initial infection to lateral movement is now 79 minutes, and abuse of remote monitoring tools like AnyDesk and TeamViewer rose 312%.
+- Silence from EDR or MDR tools can mean nothing happened or nothing was detected, so defenders should actively test known threat actor procedures against them.
+- Red Canary's open-source Atomic Red Team offers over 1,500 small tests covering 294 of about 750 MITRE ATT&CK techniques, runnable from PowerShell.
+- Joint cyber advisories from agencies like the NSA and CISA list the ATT&CK IDs used by actors such as Volt Typhoon, which map directly to atomic tests for budget breach simulation.
+- Test critical live-off-the-land actions like dumping the Active Directory database with ntdsutil, and tune detections then rerun the atomics until they alert or block.
+
 ## How to cite this talk
 
 Christopher Haller, "Atomic Red Team - Closing the Gap with Threat Actors", Conf42 Incident Management 2023, October 19 2023. https://www.conf42.com/Incident_Management_2023_Christopher_Haller_atomic_red_team_threat_actors

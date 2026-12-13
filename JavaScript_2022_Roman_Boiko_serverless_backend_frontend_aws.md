@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=T2aoaFLbUqQ
 In my talk I will present different ways to implement Backends for Frontends pattern with the help of Serverless services on AWS. 
 I will share best practices and also talk about some pitfalls. I also will do a live demo on how to set-up the developer environment, develop a service, test it and deploy on AWS.
 
+## Key takeaways
+
+- A Backend for Frontend owned by the frontend team gives each web or mobile client a single endpoint and decouples it from the downstream microservices it aggregates.
+- The simplest serverless BFF is API Gateway in front of Lambda functions with a DynamoDB table that holds the data shaped for that particular frontend.
+- Populate the BFF table with EventBridge rules for event-driven services, Lambda function URLs as webhooks without API Gateway, or EventBridge Scheduler to poll services that only expose APIs.
+- Before production, add Cognito JWT authentication on API Gateway, keep downstream credentials in Secrets Manager, and trace requests with CloudWatch and X-Ray.
+- Step Functions can sit directly behind API Gateway to call services in parallel and aggregate results, or run saga workflows that roll back a hotel booking when the flight fails.
+
 ## How to cite this talk
 
 Roman Boiko, "Serverless Backend for Frontend on AWS", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Roman_Boiko_serverless_backend_frontend_aws

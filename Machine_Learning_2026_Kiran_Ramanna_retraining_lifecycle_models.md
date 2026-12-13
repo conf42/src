@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=XOd4qr4TwHo
 
 Why do most ML pilots fail to scale? It’s not the models, it’s readiness. Learn a practical blueprint to stop pilot sprawl, align teams, and build the data, governance, and infrastructure foundations required to move machine learning into production with confidence.
 
+## Key takeaways
+
+- Most AI pilots fail from poor organizational readiness, not weak models: fragmented data, unclear ownership and inconsistent governance cause pilot sprawl, with 88% of pilots never reaching production.
+- Assess readiness across five interdependent pillars: data preparedness, process adaptability, infrastructure scalability, governance and ethics, and cultural enablement.
+- Use stage gates between the five maturity stages, from foundational to optimized, so teams must prove people, process, data and governance readiness before scaling.
+- Replace audit-style assessments with collaborative discovery workshops of business sponsors, architects, engineering leads and data owners that produce a maturity scorecard, gap list and 90-day plan.
+- Treat AI adoption as change management: literacy programs, cross-functional champions and shared model ownership drive results like those seen at JPMorgan Chase, Siemens, Unilever and Mayo Clinic.
+
 ## How to cite this talk
 
 Kiran Ramanna, "From ML Pilots to Production: An AI Readiness Blueprint for Enterprises", Conf42 Machine Learning 2026, February 19 2026. https://www.conf42.com/Machine_Learning_2026_Kiran_Ramanna_retraining_lifecycle_models

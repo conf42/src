@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=2rI1zo0vtrc
 
 Unlock the secrets to securing Kubernetes clusters in a rapidly evolving threat landscape! Discover cutting-edge strategies for protecting control planes, nodes, and workloads with real-world insights into RBAC, encryption, and runtime protections. Elevate your Kubernetes security game
 
+## Key takeaways
+
+- Secure Kubernetes in layers: the control plane, the nodes, the workloads such as containerized Node.js apps, and the network between them.
+- Protect the control plane with OAuth or OpenID authentication, RBAC that ties users to groups with scoped access, encrypted etcd at rest, and network policies via Calico or Cilium since cluster networking is open by default.
+- Harden nodes with a minimal OS patched against the CIS benchmark, confine container runtimes with AppArmor or SELinux profiles, and secure the often-neglected kubelet with TLS.
+- Run containers as non-root under Pod Security Admission, detect suspicious runtime behavior with Falco rules, and keep secrets in HashiCorp Vault or a cloud secrets manager instead of plain-text manifests.
+- Encrypt service-to-service traffic with mutual TLS through Istio or Linkerd, restrict ingress and egress with an NGINX ingress controller, and use AWS Shield or Google Cloud Armor against DDoS.
+
 ## How to cite this talk
 
 Manpreet Singh Sachdeva, "Kubernetes security for JavaScript applications", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Manpreet_Singh_Sachdeva_37_kubernetes_bestpractices_security

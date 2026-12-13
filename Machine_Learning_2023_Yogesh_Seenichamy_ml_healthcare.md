@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=rcBZIm7YdHk
 
 Looking to explore the power of machine learning? Join me for an exciting research project where we build and train a neural network model on a heart failure prediction dataset. Resulting in a tool to improve the accuracy of heart failure predictions, aiding the field of healthcare.
 
+## Key takeaways
+
+- Heart disease causes about one in five US deaths, and clinical assessments, imaging and biomarkers for predicting heart failure are often too unspecific, slow or expensive.
+- A Kaggle heart failure dataset that merges records from several hospitals in the UCI repository gives more rows to train on than single-source datasets.
+- Categorical columns such as chest pain type, sex and resting ECG must be one-hot encoded and numeric features scaled with StandardScaler before training a neural network.
+- A small Keras sequential network with two 16-neuron ReLU layers and a sigmoid output, trained with Adam for 100 epochs, reached about 79% accuracy on a 20% held-out test set.
+- The trained model can be hosted behind a simple form where users enter age, blood pressure and other values to get a heart failure prediction.
+
 ## How to cite this talk
 
 Yogesh Seenichamy, "Utilizing The Power of Machine Learning in Healthcare", Conf42 Machine Learning 2023, May 18 2023. https://www.conf42.com/Machine_Learning_2023_Yogesh_Seenichamy_ml_healthcare

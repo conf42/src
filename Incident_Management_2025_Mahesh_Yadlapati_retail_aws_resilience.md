@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Kq57GRRKGM0
 
 Learn how AWS helps retailers stay resilient, responsive, and customer-focused when incidents strike. This session reveals how cloud-native tools from AI-driven personalization to serverless ops enable faster recovery, better CX, and scalable incident management.
 
+## Key takeaways
+
+- Auto scaling with elastic load balancers lets retailers run normal capacity most of the year and scale up for Thanksgiving peaks instead of permanently provisioning for the worst case.
+- Multi-region replication with automated failover and AWS Elastic Disaster Recovery cuts recovery from hours on a secondary physical site to minutes.
+- Pair CloudWatch alerts with Lambda remediation that adds a server or replaces an unhealthy one, and route traffic only to instances passing health checks.
+- Amazon Forecast uses past seasons' sales and traffic data to predict holiday load so capacity can be scaled ahead of anticipated spikes.
+- Design for failure with graceful degradation, monitor customer-facing metrics rather than only technical ones, and practice region failover and chaos exercises regularly.
+
 ## How to cite this talk
 
 Mahesh Yadlapati, "Cloud-Powered Retail Resilience: How AWS Drives Customer-Centric Incident Response", Conf42 Incident Management 2025, October 2 2025. https://www.conf42.com/Incident_Management_2025_Mahesh_Yadlapati_retail_aws_resilience

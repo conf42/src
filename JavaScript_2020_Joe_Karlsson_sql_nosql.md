@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Y9qSp8kd1u4
 
 When you need to model data, is your first instinct to start breaking it down into rows and columns? Mine used to be too. When you want to develop apps in a modern, agile way, NoSQL databases can be the best option.
 
+## Key takeaways
+
+- MongoDB stores data as BSON documents, which keep typed values such as integers, arrays and GeoJSON coordinates instead of saving everything as strings.
+- MongoDB is not schemaless: it has a flexible schema, so validation can be enforced at the database level as strictly or loosely as needed.
+- Embedding related data in one document replaces joins, which are slow because they pull several tables into memory before querying.
+- A sample CRUD update for a user profile took 30 lines of code with MongoDB versus 73 with SQL, largely because of object impedance mismatch.
+- Sharding lets MongoDB scale horizontally by adding servers, while vertical scaling of a SQL server means ever larger, more expensive hardware and possible downtime.
+
 ## How to cite this talk
 
 Joe Karlsson, "From SQL to NoSQL: A Gentle Introduction For Developers", Conf42 JavaScript 2020, September 30 2020. https://www.conf42.com/JavaScript_2020_Joe_Karlsson_sql_nosql

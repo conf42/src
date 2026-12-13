@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=E2hZlNE5oo8
 
 25 years after Agent Smith coined "Never send a human to do a machine's job", this futuristic idea seems closer than ever. Join us as we discover how AI agents are becoming the "jack-of-all-trades" in the tech world, revolutionizing the way we work and interact with technology.
 
+## Key takeaways
+
+- LLMs turned AI from specialist into generalist, but they still hallucinate, fail simple logic riddles, have a knowledge cutoff and carry provider guardrails that prompts can sometimes bypass.
+- An AI agent is an LLM set up to run iteratively with tools, memory and a goal, using planning, reflection, tool use and collaboration the way humans compensate for their own limits.
+- Agent memory spans short-term context, long-term storage in vector databases accessed with RAG, procedural memory of how to do tasks, and personal preferences.
+- Fully open loops are unpredictable and fixed plans are rigid; mixing a deterministic phase with free iteration, as in the AlphaCodium paper, gives the best results.
+- On HumanEval, zero-shot GPT-3.5 and GPT-4 score about 48% to 67%, while agentic workflows with reflection and tools push results close to 100%, letting GPT-3.5 beat zero-shot GPT-4.
+
 ## How to cite this talk
 
 Jonathan Harel, "The Rise of AI Agents", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Jonathan_Harel_rise_ai_agents

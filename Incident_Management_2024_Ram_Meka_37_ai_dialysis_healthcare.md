@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=NEV6IV0D8kU
 
 Discover how AI is transforming incident management in dialysis healthcare! From predicting machine failures to preventing patient emergencies, learn how cutting-edge AI solutions boost response times, minimize risks, and ensure seamless operations.
 
+## Key takeaways
+
+- Dialysis incident management follows detection, reporting, assessment, root cause analysis with the five whys or fishbone diagrams, corrective action, monitoring and sharing lessons, backed by non-punitive reporting.
+- High patient volumes and deferred maintenance raise dialysis machine failures and complications such as infections, vascular access problems and electrolyte imbalances.
+- Sensors for fluid balance, bioimpedance, weight, dialysate conductivity, pH and temperature let AI flag a falling blood pressure trend so staff can adjust fluid removal before a crisis.
+- A dialysis center with 30 machines and about 120 patients used AI predictive maintenance to reduce equipment failures and keep treatment schedules running.
+- Automated incident reporting captures device readings at the moment of an event and uses NLP to fill standard forms from voice notes, under HIPAA-compliant encryption and role-based access.
+
 ## How to cite this talk
 
 Ram Meka, "Artificial Intelligence in Incident Management for Dialysis Healthcare: Optimizing Response and Reducing System Failures", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Ram_Meka_37_ai_dialysis_healthcare

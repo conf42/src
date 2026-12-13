@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=jzAOVoBPPBA
 
 With CDK8s, you can describe Kubernetes deployments with general purpose programming languages like Python, JavaScript, TypeScript, Java or Go. In the session, you will learn all about this tool and how it helps you to evolve from a YAML engineer to an efficient software engineer.
 
+## Key takeaways
+
+- Even a simple echo server needs about 45 lines of Kubernetes YAML across a Deployment, Service and Ingress, with repeated labels, ports and names that must match by hand.
+- CDK8s lets you define Kubernetes resources in TypeScript, Python, Java or Go, and cdk8s synth turns them into plain vanilla YAML manifests usable with kubectl apply or a GitOps flow.
+- cdk8s import generates typed classes for a chosen Kubernetes API version and for custom resource definitions, such as a Jenkins operator CRD, giving code completion and inline docs.
+- The cdk8s-plus library offers handcrafted level-two constructs, so a Deployment with exposeViaIngress replaces about 40 lines with 13 and makes the intent readable.
+- Package your own constructs with normal package managers to share security best practices, mix them with existing YAML imports, and note that CDK8s can deploy Helm charts but not author them.
+
 ## How to cite this talk
 
 Robert Hoffmann, "Go from Kubernetes YAML engineer to software engineer with CDK8s", Conf42 Kube Native 2023, September 28 2023. https://www.conf42.com/Kube_Native_2023_Robert_Hoffmann_yaml_software_cdk8s

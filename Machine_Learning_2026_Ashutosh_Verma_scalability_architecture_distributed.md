@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=hmm03ACR8EE
 
 Discover how machine learning can finally connect digital and physical customer journeys. Learn a practical, scalable framework for cross-channel attribution that boosts ROI, improves decisions, and reveals insights no single channel can show.
 
+## Key takeaways
+
+- Traditional attribution fails because of channel silos, last-click and first-click models that ignore mid-funnel interactions, and point-of-sale and in-store data that stay disconnected from digital behavior.
+- Unified attribution rests on four components: centralized touchpoint data, ML models that quantify channel contribution, cross-device identity resolution, and activation of insights into budget decisions.
+- Identity resolution combines deterministic matching on logged-in states, probabilistic matching on device fingerprints, graph-based entity resolution and privacy-preserving hashing.
+- Ensemble models mixing gradient boosting, neural networks and survival analysis reveal synergies, such as social engagement lifting later email campaign effectiveness by 34% and website browsing before a store visit converting at 2.8 times the walk-in rate.
+- Start small with two channels, invest in identity resolution first, validate model recommendations with A/B tests, and design for privacy with on-device processing, federated learning and differential privacy.
+
 ## How to cite this talk
 
 Ashutosh Verma, "Unifying Online and Offline Worlds: A Machine-Learning Framework for Cross-Channel Attribution and Marketing ROI", Conf42 Machine Learning 2026, February 19 2026. https://www.conf42.com/Machine_Learning_2026_Ashutosh_Verma_scalability_architecture_distributed

@@ -14,6 +14,14 @@ Highlights the two most compelling technical elements (ML anomaly detection and 
 
 Includes an impressive metric (78% reduction in resolution time)
 
+## Key takeaways
+
+- Treasury trading platforms process about 8.4 TB of market data daily with microsecond execution, a scale where traditional monitoring cannot keep up.
+- Distributed tracing across trading microservices cut mean time to resolution by 78% and improved average execution times by 23%, adding under 2.5 microseconds of overhead.
+- Machine learning anomaly detection reached 85% accuracy on trading pattern deviations, comparing live patterns against historical baselines to catch dislocations before losses.
+- Smart order router observability should track round-trip latency, venue responsiveness and slippage between expected and actual prices; this improved execution quality by 17%.
+- Handle telemetry volume with strategic sampling and tiered storage, keeping hot data in memory in time-series stores like KDB and archiving cold data cheaply.
+
 ## How to cite this talk
 
 Ganesh Marimuthu, "Observability in Modern Treasury Trading Platforms: Monitoring High-Frequency Systems at Scale", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Ganesh_Marimuthu_trading_treasury_platforms

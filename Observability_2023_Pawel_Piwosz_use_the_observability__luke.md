@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Zmj9xbY2OSY
 
 Do you know what your lambda is doing? How long it is connecting to DynamoDB, for example? No? Do not wait, join me and learn how to make these information visible!
 
+## Key takeaways
+
+- Moving from bare metal to VMs, containers and serverless steadily shrinks what you can observe, until with serverless you control only the code, so observability must be designed in.
+- Writing log messages as JSON is a cheap first upgrade, but full structured logs also carry consistent context across the system and are built for automated processing, not just errors.
+- Logs explain the surroundings, traces the path of a single request and metrics the scale, and metrics should be relevant to the business that pays for the system.
+- For AWS Lambda, enabling X-Ray on the function and API Gateway shows request paths, and Lambda Insights adds memory, CPU and init duration, which reveals cold starts.
+- Adding a JSON access log format with the trace id to API Gateway and instrumenting functions with Powertools for AWS Lambda gives structured logs, traces and custom metrics.
+
 ## How to cite this talk
 
 Pawel Piwosz, "Use the Observability, Luke!", Conf42 Observability 2023, June 8 2023. https://www.conf42.com/Observability_2023_Pawel_Piwosz_use_the_observability__luke

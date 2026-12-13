@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=coA-a5c5-hI
 
 Discover how TypeScript and JavaScript empower web developers to create modern games, and why now is the best time! Learn about tools, workflows, and real-world examples that make these languages ideal for building cross-platform interactive experiences on the web and mobile apps!
 
+## Key takeaways
+
+- Web game platforms such as Poki and Crazy Games reach players in over 100 countries, and channels like Discord activities open audiences that traditional PC and console studios miss.
+- Browser games remove install barriers and expensive hardware needs, and WebGL 2 plus WebGPU, now in all major browsers, bring GPU rendering and compute close to native capability.
+- TypeScript adds configurable static typing similar to C# and C++, improving maintainability, self-documentation and type safety when using libraries in larger game codebases.
+- Because JavaScript needs no long compile step, a game editor can watch code, transpile it and hot reload changes within a few hundred milliseconds.
+- JavaScript can be fast when written C-style with typed array buffers, and WebAssembly from C++ or AssemblyScript lets games reuse proven physics and pathfinding libraries.
+
 ## How to cite this talk
 
 Annie Tsai and Adam Ringhede, "Level Up: Why TypeScript/JavaScript for game development?", Conf42 JavaScript 2025, October 30 2025. https://www.conf42.com/JavaScript_2025_Annie_Tsai_Adam_Ringhede_level_why_typescript

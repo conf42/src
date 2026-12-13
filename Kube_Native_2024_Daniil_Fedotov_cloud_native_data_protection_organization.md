@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=AB-b4ScpPNQ
 
 Modern cloud applications and platforms make it easy to use multiple data services and tools resulting in wide range of deployments, services and data stores. In this talk we're going to learn how to use K8s tools to organize data protection and make day2 operations easier using CNCF project Kanister
 
+## Key takeaways
+
+- Recreating an application is not the same as protecting it: audits, forensics and point-in-time recovery all need real backups, and cloud providers explicitly leave data export to you.
+- Following the 3-2-1 backup rule on Kubernetes means moving at least one copy of the data out of the cluster that runs the workload.
+- Kanister, a CNCF sandbox project, models data protection with three custom resources: Blueprints describe backup and restore phases, ActionSets run them, and Profiles point to object storage.
+- ActionSets record each phase's status, errors and produced artifacts, so they double as an auditable log of every backup and restore operation in the cluster.
+- A restore ActionSet can be generated from a backup ActionSet with kanctl, reusing its blueprint, profile and artifacts, as shown by restoring a dropped Amazon RDS Postgres table from S3.
+
 ## How to cite this talk
 
 Daniil Fedotov, "Using cloud native approach to organize data protection", Conf42 Kube Native 2024, September 26 2024. https://www.conf42.com/Kube_Native_2024_Daniil_Fedotov_cloud_native_data_protection_organization

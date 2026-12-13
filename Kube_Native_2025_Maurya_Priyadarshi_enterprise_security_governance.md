@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Gai9RYXUjxc
 
 Discover how to turn AI security and governance from a compliance headache into a competitive advantage. Learn practical strategies to safeguard data, ensure trust, and build resilient AI systems that accelerate innovation without compromising on risk.
 
+## Key takeaways
+
+- The main AI security risks fall into four groups: data leakage of PII and trade secrets, model manipulation, compliance failures, and bias and fairness problems.
+- Traditional security frameworks fall short for AI, so base governance on four pillars: governance structures, technical safeguards, compliance alignment, and continuous monitoring.
+- Split AI oversight across a governance board of senior leaders, an ethics committee with legal counsel, and a technical review panel of engineers, security specialists and compliance officers.
+- Protect AI systems with multifactor authentication and granular role-based access tailored to development and deployment roles, since traditional IAM struggles with dynamic AI access patterns.
+- Automate compliance by mapping regulations such as GDPR and CCPA to AI operations, deploying controls for consent and audit trails, and generating compliance reports automatically.
+
 ## How to cite this talk
 
 Maurya Priyadarshi, "Building Resilient AI: A Framework for Enterprise Security and Governance", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Maurya_Priyadarshi_enterprise_security_governance

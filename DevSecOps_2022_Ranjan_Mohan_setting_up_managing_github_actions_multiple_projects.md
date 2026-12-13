@@ -13,6 +13,14 @@ With over 56 million developers using GitHub globally, Git and GitHub are becomi
 - [Organization report](https://github.com/padaiyal/org_report)
 - [Additional actions for Java and Python repositories](https://github.com/padaiyal/.github/tree/main/workflow-templates)
 
+## Key takeaways
+
+- GitHub Actions work in three phases: a trigger such as a push, pull request or cron schedule, a run on hosted Ubuntu, Windows or macOS runners, and status checks that can gate merges.
+- Store reusable workflow templates in the organization's special .github repository, with a properties JSON whose file patterns suggest the template to matching repos such as those with a pom.xml.
+- Template workflows can use the default branch variable, and caching Maven dependencies between runs saves setup time for checks like Checkstyle, PMD, JUnit and JaCoCo coverage.
+- Add workflow_dispatch to a workflow's triggers so it can also be run manually from the Actions tab on any branch, alongside push, pull request and scheduled runs.
+- Secrets become environment variables on the runner, so require approval for workflows from all outside collaborators' forks and keep default workflow permissions read-only.
+
 ## How to cite this talk
 
 Ranjan Mohan, "Setting up and managing GitHub actions for multiple projects in an organization", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Ranjan_Mohan_setting_up_managing_github_actions_multiple_projects

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=q3htL6WHKdo
 
 Discover how modern API gateways power incident detection, resilience, and rapid recovery in microservices and serverless systems. Backed by real-world data, this talk reveals performance gains, AI-powered routing, and edge strategies that keep systems stable at scale.
 
+## Key takeaways
+
+- API gateways act as first responders in incidents: one place to apply circuit breaking, rate limits and fault isolation without changing each service.
+- In a financial services setup, one gateway cluster in front of 850+ microservices handled 180 million calls a day at 47 ms latency and cut MTTR from 23 to 4.3 minutes.
+- Pairing a gateway with a service mesh made incident detection 62 percent faster and fault isolation 78 percent more accurate.
+- For serverless workloads, pre-warming cut cold starts by 76 percent and intelligent request batching cut function invocations by 43 percent during spikes.
+- Edge gateways with health-aware routing and automatic regional failover kept an e-commerce site at 99.98 percent availability through a major US East 1 outage.
+
 ## How to cite this talk
 
 Vijaykumar Pasunoori, "Modern API Gateways: Data-Driven Reliability for Microservices & Serverless", Conf42 Incident Management 2025, October 2 2025. https://www.conf42.com/Incident_Management_2025_Vijaykumar_Pasunoori_apigateways_microservices_serverless

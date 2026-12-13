@@ -12,6 +12,14 @@ At the end of this talk, you will have a good understanding of the history and r
 
 Everyone who is curious about Artificial Intelligence should attend. It does not matter if they are practitioners or just want to know a bit more. Understanding the past is important to better shape the future.
 
+## Key takeaways
+
+- The idea of artificial intelligence predates the name by millennia: Homer's Odyssey describes Phoenician ships with no pilots or rudders that know every port and read their crew's intent.
+- Condillac's 1754 Treatise on Sensations imagined a statue learning all human knowledge one sensation at a time, much like training a model by feeding it data.
+- Machine chess runs from the Mechanical Turk hoax with a hidden human player, through Torres Quevedo's 1912 endgame automaton, to IBM Deep Blue beating Garry Kasparov in 1997.
+- Fiction from Asimov's Three Laws of Robotics to HAL 9000, Skynet and The Matrix shows a long-standing fear that intelligent machines turn against people when threatened with shutdown.
+- Real algorithms can be unfair through biased proxies, such as Scotland's 2020 exam grading tied to school location and a US health algorithm that used past healthcare spending, so explainable models matter.
+
 ## How to cite this talk
 
 Vasco Veloso, "Artificial Intelligence through the ages", Conf42 Machine Learning 2022, May 19 2022. https://www.conf42.com/Machine_Learning_2022_Vasco_Veloso_ai_through_the_ages

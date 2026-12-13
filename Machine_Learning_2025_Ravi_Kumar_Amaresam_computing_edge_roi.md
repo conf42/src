@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=iZSgjnw36ME
 
 Discover how leading organizations achieve 70% faster insights and 40% cost savings by strategically deploying ML across edge devices and multi-cloud environments. Learn practical frameworks for optimizing model placement and turning theoretical advantages into measurable ROI.
 
+## Key takeaways
+
+- Edge ML runs inference on or near the device, cutting latency from over 300 milliseconds to around 14 and keeping systems working even when disconnected from the cloud.
+- A manufacturer cut maintenance costs by 60% with anomaly detection models running on local factory sensors that flag issues days before failure, feeding data back to the cloud to refine models.
+- Place workloads by latency needs, data gravity, privacy and compute: if you need sub-100 millisecond responses use the edge, and keep heavy training in the cloud in a hybrid model.
+- Shrink models for edge devices with quantization, pruning and architecture search, and use federated learning, containerized deployment and differential updates to manage model rollouts.
+- Use abstraction layers with unified APIs to avoid vendor lock-in across clouds, and orchestrate workloads dynamically by real-time performance and cost.
+
 ## How to cite this talk
 
 Ravi Kumar Amaresam, "Machine Learning at the Edge: Maximizing ROI Through Distributed Computing and Multi-Cloud Integration", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Ravi_Kumar_Amaresam_computing_edge_roi

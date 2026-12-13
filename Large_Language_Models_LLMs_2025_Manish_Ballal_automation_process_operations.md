@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=mTMknZfNzlA
 
 Agentic Automation merges AI agents with automation, revolutionizing business ops. It boosts efficiency across industries, offering huge productivity gains. While presenting challenges, early adoption will put your company ahead in the next business revolution.
 
+## Key takeaways
+
+- RPA works for simple rules-based processes but is fragile, struggles with unstructured data, and cannot help where legacy apps expose no APIs.
+- An agent has three layers: an LLM as the brain, an orchestration layer that takes input from web, chat or mobile, and tools such as portals, knowledge bases, business logic and SaaS platforms.
+- Large action models such as Anthropic computer use and OpenAI Operator handle four or five step tasks well but break down on 70 to 80 step business processes, so an orchestration layer has to combine them with LLMs, document processing and APIs.
+- Deterministic processes like payroll cannot tolerate 90 percent accuracy, so agentic automation needs governance, auditability, guardrails and a human in the loop for edge cases.
+- McKinsey estimates 2.6 to 4.4 trillion dollars of value from generative AI automation, and about 1 trillion of the 4 trillion US healthcare spend is lost to inefficient processes.
+
 ## How to cite this talk
 
 Manish Ballal, "Agentic Automation - How it will change the world of business process operations?", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Manish_Ballal_automation_process_operations

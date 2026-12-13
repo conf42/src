@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=BiB8Yk4zjW4
 
 Financial services are being redefined by Privacy-Aware AI—unlocking powerful predictive insights while protecting data and meeting strict compliance. With tools like federated learning and differential privacy, we’re not just innovating—we’re building trustworthy, responsible AI for the future of finance.
 
+## Key takeaways
+
+- Federated learning sends the model to the data instead of centralizing it, so banks can train fraud and credit risk models across branches or institutions without moving customer records.
+- Differential privacy adds mathematical guarantees that individuals cannot be identified in aggregated results, and secure multi-party computation lets departments collaborate without revealing raw data.
+- Federated fraud detection learning across payment channels improved accuracy by double digits and reduced AML false positives without weakening privacy or compliance.
+- An LSTM workload predictor combined with Isolation Forest anomaly detection for cloud ETL scheduling cut infrastructure cost by up to 40% across AWS, Azure and Google Cloud.
+- Start with a federated pilot such as fraud detection, a cross-functional team spanning analytics, legal and IT, governance defined before code, and success metrics beyond accuracy.
+
 ## How to cite this talk
 
 Raghavender Puchhakayala, "Privacy-Aware AI: Advancing Predictive Analytics in Financial Services", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Raghavender_Puchhakayala_analytics_predictive_networks

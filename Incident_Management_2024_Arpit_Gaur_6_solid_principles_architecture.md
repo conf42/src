@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=CubcodsKgSo
 
 SOLID principles are the foundation of clean, maintainable code. My talk shows you how to apply them in real-world projects, creating software that's adaptable, scalable, and easy to work with.
 
+## Key takeaways
+
+- A handy test for the single responsibility principle: a class should be fireable by only one executive, so split pay calculation, database saving, and reporting into separate classes.
+- Open/closed means adding behavior without editing working code, for example an IShape interface lets a new Triangle class compute its area without touching the area calculator.
+- Forcing Square to inherit from Rectangle breaks Liskov substitution; model both as separate IShape implementations so swapping one for the other still returns the correct area.
+- Interface segregation splits a fat IWorker into workable, eatable, and sleepable interfaces so a robot worker is not forced to stub out eat and sleep.
+- Depending on an ICustomerRepository abstraction lets a service move from a SQL repository to DynamoDB or MongoDB without changing business logic, as with Amazon's pluggable payments.
+
 ## How to cite this talk
 
 Arpit Gaur, "Implementing SOLID Principles for Effective Code Architecture", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Arpit_Gaur_6_solid_principles_architecture

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=fJuWXSpzWyc
 
 Discover how iOS-powered kiosks are transforming industries through contactless IoT integration! From Apple Pay to QR scanning, learn how businesses are boosting efficiency, cutting transaction times by 30%, and enhancing customer experiences with personalized, secure, and data-driven solutions.
 
+## Key takeaways
+
+- iOS kiosks can offer touch-free interactions through three main technologies: NFC for tap-to-pay and ticket validation, Bluetooth for proximity services, and QR or barcode scanning.
+- Bluetooth proximity lets a kiosk check users in automatically as they approach, show personalized greetings and push location-based offers inside venues like shopping malls.
+- QR and barcode flows follow three steps, scan, process against the backend and respond, which lets shipping kiosks print return labels so customers never print at home.
+- Apple Pay integration gives kiosks tokenized, encrypted payments with Face ID or Touch ID confirmation, reducing fraud while speeding up self-checkout.
+- Custom kiosk apps should integrate with CRM and ERP backends for real-time sync and offer multi-language support so local customer bases can use them without help.
+
 ## How to cite this talk
 
 Sai Krishna Paladugu, "Enhancing IoT-Enabled Self-Service Kiosks with iOS Devices: A Data-Driven Approach to Contactless Interactions", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Sai_Krishna_Paladugu_kiosk_ios

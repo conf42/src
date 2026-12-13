@@ -10,6 +10,14 @@ Are you intimidated by the Node.js event loop? No need! In this talk, we will de
 
 See you on the next tick ;D
 
+## Key takeaways
+
+- Where other languages fight blocking with POSIX threads, Java NIO or Python asyncio, Node.js runs JavaScript on a single main thread whose first rule is never to block it.
+- Heavy blocking work is handed off to the libuv thread pool, a limited set of threads that do the work and return the results as callbacks queued for the event loop.
+- The event loop has six phases: timers for setTimeout and setInterval, pending callbacks, idle and prepare, poll for I/O, check for setImmediate, and close callbacks.
+- In practice, reason about four phases, timers, callbacks, poll and check, with process.nextTick and promise microtasks running between each of them.
+- A synchronous console.log runs before any setTimeout, setInterval, process.nextTick or setImmediate callback, because it never enters the event loop.
+
 ## How to cite this talk
 
 Lorenzo Pieri, "The Node.js Eventloop Fairytale", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Lorenzo_Pieri_nodejs_eventloop_fairytale

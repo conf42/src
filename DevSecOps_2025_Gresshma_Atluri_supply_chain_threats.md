@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=KK3CEw2BKQ0
 
 Transform your DevSecOps pipeline security with proven strategies that reduce supply chain attacks by 57%. Learn actionable frameworks from real-world incidents to build resilient, proactive defense systems that protect your entire software delivery lifecycle.
 
+## Key takeaways
+
+- Supply chain attacks target build systems, dependencies and update channels: SolarWinds reached about 18,000 customers through one trusted update.
+- Dependency confusion, typosquatting and compromised build runners let malicious code ship even when the source repository looks clean.
+- Code signing proves origin, not safety, so a compromised build system can still produce signed malicious artifacts and continuous verification is needed.
+- Secure CI/CD with least-privilege identities, secrets in vaults, ephemeral isolated runners, network segmentation and review of third-party plugins, per the OWASP CI/CD Top 10.
+- Roll out defenses in phases: dependency scanning, SBOMs, code signing and MFA in 3-6 months, then RASP and behavioural monitoring, then SLSA-style provenance.
+
 ## How to cite this talk
 
 Gresshma Atluri, "DevSecOps Supply Chain Defense: Proactive Strategies Against Modern Cyber Threats", Conf42 DevSecOps 2025, December 4 2025. https://www.conf42.com/DevSecOps_2025_Gresshma_Atluri_supply_chain_threats

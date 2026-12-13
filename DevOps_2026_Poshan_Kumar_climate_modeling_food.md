@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=wIp392eKg7s
 
 Generative AI can now simulate climate risks, recommend local adaptations, and produce clear briefs for decision-makers. Learn how to integrate these capabilities into scalable DevOps workflows that strengthen climate resilience across food systems.
 
+## Key takeaways
+
+- Climate risk pipelines for food systems can build on open data: ERA5 hourly reanalysis since 1940, Sentinel-2 multispectral imagery for crop stress, and CMIP6 scenarios for stress tests.
+- ML weather models such as GraphCast for 10-day forecasts, NeuralGCM for long climate runs and CorrDiff for kilometer-scale downscaling make farm-level risk modeling practical.
+- Validate synthetic extreme events against historical analogs from ERA5 before turning them into crop yield impacts and management actions.
+- LLMs can turn model output into stakeholder-specific briefs for farmers, buyers and NGOs, including uncertainty bands, scenario IDs and data provenance.
+- Run the workflow like software: Argo Workflows or Kubeflow Pipelines, KServe for serving, Argo CD for GitOps, model registries with approval gates, and NIST AI RMF controls.
+
 ## How to cite this talk
 
 Poshan Kumar, "Generative AI Workflows for Climate Risk Modeling in Food Systems", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Poshan_Kumar_climate_modeling_food

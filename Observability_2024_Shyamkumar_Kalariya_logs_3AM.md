@@ -12,6 +12,14 @@ Join us as we discuss the complexities of asynchronous logs for streamlined anal
 
 Let me know if you need any further details. I'm confident the talk is something that's going to resonate well with the SRE/DevOps crowd that is passionate about getting the most out of their systems and processes.
 
+## Key takeaways
+
+- A logging framework has four parts: loggers capture events, handlers send them to a file or stream, filters drop or enrich events, and formatters shape them, for example into JSON.
+- Common logging mistakes are messages without context, the same level for every log, fields that appear in some logs but not others, and one key carrying an integer in one log and a string in another.
+- Put a trace ID or correlation ID in every log line of a request so one search returns every event across microservices.
+- Catch specific exceptions with their own messages instead of a blanket catch; if you cannot predict what fails, let it fail so monitoring raises an incident.
+- Set a retention period and move older logs to cold storage, index the keys you search by, keep personal data out of logs, and split info and debug streams to avoid drowning in noise.
+
 ## How to cite this talk
 
 Shyamkumar Kalariya, "Getting the most out of your logs at 3 AM", Conf42 Observability 2024, June 13 2024. https://www.conf42.com/Observability_2024_Shyamkumar_Kalariya_logs_3AM

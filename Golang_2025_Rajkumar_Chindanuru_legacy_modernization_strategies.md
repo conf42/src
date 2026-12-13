@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=8EIfi3k5Ib0
 
 Unlock the future of app modernization! Explore cloud migration, AI, containerization, microservices, low-code platforms, and service meshes. Cut costs, boost scalability, and enhance performance. Transform your legacy systems and drive innovation today!
 
+## Key takeaways
+
+- Organizations that skip modernization spend 60 to 80% of their IT budget maintaining existing systems, while successful modernization initiatives report about 40% higher operational efficiency.
+- A thorough portfolio analysis must come before any cloud migration or containerization effort, since ad hoc moves rarely return their investment.
+- Teams with mature Kubernetes practices cut application deployment time by about 47%, and most organizations add automated security scanning to their container pipelines.
+- AI-powered code analysis can review legacy code bases about 15 times faster than manual review and extract business rules and documentation from unstructured legacy material.
+- Modernization does not mean abandoning legacy systems: keep what still meets business needs and add cloud, microservices with a service mesh, low-code platforms and AI where they pay off.
+
 ## How to cite this talk
 
 Rajkumar Chindanuru, "Modernizing Legacy Applications: Cutting-Edge Strategies, Trends, and Practical Insights for the Future", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Rajkumar_Chindanuru_legacy_modernization_strategies

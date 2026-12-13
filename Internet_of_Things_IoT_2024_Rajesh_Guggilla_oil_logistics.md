@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=MZeVDSYpLno
 
 Discover how IoT is revolutionizing oil and gas logistics! Learn how IS OIL TSW leverages real-time data and automation to optimize multi-modal transport, slash costs, and reconcile massive inventories in minutes. Uncover the future of efficiency, accuracy, and compliance in a $3.3T industry!
 
+## Key takeaways
+
+- IS OIL TSW manages bulk oil and gas movements through nomination management, electronic ticketing, multi-modal rail, pipeline and marine transport, and inventory reconciliation.
+- Automated electronic ticketing cuts documentation errors by 95 percent and handles up to 10,000 tickets a day.
+- Inventory reconciliation in IS OIL TSW reduces discrepancies by 99 percent, and a 1 percent gain in inventory accuracy is worth about 1 million a year for a midsize refinery.
+- Integrating with terminal invoicing cuts reconciliation time by 60 percent and invoice processing time by 70 percent.
+- At a refinery processing 250,000 barrels per day, inventory reconciliation dropped to about 30 minutes thanks to real-time visibility.
+
 ## How to cite this talk
 
 Rajesh Guggilla, "Transforming Bulk Oil and Gas Logistics with IoT: Leveraging IS OIL TSW for Digital Innovation and Operational Efficiency", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Rajesh_Guggilla_oil_logistics

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=8YEdJeF9Y48
 
 From weeks to hours: How major banks revolutionized ML deployment! Discover MLOps strategies that boosted fraud detection while slashing costs 60%. Real case studies on automated governance, drift detection & regulatory compliance. The future of financial AI starts here
 
+## Key takeaways
+
+- Manual model deployment that takes teams weeks, poor model tracking and governance gaps are the main reasons financial ML for fraud and credit risk stalls.
+- A financial MLOps framework rests on four building blocks: infrastructure as code, CI/CD pipelines for models, monitoring with alerting, and a governance framework for regulators.
+- Define environments with Terraform so development is isolated from production and security controls are reproducible across every deployment.
+- Drift detection should trigger automated retraining pipelines, letting leading firms deploy updated fraud models in hours instead of days.
+- Validate model changes with A/B testing, run automated bias detection, and autoscale inference so fraud scoring stays available around the clock.
+
 ## How to cite this talk
 
 Dileep Kumar Kanimetta, "MLOps at Scale: Operationalizing Machine Learning for Financial Risk and Fraud Detection in Cloud-Native Environments", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Dileep_Kumar_Kanimetta_mlops_scale_operationalizing

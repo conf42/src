@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=noTD2c9f2K8
 
 Cloud migration without a data strategy is a recipe for risk. Raman Kapoor shares how to build secure, scalable, and AI-ready data foundations—accelerating migration, eliminating inconsistencies, and unlocking long-term innovation.
 
+## Key takeaways
+
+- Cloud migration without a data strategy multiplies risk: data silos, duplicate data in different formats, compliance failures, unknown costs and delayed ROI.
+- Keep an inventory of legacy ETLs, integrations without monitoring or logging, manual processes and inconsistent formats, record their impact, and retire them along the roadmap.
+- Build data governance on a centralized metadata catalog, column-level lineage for impact analysis, consistent terminology, and data quality checks built into pipelines from the start.
+- Secure the foundation with zero trust, encryption at rest and in transit, fine-grained IAM, automated continuous compliance audits, and monitoring dashboards with alerts.
+- Invest in discovery first, then migrate in phases by critical process, as in a move of legacy APIs to AWS API Gateway, ETLs to Lambda and reporting to Power BI that finished without slippage.
+
 ## How to cite this talk
 
 Raman Kapoor, "Blueprint for the Cloud: Building a Future-Ready Data Strategy", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Raman_Kapoor_cloud_data_strategy

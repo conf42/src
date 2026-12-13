@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=fs3lNnFNrS0
 
 Explore the game-changing transition from FinFET to Gate-All-Around (GAA) technology! Discover how GAA unlocks transformative gains in power, performance, and chip density, revolutionizing AI, IoT, and HPC. Dive into cutting-edge EDA tools, AI-driven workflows
 
+## Key takeaways
+
+- Gate-All-Around transistors wrap the gate fully around the channel, giving better control than FinFETs and fixing the leakage and drive limits FinFETs hit at 3 nm and 2 nm.
+- Compared with FinFET designs at advanced nodes, GAA delivers roughly 20 percent better power, 15 percent better performance and 30 percent less area.
+- GAA layouts bring complex multi-patterning and DRC rules, so EDA tools need machine-learning assistance and multi-pattern-aware placement and routing to avoid shorts and congestion.
+- Power distribution and electromigration must be planned early, since tighter pitches and thinner metals leave little margin for fixing IR drop late in the flow.
+- Signal integrity in dense designs is handled with shielding, buffer insertion, higher metal routing and non-default routing rules, while POCV and AOCV cover process variation.
+
 ## How to cite this talk
 
 Ramalinga Reddy Kotapati, "Revolutionizing Physical Design: Unlocking the Potential of FinFET to Gate-All-Around Technologies for Next-Gen Chips", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Ramalinga_Reddy_Kotapati_chip_technology

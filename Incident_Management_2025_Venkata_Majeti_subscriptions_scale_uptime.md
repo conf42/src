@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=R09-LHUsXRw
 
 Discover how AI-enabled platforms in the $400B subscription economy are achieving 99.95% uptime, reducing churn by 32%, and boosting revenue through predictive incident mitigation and hyper-personalization. Real-world case studies. Real-time insights.
 
+## Key takeaways
+
+- An average enterprise loses about 300K dollars per hour of downtime, and significant service disruptions push subscription churn 15 to 35 percent higher.
+- Replace static threshold monitoring with AI that learns normal behavior patterns, so subtle anomalies are caught and failures predicted before they cascade.
+- Resilient subscription platforms rely on regional microservices, event streaming with buffering and replay, active-active multi-region failover and stateful recovery.
+- During incidents, score which user segments are affected, reach them with targeted compensation, and route them to unaffected features instead of discounting everyone.
+- Roll out in phases: telemetry and unified logging first, then baseline models, anomaly detection with human feedback, and only then automated responses for well-understood incidents.
+
 ## How to cite this talk
 
 Venkata Majeti, "AI-Driven Incident Resilience: Scaling Subscription Systems in a $400B Economy Without Losing Uptime", Conf42 Incident Management 2025, October 2 2025. https://www.conf42.com/Incident_Management_2025_Venkata_Majeti_subscriptions_scale_uptime

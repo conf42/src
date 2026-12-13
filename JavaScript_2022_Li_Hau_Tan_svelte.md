@@ -10,6 +10,14 @@ Inspired by talks such as build your own react, we are going to build our own Sv
 Svelte is a compiler-based frontend framework that compiles your code into optimised JavaScript.
 In this 40-min talk, we will write a Svelte compiler from scratch, and learn everything about designing a compiler.
 
+## Key takeaways
+
+- React ships diffing code that prepares for every possible virtual DOM, while Svelte compiles declarative components into direct DOM instructions, like hand-written jQuery but generated.
+- A compiler has three steps: parse the source into an abstract syntax tree, analyze the tree, then generate optimized output from the AST and the analysis.
+- Write the syntax down first in a notation such as Backus-Naur form, then build a recursive-descent parser with a character pointer and helpers to match, eat and read while a regex matches.
+- Scope analysis decides what changes: periscopic maps scopes and estree-walker walks the tree, so an update to a locally shadowed counter is not mistaken for the top-level variable.
+- The generator emits create, update and destroy functions and inserts update calls only for variables that both change and appear in the template, using acorn to parse and escodegen to print JavaScript.
+
 ## How to cite this talk
 
 Li Hau Tan, "Build your own Svelte", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Li_Hau_Tan_svelte

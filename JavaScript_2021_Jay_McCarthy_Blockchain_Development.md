@@ -10,6 +10,14 @@ Blockchain development is unreasonably complex, expensive, divided and exclusive
 
 We've built the Reach library with JavaScript syntax so it's a linear move. You can build DApps as a 1-(wo)man show. We've had developers rebuild the Balancer Exchange (thousands of line of code) with 100 lines of our code.
 
+## Key takeaways
+
+- Beyond cryptocurrencies, blockchain removes trusted intermediaries such as payment processors and offers trustless databases that no single backend can censor or rewrite.
+- Solidity programming is low level: each contract function implicitly encodes a state machine transition and needs manual state checks, and code like Uniswap has to work around stack-too-deep limits.
+- Reach programs are written in JavaScript syntax from the viewpoint of participants such as Alice and Bob, and the compiler derives the state machine using endpoint projection.
+- Because deployed contracts are immutable and expose funds, Reach turns assertions into compile-time formal verification that rules out lost or stolen funds before deployment.
+- One Reach program can compile to different blockchains and is driven from a JavaScript interface, so it works with React, Vue and existing JavaScript libraries.
+
 ## How to cite this talk
 
 Jay McCarthy, "Breaking Into Blockchain Development with JavaScript", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Jay_McCarthy_Blockchain_Development

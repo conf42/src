@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=vGhBnFUzem8
 
 Have you ever wanted to make your apps "smarter"? This session will cover what every ML/AI developer should know about Open Neural Network Exchange (ONNX) . Why it's important and how it can reduce friction in incorporating machine learning models to your apps. We will show how to train models using the framework of your choice, save or convert models into ONNX, and deploy to cloud and edge using a high-performance runtime.
 
+## Key takeaways
+
+- ONNX is an open format that separates training from inference, like PDF for documents: train in PyTorch, Keras, TensorFlow or scikit-learn and deploy the same model to C#, Java, JavaScript or edge devices.
+- Reach for ONNX when inference latency is too high for production, when deploying to IoT or a different OS and hardware, or when combining models trained in different frameworks into one pipeline.
+- Get ONNX models from the ONNX Model Zoo, export from Azure Custom Vision, or convert with torch.onnx export, onnxmltools or skl2onnx, and inspect inputs and outputs with Netron.
+- ONNX Runtime is an MIT-licensed, high-performance inference engine with pluggable accelerators such as CUDA and OpenVINO, and it ships in Windows as Windows ML.
+- A model trained in ML.NET from C# can be converted to ONNX and then run from Python with an ONNX Runtime inference session, while ONNX.js runs models in the browser via WebGL and WebAssembly.
+
 ## How to cite this talk
 
 Ron Lyle Dagdag, "Leverage Power of Machine Learning with ONNX", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Ron_Lyle_Dagdag_Leverage_Power_ONNX

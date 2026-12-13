@@ -12,6 +12,14 @@ Case studies from the financial services and e-commerce sectors demonstrate AIâ€
 The session also addresses the challenges of AI adoption, including potential biases and the need for continuous learning, while offering insights into the future of human-AI collaboration in DevOps. By examining these advancements, we underscore the pivotal role of AI in driving the next wave of digital transformation in software delivery.
 As AI continues to evolve, it promises to play an even more integral role in shaping DevOps practices, enabling organizations to stay ahead in an increasingly competitive, digital-first world.
 
+## Key takeaways
+
+- AI coding assistants such as GitHub Copilot, Amazon CodeWhisperer and Tabnine complete functions, generate unit tests and docs, and are linked to 30 to 50% faster development.
+- Predictive CI/CD analyzes build history, commit metadata and job patterns to flag flaky tests and risky commits, giving up to 40% faster pipelines and 20% fewer failed builds.
+- Scoring each build from 0 to 100 for deployment readiness lets teams route high-risk builds to staging or QA instead of production.
+- AI security scanning catches hardcoded secrets, overly permissive IAM policies and Terraform drift, and clusters alerts to cut false positives.
+- Teams using AI in DevOps report doubled deployment frequency, 50% shorter lead time for changes and a 30% lower change failure rate, while humans keep architecture and crisis decisions.
+
 ## How to cite this talk
 
 Kowshik Sakinala, "The Synergistic Impact of Artificial Intelligence on DevOps: Revolutionizing Software Development and Operations", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Kowshik_Sakinala_synergistic_devops

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=xe62lvbP-hM
 
 Ever wish you could set traps for intruders in your environment? While you can't rig explosions or rolling boulders when someone attacks your servers, you can set up false credentials that trigger alarms you can act against. That is the whole idea behind honeytokens! This talk will get you started.
 
+## Key takeaways
+
+- Attackers follow a predictable path of breach, lateral movement and privilege escalation while hunting for hard-coded credentials, and over 10 million were added to public GitHub repositories in one year.
+- A honeytoken is a decoy credential that looks identical to a real one but grants no access, and raises an alert with at least the caller's IP address when used.
+- One DIY design creates AWS users with no permissions in an isolated region, watches CloudTrail for their keys with a Lambda, and sends an alert via Slack or email.
+- Place honeytokens only in private places such as private repos, CI systems, project management tools and vaults, using one token per location so an alert shows exactly what leaked.
+- A honeytoken committed to a public repo was tested by AWS and multiple TruffleHog scanners within 26 minutes, which is why public placement adds little value.
+
 ## How to cite this talk
 
 Dwayne McDaniel, "Who Goes There? Actively Detecting Intruders With Honeytokens", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Dwayne_McDaniel_detecting_honeytokens

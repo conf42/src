@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=jSMmErYHnIg
 
 Ever wondered how the early builders of AI shaped the tech we use today? Whether you're a developer or researcher, this talk offers valuable insights into how our past influences the future of AI—and how we can learn from it to avoid the same mistakes.
 
+## Key takeaways
+
+- Anthropologist Diana Forsythe spent about eight years observing US medical AI labs in the 1980s and 1990s, and her book Studying Those Who Study Us shows patterns that persist in AI building today.
+- Researchers counted only coding and building systems as real AI work and dismissed meetings, users and social context, which deleted the social from the tools they made.
+- Knowledge engineers built systems from one or two interviews with a single senior expert, excluding nurses and end users, so a small group's assumptions became invisible, unchallengeable rules.
+- Most of the medical AI tools built in those labs ended up as shelfware because nobody studied clinicians' real workflows and designers blamed users as naive instead of fixing usability.
+- Systems built for the ideal happy path break on real cases, such as one that suggested a pregnancy-only infection for a male patient, so design for how people actually deviate from procedure.
+
 ## How to cite this talk
 
 Lianne Potter, "AI’s Hidden History: Unpacking Bias, Power, and the Builders Who Shaped It", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Lianne_Potter_bias_builders_history

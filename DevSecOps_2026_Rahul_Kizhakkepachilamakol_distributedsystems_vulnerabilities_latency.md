@@ -12,6 +12,14 @@ This talk presents an architecture that resolves that tension by adapting anti-e
 
 Attendees, including platform architects, security engineers, and engineering leaders, will leave with concrete, transferable patterns for designing distributed systems that must reconcile speed, correctness, and scale under real-world failure conditions.
 
+## Key takeaways
+
+- Stream vulnerability findings from scanners through enrichment to consumers for speed, and run a parallel anti-entropy reconciliation layer that compares what each producer sent with what each consumer received.
+- Use Merkle trees over partitioned data so reconciliation compares hashes first and only drills into underlying records when a hash mismatches, keeping compute cost low at cloud scale.
+- Hash findings at the attribute level, not just by ID, because a record can exist in both systems with a wrong severity or owner; this catches silent corruption as well as missing findings.
+- Repair discrepancies with read-repair, re-driving the producer's data to the consumer, and hinted handoff, holding repairs until an unavailable consumer recovers, so infrastructure blips do not become permanent gaps.
+- Record every automated repair with the source of truth, the action taken, timestamps and the verification result, since an unlogged correction of security data is itself a compliance risk.
+
 ## How to cite this talk
 
 Rahul Kizhakkepachilamakol, "Anti-Entropy Mechanisms for Single-Digit Minute Latency in Cloud-Scale Security Platforms", Conf42 DevSecOps 2026, October 1 2026. https://www.conf42.com/DevSecOps_2026_Rahul_Kizhakkepachilamakol_distributedsystems_vulnerabilities_latency

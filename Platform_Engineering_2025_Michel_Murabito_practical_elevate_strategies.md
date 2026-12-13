@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=No_GtgnBdRo
 
 We'll explore tangible strategies and direct applications to reduce developer cognitive load, shift from reactive to predictive operations, and boost overall efficiency. Discover how AI into platform tooling, with actionable examples you can apply immediately to deliver an exceptional DevX.
 
+## Key takeaways
+
+- Cognitive load comes in three types: intrinsic load from the task itself, germane load from learning new skills, and extraneous load from poor tools and processes, which is the one platforms should remove.
+- A platform is more than a portal and infrastructure orchestrator: it also offers application assets like API gateways, a software catalog or marketplace, micro frontends, a data control plane and AI services.
+- Publishing well-documented components such as a payment service to a software catalog creates a circular economy where other teams reuse, extend and republish them instead of starting from zero.
+- A RAG-powered assistant fed with platform documentation, error codes, configuration and logs can tell developers which errors appear in their services and how to resolve them.
+- Start a platform or AI initiative by naming the problem and reusing metrics you already have, such as how long a developer waits for a new environment, and track them over the long run, not just early gains.
+
 ## How to cite this talk
 
 Michel Murabito, "AI for Platform Engineering: Practical Strategies to Elevate Developer Experience", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Michel_Murabito_practical_elevate_strategies

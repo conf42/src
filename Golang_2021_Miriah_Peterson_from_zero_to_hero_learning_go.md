@@ -90,6 +90,14 @@ I am sure I will have more once the tutorial is more fleshed out.
 # Additional Resources
 Other places to go learn pulled from the doc
 
+## Key takeaways
+
+- Go's readability makes it a strong first language, but its learning materials assume command-line, compiler and programming experience, which raises the barrier for complete beginners.
+- Start beginners in browser playgrounds such as the Go Playground or goplay.space, so they learn types, functions, conditionals and loops before installing any tooling.
+- Teach the developer environment explicitly, bash basics, Git, installing Go with a correct path and choosing an editor like VS Code, because many bootcamp graduates have never used a terminal.
+- A standard-library HTTP server makes a good first real project, followed by Go modules and external libraries, then linters, unit tests and coverage with the built-in go test tooling.
+- Packaging a Go binary in a Docker container is a basic but valuable skill that brings a new developer close to being employable.
+
 ## How to cite this talk
 
 Miriah Peterson, "Go from Zero to Hero: Learning Go when you don't know how to code", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Miriah_Peterson_from_zero_to_hero_learning_go

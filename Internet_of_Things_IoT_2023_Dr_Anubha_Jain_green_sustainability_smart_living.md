@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ArI9QsjGVLs
 
 IoT's growth cost in terms of energy consumption and carbon emissions. Firms must adopt green practices. What role can technologists play? Break the myth “How can I alone save the planet? Each small step towards greenness can cumulatively result in a sustainable, smarter and safer world.
 
+## Key takeaways
+
+- Connected IoT devices are expected to roughly triple from 9.7 billion in 2020 to 29.4 billion by 2030, driving up energy use, battery use, e-waste and emissions.
+- Green IoT works in two directions: greening of IoT through efficient hardware and software, and greening by IoT, using devices to save energy in homes, cities, farms and grids.
+- Every phase of a device's lifecycle should be green, from energy-efficient design and production to deployment and disposal that allows recycling.
+- Software causes emissions indirectly: a study of 27 programming languages across ten problems found C among the most energy-efficient, and smart test selection and shift-left testing cut wasted compute.
+- Save energy at the node with sleep scheduling for sensors, predictive data delivery so only needed data is sent, shorter routing paths and renewable power sources.
+
 ## How to cite this talk
 
 Dr. Anubha Jain, "Green IoT: Transforming the World for Sustainability and Smart Living", Conf42 Internet of Things (IoT) 2023, December 14 2023. https://www.conf42.com/Internet_of_Things_IoT_2023_Dr_Anubha_Jain_green_sustainability_smart_living

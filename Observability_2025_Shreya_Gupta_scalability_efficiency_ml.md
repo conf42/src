@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=HF35ZCP17_I
 
 Unlock the future of AI with serverless computing! Cut costs, boost scalability, and simplify deployment by eliminating server management. Businesses reduce TCO by 42%, accelerate innovation, and drive efficiency in AI-driven industries. #AI #Serverless #Innovation #Efficiency
 
+## Key takeaways
+
+- Serverless AI runs models in stateless, event-triggered functions, so each invocation scales independently and teams report up to 68% less infrastructure management overhead.
+- In benchmarks with ResNet-50, BERT base and YOLOv4, Google Cloud Functions had the lowest inference latency at about 112 ms, ahead of AWS Lambda at about 136 ms.
+- Cold starts remain the main limitation: complex deep learning models can take up to 6.2 seconds to initialize, and execution time and memory limits affect long-running AI tasks.
+- An investment bank replaced 38 servers running at 31.7% utilization with serverless functions, cutting infrastructure cost by 68.2% and risk analysis latency from 8.2 to 3.1 seconds.
+- Secure serverless AI with fine-grained function-level permissions and short-lived credentials, which reduced credential misuse incidents by over 72%.
+
 ## How to cite this talk
 
 Shreya Gupta, "Serverless AI's Rise: Revolutionizing ML Deployment with Scalability & Cost Efficiency", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Shreya_Gupta_scalability_efficiency_ml

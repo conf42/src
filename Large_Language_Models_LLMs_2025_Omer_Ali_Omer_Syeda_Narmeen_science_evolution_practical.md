@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=aDRS_2oIj9A
 
 Data science has always embraced innovation, but the emergence of generative AI presents a truly transformative shift. This talk goes beyond the hype to explore how generative AI is changing the day-to-day work of data scientists.
 
+## Key takeaways
+
+- The data science workflow is shifting from prediction to generation: prompt engineering becomes the new feature engineering, context embeddings replace labeled datasets, and evaluation checks coherence, correctness and ethics.
+- Generative AI takes over routine tasks like filling missing values, finding anomalies, labeling data and suggesting hyperparameters, freeing data scientists for model development.
+- For a finance client, IBM Granite generated customer personas from real customer data, validated by data scientists, so marketing could simulate focus groups instead of recruiting them.
+- When site images were too few for a hoisting safety and efficiency project, augmenting them in IBM Maximo Visual Inspection made it possible to simulate risk scenarios.
+- Generated contract clauses came out too wordy and AI-suggested KPIs did not match the available data, so human expertise and iteration remained essential.
+
 ## How to cite this talk
 
 Omer Ali Omer and Syeda Narmeen, "Beyond Hype: The Practical Evolution of Data Science with Generative AI", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Omer_Ali_Omer_Syeda_Narmeen_science_evolution_practical

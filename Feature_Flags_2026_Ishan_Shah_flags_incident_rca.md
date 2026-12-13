@@ -16,6 +16,14 @@ We will walk through the architecture patterns that make this boundary credible 
 
 Attendees will leave with a practical mental model for production-minded AI agents: evidence first, reasoning second, operator decision third, and an audit trail that survives the chat window.
 
+## Key takeaways
+
+- A flag change that lines up with a symptom gives a hypothesis, not permission to roll back; deployment, flag, database and dependency hypotheses each need their own evidence path.
+- Keep the flag audit event, evaluation evidence and observed behavior as separate records, because propagation lag, untracked cohorts and unevaluated code paths mean a flag event does not prove the flagged path ran.
+- Beacon turns metrics, logs, Kubernetes and deployment state, repository history and flags into typed evidence, ranks hypotheses, and calls out missing evidence instead of guessing.
+- Confidence moves the workflow but authority stays with the operator: in the demo an 84% hypothesis produced a draft remediation PR after approval, while a 45% case was refused for missing logs.
+- Before turning a flag off during an incident, snapshot the audit event, targeting rule and telemetry and record who authorized the change, since a rollback does not prove the flag was the cause.
+
 ## How to cite this talk
 
 Ishan Shah, "Feature Flags as Incident Evidence: Safer AI-Assisted RCA Workflows", Conf42 Feature Flags 2026, October 15 2026. https://www.conf42.com/Feature_Flags_2026_Ishan_Shah_flags_incident_rca

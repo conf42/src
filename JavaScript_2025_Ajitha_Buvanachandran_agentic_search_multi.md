@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=9maZ9zMCM9E
 
 See how JavaScript powers the future of search: agentic systems that decompose queries, orchestrate AI agents, and deliver decision-ready insights. Move beyond retrieval to real intelligence with multi-agent architectures that scale with modern apps and enterprise data.
 
+## Key takeaways
+
+- Search has moved from keyword matching to semantic search and now agentic search, where specialized AI agents plan an investigation and synthesize decision-ready insights instead of returning documents.
+- An agentic search system uses four agent roles: research agents that decompose queries and retrieve data, analysis agents, domain expert agents for industry context, and quality checking agents for bias and accuracy.
+- Agents coordinate in four phases: query interpretation, distributed parallel execution, collaborative synthesis and quality validation before the answer is delivered.
+- JavaScript fits multi-agent systems because Node.js's asynchronous, event-driven I/O handles many concurrent agent requests, with LangChain.js for orchestration and vector databases for RAG.
+- Multi-agent search adds latency and LLM cost, which caching, batching, parallel execution, streaming partial results and choosing models wisely keep in check, plus tracing across the whole pipeline.
+
 ## How to cite this talk
 
 Ajitha Buvanachandran, "Agentic Search with JavaScript: Multi-Agent Intelligence for Next-Gen Insights", Conf42 JavaScript 2025, October 30 2025. https://www.conf42.com/JavaScript_2025_Ajitha_Buvanachandran_agentic_search_multi

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=lPkXf4MKRL0
 
 Transform IoT data chaos into ML-ready features using Snowflake. Learn proven patterns that cut costs 40% while scaling from edge sensors to cloud analytics. Real case studies show how unified architecture eliminates data silos and accelerates IoT model deployment.
 
+## Key takeaways
+
+- Without a central feature store, teams typically write the same IoT transformation logic three to six times, so one metric gets computed several ways and models break when any team changes its copy.
+- Temporal context such as rolling windows, lag signals and seasonal behavior drives much of IoT model accuracy, which is why feature engineering needs repeatable structure rather than ad hoc scripts.
+- Snowflake VARIANT columns ingest semi-structured sensor JSON without schema work, Time Travel keeps models reproducible, and Streams with materialized views process only new data, cutting compute by 40 to 60 percent.
+- Matching warehouse size to each workload, tiny for simple aggregations and large only for parallel jobs, commonly saves 50 percent or more of compute, while tiered storage and result caching cut the rest.
+- Managing features in dbt with dependency graphs, reusable macros and automated tests catches bad upstream sensor data before it reaches dashboards or models, and feature drift monitoring guards against 20 to 30 percent accuracy loss.
+
 ## How to cite this talk
 
 Manmohan Alla, "IoT Data Warehousing with Snowflake Feature Stores: 40% Cost Reduction Strategy", Conf42 Internet of Things (IoT) 2025, December 18 2025. https://www.conf42.com/Internet_of_Things_IoT_2025_Manmohan_Alla_warehousing_featurestores_optimization

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=F1KR6PpxCjY
 
 Discover how Amazon Bedrock Guardrails empower organizations to build AI responsibly! In this session, we'll explore strategies to enforce ethical AI practices, mitigate risks, and ensure compliance—without compromising innovation. Join me to learn how to keep AI safe, fair, and reliable!
 
+## Key takeaways
+
+- AWS frames responsible AI along eight dimensions: fairness, explainability, privacy and security, safety, controllability, veracity and robustness, governance and transparency.
+- Without guardrails, a business chatbot connected to internal data can leak company IDs or quarterly profits to impersonators and waste tokens answering off-topic questions.
+- Amazon Bedrock Guardrails offers configurable prompt attack detection, profanity filters, harmful category thresholds, PII masking or blocking, and denied topics written in natural language.
+- Tune guardrail strength by testing real customer questions, because settings that are too strict create false positives that refuse genuine business queries.
+- Treat guardrails as an extra layer: never connect confidential data sources to a public chatbot, and mask or redact sensitive data at the storage level first.
+
 ## How to cite this talk
 
 Mohamed Najaaf, "Responsible AI with Amazon Bedrock Guardrails", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Mohamed_Najaaf_guardrails_responsible_bedrock

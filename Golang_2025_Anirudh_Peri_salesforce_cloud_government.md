@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=boDO3XvDWJg
 
 Unlock the future of public sector innovation with Salesforce’s Government Cloud! Explore how AI, blockchain, and IoT are enhancing efficiency, citizen satisfaction, and transparency. Discover success stories transforming service delivery and crisis management. #PublicSectorInnovation #Salesforce
 
+## Key takeaways
+
+- Cloud adoption in the public sector grew 72 percent between 2020 and 2023 as legacy systems became too costly to maintain and citizens expected faster, more transparent services.
+- Salesforce Government Cloud runs on FedRAMP-compliant infrastructure with AES-256 encryption at rest, TLS 1.3 in transit and role-based access control.
+- Agencies on the platform cut permit processing from 15 days to about 2.3 days and administrative overhead by 67 percent, handling three times more requests without new hires.
+- Automated approval chains process about 18,500 transactions a day without manual review, while machine learning routing and SLA escalations stop requests from being misdirected or missed.
+- A unified crisis dashboard cut average emergency response time by about 54 percent and handled 12,000+ concurrent incident reports without data loss.
+
 ## How to cite this talk
 
 Anirudh Peri, "Revolutionizing Public Sector Operations with Salesforce Government Cloud: Efficiency, Transparency, and Resilience", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Anirudh_Peri_salesforce_cloud_government

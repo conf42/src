@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=YQwEkucJILs
 
 Deploying ML into production is hard—especially in finance. Learn how to scale AI-powered BI systems with real-world MLOps practices, from data pipelines to monitoring, model drift, and governance.
 
+## Key takeaways
+
+- About 83% of ML models in finance never reach production; the bottleneck is everything after model development, from compliance to legacy integration and real-time performance.
+- A FinTech MLOps stack can use Apache Airflow and Spark for pipelines, DVC for data versioning, MLflow for experiments and model registry, Docker with BentoML or Amazon SageMaker for serving, and Evidently AI for drift.
+- Financial features need temporal patterns such as short versus long moving windows and market microstructure signals such as bid-ask spread, depth imbalance and slippage.
+- Governance means model cards aligned with SR 11-7, SHAP and LIME explainability reports, immutable audit logs and compliance gates built into the CI/CD pipeline.
+- Surface model predictions inside BI tools such as Tableau, Looker or ThoughtSpot through prediction APIs, embedded Python and precomputed feature stores, so users get insights where they already work.
+
 ## How to cite this talk
 
 Mallikarjun Ramasani, "Operationalizing AI in Finance: MLOps for Scalable BI and Real-Time Analytics", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Mallikarjun_Ramasani_operationalizing_ai_finance

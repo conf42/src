@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=XlSK2vC3cuk
 
 No one wants to be responsible for breaking the build. But what can you do as a developer to avoid being the bad guy? How can project leads enable their teams to reduce the occurrence of broken builds?
 
+## Key takeaways
+
+- Running end-to-end tests only on a remote CI server makes each failure a slow round trip of waiting hours, reading remote logs, fixing and pushing again, which is how builds get broken.
+- Moving end-to-end tests onto a local environment that mirrors production lets developers catch and fix failures before raising a pull request.
+- KUTTL, from the KUDO project, tests Kubernetes operators and resources declaratively in YAML, so no Go or Java code is needed to assert cluster state.
+- A KUTTL setup has a TestSuite with options like startKIND and a 300-second timeout, TestSteps that run commands such as a Helm install, and assert files like a StatefulSet with readyReplicas 1.
+- KUTTL runs up to eight tests in parallel in throwaway namespaces, deletes them afterwards, and writes XML or JSON reports that plug into CI pipelines.
+
 ## How to cite this talk
 
 Ram Mohan Rao Chukka, "Who broke the build? — Using Kuttl to improve E2E testing and release faster", Conf42 Kube Native 2023, September 28 2023. https://www.conf42.com/Kube_Native_2023_Ram_Mohan_Rao_Chukka_kuttl_improve_e2e_testing

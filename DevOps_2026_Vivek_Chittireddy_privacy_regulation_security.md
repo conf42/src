@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=D4G8BW60edk
 
 Learn how to embed Privacy by Design into DevOps pipelines using real-world techniques—differential privacy, anonymization, homomorphic encryption—to build scalable, secure, regulation-ready data systems without slowing innovation.
 
+## Key takeaways
+
+- About 87% of Americans can be re-identified from zip code, date of birth and gender alone, so removing names is not anonymization and data minimization must start at collection.
+- K-anonymity makes each record indistinguishable from at least K-1 others, with K around 50 for analytics, and l-diversity adds a mix of sensitive attributes within each group, which matters for healthcare data.
+- Differential privacy adds calibrated noise to query results; epsilon values between 0.1 and 1 give strong privacy while keeping aggregate trends usable, and libraries such as Opacus implement it.
+- Tokenization replaces sensitive fields with random tokens and keeps the real values in a separate vault, so analytics never touch PII and re-identification happens only for legitimate needs like customer support.
+- Make data protection impact assessments continuous: scan commits for PII in CI/CD, gate deployments that process personal data on DPIA approval, and track privacy metrics next to performance and security.
+
 ## How to cite this talk
 
 Vivek Chittireddy, "Privacy by Design for DevOps: Building Scalable, Secure, Regulation-Ready Data Systems", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Vivek_Chittireddy_privacy_regulation_security

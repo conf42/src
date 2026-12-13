@@ -12,6 +12,14 @@ We'll examine real-world implementation data from hundreds of enterprise deploym
 Attendees will gain practical insights into designing scalable zero trust frameworks that seamlessly integrate with cloud services and remote work environments. Case studies will demonstrate how companies successfully transitioned from legacy systems to zero trust models, overcoming common challenges while achieving considerable improvements in security posture scores and security incident response times.
 Join us to learn how zero trust can transform your organization's approach to cybersecurity, providing both enhanced protection and operational efficiency in an increasingly complex threat landscape.
 
+## Key takeaways
+
+- Zero trust replaces castle-and-moat implicit trust with never trust, always verify: every access by a user, device or application is authenticated and authorized each time, even if it was verified a minute ago.
+- Micro-segmentation limits lateral movement by splitting flat networks into small isolated zones, using software-defined networking, application-layer segmentation and workload isolation down to containers, built on a map of service dependencies.
+- Least privilege goes beyond static roles with just-in-time elevated access, attribute-based controls on device health, location and time, and ongoing identity governance reviews.
+- Adaptive authentication starts from a behavioral baseline, scores each access request for risk, and steps up from standard MFA to extra verification or a block when, for example, sensitive data is requested from a new location at an unusual hour.
+- Roll out zero trust in phases: assess assets and data flows, define a target architecture, start with high-value or high-risk applications, and adapt existing gateways and monitoring rather than ripping everything out.
+
 ## How to cite this talk
 
 Vaibhav Anil Vora, "Zero Trust Security: From Perimeter Defense to Continuous Verification in the Modern Enterprise", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Vaibhav_Anil_Vora_zero_trust_security

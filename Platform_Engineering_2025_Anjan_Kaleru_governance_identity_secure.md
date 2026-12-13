@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=QLn-ir6KO0k
 
 Transform 48-hour access requests into 12-minute automated flows! Learn platform patterns that cut security incidents 32% while boosting dev velocity 45%. Real healthcare case studies + live demos of zero-trust architectures that scale.
 
+## Key takeaways
+
+- Identity is the new security boundary: every login, API call and device check is an access decision, and most breaches come from weak or unmanaged identities.
+- Zero trust means checking every request every time, for example giving contractors temporary access with MFA and just-in-time provisioning.
+- Run IGA, PAM and SSO together as one identity control plane across multi-cloud environments, enforcing least privilege and validating access before it is granted.
+- Treat compliance as code with checklists in workflows, automated reminders and always audit-ready reports instead of yearly spreadsheet review cycles.
+- Governance must extend to non-human identities, since AI agents are being spun up daily and need the same access controls as people.
+
 ## How to cite this talk
 
 Anjan Kaleru, "Engineering Secure Cloud Platforms: Data-Driven Identity Governance for Modern Infrastructure", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Anjan_Kaleru_governance_identity_secure

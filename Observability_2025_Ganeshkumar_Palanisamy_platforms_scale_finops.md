@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=y4j1xTwSvNo
 
 Unlock the secrets to building high-performance, cost-efficient multi-cloud data platforms with AI Ops and FinOps. Learn how observability-driven strategies boost uptime, accelerate incident response, and cut cloud costs by up to 37%.
 
+## Key takeaways
+
+- Multi-cloud observability needs a centralized platform that aggregates metrics, logs and traces from AWS, GCP and Azure into normalized formats as one source of truth.
+- Smart alerting adds context such as autoscaling events and known load patterns before firing, so a 20% latency rise only pages people when the system cannot fix itself.
+- Aggregating telemetry every five minutes builds history that predictive models use to forecast the next interval, so resources scale or alerts fire before a failure.
+- Combining FinOps cost data with usage observability enabled rightsizing and idle resource cleanup that cut cloud spend by 28 to 37%.
+- Use standardized tagging across clouds, deploy monitoring as code with the infrastructure, and start with the highest-impact workload to prove value before expanding.
+
 ## How to cite this talk
 
 Ganeshkumar Palanisamy, "Observability at Scale: Optimizing Multi-Cloud Data Platforms with AI Ops and FinOps", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Ganeshkumar_Palanisamy_platforms_scale_finops

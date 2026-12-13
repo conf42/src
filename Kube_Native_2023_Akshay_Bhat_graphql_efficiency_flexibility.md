@@ -10,6 +10,14 @@ Are you ready to revolutionize your Kubernetes workloads? Let's embark on a jour
 
 In this talk, we'll dive deep into the marriage of GraphQL and Kubernetes, uncovering how this dynamic duo can elevate your development experience.
 
+## Key takeaways
+
+- GraphQL sends one query to a single endpoint describing exactly the fields needed, avoiding the over-fetching and multiple round trips of resource-based REST APIs.
+- GraphQL queries map to REST GET, mutations to POST and updates, and subscriptions add real-time data watching that REST has no clear equivalent for.
+- Every GraphQL API conforms to a schema, which makes it self-documenting and enables tooling like explorers, IDE autocompletion and code generation.
+- Hasura connects to databases such as Postgres, generates a GraphQL schema automatically for tracked tables, and adds fine-grained permissions and subscriptions.
+- Running the Hasura GraphQL engine on Kubernetes pairs automatic container scaling and healing with a quick-to-build, observable data API layer.
+
 ## How to cite this talk
 
 Akshay Bhat, "Empowering Kubernetes Workloads with GraphQL: Unleashing Efficiency and Flexibility", Conf42 Kube Native 2023, September 28 2023. https://www.conf42.com/Kube_Native_2023_Akshay_Bhat_graphql_efficiency_flexibility

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=WfxRXjcf6Bk
 
 Discover how AI-powered observability is revolutionizing telecom networks! Learn how we achieved 73% better anomaly detection, slashed downtime by 41%, and saved millions in operational costs. Get actionable strategies to transform your monitoring from reactive to predictive day!
 
+## Key takeaways
+
+- Telecom networks can generate up to 25 TB of operational data a day, yet nearly 70% of outages are preventable because early signals go unnoticed.
+- Traditional telecom monitoring is reactive, siloed across network, infrastructure and applications, and lacks context, which slows incident response.
+- LSTM models detected temporal anomalies in metrics while natural language processing surfaced patterns in unstructured logs, letting signals be correlated across systems.
+- Explainable AI views showing why an alert fired built operator trust and cut false positives by 27%, and the program reduced mean time to repair by 41%.
+- Roll out AI observability in phases: assess the stack, pilot one domain, scale with data unified across domains, then automate remediation to close the loop.
+
 ## How to cite this talk
 
 Ajay Averineni, "Observability-Driven Intelligence: AI-Powered Anomaly Detection for Telecom Service Reliability", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Ajay_Averineni_service_telecom_reliability

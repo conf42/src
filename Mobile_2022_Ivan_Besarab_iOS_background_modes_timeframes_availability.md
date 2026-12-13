@@ -12,6 +12,14 @@ In the talk, Ivan will address the following:
 - What is the difference between private schools and public courses?
 - Is it worth it to be an iOS dev?
 
+## Key takeaways
+
+- Start iOS learning with beginner courses without prerequisites, taken in small chunks, then move on to object-oriented programming, UI with SwiftUI or Interface Builder, and patterns like delegation, MVC and MVVM.
+- The core skill to leave education with is solving problems yourself: combining known building blocks into bigger programs and adapting solutions you find online to your code.
+- Back your resume with a GitHub profile that shows how your study progressed and, ideally, an app published on the App Store.
+- Turn job ads into a checklist of technical requirements to close gaps, record your interviews to review answers later, and ask which team and supervisor you would work with.
+- Avoid being a solo developer in a first job; treat two years without skill growth as a red flag, and interview elsewhere about every six months to test your skills and keep learning.
+
 ## How to cite this talk
 
 Ivan Besarab, "How to kickstart as iOS developer", Conf42 Mobile 2022, February 17 2022. https://www.conf42.com/Mobile_2022_Ivan_Besarab_iOS_background_modes_timeframes_availability

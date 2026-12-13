@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=peSUrYj8bhs
 
 For the last few months I've been contributing to a project on Github called Golings, which teaches Go through a CLI (Command Line Interface). This is my first open source contribution so I want to share some learnings with you.
 
+## Key takeaways
+
+- Golings teaches Go through a CLI with commands such as run, list and hint, and a watch mode recompiles an exercise automatically whenever its file is saved.
+- The fsnotify package listens for operating system file events, but Add does not reach subdirectories, so filepath.Walk is used to register every exercise folder with the watcher.
+- The watcher sends the names of written files into a channel consumed in a goroutine, so the next exercise runs on every save while the main loop stays free.
+- An interactive mode reads user input with a bufio Reader until Enter and uses a switch to run commands like list, hint or quit while the watcher keeps running.
+- Unclear issue descriptions cost time: watching a video of the equivalent Rustlings feature clarified the task, and asking for feedback early helps with bugs like missed file events.
+
 ## How to cite this talk
 
 Lais Lima, "What I learned creating a CLI with Go", Conf42 Golang 2023, April 20 2023. https://www.conf42.com/Golang_2023_Lais_Lima_creating_cli

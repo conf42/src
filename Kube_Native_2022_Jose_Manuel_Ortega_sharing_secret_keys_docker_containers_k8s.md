@@ -18,6 +18,14 @@ These could be the main talking points:
 
 4.Other tools for distributing secrets in containers like Hashicorp Vault and KeyWhiz
 
+## Key takeaways
+
+- Following the twelve-factor app, keep secrets out of images and source code so each environment supplies its own credentials at runtime.
+- Docker secrets work only with Swarm services: they are distributed encrypted to manager nodes via Raft and mounted in an in-memory file system under /run/secrets.
+- Plain Kubernetes secrets are only base64-encoded, so Sealed Secrets encrypts them with the cluster's public key, letting them live in Git while only the in-cluster controller can decrypt them.
+- HashiCorp Vault protects its encryption key with a master key split into five shares, three of which are needed to unseal it, and offers encryption as a service.
+- Dedicated managers such as Keywhiz, AWS Secrets Manager, Azure Key Vault and Akeyless add rotation, access control and audit on top of what Docker and Kubernetes provide.
+
 ## How to cite this talk
 
 Jose Manuel Ortega, "Sharing secret keys in Docker containers and K8s", Conf42 Kube Native 2022, October 20 2022. https://www.conf42.com/Kube_Native_2022_Jose_Manuel_Ortega_sharing_secret_keys_docker_containers_k8s

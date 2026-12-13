@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=x3RypTKyZqs
 
 When we integrate DevSecOps into our SRE culture, we often perceive Security as an add-on, which is decoupling our processes. This talk will showcase how we can integrate open source security tools into our existing workflows, building on my experience of managing hundreds of tenant clusters.
 
+## Key takeaways
+
+- SRE and security practices overlap heavily: when you define what a healthy service looks like, also define what a secure one looks like, because only secure services are healthy services.
+- Reuse SRE habits for security, such as runbooks that say who acts and how when a critical vulnerability appears, and ownership of each vulnerability by the team that already manages the resource.
+- The Trivy Operator installed via Helm scans running workloads for vulnerabilities, exposed secrets, RBAC issues and config problems, storing reports as Kubernetes resources whose metrics can go to Prometheus and Grafana.
+- Avoid vulnerability fatigue by fixing critical findings first, scanning the most important workloads before everything else, filtering to vulnerabilities with a known fix, and splitting results by team and application.
+- Alert on new vulnerabilities and correlate the security dashboard with deployment dashboards so a jump in findings can be traced to the deployment or replica set that introduced it.
+
 ## How to cite this talk
 
 Anais Urlichs, "Integrating Cloud Native Security into the SRE culture", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Anais_Urlichs_cloud_native_security_sre_culture

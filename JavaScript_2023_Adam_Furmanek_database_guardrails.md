@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=GKHs-C-3TZg
 
 You can’t deploy blindly and let your application fail. You need to prevent the bad code from reaching production, monitor your databases, and automatically troubleshoot when something is wrong. You need database guardrails, and you need them now.
 
+## Key takeaways
+
+- Unit and integration tests only check that a query returns the right rows, so slow queries, N+1 ORM calls, unused indexes and long schema migrations pass every test and fail in production.
+- One ORM query joining eight tables pulled 300,000 rows and took about 25 seconds; splitting it into several small queries joined in application code brought it under a second.
+- Adding a column can force a full table rewrite that locks the database for hours, and dropping or retyping columns can break other applications that share the same database.
+- Load tests catch some issues but are expensive and run too late, after code review and merge, so performance checks should shift left into the developer environment.
+- Capture queries with OpenTelemetry and compare their EXPLAIN execution plans against production statistics to catch full table scans and missing indexes before deploying.
+
 ## How to cite this talk
 
 Adam Furmanek, "Database Guardrails - new age for developers and databases", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Adam_Furmanek_database_guardrails

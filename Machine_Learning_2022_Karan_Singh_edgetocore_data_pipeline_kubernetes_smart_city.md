@@ -12,6 +12,14 @@ They generate an overwhelming amount of data that you have to ingest, transfer, 
 
 We will walk you through the approach we took to deploy the ML model on K8s, moving data from edge-to-core using kafka, creation of data aggregation pipelines, and demo of real-time and batch analysis etc. Our overarching goal was to possess the ability to re-deploy the entire stack with a single command, for which we used Ansible and we lived happily thereafter. By the end of this session, you should get a better understanding on how to architect and develop data engineering workflows, and how to automate the deployment of the entire stack using Ansible.
 
+## Key takeaways
+
+- The smart city demo models London's Ultra Low Emission Zone: edge cameras run license plate recognition and OCR models, then the core computes toll and pollution fees and flags wanted vehicles.
+- Kafka at each edge location buffers events locally and MirrorMaker moves them asynchronously to a core Kafka cluster, which keeps the system loosely coupled through network disruptions.
+- A Kafka consumer archives events to Ceph object storage, where Starburst runs SQL that joins object storage with PostgreSQL, and Superset and Grafana provide reports and live dashboards.
+- An Ansible playbook using the k8s and k8s_info modules deployed the entire stack on OpenShift, about 36 pods including Kafka, databases, microservices and Open Data Hub, in roughly 15 minutes.
+- Images and plate strings collected at the core feed model retraining, and the improved model is rolled back out to hundreds or thousands of edge locations, including single-node OpenShift.
+
 ## How to cite this talk
 
 Karan Singh, "Edge-to-Core Machine Learning and Data Pipeline on Kubernetes for Smart City use case", Conf42 Machine Learning 2022, May 19 2022. https://www.conf42.com/Machine_Learning_2022_Karan_Singh_edgetocore_data_pipeline_kubernetes_smart_city

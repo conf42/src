@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=2UP_KHnKfbs
 
 Discover how AI and DevSecOps are revolutionizing supply chains to tackle disruptions head-on! Learn how combining predictive analytics, automation, and secure development practices can boost resilience, slash response times, and optimize resources. Get ready to future-proof your supply chain!
 
+## Key takeaways
+
+- Modern supply chains run 15 to 20 interconnected systems, from ERP and demand planning to picking, packing and transport, so AI value starts with integrating their data in near real time.
+- Moving batch ERP jobs to cloud-scaled, targeted refreshes cut data availability from an overnight cycle to under an hour.
+- AI demand sensing improves short-term forecasts over a week to three months where demand is volatile or intermittent; AI models can raise forecast accuracy by up to 60 percent and cut inventory costs by 20 to 30 percent.
+- In regulated industries where only approved suppliers may provide a material, AI can assess supplier data to support dual sourcing and reduce supply risk while keeping compliance.
+- Accurate master data is the precondition for AI decisions like safety stock settings: garbage in means garbage out.
+
 ## How to cite this talk
 
 Madhusudan S Vadigicherla, "Leveraging AI for Resilient Supply Chains: Navigating Complexity and Disruptions with DevSecOps", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Madhusudan_S_Vadigicherla_ai_supply_chains

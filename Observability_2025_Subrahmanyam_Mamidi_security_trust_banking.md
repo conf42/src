@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Lunp9X4FIJI
 
 Unlock the power of observability in cloud banking! Learn how real-time insights boost security, ensure compliance, and build trust in financial systems. Discover how to detect threats early and respond faster—because in banking, visibility isn't optional, it's essential.
 
+## Key takeaways
+
+- Cloud native banking multiplies dependencies, regions and attack surface, so threshold-based monitoring cannot meet Basel III, GDPR and data residency demands.
+- Build banking observability in four steps: instrument critical code paths, collect through a fault-tolerant pipeline, store in compliant repositories with granular retention, and analyse with machine learning.
+- A retail bank whose payment breach went unnoticed for 72 hours added distributed tracing with anomaly detection and then detected incidents in under five minutes.
+- Immutable audit trails and automated compliance checks give regulators ready evidence and cut compliance documentation effort by around 41%.
+- Start with high-risk transaction paths, pilot on one critical service, then scale enterprise-wide while using data sampling to keep cloud costs in check.
+
 ## How to cite this talk
 
 Subrahmanyam Mamidi, "Observability in the Cloud: Enhancing Security and Trust in Modern Banking", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Subrahmanyam_Mamidi_security_trust_banking

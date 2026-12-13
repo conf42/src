@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=LCSlQ9Qs8gU
 
 Building an app? It sounds simple, right—just open my IDE and start coding. But what about the container runtime, registry, YAML for deploying to Kubernetes, CI/CD, and more? Platform engineering is how we enable organizations to manage this complexity, abstract it, and let developers continue to code.
 
+## Key takeaways
+
+- Container runtimes, registries, Kubernetes YAML, Tekton pipelines, Argo CD, Helm and observability pile cognitive load onto developers that a platform should abstract away.
+- Replace ticket-driven provisioning with platform as a product: a self-service foundation of APIs, tools, services and knowledge that evolves from user feedback.
+- Backstage combines a software catalog, plugins, software templates, TechDocs and search, so golden path templates encode company guidelines and security once for everyone.
+- Red Hat Developer Hub templates can self-provision a right-sized virtual machine through OpenShift Virtualization or scaffold a Python app that calls a KServe-served model.
+- Shift security left with Keycloak, Sigstore, KubeLinter, Tekton Chains, Open Policy Agent, Clair, StackRox and Falco, and start small with TechDocs before templates.
+
 ## How to cite this talk
 
 Cedric Clyburn and Valentina Rodriguez Sosa, "Breaking Down the Principles of Platform Engineering: How to Empower Developer Experience", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Cedric_Clyburn_Valentina_Rodriguez_Sosa_platform_empower_experience

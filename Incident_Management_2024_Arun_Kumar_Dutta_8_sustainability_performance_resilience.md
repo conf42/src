@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=YKeLn1AjTmo
 
 Sustainability is the need of the hour. Performance, and resilience testing assists in sustainability. I will discuss on how Performance & Resilience Testing can assist to improve Sustainability post Digital Transformation. Blog-https://testsigma.com/blog/sustainable-performance-resilience-testing/
 
+## Key takeaways
+
+- Performance and resilience testing cut carbon two ways: faster applications move less data per request, and tuned servers use less energy.
+- Too much load, stress or endurance testing itself creates a large carbon footprint, so unplanned full-blown runs or runs on mismatched environments should be avoided.
+- Run component-level tests against a baseline in a smaller environment on every release, and keep full-blown performance tests periodic and only when needed.
+- Shorten test durations, use average rather than peak workloads where possible, and need fewer load generators and less test data as a result.
+- Web performance optimization such as caching, CDNs, minification, image optimization and better DB queries lowers page response time and emissions together.
+
 ## How to cite this talk
 
 Arun Kumar Dutta, "Sustainability with Performance & Resilience Testing", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Arun_Kumar_Dutta_8_sustainability_performance_resilience

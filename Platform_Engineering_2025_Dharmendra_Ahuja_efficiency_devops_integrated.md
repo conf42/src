@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=gyxc9b0xIA4
 
 Platform teams embedding ethical AI safeguards directly into CI/CD pipelines achieve 286% deployment efficiency gains. Learn how automated ethical testing detects 89% of bias issues pre-deployment while maintaining velocity and compliance.
 
+## Key takeaways
+
+- Treat an ethical failure like a failed unit test: run bias checks such as statistical parity difference and equal opportunity with AI Fairness 360 or Fairlearn as a mandatory CI/CD quality gate.
+- Automated ethical testing in the pipeline is reported to catch 89% of bias issues before deployment and deliver a 286% gain in deployment efficiency.
+- Offer ethics as platform services: model cards that auto-populate fairness metrics, compliance data pipelines with built-in anonymisation and approved bias-mitigation libraries.
+- Monitor models in production for data and model drift against ethical baselines, since a model that was fair at release can become unfair later.
+- Start small: audit one high-visibility model for one metric, add a non-blocking check to the pipeline, then make it blocking for critical applications once trusted.
+
 ## How to cite this talk
 
 Dharmendra Ahuja, "Platform-Native Ethical AI: 286% DevOps Efficiency Through Integrated Pipelines", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Dharmendra_Ahuja_efficiency_devops_integrated

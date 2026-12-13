@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=6_b8I6AtEcg
 
 Think your observability stack is secure? Think again. This talk shows how threat modeling reveals hidden risks in logs, metrics, and traces. Learn to spot blind spots, think like an attacker, and build observability systems that are not just insightful—but secure by design.
 
+## Key takeaways
+
+- Observability data can help attackers: exposed metrics, dashboards and traces reveal architecture, software versions, service dependencies and entry points.
+- Map the observability attack surface in four steps: list every component and data flow, define trust boundaries, enumerate entry points like APIs and webhooks, then prioritize by impact and likelihood.
+- Apply STRIDE to monitoring: authenticate agents against fake metrics, use integrity checks against tampering, keep logging immutable, lock down dashboards, rate limit collectors and give agents least privilege.
+- A typical attack chain starts with an outdated Grafana instance, steals API keys logged in plain text, pivots through a Prometheus server with broad network access and exfiltrates data via metric queries.
+- Set hard baselines: 100% TLS for telemetry, MFA on dashboards, monitoring credentials rotated within 30 days, zero secrets in logs, and alert channels like Slack webhooks treated as critical infrastructure.
+
 ## How to cite this talk
 
 Srikanth Potla, "Threat Modeling for Observability: From Blind Spots to Actionable Insight", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Srikanth_Potla_modeling_insight_spots

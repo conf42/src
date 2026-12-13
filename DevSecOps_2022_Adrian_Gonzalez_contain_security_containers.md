@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=743kj-xCoQI
 
 Developers must think about security for their container before exposing it the rest of the project. Adrian Gonzalez discusses how security covers container image definition, scanning images, storing images and using CI/CD pipelines to automatically scans allows for automation of container security.
 
+## Key takeaways
+
+- Keep images lean with multi-stage builds: build a Node app with yarn in one stage, then copy only the build output into an nginx Alpine image so the build dependencies never ship.
+- Run containers as a dedicated non-root user, switching to root only for the install steps in the Dockerfile and back again before it ends.
+- Sign images with Docker Content Trust (docker trust sign) and give each CI agent its own registry key with minimal rights, for example pull-only versus push and image signing.
+- Gate the pipeline with container unit tests via tox and Pytest, then a Trivy scan that passes on low and medium findings but fails the build on any high or critical vulnerability.
+- In production, segment container networks, set Kubernetes CPU and memory quotas since containers have no resource limits by default, and keep scanning running images because new vulnerabilities appear after release.
+
 ## How to cite this talk
 
 Adrian Gonzalez, "How to Contain Security in your Containers", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Adrian_Gonzalez_contain_security_containers

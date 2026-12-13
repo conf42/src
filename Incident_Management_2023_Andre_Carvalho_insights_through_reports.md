@@ -22,6 +22,14 @@ Here are the key points we will explore:
 
 6. Enhancing Incident Reaction: Lastly, we'll explore how a data-driven approach can revolutionize our incident reaction strategies. Armed with insights, we can respond faster and more effectively when incidents do occur.
 
+## Key takeaways
+
+- Data for incident reports accumulates across the cycle of detection, investigation, fixing, and recovery, and is analyzed in the post-event activity step.
+- Four core metrics for incident reporting are severity, MTTR, SLO attainment, and frequency of repeat incidents, collected month by month per affected service.
+- Raw incident data must be cleaned of typos and unexplained empty values, structured so tables relate (for example for Excel pivot tables), and only then visualized.
+- Crossing metrics reveals patterns, such as rising transactional service incidents tied to a 5% revenue drop versus frequent tool incidents with no end-user impact.
+- An urgency versus impact prioritization matrix turns report findings into an ordered backlog, and incident hours per developer inform resource allocation for future work.
+
 ## How to cite this talk
 
 Andre Carvalho, "Unlocking Insights through Incident Management Reports", Conf42 Incident Management 2023, October 19 2023. https://www.conf42.com/Incident_Management_2023_Andre_Carvalho_insights_through_reports

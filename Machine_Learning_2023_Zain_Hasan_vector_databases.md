@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=h4yC0MGWrHQ
 
 Today, we've gotten used to natural language search and recommendation systems. We expect to get what we search for without remembering the exact keywords.To solve these problems at scale we need a database that understands our data, this is where vector databases take center stage and really shine!
 
+## Key takeaways
+
+- Keyword search only matches strings, so a query for fast animals returns nothing, while vector search over embeddings finds cheetahs, gazelles and bobcats by meaning.
+- Embedding models map text, images and audio into vector spaces of hundreds to thousands of dimensions where similar concepts sit close together; more dimensions keep more information.
+- A vector database stores each object with its vector, supports CRUD and structured filtering, and uses approximate nearest neighbor search to query hundreds of millions of objects.
+- With a multilingual vectorizer, 100,000 Wikipedia paragraphs in Weaviate could be queried in Chinese, Hindi or Farsi and still return relevant results.
+- Retrieval augmented generation pipes the top results from the vector database into an LLM prompt, either one object at a time or grouped, so answers are grounded in your own documents.
+
 ## How to cite this talk
 
 Zain Hasan, "A gentle introduction to Vector Databases", Conf42 Machine Learning 2023, May 18 2023. https://www.conf42.com/Machine_Learning_2023_Zain_Hasan_vector_databases

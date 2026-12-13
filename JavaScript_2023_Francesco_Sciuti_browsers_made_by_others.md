@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=IOBWv_pavRE
 
 We know how much effort a browser puts into rendering a simple webpage and how many challenges it has to face? Knowing it better will help us create a better web, build interfaces with significantly better and scalable performance, and, maybe, make the browser life easier.
 
+## Key takeaways
+
+- Modern browsers use a multiprocess architecture: a browser process for the UI, a renderer process per tab, plus network and GPU processes that talk over IPC.
+- Splitting work into processes buys sandboxing, site isolation and crash containment, at the cost of extra memory and IPC chatter.
+- The critical rendering path runs parsing into the DOM and CSSOM, then style, layout, paint and compositing, and layout is the most expensive step because every element's size and position must be computed.
+- To hit 60 frames per second the pipeline has only about 10 milliseconds per frame, so animate with transform and opacity, which skip layout and paint and run on the GPU.
+- Keep the main thread light: use requestAnimationFrame and requestIdleCallback, async and defer on scripts, preload for priority resources, and web workers for heavy work.
+
 ## How to cite this talk
 
 Francesco Sciuti, "We are all good with browsers made by others", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Francesco_Sciuti_browsers_made_by_others

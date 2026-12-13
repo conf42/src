@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=WX_RNuA9mas
 
 Unlock your nonprofit's potential with Salesforce Nonprofit Cloud! Streamline operations, boost collaboration, and enhance fundraising. Automate tasks, centralize data, and gain real-time insights to improve efficiency. Achieve mission success faster with seamless teamwork and data.
 
+## Key takeaways
+
+- Nonprofits lose time to manual data entry, data silos across donor, program and outreach tools, and communication gaps between program staff and leadership.
+- Salesforce Nonprofit Cloud can automate donation receipts, recurring donor payments and personalized acknowledgements, freeing staff for mission work.
+- Centralizing donor history, communication preferences and interests enables segmented campaigns and tracking of metrics such as donor lifetime value and acquisition cost.
+- An environmental conservation nonprofit reported 45% better volunteer coordination efficiency and 28% higher donor retention after unifying its chapters on one platform.
+- Implement in stages: discovery and planning, configuration with data migration and access controls, training with internal super users, then ongoing support and review.
+
 ## How to cite this talk
 
 Sekhar Midathana, "Unlocking Operational Efficiency & Collaboration in Nonprofits with Salesforce Nonprofit Cloud", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Sekhar_Midathana_salesforce_nonprofits_efficiency

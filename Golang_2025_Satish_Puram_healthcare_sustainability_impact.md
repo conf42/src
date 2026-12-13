@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=6-d6LoSMWwk
 
 how Golang is revolutionizing healthcare, education, and sustainability! In this talk, we’ll explore how consulting expertise, powered by Golang's performance and scalability, drives transformative digital solutions that improve outcomes, increase efficiency, and create lasting social impact
 
+## Key takeaways
+
+- Go-based telemedicine platforms scaled within weeks during the pandemic and now reach about 92% of previously unserved communities while keeping 99.8% uptime at three times pre-pandemic patient volumes.
+- Go-powered learning platforms reported a 34% rise in student engagement, 99.7% uptime at peak load and real-time translation across 47 languages.
+- Go's concurrency model lets energy management systems track consumption at millisecond precision, uncovering 15 to 20% of previously hidden waste and cutting energy use by about 20%.
+- Go supply chain platforms with blockchain-backed records raised end-to-end visibility by 43% and made supplier onboarding 37% faster.
+- Social impact projects succeed with agile iteration, user-centered design tested with real beneficiaries, cross-functional teams of developers and domain experts, and an API-first approach to legacy systems.
+
 ## How to cite this talk
 
 Satish Puram, "Leveraging Golang Expertise to Drive Transformative Social Impact in Healthcare, Education, and Sustainability", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Satish_Puram_healthcare_sustainability_impact

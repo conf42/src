@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=wfBsTbfuU28
 
 Let's see how to secure K8s and VMs clusters following the ZeroTrust approach, covering concepts like Zero Trust security, SSL transport, Observability, Authz and Authn, without touching a single line of our Java ( Quarkus ) microservices.
 
+## Key takeaways
+
+- Perimeter security trusts everything behind the gateway, so one compromised service, for example through a Log4Shell-style remote execution bug, can reach every other service and database.
+- Zero trust assumes any workload may be an attacker: authenticate every call between services, enforce mutual TLS or token checks internally, and explicitly list which services may talk to which.
+- Istio injects an Envoy sidecar into each pod once the namespace is labelled for istio injection, adding security, observability and traffic management without changing application code.
+- A RequestAuthentication pointing at a Keycloak issuer plus an AuthorizationPolicy makes every call without a valid JWT fail with RBAC access denied, whether it comes from outside or inside the cluster.
+- Setting the outbound traffic policy to REGISTRY_ONLY and adding a ServiceEntry per allowed host blocks all other egress, and Kiali visualizes the resulting traffic and denials.
+
 ## How to cite this talk
 
 Jonathan Vila, "Don't Trust anyone... Secure your Microservices with ZeroTrust approach", Conf42 Kube Native 2023, September 28 2023. https://www.conf42.com/Kube_Native_2023_Jonathan_Vila_secure_microservices_zerotrust_approach

@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=DMUaFNGxyCI
 Platform Engineering is a technical topic? Wrong! It's more about business than you may imagine.
 How to approach Platforms, so it is beneficial from the financial perspective? How to do it right, and how much money can be saved with Platform Engineering? I will provide you with answers!
 
+## Key takeaways
+
+- Platform engineering is mainly an organizational change: the platform team needs clear, non-duplicated responsibilities and the authority to enforce them across the DevSecOps toolset.
+- Build the platform like a product: analyze developer needs first and fit the platform to the organization, then set business metrics and SLAs to measure its value.
+- A mature platform turns one structured request into a repo with a demo service, CI/CD into a Kubernetes namespace, observability, database and topics, all provisioned in minutes.
+- The architecture has three layers: a DevSecOps tool layer, an orchestration layer of service definitions and scripts, and an interface layer that can be a portal, an API or even Jira tickets.
+- Ten teams of six developers at 50 dollars an hour spending one week per monthly release on setup cost about 1.44 million dollars a year, roughly 20 percent of a 5 million dollar IT budget.
+
 ## How to cite this talk
 
 Krzysztof Halasa, "Platform Engineering - a 1 mln $ worth change", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Krzysztof_Halasa_1mln_worth_change

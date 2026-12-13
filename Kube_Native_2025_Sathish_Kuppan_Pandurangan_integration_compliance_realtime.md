@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=0cRS6cCYt0E
 
 Unleash the power of AI in your data pipelines! This session reveals how Informatica CLAIRE automates 80% of integration tasks, boosts data quality, and ensures real-time compliance—all in hybrid Kubernetes-native environments. Turn your data chaos into intelligent orchestration.
 
+## Key takeaways
+
+- Informatica CLAIRE, the AI engine behind the Intelligent Data Management Cloud, uses pattern recognition to recommend integration paths and generate mappings and workflows automatically.
+- AI-powered metadata discovery scans and classifies data across the enterprise to find PII and regulated content, improving its accuracy over time from user feedback.
+- Self-learning anomaly detection builds baselines of normal data behavior, flags deviations before downstream processes are hit, and suggests fixes based on past resolutions.
+- Running data services on Kubernetes adds pod-level scaling by data volume, automated failure recovery, network policies, secret management and RBAC for data protection.
+- In regulated industries, automated lineage tracking, real-time policy enforcement and generated compliance reports reduce violation risk and shorten audits for banks, hospitals and insurers.
+
 ## How to cite this talk
 
 Sathish Kuppan Pandurangan, "AI-Driven Data Integration at Scale: Real-Time, Compliant, and Cloud-Native", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Sathish_Kuppan_Pandurangan_integration_compliance_realtime

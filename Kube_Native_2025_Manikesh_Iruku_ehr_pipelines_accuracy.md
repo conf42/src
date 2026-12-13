@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=iOU9S51BoDQ
 
 Discover how a Kubernetes-native, LLM-powered auditing system revolutionized healthcare data integrity boosting error detection by 67%, slashing audit time by 80%, and saving $340K annually. Real-world results, cutting-edge AI, and practical tips you can deploy. Don’t miss this session!
 
+## Key takeaways
+
+- Manual audits of healthcare data pipelines examine only about 35% of transformation logic and catch about 52% of known issues, leaving the riskiest clinical logic errors undetected.
+- A three-tier prompting hierarchy of structural, semantic and comparative prompts, combined with chain-of-thought reasoning, improved error detection sensitivity by 42% and cut false positives by 35%.
+- The LLM auditing framework reached an 87% detection rate versus 52% for manual reviews and 63% for rule-based systems, while raising pipeline coverage from 35% to 92%.
+- Audit effort dropped by 70%, from 2,400 to 720 hours a year, saving about $340,000 annually with a 4.4-month payback period.
+- Lag in applying clinical guideline updates fell from 47 days with rule-based checks to two days, and running audits inside CI/CD pipelines delivered the fastest return.
+
 ## How to cite this talk
 
 Manikesh Iruku, "LLM-Audited EHR Pipelines: 87% Accuracy with 70% Fewer Resources", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Manikesh_Iruku_ehr_pipelines_accuracy

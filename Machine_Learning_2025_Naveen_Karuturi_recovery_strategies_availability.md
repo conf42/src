@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ZxD8gPvOiP8
 
 Learn how to safeguard your cloud-based SAP systems with advanced High Availability & Disaster Recovery strategies. Discover cutting-edge techniques to eliminate downtime, protect critical data, and ensure business continuity, even in the face of cyberattacks, outages, or disasters. Don't miss it!
 
+## Key takeaways
+
+- SAP downtime costs an average of $8,750 per minute, and incidents beyond four hours without high availability can exceed $2.2 million in losses per incident.
+- High availability removes single points of failure within one region using availability zones and failover, while disaster recovery restores operations in another region; running both cuts disruptions by about 35%.
+- Database replication is the core of SAP resilience: SAP HANA System Replication recovers in two to five minutes, Oracle Data Guard in three to seven, and SQL Server Always On in about four.
+- At the application layer, load-balance SAP application servers, cluster ASCS and SCS central services, and use enqueue replication to protect in-flight transactions during failover.
+- Define RTO and RPO from a business impact analysis, automate recovery orchestration, and run quarterly recovery drills, which nearly double success rates compared with yearly tests.
+
 ## How to cite this talk
 
 Naveen Karuturi, "Optimizing High Availability & Disaster Recovery for Cloud SAP Systems: Strategies for Continuity", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Naveen_Karuturi_recovery_strategies_availability

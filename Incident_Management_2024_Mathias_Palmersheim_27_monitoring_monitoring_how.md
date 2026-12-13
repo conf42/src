@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=gewW_PZ-_Ug
 
 If your monitoring system falls over in the middle of the night does your team get paged? I hope the answer is yes, but if it isn't this talk will provide simple cost effective solutions to get started, and even if your monitoring is monitored I can provide tips to help improve your existing setup.
 
+## Key takeaways
+
+- Send critical alerts through a dedicated noisy channel that overrides do-not-disturb and assigns an owner, reserved for issues threatening life, liberty or property.
+- A monitoring system can fail silently, so run a second monitoring-of-monitoring system that watches only the primary; two systems is usually the sweet spot.
+- Isolate the two systems: different teams, different notification services, different infrastructure providers or at least regions, and change management that never updates both at once.
+- Quick stopgaps include heartbeats such as Grafana OnCall's missing-heartbeat check, vendor status pages, and health check services like Uptime Kuma that match a string in the response, not just HTTP 200.
+- Test the setup by deliberately breaking the monitoring-of-monitoring system and confirming the primary still alerts, while watching for hidden interdependencies.
+
 ## How to cite this talk
 
 Mathias Palmersheim, "How to Monitor your Monitoring", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Mathias_Palmersheim_27_monitoring_monitoring_how

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=8VP8lZ5pX4I
 
 Legacy banking systems drain budgets and block innovation. Learn how modular core architectures slash costs, cut outages by 70%+, and triple feature delivery quipping banks to scale, innovate, and thrive in the digital era.
 
+## Key takeaways
+
+- Banks often spend 60 to 80 percent of IT budgets just keeping legacy core systems running, leaving little for innovation and locking them into release cycles of months or years.
+- Breaking the monolithic core into independent modules for payments, accounts and cards lets teams ship weekly or daily and test features on small customer groups.
+- Four strategies drive successful modernization: the strangler pattern for incremental replacement, domain-driven design for clear ownership, API-first development and microservices for fine-grained scaling.
+- Decoupling isolates failures, reduces integration defects through clear API contracts and shrinks audit scopes, making compliance faster and simpler.
+- A practical roadmap starts with assessment and leadership alignment, validates on a small non-critical domain, then scales to lending and payments before expanding into partner ecosystems.
+
 ## How to cite this talk
 
 Swetha Lakkaraju, "Decoupling Legacy Banking: Modular Core Strategies for Speed, Scale, and Innovation", Conf42 Internet of Things (IoT) 2025, December 18 2025. https://www.conf42.com/Internet_of_Things_IoT_2025_Swetha_Lakkaraju_banking_modular_modernization

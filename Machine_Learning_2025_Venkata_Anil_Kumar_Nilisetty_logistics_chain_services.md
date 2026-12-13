@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=LTlBTCeYQz0
 
 Unlock the future of logistics with event-driven microservices! Discover how AI, Kafka, and Kubernetes transform fleet management by reducing deployment times, cutting delivery costs, and boosting efficiency. See how smart logistics is reshaping supply chains for a sustainable tomorrow!
 
+## Key takeaways
+
+- Monolithic logistics systems absorb 60 to 80% of IT budgets, take hours for minor changes and degrade beyond about a thousand users, which motivates a move to Spring Boot microservices with Kafka and Kubernetes.
+- A hybrid active-passive GPS tracking model reached 5 to 10 meter accuracy in cities, with Kafka processing up to 25,000 updates per vehicle per hour at 95% transmission success in weak-signal areas.
+- Processing vehicle speed and behavior at the edge gave 85 millisecond responses to speed violations and cut bandwidth use by up to 78% compared with sending everything to the cloud.
+- AI route optimization using historical data, live traffic and customer time windows delivered 40% faster route planning, 25% more deliveries per vehicle and up to 20% lower delivery costs.
+- Kubernetes autoscaling between 3 and 10 pods at a 70% CPU target, plus load shedding and active replication, kept 99.95% uptime and recovery from outages under 30 seconds.
+
 ## How to cite this talk
 
 Venkata Anil Kumar Nilisetty, "Transforming Supply Chain: Smart Logistics & Fleet Management through Event-Driven Microservices", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Venkata_Anil_Kumar_Nilisetty_logistics_chain_services

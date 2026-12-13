@@ -13,6 +13,14 @@ We will use these AWS services (so you can expect a small intro about each of th
 * AWS Certificate Manager 
 * Route53
 
+## Key takeaways
+
+- CDK for Terraform lets you write declarative infrastructure in TypeScript and synthesize it into Terraform configuration, then run terraform init, plan and apply.
+- A production frontend setup uses S3 for static files, Route 53 for DNS, CloudFront as the CDN and an ACM certificate, which must be issued in the us-east-1 region.
+- Keep the S3 bucket private and grant CloudFront access through an origin access identity in the bucket policy, so the bucket URL returns access denied.
+- Store Terraform state in a remote backend such as a private S3 bucket rather than in Git, because the state file contains sensitive information.
+- TypeScript adds autocomplete, typings, modules, npm sharing and tests to infrastructure code, though CDK for Terraform was still in beta while Terraform itself is mature.
+
 ## How to cite this talk
 
 Denis Artyuhovich, "Infrastructure As Code for JS applications on AWS with TypeScript", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Denis_Artyuhovich_IAC_AWS_TypeScript

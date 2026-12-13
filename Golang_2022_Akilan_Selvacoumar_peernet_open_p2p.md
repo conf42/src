@@ -24,6 +24,14 @@ More information on the project:
 - [Whitepaper](https://peernet.org/dl/Peernet%20Whitepaper.pdf)
 - [Website](https://peernet.org)
 
+## Key takeaways
+
+- Peernet is written entirely in Go, so the core ships as a single cross-platform binary that runs natively on Android, RISC-V and other architectures with zero configuration.
+- Each peer keeps a mutable blockchain of file metadata and profile data; deleting a file removes the entry and bumps the version number, which propagates to other peers within a minute.
+- Nodes behind NAT are reached with UPnP port mapping when the router supports it, and otherwise with UDP hole punching through a rendezvous node.
+- Decentralized search splits file names into lowercase keyword indexes mapped to file hashes, then looks the hashes up in peers' blockchains to fetch metadata.
+- Peernet runs UDT on top of UDP so acknowledgments, congestion control and packet size live in the application layer, which allows tuning bandwidth without kernel changes.
+
 ## How to cite this talk
 
 Akilan Selvacoumar, "Peernet - an open p2p network standard/implementation", Conf42 Golang 2022, March 31 2022. https://www.conf42.com/Golang_2022_Akilan_Selvacoumar_peernet_open_p2p

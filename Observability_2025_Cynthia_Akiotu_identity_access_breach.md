@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=_CbvYGGESjM
 
 Access is the new breach. Yet most observability tools ignore who’s doing what. This talk shows how to integrate identity into observability—so you can detect privilege misuse, insider threats, and audit violations before they become headlines.
 
+## Key takeaways
+
+- Most observability tools show logs, metrics and traces but not who did what, so spikes and outages cannot be tied to a user, a privilege elevation or a misused role.
+- Identity is the new perimeter: around 80% of breaches involve identity, and service principals, managed identities, bots and AI agents all need monitoring alongside human users.
+- A four-quadrant view of identity visibility versus activity monitoring exposes risks from complacency and MFA fatigue to shadow AI, unused roles and abandoned legacy systems.
+- Correlate identity data from tools like Entra ID with SIEM events in Microsoft Sentinel, and evaluate permissions in real time using location, device compliance and user signals.
+- Pair Zero Trust and least privilege with shadow AI discovery, data loss prevention and regular access reviews, and keep an incident response plan because some breaches are unavoidable.
+
 ## How to cite this talk
 
 Cynthia Akiotu, "Access is the New Breach: Why Observability Must Start with Identity", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Cynthia_Akiotu_identity_access_breach

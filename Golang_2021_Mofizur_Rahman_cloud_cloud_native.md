@@ -12,6 +12,14 @@ Part of the job of a Developer Advocate is the ability to demo or show off porti
 
 Ideally, we’ll show our journey and the lessons we learned along the way, and as an audience member, you’ll come away with nuggets of useful tooling to make your cloud usage more streamlined, and hopefully, you’ll see the pitfalls we fell in and you can avoid them yourself. We’ll show off some bad code, some good code, and some robust code; all open source and in Go and available to allow you to leverage it too.
 
+## Key takeaways
+
+- IBM developer advocates run 10 to 20 Kubernetes workshops a month at about 30 clusters each, which hits per-data-center limits on subnets, volumes and clusters per account.
+- A bash script with the cloud CLI plus a small web app that grants attendees access was a big improvement and is often good enough; not every problem needs a full software solution.
+- Their Go back end, built with Echo, wraps the IBM Cloud APIs and uses AWX to run Ansible playbooks, adding bulk deletes, round-robin placement across data centers and post-provisioning installs like Knative.
+- Scheduling cluster creation a few hours before a workshop and deletion right after can roughly halve workshop costs compared with spinning resources up on Friday for a Monday session.
+- Try infrastructure as code first with tools like Terraform, Pulumi or Ansible; build a custom cloud interface only when many teams repeat the same manual work, because all code you own is technical debt.
+
 ## How to cite this talk
 
 Mofizur Rahman, "How we accidentally created a Cloud on our Cloud", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Mofizur_Rahman_cloud_cloud_native

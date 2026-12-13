@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=szdOtPWFuY4
 
 Very few WebAssembly examples exist that show how to embed it within a database system. This session will walk-through a code example on how to use WebAssembly with a database system for a Machine Learning application.
 
+## Key takeaways
+
+- WebAssembly UDFs extend a database with logic it lacks, such as ML scoring or fuzzy matching, and keep code next to the data instead of moving data to the application.
+- Existing code in languages like Rust can be compiled to Wasm modules that run sandboxed inside the database engine at near-native speed.
+- The toolchain is the WASI SDK, the Rust toolchain with the wasm32-wasi target, wit-bindgen and the pushwasm tool, with an interface definition file declaring the function's inputs and outputs.
+- A Rust port of VADER sentiment analysis was loaded into SingleStoreDB as a table-valued function returning compound, positive, negative and neutral scores.
+- VADER picks up emphasis, so writing GREAT with an exclamation mark raised the positive and compound scores, and the function ran directly in SQL over 25,000 IMDb movie reviews.
+
 ## How to cite this talk
 
 Akmal Chaudhri, "Using WebAssembly for in-database Machine Learning", Conf42 Machine Learning 2023, May 18 2023. https://www.conf42.com/Machine_Learning_2023_Akmal_Chaudhri_webassembly_indatabase_ml

@@ -16,6 +16,14 @@ Pawel will talk about 4 such cases in Swift:
 
 Pawel believes that developers of all levels can benefit from this - newcomers will learn about language features (@autoclosure, default implementation in extension) while at the same time, together with more experienced devs, will get a chance to take a look under the hood and see what powers those features and what seemingly unexpected consequences we may encounter when using them.
 
+## Key takeaways
+
+- Since Swift 3 (SE-0116), Objective-C id bridges to Any, so a pure Swift struct cast to AnyObject gets boxed in an NSObject subclass and returns true for an NSObject type check.
+- The @autoclosure annotation wraps the whole expression in a closure, so a call like self.method() is deferred and silently captures self strongly, which can create a retain cycle.
+- Adding a weak-self closure inside an autoclosure expression does not fix the cycle; extract that closure into a separate variable outside the autoclosure argument.
+- Default parameter values are resolved statically from the declared type, while the method body is dispatched dynamically, so overriding a default in a subclass gives mixed results.
+- A protocol extension default for an optional property plus a conforming type with an inferred non-optional property yields two properties of the same name; declare conformance in an extension to get a near-miss warning.
+
 ## How to cite this talk
 
 Pawel Lopusinski, "Obscure Swift", Conf42 Mobile 2022, February 17 2022. https://www.conf42.com/Mobile_2022_Pawel_Lopusinski_obscure_swift

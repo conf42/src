@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=u53vvq_kTa0
 
 Sparked by my daughter's fascination with Lacrosse - a vibrant mix of badminton, soccer, and butterfly catching, we're blending Go, Neo4j and network graph concepts to pinpoint pivotal plays and players. Dive into this energetic session for a ground graphing perspective on sports analytics!
 
+## Key takeaways
+
+- Sports analytics questions, like a player who underperforms in playoffs or a team plan to raise opposing pitch counts, map cleanly onto graphs of nodes, edges and relationships.
+- Cypher describes graph patterns in a concise, text-based visual form that is easier to read than alternatives such as Gremlin.
+- The proposed cloud architecture runs Go-based AWS Lambda functions that query a Neo4j graph database over the Bolt protocol to serve web and mobile users.
+- Lacrosse plays such as rainbow passes, low submarine shots, turnovers and saves can be modeled as Neo4j relationships between players and teams.
+- Cosine similarity between graph nodes lets analysts compare opponents, games or players to anticipate game scenarios and adjust practice and strategy.
+
 ## How to cite this talk
 
 Rangarajan Lakshminarayanachar, "Graph your Game with Go: Strategic playbooks unveiled", Conf42 Golang 2024, April 25 2024. https://www.conf42.com/Golang_2024_Rangarajan_Lakshminarayanachar_strategic_playbooks_mapped_lacrosse

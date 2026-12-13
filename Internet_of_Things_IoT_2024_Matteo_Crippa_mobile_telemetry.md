@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=rViaR9NaYFw
 
 IoT is a frenetic world, where often the location/context is crucial. Now, imagine having to develop a mobile app for a device used for mountain climbing or diving. Debug, it's a challenge. This is where Telemetry comes into play, and I want to talk to you about it based on my experience.
 
+## Key takeaways
+
+- Telemetry is an automated, continuous stream of device data, unlike logging, which depends on developers remembering to place log lines in the right spots.
+- For BLE devices without their own internet connection, the phone can act as a transparent gateway that collects telemetry, stores it locally offline, and syncs it later.
+- Useful telemetry includes connection status, RSSI signal strength, battery levels, firmware version, and the full flow of commands, responses and error codes.
+- In a swim tracker case, telemetry showed the battery dropping to 5 percent after a specific command before disconnecting, letting the bug be traced to firmware from the office.
+- Telemetry lets QA, firmware and app teams replay field sessions like a digital twin, cutting costly outdoor retests and lowering product return rates.
+
 ## How to cite this talk
 
 Matteo Crippa, "Unveiling the Vital Link between IoT and Mobile: The Power of Telemetry", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Matteo_Crippa_mobile_telemetry

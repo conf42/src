@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=xXIjY2Bo2PM
 
 Learn proven strategies to defend IoT ecosystems from supply chain cyberattacks. Discover how hardware attestation, network segmentation, and behavioral analytics can reduce IoT security incidents by 60%+ based on real-world data
 
+## Key takeaways
+
+- IoT supply chain attacks enter through trusted channels such as firmware inserted at manufacturing, third-party code or a hacked update server, so implicit trust in vendors is the core weakness.
+- Secure by design starts with threat modeling, hardware features like Secure Boot, supplier vetting as thorough as hiring checks and a software bill of materials for every device.
+- Zero trust for IoT gives every device a unique identity, encrypts all traffic and limits each device to only the services it truly needs.
+- Behavioral analytics catches what signature detection misses, such as a device suddenly sending far more traffic than usual at 2 AM.
+- A practical roadmap begins with a maturity assessment, eliminating default passwords like those the Mirai botnet exploited, basic network segmentation and cross-functional security, supply chain and product teams.
+
 ## How to cite this talk
 
 Gresshma Atluri, "IoT Supply Chain Security: Defending Connected Device Ecosystems from Cyberattacks", Conf42 Internet of Things (IoT) 2025, December 18 2025. https://www.conf42.com/Internet_of_Things_IoT_2025_Gresshma_Atluri_security_supplychain_defense

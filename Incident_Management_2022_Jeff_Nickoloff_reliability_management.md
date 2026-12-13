@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Q046xX-dagI
 
 The best way to minimize the impact of incidents is to prepare to respond ahead of time. But it is difficult and expensive to prepare for every possible symptom or cause. This talk will cover how to test the reliability of your system, evaluate your incident readiness, and prioritize future preparation.
 
+## Key takeaways
+
+- The most damaging incidents are the ones spent scrambling in the dark, and the common cure is preparation, whose cost grows with system complexity and should not be underestimated.
+- Invest on two sides: automation such as Kubernetes self-healing and automated rollback, and team autopilot, meaning consistent skills, problem-solving workflows and practice on failures before they happen.
+- Use failure mode and effects analysis to catalog components, their failure modes, probability, severity and whether you can detect each failure before customers do.
+- Regularly create failure conditions to verify that detective controls actually fire, rather than checking them once.
+- Prioritize preparation by probability times severity, using business data like revenue and contract penalties, and score reliability consistently across teams so risks can be compared.
+
 ## How to cite this talk
 
 Jeff Nickoloff, "Get Ready to Recover with Reliability Management", Conf42 Incident Management 2022, September 29 2022. https://www.conf42.com/Incident_Management_2022_Jeff_Nickoloff_reliability_management

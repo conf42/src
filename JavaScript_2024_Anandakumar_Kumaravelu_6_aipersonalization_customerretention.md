@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=7nDxYJnxE50
 
 Unlock the future of marketing with AI-driven personalization! Discover how JavaScript-powered machine learning can boost coupon redemption by 37% and customer retention by 22%. Dive into real-world case studies, tackle challenges like data privacy
 
+## Key takeaways
+
+- AI-personalized coupons are built from customer profiling (purchase history, browsing behavior, demographics) plus contextual data such as time of day, device, location and weather.
+- Retailers using personalized offers report around a 37% rise in coupon redemption rates and a 22% lift in customer retention compared with generic newspaper-style coupons.
+- Predictive models forecast recurring needs, like a birthday cake every October or firewood in winter, so the discount arrives when the customer is actually ready to buy.
+- Guard against over-personalization and bias: honor GDPR and CCPA, let customers exclude products they do not want suggested, and audit algorithms every three to six months.
+- Measure the program with click-through rate, conversion rate versus non-personalized campaigns, redemption rate and customer lifetime value.
+
 ## How to cite this talk
 
 Anandakumar Kumaravelu, "Revolutionizing Promotional Strategies with AI-Driven Personalization in JavaScript Ecosystems: A Case Study on Customer Retention", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Anandakumar_Kumaravelu_6_aipersonalization_customerretention

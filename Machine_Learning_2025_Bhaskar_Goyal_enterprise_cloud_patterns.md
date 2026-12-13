@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=kK_Bh2hDEoo
 
 Discover how cloud-native patterns transform enterprise AI! Learn proven strategies for containerization, Kubernetes orchestration, and MLOps that slash deployment times, cut costs, and scale effortlessly. Your blueprint for production AI excellence!
 
+## Key takeaways
+
+- Minimal Docker images built for inference keep environments consistent from development to production, reduce serving latency and shrink the attack surface.
+- Declarative infrastructure as code with Terraform or Pulumi, kept in version control, prevents configuration drift and lets the whole stack be reprovisioned quickly for disaster recovery.
+- Separate training from inference: run training on ephemeral GPU clusters with spot instances, and give inference right-sized auto-scaling and high-availability design for low latency.
+- A feature store with versioned, point-in-time correct features enables reuse across teams and removes training-serving skew.
+- On Kubernetes, use CRDs like TFJob, ML operators, horizontal pod autoscaling on GPU metrics and an Istio service mesh for canary releases, plus drift monitoring tied to business KPIs.
+
 ## How to cite this talk
 
 Bhaskar Goyal, "Cloud-Native AI at Scale: Architectural Patterns for Enterprise Success", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Bhaskar_Goyal_enterprise_cloud_patterns

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=OmePnDW1JhM
 
 See how we built an AI platform processing 100K+ requests with 99.9% uptime! Live demos of auto-scaling ML pipelines, self-healing systems, and developer tools that cut deployment time 65%. Real architecture patterns for enterprise AI platforms that actually work in production.
 
+## Key takeaways
+
+- Split CPQ intelligence into dedicated microservices: gradient boosting for price optimisation, neural networks for configuration recommendations and a real-time service that adjusts prices to market conditions.
+- Kafka carries millions of pricing events with standardised, backward-compatible schemas, and event sourcing keeps the full history of pricing and configuration decisions for audit and analytics.
+- Track AI-specific SLOs beyond uptime: 99.9% availability, 95% of pricing calculations within 200 ms, about 50 ms average model inference, plus prediction consistency and feature freshness.
+- Autoscale on custom model-serving metrics and provision GPU nodes only when neural network workloads need them, running batch training on spot instances during off-peak hours.
+- Horizontal scaling and optimisation took the platform from 10,000 to over 100,000 monthly requests while cutting response times from about 800 ms to under 200 ms.
+
 ## How to cite this talk
 
 Kishore Epuri, "Building Scalable AI-Powered Platforms: Microservices Architecture for Enterprise CPQ Systems", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Kishore_Epuri_cpq_microservices_powered

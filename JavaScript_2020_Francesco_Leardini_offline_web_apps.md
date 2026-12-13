@@ -10,6 +10,14 @@ Progressive Web Applications are the state of art of modern web solutions. With 
 
 In an increasingly mobile first world, optimising the time to load of web pages can be the success of our business. In this presentation, we’ll focus on how to ensure that our apps are fast, native-like and able to provide a truly seamless experience, delivering a unique experience to our users.
 
+## Key takeaways
+
+- A web manifest makes a PWA installable with name, short_name, display mode such as standalone, a fixed start_url and icons in at least 192x192 and 512x512, ideally marked maskable with key content inside a 40 percent radius safe area.
+- Choose the caching strategy per resource: cache first for offline-first assets, network first for fresh data like stock prices, and stale-while-revalidate to answer from cache while refreshing in the background.
+- Workbox is a framework-agnostic set of libraries that implements strategies like stale-while-revalidate for matched routes in a few lines of code.
+- In Angular, ng add @angular/pwa registers the service worker and creates ngsw-config.json, where asset groups use prefetch or lazy install modes and data groups cache APIs with the performance or freshness strategy and a timeout.
+- Cache API alone cannot handle offline writes, but Cloud Firestore with enablePersistence stores changes locally in IndexedDB and syncs them to the server once connectivity returns.
+
 ## How to cite this talk
 
 Francesco Leardini, "Offline web apps don't exist anymore!", Conf42 JavaScript 2020, September 30 2020. https://www.conf42.com/JavaScript_2020_Francesco_Leardini_offline_web_apps

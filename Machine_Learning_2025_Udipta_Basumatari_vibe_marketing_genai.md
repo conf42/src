@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=TnICIQ208wg
 
 Marketing is no longer just data and funnels—it’s vibes. This talk explores how ML and GenAI are transforming audience engagement through emotionally intelligent content, real-time personalization, and agile, in-house creativity.
 
+## Key takeaways
+
+- Vibe marketing borrows from vibe coding: anyone prompting LLMs can compress planning, content creation, testing, reporting and re-optimization into far shorter cycles.
+- Keep a dedicated ChatGPT thread per channel seeded with brand guidelines, audience, key phrases and color palette, then request copy and image variations from it.
+- Generated ads still need human review, for example catching text colors that do not contrast with the background, but work moves about five to six times faster.
+- LLM-written Python can turn raw customer reviews into free sentiment analysis in about 20 minutes, which in one case revealed login issues as the top complaint.
+- Before sending company data to an LLM, apply a security framework: approved data retrieval, masked grounding, a no-retention gateway, output guardrails and an audit trail.
+
 ## How to cite this talk
 
 Udipta Basumatari, "ML & GenAI for Vibe Marketing: Designing the Future of Audience Connection", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Udipta_Basumatari_vibe_marketing_genai

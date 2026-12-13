@@ -12,6 +12,14 @@ This talk will focus on some of the fundamentals of immutable architecture, best
 
 This will be demonstrated through a real-world example of deploying a single-tenant SaaS in an automated pipeline, typical challenges encountered, and what was learned on the way, through a Terraform, Kubernetes and step functions example.
 
+## Key takeaways
+
+- Split Terraform into reusable root and child modules such as networking and storage, keep the code DRY and check the Terraform Registry before writing a module yourself, so a typo has a small blast radius.
+- Store state remotely in an S3 bucket with versioning turned on so any earlier state file can be restored, and add DynamoDB state locking so two people cannot write the state at once.
+- Never edit the state file by hand; bring unmanaged resources under Terraform with terraform import instead.
+- Use data blocks instead of hardcoded lists, for example querying available AWS availability zones from the provider API, which also lets projects share information.
+- Push every change through the IaC pipeline, monitor for drift caused by console edits or third-party tools, and treat IaC like any code with peer review plus scanners such as tfsec, Checkov and Infracost.
+
 ## How to cite this talk
 
 Eran Bibi, "Lessons Learned from Writing Thousands of Lines of IaC", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Eran_Bibi_Writing_Thousands_of_Lines_of_IaC

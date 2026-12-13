@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=jrmknl4rGf4
 
 The talk explores how ML-based uplift modeling and Thompson Sampling can improve customer retention, marketing efficiency, and AI-driven decision-making in subscription businesses. He’ll share insights on how LLMs and AI-enhanced analytics can refine user targeting, personalization, and engagement strategies.
 
+## Key takeaways
+
+- Uplift modeling predicts how much a discount changes a user's chance to subscribe, so offers go to persuadable users and not to those who would have paid anyway.
+- Training data came from a randomized experiment where the test group got a free six-day trial extension, with features drawn from player, search and title page activity on smart TVs.
+- Model quality is measured with the Qini curve: rank users by predicted uplift, plot cumulative extra conversions, and compare the area against random targeting.
+- Random train-test splits gave wildly unstable Qini scores, so splitting by registration date (older users for training) better mirrors production, where the model scores new users.
+- Combining the date-based split with Thompson sampling over clusters of the remaining data converged reliably and ranked users tightly enough to target the top 20%.
+
 ## How to cite this talk
 
 Dmitriy Zolotukhin, "Optimizing Subscription Services with Uplift Modeling", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Dmitriy_Zolotukhin_subscription_uplift_modeling

@@ -18,6 +18,14 @@ This talk shows how to move governance into the MLOps pipeline itself. Drawing o
 
 The talk also covers practical trade-offs, including where automated gates slow teams down and how to keep engineering and compliance aligned without manual handoffs.
 
+## Key takeaways
+
+- A one-time compliance review stops being true as soon as a model retrains or a feature definition changes, so treat compliance like code with checks that run on every change.
+- Classify risk at model registration from intended use, personal data and decision authority, with a person confirming the label, because a wrong low-risk label silently switches off every later check.
+- Make lineage capture mandatory during training, including data versions, features, code and consent or deletion dates, so a GDPR deletion request becomes a query that takes seconds.
+- Add policy gates before training for data use and expired data, and before deployment for fairness, documentation and human sign-off, with every failure explaining what went wrong and how to fix it.
+- For LLM features, version base models, fine-tuning data, prompts and retrieved documents, and gate each release on tests for harmful output, PII leaks, prompt injection and hallucination.
+
 ## How to cite this talk
 
 Arpita Sheth, "Compliance as a Pipeline Stage: Automating AI Governance in MLOps", Conf42 MLOps 2026, November 19 2026. https://www.conf42.com/MLOps_2026_Arpita_Sheth_compliance_governance_pipeline

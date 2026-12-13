@@ -12,6 +12,14 @@ combining logs with application and infrastructure metrics reveals the true root
 enhances troubleshooting accuracy. Learn how to make your logs work smarter for you in
 complex cloud-native environments.
 
+## Key takeaways
+
+- A single log line lacks context because a human wrote it anticipating known cases, it captures one moment, and the related logs live on other pods and nodes.
+- Enrich logs with three kinds of context: a live topology of services and infrastructure, metrics such as CPU, memory, latency and error rates, and recent deployment and configuration history.
+- In distributed systems the service that shows the error is usually only the after-effect; the root cause tends to sit in a neighboring service or node.
+- In the e-commerce example, a frontend server error traced through the cart service's gRPC errors to the cart service losing its connection to Redis.
+- Partial instrumentation leaves blind spots, so pair OpenTelemetry with eBPF auto-instrumentation and troubleshoot bottom-up from infrastructure to application.
+
 ## How to cite this talk
 
 Amir Krayden, "Decoding Kubernetes incidents: How to make logs work for you in real-world troubleshooting", Conf42 Kube Native 2024, September 26 2024. https://www.conf42.com/Kube_Native_2024_Amir_Krayden_decoding_incidents_troubleshooting

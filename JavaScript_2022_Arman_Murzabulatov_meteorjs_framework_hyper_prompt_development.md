@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=bME9Yux-z-0
 
 I discovered MeteorJS when I was a co-founder/CTO of an early-stage startup and we desperately needed to develop quickly and be very flexible (180 degrees pivot over the weekend) upon the needs of clients. MeteorJS is a full-stack JS framework that helps build quickly. I will explain how MeteorJS works and how to utilize it in the best way. Also, will talk about the tradeoffs of using MeteorJS (vs traditional stacks) and the strategy for future migration to different more popular stacks.
 
+## Key takeaways
+
+- An early-stage startup needs one language across the stack, a short learning curve for interns and freelancers, and prototypes that can grow into the real product rather than be thrown away.
+- MeteorJS covers that as a full-stack JavaScript framework on Node.js and MongoDB, supports React, Vue, Svelte or Blaze, and can be self-hosted when sensitive data must stay under your control.
+- Running meteor create scaffolds a React app with client, server and imports folders, and hot module replacement updates running code while keeping state.
+- The useTracker hook from react-meteor-data makes components reactive, re-rendering whenever the underlying Mongo collection changes.
+- The to-do demo uses plain MongoDB calls for every operation: insert with a createdAt field, find sorted by createdAt descending, update with $set to toggle isChecked, remove by id, and a $ne filter to hide completed tasks.
+
 ## How to cite this talk
 
 Arman Murzabulatov, "MeteorJS as a framework for hyper prompt development", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Arman_Murzabulatov_meteorjs_framework_hyper_prompt_development

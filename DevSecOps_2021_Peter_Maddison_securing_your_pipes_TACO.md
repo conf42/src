@@ -14,6 +14,14 @@ This model allows for the creation of opinionated pipelines and helps create a c
 
 During the talk, I’ll run through the different categories of controls, how they are implemented, what the purpose of them is, how to create robust feedback loops for controls.
 
+## Key takeaways
+
+- TACO stands for Traceability, Access, Compliance and Operations, a set of 20 controls that gives development, security, compliance and architecture a common language for what a good pipeline means.
+- Each control is defined with its purpose, where its artifact is stored, what happens on pass and on fail, and who owns it, so teams can map it straight to the organization's standards.
+- Small, frequent changes make peer review meaningful: reviewing a few thousand lines submitted every two weeks invites rubber stamping, while daily deploys keep reviews short and effective.
+- Pulling logs from each pipeline tool into dashboards served auditors and also drove adoption, showing one bank moving from a deploy every six months to one every month within six months.
+- Offer the automated pipeline as a paved road and an invitation, with published guidelines for teams that build their own, and start with one value stream before scaling out.
+
 ## How to cite this talk
 
 Peter Maddison, "Securing Your Pipes with a TACO", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Peter_Maddison_securing_your_pipes_TACO

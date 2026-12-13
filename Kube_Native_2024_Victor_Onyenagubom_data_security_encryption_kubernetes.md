@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=5AkZBFEsAnI
 
 Unlock the secrets to safeguarding your data in Kubernetes! Join me for an exhilarating dive into encryption techniques, secure storage solutions, and cutting-edge practices to protect data at rest and in transit. Discover how to fortify your Kubernetes clusters against breaches.
 
+## Key takeaways
+
+- Symmetric encryption uses one key and is faster, asymmetric encryption uses a key pair and is more secure but slower, and homomorphic encryption allows computation on data without decrypting it.
+- Protect data at rest in layers: disk encryption against physical access, file system encryption, and encryption in the storage layer for databases, credentials and API keys kept in a secrets manager.
+- Secure traffic between pods and services with TLS, and move to mutual TLS so both client and server authenticate with certificates in a zero trust model.
+- Use network policies to segment front end, back end and database so only the back end can reach the database, limiting how far an attack spreads.
+- Combine least-privilege access, MFA, patching, audit logging and image scanners such as Clair and Anchore with security training, since human factors like social engineering are often ignored.
+
 ## How to cite this talk
 
 Victor Onyenagubom, "Encrypting Your Way to Safety: Data Security in Kubernetes", Conf42 Kube Native 2024, September 26 2024. https://www.conf42.com/Kube_Native_2024_Victor_Onyenagubom_data_security_encryption_kubernetes

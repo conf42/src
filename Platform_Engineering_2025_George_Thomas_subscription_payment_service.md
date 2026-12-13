@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=iYD6vyTIPDQ
 
 Turn payment chaos into platform gold! Build self-service infrastructure that lets teams ship faster while auto-recovering millions in failed transactions. See how smart platform engineering transforms payments from cost center to competitive advantage.
 
+## Key takeaways
+
+- Put a unified payment gateway in front of processors such as Stripe, Braintree and Adyen so product teams call one interface and the gateway handles each provider's differences.
+- Drive the order-to-cash flow with events: a renewal or new order triggers notifications, payment collection, GL posting and revenue allocation as decoupled steps rather than one synchronous transaction.
+- Replace manual payment retries with smart retries based on card network error codes and timing patterns, A/B tested and monitored; this lifted recovery from about 40% to 78% of failed payments.
+- Limit retries on failed cards to a handful over a set window, since card networks can fine merchants who keep retrying declines they should not retry.
+- Use hosted payment fields and tokenization from the billing provider so card numbers never touch your systems, keeping the platform out of PCI scope.
+
 ## How to cite this talk
 
 George Thomas, "Platform Engineering for Subscription Payment Systems: Building Self-Service Infrastructure at Scale", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_George_Thomas_subscription_payment_service

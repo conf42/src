@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=CRWCevLsi7w
 
 Building GenAI products at scale is hard! Serving millions of users demands fault tolerance, DX, and flexibility. This talk will explain how we built a scalable infra that integrates multiple AI vendors and switches between them as needed. This talk will prepare you for scaling GenAI products
 
+## Key takeaways
+
+- Elementor raised its effective OpenAI rate limit by creating several organizations and wrapping the SDK so each call round-robins to the next organization without developers knowing.
+- A circuit breaker removes an organization from the pool after repeated errors or rate-limit hits, retries it later, and keeps the shared pool state in Redis so every Kubernetes pod sees the same health.
+- Keep a second LLM vendor ready with provider-specific system prompts and a single switch; this let Elementor move from OpenAI to Claude when its account was locked two days before a launch.
+- Practice switching to the fallback provider regularly, because fallbacks that are never exercised drift behind the main path and fail when needed.
+- For image and layout features, an insert rate metric records whether users actually used the result, and AI clustering jobs over stored prompts found failures such as unsupported transparent backgrounds.
+
 ## How to cite this talk
 
 Dennis Nerush, "Scaling AI: Fault-Tolerant GenAI Solutions for Millions", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Dennis_Nerush_scaling_ai_fault

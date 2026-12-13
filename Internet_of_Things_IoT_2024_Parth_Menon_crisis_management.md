@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=_49I2NJk5NA
 
 Whether you're an IoT developer, product manager, or technology strategist, this story will inspire new approaches to crisis management through technology.
 
+## Key takeaways
+
+- SAP's manual office sign-up sheets took days to notify exposed employees and produced false positives, so contact tracing moved to employees' own smartphones to avoid hardware costs.
+- Bluetooth Low Energy suits contact tracing because it uses little power, has a short range, and supports small data exchanges through GATT on both Android and iOS.
+- Android can broadcast two IDs in the scan record even in the background, while iOS returns a null scan response when backgrounded, so the platforms needed different tracing methods.
+- Android-to-Android tracing used advertiser and scanner IDs, iOS used GATT servers, and the iOS device recorded both edges in mixed iOS and Android encounters.
+- Over 7,000 employees used the app, with geofencing stopping background tracing outside the office; Wi-Fi, RFID, NFC and classic Bluetooth were rejected over battery, cost, range or MAC randomization.
+
 ## How to cite this talk
 
 Parth Menon, "Building Solutions for Crisis Management: The Contact Tracing Journey at SAP Labs", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Parth_Menon_crisis_management

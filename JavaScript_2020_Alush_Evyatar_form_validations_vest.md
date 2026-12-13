@@ -10,6 +10,14 @@ Vest is a framework for form validation inspired by style and syntax of unit tes
 
 We will take a deep dive and together implement Vest in an existing form, and learn how to use some of its most useful features.
 
+## Key takeaways
+
+- Vest borrows the style of unit testing frameworks like Mocha and Jest: a suite made with vest.create holds one test per field, with enforce playing the role of expect, kept separate from feature code.
+- Each Vest test takes the field name, the message shown to the user on failure and an assertion body, and the result object exposes getErrors per field plus a classNames helper for success, error and warning styles.
+- Calling vest.only with the field currently being edited validates just that field, so untouched inputs do not light up with errors while the user types.
+- vest.warn marks a test as a non-blocking warning, useful for suggestions like adding a number to a weak password without failing the form.
+- For async checks such as username availability, use draft results to skip the server when the field is already invalid and test.memo keyed on the username to avoid repeating the same request.
+
 ## How to cite this talk
 
 Alush Evyatar, "It can't be this easy. Form validations with Vest", Conf42 JavaScript 2020, September 30 2020. https://www.conf42.com/JavaScript_2020_Alush_Evyatar_form_validations_vest

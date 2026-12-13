@@ -10,6 +10,14 @@ A growing trend in the front end world is the idea that you can dive right in to
 
 Seasoned and beginner alike, developers have a habit of jumping right into a framework or new technology that makes a lot of promises while also glazing over important fundamentals that without, tend to hold back a website or application’s potential. Without some basic knowledge of HTML, you might inadvertently exclude people from learning about your company through your website due to poor accessibility. Lacking an understanding or simply being afraid of CSS, you might be more prone to add unnecessary libraries on top of libraries that just add to the weight of the page, impacting how quickly your app can load.
 
+## Key takeaways
+
+- In a timed coding interview, plain semantic HTML with Flexbox often gets further than setting up a framework without a package manager, Babel or build tooling.
+- For SEO, keep a logical h1 to h6 outline, give images meaningful alt text, use descriptive link text instead of repeated read more links, and set a unique title tag per page.
+- The WHO estimates about 15 percent of people have some disability, and semantic headings, list elements for navigation and real buttons let screen readers and keyboard users actually use a site.
+- A native button comes with keyboard focus, a clickable cursor and form submission for free, while a div needs all of that rebuilt by hand.
+- Many JavaScript features have native replacements: datalist for autocomplete, CSS gradients for loading shimmers, the checked state for toggles, viewport units for responsive text and padding-based aspect ratios.
+
 ## How to cite this talk
 
 Colby Fayock, "Put Down Javascript - How Building Fundamentals Will Help You Level Up", Conf42 JavaScript 2020, September 30 2020. https://www.conf42.com/JavaScript_2020_Colby_Fayock_building_fundamentals

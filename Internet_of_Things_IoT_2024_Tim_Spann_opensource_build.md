@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Vgr1wnzxxB8
 
 Utilizing open-source software, we can easily build open-source IoT applications that run on commercial and enterprise hardware anywhere.
 
+## Key takeaways
+
+- The Raspberry Pi AI kit with a Hailo-8 accelerator runs pose estimation on 17 body points at the edge, and the newer version doubles throughput from 13 to 26 TOPS.
+- Edge devices like the Jetson AGX Orin, with 275 TOPS and 64 GB of RAM, act as edge servers that aggregate data from small sensor devices and forward it over MQTT, Kafka or Pulsar.
+- Apache NiFi 2 handles messy, bursty IoT data with guaranteed delivery, back pressure and message prioritization, so an overheating alert can jump ahead of routine readings.
+- NiFi's data provenance and lineage record when each record arrived, its size, Kafka offset and which component touched it, which helps prove where data that trained a model came from.
+- Small language models such as Hugging Face's 1.7 billion parameter SmolLM can run on a Raspberry Pi, letting vehicles or robots make decisions locally before data is sent out.
+
 ## How to cite this talk
 
 Tim Spann, "Building IoT Applications With Open Source", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Tim_Spann_opensource_build

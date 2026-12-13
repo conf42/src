@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=xMiKK123-Ac
 
 AI agents are joining your on-call team - but can you trust them? This talk exposes where they supercharge incident response, where they cause chaos, and how to use them safely with tools like MCP. Real lessons, no AI hype.
 
+## Key takeaways
+
+- AI agents speed up incident response most in the gathering and correlation step, pulling logs, metrics, past Slack threads, Jira tickets and code through MCP servers into one summary.
+- Agents need good alerts and telemetry first, since garbage in means garbage out, plus written context on how the system works, because they cannot know a company's architecture by themselves.
+- Scope each agent to one job, such as collecting logs or metrics or analyzing against a playbook, and coordinate them with an orchestrator instead of one agent doing everything.
+- Manage the context window by narrowing queries, for example to the incident time plus or minus 10 minutes, and cap how deep an agent may dig so it does not loop and burn tokens.
+- Malicious prompts can be planted in logs and executed during an investigation, so give agents read-only access, restrict tools and network calls, and require human approval for high-risk actions.
+
 ## How to cite this talk
 
 Vladyslav Budichenko, "AI Agents for Incident Response: The Good, the Bad, and the Ugly", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Vladyslav_Budichenko_incidents_agents_security

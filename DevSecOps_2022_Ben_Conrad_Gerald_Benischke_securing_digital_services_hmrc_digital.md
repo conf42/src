@@ -13,6 +13,14 @@ How we secure HMRC’s digital platform (AWS, 1000+ microservices, 100 teams, ~1
 - lean on an opinionated tech stack
 - service catalogue and async chat comms to power security collaboration
 
+## Key takeaways
+
+- An opinionated platform where every service is Scala on the Play framework, with no AWS credentials for developers, lets a small central AppSec team check 1,000+ microservices at once.
+- Bobby rules fail any build that uses a banned dependency, announced ahead with a deprecation window, which both removes vulnerable libraries and enforces platform upgrades.
+- A dependency explorer that searches every service's dependencies showed within about ten minutes that no HMRC service used the vulnerable Log4j core library during Log4Shell.
+- A CVSS score is not a risk score: reviewing each CVE in context showed some of the worst issues had low scores, so never let a 'below 8 is fine' policy decide what ships.
+- A leak detection service scans public GitHub commits for secrets and alerts the owning team in Slack, while a risk ledger spreadsheet tracks risky patterns such as XML parsing across services.
+
 ## How to cite this talk
 
 Ben Conrad and Gerald Benischke, "How HMRC Digital secures services at scale", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Ben_Conrad_Gerald_Benischke_securing_digital_services_hmrc_digital

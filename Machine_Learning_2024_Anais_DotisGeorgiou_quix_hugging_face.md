@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=sHOtzylG3zo
 
 In this talk, we will learn about how to build a data streaming pipeline that performs anomaly detection (Keras Autoencoders) and forecasting (Holt Winters) of generator data with Quix, Hugging Face, and InfluxDB.
 
+## Key takeaways
+
+- Time series data comes as regular metrics or unpredictable events, and aggregating events, such as a daily count of machine faults, turns them into metrics.
+- InfluxDB v3 is rebuilt on Apache DataFusion, Arrow and Parquet, removing cardinality limits and easing interoperability with ML and BI tools.
+- The pipeline sends robot sensor JSON to HiveMQ over MQTT, uses Quix plugins on Kafka to write raw data to InfluxDB, runs an ML model, writes results back, and alerts from Grafana.
+- When anomalies share the seasonal pattern and standard deviation of normal data, thresholds fail; an LSTM autoencoder flags them through high mean squared reconstruction error.
+- Hosting the Keras autoencoder on Hugging Face lets data scientists stay in Jupyter while data engineers deploy the model in Quix through a native plugin, closing the lab-to-production gap.
+
 ## How to cite this talk
 
 Anais Dotis-Georgiou, "Using Quix, Hugging Face, and InfluxDB for Anomaly Detection and Forecasting", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Anais_DotisGeorgiou_quix_hugging_face

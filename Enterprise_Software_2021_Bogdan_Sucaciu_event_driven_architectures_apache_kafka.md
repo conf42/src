@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=xi6q2FLL2S8
 
 What makes a system an "Event-Driven" one? Adding a Message Broker ?! Using FaaS ( Function-as-a-Service ) ?! Or maybe, using Reactive APIs ?! Can anything be modeled to an Event-Driven Architecture? Join my sessions to find out the answer to these questions and many more others.
 
+## Key takeaways
+
+- Event-driven architecture solves microservice data access, where one request can cascade into 20 or 30 synchronous calls, by having consumers subscribe to event streams instead.
+- Keep one producer type per event stream while letting many consumers read from it and one consumer read from many streams; producers and consumers stay unaware of each other.
+- Queues, WebSockets and reactive APIs only let you react to events once, while Kafka topics backed by logs persist events so consumers can replay them later.
+- With event-carried state transfer, put enough data in each event that consumers never query back the source system, otherwise coupling returns; the address-changed event missing the old address is the classic trap.
+- Event sourcing builds state by replaying an append-only log, like Git commits or a bank ledger, letting a consumer that lost its data store rewind the Kafka topic and rebuild its materialized view, at the cost of eventual consistency.
+
 ## How to cite this talk
 
 Bogdan Sucaciu, "Demystifying Event-Driven Architectures with Apache Kafka", Conf42 Enterprise Software 2021, March 25 2021. https://www.conf42.com/Enterprise_Software_2021_Bogdan_Sucaciu_event_driven_architectures_apache_kafka

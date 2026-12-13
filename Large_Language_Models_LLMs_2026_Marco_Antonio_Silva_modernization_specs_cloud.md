@@ -21,6 +21,14 @@ We'll cover:
 
 This isn't a vendor demo — it's a practitioner's honest account of taking LLMs into production on a mission-critical modernization programme. You'll leave with a realistic picture of where agentic AI genuinely accelerates modernization work, and where you still need human engineers in the loop.
 
+## Key takeaways
+
+- Spec-driven development makes specifications the centerpiece instead of prompts: features, acceptance criteria, schemas, APIs and architecture decisions ground the model so code becomes a byproduct of the specs.
+- The GitHub Copilot Modernization CLI grounds agents in deterministic assessment tools like AppCat, then plans tasks with success criteria and executes them, building after each change until errors are fixed, for Java and .NET apps.
+- In the demo, the CLI took the Contoso University app from .NET Framework 4.8 to .NET 10, replacing MSMQ with Service Bus, Windows AD with Entra, local files with Azure Storage and moving secrets to Key Vault.
+- Spec2Cloud works agentically on brownfield code without dedicated tooling, reverse engineering ADRs with options, PRDs and per-feature FRDs with acceptance criteria, and keeping a state file and audit log in the repo.
+- Keep deterministic layers such as builds, linters, tests and CI checks for AI agents too, have humans validate the specs and sign off the PR, start with small apps, and track iterations and cost.
+
 ## How to cite this talk
 
 Marco Antonio Silva, "Spec Driven Modernization: Modernize your Repository using Spec2Cloud and the GHCP Modernization CLI", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Marco_Antonio_Silva_modernization_specs_cloud

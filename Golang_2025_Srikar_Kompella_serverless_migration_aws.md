@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=cUJ3sEp3-Uo
 
 Unlock the power of Golang for your serverless SaaS migration! Learn how to cut infrastructure costs by 80%, supercharge scalability, and accelerate development with AWS Lambda and cloud-native microservices. Get real-world insights to optimize performance, boost agility, and drive business growth!
 
+## Key takeaways
+
+- Go's compiled small binaries give AWS Lambda cold starts of about 10 to 20 ms versus 100 to 200 ms for Python on the same task, cutting latency and per-invocation cost.
+- Decompose the monolith with domain-driven design, extract low-coupling components first, give each microservice its own data store, and keep each Lambda function to a single responsibility.
+- Shift traffic gradually with the strangler pattern, feature flags and canary deployments, watching metrics closely and keeping quick rollbacks ready.
+- Database migration is the hardest part: Aurora Serverless fits MySQL and PostgreSQL, while DynamoDB requires redesigning around access patterns; a dual-write approach enabled a zero-downtime move.
+- An e-commerce migration cut infrastructure cost by 80% in normal operation, handled 10x traffic surges, and moved from monthly releases to multiple daily deployments.
+
 ## How to cite this talk
 
 Srikar Kompella, "Leveraging Golang for Serverless SaaS Migration: Scalability, Cost Efficiency, and Agility on AWS", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Srikar_Kompella_serverless_migration_aws

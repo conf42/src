@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=NqdDgxP7rsE
 
 Go provides great primitives for concurrency, but Coroutines are a concurrency pattern not served natively. They are one of the oldest proposals of a general control abstraction, can we implement them using existing Go definitions? What changes can be made to the Go runtime for efficiency?
 
+## Key takeaways
+
+- A coroutine is a generalized subroutine that can suspend itself and yield control back to its invoker while keeping its local state, then resume where it left off.
+- Melvin Conway coined coroutines in 1958 for a one-pass COBOL compiler, letting the lexer hand tokens straight to the parser instead of writing intermediate tapes.
+- Full coroutines are asymmetric (resume and yield), first-class values and stackful; Python and Kotlin offer stackless variants that can only yield from the top stack frame.
+- Coroutines give concurrency without parallelism, and Go can build them from goroutines joined by unbuffered channels, adding a running flag, panic propagation and cancellation.
+- In Russ Cox's experiments, a channel-based switch took about 190 ns, a compiler-fused send-receive took 118 ns, and a direct runtime coroutine switch took about 20 ns.
+
 ## How to cite this talk
 
 Raghav Roy, "Coroutines and Go", Conf42 Golang 2024, April 25 2024. https://www.conf42.com/Golang_2024_Raghav_Roy_coroutines

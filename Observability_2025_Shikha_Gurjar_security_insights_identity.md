@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=a2jzoU-zaRo
 
 Discover how observable identity systems are revolutionizing security! Learn how leading insurers achieve 87% faster threat detection, 74% quicker incident response, and near-perfect fraud prevention through instrumented biometrics and AI analytics.
 
+## Key takeaways
+
+- Instrumenting each step of identity verification and feeding the data into monitoring and alerting cut mean time to detect problems by 87%.
+- Distributed tracing across document upload, document validation, biometric matching, third-party data checks and the risk engine pinpoints slow services such as lagging biometric matching or slow external calls.
+- Correlating events that each look fine alone, like a good document scan, a slightly weak face match and inconsistent database data, can expose spoofing or identity fraud.
+- Behavioral baselines of login times, devices and locations feed risk scores that trigger adaptive authentication: an OTP, manual review or a block.
+- Collect only necessary telemetry and anonymize or encrypt personal data; a phased rollout takes 6 to 12 months but shows benefits within two to three months.
+
 ## How to cite this talk
 
 Shikha Gurjar, "From Blind Spots to Insights: How Observable Identity Systems Transform Security and Performance", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Shikha_Gurjar_security_insights_identity

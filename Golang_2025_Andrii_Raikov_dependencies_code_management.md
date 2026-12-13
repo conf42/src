@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=jntHMm3mLVA
 
 Dependency management culture is something commonly missed in many companies. Poorly managed deps cause broken updates, circular dependencies, and the dreaded “helpers” folder that turns into a black hole. Small decisions in package design can lead to massive tech debt. Learn together to avoid.
 
+## Key takeaways
+
+- Swapping println for fmt grows a Hello World binary by about 50 percent because fmt quietly pulls in io, os, reflect, strconv, sync and unicode.
+- A small program listing S3 buckets with the AWS SDK grew the binary roughly ninefold, and calling the API directly with only standard library packages still left about 8 MB, largely from net/http.
+- Breaking a shared library's interfaces without a new major version strands teams on deprecated v1, and two libraries depending on different versions can later refuse to install together.
+- A breaking change in a Go library belongs in a new module path, such as a v2 folder with its own go.mod, so old and new versions can coexist.
+- Generic helpers packages tend to create circular dependencies and duplicated code across services; logic like printing an object's info should be a method on the type instead.
+
 ## How to cite this talk
 
 Andrii Raikov, "The "Rabbit Hole" of Dependencies in Golang", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Andrii_Raikov_dependencies_code_management

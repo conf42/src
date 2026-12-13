@@ -12,6 +12,14 @@ While the advantages are substantial, implementation is not without challenges. 
 The talk will also look ahead to the convergence of AutoML with explainable AI, edge computing, and federated learning—technologies that are poised to expand enterprise capabilities while introducing new governance requirements in response to emerging regulatory frameworks.
 Attendees will gain strategic insights and practical guidance for integrating AutoML into their data-driven decision-making infrastructure, emphasizing an approach that balances innovation with human oversight and domain expertise.
 
+## Key takeaways
+
+- AutoML automates preprocessing, feature engineering, algorithm selection and hyperparameter tuning, cutting model development time by 60 to 80% with ROI typically in 12 to 18 months.
+- Auto-WEKA pioneered combined algorithm selection and hyperparameter optimization with Bayesian optimization and suits research and proofs of concept.
+- IBM AutoAI automates the full lifecycle with built-in fairness and explainability, fitting regulated industries, at the cost of vendor lock-in and complexity.
+- Microsoft NNI specializes in neural architecture search, hyperparameter tuning and model compression across TensorFlow and PyTorch, but needs strong technical skills.
+- Use a tiered approach: AutoML for straightforward predictions, more human oversight for critical models, with data quality thresholds and explainability rules set first.
+
 ## How to cite this talk
 
 Suresh Kumar Maddala, "Democratizing Enterprise AI: How AutoML Is Transforming Predictive Analytics with 60–80% Faster Development", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Suresh_Kumar_Maddala_enterprise_automl

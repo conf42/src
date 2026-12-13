@@ -14,6 +14,14 @@ Another important theme is responsible AI. We will discuss the role of governanc
 
 Attendees will leave with a practical blueprint for building enterprise intelligence systems within their MLOps environments. This includes architectural considerations for cloud native infrastructure, strategies for machine learning integration, and methods for automating routine decisions while retaining human oversight where necessary. The session highlights how AI can move from fragmented pilots to cohesive, scalable platforms that improve agility, efficiency, and stakeholder confidence.
 
+## Key takeaways
+
+- Traditional BI answers what happened; real-time enterprise intelligence processes continuous streams and adds predictive and prescriptive analytics, with some actions such as fraud blocking fully automated.
+- Real-time decision systems rest on distributed processing with Kafka and Spark Streaming, machine learning models, and automated decision workflows driven by rule engines or reinforcement learning.
+- Match automation to risk: fully automate high-volume, low-risk decisions like spam filtering, keep a human approver for medium-risk ones like loan approvals, and let AI only assist on high-stakes calls.
+- Balance accuracy against fairness by mapping trade-offs, using multi-objective optimization, involving legal and ethics stakeholders, and re-evaluating as society changes.
+- Roll out in three stages: MLOps foundation and governance in 3 to 6 months, integration with automated low-risk decisions in 6 to 12 months, then enterprise-wide expansion in 12 to 24 months.
+
 ## How to cite this talk
 
 Terance Joseph Paulraj, "AI-Driven Enterprise Intelligence: Enabling Real Time Decision Making in MLOps", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Terance_Joseph_Paulraj_code_configuration_building

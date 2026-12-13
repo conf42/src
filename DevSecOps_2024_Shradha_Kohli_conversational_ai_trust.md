@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=OFOCfcfD1tk
 
 Unlock the future of trustworthy AI! Discover how Explainable AI (XAI) transforms chatbots into transparent, reliable systems. From boosting user trust by 35% to revolutionizing decision comprehension, we’ll unveil cutting-edge techniques.
 
+## Key takeaways
+
+- Explainable AI methods LIME, SHAP and counterfactual explanations can show users which input words drove a chatbot's response and where its decision boundaries lie.
+- In a study of about 150 users across retrieval-based, generative and hybrid chatbots, adding explanations raised user trust by 35% and willingness to engage with complex tasks by 27%.
+- LIME explains single responses well but is unstable at a global level, while SHAP gives richer feature importance at a high computational cost.
+- Counterfactual explanations were the most intuitive for non-technical users but hard to produce under real-time latency demands.
+- Explanations were evaluated on faithfulness, stability and comprehensibility, and must balance detail against clarity without exposing sensitive data or bias.
+
 ## How to cite this talk
 
 Shradha Kohli, "Building Trust in Conversational AI: The Role of Explainable AI in Enhancing Chatbot Transparency", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Shradha_Kohli_conversational_ai_trust

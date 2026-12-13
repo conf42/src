@@ -15,6 +15,14 @@ Chris Webber, Engineering Director, IT and Operations at Open Raven, will cover 
 - Essential data context attributes for security
 - Three things you can do right now to improve your data security
 
+## Key takeaways
+
+- Applying the CIS AWS benchmark S3 checks in a CSPM tool flags 95 to 100 percent of buckets, which makes the results useless for deciding what to fix first.
+- Several S3 checks clash with real use: encryption at rest can be costly for read-heavy Athena workloads, and MFA delete forces root account logins to remove objects.
+- Ask who can write to a bucket before asking who owns it: broad write access, manual uploads such as misplaced backups, and many small files are the strongest signs of risky real data.
+- Classify bucket contents with a tool such as Amazon Macie and alert on combinations that matter, such as personal data in a public bucket or European data in a US region.
+- Do not protect data you do not need: use S3 lifecycle rules tied to retention policies to delete expired data, and Intelligent-Tiering so unexpected access shows up as a cost anomaly.
+
 ## How to cite this talk
 
 Chris Webber, "Staring into the data abyss: Achieving a higher level of cloud security so you can sleep better", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Chris_Webber_data_abyss_cloud_security

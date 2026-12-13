@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=DM4IBQxJzOM
 
 Unlock powerful observability in AWS EKS using Fluent Bit—a fast, lightweight log processor. Learn how to efficiently collect, enrich, and route logs to services like CloudWatch and OpenSearch, enabling real-time insights and scalable, cost-effective monitoring.
 
+## Key takeaways
+
+- Fluent Bit processes logs through a pipeline of input plugins, parsers, filters, buffers and output plugins, so logs can be enriched with Kubernetes metadata, masked and routed by namespace.
+- On EKS, run Fluent Bit as a DaemonSet via its Helm chart, with an OIDC provider and an IAM service account granting CloudWatch Logs access for role-based permissions.
+- After editing the Fluent Bit ConfigMap to add a CloudWatch output with log group, stream prefix and auto-create, restart the DaemonSet so pods pick up the new configuration.
+- Fluent Bit can stream logs to Amazon OpenSearch Service for near real-time querying, or to S3 with systemd audit logs for HIPAA-compliant long-term retention.
+- In multi-tenant clusters, filters that add tenant labels by namespace plus routing to separate Grafana Loki tenants give log isolation without separate clusters.
+
 ## How to cite this talk
 
 Dharmendra Ahuja, "Unveiling the Power of Observability using FLUENT BIT in AWS EKS environment", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Dharmendra_Ahuja_fluent_eks_aws

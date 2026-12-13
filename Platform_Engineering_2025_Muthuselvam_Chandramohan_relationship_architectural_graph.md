@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=9I5KzzaShZ4
 
 Your relational database is struggling with complex relationships. Discover how platform engineers build graph systems processing queries 100x faster, handling millions of entities in real-time. Battle-tested architectural patterns included.
 
+## Key takeaways
+
+- Graph databases store relationships as first-class citizens, so multi-hop queries like friends of friends sharing three interests run as traversals instead of an unknown number of relational joins.
+- Feeding a graph from Kafka through an event-driven architecture routes updates to the right partitions, allows replay after outages, and lets separate graph instances for fraud and marketing consume the same stream.
+- Choose vertex-cut or edge-cut partitioning based on query patterns rather than data characteristics, and favor eventual consistency with quorum reads since the graph is usually a system of reference.
+- Speed up graph queries with early termination, bidirectional search from multiple start points, cost-based planning that avoids high-degree vertices, compressed CSR adjacency lists and splitting hot partitions.
+- Prefer full graph backups for interconnected data, use event-sourced incremental backups for real-time systems, and size capacity with synthetic graph generators followed by load and stress tests.
+
 ## How to cite this talk
 
 Muthuselvam Chandramohan, "Building Real-Time Graph Analytics Platforms: Architectural Patterns for High-Performance Relationship Processing", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Muthuselvam_Chandramohan_relationship_architectural_graph

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=bBN4B1Vw4RA
 
 Discover how Go powers telecom systems handling millions of transactions hourly! Learn to build high-performance microservices and AI-driven BSS solutions that slash costs 40% while boosting scalability 3x. Real-world engineering insights with zero fluff.
 
+## Key takeaways
+
+- Splitting a monolithic telecom BSS into Go microservices, each with its own data store and API, lets high-demand services like billing or customer management scale independently during peaks.
+- The Go-based BSS handled 2.5 million transactions per hour, about four times the legacy system, while keeping 99.99 percent uptime.
+- API security used JWT tokens built with Go's crypto packages, AES-256 encryption at rest and in transit, and controls aligned with the ITU-T X.805 standard.
+- Go's small binaries keep containers to roughly 15 to 20 MB, which supports fast autoscaling, while blue-green and canary deployments let teams ship to production several times a day.
+- The open source stack combined CockroachDB, Redis via go-redis, Echo for REST, gRPC between services, Kafka streaming, and Prometheus with Grafana, cutting MTTR from hours to minutes.
+
 ## How to cite this talk
 
 Bhaskara Beeraka, "Go-Powered Telecom BSS: Scaling Enterprise Solutions with Microservices, AI, and Cloud-Native Architecture", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Bhaskara_Beeraka_telecom_microservices_scaling

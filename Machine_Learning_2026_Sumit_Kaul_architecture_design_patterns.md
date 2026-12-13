@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=0GkcO1pauJc
 
 LLMs can revolutionize incident response—but only with proper guardrails. Discover a production-safe architecture where AI agents accelerate root cause analysis, generate hypotheses, and suggest mitigations while humans keep decision authority. Build trust, not risk.
 
+## Key takeaways
+
+- Incidents fail not for lack of data but because humans cannot process it under pressure; LLMs help by correlating logs, metrics and traces, summarizing, and ranking root cause hypotheses.
+- The blocker for LLMs in production SRE is safety and trust, not accuracy: hallucinated suggestions, privileged tools that can mutate state, and engineers losing faith in the system.
+- Separate concerns so AI analyzes and proposes while humans decide and act; nothing executes automatically, and mitigations come as reviewable runbook steps to cut mean time to understanding.
+- Better context beats a bigger model: redact PII before data reaches the model and narrow the window, for example to the last two hours, key metrics and recent deploys.
+- Use read-only defaults, allow-listed tools and audit trails, validate suggestions with shadow execution and a decision ledger, and pilot on non-critical services while measuring trust, not just accuracy.
+
 ## How to cite this talk
 
 Sumit Kaul, "LLM Agents for Site Reliability: Production-Safe Architectures for AI-Powered Incident Response", Conf42 Machine Learning 2026, February 19 2026. https://www.conf42.com/Machine_Learning_2026_Sumit_Kaul_architecture_design_patterns

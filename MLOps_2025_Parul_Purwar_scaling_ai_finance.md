@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Wuke6CcvvTk
 
 Learn how 85% of banks deploy AI worth $78B through battle-tested MLOps. Real production strategies for fraud detection, credit scoring & trading systems that handle millions of transactions with regulatory compliance.
 
+## Key takeaways
+
+- Financial MLOps needs more than standard practice: immutable audit trails with regulatory metadata, champion-challenger testing with segment isolation, and feature stores with point-in-time correctness.
+- Models must satisfy FCRA, ECOA, GDPR and Basel requirements, so build explainability such as SHAP, LIME, counterfactuals and adverse action codes into model development, not as an afterthought.
+- Monitor performance and drift per customer segment, because a model that looks good overall can still degrade badly for critical demographic or product segments.
+- Models built for steady markets collapse during shocks like COVID-19, so stress test across historical scenarios and set up trigger-based retraining with validation gates.
+- Roll out in four phases: foundation and governance, compliance-integrated CI/CD with validation gateways, segment-aware monitoring and retraining, then shadow mode and multi-armed bandits.
+
 ## How to cite this talk
 
 Parul Purwar, "Scaling AI in Finance: MLOps Strategies Behind $78.6 Billion Market Transformation", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Parul_Purwar_scaling_ai_finance

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=3IT4UzN9Jds
 
 In this talk, I present the added value of using feature flags as part of your CI/CD process and showcase a feature flags rule-based open-source SDK I donated to AWS Lambda Powertools. The talk also covers feature flags best practices across the entire CI/CD process, from development to production.
 
+## Key takeaways
+
+- Use dynamic configuration for feature flags, deployed by its own fast CI/CD pipeline, so behavior can be changed or rolled back without redeploying the service.
+- AWS AppConfig is fully managed, FedRAMP High certified, validates configuration against a JSON schema and supports canary deployments that roll back automatically on CloudWatch alarms.
+- The Lambda Powertools feature flags utility fetches AppConfig configuration into an in-memory cache, whose TTL trades API cost against how quickly behavior changes.
+- Smart feature flags evaluate rules against a context, such as customer tier equals premium, enabling A/B testing with one configuration; always pass a default value so a missing flag cannot crash code.
+- Test both the enabled and disabled paths with mocked configuration, and retire flags once a feature has been stable for all customers for several weeks to cut code complexity.
+
 ## How to cite this talk
 
 Ran Isenberg, "Level Up Your CI/CD With Smart AWS Feature Flags", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Ran_Isenberg_level_up_cicd_smart_aws_feature_flags

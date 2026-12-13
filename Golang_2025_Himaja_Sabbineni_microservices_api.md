@@ -12,6 +12,14 @@ Effective microservices design begins with clearly defining bounded contexts usi
 
 For APIs, following REST or GraphQL best practices enhances system flexibility. REST is perfect for simplicity and broad compatibility, while GraphQL excels in dynamic data queries for complex use cases. API versioning ensures backward compatibility, while adopting tools like Swagger or OpenAPI facilitates effective documentation, reducing friction for developers. With security at the forefront, enforcing HTTPS, authentication mechanisms, and input validation prevents breaches and vulnerabilities. Additionally, optimizing performance with strategies like caching, pagination, and gRPC guarantees faster, more efficient services.
 
+## Key takeaways
+
+- Draw service boundaries with domain-driven design: identify bounded contexts, agree on a ubiquitous language, and give each service its own CI/CD pipeline and its own database.
+- Use REST or gRPC only when an immediate response is required and route everything else through Kafka or RabbitMQ, so a slow service does not stall its callers.
+- Mix API styles by role: REST for simple public APIs, GraphQL for frontends that need precise payloads, and gRPC with protocol buffers for fast internal service calls.
+- API versions can live in the URI path, a query parameter, a custom header, or content negotiation through the Accept header, trading visibility against cleanliness.
+- Secure APIs with TLS 1.2 or higher, OAuth 2.0 and OpenID Connect with validated JWTs, role-based access at the gateway, input validation and rate limits, and speed them up with ETags, Redis, cursor pagination and gzip.
+
 ## How to cite this talk
 
 Himaja Sabbineni, "Microservices and API Design: Best Practices for Scalable, Agile, and Resilient Systems", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Himaja_Sabbineni_microservices_api

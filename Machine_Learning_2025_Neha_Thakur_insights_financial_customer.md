@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=2N6e7lYQTK4
 
 Unlock the power of your customer interactions with AWS AI services. Learn how to transform raw conversation data into actionable insights, enabling financial institutions to enhance customer satisfaction, identify emerging trends, and streamline operations across multiple communication channels.
 
+## Key takeaways
+
+- Most call center conversations go unanalyzed, so banks spot surges and recurring issues days late and pay for preventable repeat calls.
+- An event-driven AWS pipeline triggers a Lambda when audio lands in Amazon S3, transcribes it with Amazon Transcribe, then runs Amazon Comprehend for sentiment scores and topic modeling on calls and chats.
+- Amazon QuickSight dashboards show sentiment by account type, dominant topics and per-agent sentiment, and Athena can query the results in S3 with SQL.
+- Use topic analysis to write FAQs for frequent requests like opening or closing accounts, and agent sentiment trends to target training.
+- Secure the pipeline with KMS encryption, least-privilege IAM roles per Lambda, Transcribe redaction of sensitive data, CloudTrail audit logs and VPC isolation, while serverless keeps cost tied to actual volume.
+
 ## How to cite this talk
 
 Neha Thakur, "AI-Powered Customer Insights for Financial Services", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Neha_Thakur_insights_financial_customer

@@ -14,6 +14,14 @@ Testy has 2 main purposes:
 
 In the presentation, I'll give an overview of the tool, and a little demonstration of it.
 
+## Key takeaways
+
+- Testy started in class as a single assert function, following Kent Beck's idea in Test-Driven Development by Example, and every later feature was built with TDD for over 95% coverage.
+- Testy has no dependencies and weighs a few kilobytes, while a fresh Jest install brings more than 300 dependencies and 42 MB, and it avoids metaprogramming so students can read the code.
+- A test without any assertion is reported as an error rather than a pass, giving learners immediate feedback that something is missing.
+- Comparing undefined with undefined fails as undetermined, preventing false positives from misspelled properties; a dedicated isUndefined assertion covers the real case.
+- Enable random test order to keep tests independent, and use issue templates, good first issues and the All Contributors bot to attract open source contributors.
+
 ## How to cite this talk
 
 Nahuel Garbezza, "Testy: a minimal testing tool designed for teaching", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Nahuel_Garbezza_Testy_testing_tool_teaching

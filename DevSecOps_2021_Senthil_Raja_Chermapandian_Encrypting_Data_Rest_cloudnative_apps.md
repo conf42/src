@@ -10,6 +10,14 @@ All Enterprises across different Industries have begun to rely on Data to enable
 
 Encryption is the de-facto mechanism to protect data from malicious users. Encrypting Data at Rest is a fundamental requirement for many Organizations. This talk will introduce you to the different patterns for achieving Data encryption at rest, the relative merits and de-merits of the approaches, challenges and solutions. Attendees will benefit from this talk by gaining a good understanding of the different techniques and which ones to use for different use cases.
 
+## Key takeaways
+
+- Data at rest in a cloud-native application can be encrypted at four layers: the microservice, the database, the volume, or the disk, and each moves the trade-off between attack surface and simplicity.
+- Encrypting inside the microservice gives the smallest attack surface, but the database can no longer sort or search the data and the application becomes responsible for key management.
+- Database-level encryption is plug and play for existing applications, but it often needs privileged containers, typically wraps dm-crypt, and in open source databases usually requires commercial plugins.
+- Volume-level encryption is common in public clouds and storage providers, but in Kubernetes check whether the CSI plugin actually exposes the provider's encryption features.
+- Disk-level encryption with a standard format such as LUKS is mature and portable but has the largest attack surface, since data is plain text in every layer above the disk.
+
 ## How to cite this talk
 
 Senthil Raja Chermapandian, "Patterns for Encrypting Data at Rest in Cloud-native Applications", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Senthil_Raja_Chermapandian_Encrypting_Data_Rest_cloudnative_apps

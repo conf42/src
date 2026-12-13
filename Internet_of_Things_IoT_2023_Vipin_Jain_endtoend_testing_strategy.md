@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=4DFHN2w9mzw
 
 IoT solutions are evolving, hence a comprehensive thought process is required to test them. There exists known testing practices and activities, but density & combination of technologies are changing. As solution, we deconstruct the system in layers & build Small automation around them.
 
+## Key takeaways
+
+- Testing an IoT system only once it is fully assembled is slow and costly and finds errors late, so split the system into layers: perception, network, middleware, business and application.
+- Design the system as smaller blocks with well-defined interfaces so automation can be built around each block, the way testability has to be built into code.
+- Blend unit, integration and end-to-end tests: the more complex the solution, the more unit tests matter, even though they are expensive and break easily when code changes.
+- Replace hardware with mocks: instead of dipping a glucose probe into test liquid, intercept the sensor read call and return simulated values so the rest of the system can be tested automatically.
+- For server-side parts, use simple Node.js stubs for basic responses and service virtualization to record and replay real traffic or stand in for human steps such as a medical consultation queue.
+
 ## How to cite this talk
 
 Vipin Jain, "End-to-end testing strategy for IoT systems", Conf42 Internet of Things (IoT) 2023, December 14 2023. https://www.conf42.com/Internet_of_Things_IoT_2023_Vipin_Jain_endtoend_testing_strategy

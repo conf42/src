@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=f2TUNuDSxac
 
 Discover how AI and ML are transforming software development and QA! This talk unveils how AI-driven tools slash code review time by 75%, boost defect detection by 50%, and enhance testing efficiency. Learn to adopt AI in your workflow for faster, higher-quality software and a leap in innovation.
 
+## Key takeaways
+
+- Manual code review works for small codebases but becomes slow, error-prone and resource-intensive as code grows.
+- Tools such as Amazon CodeGuru and DeepCode scan thousands of lines in minutes for memory leaks, inefficient algorithms, poor error handling and security flaws, cutting review time by up to 75 percent.
+- In QA, AI generates test cases, prioritizes tests by recent changes, produces self-healing tests that adapt to UI changes, and predicts which code areas most likely hold bugs.
+- Track success with bug detection rate, development cycle time, review time, test generation time and developer productivity; reported gains include 35.7 percent better bug detection and cycles one third shorter.
+- Adoption needs investment in training and infrastructure, plus ongoing retraining so the tools keep up with new coding patterns in your codebase.
+
 ## How to cite this talk
 
 Prakash Raj Ojha, "AI-Driven Code Review and Quality Assurance: Transforming Software Development with Intelligent Automation", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Prakash_Raj_Ojha_33_code_review_automation

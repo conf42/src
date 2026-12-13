@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=3QbNa-bC8Aw
 
 Master scalable healthcare data platforms with AI-enhanced FHIR, serverless architecture, and modern DevOps! Real case studies reveal how to conquer complex integration challenges applicable beyond healthcare.
 
+## Key takeaways
+
+- Replace point-to-point integrations with layers: standard connectors for ingestion, format normalisation, an orchestration layer for business rules, consent and conflict resolution, and FHIR-compliant APIs on top.
+- Machine learning and NLP can propose semantic mappings between healthcare schemas and turn free-text clinical notes into searchable data, cutting the manual mapping effort.
+- Use role-based fine-grained authorisation, since an emergency physician may need broader patient data than a specialist, plus end-to-end encryption with automated key rotation.
+- Regional health information exchanges built this way give ER doctors critical patient histories in minutes, and SMART on FHIR apps give patients control of their own records.
+- Monitor FHIR API response times, transformation throughput and end-to-end message latency, and cache repeated data to avoid reprocessing it.
+
 ## How to cite this talk
 
 Gunjan Desai Rajendrakumar, "Platform Engineering for Healthcare Interoperability: Building Scalable Data Exchange Systems with AI-Enhanced FHIR", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Gunjan_Desai_Rajendrakumar_interoperability_exchange_fhir

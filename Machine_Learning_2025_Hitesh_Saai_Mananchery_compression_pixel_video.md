@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=PUdtZnEgdkM
 
 Revolutionize video compression in my talk! Video drives 85% of internet traffic, yet traditional methods hit limits. I’ll introduce R2S—Redundancy Removal using Shift—an ML-powered approach that slashes frame redundancy, competes legacy codecs, in optimizes storage. Discover its adaptability now
 
+## Key takeaways
+
+- Video makes up about 85% of internet traffic, and most of the roughly 20 codecs in use, such as H.264, H.265 and AV1, are rule-based rather than learned.
+- R2S removes redundancy between frames by tracking how pixels shift with a PIPs point-tracking model, storing only newly revealed pixels and the coordinates of reused regions.
+- Decompression keeps the first frame intact and rebuilds each later frame from the stored new pixels plus the redundant region copied from the previous frame.
+- Predicting pixel movement one frame at a time gave about 84% smaller storage with only around 4% quality loss, while predicting eight frames at once raised the loss sharply.
+- Single-point tracking only works when the camera moves over static objects; a grid of multi-point trajectories, object masking or similarity search can handle complex scenes.
+
 ## How to cite this talk
 
 Hitesh Saai Mananchery, "Optimal Video Compression Using Pixel Shift Tracking", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Hitesh_Saai_Mananchery_compression_pixel_video

@@ -14,6 +14,14 @@ This session introduces a behavior-driven validation approach that shifts valida
 
 Drawing from safety-critical automotive software contexts, this talk will show how behavior-driven validation frameworks help engineering teams detect integration defects earlier, align actual system behavior with design intent, and build greater confidence in complex embedded software systems.
 
+## Key takeaways
+
+- In software-defined vehicles with over a hundred ECUs, the dominant defect class is behavioral mismatch between individually correct modules, not coding errors.
+- A mismatch found at vehicle validation can cost hundreds of times more to fix than the same defect caught at the design or implementation interface.
+- Write behavioral specifications as Gherkin-style given-when-then scenarios or state machines, turn them into executable tests, and run them on every build in CI/CD.
+- Behavioral tests catch what unit tests miss: timing and deadline violations across modules, violated interface contracts on signal ranges, invalid state transitions and fault propagation gaps.
+- Bidirectional traceability from requirement to test evidence gives auditable records that support ISO functional safety arguments and ASPICE verification.
+
 ## How to cite this talk
 
 Sana Fatima, "From Code Correctness to Behavior Validation: Detecting Defects Early in Embedded Automotive Software", Conf42 Golang 2026, May 21 2026. https://www.conf42.com/Golang_2026_Sana_Fatima_from_code_correctness

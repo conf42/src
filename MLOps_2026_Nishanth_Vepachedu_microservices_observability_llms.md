@@ -14,6 +14,14 @@ Focusing on architecture and operational practices, the presentation examines ap
 
 Attendees will gain insights into scalability, performance optimization, debugging, security, data privacy, and governance considerations. The session highlights practical approaches to improving observability, automating incident response, and maintaining resilient distributed systems at scale.
 
+## Key takeaways
+
+- A credible incident agent grounds every claim in a trace ID or log line, runs the refuting query before telling a story, retrieves in cheap stages under a query budget, and admits telemetry gaps.
+- Treat every log line as unvalidated user input: the LogJack benchmark showed six of eight debugging agents executing a remote command planted in log content.
+- Have every agent tool call emit a typed event before it runs, recording effect, reversibility, scope and provenance, and fail closed when a tool has no declared metadata.
+- Set the oversight tier as the higher of the action's floor and the session's accumulated risk, so a drifting investigation from pod restarts to network policy changes faces rising scrutiny.
+- Keep authority in small deterministic policy code that model signals cannot override, and roll out in stages from offline replay to read-only production with the gate in shadow, then reversible actions.
+
 ## How to cite this talk
 
 Nishanth Vepachedu, "Scaling Microservices Observability with Agentic LLMs", Conf42 MLOps 2026, November 19 2026. https://www.conf42.com/MLOps_2026_Nishanth_Vepachedu_microservices_observability_llms

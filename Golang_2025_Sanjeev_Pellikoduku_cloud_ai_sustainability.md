@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=fzx6thJjdpw
 
 Unlock the future of cloud computing with AI and Golang! Learn how to tackle security, performance, and ethical challenges while driving innovation. Discover how Golang’s power can streamline AI integration, optimize cloud operations, and ensure fairness, all while securing your AI-driven solutions
 
+## Key takeaways
+
+- Homomorphic encryption lets AI models process data that stays encrypted throughout the pipeline, closing the privacy gap when sensitive data is analyzed in the cloud.
+- Secure enclaves isolate AI workloads in hardware to protect proprietary models, and federated learning trains across devices without pooling sensitive data while staying within about 3% of centralized model accuracy.
+- A service mesh for AI microservices, AI-driven monitoring that spots model drift early and infrastructure as code for reproducible deployments tame the operational complexity of AI in the cloud.
+- Responsible AI in the cloud needs systematic bias testing across demographic groups, explainable AI techniques and a cross-functional ethics review board.
+- A global bank combining encrypted real-time analysis, secure microservices and automated bias checks improved fraud detection accuracy by 18% and cut false positives by 60%.
+
 ## How to cite this talk
 
 Sanjeev Pellikoduku, "Enhancing Cloud Computing with AI and Golang: Overcoming Challenges and Driving Sustainable Growth", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Sanjeev_Pellikoduku_cloud_ai_sustainability

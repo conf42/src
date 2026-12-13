@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=IhV04iRGbks
 
 The Open-Source community worked on a standard called OpenTelemetry. The project provides libraries producing metrics and traces. But in event-driven architecture, tracing could be done in various ways. Observability is not a science but an art, where we need to understand our system to observe it
 
+## Key takeaways
+
+- Storing metrics in Prometheus, traces in Jaeger and logs in Elasticsearch leaves signals disconnected; OpenTelemetry gives one standard format plus context such as service, version, namespace and region.
+- An OpenTelemetry trace provider combines a span processor, a sampler, an exporter and a resource whose minimum identity is the service name.
+- Sampling compounds across services: chaining trace id ratio and parent-based ratios like 20% and 50% across five services left about one end-to-end trace per 1,000 requests.
+- When a pub/sub broker has no automatic propagation, put the trace id and span id in message properties and extract them in each consumer to continue or link the trace.
+- A single end-to-end trace through an event broker can stretch to four minutes and hide the publisher's work, while span links give short separate traces at the cost of losing the publisher-to-consumer view.
+
 ## How to cite this talk
 
 Henrik Rexed, "The Art of Event Driven Observability with OpenTelemetry", Conf42 Observability 2023, June 8 2023. https://www.conf42.com/Observability_2023_Henrik_Rexed_event_driven_observability_opentelemetry

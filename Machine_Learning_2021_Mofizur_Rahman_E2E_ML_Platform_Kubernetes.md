@@ -10,6 +10,14 @@ Kubeflow is a machine learning toolkit for Kubernetes where users can develop, d
 
 To help alleviate some of these deployment woes the Kubernetes Kubeflow Operator was created. It automates the deployment, monitoring, and management of Kubeflow as a whole. In this session, users will learn how they can best leverage the Kubeflow Operator to quickly get Kubeflow up and running on their Kubernetes clusters.
 
+## Key takeaways
+
+- MLOps applies DevOps principles such as continuous testing, delivery and rollback to the machine learning model lifecycle, as defined by the CD Foundation MLOps special interest group.
+- Managed cloud ML platforms like SageMaker or Azure Machine Learning bring scale and enterprise support but risk vendor lock-in, high cost and local environments that never match the cloud.
+- Building an in-house platform like Uber's Michelangelo gives full control, but the ongoing engineering upkeep can end up consuming the time meant for the business itself.
+- Kubeflow runs the same stack on a laptop, a GPU training cluster and the cloud, which shrinks the environment differences that cause production outages.
+- Kubeflow combines Jupyter notebooks, pipelines on Argo or Tekton, KFServing or Seldon for serving, Katib for hyperparameter tuning and Istio with Prometheus and Grafana for monitoring, with per-user namespaces.
+
 ## How to cite this talk
 
 Mofizur Rahman, "E2E ML Platform on Kubernetes with just a few clicks", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Mofizur_Rahman_E2E_ML_Platform_Kubernetes

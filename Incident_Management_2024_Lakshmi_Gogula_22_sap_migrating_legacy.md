@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=kPh-7k-D0qY
 
 Discover how a transformative migration of SAP HR to a Fiori-based framework revolutionized user experience, boosting engagement by 40% and reducing errors by 35%. Learn innovative solutions like interactive forms and automated workflows
 
+## Key takeaways
+
+- Legacy SAP HR screens suffer from outdated interfaces, slow processing, weak security and no mobile access, which slows recruitment and onboarding and raises operating costs.
+- Moving SAP HR to Fiori brings encryption in transit and at rest, multi-factor authentication and role-based access control that support GDPR compliance.
+- Fiori's responsive design lets managers approve leave or review performance from a phone, and lets new hires complete onboarding forms and training remotely.
+- Self-explanatory dynamic forms built with SAP Floorplan Manager and Adobe Forms ask only for relevant fields, cutting errors and training time.
+- SOA and web services connect SAP HR with time, benefits and vendor systems in real time, and a custom delegation utility keeps workflows moving when an admin is away.
+
 ## How to cite this talk
 
 Lakshmi Gogula, "Digitalizing SAP HR: Migrating Legacy Systems to a Secure, Fiori-Based, User-Centric Experience", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Lakshmi_Gogula_22_sap_migrating_legacy

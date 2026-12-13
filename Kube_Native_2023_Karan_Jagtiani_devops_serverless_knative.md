@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=FFK3vTiZeaE
 
 In an age where serverless is the buzz and Kubernetes reigns supreme, Karan dives into the revolutionary Knative—a game-changer in serverless Kubernetes platforms. Discover the transformative potential of Knative in modern DevOps and uncover the roadmap to next-gen serverless deployment.
 
+## Key takeaways
+
+- Knative brings serverless to your own Kubernetes cluster, trading the hands-off convenience of Lambda or Cloud Functions for full control over how scaling and routing behave.
+- Knative Serving models each app as a service with revisions and a route, so traffic can be split across revisions, for example 80 percent and 20 percent, for A/B tests.
+- The kn quickstart kind plugin sets up a local kind cluster with Knative Serving, Eventing and the Kourier networking layer in one command.
+- Scale to zero terminates pods after a period with no requests and scales back up on the next request, at the cost of a cold start on that first call.
+- Autoscaling annotations such as a concurrency target of 10, 80 percent target utilization and a min-scale of 2 avoid cold starts and cut the slowest request time in a load test with hey.
+
 ## How to cite this talk
 
 Karan Jagtiani, "Beyond Traditional DevOps: A Dive into Serverless with Kubernetes using Knative", Conf42 Kube Native 2023, September 28 2023. https://www.conf42.com/Kube_Native_2023_Karan_Jagtiani_devops_serverless_knative

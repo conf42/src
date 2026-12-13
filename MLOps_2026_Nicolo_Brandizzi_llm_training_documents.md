@@ -12,6 +12,14 @@ The running example is OpenGPT-X, the project that produced the open Teuken mode
 
 Every claim comes with an honest number, from CPU hours to euros per document. By the end you will know how a training corpus is built, and what that tells you about the models trained on it. No data-pipeline experience needed.
 
+## Key takeaways
+
+- In OpenGPT-X, 173 billion Common Crawl documents (about 700 TB) were filtered down to roughly 5 billion; removing about 97% of web documents is the pipeline doing its job, not an error.
+- Normalize content and metadata early, since visually identical text such as two encodings of an accented letter tokenizes differently, and keep lineage so any pipeline change can be traced to model evaluation.
+- Step order is a cost decision: deduplication with MinHash and LSH used 80% of the 31 CPU-years, and running it before filtering would have needed about 750 CPU-years.
+- Cheap heuristics like words per line and symbol ratio judge form, not value, while LLM-as-a-judge reads value but would cost around 1.5 million euros for 5 billion documents.
+- Treat compute, money and wall clock time as separate budgets, and every quality score as a proxy on a trust ladder from human review to LLM judges to heuristics, confirmed only by training.
+
 ## How to cite this talk
 
 Nicolo Brandizzi, "From 173 Billion Documents to Training Data: A Beginner's Tour of LLM Data Processing", Conf42 MLOps 2026, November 19 2026. https://www.conf42.com/MLOps_2026_Nicolo_Brandizzi_llm_training_documents

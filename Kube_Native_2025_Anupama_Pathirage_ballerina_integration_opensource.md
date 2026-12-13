@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=5WOoGTRU4IQ
 
 In today’s cloud-driven world, deployment is an integral part of development. Ballerina, an open-source language, simplifies this by integrating cloud-related constructs directly into code. This session explores Ballerina and how its built-in cloud support streamlines the journey from code to cloud.
 
+## Key takeaways
+
+- Ballerina is an open-source, C-family integration language from WSO2 with built-in abstractions for data, network and concurrency, so services and clients are part of the language syntax.
+- Every Ballerina program has an equivalent flow or sequence diagram kept in sync automatically in the VS Code plugin, so pro-code and low-code developers can edit the same integration.
+- The visual data mapper, OpenAPI and GraphQL code generators, and an AI copilot with auto-mapping remove much of the boilerplate in mapping records with many fields.
+- Running bal build --cloud=docker or --cloud=k8s generates the Dockerfile, image and Kubernetes YAML from the source code, with default CPU and memory values you can override in a config file.
+- Ballerina applications support OpenTelemetry metrics, tracing and logs, so they plug into existing tools such as Jaeger and Grafana for operations.
+
 ## How to cite this talk
 
 Anupama Pathirage, "Ballerina Unleashed: Open Source Mastery in Cloud-Native Integration", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Anupama_Pathirage_ballerina_integration_opensource

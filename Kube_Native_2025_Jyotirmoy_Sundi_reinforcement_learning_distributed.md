@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=IniG11g2KeU
 
 Discover how Reinforcement Learning and Human Feedback are powering the next wave of intelligent, distributed systems. From aligning large language models to scaling agents across the cloud, this talk delivers real-world strategies for building adaptive, production-grade AI.
 
+## Key takeaways
+
+- RLHF builds on supervised fine-tuning with expert-labeled data, then optimizes against a reward model with policies such as PPO or GRPO, and a badly defined reward function invites reward hacking.
+- Distributed RLHF on Kubernetes mostly uses data parallelism, where workers train on data shards and a server aggregates gradients, plus frequent checkpoints so week-long runs resume after failures.
+- Kubernetes does not schedule GPUs natively, so install NVIDIA device plugins, typically allocate four to eight GPUs per pod, and use NCCL over NVLink for fast multi-GPU communication.
+- Pick the framework by workload: Ray Train for ready-made components and metrics, DeepSpeed when a model must be split across GPUs, and Kubeflow PyTorchJob operators for distributed jobs.
+- Monitor GPU utilization closely to fix uneven data sharding, and consider reinforcement fine-tuning with custom reward functions to reduce dependence on slow, expensive human-labeled data.
+
 ## How to cite this talk
 
 Jyotirmoy Sundi, "Scaling Reinforcement Learning with Human Feedback in Distributed Cloud Systems", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Jyotirmoy_Sundi_reinforcement_learning_distributed

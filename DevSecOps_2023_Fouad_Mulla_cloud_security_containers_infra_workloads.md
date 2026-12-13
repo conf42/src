@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=UonbyILnlSo
 
 Are you ready to take your cloud and containers security to the next level? Join us to learn the latest best practices for protecting your infrastructure and workloads. We will take you on a journey through the latest tools and strategies for identifying and mitigating vulnerabilities in DevSecOps.
 
+## Key takeaways
+
+- Per an Aqua Security report, about 40 percent of container images in 2021 came from public sources and only 12 percent of containers ran as a non-root user.
+- Containers improve security only when configured deliberately, because Docker and container runtimes are not secure by default; never rely on vanilla configuration.
+- Treat container images as sensitive data: start from minimal official base images, restrict access, and scan them in the pipeline with tools such as Anchore, Clair or Hadolint.
+- Make containers immutable with read-only file systems, least privilege, resource limits and stronger isolation such as gVisor or Kata Containers for sensitive workloads.
+- Segment networks with default-deny Kubernetes network policies and namespaces, encrypt traffic with TLS, and consider a service mesh like Istio or Linkerd for traffic control.
+
 ## How to cite this talk
 
 Fouad Mulla, "Cracking the Code of Cloud Security: Protecting Containers Infrastructure and Workloads", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Fouad_Mulla_cloud_security_containers_infra_workloads

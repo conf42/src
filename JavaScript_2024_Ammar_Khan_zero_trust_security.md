@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=r9IGCL3xckU
 
 Ammar will explore the application of Zero Trust principles to containerized infrastructures. The session focuses on the unique security challenges containers face, such as dynamic workloads, microservices, and distributed architectures. Attendees will learn strategies for implementing Zero Trust models that minimize attack surfaces, enforce granular access controls, and improve threat detection in containerized environments. The talk emphasizes the integration of robust security policies and tools to ensure end-to-end protection in cloud-native deployments.
 
+## Key takeaways
+
+- Zero trust removes implicit trust inside the network: trust is neither binary nor permanent and follows four steps, establish, enforce, continuously verify and respond.
+- Containers face risks from compromised hosts, vulnerable registry and third-party images and unprotected running workloads, made worse by distributed microservices, remote work and open source supply chains.
+- Apply five principles to containers: microsegmentation, runtime security, encrypted and authenticated network traffic, least-privilege IAM and scanned, signed images.
+- Map zero trust onto the DevOps lifecycle with build scans and policy as code, registry scans and admission controls in test, CIS benchmarks and a container firewall in staging, and runtime protection in production.
+- Kubernetes network policies that allow ingress only from a backend namespace selector block lateral movement, and runtime policies can alert immediately when a shell starts as root.
+
 ## How to cite this talk
 
 Ammar Khan, "Real Zero Trust Security for Containerized Environments", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Ammar_Khan_zero_trust_security

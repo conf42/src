@@ -20,6 +20,14 @@ Then I was on Træfik github repository when I decided to write it in Go. Anothe
 So I started the project and called it [Souin](https://github.com/darkweak/Souin)  
 This talk will be a feedback on Go learning, issues, tips and tricks to start on this awesome language.
 
+## Key takeaways
+
+- Building a real project is an effective way to learn Go: Souin, an HTTP cache, was written because the Traefik reverse proxy had no built-in caching.
+- Under GOPATH, src holds readable sources and dependencies, pkg holds compiled package objects, and bin holds the finished binaries.
+- Combining GOOS and GOARCH lets you cross-compile, for example a Windows binary from macOS, and a build matrix can target every OS and architecture pair.
+- Use a sync.WaitGroup passed by pointer, with defer wg.Done(), instead of time.Sleep to wait for goroutines before main exits.
+- Reading from a channel returns both the value and an open flag; after close, you get the zero value and false, which tells consumers no more data is coming.
+
 ## How to cite this talk
 
 Sylvain Combraque, "Go learning by project: Souin (rex)", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Sylvain_Combraque_Souin_feedback

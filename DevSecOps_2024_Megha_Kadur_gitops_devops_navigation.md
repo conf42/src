@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=CW5SnOronGQ
 
 GitOps enhances the DevOps experience/process. My talk is based on GitOps. I will be explaining GitOps workflow, its use cases, and how companies can incorporate GitOps in their organization.
 
+## Key takeaways
+
+- GitOps keeps not only application code but also configuration such as Kubernetes manifests and Dockerfiles in Git, making the repository the single source of truth for production.
+- GitOps rests on four principles: desired state is declarative, versioned and immutable, pulled automatically by an agent, and continuously reconciled against the live state.
+- Push-based CD couples CI to deployment and requires exposing the cluster and handing out read-write credentials; pull-based CD with an in-cluster agent like Argo CD removes both problems.
+- Because every change goes through Git, rollbacks are a switch to an earlier version and emergency fixes made directly on the cluster no longer cause untraceable configuration drift.
+- In the demo, GitHub Actions builds and pushes the image, generates an SBOM and updates the manifest tag, and Argo CD detects the drift and syncs the new release, optionally behind manual approval.
+
 ## How to cite this talk
 
 Megha Kadur, "GitOps Dynamics: Navigating the new era of DevOps", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Megha_Kadur_gitops_devops_navigation

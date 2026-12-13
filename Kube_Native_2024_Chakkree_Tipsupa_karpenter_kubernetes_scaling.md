@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=el97ZjbT0m4
 
 Unlock the full potential of Kubernetes with Karpenter! Scale effortlessly, optimize efficiently, and upgrade seamlessly. Join my talk to revolutionize your cloud infrastructure journey in just minutes! Don't miss out on this game-changing solution!
 
+## Key takeaways
+
+- Cluster Autoscaler is slow because it goes through Auto Scaling groups to the EC2 API, often leaves underused nodes, and needs a separate node group for each instance type such as GPU.
+- Karpenter calls EC2 directly and picks the cheapest right-sized instance for pending pods, so the node group concept disappears.
+- A NodePool constrains instance families and sizes, availability zones, x86 or Arm Graviton architecture, spot or on-demand capacity and a CPU limit, and weights can prefer reserved capacity first.
+- Consolidation with the WhenEmptyOrUnderutilized policy bin-packs pods and replaces oversized nodes, and adding spot and Graviton in the demo moved workloads to instances up to 70 percent cheaper.
+- An EC2NodeClass set to the latest AMI lets Karpenter v1.0 detect drift and roll nodes automatically, and Karpenter itself should run on Fargate or a separate node group, not on nodes it manages.
+
 ## How to cite this talk
 
 Chakkree Tipsupa, "Harness the power of Karpenter to scale, optimize & upgrade Kubernetes", Conf42 Kube Native 2024, September 26 2024. https://www.conf42.com/Kube_Native_2024_Chakkree_Tipsupa_karpenter_kubernetes_scaling

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Kxp3Ebhhhd8
 
 We turned alert chaos into $2.3M savings using ML that predicts which errors will break your business. 88.5% faster incident response, 93.8% accuracy, zero custom dev. I'll show you the exact models, Slack bots, and production secrets that made it happen. Ready to sleep again?
 
+## Key takeaways
+
+- Across 17 systems with 3.7 million daily transactions, manual monitoring meant 162-minute average detection, 68.2% of critical issues found first by customers, and engineers spending 23% of their time on triage.
+- A middleware layer on a Kafka event backbone captured 99.7% of exceptions with only 3.2 ms overhead per transaction, preserving context through distributed tracing.
+- An ensemble of random forest, LSTM on stack traces and gradient boosting on time patterns, trained on 12,387 resolved incidents, prioritized errors by business impact with 93.8% accuracy.
+- ML-driven routing picks Slack, Teams or email by predicted impact, and clustering related errors plus rate limiting cut alert volume by 73.4% while keeping unique issue detection near 99.8%.
+- Mean time to resolution fell from 162 to 18.6 minutes, an 88.5% reduction; start with one high-volume system, add explicit human feedback and measure MTTR rather than model accuracy.
+
 ## How to cite this talk
 
 Sreelatha Pasuparthi, "Intelligent Error Response: How ML-Driven Slack Integration Cut MTTR by 88.5% Across 17 Enterprise Systems", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Sreelatha_Pasuparthi_intelligent_error_response

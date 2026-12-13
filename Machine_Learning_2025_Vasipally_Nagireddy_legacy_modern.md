@@ -30,6 +30,14 @@ With the adoption of **DevOps practices**, continuous integration and deployment
 This framework offers **practical, data-backed recommendations**, including **metrics** for evaluating integration performance in terms of scalability and security. These insights offer a roadmap for organizations undergoing digital transformation, enabling them to successfully bridge legacy systems with modern, cloud-native microservices.
 The session equips attendees with **concrete architectural patterns** and **implementation strategies**, ensuring they are well-prepared to address the complexities of **hybrid cloud architectures**.
 
+## Key takeaways
+
+- Oracle Service Bus can act as the central mediation layer between Oracle SOA Suite and Spring Boot microservices, handling content-based routing, protocol transformation and load balancing.
+- Build error handling into the integration layer with configurable retry policies, adaptive circuit breakers and persistent dead letter queues.
+- An API gateway in front of legacy services should own versioning for backward compatibility, rate limiting and throttling to protect backends, and real-time dashboards for latency and security anomalies.
+- Secure hybrid integrations at both transport and message level: WS-Security with SAML tokens and X.509 certificates, OAuth 2.0 for federated identity, AES-256 at rest, TLS 1.3 in transit, and correlation IDs for end-to-end audit trails.
+- Measured results showed event-driven integration had the lowest response times and highest throughput, while service bus integration offered the richest feature set at slightly higher latency.
+
 ## How to cite this talk
 
 Vasipally Nagireddy, "Bridging Legacy and Modern: Architectural Patterns for Oracle SOA Suite Integration with Cloud-Native Spring Boot Services", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Vasipally_Nagireddy_legacy_modern

@@ -22,6 +22,14 @@ Dave will tell you about the challenges he encountered building this web app and
 
 Getting FOMO? Make sure to sign up for the party and don’t miss out!
 
+## Key takeaways
+
+- Remix forms render native HTML forms posting to an exported server-side action, so they work without client JavaScript and are enhanced into client-side submissions when it loads.
+- Several forms on one route can share a single action by sending a hidden form type input and switching on it in the action.
+- The scrum poker vote grid is a fieldset of radio inputs submitted on change with useSubmit, plus a fallback submit button shown only when JavaScript has not loaded.
+- Cookie-based server sessions identify voters without sign-up, loaders strip user ids before sending votes, and Supabase policies block everything except a server-only key kept in environment variables.
+- useTransition gives an optimistic UI from the submitting form data, and real time is added by rerunning the loader through useFetcher whenever a Supabase subscription reports a change, throttled to protect the free tier.
+
 ## How to cite this talk
 
 Dave Bitter, "Remix party, you’re invited!", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Dave_Bitter_remix_party

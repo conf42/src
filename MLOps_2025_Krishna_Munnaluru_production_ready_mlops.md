@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ljqZgxPzwtA
 
 Revolutionary MLOps for telecom! 88% accurate neural networks, 75% faster fault detection, 96% anomaly detection accuracy. Apache Kafka + Kubeflow + MLflow pipeline processing thousands of events/second. AI-driven network monitoring at scale.
 
+## Key takeaways
+
+- Traditional VoIP monitoring gives about 40% network visibility, takes 15 to 30 minutes to detect issues, and its statistical quality predictions reach only around 65% accuracy.
+- A model combining CNN layers over packet sequences, LSTM layers for temporal patterns and an attention mechanism reached 88% call quality prediction accuracy, 23 points above statistical methods.
+- The pipeline streams VoIP events through Kafka, extracts 45+ SIP, RTP and QoS features with Apache Beam, keeps them consistent in the Feast feature store, trains with Kubeflow and tracks experiments in MLflow.
+- TensorFlow Serving on Kubernetes with blue-green deployments and regional edge inference nodes delivers sub-50 ms responses, 96% anomaly detection accuracy and 99.99% availability.
+- SHAP values, counterfactual explanations and automated model cards let operators trace each prediction to its root cause, and fault detection time fell to two to five minutes.
+
 ## How to cite this talk
 
 Krishna Munnaluru, "Production-Ready MLOps for Telecommunications: Neural Network-Based VoIP Monitoring with 88% Accuracy and Automated Deployment Pipelines", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Krishna_Munnaluru_production_ready_mlops

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=D93U0v79gXk
 
 Learn how MLOps powers responsible, production-grade AI in finance. From risk models to NLP pipelines, this talk covers scalable ML architecture, drift monitoring, bias mitigation, and compliance automation for deploying secure AI in high-stakes environments.
 
+## Key takeaways
+
+- In finance MLOps means four things together: reproducible automation with audit trails, real-time monitoring for drift, governance with approvals, and explainability for every decision.
+- Scalable financial ML platforms combine secure isolated training environments, hybrid cloud for data residency, containerization, multi-region redundancy and human-in-the-loop review for high-risk cases.
+- Embedding fairness constraints, representative data and fairness monitoring across the lifecycle has let some institutions cut model bias by more than 70% without losing performance.
+- Continuous validation with automated retraining, alerts and fallback models cut model-related incidents by 64% at one retail bank, and automated documentation gives regulators answers in minutes.
+- Start with low-risk use cases such as compliance automation before lending, separate data, model and serving layers, and involve compliance teams from day one.
+
 ## How to cite this talk
 
 Narasimha Rao Vanaparthi, "MLOps in FinTech: Architecting Responsible AI at Scale in Regulated Environments", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Narasimha_Rao_Vanaparthi_mlops_fintech_architecting

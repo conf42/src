@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=fNVAyIw5ohw
 
 A beginner-friendly talk that explains how networking in Kubernetes works under the hood. It provides examples of the process of IP address management and helps you understand the journey of a packet as it travels from one pod to another within a Kubernetes (K8s) cluster.
 
+## Key takeaways
+
+- Kubernetes uses an IP-per-pod model: every pod gets a unique IP and containers in a pod share one network namespace, talking to each other over localhost.
+- Kubernetes does not assign pod IPs itself; the kubelet asks containerd, which hands networking to a CNI plugin such as Flannel, Calico or AWS VPC CNI.
+- On one node, packets travel from the pod through a veth pair into the root namespace, where the cbr0 bridge forwards them to the target pod's veth.
+- Overlay networks like Flannel encapsulate pod packets inside node-to-node packets, easing IP range limits and cross-node routing.
+- Services give ephemeral pods a stable endpoint: iptables applies DNAT to a backend pod and conntrack rewrites the reply source with SNAT.
+
 ## How to cite this talk
 
 Abdul Karim Memon, "Kubernetes Networking 101", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Abdul_Karim_Memon_kubernetes_networking

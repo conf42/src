@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=5mwmgCDmw-8
 
 Authorization is a critical aspect of software development, and modernizing your approach can provide significant benefits. In this session, we will discuss how to upgrade your authorization strategy, moving from basic roles to decoupling with the open-source project Cerbos.
 
+## Key takeaways
+
+- Once a stack has services in several languages, hard-coded authorization logic must be reimplemented and tested in each one, which becomes unmanageable when rules change.
+- Decoupled authorization sends principal, resource and action to a policy decision service, such as the open-source Cerbos, which evaluates versioned policies and returns allow or deny.
+- ABAC is needed for contextual rules like ownership, because owner is not a role but depends on attributes of both the user and the specific resource.
+- Authorization cannot be cached like authentication, so run a stateless decision point as a sidecar next to the app to keep checks sub-millisecond and off the internet.
+- Keep policies in Git with unit tests and branch-based deployment, and let the central decision point produce one consistent audit log for compliance.
+
 ## How to cite this talk
 
 Alex Olivier, "Modernizing Authorization: From Basic Roles to Decoupled ABAC", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Alex_Olivier_modernizing_auth_decoupled_abac

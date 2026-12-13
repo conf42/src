@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=gnfReOI5jTU
 
 Unlock the full potential of your data! Discover how cloud database systems are revolutionizing scalability, security, and cost-efficiency, delivering up to 300% performance gains and 40% cost savings. Join us to explore real-world wins and tackle challenges like migration and vendor lock-in.
 
+## Key takeaways
+
+- Multi-cloud spreads workloads across two or more providers to avoid vendor lock-in and keep running when one has an outage; 63 percent of organizations report better business continuity.
+- Pick each provider for its strength, such as AWS for scale, Google Cloud for AI and Azure for enterprise apps, and use competition between them to cut costs.
+- Hybrid cloud keeps sensitive data on-premises or in a private cloud for GDPR or HIPAA compliance, while non-sensitive workloads scale on public cloud and legacy systems modernize gradually.
+- The main hurdles are data integration across differing architectures, security across spread-out environments, skill gaps, shifting compliance rules and runaway cloud costs.
+- Counter them with strong data governance, ETL and data virtualization tools, cloud-agnostic technologies, and continuous monitoring that can save up to 30 percent.
+
 ## How to cite this talk
 
 Prashanth Reddy Kora, "Transforming Data Security and Efficiency: The Strategic Shift to Cloud Database Systems", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Prashanth_Reddy_Kora_data_security_cloud

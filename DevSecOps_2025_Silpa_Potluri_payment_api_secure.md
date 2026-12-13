@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=mBQhrJ3eS2s
 
 Learn how payment gateways achieve rapid, secure deployments through DevSecOps practices, reducing security incidents 60% while maintaining PCI compliance and enabling daily releases in microservices architectures.
 
+## Key takeaways
+
+- Moving a payment gateway from a monolith to microservices shifts PCI DSS compliance from network perimeter controls to per-service controls, because data now crosses many services.
+- A service mesh gives mutual TLS and traffic policies automatically, an API gateway handles authentication, rate limiting and input validation, and zero trust authorizes even internal calls.
+- Tokenizing card data, encrypting at rest and in transit, and keeping secrets in vaults instead of code or environment files builds defense in depth and shrinks PCI scope.
+- Compliance as code turns PCI requirements into automated checks that run on every deployment, instead of waiting for a quarterly or annual audit.
+- CI/CD should block committed secrets, scan dependencies, sign artifacts and gate insecure builds, while SIEM, distributed tracing and anomaly detection catch what prevention misses.
+
 ## How to cite this talk
 
 Silpa Potluri, "Securing Payment Gateway Evolution: DevSecOps in Microservices Migration", Conf42 DevSecOps 2025, December 4 2025. https://www.conf42.com/DevSecOps_2025_Silpa_Potluri_payment_api_secure

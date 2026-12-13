@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=AiN_W4Av6RA
 
 Discover how cloud-native tech is revolutionizing EV charging! Learn how scalable, intelligent infrastructure powered by Kubernetes and real-time data can cut costs, reduce downtime, and supercharge the path to a sustainable, electrified future.
 
+## Key takeaways
+
+- About 14 million EVs were sold globally last year, nearly one in five cars, and the IEA projects the world needs four times as many public chargers by 2030.
+- Split charging platforms into microservices for payments, routing and user interfaces, orchestrated by Kubernetes, with open APIs to integrate vehicles, utilities and third-party apps.
+- Predictive maintenance using IoT sensors, machine learning failure prediction and automatic repair scheduling can cut charger downtime by as much as 40%.
+- Real-time charger status, queue lengths and traffic-aware routing reduce range anxiety, while cloud scheduling shifts charging to off-peak hours based on price and grid conditions.
+- Roll out in phases: core charging platform first, then horizontal scaling across sites with Kubernetes, and only then advanced features such as vehicle-to-grid and AI optimization.
+
 ## How to cite this talk
 
 Preeti Sali, "Cloud-Native EV Charging: Scalable, Smart Infrastructure for Electric Mobility", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Preeti_Sali_ev_charging_infrastructure

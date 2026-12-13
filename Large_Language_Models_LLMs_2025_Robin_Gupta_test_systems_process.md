@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Tc8D5o1Ht-M
 
 AI systems are non-deterministic, hallucinate, and evolve fast—how do we test them? Traditional testing falls short. In this session, we’ll explore how AI can test AI, leveraging rule-based and AI-driven evaluations to detect bias, hallucinations, and inconsistencies using open source soluions.
 
+## Key takeaways
+
+- LLM apps are non-deterministic, so tests must go beyond right or wrong and check accuracy, quality, bias, consistency and toxicity.
+- Start with cheap rule-based evals in plain Python, such as checking that a generated quiz contains expected words and follows the required format.
+- A second LLM with its own system prompt can act as the evaluator, answering Y or N on whether the output looks like a quiz and catching cases like a quiz app writing a poem.
+- For context adherence, the evaluator gets the same question bank and fails any quiz containing facts not in it, and asking it for a brief explanation makes each pass or fail decision reviewable.
+- Run evals in a CI pipeline at three points: per commit on feature branches, pre-release before deploying, and post-release smoke checks, with humans still overseeing the evaluators.
+
 ## How to cite this talk
 
 Robin Gupta, "AI vs. AI: How to Test AI Systems Using AI", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Robin_Gupta_test_systems_process

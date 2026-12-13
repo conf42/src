@@ -14,6 +14,14 @@ The key points of discussion in our talk are:
 - Live demo: let’s see F1 in action on a Go demo app!
 - Join us to learn how we load test our services in Go using our open source tool, F1, and let’s make testing cool again!
 
+## Key takeaways
+
+- Load tests show how many concurrent users or transactions a system handles and belong in CI, while spike tests ramp up suddenly and soak tests run long to expose leaks and slowdowns.
+- Set up monitoring and agree on failure thresholds, such as response time, error rate and CPU usage, before writing any performance test.
+- For asynchronous systems a 202 Accepted response hides the real work, so the test must match each request to its result message, for example on an SQS queue.
+- Form3 built F1 because k6 tests are JavaScript and only use a pool of virtual users; F1 scenarios are written in Go with goroutines and channels and compile into your own CLI binary.
+- F1's constant mode injects a fixed rate regardless of response time, whereas ten virtual users waiting 2 seconds per request can only reach five requests per second.
+
 ## How to cite this talk
 
 Adelina Simion and Andy Kuszyk, "Load testing with F1", Conf42 Golang 2022, March 31 2022. https://www.conf42.com/Golang_2022_Adelina_Simion_Andy_Kuszyk_load_testing_f1

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=wPoS3mWD6fo
 
 AI is a strategic asset that drives competitive advantage. This talk explores how financial services and enterprises can leverage AI to enhance decision-making, optimize operations, and unlock new revenue streams. Gain insights into real-world strategies and best practices for AI adoption at scale.
 
+## Key takeaways
+
+- Only about 20% of AI models reach production, held back by decision makers resisting changes to operations, technical integration problems, and model performance that is not strong enough.
+- Document processing for loan applications, invoices and KYC verification is one of the top AI applications in financial services, alongside fraud detection, personalization and investment management.
+- Manual income verification for loans causes errors, delays that raise abandonment, and costly inefficiency; AI-augmented processing handles the routine work and leaves exceptions to human experts.
+- An income verification pipeline runs in six stages: capture, classification, extraction, enrichment, human review and validation, and consumption by downstream systems.
+- Start AI adoption with the problems AI solves best, budget for cloud, software, maintenance and compliance, match model complexity to the need, and use cloud AI SDKs instead of building from scratch.
+
 ## How to cite this talk
 
 Jitender Jain, "AI as a Strategic Asset: Building Competitive Advantage in Financial Services and Enterprises", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Jitender_Jain_strategic_asset_advantage

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=1aKjHVjQEfc
 
 Let’s kick off by examining how AI is reshaping the world of IoT, expanding it into the ‘Internet of Everything.’ Next, we’ll dive into the transformative impact of Artificial Intelligence (AI) on DevOps and explore how AI is revolutionizing development and operations processes, optimizing software development, and streamlining deployment methods, especially in AIoT. Then we’ll shift our attention to AI security, more focus on AIoT, where we’ll unravel the challenges and strategies needed to safeguard this interconnected landscape. We’ll examine how AI plays a pivotal role in ensuring the Information security and the security of IoT devices and data.
 
+## Key takeaways
+
+- AIoT, artificial intelligence in IoT, can turn a photo into lighting parameters that hardware understands, recreating a scene's ambience in a room.
+- AI still struggles with intricate open-ended problems, such as zero-downtime migrations across departments, which keeps experienced DevOps engineers valuable.
+- Critical thinking, depth of thought and interpersonal skills like leadership and cross-team collaboration are the DevOps strengths AI cannot replace.
+- IoT attacks can harm people directly, as the Colonial Pipeline incident showed, so IoT security deserves more attention than ordinary web security.
+- AI security spans data security, privacy techniques like differential privacy and federated learning, model attacks, bias, lifecycle, regulation and human oversight.
+
 ## How to cite this talk
 
 Susie Su, "The Transformation of DevOps and InfoSec in AIoT", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Susie_Su_revolution_iot_workforce

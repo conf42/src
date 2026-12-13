@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=gAltdyeaI1U
 
 Turn your ML experiments into bulletproof production systems! Discover battle-tested MLOps patterns that get 80% more models to production. From automated pipelines to real-time monitoring—learn the cloud-native secrets that Fortune 500 teams use to scale AI without the headaches.
 
+## Key takeaways
+
+- Only about 20% of ML models ever reach production, held back by reproducibility gaps, missing deployment standards, weak monitoring and inadequate ML testing.
+- Pick orchestration by ecosystem: Kubeflow for Kubernetes-native serving, MLflow for experiment tracking and model registry, Apache Airflow for complex data-heavy workflows, often mixed together.
+- Real-time inference for fraud detection or chatbots needs horizontal Kubernetes scaling, load balancing with health checks, Redis caching and GPU or TPU acceleration.
+- Monitor data drift with KL divergence and population stability index, model quality with F1 and AUC, and operational latency and throughput.
+- Trigger retraining on performance drops, schedules or distribution shifts, then ship new models via shadow mode, a 5% canary, A/B tests and automated rollback.
+
 ## How to cite this talk
 
 Bharath Reddy Baddam, "Bridging the MLOps Gap: From AI Research to Production-Ready Systems", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Bharath_Reddy_Baddam_bridging_mlops_gap

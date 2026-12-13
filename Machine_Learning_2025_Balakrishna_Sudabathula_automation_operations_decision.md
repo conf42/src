@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=pALyUpBuoy0
 
 Unlock the future of enterprise operations with AI! Discover how intelligent automation, decision support, and cutting-edge technologies like MLOps and explainable AI are reshaping industries. Learn how to drive innovation, boost efficiency, and stay ahead with AI-driven solutions across sectors.
 
+## Key takeaways
+
+- An intelligent automation stack runs through data ingestion, AI processing, analytics, integration with other systems and presentation to people, as when a bank flags a suspicious transaction for an analyst.
+- AI resume screening cut one company's hiring cycle from 30 days to 8, and a bank reduced compliance document review from three weeks to two days.
+- Real-time integration uses streaming tools like Kafka or Event Hubs, event-driven triggers and hybrid setups where some models run live and others retrain overnight.
+- Run new models in shadow mode before launch: one lender found its loan model scoring recent immigrants lower and fixed it before going live.
+- Explainability tools such as SHAP let a bank show customers why credit was approved or denied, building trust and reducing complaints.
+
 ## How to cite this talk
 
 Balakrishna Sudabathula, "AI-Driven Transformation: Revolutionizing Operations with Intelligent Automation & Decision Support", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Balakrishna_Sudabathula_automation_operations_decision

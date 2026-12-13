@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=h-XbEtPWnfE
 
 Being prepared for the unexpected is the responsibility of every security and operations team, yet it is seldom practiced or simulated in a world of competing priorities. The goals are simple: how do we restore operational functionality? Getting there can be complex. How can we create simulations?
 
+## Key takeaways
+
+- Good DR, IR and BCP exercises have a clear purpose, firm boundaries that never include production, authentic scenarios, enough randomness to surprise, and automated triggers so organizers can watch the players.
+- Add randomness with dice, envelopes or random number generators, keep the end time unknown, and make people take shifts and breaks as they would in a real disaster.
+- Simulate black swan events by combining seven or eight random factors and letting them interact, since such events only become explainable in hindsight.
+- Leave out the people who wrote the plan, bring in juniors, and involve at least two non-technical teams such as legal, finance, PR or the C-suite, including a scenario where a key executive is unavailable.
+- Win management buy-in by pricing your own last outage in lost revenue and refunds; if everyone leaves an exercise feeling good, it was too easy.
+
 ## How to cite this talk
 
 Ilan Finkelstein and Pieter VanIperen, "The CISO is Dead, Now What ?", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Ilan_Finkelstein_Pieter_VanIperen_ciso_dead_what

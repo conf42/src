@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Z2BM2KeumGo
 
 Most enterprise AI projects fail before production. This talk reveals how DevSecOps leaders can secure, govern, and scale LLM adoption with a proven framework balancing cost, compliance, and performance for sustainable enterprise AI success.
 
+## Key takeaways
+
+- Most enterprise LLM projects stall before production because of infrastructure gaps, missing governance, unpreparedness for AI-specific threats and unpredictable token costs.
+- Choose between IaaS for full control in regulated settings, PaaS for balance with some vendor lock-in, and SaaS like Amazon Bedrock for speed with the least control.
+- Track first-token latency, tokens per second and utilization rate, since raising utilization is the fastest way to improve return on LLM infrastructure.
+- An AI API gateway should handle authentication and RBAC, token-based rate limits, prompt injection filtering, output redaction of sensitive data and semantic caching.
+- Treat prompts and policies as version-controlled code, design fallbacks to alternative models, and keep humans in the loop for high-stakes decisions in regulated industries.
+
 ## How to cite this talk
 
 Murali Koney, "Securing Enterprise AI: Governance, Risk, and Economics of LLM Adoption", Conf42 DevSecOps 2025, December 4 2025. https://www.conf42.com/DevSecOps_2025_Murali_Koney_ai_risk_llm

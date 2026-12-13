@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=b9JjkNdbhUA
 Building apps is tough and involves lots of languages to reach multiple platforms - unless you build with Go and let the tools do the hard work!
 This talk covers the joy I experienced when starting to build graphical apps using Go and how any developer can feel the same with the Fyne toolkit.
 
+## Key takeaways
+
+- Most GUI toolkits carry C heritage such as manual memory and thread handling, while Go gives single dependency-free binaries with native performance on every platform.
+- A Fyne app needs Go 1.17 or later plus a C compiler, then go get fyne.io/fyne/v2; app.New, NewWindow, SetContent and ShowAndRun make a working window in a few lines.
+- Fyne's test package simulates typing and double taps in memory, so GUI unit tests run fast under go test without opening windows or grabbing focus.
+- The fyne CLI packages, installs, cross-compiles and releases apps for desktop, iOS and Android, with fyne-cross handling C toolchains in containers and FyneApp.toml storing release metadata.
+- Collection widgets like List use length, create and update callbacks to reuse templates and scroll hundreds of thousands of items smoothly, and file dialogs return URI readers rather than file paths.
+
 ## How to cite this talk
 
 Andrew Williams, "How Go taught me to love building apps again", Conf42 Golang 2024, April 25 2024. https://www.conf42.com/Golang_2024_Andrew_Williams_love_building_apps

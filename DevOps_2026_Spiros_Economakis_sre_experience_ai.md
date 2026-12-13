@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=bXyvcbcW7WY
 
 AI is reshaping SRE, but the real opportunity isn’t faster RCA, it’s building proactive, customer-centered reliability. This talk explores how AI and culture together move us from firefighting to foresight.
 
+## Key takeaways
+
+- Reliability got harder because production now changes faster than engineers can build a stable mental model, and AI-generated code has sped that up further.
+- Most reliability pain lives in the gaps between teams, tools and handoffs, where context is lost and customers often report incidents before monitoring does.
+- More dashboards, pattern-based correlation and new tools each added mental load or handoffs without explaining why a specific incident happened.
+- Ask what changed and what that change affected rather than only what broke, by tracking code, config, dependencies, deployments and telemetry continuously over time.
+- Bring that persistent context into the workflow, such as change analysis on every pull request, so risky changes are caught before deploy and each incident adds lasting knowledge.
+
 ## How to cite this talk
 
 Spiros Economakis, "How AI is redefining SRE and Customer Experience", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Spiros_Economakis_sre_experience_ai

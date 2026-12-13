@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=pa-mzfFHkV8
 
 Discover how API-first development is reshaping software architecture to deliver scalable, secure, and future-proof systems. Learn best practices, tackle security challenges, and explore real-world examples from leaders like Uber and GitHub.
 
+## Key takeaways
+
+- An API's scope is defined by the people who use it, so involve front-end, mobile and third-party stakeholders in design sessions before writing code.
+- Follow a define-contract, implement, then test cycle, using mocked responses so consumers can build in parallel against a loosely coupled API.
+- OpenAPI 3.0 stands out among specification formats because it supports JSON and YAML and drives code generation; Stoplight, Swagger and Postman cover design, docs and mocking.
+- After adopting API-first, the team measured a 29 percent better developer experience and a 35 percent higher API adoption rate.
+- Manage the main risks with strict versioning policies, API gateways and regular security audits, plus training on Swagger and OpenAPI to flatten the learning curve.
+
 ## How to cite this talk
 
 Nikhil Bharadwaj Ramashasthri, "API-First Development: Building Scalable, Secure, and Future-Ready Systems", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Nikhil_Bharadwaj_Ramashasthri_api_development_scalable

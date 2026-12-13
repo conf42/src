@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=OYMxKxU0bHU
 
 Discover how we turbocharged PLM systems using Go's concurrency magic! We'll dive into building lightning-fast AI pipelines that slashed product launch times by 40%. Learn battle-tested patterns for scaling microservices with real code and solutions.
 
+## Key takeaways
+
+- A zero-allocation transformation strategy with custom memory management cut garbage collection pressure and improved PLM data throughput by 85%.
+- Goroutines can process separate sections of complex product hierarchies in parallel, with sync primitives keeping the shared data consistent.
+- A non-blocking, channel-based event system with a central dispatcher lets producers never wait on consumers and cut cross-team communication delays by 45%.
+- A multi-tier cache with local caches backed by Redis clusters, ML-driven prefetching and pub/sub invalidation gave 80% faster data access across services.
+- gRPC with strongly typed service definitions, bidirectional streaming and client-side load balancing, plus GC tuning and back pressure, keeps Go microservices fast under load.
+
 ## How to cite this talk
 
 Krishna Baride, "Scaling PLM Systems with Go: Building High-Performance AI Pipelines for 40% Faster Product Launches", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Krishna_Baride_plm_ai_scaling

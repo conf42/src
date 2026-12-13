@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=pEPhcoyV474
 
 [Slack](https://slack.com) is a messaging app for business that connects people to the information they need. In this talk we’ll see how to extend Slack functionality by developing a custom app. We’ll use Slack’s SDK for Node.js, Bolt.js (https://api.slack.com/tools/bolt) and Salesforce as backend. The app will let us create and manage work travel requests on Slack, avoiding context switching and maximizing productivity. Are you ready to fly??
 
+## Key takeaways
+
+- Slack apps combine two APIs: the subscription-based Events API, which fires events such as message, reaction added or user joined, and the Web API, used to post messages and query data.
+- Bolt.js, available for JavaScript, Python and Java and maintained by Slack's developer relations team, wraps both APIs in a readable listener pattern.
+- Build rich Slack surfaces with Block Kit JSON, prototype them in the drag-and-drop Block Kit Builder, and generate them in Node.js with the community Slack Block Builder library.
+- The Ready to Fly demo listens for the app home opened event, queries travel requests from Salesforce, and updates the home tab only for the user who triggered it.
+- Organize Bolt.js code into listener and user interface folders as Slack recommends, and look at the next-generation platform built with Deno, in beta at the time.
+
 ## How to cite this talk
 
 Alba Rivas, "Building Slack Applications with Bolt.js", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Alba_Rivas_slack_applications_boltjs

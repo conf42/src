@@ -12,6 +12,14 @@ This session examines practical DevSecOps patterns for securing AI-backed APIs i
 
 Attendees will leave with a practical checklist: what to validate at API boundaries, where to place authorization checks, what to log and what not to log, how to minimize sensitive data exposure, how to design safer fallback behavior, and which observability signals help detect abuse, degradation, or unsafe model behavior before it becomes an incident.
 
+## Key takeaways
+
+- Classic API controls from the OWASP API Security Top 10 still apply when a model sits in the request path, and an HTTP 200 says only that transport completed, not that the outcome was safe.
+- Keep validation deterministic around the probabilistic model: limit retrieved context before inference, and after inference check entitlement, amount limits and confirmation even when the JSON passes the schema.
+- Avoid the confused deputy by checking authorization at every hop, including the API, object, retrieved context, tool and downstream service, rather than only at the gateway.
+- Route model-proposed actions through a narrow tool broker with task-specific operations, validated arguments, scoped credentials and idempotency keys, instead of freeform URLs or shared admin tokens.
+- Budget each request as a whole across tokens, retrieval fan-out, model calls and tool calls, and design fallbacks that do less while keeping the same authorization rules.
+
 ## How to cite this talk
 
 Jayakumar Ramalingam, "When AI Joins the Request Path: Securing API-Backed AI Systems", Conf42 DevSecOps 2026, October 1 2026. https://www.conf42.com/DevSecOps_2026_Jayakumar_Ramalingam_apis_inference_guardrails

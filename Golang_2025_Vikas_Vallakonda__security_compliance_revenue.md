@@ -8,6 +8,13 @@ Video: https://www.youtube.com/watch?v=OdcTY_XCyL4
 
 Unlock the future of Revenue Management Systems! Learn how AI, cloud-native security, and dynamic pricing protection can revolutionize threat detection, compliance, and incident response. Discover game-changing strategies to safeguard sensitive data, boost revenue, and stay ahead
 
+## Key takeaways
+
+- Revenue management systems face a 42.2% surge in targeted breaches, with an average impact of about 3.86 million dollars per breach.
+- A multi-layered security framework for revenue systems covers four areas: continuous monitoring, access controls, data protection and infrastructure security.
+- Protect dynamic pricing with multi-factor authentication, algorithm integrity controls and anomaly detection on pricing changes.
+- An incident response framework should define detection, automated response, recovery from backups and documentation, and feed compliance work for PCI-DSS, GDPR and SOX audits.
+
 ## How to cite this talk
 
 Vikas Vallakonda, "Advancing Security and Compliance in Revenue Management Systems with AI and Cloud Solutions", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Vikas_Vallakonda__security_compliance_revenue

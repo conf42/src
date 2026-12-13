@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=q1p4K5se3jc
 
 Go programs are susceptible to severe performance regressions at large scale due to garbage collection (GC), resulting in degraded user experience. Learn about how Go GC works, and how to lower it's impact on your program's performance!
 
+## Key takeaways
+
+- GC pressure usually shows up as high p99 latency; confirm it with GODEBUG=gctrace=1 and check whether latency spikes line up with GC cycles.
+- GC time grows with the number of heap objects, so track HeapObjects, HeapAlloc and HeapSys from runtime.MemStats as success metrics for optimizations.
+- pprof heap profiles with inuse_objects, flame graphs and the list command pinpoint the exact lines that allocate the most objects.
+- Strings and nested pointers each become separate heap objects; switching a map key from an encoded string to a struct cut 26 million objects, about 20% of the heap.
+- Removing unused struct fields and ordering fields to avoid padding shrank one object from 64 bytes to 24 bytes, a 62% drop per object.
+
 ## How to cite this talk
 
 Nishant Roy, "Heap Optimizations for Go Systems", Conf42 Golang 2023, April 20 2023. https://www.conf42.com/Golang_2023_Nishant_Roy_heap_optimizations

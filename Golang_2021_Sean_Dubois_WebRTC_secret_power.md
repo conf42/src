@@ -15,6 +15,14 @@ In this talk you won’t learn just how to build things with WebRTC, but get a w
 
 Then see a quick demo of the Pion WebRTC API. How can you express these RTC topics using a simple Go API? Last we will finish with the most popular projects build with WebRTC in Go. This will inspire you to go build your project that will change the world.
 
+## Key takeaways
+
+- WebRTC always gives an encrypted peer-to-peer connection carrying any number of audio and video tracks plus binary data channels, which can be lossy and unordered.
+- NAT traversal uses a STUN server to learn your public IP and the temporary hole your NAT opened, letting two peers with no public IP connect directly, like automatic port forwarding.
+- ICE restart lets a call switch networks, for example from Wi-Fi to cellular, while the application knows about the change and can adapt video quality.
+- Receiver feedback on received packets, losses and delay drives congestion control, and setting max retransmits to zero on a data channel avoids TCP-style head-of-line blocking.
+- Pion brings WebRTC to Go in a few lines, offer, answer and set remote description, and powers projects like Tor's Snowflake, remote robot control, cloud gaming and peer-to-peer file transfer.
+
 ## How to cite this talk
 
 Sean Dubois, "WebRTC: The secret power you didn't know Go has", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Sean_Dubois_WebRTC_secret_power

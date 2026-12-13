@@ -17,6 +17,14 @@ The attendees can expect to walk away with:
 2. How to leverage Go for writing infrastructure code for Kubernetes based applications
 3. Learn about an end-to-end scenario of how to practically use cdk8s to define and deploy apps to a Kubernetes cluster
 
+## Key takeaways
+
+- cdk8s, a CNCF project, lets you define Kubernetes resources in Go, Python, TypeScript or Java and runs cdk8s synth to generate plain YAML manifests.
+- A cdk8s app is a tree of constructs: basic resources like deployments and services combine into charts, and one or more charts live inside the app.
+- The cdk8s-plus API removes boilerplate such as selectors and labels, so a deployment exposed through a service takes only a few lines of Go.
+- Wrapping a stack such as WordPress with MySQL in a custom construct gives other teams one reusable artifact instead of rewriting the same manifests.
+- cdk8s import turns existing CRDs, such as Strimzi's Kafka and KafkaTopic, into typed APIs you can use in code to provision a Kafka cluster.
+
 ## How to cite this talk
 
 Abhishek Gupta, "Building Kubernetes apps? How about removing YAML and writing Go code instead!", Conf42 Kube Native 2022, October 20 2022. https://www.conf42.com/Kube_Native_2022_Abhishek_Gupta_building_apps_removing_yaml_writing_go_code

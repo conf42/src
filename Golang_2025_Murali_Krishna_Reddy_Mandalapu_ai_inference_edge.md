@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=UQW3y8rZuKw
 
 Autonomous vehicles generate vast data, requiring ultra-fast AI. This talk explores edge inference techniques that cut latency, enhance efficiency, and improve safety. Discover how neuromorphic computing, model optimizations, and AI accelerators revolutionize real-time AV decision-making! 🚀
 
+## Key takeaways
+
+- The full perception, decision and action pipeline of an autonomous vehicle must finish within 100 to 300 ms, since every 10 ms of delay adds roughly 0.3 to 0.5 meters of stopping distance.
+- A hybrid architecture keeps mission-critical perception and control on the vehicle and sends mapping and fleet learning to the cloud, cutting onboard compute needs by up to 45% versus pure edge.
+- Quantizing models from 32-bit floats to INT8 cuts memory by about 76% and speeds inference up to 3.4 times with only about 2% accuracy loss, while INT8 operations use about nine times less energy.
+- Structured pruning of up to 70% of parameters and knowledge distillation into models with eight times fewer parameters keep accuracy within 2 to 3% of the original.
+- Event-driven neuromorphic processors handle 50 to 100 million events per second on 100 to 300 milliwatts, about two orders of magnitude more efficient than GPU-based vision.
+
 ## How to cite this talk
 
 Murali Krishna Reddy Mandalapu, "Optimizing Real-Time AI Inference at the Edge: Accelerating Autonomous Vehicle Safety and Efficiency", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Murali_Krishna_Reddy_Mandalapu_ai_inference_edge

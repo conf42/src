@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=4Beo1mTmFpA
 
 In this talk, Audrey will share how she and her team have been working to develop tools and techniques for disseminating strong security practices to all the developers across Microsoft, how to bake security into the pipelines to halt vulnerabilities at the door, and the benefits of pre-commit hooks
 
+## Key takeaways
+
+- No single tool covers every DevSecOps scenario, so build a reusable harness that runs any command-line scanner with a researched configuration, converts its report for the pipeline dashboard and files findings.
+- The team wrapped Yelp's open source detect-secrets in an Azure DevOps marketplace extension so credential scanning could be added to any pipeline quickly.
+- Turn scanner findings into backlog bugs rather than only failing the pipeline, so every detected secret has a tracked record that gets fixed.
+- Do not trust a tool's default configuration: research the options, provide an allow list for false positives, and offer a treat-findings-as-warnings mode for teams adopting the scanner.
+- OWASP WebGoat, a deliberately vulnerable application with about 150 embedded secrets, makes a good playground for testing what a security tool actually detects.
+
 ## How to cite this talk
 
 Audrey Long, "Keep Your Enemies Close and Your Secrets Closer", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Audrey_Long_enemies_close_secrets_closer

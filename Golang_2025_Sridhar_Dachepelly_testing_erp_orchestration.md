@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=wU1hVXTv1rI
 
 Unlock the future of ERP testing with Golang, AI, and cloud-native solutions! Learn how test orchestration can slash execution times by 70%, boost test accuracy by 90%, and deliver results 74% faster. Discover how to scale testing, optimize resources, and achieve unmatched efficiency in ERP systems
 
+## Key takeaways
+
+- About 75% of ERP projects face implementation delays, and 40% of those delays come from testing bottlenecks across finance, HR, inventory and supply chain modules.
+- An orchestration engine drives each module's GitLab pipelines and writes results to a centralized test database, so one module's run can start from the previous module's results.
+- Module teams keep their own test frameworks; the orchestration layer also owns environment management so validation rules and data are not lost when copying production data to test environments.
+- AI can plan tests from user stories and past defects, generate tests from the code base, predict failures from new commits, and self-heal broken scripts, cutting manual intervention by about 40%.
+- Start with a focused pilot on one critical ERP module, standardize naming and documentation to boost asset reuse by up to 60%, and design the orchestration layer API-first.
+
 ## How to cite this talk
 
 Sridhar Dachepelly, "Optimizing Test Orchestration in ERP Systems with Golang, AI, and Cloud-Native Architectures", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Sridhar_Dachepelly_testing_erp_orchestration

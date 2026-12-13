@@ -16,6 +16,14 @@ With a great team, in a relatively short time frame, we managed to pitch, hire, 
 
 In this talk I am sharing my experience on how to successfully do cross platform, from pitching to C-levels to forming the right team for executing and delivering top class native mobile apps that delight your customers!
 
+## Key takeaways
+
+- React Native renders the real platform components, such as the native scroll view, label and button, driven by a JavaScript engine over a bridge, so users get native look, feel and responsiveness.
+- Over-the-air updates were the killer feature for more than 4,000 white-label apps: critical fixes reached all installs in about 30 minutes instead of days of store review, within store rules for fixes and tweaks.
+- Code reuse of around 90% or more matters less than what it implies: about 50% lower cost, faster time to market, engineers working on shared bugs, and feature parity across iOS and Android by design.
+- Developer experience improves with TypeScript, strong IDE refactoring, fast refresh on every save, declarative React with hooks, and a large community.
+- Treat a hybrid native and React Native app as a temporary migration path, and build the team around experienced native iOS and Android engineers who are willing to learn.
+
 ## How to cite this talk
 
 Nicola Zaghini, "I am only dreaming. Right?", Conf42 Mobile 2022, February 17 2022. https://www.conf42.com/Mobile_2022_Nicola_Zaghini_dreaming_reactnative_crossplatform

@@ -10,6 +10,14 @@ How to turn maps or any image into beautiful mosaics with the Canvas api? I have
 
 However, my algorithm runs through all the pixels of the canvas, which takes a long time: more than 2 seconds to render a map on a fullHD screen. I started exploring the WebGL API to speed up rendering.
 
+## Key takeaways
+
+- Canvas getImageData returns a Uint8ClampedArray with four values (RGBA, each 0 to 255) per pixel, indexed from top left to bottom right, and putImageData writes it back.
+- On retina screens Mapbox renders twice the pixels per direction, so set the canvas width from the WebGL drawing buffer and halve its CSS style size.
+- Pixels read with WebGL readPixels start at the bottom left, so the y axis must be flipped when copying them into a 2D canvas.
+- The mosaic uses a stack-based flood fill that paints each unvisited area a new colour by pushing same-coloured neighbours and marking pixels visited.
+- Running the algorithm in a Web Worker via webpack worker-loader unblocks the UI, and terminating the outdated worker on each new render avoids wasted work.
+
 ## How to cite this talk
 
 Victor Lebrun, "Canvas pixels transformation: beauty comes slowly", Conf42 JavaScript 2020, September 30 2020. https://www.conf42.com/JavaScript_2020_Victor_Lebrun_canvas_pixel_transformation

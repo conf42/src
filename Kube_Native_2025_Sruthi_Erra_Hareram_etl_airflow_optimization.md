@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=3cAgChisXXw
 
 Discover how to scale PySpark + Airflow ETL in Kubernetes-native environments! Learn real-world tuning tactics that cut latency by 50%, enabled 1,000+ DAGs/day, and supercharged cloud-native orchestration for data platforms at scale.
 
+## Key takeaways
+
+- Start Spark executors at roughly 4 to 8 GB, with memory fractions around 0.6 for execution and 0.2 for storage, then adjust from real metrics, changing one variable at a time.
+- Broadcast small dimension tables under about 100 MB: moving a 60 MB dimension to a broadcast join cut one stage from 19 minutes to three.
+- Salt hot keys to fix skew: one customer holding 40% of rows was leveled with 16 salt buckets, and a low median task time with a bad P95 is the telltale sign of skew.
+- Run Airflow on Kubernetes with a few pod templates per task shape, generate similar DAGs from configs in object storage, and use BranchPythonOperator to pick light or heavy paths by input size.
+- Switch large datasets from CSV or JSON to Parquet or ORC for three to five times gains, and migrate one medium-impact pipeline per sprint while comparing against its baseline.
+
 ## How to cite this talk
 
 Sruthi Erra Hareram, "Kube-Native ETL at Scale: Optimizing PySpark + Airflow Workflows in Cloud-Native Environments", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Sruthi_Erra_Hareram_etl_airflow_optimization

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=wShJg3MX2Yc
 
 Unlock the secrets to modernizing financial systems at scale! Learn how Microsoft cut costs by 25%, improved data accuracy by 40%, and sped up time-to-market by 50% with Cloud, AI, and metadata. Discover strategies to boost efficiency, agility, and smarter financial decisions!
 
+## Key takeaways
+
+- Platform consolidation followed an audit, map, consolidate and validate approach; merging three headcount reporting systems into one cut effort by 60%.
+- Moving the financial data platform to Azure gave 50% faster time to market, 35% cost savings and 99.9% availability, with year-end report prep down from 12 hours to 20 minutes.
+- AI forecasting reached 85% accuracy, automation of invoice matching and reconciliation cut manual effort by 75%, and anomaly detection beat rule-based checks by 30% in precision.
+- A metadata-driven platform lets teams change business rules through metadata instead of code and gives full lineage tracking for audits.
+- Overall, report generation fell from 24 to 3 hours, data errors from 12% to 3%, and operational costs by 25%.
+
 ## How to cite this talk
 
 Srinivasa Rao Akyana, "Revolutionizing Financial Systems: Using Cloud, AI, and Metadata for Scalable Cost Reduction", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Srinivasa_Rao_Akyana_metadata_financial_reduction

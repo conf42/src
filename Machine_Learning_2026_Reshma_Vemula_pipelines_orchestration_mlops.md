@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=qennWGFvRtA
 
 Machine learning in healthcare is exploding, but PHI exposure in development environments is driving massive breaches and costs. This talk delivers real data, proven controls, and a practical roadmap to secure ML pipelines without slowing innovation.
 
+## Key takeaways
+
+- About 51.3% of healthcare breaches happen outside production, because organizations keep three to five copies of production data in development, testing, training and UAT environments.
+- Organizations that use real PHI in development face remediation costs roughly three times higher than those using synthetic data.
+- Deterministic data masking and encryption keep validation and model testing consistent while removing real patient data from non-production environments.
+- Shifting security left with DevSecOps lets teams fix over 95% of vulnerabilities during development, and AI-driven monitoring shortens incident response across ML pipelines.
+- Follow a five-step roadmap: synthetic data generation, encryption and access controls, secured training pipelines, DevSecOps practices, and automated compliance.
+
 ## How to cite this talk
 
 Reshma Vemula, "Protecting PHI in Machine Learning Development Environments", Conf42 Machine Learning 2026, February 19 2026. https://www.conf42.com/Machine_Learning_2026_Reshma_Vemula_pipelines_orchestration_mlops

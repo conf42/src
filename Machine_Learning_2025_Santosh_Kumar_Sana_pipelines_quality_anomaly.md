@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=cgYT0k5LnOc
 
 Unlock the future of cloud data management with AI-driven anomaly detection! Machine learning transforms data quality by identifying issues faster, reducing latency, and boosting efficiency. Learn how AI revolutionizes cloud pipelines and drives smarter, faster decision-making!
 
+## Key takeaways
+
+- Simple threshold alarms miss gradual drift and subtle shifts in cloud pipelines, and poor data quality can cost companies around 20% of revenue.
+- Combine detectors in an ensemble: control charts, time series forecasts and Gaussian mixture models for clear outliers, variational autoencoders and LSTMs for subtle and sequential anomalies.
+- Monitor more than the data itself: collect metadata such as schema and lineage, operational metrics like latency and error rates, and sampled records at several pipeline stages.
+- Build the detector as containerized microservices for ingestion, feature engineering, inference, alerting and feedback, and let human feedback tune dynamic thresholds over time.
+- The system cut data quality issues by about 40% and false positives by 84%; at a financial institution's trading pipelines it reduced data issues by 43.7% and saved 3.27 million dollars a year.
+
 ## How to cite this talk
 
 Santosh Kumar Sana, "AI-Powered Anomaly Detection in Cloud Data Pipelines: Revolutionizing Data Quality Management", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Santosh_Kumar_Sana_pipelines_quality_anomaly

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=nvq6a3Vnygw
 
 Systems fail when risk is overlooked. This talk shows how risk-driven DevSecOps — powered by automation, monitoring, and compliance-as-code — helps enterprises build resilient, “unbreakable” systems that adapt under pressure without slowing innovation.
 
+## Key takeaways
+
+- Pipeline-focused DevSecOps misses risks in SaaS platforms, identity and access management and integration layers that sit outside CI/CD workflows.
+- Risk-driven DevSecOps identifies critical assets, prioritizes security work by business impact and lets risk guide engineering and architecture decisions.
+- Map the whole ecosystem, including cloud misconfigurations, third-party APIs, service accounts, OAuth grants and data flows, because you cannot protect what you cannot see.
+- Replace periodic audits with baselines and continuous policy checks that catch drift in real time, and design RBAC roles around real job responsibilities.
+- Report to leadership in business terms, using metrics such as mean time to remediate critical exposures and attack surface reduction.
+
 ## How to cite this talk
 
 Nishanth Sirikonda, "Building Unbreakable Systems: Risk-Driven DevSecOps in Action", Conf42 DevSecOps 2025, December 4 2025. https://www.conf42.com/DevSecOps_2025_Nishanth_Sirikonda_risk_secure_system

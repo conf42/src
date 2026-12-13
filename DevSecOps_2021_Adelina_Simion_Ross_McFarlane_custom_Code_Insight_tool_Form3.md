@@ -16,6 +16,14 @@ In this talk, we present Code Insight, our tool for scanning our code for vulner
 
 Join us to learn how we used Code Insight to scale and deliver faster than ever before! 🚀
 
+## Key takeaways
+
+- Per-repo scanner configuration in Makefiles or Travis YAML gave no enforcement, no visibility of failing repos and no scans for inactive repos, so Form3 moved to centrally configured scanning across 500+ repositories.
+- Code Insight runs as a GitHub app: a webhook hits a Lambda behind API Gateway, queues pick scans, and each scan runs as a Fargate task with separate containers to clone, scan, comment on the PR and store results in S3.
+- Besides every pull request, all default branches are scanned nightly so even dormant repositories are checked every 24 hours, with failures sent to the owning team on Slack.
+- Central configuration means disabling a scan needs a PR reviewed by the infosec team, which also stops an attacker from slipping in malicious code and switching off its check in the same PR.
+- Roll scanning out with soft failures first and a ratchet that enforces a repo once it passes; skip leaderboard gamification, which rewarded teams with little code, and treat the scanner as production infrastructure.
+
 ## How to cite this talk
 
 Adelina Simion and Ross McFarlane, "Building our own custom Code Insight tool at Form3", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Adelina_Simion_Ross_McFarlane_custom_Code_Insight_tool_Form3

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=JX-AgMgs1GQ
 
 Discover how AI is evolving from passive text generators to autonomous agents capable of making decisions, interacting with environments, and pursuing goals. Learn the technical foundations reshaping industries today and how this revolution will transform human-AI collaboration forever.
 
+## Key takeaways
+
+- Agentic AI rests on four layers: hierarchical planning, long-term episodic and semantic memory, tool and API integration, and decision autonomy on top.
+- Hierarchical planning raised success rates around 45% over flat planning on complex tasks, and tool-using agents succeeded nearly three times as often on complex information gathering.
+- ReAct interleaves reasoning and action and suits dynamic environments, while Plan and Execute plans upfront and suits stable, structured ones, so choose the framework by context or use a hybrid.
+- Grade agent autonomy from human approval of every step up to full autonomy, adjusting by task risk, reversibility and confidence, which can cut unnecessary human interventions by up to 64%.
+- Multi-agent frameworks such as MetaGPT and AutoGen assign specialized roles, and structured agent-to-agent communication improved task completion by about 37% over centralized approaches.
+
 ## How to cite this talk
 
 Naman Goyal, "Beyond Text Generation: The Rise of Agentic AI and Its Transformative Potential", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Naman_Goyal_generation_text_agentic

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=gmtRjqJbQkE
 
 This topic allows me to share my direct, practical experience in a structured way that provides tangible skills for the audience, fully in line with the hands-on tutorial format.
 
+## Key takeaways
+
+- Long PRDs are too slow and vibe coding alone is too risky; replace both with a short AI spec that works as a decision-making tool rather than a manuscript.
+- Structure the spec around five pillars: opportunity framing, behavior contract, evaluation plan, boundaries and scope, and risks with a recovery plan.
+- Write the behavior contract with concrete good, bad and forbidden examples, such as rejecting any reply that mentions confidential projects or PII, instead of goals like generate helpful replies.
+- Use an evaluation ladder: an offline golden set of about 500 agreed examples, human review, then online guardrails such as killing the feature if the block rate rises by 0.3 percentage points.
+- Set a baseline and target, like a 10% drop in P50 reply time, ship a scrappy V0 such as ten hard-coded reply buttons, state accepted trade-offs and give on-call engineers a kill switch.
+
 ## How to cite this talk
 
 Rohan Mitra, "The AI Product Spec: A Hands-On Tutorial for Defining and Scoping Recommendation Systems", Conf42 Machine Learning 2026, February 19 2026. https://www.conf42.com/Machine_Learning_2026_Rohan_Mitra_experimentation_reproducibility_science

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=TA9Vh7Ug3vw
 
 Discover the power of observability in machine learning systems! Learn how real-time monitoring and debugging enhance reliability and performance, driving better decisions and customer satisfaction.
 
+## Key takeaways
+
+- Model monitoring tracks metrics and thresholds over time, while model observability diagnoses why anomalies happen by looking into processes and dependencies.
+- Google Bard's false claim about the James Webb Space Telescope in a launch promotion was followed by a reported 100 billion dollar loss in market value, showing the cost of unobserved model errors.
+- The three key ML observability challenges are data drift (covariate and model drift), performance degradation over time, and inconsistent data quality in production.
+- LLM evaluation can rely on user feedback, embedding visualization, prompt engineering, retrieval checks and domain fine-tuning instead of costly full retraining.
+- SHAP and LIME explain feature importance in standard ML models, while Grad-CAM, Integrated Gradients and XRAI highlight the image regions that drive computer vision predictions.
+
 ## How to cite this talk
 
 Omotayo Alimi, "The Next Frontier: Observability in Machine Learning Systems", Conf42 Observability 2024, June 13 2024. https://www.conf42.com/Observability_2024_Omotayo_Alimi_machine_frontier_systems

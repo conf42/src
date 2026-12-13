@@ -11,6 +11,14 @@ With heavy advancements in Java, the number and scale of deployments are ever in
 This presentation will talk about performance issue scenarios and provide an overview of tools/scripts/processes to triage and eventually understand the problem to a level where the next step would be to fix it.
 We will go through heap dumps, thread dumps, process crash logs etc
 
+## Key takeaways
+
+- To find a CPU-hogging thread, take several jstack samples about 30 seconds apart and compare per-thread CPU time, or watch thread states in VisualVM or Java Flight Recorder with Mission Control.
+- Heap dumps from jmap or VisualVM show which objects fill memory and which threads reference them, but generating one pauses all JVM threads, so use it with care in production.
+- High garbage collection activity shows up as high memory or high CPU usage; if GC threads burn the CPU, follow the memory route first, then consider a better collector such as moving from CMS to G1.
+- When the JVM crashes, the crash log gives the signal (for example SIGSEGV), the stack trace of the crashing thread and all threads running at the time, which points to the code path to investigate.
+- For high memory usage, first check whether the -Xmx limit is reasonable for the expected load before hunting for the code that holds too much memory.
+
 ## How to cite this talk
 
 Ranjan Mohan and Silvia Siu Luo, "Debugging JVM performance issues", Conf42 Enterprise Software 2021, March 25 2021. https://www.conf42.com/Enterprise_Software_2021_Ranjan_Mohan_Silvia_Siu_Luo_jvm_perfomance_issues

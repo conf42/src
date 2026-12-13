@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=UnWnSYiGtTE
 
 REST is great, except you can not ask what you really want. You get what the server gives you. Find out how to make your API queryable allowing your consumenrs to get exactly what they what. MicroProfile GraphQL fix the over and under fetch problem that exist in today's APIs, and it's easy to write!
 
+## Key takeaways
+
+- REST endpoints cause over-fetching (too many fields) and under-fetching (extra calls for related data); a GraphQL query returns exactly the fields the client asks for in one request.
+- In MicroProfile GraphQL a JAX-RS resource becomes a GraphQL endpoint by swapping annotations for @GraphQLApi and @Query, and the schema is generated automatically.
+- A @Source method adds a field such as scores to an existing type, and taking a List of sources batches the backend call instead of running one call per person.
+- Returning CompletionStage from queries and source fields lets independent parts of one request, like weather and exchange rates, run concurrently instead of sequentially.
+- Errors produce partial results: runtime exception messages are hidden by default while checked exception messages are passed to the client, and both behaviours are configurable.
+
 ## How to cite this talk
 
 Phillip Krüger, "Writing queryable APIs with MicroProfile GraphQL", Conf42 Enterprise Software 2021, March 25 2021. https://www.conf42.com/Enterprise_Software_2021_Phillip_Krger_queryable_apis_microprofile_graphql

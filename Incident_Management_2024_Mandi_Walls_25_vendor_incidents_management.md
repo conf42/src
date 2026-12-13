@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=P8dsVCjJ7MU
 
 Your service is unavailable but it's not your fault! Your vendor is having an incident that is impacting your products. That's important information, but your customers don't really care. What can your team do before and during vendor incidents to better manage customer expectations?
 
+## Key takeaways
+
+- You own your own availability: customers do not care that a vendor caused the outage, so plan for vendor incidents as part of your own reliability.
+- Sort vendors into tiers: tier 1 touches production and revenue, tier 2 is build, test and deploy tooling needed to ship a fix, tier 3 is everything else, plus incident tools like chat and video that need backups.
+- For tier 1 vendors, buy premium support for the closer relationship and direct contacts rather than implementation help; ten minutes of outage can pay for the contract.
+- Give each vendor an owning team with on-call duty and a runbook listing account IDs, purchased features, support level, contacts, renewal date and how they want issues reported.
+- Do not keep a hundred people on a bridge waiting for a vendor; appoint one contact, keep support and status pages updated politely, then run a post-incident review to build reliability data for renewal talks.
+
 ## How to cite this talk
 
 Mandi Walls, "Managing Vendor Incidents", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Mandi_Walls_25_vendor_incidents_management

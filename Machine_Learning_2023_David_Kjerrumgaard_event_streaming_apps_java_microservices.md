@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=0UMmAvQm_H8
 
 The easy way to build and scale machine learning apps.
 
+## Key takeaways
+
+- Event-driven microservices need an event bus, and Apache Pulsar provides both traditional pub-sub messaging and Kafka-style streaming with multi-tenant tenant, namespace and topic addressing.
+- Pulsar brokers are stateless and data lives in Apache BookKeeper, so another broker can take over a topic instantly; for metadata, etcd or Oxia scale better than ZooKeeper.
+- Pulsar Functions are a built-in serverless framework like AWS Lambda: implement one process method, name input and output topics, and the framework wires producers and consumers.
+- Third-party machine learning libraries can be bundled into a Java Pulsar Function as a NAR file, as shown with a function that adds sentiment to every incoming tweet.
+- When testing locally on Pulsar standalone, enable the function worker, then deploy with pulsar-admin sources create and functions create, and watch latency with the stats command.
+
 ## How to cite this talk
 
 David Kjerrumgaard, "Build ML Enhanced Event Streaming Apps with Java Microservices", Conf42 Machine Learning 2023, May 18 2023. https://www.conf42.com/Machine_Learning_2023_David_Kjerrumgaard_event_streaming_apps_java_microservices

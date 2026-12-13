@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=3wNlz6Z4UI4
 
 Discover how GitLab and Amazon Q Developer are revolutionizing DevSecOps with AI-driven automation! From modernizing legacy Java to generating merge requests and code reviews, see how to supercharge productivity, security, and delivery—from idea to production.
 
+## Key takeaways
+
+- A GitLab DevSecOps survey found 74% of organizations using AI for software development want to consolidate their toolchain, which is why Amazon Q Developer runs inside GitLab Duo.
+- Invoking the /q dev quick action on a GitLab issue makes Amazon Q read the title and description, generate the code and open a merge request, and further comments like adding logging refine it the same way.
+- The /q transform action upgrades Java 8 or 11 applications to Java 17 through a GitLab CI/CD job, producing a documented upgrade plan, dependency changes and a ready-to-review merge request.
+- The /q review action scans a merge request for issues such as SQL injection, highlights the vulnerable lines, and a follow-up fix command generates corrected code to review and apply.
+- Generated code and transformations still need human review before merging, and the integration is currently limited to GitLab Self-Managed Ultimate.
+
 ## How to cite this talk
 
 Mohamed Najaaf, "GitLab & Amazon Q Developer for a next-level developer experience", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Mohamed_Najaaf_developer_gitlab_level

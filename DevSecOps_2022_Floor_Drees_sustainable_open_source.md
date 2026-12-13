@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=0yAZIVLLrcA
 
 FOSS is eating the world, but is at the same time a victim of its own success. Enterprises rely on code maintained by a single individual in Nebraska, or a single vendor that isn't being a good open source citizen. We need to support maintainers, and avoid regressions from creeping into our systems.
 
+## Key takeaways
+
+- A 2022 audit of over 2,400 commercial codebases found open source in 97% of them, so open source health is part of every company's supply chain.
+- Cloud-restricted licenses such as SSPL, the Elastic License and the Commons Clause are not open source and can push users and community toward forks such as OpenSearch.
+- Around 20 licenses cover 80% of commonly used open source, so an allow and deny list combined with a license scanning tool is a strong start for license management.
+- A 2021 Tidelift survey found 46% of maintainers are unpaid and 59% have quit or considered quitting, which is why incidents like left-pad, colors.js and node-ipc protestware happen.
+- Use an SBOM in SPDX format, the OpenSSF criticality score and Scorecard to track dependencies, and support projects with contributions, funding and foundation membership.
+
 ## How to cite this talk
 
 Floor Drees, "SOS: Sustainable Open Source", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Floor_Drees_sustainable_open_source

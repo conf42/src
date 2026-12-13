@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=wSyLmDjMG84
 
 Regardless of whether you're working on a Greenfield project or a Legacy project, TypeScript is key to effectively managing complexities, especially compared to plain JavaScript. How much trust can we place in code with static type analysis? Can the TypeScript type system be considered "strong"?
 
+## Key takeaways
+
+- TypeScript, first released publicly as version 0.8 in 2012, grew out of Microsoft teams' pain with ScriptSharp, which translated C# to JavaScript and left them testing code that never ran in production.
+- TypeScript changes nothing at runtime: memory use and behavior match plain JavaScript, so its whole value lies in developer experience and catching type errors before code runs.
+- Instead of an abstract base type that means nothing to the business, derive variants with Omit and Pick from a real type, so a change to the source type surfaces as a compiler error where it matters.
+- Template literal types built from unions of codes and years validate formats like an application number at compile time without a regex.
+- Type guards narrow unknown values safely, Readonly and Partial protect or relax fields, and a recursive DeepNullable generic in four lines models half-filled drafts.
+
 ## How to cite this talk
 
 Kacper Szewczyk, "How typescript improves Developer Experience", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Kacper_Szewczyk_31_typescript_developerexperience_improvement

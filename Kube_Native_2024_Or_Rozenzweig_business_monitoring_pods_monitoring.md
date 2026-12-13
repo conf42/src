@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=j5gZlJqZcto
 
 Your dashboard glows green, but angry users flood support. Revenue drops sharply. Hours later, you uncover a critical bug. 0 alerts. Join me to revolutionize your monitoring. Learn to catch business-killing issues before they strike. Live demo included. Don't just watch pods—safeguard your business.
 
+## Key takeaways
+
+- Per-service latency and error dashboards can stay green while users suffer, so map end-to-end product funnels and give every funnel at least one business KPI, such as checkout conversion.
+- Light up dark spots in each funnel step generously with custom metrics, covering the happy paths that signal success as well as error flows; Loki, Prometheus and Grafana are all open source.
+- Adding a carrier label to delivery API metrics turned one blurry success graph into a per-carrier view, exposing a specific app that failed frequently at checkout.
+- Keep label values bounded: every new value creates a new time series, and an unbounded label can overload a service until it stops being monitored or stops working.
+- Sum metrics across pods with a one-minute rate to see the business flow, then wire business-KPI panels into on-call alerts and back them with a drill-down investigation dashboard.
+
 ## How to cite this talk
 
 Or Rozenzweig, "How to monitor your business, and not just your pods", Conf42 Kube Native 2024, September 26 2024. https://www.conf42.com/Kube_Native_2024_Or_Rozenzweig_business_monitoring_pods_monitoring

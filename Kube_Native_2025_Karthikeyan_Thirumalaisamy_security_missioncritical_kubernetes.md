@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=X1mOrm9x-6Y
 
 Kubernetes powers today’s most critical services - but are they truly secure? This talk unveils a cloud-native defense-in-depth blueprint for AKS, EKS, and GKE, showing how to block insider threats, supply chain attacks, and runtime exploits while keeping innovation fast.
 
+## Key takeaways
+
+- Default provider protections in AKS, EKS and GKE do not cover insider admins, misconfigurations, malicious images, runtime escapes and supply chain attacks, so mission-critical workloads need layered defense across cloud, cluster, container and code.
+- At the cloud layer, a hub-and-spoke network with strict inbound and outbound firewall rules plus private clusters and private endpoints keeps control plane and registry traffic off the public internet.
+- At the cluster layer, combine a private API server with RBAC, KMS encryption of etcd at rest, network policies limiting pod-to-pod traffic, and OPA Gatekeeper to block privileged pods and unsigned images.
+- Confidential VMs and confidential containers use hardware trusted execution environments to encrypt memory, so even cloud operators or a compromised host cannot read or alter the workload.
+- At the code layer, deploy only signed images from trusted registries, use distroless and immutable containers, restrict system calls with seccomp, and watch runtime behavior with Falco.
+
 ## How to cite this talk
 
 Karthikeyan Thirumalaisamy, "Cloud-Native Defense-in-Depth Security for Mission-Critical Services in Managed Kubernetes", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Karthikeyan_Thirumalaisamy_security_missioncritical_kubernetes

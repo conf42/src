@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=tzk4sQD-l3U
 
 Join me to discover how embedding models misunderstand human language. I'll reveal test results where models think "take medication" and "don't take medication" are identical. Learn the patterns and techniques to make GenAI systems more reliable. If you're using LLM's, you can't afford to miss this.
 
+## Key takeaways
+
+- Off-the-shelf embedding models can call opposite sentences near-identical: a pair saying a treatment was completely ineffective versus absolutely effective scored 96% cosine similarity.
+- A test suite of 38 scenarios, including negation, word order, units, dates and typos, showed a base model never scoring a pair below 80% similarity even when meanings clearly differed.
+- Pre-process documents before embedding: spell out numbers and dates as words, expand abbreviations and add metadata that disambiguates entities.
+- Fine-tuning with Sentence Transformers on labelled sentence pairs, with separate train, validation and test sets, dropped negation similarity to 46% and cut most false matches.
+- Fine-tune only after trying a domain-specific model and pre-processing, and always evaluate embeddings on your own data against a baseline before using them in RAG.
+
 ## How to cite this talk
 
 Ritesh Modi, "Hallucination by Design: How Embedding Models Misunderstand Language", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Ritesh_Modi_embedding_models_language

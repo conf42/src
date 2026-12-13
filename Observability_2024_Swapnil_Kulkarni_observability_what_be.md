@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=XQvSwJetf54
 
 Observability is the market buzzword, and every organization using monitoring tools wants to have an observability stack in place. Setting up the tools is only one part of the stack, but using it right is still a mystery to many, which is the primary goal of this talk.
 
+## Key takeaways
+
+- Reusing a monitoring setup with a few changes is not observability, because the stack must keep up with cloud native components that are added every day and emit their own metrics and logs.
+- Signals from different agents arrive in different formats, so storing them in one unified database makes it possible to correlate them in a single view.
+- Enrich every signal with context such as Kubernetes cluster, namespace and pod, host name, cloud and region, so you can ask which services are failing in a given availability zone.
+- Dynamic alerting fires on change, such as a pod's usage rising 20% within five minutes, instead of a fixed threshold.
+- Forecasting Kubernetes persistent volume usage a few days ahead lets teams grow volumes before they fill, a form of predictive maintenance and capacity planning.
+
 ## How to cite this talk
 
 Swapnil Kulkarni, "Observability, what it is & what it can be!", Conf42 Observability 2024, June 13 2024. https://www.conf42.com/Observability_2024_Swapnil_Kulkarni_observability_what_be

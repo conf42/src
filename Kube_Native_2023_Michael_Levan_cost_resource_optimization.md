@@ -10,6 +10,14 @@ Have you ever worked in an environment where servers were just sitting around un
 
 This talk is all about how you can optimize resources for Kubernetes clusters utilizing various tools and platforms.
 
+## Key takeaways
+
+- Never save money at the cost of performance: scaling three worker nodes down to one to cut spend will degrade the cluster.
+- Cloud capacity is not unlimited; regions have quotas and caps, and a cloud storage service once ran out of capacity in a region.
+- Right-size for what you actually use: if 20 worker nodes never need more than six, keep a small buffer for spikes rather than an extra ten idle nodes.
+- Scaling down after peaks such as Cyber Monday matters as much as scaling up, and well-optimized resources make cost optimization follow on its own.
+- Sosivio installs into your cluster and you run it yourself, while StormForge is a paid SaaS installed with a Helm chart that reports current versus optimized requests per cluster, namespace and workload.
+
 ## How to cite this talk
 
 Michael Levan, "Cost and Resource Optimization In Kubernetes", Conf42 Kube Native 2023, September 28 2023. https://www.conf42.com/Kube_Native_2023_Michael_Levan_cost_resource_optimization

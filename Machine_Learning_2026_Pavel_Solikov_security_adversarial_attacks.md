@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=rEBi0oQSLWE
 
 Predicting failures before they happen saves time and resources! Running Prefect workflows for JPMC’s X-Margin team is time- and resource-intensive, and failures can go unnoticed until after the calculation. Pavel will explain how training a gradient boosting (XGBoost) model on workflow metadata—inputs, run parameters, and code revisions—enables the system to predict failures in advance. Developers are then alerted instantly, allowing them to fix problems early, saving time, reducing costs, and improving reliability.
 
+## Key takeaways
+
+- Prefect already knows a flow's parameters, environment and code version at start, so a risk score can be computed after the first cheap task, before the expensive step burns compute.
+- Define failure concretely, here as an SLA breach on runtime, and build a feature vector only from signals available before the heavy step, 11 fields in the demo.
+- On a balanced dataset of 5,000 runs, CatBoost led the benchmark at about 0.87 ROC AUC, ahead of XGBoost, random forest and logistic regression, thanks to mixed numerical and categorical features.
+- Attach SHAP explanations to each prediction so developers see why a run is risky, such as extreme return spikes or many imputed missing values.
+- In production, add code-change features from Git or AST diffs, start in shadow mode with alerts only, retrain on a sliding window, and consider rerouting or predicting retry success instead of aborting.
+
 ## How to cite this talk
 
 Pavel Solikov, "Stop Failures Before They Happen: Gradient Boosting for Perfect Flows", Conf42 Machine Learning 2026, February 19 2026. https://www.conf42.com/Machine_Learning_2026_Pavel_Solikov_security_adversarial_attacks

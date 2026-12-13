@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=6bheymmeh48
 
 Discover how Generative AI is transforming fintech by turning transactional data into personalized financial journeys. Learn how LLMs and behavioral insights are creating smarter, more intuitive banking, investing, and customer experiences."
 
+## Key takeaways
+
+- Generative AI turns isolated transactions into contextual narratives, such as explaining how one purchase raised monthly spending and cut savings, which reaches customers who never read statements.
+- Personalized offers and what-if answers, like how extra monthly mortgage payments shorten a loan, replace one-size-fits-all products; one European bank saw a 35% lift in cross-sell conversion.
+- Generating synthetic fraud patterns and simulated adversarial transactions trains more robust fraud models and stress tests systems before AI-driven attacks happen.
+- Responsible generative AI in banking needs bias checks, GDPR and CCPA compliance, explainable decisions instead of black boxes, and defenses against prompt injection.
+- A piloted personalized wealth management assistant producing what-if projections and tax strategies raised customer engagement by 40% and improved financial literacy scores.
+
 ## How to cite this talk
 
 Pushpalika Chatterjee, "Generative AI in Fintech: From Transactional Data to Personalized Financial Experiences", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Pushpalika_Chatterjee_generative_ai_fintech

@@ -20,6 +20,14 @@ Attendees will see how LangGraph enables state-aware orchestration and real-time
 
 By the end, participants will deploy a lightweight, production-ready prototype that demonstrates how agentic workflows can automate time-consuming documentation tasks, while remaining transparent, auditable, and compliant.
 
+## Key takeaways
+
+- Split a medical scribe into narrow agents for transcription, information extraction, SOAP summarization and consistency checking instead of one mega prompt, so each error can be traced to a step.
+- Use a single typed shared state in LangGraph holding transcript, extracted encounter, SOAP note, logs and errors, so every node is a testable state-in, state-out function.
+- Treat extraction like an API contract: Pydantic schemas with explicit negation and units, one stricter retry on validation failure, then stop safely and log the error.
+- Reduce hallucinations by summarizing from structured entities, not the raw transcript, at temperature zero, with a rule never to add medications, diagnoses or lab values not provided.
+- Evaluate each agent separately, with entity-level F1 for extraction and ROUGE-L plus consistency issues per note for summaries, starting from just 20 to 50 annotated conversations.
+
 ## How to cite this talk
 
 Rajeshwari Sah, "Orchestrating Agentic State Machines with LangGraph: Learnings from Automating clinical documentation", Conf42 Machine Learning 2026, February 19 2026. https://www.conf42.com/Machine_Learning_2026_Rajeshwari_Sah_labeling_annotation_quality

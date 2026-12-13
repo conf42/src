@@ -17,6 +17,14 @@ Attendees will walk away being able to:
 * Understand the value of embedding UX in their existing team structure
 * Take concrete steps towards happier users and improved success online
 
+## Key takeaways
+
+- UX is not a band-aid or a last-minute phase; it belongs in every stage of a project from discovery and definition through launch and feedback.
+- A full product team covers five hands-on disciplines: development, visual design, content strategy, user research and information architecture, ideally each with UX expertise.
+- Before writing a UX job description, map which of the five disciplines your team already covers, look for untapped skills, and prioritize the gaps by upcoming projects, such as a content strategist for form-heavy work.
+- Hire a UX professional who comes from one of your missing disciplines, place them inside an existing team rather than on an island, and involve them in day-to-day product work at once.
+- Aim for a UX-happy team where one UX professional reviews work and spreads best practices, rather than expecting a single hire to do all of UX or train everyone.
+
 ## How to cite this talk
 
 Jessica Wirt, "UX Unicorns Do Not Exist: The Myth of the One-Person Usability Team", Conf42 Mobile 2022, February 17 2022. https://www.conf42.com/Mobile_2022_Jessica_Wirt_ux_unicorns_myth_of_oneperson_usability_team

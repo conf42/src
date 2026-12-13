@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=SfjRY-Vtc-s
 
 Unlock the power of JavaScript to automate seamless content migration from Salesforce to AEM Guides! In this talk, you'll learn how to extract data, create dynamic HTML, and clean up your content with real-world code examples. Say goodbye to manual migration headaches and boost your efficiency!
 
+## Key takeaways
+
+- Single page applications load one HTML page plus JavaScript once, then fetch only JSON through Ajax or the Fetch API, cutting server load and bandwidth versus full page reloads.
+- AEM supports SPAs built with React or Vue while keeping editable templates, so content authors can still edit pages in context through the AEM SPA Editor when it is configured correctly.
+- Client-side rendering hurts SEO, so use server-side rendering or dynamic rendering to give search engines pre-rendered content while users get the SPA experience.
+- Use source maps for debugging, service workers and API caching for dynamic data, and custom or hybrid components where older AEM components do not fit an SPA.
+- In one e-commerce case, moving to an SPA cut page loads from about three seconds to one second and reduced server requests by 20%.
+
 ## How to cite this talk
 
 Bhanu Gogula, "Optimizing AEM Performance and User Experience with Single Page Applications in JavaScript", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Bhanu_Gogula_aem_performance_single_page_app

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=y0jrcNUw2nQ
 
 Kubernetes is everywhere, but it brings security headaches. We'll turn those headaches into headway. Learn best practices for securing clusters, Docker containers, and apps. Discover how to use OAuth for secure access and master secret management. Get ready to elevate your Kubernetes security game!
 
+## Key takeaways
+
+- Use RBAC for API authorization and check it with kubectl cluster-info dump; the API server flag authorization-mode=RBAC,Node enables both RBAC and node authorization.
+- OpenID Connect is the most secure and scalable Kubernetes authentication: kubelogin signs users in through the provider, so no client secrets sit on laptops and MFA or hardware keys come for free.
+- Stock Kubernetes secrets are only base64, not encryption; Sealed Secrets suits small teams, External Secrets Operator suits larger ones, and the Secrets Store CSI driver mounts secrets into a pod tmpfs without creating Kubernetes secrets at all.
+- Isolate workloads in namespaces, restrict pod and cluster traffic with network policies, and cap CPU, memory and disk with resource quotas, limit ranges and container limits to blunt denial of service.
+- Never run containers as root, build from slim official images with pinned tags, and fail the CI/CD pipeline when image scanners such as Clair, Anchore or Snyk find vulnerabilities.
+
 ## How to cite this talk
 
 Deepu K Sasidharan, "Mastering Kubernetes Security: From Containers to Cluster Fortresses", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Deepu_K_Sasidharan_kubernetes_security_containers

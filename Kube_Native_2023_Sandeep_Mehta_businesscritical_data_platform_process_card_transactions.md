@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=wjcWbRczujw
 
 This talk is about building Highly Scalable Self Serve Data Platform to support Data Mesh Revolution by leveraging CNCF technologies. Will share the challenges and mistakes we faced while building the platform which ingrates with every single data point( event stream, API, SFTPs, Files etc).
 
+## Key takeaways
+
+- Dojo processes around 500,000 files a day in over 1,000 schemas, from a few kilobytes to gigabytes, and translates them all into size-chunked Avro files chosen for schema evolution.
+- A centralized data team becomes a bottleneck with unclear ownership, so data mesh moves data ownership to domains while the central team builds a self-serve platform and global governance.
+- PCI files are decrypted in memory on confidential computing nodes, re-encrypted and archived with an own key, and have card numbers masked before moving to the non-PCI platform.
+- On GKE, a Horizontal Pod Autoscaler scales on unacknowledged Pub/Sub messages divided by four, capped at a few hundred pods, while the cluster autoscaler adds nodes, reaching about 300 pods across 40 nodes at peak.
+- The cluster autoscaler only reacts to pending pods, not to pods that outgrow small requests on a busy node, so resource requests must be revisited regularly.
+
 ## How to cite this talk
 
 Sandeep Mehta, "Building a business-critical data platform to process over £34bn in card transactions", Conf42 Kube Native 2023, September 28 2023. https://www.conf42.com/Kube_Native_2023_Sandeep_Mehta_businesscritical_data_platform_process_card_transactions

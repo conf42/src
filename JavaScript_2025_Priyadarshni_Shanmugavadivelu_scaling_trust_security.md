@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=93LtQ5pi3Ko
 
 Traditional VM security is outdated. Discover how Confidential Computing, Trusted Launch, and Zero Trust reshape cloud security—protecting data even from the cloud itself. Learn how to secure workloads at scale and build trust into every layer.
 
+## Key takeaways
+
+- Confidential computing protects data in use by running workloads inside hardware trusted execution environments that encrypt memory, hiding it even from the cloud provider and administrators.
+- AMD SEV-SNP provides per-VM memory encryption with integrity checks against hypervisor attacks, while Intel TDX isolates trust domains at the CPU level, and both support remote attestation.
+- Trusted Launch builds a chain of trust with a TPM 2.0 root, measured boot into platform configuration registers, remote attestation against known-good baselines and automated enforcement in the orchestrator.
+- Zero trust for VMs relies on identity-aware microsegmentation tied to workload identities instead of IP addresses, continuous re-verification of every request and real-time behavioral monitoring.
+- TEE overhead is usually 2 to 10 percent depending on the workload, and remote attestation adds hundreds of milliseconds that caching results and selective TEE use can reduce.
+
 ## How to cite this talk
 
 Priyadarshni Shanmugavadivelu, "Scaling Trust: VM Security with Confidential Computing and Zero Trust Architecture", Conf42 JavaScript 2025, October 30 2025. https://www.conf42.com/JavaScript_2025_Priyadarshni_Shanmugavadivelu_scaling_trust_security

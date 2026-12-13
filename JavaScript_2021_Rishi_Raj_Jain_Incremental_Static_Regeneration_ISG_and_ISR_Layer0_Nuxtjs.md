@@ -10,6 +10,14 @@ With the introduction of Core Web Vitals into Google Search Ranking, it is high 
 
 In this talk, I want to explore what is Incremental Static Generation (ISG), the benefits, the drawbacks, how ISG can be implemented with Nuxt.js and Layer0, extend that idea to different frameworks and finally showcase an awesome example with Nuxt.js.
 
+## Key takeaways
+
+- Incremental Static Generation builds pages on demand after deployment, so you avoid pre-rendering everything yet later visitors get static performance; in the demo a cached page loaded in 29 ms.
+- Next.js offers fallback true, which shows a placeholder on the first visit, and fallback blocking, the preferred mode, which server-renders the first request before caching it.
+- Drawbacks are a slower first visit, possibly stale data and broken immutability between deployments, which Layer0 lets you control by keeping or invalidating the cache.
+- With Nuxt.js, use serverMiddleware for API routes, dynamic pages with asyncData, then refetch the page on mount so the edge caches it for future visitors.
+- Layer0 brings ISG to any framework and can invalidate cached pages through its console or REST API using regular expressions.
+
 ## How to cite this talk
 
 Rishi Raj Jain, "Generate pages on demand: Incremental Static Generation (ISG) With Layer0 and Nuxt.js", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Rishi_Raj_Jain_Incremental_Static_Regeneration_ISG_and_ISR_Layer0_Nuxtjs

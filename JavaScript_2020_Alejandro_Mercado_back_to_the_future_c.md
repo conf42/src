@@ -10,6 +10,14 @@ C / C++ is known to be a very powerful language, due to its performance is often
 
 Back to the old school days, I remember writing a lot of C/C++, as my primary language, for a lot of academic projects. C /C++ is known to be a very powerful language. Thanks to C/C++’s performance, it is often used to develop game engines, embedded systems, desktop apps, etc. Nowadays, It sounds a little weird to do web development with languages like C/C++, Prolog, Perl, and many other good languages that are not considered web languages.
 
+## Key takeaways
+
+- Emscripten compiles C or C++ to WebAssembly, producing a .wasm binary plus a JavaScript file with the runtime support to load it, which can run in Node.js or the browser.
+- Emscripten can also emit an HTML page for quick experiments, served locally with something as simple as Python's built-in HTTP server, though that page is not meant for production.
+- Graphics code written with SDL in 1997 compiled to WebAssembly and ran in the browser almost unchanged, showing how old C and C++ code can be reused on the web.
+- Wrap exported C++ functions in an extern "C" block so the compiler does not mangle their names, otherwise JavaScript cannot find the methods it calls.
+- WebAssembly does not replace JavaScript but complements it, and a compiled module can be wrapped as a service inside an Angular component.
+
 ## How to cite this talk
 
 Alejandro Mercado, "Back to the Future! From C++ to JS", Conf42 JavaScript 2020, September 30 2020. https://www.conf42.com/JavaScript_2020_Alejandro_Mercado_back_to_the_future_c

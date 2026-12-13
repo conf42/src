@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=U9tA1muZI0A
 
 New technologies are revolutionizing product communications, from AI chatbots to IoT devices. These innovations enable real-time, personalized interactions, automate tasks, and provide deeper insights, enhancing customer engagement and loyalty.
 
+## Key takeaways
+
+- CRM communications are built on real customer data, so you can choose what to offer, to whom, when and through which channel instead of relying on assumptions.
+- Start segmentation from a business goal, such as stronger personalization, lower spend on costly channels like SMS, or less spam, then pick the segmentation model that serves it.
+- RFM segmentation groups users by recency, frequency and monetary value, and combining NPS with customer value shows what kinds of customers the business really has.
+- In the Yandex Go super app, ML scoring picked only taxi users likely to need delivery soon, which avoided spamming everyone else in the app.
+- Geographic segmentation based on taxi destinations, such as offering a cargo service on the way to a hardware store, raised orders from relevant places by 14 percent.
+
 ## How to cite this talk
 
 Aliaksandr Zhastkou, "New technologies in product communications", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Aliaksandr_Zhastkou_technology_product_communication

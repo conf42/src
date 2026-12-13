@@ -12,6 +12,14 @@ With software development and users' needs evolving so fast, we don’t afford t
 
 This session revolves around finding the right ways of intertwining up-front architecture, API design & coding while maintaining a continuous focus on architecture evolution.
 
+## Key takeaways
+
+- Architecture is the set of significant design decisions measured by the cost of change, as Grady Booch puts it; decisions you cannot reverse in an afternoon are architecture, the rest is design.
+- The architecture that survives longest is the one that anticipates change, so build evolvable structures instead of locking in decisions early.
+- Architecture is not built by one person: an architect should lead rather than manage, use the team's expertise and stay close through pair programming and code reviews.
+- Developers should step out of the IDE, ask the architect why decisions were made and understand how their code fits the system, since that context raises engagement.
+- Keep a defined architect role for complex, evolving products, because team composition and engagement change over time and someone must keep the vision on track.
+
 ## How to cite this talk
 
 Mihaela-Roxana Ghidersa, "The (too) Many Faces Of Architecture", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_MihaelaRoxana_Ghidersa_many_faces_architecture

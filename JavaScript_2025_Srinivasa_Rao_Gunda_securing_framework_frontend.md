@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=sHfHUgk6kZM
 
 JavaScript applications face evolving security threats spanning NPM dependencies to DOM-based attacks. Discover a comprehensive vulnerability management framework to secure your full-stack JS projects with automated scanning, risk assessment, and proven patterns.
 
+## Key takeaways
+
+- Key JavaScript attack vectors are DOM-based XSS, prototype pollution, dependency confusion with look-alike package names, and server-side SQL and NoSQL injection.
+- In React, avoid dangerouslySetInnerHTML and sanitize any HTML with DOMPurify or a similar library before rendering it.
+- Assess dependencies by vulnerability history, maintenance activity, transitive dependency chain and download metrics, and run npm audit regularly.
+- Patch by risk: actively exploited zero days within 24 hours, high severity within seven days, medium within 30 days, and low in routine maintenance.
+- Run containers from minimal Alpine-style images as a non-root user, scan for secrets before commit, and never bake secrets into images.
+
 ## How to cite this talk
 
 Srinivasa Rao Gunda, "Securing JavaScript: A Framework for Frontend & Node.js Vulnerability Management", Conf42 JavaScript 2025, October 30 2025. https://www.conf42.com/JavaScript_2025_Srinivasa_Rao_Gunda_securing_framework_frontend

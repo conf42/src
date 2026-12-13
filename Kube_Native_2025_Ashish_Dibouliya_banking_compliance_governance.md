@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=bskB5_8MpWI
 
 Learn how a global bank slashed AI model delivery times by 30% with a cloud-native, Kubernetes-ready governance framework. From real-time drift detection to airtight compliance, discover how to scale AI responsibly without slowing innovation.
 
+## Key takeaways
+
+- Governance built for static data warehouses and predictable ETL breaks down on containerized AI, failing at metadata volume, feature lineage, real-time compliance and explainability demands.
+- The unified framework runs governance as microservices on Kubernetes with three parts: a metadata orchestration engine, a graph-based lineage tracker, and a real-time compliance monitor.
+- Automated drift detection, bias checks across protected demographic groups, and unsupervised anomaly detection make governance active instead of a periodic review.
+- Security is designed in with attribute-based access control, full-context audit logs, and end-to-end plus field-level encryption and tokenization of metadata.
+- The framework maps to GDPR right-to-be-forgotten tracking, CCPA, Basel III model validation and EU AI Act risk tiers, and a tier-one bank rollout cut audit preparation time by 75% with 42% fewer risk events.
+
 ## How to cite this talk
 
 Ashish Dibouliya, "Kube-Native AI Data Governance for Scalable Compliance in Modern Banking", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Ashish_Dibouliya_banking_compliance_governance

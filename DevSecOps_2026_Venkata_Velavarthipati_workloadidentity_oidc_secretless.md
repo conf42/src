@@ -14,6 +14,14 @@ A mathematical model is used to illustrate how reducing credential lifetime chan
 
 Attendees will learn practical patterns for designing secretless CI/CD and data pipelines, applying least-privilege workload identity, and integrating security controls directly into DevSecOps automation without sacrificing scalability, reliability, or developer productivity.
 
+## Key takeaways
+
+- Replace long-lived cloud keys in pipelines with workload identity: the job obtains a short-lived OIDC token, the target cloud validates its claims against a trust policy, and issues temporary scoped credentials that expire with the job.
+- The same OIDC pattern spans clouds through AWS IAM and STS, GCP Workload Identity Federation and Microsoft Entra federation, so no per-cloud secrets need to be stored in CI/CD or MLOps jobs.
+- Moving from a 365-day key to a 15-minute session shrinks the credential validity window by about 99.99 percent, which measures exposure time rather than breach probability.
+- Do not trust the issuer alone: bind the trust policy to issuer, audience, repository, branch and GitHub environment, and cap session duration at around 900 seconds.
+- Fail closed when federation breaks instead of falling back to static credentials, correlate role sessions with pipeline runs in CloudTrail, and manage OIDC providers and trust policies as code with Terraform.
+
 ## How to cite this talk
 
 Venkata Velavarthipati, "Secretless Multi-Cloud Authentication with Workload Identity for DevSecOps Pipelines", Conf42 DevSecOps 2026, October 1 2026. https://www.conf42.com/DevSecOps_2026_Venkata_Velavarthipati_workloadidentity_oidc_secretless

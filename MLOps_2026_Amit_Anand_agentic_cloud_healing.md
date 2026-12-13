@@ -14,6 +14,14 @@ A key focus is self-healing cloud operations, where collaborative AI agents can 
 
 Attendees will gain insights into designing agentic AI infrastructure with security, governance, compliance, and cost optimization in mind, along with practical considerations for integrating autonomous operations into existing cloud environments.
 
+## Key takeaways
+
+- Agentic reliability is a property of the platform around the model: at 99% success per step with no retries, a 50-step run completes only about 60% of the time, so steps must be individually retryable.
+- Model every agent run as a durable workflow with checkpoints, idempotency keys on actions and per-run budgets on steps, time and tokens, verifying state before retrying when an outcome is unknown.
+- Keep infrastructure privileges out of the agent: it emits typed requests like a rollback, and a policy-as-code gate answers allow, deny or ask a human, with changes applied preferably as reconciled Git commits.
+- Scale agent workers with KEDA on queue depth and age while respecting active runs, and scale GPU inference pools on waiting requests and time to first token rather than throughput alone.
+- Grant autonomy per action class by reversibility and blast radius, starting at recommend-only, and release agents like models by versioning model, prompt, tools and config and evaluating on past incidents.
+
 ## How to cite this talk
 
 Amit Anand, "Engineering Cloud Infrastructure for Agentic AI: MLOps and Self-Healing Systems", Conf42 MLOps 2026, November 19 2026. https://www.conf42.com/MLOps_2026_Amit_Anand_agentic_cloud_healing

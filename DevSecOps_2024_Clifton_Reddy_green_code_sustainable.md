@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=dELeVv-ibKM
 
 Join me for an electrifying exploration of how sustainable software practices can revolutionize DevOps! In this engaging session, we’ll delve into strategies aimed at enhancing code efficiency, minimizing resource consumption, and aligning your organization with vital corporate social responsibility goals.
 
+## Key takeaways
+
+- The Green Software Foundation's Software Carbon Intensity, an ISO standard, scores carbon per functional unit from energy, grid carbon intensity and embodied hardware emissions.
+- The fastest language is not always the most energy efficient: in benchmarks measured with Intel RAPL, C led on binary trees while TypeScript used least energy on regex-redux.
+- Servers typically run below 30% utilization yet idle servers draw about 60% of peak power, so raising resource density matters more than raw speed.
+- Serverless raises density and cuts idle time, while WebAssembly with WASI starts in about 52 ms versus 250 ms for a serverless function and has no cold start.
+- Schedule CI/CD builds when the grid is greener, track emissions automatically, check SCI scores in pipelines, and prefer clouds powered by renewable energy.
+
 ## How to cite this talk
 
 Clifton Reddy, "Green Code: Transforming DevOps for a Sustainable Future", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Clifton_Reddy_green_code_sustainable

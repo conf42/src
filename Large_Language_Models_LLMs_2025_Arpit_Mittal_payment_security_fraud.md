@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=NnLfDPa3coc
 
 Discover how AI is revolutionizing payment security, processing 1B+ daily transactions with 76% less fraud and 92% fewer false positives. Learn how we achieved 41% higher conversion rates and 99.7% accuracy in risk scoring, all while keeping transaction decisions under 100ms.
 
+## Key takeaways
+
+- Payment platforms must balance strict fraud prevention with frictionless checkout, storing card, crypto and address data encrypted in PCI-compliant form while auto-filling it for repeat purchases.
+- Real-time risk scoring over more than 200 data points per transaction, including behavior patterns, device fingerprinting and geolocation, can decide in under 100 milliseconds.
+- Across over 1 billion daily transactions, AI fraud detection cut fraudulent transactions by 76% and false positives by 92%.
+- For a travel booking platform with 68% cart abandonment, personalizing packages, pricing displays and payment options lowered abandonment by 36% and raised conversion by 42%.
+- Support chatbots handling 200,000 daily interactions in 12 languages resolved 89% of queries without humans, cutting support costs by 42% and resolution time from 24 hours to 15 minutes.
+
 ## How to cite this talk
 
 Arpit Mittal, "AI-Powered Payment Systems: Balancing Security and Experience Through Intelligent Fraud Prevention", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Arpit_Mittal_payment_security_fraud

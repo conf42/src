@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=3pYbdnLrLRg
 
 AI is revolutionizing healthcare BI, but can it be fast, scalable, and real-time? Enter Go—powering AI-driven fraud detection, predictive modeling, and KPI automation with 30% efficiency gains. Join us to explore cutting-edge Go solutions that drive smarter, data-driven healthcare decisions!
 
+## Key takeaways
+
+- Healthcare data doubles about every 73 days and roughly 80% of it is unstructured, which template-based BI built for yearly growth cannot handle without machine learning, NLP and computer vision.
+- AI-augmented fraud detection that learns from billing patterns reaches 70 to 90% accuracy and cuts false positives by 30 to 50% compared with rule-based systems.
+- Adding social determinants of health data to predictive models raises risk prediction accuracy by 10 to 20%, with readmission forecasts reaching 75 to 85% accuracy.
+- AI-driven KPI monitoring with context-aware thresholds reduces low-value alerts by 40 to 60%, and natural language summaries cut interpretation time by 20 to 30%.
+- Missing EHR data, dozens of disconnected clinical systems and inconsistent coding must be addressed first, and projects with continuous clinician input see about three times higher adoption.
+
 ## How to cite this talk
 
 Satya Manesh Veerapaneni, "AI-Powered Business Intelligence in Healthcare: Leveraging Go for Scalable, Real-Time Analytics", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Satya_Manesh_Veerapaneni_healthcare_bi_analytics

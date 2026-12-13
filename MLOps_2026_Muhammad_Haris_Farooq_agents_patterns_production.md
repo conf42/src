@@ -19,6 +19,14 @@ What I'll cover, with real traces and numbers:
 
 You'll leave with a short checklist you can use on your own agents the next day.
 
+## Key takeaways
+
+- Let the AI suggest and the code decide: the model cites evidence per factor while a weighted formula computes scores, and customer data changes go through a user-confirmed card executed by code.
+- Returning content as JSON and building documents in code cut output tokens by 21 to 78 percent per agent, since 36 to 45 percent of output tokens had been markdown formatting.
+- Give LLM judges the tool results the agent saw: a grounding judge that only saw prompt and answer scored a correct analysis 0.2, and 0.95 once tool outputs were in the trace.
+- Prompt caching can fail silently or lose money: joining the system prompt into one string dropped cache markers for months, and cache writes cost 1.25x, so check real reads per write before keeping it on.
+- Drawing the agent dependency graph and running independent agents in parallel levels cut company research from about 32 minutes to 11 minutes median, with the same agents and model.
+
 ## How to cite this talk
 
 Muhammad Haris Farooq, "Running 50+ AI agents in production: the patterns that held up", Conf42 MLOps 2026, November 19 2026. https://www.conf42.com/MLOps_2026_Muhammad_Haris_Farooq_agents_patterns_production

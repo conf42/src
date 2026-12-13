@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=A1zbvng3KtM
 
 Tired of memory leaks in your Node.js apps? Join me to master essential tools and techniques to diagnose, fix, and prevent them. Learn how to use Chrome DevTools, Node’s --inspect, and profilers to keep your apps running smoothly and boost performance in production!
 
+## Key takeaways
+
+- Watch for the classic memory leak symptoms in Node.js: memory usage that keeps growing over time, slowing responses and frequent garbage collection pauses, often ending in server restarts.
+- The most common leak sources are accidental global variables, closures that keep outer variables alive, and event listeners or callbacks that hold references to objects no longer needed.
+- Start Node.js with the --inspect flag and take Chrome DevTools heap snapshots before and after a suspect operation, then compare them to find objects that should have been garbage collected.
+- Use Clinic.js to locate memory and CPU bottlenecks during development, log process.memoryUsage() heap and RSS figures, and rely on New Relic or Datadog to watch memory in production.
+- In one production case the fix was simply removing event listeners after they finished and cleaning up their references, which stopped the gradual slowdown.
+
 ## How to cite this talk
 
 Muhammad Yasir Rafique, "Taming Memory Leaks in Node.js: A Deep Dive into Diagnostics and Solutions", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Muhammad_Yasir_Rafique_42_memoryleaks_nodejs_diagnostics

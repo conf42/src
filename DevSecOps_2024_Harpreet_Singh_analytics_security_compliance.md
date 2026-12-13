@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=CZErmM231TI
 
 Unlock the power of data analytics to revolutionize pharmaceutical launches! Discover how integrating sales data with DevSecOps principles enhances security, ensures compliance, and boosts success rates. Learn actionable strategies from real-world case studies that transform market penetration.
 
+## Key takeaways
+
+- A new drug costs about 2.6 billion dollars to develop and earns 60 to 70 percent of its revenue in the first six months, so launch analytics must work from day one.
+- Track launch KPIs such as forecast accuracy of 85 to 90 percent, early prescriber adoption and forecasting variance, and segment physicians by prescribing behaviour to target each group differently.
+- Doctor and patient data from many sources must be de-identified and encrypted before integration, with data quality checks, because garbage in means garbage out for predictive models.
+- Pilot a costly predictive or AI model in one region, such as a single state, and roll it out nationally only after it proves itself.
+- Give sales and marketing their own frequently refreshed dashboards plus automated alerts, so real-time insights can change tactics within about three days.
+
 ## How to cite this talk
 
 Harpreet Singh, "Leveraging Data Analytics for Enhanced Security and Compliance in Pharmaceutical Launches", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Harpreet_Singh_analytics_security_compliance

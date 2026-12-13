@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ArHN3gGBtak
 
 Upgrade your development journey with GoFr by seamless integration with multiple databases, pub/sub models, it empowers developers to build efficient, performant, and observable applications with ease. Say goodbye to complexity and hello to robust observability features.
 
+## Key takeaways
+
+- GoFr is an opinionated Go framework where gofr.New and app.Run set up logging, metrics, data sources, health checks and an HTTP server on port 8000 by default.
+- GoFr wraps every response in a consistent data struct, sets REST-appropriate status codes and logs each request with a correlation ID and response time.
+- Databases such as MySQL, Postgres and Redis connect through configuration in the configs .env file, so switching from MySQL to Postgres only changes the config, not the handler code.
+- Log levels can be changed in configuration without redeploying, and switching to DEBUG shows each SQL query with its timing for performance tuning.
+- Built-in metrics are served on port 2121 with custom counters, gauges and histograms, and OpenTelemetry traces exported to Zipkin show requests flowing across services.
+
 ## How to cite this talk
 
 Aryan Mehrotra, "Revolutionize Go Microservices with GoFr: Build Efficient, Scalable, and Observable Applications", Conf42 Golang 2024, April 25 2024. https://www.conf42.com/Golang_2024_Aryan_Mehrotra_revolutionize_gofr_observable

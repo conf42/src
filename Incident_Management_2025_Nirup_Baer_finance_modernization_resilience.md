@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=oMwkZBbiL7E
 
 Discover how top financial firms turn regulatory complexity into a competitive edge. Learn how embedded compliance in cloud architectures boosts resilience, slashes latency, and accelerates innovation turning incidents into opportunities for growth and differentiation.
 
+## Key takeaways
+
+- Make the safe path the fast path: landing zones with guardrails, reference designs and immutable logs turn compliance into a built-in feature instead of extra paperwork.
+- Moving regulatory reporting from batches to real-time streams with immutable records cut report runs from days to minutes and audit preparation from weeks to days.
+- Managing the whole fraud model lifecycle, with approvals for changes and one-step rollback to the last version, reduced false alarms and losses.
+- Put policy checks into build and release steps so risky settings fail immediately with an explanation of the violated rule and the approved pattern.
+- Start with one painful control: automate it end to end inside a golden path, give it an owner, and track recovery time and audit hours saved each month.
+
 ## How to cite this talk
 
 Nirup Baer, "Cloud Modernization Meets Compliance: Resilience and Speed in Financial Services", Conf42 Incident Management 2025, October 2 2025. https://www.conf42.com/Incident_Management_2025_Nirup_Baer_finance_modernization_resilience

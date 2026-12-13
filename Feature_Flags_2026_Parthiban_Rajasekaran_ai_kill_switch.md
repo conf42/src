@@ -38,6 +38,14 @@ A flag value is intent. Containment is something you have to prove.
 
 If your kill switch has never been exercised, do not wait for an AI incident to discover what it really switches off.
 
+## Key takeaways
+
+- Most feature flags are admission controls: disabling the agent rejected new requests within a second, yet a queued job sent a customer email 15 seconds later because its worker never rechecked the flag.
+- A real kill switch covers five responsibilities: admission, propagation of the cancel request, interruption, compensation for committed work, and verification that activity has stopped.
+- Give each execution an identity and a generation number that advances on kill and travels as a fencing token, so workers and resources can reject stale work right before the side effect.
+- Classify every tool an agent can call as reversible, compensatable or irreversible before granting it, and run compensation through pre-approved code paths, never through the canceled agent.
+- Measure time to containment: zero active executions, zero unresolved compensations and a quiet window with no side effects, which took 24 seconds in the improved drill.
+
 ## How to cite this talk
 
 Parthiban Rajasekaran, "Your AI Kill Switch Is Probably Broken", Conf42 Feature Flags 2026, October 15 2026. https://www.conf42.com/Feature_Flags_2026_Parthiban_Rajasekaran_ai_kill_switch

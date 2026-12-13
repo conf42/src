@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=wUoZ4OK7yEM
 
 Although DevSecOps is currently a favourite industry buzzword many of us have limited knowledge on how to “do” it. Let's talk strategies for fast and effective application security practices in a DevOps environment, all of which will take place OUTSIDE your pipeline.
 
+## Key takeaways
+
+- DevSecOps is AppSec adjusted to the three ways of DevOps: system-wide efficiency, fast and accurate feedback to the right person, and continuous learning.
+- Putting every security tool in the pipeline slows developers down; tools with false positives or long run times belong in scheduled or continuous scans instead.
+- Start an AppSec program with an inventory of apps and APIs using domain scraping, network agents, port scans, cloud and repo scanning, none of which needs a pipeline.
+- Give developers security tools in the IDE, such as static analysis, secret scanning and software composition analysis, to find bugs before code is even compilable.
+- Build security into every SDLC phase with standard security requirements, secure coding guidelines, threat modeling, security champions, pen tests and incident response.
+
 ## How to cite this talk
 
 Tanya Janca, "DevSecOps: More Than Just Pipelines", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Tanya_Janca_more_than_pipelines

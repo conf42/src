@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Ow79HcviWXM
 
 AI is great—until your code, data, and IP become Big Tech’s next model update. Public LLMs? Risky. Vendor lock-in? No thanks. Learn how to deploy LLMs securely in-house, fine-tune without leaks, and keep AI working for you—not the other way around. Stay in control. Stay ahead
 
+## Key takeaways
+
+- LLMs leak sensitive data through training data, through prompts where users paste private details, and through model inversion attacks that reconstruct data from outputs.
+- Samsung employees leaked proprietary source code by pasting it into ChatGPT in 2023, showing why strict input policies and data sanitization are needed.
+- Differential privacy, federated learning and homomorphic encryption protect data used with LLMs by adding noise, keeping raw data on its source device, or computing on encrypted data.
+- Data privacy vaults tokenize values such as credit card numbers before an LLM sees them, and prompt filters catch personal and proprietary information in user inputs in real time.
+- To deploy LLMs securely, assess which data is sensitive, pick protection tools, restrict access, train staff, and audit regularly against GDPR, HIPAA and CCPA requirements.
+
 ## How to cite this talk
 
 Balaji Thadagam Kandavel, "LLMs Without Leaks: Keep Your Code, Data & IP Where They Belong", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Balaji_Thadagam_Kandavel_code_data_security

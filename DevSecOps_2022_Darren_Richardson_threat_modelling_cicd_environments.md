@@ -10,6 +10,14 @@ A brief introduction to applying the Microsoft STRIDE Threat Model to CI/CD envi
 
 Unfortunately, as STRIDE is from 1999, may contain references to Friends, Frasier and the Spice Girls.
 
+## Key takeaways
+
+- Threat modeling has three steps: diagram how data flows, mark the trust boundaries where control or ownership of the data changes, then apply a model such as STRIDE to each boundary and plan mitigations.
+- STRIDE covers spoofing, tampering, repudiation, information disclosure, denial of service and elevation of privilege, and it applies to a modern CI/CD chain exactly as it did in 1999, only with more boundaries.
+- CI pipelines are effectively formalized remote code execution: whoever controls the pipeline can inject code, skip tests and push their own binaries to artifact storage.
+- Repudiation threats at every boundary share one mitigation: centralize all logs and make them unchangeable.
+- STRIDE assumes external, malicious attackers, so add misconfiguration and insider malice to your analysis and revisit the threat model about every six months as the system changes.
+
 ## How to cite this talk
 
 Darren Richardson, "Threat Modelling in CI/CD environments", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Darren_Richardson_threat_modelling_cicd_environments

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=6DsJ01gEkQc
 
 Manually performing security operations and auditing procedures on a regular basis take a lot of skill, time, and discipline. In this session, we will talk about how to design and build different security tools and DevSecOps pipelines to automate different security tasks and responsibilities.
 
+## Key takeaways
+
+- Loading an untrusted machine learning model can run an embedded payload that opens a reverse shell, which an attacker can chain into privilege escalation and full account takeover.
+- With most engineering hours spent building features, automated CI/CD pipelines that scan code and dependencies, plus a manual approval step, are the practical way to fit in security.
+- Kubernetes on EKS is often deployed with insecure defaults; teams adopting new tools must also secure the production configuration, networking and secret storage.
+- Serverless does not mean secure: Lambda functions remain open to code and SQL injection, leaked front-end credentials, and denial of wallet attacks that run up huge bills.
+- Automate only where repetition justifies the cost, and secure the pipeline itself against poisoned pipeline execution by giving IAM roles least privilege.
+
 ## How to cite this talk
 
 Joshua Arvin Lat, "Pragmatic Security Automation and DevSecOps in the Cloud", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Joshua_Arvin_Lat_pragmatic_security_automation_cloud

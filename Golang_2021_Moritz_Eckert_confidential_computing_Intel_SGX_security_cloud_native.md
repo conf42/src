@@ -54,6 +54,14 @@ In contrast to enclave SDKs for programming languages like C++ (e.g., Open Encla
  
 Most Go apps run out of the box on EGo. This includes the popular key management app HashiCorp Vault, which is a good example of an app that benefits greatly from CC.
 
+## Key takeaways
+
+- Secure enclaves such as Intel SGX have four properties: isolation, memory encrypted at runtime, sealing state to storage, and remote attestation of their identity.
+- EGo keeps the normal Go workflow: ego-go build compiles the app, ego sign creates the signed enclave with an enclave.json config, and ego run starts it inside the enclave.
+- For remote attestation, the server serves HTTPS with CreateAttestationServerTLSConfig, which embeds the SGX quote in the certificate, and the client checks signer ID, product ID and security version before sending secrets.
+- Seal persisted data with SealWithProductKey or SealWithUniqueKey and decrypt it with Unseal; EGo does not mount the host file system unless mount points are set in enclave.json.
+- MarbleRun extends attestation and secret handling from a single enclave to whole Kubernetes deployments of confidential microservices.
+
 ## How to cite this talk
 
 Moritz Eckert, "Confidential computing with Go", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Moritz_Eckert_confidential_computing_Intel_SGX_security_cloud_native

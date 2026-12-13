@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=vBg5CbitkFA
 
 Discover how to revolutionize IoT security with an AI-driven multi-layered defense framework! Learn to deploy zero-trust principles, detect threats with 95% precision, and safeguard connected ecosystems with cutting-edge strategies for network, authentication, authorization, and API security.
 
+## Key takeaways
+
+- The framework has four security layers: network security, authentication, authorization and API security, each built on zero trust and continuous monitoring.
+- Isolating front-end services, back-end services and databases in separate subnets with strict traffic rules cut lateral movement attacks by 85 percent.
+- Risk-based token lifetimes that adjust to user behavior cut successful token exploitation by 91 percent compared with fixed-lifetime tokens.
+- A kill switch watching more than 30 behavioral patterns can revoke a suspicious user's access everywhere in under 100 ms.
+- Protect APIs with schema enforcement, rate limiting and input sanitization against SQL injection and cross-site scripting, plus ML anomaly detection with baselines that adapt to real usage.
+
 ## How to cite this talk
 
 Chakradhar Sunkesula, "Securing IoT Ecosystems: AI-Driven Multi-Layered Defense Framework for Threat Detection and Prevention", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Chakradhar_Sunkesula_security_ai

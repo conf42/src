@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=xH5HOI4oSRU
 
 Unlock the future of enterprise apps with Modular Architecture! Break down complex systems into interchangeable modules to boost agility, cut IT overheads, & accelerate dev cycles by 35%. Top companies deploy code 973x more often & restore services 6570x faster. #TechInnovation
 
+## Key takeaways
+
+- Treat each module as a bounded context with encapsulation, high cohesion, loose coupling and stable versioned interfaces defined with OpenAPI or Protobuf schemas.
+- Modules scale and fail independently: a payments module can scale three times more than a static help center, and checkout can continue on cached data if inventory fails.
+- Choose between microservices, a modular monolith or a plugin architecture based on deployment frequency, team size and service criticality, and let a modular monolith evolve into microservices.
+- In an e-commerce example, moving the product catalog to a standalone Elasticsearch-backed service cut query time by 47%, and CQRS in order processing supported 99.99% uptime.
+- Adopt modularity incrementally: model domains with DDD and event storming, govern interfaces with contract testing such as Pact, extract one module at a time against KPIs, and automate CI/CD checks.
+
 ## How to cite this talk
 
 Anusha Reddy Guntakandla, "Modular Architecture: Enhancing Agility and Efficiency in Enterprise Application Design", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Anusha_Reddy_Guntakandla_modular_agility_application

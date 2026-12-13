@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=b4o5x4SQ5P4
 
 Unlock the power of Event-Driven Architecture on Azure to build scalable, resilient, and Kubernetes-native systems. Learn how to integrate Azure’s event services with AKS to drive agility, reduce latency, and optimize costs in real-world cloud-native apps.
 
+## Key takeaways
+
+- On Azure, Event Grid handles high-volume pub/sub routing with filtering and dead-lettering, Service Bus gives durable FIFO delivery through sessions, Azure Functions run serverless glue logic, and AKS hosts heavy workloads.
+- CQRS, event sourcing, sagas with compensating steps, and a deliberate balance of choreography and orchestration are the core patterns for managing event-driven complexity at scale.
+- In the fraud detection case, transactions flow from AKS through Event Grid and Service Bus to a Function that enriches them, then to an ML model on GPU-backed AKS pods, with a decision in under two seconds.
+- The fraud system cut detection time from minutes to under two seconds, reduced false positives by 15%, and stayed up through Black Friday-style peaks.
+- Design idempotent handlers, version event schemas semantically, put a correlation ID on every event, and use managed identities with role-based access instead of hardcoded credentials.
+
 ## How to cite this talk
 
 Ashif Anwar, "Scaling Kubernetes-Native Systems with Event-Driven Patterns on Azure", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Ashif_Anwar_azure_eventdriven_patterns

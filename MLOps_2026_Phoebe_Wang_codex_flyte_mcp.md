@@ -12,6 +12,14 @@ I will talk about how OpenAI hosts Flyte for internal training, and how we devel
 
 Attendees will leave with a practical workflow pattern and a checklist for debugging, reproducibility, and safe execution.
 
+## Key takeaways
+
+- A Flyte MCP server can give Codex a narrow read-only tool: given a run link, it returns the run state, the failed task and the recorded error details.
+- Make the run link the handoff: it identifies the exact execution, so a teammate or a coding agent can start debugging from the same Flyte run.
+- Record the workflow version, software environment, dataset and inputs such as batch size for every run, so one change between runs gives a fair comparison and a served model traces back to its run.
+- For a GPU out-of-memory failure in training, test a smaller batch in a small run first, then verify the evaluation score, since batch size can change training behavior.
+- Design MCP tools around what someone would open the workflow UI to find, return errors in a form the agent can cite, and scope access to runs the caller may see.
+
 ## How to cite this talk
 
 Phoebe Wang, "Build ML Workflows with Codex, Flyte, and MCP", Conf42 MLOps 2026, November 19 2026. https://www.conf42.com/MLOps_2026_Phoebe_Wang_codex_flyte_mcp

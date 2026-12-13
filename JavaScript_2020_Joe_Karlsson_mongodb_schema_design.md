@@ -10,6 +10,14 @@ Have you ever wondered, "How do I model my schema for my application?" It's one 
 
 There are many things to consider when picking a schema. is your app read or write heavy? What data is frequently accessed together? What are your performance considerations? How will your data set grow and scale?
 
+## Key takeaways
+
+- Relational schemas are normalized independently of queries, while MongoDB schemas should be designed around how the application reads and writes its data.
+- Favor embedding by default: one query returns everything, single-document updates are atomic and expensive joins are avoided, unless there is a clear reason to reference instead.
+- Every MongoDB document is capped at 16 MB, so very large documents are a code smell that calls for splitting data out and referencing it by ObjectId.
+- Embed one-to-few data such as addresses as an array, reference one-to-many data such as a product's thousands of parts by ID, and store the parent ID in each child for one-to-squillions cases like server logs.
+- Never let an array grow without bound; model many-to-many relationships, such as users and shared to-do tasks, with arrays of reference IDs on both sides.
+
 ## How to cite this talk
 
 Joe Karlsson, "MongoDB Schema Design: Best Practices", Conf42 JavaScript 2020, September 30 2020. https://www.conf42.com/JavaScript_2020_Joe_Karlsson_mongodb_schema_design

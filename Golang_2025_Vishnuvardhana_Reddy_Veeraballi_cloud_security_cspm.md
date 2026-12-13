@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=_iBZ8JjVriY
 
 Unlock the power of Cloud Security Posture Management (CSPM) to transform your cloud security strategy! Discover how CSPM ensures real-time threat detection, automates compliance, and maximizes efficiency, helping you stay ahead of evolving threats while safeguarding your cloud investments.
 
+## Key takeaways
+
+- CSPM continuously compares cloud configurations across AWS, Azure and GCP against a security baseline and alerts on misconfigurations and deviations.
+- Start with an inventory of cloud assets, prioritizing public-facing services and those with the most resources, and check that your CSPM tool actually covers the services you use.
+- Build the baseline from CIS Benchmarks, NIST and FedRAMP, then adjust vendor default rules and severities to your organization's own risk tolerance.
+- Connect to cloud provider APIs either with scheduled scans every 12 or 24 hours or with near real-time cloud events that rerun rules on every configuration change.
+- Route findings into SIEM, IAM tools and Jira tickets, and add automated remediation playbooks that restore misconfigured resources to the baseline.
+
 ## How to cite this talk
 
 Vishnuvardhana Reddy Veeraballi, "Revolutionizing Cloud Security: Leveraging Cloud Security Posture Management (CSPM) for Proactive Defense and Regulatory Compliance", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Vishnuvardhana_Reddy_Veeraballi_cloud_security_cspm

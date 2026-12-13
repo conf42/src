@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=L1XZgoKOImY
 
 This talk will provide best practices for building authorization with Node.js. To do so, he will show how to use existing tools in the ecosystem: OPA, OSO, OPAL, Zanzibar, and others.
 
+## Key takeaways
+
+- Authentication verifies identity once, like a passport, while authorization is checked again and again for every action, like a flight ticket, and needs its own permission model.
+- Hard-coded if statements and Express middleware tangle authorization with business logic and break down once decisions need data that is not in the request.
+- Model every decision as user, action and resource, and keep the application to a single enforcement call that returns allow or deny.
+- RBAC is easy to audit but stops at resource type, ABAC adds attribute-level rules, and ReBAC derives permissions from relationships such as folders and documents.
+- Policy as code with Cedar or OPA's Rego, served by OPAL from a git repository, lets a policy change roll out with a commit and no application redeploy, shared by Node.js and Python services alike.
+
 ## How to cite this talk
 
 Gabriel Liechtman Manor, "Building Authorization with Node.js: Dos and Don’ts", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Gabriel_Liechtman_Manor_building_auth_nodejs

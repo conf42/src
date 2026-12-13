@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=eGC4aZRkYzI
 
 Every organisation needs quality processes in place to ensure the software it produces is maintainable and satisfies customer needs. But what to do when your organisation doesn't have, or can't have, a dedicated QA team? You're in luck. This talk covers everything you'll need to know to not only adopt quality processes within your development teams, but to create an organisational culture conducive to releasing reliable, maintainable, and consistently high quality software.
 
+## Key takeaways
+
+- Quality is the suitability of a product for its intended purpose as judged by the customer, covering functionality, performance, UX, freedom from defects and security, not just bug counts.
+- Total Quality Management, developed by W. Edwards Deming, rests on customer focus, employee empowerment, fact-based decisions and continuous improvement, and makes quality everyone's job from product design onward.
+- Teams without dedicated QA need management buy-in, good automated test coverage, psychological safety to raise problems, and people who are not rushed or burned out, since quality is the first corner cut under pressure.
+- Code review should involve at least one qualified reviewer who did not write the code, who runs it locally to hunt edge cases, since the happy path may cover as few as 5% of real customers.
+- Use pull request templates with context, changes, alternatives considered, step-by-step manual test cases and known risks, and test again after release across browsers, devices and environments.
+
 ## How to cite this talk
 
 Dana Scheider, "Choose Your Own (QA) Adventure", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Dana_Scheider_testing_qa_quality_process

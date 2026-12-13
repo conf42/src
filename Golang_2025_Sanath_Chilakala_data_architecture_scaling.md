@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=bKLl-Z2BF9M
 
 Discover how Go is revolutionizing enterprise data architecture to tame the 42.2% annual data growth beast! Learn battle-tested patterns and tools to transform data chaos into competitive advantage—where others see overwhelming complexity, you'll see opportunity
 
+## Key takeaways
+
+- Enterprise data grows about 42.2% a year while 68% of it goes unused, and data professionals lose up to 44% of a workday finding and validating data.
+- Go suits data pipelines through lightweight goroutines for parallel ingestion and ETL, compiled near-C performance and native SDKs for Kubernetes, Docker, Prometheus and the major clouds.
+- A healthcare organization used Go microservices and a real-time HL7 FHIR translation engine to connect 17 systems, cutting clinical data retrieval time by 83%.
+- A financial institution replaced 160 staff hours of monthly compliance reporting across 28 systems with a Go data fabric and audit trails, cutting reporting time by 94%.
+- Useful Go libraries for enterprise data include Gonum and Gorgonia for computation, NATS for messaging, SPIFFE and SPIRE for zero trust identity, Ory Hydra for OIDC and BadgerDB for embedded storage.
+
 ## How to cite this talk
 
 Sanath Chilakala, "Go-Powered Data Architecture: Solving Enterprise Growth Challenges at Scale", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Sanath_Chilakala_data_architecture_scaling

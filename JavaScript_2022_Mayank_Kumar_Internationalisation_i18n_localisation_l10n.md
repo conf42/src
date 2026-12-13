@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=2UAqgSEtfyc
 
 From this talk the audience will get to know what exactly internalisation and localisation is, how are they related to or different from each other. How i18n can help them upscale their app and increase their user base. They will know how an application can be created to support multiple locales so that the users from different parts and origin around the globe can use their apps in their native locales (language). They will also learn about the common challenges around supporting i18n and how to address those challenges. They will also get to know about the browser support in the context of i18n and l10n. We will also touch base around the Right-to-Left language based app rendering. The audience will also get to know that i18n, l10n are not specific to the textual content but they also deal with images, numbers, currency etc.
 
+## Key takeaways
+
+- Internationalisation is the architecture that lets a new locale be added without code changes, while localisation is the actual translation into each target locale, followed by testing for broken layouts and bad translations.
+- Move every hard-coded string into key-value config files per locale and load the file matching the user's preference, and localise numbers, currency, punctuation and images too, using built-in methods such as toLocaleString.
+- Give translators context, since words like import and export mean different things in a data app and a shipping business, and remember translation is a recurring cost with every release.
+- To translate only what end users see, split resource files by audience or namespace the keys, so admin-only pages are not paid for.
+- For right-to-left languages such as Arabic and Hebrew, mirror the layout with dir=rtl or CSS direction, use bdi for mixed text, and split direction-specific CSS into common, LTR and RTL files.
+
 ## How to cite this talk
 
 Mayank Kumar, "Internationalisation(i18n) & Localisation(l10n)", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Mayank_Kumar_Internationalisation_i18n_localisation_l10n

@@ -16,6 +16,14 @@ This talk includes:
 
 - Applying the Philosophy outside of Remix
 
+## Key takeaways
+
+- A Remix route pairs a loader for reads, an action for form posts and a component, and useLoaderData with typeof loader carries types from server to client without extra schemas.
+- After an action, Remix reruns the loader automatically, and named submit buttons with values let one form handle delete, load and unload, or sorting and paging, with no click handlers.
+- Remix renders the full HTML with data on the first response and hydrates afterwards, avoiding the multiple waterfalls of a single page app, which matters for users on slow cellular networks.
+- Built on web standards like Request, Response, fetch, FormData, Headers and URLSearchParams, Remix apps work even without JavaScript, which let the team support Internet Explorer 11.
+- Future flags let teams opt into each breaking change ahead of a major version, so the six Remix v1 to v2 changes could be migrated one at a time.
+
 ## How to cite this talk
 
 Ken Snyder, "The Remix Philosophy is not Just for Remix", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Ken_Snyder_remix_philosophy

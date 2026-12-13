@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=WUQFfDR5jkk
 
 Unlock the future of education! Join us as we navigate the ethical landscape of AI-driven educational technologies. Discover how to balance innovation with privacy, equity, and accountability. Learn actionable strategies to create a transparent, secure environment.
 
+## Key takeaways
+
+- Edtech runs on e-learning platforms like Moodle, Canvas and Blackboard, student information systems like PowerSchool, and AI for adaptive learning and automated grading.
+- Edtech careers need both technical skills, such as Python, cloud and NLP, and pedagogical grounding in learning theories, curriculum design and assessment.
+- Three key roles are educational technologist (about 50,000 to 100,000 a year), AI and ML engineer (80,000 to 150,000) and education data analyst (60,000 to 120,000).
+- The main barriers are equity of device and internet access, digital literacy, teacher training and the long-term sustainability of initiatives.
+- Frameworks such as TPACK help teachers combine technology, pedagogy and subject knowledge, while offline-capable, low-cost tools help close the digital divide.
+
 ## How to cite this talk
 
 SantoshKumar Pulijala, "The Intersection of Pedagogy and Technology: A Comprehensive Guide to Careers in Educational AI and Digitalization from a DevSecOps Perspective", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_SantoshKumar_Pulijala_pedagogy_technology_ai

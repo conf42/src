@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ob-8Hqga7so
 
 Discover how Large Language Models are transforming observability in cloud-native apps. Learn how to cut MTTR, reduce noise, and future-proof your platform with AI-powered diagnostics, self-healing, and intelligent code insights. Real results. Real impact.
 
+## Key takeaways
+
+- In PaaS environments with autoscaling pods and ephemeral IPs, legacy monitoring floods SREs with uncorrelated alerts, so observability should be built into the platform as a native service.
+- LLMs can correlate metrics, logs, traces and deployment history to explain an incident, for example linking a checkout latency spike to a recent deployment and a memory spike, then suggest a rollback.
+- Fine-tune models on your platform's own telemetry, deployment histories and failure patterns, and offer a chat interface where engineers can ask why latency is spiking.
+- Prove value before rollout by injecting failures like pod crashes and traffic surges in staging, comparing MTTD, MTTR and false positive rates against the existing stack, and validating with A/B and t-tests.
+- Collect only necessary telemetry, anonymize it for HIPAA and GDPR, guard against hallucinations and data leakage, and keep critical remediation steps human-verified.
+
 ## How to cite this talk
 
 Srinivas Pagadala Sekar, "AI-Powered Observability with LLMs: Accelerating Resilience in Cloud-Native PaaS Architectures", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Srinivas_Pagadala_Sekar_observability_llms_paas

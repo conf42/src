@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=kwgnuGUnzrg
 
 Is your personalization engine working for you—or hiding its flaws? Dive into the high-stakes world of real-time AI at scale. Learn how we made the invisible visible with next-gen observability—tracing decisions, exposing failures, and unlocking true performance.
 
+## Key takeaways
+
+- Personalization engines need end-to-end tracing from the API through the decision engine and model service to the data store, ideally instrumented once with the OpenTelemetry SDK.
+- Tie telemetry to business KPIs: track click-through rate, conversion and dwell time next to latency, error rates, default-content fallbacks and model drift metrics.
+- Avoid metric overload by never labelling metrics with user or item IDs; aggregate by category or latency percentile and sample traces and logs to keep overhead low.
+- Log each model decision with inputs, user segment and fallback reason, using trace IDs for correlation and anonymizing sensitive data for GDPR.
+- A silent model drift incident, where a missing profile attribute in ETL pushed users to default content, was found through CTR alerts, traces and logs, cutting debug time threefold.
+
 ## How to cite this talk
 
 Sai Kumar Bitra, "Scaling Observability for Real-Time Personalization Engines", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Sai_Kumar_Bitra_scaling_engines_personalization

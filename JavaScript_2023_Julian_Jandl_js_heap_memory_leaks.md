@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=8c7c9_aa8fY
 Memory leaks or high memory consumption are the number one reason for crashing browser sessions.
 With this talk I will point out the theoretical concepts of javascripts memory consumption, the garbage collection process, the memory heap and memory leak identification.
 
+## Key takeaways
+
+- A browser tab's memory comes from JavaScript objects, DOM nodes and composition layers, and layers promoted by will-change, transforms, video or canvas use GPU memory that low-end phones lack.
+- In a heap snapshot, retained size shows how much memory removing an object frees, and the retainers list shows what still holds it, so always trigger garbage collection before taking one.
+- The Chrome DevTools Layers panel shows each layer's memory estimate and compositing reason, where a single large layer can take 35 megabytes.
+- Common leak sources are console-logged objects, global variables, never-ended intervals, event listeners and RxJS subscriptions, and detached DOM elements still referenced from code.
+- A staircase pattern in the Performance Monitor that survives manual garbage collection signals a leak, and the Microsoft Edge Detached Elements tool links each detached node straight to the leaking listener.
+
 ## How to cite this talk
 
 Julian Jandl, "Analyze the JS Heap and detect Memory Leaks", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Julian_Jandl_js_heap_memory_leaks

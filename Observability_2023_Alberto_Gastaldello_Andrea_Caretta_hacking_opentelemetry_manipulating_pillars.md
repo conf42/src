@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=aKgOt3rG8lo
 
 Thank to OpenTelemetry, you're allowed to welcome data from different platforms and/or applications those are different in logic and working point of view. Become agnostic from every type of source thanks to collection, manipulation and re-transmission capabilities of OTel Collector.
 
+## Key takeaways
+
+- Use RED metrics (rate, errors, duration) to see symptoms from outside and USE metrics (utilization, saturation, errors) to find root causes, with traces linking a user action to a single query.
+- W3C Trace Context propagates the trace id and parent span id in the traceparent header, which is all that is needed to stitch spans from different services into one trace.
+- Applications that cannot be instrumented often still write logs carrying trace id and span id, and those logs can be turned into proper spans.
+- OTel Collector pipelines normally keep logs, metrics and traces separate; a custom exporter in the logs pipeline can rebuild spans from log fields and send them to Grafana Tempo or Dynatrace.
+- In the demo, syslog events from a Python script went to Loki as logs and to the tracing backends as traces, so Grafana could jump from a log line to its trace by trace id.
+
 ## How to cite this talk
 
 Alberto Gastaldello and Andrea Caretta, "Hacking OpenTelemetry: manipulating the observability pillars", Conf42 Observability 2023, June 8 2023. https://www.conf42.com/Observability_2023_Alberto_Gastaldello_Andrea_Caretta_hacking_opentelemetry_manipulating_pillars

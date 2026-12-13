@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=LKDm43jhu9c
 
 Elevate your knowledge of incident response with my talk on 'Master Incident Response: Elevate Efficiency with Playbooks'. Learn how to optimise processes and manage cybersecurity incidents effectively. Discover how tailored guides can make all the difference when it matters most.
 
+## Key takeaways
+
+- An incident response playbook is a structured set of procedures for detecting, responding to and recovering from a specific threat, such as ransomware, data breach, malware or zero-day.
+- Before writing playbooks, run penetration tests or vulnerability assessments to learn your security posture and to categorize and prioritize incidents by severity and business impact.
+- Every effective playbook has four elements: an initiating condition, step-by-step process, roles and responsibilities, and an internal and external communication plan with escalation points.
+- A phishing playbook follows the NIST phases: verify indicators with threat intelligence, block the sender and quarantine mail, scan endpoints and reset passwords, then strengthen filters and train staff.
+- Test playbooks with tabletop exercises and refine them regularly, because outdated playbooks, untested processes and unclear escalation are the most common pitfalls.
+
 ## How to cite this talk
 
 Chinyere Chinekezi, "Master Incident Response: Elevate Efficiency with Playbooks", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Chinyere_Chinekezi_12_incident_playbooks_response

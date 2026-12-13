@@ -12,6 +12,14 @@ What we will learn:
 * Analysis tools ( Accessibility scanner, and talkback)
 * Demo the sample code on how to write an Espresso test which will test the accessibility of User-Interface
 
+## Key takeaways
+
+- About 15% of the world population has some form of disability according to the World Bank, so accessible apps reach a much larger audience and become more versatile for everyone.
+- Keep clickable targets at least 48 dp, label actionable images with contentDescription, and mark purely decorative images with importantForAccessibility set to no.
+- Use accessibilityLiveRegion so TalkBack announces conditional messages like login errors, accessibilityHeading for heading navigation, and a focusable parent to read a list item as one group.
+- Turning on accessibility checks in Espresso with one line and the accessibility test dependency makes existing UI tests fail on issues like missing labels or poor contrast, with suppression available for known results.
+- Combine manual checks with TalkBack, the Accessibility Scanner app for contrast and touch target issues, Android Studio lint warnings, user testing, and the Play pre-launch report.
+
 ## How to cite this talk
 
 Nav Singh, "Accessibility in Android", Conf42 Mobile 2022, February 17 2022. https://www.conf42.com/Mobile_2022_Nav_Singh_accessibility__android

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=5vC3wfZtnWg
 
 Culture is defined through action not words. Learn how we built an enduring security focused culture at a Cloud Native consultancy through a surprise red team event. See how we created a company myth that is still the beating heart of the security practice, driving continuous improvement.
 
+## Key takeaways
+
+- Run a surprise red team exercise on your own AWS environment so people learn the incident response process before a real breach, when learning is cheap.
+- Measure the exercise with time to identify, time to contain and percentage of intrusion detected; the first run scored 12 minutes, 1 hour 28 minutes and about two thirds.
+- Disable senior engineers' access during the exercise so their expertise flows through junior staff in a pairing style and everyone learns.
+- A single incident leader with 20 people reporting in breaks down; pairing the leader with a communication facilitator who filters information worked far better.
+- Get very good at KMS: a GitHub token stored encrypted in Parameter Store was still exposed because its KMS key policy was open to any principal in the account.
+
 ## How to cite this talk
 
 Josh Armitage, "Red Teaming AWS: Practice What You Preach", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Josh_Armitage_red_teaming_aws_practice_preach

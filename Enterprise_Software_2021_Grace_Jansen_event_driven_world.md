@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=0GJpApGGF4U
 
 The amount of data being produced is growing exponentially and a large amount of this data is in the form of events (e.g sensor updates, clicks on a website or even tweets). How can we architect our applications to be more reactive to these fluctuating loads and better manage our thirst for data?
 
+## Key takeaways
+
+- Adding Kafka or an event-driven architecture does not make a system non-blocking end to end; the Reactive Manifesto's message-driven, elastic, resilient and responsive traits must hold at the data, inter-service and in-service layers.
+- For resilient Kafka producers, use at-least-once delivery with acks set to all so every replica confirms the record, and set retries with their effect on ordering in mind.
+- Commit consumer offsets manually after processing rather than relying on auto-commit timers, otherwise a consumer that crashes mid-record will skip it on restart.
+- Consumers in a group map to partitions, so a consumer beyond the partition count sits idle and adding partitions later breaks ordering; plan partition counts up front for the scale you expect.
+- Reactive toolkits such as Vert.x, Alpakka Kafka and MicroProfile Reactive Messaging turn blocking send and poll loops into future-based sends and per-record handlers with built-in back pressure.
+
 ## How to cite this talk
 
 Grace Jansen, "Reacting to an Event-Driven World", Conf42 Enterprise Software 2021, March 25 2021. https://www.conf42.com/Enterprise_Software_2021_Grace_Jansen_event_driven_world

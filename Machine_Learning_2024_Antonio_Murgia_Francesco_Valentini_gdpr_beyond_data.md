@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=IUcc9zAekLs
 
 Explore critical aspects of data governance, compliance, and development in the evolving data landscape. Learn how robust data governance addresses challenges and ensures compliance with global regulations. Join us for a concise and insightful session.
 
+## Key takeaways
+
+- The 50 biggest data breaches from 2004 to 2020 exposed 117 billion records, including 3 billion at Yahoo in 2013, which is why GDPR enforces principles like purpose limitation and storage limitation.
+- Data minimization, collecting only the personal data a specific purpose needs, reduces breach risk and simplifies data management.
+- Anonymization by generalization, randomization or suppression trades secrecy against utility; suppression can make data useless and change column types, breaking consumers.
+- Format-preserving encryption keeps length, format and referential integrity, so schemas and business logic still work in development, while homomorphic encryption is still too slow for most uses.
+- A safe data-sharing pattern encrypts PII in production medallion layers, gives non-production accounts read-only cross-account access without the key, and uses crypto shredding for the right to be forgotten.
+
 ## How to cite this talk
 
 Antonio Murgia and Francesco Valentini, "GDPR and Beyond: Demystifying Data Governance Challenges", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Antonio_Murgia_Francesco_Valentini_gdpr_beyond_data

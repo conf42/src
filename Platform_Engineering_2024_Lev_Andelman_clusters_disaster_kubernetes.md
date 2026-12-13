@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=5UdIn9EiyAQ
 
 Join us for an in-depth exploration of Kubernetes disaster recovery, going beyond the basic setup of twin EKS clusters and DNS switches. This talk covers practical strategies, common challenges, and solutions, making it ideal for those with intermediate knowledge of Kubernetes, DevOps, and the Cloud.
 
+## Key takeaways
+
+- Kubernetes self-service, where developers get load balancers via Ingress, disks via PVCs and certificates on demand, makes disaster recovery far harder than twin clusters plus a DNS switch.
+- With ExternalDNS, deploying the same Ingress to both clusters makes them fight over the Route 53 record, so use per-cluster hosts like primary and dr plus a manually controlled CNAME with a short TTL.
+- Give the shared main Ingress an empty ExternalDNS hostname annotation so it creates no record, and reuse a cert-manager certificate whose SAN list covers both the main and per-cluster hostnames.
+- Persistent data can be replicated with Velero backups through object storage or continuously with Portworx, but restored resources such as labels often need adjusting.
+- Make sure manifest and image repositories, monitoring, CI/CD and authentication stay reachable from the DR site, and drill failover regularly with chaos engineering.
+
 ## How to cite this talk
 
 Lev Andelman, "When Clusters Collide: The Misadventures of Disaster Recovery in Kubernetes", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Lev_Andelman_clusters_disaster_kubernetes

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ECztxZlRGr4
 
 Discover how JavaScript and iOS are transforming self-service kiosks across industries! Learn how Bluetooth, Apple Pay, and QR code scanning drive contactless interactions, cut transaction times by 30%, and boost customer satisfaction. Unlock the tech behind seamless, data-driven kiosk experiences!
 
+## Key takeaways
+
+- A web app can run inside a native iOS kiosk by adding a WKWebView with WebKit, loading the page via a URL request, and using WKScriptMessageHandler to pass messages between JavaScript and Swift.
+- Kiosk payments can use NFC with Apple Pay through Apple's own frameworks, so customers tap to pay with Face ID or Touch ID and no staff member is needed.
+- Bluetooth Low Energy lets an iPad kiosk discover and connect to nearby printers, such as Zebra devices, to print receipts and shipping labels on its own.
+- QR code and barcode scanning can use the built-in camera, or third-party scanners for faster and more accurate scans; the scanned string goes to the backend, which returns what to show or print.
+- Mobile device management tools let teams push app and iOS updates, reboot stuck devices and check logs by serial number across many kiosk locations without anyone on site.
+
 ## How to cite this talk
 
 Sai Krishna Paladugu, "Revolutionizing Self-Service Kiosks with JavaScript and iOS: A Data-Driven Approach to Contactless Interactions", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Sai_Krishna_Paladugu_59_selfservicekiosks_ios

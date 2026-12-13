@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=X-wMySMmHug
 
 Join us to learn about our exciting shift from black-box infrastructure to self-managed empowerment for developers. Our IDP streamlines decentralization with Infrastructure as Code and a user-friendly UI, ensuring secure, scalable support for over 10 million connected appliances worldwide.
 
+## Key takeaways
+
+- As engineers grew from about 20 to over 300 while the SRE team stayed small, Electrolux replaced daily support requests with a Backstage-based internal developer platform.
+- An onboarding plugin lets engineering leads grant all vendor access without SRE involvement, and versioned Terraform templates provision EKS clusters with autoscaler, ingress, Datadog agent and a cost exporter.
+- Cost exporters turn cloud billing data such as AWS Cost Explorer into Prometheus metrics, so cost appears on the same dashboards as service metrics.
+- InfraWallet, an open source Backstage plugin, aggregates AWS, Azure and Google Cloud costs into FOCUS categories and overlays business metrics to reveal unit economics.
+- Plotting cost against connected appliances exposed misconfigured air conditioners sending needless messages to AWS IoT, and an internal cost optimization program saved over 30,000 per month.
+
 ## How to cite this talk
 
 Long Zhang and Vladimir Shcherbinin, "Beyond Connectivity: Full Life-Cycle Infrastructure Orchestration and Cost Engineering", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Long_Zhang_Vladimir_Shcherbinin_connectivity_infrastructure_engineering

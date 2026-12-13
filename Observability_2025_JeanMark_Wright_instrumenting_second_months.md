@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=9FOAaGyQX1c
 
 Using automation we automatically instrumented service which would normally have taken months. Using Config-Accelerated Custom Instrumentation (CACI), we enabled auto-capture of telemetry from function inputs using simple configuration. The talks covers the process, implementation and learnings.
 
+## Key takeaways
+
+- Auto instrumentation covers about 80% of needs, but manual span attributes such as plan and feature group let an on-call engineer find a premium feature leak in 12 minutes.
+- Manually instrumenting 40 services at roughly three months each would take about 10 years, which motivated automating custom instrumentation.
+- Config-Accelerated Custom Instrumentation (CACI) lets engineers list the field names and types to capture, and a Python metaclass wraps component methods to record matching inputs.
+- A coverage report listing every component method and input shows which data is captured, so engineers focus on what data matters rather than where it flows.
+- In the pilot, CACI raised a new microservice's manual instrumentation from 1% to about 60% in under a week, enabling errors and latency to be broken down by event type or Kafka topic.
+
 ## How to cite this talk
 
 Jean-Mark Wright, "Instrumenting at 10 years per second", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_JeanMark_Wright_instrumenting_second_months

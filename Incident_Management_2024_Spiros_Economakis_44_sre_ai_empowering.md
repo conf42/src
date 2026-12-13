@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=b1pWOoFgLEE
 
 In today’s fast-changing tech world, GenAI helps improve incident management by making it easier to detect, respond to, and resolve problems quickly. This session focuses on how GenAI empowers SRE teams to identify issues, automate tasks, and reduce downtime, leading to faster incident resolution.
 
+## Key takeaways
+
+- High-severity incidents overload responders with multitasking: finding the root cause while updating internal teams, customers, support and customer success.
+- Running an incident playbook that opens a dedicated channel with a checklist keeps communication centralized and stops tasks slipping through the cracks.
+- A multimodal assistant such as Mattermost Copilot can read dashboard screenshots, graphs and logs to propose a severity level and summary, then draft internal updates and template-based customer updates.
+- Feeding logs, support tickets and team input into the same context lets AI highlight patterns that sleepy, stressed responders might miss.
+- AI-generated post-mortem timelines save hours but are only a starting point; engineers must review suggestions, add human context and make the final decisions.
+
 ## How to cite this talk
 
 Spiros Economakis, "Empowering SRE teams and incident management with AI", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Spiros_Economakis_44_sre_ai_empowering

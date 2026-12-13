@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=N1yz0R189uM
 
 A practitioner talk on moving agentic AI from demos to production in a regulated enterprise: per-agent identity and least-privilege access, risk-adaptive policy gates that auto-approve low-risk actions and escalate high-risk ones, immutable audit, and evaluation as a platform-enforced MLOps gate — grounded in public agent benchmarks and production failure patterns, plus 20 years of platform work including a 20,000-pipeline migration. Takeaway: a reference pattern — identity, scoped grant, policy gate, audit — and a checklist for operating agents in production.
 
+## Key takeaways
+
+- Route every agent tool call and data operation through four steps with no side doors: identity, scoped grant, policy gate and immutable audit record.
+- Give each agent its own identity carrying a named owner, purpose and scope, never a shared service account, so it can be audited and revoked without breaking other agents.
+- Grants should be scoped to the data and tools a task needs and expire when the task ends; a risk-based gate outside the agent auto-approves low-risk reversible actions and escalates irreversible ones to a human.
+- Make evaluation a platform-enforced promotion gate that reruns on every change to model, prompt, tools or data access and on a schedule, since behavior drifts even when code does not change.
+- Design for the absent reviewer: high-risk work waits in a recorded paused state, step limits and a kill switch contain loops, and rollout goes pilot, then shadow, then narrow production.
+
 ## How to cite this talk
 
 Shanker Valipireddy, "Shipping Agentic AI to Production: What a Regulated Enterprise Learned the Hard Way", Conf42 MLOps 2026, November 19 2026. https://www.conf42.com/MLOps_2026_Shanker_Valipireddy_agentic_regulated_enterprise

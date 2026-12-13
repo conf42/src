@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=g3WbhUL-LyE
 
 Explore how cutting-edge data engineering powers space exploration! From real-time processing to quantum computing, discover how we're handling massive data volumes with revolutionary systems that drive mission success and fuel the $423.8B space economy. Ready to unlock the future of space data?
 
+## Key takeaways
+
+- Space missions generate hundreds of terabytes a day, and advanced compression shrinks telemetry more than tenfold before it is sent back to Earth.
+- A launch vehicle's data path runs from about 1,900 sensors to an onboard remote data acquisition unit that filters and compresses readings, then to a ground station for decoding, storage and real-time analysis.
+- Onboard processors must survive radiation and temperatures from -55 to 85 degrees Celsius, using triple redundancy and automatic error correction so a single fault never ends the mission.
+- Spacecraft command loops target under 10 ms of delay with fault detection and recovery in under a second, while the James Webb Space Telescope pipeline turns up to 40 GB of daily images into results within 8 to 10 hours.
+- Edge computing and onboard AI let spacecraft decide without waiting for Earth, and optical links now reach about 1.2 Gbps with adaptive fallback when signals weaken.
+
 ## How to cite this talk
 
 Siddhartha Parimi, "Harnessing Data from the Cosmos: Pioneering Engineering Solutions for Space Exploration", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Siddhartha_Parimi_space_data_exploration

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=PkuOlKBoN_c
 
 Discover NLP's explosive journey from 78% accuracy to near-human performance through cold, hard numbers. I'll decode the 300,000× computational leap, benchmark breakthroughs, and reveal the metrics that will determine AI's future winners—all backed by data, not hype.
 
+## Key takeaways
+
+- Early statistical NLP with bag of words, TF-IDF and n-grams ignored context and suffered from sparse high-dimensional vectors, with n-gram perplexity above 120.
+- Word2Vec and GloVe embeddings captured semantic similarity, and LSTMs fixed the RNN vanishing gradient problem, pushing Penn Treebank perplexity into the 40s at higher compute cost.
+- Transformers replaced sequential processing with attention, enabling parallel training and long-range dependencies, and reached a BLEU score of 41.8 on English to French translation.
+- BERT's masked language modeling, which hides about 15% of tokens, made bidirectional pre-training plus light fine-tuning the standard recipe for classification, QA and entity recognition.
+- Pruning, knowledge distillation, quantization to 8 or 4 bits and sparse attention make large models cheaper, while future benchmarks will weigh energy use, causal reasoning and ethical alignment.
+
 ## How to cite this talk
 
 Shahzeb Akhtar, "Data-Driven NLP: Quantifying the Revolution from Statistics to Generative AI", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Shahzeb_Akhtar_nlp_generative_revolution

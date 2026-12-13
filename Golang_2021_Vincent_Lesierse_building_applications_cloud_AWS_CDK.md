@@ -12,6 +12,14 @@ The AWS CDK is now available in preview for Go developers.  In this talk we will
 
 We will show practical examples of how this CDK can help you build your Go applications in AWS.
 
+## Key takeaways
+
+- The AWS CDK lets you define infrastructure in Go and other languages, with IDE autocomplete, testing and linting, and synthesizes it into CloudFormation templates.
+- Constructs come in three levels: L1 Cfn-prefixed classes map one-to-one to CloudFormation resources, L2 adds sensible defaults per service, and L3 composes patterns across services.
+- A few lines with an L3 construct create a VPC, ECS Fargate service and application load balancer, generating over 800 lines of CloudFormation and 37 resources.
+- The CDK workflow is cdk init, build, cdk synth to produce the cloud assembly, cdk diff to preview changes, and cdk deploy, which asks before applying IAM changes.
+- For a Go URL shortener on Lambda, table.GrantReadWriteData creates the least-privilege IAM role automatically, and the API Gateway HTTP API integration uses payload format version 1 for the Lambda Go library.
+
 ## How to cite this talk
 
 Vincent Lesierse, "Building applications in the Cloud using Go and the AWS CDK", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Vincent_Lesierse_building_applications_cloud_AWS_CDK

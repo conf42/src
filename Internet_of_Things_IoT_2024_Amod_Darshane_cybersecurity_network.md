@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=LARlizhpKyI
 
 Discover how to fortify IoT networks with cutting-edge cybersecurity! This talk unveils the power of Network Segmentation and Zero Trust Architecture, showing how they mitigate threats, boost security by 70%, and future-proof your IoT ecosystem.
 
+## Key takeaways
+
+- IoT devices widen the attack surface because they lack strong built-in security and have little compute for advanced protection, while advanced persistent threats can stay hidden for 9 to 12 months.
+- Segment the network with VLANs, VRFs or even air-gapped physical networks to keep IoT traffic away from corporate traffic, and put internet-facing applications in a DMZ behind a firewall.
+- Zero Trust means never trust, always verify: keep re-authenticating users and devices, grant least-privilege access, and add MFA, single sign-on and role-based access control.
+- Network access control with certificates can place each device in the right VLAN dynamically and move it to a restricted VLAN when its certificate expires.
+- Segmentation alone does not verify identity, so combine it with Zero Trust and behavior monitoring, for example flagging a printer that suddenly talks to an outside DNS server.
+
 ## How to cite this talk
 
 Amod Darshane, "Enhancing IoT Cybersecurity: Leveraging Network Segmentation and Zero Trust Architecture for Robust Threat Protection", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Amod_Darshane_cybersecurity_network

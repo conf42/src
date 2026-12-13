@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=yT2OnovkePs
 
 Discover how data portals revolutionize decision-making by enabling seamless, self-service analytics for everyone—no technical skills required. Learn to enhance collaboration, boost efficiency by 25%, and drive insights faster with centralized, accessible data.
 
+## Key takeaways
+
+- A data portal combines a centralized repository, self-service dashboards, governance, search and discovery, and collaboration tools so non-technical staff can find and use data without filing IT requests.
+- Drawing every team's numbers from one single source of truth cuts discrepancies between departments and lets decisions be made in minutes instead of weeks.
+- Data security is the top adoption concern for 67 percent of organizations, so portals should use a zero trust model with verified users and devices, encryption and regular audits.
+- Only about 20 percent of employees feel confident in their data literacy, so training should be tailored by role, such as engagement dashboards for HR and campaign dashboards for marketing.
+- Automated data cleansing plus clear governance policies keep bad data out of the portal, and cloud-based hosting lets it scale with demand spikes.
+
 ## How to cite this talk
 
 Robin Sarkar, "Empowering Organizations with Data Portals: Unlocking Self-Service Analytics for Smarter Decisions", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Robin_Sarkar_data_analytics_portal

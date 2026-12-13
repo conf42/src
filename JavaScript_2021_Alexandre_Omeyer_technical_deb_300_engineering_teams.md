@@ -25,6 +25,14 @@ Talk outline:
 * How to deal with 'large' debt.
 * High-level takeaways
 
+## Key takeaways
+
+- Tech debt is inevitable because code reflects your understanding of a problem at the time, and taking it on prudently and deliberately is a valid way to move faster.
+- Stripe found engineers spend 42% of their time fixing the past, and two thirds of surveyed engineers estimated they would ship twice as fast with tech debt under control.
+- Microsoft research shows files where the main contributor made under 60% of edits have the most bugs, so aim for collaborative team ownership of code.
+- Treat a tech debt budget like an SRE error budget, and pay back only the debt that overlaps with the parts of the codebase on your roadmap.
+- Fix small debt immediately under the Boy Scout rule, plan medium debt in sprint planning like features, and bring large debt to quarterly planning with a business case.
+
 ## How to cite this talk
 
 Alexandre Omeyer, "How to deal with technical debt: lessons learned from 300+ engineering teams", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Alexandre_Omeyer_technical_deb_300_engineering_teams

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=HN7PtUCR23c
 
 Our dashboards looked great until they started lying. In this talk, I’ll share how hidden data issues, silent pipeline failures, and schema drift broke our analytics and how we fixed it by combining observability with automated QA.
 
+## Key takeaways
+
+- Silent pipeline failures and undetected schema drift let polished dashboards show wrong KPIs, and data downtime can consume over 30% of a data team's time.
+- Treat data pipelines like production software: emit logs, metrics such as row counts and latencies, and OpenTelemetry traces at every stage.
+- Write data quality checks as code with Great Expectations and dbt tests, and mark critical checks so a failure stops the pipeline instead of pushing bad data downstream.
+- Monitor freshness, volume, value distributions and schema changes continuously, with Prometheus and Grafana alerts that fire when a load is missing or row counts deviate.
+- Handle data incidents like application outages with on-call, root cause analysis and a new test after each incident, starting with the most painful dashboards first.
+
 ## How to cite this talk
 
 Chaitanya Reddy Krishnama, "Data QA Nightmares: A Journey from Broken Dashboards to Observability Maturity", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Chaitanya_Reddy_Krishnama_dashboards_qa_nightmares

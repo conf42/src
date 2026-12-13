@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=uP_yiHTPOL8
 
 87% of ML projects fail to reach production. Discover proven frameworks that help Fortune 500 companies deploy models 5x faster with 60% higher performance. Get actionable MLOps pipelines and governance templates you can implement today. Transform your ML experiments into production winners
 
+## Key takeaways
+
+- About 87% of ML projects never reach production, and 56% of production ML failures trace back to data quality issues, so validation has to start with schema enforcement, distribution checks and drift detection.
+- MLOps maturity runs from manual ad hoc experimentation through basic pipeline automation and CI with versioning and automated tests to fully automated pipelines with built-in governance and observability.
+- Validate every model on data, accuracy against KPIs, latency and resource use, and bias, with clear pass or fail thresholds enforced automatically in the CI/CD pipeline.
+- Ship models through containerized serving and canary or blue-green deployments, promoting a new version only when its metrics hold up on a slice of production traffic.
+- Automated A/B testing delivered about 40% faster model iteration and 25% higher performance gains than manual testing, while pruning, quantization and distillation cut serving cost.
+
 ## How to cite this talk
 
 Srikanth Vissarapu, "From Lab to Production: Building Scalable MLOps Pipelines That Actually Work - A Data-Driven Blueprint for ML Success", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Srikanth_Vissarapu_lab_production_building

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=cJjYo2CR0jg
 
 Discover how Layer 2 & Layer 3 networking, VLANs, OSPF, BGP, MPLS, and QoS optimize network performance and security. Join Ravi Theja Kambhampati to explore real-world applications of routing, switching, ACLs, and IPsec in building scalable, resilient networks for enterprise, IoT, and 5G.
 
+## Key takeaways
+
+- At Layer 2, VLANs segment departments logically on shared hardware, trunking carries many VLANs over one link, and Spanning Tree Protocol prevents loops while keeping a backup path.
+- At Layer 3, OSPF dynamically finds best paths inside large enterprise networks, BGP routes traffic between autonomous systems across the internet, and MPLS speeds forwarding with labels.
+- Combining VLAN isolation with Layer 3 routing lets departments such as finance and HR stay separated yet communicate where needed, balancing segmentation and performance.
+- Route redistribution lets multiple routing protocols coexist, QoS prioritizes voice and video over bulk traffic, ACLs restrict access to sensitive segments, and IPsec encrypts VPN traffic.
+- Automation of configuration and monitoring, ML-based anomaly detection and zero trust architecture are becoming essential as networks grow in size and complexity.
+
 ## How to cite this talk
 
 Ravi Theja Kambhampati, "Foundations of Routing and Switching: Designing Resilient and Scalable Network Infrastructures for the Digital Age", Conf42 Kube Native 2024, September 26 2024. https://www.conf42.com/Kube_Native_2024_Ravi_Theja_Kambhampati_routing_switching_network_infrastructures

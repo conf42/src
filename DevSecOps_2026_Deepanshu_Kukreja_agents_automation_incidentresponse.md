@@ -16,6 +16,14 @@ The session also examines essential guardrails, including least-privilege access
 
 Attendees will learn how AI agents can reduce DevSecOps toil, accelerate secure delivery, improve policy enforcement, strengthen incident response, and enable engineering teams to focus on resilience, architecture, and continuous security improvement.
 
+## Key takeaways
+
+- The Model Context Protocol lets agents call DevSecOps tools through strict predefined schemas with scoped, least-privilege permissions and full audit logging, instead of free-form execution.
+- An IaC agent can generate Terraform modules from natural language, validate them pre-apply with policy-as-code tools such as OPA or Checkov, and continuously detect drift.
+- Vulnerability findings become actionable when an agent correlates CVEs with EPSS scores and public exploit availability, scores business criticality, and maps them to SOC 2 or FedRAMP evidence.
+- A reusable 16-step incident workflow pulls context from PagerDuty, logs from Splunk and metrics from Grafana, checks past runbooks and alert history, and flags transient self-resolving alerts.
+- Agents recommend and escalate, but destructive or high-risk actions pass policy-as-code gates and explicit human approval, with immutable audit trails.
+
 ## How to cite this talk
 
 Deepanshu Kukreja, "AI Agents for DevSecOps: Automating Secure Infrastructure, Delivery, and Incident Response", Conf42 DevSecOps 2026, October 1 2026. https://www.conf42.com/DevSecOps_2026_Deepanshu_Kukreja_agents_automation_incidentresponse

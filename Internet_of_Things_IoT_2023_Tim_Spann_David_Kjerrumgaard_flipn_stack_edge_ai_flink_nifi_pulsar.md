@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=iw_F0nGanL0
 
 Introducing the FLiPN stack which combines Apache Flink, Apache NiFi, Apache Pulsar and other Apache tools to build fast applications for IoT, AI, rapid ingest.
 
+## Key takeaways
+
+- The FLiPN pattern splits the job: a MiNiFi agent or NiFi collects data at the edge, Apache Pulsar buffers and distributes it, and Apache Flink processes and joins the streams downstream.
+- NiFi gives guaranteed delivery, back pressure, prioritized queues and data provenance that simple logging agents lack, and can convert any input into formats like Avro.
+- Apache Pulsar speaks its own protocol plus Kafka, MQTT and RabbitMQ, scales to millions of topics, and adds dead letter queues, scheduled delivery and tiered storage.
+- With millions of topics available, you can give each device or even each sensor its own topic and join them later in Flink SQL, trading join complexity against a bottlenecked single topic.
+- The demo streamed CO2 and volatile organic compound readings from a Raspberry Pi 400 over HTTP into NiFi, then Pulsar, then a Flink SQL materialized view that fed a live dashboard.
+
 ## How to cite this talk
 
 Tim Spann and David Kjerrumgaard, "Using the FLiPN Stack for Edge AI (Flink, NiFi, Pulsar)", Conf42 Internet of Things (IoT) 2023, December 14 2023. https://www.conf42.com/Internet_of_Things_IoT_2023_Tim_Spann_David_Kjerrumgaard_flipn_stack_edge_ai_flink_nifi_pulsar

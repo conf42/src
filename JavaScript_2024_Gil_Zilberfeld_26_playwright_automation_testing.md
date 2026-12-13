@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=xSNAITlEuXw
 
 The greatest web automation tool until the next one.
 
+## Key takeaways
+
+- Playwright, launched by Microsoft in 2020 by the team behind Puppeteer, is a full test framework with test registration, a runner, reporting and assertions, available for JavaScript, Python, Java and C#.
+- Prefer getByRole and getByText locators that match what users see over test IDs, CSS or XPath, which are harder to read and break more easily.
+- Locators are resolved lazily at the moment they are used and assertions auto-retry until a five second timeout, which avoids stale elements and lets tests reference elements that appear later.
+- Each test runs in an isolated incognito browser context, and tests can open several pages or windows, use the built-in request API to verify backend data, and run axe accessibility checks via AxeBuilder.
+- Treat codegen output as a prototype to refactor, wrap pages in page objects, share setup through custom fixtures without overusing them, and add Playwright for new tests rather than rewriting existing Selenium or Cypress suites.
+
 ## How to cite this talk
 
 Gil Zilberfeld, "Playwright In An Hour", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Gil_Zilberfeld_26_playwright_automation_testing

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=U1py0sXQijY
 
 When seconds save lives, platform engineering becomes life-or-death. See how a 12-person team built self-service infrastructure that deploys emergency apps in 3 minutes, handles 800% traffic spikes automatically, and supports 80+ developers—all while maintaining 99.99% uptime during disasters.
 
+## Key takeaways
+
+- Golden path templates with logging, TLS and dashboards prewired cut emergency service deployment from two weeks to three minutes across more than 200 microservices.
+- A developer portal such as Backstage combines golden paths, a self-service catalog for databases, queues and Kafka clusters with built-in HIPAA and NIST controls, and service scorecards for reliability and performance.
+- Defining all infrastructure as code with Terraform and reconciling it through GitOps controllers like Argo CD or Flux gave full drift detection, with 73% of deviations auto-remediated.
+- Running multiple active Kubernetes clusters per region behind redundant load balancers and global traffic management lets the platform absorb 800% call spikes and survive a regional outage.
+- A 12-person platform team supported more than 80 developers by treating the platform as an enabler: start with one golden path, measure rigorously, then expand.
+
 ## How to cite this talk
 
 Lakshmi Vara Prasad Adusumilli, "Building Resilient Emergency Response Platforms: A Cloud-Native Platform Engineering Approach", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Lakshmi_Vara_Prasad_Adusumilli_response_emergency_approach

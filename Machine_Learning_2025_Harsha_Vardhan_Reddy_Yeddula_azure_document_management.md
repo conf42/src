@@ -17,6 +17,14 @@ This presentation will explore how Azure Machine Learning is transforming docume
 7. **Scalability and Security**: Azure Machine Learning provides robust security features, including role-based access controls (RBAC), data encryption, and secure document storage, ensuring that sensitive information remains protected. As organizations scale their operations, Azure ML’s cloud-native infrastructure, backed by Azure Kubernetes Service (AKS), ensures that ML models can be deployed at scale for real-time inference without compromising performance or security.
 In conclusion, integrating Azure Machine Learning with document management systems offers unprecedented opportunities to optimize document processing, ensure compliance, improve data accessibility, and automate workflows. By leveraging AI-driven capabilities like document classification, data extraction, and semantic search, organizations can not only enhance their operational efficiency but also deliver superior customer experiences. The real-world results speak for themselves, with businesses seeing significant improvements in processing time, cost savings, and compliance adherence. If you are looking to enhance your document management system, Azure Machine Learning offers a powerful solution to revolutionize how documents are handled in today’s data-driven world.
 
+## Key takeaways
+
+- Azure AI Document Intelligence, formerly Form Recognizer, extracts dates, amounts, names and product details from invoices, contracts and forms, cutting data entry costs by 30 to 50%.
+- Semantic search in Azure AI Search reads the context and intent of a query, so users find the right document in large repositories even with vague or incomplete terms.
+- When a file lands in SharePoint or Blob Storage, Azure ML can classify it and extract key data, then Logic Apps, Functions or Power Automate trigger notifications and approvals, for about 40% efficiency gains.
+- NLP models flag and redact personal data and check documents against rules such as HIPAA and FDA requirements, which can cut regulatory violations by up to 70%.
+- Roll out in four stages: assess current document processes, develop and train models per document type, integrate and deploy with monitoring, then optimize and expand.
+
 ## How to cite this talk
 
 Harsha Vardhan Reddy Yeddula, "Leveraging Azure Machine Learning for Advanced Document Management: Revolutionizing Efficiency, Compliance, and Automation", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Harsha_Vardhan_Reddy_Yeddula_azure_document_management

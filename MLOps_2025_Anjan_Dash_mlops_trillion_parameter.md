@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=OlnfHi9EBSE
 
 Master MLOps for trillion-parameter LLMs: automated training pipelines, failure recovery, cost optimization, and production deployment strategies from real-world large-scale AI systems.
 
+## Key takeaways
+
+- Trillion-parameter training combines tensor, pipeline, data and sequence parallelism at once, using frameworks such as Megatron from Nvidia and DeepSpeed with its ZeRO optimizer and CPU/NVMe offloading.
+- Recovery must be automated: detect hardware failures, gradient explosions and data corruption, fall back to the right checkpoint, reallocate resources and resume training without manual steps.
+- Early warning signals include gradient spikes, shifts in layer activation distributions, a widening train-validation gap and unexpected loss behavior after learning rate changes.
+- Mixed precision training with 16-bit floats, activation checkpointing that recomputes activations in the backward pass, and FlashAttention cut memory use and speed up training.
+- Treat cost as a first-class metric alongside model quality, since every failed hour leaves thousands of GPUs idle and MLOps efficiency directly sets the training bill.
+
 ## How to cite this talk
 
 Anjan Dash, "MLOps at Trillion-Parameter Scale: Operationalizing Large Language Model Training Pipelines", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Anjan_Dash_mlops_trillion_parameter

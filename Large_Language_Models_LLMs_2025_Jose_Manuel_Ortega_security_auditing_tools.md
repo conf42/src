@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=TA7vN_AvIuM
 
 LLMs (Large Language Models) are a class of artificial intelligence (AI) models that have revolutionized the way machines interpret and generate human language. Security and auditing are critical issues when dealing with applications based on large language models.
 
+## Key takeaways
+
+- The OWASP Top 10 for LLM applications is the starting checklist for auditing LLM apps, with prompt injection, both direct and indirect through web pages or files, ranked as a top risk.
+- Adversarial attacks on models fall into six families worth defending against separately: injection, evasion, poisoning, model inversion, model extraction and membership inference.
+- PAIR and TAP automate jailbreak testing by iteratively refining attack prompts, PAIR through prompt refinement and TAP through a tree of attack attempts.
+- Llama Guard filters both user input and model output and classifies unsafe content into 14 categories, and it can be tried directly on Hugging Face.
+- TextAttack can swap words for synonyms to flip a BERT sentiment model trained on IMDB reviews, and the resulting adversarial samples can be fed back as augmented training data to harden the model.
+
 ## How to cite this talk
 
 Jose Manuel Ortega, "Security and auditing tools in Large Language Models (LLM)", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Jose_Manuel_Ortega_security_auditing_tools

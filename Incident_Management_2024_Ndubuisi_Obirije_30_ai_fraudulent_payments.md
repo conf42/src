@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=rWQ-3-l2OMA
 
 Social engineering fraud is on the rise, but AI is fighting back. Machine learning algorithms analyze data to detect patterns of fraudulent behavior, protecting us from scams. Learn how AI is revolutionizing fraud detection and prevention.
 
+## Key takeaways
+
+- Social engineering fraud follows a cycle: gather information, build a relationship so the victim is not suspicious, exploit it, and execute by tricking the victim into authorizing payments.
+- Phishing and identity theft are the entry points for most payment fraud; machine learning can scan communication patterns for phishing, and AI-driven identity verification counters stolen identities.
+- At the remittance fintech Afriex, AI models built on observed fraud patterns flagged social engineering attempts with over 80 percent accuracy and saved over 1 million in fraudulent transactions within three months.
+- AI flagging also cut false positives and investigation time for the compliance team, which reviews transactions the system has already prioritized.
+- Every age group is targeted, so AI detection must be paired with education about common scams, while newer threats such as deepfakes, account takeover and money muling keep growing.
+
 ## How to cite this talk
 
 Ndubuisi Obirije, "Impact of AI in detecting and monitoring fraudulent payments from social engineering", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Ndubuisi_Obirije_30_ai_fraudulent_payments

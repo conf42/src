@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=MhiilrjyCwM
 
 I have worked in the industry on and off since the year 2000.  I now teach code at The School Of Code.  I have a passion for seeing code that is at it's best and the most friendly for every skill level, whilst still maintaining effectiveness and completeness.  This talk has been given in the PHP world several times, and each time this has prompted strong discussion around the definitions of how this might look in practice.
 
+## Key takeaways
+
+- Plan the logic before writing syntax, breaking the problem down until each step is clear enough that someone else could pick the plan up and continue it.
+- Walking through a plan exposes pitfalls early: a whole-numbers-only calculator breaks on three divided by two, which can go back to stakeholders before any code is written.
+- Abstraction means showing what is needed now and hiding the rest, with clear function names and folder structure as breadcrumbs, as when an Express app splits routes from data models.
+- Encapsulate so parts can be swapped: keeping the database connection string as the only outside dependency let a team switch database providers quickly during an outage.
+- Comment the why rather than the what, name parameters like firstNumber instead of x, and aim for code a non-developer can follow so the work survives the bus factor.
+
 ## How to cite this talk
 
 Chris Miller and Liz Kaufman, "Clean, Concise, Collaborative Code", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Chris_Miller_Liz_Kaufman_clean_concise_collaborative_code

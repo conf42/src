@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=7Anf2Sk9vaA
 
 We'll walk through common patterns that you might think can only be done with JS but actually now have native CSS and HTML equivalents that you can use, or will soon be able to use.
 
+## Key takeaways
+
+- Follow the rule of least power and prefer HTML over CSS over JavaScript, and recheck now and then whether a feature still needs JavaScript in modern browsers.
+- A checkbox with appearance none, the checked pseudo-class and focus-visible makes an accessible toggle, and outline-color transparent instead of outline none keeps focus rings for forced color mode users.
+- Datalist gives a native autosuggest, input type color gives a picker with a screen-wide eyedropper, and color-scheme dark light switches form controls to match the user's theme.
+- Smooth in-page navigation needs only scroll-behavior smooth wrapped in prefers-reduced-motion no-preference, scroll-margin to clear fixed headers and the target pseudo-class for highlighting.
+- Scroll snap builds sliders, details and summary build accordions, the dialog element gives modals on the top layer, and container queries with cqw units make components responsive to their parent.
+
 ## How to cite this talk
 
 Kilian Valkhof, "Stop using JavaScript for that: moving features from JS to CSS and HTML", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Kilian_Valkhof_moving_features_css_html

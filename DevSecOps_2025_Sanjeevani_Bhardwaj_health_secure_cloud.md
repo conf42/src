@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=7xz4n_dSKwM
 
 Learn how a 4-dimension Technical Health Index transforms reactive DevSecOps into proactive security optimization, delivering 42% fewer incidents and 2.8× faster secure development across 15 enterprise implementations. Get actionable metrics for your pipeline.
 
+## Key takeaways
+
+- More scanners and dashboards do not make a pipeline's health clearer; without shared methodology, consistent thresholds and remediation guidance, teams cannot compare or improve.
+- DevSecOps health can be scored on four dimensions: platform efficiency, customization resilience, observability, and security guardrail adherence.
+- Platform efficiency comes first because slow builds push developers to bypass security gates and slow provisioning widens the incident response window.
+- Customization resilience matures from untracked changes to a registry with owners, lifecycle management, intentional deprecation and meaningful security reviews.
+- Use stable baseline, target and excellence thresholds instead of one number, and start with platform efficiency and guardrails as quick wins before deeper observability work.
+
 ## How to cite this talk
 
 Sanjeevani Bhardwaj, "DevSecOps Health Framework: 4-Dimension Assessment Cutting Incidents by 42%", Conf42 DevSecOps 2025, December 4 2025. https://www.conf42.com/DevSecOps_2025_Sanjeevani_Bhardwaj_health_secure_cloud

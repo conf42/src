@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=G1pxM3tY13Y
 
 Discover how leading banks revolutionize legacy systems with AI! Neural networks on iSeries platforms and deep learning boost fraud detection 40% while maintaining stability. Real-world case studies reveal the path to AI-driven banking excellence.
 
+## Key takeaways
+
+- An 18-month modernization in four phases (planning, migration, implementation, optimization) moved a legacy bank to microservices, cloud infrastructure and API-first design.
+- Transaction processing dropped from 3.2 to 0.8 seconds and uptime reached 99.999% throughout the migration.
+- Fully digital onboarding with biometric verification and automated KYC cut account opening from 48 hours to 15 minutes.
+- Continuous compliance monitoring raised the compliance rate from 97.5% to 99.99% and cut audit preparation from two weeks to three days.
+- Parallel systems with synchronized data, canary deployments, instant rollback and an API gateway allowed gradual migration without an overnight cutover.
+
 ## How to cite this talk
 
 Srinivas Allam, "Transforming Legacy Banking Systems through Machine Learning - A Real-World Platform Modernization Story", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Srinivas_Allam_transforming_banking

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=g-v-F4k6S5Q
 
 MLOps meets mortgages: Building AI that processes loans autonomously. Learn CI/CD for regulated models, monitoring tactics, and patterns where failures cost millions. Real MLOps, real stakes.
 
+## Key takeaways
+
+- Applying MLOps to the 47-step mortgage process can cut approval time from 30-60 days to three to five days, and a generative AI chatbot now handles about 60% of customer service inquiries.
+- Explainability is a legal requirement in lending, so every decision needs full lineage: which models, data, business rules and versions were active, retrievable in seconds for an audit.
+- Because loans take weeks to perform, new models run in extended shadow mode over full loan lifecycles, then canary releases target chosen loan types and regions with automated rollback.
+- Build specialized models for income verification, fraud, valuation and compliance that talk through events, and use event sourcing to reconstruct any application's history.
+- Validate models with simulations against historical shocks such as 2008 and early 2020, fairness tests across protected groups, and legacy translation layers that feed mainframe data to modern pipelines.
+
 ## How to cite this talk
 
 Naganarendar Chitturi, "From Paperwork to Pipeline: Building MLOps for Autonomous Mortgage AI", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Naganarendar_Chitturi_paperwork_pipeline_building

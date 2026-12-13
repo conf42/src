@@ -26,6 +26,14 @@ The presentation contains the following topics.
 
 I think this presentation will give audiences not only a knowledge of Go, but also one of system calls.
 
+## Key takeaways
+
+- Passing port 0 to net.Listen, as in net.Listen("tcp", ":0"), makes Go pick an available port automatically, and httptest.NewServer uses the same trick internally.
+- Use net.ListenConfig instead of net.Listen when you need to pass a context from the calling side.
+- For TCP, Go's net package creates a SOCK_STREAM socket (SOCK_DGRAM for UDP) and then runs the bind, listen and getsockname system calls in order.
+- The random port is an ephemeral port chosen by the operating system's bind call, so the range depends on the OS, for example 1025 to 5000 on Windows Server 2003.
+- Before relying on random ports, check the OS bind rules, whether your infrastructure allows ephemeral ports (AWS Fargate reserves them) and whether firewall rules cover the range.
+
 ## How to cite this talk
 
 Kazuki Higashiguchi, "HTTP Server on random available port in Go", Conf42 Golang 2022, March 31 2022. https://www.conf42.com/Golang_2022_Kazuki_Higashiguchi_http_server_on_random_available_port

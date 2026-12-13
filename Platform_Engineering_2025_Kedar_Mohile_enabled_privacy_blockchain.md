@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=_4aEWfnbKwA
 
 Ever wondered how to train AI on patient data without actually seeing it? Discover how blockchain transforms healthcare AI platforms, enabling federated learning across hospitals while keeping data locked down. Real architectures, zero compromises on privacy.
 
+## Key takeaways
+
+- Move computation and proofs, not data: run thin standardised adapters inside each hospital that extract minimal training features, enforce local policy and produce cryptographic proofs.
+- Keep PHI off the permissioned ledger and record only trust events, such as which site trained, under which consent policy, with what differential privacy budget and model lineage.
+- Naive federated learning leaks: raw gradients can reveal training data and malicious clients can poison models, so add secure aggregation, differential privacy at the edge, robust aggregation and attested training binaries.
+- Bake compliance into the pipeline: enforce privacy budgets, generate model cards and lineage automatically and fail any training run whose artifact violates policy.
+- Roll out in phases: ledger and adapters first, then a low-risk pilot such as readmission prediction, then more sites, and only then high-stakes clinical workflows with regulatory sign-off.
+
 ## How to cite this talk
 
 Kedar Mohile, "Building Privacy-First Healthcare AI Platforms: A Blockchain-Enabled Architecture", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Kedar_Mohile_enabled_privacy_blockchain

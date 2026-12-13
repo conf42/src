@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=rnXoYXEqHbA
 
 Discover how AI/ML fusion is revolutionizing finance with 300% faster risk detection and billions saved in fraud prevention. Learn to deploy these technologies for superior returns and competitive advantage in today's volatile markets.
 
+## Key takeaways
+
+- Match the neural network to the problem: RNNs for time series predictions, CNNs for chart patterns, and transformers for sequential and complex data relationships.
+- Dynamic risk scoring keeps updating a customer's risk level as new data arrives, such as a sudden spending spike with missed payments, instead of relying on static credit scores.
+- Explainable outputs give concrete reasons for decisions, such as a loan denied for low income, many recent credit inquiries or late payments.
+- Anomaly detection combines behavioral biometrics, transaction pattern shifts, cross-channel logins and network analysis that exposes fraud rings and money laundering.
+- Start with a fitting use case and clean, governed data, run a pilot and monitor it, then scale with human judgment kept in the loop.
+
 ## How to cite this talk
 
 Swapna Anugu, "AI Meets ML: Transforming Financial Decision Intelligence Through Advanced Neural Networks", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Swapna_Anugu_networks_intelligence_financial

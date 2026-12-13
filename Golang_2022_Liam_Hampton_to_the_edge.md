@@ -10,6 +10,14 @@ Video: https://www.youtube.com/watch?v=xM8myEOM2yQ
 
 With IoT devices now forming a fundamental part of this world and fuelling the move forward in the technology evolution I will break down how I have become an IoT hobbyist using the language I am most fond of, Go. However, this is not the regular form of Go we are all used to, but rather an abstracted version called TinyGo. By using this, we can break down barriers and begin to unlock the potential of embedded systems and web assembly, join me and i'll show you how!
 
+## Key takeaways
+
+- TinyGo is a Go compiler for small places built on LLVM: it keeps the packages useful on small targets and drops ones like net and html/template.
+- TinyGo's main uses are microcontrollers such as Arduino, micro:bit and Raspberry Pi RP2040 boards, with over 70 boards supported, plus WebAssembly and small CLIs.
+- TinyGo code is ordinary Go syntax; the machine package is what gives access to board pins such as analog inputs and LED outputs.
+- A board is flashed with tinygo flash -target arduino plus the serial port and source file, and the TinyGo VS Code extension lets you pick the target board.
+- A photoresistor read in a loop with a one-second sleep can switch LEDs and act as a letterbox post detector, and the TinyGo playground simulates boards without any hardware.
+
 ## How to cite this talk
 
 Liam Hampton, "Go to the Edge", Conf42 Golang 2022, March 31 2022. https://www.conf42.com/Golang_2022_Liam_Hampton_to_the_edge

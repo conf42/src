@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=_U648eP2MhY
 
 AI tools are revolutionizing how solo entrepreneurs manage their businesses. In this talk, I’ll showcase practical AI applications that enhance efficiency, from automating workflows to scaling content creation helping entrepreneurs maximize productivity with minimal resources.
 
+## Key takeaways
+
+- The 2024 Stack Overflow Developer Survey found 76% of developers using or planning to use AI tools, 62% already using them, up from 44% in 2023, with 81% citing productivity as the top benefit.
+- Open source LLMs run locally avoid API quotas, rate limits and vendor lock-in, keep code private and can be fine-tuned for a team's own use case.
+- A local setup pairs a model runner such as Ollama, LM Studio or vLLM with an IDE extension like Continue.dev or TabbyML to get copilot-style suggestions from your own model.
+- Local models handle boilerplate well: CRUD endpoints, UI components, unit tests, commit messages and PR descriptions, documentation and architecture diagrams.
+- Start with real workflow bottlenecks, write specific prompts with good context, review and test every output, and never paste API keys or sensitive code into a model.
+
 ## How to cite this talk
 
 Ayodele Samuel Adebayo, "AI-powered Productivity: Boosting Productivity for Software Engineers using Open-Source LLMs", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Ayodele_Samuel_Adebayo_productivity_entrepreneurs_solo

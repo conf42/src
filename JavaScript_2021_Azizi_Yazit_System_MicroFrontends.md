@@ -10,6 +10,14 @@ I will start talking about design system and the benefits of it. And I will talk
 
 The solution is to develop your design system using Provider-Consumer approach and uses the flexible component patterns like Headless UI and Compound Component.
 
+## Key takeaways
+
+- Micro-frontends are independently deployable frontend applications modeled around business domains, which enable autonomous teams and incremental upgrades.
+- A living style guide such as Storybook makes the design system the single source of truth, with an interactive playground for components.
+- A centralized design system published as a versioned npm package breaks independent deployment, because every component change forces consumers to recompile and redeploy.
+- An independent design system shared at runtime via webpack Module Federation avoids redeploys but exposes every consumer to a breaking change at once.
+- A provider-consumer design system keeps tokens, atomic parts and headless UI or compound components in the provider, while each team builds its own look and feel on top.
+
 ## How to cite this talk
 
 Azizi Yazit, "Design System For Micro-Frontends", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Azizi_Yazit_System_MicroFrontends

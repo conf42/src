@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=OFuPyFoiD9o
 After investigating the topic of skeleton loaders in details, I've decided to create by myself a very simple, flexible, reusable, customizable solution.
 In this speech, I will describe the process and approach of creating this solution and turning it into a library, as well as the difficulties.
 
+## Key takeaways
+
+- Skeleton loaders mimic the page layout while data loads, reducing perceived wait and bounce rate better than spinners, which suggest the whole site is loading, or progress bars, which suit uploads.
+- Common skeleton solutions suffer from limited customization, poor screen reader support, duplicated placeholder components and lock-in to frameworks like React or Vue.
+- Skeleton Mammoth is pure CSS: add an sm-loading class to the parent while loading and sm-item-primary or sm-item-secondary to children, which inherit the component's own size and layout.
+- The library follows prefers-color-scheme for light and dark themes and prefers-reduced-motion to disable animation for users with vestibular disorders.
+- Since CSS takes no arguments, configuration is passed as a JSON data-sm-config attribute matched by attribute selectors, and colors and timings are overridable CSS variables in :root.
+
 ## How to cite this talk
 
 Aleksandr Tkachenko, "Skeleton Mammoth - or how I've been solving the problem of reusable Skeleton Loaders", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Aleksandr_Tkachenko_skeleton_mammoth_reusable_loaders

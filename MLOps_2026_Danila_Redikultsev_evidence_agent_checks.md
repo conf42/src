@@ -14,6 +14,14 @@ I build LLM agents that spend customers' money. In public τ²-bench runs I coun
 
 You will learn to find the model-written values your checks trust, test a check with a swapped order ID, and run it in shadow before it is allowed to block. For engineers whose agents issue refunds or make bookings.
 
+## Key takeaways
+
+- Moving a refund check into code does not help if the check trusts a value the model chose, such as an order ID; a field written by the system being checked is self-signed evidence.
+- In public τ²-bench runs, 82 of 1,632 conversations had store tools accept a change to an order the task never touched, and in at least 21 the model picked that order itself.
+- An LLM judge did not fix it: reviewing the agent's own reasoning it approved all 72 wrong refunds, and even with the whole chat it blocked 41 correct refunds while catching 50 wrong ones.
+- Make the model point to the customer's own words and have code verify they match exactly one record; when several match, ask with options taken straight from the records, which costs one extra message.
+- Test each check by swapping the model-chosen value for another valid one; if it stays green it cannot tell right from wrong, so fix it, then run it in shadow mode against labeled ground truth before letting it block.
+
 ## How to cite this talk
 
 Danila Redikultsev, "Self-Signed Evidence: Why Your LLM Agent's Green Checks Prove Nothing", Conf42 MLOps 2026, November 19 2026. https://www.conf42.com/MLOps_2026_Danila_Redikultsev_evidence_agent_checks

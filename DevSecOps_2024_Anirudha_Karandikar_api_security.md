@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=JFmwafZWm8Q
 
 Discover how generative AI can revolutionize API governance in DevSecOps. Learn how to combat API sprawl, boost security, and streamline operations with AI-driven strategies. From intelligent API discovery to automated documentation, this session equips you to create a secure, scalable API ecosystem.
 
+## Key takeaways
+
+- Fixing a security flaw in production costs about 30 times more than at design, and nearly 80% of API vulnerabilities come from misconfigurations or coding mistakes.
+- Design APIs with OAuth-based authentication through an identity provider, data classification, explicit encryption of sensitive fields in transit, and short-lived tokens with secure refresh.
+- Reduce attack surface by returning only needed data, using generic error messages, versioning and retiring old APIs, and restricting access to private API documentation.
+- Cap request and response payload sizes and enforce schema compliance at the API gateway to block resource exhaustion attacks before they reach backends.
+- Monitor RED metrics, rate, errors and duration, sample traces with tools like Jaeger, and correlate logs in a SIEM such as Splunk to catch anomalies across services.
+
 ## How to cite this talk
 
 Anirudha Karandikar, "API Security in DevSecOps: Built-In, Not Bolted On", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Anirudha_Karandikar_api_security

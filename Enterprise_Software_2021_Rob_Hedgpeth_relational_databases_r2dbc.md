@@ -10,6 +10,14 @@ Not too long ago, a reactive variant of the JDBC API was released, known as Reac
  
 In this session, we’ll briefly go over the fundamentals that make R2DBC so powerful. Then we'll take a pragmatic look at the recently released R2DBC driver from MariaDB to shed some light on how you can take advantage of crucial concepts, like event-driven behavior and back pressure, that enable fully-reactive, non-blocking interactions with relational databases.
 
+## Key takeaways
+
+- A reactive application is only non-blocking if it is reactive top to bottom; one blocking layer such as JDBC, designed in 1997 as a blocking API, blocks the whole chain.
+- Reactive Streams, created in 2013 by engineers from Netflix, Pivotal and Lightbend, defines Publisher, Subscriber and Subscription interfaces that give subscribers non-blocking back pressure.
+- R2DBC is a small, open specification built on Reactive Streams: ConnectionFactory, Connection, Statement and Result all return Publishers, and the SPI handles URL parsing so drivers need not.
+- Drivers exist for MariaDB, MySQL, PostgreSQL, Microsoft SQL Server, H2 and Cloud Spanner, and clients like Spring Data R2DBC add a ReactiveCrudRepository that returns Mono and Flux.
+- A custom Subscriber can enforce back pressure by requesting a fixed number of rows, for example two at a time, and asking for more only after those have been processed.
+
 ## How to cite this talk
 
 Rob Hedgpeth, "Getting Reactive with Relational Databases and R2DBC", Conf42 Enterprise Software 2021, March 25 2021. https://www.conf42.com/Enterprise_Software_2021_Rob_Hedgpeth_relational_databases_r2dbc

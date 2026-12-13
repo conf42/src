@@ -16,6 +16,14 @@ Attendees will learn how confidence-based decision routing and feature-flag stra
 
 Key takeaways include practical approaches for progressive rollout of AI capabilities, governance patterns for agentic systems, and lessons for managing autonomy in complex, real-world operational environments.
 
+## Key takeaways
+
+- Separate two questions: a feature flag decides whether an autonomous capability is exposed at all, while a per-decision gate decides whether the agent may execute this specific action now.
+- Confidence is a routing signal, not a permission: combine it with stakes and novelty, so even 99% on an irreversible, safety-critical action or a thin history escalates to a human.
+- Model autonomy as a versioned policy object with mode, rollout percentage, confidence floor, tool allow list, cost ceiling, kill switch condition and expiry date, using OpenFeature for portability.
+- The model is not the trust boundary, the tool is: check flag state, authority, signed agent identity and tool scope at the MCP boundary so unregistered shadow agents are blocked.
+- Roll out from shadow mode to advisory, guarded delegation for 1 to 10% and delegation at scale, promoting on containment evidence and SLOs for decision quality, escalation health, containment, drift and authority integrity.
+
 ## How to cite this talk
 
 Pavan Boppidi, "Feature-Flagged Autonomy: Confidence-Gated Human-AI Logistics Systems", Conf42 Feature Flags 2026, October 15 2026. https://www.conf42.com/Feature_Flags_2026_Pavan_Boppidi_autonomy_ai_logistics

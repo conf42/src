@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Y7DZiAQ3hJY
 
 Drawing from 30+ years transitioning from live call centers to web self-help, and now AI-based solutions, this paper explores how Product Managers can leverage ML and LLMs to elevate customer experience. We'll focus on realistic, cost-effective changes to enhance CX without incurring high risk.
 
+## Key takeaways
+
+- Call centers give a personal touch but cost a lot and suffer high attrition, because low-value avoidable calls mixed with high-value ones make the work hard; AI deflection removes much of that load.
+- Proactive resolution is the highest-value CX goal: predict service failures from incoming interactions and reach customers by text or email before they escalate, as with automatic flight rebooking.
+- Call center agents can grade and reinforce proposed AI responses, acting as reinforcement learners for the cases where answers are fairly deterministic.
+- Track AI deflection rate alongside first call resolution, CSAT and agent retention and satisfaction, since agent feedback shows where release communication and training fall short.
+- Start with a small measurable project and design clear human escalation paths out of every AI flow, since where users jump out shows exactly where the process is weak.
+
 ## How to cite this talk
 
 Ed Fullman, "Harnessing Large Language Models for Enhanced Customer Experience: A Product Management Perspective", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Ed_Fullman_customer_experience_product

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=awTp7rF_1PE
 
 OpenTelemetry is a powerful framework that enables the collection and management of telemetry data from distributed systems. This talk covers the usage of OTel to instrument a simple application to capture Traces, Logs, and metrics, and exporting it to various observability backends.
 
+## Key takeaways
+
+- For Node.js, start with automatic instrumentation in a separate wrapper file loaded with the require flag before the app, so traces are captured without changing application code.
+- A tracer provider with a service name resource, a batch span processor and an OTLP exporter is the minimal tracing setup, and W3C trace context and baggage propagators stitch requests across services.
+- OTLP exporters default to localhost port 4317 for gRPC and 4318 for HTTP, so a locally running collector receives traces, metrics and logs with almost no endpoint configuration.
+- The Bunyan instrumentation patches existing logs with trace and span IDs, so a failed trace links straight to its log lines and a log line opens its trace.
+- Start new projects with probabilistic sampling to learn system behavior, then move to tail-based sampling in the collector to keep only actionable traces and cut throughput and CPU use.
+
 ## How to cite this talk
 
 Zameer Fouzan, "OpenTelemetry 101: A Beginner's Guide to Tracing, Metrics, and Logs on Observability", Conf42 Observability 2024, June 13 2024. https://www.conf42.com/Observability_2024_Zameer_Fouzan_opentelemetry_beginners_tracing

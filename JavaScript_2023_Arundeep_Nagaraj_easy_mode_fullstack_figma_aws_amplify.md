@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=a32OpMspmf8
 
 Are you a front-end developer that wants to build full-stack apps? You can now use the popular interface design tool Figma to create your UI styles and turn them into working React code. This is made possible by AWS Amplify, a tool that lets you easily build, ship, and host full-stack applications.
 
+## Key takeaways
+
+- Back-and-forth pixel pushing between designers and frontend developers is costly, with about half of designers unsatisfied with how their designs are implemented.
+- Amplify Studio syncs components edited in Figma, such as a review card, and generates reusable, themable and accessible React components from them with amplify pull.
+- Defining a data model like a Reviews table with name, description, float rating and image in Amplify Studio deploys a GraphQL API on AppSync without writing backend code.
+- UI fields can be bound to model attributes visually, the form builder generates create forms from the data model, and collections render lists of components.
+- Subscribing to onCreate events through AppSync GraphQL subscriptions over WebSockets updates the collection in real time as new items are added.
+
 ## How to cite this talk
 
 Arundeep Nagaraj, "Turn on easy mode for full-stack development with Figma and AWS Amplify", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Arundeep_Nagaraj_easy_mode_fullstack_figma_aws_amplify

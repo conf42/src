@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=726LRiAHQmM
 
 Outages don’t start with chaos. They start quietly. I’ll share hard-earned lessons from running high-traffic systems, what actually breaks in production, and how teams keep services reliable under real-world pressure.
 
+## Key takeaways
+
+- Outages at scale usually start quietly: a dependency slows, queues grow and P99 creeps up while averages and CPU still look healthy.
+- Retries multiply load at the worst moment, turning one slow dependency into a retry storm and connection pool exhaustion that leaves the service up but frozen.
+- Use short, layered timeouts, such as 2 to 3 seconds for clients and 500 ms to 1.5 s between services, and make every timeout cancel its pending queries and downstream calls.
+- Limit concurrency and return 429 early, add circuit breakers, degrade non-essential features like analytics, and shed load, because failing fast keeps the system alive.
+- During an incident name one incident lead, freeze unrelated deployments, stabilize first and investigate root cause only after the system is stable.
+
 ## How to cite this talk
 
 Justice Eziefule, "Keeping High-Traffic Systems Running When Things Go Wrong", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Justice_Eziefule_availability_resilience_operations

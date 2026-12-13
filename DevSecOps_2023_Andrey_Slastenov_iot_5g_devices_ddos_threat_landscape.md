@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=cQs6JZbSClA
 
 The threat landscape of IoT-driven DDoS attacks is escalating, turning innocent gadgets into cyber weapons for massive DDoS attacks. Learn why the proliferation of poorly secured IoT devices is fueling a new generation of botnets capable of launching devastating attacks, and what strategies organizations like Gcore are employing for mitigation. Explore critical insights into the anatomy of these attacks, discover alarming future trends, and understand current best practices to fortify your digital ecosystem against this looming threat.
 
+## Key takeaways
+
+- Average DDoS attack size grew from 300 Gbps in early 2021 to 650 Gbps in 2022 and 800 Gbps in early 2023, driven largely by IoT botnets.
+- Attacks above 1 Tbps need thousands of widely spread devices with fast uplinks, which poorly secured IoT and 5G devices with default passwords and stale firmware provide.
+- IoT-driven DDoS attacks rose over 300 percent in the first half of 2023; change default passwords, update firmware, use strong authentication and follow an IoT security framework.
+- A near 1 Tbps UDP carpet-bombing attack from compromised health check kiosks was stopped by spotting a common packet pattern and blocking it with deep packet inspection.
+- Volumetric IoT attacks usually exceed on-premise capacity, so rely on cloud DDoS protection with distributed infrastructure, real-time analytics and payload inspection.
+
 ## How to cite this talk
 
 Andrey Slastenov, "The Role of IoT and 5G Devices in DDoS Attacks: A Growing Threat Landscape", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Andrey_Slastenov_iot_5g_devices_ddos_threat_landscape

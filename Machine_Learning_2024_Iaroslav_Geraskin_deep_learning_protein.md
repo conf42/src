@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Sh6XGv1T9Yg
 
 Unlock the potential of deep learning in decoding protein structures. Reshaping drug discovery with practical insights.
 
+## Key takeaways
+
+- Predicting 3D protein structure from the amino acid sequence matters because sequences are easy to obtain while experimental structures are hard, and structure informs uses like plastic-degrading enzymes and antibodies.
+- Multiple sequence alignments reveal coevolution: positions that change together are likely close in 3D space even when far apart in the sequence.
+- Physics-based molecular dynamics is accurate and gives trajectories but needs supercomputer-scale compute, so homology modeling and statistical potentials are used to start from a good first structure.
+- AlphaFold 1 predicted pairwise distance distributions to guide physics-based folding, while AlphaFold 2 predicts the full structure end to end from the MSA and templates, followed by a short physics relaxation.
+- Protein language models and AlphaFold 3, which uses a diffusion module and also models DNA and other binders, show transformers and diffusion models from text and images carrying over to biology.
+
 ## How to cite this talk
 
 Iaroslav Geraskin, "Deep Learning for Protein Structure Prediction", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Iaroslav_Geraskin_deep_learning_protein

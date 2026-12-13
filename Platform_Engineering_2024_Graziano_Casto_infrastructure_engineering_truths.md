@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=4J-y5G7U4ns
 
 To streamline delivery, companies need a structured approach through platform engineering. This approach goes beyond just infrastructure. Effective platforms must focus on data, composability, and the entire organizational framework. Let's explore the core principles for successful platform engineering.
 
+## Key takeaways
+
+- Platform engineering industrializes DevOps practices because the CNCF landscape, with over a thousand projects, creates cognitive load that hinders developers.
+- A platform rationalizes what teams share, such as databases, languages and monitoring, into self-service offerings, like a supermarket self-checkout instead of waiting in line.
+- Platforms run on three roles: creators who build reusable blocks, composers who assemble them into products, and curators who keep tools, golden paths and best practices working.
+- Limiting platforms to infrastructure risks new walls between platform engineers and developers; they should also expose composable APIs, business logic and data with catalogs and flow control.
+- A natural language AI assistant that knows the platform's data lineage, golden paths and building block marketplace could become a new interface for troubleshooting and POCs.
+
 ## How to cite this talk
 
 Graziano Casto, "Platform Engineering Untold Truths: Is It Just an Infrastructure Matter?", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Graziano_Casto_infrastructure_engineering_truths

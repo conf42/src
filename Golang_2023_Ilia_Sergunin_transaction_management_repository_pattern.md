@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=aRsea6FFAyA
 
 Most apps work with DB. Repository pattern hides complexity working with DB, but most implementations aren't GoLang and show simple examples. I want to demonstrate a complex sample with transactions, nested use cases with multi-table entities, and share used approaches with pros and cons.
 
+## Key takeaways
+
+- A repository should handle one domain model and hide how it is stored, for example mapping a user with a nested profile onto two database tables, while business rules stay out of it.
+- Passing database transactions explicitly into repositories and nested use cases spreads database knowledge everywhere and duplicates begin, commit and rollback logic.
+- Go has no goroutine-local storage, so storing the transaction in context.Context lets a transaction manager create it once and repositories pick it up, which keeps nested use cases transactional.
+- Wrapping transaction control in a manager interface makes it mockable, and a generic decorator over use cases with a common Handle method removes the remaining boilerplate.
+- The context approach costs some overhead, about 18% against in-memory SQLite but minor next to disk and network latency; long business transactions need the unit of work pattern instead.
+
 ## How to cite this talk
 
 Ilia Sergunin, "Transaction Management and Repository Pattern", Conf42 Golang 2023, April 20 2023. https://www.conf42.com/Golang_2023_Ilia_Sergunin_transaction_management_repository_pattern

@@ -10,6 +10,14 @@ After the text, image, and video, there has not been a new format of content tha
 
 With Generative AI at the forefront, tools are emerging to revolutionize interactive content creation. Imagine a future where stories come to life through interactive interfaces.
 
+## Key takeaways
+
+- Human-machine interfaces are moving from touch screens and voice toward gesture control such as Google's Project Soli radar, brain-computer and haptic interfaces, and finally no interface at all.
+- A GAN trains a generator against a discriminator in an adversarial loop, while a language model maximizes the likelihood of the next token using transformer self-attention.
+- Combining GANs and large language models can make multimodal, interactive content practical, a format that has not gone mainstream after text, image and video.
+- Generative AI can crowdsource interactivity across idea generation, rapid experimentation, refinement, multimodal interface creation and personalization, for example in employee onboarding.
+- A gamified startup idea validator was built by generating art with Stable Diffusion, extending it into an infinite landscape, and using GPT-4 to ask questions and score the founder's answers.
+
 ## How to cite this talk
 
 Gaurab Patra, "Generative AI will enable crowdsourced interactivity", Conf42 Machine Learning 2023, May 18 2023. https://www.conf42.com/Machine_Learning_2023_Gaurab_Patra_generative_ai_crowdsourced_interactivity

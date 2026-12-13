@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=lDyxBqoC_ww
 
 Dive into the complexities of PromQL/MetricsQL expressions with Roman! Learn about query processing stages, identify bottlenecks, and discover speed optimizations for distributed processing.
 
+## Key takeaways
+
+- Query cost in Prometheus and VictoriaMetrics is driven by how many series and samples are selected, so filtering by labels and time range is the most effective optimization.
+- Estimate a query's complexity by wrapping the selector in count() for the number of series and count_over_time() for the number of samples; one slow example selected 16 million samples versus 17,000 for the fast one.
+- In range queries a small step multiplies work: max_over_time over 1 hour at 1-second resolution runs 3,600 times, so raising the step makes it far lighter.
+- Rollup functions like rate and increase are the most expensive common functions, and subqueries are even costlier and harder to read, so avoid them when possible.
+- Push label filters into both sides of a division, cache repeated range queries with a frontend such as Promxy or Thanos Query Frontend, and use recording rules or streaming aggregation in vmagent for critical dashboards.
+
 ## How to cite this talk
 
 Roman Khavronenko, "How to Measure PromQL / MetricsQL Expression Complexity", Conf42 Observability 2024, June 13 2024. https://www.conf42.com/Observability_2024_Roman_Khavronenko_measure_promql_metricsql

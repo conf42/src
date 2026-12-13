@@ -12,6 +12,14 @@ I’ll walk through a real-world-tested architecture that addresses the toughest
 Our case study—modernizing a major COBOL-based transaction system into containerized microservices—shows just how transformative this approach can be. The results? Dramatically reduced technical debt, faster feature delivery, and real, measurable ROI.
 This session is designed for tech leaders in financial services looking for an actionable blueprint to future-proof their core systems using AI—without compromising stability or compliance.
 
+## Key takeaways
+
+- Legacy COBOL maintenance consumes up to 65% of bank IT budgets, while traditional rip-and-replace modernization fails about 85% of the time and often overruns budgets three to five times.
+- The framework runs four stages: COBOL parsing and domain mapping, LLM translation with banking-tuned models, behavioral equivalence verification, and expert human review.
+- Extended context windows let the model process whole banking modules at once, preserving relationships between functions and improving translation accuracy.
+- Role-based human review by engineers, compliance officers and domain experts, plus side-by-side runtime checks and a feedback loop, keeps translated code compliant and equivalent.
+- Early implementations cut code translation effort by 80%, regression defects by 75% and total cost of ownership by 35%; one bank moved 10 million lines of COBOL to containerized microservices.
+
 ## How to cite this talk
 
 Sandeep Gourneni, "LLM-Powered Banking Modernization: A Human-Centric Approach to Legacy Code Transformation", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Sandeep_Gourneni_banking_optimization

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Chikclfi0tU
 
 IoT is all about devices talking to each other and server. In this ecosystem the communication protocols plays a vital role as they are back bones of this communication. I will talk about various Wired and Wireless protocols along with exciting things and startups coming around these protocols.
 
+## Key takeaways
+
+- Real IoT systems combine both kinds: wired protocols link sensors and actuators to microcontrollers, while wireless protocols carry data from microcontrollers to gateways and servers.
+- I2C connects many addressed devices over just two wires, while SPI is faster but needs four wires per peripheral; fewer devices on an I2C bus allow more speed or range.
+- Industry relies on Modbus in factories, OPC UA for interoperable machine-to-machine communication across vendors, and CAN bus in vehicles, readable through the OBD port.
+- Zigbee gives home automation about 100 m of range with low power and mesh networking, while Wi-Fi offers high speed but suits mains-powered devices rather than battery-powered ones.
+- LoRaWAN and NB-IoT cover several kilometres and let battery sensors run five years or more at kbps data rates; LoRaWAN allows a private network, NB-IoT runs on carrier networks.
+
 ## How to cite this talk
 
 Samarth Gupta, "Communication Protocols for IoT Systems", Conf42 Internet of Things (IoT) 2023, December 14 2023. https://www.conf42.com/Internet_of_Things_IoT_2023_Samarth_Gupta_communication_protocols

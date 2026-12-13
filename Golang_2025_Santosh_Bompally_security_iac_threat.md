@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=zMkj97tq2Hk
 
 Learn how to automate IaC security, leverage AI-driven threat detection, and enforce cloud-native policies for continuous compliance. Discover how to build a proactive, resilient security posture that minimizes risks and ensures real-time response to emerging threats
 
+## Key takeaways
+
+- Most cloud breaches stem from customer-side misconfigurations under the shared responsibility model, so posture management has to catch them before and after deployment.
+- Cloud security posture rests on four pillars: IaC scanning, cloud native policies, event-driven runtime remediation, and compliance monitoring with reporting.
+- Scanning Terraform and Bicep templates in CI with KICS and custom Open Policy Agent rules written in Rego fails the build on issues like public network access or disabled HTTPS before anything reaches the cloud.
+- Azure Policy, GCP organization policies and AWS organization policies enforce secure settings for resources created outside IaC, while cloud functions react to events and auto-correct drift.
+- Exceptions to security policy need documented approval from the business and application owner together with security, applied consistently across IaC, cloud native and runtime controls.
+
 ## How to cite this talk
 
 Santosh Bompally, "Enhancing Cloud Security with IaC and AI-Driven Threat Detection: A Golang Perspective", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Santosh_Bompally_security_iac_threat

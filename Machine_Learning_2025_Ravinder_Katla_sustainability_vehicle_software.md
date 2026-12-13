@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=X42hfggfHx4
 
 Unlock the future of sustainable transportation! Discover how intelligent power moding in vehicle software can reduce energy consumption, cut emissions, and extend battery life. Learn how cutting-edge algorithms are transforming the automotive industry, driving efficiency
 
+## Key takeaways
+
+- A car carries roughly 16 to 32 ECUs that keep drawing power even while parked, so poor power moding drains range overnight and shortens battery life.
+- Power moding manages sleep, run and propulsion states through four steps: sensing usage and conditions, real-time analysis per component, dynamic adjustment of ECU power, and continuous optimization.
+- In conventional vehicles, better power moding cuts fuel consumption by 2 to 4% and saves up to about 110 kg of CO2 per vehicle each year, while extending component life.
+- Schedule over-the-air and ECU firmware updates during vehicle sleep, and refine power algorithms from fleet data gathered over a monitoring period such as 12 months.
+- Safety-critical ECUs such as theft and crash alarms must stay awake under ISO 26262, so power policies need cross-supplier standardization, and the next step is AI-driven per-ECU power decisions.
+
 ## How to cite this talk
 
 Ravinder Katla, "Driving Sustainability: Environmental Benefits of Efficient Power Moding in Vehicle Software", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Ravinder_Katla_sustainability_vehicle_software

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=v6rKfdqlwec
 
 Vector embeddings are everywhere - from recommender systems to search engines and generative AI. It's easy to use them to build a quick demo in a notebook, but getting vector-powered systems to work reliably in production is a challenge. Let's run through everything you'll need to get started!
 
+## Key takeaways
+
+- Vectors keep the resolution that words and structured data lose: they are expressive and smooth, so similar items sit close together and the space can be explored.
+- Concatenating normalized parts for topic, recency, popularity, quality and collaborative signals into one content vector and one aligned user vector turns recommendation into a single nearest neighbor search.
+- Approximate nearest neighbor retrieval over the whole index replaces the classic fetch-10,000-candidates-then-rank pipeline, giving better recall and much lower latency.
+- When choosing a vector database, aim for roughly 80 to 90% recall with good enough speed, and keep vectors under about 2,000 dimensions, rather than chasing queries-per-second benchmarks.
+- An MVP needs evaluation from day one: eyeball the top 10 results for 20 random inputs, back-test against past clicks, collect user feedback and track analytics.
+
 ## How to cite this talk
 
 Daniel Svonava, "Vector Ops: How to run vector embedding-powered apps in production", Conf42 Machine Learning 2023, May 18 2023. https://www.conf42.com/Machine_Learning_2023_Daniel_Svonava_vector_ops_embeddingpowered_apps

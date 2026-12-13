@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=7i6-UH696k0
 
 Unlock the future of industry with 'Real-time Analytics in IIoT: Transforming Data into Decisions.' Discover how real-time data from connected devices powers predictive maintenance, optimizes production, and minimizes downtime—driving smarter, faster decisions that keep your business ahead.
 
+## Key takeaways
+
+- Machine learning on real-time sensor data combined with product history can spot early warning signs of failure before a part reaches its mean time to failure.
+- Best-effort IP networks cannot meet real-time IIoT demands, so use Time-Sensitive Networking for bounded latency, SDN for mixed systems, OPC UA for interoperability and 5G network slicing.
+- Cloud-only analytics adds latency and depends on unstable links, so edge-cloud collaboration runs time-critical processing near the devices and leaves heavy analytics and storage to the cloud.
+- Digital twins paired with discrete event or hybrid simulation give a newer analytics architecture that mirrors the live system and supports adaptive control in real time.
+- Use SVMs and decision trees for classification, k-means and PCA for anomaly detection, and LSTMs or CNN-LSTM hybrids to predict the remaining useful life of equipment.
+
 ## How to cite this talk
 
 Akshat Kapoor, "Real-Time Analytics in IIoT: Transforming Data Into Decisions", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Akshat_Kapoor_analytics_iiot

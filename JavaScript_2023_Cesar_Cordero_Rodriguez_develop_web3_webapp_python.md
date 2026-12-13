@@ -8,6 +8,13 @@ Video: https://www.youtube.com/watch?v=v6kASIbpmos
 
 Develop a Blockchain App with Pi Platform in JavaScript and Python, on Pi Network Blockchain. A network with more than 45 million users around the world.
 
+## Key takeaways
+
+- Pi Network is a cryptocurrency based on Stellar that users mine daily from their phones, and Pi Browser acts as its wallet-enabled browser, similar to MetaMask.
+- In a Pi app the JavaScript frontend captures the user's payment request, and the backend in any language calls the Pi Platform API and returns its response to the frontend.
+- The same auth example and app key must be configured on both the frontend and the backend for user-to-app payments to work.
+- The official Pi SDK documentation covers user-to-app payments and app-to-user payment examples in Ruby, Node.js, Python, Go, Blazor and C#, and the open source LatinChain repo shows a working Python app.
+
 ## How to cite this talk
 
 Cesar Cordero Rodriguez, "How to develop a Web3 webapp in Blockchain, with JavaScript (Frontend) and Python (Backend)", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Cesar_Cordero_Rodriguez_develop_web3_webapp_python

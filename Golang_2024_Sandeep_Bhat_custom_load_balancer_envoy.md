@@ -14,6 +14,14 @@ I will be talking about developing a custom Load Balancer using Envoy and Go:
 * WASM support in Envoy and it's usages and implementation examples
 * Conclude with working load balancer
 
+## Key takeaways
+
+- Envoy is a CNCF-graduated layer 7 proxy whose core pieces are listeners on ports like 80 and 443, filter chains for matching and processing, clusters of upstream hosts, and secrets for certificates.
+- Booting Envoy with LDS and CDS pointed at a gRPC xDS control plane lets listeners and clusters change dynamically, such as adding a domain, without a restart.
+- A minimal Go control plane runs an xDS server goroutine plus a sync loop that polls an API server backed by a JSONB table of domains, ports, target VMs and health checks.
+- cloud-init installs Envoy and the control plane binary as systemd services on any cloud VM, making the load balancer cloud-agnostic and updatable on boot.
+- Running the load balancer on a small VM can cost about $8 a month versus roughly $16 a month in base charges for an AWS ALB, before traffic-based fees.
+
 ## How to cite this talk
 
 Sandeep Bhat, "Developing custom Load Balancer using Envoy", Conf42 Golang 2024, April 25 2024. https://www.conf42.com/Golang_2024_Sandeep_Bhat_custom_load_balancer_envoy

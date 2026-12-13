@@ -14,6 +14,14 @@ We will explore how to move away from static, stale documentation and toward a s
 
 Attendees will leave with a blueprint for building an ingestion pipeline that keeps their AI agents (and their humans) in sync with the "truth" of the codebase.
 
+## Key takeaways
+
+- The Application Architecture Hub is just a Git repo of Markdown files: flat files beat graph databases and wikis because agents read them natively and Git provides versioning, diffs and pull request review for free.
+- Decompose each repo's documentation into facets such as APIs, domain models, events and dependencies, with a deterministic repo-plus-facet file path so agents never need a lookup and single facets can be re-ingested.
+- An orchestrator agent dispatches one sub-agent per facet in parallel, while mechanical checks like broken links and front matter run as a deterministic lint script, not as LLM self-verification.
+- Requiring every documented claim to cite a file name and line numbers gave the biggest gain in reliability, and structured templates reduced variance between ingestion runs.
+- Trigger hub updates from GitHub Actions on merges to main as reviewable pull requests, rewrite only diffs to control token cost, and ship query skills as a Cursor plugin with ready-made reports like dependency maps.
+
 ## How to cite this talk
 
 Lior Schejter, "Beyond the Context Window: Building a "Mental Model" for Your AI Agents", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Lior_Schejter_context_agents_reasoning

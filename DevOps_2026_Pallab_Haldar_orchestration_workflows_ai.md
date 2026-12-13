@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=HZMvsOCK_DY
 
 Stop fighting fires after they start. Learn how intelligent workflow orchestration predicts and prevents production incidents, automates incident response, and lets your DevOps team focus on innovation instead of toil. Real architecture from enterprise deployments.
 
+## Key takeaways
+
+- Traditional CI/CD breaks because monitoring is reactive, failures are detected late after impact, and triage depends heavily on humans.
+- Predictive DevOps feeds build logs, test results, pipeline metrics, pull request metadata and infrastructure health into models that predict risk before a pipeline runs.
+- An ingestion and telemetry layer must normalize, enrich and tag heterogeneous streaming and batch data into one model-ready format before any prediction can be trusted.
+- A risk scoring engine combines forecasts, anomaly scores and history into one view, and a decision engine lets each pipeline stage proceed, pause or block against risk thresholds.
+- Predictive layers should plug into existing pipelines rather than replace them, and feed the gap between predicted and actual outcomes back into the models every release.
+
 ## How to cite this talk
 
 Pallab Haldar, "AI-Driven Workflow Orchestration: Automating DevOps at Enterprise Scale", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Pallab_Haldar_orchestration_workflows_ai

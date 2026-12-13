@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=NUmzhqVXe_A
 
 99% faster policy processing + 65% claims reduction = insurance revolution! Discover MLOps strategies powering AI at AIG, RSA & major carriers. Real production systems, scalable pipelines, massive ROI.
 
+## Key takeaways
+
+- MLOps foundations in insurance, such as CI/CD pipelines, feature stores and model registries, cut deployment cycles by 78% and feature engineering time by 67%.
+- Automated risk assessment and document processing cut policy issuance from three to four days by about 99% while keeping 93.6% accuracy, with continuous monitoring as risk profiles shift.
+- Catastrophe models that ingest real-time weather and satellite imagery and blend physics with machine learning improved flood prediction accuracy by 31%.
+- Telematics from OBD-II devices and smartphones captures over 300 driving features through Kafka streaming pipelines, improving predictive power by 83% over demographic risk scoring.
+- Automated adversarial bias testing before deployment plus LIME and SHAP explanations cut compliance cycles by 67%, and a three-phase roadmap takes insurers from PoC to production in under a year.
+
 ## How to cite this talk
 
 Sameer Joshi, "AI-Driven Insurance Operations: MLOps Strategies Delivering 65% Efficiency Gains and 99% Processing Time Reduction", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Sameer_Joshi_ai_driven_insurance

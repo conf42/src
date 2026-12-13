@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=vADfUR2B2Bg
 
 AI is reshaping brand reputation management by turning social media data into actionable insights. My talk explores leveraging AI for sentiment analysis and trend detection to enhance customer engagement and build a reputation-focused, customer-first strategy.
 
+## Key takeaways
+
+- An NLP-based social media monitoring platform raised monitoring coverage from 10 to 70 percent and improved response time to critical incidents by over 60 percent.
+- Expressing reputational risk in monetary terms through a formula made sentiment findings actionable for stakeholders.
+- AI alone struggles with sarcasm such as 'Oh great, another amazing update' and only analyzes passively, without asking follow-up questions.
+- IoT devices can capture implicit feedback, such as repeated button presses, aggressive tapping or a frustrated tone at a smart ATM or bank kiosk, alongside explicit ratings.
+- IoT feedback systems must handle integration with CRMs, be transparent about what is recorded to meet privacy rules, and stay intuitive so customers use them.
+
 ## How to cite this talk
 
 Natalia Drazhnik, "From Data to Decisions: Bridging AI and IoT for Smarter System", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Natalia_Drazhnik_sata_decisions_smarter_system

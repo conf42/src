@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=_kLlaYeN3Ko
 
 Unlock the power of generative AI while protecting against deep fake threats. Learn how detection algorithms, blockchain, and cryptographic watermarking can safeguard digital content. Join us for insights on maximizing innovation and fostering secure, responsible tech use.
 
+## Key takeaways
+
+- In drug discovery, generative AI narrows the huge search space of candidate molecules so scientists only synthesize and test the subset most likely to work.
+- An AI-generated image won a Sony photography award before the prize was withdrawn, showing how hard it already is to tell model output from human work.
+- Deepfake detection can use supervised models on labeled data, methods that use the context around a piece of content such as its title, and newer CNN and vision transformer architectures.
+- Content authenticity rests on provenance (who created it, when and how) and verification (whether it is original, modified or fake), which C2PA metadata aims to standardise.
+- Because signed metadata can be tampered with, recording provenance on a blockchain or other distributed ledger gives a consensus-based source of truth for digital content.
+
 ## How to cite this talk
 
 Raj Kollimarla, "Navigating Observability Challenges: Maximizing Generative AI Potential and Mitigating Deep Fake Risks", Conf42 Observability 2024, June 13 2024. https://www.conf42.com/Observability_2024_Raj_Kollimarla_navigating_challenges_maximizing

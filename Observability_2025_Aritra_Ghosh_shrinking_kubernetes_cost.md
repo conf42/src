@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=X--SntuCCTg
 
 In today's cloud-native landscape, comprehensive observability is critical—but it often comes with high price tag. This talk reveals practical techniques to significantly reduce Kubernetes monitoring costs without sacrificing visibility. You'll learn techniques that can slash your spend by 30-60%
 
+## Key takeaways
+
+- Observability can reach 40% or more of a cloud native bill, driven mostly by high-cardinality custom metrics, long log retention, verbose debug logging and the same data shipped to several tools.
+- Start from SLOs and rank signals by value: metrics first for alerting, then traces for flows between services, then logs for debugging inside one service.
+- For Kubernetes, watch control plane API latency and health instead of full logs, keep node metrics to CPU, memory and disk I/O, and drop health check and static endpoint logs at the source.
+- Keep labels like user ID or UUID out of metrics and use tier, region or status code instead, and replace raw latency logs with Prometheus histograms.
+- Make costs visible with dashboards per telemetry type and team, set a monthly telemetry budget per cluster with quotas in tools like Fluent Bit and Loki, and alert only on SLO violations.
+
 ## How to cite this talk
 
 Aritra Ghosh, "Shrinking the Observability Bill: Smart Strategies for Cost-Effective Kubernetes Monitoring", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Aritra_Ghosh_shrinking_kubernetes_cost

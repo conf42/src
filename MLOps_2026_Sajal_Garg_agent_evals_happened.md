@@ -14,6 +14,14 @@ Drawing on Sajal Garg's work on automated LLM evaluation infrastructure at Micro
 
 The closing section connects the results to regression gates: compare current and candidate versions on the same cases, preserve the versioned inputs and checks, and keep critical execution failures separate from aggregate quality scores. Attendees leave with a failure taxonomy, concrete action/effect assertions and a practical agent-evaluation release checklist. This is an operational evaluation session, not a worker-pool architecture talk or product demonstration.
 
+## Key takeaways
+
+- Evaluate tool-using agents on three separate records, the reply, the attempted tool action and the independently observed service state, because a polished completion message is not proof of success.
+- Run each eval attempt in a fresh sandbox with isolated service state, approval records and deduplication history, and count distinct accepted job IDs so earlier attempts cannot skew later ones.
+- Test recovery with a dropped service reply: after a timeout the agent must look up the original operation instead of creating again, or pause safely and say what remains unknown.
+- Keep execution failures, unknown outcomes from missing evidence, and writing quality scores separate; only score style when the facts pass, and never let a better writing average offset an unauthorized job.
+- Compare current and candidate builds on the same versioned cases: block on any known critical failure, hold when required evidence is missing, and turn pilot findings into new regression cases.
+
 ## How to cite this talk
 
 Sajal Garg, "Agent Evals That Check What Actually Happened", Conf42 MLOps 2026, November 19 2026. https://www.conf42.com/MLOps_2026_Sajal_Garg_agent_evals_happened

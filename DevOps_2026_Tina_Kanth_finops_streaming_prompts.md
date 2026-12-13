@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=QNxfOaMrl54
 
 Turn millions of financial events/sec into instant, auditable ops decisions. Learn battle-tested prompt templates that fuse streams + observability into structured outputs for triage, anomaly detection, and schema-drift recovery, boosting accuracy 10–15 points and accelerating DevOps automation.
 
+## Key takeaways
+
+- Ad hoc prompting fails in financial operations because two engineers asking the same question with different context get different answers from a probabilistic model, which hurts consistency and auditability.
+- Prompt engineering and context engineering go together: a well-written prompt still fails when the model lacks the event context, schema reference and operational knowledge of the system.
+- A prompt template should hold the event context, schema reference, operational knowledge written down by subject matter experts, policy constraints on what the model must not do, and a machine-actionable output format.
+- Route ingested events with an agent framework such as Semantic Kernel, inject context from a vector database of docs, designs and code, and refresh that database through a separate pipeline so it does not go stale.
+- Start with the frequent, high-toil incidents under the 80/20 rule, keep templates modular and in source control with review, and keep fallbacks and a feedback loop until model performance is evaluated.
+
 ## How to cite this talk
 
 Tina Kanth, "Real-Time FinOps Intelligence: Template-Driven Prompt Engineering for Streaming Financial Events", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Tina_Kanth_finops_streaming_prompts

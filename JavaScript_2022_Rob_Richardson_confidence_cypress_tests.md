@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=J_l8g3J9sus
 
 Have you ever wanted to refactor mercilessly but didn't want to break the fragile tower? Or have you ever pushed to production only to spend the next few days cleaning up the regressions? You need integration tests, and Cypress is a great, fast way to build them. With a simple JavaScript or TypeScript interface, you can automate browsers to hit those critical functions in your app to prove it works as expected -- this time and every time. Join us to dive into building Cypress tests and leave with confidence to refactor your way to greatness.
 
+## Key takeaways
+
+- Cypress runs end-to-end tests inside the browser and waits for the DOM to settle, avoiding the slow, brittle timeouts typical of Selenium tests that just wait for the page.
+- Wrap repeated steps such as adding a to-do in custom Cypress commands, the equivalent of Selenium page objects, so a flow changes in one place for every test.
+- Use cy.intercept with fixtures to return predictable API data when testing rendering, but keep separate tests against the real API so mocks do not hide integration breaks.
+- Select elements with dedicated data-cy attributes instead of XPath or styling classes, so refactoring the markup does not break tests and test dependencies stay visible.
+- Log in once and reuse a saved token across tests, and consider running a checkout-style Cypress flow against production every 15 to 60 minutes to catch outages first.
+
 ## How to cite this talk
 
 Rob Richardson, "Gaining Confidence with Cypress Tests", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Rob_Richardson_confidence_cypress_tests

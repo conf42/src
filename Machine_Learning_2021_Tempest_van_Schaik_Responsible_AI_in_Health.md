@@ -10,6 +10,14 @@ AI has made amazing technological advances possible; as the field matures, the q
 
 She will share some of the practical RAI tools and techniques that can be used throughout the AI lifecycle, special RAI considerations for healthcare, and the experts she looks to as she continues in this journey.
 
+## Key takeaways
+
+- Biomedical research ethics since the 1979 Belmont Report already practiced what responsible AI now asks for: data transparency about who is in a study, informed consent, group and individual harm, and privacy.
+- A responsible AI review starts with whether AI is needed at all, maps every stakeholder including vulnerable groups, lists benefits and harms for each, and runs Black Mirror brainstorming on how the system could be misused.
+- Keep race and sex data rather than dropping it, because a model can be biased without those features and you can only audit fairness across groups if the data is there.
+- Healthcare cost and billing data can carry bias from unequal access to care, as shown by a production algorithm that never used race as a feature yet was racially biased.
+- Practical tools include Datasheets for Datasets to document who is in a data set, Fairlearn to break accuracy down by sensitive group, and InterpretML with the Explainable Boosting Machine for explainable predictions.
+
 ## How to cite this talk
 
 Tempest van Schaik, "Responsible AI in Health: From Principles to Practice", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Tempest_van_Schaik_Responsible_AI_in_Health

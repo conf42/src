@@ -16,6 +16,14 @@ Plan:
 6. What problems Redux Toolkit resolves and how to start to use it.
 7. Testing of the duckses
 
+## Key takeaways
+
+- Separate state into component local state, shared state, global UI state and cached API data, since the cache may belong in its own store or library.
+- Spreading actions, reducers and constants across type-based folders scales badly: adding or removing one entity means touching files in many places.
+- Ducks puts every Redux artifact for one reducer in a single file, exporting the reducer by default and its actions as named exports, which suits small apps.
+- Re-ducks splits each duck into a folder with actions, operations, reducers, selectors, types and tests behind an index file, so removing an entity removes everything at once.
+- Redux Toolkit slices continue the same idea, with configureStore setting up thunk and DevTools support in a few lines, plus createSlice, createAction and createReducer.
+
 ## How to cite this talk
 
 Sergii Zhuravel, "Ducks, Re-ducks, Redux-tools - modular approaches for structuring React/Redux apps", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Sergii_Zhuravel_Reduxtools_ReactRedux_apps

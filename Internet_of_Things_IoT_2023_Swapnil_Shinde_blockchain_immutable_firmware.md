@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=6WguTfdHV3A
 
 In an era where firmware security and distribution is of utmost importance, this talk sheds light on the a potential of blockchain technology in safeguarding firmware or software updates, ensuring trust, integrity, and the highest level of protection.
 
+## Key takeaways
+
+- Over-the-air firmware updates face man-in-the-middle spoofing, DDoS on the update server and, worst of all, a compromised central server that pushes malicious firmware to every device.
+- Store each firmware version's hash in a blockchain smart contract with push, verify and query functions, and have the device check the hash of the downloaded binary before installing.
+- If the blockchain says the hash is invalid, the device rejects the update and stays on its old firmware, which defeats tampered binaries delivered by a spoofed server.
+- Use a private blockchain built with Go Ethereum, Hyperledger Fabric or Substrate, and pick a lightweight consensus mechanism instead of compute-heavy proof of work.
+- In the demo, the firmware binary went to IPFS so it cannot be changed, a separate service held the wallet for the device, and a modified OTA library on an ESP32 checked the hash against the chain.
+
 ## How to cite this talk
 
 Swapnil Shinde, "Leveraging Blockchain for Secure and Immutable Firmware Updates", Conf42 Internet of Things (IoT) 2023, December 14 2023. https://www.conf42.com/Internet_of_Things_IoT_2023_Swapnil_Shinde_blockchain_immutable_firmware

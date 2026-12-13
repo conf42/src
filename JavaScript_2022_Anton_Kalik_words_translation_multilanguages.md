@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=aEaRQaSEP20
 
 This is the story of my experience about application from scratch till fully workable service using React and Node JS. You will find how to setup the project, how to handle the session, how to build the interface, where to start and what to take into account in the development process for your first startup. You will see the whole infrastructure of the project with diagrams. You will get some code of communication between server and client using GraphQL and Apollo. You will see the appliance of algorithm training words, creating collections on MongoDB. Security part of protecting routes. All tools in one for simple startups just in one speech.
 
+## Key takeaways
+
+- The stack is MongoDB with Mongoose models, a Koa server running Apollo Server with GraphQL, and a React client, each on its own AWS instance connected through Route 53.
+- Resolvers split into queries for reads and mutations for writes, and every resolver must return data shaped exactly like the GraphQL schema types.
+- The session is built in the Apollo context: the token from the Authorization header is validated and the session, or null, is passed to every resolver.
+- The Apollo Client chains an error link, an auth link that adds the token header, and an HTTP link, with relay-style cache pagination for scrolling word lists.
+- Each React component lives in its own capitalised folder with an index file, a test file and a styled-components file; the early setup cost about 65 to 70 dollars a month and took around three months.
+
 ## How to cite this talk
 
 Anton Kalik, "Translator Words App on Javascript", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Anton_Kalik_words_translation_multilanguages

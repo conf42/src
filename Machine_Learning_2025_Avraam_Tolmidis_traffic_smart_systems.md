@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ylpODQKnGL0
 
 Urban congestion costs time, money, and the planet. Discover how AI, multi-agent systems, and predictive optimization can turn traffic chaos into flow, using real-world applications that bridge cutting-edge research and scalable, city-wide solutions.
 
+## Key takeaways
+
+- Decentralized traffic intelligence treats vehicles as mobile agents and intersections as stationary agents that decide on local context, with optional centralized policies for the wider city.
+- In the AMORA approach, stationary agents bid for road segments by normalizing time, distance and monetary cost, weighting them by the vehicle's profile, and offering their lowest-cost route.
+- Vehicles re-plan every few nodes and start a new auction when congestion or an emergency appears ahead, enabling continuous real-time rerouting.
+- NetLogo simulations showed multi-objective routing beat distance-only routing on cost and travel time, and dynamic re-planning kept the trip-time increase under congestion below 20% of the other methods.
+- Deployment needs V2X-capable vehicles, roadside units acting as stationary agents, smart lights and signs, edge terminals for fast computation, and a city traffic management center.
+
 ## How to cite this talk
 
 Avraam Tolmidis, "AI on the Fast Lane: Smart Traffic Systems to Unclog our Cities", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Avraam_Tolmidis_traffic_smart_systems

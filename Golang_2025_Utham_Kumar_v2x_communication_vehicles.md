@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=hs2pBwUnEIc
 
 Discover how Go powers next-gen connected vehicle systems! Learn practical techniques for building high-performance V2X networks using microservices, cloud infrastructure, and open-source tools that are transforming urban mobility today.
 
+## Key takeaways
+
+- V2X links vehicles, infrastructure and pedestrians in one network and can cut collisions by about 40% and improve traffic flow by around 30%.
+- Goroutines handle huge numbers of simultaneous vehicle connections while channels pass time-sensitive data safely between them, avoiding race conditions.
+- Collision avoidance needs under 100 ms end-to-end latency; a Go V2X stack sustained 500,000+ messages per second and gained 25% performance through iterative tuning with pprof.
+- A V2X architecture pairs API gateways for telemetry, NATS, Kafka or MQTT for messaging, and Go edge nodes feeding cloud microservices on Kubernetes, scaling horizontally to about 600,000 messages per second.
+- Secure vehicle traffic with Go's TLS stack, ephemeral key rotation against replay attacks, and elliptic curve cryptography from the standard library.
+
 ## How to cite this talk
 
 Utham Kumar, "Building Robust V2X Communication Networks in Go: Scaling Connected Vehicle Systems for Urban Mobility", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Utham_Kumar_v2x_communication_vehicles

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=rYIeY6yPgeI
 
 MCP lets LLMs trigger CI jobs, query Grafana, or debug from Sentry—right from your IDE. This talk shows how to build secure, powerful MCP workflows for DevOps, and what risks to watch as you plug LLMs into your stack without opening a security hole.
 
+## Key takeaways
+
+- MCP, the Model Context Protocol built on JSON-RPC 2.0, lets an LLM host discover and call tools advertised by MCP servers to gather context it cannot see, such as logs or cluster state.
+- Turning code into an MCP server in Python takes about three lines with FastMCP: import it, create the server and decorate a function with the tool decorator.
+- Combining Jira, Git and GitHub MCP servers lets an agent read a ticket, change the code, commit and open a pull request, while a Kubernetes MCP server can check pod health.
+- Third-party MCP servers are third-party code with supply chain risk, and add AI-specific attacks like tool poisoning, tool shadowing and prompt injection hidden in fetched web pages.
+- Protect your organization by allowlisting MCP servers, storing tokens securely, keeping LLMs away from production data, and using read-only or disable-destructive flags.
+
 ## How to cite this talk
 
 Alex Shershebnev, "Supercharging DevOps with MCP (Without Opening a Security Hole)", Conf42 DevSecOps 2025, December 4 2025. https://www.conf42.com/DevSecOps_2025_Alex_Shershebnev_cloud_mcp_secure

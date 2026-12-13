@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=e_TkrXLQBhc
 
 This session explores the use of generative AI to build a product catalog similarity search solution with machine learning and PostgreSQL vector databases. Learn how to leverage AWS services to create powerful search solutions that enhance user experiences and drive better results across industries.
 
+## Key takeaways
+
+- Foundation models can be customized through instruction-based fine-tuning, domain adaptation, or information retrieval that augments answers without full retraining.
+- Vector embeddings place similar items close together in a high-dimensional space, enabling similarity search, clustering and recommendations.
+- Amazon Kendra suits low-code semantic search with 40+ connectors, Amazon OpenSearch Service suits k-NN search, and Aurora or RDS PostgreSQL suits SQL-centric teams.
+- PostgreSQL with the pgvector extension stores product metadata and embeddings in one database, avoiding a separate vector database and its cost.
+- pgvector supports Euclidean distance, cosine similarity and inner product, so nearest-neighbor ordering can be combined with ordinary SQL filters in hybrid queries.
+
 ## How to cite this talk
 
 Sowjanya Pandruju, "Machine Learning for Advanced AI Search", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Sowjanya_Pandruju_search_learning_advanced

@@ -14,6 +14,14 @@ I will discuss the challenges of structuring image-processing and classification
 
 Using this case study, I aim to demonstrate why reliable machine learning requires more than selecting an architecture and achieving a strong metric. It requires a systematic approach to the entire lifecycle, from data preparation and experimentation to validation, monitoring and maintenance.
 
+## Key takeaways
+
+- There was no single winning architecture: EfficientNet led on dermoscopic images but dropped on smartphone photos, where ResNet50 did best, so testing on one dataset would have picked the wrong model.
+- A single headline metric can hide the failure that matters: some models showed precision and AUC around 0.95 while recall was only 0.44, missing more than half of real melanoma cases.
+- Experiment tracking made it possible to see that oversampling hurt while augmentation, standardized preprocessing, a lower learning rate and SMOTE fixed unstable training on imbalanced classes.
+- Every pipeline stage must earn its place: U-Net segmentation did not improve classification, so it was removed, and negative results are worth reporting.
+- Trustworthy evaluation needs stratified five-fold cross-validation, augmentation and oversampling on training folds only, macro F1 and MCC instead of accuracy, Grad-CAM explanations and an external test set.
+
 ## How to cite this talk
 
 Deborah Adedigba, "Research to Reliable ML: Lessons from a Deep Learning Pipeline for Skin Lesion Classification", Conf42 MLOps 2026, November 19 2026. https://www.conf42.com/MLOps_2026_Deborah_Adedigba_skin_lesion_classification

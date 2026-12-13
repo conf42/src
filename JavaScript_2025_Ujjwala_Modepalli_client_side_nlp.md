@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=zVvGB5Jp88I
 
 Your users are talking - are you listening? Discover how to extract powerful insights from text using JavaScript NLP libraries. Process forms, chats, and comments directly in the browser. Uncover hidden user segments and predict behavior using Natural.js and TensorFlow.js - no backend required!
 
+## Key takeaways
+
+- Running NLP in the browser keeps user text on the device, gives instant feedback as people type and moves compute cost off your servers.
+- Natural and Compromise handle tokenization and entity recognition client-side, while TensorFlow.js runs pre-trained sentiment models with WebGL acceleration.
+- Keep model loading and analysis in Web Workers so the UI never freezes, and store results in IndexedDB for offline use and trends across sessions.
+- Text reveals segments clicks miss: hesitant users, competitive switchers, high-intent prospects and at-risk users showing churn signals.
+- Lazy-load heavy models, debounce input until the user pauses, batch inference and cache results in IndexedDB under hashed keys to keep analysis lightweight.
+
 ## How to cite this talk
 
 Ujjwala Modepalli, "Client-Side NLP: JavaScript Text Analytics for User Behavior Intelligence", Conf42 JavaScript 2025, October 30 2025. https://www.conf42.com/JavaScript_2025_Ujjwala_Modepalli_client_side_nlp

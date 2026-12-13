@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=FxxVUXeQWOU
 
 AI & LLMs are redefining digital payment security! With fraud losses hitting $48B by 2025, discover how LLMs, deep learning, and predictive analytics are stopping fraud in real time, slashing chargebacks by 40%, and pioneering quantum-secure encryption.
 
+## Key takeaways
+
+- Payment fraud losses are projected to reach 48 billion dollars by 2025, and traditional rule-based detection struggles with increasingly complex attacks.
+- Deep learning combined with behavioral biometrics was reported to improve detection of suspicious transactions by 80 percent over rule-based methods.
+- Real-time AI transaction monitoring can analyze over 20,000 transactions per second and flag suspicious activity within milliseconds, cutting fraud incidents by about 30 percent.
+- Federated learning lets banks and payment providers share fraud model improvements without exposing customer data, helping reduce fraud while staying compliant.
+- Payment systems need to prepare quantum-resistant encryption and AI defenses against adversarial attacks such as deepfakes.
+
 ## How to cite this talk
 
 Sandeep Katuri, "Harnessing AI & LLMs for Next-Gen Digital Payment Security: Fraud Detection, Predictive Analytics, and Quantum-Resistant Innovations", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Sandeep_Katuri_security_payment_fraud

@@ -10,6 +10,14 @@ Promises are the standard approach to handling asynchronous operations in JavaSc
 
 In this talk, we will be learning how to use functional programming and some alternative asynchronous computations like TaskEither, ReaderTaskEither, and Futures to show how we can handle side effects and create more robust applications.
 
+## Key takeaways
+
+- Promises are eagerly evaluated: a promise runs the moment it is created, even when only assigned to a constant, which breaks composition and referential transparency.
+- An fp-ts Task is a lazy promise that never fails, so you can build pipelines with pipe, map and filter before deciding when to run it.
+- TaskEither forces explicit Left and Right types for failure and success, replacing the untyped any error in a promise catch and making you fold over both cases.
+- Sequencing an array of Tasks short-circuits on the first failure, while Promise.all still evaluates every promise in the array.
+- RemoteData models initial, pending, failure and success states, and Fluture futures add cancellation, which helps reactive UIs that abandon in-flight requests.
+
 ## How to cite this talk
 
 Naty Rocha, "Are promises our only choice?", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Naty_Rocha_promises_our_only_choice

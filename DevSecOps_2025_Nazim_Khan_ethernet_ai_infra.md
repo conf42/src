@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=J09-1CSmOns
 
 Discover how Ethernet is transforming AI infrastructure. From RoCEv2 to UEC-driven standards, learn how to build secure, scalable, and high-performance networks that rival InfiniBand empowering AI training, inference, and DevSecOps at scale.
 
+## Key takeaways
+
+- In AI clusters the bottleneck is GPU-to-GPU communication, so the network is designed to keep expensive GPUs busy, since every idle GPU wastes money.
+- Training needs a large centralized backend fabric with high node-to-node bandwidth for gradient synchronization, while inference clusters are smaller and latency-sensitive.
+- RDMA lets the NIC write directly into GPU memory, bypassing the CPU, but it requires a lossless fabric because a dropped packet stalls collective operations.
+- RoCEv2 adds UDP/IP headers to RDMA over Ethernet so it routes across layer 3, with ECN marking and Priority Flow Control making best-effort Ethernet lossless.
+- DPUs offload encryption, packet inspection and isolation at the server edge, and the Ultra Ethernet Consortium is standardizing Ethernet to rival InfiniBand.
+
 ## How to cite this talk
 
 Nazim Khan, "AI Infrastructure over Ethernet: Secure, Scalable, High-Performance Design", Conf42 DevSecOps 2025, December 4 2025. https://www.conf42.com/DevSecOps_2025_Nazim_Khan_ethernet_ai_infra

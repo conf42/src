@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=VYERik-FfQk
 
 Unlock the future of ERP testing with Golang, AI, and cloud-native solutions! Learn how test orchestration can slash execution times by 70%, boost test accuracy by 90%, and deliver results 74% faster. Discover how to scale testing, optimize resources, and achieve unmatched efficiency in ERP systems
 
+## Key takeaways
+
+- Data mesh rests on four principles: domain-oriented ownership, self-serve data infrastructure, federated governance enforced through tooling, and treating data as a product.
+- A data product should ship like a production API, with metadata, freshness indicators, a named data steward, versioning and alerts when its pipeline fails.
+- Federated governance works like GitOps for data: policies live in code, and lineage, access control and PII tagging are enforced automatically, so deviations raise alerts or block deployment.
+- Common building blocks are Apache Iceberg or Delta Lake tables on S3, Snowflake for sharing, Airflow, Dagster or Prefect for orchestration, and DataHub, OpenMetadata or Amundsen for lineage and discovery.
+- Adopt data mesh by assessing readiness, starting with one motivated pilot domain, building the platform as a product with golden paths, and beginning with minimal viable policies.
+
 ## How to cite this talk
 
 Arun Vivek Supramanian, "Data Mesh Unleashed: Scalable Architectures for AI-Driven Enterprise Intelligence", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Arun_Vivek_Supramanian_data_mesh_ai

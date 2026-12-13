@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=1a6bzhPfQvE
 
 Discover how Reinforcement Learning is powering the next wave of AI from aligning large language models like ChatGPT to scaling decision-making across fleets of autonomous agents. Learn practical strategies for building RL systems that adapt, cooperate, and scale in the real world.
 
+## Key takeaways
+
+- RLHF builds on supervised fine-tuning with expert-labeled data, then optimizes a reward model using policies such as PPO or GRPO; badly defined reward functions invite reward hacking.
+- Distributed RL training on Kubernetes typically uses data parallelism, where workers send gradients to a server that accumulates weights, and checkpointing so week-long runs can resume after failures.
+- Kubernetes does not schedule GPUs natively, so NVIDIA device plugins assign GPUs to pods, usually four to eight per pod, with NVLink and NCCL for fast multi-GPU communication.
+- Ray offers ready components and training metrics out of the box, while DeepSpeed shards very large transformer models across GPUs when one GPU cannot hold the model.
+- Reinforcement fine-tuning with custom reward functions can generate new training data from a small seed set, easing the bottleneck of slow, costly expert human feedback.
+
 ## How to cite this talk
 
 Jyotirmoy Sundi, "Scaling Reinforcement Learning: From Human Feedback to Distributed Intelligence", Conf42 JavaScript 2025, October 30 2025. https://www.conf42.com/JavaScript_2025_Jyotirmoy_Sundi_scaling_reinforcement_learning

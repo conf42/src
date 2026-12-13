@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=7WICBITeuc4
 
 Looking to make your React apps more engaging? Learn how to add a playful edge with gamification techniques like scoring systems, badges, and interactive challenges. Let’s level up your user experience, one game element at a time!
 
+## Key takeaways
+
+- The GAMES framework for React gamification: Gamify components, Advanced state management, Memoization, Efficient rendering and Social interaction.
+- Gamified components such as XP points, badges, progress bars and weekly targets, as used by Codecademy and Starbucks, give users instant feedback and a reason to come back.
+- Move shared game state like XP out of local useState into the React Context API with a useReducer that handles increment and reset actions, wrapped in a provider at the app root.
+- Wrap components such as a progress bar in React.memo so they only re-render when their props change; the React Compiler aims to apply this optimization automatically.
+- Load heavy components on demand with React.lazy and Suspense with a fallback, and add a share button that pre-fills a post with the user's XP to drive social engagement.
+
 ## How to cite this talk
 
 Courtney Yatteau, "React and the Art of Gamification", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Courtney_Yatteau_15_react_gamification_frontend

@@ -14,6 +14,14 @@ We’ll walk through a real architecture for running agent-powered pipelines, in
 
 Attendees will leave with a practical blueprint for deploying AI agents in production pipelines while maintaining reliability, observability, and engineering discipline.
 
+## Key takeaways
+
+- Getting a model to write code is the easy ten percent; the rest is structure: retries, validation, cost control and a clear point where a human stays in charge.
+- GitHub alone can run an agent pipeline: a GitHub Project board is the state machine, each Actions workflow run is an agent, and issue comments carry context between stations and form the audit trail.
+- Run the pipeline as a Kanban pull system with a WIP limit per station, so agents spawn only when there is work and a free slot, and idle capacity costs nothing.
+- Make every station the same shape: workflow, prompt file, WIP limit, model and board column, with models and limits stored as config variables, so a new stage such as security review needs no changes elsewhere.
+- Let the analysis agent write acceptance criteria the test agent turns into a suite, cap self-correction at three tries, give each card its own branch, and keep deploy a deterministic, human-triggered script with no model in it.
+
 ## How to cite this talk
 
 Denis Ermakov, "Continuous Agentic Deployment: An Open-Source Framework for AI-Powered CI/CD Pipelines", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Denis_Ermakov_deployment_cicd_automation

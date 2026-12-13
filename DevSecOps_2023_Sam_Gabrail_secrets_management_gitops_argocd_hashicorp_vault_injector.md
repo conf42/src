@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=BLln0YLXITE
 
 Do you want to streamline your app deployment process while maintaining security and compliance? Look no further! In this talk, you'll learn how to leverage a GitOps approach with ArgoCD and the HashiCorp Vault injector to easily manage secrets in your Kubernetes environment.
 
+## Key takeaways
+
+- ArgoCD runs as a Kubernetes controller that compares live state with the desired state in Git and flags drift, with optional auto sync back to Git.
+- The Vault Kubernetes auth method solves the secret zero problem: Vault validates the pod's service account JWT with the Kubernetes API, then issues a policy-bound token.
+- The Vault Agent Injector is a mutating webhook that adds an agent sidecar when a pod has the agent-inject annotation, rendering secrets into a shared memory volume.
+- Vault Agent templates let vault-unaware apps read credentials from files, so secrets come out of code and Git without application changes.
+- Use init containers for short jobs such as cron backups, sidecars for long-lived pods, and prefer dynamic MongoDB secrets with short TTLs over static KV secrets.
+
 ## How to cite this talk
 
 Sam Gabrail, "Effortless Secrets Management in Kubernetes: Streamlining App Deployment with GitOps and ArgoCD using the HashiCorp Vault Injector", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Sam_Gabrail_secrets_management_gitops_argocd_hashicorp_vault_injector

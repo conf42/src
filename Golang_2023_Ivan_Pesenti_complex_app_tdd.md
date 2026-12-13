@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=-ngNReCPRLE
 
 Are you tired of the tutorials out there that try to explain hard concepts by relying only on trivial examples? If you aim to master TDD by building real-world applications, this workshop is for you. We'll build together a REST API that will make use of HTTP handlers and a database.
 
+## Key takeaways
+
+- TDD runs in red, green, refactor cycles under three rules: write production code only to make a failing test pass, write only enough test to fail, and write only enough code to pass.
+- Clean tests follow arrange, act, assert, avoid magic numbers and strings by using constants, have meaningful names, and follow the FIRST principles.
+- Before writing a handler, list every outcome; for a PUT /todos/:id edit endpoint that meant a non-integer id (400), invalid payload (400), database error (500), missing record (404) and success (202).
+- go-sqlmock with QueryMatcherEqual lets tests drive a GORM and Postgres handler without a real database, and ExpectationsWereMet confirms every expected query actually ran.
+- Gin's ShouldBind with binding:"required" tags handles payload validation, errors.Is with gorm.ErrRecordNotFound maps missing records to 404, and a timeout context guards database calls.
+
 ## How to cite this talk
 
 Ivan Pesenti, "Build a complex app with TDD", Conf42 Golang 2023, April 20 2023. https://www.conf42.com/Golang_2023_Ivan_Pesenti_complex_app_tdd

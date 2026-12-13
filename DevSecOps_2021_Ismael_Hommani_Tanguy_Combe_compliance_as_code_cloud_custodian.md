@@ -16,6 +16,14 @@ Cloud Custodian is an open source solution that enables Policy As Code with AWS,
 
 Through the example of a common Finops problem, this session will demonstrate the benefits of such an approach and its straightforwardness compared to an empirical and manual approach filled with copy-pasted boilerplates.
 
+## Key takeaways
+
+- Hand-built compliance automation, such as Cloud Scheduler jobs calling Cloud Functions to stop SQL instances each night, needs a subjective architecture, custom code that may hide bugs, and gets duplicated across teams.
+- Cloud Custodian, an open source CNCF sandbox project started by Capital One, describes policies in YAML across AWS, Azure and GCP, like SQL: the resource is the from, filters are the where, actions are the select.
+- Setting a policy mode makes Cloud Custodian deploy its own triggers and serverless functions, such as CloudTrail events or schedules invoking Lambda, or audit logs and Cloud Scheduler invoking Cloud Functions on GCP.
+- For resources that cannot be fixed at creation, use the mark-for-op workflow: tag the non-compliant resource, let a periodic policy remediate it once available, as with forcing 35-day RDS backup retention, then remove the tag.
+- A GCP demo chains four policies to label new compute instances, stop those exposing a public IP and notify via Pub/Sub, while removing labels on exempted instances to avoid an infinite loop.
+
 ## How to cite this talk
 
 Ismael Hommani and Tanguy Combe, "Compliance As Code with Cloud Custodian", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Ismael_Hommani_Tanguy_Combe_compliance_as_code_cloud_custodian

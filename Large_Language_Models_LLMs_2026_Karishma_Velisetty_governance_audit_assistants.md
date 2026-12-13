@@ -16,6 +16,14 @@ To address this gap, the session introduces a practical governance framework tai
 
 Attendees will gain a clear, actionable approach to leveraging LLM-powered development while preserving the rigor, traceability, and assurance standards required for SOX and ICFR testing.
 
+## Key takeaways
+
+- When AI reviews audit analytics scripts, require a formal human sign-off, a second-level reviewer and a logged session recording the tool, findings and date, so review never becomes a rubber stamp for PCAOB scrutiny.
+- Contracts often hold material non-public information, so consumer AI tools never touch them; only enterprise AI with a data processing agreement in a private deployment may be used.
+- For invoice reconciliation and journal entry testing, prove population completeness first, because AI results run against an incomplete population are not reliable audit evidence.
+- Do not accept AI-suggested sample sizes or thresholds in test sheets; ground them in the organization's sampling policy and materiality levels and check COSO assertion coverage.
+- AI-drafted control narratives, flux explanations and management representation letters sound right without being right, so treat them as working drafts that need process owner validation and full management approval.
+
 ## How to cite this talk
 
 Karishma Velisetty, "From Acceleration to Assurance: Governing AI Code Assistants in SOX and ICFR Audit Analytics", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Karishma_Velisetty_governance_audit_assistants

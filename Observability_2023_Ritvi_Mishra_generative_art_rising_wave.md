@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=8bELc7axPPQ
 
 Learn how to build an observability system using generative art & Rising Wave streaming database. Collect, process & visualize data in real-time to proactively identify issues & improve performance. A visually appealing approach to observability that is both effective & easy to understand.
 
+## Key takeaways
+
+- Observability comes from Rudolf Kalman's 1960 control theory work: how well a system's internal state can be inferred from its external outputs.
+- A software system is observable when you can understand any state it reaches, even unpredicted ones, using external tools and without shipping new custom code.
+- Comparing high-cardinality, high-dimensionality telemetry is what surfaces hidden issues, because a metric with a few tags only answers questions decided in advance.
+- Making a system observable takes four steps: instrumentation, data correlation, incident response and, increasingly, AIOps.
+- A streaming database such as Rising Wave can ingest event streams and keep materialized views that act as live correlation filters for observability data.
+
 ## How to cite this talk
 
 Ritvi Mishra, "Observability 101 using Generative art and Rising Wave", Conf42 Observability 2023, June 8 2023. https://www.conf42.com/Observability_2023_Ritvi_Mishra_generative_art_rising_wave

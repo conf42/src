@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=g1QRPtTDgDQ
 
 Building platforms for automotive embedded systems may feel different from those for high-frequency trading algorithms or highly secure government services. However, certain patterns and principles consistently distinguish those who will excel from those who will be mediocre at best.
 
+## Key takeaways
+
+- A platform exists to accelerate the flow of value, reduce cognitive load and enable substantial team autonomy; one that fails at these should be re-evaluated or decommissioned.
+- Treat the team as the smallest unit of delivery: measure development productivity and experience per team rather than individual developer productivity.
+- Start with the thinnest viable platform built with one representative stream-aligned team, and use event storming and Wardley mapping to set boundaries and make build-or-buy calls.
+- Serve distinct personas such as golden path users, adaptive users who tweak configurable components and innovative users who experiment and contribute back.
+- Publish a team API describing each team's services and roadmap, and keep enabling team collaborations time-boxed so consuming teams become self-sufficient.
+
 ## How to cite this talk
 
 Cansu Kavili Ornek and Val Yonchev, "Principles of Team Topologies Applied to Platform Engineering", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Cansu_Kavili_Ornek_Val_Yonchev_topologies_principles_engineering

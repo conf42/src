@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=2wMBKhYm3hI
 
 Discover how AI and ML are revolutionizing cybersecurity with real-time threat detection, privacy-preserving models, and quantum-resistant defenses. This talk unveils the future of secure, intelligent systems built to protect against today’s threats and tomorrow’s quantum risks.
 
+## Key takeaways
+
+- Signature-based tools miss many APTs, zero-day exploits and fileless malware, while combined ML classifiers reach around a 93% detection rate on sophisticated attacks.
+- A multimodal detection architecture mixes supervised models such as random forests and gradient boosting, unsupervised isolation forests, one-class SVM and DBSCAN, and deep LSTM and transformer models to cut false positives.
+- Feature engineering across network traffic, user behavior and host signals such as system call sequences and registry changes improves model performance by about 40%.
+- Federated learning, differential privacy and homomorphic encryption let detection models learn from sensitive data while staying compliant with GDPR, HIPAA, PCI and CCPA.
+- Roll out in three phases: build data collection and integrate with SOC tools, run models in shadow mode against baselines, then scale with CI/CD retraining, while adding crypto agility for NIST post-quantum standards like CRYSTALS-Kyber and Dilithium.
+
 ## How to cite this talk
 
 Arfi Siddik Mollashaik, "AI-Driven Cybersecurity: Intelligent Threat Detection and Privacy in the Post-Quantum Era", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Arfi_Siddik_Mollashaik_ai_driven_cybersecurity

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=l5gaCV80lIM
 
 GenAI is changing software development and DevOps life. In this call, I will show you how to use GenAI tools to empower your SDLC.
 
+## Key takeaways
+
+- Context drives answer quality: asking GitHub Copilot for an app structure while naming Express, TypeScript, Keycloak, 1,000+ users and Azure Kubernetes Service returned a concrete project layout instead of a generic list.
+- AI coding tools wrap the user's request in a system prompt of rules, such as answering only about code and avoiding vulnerabilities, before sending it to models like GPT-4o or Claude 3.5 Sonnet.
+- GenAI fits across the SDLC: code creation, pull request descriptions and reviews, living documentation regenerated on each change, unit and natural-language functional tests, code fixes and language modernization.
+- A SAST-reported SQL injection in a Java class was fixed by asking Copilot to refactor it, which replaced string concatenation with a prepared statement.
+- A pull request pipeline in GitHub Actions can call an AI tool to update unit tests, regenerate Markdown docs and post a file-by-file review with specific recommendations and vulnerability notes.
+
 ## How to cite this talk
 
 Julio Arruda, "Improving DevOps workflows with GenAI", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Julio_Arruda_devops_workflows_genai

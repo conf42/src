@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=2rlAUkSNxVE
 
 Are you struggling to make sense of your telemetry data or overwhelmed by your system's sheer volume and complexity? Learn how the OpenTelemetry Collector can help you streamline data collection, optimize performance, and gain unparalleled insights into your applications.
 
+## Key takeaways
+
+- The OpenTelemetry Collector runs either as an agent per host or sidecar that offloads buffering and retries, or as a clustered gateway used for aggregation, filtering and tail-based sampling.
+- Collector configuration is two steps in YAML: define receivers, processors, exporters, extensions and connectors, then list them in a signal-specific service pipeline, since unlisted components are never used.
+- Order matters only for processors, which run in the listed sequence, so decide whether to sample before or after filtering and metadata changes.
+- A practical build-up is hostmetrics receiver plus debug exporter, then the resourcedetection processor for host attributes, a Prometheus exporter with resource_to_telemetry_conversion, and a filter processor to drop unwanted data points.
+- The spanmetrics connector is an exporter in the traces pipeline and a receiver in the metrics pipeline, turning spans into request count, error and duration metrics.
+
 ## How to cite this talk
 
 Steve Flanders and Curtis Robert, "Mastering OpenTelemetry Collector Configuration", Conf42 Observability 2024, June 13 2024. https://www.conf42.com/Observability_2024_Steve_Flanders_Curtis_Robert_mastering_collector_configuration

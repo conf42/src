@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=vOEoAdjY5NM
 
 Cloud-native org. rely on microservices for backend modularity and micro-frontends for scalable user interface delivery. Yet, real-world systems still struggle to evolve. I will talk on a unified Agentic AI framework that autonomously coordinates the co-evolution of micro-frontend UIs using ReactJS.
 
+## Key takeaways
+
+- With 25 or more microservices and 10 or more micro-frontends, version combinations explode, and renamed fields or changed payloads keep breaking UIs that emails, tickets and manual QA cannot keep in sync.
+- An agentic control plane has four planes: observation via OpenTelemetry, gateway logs and real user monitoring; cognition with RL, LLM and contract agents; execution via GitOps and service mesh; and policy governance.
+- When an API field is renamed, the loop detects schema drift, finds the UI components that consume it, has an LLM agent propose a minimal adapter, deploys it to a canary and promotes or rolls back based on SLOs.
+- An e-commerce organization with 25 microservices and 10 micro-frontends cut adaptation latency by 35 percent and front-end errors by 40 percent after adopting the agentic control plane.
+- LLM-generated patches need sandbox validation, auditable logs and policy safety envelopes, so humans set the governance while agents handle routine synchronization.
+
 ## How to cite this talk
 
 Jyoti Kunal Shah, "Agentic AI for Autonomous Micro-Frontend User Interfaces and Microservices Evolution in Cloud Platforms", Conf42 JavaScript 2025, October 30 2025. https://www.conf42.com/JavaScript_2025_Jyoti_Kunal_Shah_agentic_autonomous_micro

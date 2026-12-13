@@ -16,6 +16,14 @@ The presentation explores implementation requirements through an observability l
 
 This data-driven exploration equips customer experience leaders with actionable insights into how observable RAG architectures can transform support operations while significantly reducing operational costs and creating sustainable competitive advantage.
 
+## Key takeaways
+
+- Traditional chatbots rely on static knowledge, rigid dialog trees and weak session state, so they need constant manual updates and guess when they lack an answer.
+- RAG embeds the query with BERT or sentence transformers, retrieves the top passages from a vector store such as FAISS, Pinecone or Vespa, and grounds the LLM answer in them.
+- Use retrieval scores and response entropy as confidence signals, and when confidence falls below a threshold ask a clarifying question, return a fallback or escalate.
+- Keep the bot current with a pipeline that re-embeds changed Confluence or CMS documents with models like BGE or MiniLM and updates the index the same day, without fine-tuning.
+- RAG quality depends on the knowledge base: remove near-duplicates, resolve conflicting entries, use a clear topic taxonomy and tag metadata for filtering at retrieval time.
+
 ## How to cite this talk
 
 Vaibhav Fanindra Mahajan, "RAG Beyond Chatbots: Transforming Customer Support with Observable Intelligence", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Vaibhav_Fanindra_Mahajan_rag_chatbots

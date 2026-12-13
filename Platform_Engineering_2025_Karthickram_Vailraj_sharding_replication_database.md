@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=EE5FcTA_n7w
 
 Learn how platform engineers architect distributed databases for FinTech at 65K+ TPS scale. Discover sharding, replication, and consistency patterns that power global financial platforms while meeting strict SLAs and regulatory requirements.
 
+## Key takeaways
+
+- Sharding by user or account number keeps most operations on one shard, but transfers between accounts on different shards need distributed transaction management.
+- Geographic sharding keeps customer data inside required jurisdictions for data residency, while time-based sharding moves older transactions to archival shards and keeps recent data on fast ones.
+- Use hybrid replication: synchronous within a region for critical financial data so any replica can take over without loss, and asynchronous across regions with replication lag monitoring.
+- Match consistency to the workload: strong consistency for core banking, trading and payments, eventual consistency for analytics and reporting, causal consistency for ordered multi-step workflows.
+- CQRS with event sourcing separates writes from optimised read models and gives a natural audit trail, with Kafka-style event streaming at the centre.
+
 ## How to cite this talk
 
 Karthickram Vailraj, "Platform Engineering for FinTech: Database Sharding, Replication & Scale", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Karthickram_Vailraj_sharding_replication_database

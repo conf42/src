@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=JE_8rjDRwwA
 
 Discover the game-changing differences in AWS container services! Learn how to navigate ECS, EKS, Fargate, and App Runner efficiently. Join me to unlock the secrets of service selection!
 
+## Key takeaways
+
+- Running containers on AWS breaks into three layers: an image registry (Amazon ECR, with scan on push), an orchestrator (ECS, EKS or App Runner) and compute (Fargate or EC2).
+- Each service moved the shared responsibility line higher: ECS took over orchestration in 2015, Fargate removed instance patching in 2017, and App Runner in 2021 handles load balancing, scaling and CI/CD.
+- App Runner creates a service from a GitHub repo or ECR image with one API call, returns a URL in about 7 to 10 minutes, and scales from 1 to 25 Fargate instances by request count.
+- ECS and EKS allow scaling on CPU, memory or load balancer request metrics and cost savings with Reserved Instances, Savings Plans and Graviton, which App Runner does not.
+- Start experiments at the highest abstraction, App Runner, then move to ECS for scaling control or EKS for CNCF projects and portability across clouds and on-prem.
+
 ## How to cite this talk
 
 Chakkree Tipsupa, "Want to Run Containers on AWS? Here’s How!", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Chakkree_Tipsupa_containers_aws_run

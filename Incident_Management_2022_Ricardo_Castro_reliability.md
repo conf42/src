@@ -10,6 +10,14 @@ Technology ecosystems are complex and it is really important to understand every
 
 Reliability for systems means that they are doing what their users need them to do. A system's reliability is essentially how happy users are and we know those happy users are good for business. If reliability is one of the most important requirements of any system, users determine what reliability means, and it’s okay to not be perfect all the time. We need a way of thinking that can address this way of thinking since we have limited resources to spend, be they financial, human, or political.
 
+## Key takeaways
+
+- A service is reliable when it does what its users need it to do, so build the stack from metrics to SLIs that split good from bad events, then SLOs over a time window.
+- Start SLOs from critical user journeys ordered by business impact, keep to three or four per service, record them in an SLO document, and review them periodically.
+- Each extra nine costs roughly ten times more: moving a service earning 1 million dollars from 99.9% to 99.99% adds only about 900 dollars of value.
+- Alert on error budget burn rate with multi-window rules, such as a fast burn rate of 10 over 2 hours and a slow burn rate of 2 over 4 hours, instead of raw thresholds.
+- An agreed error budget policy, such as halting all releases except P0 and security fixes when the budget is exhausted, makes reliability versus feature trade-offs clear.
+
 ## How to cite this talk
 
 Ricardo Castro, "Relia...bility?", Conf42 Incident Management 2022, September 29 2022. https://www.conf42.com/Incident_Management_2022_Ricardo_Castro_reliability

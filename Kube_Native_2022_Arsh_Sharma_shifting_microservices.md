@@ -14,6 +14,14 @@ Containerization made us realize that it made more sense to break our monolithic
 
 This talk will go into the details of these problems and analyze how they lead to a bad developer experience when working on microservices-based applications. After discussing these problems, the talk will also go over the current attempts we as an industry are making to solve these issues and make lives easier for developers.
 
+## Key takeaways
+
+- With microservices, developers either run one service in isolation and miss its interactions, or wrestle with fragile READMEs and scripts to run them all locally.
+- Relying on CI pipelines and staging environments for realistic testing pushes feedback to after the push, often minutes or hours later.
+- Cloud development environments deploy the app to a Kubernetes cluster with the same manifests as production, then swap one service's container for a development container.
+- The development container syncs code on every save and inherits the original container's configuration, so the rest of the app keeps working as in production.
+- Defining the dev environment as code in one file makes it reproducible and ephemeral: broken environments are destroyed and recreated in minutes with existing tools.
+
 ## How to cite this talk
 
 Arsh Sharma, "Did We Actually Make Developers Happy by Shifting to Microservices?", Conf42 Kube Native 2022, October 20 2022. https://www.conf42.com/Kube_Native_2022_Arsh_Sharma_shifting_microservices

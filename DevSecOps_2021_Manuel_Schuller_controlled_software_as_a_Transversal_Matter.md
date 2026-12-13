@@ -13,6 +13,14 @@ In this session we will present and discuss:
 * How this level of control is defined not by the projects, but by transverse teams who make sure all controls are compliant with the state of the art
 * How these controls become company-wide best practices, so that these transverse groups are meant to disappear after the Culture and Best Practices are disseminated within the organization
 
+## Key takeaways
+
+- A transversal team defines one security pipeline, agreed with the security people, that every application must run; project teams cannot change or bypass it, and its checks can change between two deliveries.
+- Each security stage has entry and exit gates: development checks the developer completed security training, runs SAST with tools such as SonarQube and Checkmarx, and blocks delivery when thresholds are not met.
+- Application pipelines keep their own stages and synchronize with the security pipeline, so a QA deployment waits until the matching security integration gate passes.
+- Treat the bill of materials as a meta-artifact covering the build plus every scan and approval along the release, and make it immutable as the proof of delivery, in line with the US executive order on SBOMs.
+- At one bank the platform paid back in about five months, and embedded controls spread the culture so well that teams queued to onboard.
+
 ## How to cite this talk
 
 Manuel Schuller, "Controlled Software as a Transversal Matter: Every Software Released Automatically Complies with Control Standards", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Manuel_Schuller_controlled_software_as_a_Transversal_Matter

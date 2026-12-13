@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=dZrberU3FEQ
 Learn about building and deploying applications using Github Actions. We will learn diverse ways to trigger our builds and build different of types of applications. 
 After this session you'll be able to build and deploy your software from GitHub.
 
+## Key takeaways
+
+- Any valid YAML file dropped into the .github/workflows folder runs automatically on its triggers, but a manual Run button only appears if the workflow declares the workflow_dispatch event.
+- Jobs in a workflow run in parallel on separate runners by default; use the needs keyword to make one job wait for another, such as deploy waiting for build.
+- Environment variables cascade from workflow to job to step, with lower levels overriding higher ones, and secrets similarly come from organization, repository or environment level.
+- GitHub environments can require reviewer approval and allow deploys only from the main branch, and OpenID Connect lets workflows log in to Azure without storing a password secret.
+- Separate build and deploy jobs: build, test and upload the app and its infrastructure as code as artifacts, so a known-good build can be redeployed without recompiling.
+
 ## How to cite this talk
 
 Chris Ayers, "CI/CD with Github Actions", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Chris_Ayers_cicd_github_actions

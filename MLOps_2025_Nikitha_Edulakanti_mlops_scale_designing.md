@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=V6iOKA7Mmck
 
 Discover how to design secure, governed MLOps pipelines that scale across enterprise healthcare systems. Learn lessons from real-world deployments using GenAI, data governance frameworks, and AI-enhanced care workflows to accelerate innovation responsibly.
 
+## Key takeaways
+
+- A highly accurate clinical model may never be used if clinicians and regulators cannot trust how it reaches predictions, so governance is what makes healthcare AI usable.
+- Scaling healthcare AI requires solving four challenges together: data governance under HIPAA and GDPR, model trust through bias, drift and explainability checks, workflow integration, and operational scalability.
+- AI tools must live inside the EHR workflow; a triage tool that needs a separate portal login tends to fail while the same tool embedded in the EHR gets adopted.
+- A governed pipeline ingests EMR, IoT, imaging and claims data, applies PHI masking, data catalogs, access controls and audit trails, and keeps human-in-the-loop validation in monitoring.
+- Generative AI can turn a numeric risk score into a clinician-friendly explanation such as abnormal creatinine and prior admissions, but needs guardrails against hallucination and bias.
+
 ## How to cite this talk
 
 Nikitha Edulakanti, "MLOps at Scale: Designing Governed AI Pipelines for Healthcare Impact", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Nikitha_Edulakanti_mlops_scale_designing

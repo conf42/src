@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=SC87DOtXpqY
 
 Sergey Polyashov reveals the hidden complexity behind search and recommendation systems—covering core architecture, model trade-offs, and system pitfalls. With real-world examples, he offers a no-fluff guide to building scalable, production-ready recommendation platforms.
 
+## Key takeaways
+
+- Recommendations drive about 30% of YouTube views, 35% of Amazon purchases and 80% of Netflix watches, so optimize for long-term goals like retention, not only clicks.
+- A multi-stage funnel narrows billions of items to about 10,000 candidates, then about 1,000 with lightweight pre-ranking, then the top 50 with deep models, before business rules apply diversity and policy.
+- Candidate generation mixes approximate nearest neighbor search with FAISS or ScaNN and HNSW, inverted indexes with BM25, and simple heuristics like popularity and recency.
+- Production ranking is often hybrid: neural networks for embeddings and features upstream, and gradient boosted trees like XGBoost or LightGBM for fast, interpretable final scoring.
+- Recommenders scale differently from LLMs because of huge embedding tables, millisecond latency budgets and sparse implicit feedback, so bi-encoders, hard negative mining and embedding compression matter.
+
 ## How to cite this talk
 
 Sergey Polyashov, "ML-Powered Search & Recommendation 101: From Core Concepts to Scalable Systems", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Sergey_Polyashov_recommendation_search_scalable

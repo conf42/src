@@ -22,6 +22,14 @@ Takeaways: where the bottleneck in noisy short-text classification actually sits
 
 Method, benchmark and reproducibility package: arXiv:2606.02004
 
+## Key takeaways
+
+- On short, noisy receipt product names, a character n-gram logistic regression reached mean F1 0.997 and beat a 1D-CNN and an LSTM in all 30 category and split cells, while the deep models cost over 200 times more to train.
+- Put cost in the same table as accuracy: plain bag-of-words ran 4.6 times faster than character n-grams for about three F1 points less, and DistilBERT scored 0.993 while running about 460 times slower.
+- Measure unseen items separately when test and training overlap: 34% of test items appeared verbatim in training, yet the character model still scored 0.996 on unseen items.
+- Rules pick the category and a small per-category model only confirms or rejects, but rule recall caps the whole pipeline, so the learned stage is permanent infrastructure while rules stay for auditability.
+- Reliability-weighted annotator voting added one to two points of F1, but a weight capped at two saturated for strong and weak annotators alike, so fix labels before tuning the model.
+
 ## How to cite this talk
 
 Vladimir Beskorovainyi, "Coding Noisy Product Names for Consumer Price Statistics: Trie Rules, Bag-of-Words and Reliability-Weighted Labeling", Conf42 MLOps 2026, November 19 2026. https://www.conf42.com/MLOps_2026_Vladimir_Beskorovainyi_noisy_trie_labeling

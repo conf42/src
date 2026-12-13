@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=DRVcilPzgzQ
 
 Dragon Copilot is an artificial intelligence assistant that streamlines clinical documentation processes, enhancing patient outcomes and productivity. It leverages technologies such as ambient recording, natural language comprehension, and voice dictation to solve problems.
 
+## Key takeaways
+
+- Dragon Copilot captures the doctor-patient conversation with ambient recording, then natural language understanding and generative models turn it into a structured clinical note and transcript.
+- Clinicians correct or extend generated notes by voice dictation, so documentation needs no typing and can be reviewed right after the visit instead of after hours.
+- 93% of patients reported that physicians seemed more attentive and personable when Dragon Copilot handled documentation during the visit.
+- Integration with EHR systems such as Epic, plus multilingual transcription, lets the assistant fit existing clinical workflows across regions and languages.
+- Healthcare AI must encrypt all recorded and dictated audio, keep each clinician's data isolated under HIPAA, and protect data integrity during migration.
+
 ## How to cite this talk
 
 Tharun Nallamothu, "Dragon Copilot: AI-Powered Clinical Assistant Transforming Healthcare Workflows and Patient Care", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Tharun_Nallamothu_copilot_clinical_workflows

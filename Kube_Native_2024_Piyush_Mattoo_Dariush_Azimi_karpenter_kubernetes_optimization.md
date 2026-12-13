@@ -16,6 +16,14 @@ Viewers will gain insights into:
 - Best Practices for Storage and Networking Cost Optimization 
 - Monitoring and Controlling Costs with AWS Cost Explorer and Third-Party Tools
 
+## Key takeaways
+
+- The Amazon EKS control plane costs a fixed 10 cents an hour regardless of cluster size, so savings come from the data plane: workloads, networking such as NAT gateways and load balancers, and logging.
+- CNCF research names over-provisioning as the top cause of rising Kubernetes spend, followed by unused resources left running and technical debt in workloads not built for cloud native.
+- Kubecost breaks spend down by namespace, pod and label using Prometheus metrics and AWS pricing, and AWS split cost allocation data attributes shared EC2 instance cost to individual workloads.
+- Karpenter provisions right-sized nodes for unschedulable pods within seconds, honors node affinity, taints and topology spreads, and consolidates and bin-packs to cut waste.
+- Karpenter node pools can mix spot and on-demand capacity, using the EC2 Fleet price-capacity-optimized strategy to avoid the cheapest pools most likely to be interrupted.
+
 ## How to cite this talk
 
 Piyush Mattoo and Dariush Azimi, "The Frugal k8s Engineer: Strategies for Amazon EKS", Conf42 Kube Native 2024, September 26 2024. https://www.conf42.com/Kube_Native_2024_Piyush_Mattoo_Dariush_Azimi_karpenter_kubernetes_optimization

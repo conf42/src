@@ -10,6 +10,14 @@ So you want to secure your applications and their infrastructure? How about thei
 
 With examples from our own app at https://github.com/commjoen/wrongsecrets
 
+## Key takeaways
+
+- Secrets hardcoded in code, property files or Docker build args and ENV stay readable in git history and image layers, cannot be rotated cleanly, and remain usable by anyone who once pulled the image, including ex-employees.
+- Scan repositories with TruffleHog and images with Dockle, but expect gaps, since encoded, concatenated or encrypted secrets slip past; rewrite git history with BFG only after taking a backup.
+- Kubernetes Secrets beat ConfigMaps only when RBAC limits access per namespace and service, etcd is encrypted, security contexts are enforced and worker nodes are hardened, plus metadata saying what each secret is for.
+- HashiCorp Vault offers dynamic database credentials, PKI, encryption as a service, versioning and audit logs, with pods logging in via their Kubernetes service account token; never rely on root tokens, which ended up committed in the demo repo.
+- In AWS, use fine-grained IAM and resource policies for SSM Parameter Store and Secrets Manager, and beware Terraform providers that write the secret value unencrypted into the state file.
+
 ## How to cite this talk
 
 Jeroen Willemsen, "Secrets-management: challenges from code to cloud", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Jeroen_Willemsen_secretsmanagement

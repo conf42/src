@@ -11,6 +11,14 @@ This presentation explores how organizations like Tesla and OpenAI leverage Kube
 Key topics will include Kubernetes’ capabilities for managing GPU workloads, implementing distributed training, and ensuring high availability for AI workloads. Additionally, specialized Kubernetes tools like Kubeflow and TensorFlow operators, as well as advanced security features such as Kata Containers, will be discussed. The growing importance of Kubernetes in AI, supported by a market growth forecast of 16.5% CAGR for cloud-native platforms, makes it clear that Kubernetes is the backbone for AI/ML success across industries from automotive to finance.
 By showcasing real-world case studies, this talk will demonstrate how Kubernetes is revolutionizing AI infrastructure, enabling organizations to accelerate innovation and maintain scalability as they meet the growing demands of AI/ML workloads.
 
+## Key takeaways
+
+- AI workloads are resource-intensive and failure-prone, and static clusters fall behind as data and parameter counts grow around 36% a year, which is why most teams now orchestrate them on Kubernetes.
+- Declare GPU type, driver and CUDA base image in YAML with the NVIDIA device plugin, then scale with the Horizontal and Vertical Pod Autoscalers on GPU metrics and KEDA for event-driven bursts.
+- Use namespaces, resource quotas, taints and node selectors to dedicate GPU pools, such as A100s for one team and H100s for production inference, and pod disruption budgets to protect training jobs.
+- Tesla runs PyTorch, TensorFlow and Triton Inference Server in Kubernetes across hybrid cloud with data-parallel training, cutting inference pipeline deployment from two weeks to under four hours.
+- For the full ML lifecycle, combine Kubeflow with Katib for tuning, TensorFlow operators, KServe, Seldon Core or Triton for serving, and SPIFFE/SPIRE, mTLS and Kata Containers for isolation.
+
 ## How to cite this talk
 
 Praneel Madabushini, "Harnessing Kubernetes for Scalable AI/ML Workloads: Insights from Tesla and OpenAI", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Praneel_Madabushini_tesla_openai

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=1K6M7o7FTy4
 
 We will explore the latest breakthroughs and discuss how LLMs can be used to solve complex problems that require reasoning and planning. By unlocking these capabilities, LLMs can be used to build sophisticated chatbots, intelligent assistants, and other NLP applications
 
+## Key takeaways
+
+- Reasoning in LLMs is measured with math word problems such as GSM8K, common sense benchmarks such as ARC, CommonsenseQA and StrategyQA, and symbolic tasks like last-letter concatenation.
+- Chain-of-thought prompting asks for step-by-step reasoning before the answer, and self-consistency improves it further by sampling several solutions and taking the majority answer.
+- Program-aided language models write the solution as Python and let the interpreter do the arithmetic, beating chain-of-thought because LLMs are weak at calculation.
+- Smaller models can learn reasoning by fine-tuning on their own correct solutions, as in STaR, or by distilling rationales from a large model, as in Distilling Step-by-Step with T5.
+- Iterative methods like least-to-most prompting and tool use like ReAct with Wikipedia search or Chameleon's chained tools solve problems one-shot prompting gets wrong.
+
 ## How to cite this talk
 
 Logesh Kumar Umapathi, "Unlocking reasoning and planning abilities in Large language models", Conf42 Machine Learning 2023, May 18 2023. https://www.conf42.com/Machine_Learning_2023_Logesh_Kumar_Umapathi_reasoning_planning_abilities_language_models

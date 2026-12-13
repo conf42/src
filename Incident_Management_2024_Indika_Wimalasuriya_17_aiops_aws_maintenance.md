@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=epqqs-fRxb0
 
 Transform your IT operations with AIOps in AWS! Discover how leveraging observability tools, data lakes, and AI-driven automation can revolutionize predictive maintenance. Learn to optimize performance, reduce downtime, and align IT with business goals for seamless, scalable operations.
 
+## Key takeaways
+
+- Static thresholds no longer fit microservice systems; AIOps alerts on breaches of a learned baseline through metric and log anomaly detection.
+- The observability approach instruments with the CloudWatch agent and OpenTelemetry, then uses native CloudWatch anomaly detection, Application Signals and Container Insights.
+- The data lake approach gathers telemetry in S3 with Kinesis Data Firehose or AWS Glue, governs it with Lake Formation and trains custom models in SageMaker, gaining control at the cost of time and experts.
+- DevOps Guru is the quickest path: select coverage and data sources and it baselines behaviour, correlates across AWS services and recommends fixes.
+- Measure AIOps success with MTTD, MTTR, MTBF, the share of self-healed incidents, change failure rate and lead time for change, tied to your SLOs.
+
 ## How to cite this talk
 
 Indika Wimalasuriya, "AIOps in AWS: Choosing the Best Approach for Predictive Maintenance", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Indika_Wimalasuriya_17_aiops_aws_maintenance

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=37Qg3x3f0_w
 
 Unleash IoT growth by turning insights into innovation! Learn how to use IoT analytics, gather community feedback, and validate ideas to create products users love.
 
+## Key takeaways
+
+- About 66 percent of IoT revenue comes from services rather than hardware, so long-term customer engagement matters more than device sales.
+- Behavioral data from devices, such as when users adjust a smart thermostat, reveals unmet needs and inspires predictive features.
+- Micro targeting treats users as a pyramid: basic features for general users, tailored tools for segments, specialized options for niches like frequent travelers.
+- User frustrations are product opportunities: Nest turned tedious manual adjustment into Auto-Schedule, saving around 12 percent on heating costs.
+- Validate ideas with an MVP that solves one core problem, test it with real users, and iterate in a build-test-learn loop.
+
 ## How to cite this talk
 
 Daria Novosad, "Growing Your IoT Product User Base: Where to Find Ideas for New Products", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Daria_Novosad_product_growth

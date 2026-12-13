@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=kmPRZ7ahw4k
 
 Modern development involves thousands of configurations across environments stored in multiple systems. This creates a massive security risk and hinders DevOps automation. A new exciting approach, configuration-as-code, aims to address these issues. We'll explain and demo an oss implementation.
 
+## Key takeaways
+
+- Configuration scattered across repos, secret managers, feature flag tools and cloud vendors creates binary all-or-nothing permissions that lead to over- and under-permission.
+- Never keep secrets in clear-text files or pass them over Slack or email; store them in tools like HashiCorp Vault or AWS Secrets Manager.
+- Monitor configuration changes in one place with real-time alerts, since fragmented change tracking across tools hides what actually changed.
+- Combine RBAC for environments with attribute-based access for single values, such as granting one developer the production log level only.
+- Configu, an open source configuration-as-code tool, puts a unified management layer over existing config stores to automate delivery from developer to production.
+
 ## How to cite this talk
 
 Peleg Porat, "Configurations: The Weak Link in the Security Chain", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Peleg_Porat_configurations_weak_link_chain

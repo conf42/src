@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=cVm7KfePvIs
 
 Discover how ML predicts 83% of database failures before they happen! Learn how 750+ enterprises achieve 99.98% availability while cutting costs by 47%. Transform database resilience with predictive analytics that deliver 300% ROI.
 
+## Key takeaways
+
+- Database downtime costs large enterprises over $9,000 per minute, and a typical hour-long production outage can exceed $500,000 per incident.
+- ML anomaly detection learns recurring patterns such as month-end archive log growth or CPU saturation and should sample every 5 to 10 seconds so action comes before failure.
+- Reinforcement learning around Oracle RAC follows a monitor, learn, optimize and validate loop, feeding each remediation result back into the model.
+- Tuning Oracle Data Guard aims for sub-second replication lag with minimal impact on the primary, so failover loses no committed transactions.
+- Predictive autoscaling adds CPU, memory and storage only before predicted peaks, cutting over-provisioning by about 47%, with storage tiering by access pattern saving up to 60%.
+
 ## How to cite this talk
 
 Sunil Yadav, "ML-Powered Database Resilience: Predictive Analytics for 99.98% Oracle Cloud Availability", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Sunil_Yadav_analytics_resilience_database

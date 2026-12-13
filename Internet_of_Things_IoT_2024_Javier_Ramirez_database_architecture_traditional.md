@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=kCEzpq4MbrE
 
 For years, databases have acted as gatekeepers to your data. In the name of performance, they typically store data in proprietary formats, making it difficult to extract for use with other tools. In this talk I will show you how Apache Parquet and Arrow can power the new generation of databases
 
+## Key takeaways
+
+- Traditional databases act as gatekeepers: bulk-exporting a large table for a machine learning pipeline means slow exports, data movement and format conversion.
+- A Type III database separates storage from compute, stores data in open formats like Parquet and Iceberg, supports semi-structured data, and makes egress as fast as ingress.
+- Apache Arrow and its ADBC protocol send query results in a columnar in-memory format, so tools like pandas or Polars use them with zero-copy instead of row-by-row deserialization.
+- QuestDB keeps the most recent partition in its own binary format for the lowest query latency and writes older partitions as Parquet, optionally tiered to object storage like S3.
+- Parquet partitions written by QuestDB can be queried directly with DuckDB, though the active latest partition is not visible until it is converted.
+
 ## How to cite this talk
 
 Javier Ramirez, "Beyond Traditional Databases: Introducing the Type III Architecture", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Javier_Ramirez_database_architecture_traditional

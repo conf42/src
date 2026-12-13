@@ -12,6 +12,14 @@ Preserving these assets requires great care. In this talk, we will review how AW
 
 This talk will show recent work related to the new AWS Case Study titled “University of Oxford introduces a sector leading Machine Learning prototype to augment Digitisation in Numismatics”.
 
+## Key takeaways
+
+- The Ashmolean Museum prototype augments coin curators rather than automating them: it cleans the photo, predicts obverse or reverse, and returns the eight most similar coins from the Roman Provincial Coinage collection.
+- Photos from the public differ from museum shots, so the pipeline first finds the coin, removes the background, auto-rotates, deblurs and upscales the image before extracting features for visual search.
+- Eleven machine learning models were built and deployed in about ten weeks, with an estimated three years of work saved cataloging a collection of 300,000 coins.
+- SageMaker JumpStart lets you fine-tune an EfficientNet image classifier from an S3 folder per class and deploy it as an endpoint in a few clicks.
+- A visual search engine extracts feature vectors with a pretrained CNN such as ResNet-50, indexes them in Elasticsearch and runs k-nearest-neighbor search, while spot training instances cut training cost by 60 to 90 percent.
+
 ## How to cite this talk
 
 Nicolas Metallo, "History meets AI: Unveiling the secrets of ancient coins", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Nicolas_Metallo_History_meets_AI_ancient_coins

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=1olXcU-PWIQ
 
 Explore how low-code platforms can augment public sector systems—saving time, reducing costs, and delivering faster.
 
+## Key takeaways
+
+- Low code solves speed and access while public code, built in the open and reusable, solves trust and auditability; together they balance agility with compliance.
+- A hybrid pattern keeps user-facing layers in low code and core business logic in public code, with every function exposed as an API instead of forms tied directly to databases.
+- Treat low-code artifacts as code: store workflows in Git, test them automatically and deploy them through Jenkins, GitHub Actions or Azure DevOps pipelines.
+- Without central governance low code sprawls into shadow IT; one insurer ended up with 500 unmonitored apps in a year and spent months auditing and consolidating them.
+- Open source low-code platforms such as Budibase and Joget reduce the vendor lock-in risk of proprietary tools.
+
 ## How to cite this talk
 
 Anoosha Cherukuri, "Low-Code Meets Public Code: Automating with Minimal Engineering", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Anoosha_Cherukuri_low_code_meets

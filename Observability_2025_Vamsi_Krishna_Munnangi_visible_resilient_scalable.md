@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=xSYwSeMXOvA
 
 Discover how elite teams slash incident resolution time by 40% with cloud-native observability! Learn the exact architecture patterns that transformed chaotic microservices into crystal-clear systems. Master distributed tracing secrets that make the invisible.
 
+## Key takeaways
+
+- Monitoring tells you something is wrong; observability correlates metrics, logs and traces across microservices to explain why and how to fix it.
+- Stateless services need request tracing and throughput metrics with horizontal scaling in mind, while stateful services like Cloud Spanner need replication health, consistency and storage metrics.
+- Instrument with OpenTelemetry context propagation, keep 100% of critical paths but sample general traffic around one in a thousand, and stream spans through Kafka or Pub/Sub into Jaeger.
+- Treat the API gateway as an observability hub: structured access logs with correlation IDs, traceparent headers, P50, P95 and P99 latency for SLOs, and rate limiting with circuit breakers.
+- Make observability itself highly available with collectors across zones, local buffering when connections drop, and alerts through Slack, email and PagerDuty.
+
 ## How to cite this talk
 
 Vamsi Krishna Munnangi, "Cloud-Native Observability: Building Visible, Resilient, and Scalable Enterprise Systems", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Vamsi_Krishna_Munnangi_visible_resilient_scalable

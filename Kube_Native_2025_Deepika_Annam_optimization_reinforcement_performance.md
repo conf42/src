@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=JCLkoojSl0M
 
 Discover how Deep Reinforcement Learning is revolutionizing Kubernetes workload optimization! See intelligent pod scheduling, adaptive autoscaling, and automated resource management transforming cloud-native performance in production environments.
 
+## Key takeaways
+
+- Static Horizontal Pod Autoscaler thresholds react too slowly to events like flash sales, leaving some services over-provisioned and others starved, so deep reinforcement learning agents learn workload patterns and scale proactively.
+- Deep Q-Networks with experience replay suit discrete choices such as pod placement, PPO's clipped objective keeps continuous CPU and memory changes gradual, and Soft Actor-Critic handled highly variable multi-objective workloads best.
+- The reward function must weigh cost, performance and reliability together, because optimizing CPU utilization alone ignores response time and cost.
+- Custom Kubernetes controllers translate agent actions into API calls with rollback, Prometheus feeds training metrics, Istio applies routing decisions and Helm packages deployments, and the RL clusters cut response time by 30% versus static autoscaling.
+- Run RL safely in production with circuit breakers, canary rollouts of new policies, model versioning with A/B tests, baseline metrics, and pilots on non-critical workloads first.
+
 ## How to cite this talk
 
 Deepika Annam, "Intelligent Kubernetes Workload Optimization: Applying Deep Reinforcement Learning for Cloud-Native Performance", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Deepika_Annam_optimization_reinforcement_performance

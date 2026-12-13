@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=28OftT0yHhg
 
 Lock down your software supply chain without slowing delivery. Automate SBOMs, enforce provenance and attestations, adopt hermetic builds, and verify artifacts at deploy—so every release is traceable, trusted, and compliant by default.
 
+## Key takeaways
+
+- SolarWinds, Log4j and the XZ backdoor show attackers moving upstream to build systems and dependencies, where the CI/CD pipeline is trusted but rarely verified.
+- Generate an SBOM automatically on every build and store it with the artifact, so a Log4j-style vulnerability can be traced in minutes instead of days or weeks.
+- Provenance attestations record who built an artifact, from which source and pipeline, and deployment should hard-fail when signatures or provenance are missing.
+- Strengthen the pipeline with keyless signing, ephemeral runners, immutable artifacts, hermetic builds with pinned dependencies and reproducible builds.
+- Adopt SLSA in phases: automatic SBOMs first, then signing and provenance in CI, verification in staging, and enforcement in production.
+
 ## How to cite this talk
 
 Bhaskar Bharat Sawant, "Supply Chain Defense by Default — SBOMs, SLSA, and Provenance in CI/CD", Conf42 DevSecOps 2025, December 4 2025. https://www.conf42.com/DevSecOps_2025_Bhaskar_Bharat_Sawant_supply_chain_ci

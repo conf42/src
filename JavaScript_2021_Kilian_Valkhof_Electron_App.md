@@ -10,6 +10,14 @@ Electron gives you the power to write a single application for Windows, MacOS an
 
 Kilian takes you through the process of making your app feel at home on all three platforms, making you aware of the pitfalls and how to avoid them.
 
+## Key takeaways
+
+- Create the BrowserWindow with show set to false, show and focus it on the ready-to-show event, and set a background color so the app does not load like a white web page.
+- On macOS closing the last window should not quit the app: recreate the window on the activate event, while on Windows and Linux closing the window can quit.
+- Remember window size, position, screen and maximized state (but not the maximized geometry), plus the last folder used in successful file dialogs; electron-window-state handles the edge cases.
+- Use platform-appropriate menus (electron-create-menu helps), user-select none on the body, a context menu on editable text, and CommandOrControl accelerators for shortcuts.
+- Use the system-ui CSS font keyword to match each operating system's font, and hunt memory leaks with Chromium DevTools by watching memory and listener counts that only go up.
+
 ## How to cite this talk
 
 Kilian Valkhof, "Make Your Electron App Feel at Home Everywhere", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Kilian_Valkhof_Electron_App

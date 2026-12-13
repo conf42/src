@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=GSteZj7Y3MQ
 
 Customers are looking for a turnkey solution to integrate LLMs with their existing applications. This session will provide an overview of the operational considerations, architectural patterns, and governance controls needed to operate LLMs at scale.
 
+## Key takeaways
+
+- Operational excellence for LLMs still follows the Well-Architected principles: operations as code, small reversible changes, anticipating failure, and observability for actionable insight.
+- Choose an LLM by weighing speed, precision and cost for the business case; some teams accept less precision for a cheaper model when token volume is high.
+- Customization grows in complexity from prompt engineering to RAG to fine-tuning to continued pre-training, and in most cases RAG is good enough and more cost-effective than fine-tuning.
+- Turn on Bedrock model invocation logging to send prompts, responses and token counts to S3 or CloudWatch, and watch the built-in metrics for invocations, latency, errors, throttling and tokens.
+- NeMo Guardrails can sit as a layer between the caller and Bedrock, with input, dialog, retrieval, execution and output rails defined in a YAML config to keep conversations on allowed topics.
+
 ## How to cite this talk
 
 Suraj Muraleedharan, "Operational excellence for your LLMs using Amazon Bedrock", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Suraj_Muraleedharan_amazon_bedrock_operational

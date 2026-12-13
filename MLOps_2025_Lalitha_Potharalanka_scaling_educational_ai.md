@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=GvWfz8VsZ5Q
 
 Deploy AI to MILLIONS of students using low-code MLOps, Master edge inference, automated bias detection & privacy-preserving pipelines that actually WORK in rural schools with terrible internet. Real nationwide case studies, proven strategies
 
+## Key takeaways
+
+- Educational data follows the academic calendar and small schools produce little of it, so drift monitoring needs seasonal baselines instead of enterprise thresholds that fire false alarms.
+- Low-code ML platforms let educators without ML skills tune alert sensitivity, trigger retraining and read model health on visual dashboards.
+- Privacy-first pipelines combine differential privacy, federated learning that shares only model weights, and on-device inference so student data stays compliant with FERPA and GDPR.
+- A bias gate in CI/CD should check fairness across socioeconomic status, language, disability and location on every retrain, using tools such as Fairlearn or the What-If Tool.
+- For poor connectivity, ship lightweight containers under about 150 MB with progressive model loading, encrypted local caching, sync when stable, and graceful fallback to rubric-based rules.
+
 ## How to cite this talk
 
 Lalitha Potharalanka, "Scaling Educational AI at the Edge: MLOps Strategies for Low-Code Platforms in Resource-Constrained Environments", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Lalitha_Potharalanka_scaling_educational_ai

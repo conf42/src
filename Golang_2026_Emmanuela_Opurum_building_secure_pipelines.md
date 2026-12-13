@@ -21,6 +21,14 @@ Attendees will gain insights into:
 
 This is a practical, experience-driven session aimed at engineers building real-world delivery platforms.
 
+## Key takeaways
+
+- CI/CD speeds up delivery but becomes a security risk without guardrails; static scanners look for narrow issues and standalone AI tools fail because they do not know your organization's policy.
+- Write a detailed policy into the pipeline, covering security detection, pattern scanning and policy validation, so an AI agent knows exactly what to look for on every push.
+- In a GitHub Actions workflow, an agent scans each push; clean code proceeds to deployment, while a violation fails the pipeline immediately.
+- On failure, send the failing file and line, the reason and a fix to Slack, such as replacing a hard-coded API key with environment variables, so developers can respond fast.
+- AI speeds up incident response but still needs human-written policies and human follow-up on the issues it flags.
+
 ## How to cite this talk
 
 Emmanuela Opurum, "Building Secure CI/CD Pipelines with Go-Based Automation", Conf42 Golang 2026, May 21 2026. https://www.conf42.com/Golang_2026_Emmanuela_Opurum_building_secure_pipelines

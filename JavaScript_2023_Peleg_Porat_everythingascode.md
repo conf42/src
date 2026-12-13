@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=E7penwmS5A8
 
 Modern development involves thousands of configurations across environments  stored in multiple systems. This hinders automation, requires tedious work and is error-prone. An exciting new approach, configuration-as-code, similar to IaC, addresses these issues. We'll demo an oss implementation.
 
+## Key takeaways
+
+- Configuration such as environment variables, secrets and feature flags is usually scattered as raw text across files, databases and third-party services, which causes governance gaps and outages.
+- A single mistyped character in a database connection string once caused a critical failure that took a team far too long to trace, which shows why configuration needs validation.
+- Configuration as code borrows from infrastructure as code to give configuration versioning, review, auditability, automation and consistency across environments.
+- Configu models each config as a key, value and config set, saved in any config store from a JSON file to a secret manager, and declared in a schema file that lives with the service code.
+- The schema enforces types, regex patterns, defaults and templates, rejects invalid values on upsert, lets child sets inherit from parents, and can export a set as a .env file or inject it at run time.
+
 ## How to cite this talk
 
 Peleg Porat, "Everything-as-Code: It's time to fix configurations", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Peleg_Porat_everythingascode

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=pD1Wl0LfB_g
 
 Observability can be about more than pretty dashboards, it can be a powerful tool for designing better code. In this talk, we'll look at practical ways of leveraging OpenTelemetry and open-source  tools to validate code changes, glean production insights and improve coding practices
 
+## Key takeaways
+
+- The DevOps loop has plenty of tools for getting code into production but almost none for continuous feedback, the step that brings production data back to developers.
+- OpenTelemetry matters mainly because everyone agrees on it, so libraries like FastAPI, SQLAlchemy, psycopg and the RabbitMQ client Pika ship automatic instrumentation that gives traces for almost no effort.
+- Production traces can reveal issues such as an N+1 query repeating over 100 times per trace, code paths only hit in production, and code that is never reached.
+- Developers rarely look at observability data because it needs statistics skills and context switching, so feedback must be continuous and brought into the IDE rather than left on dashboards.
+- Put feedback on the team agenda, for example a biweekly meeting reviewing what is known about features that reached production.
+
 ## How to cite this talk
 
 Roni Dover, "The Observant Developer - OpenTelemetry from code to prod", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Roni_Dover_observant_developer_opentelemetry_from_code_to_prod

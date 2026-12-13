@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=pW2gw_F1Wqo
 
 Keeping K8s environments optimized is a complex and time consuming task that only few master. There are hundreds of parameters R&D should define with a goal to reach optimal capacity, one that perfectly balances performance, resilience and cost. Join us to learn some best practices to achieve that.
 
+## Key takeaways
+
+- The Horizontal Pod Autoscaler and cluster autoscaler only work well when pod requests are right-sized, because both scale decisions are driven by request values, not real usage.
+- The cluster autoscaler only removes a node when its summed requests fall below a threshold, 50% of allocatable by default, so oversized requests keep idle nodes alive.
+- Over-provisioned requests cause waste, while missing or low requests risk evictions under memory or CPU pressure; low limits cause CPU throttling or out-of-memory kills.
+- Removing the CPU limit can be acceptable because CPU is compressible and the Completely Fair Scheduler shares it, but memory limits should always stay.
+- In one demo cluster of 240 workloads, the allocated capacity was nearly four times what was needed 99% of the time, while 131 resilience issues from misconfigured requests and limits were found.
+
 ## How to cite this talk
 
 Eli Birger and Amir Banet, "Let your Kubernetes environment flourish with just the right amount of resources", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Eli_Birger_Amir_Banet_kubernetes_environment_flourish_resources

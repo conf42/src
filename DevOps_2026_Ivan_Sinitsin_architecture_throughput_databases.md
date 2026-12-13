@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=wTvEDu-12vQ
 
 Building high-load systems isn’t just adding resources. Efficient storage, caching, and network optimization are key, while well-designed data schemes and architectural decisions ensure performance and SLA compliance at scale.
 
+## Key takeaways
+
+- Past about a thousand nodes, tail latency rules: a query that fans out to 50 database shards is only as fast as the slowest shard.
+- Full-mesh connection pools explode at scale: 1,000 application pods each connecting to 100 cache nodes means 100,000 open connections that exhaust file descriptors and switches.
+- Keep systems in the linear zone of the latency-versus-throughput curve, and use circuit breakers, soft timeouts such as 20 ms, stale reads and partial responses when load spikes.
+- Binary, zero-copy formats like FlatBuffers, schema registries and cache-friendly memory layouts reclaim CPU spent on deserialization and bandwidth spent on repeated field names.
+- CQRS projections plus in-process caches sharded by consistent hashing and client-side balancing let 85% of reads stay local and only about 1% reach the database.
+
 ## How to cite this talk
 
 Ivan Sinitsin, "Designing a Read-Intensive Architecture for Information Systems with High Data Throughput", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Ivan_Sinitsin_architecture_throughput_databases

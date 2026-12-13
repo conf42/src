@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Oc8rkzoFHco
 
 Discover how AI is transforming the product design workflow—from ideation to iteration—with a powerful toolkit that empowers designers to build smarter, faster, and more user-centric startups
 
+## Key takeaways
+
+- A solo startup designer can scale pitch decks, marketing creatives and UI work by using image generators for fast iteration and keeping human time for strategic design thinking.
+- DreamStudio on Stable Diffusion XL 1.0 was enough for early pitch deck images and a first payment card concept, but needed heavy retouching for anatomy flaws and struggled with non-stereotypical people.
+- Midjourney 6.1 brought a web app, personalization from rating about 50 images, and aesthetic tuning of stylization and weirdness, and one generated image lifted click-through rate in a Meta ad.
+- Midjourney style references (sref codes) work like a curated Pinterest board fed in as visual DNA, giving a consistent brand style across generated images.
+- Retouch AI images directly in Figma rather than Photoshop for speed, and use the GPT-4o image generator in ChatGPT for natural skin tones, upscaling and transparent background removal.
+
 ## How to cite this talk
 
 Nikita Poloznikov, "AI-Powered Startup Toolkit for a Product Designer", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Nikita_Poloznikov_toolkit_startup_designer

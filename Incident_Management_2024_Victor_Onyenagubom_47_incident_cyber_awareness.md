@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=lzeiYutA5bw
 
 Transform your incident management strategy with "React and Respond: Enhancing Incident Management with Cyber-Awareness." Discover how fostering a culture of cyber-awareness can lead to faster, more effective responses to cyber threats. Equip your team with the knowledge to handle incidents!
 
+## Key takeaways
+
+- Staff are the human firewall: companies spend heavily on technical security but cyber-aware employees spot phishing and suspicious activity early enough to stop attacks.
+- Make security training part of induction, gamify it with simulated real-world scenarios, and collect surveys and feedback after each session to keep improving it.
+- A robust incident response plan names who handles what, including who informs the regulator of a data breach, who speaks to the press and which legal team is involved.
+- Give remote staff a rapid, clear communication channel to report a suspected hack, and promote a culture of openness so people raise problems without hesitation.
+- Back awareness with AI-driven endpoint security such as CrowdStrike Falcon Go or SentinelOne, and keep systems patched through regular software updates.
+
 ## How to cite this talk
 
 Victor Onyenagubom, "React and Respond: Enhancing Incident Management with Cyber-Awareness", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Victor_Onyenagubom_47_incident_cyber_awareness

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=EG338xXr5JY
 
 Take a journey across the past decade, experiencing the astonishing progress of AI models and LLMs. Join me as we look at the revolutionary advances that have transformed sectors, from cutting-edge language models to the democratization of AI.
 
+## Key takeaways
+
+- The generative AI stack has four layers: applications, fine-tuning, foundation models and infrastructure, and marketers mostly work at the application layer on top of model APIs.
+- AI analytics tools such as Mixpanel let marketers ask in plain language for the conversion rate of a campaign between two dates instead of filtering reports by hand.
+- Measure campaigns by ROI and payback period, meaning how long a campaign must run to earn back each 100 dollars spent and when it turns profitable.
+- AI-driven customer segmentation enables personalized campaigns, with different messaging for audiences in the US, India or the UK.
+- Adoption hurdles are buy-in and privacy: teams worry about data leaking to third parties, so educating people on how privacy is protected is key to customer trust.
+
 ## How to cite this talk
 
 Venkata Sai Chaitanya Gatreddi, "Unleashing the Power of LLMs: Revolutionizing Marketing Strategies", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Venkata_Sai_Chaitanya_Gatreddi_revolutionizing_marketing_strategies

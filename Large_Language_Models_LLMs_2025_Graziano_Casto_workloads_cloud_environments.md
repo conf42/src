@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=K6NFlEEQ2i8
 
 Cloud Native and AI integration offers innovation but exposes ecosystem gaps. The Cloud Native Artificial Intelligence paradigm optimizes AI workloads using K8s, serverless and microservices. This talk explores CNAI’s potential, addressing challenges and unlocking future AI-driven opportunities.
 
+## Key takeaways
+
+- Data scientists face the same gap ops and developers faced before DevOps: models that run in a local Jupyter notebook break when handed to delivery teams, so cloud native practices apply.
+- A data catalog centralizes technical metadata like types, storage location and lineage with business metadata like ownership and compliance level, which is the base of a data culture.
+- Kubeflow Notebooks run standardized development environments as containers in the Kubernetes cluster, and the Kubeflow Training Operator scales training from one machine to a distributed cluster.
+- An AI gateway between the application and third-party models like GPT, Mistral or Llama centralizes authentication, prompt management, caching and spend checks, so models can be switched easily.
+- Monitor model inputs and outputs, not just CPU and RAM, to catch data, prediction and concept drift, using Prometheus for metrics and Grafana for dashboards and alerts.
+
 ## How to cite this talk
 
 Graziano Casto, "Challenges and takeaways of managing AI workloads on cloud environments", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Graziano_Casto_workloads_cloud_environments

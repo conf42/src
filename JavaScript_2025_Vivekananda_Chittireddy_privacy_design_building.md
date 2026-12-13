@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=-Y3ZT7KfZyk
 
 Learn how to embed Privacy by Design into JavaScript data systems! Discover practical techniques differential privacy, anonymization, encryption to build secure, scalable, regulation-ready platforms that protect users while enabling powerful analytics and real-world innovation.
 
+## Key takeaways
+
+- About 87% of US citizens can be identified from just zip code, date of birth and gender, so removing names alone does not anonymize a dataset.
+- K-anonymity makes each record indistinguishable from at least k minus one others, and l-diversity adds varied sensitive values within each group.
+- Differential privacy adds calibrated noise to query results, and epsilon values between 0.1 and 1.0 give strong guarantees while keeping statistical utility.
+- Tokenize card numbers and other PII at the point of collection, keep the mapping in a separate vault, and let analytics pipelines run only on tokens.
+- Avoid common pitfalls: PII in plain-text logs, MD5 hashes or sequential IDs passed off as anonymization, client-only privacy controls and keeping data forever.
+
 ## How to cite this talk
 
 Vivekananda Chittireddy, "Privacy by Design for JavaScript Data Systems: Building Secure and Compliant Architectures", Conf42 JavaScript 2025, October 30 2025. https://www.conf42.com/JavaScript_2025_Vivekananda_Chittireddy_privacy_design_building

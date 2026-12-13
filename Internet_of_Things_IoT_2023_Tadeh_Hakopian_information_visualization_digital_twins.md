@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=sLq9c7J78XU
 
 More than ever data and analytics are permeating every aspect of our day to day lives and work with buildings being no different. The future of building design and operations is therefore going to be live streaming information via Digital Twins.
 
+## Key takeaways
+
+- A digital twin is built from three ingredients working together: IoT devices in the physical world, cloud and network infrastructure, and the data that drives decisions.
+- Agree on shared terms early, for example through the Digital Twin Consortium's input, process and output model, because teams from construction, telecom and security use different vocabulary.
+- Every twin follows the same chain from devices through a gateway to middleware or cloud storage and finally the application layer, and weak connectivity at remote sites is often the bottleneck.
+- Choose the visualization for the audience: interactive 3D models with sensor heat maps, floor plans for occupancy and temperature, VR for remote equipment training, or game engines for large facilities.
+- Start with a pilot that owners will fund, work out the ROI from it, then follow a repeating cycle of collecting, storing, analysing and upgrading.
+
 ## How to cite this talk
 
 Tadeh Hakopian, "The Next Phase of IoT - Information and Visualization with Digital Twins", Conf42 Internet of Things (IoT) 2023, December 14 2023. https://www.conf42.com/Internet_of_Things_IoT_2023_Tadeh_Hakopian_information_visualization_digital_twins

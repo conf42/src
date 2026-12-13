@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=K6oQ6v3pgZk
 
 In this talk, you will learn how to create an LLM-powered chatbot in Python from scratch with an up-to-date RAG mechanism. The chatbot will answer questions about your documents, updating its knowledge in real-time alongside the changes in the documentation, enabling the chatbot to filter out fake news.
 
+## Key takeaways
+
+- LLMs cannot forget: outdated facts, fake news, copyrighted or personal data that end up in training stay there until the model is retrained.
+- Fine-tuning is batch training on a specially prepared dataset, so any change in your data means repeating it from the pre-trained model, which is too costly for real-time data.
+- RAG automates prompt engineering in three steps: embed the query, find the most similar documents in a vector index, and add them to the prompt.
+- Removing a document from a RAG index makes the chatbot forget it on the next query, which matters when legal reasons demand data be removed immediately.
+- Batch re-indexing every 20 minutes or an hour leaves inconsistent answers in between; a reactive, event-based vector index such as Pathway's reflects additions and removals in real time.
+
 ## How to cite this talk
 
 Olivier Ruas, "Make your LLM app sane again: Forgetting incorrect data in real time", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Olivier_Ruas_llm_app_forgetting

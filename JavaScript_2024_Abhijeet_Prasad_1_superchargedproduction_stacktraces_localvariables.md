@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=sA1wPo-GTzU
 
 Via the Node.js inspector API, we can attach local variables, state of variables, at the time of an error to a stacktrace, so you can get a debugger-like experience with your error monitoring tools. This talk walks through how we built this for Sentry SDKs, and some of the challenges we encountered.
 
+## Key takeaways
+
+- Stack traces show where an error happened but not the state behind it, and local variable values give production errors a debugger-like context.
+- Node.js and JavaScript expose no standard API for local variables, but the built-in inspector module, built on the V8 debugger, can capture them.
+- A worker thread runs the inspector, pauses the process when an exception is thrown, reads each frame's variables with Runtime.getProperties, stores them in a global for the SDK and resumes, which costs little.
+- In the Sentry Node.js SDK this is switched on with includeLocalVariables set to true, attaching variables to every applicable stack frame.
+- Limits remain: worker and memory overhead, different handling of caught and uncaught errors, an open ESM bug in Node.js, no minified variables, no other debugger at the same time, and no browser, Bun or Deno support.
+
 ## How to cite this talk
 
 Abhijeet Prasad, "Supercharged production stacktraces with local variables", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Abhijeet_Prasad_1_superchargedproduction_stacktraces_localvariables

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=6rv-utOAnto
 
 Ever wanted to zoom and enhance an image, as seen in the movies? Now you can, with Javascript! UpscalerJS is a tool built with Tensorflow.js to upscale images to 2, 3, or 4x, all in the browser. In this talk, you’ll learn how to leverage the power of neural networks in your apps.
 
+## Key takeaways
+
+- Upscaling images in the browser with UpscalerJS and TensorFlow.js removes GPU servers from deployment and returns results without a server round trip.
+- Sending a small image and upscaling it 4x on the client can cut the transferred file size by up to 16 times.
+- PSNR and SSIM scores do not match human perception well, so judge super-resolution models with your own eyes and use case, favouring speed and JavaScript compatibility.
+- The first TensorFlow.js inference is slow (about 900 ms in the demo versus about 100 ms later), so warm the model up with dummy input of the same size.
+- Splitting an image into fixed-size padded patches avoids edge artifacts, keeps warm-up effective and frees the UI thread between chunks.
+
 ## How to cite this talk
 
 Kevin Scott, "Image Super-resolution in Javascript", Conf42 JavaScript 2020, September 30 2020. https://www.conf42.com/JavaScript_2020_Kevin_Scott_image_super_resolution

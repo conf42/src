@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=AqqxSxRtULM
 
 Supply chain systems are production systems. Discover how SRE principles, observability patterns, and platform engineering create predictable, self-healing warehouse operations where AI and human workers collaborate effectively at scale.
 
+## Key takeaways
+
+- Treat warehouse systems as production systems: define SLIs such as picking and inventory accuracy, set error budgets as tolerated variance, and build automated remediation in during implementation rather than later.
+- Automate exception handling, for example blocking a bin when a picker finds it empty while the system shows stock, then triggering the investigation workflow.
+- IoT sensors for temperature, motion and weight feed models that schedule predictive maintenance, avoiding the downtime of waiting for replacement parts after a breakdown in sites running 24/7.
+- Use a digital twin of the warehouse to simulate demand spikes and drops and find which processes need refinement before a real surge hits.
+- Roll out warehouse system changes incrementally with version control and full testing, and when automation fails, fall back to a manual workflow, find the root cause, validate the fix, then return gradually to automated operations.
+
 ## How to cite this talk
 
 Vishnu Prasad, "SRE for Supply Chain: Building Reliable Human-AI Warehouse Operations at Scale", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Vishnu_Prasad_supplychain_reliability_warehouses

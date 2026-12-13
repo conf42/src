@@ -12,6 +12,14 @@ This presentation motivates the need for post-quantum cryptography,  offers an i
 
 Among the remaining candidates, we selected Kyber and Dilithium - two  schemes offering respectively a Key Encapsulation Mechanism and a  Signature algorithm- and ported the reference implementations to Go. We  deviate from a straightforward code translation in order to preserve the  security of the implementation, especially against Side-Channel attacks,  and to benefit from Go’s special features to obtain a fast and reliable  library. We are open-sourcing the library we developed, and it will be  available on Github at the time of the talk. We will go through its API and  the way one might use it in their own codebase to obtain quantum  resistant protocols.
 
+## Key takeaways
+
+- Quantum algorithms fully break public-key schemes like RSA, while symmetric ciphers and hash functions are only weakened and can be fixed with larger keys.
+- Start the move to post-quantum cryptography now, because research, standardization, implementation and rollout take years, as Git's slow migration away from SHA-1 showed.
+- Kyber, a key encapsulation mechanism, and Dilithium, a signature scheme, are lattice-based NIST finalists, now ported from the C reference code to Go with side-channel countermeasures.
+- The Go API has two steps: pick a security level such as Dilithium2 to Dilithium5 or Kyber512 to Kyber1024, then call key generation, sign and verify, or encaps and decaps.
+- Compared with ECDSA and RSA-OAEP in Go's crypto package, the CRYSTALS schemes run faster but produce larger keys, ciphertexts and signatures; added to WireGuard, they cost about 0.2 ms and two extra packets.
+
 ## How to cite this talk
 
 Mathilde Raynal, "Quantum-Resistant Native Go Programs: Taking the (Quantum) Leap", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Mathilde_Raynal_quantumresistant_native_go_programs

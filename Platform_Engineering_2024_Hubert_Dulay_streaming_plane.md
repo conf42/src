@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=L8lt7nheNXA
 
 The streaming plane connects the operational and analytical aspects of data processing. It captures and processes real-time data, allowing it to flow seamlessly. This bridge enables organizations to make faster, data-driven decisions based on both real-time and historical data.
 
+## Key takeaways
+
+- The data divide separates the operational plane of row-based OLTP databases from the analytical plane of columnar OLAP stores, and moving refined data back upstream is hard and slow.
+- A streaming plane processes data closer to its source, easing data gravity, using connectors, streaming platforms like Kafka, Redpanda or Pulsar, stream processors, streaming databases and real-time OLAP.
+- Streams can be served synchronously by real-time OLAP and streaming databases for low-latency, high-concurrency queries, or asynchronously through Kafka topics that clients subscribe to.
+- Incrementally updated materialized views balance push queries for low latency against pull queries for flexible, complex analysis.
+- Replicate Kafka topics across regions so local apps consume data without cross-region calls, and use a streaming data catalog to make these virtual data products discoverable.
+
 ## How to cite this talk
 
 Hubert Dulay, "The Streaming Plane", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Hubert_Dulay_streaming_plane

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=_8TFfBBHiY4
 
 While a lot of organizations utilize 3rd-party APIs and services to build generative AI-powered applications, we are seeing more teams set up their own self-hosted large language models (LLMs). In this session, we will discuss various best practices when building and managing self-hosted LLMs.
 
+## Key takeaways
+
+- Paid generative AI APIs have the lowest barrier to entry, but costs grow quietly with longer prompts and retries and lock you in, while self-hosted open source LLMs have a higher fixed cost and full control.
+- Keep the always-on data science environment on a small instance and run training and deployment on separate, larger instances billed per second, so big servers only cost money while they work.
+- The model is only a fifth or so of the application; managed serverless pieces such as API Gateway and AWS Lambda in front of the model endpoint free time to focus on the model.
+- Self-hosting means owning security against prompt injection and data poisoning, for example an attacker altering the storage bucket that feeds automated fine-tuning.
+- Capture every request and response for model monitoring, version the whole setup including RAG changes, use asynchronous invocation for multi-minute responses, and automate stable steps gradually.
+
 ## How to cite this talk
 
 Joshua Arvin Lat and Sophie Soliven, "Self-Hosted Open Source LLMs: Best Practices and Strategies", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Joshua_Arvin_Lat_Sophie_Soliven_selfhosted_open_source

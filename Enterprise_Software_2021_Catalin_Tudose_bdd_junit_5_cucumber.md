@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=6KXGJKx4WcM
 
 This presentation will demonstrate the principles, practice, and benefits of Behavior Driven Development (BDD). We'll show how to develop software that addresses the business needs and that follows the behavior of the end user: not only doing the things right, but also doing the right thing.
 
+## Key takeaways
+
+- TDD ensures you are doing things right but couples tests to implementation; BDD ensures you are doing the right thing by expressing business requirements as Given-When-Then scenarios analysts and developers can share.
+- JUnit 5 alone gets close to BDD: nested test classes plus @DisplayName read like Given-When-Then sentences, and assertAll keeps checking every assertion even after one fails.
+- Cucumber scenarios live in Gherkin feature files, and each step maps to a Java method annotated @Given, @When or @Then; a reused step needs only one method.
+- In the flight-policy demo the Cucumber tests were about 157 lines versus 207 for the nested JUnit 5 version, with a flat structure that is easier to read and maintain.
+- Scenario outlines with an examples table run one parameterized scenario per row, and running a feature file with the IntelliJ Cucumber plugin generates snippets for missing step definitions.
+
 ## How to cite this talk
 
 Catalin Tudose, "BDD with JUnit 5 and Cucumber", Conf42 Enterprise Software 2021, March 25 2021. https://www.conf42.com/Enterprise_Software_2021_Catalin_Tudose_bdd_junit_5_cucumber

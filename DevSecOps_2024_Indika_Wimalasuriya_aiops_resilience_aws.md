@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=N-0zJKx0KhE
 
 Unlock the power of AIOps to enhance security in complex systems. Explore how AI and Generative AI automate real-time responses to security threats, transforming operational resilience. Discover strategies and real-world implementations that drive measurable impact across your organization.
 
+## Key takeaways
+
+- Under the AWS shared responsibility model AWS secures the cloud itself, while customers own identity and access, OS and firewall configuration, encryption and traffic protection in the cloud.
+- CloudWatch adds AI features on top of metrics, logs and traces: metric and log anomaly detection, natural language query generation and container, Lambda and EC2 insights.
+- Amazon DevOps Guru baselines normal behaviour across an AWS account, flags anomalies, suggests root causes and can trigger automated remediation.
+- Key AIOps security use cases are anomaly detection on API call volumes and logins, event correlation such as linking S3 access to an unusual IAM role, noise reduction in GuardDuty alerts, and DDoS forecasting.
+- Automate response by letting CloudWatch triggers run Step Functions, Systems Manager or Lambda to isolate instances, block IPs and revoke credentials, then track MTTD, MTTR and self-healed incidents.
+
 ## How to cite this talk
 
 Indika Wimalasuriya, "Securing the Future: How AIOps Drives Operational Resilience on AWS", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Indika_Wimalasuriya_aiops_resilience_aws

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=03HizoTNHmM
 
 Discover how LLM-enhanced AI revolutionizes audio/video media, boosting engagement with advanced speaker diarization and topic segmentation. Experience precise navigation and personalized content through sophisticated multimodal technologies to enhance user engagement and accessibility.
 
+## Key takeaways
+
+- Audio is linear and cannot be skimmed like text, so long podcasts and lectures need speaker diarization, topic segmentation and multimodal search to be navigable.
+- The navigation system has four layers: input transcription with word-level timestamps from Whisper, processing for speakers and topics, indexing of structured metadata, and an interaction and feedback layer.
+- Instead of relying only on voice characteristics, diarization can chunk the transcript by pauses and let an LLM assign speakers from context and conversation history, which helps when voices sound alike or audio is poor.
+- Topic boundaries can be found by comparing TF-IDF vectors of adjacent transcript chunks with cosine similarity, then sending each segment to an LLM for a descriptive topic label.
+- Indexing segments by topic, speaker and start and end times lets queries like what did a given speaker say about AI ethics jump straight to the right moment without reanalyzing the audio.
+
 ## How to cite this talk
 
 Waseem Syed, "LLM-Enhanced Multimodal AI: Revolutionizing Audio & Video Interaction Technologies", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Waseem_Syed_multimodal_audio_video

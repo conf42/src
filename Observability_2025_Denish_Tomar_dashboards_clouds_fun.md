@@ -8,6 +8,13 @@ Video: https://www.youtube.com/watch?v=tj7QhAu4-3k
 
 Observability shouldn’t feel like defusing a bomb every billing cycle. Let’s explore how adopting a fixed-cost mindset and a simpler monitoring model can make dashboards joyful again, without surprise costs or hidden complexity.
 
+## Key takeaways
+
+- Usage-based monitoring pricing creates a fear cycle: teams add metrics after an incident, cut them when the bill spikes, then lack visibility at the next incident.
+- Cost fear leads to self-censored dashboards, 10% metric sampling, short retention and high log levels, which slows detection and turns debugging into guesswork.
+- Monitoring costs come from four drivers: data transfer to the monitoring service, ingest processing and indexing, storage at high resolution, and query charges.
+- With metrics, logs and 30 days of high-resolution history included in a fixed-cost cloud, an example database incident took 25 minutes to resolve instead of nearly two hours.
+
 ## How to cite this talk
 
 Denish Tomar, "Dashboards, Not Drama: How Fixed-Cost Clouds Made Observability Fun Again", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Denish_Tomar_dashboards_clouds_fun

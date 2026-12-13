@@ -18,6 +18,14 @@ Using a distributed-systems lens, this session introduces patterns such as expli
 
 Attendees will gain practical strategies to convert AI acceleration into sustainable reliability, responsible governance, and high-performing AI engineering teams.
 
+## Key takeaways
+
+- LLMs moved the bottleneck from execution to human decisions: code and tests now take seconds, while model approvals, prompt reviews and safety checks still take days.
+- Treat decision latency and cognitive load as first-class reliability properties, with SLOs and P95 metrics on human review loops just like on APIs.
+- Replace review-everything with three tiers: pre-authorized low-stakes reversible changes, async review within an SLO such as four hours, and explicit approval only for high-risk irreversible actions like new model families.
+- Move governance rules from Slack threads into policy as code, so prompt boundary, data classification and safety checks run in milliseconds with versioned, testable audit logs.
+- Give every production LLM a single owning team with a pager and SLO, and offer a golden path with an approved model catalog, version pinning, evaluation framework and safe prompt templates.
+
 ## How to cite this talk
 
 Lakshmi Priya Gopalsamy, "Building Reliable LLM Systems: Managing Decision Latency and Cognitive Load in the AI Era", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Lakshmi_Priya_Gopalsamy_latency_reasoning_reliability

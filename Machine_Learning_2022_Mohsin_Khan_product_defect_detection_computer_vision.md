@@ -12,6 +12,14 @@ Amazon Lookout for Vision is a machine learning (ML) service that spots defects 
 
 This session will walk through Amazon Lookout for Vision, and how it can be integrated with other AWS Serverless services to automate defect detection, get real-time alerts and visualize business insights from the process.
 
+## Key takeaways
+
+- Quality-related costs reach 15 to 20 percent of sales revenue for many manufacturers, and manual inspection is slow and subjective while classic machine vision needs high upfront investment.
+- Amazon Lookout for Vision trains a custom defect detection model from as few as 30 images without ML expertise, inferring labels from S3 folders named normal and anomaly.
+- Trial detections let quality engineers verify each prediction and feed corrections back into the data set, so the model improves with each new version.
+- In the serverless architecture, cameras upload images to S3 via signed URLs from API Gateway and Lambda, and an S3 event starts a Step Functions workflow that calls DetectAnomalies, stores results in DynamoDB and alerts via SNS.
+- DynamoDB streams feed Kinesis Data Firehose into an S3 data lake for Amazon QuickSight dashboards, CloudWatch alarms fire when defect counts cross a threshold, and stopping the model avoids idle cost.
+
 ## How to cite this talk
 
 Mohsin Khan, "Serverless Architecture for Product Defect Detection Using Computer Vision", Conf42 Machine Learning 2022, May 19 2022. https://www.conf42.com/Machine_Learning_2022_Mohsin_Khan_product_defect_detection_computer_vision

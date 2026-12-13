@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Ei_5jaoohWc
 
 Artificial Intelligence (AI) is making a lot of noise with the emergence of multiple AI-based tools. But when you are have a disability, does it really change your life or does it isolate you even more? Is the emergence of AI revolutionizing our daily accessibility?
 
+## Key takeaways
+
+- About 1 billion people, roughly 15% of the world's population, have a disability, and most disabilities are invisible, yet datasets and image generators reduce disability to wheelchairs.
+- Biased training data shows up in output: Microsoft Designer drew only white women in wheelchairs, and Midjourney portrayed autistic people as near-identical sad white men.
+- Treating disabled people as outliers during exploratory data analysis can erase them, and a model trained on American Sign Language fails users of French Sign Language.
+- Automatic captions, Seeing AI, Be My Eyes and noise reduction in hearing aids already help daily, but captioning errors and false sound alerts mean human correction is still needed.
+- Follow nothing about us without us: design and test AI tools with disabled people, hire them into tech, and remember that no AI overlay can make a website accessible without fixing the code.
+
 ## How to cite this talk
 
 Emmanuelle Aboaf and Thanh Lan Doublier, "AI and Disability: Inclusion or Exclusion?", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Emmanuelle_Aboaf_Thanh_Lan_Doublier_ai_inclusion_exclusion

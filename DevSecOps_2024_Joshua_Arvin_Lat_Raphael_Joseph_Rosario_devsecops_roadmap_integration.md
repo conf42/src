@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=diDyK-tLZA8
 
 In this talk, we will explore various strategies and best practices when rolling out and integrating security into DevOps at scale. We will dive deep into scenarios and roadmaps that allow teams to collaborate effectively and automate security processes without slowing down the development work.
 
+## Key takeaways
+
+- A DevSecOps pipeline automates build, test, security scanning and deployment, with vulnerability and dependency scans and policy checks built into each release and monitoring after deploy.
+- Overcome resistance to change with cross-team communication, training and small early wins, and involve key stakeholders from the start to build buy-in.
+- Keep delivery fast with lightweight automated security checks that run in the background and give quick feedback, rather than manual gates.
+- Avoid tool overload by integrating a few key tools first and automating the most critical security checks before adding more.
+- Close skill gaps with secure coding training and security champions inside dev teams, wrap legacy systems with APIs and automation, and start with open source tools when budgets are tight.
+
 ## How to cite this talk
 
 Joshua Arvin Lat and Raphael Joseph Rosario, "Breaking Down Silos: A DevSecOps Roadmap for Scalable Security Integration", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Joshua_Arvin_Lat_Raphael_Joseph_Rosario_devsecops_roadmap_integration

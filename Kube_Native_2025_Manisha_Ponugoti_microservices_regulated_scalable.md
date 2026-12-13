@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=q1sb5n1v_PU
 
 Discover how we scaled AI workloads to 10M+ daily requests on Kubernetes while maintaining HIPAA/banking compliance. Learn battle-tested patterns for ML model orchestration, automated compliance validation, and GPU cost optimization that reduced deployment time by 90% and fraud detection by 4x.
 
+## Key takeaways
+
+- Store every model and configuration change in Git so auditors asking who approved a deployment can be answered in seconds instead of days.
+- Enforce compliance before workloads run: read-only containers, default-deny network policies, admission controllers that reject unreviewed models, and immutable audit logs.
+- Moving a bank's releases to a GitOps pipeline cut updates from five hours to 12 minutes with no manual steps and made fraud detection four times faster.
+- Letting Kubernetes scale GPU nodes on demand, prioritize critical jobs and use preemptible servers for background tasks cut compute costs by 40% in an insurance project.
+- Roll out new models to 5% of traffic first through a service mesh, keep training and serving separated, and attach explanation tools so clinicians can see why a prediction was made.
+
 ## How to cite this talk
 
 Manisha Ponugoti, "Kubernetes-Native AI Microservices: Scaling Compliant ML Workloads in Regulated Industries", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Manisha_Ponugoti_microservices_regulated_scalable

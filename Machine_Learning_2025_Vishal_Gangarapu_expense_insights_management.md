@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=d7WeekZDZ28
 
 Discover how ML transforms expense management from a financial burden into a strategic powerhouse! Learn to structure data for 91% accurate cost allocation, spot anomalies with 87% precision, and find hidden savings of 12-18%. Turn your financial data into your competitive edge.
 
+## Key takeaways
+
+- Every profit center should have a matching cost center for its expenses, while pure cost centers such as HR, IT and facilities carry no revenue, a structure that makes expense data usable for ML.
+- Split expenses into direct expenses tied to revenue activities, allocated overhead such as technology and compliance that flows one way to profit centers, and variable expenses that scale with revenue.
+- A robust ML expense model needs standardized transaction formats, handled missing values, normalized vendor names and at least 12 to 18 months of history.
+- Quick wins are automated expense classification using features like amount, vendor, timing and payment method, and anomaly detection with dynamic seasonal thresholds and reviewer feedback to cut false positives.
+- For forecasting, use ARIMA for stable short-term costs such as IT, ensembles for horizons beyond a year, and MAPE to measure accuracy, with continuous monitoring and recalibration as the organization changes.
+
 ## How to cite this talk
 
 Vishal Gangarapu, "Machine Learning for Smarter Expense Management: Transforming Financial Data into Strategic Insights", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Vishal_Gangarapu_expense_insights_management

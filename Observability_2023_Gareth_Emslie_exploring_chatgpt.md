@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=EGxcQB92Zo0
 
 In today's fast-paced and complex landscape, observability has become a critical aspect of ensuring the stability of IT systems. DevOps teams are overwhelmed by the sheer amount of data being collected by their systems, in this session, we explore how we could potentially ease their pain using LLM's
 
+## Key takeaways
+
+- The 2022 outages at Google Cloud, Azure and AWS show that customers remain responsible for architecting their own reliability, with downtime costing up to $450,000 an hour in IT.
+- Observability teams face multicloud complexity, alert fatigue from exploding data volumes, siloed teams and weak correlation to business impact, while layoffs drain institutional knowledge.
+- ChatGPT can support observability through conversational queries, script generation, suggested remediation and enriching alerts or tickets with extra context.
+- ChatGPT answers are non-deterministic and it needs a long back-and-forth to build context, which operations engineers cannot afford during every incident.
+- Good prompts are specific, give examples, put the key instructions last against recency bias, ask for a fixed output format such as JSON and allow the model to say it does not know.
+
 ## How to cite this talk
 
 Gareth Emslie, "Exploring ChatGPT for Improved Observability", Conf42 Observability 2023, June 8 2023. https://www.conf42.com/Observability_2023_Gareth_Emslie_exploring_chatgpt

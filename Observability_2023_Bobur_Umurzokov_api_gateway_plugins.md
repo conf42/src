@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=V8x4R6z2bAM
 
 Instead of spending time integrating your services with other many tools, SDKs, and technologies to improve observability, you can easily manage all work with API Gateway Plugins. This session explains to you how to achieve this without any code changes and rearchitecting your existing system.
 
+## Key takeaways
+
+- Traditional API monitoring tracks known unknowns like requests and errors per second, while API observability helps explain why issues happen by exposing logs, metrics and traces.
+- Because every request passes through it, an API gateway is a natural central point to collect observability data without code changes or re-architecting the backend.
+- Apache APISIX ships logger plugins such as http-logger, Kafka and Google Cloud loggers, a Prometheus plugin for metrics, and Zipkin, SkyWalking and OpenTelemetry plugins for tracing.
+- In APISIX you create an upstream for the backend service and a route that matches requests, then enable plugins on that route through the Admin API with a single curl call.
+- Several plugins can be enabled on one route at once, so http-logger, Prometheus and Zipkin together give logs, Grafana-ready metrics and traces for an ASP.NET Core API.
+
 ## How to cite this talk
 
 Bobur Umurzokov, "Observe your API with API Gateway Plugins", Conf42 Observability 2023, June 8 2023. https://www.conf42.com/Observability_2023_Bobur_Umurzokov_api_gateway_plugins

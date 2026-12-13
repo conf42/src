@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=UGMjXvVAoRw
 
 Discover how platform engineering can transform workforce wellbeing! Learn to integrate HCM and FinTech systems using scalable, privacy-first architectures that boost employee engagement, reduce stress, and deliver real ROI all through smart, secure design.
 
+## Key takeaways
+
+- Treat workforce events such as salary changes, benefit enrolments and moves as triggers for financial wellness support, streamed through Kafka as the backbone of a hybrid sync and async model.
+- Use an API gateway as the single entry point for authentication, throttling and monitoring, and circuit breakers so a failing provider degrades gracefully instead of cascading.
+- Apply zero trust, encryption at rest, in transit and in use, token scopes limited to specific data types and strict data minimisation when sharing employee financial data.
+- Integrate legacy HCM systems with change data capture, a transformation layer and adapters that isolate legacy logic, plus caching and retries around batch windows.
+- Start with one core use case, such as linking an emergency savings program to payroll, prove its value and then expand to more complex features.
+
 ## How to cite this talk
 
 Hitesh Pahuja, "Architecting Scalable Platforms for Financial Wellness Through HCM–FinTech Integration", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Hitesh_Pahuja_wellness_hcm_fintech

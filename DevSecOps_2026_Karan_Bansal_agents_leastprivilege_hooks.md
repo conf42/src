@@ -12,6 +12,14 @@ This talk presents event-driven hooks as the enforcement layer. Hooks intercept 
 
 Drawn from an MIT open-source toolkit (481 stars, 1,584 tests) running in production. Demos use Claude Code; the pattern ports to Codex, Copilot, and Cursor.
 
+## Key takeaways
+
+- System prompt rules are suggestions, not controls; hooks run as a separate process between the agent's decision and execution, so prompt injection cannot talk its way past them.
+- In Claude Code, a PreToolUse hook receives the tool name and arguments as JSON on stdin and blocks with exit code 2, returning a plain-language reason the agent can adapt to.
+- Regex-based hooks can block rm on the home directory, curl piped to a shell, reading .env or SSH keys, and the fake green trick of deleting or skip-marking failing tests.
+- Agent config files like CLAUDE.md and settings.json are now an attack surface, so guard them with hooks that stop the agent rewriting its own guardrails and watch config changes.
+- Keep synchronous enforcement hooks under 100 ms and run observers async: 60 tool calls with a 200 ms hook waste two minutes, while running six guards in one Node process cut 199 ms to 38 ms.
+
 ## How to cite this talk
 
 Karan Bansal, "Hardening AI Coding Agents with Hooks: Enforcing Least Privilege on Autonomous Developers", Conf42 DevSecOps 2026, October 1 2026. https://www.conf42.com/DevSecOps_2026_Karan_Bansal_agents_leastprivilege_hooks

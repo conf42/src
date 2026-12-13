@@ -10,6 +10,14 @@ Regulatory customers have multiple guardrails when running workloads on managed 
 
 This talk will focus on the setting up guardrails, deployment and monitoring of the ML services using Service Catalog Tools.
 
+## Key takeaways
+
+- For regulated workloads, run SageMaker notebooks and Studio in a private VPC with no internet access, reaching AWS services such as S3, STS, ECR and KMS only through VPC endpoints.
+- AWS Service Catalog lets a central cloud team publish CloudFormation products with guardrails baked in, such as direct internet access disabled, no root access and a customer managed KMS key, while app teams self-serve.
+- A PyPI mirror in AWS CodeArtifact in a shared services account gives offline environments a curated set of Python libraries pulled from the public repository.
+- Service control policies at the organizational unit level can deny SageMaker training and processing jobs that lack volume and output KMS keys, inter-container traffic encryption or network isolation.
+- Combine preventative SCPs and IAM policies with AWS Config detective rules, central VPC flow logs and CloudTrail, and CloudWatch metrics such as model latency and overhead latency for deployed endpoints.
+
 ## How to cite this talk
 
 Suraj Muraleedharan, "Building ML environment for regulatory customers", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Suraj_Muraleedharan_ML_environment_regulatory_customers

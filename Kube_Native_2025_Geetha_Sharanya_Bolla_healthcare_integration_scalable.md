@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=FnHdVzkEGKo
 
 Discover how Kubernetes-native microservices and modern data integration are revolutionizing healthcare for underserved communities. Learn to build scalable, interoperable systems that cut costs, boost outcomes, and transform access this is healthcare, reimagined for the cloud-native era.
 
+## Key takeaways
+
+- Nearly 80% of critical patient data sits in disconnected systems, which leads to repeated tests, missing history and delayed treatment as patients move between clinics and hospitals.
+- Integrated health information exchanges cut preventable readmissions by 30% and duplicate lab tests by 52%.
+- FHIR adoption rose from 14.8% in 2017 to 58.3% in 2022, giving EHRs, telehealth and mobile apps a common structure for exchanging data.
+- Moving to Kubernetes-native microservices brought 62% higher transaction throughput, 47% faster peak response times, up to 57% lower infrastructure cost and 74% faster deployments.
+- Build healthcare systems as containerized microservices with FHIR from day one, elastic scaling and security through the whole lifecycle; a rural India telehealth platform built this way improved specialist access by 58%.
+
 ## How to cite this talk
 
 Geetha Sharanya Bolla, "Reimagining Healthcare Access with Data Integration and Microservices at Scale", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Geetha_Sharanya_Bolla_healthcare_integration_scalable

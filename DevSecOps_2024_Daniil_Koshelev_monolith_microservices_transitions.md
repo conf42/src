@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=qisIalSZQSk
 
 Discover the secrets to successfully migrating from monolithic systems to microservices, ensuring security, scalability, and seamless integration.
 
+## Key takeaways
+
+- Microservices suit evolving systems, independent teams, mixed technologies and fault isolation, but small apps at a few requests per second or limited teams should stay monolithic.
+- Design for failure: add a fallback email provider, serve reads from cache when the database struggles, and use the transactional outbox pattern for guaranteed delivery.
+- Give each service its own database and propagate changes with change data capture or event sourcing, using shared databases only as a temporary step.
+- Centralize authentication and request validation in an API gateway such as Istio Gateway, NGINX or Envoy, with OAuth 2 and JWT tokens for access control.
+- Migrate gradually: copy a function into a new service, send traffic to both, compare results, then shift traffic over; gRPC kept latency low at hundreds of thousands of RPS.
+
 ## How to cite this talk
 
 Daniil Koshelev, "From Monolith to Microservices: A Guide to Seamless Transitions", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Daniil_Koshelev_monolith_microservices_transitions

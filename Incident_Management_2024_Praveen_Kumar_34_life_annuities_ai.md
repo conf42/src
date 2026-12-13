@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=M_bS7c2a2n8
 
 Discover how AI and ML are revolutionizing the Life and Annuities industry! Learn how automated claims processing slashes costs by 40% and boosts accuracy to 80%, while predictive analytics drive 30% higher customer retention. Unveil actionable insights to transform your insurance strategy!
 
+## Key takeaways
+
+- Life and annuity carriers face three linked pressures: slow manual claims with many review layers, fast-changing consumer preferences, and rising cost of insurance.
+- AI can automate the claims flow from receiving and extracting documents to validating data and routing for approval, while ML flags suspicious or inconsistent claims for human review.
+- Pattern recognition over buying and payment data supports personalized products and proactive engagement, which lowers acquisition and marketing costs.
+- One insurer cut claims processing time by about 40 percent with AI claims automation, and another saw a 20 percent rise in customer retention from personalized recommendations.
+- Adopt AI in four steps: start where impact is highest such as claims and customer analytics, build a compliant data strategy, build or buy the capability, then monitor and tune continuously.
+
 ## How to cite this talk
 
 Praveen Kumar, "Revolutionizing Life and Annuities: The Impact of AI and ML on Claims Processing and Consumer Behavior Analysis", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Praveen_Kumar_34_life_annuities_ai

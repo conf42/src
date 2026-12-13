@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=OcRzCsrCTgs
 
 Learn battle-tested MLOps strategies for scaling conversational AI in production! Discover CI/CD pipelines, monitoring frameworks, and deployment patterns that power millions of customer interactions daily. Real-world case studies + actionable frameworks for your AI systems.
 
+## Key takeaways
+
+- Contact center AI is hard because it handles millions of conversations, works alongside human agents, faces costly public errors and must understand industry-specific jargon.
+- Conversational features go beyond text to include conversation context, timing such as reply speed and contact frequency, and language signals such as sentiment and intent, managed in a feature store.
+- Validate models against business KPIs such as customer satisfaction and resolution time, not just accuracy, and test for bias across languages and industries.
+- Roll out new models through shadow testing, canary releases and staged rollouts with a rollback switch always ready.
+- Seasonal spikes, viral outages and new topics cause drift, so detection should trigger automated retraining on agent-verified interactions.
+
 ## How to cite this talk
 
 Manoj Kumar Vunnava, "Scaling Conversational AI in Production: MLOps Strategies for Contact Center Transformation and Operational Excellence", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Manoj_Kumar_Vunnava_scaling_conversational_ai

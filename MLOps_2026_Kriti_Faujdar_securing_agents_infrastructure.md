@@ -19,6 +19,14 @@ Every layer has holes, but stacked together they leave no straight path from att
 
 You'll leave with a 16-question checklist, four per layer, that you can run against your own pipeline this sprint.
 
+## Key takeaways
+
+- Secure AI systems in four layers (model, agents, tools and MCP, infrastructure) so that no single hole gives an attacker a straight path to impact.
+- Defend against indirect prompt injection by keeping instructions and data in separate message roles, constraining output to a strict schema, and validating every output before it triggers an action.
+- Give agents least-privilege tool allowlists, namespace shared memory and vector stores per user to stop confused deputy leaks, and require human approval for irreversible actions.
+- Treat MCP servers like dependencies: allowlist them with no dynamic discovery, validate tool inputs against JSON schemas with additionalProperties set to false, and pin and review versions.
+- At the infrastructure layer keep secrets in a vault, restrict egress with URL allowlists and firewall rules, prefer safetensors over pickle, and run agents in minimal read-only containers.
+
 ## How to cite this talk
 
 Kriti Faujdar, "Securing the AI Stack: From Models to Agents to Infrastructure", Conf42 MLOps 2026, November 19 2026. https://www.conf42.com/MLOps_2026_Kriti_Faujdar_securing_agents_infrastructure

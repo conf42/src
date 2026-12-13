@@ -13,6 +13,14 @@ Do we really care about it?
 
 In this talk we will explore a few Terraform scanners and we will try to answer to one question: are these tools good enough to be security scanners?
 
+## Key takeaways
+
+- An IBM and Ponemon report put the average breach at almost 4 million dollars, with 280 days to identify and contain it, and 19% of breaches caused by cloud misconfiguration.
+- Configuration drift, meaning manual undocumented changes made outside infrastructure as code, is more dangerous than template mistakes because nobody monitors it.
+- Treat dev and QA environments with the same security importance as production: once a template is deployed it is already too late to catch the misconfiguration.
+- Checkov, tfsec and Terrascan each catch different issues, so running all three in the pipeline was needed to be about 90% confident in a Terraform template.
+- All three scanners can fail a CI/CD pipeline and emit JUnit reports, which AWS CodePipeline and CodeBuild can publish as test reports for tracking findings over time.
+
 ## How to cite this talk
 
 Pawel Piwosz, "Security testing for Terraform templates", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Pawel_Piwosz_security_testing_terraform_templates

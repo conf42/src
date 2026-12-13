@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Z75whvnuYJA
 
 Discover how Kubernetes transforms ethical AI in finance! Learn cloud-native patterns for scaling responsible ML systems that democratize financial access while maintaining regulatory compliance. Real-world architectures for fraud detection, risk assessment & financial inclusion at global scale.
 
+## Key takeaways
+
+- Monolithic systems cannot absorb market-open or Black Friday transaction spikes, so financial AI runs as Kubernetes microservices with dynamic horizontal scaling and multi-region deployment.
+- Scalable infrastructure enables financial inclusion: mobile-first credit scoring from alternative data like phone usage and utility payments, plus containerized NLP models serving many languages.
+- Bias in a model gets amplified across millions of users, so encode fairness rules as policy as code that blocks non-compliant models in the CI/CD pipeline before production.
+- Roll out new models through canary deployments, track custom fairness metrics alongside CPU and memory, alert on bias thresholds, and keep immutable audit trails of every model decision.
+- In the fraud case covering 100 million transactions a day across 30+ countries under 100 ms, regional Kubernetes clusters keep data in-country while an Istio service mesh secures cross-border coordination.
+
 ## How to cite this talk
 
 Jaydeep Taralkar, "Scaling AI-Driven Financial Services: Kubernetes Orchestration for Ethical ML at Scale", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Jaydeep_Taralkar_finance_ml_orchestration

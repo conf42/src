@@ -14,6 +14,14 @@ Do you know how channels handle the buffer or the blocked goroutines?
 
 If you don't know about that, this is your talk. I going to access the go runtime memory state of the maps, slices and channels, and show you how they evolve over time while we change them.
 
+## Key takeaways
+
+- A Go slice is a pointer to a backing array plus a length and a capacity; when an append exceeds capacity the runtime allocates a bigger array, usually more than one element larger, and copies the data.
+- A subslice shares the backing array of the original, so writes and appends through it can overwrite the original until either one is resized, after which they silently disconnect.
+- Go maps store data in buckets of eight key-value pairs and use a random hash seed per map, which is why iteration order can never be relied on.
+- When a map grows it doubles its buckets and evacuates the old ones gradually on later operations to avoid a long pause, and a full bucket gets an overflow bucket instead of forcing a resize.
+- A buffered channel is a ring buffer with send and receive indexes plus wait queues; goroutines park in the send or receive queue when the buffer is full or empty and are woken by the other side.
+
 ## How to cite this talk
 
 Jesus Espino, "Dissecting Slices, Maps and Channels in Go", Conf42 Golang 2022, March 31 2022. https://www.conf42.com/Golang_2022_Jesus_Espino_dissecting_slices_maps_channels

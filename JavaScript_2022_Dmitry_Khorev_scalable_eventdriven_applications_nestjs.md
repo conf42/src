@@ -11,6 +11,14 @@ If you’ve never tried NestJS - I’ll talk briefly about its advantages and us
 We’ll explore a hands-on example of scalability issues that can happen and the common approaches to solving them.
 Thanks and see you.
 
+## Key takeaways
+
+- NestJS brings dependency injection, TypeScript decorators and a modular structure, so units of work started in a monolith can later be extracted into separate services.
+- It integrates the Bull queue package and messaging brokers such as Redis, Kafka, RabbitMQ, MQTT and NATS, and a Redis-backed queue takes only a connection, a registered queue and a decorated processor.
+- Use send with @MessagePattern for request-response style calls, and emit with @EventPattern for fire-and-forget events that expect no reply.
+- A small queue monitor showing waiting jobs, processed jobs and worker count reveals when a traffic spike makes critical events wait behind everything else.
+- When traffic tripled, moving trade confirmations to their own queue kept them at zero waiting jobs, and raising the default queue to three workers cleared the remaining backlog.
+
 ## How to cite this talk
 
 Dmitry Khorev, "Scalable event-driven applications with NestJS", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Dmitry_Khorev_scalable_eventdriven_applications_nestjs

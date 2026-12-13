@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=_pQGVsutvJ0
 
 As cloud environments grow increasingly complex, organizations are leveraging AI and ML to automate infrastructure management, optimize resources, and enhance security.
 
+## Key takeaways
+
+- Unlike rule-based automation, AI-powered cloud automation learns from historical and real-time data to detect anomalies, predict resource needs and trigger responses automatically.
+- Predictive scaling forecasts demand from usage history, scaling up ahead of events like holiday flash sales while avoiding over-provisioning.
+- AI makes cost optimization proactive by recommending right-sized instances, shutting down idle resources and moving steady workloads to reserved instances.
+- Self-healing remediation cuts mean time to repair by correlating logs and metrics, then restarting services, provisioning new instances or rerouting traffic, using tools like AWS DevOps Guru and CloudWatch anomaly detection.
+- Automated decisions are only as good as their training data, so watch data quality, legacy integration and blind trust, especially in regulated industries.
+
 ## How to cite this talk
 
 Rahul Amte, "AI-Powered Cloud Automation – How AI and ML are transforming cloud operations and resource management", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Rahul_Amte_automation_operations_cloud

@@ -14,6 +14,14 @@ We’ll look at how automated evaluation pipelines can measure answer quality, g
 
 Attendees will leave with a reusable pattern for moving from “is the feature enabled?” to “has the feature demonstrated that it is ready to be enabled?”
 
+## Key takeaways
+
+- Feature flags manage exposure while quality gates manage confidence: a GenAI feature can be operationally green on errors and latency while its answers quietly lose accuracy or grounding.
+- A prompt change to make answers shorter and friendlier passed functional tests but made the model summarize beyond its sources on retrieval-heavy questions, which only targeted evaluation caught.
+- Score GenAI releases on separate dimensions, answer quality, grounding, safety, regression against a baseline, latency and cost, instead of one average that hides the failure that matters.
+- Use three gates: a fast change-level gate in CI, a release-level gate with baselines and human review before broader rollout, and a runtime gate using telemetry, sampled evals and user feedback.
+- Treat prompts, model versions and retrieval configuration as releasable artifacts, scale evaluation depth with risk, and grow exposure from 0% to 1%, 10%, 50% and 100% only as evidence grows.
+
 ## How to cite this talk
 
 Rajesh Lingam, "Beyond On/Off: Using Quality Gates to Safely Release GenAI Features", Conf42 Feature Flags 2026, October 15 2026. https://www.conf42.com/Feature_Flags_2026_Rajesh_Lingam_quality_gates_genai

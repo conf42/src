@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=WlqD_-HZYgI
 
 Ever wondered why Oracle Analytics is rated the best in the critical data storytelling capabilities for Analytics and BI platforms? This session takes you through all the best-in-class features of Oracle Analytics that combine the ML & AI feature sets integrated into this powerful application.
 
+## Key takeaways
+
+- Self-service analytics has multiplied insights, but many go unused; framing data as a narrative with context and emotional appeal improves how insights turn into decisions.
+- Florence Nightingale's rose chart of deaths in the Crimean War convinced the British army to prioritize sanitation, a classic example of data storytelling driving action.
+- Replace raw tables with visuals that highlight the key message using bold figures and red and green color coding, so the audience grasps the point at a glance.
+- Oracle Analytics adds machine learning help to exploration: auto insights on a new dataset, one-click enrichment such as city population, trend lines, and visualizations that filter each other.
+- A great data story knows its audience, stays relevant to their goals, follows a beginning, middle and end arc with a clear call to action, and uses legible, accessible, honest visuals.
+
 ## How to cite this talk
 
 Ambili T, "The Art of Data Story Telling, Powered by Oracle Analytics", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Ambili_T_art_data_story

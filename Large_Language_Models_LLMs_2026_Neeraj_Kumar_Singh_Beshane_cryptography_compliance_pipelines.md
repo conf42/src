@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=EelEvPhQLDk
 
 RuntimeGuard-AI enables provable EU AI Act compliance for high-risk AI systems in production environments. It instruments the full inference pipeline—from prompt intake to output validation—generating tamper-evident, hash-chained records per request. Each record captures executed controls, decision paths, and overseer verification using digital signatures and Zero-Knowledge Proofs (ZKPs), allowing regulators to validate compliance without exposing proprietary data. The system supports low-latency operation across NLP, vision, and multi-agent systems, with real-time bias detection and human-in-the-loop escalation. Cryptographic attestations and chain-of-custody tracking ensure verifiable oversight across distributed agents, aligning compliance with modern DevOps observability and auditability practices.
 
+## Key takeaways
+
+- Logs written and stored by the team that built the AI system are testimony, not evidence; RuntimeGuard-AI emits a signed, hash-chained receipt for every consequential decision so auditors can verify instead of trust.
+- Agents add autonomy, velocity and tool access to familiar threats like credential abuse and misconfiguration, so each meaningful agent needs its own identity and a scoped, expiring delegation token checked at runtime.
+- Trust is not transitive in multi-agent pipelines: every hop revalidates identity, delegation and policy, and every handoff emits a record, just as each microservice authenticates its callers.
+- Keep cryptography off the request path: a Rust policy engine issues the verdict inline, while a background attester builds the hash chain, Merkle tree and Groth16 zero-knowledge proofs asynchronously.
+- Roll out in four steps: record inference-time facts as structured evidence, sign and chain each event, anchor checkpoints outside the admin domain in WORM storage or a transparency log, and exercise verifiers before an incident.
+
 ## How to cite this talk
 
 Neeraj Kumar Singh Beshane, "RuntimeGuard-AI: Cryptographic Compliance for High-Risk AI Pipelines", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Neeraj_Kumar_Singh_Beshane_cryptography_compliance_pipelines

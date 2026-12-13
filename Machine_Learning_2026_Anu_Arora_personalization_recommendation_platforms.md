@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Y-HCcRIr8Vg
 
 What if IT support could fix issues before users report them? Learn how machine learning, conversational AI, and automation enable a Zero Service Desk, eliminating tickets, predicting incidents, and delivering autonomous, self-service IT at scale.
 
+## Key takeaways
+
+- A Zero Service Desk does not mean no service desk; it means L1 support is delivered through self-service, AI and workflow automation instead of human agents, with the target defined per company, such as 90% self-service.
+- The ML foundation is classification to match issues with past resolutions, intent detection from what users type to a virtual agent, and anomaly detection such as recurring CPU spikes to reach users before they report a problem.
+- Work through four pillars in order: prevent issues with observability, deflect questions with knowledge articles and automated health checks, automate requests such as role-based access end to end, and augment agents with AI when a ticket is still needed.
+- Consolidating every support channel into one virtual agent entry point was as much a behavior change as a technical one, and it was the first step toward scalable self-service.
+- Govern AI support with architecture review approvals, least-privilege service accounts that only do what the automation needs, and baseline KPIs such as ticket deflection rate tracked daily on dashboards.
+
 ## How to cite this talk
 
 Anu Arora, "Zero Service Desk: Applying Machine Learning for Autonomous IT Support", Conf42 Machine Learning 2026, February 19 2026. https://www.conf42.com/Machine_Learning_2026_Anu_Arora_personalization_recommendation_platforms

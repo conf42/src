@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=2Ot50kFPT1k
 
 Transform dumb IoT cameras into intelligent edge devices! Learn how to deploy neural networks on $10 hardware, process images in real-time without cloud, save bandwidth, extend battery life, and protect privacy. From smart doorbells to industrial vision - make your IoT cameras think locally!
 
+## Key takeaways
+
+- Running inference on the camera instead of streaming to the cloud cuts latency from 50 to 500 ms down to under 50 ms and sends only events, reducing bandwidth by 85 to 95 percent.
+- Quantizing FP32 weights to 8-bit integers shrinks models four times and speeds inference with accuracy loss usually under 2 percent; pruning, distillation and MobileNet or SqueezeNet architectures shrink them further.
+- Platform-specific compilers such as TensorFlow Lite and the Edge TPU compiler apply graph optimization, operator fusion and memory layout tuning so each operation runs on the best available CPU, NPU or TPU.
+- A real-time pipeline uses a ring buffer for capture, SIMD pre-processing under 10 ms, 30 to 45 ms inference on mid-range hardware and post-processing to sustain 30 plus frames per second.
+- DRAM access costs 100 to 200 times more energy than a math operation, so memory reuse plus adaptive inference that runs more often only when motion is detected cuts energy use by 60 to 70 percent.
+
 ## How to cite this talk
 
 Madhu Niranjan Reddy Puduru, "Edge AI for Smart Camera IoT Devices: Real-Time Image Processing Without Cloud Dependencies", Conf42 Internet of Things (IoT) 2025, December 18 2025. https://www.conf42.com/Internet_of_Things_IoT_2025_Madhu_Niranjan_Reddy_Puduru_vision_edge_processing

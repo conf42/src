@@ -10,6 +10,14 @@ This presentation explores the transformative role of flexible endoscopy camera 
 We’ll examine how institutions utilizing state-of-the-art endoscopy systems report improved diagnostic accuracy compared to traditional methods, while also substantially reducing patient recovery times. The latest generation of flexible video endoscopes offers remarkable advancements in high-definition imaging, providing exceptional resolution and enabling the detection of previously undetectable microscopic lesions.
 The discussion will cover the technological evolution of these systems, from fiber-optic illumination to advanced LED-on-tip configurations that provide superior light intensity while minimizing heat generation. Additionally, we’ll explore diverse imaging modalities such as RGB, Near-IR, and Clear Pixel technology, which enhance visualization even in challenging anatomical environments.
 
+## Key takeaways
+
+- Flexible endoscopes moved from CCD sensors with fiber-optic light from an external engine to CMOS cameras with LED-on-tip illumination, giving 1080p imaging at 60 fps with a 170 degree field of view.
+- Tip LEDs shrank from 2 to 3 mm to about 0.57 mm with the same light output, while heat dissipation and temperature regulation protect surrounding tissue.
+- RGB imaging handles routine exams, near-IR reveals subsurface vasculature, Clear Pixel helps in light-starved or fluid-filled views, and narrow band imaging highlights mucosal patterns.
+- Moving from standard to HD endoscopy with enhancement raises diagnostic sensitivity and specificity by about 15 to 20%.
+- Hospitals report 30% shorter procedures, 25% more procedures per suite and equipment payback within about 16 months, with AI-assisted lesion detection and single-use scopes coming next.
+
 ## How to cite this talk
 
 Santosh Suresh, "High-Definition Flexible Endoscopy: Revolutionary Advances in Minimally Invasive Diagnostics and Treatment across Medical Specialties", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Santosh_Suresh_flexible_endoscopy

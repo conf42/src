@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=SPLlxgP1wYQ
 
 A real-world zero-downtime gateway migration powered by shadow traffic, automated pipelines, microservice extraction, and phased rollouts. Learn how to modernize critical systems without breaking production and achieve scalable, resilient platform architecture.
 
+## Key takeaways
+
+- Synthetic tests miss the undocumented behavior of a legacy gateway, so the migration from a Ruby monolith to Kong was validated with real production traffic instead.
+- The legacy gateway asynchronously copied requests to Kong with a parity ID, stored both responses in a NoSQL store and diffed downstream requests and client responses.
+- A backend interceptor answered parity-tagged writes from a cached response, so shadow traffic never executed a non-read request twice.
+- Sampling about one fifth of production traffic for replay covered all routes over time without doubling load on downstream systems.
+- Terraform provisioning, phased rollout and splitting authentication into its own microservice gave zero customer-facing incidents and over 20% lower compute cost.
+
 ## How to cite this talk
 
 Kalyan Inturi, "Zero-Downtime by Design: High-Availability Migration Patterns for Modern Gateway & Platform Engineering", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Kalyan_Inturi_availability_migration_gateways

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=_Wx1W-gLzOc
 
 Discover how AI is revolutionizing Extract, Transform, Load (ETL) processes in modern data management for increased efficiency, accuracy, and scalability. Explore concepts and tools.
 
+## Key takeaways
+
+- Traditional ETL suffers from hand-written extraction scripts that break as source data changes, poor quality for unstructured inputs, and infrastructure that is hard to size for changing data volumes.
+- In extraction, AI can pull entities from unstructured or semi-structured sources and infer the changing structure of web pages or PDFs instead of relying on fixed scripts.
+- In transformation, a model of what the data should look like flags missing fields, out-of-range values and non-standard formats, maps them, and brings in a human when it cannot decide.
+- Models built from logs and time series can predict pipeline failures and right-size compute and storage up or down, avoiding both over- and under-provisioning.
+- Managed tools such as AWS Glue or open-source Airbyte avoid building AI-assisted pipelines by hand; easy first steps are sentiment tagging, filling missing values and anomaly-based fraud detection.
+
 ## How to cite this talk
 
 Gaurav Mittal, "Leveraging AI to Optimize ETL Pipelines", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Gaurav_Mittal_etl_pieplines

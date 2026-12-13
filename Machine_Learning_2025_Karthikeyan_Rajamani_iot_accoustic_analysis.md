@@ -11,6 +11,14 @@ Acoustic monitoring further enhances predictive maintenance by detecting sound a
 Across sectors, the application of these technologies results in notable improvements, including up to a 60% increase in equipment availability. As the predictive maintenance market is expected to grow significantly in the coming years, the synergy of IoT and acoustic analysis is emerging as a key driver of operational efficiency. Despite challenges such as integration with legacy systems and data management complexities, the benefits—cost savings, extended equipment lifespan, and enhanced operational continuity—are clear.
 Looking forward, advancements in artificial intelligence, machine learning, and augmented reality will further elevate the capabilities of predictive maintenance, offering opportunities for greater scalability and more accurate predictions. This presentation will explore the transformative potential of IoT and acoustic analysis in industrial predictive maintenance, providing insights into current practices and future trends.
 
+## Key takeaways
+
+- More than 80% of equipment failures are random, so scheduled preventive maintenance cannot catch them, while sensor-driven predictive maintenance can flag them before breakdown.
+- Acoustic monitoring with microphones is non-invasive and can be retrofitted to existing machines, building an acoustic footprint that combines with vibration and temperature data.
+- The pipeline runs data acquisition, signal processing into the frequency domain, models such as random forest or CNNs, edge processing to cut network load, and supervised feedback to refine predictions.
+- Predictive maintenance is reported to cut downtime by about 50%, save around 25 to 30% in costs and raise equipment availability by up to 60%.
+- Adoption hurdles include reactive maintenance culture, skill gaps in IoT and acoustics, rarely updated IoT devices vulnerable to attacks, massive data volumes and retrofitting legacy equipment.
+
 ## How to cite this talk
 
 Karthikeyan Rajamani, "Revolutionizing Industrial Maintenance: Leveraging IoT and Acoustic Analysis for Predictive Solutions", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Karthikeyan_Rajamani_iot_accoustic_analysis

@@ -16,6 +16,14 @@ Instead of focusing on ideal demo flows, the talk explores what happens when the
 
 Attendees will leave with practical patterns, architectural decisions, and product lessons for making LLM-powered mobile features more stable, predictable, and usable in production environments.
 
+## Key takeaways
+
+- AI assistance cut the first production version of each indie Android app from an estimated six months to about two, but moved the bottleneck from writing code to understanding and validating it.
+- Give the model less freedom as experience grows: specify the architecture such as MVVM, demand reuse of existing components, and ask it to explain decisions before coding.
+- Write rules files before a project grows, defining package structure, core libraries, error handling, navigation, offline behavior and light and dark themes, so AI stops inventing a new manager for every task.
+- Build a core UI module first, with colors, typography, buttons, bottom sheets, loaders and error pop-ups, because screenshots alone lead AI to give every screen its own style.
+- Never accept code you cannot explain: have AI summarize existing patterns and propose a plan before implementing, and ask for behavior-focused tests instead of fragile implementation-specific ones.
+
 ## How to cite this talk
 
 Andrii Veremiienko, "Shipping AI Features That Don’t Break in Production", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Andrii_Veremiienko_shipping_ai_features

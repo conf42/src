@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=fFrllgJv7Kk
 
 Stop waking up at 3 AM to production fires you could've prevented. Learn how predictive analytics + real-time observability detects supply chain disruptions hours before they crash your systems. Real architectures, real results, practical DevOps patterns you can implement Monday.
 
+## Key takeaways
+
+- Predictive observability combines internal telemetry and historical failure patterns with external signals like weather, carrier status and traffic to act hours before impact.
+- Run prediction services decoupled from production on a streaming backbone such as Kafka or Kinesis, so a failed prediction never becomes a production outage.
+- A carrier API whose response times trend up 30 to 60 minutes before failure can trigger circuit breakers, caching and backup carrier routes before the cascade starts.
+- Cold chain sensors analyzed for rate of temperature change and cross-checked against other sensors give 15 to 30 minutes of warning to divert a truck and save the cargo.
+- Match automation to confidence and risk: automate reversible actions like throttling at over 95% confidence, keep humans in the loop at 80 to 95%, and explain alerts with SHAP values.
+
 ## How to cite this talk
 
 Raghu Bhupatiraju, "Predictive Observability: Prevent Supply Chain Outages Before They Break Your Production", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Raghu_Bhupatiraju_predictive_analytics_outages

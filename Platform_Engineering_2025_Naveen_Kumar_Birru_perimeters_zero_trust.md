@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=3f62DUCVQCc
 
 Transform your platform from security liability to fortress! Learn battle-tested Zero Trust patterns that integrate seamlessly with K8s, service mesh, and IaC. Real implementations, zero fluff—secure distributed systems without breaking developer experience.
 
+## Key takeaways
+
+- Perimeter defenses fall short because about 70% of traffic now moves east-west inside the network, so Zero Trust replaces location-based trust with continuous, identity-based verification of every request.
+- Continuous authentication at multiple points in a session, not just at login, has cut identity-based compromises by 37%.
+- Software-defined microsegmentation that only lets explicitly allowed services talk to each other limits lateral movement and has reduced breach scope by 66%.
+- Enforce policy consistently at three layers: secure gateways and next-gen firewalls at the network, mTLS and service-to-service rules in a service mesh like Istio or Linkerd, and authentication on every call at the API gateway.
+- Treat Zero Trust as a staged journey: start with high-value targets, plan for legacy systems, which about 60% of security leaders name as the biggest obstacle, and expand gradually with cross-team buy-in.
+
 ## How to cite this talk
 
 Naveen Kumar Birru, "Beyond Perimeters: Implementing Zero Trust at Enterprise Scale", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Naveen_Kumar_Birru_perimeters_zero_trust

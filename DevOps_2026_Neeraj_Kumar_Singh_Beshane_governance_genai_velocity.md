@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=YcGxfYXwUvI
 
 Want AI-powered automation without AI-powered outages? GenOps introduces a governance-first model that lets generative agents act inside CI/CD pipelines safely, predictably, and fast. Discover how teams cut cycle time while staying fully compliant.
 
+## Key takeaways
+
+- GenOps treats an AI agent as a pipeline actor with its own service account, permissions and pull requests, supervised like a junior engineer rather than used as a tool.
+- Injecting build history, recent relevant builds, postmortems and current infrastructure state into the agent's prompt through RAG stops it from repeating past failures.
+- Score every change by blast radius from the dependency graph: a README edit can auto-merge, while a change to a core auth library used by 50 services needs human sign-off.
+- Enforce governance as code with Open Policy Agent and use SLO-based canaries at 1% traffic that roll back automatically when latency drifts two standard deviations.
+- Sign every AI-generated change with the model version, prompt and injected context; in practice the governance layer blocked 14.4% of AI changes that would have been dangerous.
+
 ## How to cite this talk
 
 Neeraj Kumar Singh Beshane, "GenOps: A Governance-Driven Model for Safe, High-Velocity AI in CI/CD Pipelines", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Neeraj_Kumar_Singh_Beshane_governance_genai_velocity

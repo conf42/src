@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=bcRbpsh8Ato
 
 Discover how AI is revolutionizing healthcare with real results - from slashing medication errors to accelerating personalized treatments. See how leading institutions are transforming patient care, streamlining operations, and achieving impressive ROI in this new medical frontier.
 
+## Key takeaways
+
+- AI-assisted clinical documentation reaches about 93% accuracy, cuts documentation errors by roughly 37% and saves clinicians several hours a week for patient care.
+- Pre-scanning insurance claims for coding errors and missing documentation, and flagging likely denials from historical data, sped processing by 42% and cut denials by 28%.
+- In pharmacy, AI verifies prescriptions with 99.2% accuracy, checks full records for drug interactions, and suggests doses from age, weight, renal function and genetic markers.
+- Imaging AI reduces radiologist workload about 28% by triaging normal scans from urgent ones, augmenting radiologists as a second set of eyes rather than replacing them.
+- Roll out healthcare AI in phases: pick a high-value pain point, build clinical champions, pilot in one department, train staff by role, and track error rates, time saved and ROI, typically positive in 9 to 14 months.
+
 ## How to cite this talk
 
 Peeyush Khandelwal, "AI in Precision Medicine: Transforming Healthcare Through Data-Driven Intelligence", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Peeyush_Khandelwal_medicine_healthcare_precision

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=RlyV-J9dAYk
 
 Machine learning platforms are only as secure as the identities behind them. Learn how IAM and Privileged Access Management protect data, models, and pipelines while enabling compliance, visibility, and control across modern enterprise environments.
 
+## Key takeaways
+
+- Connect IAM to an authoritative HR source so joiner, mover, leaver and rehire events provision and revoke access automatically, avoiding orphan accounts and manual errors.
+- Run periodic access certification campaigns where managers and data owners review permissions to catch privilege creep and dormant accounts and keep least privilege.
+- Use role-based access control tied to job roles: data scientists get ML platform and approved datasets, business analysts read-only analytics, infrastructure teams admin access.
+- Protect admin and service accounts behind ML pipelines with privileged access management: credential vaulting, automatic password rotation, session brokering, monitoring and just-in-time access.
+- Unify IAM governance, for example SailPoint IdentityIQ, with PAM so human and non-human identities share one view, one certification process and audit trails for HIPAA, SOX and GDPR.
+
 ## How to cite this talk
 
 Neha Asthana, "IAM and Privileged Access Foundations for Secure Enterprise ML Platforms", Conf42 Machine Learning 2026, February 19 2026. https://www.conf42.com/Machine_Learning_2026_Neha_Asthana_simulation_synthetic_data

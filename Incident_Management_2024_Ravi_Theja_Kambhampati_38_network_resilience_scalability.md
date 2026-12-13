@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=rqug0pLPw0Q
 
 Learn how routing, switching, VLANs, and protocols like OSPF and BGP power network resilience during incidents. Join Ravi Theja Kambhampati to explore real-world techniques for safeguarding infrastructure, enhancing QoS, and managing complex networks in enterprise, IoT, and 5G environments!
 
+## Key takeaways
+
+- Switching works at layer 2 using MAC addresses inside a LAN, while routing works at layer 3 using IP addresses between networks; knowing which layer is failing speeds up incident troubleshooting.
+- VLANs segment a network into logical groups that contain broadcast storms and improve security, and trunking carries many VLANs over one physical link.
+- Spanning Tree Protocol prevents loops in redundant switch topologies so extra links add resilience instead of outages.
+- Choose routing protocols by context: OSPF for fast-converging large networks, EIGRP for Cisco environments, BGP between autonomous systems, and MPLS for provider traffic engineering and VPNs.
+- Route redistribution, QoS that prioritizes voice and video, and IPsec encryption at the network layer make designs more resilient and secure.
+
 ## How to cite this talk
 
 Ravi Theja Kambhampati, "Mastering Network Resilience and Scalability: Routing & Switching Foundations for Incident Management", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Ravi_Theja_Kambhampati_38_network_resilience_scalability

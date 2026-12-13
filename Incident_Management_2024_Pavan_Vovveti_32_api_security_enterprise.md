@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=qZilbNCoKbg
 
 Discover how to safeguard your enterprise's digital backbone! With API-related breaches soaring by 40%, this session unravels cutting-edge security tactics like OAuth 2.0,Zero Trust Architecture, and AI-driven defenses. Learn from realworld cases to future-proof your APIs and protect sensitive data.
 
+## Key takeaways
+
+- Use OAuth 2.0 with short-lived tokens issued and revoked by a token server so clients never send passwords to APIs.
+- Enforce TLS 1.2 or 1.3 on all API traffic, mutual TLS between services, and an API gateway that hides backend endpoints and applies central policies such as rate limiting.
+- Set rate limits from business needs, for example 50 or 100 requests per second, so sudden spikes reveal abuse or DDoS and can be cut off.
+- Keep only versions N and N-1 live, folding features into the newest version and giving consumers time to migrate, so old versions do not become attack surface.
+- Shift security left with secret scanning, static and dynamic tests such as OWASP ZAP in CI/CD; one financial firm cut API security incidents by 70 percent over two years with OAuth 2.0, a gateway, TLS and monitoring.
+
 ## How to cite this talk
 
 Pavan Vovveti, "Enhancing API Security in Modern Enterprise Platforms: Strategies, Challenges, and Future Trends", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Pavan_Vovveti_32_api_security_enterprise

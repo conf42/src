@@ -21,6 +21,14 @@ These innovations enabled the institution to detect previously invisible fraudul
 ## Conclusion
 This case study highlights how **AI-driven fraud detection** can revolutionize financial security, reduce operational costs, and improve customer satisfaction. With continuous advancements in **machine learning** and **real-time analytics**, such solutions are well-positioned to stay ahead of evolving fraud tactics and threats in the financial sector.
 
+## Key takeaways
+
+- Siloed data hides fraud patterns, so the platform unified 17 systems such as core banking, cards, digital channels and CRM through a standardization layer, Apache Kafka streaming and a data lake.
+- The ML pipeline analyzes 237 behavioral indicators with an ensemble of supervised and unsupervised models, retrained every eight hours from confirmed fraud feedback.
+- Average detection time fell from 27.4 hours to about 3.2 seconds, allowing intervention before funds left the institution in most fraudulent attempts.
+- Regulators in 17 jurisdictions required reasons for declines, so a custom explainability framework generated human-readable justifications for model decisions.
+- Graph-based network analysis uncovered 34 previously undetected fraud rings, and federated learning let seven institutions share fraud signals without sharing raw data.
+
 ## How to cite this talk
 
 Sudhakar Kandhikonda, "AI-Enhanced Fraud Detection: Transforming Financial Services with Real-Time Analytics and Machine Learning", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Sudhakar_Kandhikonda_fraud_detection

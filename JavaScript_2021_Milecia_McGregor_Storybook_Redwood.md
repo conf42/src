@@ -10,6 +10,14 @@ There are times when you need to see what your components will look like outside
 	
 In this talk, attendees will learn how the Redwood framework includes Storybook to do component-driven development from the start. You will learn how to implement components in Storybook and how that helps you with the long-term maintenance of a project. The techniques we'll cover in this talk can also be applied to other frameworks or existing projects.
 
+## Key takeaways
+
+- Component-driven development builds loosely coupled components that handle any state through props, so one component can serve a reporting page, a settings page and more.
+- Storybook renders components in isolation with different props, so you can check primary, secondary or dark mode states without running the app or hacking local code.
+- Stories double as documentation of a component's props and states, which helps new team members and shows how components evolve as business needs change.
+- Redwood ships React, a GraphQL server, Prisma and Storybook out of the box, and yarn redwood generate page or component creates the component, a test and a story at once.
+- A Storybook story uses a template bound to args, and each exported variant such as Primary applies a set of args; existing projects can add Storybook with one setup command.
+
 ## How to cite this talk
 
 Milecia McGregor, "Using Storybook to Maintain Components in Redwood", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Milecia_McGregor_Storybook_Redwood

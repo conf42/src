@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=39HKmrC3AHI
 
 Microsoft embraced OpenAI for their Copilot and Azure AI solutions early 2024. But did you know, now more than a year later, you can deploy several other LLMs from different vendors, using your trusted Azure environment? Thanks to Azure AI Foundry.
 
+## Key takeaways
+
+- Organizations use about four different LLMs on average, and Azure AI Foundry offers a catalog of well over a thousand models, including OpenAI, Phi, Llama and DeepSeek, with built-in benchmarks to compare them.
+- Azure AI Foundry organizes work into hubs and projects: the cloud team sets up identity, networking, quota and shared connections such as Key Vault or AI Search once, and developers consume them inside a project.
+- Each model deployment gets a tokens-per-minute limit, for example 8,000 for a GPT-4o deployment out of a 450,000 regional quota, so size it to the prompts and responses the application needs.
+- In the chat playground a system message can scope an assistant, for example restricting answers to Azure topics and politely declining questions about other clouds.
+- RAG in Azure AI Foundry connects your own data from Blob Storage, Cosmos DB, a website or uploaded files through an Azure AI Search index, ideally accessed with managed identities and RBAC.
+
 ## How to cite this talk
 
 Peter De Tender, "Using Azure AI Foundry to manage all your Large Language Models", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Peter_De_Tender_azure_models_management

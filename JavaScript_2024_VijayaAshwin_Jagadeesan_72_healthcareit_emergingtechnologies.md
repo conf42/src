@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=JS2ZR_1gf24
 
 Unlock the future of healthcare IT with JavaScript! Discover how AI, machine learning, and data analytics powered by JavaScript are transforming patient care and operational efficiency. Learn actionable strategies to optimize outcomes, integrate legacy systems
 
+## Key takeaways
+
+- The digital health market was valued at 97 billion dollars in 2020 with a projected 15.1 percent annual growth to 2028, and telehealth use rose by more than 150 percent during COVID-19.
+- FHIR APIs drastically cut the time needed to connect separate healthcare systems, making interoperability between legacy systems and cloud platforms practical.
+- Blockchain secures health records through decentralized storage, immutability, SHA-256 hashing and smart contracts that grant data access only to authorized people, with a full audit trail.
+- Estonia runs a national blockchain-based system for citizens' health records that makes them tamper proof and lets patients control who can view their data.
+- Healthcare organizations should invest in data governance and cybersecurity, since poor data quality costs over 342 billion dollars a year and a breach averages 7.13 million dollars.
+
 ## How to cite this talk
 
 VijayaAshwin Jagadeesan, "Harnessing JavaScript for the Future of Healthcare IT: Emerging Technologies Transforming Patient Care", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_VijayaAshwin_Jagadeesan_72_healthcareit_emergingtechnologies

@@ -10,6 +10,14 @@ Have your security needs taken a back seat to "run fast and break things"? Join 
 
 Have you struggled to get security baked into your DevOps process or have your security needs taken a back seat to "run fast and break things"? Just because we’re moving fast doesn't mean we can’t be secure. Join us for this deep dive into adding container scanning to a DevOps pipeline. We'll enumerate the security tool categories, and give you tips for adding these tools to your development workflow, build pipeline, and production monitoring setup. You can achieve a robust security posture and still release continuously.
 
+## Key takeaways
+
+- Kubernetes and Docker only protect themselves: namespaces are an organizational boundary, not a security one, so a compromised container can reach every other container unless a service mesh limits traffic.
+- Because containers are ephemeral and deterministic, you patch by rebuilding and replacing them, and a saved package inventory per image hash can be rechecked against new CVEs without rescanning.
+- Scan where content enters: in the pipeline after build and before push, in the registry for images pulled from outside, and in a Kubernetes validating admission webhook that blocks pods before they start.
+- Failing a build on any vulnerability is often too strict; a pragmatic policy is to block high severity and patched-but-unfixed vulnerabilities and accept unfixable medium ones with care.
+- Anchore is free and open source but slow, with a feed sync that took days; its GitHub Action keeps the database current and inspects package manifests, so a JavaScript file dropped in by hand goes unseen.
+
 ## How to cite this talk
 
 Rob Richardson, "Container Scanning: Run Fast and Stay Safe", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Rob_Richardson_container_scanning_run_fast_stay_safe

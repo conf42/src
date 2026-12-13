@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=d56HS4iQAtM
 
 Microfrontend is not the only way to scale a project. In this talk, we will discuss how to build a monolithic application that is easy to understand and allows for quick implementation of new functionality, without suffering from a growing codebase.
 
+## Key takeaways
+
+- Monoliths slow down because coupling between modules grows much faster than the code base, not because of the code size itself.
+- Microfrontends limit coupling but add costly infrastructure, contract compatibility work and painful shared upgrades like React, and are only truly needed when teams must be fully isolated.
+- A modular monolith splits code into isolated modules with a single index entry point as the public API, enforced with ESLint rules such as eslint-plugin-boundaries.
+- Isolate styles with CSS modules and no cross-module imports or new custom properties, and give each module its own data store exposed read-only through a CQRS-style API.
+- Feature-Sliced Design, used at Yandex Direct for over two years, orders layers so imports only go downward and modules on the same layer never import each other.
+
 ## How to cite this talk
 
 Maksim Zemskov, "Glorious Monolith: Scaling an application without microfrontends", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Maksim_Zemskov_glorious_monolith_scaling_application_microfrontends

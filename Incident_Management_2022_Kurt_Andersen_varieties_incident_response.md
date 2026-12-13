@@ -12,6 +12,14 @@ There have been a variety of approaches to organizing people and teams over the 
 
 The talk will also look at incident response from a more abstract, task/intent-focused perspective to give a framework against which processes can be examined and adjusted to be more enabling, less burdensome. (And no, this is not a lite beer commercial ;-))
 
+## Key takeaways
+
+- Every responder runs the OODA loop (observe, orient, decide, act) individually and as a group, repeating it to check whether each action actually helped.
+- Incident work splits into technical diagnosis and therapy, plus the logistical jobs of recruiting people, communicating outward, and coordinating who does what.
+- Pass-the-baton responses that hop from team to team without an incident commander lead to loops, longer resolution times, and stakeholders who do not know whom to ask.
+- Adaptive ICS lets technical teams self-direct while the incident commander and communications lead shield them, keep common ground, and watch for responder fatigue.
+- No single model fits every case: one-at-a-time follow-the-sun handoffs or all-hands-on-deck can be right, so weigh each model's strengths and weaknesses for your context.
+
 ## How to cite this talk
 
 Kurt Andersen, "Varieties of Incident Response", Conf42 Incident Management 2022, September 29 2022. https://www.conf42.com/Incident_Management_2022_Kurt_Andersen_varieties_incident_response

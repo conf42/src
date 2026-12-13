@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=mZn4e0390no
 
 Unlock the power of JavaScript in next-gen cloud ecosystems! Explore how microservices, edge, serverless, and quantum tech are reshaping app architecture. Packed with real-world data, this talk delivers practical strategies for scalable, future-ready systems.
 
+## Key takeaways
+
+- Microservices adoption grew from 45% in 2019 to 91% in 2024, with case studies reporting 76% shorter deployment times and 50% lower operational costs.
+- Service decomposition is the hardest part of microservices, reported as a challenge by 67% of teams, so splitting services needs solid business domain knowledge.
+- Edge computing moves processing close to data sources and should be designed in from the start for latency-critical domains like healthcare and manufacturing.
+- Structured multi-cloud governance can cut overhead by about 41%, but the choice between public, private and hybrid cloud must follow how critical the data is.
+- Serverless pay-per-execution models shorten development cycles by about 33%, while zero trust with least privilege and continuous authentication secures every service.
+
 ## How to cite this talk
 
 Surya Prabha Busi, "Building the Future: Microservices, Edge & Cloud Innovation at Scale", Conf42 JavaScript 2025, October 30 2025. https://www.conf42.com/JavaScript_2025_Surya_Prabha_Busi_building_microservices_edge

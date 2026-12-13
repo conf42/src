@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=LY48sTwSz1w
 
 Discover how to architect resilient CI/CD pipelines using Tekton and ArgoCD. This session presents a GitOps-native approach to self-healing deployments, combining observability, automation, and AI to drive reliability at scale across modern Kubernetes platforms.
 
+## Key takeaways
+
+- With Git as the single source of truth and Argo CD reconciling continuously, a kubectl hotfix to a ConfigMap is detected as drift within seconds and can be reverted to the Git state automatically.
+- Argo Rollouts canaries start at 5% of traffic, watch error rate, latency and resource usage through Prometheus-backed analysis templates, and roll back automatically when any threshold is breached.
+- An airline booking system moved to multi-region GitOps with one repository, an Argo CD instance per region and blue-green deployments, cutting mean time to recovery from 20 minutes to 90 seconds.
+- Build observability first, with clear SLOs and SLIs, because automation acting on thin signals makes incidents worse; then add auto rollback to the most critical services and expand gradually.
+- Verify self-healing with chaos experiments that inject failures on purpose, and keep AI in a suggest-only role with full audit trails and manual override until the team trusts it.
+
 ## How to cite this talk
 
 Srinivas Pagadala Sekar, "Building Self-Healing CI/CD Pipelines with Tekton and ArgoCD: A GitOps-native Approach to Resilience", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Srinivas_Pagadala_Sekar_gitops_resilience_automation

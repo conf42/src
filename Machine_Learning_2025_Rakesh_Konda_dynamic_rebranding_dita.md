@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=zhvk33VO1mY
 
 In this talk, I’ll walk through how we architected a single-source, structured documentation system using DITA, AEM Guides, and conditional publishing workflows to power co-branded product documentation for global partners. This includes delivering content across multiple channels—web, PDF, and JSON—while accommodating branding and feature set differences, all without duplicating source content.
 
+## Key takeaways
+
+- Acquisitions and partner deals leave organizations with CMS sprawl, duplicated documentation and inconsistent branding, which a single structured source of truth in DITA solves.
+- Use DITA key maps per partner to swap product names, logos, screenshots and support contacts dynamically, so one partner's Smart Meet and another's Global Connect share the same source topics.
+- Tag content with conditional attributes such as audience or feature, and use DITAVAL files with include and exclude rules to filter what each partner or platform sees.
+- Link DITAVALs and key maps to per-partner output presets in AEM Guides to publish HTML, PDF and JSON from the same content with one click.
+- Modular topics assembled into maps like Lego blocks cut duplication, and AEM version control means a single update flows to every partner output.
+
 ## How to cite this talk
 
 Rakesh Konda, "Dynamic Rebranding in DITA: Scaling Content for Co-Branded Experiences", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Rakesh_Konda_dynamic_rebranding_dita

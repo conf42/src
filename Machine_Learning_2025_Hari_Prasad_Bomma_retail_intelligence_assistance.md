@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ipXPVaVPrL4
 
 Discover how AI and machine learning are revolutionizing retail business, driving hyper-personalization, dynamic pricing, and operational efficiency. This paper explores AI& ML techniques to enhance inventory management, customer engagement ,behavior and personalized assistance in retail shopping.
 
+## Key takeaways
+
+- AI in retail is projected to grow from 26.9 billion dollars in 2023 to over 60 billion by 2030, a 31% annual growth rate driven by efficiency and personalization needs.
+- Three trends shape retail AI: hyper-personalization across touch points, real-time dynamic pricing based on inventory, demand and expiry dates, and AI-optimized physical stores.
+- Demand forecasting with time series models such as LSTM or ARIMA, fed by sales, weather and event data, avoids both stockouts and costly overstock.
+- Pick frameworks by goal: TensorFlow or SageMaker for forecasting and logistics, PyTorch for NLP chatbots and sentiment analysis, Azure AI for fast managed deployment.
+- In an open retail dataset case study, customer clustering, regression, sentiment analysis and uplift modeling improved targeting, and demand-based stock levels gave a 12% reduction.
+
 ## How to cite this talk
 
 Hari Prasad Bomma, "Artificial Intelligence for Store Assistance: Exploring the Integration of AI and ML in Retail Environments", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Hari_Prasad_Bomma_retail_intelligence_assistance

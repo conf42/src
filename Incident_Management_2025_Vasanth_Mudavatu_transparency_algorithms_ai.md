@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=yZW-FjoXOqQ
 
 Can you trust your AI during a breach? Learn how algorithmic transparency boosts incident resolution, reduces false positives, and streamlines forensics. Discover practical tools and frameworks that make your AI-driven response both powerful and explainable.
 
+## Key takeaways
+
+- Black-box AI causes dangerous hesitation during incidents, so explanations should come in layers: executive summaries, analyst-level feature importance and technical deep dives.
+- Accountability means attributing every AI decision to its exact inputs, model components and pathways, with escalation to human operators when model confidence drops.
+- Keep a tamper-proof record of AI inputs, outputs and human interventions, plus model version control so a regressed model can be rolled back quickly.
+- Counter bias with representative training data, live monitoring for emerging bias patterns and objective fairness metrics, since bias creates both missed threats and false positives.
+- Protect intellectual property with layered explanations, and pair high-performance detection models with dedicated interpretability modules in a hybrid architecture.
+
 ## How to cite this talk
 
 Vasanth Mudavatu, "Algorithmic Transparency in Action: Strengthening AI-Driven Incident Management", Conf42 Incident Management 2025, October 2 2025. https://www.conf42.com/Incident_Management_2025_Vasanth_Mudavatu_transparency_algorithms_ai

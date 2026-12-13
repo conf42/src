@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=QxwQTa6vWGE
 
 In this talk I demystify the world of vector embeddings and explore their pivotal role in enhancing our interactions with vast data sets, ensuring AI systems can offer personalized, contextually relevant responses.
 
+## Key takeaways
+
+- Models only understand numbers, so text is converted into embeddings: vectors with hundreds or thousands of dimensions where similar concepts such as coffee, tea and cappuccino sit close together.
+- Because embeddings carry meaning as numbers, they support similarity search, categorization and topic identification across many data-driven applications.
+- Embeddings can be generated in Python with Boto3 by creating a Bedrock Runtime client and calling the Amazon Titan Embeddings model, which returns the vector for a given text.
+- Retrieval augmented generation lets an LLM answer questions about private data, such as internal staff courses, by retrieving from an authoritative knowledge base before responding, without retraining the model.
+- Amazon Bedrock Knowledge Bases manage the full RAG workflow, including connecting data sources, embedding and updating vector stores, and the Retrieve and RetrieveAndGenerate APIs with source attribution.
+
 ## How to cite this talk
 
 Veliswa Boya, "Vector Embeddings and RAG Demystified", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Veliswa_Boya_rag_embeddings_vector

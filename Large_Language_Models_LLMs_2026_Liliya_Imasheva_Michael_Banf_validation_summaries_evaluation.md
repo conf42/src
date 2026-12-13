@@ -12,6 +12,14 @@ We will discuss the meticulous validation process, including the use of syntheti
 
 Furthermore, we will share techniques that led to significant performance improvements, such as reiterating on initial human evaluations and the strategic use of LLMs. We will demonstrate how we measure an agreement between human feedback and the pipeline's assessments, underscoring its reliability and potential for application in high-stakes environments.
 
+## Key takeaways
+
+- Reference-based metrics such as ROUGE, BLEU and BERTScore performed poorly for high-stakes summaries and produce continuous scores that cannot be compared meaningfully with experts' one-to-five Likert ratings.
+- Score humans and the LLM judge on exactly the same five dimensions, completeness, correctness, conciseness, harmlessness and readability, then map scores of one to three as bad and four to five as good to measure agreement.
+- Two to four few-shot examples covering both good and bad summaries improved the judge most, while more than four examples confused the model.
+- Augment the test set with negative controls, such as summaries with negated facts, randomly replaced numbers or scrambled text, to check that the judge catches deliberately broken summaries.
+- Asking the judge to explain each score raised agreement on correctness by more than ten points, but experts must stay in the loop to define what good means and validate the pipeline.
+
 ## How to cite this talk
 
 Liliya Imasheva and Michael Banf, "An Advanced Validation Pipeline for Summary Evaluation in High-Stakes Environments", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Liliya_Imasheva_Michael_Banf_validation_summaries_evaluation

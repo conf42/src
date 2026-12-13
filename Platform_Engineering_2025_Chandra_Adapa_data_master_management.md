@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=6x88ri_VITw
 
 Production blockchain data platform that actually works, Discover battle-tested distributed ledger architecture solving real platform engineering challenges. Learn deployment strategies, security patterns & hard-won lessons from enterprise systems. Get proven blueprints & working solutions today
 
+## Key takeaways
+
+- Practical Byzantine fault tolerance consensus keeps master data reliable even if up to a third of the nodes are compromised, and no single administrator can override a change.
+- The stack pairs permissioned Hyperledger Fabric with attribute-based encryption, keeps large objects in IPFS with only their fingerprints on-chain, and secures access with OAuth 2, JWT and TLS 1.3.
+- Attribute-based access policies, such as only licensed oncology specialists seeing oncology data, are evaluated dynamically so access changes as soon as someone's status changes.
+- The production platform handles 3,000 transactions per second at 99.9% uptime, with smart contracts enforcing retention rules and logging every access immutably.
+- Roll out in phases from proof of concept to pilot to production, then ship smart contract updates with blue-green deployments, canary releases and feature flags.
+
 ## How to cite this talk
 
 Chandra Adapa, "Building Resilient Data Platforms: Implementing Blockchain-Based Master Data Management at Enterprise Scale", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Chandra_Adapa_data_master_management

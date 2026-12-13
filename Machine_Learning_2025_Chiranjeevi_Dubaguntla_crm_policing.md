@@ -12,6 +12,14 @@ Yet, the same systems often exacerbate structural issues. Our findings show that
 To address this, we present the Community Algorithmic Transparency Framework—a set of practices including citizen-accessible engagement logs, public-facing dashboards, and quarterly third-party algorithm reviews. Tested in pilot cities, the framework has helped build trust and accountability in civic tech applications within policing.
 Attendees will leave with practical tools to implement transparent AI solutions that serve both innovation and equity, tailored for civic technologists, reform advocates, and CRM professionals navigating this complex space.
 
+## Key takeaways
+
+- AI CRM systems in policing combine 911 calls, case records and citizen complaints for sentiment analysis and predictive alerts, with departments reporting about 24% faster emergency response.
+- Models trained on historical policing data can perpetuate bias, flagging minority communities more often despite similar incident rates, and most predictive tools lack meaningful auditability.
+- The Community Algorithmic Transparency Framework rests on public dashboards, citizen-accessible engagement logs, community participation in design and quarterly third-party algorithm audits.
+- In pilots, complaints about technology misuse dropped 62% in Boston, public trust rose 31% in Oakland's first year, and police portal engagement grew 83% in Denver after transparency measures.
+- Technical safeguards include open source critical algorithms, data minimization with clear retention policies, regular bias testing on diverse datasets and citizen control over their own data.
+
 ## How to cite this talk
 
 Chiranjeevi Dubaguntla, "AI-Powered CRM in Policing: Innovation and Surveillance", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Chiranjeevi_Dubaguntla_crm_policing

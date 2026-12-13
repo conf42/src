@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=PYXt-bflVGc
 
 Discover how AI can revolutionize API protection! Learn to build intelligent, adaptive rate-limiting systems that cut false positives, block attacks with 96.8% accuracy, and reduce cloud costs by 27%. A must-see session for security and DevOps teams building scalable, resilient APIs.
 
+## Key takeaways
+
+- Static thresholds such as 500 requests per minute cannot tell a viral launch from a DDoS, block legitimate users when set low, and force over-provisioned infrastructure when set high.
+- Low and slow application-layer DDoS botnets keep each IP just under the static limit while collectively exhausting database connections and CPU on costly endpoints like login, search and checkout.
+- Useful behavioral features include request rate volatility, burst scores, endpoint entropy, impossible travel between requests, IP reputation and failed logins compared with the user's 90-day baseline.
+- A decision tree ensemble combining random forest for broad classification with gradient boosting for subtle edge cases gives microsecond inference and interpretable feature importance.
+- Progressive throttling maps a 0 to 100 threat score to full speed, added delays of around 500 milliseconds, stricter limits or blocking, cutting false positives without hurting real users.
+
 ## How to cite this talk
 
 Rehana Sultana Khan, "AI-Driven Rate Limiting for Scalable, Secure, and Cost-Efficient APIs", Conf42 JavaScript 2025, October 30 2025. https://www.conf42.com/JavaScript_2025_Rehana_Sultana_Khan_rate_limiting_cost

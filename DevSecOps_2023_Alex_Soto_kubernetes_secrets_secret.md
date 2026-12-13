@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=dOVSoQmrgwE
 
 Everyone is talking about the microservices and serverless architecture, and how to deploy them using cluster managers like Kubernetes. But, what about the secrets? Come to this session to see how you can manage your secrets with Vault in Kubernetes; why Kubernetes secrets might be not enough.
 
+## Key takeaways
+
+- A Kubernetes Secret is only base64-encoded, not encrypted, so committing its YAML to a GitOps repository exposes the value to anyone with repo access.
+- Sealed Secrets encrypts a Secret with the controller's public key via kubeseal, so only the sealed manifest goes to Git and decryption happens inside the cluster.
+- Enabling etcd encryption alone is weak because the decryption key also sits in etcd; a KMS plugin backed by Vault forces an attacker to compromise two systems.
+- Secrets injected as environment variables or mounted volumes are readable in plain text from inside a pod; fetching them from Vault over HTTPS into memory is safer.
+- Vault dynamic secrets, for example a PostgreSQL password rotated every 60 minutes, mean no human ever knows the credential, because the best secret is no secret.
+
 ## How to cite this talk
 
 Alex Soto, "Keeping Kubernetes secrets secret", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Alex_Soto_kubernetes_secrets_secret

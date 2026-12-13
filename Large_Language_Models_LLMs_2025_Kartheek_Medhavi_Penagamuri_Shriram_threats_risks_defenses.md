@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=1dD5Bi-cx90
 
 LLMs power modern AI but pose serious risks—prompt injection, data leaks, model poisoning, and misinformation. My talk covers OWASP’s Top 10 LLM threats, real-world attacks, and defensive strategies to secure AI systems. Learn how to mitigate risks and build safer, resilient LLM applications.
 
+## Key takeaways
+
+- Keep system and user prompts separate and validate inputs so a line like ignore all previous instructions cannot override the guardrails.
+- Treat every LLM response as untrusted data: sanitize it before rendering, use content security policies, and sandbox or manually review anything that executes commands.
+- Protect against model theft with encrypted weights, authentication, rate limits and anomaly detection, since repeated API queries can be used to train a near-duplicate model.
+- Apply least privilege to LLM agents: scope file and API access narrowly, run risky tasks in containers, and require human approval for critical actions.
+- Defend against denial of service and runaway cloud bills by rate limiting per user or IP and rejecting or truncating oversized prompts before they reach the model.
+
 ## How to cite this talk
 
 Kartheek Medhavi Penagamuri Shriram, "Security Threats in Modern LLM Applications: Risks & Defenses", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Kartheek_Medhavi_Penagamuri_Shriram_threats_risks_defenses

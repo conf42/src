@@ -33,6 +33,14 @@ The [README on GitHub](https://github.com/sudowing/service-engine) has  extensiv
 * [GitHub  Source](https://github.com/sudowing/service-engine)
 * [NPM  Package](https://www.npmjs.com/package/service-engine)
 
+## Key takeaways
+
+- Service Engine surveys a database at startup (tables, views, materialized views, nullability, keys) and uses it to build Joi validators plus REST, GraphQL and gRPC CRUD services automatically.
+- Any database Knex supports works, including Postgres with PostGIS, MySQL, SQLite, SQL Server, Oracle and Redshift, and PostGIS fields get bounding box, radius and polygon geo queries.
+- REST searches map query string fields with dot operators (state.in, handle.like) to SQL, while pipe-prefixed context keys handle pagination, ordering, field selection and separators.
+- Optional headers return the generated SQL or the unpaginated total count, so clients request the count only on the first page and save a database lookup on later pages.
+- Disable schema migrations at container startup when the service user cannot create objects, and run migrations once from CI/CD instead of from every container in a cluster.
+
 ## How to cite this talk
 
 Joe Wingard, "Service Engine: Auto-provisioned REST, GraphQL & gRPC Services", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Joe_Wingard_Autoprovisioned_REST_GraphQL_gRPC

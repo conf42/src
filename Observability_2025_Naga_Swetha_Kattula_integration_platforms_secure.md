@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=jXW32mGnU0k
 
 Discover how AI-driven platforms, confidential computing, zero trust, and event-driven architectures are revolutionizing multi-cloud security—reducing attacks by 85% while boosting integration efficiency by 42%. Real solutions for real results
 
+## Key takeaways
+
+- About 94% of enterprises use multiple clouds, and each added cloud raises integration complexity through different security models, API structures, auth mechanisms and data formats.
+- Machine learning models in AI-driven API management can detect up to 93% of API-based attacks while keeping false positive rates below 4%.
+- Confidential computing uses hardware trusted execution environments to keep data encrypted while in use, protecting it even from administrators, hypervisors and the cloud provider.
+- Zero trust verifies every request continuously with least privilege and workload-isolated network zones, cutting successful network intrusions by 43% in reported implementations.
+- Event-driven architectures with publishers, subscribers and an event bus keep multi-cloud systems in sync, reducing integration latency by 58% compared with scheduled batch processing.
+
 ## How to cite this talk
 
 Naga Swetha Kattula, "Next-Gen Cloud: Enabling Secure and Seamless Cross-Platform Integration for Enterprise Transformation", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Naga_Swetha_Kattula_integration_platforms_secure

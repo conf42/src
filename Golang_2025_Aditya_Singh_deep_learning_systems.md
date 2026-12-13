@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=xmhfoVd3pww
 
 Discover the future of AI! Dive into the evolution of distributed training, from parameter servers to ZeRO systems. Explore how innovations like Ring-AllReduce, ZeRO optimizations, and advanced algorithms are transforming scalability, efficiency, and speed for massive AI models!
 
+## Key takeaways
+
+- Parameter servers centralize model updates, which makes the server a bandwidth choke point and a single point of failure once training scales to dozens or hundreds of workers.
+- Ring-AllReduce arranges GPUs in a ring where each node only exchanges gradients with its neighbors, removing the central bottleneck and giving near linear scaling.
+- Pipeline parallelism splits model layers across GPUs and feeds micro-batches through them like an assembly line, cutting memory per device so larger models fit.
+- ZeRO partitions parameters, gradients and optimizer states across devices instead of replicating them on every GPU, giving about 8x better memory efficiency.
+- The LARS and LAMB optimizers adapt learning rates per layer, making batch sizes above 32,000 practical without losing accuracy, while gradient compression and quantization cut communication.
+
 ## How to cite this talk
 
 Aditya Singh, "Evolving Architectures in Distributed Deep Learning: From Parameter Servers to ZeRO Systems", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Aditya_Singh_deep_learning_systems

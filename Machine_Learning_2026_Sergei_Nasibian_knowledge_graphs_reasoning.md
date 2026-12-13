@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=iDFQ9bEu9Yo
 
 Traditional A/B tests often fail in complex platforms when interventions like dynamic pricing affect the entire ecosystem, causing supply constraints and cross-user effects. Sergei Nasibian will introduce Switchback testing, a time-based alternative to user-level randomization that enables reliable system-level experimentation. Using real-world FoodTech examples, he will show how this framework optimizes metrics like Cost Per Order, courier efficiency, and order growth while aligning with operations and growth strategy.
 
+## Key takeaways
+
+- Short-term delivery pricing is a trade-off: higher fees raise revenue per order but cut order volume, and for small changes demand elasticity can be approximated as a single linear slope.
+- User-level A/B tests on price break in a three-sided marketplace, because fewer orders from the test group free up couriers and improve service for the control group.
+- Switchback testing alternates pricing algorithms over time windows, such as twelve 4-hour blocks over 48 hours, so all orders in a window share one setting.
+- Flip the switchback schedule during low-traffic night hours and run for at least two weeks so every weekday is seen under both modes, balancing window size against noise and seasonality.
+- Evaluate switchbacks as a change point problem: set the threshold at the 0.95 quantile of pairwise window differences from a stable period, then check detected shifts against the flip times.
+
 ## How to cite this talk
 
 Sergei Nasibian, "System-Level Experimentation at Scale: Pricing, Supply, A/B and Switchback Testing in FoodTech", Conf42 Machine Learning 2026, February 19 2026. https://www.conf42.com/Machine_Learning_2026_Sergei_Nasibian_knowledge_graphs_reasoning

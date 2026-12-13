@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Cnx9lixzK2s
 
 Modern application without observability is like driving blindfolded, and gRPC is no different. With our open source Golang Framework, GoFr, we remove that blind spot by embedding distributed tracing, logging, and real-time metrics and default heathchecks, directly into our gRPC server and clients.
 
+## Key takeaways
+
+- gRPC is fast thanks to HTTP/2 multiplexing and Protocol Buffers, but by default it is a black box with no request visibility and no built-in health checks.
+- Without distributed tracing, structured logs and latency metrics, a 500 ms latency spike or a silently failing streaming pipeline can go unnoticed for hours or days.
+- The GoFr CLI command gofr wrap grpc server generates a server template from a proto file with logging, tracing, metrics and health checks wired in, with no instrumentation code.
+- GoFr registers standard gRPC health checks for the server and each service, and the serving status can be changed at runtime, which suits Kubernetes probes.
+- GoFr traces streaming gRPC too: each message in a server, client or bidirectional stream becomes its own span, with stream duration, message counts and errors recorded.
+
 ## How to cite this talk
 
 Divya Darshana, "Bringing Clarity to gRPC through GoFr : The Role of Observability", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Divya_Darshana_clarity_gofr_grpc

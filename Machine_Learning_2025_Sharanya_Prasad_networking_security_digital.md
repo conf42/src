@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=HmB-YwEjcsE
 
 Unlock the future of digital security! Learn how integrating networking and security reduces risks, enhances resilience, and speeds up threat response. Discover how SDN, SASE, and ZTA are reshaping the landscape, driving innovation, and strengthening defenses for your organization.
 
+## Key takeaways
+
+- Running networking and security as separate silos leads to inconsistent policies and slow detection; converging them gives unified visibility and automated response, cutting breach costs by about 15% on average.
+- Four technologies enable convergence: software-defined networking, SASE for consistent policy at the edge, zero trust identity checks for every user and device, and AI-powered anomaly detection.
+- The biggest blockers are the skills gap across both domains, siloed team resistance, legacy infrastructure and budget competition, even when ROI is clear.
+- For cloud integration, map the cloud footprint first, enforce multi-layer access policies across hybrid and multi-cloud, unify network and security control, then monitor continuously.
+- A hospital deploying SASE cut breach containment from over 48 hours to under 60 minutes, and a manufacturer applying zero trust to OT systems reached 99.8% uptime.
+
 ## How to cite this talk
 
 Sharanya Prasad, "Converging Networking and Security: A Comprehensive Approach for a Resilient Digital Future", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Sharanya_Prasad_networking_security_digital

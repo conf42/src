@@ -14,6 +14,14 @@ This session will give you the tools and techniques to be a world class CISO. We
  - Plan the work and work the plan
  - Demonstrate why your programs, processes, and projects will keep the organization as secure as possible in the world we live in today.
 
+## Key takeaways
+
+- Use the MAP cycle (measure, assess, plan) in a new CISO role: measure what is in place, assess the gap, then plan the work and work the plan.
+- Bring a 30, 60, 90 day plan to the interview and use it as a communication tool to learn what your boss expects in the first 90 days.
+- Run vulnerability scans daily but on one small network segment at a time, because scanning the whole network at once can make it look down to users.
+- Stop hunting for unicorn hires: build your own with a skills matrix, five days of training every three months, and at least two trained people for every critical task.
+- Test backups every day and keep them isolated from the network, so a ransomware attack does not encrypt the copies you plan to restore from.
+
 ## How to cite this talk
 
 Gordon Rudd, "Every CISO’s First 90 Days on the Job", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Gordon_Rudd_306090dayplan_careerdevelopment_ciso_career_mapping_ciocareermapping_cyberse

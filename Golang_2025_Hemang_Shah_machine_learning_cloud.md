@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=gG1uvjB9ci0
 
 Explore how machine learning is transforming IP protection in the cloud! Learn scalable, cost-effective solutions to detect violations in real-time, reduce false positives by 65%, and cut manual review by 78%. Dive into AI-driven self-healing and quantum-resistant encryption technologies!
 
+## Key takeaways
+
+- IP protection is a two-step process: discovery finds where an asset is used, and detection decides whether that use infringes.
+- A hybrid search first narrows hundreds of millions of documents with cheap keyword search, then runs embedding-based KNN similarity on the remaining set for context-aware precision.
+- Fine-tuned YOLO models detect logos in images at upwards of 96 percent accuracy and tens of thousands of requests per second, while vision transformers and VLMs catch copyrighted characters with fewer false positives.
+- Model parallelism splits large models by layer across GPUs, data parallelism runs several small model copies per GPU, sharding splits model and input tensors, and quantization from FP32 to FP16 cuts memory.
+- Go fits ML pipelines as a Kafka consumer that calls PyTorch or TensorFlow backends over gRPC, turning batch workloads into real-time processing deployed as containers.
+
 ## How to cite this talk
 
 Hemang Shah, "Scalable and Cost-Effective Machine Learning Framework for Intellectual Property Protection in the Cloud", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Hemang_Shah_machine_learning_cloud

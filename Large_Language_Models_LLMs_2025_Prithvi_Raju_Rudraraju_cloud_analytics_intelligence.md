@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=DPOax6hZIwk
 
 Unlock AI-driven insights with cloud-scale LLM analytics! Discover how enterprises can streamline LLM deployments, cut costs, and optimize data pipelines using cloud technologies. Learn to harness GPUs and drive real-time intelligence for a competitive edge!
 
+## Key takeaways
+
+- Real-time cloud analytics rests on three layers: an ingestion layer such as Apache Kafka, a distributed in-memory processing layer, and a hybrid storage layer combining in-memory caching with persistent storage.
+- Keep streaming ingestion below about 80 percent utilization to leave headroom for traffic spikes, and target 60 to 70 percent CPU on processing nodes, since performance degrades sharply above 85 percent.
+- Tiered data retention improved query response times by about 30 percent over a single-tier storage setup.
+- Event-driven processing with micro-batches of around 25 events balanced throughput and latency, and was reported as 35 percent faster with 40 percent lower infrastructure cost than traditional batch processing.
+- AES encryption added only about 2.3 percent to processing time, and distributed tracing at a 5 percent sampling rate gave useful insight with minimal overhead.
+
 ## How to cite this talk
 
 Prithvi Raju Rudraraju, "Empowering Large Language Models with Scalable Cloud Analytics: Driving Enterprise Intelligence", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Prithvi_Raju_Rudraraju_cloud_analytics_intelligence

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=-DU_QBkK_Yg
 
 Learn how AI-driven task pricing models can optimize costs and boost efficiency. Using a real-world example from Lime, discover how AI reduced warehouse task costs by over 20% through dynamic, real-time adjustments based on task density and resource demands.
 
+## Key takeaways
+
+- Flat per-task pricing in micromobility overpays for simple moves and leaves hard jobs, like retrieving a broken scooter from a congested city center, unfilled.
+- An AI task pricing model should weigh four live inputs: task density in an area, worker availability, time sensitivity of the task, and conditions such as weather, traffic and city events.
+- Dynamic task pricing follows four steps: collect real-time task, worker and city data, forecast demand with machine learning, adjust prices automatically, and keep learning from outcomes.
+- Task pricing works like surge pricing: payouts rise where backlogs build or workers are scarce and fall where supply is plentiful, which keeps completion high while controlling labor cost.
+- At Lime, dynamic real-time adjustments based on task density and resource demand cut warehouse task costs by over 20 percent.
+
 ## How to cite this talk
 
 Kaan Tas, "AI-Driven Task Pricing: Reducing Costs in Micromobility Operations", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Kaan_Tas_task_pricing_costs

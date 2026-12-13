@@ -10,6 +10,14 @@ How do you ensure the stability of your Kubernetes clusters? How do you know tha
 
 In this talk, we will review how to overcome this challenge with OSS tooling that can be integrated seamlessly into your deployment process.
 
+## Key takeaways
+
+- Schema validation acts like unit tests for manifests, catching wrong keys, casing such as kind Deployment or namespace, and value types, but not YAML validity, best practices like resource limits, or organization policies.
+- kubectl apply validates the schema only at deploy time; kubectl --dry-run=server also runs extra server-side checks such as invalid label values and missing container images, while client mode still needs a cluster connection.
+- Offline tools kubeval and kubeconform validate against JSON schemas converted from the Kubernetes OpenAPI spec, so CI machines and developers need no access to production clusters.
+- Prefer kubeconform over kubeval: it supports CRDs, schemas up to Kubernetes 1.22 for checking deprecated APIs before an upgrade, and is actively maintained.
+- Shift validation into pre-commit hooks, and fill the server-side gaps with custom rules or a local kind or minikube cluster kept in sync with the real environment's namespaces.
+
 ## How to cite this talk
 
 Eyar Zilberman, "A Deep Dive Into Kubernetes Schema Validation", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Eyar_Zilberman_kubernetes_schema_validation

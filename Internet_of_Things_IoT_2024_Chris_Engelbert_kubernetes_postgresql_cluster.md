@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=2Eg2cf7aHA0
 
 Running a database in Kubernetes isn’t easy. That’s true for PostgreSQL itself. Optimizing it for performance and latency is even harder. Let’s find the Dos and Don’ts for Postgres on Kubernetes. And yes, there is more than using an operator, but it's a good start.
 
+## Key takeaways
+
+- Running Postgres on Kubernetes avoids cloud vendor lock-in, for example when managed services like RDS lack extensions such as full-featured Timescale.
+- Use continuous backups with pgBackRest or Barman stored in external object storage, never pg_dump or a MinIO on the same nodes, and test restores regularly.
+- Backups can be tested weekly by scaling a Patroni cluster up with a replica restored from backup and confirming it joins and serves queries.
+- Huge pages must be configured three times on Kubernetes: in the worker node kernel, in the pod resource spec, and in Postgres itself.
+- Always put a connection pooler such as PgBouncer or Pgpool-II in front of Postgres, and run large databases on dedicated, tainted node pools via an operator like CloudNativePG or StackGres.
+
 ## How to cite this talk
 
 Chris Engelbert, "PostgreSQL on Kubernetes: Dos and Don'ts", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Chris_Engelbert_kubernetes_postgresql_cluster

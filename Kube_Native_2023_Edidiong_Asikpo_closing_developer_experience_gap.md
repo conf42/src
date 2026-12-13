@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=onIYaGTZSSI
 
 K8s development teams should have a developer experience that allows them to focus on the things that matter (e.g coding, testing, iterating) instead of things that don’t (e.g waiting for the build/push/test cycle to be completed). This talk explains how to close the Developer Experience Gap of K8s
 
+## Key takeaways
+
+- Kubernetes adds a build, containerize, push and deploy step to the inner dev loop, cutting a developer's daily code iterations from about 70 to about 40 in the example given.
+- Running every service locally gives a fast feedback loop and local debugging, but mock API scripts go stale and laptops run hot as the system grows.
+- Fully remote development keeps mocks current and laptops cool, but per-developer clusters are expensive and every change waits on the slow build-push-deploy cycle.
+- Telepresence connect uses a two-way proxy so a laptop can reach cluster services by their cluster DNS names, while telepresence intercept reroutes a service's traffic to the local process.
+- Personal intercepts route only requests carrying a chosen HTTP header to your laptop, so several developers can share one cluster without disturbing each other's testing.
+
 ## How to cite this talk
 
 Edidiong Asikpo, "Closing the Developer Experience Gap of Kubernetes Development", Conf42 Kube Native 2023, September 28 2023. https://www.conf42.com/Kube_Native_2023_Edidiong_Asikpo_closing_developer_experience_gap

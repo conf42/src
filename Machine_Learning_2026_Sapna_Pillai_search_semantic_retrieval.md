@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=DU5LXy2xqAw
 
 Discover how to build compliant, scalable multi-cloud ML systems amid rapidly evolving global data sovereignty laws. Learn where governance breaks down, what regulators expect next, and how sovereign cloud, zero-trust, and automation can future-proof ML deployments.
 
+## Key takeaways
+
+- Multi-cloud ML reduces vendor lock-in and improves resilience, but it brings three governance challenges: lawful data residency, auditable data lineage and consistency across differing laws.
+- Design architecture around GDPR, the US CLOUD Act and China's Cybersecurity Law, since each sets different rules on where data lives and who can legally access it.
+- Use ISO 27018, CSA STAR and NIST 800-53 as a common control language across cloud providers, and close the visibility gap in how data flows between them.
+- Sovereign cloud zones keep storage and processing inside a jurisdiction, while a zero trust framework verifies every access request as data moves across clouds and regions.
+- Automate policy enforcement, regulatory monitoring and audit trail generation, because manual compliance does not scale across ML training, inference and retraining in many regions.
+
 ## How to cite this talk
 
 Sapna Pillai, "Governing Data Sovereignty in Distributed Multi-Cloud Machine Learning Systems", Conf42 Machine Learning 2026, February 19 2026. https://www.conf42.com/Machine_Learning_2026_Sapna_Pillai_search_semantic_retrieval

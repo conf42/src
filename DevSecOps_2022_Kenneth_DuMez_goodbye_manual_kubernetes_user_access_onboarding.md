@@ -10,6 +10,14 @@ This talk will focus on the challenges with configuring access control for Kuber
 
 Below the surface however, you get other problems quickly: infrastructure security, credential management, identity-native access, RBAC role management, audit-logging and compliance standards. And then once you figure those out you have to ask: But what about at scale? What if you have tens, hundreds, maybe thousands of clusters? What if you have a team of 40, or 200 engineers? Configuring Kubernetes access in a secure, manageable way can be an extremely daunting task. This is where open-source Teleport comes in. Teleport makes it easy to securely onboard and off-board Kubernetes access for engineers at scale, without the need for hours of manual configuration, all without using long-lived credentials. This talk will include an overview of the problem-space for Kubernetes access today, an indepth look at the technology behind Teleport and a live-demo of accessing and managing a cluster with Teleport. Learn how open-source Teleport can ease the stress of your DevOps team, and allow your security engineers to sleep peacefully at night without worrying about Kubernetes attacks.
 
+## Key takeaways
+
+- The most secure way to access infrastructure must also be the simplest, or engineers will copy credentials into local files that survive after they leave the company.
+- GitGuardian found over 6 million secrets leaked on GitHub in 2021, double the year before, with 85% of corporate leaks coming from developers' personal repositories.
+- Datadog's 2022 container report found over half of companies run Kubernetes and 40% of clusters grant lax privileges such as listing secrets or escalating their own permissions.
+- Kubernetes is not safe by default: secure access needs authentication, authorization, connectivity and audit, covering RBAC, secrets, network policies and audit logging at scale.
+- Teleport replaces long-lived credentials with short-lived X.509 certificates tied to SSO identity, proxies kubectl traffic and logs every command to a central audit log.
+
 ## How to cite this talk
 
 Kenneth DuMez, "Say Goodbye to Manual Kubernetes User Access Onboarding", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Kenneth_DuMez_goodbye_manual_kubernetes_user_access_onboarding

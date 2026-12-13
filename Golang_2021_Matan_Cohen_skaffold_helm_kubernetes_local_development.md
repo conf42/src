@@ -15,6 +15,14 @@ Talk agenda:
 - Skaffold (+demo)
 - real use case - Golang + skaffold + helm + Bazel
 
+## Key takeaways
+
+- Judge a local development setup on velocity, developer experience and a fast feedback loop, while staying as close to production as possible.
+- skaffold dev watches your files, rebuilds only the changed artifact, redeploys it to the local Kubernetes cluster and cleans everything up when you stop.
+- With the Cloud Code extension for VS Code or IntelliJ, Skaffold supports remote debugging inside the cluster, including breakpoints across front-end and back-end microservices.
+- A separate Skaffold file with Helm deployments brings up dependencies like PostgreSQL, Kafka or Redis with skaffold run, and skaffold delete removes them.
+- Using Bazel as the Skaffold builder means a change in a shared package rebuilds only the services that depend on it; at Wix, Bazel cut some CI builds from hours to minutes.
+
 ## How to cite this talk
 
 Matan Cohen, "Go development on local k8s with Skaffold", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Matan_Cohen_skaffold_helm_kubernetes_local_development

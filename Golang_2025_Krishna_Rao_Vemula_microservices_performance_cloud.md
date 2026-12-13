@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=kZgD1jpBHtc
 
 Discover essential Go tools that transform microservice development, slashing build times while maximizing performance. Learn production-tested techniques powering cloud-native systems at scale, with real benchmarks and implementation strategies you can apply immediately
 
+## Key takeaways
+
+- Spring Initializr generates a ready project with the needed starters, such as the Tomcat and Spring Data JPA starters, so setup takes minutes.
+- Spring Boot DevTools watches the classpath and reloads changed classes automatically, shortening the edit and test loop.
+- A self-contained Spring Boot jar with an embedded server keeps the Dockerfile simple, and profiles select dev, test or production properties per environment.
+- Each microservice can run on its own server and database, so one failing service does not take down the others, with Eureka for service discovery and an API gateway as the single entry point.
+- Automated database migrations, tests against real services instead of mocks, and circuit breakers with rate limiting keep microservices stable during traffic spikes.
+
 ## How to cite this talk
 
 Krishna Rao Vemula, "Go-Powered Microservice Architecture: Optimizing Performance in Cloud-Native Applications", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Krishna_Rao_Vemula_microservices_performance_cloud

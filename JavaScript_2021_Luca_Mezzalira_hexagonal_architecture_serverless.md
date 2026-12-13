@@ -10,6 +10,14 @@ The hexagonal architecture, or ports and adapters architecture, is an architectu
 
 AWS Lambda provided the perfect environment to work with this architecture, moreover using hexagonal architecture, allows great flexibility to change computational layer in case of porting across cloud services
 
+## Key takeaways
+
+- Avoid Lambda handlers that mix the entry point, DynamoDB calls and value objects in one file; split code into domain logic, ports and adapters instead.
+- Ports are the only way in and out of the domain logic (interfaces in TypeScript or Java, plain functions in Node.js ES6), and adapters translate external contracts like an anti-corruption layer.
+- When a third-party currency API started throttling, adding a cache-aside adapter with Redis on ElastiCache and a 20-second expiry changed one file and left the business logic untouched.
+- Hexagonal architecture eases migrations: switching API Gateway to SQS, moving from self-managed MongoDB to DocumentDB via branch by abstraction, or extracting container code into Lambdas only touches adapters.
+- Use it for workloads that change often, but skip it for proofs of concept or tiny functions, where the extra layers are overkill.
+
 ## How to cite this talk
 
 Luca Mezzalira, "Embracing Hexagonal Architecture with Serverless", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Luca_Mezzalira_hexagonal_architecture_serverless

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=THVArDpC0Bs
 
 Discover how GPU-accelerated edge AI revolutionizes enterprises with 15x performance gains and sub-10ms inference. Learn from real cases showing 43% less downtime, 28% cost savings, and 65% faster response times. Get practical strategies for security, compliance and innovation at the edge.
 
+## Key takeaways
+
+- Process sensor data on GPU-enabled edge devices and send only high-value summaries to the cloud, keeping large-scale forecasting in a hybrid cloud tier.
+- GPU acceleration delivers up to 15x the performance of CPU-only edge setups with inference under 10 ms, and pairing GPUs with ARM cuts power use by up to 60%.
+- Edge predictive maintenance in manufacturing reduced unplanned downtime by 43%, while retail edge AI cut operating costs by 28% and recommendation latency by 65%.
+- Telecom providers place GPU compute at cell sites and aggregation points to move from 50 to 100 ms cloud responses to single-digit milliseconds for 5G applications.
+- Keeping data in its jurisdiction helps with GDPR, but distributed edge nodes need zero trust, continuous vulnerability scanning, secure hardware enclaves and consistent governance.
+
 ## How to cite this talk
 
 Sai Prasad Mukala, "Edge Intelligence Revolution: Unlocking Enterprise Value with GPU-Accelerated AI at the Edge", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Sai_Prasad_Mukala_intelligence_edge_gpu

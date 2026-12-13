@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=7QdWz6xIBY8
 
 Unlock the secrets to deploying powerful generative AI on edge devices with minimal resources. Learn practical compression techniques that dramatically reduce latency while maintaining performance. Transform your edge devices into AI powerhouses—no cloud required.
 
+## Key takeaways
+
+- Quantizing from FP32 to INT8 makes models about four times smaller and inference three to four times faster, because accelerators like the NVIDIA A10 deliver far more INT8 operations than FP32 FLOPS.
+- Post-training quantization to INT8 usually costs under 2% accuracy, quantization-aware training under 1.5%, and mixed precision keeps sensitive layers at FP16 or FP32 while quantizing the rest.
+- Iterative magnitude pruning with fine-tuning between rounds can shrink networks by 50 to 90% with minimal accuracy loss; structured pruning gives better speedups on standard hardware.
+- Knowledge distillation trains a small student on a teacher's soft targets and can retain up to 95% of the teacher's quality with far fewer parameters.
+- An edge voice assistant combining pruning and 8-bit quantization reached 98.2% wake word accuracy at 76 MB, a 73% size cut, with 85 ms end-to-end latency.
+
 ## How to cite this talk
 
 Sai KR Pentaparthi, "Edge-Ready GenAI: Engineering Low-Latency Solutions for Resource-Constrained Environments", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Sai_KR_Pentaparthi_latency_solutions_genai

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=wzDVPtKodZI
 
 Scaling Mattermost to support 100k active users meant tackling complex performance challenges. This talk provides a practical look at how we measured, validated, and improved Mattermost's performance for a better user experience.
 
+## Key takeaways
+
+- In a real-time React and Redux chat client, each incoming WebSocket event can trigger follow-up fetches like missing user details, so balancing overfetching and underfetching is central to client performance.
+- Mattermost's load testing engine uses user controllers to simulate behavior and a coordinator that adds users while watching Prometheus until it finds the maximum supported load; a real browser then runs client automation against it.
+- Client metrics depend on hardware, so compare two versions under identical load rather than trusting absolute numbers, using memory and CPU profiles, FPS, HAR files, Web Vitals, Lighthouse and custom metrics like channel switch time.
+- Fixes included removing dangling objects from a reducer that held 34% of memory, replacing a leaking popover library, queuing status and user fetches in a batched data manager, and skipping thread fetches for unseen channels.
+- Back every performance PR with before and after measurements, and remember that network latency and user perception of first load can outweigh small client gains.
+
 ## How to cite this talk
 
 Mohammed Zubair Ahmed, "Mission: Performance Impossible – Real time chat webapp’s performance with 100k active users", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Mohammed_Zubair_Ahmed_41_realtimechat_performance_100kusers

@@ -10,6 +10,14 @@ Callback hell is a known way to give any JavaScript developer nightmares. Howeve
  
 With Threads and Runnables being the very first (and often last) things we used in Java, these classes gave many of us impression of and appreciation for complexities of concurrency. As a result, many developers abandoned the idea of ever touching thread management in Java and focused on a single-threaded development.
 
+## Key takeaways
+
+- Design for concurrency even in single-threaded apps: avoid temporal coupling, prefer immutable and atomic objects, and design by contract instead of programming by coincidence.
+- Concurrent tasks are logically simultaneous on shared resources, parallel tasks are physically simultaneous across cores, and asynchronous tasks are fire-and-forget operations that do not block the main flow.
+- The JDK 5 concurrency API replaced hand-written synchronized blocks with ThreadLocal, atomic types for compound operations like i++, and thread-safe collections such as ConcurrentHashMap.
+- Use Executors factory methods such as cached, fixed or scheduled thread pools instead of constructing ThreadPoolExecutor by hand, and always call Future.get with a timeout because it blocks.
+- CompletableFuture fixes Future's gaps with supplyAsync and thenApply chaining, allOf and anyOf for many tasks, thenCombine for joining results, and exceptionally for try-catch style error handling.
+
 ## How to cite this talk
 
 Dmitry Vinnik, "Back to the CompletableFuture: Concurrency in Action", Conf42 Enterprise Software 2021, March 25 2021. https://www.conf42.com/Enterprise_Software_2021_Dmitry_Vinnik_concurrency

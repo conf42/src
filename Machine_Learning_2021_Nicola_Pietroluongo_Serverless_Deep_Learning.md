@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=REG33BGB3rk
 
 Would you like to run inference in the cloud using automatic scaling, built-in high availability, and a pay-for-value billing model? In this talk you are going to see how to bundle your ML model to run serverless inference in response to events and where it's suitable to do so.
 
+## Key takeaways
+
+- AWS Lambda supports functions deployed as container images, so a machine learning model and its inference code can be bundled and served as a serverless API with automatic scaling and pay-per-use billing.
+- AWS SAM templates extend CloudFormation and create a Lambda function behind Amazon API Gateway, with roles and permissions, in a few lines of configuration.
+- The SAM CLI workflow is sam init with a quick start such as the PyTorch inference API, sam build, sam local invoke with a test event, then sam deploy --guided after pushing the image to Amazon ECR.
+- Serverless inference suits batch processing and workloads where latency is not critical, and Lambda container images are capped at 10 GB, so check service quotas against the use case.
+- The demo API Gateway endpoint had no authorization method, which is fine for a demo but production endpoints should be secured.
+
 ## How to cite this talk
 
 Nicola Pietroluongo, "Serverless Deep Learning", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Nicola_Pietroluongo_Serverless_Deep_Learning

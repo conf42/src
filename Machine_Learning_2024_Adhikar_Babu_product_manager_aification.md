@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=39lxJEWFf1U
 
 Artificial intelligence is revolutionizing fintech, reshaping online payment methods and optimizing operational efficiency. With a compound annual growth rate (CAGR) of 23.7%, the AI fintech market is booming.
 
+## Key takeaways
+
+- AI in finance moves in three stages: predictive rules-based ML used today, multimodal generative AI, and a future of general intelligence with persistent memory and deeper reasoning.
+- Companies best placed to unlock AI are data rich, compliance driven and product led, able to test ideas quickly.
+- Generative AI in fintech today shows up mainly in personal finance budgeting and customer support, where Klarna claimed its assistant does the work of 700 agents.
+- Next-wave fintech use cases are real-time risk and credit decisions, especially for B2B trade finance, conversational queries over internal data, and AI-assisted developer tools.
+- Before adopting AI, guard against hallucinations, poor data quality, weak governance and overengineering, and start from a manual, critical problem worth solving.
+
 ## How to cite this talk
 
 Adhikar Babu, "A Product Manager’s Take on the “AI-fication” in the World of Fintech", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Adhikar_Babu_product_manager_aification

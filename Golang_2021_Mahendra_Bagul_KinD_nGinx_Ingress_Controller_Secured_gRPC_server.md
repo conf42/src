@@ -19,6 +19,14 @@ Golang gRPC Server (Runs with server-certificates)
 
 NodeJs gRPC Client (possesses its own client-certificates)
 
+## Key takeaways
+
+- KinD runs Kubernetes nodes as Docker containers, which makes it handy for local development and CI as well as testing Kubernetes itself.
+- For an Nginx ingress on KinD, label the control-plane node ingress-ready and map port 443 in the KinD config so the cluster is reachable from the local machine.
+- End-to-end mTLS through ingress needs the --enable-ssl-passthrough flag on the ingress-nginx controller deployment; without it SSL passthrough silently fails.
+- The ingress needs annotations such as backend-protocol GRPC and auth-tls-pass-certificate-to-upstream so TLS reaches the pod instead of ending at the ingress.
+- In mTLS a shared certificate authority validates both sides: the server presents its certificate to the client, then the client presents its own, here from a Node.js client to a Go gRPC server.
+
 ## How to cite this talk
 
 Mahendra Bagul, "Play with KinD, nGinx Ingress Controller and Secured gRPC server", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Mahendra_Bagul_KinD_nGinx_Ingress_Controller_Secured_gRPC_server

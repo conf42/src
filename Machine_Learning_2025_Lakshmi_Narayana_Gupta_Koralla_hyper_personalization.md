@@ -16,6 +16,14 @@ We will also dive into the ethical considerations, privacy challenges, and regul
 A growing market for AI-driven personalization, projected to expand by USD 7.43 billion by 2029, highlights the ongoing potential for innovation.
 By the end of this session, participants will have a deeper understanding of how to harness hyper-personalization strategies to improve ROI—organizations that implement such systems experience a 35% higher marketing ROI—while maintaining consumer trust through transparent, privacy-conscious design.
 
+## Key takeaways
+
+- Salesforce Customer 360 processes over 80 billion AI predictions daily, linked to 20% higher conversion rates and 27% higher average order values for its clients.
+- Mature personalization programs collect data from about 6.2 sources versus 2.3 for less mature ones, resolving fragmented interactions into one customer profile.
+- Speed matters: leaders deliver a personalized experience within 1.8 seconds of a trigger versus an industry average above 10 seconds, because relevance decays quickly with delay.
+- Incrementality testing with true control groups often shows 25 to 38% of conversions credited to marketing would have happened anyway, and multi-touch attribution beats last-touch models.
+- Balance personalization with privacy using privacy by design, first-party consented data, federated learning, differential privacy and on-device processing, plus explainable recommendations.
+
 ## How to cite this talk
 
 Lakshmi Narayana Gupta Koralla, "Hyper-Personalization: Using AI & Analytics to Fuel Digital Transformation & Growth", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Lakshmi_Narayana_Gupta_Koralla_hyper_personalization

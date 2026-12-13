@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=kSm8FWnOU30
 
 Observability is a core challenge in modern platform engineering, complicated by diverse tools and dynamic environments. Leveraging AWS and Datadog as code can resolve these issues, creating a streamlined observability platform that enhances monitoring, reliability, and system management.
 
+## Key takeaways
+
+- A Catchpoint survey found 24 percent of organizations breached a contractual SLA in the past year, while many juggle several monitoring tools without a single source of truth.
+- Platform engineering should replace per-team tool choices with a unified, centralized observability strategy offering self-service dashboards and access for developers.
+- Write Datadog configuration in Terraform, including AWS integration, log shipping from CloudWatch, APM, dashboards, synthetic monitors and alerts, keep it in Git and promote it through pre-live environments.
+- Define SLOs as code early so they can be watched during performance, soak and stress tests before production, and tie alerts to SLOs rather than raw infrastructure signals.
+- Store Datadog API keys in AWS Secrets Manager, filter logs before shipping to control cost, create maintenance windows from the CI/CD pipeline, and track MTTD, MTTR and DORA metrics.
+
 ## How to cite this talk
 
 Indika Wimalasuriya, "AWS Observability as Code: Leveraging Datadog for Advanced Platform Engineering", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Indika_Wimalasuriya_aws_observability_datadog

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=BI6mLiHMeco
 
 This talk highlights the transformative role of JavaScript in creating dynamic, self-generated artworks. Delve into how libraries like p5.js are empowering artists and programmers to push the boundaries of digital creativity.
 
+## Key takeaways
+
+- Algorithmic art uses code as the brush: algorists, a term coined by Jean-Pierre Hébert in 1995, write algorithms whose logic, input and randomness produce works that are rarely the same twice.
+- p5.js, created by Lauren McCarthy in 2013, brings Processing to the browser; it followed Processing (2001, Casey Reas and Ben Fry) and Processing.js (2008, John Resig).
+- Processing suits computation-heavy desktop installations, while p5.js wins on web integration, shareable URLs, beginner resources and access to libraries like D3.js.
+- In p5.js, setup runs once and draw runs every frame on a canvas, and built-ins like mouseX, mouseY, keyPressed and random make interactive, generative pieces possible in a few lines.
+- Explore geometric patterns, recursive fractals like the Sierpinski triangle, particle and flocking simulations, and Conway's Game of Life, then study and remix open sketches on OpenProcessing.
+
 ## How to cite this talk
 
 Francisca Beatriz Medina Concha, "Infinite Patterns in the Digital Canvas: Unleashing Creativity with JavaScript in Algorithmic Art", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Francisca_Beatriz_Medina_Concha_24_algorithmicart_creativity

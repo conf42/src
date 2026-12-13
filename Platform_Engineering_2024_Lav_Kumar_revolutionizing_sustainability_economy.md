@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=zW-SXHxCgXk
 
 Unlock the future of sustainable manufacturing with our talk on AI-driven product disassembly! Learn how integrating AI, advanced sensors, and robotics transforms recycling, boosts material recovery by 50%, cuts waste, and fosters a circular economy. Join us to lead the charge in eco-innovation
 
+## Key takeaways
+
+- Modern devices pack many materials tightly together, a smartphone holds over 60 elements including gold, silver and rare earths, so valuable parts are often discarded at end of life.
+- AI that analyzes product structure in real time can guide sensor-equipped robots to identify screws, fasteners and adhesives and remove parts without damaging them.
+- Shredding mixes metals and plastics and lowers recycled value, while AI-optimized removal order and sorting by chemical composition yield purer recovered materials.
+- Reported results include up to 50 percent better metal recovery and a 40 percent rise in recovered components such as processors, memory chips and batteries in electronics recycling.
+- AI-guided disassembly of EV batteries separates lithium, cobalt and nickel cleanly enough for closed-loop reuse in new batteries, reducing mining.
+
 ## How to cite this talk
 
 Lav Kumar, "AI Disassembly for a Sustainable Circular Economy", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Lav_Kumar_revolutionizing_sustainability_economy

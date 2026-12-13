@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=vAhZSDP5BRg
 
 Discover how microservices, edge, quantum, and serverless tech are redefining cloud-native architectures. Packed with real-world data and practical takeaways, this talk equips you to build scalable, secure, and future-ready systems in the Kubernetes era.
 
+## Key takeaways
+
+- Microservices adoption grew from 45% in 2019 to 91% in 2024, with reported gains of 76% shorter deployment times and 83% fewer system-wide failures thanks to fault isolation.
+- The hardest microservices problems are legacy technical debt, drawing service boundaries, operational complexity reported by 71% of teams, and data consistency across separate stores.
+- Build microservices on Kubernetes orchestration, a service mesh, API gateways and centralized logging, using domain-driven design, event-driven decoupling, CQRS and circuit breakers.
+- Edge computing processes data near its source, cutting latency by about 45% and bandwidth by 78%; lightweight distributions such as K3s and MicroK8s suit resource-constrained edge nodes.
+- Adopt new tech progressively: prove value on less critical workloads, capture lessons in an internal developer platform, and measure DORA metrics and cost efficiency.
+
 ## How to cite this talk
 
 Surya Prabha Busi, "Future-Ready Cloud: Microservices, Edge, and Emerging Tech at Scale", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Surya_Prabha_Busi_microservices_edge_future

@@ -14,6 +14,14 @@ The solution integrates five intelligent layers working together within an event
 
 Built with Go-based APIs, concurrent validation pipelines, and scalable inference services, this framework supports high-throughput financial ecosystems operating under federal grant regulations, ASC 606 compliance requirements, and complex contract structures. Implementation across large-scale portfolios demonstrates measurable improvements in billing acceleration, revenue capture, forecast accuracy, financial close efficiency, and proactive compliance management. Most importantly, the architectural patterns are portable and vendor-agnostic, enabling organizations to embed AI-driven governance capabilities without invasive ERP customization.
 
+## Key takeaways
+
+- Retrospective Oracle Cloud PPM reporting finds cost overruns, revenue leakage and compliance violations only after the financial impact, so governance has to move into the transaction flow.
+- An external Go service layer that consumes Oracle Cloud event streams can embed ML inference into financial workflows with zero ERP modifications, keeping the pattern portable to other ERPs.
+- An allowability engine checks transactions against federal grant rules and contract cost structures before posting, so non-compliant costs never reach the general ledger.
+- Streaming analysis of transactions catches unbilled milestones, missed cost transfers and ASC 606 timing violations in real time instead of at month-end reconciliation.
+- Goroutine fan-out for parallel validation plus stateless, horizontally scalable inference services calling ML endpoints over HTTP give the throughput needed for portfolio-wide prediction.
+
 ## How to cite this talk
 
 Venkat Kamma, "From Reactive to Predictive: Building an AI-Embedded Project Financial Governance Framework with Go", Conf42 Golang 2026, May 21 2026. https://www.conf42.com/Golang_2026_Venkat_Kamma_from_reactive_predictive

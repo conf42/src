@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=AdT_mjUFckw
 
 Discover how modern Web APIs supercharge IoT applications with engaging, responsive UI! From location-based services to real-time notifications, learn how APIs can transform user interactions, boost retention by 50%, and cut load times by 30%. Join us to elevate your IoT app's user experience!
 
+## Key takeaways
+
+- Recommending outdoor gear based on the Geolocation API and local weather lifted conversions by 20 percent for one retailer.
+- Offering a manual zip code fallback retained 15 percent of users who denied location access, so always explain why location is requested.
+- Web Notifications API price drop alerts for wishlist items raised click-through rates by 25 percent, and timing messages for lunch breaks or evenings doubled engagement.
+- Lazy loading product images with the Intersection Observer API cut page load times by 35 percent and boosted mobile conversions by 12 percent.
+- Combining geolocation, notifications and Intersection Observer for in-store promotions increased foot traffic by 30 percent, provided users control notification frequency and privacy.
+
 ## How to cite this talk
 
 Karthik Vallamsetla, "Empowering IoT Applications: Leveraging Web APIs for Enhanced Data-Driven UI Experiences", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Karthik_Vallamsetla_web_api

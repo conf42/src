@@ -11,6 +11,14 @@ Based on empirical data from sectors such as financial services, healthcare, and
 The talk will address key implementation challenges, including the need for cultural transformation, strategies for seamless toolchain integration, and a phased adoption model that delivers incremental value while moving towards full quality integration. Through case studies, I’ll show how T-shaped quality professionals with cross-functional expertise lead to better stakeholder satisfaction scores across development, operations, and business teams.
 Attendees will walk away with actionable strategies for transitioning from fragmented testing practices to a holistic quality engineering approach that enhances software resilience and accelerates time-to-market. This presentation offers a blueprint for aligning quality initiatives with digital transformation goals, breaking down traditional silos, and fostering continuous improvement across the software development lifecycle.
 
+## Key takeaways
+
+- A continuous quality loop links shift-left prevention, continuous monitoring, shift-right validation in production and feedback that turns production insights into development priorities.
+- Shape the shift-left test mix as roughly 50% developer unit tests, 30% automated CI integration tests, 15% functional tests and 5% end-to-end tests.
+- Shift-right practices include observability with tools like Dynatrace or Grafana, chaos engineering with AWS Fault Injection Simulator, Azure Chaos Studio or Gremlin, and canary rollouts starting at 1 to 2% of users.
+- T-shaped quality professionals with depth in one area and breadth across SRE, observability and CI/CD were linked to 78% fewer defects, 63% faster detection and 42% fewer incidents.
+- A financial services team moved from 12-week releases with 85% manual testing to two-week releases with 73% automated coverage and 58% fewer incidents.
+
 ## How to cite this talk
 
 Jyotheeswara Reddy Gottam, "Convergent Quality Engineering: Integrating Shift-Left and Shift-Right Testing for Enhanced Software Resilience", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Jyotheeswara_Reddy_Gottam_shiftright_shiftleft

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=IfYdxScsrZY
 
 Learn how we scaled our fintech platform through a viral growth surge while maintaining 99.99% uptime. From AI-powered incident response to regulatory-compliant SRE practices, discover battle-tested strategies for building reliable financial systems at scale.
 
+## Key takeaways
+
+- Active-active setups give seamless failover while active-passive is cheaper but adds a short failover delay; combine either with multi-region deployment and layered load balancing.
+- Handle peaks such as market openings and holiday payment spikes with AI-driven predictive scaling, horizontal and vertical scaling, and caching through Redis or a CDN.
+- Disaster recovery for fintech relies on cross-region replication, multi-master databases, chaos engineering to find weaknesses early, and automated rollback pipelines.
+- On Kubernetes, use Horizontal Pod Autoscaling for transaction surges, RBAC and network policies to protect financial data, and StatefulSets with persistent storage for databases.
+- Zero-downtime maintenance combines blue-green deployments, canary releases, feature flags and database schema versioning, followed by postmortems after every incident.
+
 ## How to cite this talk
 
 Srinivas Reddy Mosali, "Zero Downtime, Zero Excuses: Scaling Fintech Infrastructure That Never Blinks", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Srinivas_Reddy_Mosali_fintech_infrastructure_scaling

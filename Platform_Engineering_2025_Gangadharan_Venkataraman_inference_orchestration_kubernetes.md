@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=JHxK3LhKCvo
 
 Transform your ML infrastructure from chaos to clarity! Learn battle-tested patterns for building Kubernetes-native ML platforms that scale to 30+ billion daily inferences while keeping developers happy. Real-world insights from Starbucks & eBay's production systems.
 
+## Key takeaways
+
+- Extend Kubernetes with custom resource definitions and operators so teams declare model deployments, feature pipelines and experiment runs as higher-level objects.
+- Gate every model release with automated regression, sanity and smoke tests, keep several past model versions as artifacts and roll back automatically when post-deploy failures cross a threshold.
+- Shift traffic gradually from 1% to 5% to 10% to 100%, starting with a canary pod, while keeping the option to deploy a hotfix to all traffic at once.
+- Design feature stores for both offline batch features and online real-time features from Kafka streams or live checks such as stock availability before results reach users.
+- Avoid cold-start latency with model preloading and a shared persistent cache behind the local cache, and retrain on detected feature drift instead of on a fixed schedule.
+
 ## How to cite this talk
 
 Gangadharan Venkataraman, "Building Developer-Centric ML Inference Platforms: From Kubernetes Orchestration to Production Excellence", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Gangadharan_Venkataraman_inference_orchestration_kubernetes

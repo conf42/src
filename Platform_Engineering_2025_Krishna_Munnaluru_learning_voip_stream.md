@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=dNldCVyG3g0
 
 Emphasizes the compelling metrics (75% faster fault detection, 35% cost savings) and promises production-ready architecture blueprints.
 
+## Key takeaways
+
+- Treat VoIP monitoring infrastructure as a product, with reliability, user experience and continuous improvement as core priorities, because real-time voice has no tolerance for delay.
+- A modular stack of microservices, Apache Kafka for fault-tolerant telemetry streaming, a plugin-based ingestion layer, Prometheus and the Elastic Stack scales without redesign.
+- Machine learning baselines call quality and network metrics to tell normal variation from real degradation, cutting false positives and forecasting quality drops before users notice.
+- A Lambda architecture pairs millisecond streaming alerts with batch analytics, while back pressure, circuit breakers and event correlation keep the system stable during traffic spikes.
+- Intelligent data lifecycle management cut storage costs by 65%, stream processing optimization added 40% efficiency, and right sizing saved 30% of resources.
+
 ## How to cite this talk
 
 Krishna Munnaluru, "Building Resilient Platform Infrastructure: Automated VoIP Monitoring with Stream-Processing and Machine Learning Integration", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Krishna_Munnaluru_learning_voip_stream

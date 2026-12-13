@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=AF2FjGTBRUQ
 
 TL;DR; Scaling nodes in a Kubernetes cluster could take several minutes with the default settings. Learn how to size your cluster nodes and proactively create nodes for quicker scaling.
 
+## Key takeaways
+
+- Always set requests and limits on every container: without them the Kubernetes scheduler is blind, nodes become oversubscribed and the cluster is constantly firefighting.
+- Not all node capacity is usable for pods, because memory and CPU are reserved for the OS, the kubelet and the eviction threshold, so an 8 GB node cannot fit four 1.5 GB pods.
+- Reactive scaling is slow: about 90 seconds for the horizontal pod autoscaler, 30 seconds to request a node, three to four minutes to boot and 30 seconds to join, plus the image pull.
+- A full-node placeholder pod with a priority class of -1 keeps a spare node warm: real workloads evict it instantly and the autoscaler boots a replacement, cutting a four-minute scale-up to about seven seconds.
+- Right-sizing instances so the workload fits without scaling is often overlooked, and the spare capacity can run low-priority, interruptible jobs instead of an idle placeholder.
+
 ## How to cite this talk
 
 Chris Nesbitt-Smith, "Proactive cluster autoscaling in Kubernetes", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Chris_NesbittSmith_proactive_cluster_autoscaling_kubernetes

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=YKuhDxdHuME
 
 We will dive into techniques to group alerts based on content similarity with the help of AI and cover approaches to adjusting alert thresholds to find a balance between capturing all potential duplicates and minimizing false positives.
 
+## Key takeaways
+
+- Intelligent alert grouping merges alerts about the same issue into one; one customer cut alert volume by 93% and response time by over four hours in two weeks.
+- Grouping by meaning rather than text lets alerts like hard drive full and storage capacity reached 90% merge, while different issues on the same host stay separate.
+- Build the pipeline in three steps: normalize and clean alerts by stripping IDs and JSON syntax, embed them with an embedding model, then compare vectors in a vector database.
+- Within a grouping window such as five minutes, compare each new alert to recent ones with cosine similarity and a tuned threshold, 0.75 by default.
+- A self-hosted Hugging Face embedding model avoids external calls at millions of events a day; tune thresholds on past alerts and use thumbs-up feedback.
+
 ## How to cite this talk
 
 Birol Yildiz, "AIOps: New Approaches to Reduce Alert Noise", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Birol_Yildiz_aiops_alert_noise

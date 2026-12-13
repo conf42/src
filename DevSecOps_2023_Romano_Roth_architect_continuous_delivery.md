@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=WW2srirtw3M
 
 In today’s world, everybody wants to do DevOps. But why? What problems are we trying to solve? Together we will take a step back and look at how you can architect for continuous delivery.
 
+## Key takeaways
+
+- Move from a project mindset focused on output to a product mindset focused on outcomes that solve the customer's problem.
+- Accelerate identifies 24 capabilities that drive delivery performance, including trunk-based development and loosely coupled teams, and finds change approval boards add no benefit.
+- Separate deployment from release: ship code with feature toggles off, then switch them on for canary groups and dark launches.
+- Shift testing left with BDD acceptance criteria in given-when-then form and test-driven development, producing many unit tests and few end-to-end tests.
+- Platform engineering lowers cognitive load: a platform team provides runtime, built-in security scanning and observability, while product teams still build and run their own products.
+
 ## How to cite this talk
 
 Romano Roth, "How to architect for continuous delivery?", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Romano_Roth_architect_continuous_delivery

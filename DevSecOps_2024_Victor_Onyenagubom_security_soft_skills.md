@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=7M1rxWz6ljw
 
 Unlock the true potential of DevSecOps by mastering the power of soft skills! In ‘People-Powered Security,’ discover how empathy, communication, and collaboration are the unsung heroes of a security-driven culture. Learn why the human element is your greatest asset in building resilient, agile teams.
 
+## Key takeaways
+
+- Social engineering attacks target people's emotions rather than systems, so security needs soft skills like communication and empathy alongside technical expertise.
+- Security staff must translate technical risks into plain language for executives and colleagues, using storytelling, diagrams and dashboards.
+- Incidents often span departments, so building relationships with teams such as accounting makes collaborative problem solving and root-cause finding easier.
+- Cybersecurity changes fast, so practitioners need adaptability, critical thinking during incident response and a growth mindset of continuous learning.
+- Organizations build a resilient security culture by putting people at the centre of awareness training and incident response planning.
+
 ## How to cite this talk
 
 Victor Onyenagubom, "People-Powered Security: The Role of Soft Skills in a DevSecOps Culture", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Victor_Onyenagubom_security_soft_skills

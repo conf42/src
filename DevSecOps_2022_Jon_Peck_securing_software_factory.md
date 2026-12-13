@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=daTFoCCoqho
 
 Code written today introduces just as many vulnerabilities as it did in 2016. Instead of adding more post-hoc tools, simplify your approach: empower developers to secure code from the minute they start coding, and change the role of CISO from that of enforcer into one of companion/guide. Here's how.
 
+## Key takeaways
+
+- Vulnerabilities still grow linearly with lines of code, so code written today is as likely to introduce a flaw as code written in 2016.
+- A vulnerability fixed while coding is cheap, costs about ten times more if it reaches QA and about a hundred times more once it is in production.
+- Dependency fixes delivered as one-click pull requests with a compatibility score based on other projects' test results get merged four and a half times faster.
+- Push-time secret scanning should block tokens before they leave the developer's machine, using provider-specific patterns to keep false positives low.
+- CodeQL analyzes the meaning of code, such as untrusted input reaching a database unsanitized, and ships over 2,000 queries covering the OWASP Top 10, run on every pull request.
+
 ## How to cite this talk
 
 Jon Peck, "Securing the Software Factory", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Jon_Peck_securing_software_factory

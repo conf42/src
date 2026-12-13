@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=dgmWPi6218A
 
 Learn to secure AI-driven financial systems at massive scale. Covers DevSecOps patterns for RAG/LLM pipelines, real-time threat detection, and compliance automation achieving 40% efficiency gains with bulletproof security.
 
+## Key takeaways
+
+- Every RAG retrieval request should pass identity verification, query sanitization against injection, role-based access control, interaction logging and encrypted transmission before any data is released.
+- Specialized AI agents each work within a strictly scoped least-privilege role, and high-stakes actions need independent agreement from risk and compliance agents before execution.
+- Model training runs in isolated environments without network access, and validated models are cryptographically signed and approved by security and compliance teams before production.
+- Tiered alerting lets low-severity threats trigger automated responses like extra authentication or rate limiting, while higher severities escalate to security analysts.
+- Regulated AI needs explainability tailored to each audience: full audit trails for regulators, feature importance for technical teams, and plain risk logic for the business.
+
 ## How to cite this talk
 
 Swamy Biru, "Securing AI-Driven Financial Operations: RAG & Agentic Systems at Scale", Conf42 DevSecOps 2025, December 4 2025. https://www.conf42.com/DevSecOps_2025_Swamy_Biru_finance_rag_ai

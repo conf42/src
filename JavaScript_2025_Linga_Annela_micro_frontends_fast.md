@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=-rhxpBNeH2o
 
 Stop letting monolithic JavaScript apps slow down your AI innovation! Learn how micro frontends with Module Federation unlock lightning-fast AI feature deployment. Real strategies, proven patterns, live demos. Transform your React/Vue/Angular apps into AI-powered experiences users love.
 
+## Key takeaways
+
+- Monolithic front ends force every team into one release cycle, so adding an AI feature means touching a shared codebase and rerunning full regression tests.
+- Shipping AI features such as a chatbot, recommendation engine or predictive dashboard as separate micro frontends lets each team deploy and experiment on its own schedule and stack.
+- Webpack 5 Module Federation exposes components such as a recommendation widget from one app and consumes them at runtime in another, while sharing dependencies like React to keep bundles small.
+- Compiling TensorFlow or PyTorch models to WebAssembly runs inference in the browser at near-native speed, avoiding server round trips and keeping sensitive data on the device.
+- Keep state local to each micro frontend where possible, share global context through custom events or a lightweight shared store, and lazy load AI components on demand.
+
 ## How to cite this talk
 
 Linga Annela, "JavaScript Micro Frontends: Fast-Track AI Integration for Modern Web Apps", Conf42 JavaScript 2025, October 30 2025. https://www.conf42.com/JavaScript_2025_Linga_Annela_micro_frontends_fast

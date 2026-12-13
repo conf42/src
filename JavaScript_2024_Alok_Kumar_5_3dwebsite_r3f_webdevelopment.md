@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=WpLtUz5Mqz8
 
 Transform your website with dazzling 3D visuals using React Three Fiber (R3F)! Discover how to effortlessly blend Three.js with React to create immersive web experiences. From setup to deployment, this talk will guide you through building stunning 3D scenes that captivate and engage users.
 
+## Key takeaways
+
+- Three.js abstracts the low-level WebGL API, and React Three Fiber wraps it in JSX and hooks, so the Canvas component supplies the scene, camera and renderer that plain Three.js needs many lines to set up.
+- A mesh combines a geometry, its shape, with a material, its look, where MeshBasicMaterial needs no light and MeshStandardMaterial reacts to ambient, directional, point and spot lights.
+- Drei ships ready helpers such as OrbitControls, Environment and useGLTF, and axesHelper shows the x, y and z axes while positioning objects with position, rotation and scale props.
+- Animate in useFrame through a ref and multiply changes by delta, the time since the last frame, so motion runs at the same speed on 30 and 60 FPS screens.
+- Shadows need the shadows prop on Canvas plus castShadow and receiveShadow on objects, and they cost performance, so use them only where needed; the finished site builds and deploys like any static app.
+
 ## How to cite this talk
 
 Alok Kumar, "3D-fying Your Website Using R3F", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Alok_Kumar_5_3dwebsite_r3f_webdevelopment

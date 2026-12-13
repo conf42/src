@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=GLV2Xxa9wFU
 
 Dependencies, trust, security and how to invest our development resources has become critical in recent years with several huge security / trust scandals in the development industry. Every dependency that we add is potentially a source of headaches... how do we face this challenge.
 
+## Key takeaways
+
+- The 2022 Synopsys OSSRA report found 78% of code in codebases was open source and 85% of codebases held open source more than four years out of date.
+- Every dependency carries a cost to update, migrate or remove, and the expected cost of a bad dependency is the sum of each bad outcome's cost times its probability.
+- Before adding a dependency, check its documentation and API design, code quality, tests, issue tracker, maintenance history, usage, license and security practices such as signed packages and 2FA.
+- The OpenSSF Concise Guide for Evaluating Open Source Software gives a one-page checklist, and maintainers can use OpenSSF Scorecard to get a 0 to 10 security score for their project.
+- Shift dependency checks as far left as possible with IDE plugins, pull request bots and policy-based watches, so alerts are filtered to what matters instead of thousands of notifications.
+
 ## How to cite this talk
 
 Ixchel Ruiz, "A journey of the thousand binaries", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Ixchel_Ruiz_journey_thousand_binaries

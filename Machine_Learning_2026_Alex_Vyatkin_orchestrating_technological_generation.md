@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=M_AA2Tftvws
 
 AI is evolving from isolated models to autonomous agents that interact with complex environments. Aleksandr Viatkin will explain how next-generation AI agents, inspired by principles from neuroscience and active inference, can be orchestrated to solve real-world tasks efficiently and adaptively. Attendees will learn how these approaches can reduce computational overhead, improve interpretability, and scale AI beyond traditional deep learning architectures.
 
+## Key takeaways
+
+- Today's LLM-based agents still fail in novel scenarios and are data and compute hungry, and a large share of agent projects risk being stopped by unexpected costs and scaling complexity.
+- Active inference, rooted in Karl Friston's free energy principle, models agents that minimize variational free energy, or surprise, by updating internal world models through perception and changing the world through action.
+- Expected free energy combines epistemic value for exploration and pragmatic value for reaching preferred states, giving active inference agents a built-in answer to the exploration-exploitation dilemma.
+- Active inference agents need relatively little data and compute, show curiosity and goal-seeking without hand-built rewards, and keep beliefs and chosen policies inspectable, unlike black-box models.
+- Multiple active inference agents can share world models while keeping their own Markov blanket boundaries, coordinating through message passing and collective free energy minimization without a central controller.
+
 ## How to cite this talk
 
 Alex Vyatkin, "Next-Generation AI Agents: Orchestrating Technological Evolution", Conf42 Machine Learning 2026, February 19 2026. https://www.conf42.com/Machine_Learning_2026_Alex_Vyatkin_orchestrating_technological_generation

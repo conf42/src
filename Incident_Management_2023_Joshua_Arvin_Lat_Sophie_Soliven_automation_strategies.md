@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=tNvJcGacdIE
 
 In this talk, we will discuss several practical strategies for optimizing incident response workflows and leveraging AI-powered solutions for intelligent decision-making. We'll dive deep into how each of these strategies and solutions can ultimately build resilience in incident management processes.
 
+## Key takeaways
+
+- Pragmatic automation targets only the steps that clearly pay off, such as auto scaling during traffic surges or blocking suspicious IPs, while other cloud alerts stay with humans.
+- Building incident automation on established incident management tools is faster, cheaper, and better documented than creating a new system from scratch.
+- AI-powered root cause analysis can sift large volumes of data for patterns and anomalies, but human experts must still review and interpret its conclusions.
+- Roll out automated remediation in phases, from notification and logging toward full automation, because unattended fixes can cause unforeseen outages.
+- AI can tag corrupted database records, power predictive monitoring and alerting, and draft incident reports in minutes instead of hours.
+
 ## How to cite this talk
 
 Joshua Arvin Lat and Sophie Soliven, "Pragmatic Automation Strategies for Incident Management", Conf42 Incident Management 2023, October 19 2023. https://www.conf42.com/Incident_Management_2023_Joshua_Arvin_Lat_Sophie_Soliven_automation_strategies

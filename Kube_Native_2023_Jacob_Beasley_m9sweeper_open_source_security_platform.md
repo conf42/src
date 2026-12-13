@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=XIboatGV9TY
 
 In this lightning talk, I will show you what the m9sweeper security platform can do, from scanning your container images, scanning your cluster, performing pen tests, advising you on improving deployments, setting and enforcing policy guidelines, even detecting intrusion.
 
+## Key takeaways
+
+- Kubernetes security is layered across the four Cs: cloud, cluster, container and code, and most cluster hardening comes down to limiting who can reach and use the API.
+- Keep the Kubernetes API off the public internet behind a VPN or IP allowlist, avoid making everyone an administrator, and bind namespaced roles to identity provider groups.
+- Run kube-bench daily to check the CIS benchmark and catch configuration drift after upgrades, and use kube-hunter to see what a pod could discover or exploit from inside the cluster.
+- Set runAsNonRoot, allowPrivilegeEscalation false and privileged false on every pod, avoid hostPath volumes, and enforce the baseline or restricted Pod Security Standard per namespace.
+- Use OPA Gatekeeper constraints such as required cost-center labels, Trivy image scanning with time-limited exceptions, and Falco to flag suspicious kernel calls at runtime.
+
 ## How to cite this talk
 
 Jacob Beasley, "M9sweeper, the Open Source Kubernetes Security Platform", Conf42 Kube Native 2023, September 28 2023. https://www.conf42.com/Kube_Native_2023_Jacob_Beasley_m9sweeper_open_source_security_platform

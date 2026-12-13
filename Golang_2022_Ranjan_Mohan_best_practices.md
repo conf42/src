@@ -10,6 +10,14 @@ Ranjan would like to share the best development practices that has helped us red
 
 Even Golang beginners can attend and a GitHub repository containing the sample code/notes used in this presentation for future reference will be provided.
 
+## Key takeaways
+
+- A slice passed to a function shares its backing array, so a function that modifies the input in place also changes the caller's data, and a subslice such as names[:2] keeps the original capacity and memory.
+- Redeclaring a variable with := inside an if block shadows the outer variable, so the outer value never changes; assign with = instead.
+- len on a string returns bytes, not characters, so use utf8.RuneCountInString when strings may contain Unicode symbols or emoji.
+- A plain break inside a switch only exits the switch, so use a labeled break to leave the surrounding for loop.
+- Deferred calls evaluate their arguments immediately and run in last-in, first-out order, and recover only stops a panic when called inside a deferred function.
+
 ## How to cite this talk
 
 Ranjan Mohan, "Go - Best practices", Conf42 Golang 2022, March 31 2022. https://www.conf42.com/Golang_2022_Ranjan_Mohan_best_practices

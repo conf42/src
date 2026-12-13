@@ -21,6 +21,14 @@ This talk is the small, boring machinery of that: how the flag is read without a
 
 **Takeaways.** A three-state flag (off, admin, all) is worth more than a boolean for diagnostics. Read flags per request from a store built for it and the latency is nothing. A provider failover is a flag with a counter. Test the failover on purpose before it tests you. Turn it off when you are done, and write down that you did.
 
+## Key takeaways
+
+- A three-state diagnostics flag (off, admin, all) in Cloudflare Workers KV lets one engineer capture full traces for their own account without recording other users' private content.
+- Read the flag on every request and treat a missing key, unknown value or failed read as off, so a broken flag loses only the diagnostic, never the request; traces expire after 24 hours.
+- The writer retries Claude Sonnet four times with 1, 3 and 8 second backoff plus jitter, never retries a 400 or 401, and only then fails over to Qwen on Nebius, a different provider on another cloud.
+- Fake only the outage when testing failover: a second KV key marks every primary call as overloaded, while retries, alert emails, the fallback call and its bill all run for real.
+- The forced test took 78 seconds because the probe, writer, correction and director calls each walked the retry ladder; one failover per request should send the rest straight to the backup.
+
 ## How to cite this talk
 
 Fuad Laguda, "One flag, no deploy: switching diagnostics and providers at runtime in a one-person production app", Conf42 Feature Flags 2026, October 15 2026. https://www.conf42.com/Feature_Flags_2026_Fuad_Laguda_flag_diagnostics_runtime

@@ -12,6 +12,14 @@ These new test frameworks are especially appealing to its users because of the p
 
 In this talk, we dive into test solutions evolved from Selenium like Protractor, and talk about non-Selenium frameworks like TestCafe and Cypress.io. We discuss why these new tools are gaining popularity and continue to disrupt the traditional testing standards of Selenium WebDriver. More importantly, we address how to get started and what mistakes to avoid when first implementing TestCafe or Cypress.io in your team.
 
+## Key takeaways
+
+- Most teams end up with an ice cream cone, hourglass or cupcake instead of the test pyramid, with too few unit tests and too many end-to-end and manual tests.
+- Test web apps in JavaScript from the user's side rather than matching the backend language, using Jasmine for unit tests and Jest snapshot testing for components.
+- Write end-to-end tests as user tasks, such as entering a username, rather than low-level interactions like send keys, for example with the screenplay pattern.
+- Protractor knows when an Angular app is ready, so tests need no manual waits, but it is a poor fit for React and other frameworks.
+- TestCafe and Cypress handle waits, run tests in parallel, give fast feedback and can record tests; pick one tool, prove it with a proof of concept and weigh switching costs.
+
 ## How to cite this talk
 
 Dmitry Vinnik, "Modern Web Testing: Going Beyond Selenium", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Dmitry_Vinnik_Web_Testing_Selenium

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=AAef0XFLQHE
 
 Discover how Ballerina, an open-source language, simplifies cloud-native development by integrating deployment support directly into your code. With built-in Kubernetes capabilities, Ballerina automates the creation of Dockerfiles and Kubernetes YAMLs, streamlining your journey from code to cloud.
 
+## Key takeaways
+
+- Ballerina is an open source language from WSO2 optimized for integration, with first-class services, clients and data types, and a compiler that catches some concurrency data races at compile time.
+- Every Ballerina program has an editable sequence diagram view in VS Code, so the endpoints a service calls can be understood without reading every line of code.
+- The visual data mapper converts between record types, the canonical form for JSON and XML, with an AI auto-map feature, and the persist module maps entity models to databases like an ORM.
+- Running bal build with the cloud option set to docker or kubernetes generates the Dockerfile, image and Kubernetes YAML, so no manifests are written by hand.
+- A Cloud.toml file tunes the generated artifacts, such as a readiness probe path, and the compiler checks it against the code, flagging a probe that points at a missing resource.
+
 ## How to cite this talk
 
 Anupama Pathirage, "From Code to Cloud: Mastering Kubernetes Deployments with Ballerina", Conf42 Kube Native 2024, September 26 2024. https://www.conf42.com/Kube_Native_2024_Anupama_Pathirage_kubernetes_ballerina_deployments

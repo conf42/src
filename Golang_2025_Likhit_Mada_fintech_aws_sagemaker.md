@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=DYTYNghY4Es
 
 Unlock the future of fintech with AWS SageMaker! Accelerate fraud detection, optimize credit scoring, and enhance customer insights using machine learning. Learn strategies to deploy models faster while ensuring security and compliance in this rapidly growing industry.
 
+## Key takeaways
+
+- A model written in Go can run on AWS SageMaker by packaging it with its dependencies in a Docker image, pushing it to ECR and pointing a training job at that image.
+- SageMaker offers four deployment modes: real-time endpoints for steady traffic, serverless inference for bursty loads that tolerate cold starts, asynchronous inference for payloads up to 1 GB, and batch transform for large offline jobs.
+- Data Wrangler gives a visual way to clean and split data, while EMR and AWS Glue interactive sessions handle terabyte-scale preparation from inside SageMaker Studio.
+- Go fits the high-throughput parts of an ML system, such as pre- and post-processing, Lambda-driven retraining triggers and calls through the AWS SDK for Go, with libraries like Gonum and Gorgonia for numerics and neural networks.
+- A Fortune 500 bank using SageMaker for fraud detection cut false positives by 69% and processed alerts five times faster, with SageMaker Model Monitor and CloudWatch catching model drift.
+
 ## How to cite this talk
 
 Likhit Mada, "Accelerating Fintech Innovation with AWS SageMaker: Unlocking the Power of Predictive Analytics and Machine Learning", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Likhit_Mada_fintech_aws_sagemaker

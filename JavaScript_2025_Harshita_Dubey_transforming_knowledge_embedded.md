@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=_gkw2ZYf7VA
 
 Turn static knowledge systems into dynamic, data-driven ecosystems! Learn how JavaScript-powered analytics slashed retrieval time, boosted self-service by 22 points, and saved $3.7M annually real-world lessons from a global transformation you can replicate.
 
+## Key takeaways
+
+- Enterprise knowledge systems fail through static architectures, siloed content and poor user experience; if finding an answer is harder than asking on Slack, people will not self-serve.
+- Layering custom JavaScript microservices for analytics, natural language search and personalization on top of SharePoint Online added intelligence without replatforming.
+- Over a 24-month transformation, retrieval time fell 33 percent, self-service resolution rose from 62 to 84 percent, onboarding time dropped 21 percent and support tickets fell 35 percent.
+- Analyzing where users abandon searches shows which content is broken or missing, so governance can be driven by data and fix gaps before users ask.
+- The rollout followed a repeatable path: assess the current state, lay an analytics foundation, add JavaScript-powered intelligence, optimize on feedback, then scale across the organization.
+
 ## How to cite this talk
 
 Harshita Dubey, "Transforming Knowledge Systems with Embedded Analytics and JavaScript Insights", Conf42 JavaScript 2025, October 30 2025. https://www.conf42.com/JavaScript_2025_Harshita_Dubey_transforming_knowledge_embedded

@@ -14,6 +14,14 @@ Solution: We can enable them manually (only Angular CLI helps to do so automatic
 
 Audience takeaway: strict options are here to help us write better code, but without stricter linter options and/or understanding it, many issues have still doors open
 
+## Key takeaways
+
+- Enabling strictFunctionTypes surfaced a real bug where a number could reach toLowerCase, which compiled silently and would throw at runtime with the flag off.
+- strictPropertyInitialization and exactOptionalPropertyTypes only work together with strictNullChecks, and the IDE prompts you to enable it first.
+- useUnknownInCatchVariables types caught errors as unknown, so check error instanceof Error before reading its message.
+- Setting strict to true does not turn on every check: options such as noFallthroughCasesInSwitch, noImplicitReturns and noUncheckedIndexedAccess must be enabled separately.
+- Only the Angular CLI offers strict mode at project creation; React templates enable a few checks, Vue a couple, and the Svelte template ships with strict set to false.
+
 ## How to cite this talk
 
 Daniel Danielecki, "TypeScript's Strict Compiler Options", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Daniel_Danielecki_TypeScripts_Strict_Compiler

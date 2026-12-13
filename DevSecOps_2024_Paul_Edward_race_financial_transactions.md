@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Rs4wlPzyCgg
 
 As the CTO of a fast-growing financial app, I never imagined that a tiny flaw in our system could open the door to attackers. But one day, a hidden issue called a race condition allowed hackers to drain over 70 million in just minutes. We were blindsided.
 
+## Key takeaways
+
+- A check-then-update withdrawal looks correct but is a race condition: concurrent requests all read the same balance, so one wallet can be debited many times over its funds.
+- In the demo, ten simultaneous 100 withdrawals against a 500 balance all succeeded until the code was fixed, and the same flaw let attackers drain over 70 million from a financial app.
+- Fix it by wrapping the read, balance check and deduction in a database transaction and locking the wallet row with SELECT FOR UPDATE, rolling back on any failure.
+- After a breach, first disable the affected feature, then replay the issue from logs in a controlled environment and add anomaly detection and double-entry accounting so every debit has a matching credit.
+- Review code asking what happens if two users click at the same moment, and stress test endpoints with concurrent requests before attackers do.
+
 ## How to cite this talk
 
 Paul Edward, "The Race You Don't Want to Win - The Hidden Danger in Financial Transactions", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Paul_Edward_race_financial_transactions

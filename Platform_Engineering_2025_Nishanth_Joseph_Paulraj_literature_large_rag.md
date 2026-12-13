@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=4Uwmdc4lbbA
 
 Build RAG platforms that process 30M docs with sub-200ms response times. Learn production architecture patterns that cut AI costs 60% while scaling to 10K concurrent users. Real demos, battle-tested code, zero fluff.
 
+## Key takeaways
+
+- With more than 10,000 biomedical papers published every day, retrieval-augmented generation grounds LLM answers in authoritative references to prevent hallucinations in research discovery.
+- A distributed vector database sharded across nodes, with optimized nearest neighbor search, keeps semantic retrieval under a second at scale and adds fault tolerance.
+- Batching requests to maximize GPU utilization, caching common queries and responses, and quantizing models cut LLM inference cost while keeping answers fast.
+- Domain-specific models extract entities such as genes, proteins and diseases into knowledge graphs, while continuous incremental ingestion keeps the corpus current as research changes.
+- Plan for failure with circuit breakers, retries with backoff and graceful degradation to simpler models or cached responses, and validate against explicit latency, throughput, accuracy and uptime benchmarks.
+
 ## How to cite this talk
 
 Nishanth Joseph Paulraj, "Building High-Performance AI Literature Processing Platforms: Architecture Patterns for Large-Scale RAG Systems", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Nishanth_Joseph_Paulraj_literature_large_rag

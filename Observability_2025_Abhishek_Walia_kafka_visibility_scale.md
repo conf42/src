@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=_EeN2_CWzio
 
 Kafka doesn’t fail cleanly: it stalls, lags, and misfires beneath the surface. This talk cuts through the noise to show what signals actually matter, how to catch issues early, and how to make Kafka observable without drowning in metrics or noise.
 
+## Key takeaways
+
+- Kafka observability uses the MELT signals: metrics show symptoms, events such as broker restarts or leadership changes explain spikes, logs give root causes, and traces follow messages end to end.
+- Kafka exposes around 3,500 MBeans even on a small cluster, so cherry-pick key signals such as replication lag, leader and partition distribution, error rates and network utilization.
+- Network is the scarcest Kafka resource: producing around 125 MB per second already fills a 1 Gbps port, so size brokers with 10 Gbps links for larger clusters.
+- From Kafka 3.7, KIP-714 lets clients ship their key metrics to the brokers, so client telemetry can be collected centrally without instrumenting every producer and consumer.
+- Emit broker logs as JSON, ship them centrally with Filebeat to a store such as Loki, and keep them longer than seven days, for example 45 days when teams can raise issues for 30.
+
 ## How to cite this talk
 
 Abhishek Walia, "Observability-First Kafka: Engineering Visibility at Scale", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Abhishek_Walia_kafka_visibility_scale

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=SpuPsdponuw
 
 Thresholds are easy, until they are not. It's a complex balance between business context, engineering practice and developer productivity. In this talk, walk with me as I take you on a journey of understanding what the context of thresholds is and manage the evolving trend of your applications.
 
+## Key takeaways
+
+- Static thresholds are easy to set and diagnose but are single-variable, prone to noise and do not adapt to organic growth; dynamic thresholds adapt from past and present data and produce fewer false positives.
+- Before setting a static threshold, filter outliers with the interquartile range: keep values between Q1 minus 1.5 times the IQR and Q3 plus 1.5 times the IQR, or use Z-scores.
+- Apply the law of large numbers by averaging many rolling-window samples, such as P99 over five-minute windows, so occasional spikes stop skewing the threshold and the estimate converges.
+- Watch standard deviation across iterations: P90 shows more deviation and suits spiky systems, while P99.999 is steadier and suits strict SLOs.
+- For dynamic thresholds, fit a sine-like curve to cyclical metrics by iterating amplitude, phase and constant and scoring fit with chi-square, or use isolation forest, DBSCAN or PCA for unsupervised anomaly bands.
+
 ## How to cite this talk
 
 Emmanuel Bakare, "Exploring the math of thresholds", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Emmanuel_Bakare_math_exploring_thresholds

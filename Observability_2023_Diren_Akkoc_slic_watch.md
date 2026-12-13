@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=NPC_gR_gkCc
 
 We can’t prevent all types of failures in the cloud world, but what we can spot them as soon as possible and react quickly by applying observability. Setting up dashboards and alarms in CloudWatch is a bit of a pain and 'SLIC Watch' automates away the pain, and enables great levels of observability.
 
+## Key takeaways
+
+- CloudWatch generates metrics for every AWS service automatically, but its dashboards are organised by service rather than application and it ships with zero alarms.
+- Doing it by hand means researching metrics, choosing thresholds and writing infrastructure as code for every dashboard and alarm, then updating them for each new Lambda function or stack.
+- The four golden signals to alarm on first are latency, traffic, errors and saturation, and the AWS Well-Architected Serverless Lens gives good guidance on which metrics matter.
+- SLIC Watch hooks into Serverless Framework, AWS SAM or CDK deploys, reads the generated CloudFormation template and adds application dashboards and alarms for every resource in the stack.
+- Adding an SNS topic to the SLIC Watch configuration sends all alarms to it, so they can flow into AWS Chatbot, Opsgenie or PagerDuty, and thresholds can be overridden when defaults do not fit.
+
 ## How to cite this talk
 
 Diren Akkoc, "Observability and SLIC Watch", Conf42 Observability 2023, June 8 2023. https://www.conf42.com/Observability_2023_Diren_Akkoc_slic_watch

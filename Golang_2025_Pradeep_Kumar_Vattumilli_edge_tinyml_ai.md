@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=uiGGq6Yz6Dw
 
 Unlock the future of AI with Edge Computing & TinyML! Ultra-low-power AI models (as small as 1mW) enable real-time decision-making, revolutionizing IoT. Discover how this game-changing combo boosts efficiency, slashes costs, and powers autonomous solutions across industries!
 
+## Key takeaways
+
+- TinyML compresses neural networks to fit in kilobytes of memory through quantization from 32-bit to 8-bit or lower, pruning and knowledge distillation, then runs them on microcontrollers.
+- TensorFlow Lite for Microcontrollers targets hardware with as little as 256 KB of flash, and dedicated ML accelerators in newer microcontrollers speed inference up to 10 times.
+- A TinyML workflow has four steps: collect labeled sensor data covering edge cases, train a full-precision model, optimize it down to kilobytes, then deploy and verify speed, power and accuracy on the device.
+- Processing on the device keeps data private and can cut network traffic by up to 90%, while vibration and acoustic monitoring in factories can reduce downtime by up to 70%.
+- Cloud, edge and TinyML differ by orders of magnitude: about 100 ms to seconds of latency and kilowatts, 10 to 100 ms and watts, and 1 to 10 ms and milliwatts respectively.
+
 ## How to cite this talk
 
 Pradeep Kumar Vattumilli, "Revolutionizing AI Deployment: Harnessing Edge Computing & TinyML for Autonomous IoT Solutions", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Pradeep_Kumar_Vattumilli_edge_tinyml_ai

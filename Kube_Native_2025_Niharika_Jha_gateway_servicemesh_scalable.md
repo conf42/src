@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=2WAkavT1rr4
 
 Stop drowning in Kubernetes API chaos! Learn battle-tested service mesh strategies that slash integration complexity by 60% while unlocking new revenue streams. Real implementations managing 1,000+ containers. Get proven Helm templates & monetization frameworks that turn K8s complexity into profit.
 
+## Key takeaways
+
+- Traditional API gateways were not built for container-based architectures and often become single points of failure, while manual service discovery and static configs cause drift across environments.
+- Pair a Kubernetes-native API gateway with a service mesh such as Istio, whose control plane and Envoy sidecars handle routing, load balancing and mutual TLS, or Linkerd for lower resource overhead.
+- Use the mesh for automated canary deployments with automatic rollback, circuit breakers that stop cascading failures, and load balancing driven by real-time metrics.
+- Combine Prometheus, Grafana and Jaeger or Zipkin for metrics, dashboards and tracing, and standardize deployments with Helm charts to keep dev, staging and production consistent.
+- Adaptive rate limiting based on downstream health, paired with HPA and VPA autoscaling, prevents overloads while keeping costs in check across cloud providers.
+
 ## How to cite this talk
 
 Niharika Jha, "Kubernetes API Gateway: Cloud-Native Service Mesh Strategies for Scalable Solutions", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Niharika_Jha_gateway_servicemesh_scalable

@@ -12,6 +12,13 @@ Go is a very reliable technology that has an amazing performance that allows the
 
 Workflows with Go allow you to have all core functionality in Go and delegate the orchestration of business logic to a task flow that can be easily maintained and customisable for any business need.
 
+## Key takeaways
+
+- Building every client integration, such as public endpoints, webhooks or SFTP file transfers, into custom code with conditionals creates a solution that is hard to maintain as requirements keep changing.
+- Keep core functionality in Go microservices and move the orchestration of business logic into a workflow layer started by events, schedules or data changes.
+- A workflow tool documents each step of a business process, gives full visibility of what ran, and lets a dedicated team change the flow without rewriting services.
+- Google Cloud Workflows definitions can be written in YAML or JSON, with conditional steps, HTTP calls to internal and external APIs, a live flow diagram and optional step logging.
+
 ## How to cite this talk
 
 Walter Demian Schroeder, "Go with Workflows", Conf42 Golang 2022, March 31 2022. https://www.conf42.com/Golang_2022_Walter_Demian_Schroeder_workflows

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Qzq52ADcBD8
 
 If you are building Cloud Native Apps with Go, you need a Cloud Native Streaming and Messaging platform to supercharge your apps. Go is a first class citizen in the Apache Pulsar world. From clients to functions, Go with Pulsar.
 
+## Key takeaways
+
+- Apache Pulsar separates stateless brokers that serve messages from Apache BookKeeper nodes that store them, so either tier scales independently and any broker can serve any topic.
+- Pulsar supports both messaging and streaming semantics: exclusive, failover and key-shared subscriptions keep order, while shared subscriptions spread work across consumers like a queue.
+- With the official Pulsar Go client you create a client, then a producer or a consumer; consumers must Ack each message and can Nack to force redelivery, and a stable subscription name resumes where it left off.
+- Cloud Native Buildpacks detect a Go app and build a container image with one pack build command, so no Dockerfile has to be maintained.
+- Mounting Kubernetes ConfigMaps as properties files lets the producer and consumer pick up the broker URL, topic and subscription name without code changes.
+
 ## How to cite this talk
 
 David Kjerrumgaard, "Let's Go Build Cloud Native Pulsar Apps with Go", Conf42 Golang 2023, April 20 2023. https://www.conf42.com/Golang_2023_David_Kjerrumgaard_cloud_native_pulsar_apps

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=fdVl3L6Vf0w
 
 Discover how leading platforms process millions of notifications per second while using ML to deliver personalized experiences. Learn architectural patterns and AI strategies that transform basic alerts into engagement drivers with millisecond latency at massive scale.
 
+## Key takeaways
+
+- Combine brokers by strength: Kafka for durable high-volume ingestion, RabbitMQ for complex routing with dead letter queues, Redis Streams for low-latency fire-and-forget pushes, and Pulsar for geo-replication.
+- Binary classifiers such as XGBoost or LightGBM trained on opens, clicks and dismissals score each message and user pair, and only messages above a threshold get delivered, cutting notification fatigue.
+- Clustering engagement logs with K-means plus dynamic time warping or DBSCAN finds cohorts like lunch-hour office workers, feeding models that predict an hourly open-probability heat map.
+- Predictive delivery timing raised open rates by up to 35% and engagement by 45% while uninstall and mute rates fell 18% compared with random windows.
+- Scheduled messages should be idempotent with TTLs, combined with adaptive per-user rate limiting and scheduler jitter to avoid notification storms.
+
 ## How to cite this talk
 
 Ankita Kamat, "Intelligent Notification Systems at Scale: Combining Machine Learning with High-Performance Architecture", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Ankita_Kamat_intelligent_notification_systems

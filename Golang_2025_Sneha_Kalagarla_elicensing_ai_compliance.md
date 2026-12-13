@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=90M7Zs2rDwk
 
 Unlock the future of government services with AI-powered eLicensing & ePermitting! AI automates case management, reducing processing times by 76%, improving accuracy by 89%, & boosting user satisfaction by 47%. Revolutionize compliance, cut costs, and streamline operations!
 
+## Key takeaways
+
+- Licensing staff spend up to 70% of their time on manual document verification and compliance checks, and cross-state transfers such as a CPA license add 12 to 15 days.
+- AI-assisted eLicensing has cut processing time by 76% and raised application accuracy by 89%, with AI handling routine work while officers keep judgment on exceptional cases.
+- A three-stage pipeline of initial AI screening, machine learning validation and transformer-based checks against regulations flags compliance issues within seconds.
+- Security uses behavioral biometrics for continuous authentication, risk-based dynamic permissions and anomaly detection on data access.
+- Spending about 25% of the project budget on training and change management led to 77% higher user adoption, and most agencies reached full ROI in 14 to 15 months.
+
 ## How to cite this talk
 
 Sneha Kalagarla, "Revolutionizing eLicensing and ePermitting with AI: Enhancing Compliance, Efficiency, and User Experience", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Sneha_Kalagarla_elicensing_ai_compliance

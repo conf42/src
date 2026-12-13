@@ -33,6 +33,14 @@ In this talk, I'll chat about:
  - How to code for SPA websites
  - Debugging
 
+## Key takeaways
+
+- Load a client-side A/B testing snippet synchronously and high in the head, not through a tag manager, to avoid flicker of the original content.
+- Write a test plan before coding: hypothesis, problem, devices, targeting, key metrics, duration to statistical significance, control and variation visuals, and QA stories.
+- Bundle variation code with webpack into a single build instead of one unwieldy file with inline CSS, then paste it into the platform and share a preview link.
+- For single page apps, trigger variation code with MutationObserver, IntersectionObserver, XHR overrides or polling functions, since components re-render without page loads.
+- Avoid concurrent tests on the same page, namespace classes and globals, QA on real devices, and prefer small changes so results can be attributed.
+
 ## How to cite this talk
 
 Bill Coloe, "The Art & Science of AB Test Development", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Bill_Coloe_Art_Science_AB_Test_Development

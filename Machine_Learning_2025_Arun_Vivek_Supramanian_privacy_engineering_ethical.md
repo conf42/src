@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=tUzMbLTo-bk
 
 In the age of AI, data engineers hold the key to building fair, private, and transparent systems. Discover how to tackle privacy risks and algorithmic bias through cutting-edge techniques like differential privacy. Learn how ethical data practices can shape AI’s future and build societal trust.
 
+## Key takeaways
+
+- Differential privacy adds calibrated noise with mathematical guarantees, with Apple using epsilon values between 2 and 4 and Google's RAPPOR going as low as 0.3, and combining it with k-anonymity gives stronger protection.
+- Fairness checks must be continuous and intersectional, since a credit model can look fair by gender and race separately yet still disadvantage Black women, and only 29% of organizations test for this.
+- A hospital readmission model raised non-white representation from 24.7% to 49% through stratified sampling, then used federated learning and GAN synthetic data to cut performance disparity by 68%.
+- Build four ethics gates into every pipeline: collection with consent and representation, processing, privacy-safe and fair outputs, and continuous monitoring of deployed systems.
+- Document data lineage together with trade-offs, discovered biases and known limitations, tailoring it for engineers, regulators and end users.
+
 ## How to cite this talk
 
 Arun Vivek Supramanian, "Ethical Data Engineering: Addressing Privacy, Bias, and Fairness in AI Systems", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Arun_Vivek_Supramanian_privacy_engineering_ethical

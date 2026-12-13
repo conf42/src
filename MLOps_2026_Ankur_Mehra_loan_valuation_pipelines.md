@@ -12,6 +12,14 @@ This session presents a practical MLOps architecture for building and operating 
 
 The session also covers operational considerations including automated testing, pipeline monitoring, data lineage, failure handling, model validation, and auditability. Event-driven processing patterns are explored as a way to respond efficiently to changes in market data and portfolio positions while supporting scalable computation. Attendees will learn practical architectural principles for transforming financial valuation models into maintainable production systems where reliability, traceability, and reproducibility are treated as core MLOps requirements.
 
+## Key takeaways
+
+- Treat market data as a first-class artifact: timestamp and hash every ingestion batch, validate schema and anomalies at the boundary, and quarantine rejected data in a dead letter queue.
+- Keep economic scenarios in a versioned registry injected at run time, and make the cash flow engine stateless and deterministic with pluggable prepayment models and injected discount curves.
+- Pin data, assumption and model config versions in an immutable, signed run manifest stored append-only, so any historical valuation can be replayed exactly and defended in an audit.
+- Promote model changes through shadow mode, challenger testing and staged rollout to part of the portfolio, with rollback as a single command and no manual steps.
+- Event-driven revaluation recomputes only the loans affected by a rate curve, position or assumption change instead of the whole portfolio, cutting compute cost and latency.
+
 ## How to cite this talk
 
 Ankur Mehra, "Building Resilient MLOps Pipelines for Illiquid Loan Portfolio Valuation", Conf42 MLOps 2026, November 19 2026. https://www.conf42.com/MLOps_2026_Ankur_Mehra_loan_valuation_pipelines

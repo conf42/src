@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=gK0cY-zw3lI
 
 Discover the true path to building reliable systems beyond microservices. Join my talk to explore the interconnected factors of availability, from infrastructure to architecture. You’ll leave with a comprehensive roadmap for achieving high availability in advanced cloud-native systems.
 
+## Key takeaways
+
+- Availability is built across layers, application, platform, data, infrastructure, hardware and global, and each layer must cooperate with the ones beneath it.
+- At the application layer, remove single points of failure, run redundant replicas behind a load balancer, keep domain features together and prefer asynchronous messaging over synchronous RPC chains.
+- Orchestrators like Kubernetes add availability through autoscaling, readiness checks, self-healing and anti-affinity that keeps replicas on different nodes.
+- Protect data with database and broker replicas, backups for full data center loss, and caching at the application, database, Redis and CDN levels.
+- Use rack awareness, as in Kafka, plus multiple internet uplinks, three-zone regions and global server load balancing over BGP anycast to survive rack, zone or region failures.
+
 ## How to cite this talk
 
 Ilya Kaznacheev, "Many Layers of Availability", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Ilya_Kaznacheev_availability_layers

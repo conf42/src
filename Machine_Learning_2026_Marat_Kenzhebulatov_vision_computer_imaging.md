@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=qYNGvp_ECsU
 
 As AI agents become part of everyday engineering, building secure backend systems is more critical than ever. Marat Kenzhebulatov will show how to integrate AI agents safely in security-critical workflows, from code review and threat modeling to automated checks, without exposing sensitive data. Attendees will leave with practical guidelines, lightweight patterns, and a checklist for leveraging AI agents while maintaining real-world security and compliance.
 
+## Key takeaways
+
+- Prompts and rules are guidelines, not guardrails: agents are non-deterministic and open to prompt injection, so security cannot rely on telling them to behave.
+- Run coding agents in a playground: a Docker container with a restricted file system, a whitelist of allowed commands and websites, and no destructive commands.
+- Keep credentials in a secret manager so agents can use them without the secrets ever entering the agent context.
+- Review important code with a council of different LLMs, such as a PCI DSS expert, a deliberately harsh reviewer and an arbiter, with a human making the final call.
+- Record agent sessions and chains of thought for audit, and start small with a project description file and team skills before moving to subagents and councils.
+
 ## How to cite this talk
 
 Marat Kenzhebulatov, "Building Secure Backend Services with AI Agents", Conf42 Machine Learning 2026, February 19 2026. https://www.conf42.com/Machine_Learning_2026_Marat_Kenzhebulatov_vision_computer_imaging

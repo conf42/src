@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Ixia6HDgspc
 
 Discover how machine learning transforms cloud platforms from cost centers to business drivers. Through real healthcare cases, learn practical frameworks for ML implementation that deliver measurable outcomes while navigating governance challenges that make or break enterprise AI initiatives.
 
+## Key takeaways
+
+- Cloud infrastructure has moved from manual fixed-capacity provisioning to elastic cloud and now to ML-driven platforms that predict, optimize and self-heal.
+- TensorFlow on cloud, Kubeflow on Kubernetes, MLOps platforms and managed cloud ML APIs are the four building blocks for running ML workloads in cloud-native environments.
+- A healthcare provider that integrated cloud ML models with its EHR system to predict patient deterioration cut readmissions by 47%, raised diagnostic accuracy from 65% to 92% and saved over 3 million annually.
+- Supervised learning suits anomaly detection and capacity forecasting, unsupervised learning finds hidden patterns in cloud telemetry, and reinforcement learning drives auto-scaling and self-healing.
+- Tackle data quality, legacy integration, skill shortages and change resistance through governance, APIs and microservices, upskilling and executive champions, starting with small high-value pilots.
+
 ## How to cite this talk
 
 Baba Prasad Pendyala, "Architecting Intelligent Platforms: How Machine Learning Transforms Cloud Infrastructure for Business Value", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Baba_Prasad_Pendyala_platforms_infrastructure_intelligent

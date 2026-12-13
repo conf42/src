@@ -20,6 +20,14 @@ Additionally, cloud tools improve patient engagement by enabling automated commu
 With built-in HIPAA, HITRUST, and SOC 2 compliance, cloud platforms ensure robust data security, reducing the risk of breaches and simplifying audit processes.
 Through these innovations, cloud technology can empower healthcare providers to navigate the challenges of VBC, driving improved patient outcomes at lower costs.
 
+## Key takeaways
+
+- Value-based care pays for patient outcomes rather than service volume, which requires tracking clinical, cost, experience and population health metrics across many providers.
+- Cloud data lakes fed by FHIR APIs and HL7 integration engines, plus normalization services, break down silos between EHR, lab, pharmacy and billing systems into one patient view.
+- Services such as AWS HealthLake, Azure for Health and Google Cloud Healthcare API automate HEDIS, STAR rating and ACO reporting, surfacing care gaps in real time instead of in retrospective reviews.
+- An AWS-based value-based care data engine cut reporting time by 75%, improved accuracy by 30% and lowered provider onboarding costs by 25% or more.
+- Cloud ML risk stratification that combines clinical data, claims, social determinants and behavior helps care teams manage high-risk patients proactively.
+
 ## How to cite this talk
 
 Bandanawaz Mulla, "Overcoming Key Challenges in Value-Based Care through Cloud Solutions", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Bandanawaz_Mulla_value_based_care

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=cypbZZdsX0E
 
 I am a data engineering professional and have helped companies like AWS manage streaming data at scale and support analytics over it. My solution helped organisations convert batch processing pipelines to real time pipeline and hence reduce data freshness from 75+ hours to less than 40 minutes.
 
+## Key takeaways
+
+- Named entity recognition with spaCy and a model such as en_core_web_lg pulls people, organizations, places, events and dates out of funding applications so they can be checked against sanctions lists.
+- Document similarity scores with a threshold flag applications that were resubmitted with only small wording changes, so reviewers do not assess the same proposal twice.
+- Before vectorizing text for TF-IDF or cosine similarity, lowercase it, strip punctuation and stop words, then tokenize and lemmatize, for example with NLTK.
+- K-means clustered applications into industry sectors, but fuzzy c-means gave better clusters on this data, revealing companies that innovate outside their stated sector.
+- Bigram and trigram frequency counts surfaced each cluster's key topics and beat off-the-shelf keyword libraries in this domain, while agglomerative clustering for topic hierarchies is still unsatisfactory.
+
 ## How to cite this talk
 
 Akshay Jain, "Topic modelling for text documents using NLP techniques", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Akshay_Jain_topic_modelling_text

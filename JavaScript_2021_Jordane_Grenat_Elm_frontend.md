@@ -14,6 +14,14 @@ Together we will discover another way of coding your front-end with Elm, a langu
 
 Let's see how this wonderful language – specifically designed to build web applications – can make us happier when doing front-end code and more importantly more confident about our releases!
 
+## Key takeaways
+
+- Elm is a statically typed functional language built only for web applications, so many bugs fail to compile and refactoring is driven by clear, helpful compiler errors.
+- Over three years NoRedInk saw about 62,000 runtime exceptions from 17,000 lines of JavaScript against almost zero from 200,000 lines of Elm.
+- Elm has no null: optional values use the Maybe type with Nothing or Just, and the compiler forces every case to be handled, removing undefined errors at runtime.
+- The Elm package manager enforces semantic versioning by detecting API changes itself, so updating dependencies cannot silently break an application.
+- The Elm Architecture runs one data flow of model, view and update with messages, the pattern that inspired Redux, and side effects such as randomness are handed to the runtime as commands.
+
 ## How to cite this talk
 
 Jordane Grenat, "Highway to Elm, a safer and funnier front-end world!", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Jordane_Grenat_Elm_frontend

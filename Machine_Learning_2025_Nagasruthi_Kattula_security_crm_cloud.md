@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=dXgTo2JrTbg
 
 Discover how industry giants leverage AI to revolutionize cloud security in CRM systems. Learn from both spectacular successes and devastating failures to implement ML strategies that protect data while driving innovation. Real-world frameworks you can apply tomorrow.
 
+## Key takeaways
+
+- Machine learning moves CRM security from manual detection, static access controls and siloed visibility to automated anomaly detection, predictive threat modeling and adaptive access.
+- Starbucks embedded ML into its Salesforce CRM with Einstein Analytics and Salesforce Shield, classifying data at ingestion and applying field-level encryption across 87 million customer records.
+- The 2019 Capital One breach, an SSRF through a misconfigured firewall that leaked over 100 million records, could have been caught by monitoring IAM credential usage and configuration drift.
+- Mayo Clinic classifies protected health information with 99.3% accuracy and cut false positives 87% versus rule-based access checks, with model accuracy rising from 76% to over 98% through feedback loops.
+- Start ML-enhanced security with an assessment of current controls and data flows, then model development, integration architecture, and a governance framework covering monitoring and bias detection.
+
 ## How to cite this talk
 
 Nagasruthi Kattula, "AI-Powered Cloud Security: Lessons from Enterprise CRM Implementations", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Nagasruthi_Kattula_security_crm_cloud

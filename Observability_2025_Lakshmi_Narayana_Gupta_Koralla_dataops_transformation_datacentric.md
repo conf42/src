@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=aBws9lQwyKk
 
 Unlock the power of DataOps to transform your data management! Reduce delivery time by 70%, boost collaboration, and accelerate business outcomes. Optimize pipelines, improve quality, and drive innovation. Don’t miss out on this game-changing methodology! #DataOps #Innovation
 
+## Key takeaways
+
+- DataOps applies DevOps practices to data: automation and orchestration, CI/CD for data, version control for reproducibility, and quality validation built into pipelines.
+- Data CI/CD adds impact analysis and data quality tests, uses blue-green or canary releases, and applies the expand-contract pattern for non-breaking schema changes.
+- A typical toolchain uses Docker and Kubernetes, orchestrators such as Apache Airflow, Prefect or Dagster, dbt for transformations and Apache Kafka for streaming.
+- Implement governance as code, with policies versioned and enforced in pipelines; central teams set frameworks while domain teams define rules for their own data.
+- Roll out DataOps in assessment, pilot, expansion and maturity phases, measuring pipeline performance, data quality, time to insight and resource utilization.
+
 ## How to cite this talk
 
 Lakshmi Narayana Gupta Koralla, "DataOps: Accelerating Digital Transformation Through Data-Centric Methodologies", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Lakshmi_Narayana_Gupta_Koralla_dataops_transformation_datacentric

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ASEXeHpSypM
 
 Stop discovering GPU performance issues in production. Learn to embed systematic validation into your CI/CD pipelines, catching compute and memory bottlenecks before deployment. Real metrics, automated gates, and platform engineering strategies for AI infrastructure.
 
+## Key takeaways
+
+- GPU performance regressions found after deployment are slow and costly to fix, so performance gates belong in the CI/CD pipeline alongside functional tests.
+- Classify workloads as compute bound or memory bound using GPU counters such as ALU utilization, cache hit rate, memory stall cycles, bandwidth use and coalescing efficiency.
+- Benchmark three categories: dense linear algebra for compute, irregular access like graphs and sparse operations for memory, and hybrids that mirror production.
+- Compute-bound benchmarks sustained about 85% ALU utilization and memory-bound ones about 75% bandwidth use, with irregular access showing much lower coalescing efficiency.
+- Running compute-bound and memory-bound workloads together exposes cache contention and interference that isolated benchmarks miss, so mixed workload tests are essential.
+
 ## How to cite this talk
 
 Mohit Gupta, "Building Robust GPU Performance Validation into CI/CD Pipelines for AI Infrastructure", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Mohit_Gupta_gpu_ci_validation

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=cRKS3K1bOTo
 
 Shipping breaks when planning is guesswork. I’ll show a production ML system that scores pull requests for risk, estimates delivery time before coding starts, and flags bottlenecks, using repo metadata, AST features, test/CI signals, and LLM-based code smells, fully integrated into CI.
 
+## Key takeaways
+
+- The delivery-time pipeline extracts features from Git history, uses RAG retrieval to find similar past features, and has an LLM reason about complexity and risk to output an estimate with confidence, risk scores and recommendations.
+- Product managers can type a feature description into the tool and get an estimate, complexity and similar past work without pulling engineers into estimation meetings.
+- Every commit and pull request gets an AI review; when the risk score is above 50% or quality is below 50%, team leads and stakeholders are notified.
+- Actual delivery time can be measured from commit history by filtering out gaps of eight hours or more, then compared with the AI estimate to keep improving it.
+- After adoption, delivery estimate accuracy rose from 60% to 80%, security issues were caught before merge, and pull requests reaching human reviewers became cleaner.
+
 ## How to cite this talk
 
 Tim Markin, "AI-Driven Engineering Quality: How We Use Machine Learning to Predict Delivery Time and Improve Code Reliability", Conf42 Machine Learning 2026, February 19 2026. https://www.conf42.com/Machine_Learning_2026_Tim_Markin_feature_stores_management

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=tYjf2t9muFM
 
 Ever felt frustrated by the slow detection and resolution of issues? Ever wondered why monitoring systems are always centralized when infrastructures are highly distributed? You're not alone. DevOps and SREs face challenges with centralized monitoring systems that often fall short in modern environments.
 
+## Key takeaways
+
+- Fidelity combines granularity and cardinality: 60-second samples give blurry data and cherry-picked metrics leave blind spots that only show up during a postmortem.
+- Centralized monitoring ties cost to fidelity, since per-second instead of per-minute data sends 60 times more samples and 1,000 instead of 10 metrics sends 100 times more to one server.
+- A central monitoring server is a single point of failure and a scaling bottleneck, so an outage of the provider can leave every customer without visibility for hours.
+- Decentralized monitoring keeps data and processing at the edge, replicates it to nearby nodes for availability, and unifies everything only at query time.
+- The Netdata agent collects per-second metrics, alerts and anomaly detection on each node, and with 3 GB of disk keeps about two weeks of per-second, three months of per-minute and two years of per-hour data.
+
 ## How to cite this talk
 
 Shyam Sreevalsan, "Why Decentralized Monitoring Matters", Conf42 Observability 2024, June 13 2024. https://www.conf42.com/Observability_2024_Shyam_Sreevalsan_decentralized_monitoring_matters

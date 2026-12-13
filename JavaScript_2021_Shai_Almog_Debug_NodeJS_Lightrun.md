@@ -12,6 +12,14 @@ This is bad. Production bugs cost us money. Both in engineer time and in lost re
 
 Newer tools let us skip this hellish cycle. We can debug in production without the risks of crashing the servers. We can work in a highly clustered/distributed environment without a problem. We can inject new logs dynamically, get breakpoint stacks and much more using such tools.
 
+## Key takeaways
+
+- APM dashboards show that an endpoint failed or slowed down but not which line of code caused it, and adding logs means another slow pass through CI/CD and QA.
+- Classic remote debuggers are unsafe in production: breakpoints block servers, expensive conditions can crash them, and they only attach to one machine in a cluster.
+- Lightrun adds an agent to the server (npm install lightrun plus a snippet at the top of the main file) so developers inject logs and non-blocking snapshots from the IDE without redeploying.
+- In the demo, injected logs on a Node.js and Spring Boot to-do app revealed that the completed flag was never set on toggle, which is why clearing completed items failed.
+- Expressions run in a sandbox with an operation limit, and PII redaction and blocklists keep secrets such as card numbers or passwords out of injected logs.
+
 ## How to cite this talk
 
 Shai Almog, "Debug NodeJS Applications in Production with Lightrun", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Shai_Almog_Debug_NodeJS_Lightrun

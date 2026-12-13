@@ -18,6 +18,14 @@ Drawing on shipping AI shopping features at Amazon that reached millions of dail
 
 Attendees leave with a practical checklist for taking an LLM feature from prototype to production traffic.
 
+## Key takeaways
+
+- Precompute by default: if output does not depend on the shopper and nobody waits for it, generate it in a background job so the page does only a key lookup and cost follows product changes, not traffic.
+- Regenerate precomputed content only past a threshold, such as a minimum number of new reviews or a product detail change, so popular products do not burn model calls on output that barely changes.
+- Keep the model off the critical path with a fallback ladder: fresh content, last good version, a plain non-AI default, then hide the feature; render live features after the page loads and stream responses.
+- Bad LLM output returns well-formed with a success status, so check format, grounding, page consistency and content policy before storing, and watch the rejection rate during prompt or model rollouts.
+- Put one small service in front of a shared AI assistant to hold eligibility rules, timeouts and fallbacks and enforce per-feature traffic budgets, which a shared library cannot do.
+
 ## How to cite this talk
 
 Artem Zamarajev, "From Prototype to Millions of Daily Renders: Shipping LLM-Powered Features Reliably at E-commerce Scale", Conf42 MLOps 2026, November 19 2026. https://www.conf42.com/MLOps_2026_Artem_Zamarajev_llm_commerce_renders

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=XFFvwcKvByo
 
 Building software is a complex process in which compilation is one of many steps that can occur. In this presentation, you’ll learn how Bazel can help orchestrate your build process beyond "go build" to provide a consistent experience that is both Fast and Correct.
 
+## Key takeaways
+
+- go build is one step of a wider build that also involves code generators, host and target platforms, environment variables and tools for container images and deploy manifests.
+- Bazel builds hermetically: the same inputs give the same outputs on any machine, dependencies are pinned by checksum, and sandboxing exposes only explicitly declared inputs.
+- Bazel builds in parallel, locally or on remote runners, caches downloads and intermediate results, and rebuilds only the parts whose sources changed.
+- A WORKSPACE file declares rule sets such as rules_go, the Go version and external dependencies, while BUILD files in Starlark define targets like go_library and go_binary.
+- Gazelle generates and updates BUILD files for Go packages, and bazel query can show and visualize dependency graphs between targets.
+
 ## How to cite this talk
 
 Eugene Khabarov, "When "go build" is not enough: Introduction to Bazel", Conf42 Golang 2024, April 25 2024. https://www.conf42.com/Golang_2024_Eugene_Khabarov_build_enough_bazel

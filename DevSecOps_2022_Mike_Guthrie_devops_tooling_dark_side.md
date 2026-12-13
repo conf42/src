@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=T8UjctrFPAk
 
 We support battle-hardened production applications every day. Learn how to protect the tools that get our jobs done, while accelerating our ability to connect systems together using programmable Zero Trust Networking technology powered by OpenZiti. No open firewall holes and exposed webhooks.
 
+## Key takeaways
+
+- DevOps tools are gold mines for attackers: CI/CD can deploy code everywhere, monitoring inventories the whole estate, ETL touches every data source and config management holds root access.
+- Audits are usually scoped to the production application and leave DevOps tools out, so ask whether you would let a pen tester loose on your CI/CD or monitoring systems.
+- Zero trust networking assumes the network is already compromised and replaces IPs and ports with identities and services connected by explicit policies; VPC peering is not zero trust.
+- OpenZiti offers three levels: network access via a tunneler in the data center, host access terminating on localhost, and application-embedded SDK access with end-to-end encryption and no ingress.
+- Migrating a brownfield tool to zero trust can be a non-event: enroll identities and policies first, confirm through traffic that users have switched, then close all ingress.
+
 ## How to cite this talk
 
 Mike Guthrie, "Taking Your DevOps Tooling To The Dark Side", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Mike_Guthrie_devops_tooling_dark_side

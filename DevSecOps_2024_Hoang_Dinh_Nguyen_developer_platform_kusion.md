@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=iaOjAkLgXgM
 
 In the fast-paced world of IT, integrating new technologies with cloud computing has improved software development but also increased complexity. What is the fastest way to build an Internal Development Platform and integrate it with all cloud resources to optimize the software development process?
 
+## Key takeaways
+
+- Pushing operational work onto developers in the name of DevOps creates heavy cognitive load; a platform team that runs the internal developer platform as a product restores focus on code.
+- Kusion, a CNCF sandbox project, splits responsibility: developers write an environment-agnostic app configuration while the platform team defines Kusion modules and per-environment workspaces.
+- A workspace maps to a target environment such as dev or production, holding its Kubernetes cluster, cloud provider and defaults like a small database instance in dev and a larger one in production.
+- Kusion merges both inputs into a spec that acts as the single source of truth for the environment, and a preview step shows the resource diff before apply.
+- Kusion runs today as a CLI inside CI/CD pipelines, and a long-running Kusion server with a REST API is planned to integrate with portals like Backstage.
+
 ## How to cite this talk
 
 Hoang Dinh Nguyen, "Internal Developer Platform and Kusion: Optimize the software development process", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Hoang_Dinh_Nguyen_developer_platform_kusion

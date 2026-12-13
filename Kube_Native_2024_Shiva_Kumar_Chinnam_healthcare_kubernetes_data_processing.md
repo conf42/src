@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=cbdqw-X0ZXg
 
 Discover how Kubernetes is transforming healthcare data processing! Learn how it cuts downtime by 50%, boosts reliability by 40%, and handles terabytes of data with ease. Join us to explore practical strategies for revolutionizing patient care and operational efficiency with Kubernetes
 
+## Key takeaways
+
+- Health insurance claim processing depends on reliable systems, since downtime or data loss can delay treatment and disrupt payers and patients alike.
+- A large health insurer moved from Ansible and shell scripts deploying to bare metal onto Amazon EKS with Argo CD, cutting downtime by 50 percent and making every change go through Git.
+- Claims arrive in nightly batches, so autoscaling capacity only for the daily processing window delivered significant cost savings over always-on infrastructure.
+- Rolling updates and canary deployments replaced weekly maintenance windows that took a data center down, while Airflow's Kubernetes operators ran Spark jobs on the cluster.
+- Assess first whether Kubernetes fits, since small apps may suit EC2, Elastic Beanstalk or AWS Lambda, then containerize, write Helm charts, pilot one microservice and add monitoring before scaling out.
+
 ## How to cite this talk
 
 Shiva Kumar Chinnam, "Revolutionizing Healthcare Data Processing with Kubernetes: Enhancing Reliability and Efficiency", Conf42 Kube Native 2024, September 26 2024. https://www.conf42.com/Kube_Native_2024_Shiva_Kumar_Chinnam_healthcare_kubernetes_data_processing

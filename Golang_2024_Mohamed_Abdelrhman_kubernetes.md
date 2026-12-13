@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=gnWkTtprFsc
 
 By the end of this talk, attendees will have an understanding of how to use Go to manage Kubernetes objects, it'll take them through the first steps of cloud-native development . which might inspire some great minds to build Go-powered Kubernetes tools or even more.
 
+## Key takeaways
+
+- client-go is the main library for creating, modifying and deleting Kubernetes objects from Go, while k8s.io/api defines the objects and apimachinery supplies helpers such as metav1 options and selectors.
+- Build a rest config from the kubeconfig with clientcmd.BuildConfigFromFlags, then kubernetes.NewForConfig gives a clientset, for example to list nodes the way kubectl get nodes does.
+- A Pod is a corev1.Pod with metav1.ObjectMeta and a PodSpec of containers, created through clientset.CoreV1().Pods(namespace).Create.
+- A Deployment mixes packages: appsv1 for the spec with an int32 replica pointer, metav1 for the label selector and metadata, and corev1 for the pod template.
+- CRDs add custom resources such as a namespaced BurgerStand, but a controller, scaffolded with Kubebuilder, is needed to reconcile desired state and form an operator.
+
 ## How to cite this talk
 
 Mohamed Abdelrhman, "Go for Kubernetes", Conf42 Golang 2024, April 25 2024. https://www.conf42.com/Golang_2024_Mohamed_Abdelrhman_kubernetes

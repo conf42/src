@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=4U1PCM8oYBw
 
 Discover how self-service ML platforms are transforming MLOps—enabling faster deployments, robust governance, and cost-efficient scaling. Learn how to architect automated, developer-friendly pipelines that power real-time, enterprise-grade AI from cloud to edge.
 
+## Key takeaways
+
+- Self-service ML platforms with standardized pipelines and reusable components cut data preparation time by about 71%, training cost by 40% and improved deployment success by 38%.
+- A solid platform has three layers: compute, storage and networking standardized on Kubernetes; a data and feature store layer; and lifecycle management with CI/CD, registries and monitoring.
+- Governance must be built in from the start: runtime policy enforcement, automatically generated model cards and lineage, and audit logs that can explain any model decision to a regulator.
+- Building in-house takes 12 to 18 months and commercial platforms 3 to 6 months with lock-in, so a hybrid of vendor core plus own governance integration in 6 to 9 months suits most financial firms.
+- Start with a minimum viable platform: audit workflows and compliance gaps, prototype with a small team on the highest-friction areas, and measure deployment time and developer satisfaction within 90 days.
+
 ## How to cite this talk
 
 Rajeev Chevuri, "Scaling MLOps with Self-Service Platforms: Architectures for Automation, Governance, and Velocity", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Rajeev_Chevuri_scaling_mlops_self

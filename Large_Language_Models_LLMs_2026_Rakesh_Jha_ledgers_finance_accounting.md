@@ -12,6 +12,14 @@ Beyond theory, this session dives into what actually works in production: combin
 
 Attendees will gain actionable insights into designing scalable, compliant, and efficient LLM-driven financial platforms, including security considerations and performance tuning. This talk is ideal for engineers and architects looking to move beyond experimentation and build robust, real-world LLM applications in fintech.
 
+## Key takeaways
+
+- AI-enabled general ledgers cut reconciliation time by about 30 percent, manual intervention in routine accounting by up to 40 percent and month-end close time by 35 percent, according to KPMG research cited.
+- Stream every financial transaction through Apache Kafka in real time with normalization and buffer management, so quarter-end spikes from 200,000 to two or three million daily transactions are absorbed without loss.
+- Feature engineering adds context such as time of month, policy age and payment history, because the same premium amount on the 1st and the 28th means very different things.
+- Use an ensemble of specialized models: an LSTM to spot breaks in payment rhythms, a random forest to classify transactions to accounts, and an isolation forest to find rare outliers like one suspicious death claim.
+- Reconcile every transaction continuously as it posts instead of in weekend batches, which can cut reconciliation processing by about 80 percent and lets the system learn expected timing differences.
+
 ## How to cite this talk
 
 Rakesh Jha, "LLM-Driven Financial Ledgers: Building Intelligent, Real-Time Accounting Systems at Scale", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Rakesh_Jha_ledgers_finance_accounting

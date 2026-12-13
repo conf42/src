@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=HavvZzTQJnU
 
 Ever wondered how cities handle 1.2M concurrent operations without breaking? Discover the platform engineering secrets behind 99.7% uptime smart cities, from chaos engineering at urban scale to ML pipelines processing 5K+ sensors. Real war stories, hard-won lessons, epic failures included!
 
+## Key takeaways
+
+- A smart city platform acts as an urban operating system built on four pillars: decentralization, elastic scalability, fault tolerance with redundancy, and data-driven resource optimization.
+- Intelligent transport systems use Kafka or Pulsar for real-time streaming from traffic sensors and GPS devices, a service mesh to decouple routing and ticketing services, and ML models to forecast congestion and adapt signals.
+- AI-driven incident response with predictive monitoring and self-healing workflows cut MTTR by 42.6%, and in one metro deployment prevented a blackout by isolating failing grid systems and reallocating power loads.
+- Processing telemetry from 5,000+ IoT sensors at the edge gateway reduces network strain and latency for safety-critical functions like traffic lights and emergency response.
+- Privacy by design with data minimization, secure multi-tenancy and public governance dashboards raised public trust by 67%, while shifting compute to renewable-powered data centers cut the carbon footprint by 28.9%.
+
 ## How to cite this talk
 
 Mayur Bhandari, "Building Resilient Smart City Platforms: Engineering Distributed Systems at Urban Scale", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Mayur_Bhandari_smart_city_urban

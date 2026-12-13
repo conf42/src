@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=VKnR7nj3968
 
 Discover how J.P. Morgan’s Athena platform handles massive trade volumes with ultra-low latency, fault tolerance, and strict regulatory compliance. Learn architectural patterns, distributed processing techniques, and real-world lessons for building scalable, reliable, and secure platforms.
 
+## Key takeaways
+
+- Dependency-driven recalculation, where a price change only updates the calculations that depend on that instrument, cut end-of-day processing from eight to five hours and made P&L updates sub-second.
+- Store a full deal record once and then only the deltas that change, reconstructing any point-in-time view by applying deltas in order instead of keeping redundant daily snapshots.
+- Replicate synchronously within a region and asynchronously between New York and London, so traders get fast local consistency and either hub can keep running if the other goes dark.
+- Split cross-legal-entity trades into regional deals plus a separate cross-entity deal so regional books can be computed independently and in parallel on isolated compute building blocks.
+- Physically separate operational OLTP data from compliance and reporting data and stream every change to immutable audit logs; one choked queue once caused a missed regulatory deadline and a 100,000 dollar fine.
+
 ## How to cite this talk
 
 Aroma Rodrigues, "Engineering Athena: Building a Scalable, Resilient, and Compliant Financial Platform at J.P. Morgan", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Aroma_Rodrigues_morgan_athena_compliant

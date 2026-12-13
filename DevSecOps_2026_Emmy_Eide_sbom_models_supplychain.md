@@ -10,6 +10,14 @@ DevSecOps got good at a specific problem: proving what is in the artifact. Scan 
 
 Then the artifact started carrying weights. A model-bearing service ships a multi-gigabyte binary blob that no scanner parses, that no SBOM format meaningfully describes, and whose behavior is not a function of its source. This talk is about the specific places a working DevSecOps pipeline goes quiet when an agent moves through it. I will cover which gates still fire, which ones pass an artifact they cannot actually inspect, and what a security engineer should ask for instead. When I keynoted CloudNativeSecurityCon in 2023, the number I put on the stage was six of every seven: six of every seven project vulnerabilities are inherited from dependencies nobody on the team wrote. This is the first one you cannot read at all.
 
+## Key takeaways
+
+- A scanner that cannot parse a multi-gigabyte model weights file returns no findings rather than an error, and zero findings renders as clean, so no one is ever asked to make a decision.
+- Model weights break supply chain assumptions: nothing reads them, behavior comes from training rather than source, and pinning a version does not pin outcomes.
+- Calling a model over an API puts a dependency outside your artifact entirely, yet under the EU AI Act and GDPR you typically remain the deployer and controller answerable for its output.
+- Model scanners such as ModelScan and Fickling catch weaponized files like pickle gadget chains, but by their own scope statements they do not test prompt injection or inference behavior.
+- Request an SBOM for AI against the G7 minimum elements, keep signing for provenance only, invest in runtime evidence, and write down each model's autonomy level with a named owner and date.
+
 ## How to cite this talk
 
 Emmy Eide, "Your SBOM Stops at the model", Conf42 DevSecOps 2026, October 1 2026. https://www.conf42.com/DevSecOps_2026_Emmy_Eide_sbom_models_supplychain

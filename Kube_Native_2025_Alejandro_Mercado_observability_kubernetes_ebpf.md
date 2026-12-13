@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=zdB4sQ21x1w
 
 Discover how eBPF-powered observability can facilitate proactive incident detection, root cause analysis, and rapid remediation, enabling you to stay ahead of potential issues in your Kubernetes ecosystem.
 
+## Key takeaways
+
+- eBPF is an in-kernel virtual machine that runs sandboxed programs attached to kprobes, tracepoints and network hooks without changing kernel source or loading kernel modules.
+- System calls cost hundreds to thousands of CPU cycles per user-kernel transition, so batch them, and use eBPF to add kernel-level features in days instead of waiting a year for upstream changes.
+- Loading eBPF programs requires administrative privileges by default, but a careless program attached to every kernel function or syscall can still block a whole node, so use it deliberately.
+- Kubernetes tools built on eBPF include Cilium for networking, Falco, Tetragon and Tracee for runtime security, Pixie for application visibility, and Weave Scope for tracking TCP connections between containers.
+- Pairing OpenTelemetry, which sees the application layers, with eBPF, which sees kernel and network data, gives correlated traces, metrics and logs, and eBPF can also audit kubectl exec sessions.
+
 ## How to cite this talk
 
 Alejandro Mercado, "Observability in Kubernetes: Unlocking the Power of eBPF", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Alejandro_Mercado_observability_kubernetes_ebpf

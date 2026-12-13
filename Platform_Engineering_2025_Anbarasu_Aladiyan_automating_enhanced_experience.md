@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=rs3_kJ75xiE
 
 AI transforms platform engineering: 58% faster deployments, 67% reduced provisioning time, 78% improved developer satisfaction. Learn practical strategies for intelligent automation, self-healing systems, and scalable platforms that cut costs by 56%.
 
+## Key takeaways
+
+- Developers lose about 4.7 hours a week to infrastructure work, and 42% of feature delays trace back to platform bottlenecks, manual processes and support tickets.
+- AI-powered platform work is reported to bring 58% faster deployments, 67% shorter provisioning times and 78% higher developer satisfaction.
+- Moving from manual scaling to rule-based thresholds to AI orchestration that learns usage patterns cuts scaling response from hours to minutes.
+- AI-driven Kubernetes management with smarter pod placement, predictive node scaling and self-healing reduced infrastructure cost by 56% and mean time to respond by 61%.
+- Roll out in four phases (assessment, foundation, targeted AI, scaling) and start with observability, synthetic data and a human-in-the-loop approach to address data gaps and trust concerns.
+
 ## How to cite this talk
 
 Anbarasu Aladiyan, "AI-Driven Platform Engineering: Automating Infrastructure at Scale for Enhanced Developer Experience", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Anbarasu_Aladiyan_automating_enhanced_experience

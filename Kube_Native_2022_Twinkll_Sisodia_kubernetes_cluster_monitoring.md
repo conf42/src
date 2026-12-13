@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=VKl51fi2gm0
 During my presentation, I will go into detail about why monitoring is important and how it enhances the infrastructure workflow. This talk will also explore why sometimes monitoring becomes challenging in the Kubernetes world. We’ll also explore how can we implement Prometheus, Alertmanager - an open source monitoring system and Grafana - an open source analytics platform in our clusters.
 You’ll leave this talk with a better understanding of how can a Kubernetes cluster be made more powerful by adding monitoring tools within it.
 
+## Key takeaways
+
+- Prometheus stores metrics as time series and was built for dynamic container environments where many interconnected services can fail in many ways.
+- ServiceMonitors or PodMonitors tell Prometheus what to scrape, PrometheusRules define recording rules and alert thresholds, and an Alertmanager config routes alerts to receivers like Slack or PagerDuty.
+- When Prometheus runs in a separate monitoring namespace, it needs a ClusterRole and ClusterRoleBinding to scrape metrics from the application namespace.
+- An observability operator on OpenShift can deploy Prometheus and Alertmanager instances, and the Grafana operator adds a Prometheus data source and dashboards.
+- Grafana dashboards built on Prometheus data, such as requests per minute, response status, CPU and up metrics, help SREs track resources and reduce downtime.
+
 ## How to cite this talk
 
 Twinkll Sisodia, "Let's talk about Kubernetes Cluster Monitoring", Conf42 Kube Native 2022, October 20 2022. https://www.conf42.com/Kube_Native_2022_Twinkll_Sisodia_kubernetes_cluster_monitoring

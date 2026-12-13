@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=HuycpQFb1wo
 
 Discover how Kubernetes-native automation is powering equitable, high-impact digital public services from slashing deployment times to boosting resilience in healthcare, legal, and utility systems. Learn from real-world wins and walk away with a framework for inclusive, scalable transformation.
 
+## Key takeaways
+
+- Public sector organizations using Kubernetes automation saw a 37% increase in system availability, keeping benefits, health and emergency portals up during demand spikes like tax deadlines.
+- In healthcare, Kubernetes automation cut feature rollout times from 45 days to 7 while telemedicine consultations grew by 430%.
+- Multilingual automation improved access to legal services for non-English speakers by 52% and helped reduce court backlogs by 23%.
+- Automation raised the share of staff time available for innovation from 23% to 58% and cut costs by up to 34% within two years and 42% by year three.
+- Roll out in phases: assess and baseline for three months, pilot Kubernetes on low-risk services in months four to eight, then scale critical services with citizen feedback loops.
+
 ## How to cite this talk
 
 Mahesh Jalukuri, "Kube-Native Automation for Equitable and Resilient Digital Public Services", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Mahesh_Jalukuri_automation_publicservices_resilience

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Gx5yVXwMsi8
 
 Robots are doing amazing things, and AWS is helping the robots builders to innovate. The first generations of robots, could perform simple systematic tasks. Next generation robots with a wide range of autonomy, powered by analytics, and natural human interfaces that can collaborate with humans.
 
+## Key takeaways
+
+- Connected robots follow a sense, connect, learn and actuate loop: collect sensor data, send it to the cloud, train models on it, and deploy them back to act safely.
+- AWS IoT Core device shadows hold a JSON document of each robot's desired and reported state, so applications can set a target state that the robot applies when it reconnects.
+- Put robot fleets into thing groups and use AWS IoT Greengrass to deploy different software versions to each group, which enables A/B testing and over-the-air updates.
+- Simulation in RoboMaker reproduces past edge cases and unsafe conditions, runs faster than real time, and widens test coverage with parameterized scenarios.
+- A robot CI/CD pipeline builds ROS containers in CodeBuild, tests them in simulation orchestrated by Step Functions, then on real robots in a test area via Greengrass, before deploying to the fleet.
+
 ## How to cite this talk
 
 Youhana Hana, "Build your Smart Robot with AWS IOT", Conf42 Internet of Things (IoT) 2023, December 14 2023. https://www.conf42.com/Internet_of_Things_IoT_2023_Youhana_Hana_build_smart_robot_aws

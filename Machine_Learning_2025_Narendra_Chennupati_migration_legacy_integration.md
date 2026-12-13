@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=7vy9N8DdAw4
 
 Unlock the future of cloud migration with Zero-Touch AI! Revolutionize legacy system migration by reducing costs, cutting migration time by 70%, and eliminating manual processes. Accelerate digital transformation with AI-powered automation for seamless, scalable success!
 
+## Key takeaways
+
+- Traditional lift and shift, re-platforming and refactoring migrations depend on rare specialists, outdated documentation and sequential manual work, which drives cost and human error.
+- Common migration pain points are lost legacy knowledge as original developers leave, dependencies discovered mid-migration, unplanned data cleaning, and testing that cannot scale manually.
+- A zero-touch framework stacks perception, intelligence, orchestration, execution, governance and optimization layers to discover, map and migrate legacy workflows autonomously.
+- Process mining on event logs reconstructs real business workflows, including shadow processes and exception handling, before automated code transformation and digital simulation validate the plan.
+- Reported results are 70% lower cost, 60% faster migration and 90% less business disruption, though proprietary, hardware-bound systems still need human experts working alongside the AI.
+
 ## How to cite this talk
 
 Narendra Chennupati, "AI-Powered Zero-Touch Integration: Revolutionizing Legacy System Migration to Cloud Architectures", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Narendra_Chennupati_migration_legacy_integration

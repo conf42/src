@@ -12,6 +12,14 @@ In this talk I will illustrate the main peculiarities of pickle serialization an
 
 I'll also show you some examples of pickle serialization in the wild, and a practical usage of GoPickle with spaGO machine learning library.
 
+## Key takeaways
+
+- Python's pickle module does not map data to a text format: it writes a program for a small stack-based virtual machine, which handles custom classes, shared objects and recursive structures that JSON cannot.
+- Pickle programs are linear sequences of one-byte opcodes with no loops, conditionals or function calls, and the pickletools module can print an annotated listing of any pickle file.
+- GoPickle loads pickle data in Go without running Python, mapping basic types directly and Python-specific ones like dict and list to structs in its types package.
+- For a custom Python class, define a Go struct implementing PyDictSettable, a class struct implementing PyNewable, and register it through the unpickler's FindClass callback.
+- GoPickle's pytorch subpackage loads a subset of PyTorch models, which lets the spaGO library use pre-trained models from Hugging Face.
+
 ## How to cite this talk
 
 Marco Nicola, "Deserializing Python objects in Go with GoPickle", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Marco_Nicola_deserializing_python_objects_with_GoPickle

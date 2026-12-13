@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=aLo-5yB0uWs
 
 Discover how to become an engaged leader and create a trusted workplace. Using real stories from the software industry, this talk equips professionals with practical skills to foster trust, enhance communication, and empower teams, driving retention and productivity in the virtual environment.
 
+## Key takeaways
+
+- Only about 20 percent of employees are actively engaged, and trust is the main lever: it can raise productivity by up to 50 percent and retention by up to 65 percent.
+- Test ethical dilemmas with three questions: can I sleep at night, what if everybody did this, and what is the greatest good for the greatest number.
+- The Challenger disaster shows why engineers must communicate risks in terms the audience cares about, such as a safe launch, rather than crying wolf or saying I told you so.
+- Engaged leaders are present, respectful and listening, answering concerns with phrases like I see that's a concern to you, tell me more about that.
+- Replacing an employee costs about twice their salary, so with 10 leavers at 175,000 dollars, halving attrition saves about 1.75 million dollars a year.
+
 ## How to cite this talk
 
 Leslie Martinich, "The Future of Work: Engaged Leaders and Empowered Teams", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Leslie_Martinich_future_work_teams

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=MZdSi1Fe1_8
 
 Billion-user platforms crush spam attacks in milliseconds,Discover production MLOps secrets: smart sampling that slashes labeling costs, real-time threat detection, privacy-preserving ML, and bulletproof deployments. Internet-scale AI exposed
 
+## Key takeaways
+
+- At billion-user scale a 0.1% false positive rate blocks millions of legitimate users, so user-facing spam decisions need sub-100 ms responses with very careful accuracy.
+- A hierarchical ensemble works best: fast high-recall pre-filters, specialist models for text, images, video and behavior, cross-attention multimodal fusion, and a meta learner on top.
+- Since labeling billions of samples is impossible, combine uncertainty, diversity, adversarial and time-sensitive sampling to cut labeling cost while catching new attack vectors such as spam hidden in memes.
+- Graph neural networks over user-content interactions expose coordinated campaigns, like 10,000 accounts liking a post within a minute, that look normal one account at a time.
+- Retrain daily, validate against golden sets, fairness slices and adversarial examples, then ship through shadow deployment and progressive canary rollout with instant rollback.
+
 ## How to cite this talk
 
 Prabhakar Singh, "Production MLOps for Spam Detection: Real-Time Multi-Modal AI at Billion-User Scale", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Prabhakar_Singh_production_mlops_spam

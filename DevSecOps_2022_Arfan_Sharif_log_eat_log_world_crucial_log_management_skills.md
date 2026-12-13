@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=f67kscTQrYY
 
 The coupling of security operations and software delivery offers a wonderful use case for logs — both to unify developers and security engineers behind a single source of truth, and to surface possible security issues at every stage of the development lifecycle. Learn how centralized log management is crucial in DevSecOps during this instructive session from a technical engineer.
 
+## Key takeaways
+
+- Containers log to standard output and may live only briefly on a host Kubernetes keeps moving, so SSH-and-grep no longer works and logs must be shipped to a central log management system.
+- Have developers log relevant security events from the start, such as authorization failures and successes and input validation problems, so test and production logs can reveal attacks.
+- A logging and monitoring policy is the basis for compliance: it sets what to log, where logs are stored, how long they are kept and how often they are reviewed.
+- Use structured logging such as key-value or JSON in your own applications, since it is far easier to parse down the pipeline than custom text formats.
+- Logs from CI servers, test runs, builds and production give developers, IT and security engineers one shared source of truth, which speeds incident response compared with manual data sharing.
+
 ## How to cite this talk
 
 Arfan Sharif, "It’s a log eat log world. Crucial Log Management Skills for DevSecOps", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Arfan_Sharif_log_eat_log_world_crucial_log_management_skills

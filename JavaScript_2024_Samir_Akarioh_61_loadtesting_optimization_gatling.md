@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Mm4MWsTKCT0
 
 You've mastered web performance, but have you thought about load testing? Find out how Gatling can take your optimisation even further.
 
+## Key takeaways
+
+- E-commerce conversion peaks on pages that load in 0 to 2 seconds, and bounce probability rises by 32 percent when load time grows from one to three seconds.
+- Capacity tests add users step by step to find the breaking point, stress tests send a huge spike at once, and soak tests hold a constant load for a long time to expose memory leaks.
+- A Gatling JavaScript simulation chains HTTP requests with status checks, stores values such as a created user ID in each virtual user's session, and reuses them in later steps.
+- Gatling assertions can fail a run when errors exceed a threshold, such as 20 percent overall, and the report shows min, mean, max and percentile response times per request.
+- Gatling Enterprise can run simulations from CI pipelines such as GitHub Actions and generate load from several regions to mimic users in different countries.
+
 ## How to cite this talk
 
 Samir Akarioh, "Maximise optimisation with load testing via Gatling", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Samir_Akarioh_61_loadtesting_optimization_gatling

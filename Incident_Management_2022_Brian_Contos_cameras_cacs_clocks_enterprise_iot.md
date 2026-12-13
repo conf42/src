@@ -24,6 +24,14 @@ Attendee takeaways:
 ●        Employ tactics to improve your IoT security and communicate their status to stakeholders
 ●        Restate key findings derived from the interrogation of two million production IoT devices
 
+## Key takeaways
+
+- Organizations average three to five IoT devices per employee, and their own estimates are consistently off by 40 to 60 percent.
+- About half of IoT devices run default passwords, 26 percent run end-of-life firmware, the rest average six years old, and roughly 68 percent carry CVSS 8 to 10 vulnerabilities.
+- Attackers phish a laptop, then pivot to unmonitored IoT devices for persistence; in the Quiet Exit campaign they used them to pull executive email from Exchange and Microsoft 365 for over a year and a half.
+- Security cameras, printers, KVM switches, lights-out management ports, smart racks and physical access controllers are the worst offenders; one assessment showed 6,400 doors that could be opened with no hacking.
+- Hiding vulnerable devices behind VLANs is not a fix: discover them by interrogation rather than scanning, update firmware, disable unneeded protocols, enroll credentials in a PAM tool, and re-check daily for drift.
+
 ## How to cite this talk
 
 Brian Contos, "Cameras, CACs & Clocks: Enterprise IoT Security Sucks - A Story of Two Million Interrogated Devices", Conf42 Incident Management 2022, September 29 2022. https://www.conf42.com/Incident_Management_2022_Brian_Contos_cameras_cacs_clocks_enterprise_iot

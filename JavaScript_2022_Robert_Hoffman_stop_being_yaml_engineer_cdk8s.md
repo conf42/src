@@ -12,6 +12,14 @@ With most tools for Infrastructure as Code, we describe our infrastructure in a 
 
 This talk gives an overview of this alternative approach to IaC and answers some of the most burning questions: Can we finally get rid of tons and tons of YAML and JSON files? What are the pros and cons of coding instead of configuring? What tools can we use, what are their differences? And most importantly, do they help us to build infrastructure like a boss without 30 years of experience?
 
+## Key takeaways
+
+- A simple echo server with a Deployment, Service and Ingress takes about 45 lines of hand-written YAML, with labels, ports and service names repeated across objects.
+- cdk8s lets you define Kubernetes resources in TypeScript, Python, Java, JavaScript or Go, giving IDE autocompletion, inline docs, variables for shared values and auto-generated unique names.
+- cdk8s synth outputs vanilla Kubernetes YAML into the dist folder, so kubectl apply, linters and GitOps pipelines keep working with no runtime dependency on cdk8s.
+- The cdk8s import command generates classes for a chosen Kubernetes version and for custom resource definitions from operators.
+- cdk8s-plus offers higher-level constructs: a Deployment with exposeViaIngress creates the Service, Ingress and labels for you, cutting the echo server to 13 lines.
+
 ## How to cite this talk
 
 Robert Hoffman, "Stop being a YAML engineer, be a software engineer with CDK8s", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Robert_Hoffman_stop_being_yaml_engineer_cdk8s

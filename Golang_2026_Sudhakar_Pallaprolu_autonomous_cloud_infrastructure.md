@@ -16,6 +16,14 @@ Through platforms such as Azure Automanage, AWS Fault Injection Simulator, and G
 
 Attendees will gain practical architectural patterns, tooling strategies, and cultural insights needed to design and operate autonomous, self-healing cloud systems using Go.
 
+## Key takeaways
+
+- A self-healing pipeline has three stages, detect, diagnose and remediate, with ML-driven root cause analysis across all signals and policy-gated remediation that needs no human escalation.
+- Goroutines fan out across thousands of telemetry signals, channels pass data between pipeline phases, and context propagation cancels work, making Go a good fit for low-latency AIOps control planes.
+- Feed the pipeline structured logs, time series metrics and distributed traces from OpenTelemetry; without complete machine-readable telemetry, pipeline speed does not matter.
+- Predict failures from leading indicators such as memory pressure, connection pool saturation and disk I/O trends using sliding-window aggregations, then restart pods, shift traffic or scale before users notice.
+- Use Go reconciliation loops to detect and revert configuration drift, enforce policy as code in provisioning, and treat Azure Automanage, AWS Fault Injection Simulator and GCP Active Assist as building blocks.
+
 ## How to cite this talk
 
 Sudhakar Pallaprolu, "Autonomous Cloud Infrastructure with Go: Building Self-Healing Systems", Conf42 Golang 2026, May 21 2026. https://www.conf42.com/Golang_2026_Sudhakar_Pallaprolu_autonomous_cloud_infrastructure

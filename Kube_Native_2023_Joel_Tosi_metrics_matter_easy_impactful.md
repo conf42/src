@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=C7O_P9p9pTw
 Metrics are the bane of many organizations, getting fascinated on measurements that don't matter or can drive improper behaviours.
 In this session, we walk through a simple grouping for metrics where the groupings not only call out the metrics, but their limits, and help guide to better metrics.
 
+## Key takeaways
+
+- Group metrics into three levels: simple counts like defects, directional trends over time like falling cycle time, and impactful economic measures like cycle time for deliveries that mattered.
+- Shewhart process behavior charts separate signal from noise: average the moving ranges, multiply by about 2.66, and add and subtract that from the mean to get natural process limits.
+- In the sales example, a jump to 14 conversions on launch day stayed inside the natural limits of 0 to 15, so the release made no real difference and should not be celebrated.
+- Predictability problems are usually variability problems: five chained steps that each work 80 percent of the time succeed together only about a third of the time.
+- Track cognitive load, information lead time and a diffusion index of the skill gap within a team, since shrinking that gap reduces reliance on single people.
+
 ## How to cite this talk
 
 Joel Tosi, "Metrics that Matter - Moving from Easy to Impactful", Conf42 Kube Native 2023, September 28 2023. https://www.conf42.com/Kube_Native_2023_Joel_Tosi_metrics_matter_easy_impactful

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=X5o7d-Y-970
 
 As businesses scramble to integrate Large Language Models (LLMs) into their workflows, a pertinent question arises: Is fine-tuning worth the investment? Fine-tuning offers domain-specific precision and improved user satisfaction, but requires tremendous upfront data, computational power, and skilled personnel. This presentation analyzes the economics of fine-tuning’s intricacies, when it is a good investment, when retrieval-augmented generation (RAG) is a more suitable option, and how companies can balance their need for custom solutions against cost considerations.
 
+## Key takeaways
+
+- Use prompt engineering for small, fixed context, RAG for data that changes often, fine-tuning for a decent body of stable domain data, and training from scratch only with terabytes of data.
+- Parameter-efficient fine-tuning of only the last few layers keeps the general language knowledge in earlier layers and is far cheaper and faster than updating every weight.
+- The biggest cost of fine-tuning is data collection and preparation, followed by retraining every few months as data changes and the higher per-token price of fine-tuned models.
+- Domain fine-tuning was reported to improve accuracy by 15 to 30 percent over out-of-the-box models and to cut hallucinations by around 50 to 60 percent.
+- Choose RAG when answers need citations or real-time data such as news, and combine both approaches where useful, for example fine-tuning on resolved support tickets while retrieving current policies and stock.
+
 ## How to cite this talk
 
 Muddassar Sharif, "Fine-tuning LLMs: A Cost-Benefit Analysis for Businesses", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Muddassar_Sharif_fine_tuning_business

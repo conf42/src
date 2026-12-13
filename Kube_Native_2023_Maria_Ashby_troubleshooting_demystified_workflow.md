@@ -11,6 +11,14 @@ Remote Collaboration w/ Botkube for an easier Troubleshooting workflow
 Simplify Kubernetes Issue Resolution: 5 Botkube Best Practices
 Maria showcases Botkube's features via live demo and tutorial
 
+## Key takeaways
+
+- Resolving an OOMKilled error takes five steps: find the terminated pod, check its memory use, read its logs, update the image and raise the memory limit, and each step hides substeps.
+- Five troubleshooting practices: centralize monitoring, keep incident response and collaboration in one place, keep a feedback loop from past incidents, run commands across clusters, and automate.
+- Botkube sends Kubernetes events and Prometheus alerts into Slack, Microsoft Teams, Discord or Mattermost and lets teams run kubectl and Helm commands from the same channel.
+- Separate alert channels by audience, so frontend developers do not get every cluster alert while the platform team sees everything.
+- Automations such as running kubectl logs on every error or kubectl describe on each new resource cut the five-step workflow to two steps in the example given.
+
 ## How to cite this talk
 
 Maria Ashby, "K8s Troubleshooting Demystified: Five Best Practices to level up your troubleshooting workflow", Conf42 Kube Native 2023, September 28 2023. https://www.conf42.com/Kube_Native_2023_Maria_Ashby_troubleshooting_demystified_workflow

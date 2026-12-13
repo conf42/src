@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=D4nUV4n0NRE
 
 Unlock the future of AI cloud computing! Discover techniques to optimize resource allocation, boost efficiency, and cut costs by 35%. Learn how AI-driven systems, intelligent scheduling, and advanced autoscaling are revolutionizing cloud infrastructure. Transform your AI ops today!
 
+## Key takeaways
+
+- Workload profiling combines static model analysis, historical telemetry and online monitoring; it predicts known workloads with 80 to 85% accuracy but drops to 60 to 65% for new patterns.
+- AI schedulers mix priority-based preemption, fair share across tenants and deadline-aware planning, using heuristics because optimal multi-dimensional allocation is NP-hard.
+- AI-powered autoscaling uses a monitoring layer, a reinforcement learning analysis engine and an execution layer; it predicts around 95% in tests but can fall to 72% under unexpected traffic.
+- Typical clouds run at 30 to 45% utilization; right-sizing, smarter VM allocation, workload placement across zones and commitment discounts of 45% or more can push it toward 65 to 75%.
+- Shared GPUs and multi-tenant allocation need strong isolation, least-privilege authorization, side-channel mitigations and hardened Kubernetes pod and network policies.
+
 ## How to cite this talk
 
 Shreya Gupta, "Resource Management Innovation for AI Workloads in Cloud Computing: Challenges & Future", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Shreya_Gupta_innovation_challenges_workloads

@@ -10,6 +10,14 @@ Whether you’re developing your Cybersecurity career, or searching for talent- 
 It's time to start using Security Domains to map out career paths in Security.
 Using Security Domains will increase diversity & cure imposter syndrome for those of us who aren't hackers
 
+## Key takeaways
+
+- Splitting security into domains such as compliance, network security, monitoring, cryptography and security architecture makes career paths and hiring clearer.
+- Being compliant with ISO 27001, SOC 2 or FedRAMP does not make a system secure: generic checklists cannot capture every system's complexity.
+- Zero trust adds a constant why to the who and what of authentication and authorization, flagging anomalous behaviour even from valid identities.
+- Learning basic cryptography, symmetric versus asymmetric keys and signing versus encryption, makes protocols like TLS much easier to reason about.
+- Run security reviews and threat modeling as early as possible: the same review effort has more impact before development is complete.
+
 ## How to cite this talk
 
 Michal Davidson, "CyberSecurity is too general: Why we need Security Domains", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Michal_Davidson_cybersecurity_security_domains

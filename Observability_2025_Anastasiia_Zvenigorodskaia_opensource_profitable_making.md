@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=MGKHOiEoPr8
 
 Open source is powerful - but can it be profitable? Many projects thrive, while others vanish. What makes the difference? In this talk, I’ll reveal real-world strategies, mistakes, and lessons from launching and scaling an open-source project. Learn how to turn GitHub stars ⭐ into revenue!
 
+## Key takeaways
+
+- At typical mid-level rates, Vuestic UI took over 22,000 hours, close to half a million euros, while Vuestic Admin took over 4,000 hours and Epic Spinners about 470, so track what an open source project really costs.
+- A successful open source project needs three things: a strong idea that solves a real problem, an active community of contributors, and a sustainable monetization model chosen from day one.
+- The seven monetization models are open core, SaaS hosting, dual licensing, support and consulting, plugin marketplaces, sponsorship and education, and most successful projects combine two or three.
+- Match the model to the stage: sponsorship, education and consulting early; open core, SaaS and marketplace while growing; licensing, support and enterprise consulting once companies depend on it.
+- Start sharing the story before launch on social media, Reddit and Discord, ask users for real feedback instead of stars, and offer a few free consultations with clear limits before paid work.
+
 ## How to cite this talk
 
 Anastasiia Zvenigorodskaia, "Making Open Source Profitable", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Anastasiia_Zvenigorodskaia_opensource_profitable_making

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=JC6yecugCL8
 
 In highly regulated industries like finance, ensuring product compliance is crucial. Minimize risk by involving the Compliance team early in development, including them in demo sessions, tracking their requests in systems like Jira, and regularly reviewing the product from a compliance standpoint.
 
+## Key takeaways
+
+- In fintech, non-compliance can bring fines, reputation damage, customer loss and even business closure, so compliance belongs inside the product process, not after it.
+- Involve compliance from ideation: a quick call about a new idea often reshapes it into something compliant before work starts and avoids late-stage surprises.
+- Clarify which compliance specialist owns KYC, KYB, KYT and partner risk appetite, and bring every relevant person in rather than just one.
+- Hold a dedicated 30-minute compliance review every two weeks, separate from product demos, to catch upcoming audits and regulatory news.
+- Track compliance requests as Jira tickets, keep risk appetite and rules in Confluence, add compliance tasks to every sprint, and document everything precisely.
+
 ## How to cite this talk
 
 Kira Balabanova, "Strategies for incorporating compliance into the product development process", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Kira_Balabanova_21_compliance_development_process

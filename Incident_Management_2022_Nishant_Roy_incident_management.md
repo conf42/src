@@ -23,6 +23,14 @@ By the end of this talk, the audience should be able to answer the following que
 3. How can we build a healthy culture around learning from our mistakes and growing together?
 4. How to measure and track improvements to our incident management process?
 
+## Key takeaways
+
+- An incident differs from a bug when one or more people must stop everything to stop the bleeding immediately, while a bug can wait for business hours and its owning team.
+- Like Toyota's andon cord, anyone who notices impact should be empowered to declare an incident through a simple form or ticket that notifies someone right away.
+- Stop the bleeding before chasing root cause: roll back suspicious deploys, experiments, or config changes whose timing aligns, even if they seem unrelated.
+- Run blameless postmortems with a fixed template, an in-person review, and an SLA, using the five whys until the root cause is a missing safeguard, never a person.
+- Track MTTR, time between failures, and mean time to detection, and use error budgets, such as about 9 hours a year at 99.9%, to shift work from features to stability.
+
 ## How to cite this talk
 
 Nishant Roy, "Running an effective incident management process", Conf42 Incident Management 2022, September 29 2022. https://www.conf42.com/Incident_Management_2022_Nishant_Roy_incident_management

@@ -18,6 +18,14 @@ Hacking passed the eJPT with an 85% score and actively studying for my OSCP cert
 - Broken Authentication 
 - LFI - How we can protect ourselves against these attacks
 
+## Key takeaways
+
+- Sanitize every input on both front end and back end, because one unsanitized search box in OWASP Juice Shop is enough for cross-site scripting that can steal session cookies.
+- A classic SQL injection such as a quote followed by OR 1=1 can log in as admin, and sqlmap can then dump whole tables including password hashes.
+- Fix broken authentication with rate limits on login, a strong password policy, bcrypt-hashed passwords and unique signed tokens instead of guessable cookies like privilege=user.
+- Local file inclusion through an unchecked path parameter lets attackers read files such as /etc/passwd, so never pass user-supplied paths straight to file functions.
+- Without a budget for pen testers, scan with Nmap, Nessus or OpenVAS, close unneeded ports, restrict database access with an ACL, and plan against lateral movement.
+
 ## How to cite this talk
 
 Francesco Vecchi, "The Importance of Integrating Security Measures Throughout Development", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Francesco_Vecchi_integrating_security_measures_development

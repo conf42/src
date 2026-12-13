@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=e7rOpdfQLJM
 
 Discover how to overcome the “productivity paradox” in DevSecOps. Learn the top pitfalls draining developer effectiveness and a proven framework to boost secure delivery, reduce burnout, and build sustainable, high-performing engineering cultures.
 
+## Key takeaways
+
+- Developers value meaningful impact and seeing the big picture, while micromanagement is a well-documented anti-pattern for their productivity.
+- Activity metrics such as PRs, commits, deploys and lines of code drive unintended behaviour unless they are tied to outcomes and paired with qualitative measures.
+- Context switching across the growing DevSecOps and observability toolset is a major drain, so platforms and automation should minimise developer cognitive load.
+- Shift security left with processes and automation, and pay down tech debt early, or developers end up permanently playing catch-up.
+- Sustainable productivity rests on four pillars: clear goals, autonomy and trust, outcome-based measurement and continuous learning.
+
 ## How to cite this talk
 
 Kuldeep Deshwal, "Sustainable Developer Productivity: Avoiding Pitfalls in DevSecOps Culture", Conf42 DevSecOps 2025, December 4 2025. https://www.conf42.com/DevSecOps_2025_Kuldeep_Deshwal_culture_teams_secure

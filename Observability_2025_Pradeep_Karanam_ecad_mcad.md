@@ -13,6 +13,14 @@ cross-domain changes visible in real time. The result: faster
 decisions and major cuts in design rework during actual production
 programs.
 
+## Key takeaways
+
+- Late file handoffs between ECAD and MCAD teams inflate hardware costs by 8 to 10% and slip schedules by four to six weeks.
+- Replace milestone file drops with push-based events that share one schema: item id, revision id, geometry hash, user and timestamp.
+- An immutable audit store of every design event cuts root-cause time from hours to minutes and meets traceability rules in medical and automotive hardware.
+- Publishing ECAD and MCAD events to a Kafka broker with a stream processor flags keep-out violations within minutes, with back pressure and replay when a tool goes offline.
+- Pilots cut revision lead time from seven days to three and board spins from three to two; roll out in phases, starting with board outline events to keep noise low.
+
 ## How to cite this talk
 
 Pradeep Karanam, "Lighting Up Design Blind Spots: Event‑Driven Observability for ECAD–MCAD Collaboration", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Pradeep_Karanam_ecad_mcad

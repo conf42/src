@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=gtQSNuWgDDg
 
 Join me for an incredible **live-coding** masterclass to unlock the full potential of **Anti-Ban** & **Web Scraping**! From novice to virtuoso, you’ll learn the **latest legal techniques** for collecting crucial datasets to train AI models.
 
+## Key takeaways
+
+- Scrape responsibly: avoid overwhelming the site with requests, collect only public data such as reviews without personal details, and do not accept terms and conditions that bind you.
+- Basic header checks are beaten by copying a real Chrome User-Agent plus the matching sec-ch-ua client hint headers, while HTTP 429 rate limits call for spreading requests across many IPs through proxies.
+- Data center proxies are fast and cheap but their ASN reveals AWS, Azure or GCP; ISP proxies rent clean carrier IP ranges and residential proxies route through real user devices.
+- Scrapoxy plugs into Scrapy as middleware, rotates requests round robin across connectors like AWS or proxy vendors, and autoscales instances down when a scraping session ends to save cost.
+- When anti-bot JavaScript collects fingerprints, drive real browsers with Playwright, keep signals consistent such as matching browser time zone to proxy location, and deobfuscate encrypted payloads with Babel only when you need millions of fast requests.
+
 ## How to cite this talk
 
 Fabien Vauchelles, "Live-Coding: Master Anti-Ban & Web Scraping Techniques with Scrapoxy", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Fabien_Vauchelles_23_livecoding_antiban_webscraping

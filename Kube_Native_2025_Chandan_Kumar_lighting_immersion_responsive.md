@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ziBZmNXIlW4
 
 Discover how predictive algorithms and sub-100ms lighting control deliver 82% more immersion in gaming and entertainment. Learn the tech behind pre-computed surround lighting that scales across content formats bringing next-level realism to your smart home experience.
 
+## Key takeaways
+
+- Camera-based ambient lighting watches the screen, computes colors on the fly and sends them over ZigBee, adding roughly 200 to 300 ms of lag that leaves lights reacting after a scene has ended.
+- Pre-computing light signals from the video stream itself, with a look-ahead buffer about two seconds ahead, brought end-to-end latency down to 60.7 ms in benchmarks.
+- Because signals are prepared in advance, the node controller can compensate for each light's known network delay by sending commands early, keeping distant bulbs in sync with the picture.
+- Scene classification and focus detection pick the real subject, such as a rainbow rather than the blue sky, and pre-computation frees the system to use the full RGB gamut and 0 to 100% brightness.
+- The pipeline runs content input, frame analysis engine, predictive buffer, node controller, then lights, so creators could encode a lighting track once, much like a surround sound mix, for homes, games and cinemas.
+
 ## How to cite this talk
 
 Chandan Kumar, "Beyond Ambilight: Pre-Computed Surround Lighting for Sub-100ms Reactive Immersion", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Chandan_Kumar_lighting_immersion_responsive

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=_Txiw4hr3pQ
 
 Uncover how AI-powered observability is revolutionizing semiconductor design, slashing design cycles by 40% and boosting yields by 22%. Learn how leading chip makers implement real-time monitoring and predictive analytics to transform development workflows, overcome billion-transistor complexity
 
+## Key takeaways
+
+- 87% of semiconductor projects run late or over budget, often by several million dollars, which makes design-cycle observability a business priority.
+- AI-driven monitoring of design automation, rule verification and simulation can cut semiconductor design cycles by up to 40%.
+- Manufacturing telemetry across more than a hundred process parameters, analysed with machine learning, helps identify patterns that raise yield.
+- Telemetry from deployed edge chips under real-world conditions enables dynamic power and performance optimization and longer battery life.
+- Roll out in three phases: assessment with gap analysis and measurable KPIs, integration with minimal workflow disruption, then optimization with predictive models.
+
 ## How to cite this talk
 
 Naveen Desai, "AI-Powered Observability in Semiconductor Design: Achieving Real-Time Insights and 40% Faster Design Cycles Through Advanced Monitoring and Analytics", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Naveen_Desai_design_semiconductor_40

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=MsT_CCSlGJ0
 
 How can developers harness GenAI code generation tools to build better software? Learn how to automate tedious tasks of writing test code. Gain insights into leveraging AI-driven tools to make test generation easier, faster and create higher-quality software. Be the testing hero your team needs!
 
+## Key takeaways
+
+- Bug costs grow exponentially the later they are found, so catching defects with unit tests close to coding is far cheaper than finding them in production, as the CrowdStrike outage showed.
+- Developers spend roughly a third of their time on tests and test-related bug fixing, which makes unit test generation one of the highest-value uses of GenAI dev tools.
+- Assistant tools such as Cursor produce test suggestions that often need several AI quick fixes for wrong types or object shapes, while task-focused agents such as Early aim to deliver compiling tests with mocks and edge cases.
+- Generated unit tests can drive TDD: start from a method signature and documentation, regenerate tests as the implementation grows, and watch red edge-case tests turn green.
+- High coverage does not mean good tests; mutation testing with Stryker showed a 96.55 score with full tests, dropping sharply when three method tests were removed even at 87 percent coverage.
+
 ## How to cite this talk
 
 Sharon Barr, "Who likes unit testing? You code, let GenAI DevTools worry about the test", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Sharon_Barr_63_genaidevtools_unittesting_automation

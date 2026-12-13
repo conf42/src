@@ -16,6 +16,14 @@ Modern observability—centralized logging, distributed tracing, and metrics—p
 
 Attendees will gain a research-backed roadmap for transforming legacy insurance platforms into agile, scalable cloud-native systems using Go.
 
+## Key takeaways
+
+- Split an insurance monolith along business bounded contexts such as policy, claims, billing and underwriting, each owning its own data store and versioned API; a shared database means shared coupling.
+- Find service boundaries by mapping domain events like policy bound or claim received with engineers, business stakeholders and subject matter experts before writing code.
+- Publishing claim events to Kafka, EventBridge or Pub/Sub instead of calling fraud detection synchronously keeps a catastrophe-driven claims spike from cascading into a platform-wide outage.
+- Use the Saga or outbox pattern for cross-service consistency instead of distributed locks and two-phase commits, and let a service mesh like Istio or Linkerd standardize mTLS, retries and circuit breaking.
+- Keep the legacy system running behind an API facade during migration so there is never a window of regulatory non-compliance.
+
 ## How to cite this talk
 
 Sulabh Jain, "Building Cloud-Native Insurance Core Systems with Go", Conf42 Golang 2026, May 21 2026. https://www.conf42.com/Golang_2026_Sulabh_Jain_building_cloud_native

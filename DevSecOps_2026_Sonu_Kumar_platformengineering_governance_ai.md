@@ -10,6 +10,14 @@ Modern platform teams face a dual challenge: building secure infrastructure that
 
 The presentation explores how platform engineering evolves to support retrieval-augmented generation, inference services, intelligent agents, and model lifecycle management alongside traditional cloud-native workloads. It examines production-ready practices for integrating policy-as-code, zero-trust security, model provenance, auditability, role-based access control, and continuous observability into AI-enabled platforms. The session also demonstrates how governed AI agents can automate deployment validation, incident response, self-healing, operational remediation, and compliance while maintaining human oversight through approval gates and measurable policies. Using real-world platform engineering experiences, attendees will gain actionable guidance for designing secure, scalable, and resilient AI-powered DevSecOps platforms that combine automation with governance. The discussion concludes with practical lessons on balancing innovation, operational safety, and security while preparing engineering organizations for the next generation of autonomous software delivery and intelligent cloud operations.
 
+## Key takeaways
+
+- Run AI workloads and regular services through one control plane with the same admission policies, identity, registry and GitOps, because two separate platforms leave the risk in the gap between them.
+- Treat models as supply chain artifacts: sign them with Sigstore Cosign, attach a bill of materials, and have the admission policy verify the signature before any model runs.
+- Enforce document permissions at retrieval time in RAG pipelines, and treat an embedding model upgrade as a blue-green re-index of the whole corpus because old and new vectors cannot be mixed.
+- Give agents their own narrow Kubernetes service account and route every tool call through a gateway that asks the policy engine before acting, with autonomy tiers by blast radius and new policies run in audit mode first.
+- In a canary incident, an agent rolled back a bad model in nine minutes as a tier-one action, while policy blocked its tier-three proposal to drain shared GPU nodes; the fix became an admission rule requiring declared GPU memory.
+
 ## How to cite this talk
 
 Sonu Kumar, "Building AI-Native DevSecOps Platforms with Governed Platform Engineering", Conf42 DevSecOps 2026, October 1 2026. https://www.conf42.com/DevSecOps_2026_Sonu_Kumar_platformengineering_governance_ai

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=SJGfZ3RU_3Y
 
 You will learn how to implement your SaaS product with Go and handle the remaining parts with automation. Static code analysis, vulnerability scanning, infra, application deployment, etc... will be all automated by default.
 
+## Key takeaways
+
+- Load configuration from YAML into Go structs and let environment variables such as APP_PORT override nested keys, following the twelve-factor app rule for cloud workloads.
+- Zap buffers log lines for speed, so defer a sync before exit, and add key-value context such as session or customer so logs can be filtered in a backend like Elasticsearch.
+- GoReleaser builds cross-platform binaries and Docker images from one YAML file, and with golangci-lint in GitHub Actions every push is linted, built and released to GitHub Container Registry.
+- Stripe handles subscriptions, checkout and invoicing; the product only needs a periodic job that sends usage records, such as questions per customer per hour, with the increment action.
+- Terraform Cloud provisions the Kubernetes cluster, Argo CD deploys the Helm chart, External Secrets syncs secrets from Vault or cloud secret managers, and cert-manager with Let's Encrypt and Cloudflare DNS adds TLS.
+
 ## How to cite this talk
 
 Huseyin Babal, "Swiss Army Knife for SaaS Products Build with Go", Conf42 Golang 2023, April 20 2023. https://www.conf42.com/Golang_2023_Huseyin_Babal_swiss_army_knife_saas_products

@@ -10,6 +10,14 @@ Designing and building machine learning systems require a lot of skill, time, an
 
 Some attacks have been customized to take advantage of vulnerabilities present in certain libraries. Other attacks may take advantage of vulnerabilities present in the custom code of ML engineers as well. There are different ways to attack machine learning systems and most data science teams are not equipped with the skills required to secure the systems they built. In this talk, we will discuss in detail the **cybersecurity attack chain** and how this affects a company's strategy when setting up different layers of security. We will discuss the different ways ML systems can be attacked and compromised and along the way, we will share the relevant strategies to mitigate these attacks.
 
+## Key takeaways
+
+- Following best practices does not prove a system is secure; like load testing, security must be tested with scanners and an attacker's mindset that maps exposure, privilege escalation and lateral movement.
+- Loading a pre-built model or using a container image from an outside party can run a hidden payload that opens a port, and over-permissive instance roles then let the attacker delete or create cloud resources.
+- Enable network isolation for training jobs so malicious code cannot reach the internet, while distributed training nodes can still talk to each other.
+- Scan servers and custom container images continuously with a tool like Amazon Inspector, because libraries that are clean today can have new vulnerabilities discovered a year later.
+- Use infrastructure as code to spin up dedicated environments for penetration and load testing, roll security changes through staging first, apply least privilege IAM, and keep manual approval steps in CI/CD.
+
 ## How to cite this talk
 
 Joshua Arvin Lat, "Hacking and Securing Machine Learning Systems and Environments", Conf42 Machine Learning 2022, May 19 2022. https://www.conf42.com/Machine_Learning_2022_Joshua_Arvin_Lat_hacking_securing_systems_environments

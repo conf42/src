@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Z8H-hzrG-tM
 
 Discover how AI transforms data engineering from manual drudgery to strategic advantage. Learn how leading companies use intelligent automation to slash pipeline costs, prevent errors, and free teams for high-value work. Get practical frameworks to implement these game-changers today.
 
+## Key takeaways
+
+- Data engineers spend about 68% of their time on maintenance and around four and a half hours a day debugging pipelines, while 23% of data quality problems surface only in production.
+- AI-powered ETL replaces manual schema mapping, rigid rules, reactive error handling and static Spark tuning with automatic schema discovery, learned transformations and real-time self-tuning.
+- Reported gains include an 85% reduction in manual schema mapping, 92% of anomalies caught before production and a 43% cut in pipeline maintenance costs.
+- Self-healing pipelines detect anomalies, diagnose the root cause, apply a fix from a prebuilt library and record it so similar failures are resolved faster next time.
+- Adopt AI in four steps: find repetitive high-effort tasks, start with one critical pipeline, measure time saved and data quality, then scale gradually.
+
 ## How to cite this talk
 
 Janardhan Reddy Kasireddy, "Beyond ETL: How AI Is Revolutionizing Data Engineering Workflows", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Janardhan_Reddy_Kasireddy_engineering_workflows_revolutionizing

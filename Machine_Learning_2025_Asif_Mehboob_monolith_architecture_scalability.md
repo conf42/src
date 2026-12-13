@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=c2f7oWwWTqE
 
 Struggling to choose between microservices and monoliths? Discover how to select the best architecture for scalability, performance, and efficiency! Learn the pros, cons, and trade-offs of each to build robust, future-proof apps that match your growth and business needs.
 
+## Key takeaways
+
+- Architecture is hard to change later and often means a rebuild, so choose between monolith and microservices early based on complexity, scale, team structure and a three to five year growth trajectory.
+- An in-process function call in a monolith takes about one millisecond while an API call between microservices takes 50 to 100 milliseconds, adding five to ten times the processing overhead.
+- Microservices isolate failures with patterns like circuit breakers and fallbacks and let you scale only the bottleneck, while a single critical bug can take down a whole monolith.
+- Monoliths suit small applications, early-stage startups and lean teams, while microservices pay off for large enterprises with many teams, high traffic and distinct bounded contexts.
+- A pragmatic path is a modular monolith that strategically extracts services, as Netflix did after a database corruption outage before growing to over 700 microservices.
+
 ## How to cite this talk
 
 Asif Mehboob, "Choosing the Right Architecture: Microservices vs. Monolith for Scalability and Efficiency", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Asif_Mehboob_monolith_architecture_scalability

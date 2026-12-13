@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=MK9I0OVh90c
 
 Lint rules improves developer productivity and minimizes errors. But what if your large scale application contains thousands of lint failures? Discover effective strategies to resolve them so that we can once again rely on lint rules to ensure consistent code quality and a more maintainable codebase
 
+## Key takeaways
+
+- Catch lint errors in layers, in the IDE, in pre-commit hooks with Husky and in CI checks on pull requests, and let Prettier settle formatting so reviews skip style debates.
+- ESLint rules like no-unsafe-optional-chaining catch real bugs, such as undefined plus a number producing NaN, which code review alone misses in a large codebase.
+- In an 8-year-old LinkedIn app with 24k files and 800 contributors, blocking commits on files with lint failures stopped the bleeding, while per-rule limits added accounting overhead.
+- A lint proposal process required all existing failures to be fixed before a new rule became an error, with a volunteer task force owning the linting setup.
+- A single owner per file, a nightly Checkup job producing SARIF dashboards, weekly green-yellow-red team scorecards and personal shout-outs removed close to 6000 failures in a little over a year.
+
 ## How to cite this talk
 
 Chris Ng, "Road to Zero Lint Failures: Tackling Code Quality Challenges at Scale", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Chris_Ng_zero_lint_failures_tackling_codequality_challenges

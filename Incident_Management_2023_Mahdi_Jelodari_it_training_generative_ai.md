@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=RQejDeQdj60
 At Uptime Labs, we focus on developing a simulation platform to train IT
 engineers and managers to respond eﬀectively to incidents. In this talk you will see how we enable our practitioners to form better hypothesis during the incident using AI. Step-by-step thinking and reasoning will be showcased.
 
+## Key takeaways
+
+- Incident management is as much about people as technology: coordination, communication, time management, and working under stress need practice alongside technical skills.
+- Simulated drills on a realistic e-commerce stack with microservices, Kubernetes, and dashboards let teams practice incident response without risk of breaking real systems.
+- Generative AI characters with distinct personalities, delays, and stubbornness mimic how real teammates and stakeholders behave under pressure in a Slack incident bridge.
+- Declaring who the incident manager is early in the incident bridge tells the whole team who is in command.
+- Working through size-up, triage, action, and review, an AI assistant that matches logs to past incidents helps form hypotheses, such as reverting a recent frontend change.
+
 ## How to cite this talk
 
 Mahdi Jelodari, "IT incident management training and assessment using generative AI", Conf42 Incident Management 2023, October 19 2023. https://www.conf42.com/Incident_Management_2023_Mahdi_Jelodari_it_training_generative_ai

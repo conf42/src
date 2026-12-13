@@ -25,6 +25,14 @@ Target Audience - CTOs / Heads of Engineering / Technology Leaders, Senior Engin
 
 Pre-requisites - API Design Basics, Backward Compatibility, Service Virtualisation, Experience with Contract testing will be a bonus
 
+## Key takeaways
+
+- Hand-rolled mocks drift from the real provider, such as sending an ID as a string when the provider expects an integer, so incompatibilities surface only in integration testing or production.
+- An OpenAPI or WSDL spec only describes the API; turning it into executable contracts, as tests against the provider and as a stub server for the consumer, keeps both sides honest.
+- Generative contract tests that send boundary and negative values exposed a 500 error from a missing null check that ordinary happy-path tests missed.
+- Comparing two versions of a spec catches breaking changes without code, such as making an optional nullable field non-nullable or changing a schema used in both request and response.
+- Keep API specs in a central version-controlled contract repo with pull requests, linting such as Stoplight Spectral and backward compatibility checks, so it is the single source of truth for CI.
+
 ## How to cite this talk
 
 Hari Krishnan, "Contract Driven Development - Deploying your MicroServices independently without integration testing", Conf42 Incident Management 2022, September 29 2022. https://www.conf42.com/Incident_Management_2022_Hari_Krishnan_contract_driven_development_microservices

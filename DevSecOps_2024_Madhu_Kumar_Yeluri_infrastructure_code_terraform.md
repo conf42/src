@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=1KHQuaiR0iI
 
 In "Code your Cloud: Infrastructure as Code Best Practices with Terraform," we will explore the transformative power of managing cloud infrastructure through code. We'll delve into the key principles of Infrastructure as Code (IaC), focusing on how Terraform enables scalability and reliability.
 
+## Key takeaways
+
+- Organize Terraform code by layer such as network, database and application, with consistent files like main.tf, variables.tf and outputs.tf, and build single-purpose modules with clear inputs and outputs.
+- Store Terraform state remotely, for example in an Amazon S3 bucket with DynamoDB locking, and secure and version it because state files can hold sensitive data.
+- Isolate dev, staging and production with Terraform workspaces or separate directories so a change in one environment cannot affect another.
+- Never hard-code secrets or API keys in Terraform; pull them from AWS Secrets Manager, Parameter Store or HashiCorp Vault and grant least-privilege access with auditing.
+- Run Terraform in CI/CD with Terratest or Checkov checks, and run terraform plan regularly as an automated drift check to catch manual console changes.
+
 ## How to cite this talk
 
 Madhu Kumar Yeluri, "Code your Cloud: Infrastructure as a Code Best Practices with Terraform", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Madhu_Kumar_Yeluri_infrastructure_code_terraform

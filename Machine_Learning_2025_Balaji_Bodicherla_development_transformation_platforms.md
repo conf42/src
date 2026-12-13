@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=GKbfsS8rjvM
 
 Unlock the power of low-code/no-code platforms to boost digital transformation! Accelerate app development, reduce costs, and empower non-technical users to innovate. Learn strategies to tackle governance, security, and scalability challenges for ultimate success
 
+## Key takeaways
+
+- Low-code and no-code tools, including Salesforce's move toward drag-and-drop configuration over Apex code, let business users build applications up to 10 times faster than traditional development.
+- Reported gains include development timelines cut by about 70%, maintenance costs down by up to 80% and infrastructure footprint reduced by 40%.
+- The main obstacles are governance, with 67% of enterprises struggling to oversee citizen-built apps, security consistency at 64%, scalability limits for complex logic, and integration with legacy systems.
+- A center of excellence with an application inventory, role-based access control, end-to-end encryption, automated compliance checks and mandatory documentation keeps citizen development safe.
+- Adopt in stages: assess readiness, evaluate platforms on scalability, security and integration, run a pilot with clear success metrics, then expand with training and governance.
+
 ## How to cite this talk
 
 Balaji Bodicherla, "Empowering Digital Transformation: Using Low-Code/No-Code Platforms to Speed Up Development", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Balaji_Bodicherla_development_transformation_platforms

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=sL1YCk2ArTM
 
 How to react to something happening with the application as fast as possible? How to reach SLOs beyond three nines (99.9%)? The answer is to automate the reaction to an incident and to automate triggering this reaction. How to implement it? The answer is "Actionable Alerts".
 
+## Key takeaways
+
+- An efficient alert has three parts: when it fires (condition), what it carries (context and metadata), and how it is delivered (notification channel).
+- Alert on signals that reflect user experience, such as the golden signals of latency, traffic, errors and saturation, rather than on raw system resources.
+- Condition alerts over a time window, for example average latency over two minutes instead of a single slow request, to avoid crying wolf on transient spikes.
+- An alert response can be automated when the alert is actionable, its cause is deterministic from the captured data, and the fix needs no human decision.
+- In Google Cloud, a Pub/Sub notification channel sending alert data as JSON can trigger a Cloud Build job that rolls a failing Cloud Function back to its previous version.
+
 ## How to cite this talk
 
 Leonid Yankulin, "Praemonitus praemunitus: use actionable alerts to fix problems quickly", Conf42 Observability 2024, June 13 2024. https://www.conf42.com/Observability_2024_Leonid_Yankulin_actionable_alerts_fix

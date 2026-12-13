@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=8I7ChAZgC0k
 
 Unlock the future of digital transformation! Learn how to modernize legacy systems, cut operational costs by 30%, boost system performance by 60%, and leverage AI and cloud technologies to stay competitive. Discover proven strategies for balancing innovation with reliability in this must-see session
 
+## Key takeaways
+
+- Legacy maintenance eats 60 to 80% of IT budgets, so modernization targets 15 to 30% cost cuts, 40 to 60% faster responses and 99.9% availability throughout the transition.
+- Evaluate every application against the six R cloud migration patterns, and use the strangler fig pattern, which reduces risk by 30 to 40% compared with big bang rewrites.
+- About 70% of digital transformations fail from poor change management; incremental UI changes and dedicated change champions reach around 80% success versus 30% without them.
+- Allocate 15 to 20% of the modernization budget to training, support and adoption, using microlearning, video guides and real-time feedback channels.
+- Using large language models for code analysis and documentation gave 45% faster migration planning and 60% more accurate dependency mapping.
+
 ## How to cite this talk
 
 Sasidhar Reddy Somula, "Modernizing Legacy Systems: Achieving Innovation and Stability for Future-Ready Enterprises", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Sasidhar_Reddy_Somula_systems_legacy_modernizing

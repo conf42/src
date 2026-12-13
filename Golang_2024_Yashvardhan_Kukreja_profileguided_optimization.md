@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=8yrhrtZOfgM
 
 This talk would uncover the performance boosts PGO offers to Go apps, from streamlining hot paths to minimizing resource consumption. Not only a theoretical explainer but we'd practically instrument Go binaries to depict the real powers of PGO while touching base with its industrial implications.
 
+## Key takeaways
+
+- Inlining removes function call overhead, but inlining everything bloats the binary and causes instruction cache misses and page faults, so only hot functions should be inlined.
+- Instrumentation-based feedback optimization adds counters to the code and relies on benchmarks that may not match production, while sample-based profiling captures real runtime behavior without extra code.
+- To use PGO in Go, collect a 30-second CPU profile under real or load-test traffic, save it as default.pgo next to main, and build with -pgo=auto.
+- In a markdown rendering server demo, PGO made the compiler inline io.ReadAll and cut average latency by about 2 percent, from 309 to 301 microseconds, with zero code changes.
+- A PGO build produces a slightly larger binary, about 0.2 MB bigger in the demo, because hot call sites now carry inlined function bodies.
+
 ## How to cite this talk
 
 Yashvardhan Kukreja, "From Slow to Go: Boosting your code with Profile-Guided Optimization", Conf42 Golang 2024, April 25 2024. https://www.conf42.com/Golang_2024_Yashvardhan_Kukreja_profileguided_optimization

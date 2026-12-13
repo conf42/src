@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=778XTZ5ob3w
 
 Discover how modern aircraft digital twins process 1.2TB of daily telemetry to predict failures 28 days in advance with 97% accuracy, slashing downtime and saving millions. See how aviation's cutting-edge observability techniques can revolutionize your monitoring strategy.
 
+## Key takeaways
+
+- Modern aircraft generate over 200,000 data points and up to 1.2 TB of data daily, which digital twins use to predict failures 28 days ahead with 97.3% accuracy.
+- Fusing vibration sensors sampled at 20 kHz, thermal imaging at 0.1 degree Celsius resolution and ultrasonic acoustic monitoring reveals failure patterns that single sensors miss.
+- Onboard edge computing with data filtering cuts transmission by 87% and keeps anomaly detection running mid-flight, while the cloud aggregates fleet-wide data.
+- A European carrier running digital twins on 137 aircraft saw a 93% drop in unexpected component failures and saved about 4.3 million euros in AOG costs.
+- Phase the rollout from assessment and data foundation to twin development and fleet expansion; it takes 18 to 24 months, with return on investment often in 7 to 9 months.
+
 ## How to cite this talk
 
 Divakar Duraiyan, "Aircraft Observability Revolution: How Digital Twins Transform Flight Data into Predictive Maintenance Insights", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Divakar_Duraiyan_aircraft_digital_twins

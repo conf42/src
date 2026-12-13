@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=VcD_I0i3Ndg
 
 Unlock the secrets to resilient commerce systems! Learn how end-to-end observability transforms checkout, payments, and risk detection for massive-scale merchants — and why it’s your greatest defense against downtime and revenue loss.
 
+## Key takeaways
+
+- Commerce observability asks whether customers can complete a purchase, not just whether services return 200, because a checkout API can be healthy while a payment bug blocks every sale.
+- Instrument every step of the funnel and the subscription lifecycle, from discovery and checkout to fraud decisions, billing, renewal and expansion, since each step carries direct revenue impact.
+- Involuntary churn from failed payments can make up 20 to 40% of subscription churn, so track payment success by processor, retry success and renewal failures in real time.
+- Anomaly detection on business metrics catches unknown unknowns, such as 3DS failing for certain card types in one country, that infrastructure dashboards never show.
+- Product managers should add visibility to acceptance criteria, such as payment success by method and wallet errors by region; one Adobe team found a broken card-update integration this way and fixed it within 48 hours.
+
 ## How to cite this talk
 
 Ashwin Das Gururaja and Devang Gaur, "Beyond the Dashboard: Building End-to-End Observability for Commerce and Payment Systems", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Ashwin_Das_Gururaja_Devang_Gaur_dashboard_payment_commerce

@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=yjpbdhiDVRE
 Git is the source of truth for the system’s intended state, observability the source of truth for actual state.
 Internal observability allows the GitOps controller to identify configuration drift; external observability allows operations staff and other systems to identify changes in the cluster.
 
+## Key takeaways
+
+- Git is the source of truth for a system's intended state and observability is the source of truth for its actual state, so GitOps cannot work without observability.
+- Monitoring mostly feeds post-mortem analysis of piles of logs, while observability actively gathers the relevant signals so problems are known before users report them.
+- The OpenGitOps principles say the desired state is declarative, versioned and immutable, pulled automatically by software agents, and continuously reconciled against the live system.
+- In Argo CD a new application shows as out of sync until synced, and its UI flags failing pods in red so you can roll back from the UI or the CLI.
+- Internal observability lets the GitOps controller detect configuration drift, while external observability lets operations staff and other systems see changes in the cluster.
+
 ## How to cite this talk
 
 Alejandro Mercado, "Observability: the Key to Unlocking GitOps", Conf42 Observability 2023, June 8 2023. https://www.conf42.com/Observability_2023_Alejandro_Mercado_unlocking_gitops

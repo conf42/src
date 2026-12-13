@@ -12,6 +12,14 @@ We delve into cutting-edge supervised models like Random Forests and Gradient Bo
 Advanced feature engineering across temporal (achieving 94.8% timing anomaly detection), network (with 95.2% accuracy in fraud ring detection), and behavioral domains (distinguishing bots with 93.8% accuracy) has further revolutionized fraud prevention.
 Scalability remains paramount—optimized distributed systems now handle 2.7 million transactions per minute with 99.992% uptime, achieving consistent sub-150 millisecond decision times. Moreover, hybrid systems integrating ML with rule-based logic have elevated detection accuracies to 97.4%, while smart manual review systems have improved reviewer efficiency by 57.2%.
 
+## Key takeaways
+
+- Static fraud rules produce false positive rates above 28%, and false declines cost merchants over $3.6 billion a year and drive genuine customers away.
+- Random Forests suit cases needing explainability for regulators, Gradient Boosting handles rare imbalanced fraud cases, and neural networks capture subtle patterns.
+- Unsupervised methods such as Isolation Forests, autoencoders and clustering catch about 26.8% of novel fraud patterns that supervised models and rules miss.
+- Combine temporal, network and behavioral features, such as gift card bursts, shared devices and IPs, or cursor and typing patterns that separate bots from humans.
+- Hybrid systems pairing rules as guardrails with ML push detection above 97%, and ML-prioritized manual review cuts review time by over 30%.
+
 ## How to cite this talk
 
 Surendra Lakkaraju, "Harnessing Machine Learning to Combat E-commerce Fraud: Real-time Detection, Advanced Feature Engineering, and Scalable Systems", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Surendra_Lakkaraju_ecommerce_fraud

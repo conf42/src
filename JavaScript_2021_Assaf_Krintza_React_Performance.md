@@ -16,6 +16,14 @@ But sometimes, using React's state and prop updates is not the best choice to ha
 
 In this talk we will learn all about the reconciliation algorithm. What triggers it, and more importantly when and how to avoid it.
 
+## Key takeaways
+
+- React runs its reconciliation algorithm, a diff of the old and new element trees, on every prop or state update, so declarative code always has a runtime cost.
+- Before optimizing, check you are not in development mode: the demo ran at about 11 FPS on the dev server and 50 to 100% faster as a production build.
+- React.memo skips re-rendering a pure component when its props are shallowly equal, which made a draggable wrapping a slow child smooth again.
+- Because React.memo compares objects by reference, never mutate prop objects; create a new object with the spread operator instead.
+- Pass slow components as children to a generic wrapper and keep state as low in the tree as possible, so unrelated components do not re-render.
+
 ## How to cite this talk
 
 Assaf Krintza, "React is Killing your Performance and it's Your Fault", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Assaf_Krintza_React_Performance

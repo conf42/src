@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=s_kvQcr1aNI
 
 Usually, the talks on AI are about technical issues & future predictions, resulting in products that are "cool" technologically but “unfit” in addressing the real needs of users. This session aims at breaking that trend & bringing AI/ML developers closer to the process of design thinking.
 
+## Key takeaways
+
+- Users and businesses distrust AI because of bias, accuracy drift, poor explainability, copyright concerns, parroting and hallucinations, largely caused by tech-focused development that ignores users.
+- Use design thinking for wicked problems that need deep user insight and a new experience, not as a quick fix, a hammer looking for nails, or a reaction to competitors.
+- In the empathize mode, observe users in their real non-AI context, such as a patient receiving a diagnosis, to choose trustworthy data sources and the right user group.
+- Define measurable values early, such as target accuracy, allowed drift, continuous learning and privacy rules, and test every prototype against them with security and infrastructure teams involved.
+- Test AI prototypes by showing something real, with new demographics and newer datasets, to catch bias, hallucinations and drift before code reaches production.
+
 ## How to cite this talk
 
 Arushi Srivastava, "Design Think before you create your next AI product", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Arushi_Srivastava_design_think_create

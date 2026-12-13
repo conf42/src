@@ -33,6 +33,14 @@ This scalable solution is pivotal for healthcare organizations transitioning to 
 ## Conclusion
 The SMS Member Engagement System sets the stage for future advancements in healthcare communication, delivering tangible benefits for both healthcare providers and patients. By streamlining workflows, improving patient outcomes, and supporting value-based care, this framework is a key enabler of more efficient and effective healthcare delivery.
 
+## Key takeaways
+
+- Traditional outreach reaches only 38% of patients within 24 hours, so SMS is used to speed up time-sensitive care gap closure.
+- The SMS platform sits on a HIPAA-compliant stack: an HL7 and FHIR integration layer with EHRs, a clinical message processing engine, a protected health information database and a compliance layer.
+- For diabetes, structured SMS pathways aligned with American Diabetes Association guidelines send blood glucose monitoring prompts and adherence support between visits.
+- After discharge, sequenced messages reinforce instructions, remind about follow-up appointments, verify medication understanding and run symptom checks with alert thresholds.
+- Structured social determinants of health check-ins by SMS connected up to 35% more vulnerable patients with community resources for food, transportation and housing.
+
 ## How to cite this talk
 
 Roja Perumandla, "Revolutionizing Healthcare Population Management: Using SMS Tech to Boost Engagement & Outcomes", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Roja_Perumandla_population_management

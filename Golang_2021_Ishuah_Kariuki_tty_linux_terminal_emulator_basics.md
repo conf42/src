@@ -18,6 +18,14 @@ Talk outline:
  3. 10-minute Codelab: Build and run a simple terminal emulator in Golang.
  4. Conclusion/Q&A
 
+## Key takeaways
+
+- TTY stands for teletype: in the 1960s engineers reused existing teletype machines as computer input and output devices, and the name stuck in Unix.
+- The kernel TTY device has three parts: the UART driver moving bytes, the line discipline buffering and echoing input and handling backspace, and the TTY driver delivering input to the foreground process.
+- Pseudo terminals moved terminal emulation into user space: the PTY master is attached to the terminal emulator and the PTY slave to the program being controlled, such as bash.
+- In Go, the creack/pty package starts a command like bash on a PTY slave and returns the master, which you write keystrokes to and read output from.
+- A readable emulator uses two goroutines: one reads runes from the PTY master into a fixed-size line buffer, the other redraws the UI from that buffer every 100 milliseconds.
+
 ## How to cite this talk
 
 Ishuah Kariuki, "Terminal Emulator Basics in Golang", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Ishuah_Kariuki_tty_linux_terminal_emulator_basics

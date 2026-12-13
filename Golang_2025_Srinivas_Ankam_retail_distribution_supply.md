@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=iRUieuj-y0U
 
 Discover how Go-powered microservices are transforming retail supply chains! Learn practical patterns for building high-performance, sustainable systems using Golang, cloud-native architectures, and open source tools that deliver measurable business impact while slashing carbon emissions.
 
+## Key takeaways
+
+- A European grocery chain using Go microservices for logistics cut fuel use by 28%, sped up deliveries by 32%, and reduced carbon emissions by 5,400 tons a year.
+- Split retail systems into order processing, inventory management, logistics optimization and analytics services with clear boundaries and shared development and deployment practices.
+- Goroutines let a single Go service handle over 10,000 concurrent inventory updates, channels pass orders safely from payment to shipping, and the context package cancels stuck requests.
+- Resilient supply chains need real-time disruption detection, dynamic rerouting, inventory reallocation to critical needs, and automated recovery back to normal operations.
+- Start with one pilot microservice such as inventory optimization or distribution routing, then scale the working patterns; measurable results typically show within 90 days.
+
 ## How to cite this talk
 
 Srinivas Ankam, "Golang-Powered Retail Distribution: Transforming Supply Chains Through Cloud-Native Innovation", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Srinivas_Ankam_retail_distribution_supply

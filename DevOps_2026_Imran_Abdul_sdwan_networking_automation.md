@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=OKWke4Hmt74
 
 Stop treating networks like snowflakes! Learn how to apply GitOps and IaC to enterprise networking with SD-WAN automation, zero trust segmentation, and CI/CD pipelines for network changes. Real-world patterns for DevOps teams ready to automate their network infrastructure.
 
+## Key takeaways
+
+- Managing network devices as declarative YAML templates in Git, deployed by a CI/CD pipeline, cut changes across 500+ sites from three to five days to about 15 minutes with a 95% success rate.
+- Every network change should flow through a GitOps workflow: branch and pull request, automated syntax and policy checks, simulation in a virtual copy of production, then peer review.
+- Roll network changes out as canaries: one or two test sites watched for 30 to 60 minutes, then 10%, 50% and 100%, with automated rollback to the last known good config in Git.
+- Zero trust micro-segmentation keeps SCADA systems at wind and solar sites talking only to their control servers, so one compromised device cannot move laterally to corporate systems.
+- Start by putting existing device configs into version control and building pre-deployment validation, which catches about 80% of errors before they reach production.
+
 ## How to cite this talk
 
 Imran Abdul, "Infrastructure as Code for Enterprise Networks: Automating SD-WAN and Zero Trust", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Imran_Abdul_sdwan_networking_automation

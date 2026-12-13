@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Tq4_HQmXT68
 
 Typical start-up build its initial infrastructure quick and dirty to get relevant and grow fast. Its awesome, but the fee comes later as not-bestpractised tools that consume a lot of time and money to manage them. In this session we will show how to switch from huge one-node Jenkins server to high-performance Jenkins fleet based on on-spot agents.
 
+## Key takeaways
+
+- A single oversized Jenkins server becomes a single point of failure, blocks parallel builds, needs constant monitoring, and its always-on bill grows with the company.
+- The EC2 Fleet plugin lets a small Jenkins coordinator trigger AWS Auto Scaling groups of spot agents, with a separate fleet per pipeline type sized to its workload.
+- Listing several suitable instance types in the Auto Scaling group lets AWS swap in another type when a spot type is unavailable, so pipelines still start.
+- Launch template user data installs build prerequisites like Node.js or a Java version, and a readiness flag checked every few seconds tells Jenkins when the agent can run.
+- Setting minimum and desired capacity to zero means no agents run between builds, and the coordinator can drop to a t3.medium at about 45 dollars a month.
+
 ## How to cite this talk
 
 Valera Bronshtein, "How to build low-cost CI/CD solution on top of AWS", Conf42 Incident Management 2022, September 29 2022. https://www.conf42.com/Incident_Management_2022_Valera_Bronshtein_build_lowcost_cicd_solution_aws

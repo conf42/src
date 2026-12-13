@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=UXiDi6I-RJg
 
 Discover how Zero Trust Architecture is transforming incident management and reshaping cybersecurity! Learn how ZTA principles like "never trust, always verify" and cutting-edge technologies like AI and blockchain can slash threat response times and reduce breaches.
 
+## Key takeaways
+
+- Perimeter security trusts everything inside, so one breach through a weak VPN, API or IoT device lets attackers move laterally across the whole network.
+- Zero trust evaluates every request on identity, device posture, location and behaviour, and keeps re-checking during the session rather than only at login.
+- Micro-segmentation with tools like VMware NSX or Cisco ACI traps a threat in one zone, for example blocking finance workloads from talking to HR systems unless needed.
+- Start implementation with MFA and a central identity provider with continuously validated SSO, then add micro-segmentation and policy enforcement points such as next-gen firewalls, IDS/IPS and secure web gateways.
+- Expect pushback on continuous authentication, legacy systems that need workarounds like virtual patching, latency from extra checks, and upfront cost for tools, training and redesign.
+
 ## How to cite this talk
 
 Samikya Reddy Balguri, "Revolutionizing Incident Management with Zero Trust Architecture: A Data-Driven Approach to Mitigating Cyber Threats", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Samikya_Reddy_Balguri_41_zero_trust_cyber

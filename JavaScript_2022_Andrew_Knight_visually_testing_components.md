@@ -16,6 +16,14 @@ How can we easily catch these bugs? Visual component testing! In this talk, we w
 
 We will use [Applitools Eyes](https://applitools.com/products-eyes/) as our visual testing tool. After this talk, you will be better equipped to test your apps. All example code will be provided in a GitHub repository for you to clone and extend as well!
 
+## Key takeaways
+
+- The Applitools Eyes Storybook SDK finds every story in a Storybook library and turns each into a visual test, so no new test code has to be written.
+- Setup is an npm package, an applitools.config.js with concurrency and batch name, and an API key in an environment variable, then running npx eyes-storybook.
+- Unresolved results need a human verdict: a thumbs up makes the checkpoint the new baseline, a thumbs down records the change as a failure.
+- Match levels help triage diffs: strict catches what a human eye would notice, content checks colours and text, and layout ignores text and only flags shifted elements.
+- Adding browser and device configurations to the config ran 9 stories across 10 configurations, 90 tests, in about 37 seconds, and the same command runs in a GitHub Actions workflow on pull requests.
+
 ## How to cite this talk
 
 Andrew Knight, "Visually Testing Your Components", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Andrew_Knight_visually_testing_components

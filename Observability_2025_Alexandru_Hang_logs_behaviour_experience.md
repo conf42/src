@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=PqyERbLOWWs
 
 Web apps are growing more and more complex, loading many assets per page. We'll build a tool to optimize this by analyzing past user activity to predict future actions. Based on these predictions, the app will prefetch needed assets in real time, improving performance through predictive prefetching.
 
+## Key takeaways
+
+- Activity logs already record each user's past navigation, which makes them training data for a model that predicts the next page a user will open.
+- A per-user neural network gives personalized predictions, unlike a statistical approach that only says what share of all users go from home to newsfeed.
+- TensorFlow.js runs the model in the browser, moving prediction work off the server and onto each user's device.
+- Neural networks need numbers, not strings, so page names are one-hot encoded into tensors before training.
+- A sequential model with a dense ReLU hidden layer and a softmax output, trained with fit for about 100 epochs, predicts the next page so its data can be prefetched while the app is idle.
+
 ## How to cite this talk
 
 Alexandru Hang, "Using the activity logs to predict user behaviour and improve experience", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Alexandru_Hang_logs_behaviour_experience

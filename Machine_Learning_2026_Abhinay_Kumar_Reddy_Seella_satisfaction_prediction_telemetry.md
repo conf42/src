@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=n5fPEQpgYLw
 
 Stop waiting for surveys! Learn to predict user satisfaction in real time by fusing LLMs with behavioral telemetry. We'll explore a multi-modal AI framework that identifies "Detractors" with 86% accuracy, enables proactive interventions, and delivers sub-100ms inference with SHAP explainability.
 
+## Key takeaways
+
+- Survey-based NPS suffers from response rates of 1 to 5%, delays of days to months, and bias toward extremely positive or negative users, so it arrives too late to fix issues.
+- Dynamic NPS predicts each session's sentiment from behavioral data such as clicks and dwell time, telemetry such as errors and performance metrics, and text from feedback and support chats.
+- The hybrid model combines gradient boosted trees like XGBoost or LightGBM for structured metrics, LSTM or transformer models for behavior sequences, and BERT embeddings for text, merged by a fusion layer that learns how to weight each.
+- The model reached about 85.9% accuracy with roughly 80 ms inference; in ablation, removing text data dropped accuracy to about 55% and removing behavioral and telemetry data to about 78%.
+- SHAP and LIME explanations surfaced NPS drivers: frequent back clicks and short sessions signal dissatisfaction, while purposeful click activity correlates with promoters.
+
 ## How to cite this talk
 
 Abhinay Kumar Reddy Seella, "Beyond Surveys: Real-Time User Satisfaction Prediction with LLMs and Telemetry", Conf42 Machine Learning 2026, February 19 2026. https://www.conf42.com/Machine_Learning_2026_Abhinay_Kumar_Reddy_Seella_satisfaction_prediction_telemetry

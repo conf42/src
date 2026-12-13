@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=FxFGlyEdHeo
 
 Financial ML systems crash and burn when they hit production scale. Learn battle-tested MLOps strategies that keep fraud detection models alive under extreme load, handle model drift in compliance-heavy environments, and deploy credit systems that regulators actually approve.
 
+## Key takeaways
+
+- A card authorization must run KYC, KYB and sanction screening in parallel and decide within a fraction of a second, because every dropped checkout is lost revenue.
+- Fraud detection MLOps must hit sub-10 ms latency at over 100,000 transactions per second at peak, keep features fresh as fraud tactics change, and limit false positives that drive customers away.
+- Financial management systems publish each transaction to a Kafka topic so consumers can record it in the ledger and run reconciliation, settlement and clearing, keeping debits and credits matched.
+- Run training and inference on separate Kubernetes clusters, with GPU nodes, isolated nodes for compliance-critical models, hot standby replicas and geo-distributed deployments.
+- Respond to drift with shadow comparisons, gradual traffic ramps and human-in-the-loop approval, and run A/B tests with clear business hypotheses, segment-level analysis and progressive rollout.
+
 ## How to cite this talk
 
 Naresh Karri, "Production MLOps in Finance: Scaling AI Systems for High-Volume Transaction Processing", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Naresh_Karri_production_mlops_finance

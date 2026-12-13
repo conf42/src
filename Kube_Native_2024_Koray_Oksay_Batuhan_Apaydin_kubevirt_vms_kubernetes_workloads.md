@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=XH96hrbCWqo
 
 According to the CNCF Annual Survey 2023, only 39% said they use containers "for most or all production applications." This indicates that many organizations have only partially migrated their applications to containers or have not even started. KubeVirt is a technology that bridges this gap.
 
+## Key takeaways
+
+- KubeVirt lets teams run legacy VMs alongside containers on one Kubernetes platform, managing them with kubectl and supporting live migration between nodes without downtime.
+- Under the hood the KubeVirt operator installs virt-controller, virt-api and the virt-handler DaemonSet, while each VM runs inside its own virt-launcher pod using libvirt and QEMU.
+- On public clouds KubeVirt needs nested virtualization or bare metal instance types, such as metal instances on AWS, because it adds another virtualization layer.
+- VMs can be deployed the GitOps way: Flux reconciles the KubeVirt manifests and a Helm chart that creates the VM, its Fedora container disk, user data and SSH keys.
+- A VM running under KubeVirt can reach Kubernetes services directly, so virtualized legacy applications can talk to containerized ones inside the same cluster.
+
 ## How to cite this talk
 
 Koray Oksay and Batuhan Apaydin, "KubeVirt Alchemy: Transforming VMs into Kubernetes Workloads", Conf42 Kube Native 2024, September 26 2024. https://www.conf42.com/Kube_Native_2024_Koray_Oksay_Batuhan_Apaydin_kubevirt_vms_kubernetes_workloads

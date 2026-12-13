@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Duev48SQ9fQ
 
 Turn your platform into an AI powerhouse! Learn battle-tested patterns for ML infrastructure that scales—from GPU orchestration to model monitoring. Real case studies reveal secrets of teams serving millions of AI predictions daily. Master the engineering behind tomorrow's intelligent applications.
 
+## Key takeaways
+
+- Design separately for training, which needs massive parallel GPU compute, and inference, which needs millisecond responses and horizontal scale, to avoid over-provisioning and runaway cost.
+- Feature stores let teams reuse features across models and keep training and inference data consistent, while stream processing adds real-time signals for cases like fraud detection.
+- Schedule heterogeneous compute deliberately: run lightweight preprocessing on CPUs and reserve GPUs for matrix-heavy training and inference.
+- Observe AI platforms at three levels, infrastructure, data and models, tracking GPU utilisation, pipeline health and accuracy, precision, recall and fairness to catch drift early.
+- Batch inference requests and cache frequently accessed features to cut serving latency and overhead.
+
 ## How to cite this talk
 
 Bharath Reddy Baddam, "Architecting AI-Native Platforms: Engineering Scalable ML Infrastructure for Modern Applications", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Bharath_Reddy_Baddam_applications_architecting_modern

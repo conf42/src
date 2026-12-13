@@ -14,6 +14,14 @@ The talk will also cover common mistakes teams make when managing feature flags,
 
 Whether you are introducing feature flags for the first time or refining an existing approach, this session provides practical lessons that can be applied immediately.
 
+## Key takeaways
+
+- Deploying puts code into production with the flag off; releasing turns the flag on so users actually see the feature, which lets teams ship code without exposing it.
+- A progressive rollout moves from 1% to 10% to 50% to all users, checking bug reports, errors and performance at each step so a problem hits only a small group.
+- Blue/green switches all traffic at once between two prepared environments, while canary and A/B testing expose a subset of users and compare results before going wider.
+- Remove flags once a feature is fully released, because leftover flags become technical debt and combinations of flags make testing much harder.
+- Before creating a flag, give it a clear name, an owner, a safe default, a planned removal date and monitoring, and restrict who can toggle it in production.
+
 ## How to cite this talk
 
 Emmanuela Opurum, "Beyond On and Off: Using Feature Flags for Safer Cloud Deployments", Conf42 Feature Flags 2026, October 15 2026. https://www.conf42.com/Feature_Flags_2026_Emmanuela_Opurum_flags_cloud_deployments

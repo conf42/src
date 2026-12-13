@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=sswhNIuY6-M
 
 In this talk, we will dive deep into the best practices and strategies for securing Infrastructure as Code (IaC.) We'll focus on the relevant techniques for risk mitigation so that we'll be able to protect the infrastructure along with the applications and services running inside these resources.
 
+## Key takeaways
+
+- One IaC template with per-environment parameters can build staging and production consistently, with each resource tagged and given its own IAM role so weak links are easy to spot.
+- IaC templates found online or produced by generative AI may carry outdated, insecure defaults such as a publicly readable S3 bucket, so watch cloud provider announcements about changed defaults.
+- Running IaC from a public-subnet server with a super admin role is high risk, because a compromise can lead to container escape, IAM privilege escalation and access to every data store.
+- Scan IaC in pipelines, but guard against poisoned pipeline execution, since a payload in a template can run with the pipeline role's permissions.
+- Configure protection against accidental deletion or modification for critical resources such as production databases managed by IaC.
+
 ## How to cite this talk
 
 Joshua Arvin Lat, "Infrastructure as Code (IaC) Security Best Practices and Strategies", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Joshua_Arvin_Lat_iac_security_best_practices

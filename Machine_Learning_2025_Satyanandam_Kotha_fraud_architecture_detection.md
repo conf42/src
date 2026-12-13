@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=h8g3InMPpZ8
 
 Discover how we built a real-time fraud detection system that catches fake reviews in milliseconds with 94% precision. Our hybrid architecture using streaming pipelines and graph neural networks scales to billions of interactions while maintaining strong privacy guarantees.
 
+## Key takeaways
+
+- The pipeline streams reviews through Apache Kafka, processes them in Apache Flink, scores them with horizontally scaled models and uses a custom graph database to map accounts, reviews and products.
+- A hybrid detector combines ensemble models, graph neural networks, behavioral analytics and NLP, since each alone misses natural-sounding text, low-volume fake accounts or sparse graphs.
+- Graph and temporal pattern analysis can flag coordinated review campaigns with as few as eight accounts, before they grow large enough to be obvious.
+- Federated learning keeps raw data local, differential privacy adds noise to aggregates, and homomorphic encryption allows fraud checks on encrypted data.
+- Sparse graph representations cut memory by 40% and sped up queries threefold, while Flink stateful processing with RocksDB tracks behavior over months to catch slow-burn fraud.
+
 ## How to cite this talk
 
 Satyanandam Kotha, "Real-Time Fraud Detection at Scale: An Advanced Architecture for Combating E-Commerce Review Manipulation", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Satyanandam_Kotha_fraud_architecture_detection

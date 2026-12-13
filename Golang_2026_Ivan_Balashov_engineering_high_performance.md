@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=HoYi90euqvU
 
 In this technical session, Ivan Balashov explores how to design and implement high-performance leaderboards capable of handling 100K+ concurrent users with real-time updates. He presents a case study where a production system suffered from daily outages due to O(N²) update complexity, CPU spikes, and memory pressure. The talk covers the end-to-end solution: an indexed skip list augmented with span counters for O(log N) position queries, combined with a hash-based user deduplication system. Ivan shares practical lessons from replacing a naive slice-based leaderboard with a memory-efficient, concurrency-safe, in-process solution delivered in just 2 days. Attendees will gain insight into probabilistic data structures, cache-aware design, and how to pragmatically balance technical excellence with urgent business requirements in production-critical systems.
 
+## Key takeaways
+
+- A mutex-guarded slice that is fully traversed and re-sorted on every score update collapses under load; half a million participants caused minute-long CPU throttling and OOM kills.
+- Doubling pod CPUs from 8 to 16 did not fix an algorithmic O(N²) problem, so the fix had to come from code rather than hardware.
+- Redis sorted sets were rejected because a new Sentinel deployment and cross-region round trips threatened the 50 ms SLA, so an in-process Go data structure was chosen.
+- An indexed skip list with span counters per level gives O(log N) inserts, deletes and rank queries; reusing a node's stored levels on moves avoids new coin flips.
+- The rewrite shipped in two working days after unit, integration and performance tests, and continuous profiling with Pyroscope flame graphs keeps it under watch in production.
+
 ## How to cite this talk
 
 Ivan Balashov, "Engineering High-Performance Real-Time Leaderboards: From O(N²) to O(log N)", Conf42 Golang 2026, May 21 2026. https://www.conf42.com/Golang_2026_Ivan_Balashov_engineering_high_performance

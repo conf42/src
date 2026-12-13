@@ -10,6 +10,14 @@ Systems are becoming more and more complex, built on microservices architecture,
 
 Projects like Open Policy Agent (OPA) have brought policy management to forefront, and have provided one method for applying centralized policy at scale.  This talk will review different methods for applying centralized policy at scale, demoing this through OPA as a policy operator, and applying policies to Kubernetes config YAMLs, for a real world example for how you can apply this to your services as well.
 
+## Key takeaways
+
+- Open Policy Agent, a graduated CNCF project, decouples decision-making from services: policies written in the declarative Rego language are evaluated against JSON input via an HTTP API or an embedded Go library.
+- Define broad policies first, such as requiring memory and CPU limits plus liveness and readiness probes on every workload, then add granular ones for exceptions like an AI job that needs far more memory.
+- Enforce policies in CI with conftest, which tests YAML, JSON or Dockerfiles against Rego rules and can push and pull policy bundles from Docker registries, for example from a GitHub Actions step.
+- Enforce at runtime with Gatekeeper, which uses the Kubernetes admission webhook to reject resources that violate constraint templates, catching changes applied directly with kubectl.
+- Using both conftest and Gatekeeper means keeping two near-identical copies of each policy, and rolling out a new rule across 1,000 repositories needs central control and visibility of results.
+
 ## How to cite this talk
 
 Noaa Barki and Shimon Tolts, "Centralized Policy Management at Scale", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Noaa_Barki_Shimon_Tolts_centralized_policy_management_at_scale

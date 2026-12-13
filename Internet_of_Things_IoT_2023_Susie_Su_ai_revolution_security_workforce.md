@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=zZdlXYGQNew
 
 Prepare for a captivating journey into the AI revolution's profound impact. Explore how AI redefines IoT, revolutionizes job markets, and fortifies our digital future. Discover the seismic shifts of AI across these pivotal domains, illuminating the transformative power of technology in our world.
 
+## Key takeaways
+
+- AIoT combines AI subfields with connected devices: NLP and voice recognition in smart speakers, machine vision for quality checks on production lines, and planning for self-driving navigation.
+- A compromised AIoT device is more dangerous than hacked software: it acts in the physical world, and a hacked heating system or robot can hurt people.
+- Attacks on industrial control systems such as pipelines show why critical infrastructure needs IoT security first, since a breach can affect a whole city or country.
+- Securing AIoT means protecting the device, the AI model, and the data and network link between them, not just one layer.
+- AI security covers data privacy, explainability, model security, bias and fairness, and compliance, while IoT devices need regular firmware updates to patch vulnerabilities.
+
 ## How to cite this talk
 
 Susie Su, "Delving Deep into the Intersection of AI and IoT", Conf42 Internet of Things (IoT) 2023, December 14 2023. https://www.conf42.com/Internet_of_Things_IoT_2023_Susie_Su_ai_revolution_security_workforce

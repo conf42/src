@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=s2Tusa94gZU
 
 Discover how we built resilient IoT networks using Go's concurrency model to create self-healing microservices that slash recovery time by 71% while maintaining 98% uptime. Code samples and architecture insights you can implement immediately!
 
+## Key takeaways
+
+- Self-healing BLE networks must work within tight memory and battery limits, because continuous monitoring and slow fault recovery quickly drain devices as node counts grow.
+- Dynamic channel hopping and adaptive duty cycling cut power draw during active scanning by 60 to 75 percent, and threshold-based fault detection cut power spikes by 83 percent compared with periodic polling.
+- On-device anomaly detection models take only about 4 KB of memory yet reach 95 percent accuracy, and federated learning shares insights across nodes without moving raw data.
+- Compared with conventional methods, the framework recovered from faults 90 percent faster, tripled battery life and improved packet delivery by 14 percent while using a quarter of the memory.
+- Gateways handle 10 to 20 concurrent BLE connections, and mesh coordination gives sub-50 ms handoffs between coverage zones for uninterrupted roaming.
+
 ## How to cite this talk
 
 Bhushan Gopala Reddy, "Go-Powered Self-Healing IoT: Building Resilient Microservices for Distributed Fault Recovery", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Bhushan_Gopala_Reddy_iot_microservices_resilience

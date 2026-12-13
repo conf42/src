@@ -16,6 +16,14 @@ This talk will teach you the essentials through a few examples.
 
 [Code on GIthub](https://github.com/JulienBreux/conf42-2024)
 
+## Key takeaways
+
+- Testcontainers lets tests start real dependencies as containers from Go code, avoiding flaky tests against shared or production instances.
+- Ready-made modules such as Redis start a container in one line, then the test reads its endpoint, builds a client and checks logic like incrementing a visitor counter.
+- Microcks, run through its Testcontainers module, serves mocks from an OpenAPI contract, so a service can be tested against a dependent microservice without running it.
+- A custom module follows the RunContainer convention: build a ContainerRequest with image and exposed ports, wrap it in a GenericContainerRequest with Started true, and expose the mapped endpoint.
+- Option functions can customize a module, for example copying a test index.html into an NGINX container, and tests should register cleanup to terminate containers.
+
 ## How to cite this talk
 
 Julien Breux, "How to test your code with Testcontainers in Go, and create your first test container", Conf42 Golang 2024, April 25 2024. https://www.conf42.com/Golang_2024_Julien_Breux_test_testcontainers_container

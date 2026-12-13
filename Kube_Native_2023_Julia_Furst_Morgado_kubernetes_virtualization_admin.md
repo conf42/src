@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=KsJcjfU5NTc
 
 Embark on a guided journey into Kubernetes! Picture this session as your comprehensive toolkit, revealing the parallels between virtualization and Kubernetes. After all, Kubernetes comprises the essential components of compute, storage, and networking—much like a virtualization platform.
 
+## Key takeaways
+
+- Virtual machines virtualize hardware to run many operating systems, while containers virtualize the operating system so many workloads share one kernel with read-only shared layers.
+- The kube-apiserver and etcd together play the role vCenter and its database play in virtualization, pods map to VMs, and the scheduler picks nodes much like resource placement in vSphere.
+- A PersistentVolumeClaim requests storage that Kubernetes fulfils with a PersistentVolume, similar to a VM data disk on a datastore or NFS export.
+- Deployments declare replica counts, images, ConfigMaps and Secrets, and Kubernetes keeps reconciling to that desired state and rolls out changes while staying available.
+- StatefulSets give each pod a stable identity that reconnects to the same storage after a restart, which disproves the myth that Kubernetes only suits stateless applications.
+
 ## How to cite this talk
 
 Julia Furst Morgado, "Kubernetes for the Virtualization Admin", Conf42 Kube Native 2023, September 28 2023. https://www.conf42.com/Kube_Native_2023_Julia_Furst_Morgado_kubernetes_virtualization_admin

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=NtpVnWCAVVk
 
 Real-world Defender XDR playbook that turns alert storms into actionable incidents, applies safe automations to triage and contain, and cuts MTTR. Clear guidance on tuning built-ins vs custom detections and a simple metric pack to prove risk reduction.
 
+## Key takeaways
+
+- Cut MTTR with a four-stage pipeline: correlate alerts into incidents, automate the safe first-mile steps, use Security Copilot for analysis, and measure outcomes.
+- Correlation is the first lever: Sentinel fusion and rule-level grouping, Defender XDR incident merging and Azure Monitor smart groups turn dozens of symptoms into one incident.
+- First-mile Logic Apps playbooks should start read-only, adding threat intel, user and device context, deduplication and routing, with any containment step reversible or approved.
+- A playbook can call Security Copilot when a Sentinel incident is created and post a summary, entity analysis and mitigation steps as a comment, so analysts start with a narrative.
+- Build an executive scorecard from the Sentinel REST API in a custom workbook, starting with MTTA, MTTR, incidents by severity and time saved by automation.
+
 ## How to cite this talk
 
 Nikolay Milyaev, "Defender XDR in the Real World: From Alert Fatigue to Measurable Risk Reduction", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Nikolay_Milyaev_xdr_security_analytics

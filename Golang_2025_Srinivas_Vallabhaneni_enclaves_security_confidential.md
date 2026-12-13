@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=YPoT5t6Gr5g
 
 Discover how Go powers next-gen confidential computing! Learn to shield sensitive data with secure enclaves while maintaining performance in distributed systems. See real implementations and master cutting-edge techniques leading cloud providers are adopting today.
 
+## Key takeaways
+
+- Nearly 80% of data breaches involve privileged access misuse, so perimeter tools like firewalls, VPNs and IAM are not enough; trusted execution environments protect data even on compromised infrastructure.
+- TEEs rest on three properties: isolation from root users, attestation that proves only verified code runs, and encryption at rest, in memory and during execution.
+- Enclave performance overhead dropped from about 35% in 2018 to around 4% on modern hardware, making confidential computing practical for production.
+- Go suits enclaves thanks to its small runtime footprint, type safety and lightweight goroutines; a typical flow is initialize, attest, process sensitive logic, then seal results.
+- Run only sensitive services such as PII processing inside enclaves, enforce attestation checks before deployment, and use HashiCorp Vault for enclave-backed secret distribution.
+
 ## How to cite this talk
 
 Srinivas Vallabhaneni, "Scaling Secure Enclaves: Confidential Computing in Go-Powered Distributed Systems", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Srinivas_Vallabhaneni_enclaves_security_confidential

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=aNqc9tzo4Bc
 
 Robust, transparent, and secure communication between kubernetes services is absolutely crucial. In this talk, we will explore how to secure the communication between the services with TLS/mTLS encryption. Securing Ingress/Egress gateways and cross-service communication.
 
+## Key takeaways
+
+- Istio moves network policy, retries, routing and telemetry out of application code into an Envoy sidecar proxy, so infrastructure rules change without redeploying the app.
+- Workload identity comes from the Kubernetes service account: the sidecar creates a key pair, the Istio control plane signs a certificate for it, keeps it in memory and rotates it automatically.
+- Peer authentication supports permissive, strict and disabled mTLS at mesh, namespace or workload level; a pod outside the mesh had its connection reset once strict mTLS was enabled.
+- An ingress gateway can pass TLS through to the pod or terminate it in simple or mutual mode, and should accept only the expected port, hostnames and cipher suites.
+- Start every workload with deny-all authorization policies, then allow specific service accounts and HTTP methods, for example only GET requests from the inventory service account.
+
 ## How to cite this talk
 
 Gufran Mirza, "Securing Kubernetes Workloads with Istio Service Mesh", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Gufran_Mirza_securing_kubernetes_istio_service_mesh

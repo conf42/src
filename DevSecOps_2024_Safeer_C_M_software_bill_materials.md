@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ZtXoNbsQFrA
 
 Software Bill of Materials are critical artifacts in securing the software supply chain. With the threat to the supply chain ever more present, DevOps and DevSecOps should master SBOM and its role in security. This talk will cover the foundations of SBOM and how it will fit into the DevSecOps ecosystem.
 
+## Key takeaways
+
+- Supply chain attacks like EventStream, SolarWinds, Kaseya, Codecov and the XZ Utils backdoor show that compromising one small dependency can have catastrophic reach.
+- You cannot protect what you do not know is in your software, so an SBOM listing components, versions, dependencies and licenses is the base of supply chain security.
+- The two main SBOM standards are SPDX from the Linux Foundation, focused on licensing and compliance, and CycloneDX from OWASP, focused on vulnerabilities and security.
+- Syft can generate a CycloneDX SBOM straight from a container image, and Grype can scan that SBOM against vulnerability databases to find CVEs and fixed versions.
+- Make SBOM generation an automated, continuous part of the SDLC, store and analyse the data, and set alerts on vulnerabilities and license issues.
+
 ## How to cite this talk
 
 Safeer C M, "A Primer on Software Bill of Materials for DevSecOps", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Safeer_C_M_software_bill_materials

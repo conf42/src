@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=EvRH8huj-Bg
 
 Discover how ancient wisdom meets modern platform engineering. This talk unveils the Chakra UX framework infusing ethics, sustainability, and human well-being into design. Learn to build systems that are not just scalable, but deeply conscious and impactful.
 
+## Key takeaways
+
+- Optimizing only for engagement, conversion and retention can create addictive patterns and digital anxiety, so conscious design evaluates the user's emotional and intellectual experience too.
+- The seven chakras work as a metaphor and checklist for human needs, building from basic security up to higher purpose much like Maslow's hierarchy.
+- The root level comes first: if a product is not usable, reliable and secure with user data, as a banking app must be, no other feature matters.
+- Honest communication builds trust: clear jargon-free copy, transparent pricing, accurate feature descriptions and real system status instead of fake feedback.
+- Great products activate several needs at once, combining user control, personalization and continuity across devices, and flow-friendly tools that help users reach meaningful goals.
+
 ## How to cite this talk
 
 Pratyush Tewari, "Chakra UX: Conscious Design for Ethical, Sustainable, and Scalable Platforms", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Pratyush_Tewari_chakra_conscious_design

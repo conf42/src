@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=EmuqhJZYh0Y
 
 AI empowers students with smart tools while reinforcing—not replacing—universities. Drawing from real startup experience, Vahid Mohammadi explores how responsible AI use enhances learning, integrity, and institutional impact.
 
+## Key takeaways
+
+- A 2024 Digital Education Council survey of over 3,800 students in 16 countries found 86% use AI in their studies, most often ChatGPT, and over half weekly.
+- AI detectors such as Turnitin and GPTZero often misjudge text, so professors also compare past writing, check references and look for an unfamiliar voice.
+- Only about 7% of ChatGPT-generated references in one study were accurate and verifiable, making fake citations a common giveaway of outsourced work.
+- Rather than relying on detection, design assignments that are personal, reflective or event-driven so thinking is harder to outsource.
+- Educational AI should act as a mentor that explains structure, gives feedback and refuses to write the work, flagging unknown answers for human experts to teach it.
+
 ## How to cite this talk
 
 Vahid Mohammadi, "Artificial Intelligence: Empowering Students, Not Replacing Universities", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Vahid_Mohammadi_universities_students_intelligence

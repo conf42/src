@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=11nnMKKW7As
 
 Unlock the power of predictive forecasting to transform retail incident management! Learn how machine learning models reduce stockouts, optimize inventory, and prevent disruptions by anticipating demand and customer traffic.
 
+## Key takeaways
+
+- Forecasts serve different decisions by horizon: one to three weeks for store replenishment and promotions, up to a quarter for workforce and capacity, and three to 24 months for assortment, space and long-lead purchasing.
+- Retail forecasts are hierarchical, so SKU, store, channel and region forecasts must add up consistently, while fragmented POS and online data and volatile demand complicate them.
+- ARIMA and exponential smoothing such as Holt-Winters suit stable demand; tree-based ML adds external drivers like weather and promotions; RNNs and LSTMs need large data and are harder to explain.
+- Start with exploratory analysis, check gaps and stationarity, choose metrics like MAPE or WMAPE, and always beat a naive baseline before trusting a complex model.
+- A retailer with over 10,000 stores cut peak-season stockouts by 30 percent and emergency logistics by 25 percent with ML forecasting, and a quick-service chain cut ingredient shortages by 20 percent and food waste by 15 percent.
+
 ## How to cite this talk
 
 Sijo Valayakkad Manikandan, "Proactive Incident Management: Leveraging Forecasting Models to Enhance Retail Operational Resilience", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Sijo_Valayakkad_Manikandan_43_forecasting_retail_resilience

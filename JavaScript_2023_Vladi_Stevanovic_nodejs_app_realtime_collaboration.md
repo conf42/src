@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=2WpA3z0m3yE
 
 Unlock the power of real-time collaboration in your JS apps. In this talk you will discover how top-performing apps like Figma and Notion have harnessed the power of technologies like CRDTs, and learn how to make your apps collaborative with a lean and open-source tech stack.
 
+## Key takeaways
+
+- An app is truly collaborative when it offers real-time updates, live playback such as cursors, presence and status, and data integrity when edits conflict.
+- Broadcasting REST changes over WebSockets breaks on concurrent edits, so use operational transformation or CRDTs, which guarantee strong eventual consistency across clients.
+- Yjs maps CRDT docs, maps and arrays onto plain JavaScript types and handles reconnects, while a central peer adds snapshotting and data residency at the cost of server resources and harder scaling.
+- Use CRDTs only where edits can conflict or state is temporary, like cursors, and use REST plus WebSocket notifications for single-owner data such as comments.
+- Keep list order with fractional indexing on an arbitrary-precision library, as Figma does, wire cross-document dependencies yourself, and design for collaboration from the start.
+
 ## How to cite this talk
 
 Vladi Stevanovic, "Every Node.js app should have real-time collaboration features", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Vladi_Stevanovic_nodejs_app_realtime_collaboration

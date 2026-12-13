@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ypFtiZ8V9Q4
 
 Discover how our API-driven architecture cut mRNA cancer vaccine time-to-market by 60%, achieved 99.1% data validation accuracy, 98% defect detection, and reduced trial duration by 38%—all while ensuring regulatory compliance. Learn strategies to transform pharma operations and drive innovation.
 
+## Key takeaways
+
+- Over 300 API integrations connecting more than 110 internal and external systems broke down data silos across research, manufacturing and supply chain.
+- Pick the integration pattern per use case: REST for real-time sharing, pub/sub for manufacturing events, ETL for bulk financial and clinical data, and API plus file transfer for partners without APIs.
+- Real-time integration with CRO systems cut clinical trial delays by 30 to 40% and let scientists decide on doses and populations faster.
+- Removing manual data entry saved about 90,000 work hours a year and cut errors by 78%, giving researchers 40% more time for science.
+- Reusable API templates sped up deployment fivefold, while GxP, non-GxP and SOX workflows stay separated and validated against 21 CFR Part 11 with OAuth 2.0, Okta and a web application firewall.
+
 ## How to cite this talk
 
 Rishi Nareshbhai Lad, "Revolutionizing Pharmaceutical Operations: How API-Driven Architectures Deliver 60% Faster Time-to-Market", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Rishi_Nareshbhai_Lad_pharmaceutical_time_api

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=9zg5w8AZQj8
 
 It was 3 years on the pager before I "caused" my first production incident and it stuck with me. How did this happen on my watch? Over time I realized that no matter how much testing and validation you do in other environments...there truly is no place like production.
 
+## Key takeaways
+
+- A one-line change to switch Traefik proxy logs to structured JSON silently overwrote a production-only security sidecar definition in a layered Helm values file, causing a site-wide outage.
+- Passing local tests, PR review, and acceptance and staging environments gave false confidence, because only production had the component the change removed.
+- Rendering Helm templates into raw Kubernetes manifests and diffing them per environment quickly reveals what a config change actually alters.
+- In an incident, roll back a suspected change immediately even if you doubt it is the cause; mitigation matters more than certainty.
+- Share incident learnings widely with a clear retro timeline, a life-of-a-request diagram, and a simple metaphor, such as replacing the front door with a brick wall, for non-specialists.
+
 ## How to cite this talk
 
 Paige Cruz, "There's No Place Like Production", Conf42 Incident Management 2023, October 19 2023. https://www.conf42.com/Incident_Management_2023_Paige_Cruz_no_place_like_production

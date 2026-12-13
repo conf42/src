@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=BV5XKk8p_00
 
 Discover how to transform mountains of monitoring data into actionable intelligence! I'll reveal my battle-tested framework for building observability solutions that both technical teams and executives love. Learn practical techniques to achieve full-stack visibility,
 
+## Key takeaways
+
+- Public sector observability suffers from data spread across mainframes, cloud platforms and databases, so issues like slow tax processing surface only when citizens complain.
+- A four-pillar framework combines core monitoring of metrics, logs and traces, data integration into one view, AI anomaly detection, and BI dashboards in tools like Power BI.
+- Tailor dashboards to executive, operational and technical roles, and store telemetry in governed platforms like Azure Data Lake or Snowflake with role-based access.
+- An AI-driven anomaly detection system prevented about 28 major incidents in a year and saved up to 1.5 million dollars in potential downtime costs.
+- Start with a 2 to 4 week assessment and a pilot on one high-visibility service, aiming for results in 30 to 60 days; observability typically pays back within 9 to 12 months.
+
 ## How to cite this talk
 
 Indraneel Madabhushini, "Transforming Public Sector Observability: Leveraging AI and Business Intelligence for Enhanced Data Visibility", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Indraneel_Madabhushini_public_visibility_intelligence

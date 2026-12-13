@@ -23,6 +23,14 @@ A case study from a regional grocery chain will demonstrate the framework’s re
 ## Conclusion
 This presentation emphasizes the strategic advantages of cognitive augmentation over conventional "rip-and-replace" approaches. Attendees will gain insights into how AI-driven enhancements can help retailers become more **agile** and **customer-centric**—accelerating operational transformation while minimizing risk.
 
+## Key takeaways
+
+- Around 70% of major retailers still run decades-old systems that absorb 70 to 80% of IT budgets, while only 20 to 25% of their data informs decisions.
+- Rip-and-replace or lift-and-shift modernization risks losing embedded business logic and often migrates without transforming, so augmenting legacy systems with AI is a lower-risk alternative.
+- The Cognitive Retail Transformation framework layers data stream integration, predictive analytics, a hyper-personalization engine and intelligent process automation on top of existing systems.
+- Roll it out in phases: a cognitive foundation of data pipelines, intelligent augmentation that embeds predictions in operations, then autonomous closed-loop optimization with continuous learning.
+- A regional grocery chain augmenting its 15-year-old merchandising system spent about $3.2 million versus an estimated $12 to 15 million to replace it, earning 181% first-year ROI.
+
 ## How to cite this talk
 
 Rajkumar Chindanuru, "AI-Powered Cognitive Retail Transformation: Enhancing Legacy Systems & Customer Engagement", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Rajkumar_Chindanuru_modernization_legacy_decisions

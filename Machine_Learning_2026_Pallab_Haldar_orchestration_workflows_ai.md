@@ -12,6 +12,14 @@ We’ll walk through how real world demand signals, feature engineering, and con
 
 Attendees will leave with a concrete understanding of what it takes to turn inventory forecasting from an analytical exercise into a reliable production ML capability.
 
+## Key takeaways
+
+- Inventory forecasts fail because of static rules, outdated data, manual spreadsheet planning and no feedback loop, which leads to stockouts and excess inventory.
+- Build forecasting as a four-stage flow: a unified data pipeline, high-value predictive features, an ML model, and automated decisions that trigger replenishment.
+- Ingest ERP, POS and IoT data from different warehouses into one data lake, here Azure Data Factory with Data Lake Storage Gen2, with schema validation, lineage and role-based access.
+- Engineer lag features, seasonal signals, promotions and weather, and validate models with backtesting and error metrics such as MAE and MAPE plus bias checks.
+- Register and version models with CI/CD and performance monitoring so orders land close to true demand, for example 28 or 29 units when 30 are needed, not 10 or 70.
+
 ## How to cite this talk
 
 Pallab Haldar, "Transforming Inventory Forecasting with Production ML", Conf42 Machine Learning 2026, February 19 2026. https://www.conf42.com/Machine_Learning_2026_Pallab_Haldar_orchestration_workflows_ai

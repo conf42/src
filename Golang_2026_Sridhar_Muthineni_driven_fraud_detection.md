@@ -16,6 +16,14 @@ We also address real-world challenges including class imbalance, concept drift, 
 
 Through industry case studies, attendees will see how AI systems improve fraud detection while enhancing customer experience. We conclude with emerging challenges in adversarial robustness, real-time graph analytics, and responsible AI adoption in financial systems.
 
+## Key takeaways
+
+- Pick fraud models by trade-off: gradient-boosted trees for fast decisions on structured data, RNNs for transaction sequences, graph neural networks for linked accounts, and transformers for months-long behavior.
+- A real-time scoring pipeline in Go runs ingestion through Kafka, pre-processing that adds context such as location and daily transaction count, and model inference, all in under a second.
+- Judge fraud models on three metrics together: detection accuracy, false-positive rate (wrongly declined cards) and inference latency, since slow decisions make payments time out.
+- Under GDPR Article 22 users can demand an explanation, so use SHAP or LIME to turn model decisions into readable reasons and test lending models for bias across demographic groups.
+- Fraud detection and personalization share data, plumbing and models, so build them together and monitor models in production because they quietly degrade as behavior drifts.
+
 ## How to cite this talk
 
 Sridhar Muthineni, "AI-Driven Fraud Detection & Personalization in Scalable Go Fintech Systems", Conf42 Golang 2026, May 21 2026. https://www.conf42.com/Golang_2026_Sridhar_Muthineni_driven_fraud_detection

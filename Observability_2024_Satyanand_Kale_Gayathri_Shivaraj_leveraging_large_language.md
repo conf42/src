@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=JiU525Fy1Fg
 
 Unveil how Large Language Models (LLMs) like GPT and Turing NLG have transformed trademark identification, reducing audits by 80% and doubling productivity in content creation. Explore their impact across industries, with a 50% boost in material recovery and a 40% improvement in customer service.
 
+## Key takeaways
+
+- Transformers replaced RNNs and LSTMs because self-attention and multi-head attention look at all words at once instead of processing them one by one and forgetting earlier context.
+- Retrieval-augmented generation grounds answers in a knowledge base: select and prepare the data, store it as embeddings in a vector store, retrieve with fast KNN search, then add results to the prompt.
+- A knowledge base of about 2 billion infringement documents costs around a million dollars a year, and IVF-Flat or IVF-PQ indexes use far less memory than HNSW.
+- LLM costs can be cut with pay-per-request managed models such as those on Amazon Bedrock, distillation, FP32 to FP16 quantization, pruning, batching, caching and cascading small models in front of large ones.
+- In Amazon brand protection, LLM-based infringement detection reduced human audits by 80% for famous brands and screens about 1 million products a day, flagging around 20% for deeper review.
+
 ## How to cite this talk
 
 Satyanand Kale and Gayathri Shivaraj, "Leveraging Large Language Models for Advanced AI Applications: A Comprehensive Guide", Conf42 Observability 2024, June 13 2024. https://www.conf42.com/Observability_2024_Satyanand_Kale_Gayathri_Shivaraj_leveraging_large_language

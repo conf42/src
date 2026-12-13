@@ -21,6 +21,14 @@ In this phase, you will learn how to set up a Weaviate vector database, how to m
 3: Advanced search with the vector database Weaviate.
 Finally, we will cover other functionalities of Weaviate: multi-modal search, data classification, connecting custom ML models, etc.
 
+## Key takeaways
+
+- Keyword search misses an article about dogs when the query is animals, while a vector search engine finds it because a language model places semantically similar items close together in vector space.
+- Encoders turn data into vectors: dense retrievers like BERT or sentence transformers for text and ResNet-50 for images, or lightweight sparse retrievers like TF-IDF and BM25 based on word frequencies.
+- Weaviate answers queries with approximate nearest neighbor search over an HNSW index, which stays fast even with millions or billions of data objects.
+- The search pipeline can be extended with reader models for question answering and named entity recognition, or generator models that summarize retrieved objects.
+- Weaviate exposes REST endpoints for CRUD and a GraphQL API with nearText queries and certainty scores, and it supports multimodal search, custom models, and kNN or zero-shot classification.
+
 ## How to cite this talk
 
 Laura Ham, "Build your own search application with vector search engine Weaviate", Conf42 Machine Learning 2022, May 19 2022. https://www.conf42.com/Machine_Learning_2022_Laura_Ham_build_search_application_vector_search_engine_weaviate

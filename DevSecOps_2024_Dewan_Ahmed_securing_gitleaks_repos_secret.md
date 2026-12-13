@@ -10,6 +10,14 @@ Accidentally committing secrets to a Git repository can compromise sensitive dat
 Instead of scrambling to fix the problem after secrets have already been exposed, this session will show you how to catch potential leaks before they happen. Through a live demo, we will explore how Harness Open Source provides a streamlined local DevOps platform to enhance developer productivity while maintaining strong security measures.
 Attendees will learn how to safeguard their repositories, avoid accidental exposures, and use open-source tools to improve overall development practices.
 
+## Key takeaways
+
+- A follow-up commit that removes a leaked key does not help: the secret stays in Git history, so leaks must be caught before the push.
+- Gitleaks detects secrets with predefined and custom regex rules and can run locally, as a pre-commit hook or in CI/CD pipelines.
+- Organisations can contribute their own token formats as Gitleaks rules; Harness personal access and service account tokens were added this way.
+- Enabling secret scanning on a Harness Open Source repository blocks a push that contains a matching secret and reports the file, commit and rule.
+- Push-time scanning only stops new secrets; secrets already sitting in the repository are not detected and need a separate scan.
+
 ## How to cite this talk
 
 Dewan Ahmed, "Securing Git Repositories: Preventing Accidental Secret Commits with Gitleaks", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Dewan_Ahmed_securing_gitleaks_repos_secret

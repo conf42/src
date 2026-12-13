@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ibNyKisDalM
 
 We love JavaScript, but we must admit: it's weird. Why does `this` behave as it does? How does variable scope work? Why do we have such comical behavior when comparing mixed types? Let's pull back the covers of these scenarios, and learn how it truly works. You may find a new reason to fall in love with JavaScript.
 
+## Key takeaways
+
+- JavaScript compiles in two passes, first allocating variables and then executing, so variable hoisting is a convenient mental model for that behavior rather than what really happens.
+- Assigning to an undeclared variable silently creates a global and leaks scope, while reading one throws a ReferenceError, so always declare variables, preferably with let or const.
+- Transpiling const to var with Babel hides assignment-to-constant errors that appear once you target ES5 or later output.
+- This is the thing to the left of the dot: setTimeout callbacks lose it, call overrides it immediately, bind fixes it for later, and arrow functions capture it where they are created.
+- Async and await sit on top of promises, so legacy promise code and async code interoperate without a big refactor, and Promise.all runs independent tasks in parallel.
+
 ## How to cite this talk
 
 Rob Richardson, "JavaScript the Grumpy Parts", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Rob_Richardson_Grumpy_Parts

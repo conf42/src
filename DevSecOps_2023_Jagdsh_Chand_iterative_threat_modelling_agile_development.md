@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=3s1dMZDzQVM
 
 Injecting Threat Modeling into the agile software development lifecycle brings an adaptive approach for assessing and mitigating security threats incrementally. By regularly revisiting and refining the threat model, development teams ensure robustness of the application's security remain up-to-date.
 
+## Key takeaways
+
+- Threat modeling finds design flaws that pen tests and code reviews miss, and doing it after delivery risks discovering a flaw that forces an architecture rewrite.
+- Agile threat modeling follows five steps: scope one feature such as login, draw a data flow diagram, brainstorm what can go wrong, decide mitigations, and reflect on the exercise.
+- Use time-boxed STRIDE (spoofing, tampering, repudiation, information disclosure, denial of service, elevation of privilege) to brainstorm threats, favoring quantity over analysis.
+- Prioritize threats with DREAD scores against agreed CIA-based security objectives, and tackle the riskiest threat first even if its mitigation is harder.
+- Run the exercise in about 15 minutes during each backlog refinement so security thinking repeats every iteration.
+
 ## How to cite this talk
 
 Jagdsh Chand, "Iterative Threat Modelling: Enhancing Security in Agile Development", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Jagdsh_Chand_iterative_threat_modelling_agile_development

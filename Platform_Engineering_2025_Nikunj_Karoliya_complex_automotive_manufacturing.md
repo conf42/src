@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=bDBIybL5R_w
 
 Discover how automotive giants apply platform engineering principles to manage complexity at massive scale. Learn proven strategies for component reuse, interface design, and automation that you can apply to your software platforms today
 
+## Key takeaways
+
+- Like Volkswagen's MQB platform, which supports combustion and electric powertrains through standardized mounting points, a software platform can serve containers and serverless functions behind one unified API layer.
+- Standardize the chassis of a digital platform, such as authentication, logging, monitoring and deployment pipelines, and leave freedom for user-facing services like recommendation engines and personalization.
+- Shared platform components need architecture review, long-term versioning and backward compatibility guarantees, because dependent teams rely on them for years, much like car parts across vehicle generations.
+- Modernize legacy systems incrementally through abstraction layers, adapters and APIs, and measure technical debt by its impact on maintenance and integration rather than by code age.
+- Ford's move from per-model engineering teams to shared platform teams for chassis, powertrain and electronics mirrors software platform teams owning shared services while product teams build features on top.
+
 ## How to cite this talk
 
 Nikunj Karoliya, "Platform Engineering Principles in Complex Systems: Lessons from Automotive Manufacturing Transformation", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Nikunj_Karoliya_complex_automotive_manufacturing

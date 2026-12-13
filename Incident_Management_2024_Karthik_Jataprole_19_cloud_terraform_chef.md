@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=aSYVpqrGnJA
 
 Discover how to supercharge your cloud security with Terraform and Chef! In this fast-paced session, we’ll dive into automating security infrastructure, streamlining incident management, and overcoming real-world challenges. Unlock the future of cloud security automation—don’t miss it!
 
+## Key takeaways
+
+- Manual deployment of security infrastructure is slow and error-prone; infrastructure as code makes it repeatable, version controlled and consistent across environments.
+- In the integration workflow Terraform provisions VMs, networks and security groups, and Chef cookbooks then configure those resources to the desired secure state.
+- Running Terraform and Chef inside the CI/CD pipeline applies the same security standards on every deployment and lets fixes for vulnerabilities roll out quickly.
+- Teams used Terraform and Chef to automate PCI compliance at a financial institution and HIPAA compliance at a healthcare organization, cutting audit time and configuration errors.
+- Secrets management, growing complexity and IaC skills are the main hurdles, addressed with modular design, automated compliance checks and team training.
+
 ## How to cite this talk
 
 Karthik Jataprole, "Automating Cloud Security Infrastructure Deployment: Leveraging Terraform and Chef for Efficient Incident Management", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Karthik_Jataprole_19_cloud_terraform_chef

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=dqamvMp-sl8
 
 How we turned a black-box recommender into a traceable, explainable ranking system in production: full recsys pipeline, per-user recommendation traces, and dashboards that product, safety and ML teams actually use.
 
+## Key takeaways
+
+- A single user embedding or K-means cluster centroids are hard to interpret and can drift toward topics the user never liked, so neither explains why an item appears in a feed.
+- Storing the user profile as a list of publication IDs the user positively interacted with makes every recommendation traceable back to a concrete past interaction.
+- Replace approximate KNN retrieval over HNSW with a map from each positive item to a candidate list, filtered by a relevance model trained on crowdsourced similar or not-similar annotations.
+- Order each candidate list with an attractiveness model that uses conditional CTR, the click rate of item A given a positive interaction with item B, plus metadata of both items.
+- Limit a growing positives list with a determinantal point process that balances weight and diversity, and split the candidate quota across positives in proportion to their CTR.
+
 ## How to cite this talk
 
 Lev Fedorov, "Making recommendations explainable", Conf42 Machine Learning 2026, February 19 2026. https://www.conf42.com/Machine_Learning_2026_Lev_Fedorov_optimization_performance_efficiency

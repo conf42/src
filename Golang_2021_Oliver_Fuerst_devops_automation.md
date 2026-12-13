@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=KaIbgrYIPQk
 
 In his talk, Oliver will show the many ways his team is using Go to automate every aspect of their development workflow from race condition reporting, deploying releases, bridging Freshdesk and Gitlab, versioning internal libraries and many more.
 
+## Key takeaways
+
+- A release API of about 100 lines of Go receives build artifacts from the build server, checks a shared secret and required metadata, and computes the MD5 while writing the file using io.TeeReader.
+- A Freshdesk to GitLab bridge, triggered by a Tampermonkey button, lets support escalate a ticket with all comments and attachments into a GitLab issue, avoiding duplicates and linking both sides.
+- A GitLab webhook service compares source and target branch versions and posts a blocking comment when someone tries to merge mismatched release versions.
+- All internal development builds run with Go's race detector on test machines around the clock, and a daily job turns each data race in the logs into a labeled GitLab issue or comments on an existing one.
+- A CI tag job on each of about 20 internal libraries bumps the semantic version patch level on every master update, so products can pull new versions through Go modules.
+
 ## How to cite this talk
 
 Oliver Fuerst, "DevOps automation with Go", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Oliver_Fuerst_devops_automation

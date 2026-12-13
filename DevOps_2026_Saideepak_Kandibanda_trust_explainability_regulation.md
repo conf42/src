@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=PdSYFwGj2t4
 
 AI in production is hard. Learn how DevOps teams can safely ship Reinforcement Learning, Federated Learning, and Explainable AI in regulated finance and supply chains using real-world pipelines for trust, privacy, observability, and continuous delivery.
 
+## Key takeaways
+
+- Deploying models is now the easy part; the hard part in regulated systems is operating them safely with privacy, auditability and instant rollback.
+- Reinforcement learning in production needs versioned reward functions and policies, shadow-mode testing of new policies, reward monitoring and checks for reward hacking.
+- Federated learning trains on local sensitive data and shares only encrypted updates, combined through secure aggregation such as homomorphic encryption or multi-party computation.
+- Build explainability into CI/CD: check feature attributions before deployment, store a justification for every live prediction, and alert when feature importance shifts.
+- Start with versioned, reproducible containerized training and full lineage, add policy-as-code gates for drift and explainability, then release through canaries or A/B tests.
+
 ## How to cite this talk
 
 Saideepak Kandibanda, "The AI Trust Triad for DevOps: Shipping Reinforcement Learning, Federated Learning, and Explainable AI Safely in Regulated Systems", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Saideepak_Kandibanda_trust_explainability_regulation

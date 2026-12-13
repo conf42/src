@@ -18,6 +18,14 @@ Particular attention is given to API security, a growing threat vector in AI sys
 This presentation offers actionable guidance for enterprise architects, security leaders, and cloud strategists looking to safely deploy generative AI at scale.
 Attendees will walk away with a clear roadmap to assess their current posture, implement scalable security controls, and maintain innovation without compromising compliance or trust.
 
+## Key takeaways
+
+- Secure generative AI along five interdependent pillars: infrastructure security, data protection, application security, responsible AI and regulatory compliance.
+- Identity and access management is the top attack vector, with 67% of organizations reporting unauthorized AI access attempts, so enforce least privilege, MFA and TLS 1.3 on all model endpoints.
+- Defend against prompt injection with input sanitization and contextual validation, and scan outputs with real-time toxicity detection and safety classifiers.
+- Classify training and inference data by sensitivity, minimize what models can access, and use synthetic data, federated learning and differential privacy for personal data.
+- Protect AI APIs with OAuth 2.0 and PKCE, rate limiting and usage monitoring, and keep tamper-evident audit trails of every prompt, response and user identity for regulations like the EU AI Act.
+
 ## How to cite this talk
 
 Kalyan Madicharla, "Securing Generative AI Workloads: A Framework for Safe and Scalable Enterprise Implementation", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Kalyan_Madicharla_securing_genai

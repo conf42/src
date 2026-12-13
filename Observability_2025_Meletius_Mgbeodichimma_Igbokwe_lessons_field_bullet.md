@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=fAuhNeJA1zE
 
 OpenTelemetry is changing the way teams think about observability, but it is not always smooth sailing. In this talk, we share hard-earned lessons from real teams who tried to make OpenTelemetry work in production. Hear about unexpected challenges, mistakes that resources,and solutions that worked
 
+## Key takeaways
+
+- OpenTelemetry promises a unified standard and vendor freedom, but in practice teams hit outdated documentation, SDK boilerplate and version conflicts between libraries.
+- Collector pipelines can fall behind as data volume grows; in one case unmonitored cluster storage filled up and crashed a data warehousing environment.
+- Do not run OpenTelemetry collectors on burstable instances meant for dev and test; size them for sustained load and design out single points of failure to avoid dropped telemetry.
+- OpenTelemetry defines data formats, not dashboards or alerting, so treat it as a toolkit and build visualization and alerting layers around it.
+- Start with critical systems, write internal documentation for your own stack, test that monitoring actually works after setup, and review schemas and integrations regularly.
+
 ## How to cite this talk
 
 Meletius Mgbeodichimma Igbokwe, "OpenTelemetry Is Not a Silver Bullet: Lessons from the Field", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Meletius_Mgbeodichimma_Igbokwe_lessons_field_bullet

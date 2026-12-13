@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=cUCksn66J-k
 
 Robots need fast, efficient, and reliable AI, especially on edge hardware. This talk reveals a practical framework that unifies sensor fusion, lightweight inference, and deterministic actuation to achieve millisecond accuracy and long-duration autonomy.
 
+## Key takeaways
+
+- In real-time embedded systems a late AI decision is a failure, so the goal is predictable intelligence with bounded latency rather than maximum accuracy.
+- Split the framework into perception with time-aligned sensor fusion, cognition with quantized hardware-accelerated inference, and execution where every action is scheduled and verified.
+- Use C++ for the deterministic core such as control loops, scheduling, sensor fusion and memory management, and Python for model development, training and analytics.
+- Quantized CNNs cut memory use up to four times, ARM NEON and GPU acceleration speed inference up to ten times, and lock-free queues avoid priority inversion.
+- Dynamic voltage scaling, intelligent hibernation and memory pooling extend battery endurance without breaking timing guarantees, with sensor loops at 1 kHz and inference under 8 ms.
+
 ## How to cite this talk
 
 Rasmi Ranjan Nayak, "Real-Time Embedded AI for Deterministic, Adaptive, and Sustainable Robotics", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Rasmi_Ranjan_Nayak_embedded_robotics_ai

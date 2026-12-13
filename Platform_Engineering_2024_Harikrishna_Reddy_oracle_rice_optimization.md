@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=xWBHu-1Zcb0
 
 Unlock the full potential of Microsoft Fabric with RICE! Learn to boost efficiency by 30%, reduce data transfer errors by 40%, and cut migration time by 50%. Discover how tailored reports, seamless interfaces, and streamlined conversions can drive your success.
 
+## Key takeaways
+
+- RICE stands for Reports, Interfaces, Conversions and Extensions, the framework for customizing Oracle E-Business Suite to fit evolving business needs.
+- Reports come as standard, custom and ad hoc; BI Publisher is the recommended tool for building custom Oracle EBS reports.
+- Interfaces can be API-based, file-based or messaging-based, and need careful attention to data formats, security and error handling, often via Oracle Integration Cloud or Oracle SOA Suite.
+- Conversions for data migration rely on tools such as Oracle Data Pump and SQL Loader, and data quality checks matter because corrupted data affects everything downstream.
+- Build extensions like custom tables, forms and approval workflows strictly per Oracle customization guidelines, or twice-yearly patches can wipe them out.
+
 ## How to cite this talk
 
 Harikrishna Reddy, "Unveiling Oracle RICE: A Comprehensive Guide to Optimizing Reports, Interfaces, Conversions, and Extensions", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Harikrishna_Reddy_oracle_rice_optimization

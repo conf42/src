@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=95QJjT1EEfE
 Learn innovative techniques for building scalable order management systems with microservices. Gain insights into decomposition, integration, scalability, resilience, and deployment using Kubernetes.
 Unlock the power of microservices in order management.
 
+## Key takeaways
+
+- Size a microservice by its business function or domain rather than its scale, and use user stories to draw the boundaries of each domain.
+- Splitting an order management monolith into shopping cart, order, customer and inventory services lets each deploy independently and use its own store, such as Redis, MongoDB, SQL Server or Oracle.
+- In capability-centric design, outside references go only to the aggregate root, such as the order, which keeps payments, line items and shipping address consistent.
+- Plain CRUD mixes read and write models, risking lock contention and complex permissions as throughput grows in collaborative domains.
+- Test microservices in layers: unit, component, integration, contract tests against external systems and end-to-end, using tools such as Cucumber, JUnit and Mockito to mock dependent services.
+
 ## How to cite this talk
 
 Jubin Thomas, "Architecting Scalable Order Management Systems with Microservices", Conf42 Kube Native 2024, September 26 2024. https://www.conf42.com/Kube_Native_2024_Jubin_Thomas_order_management_scalable_microservices

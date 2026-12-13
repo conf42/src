@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=F0gPR6grbFQ
 
 Discover how the fusion of AI and IoT is reshaping fintech! From real-time fraud detection to smarter investments and automated compliance, explore cutting-edge innovations driving security, personalization, and efficiency. Learn how AI and IoT are unlocking the future of finance—don’t miss it!
 
+## Key takeaways
+
+- AI fraud detection replaces rigid rule-based systems with anomaly detection that keeps learning new fraud tactics, cutting false positives by over 60 percent and raising true positive detections by almost 50 percent.
+- JP Morgan's COiN system reviews over 12,000 commercial loan agreements in seconds, saving roughly 360,000 hours of manual work.
+- Robo-advisors such as Wealthfront and Betterment use ML to build portfolios matched to each customer's risk appetite and ESG preferences at a fraction of traditional advisory cost.
+- Compliance tooling can track regulatory changes across jurisdictions and use predictive analytics to flag compliance risks before they materialize.
+- Avoiding algorithmic bias in credit and lending decisions requires diverse training data, regular audits and explainable models, as regulators move toward algorithmic accountability and stricter data localization.
+
 ## How to cite this talk
 
 Sudeep Meduri, "The Convergence of AI and IoT in Fintech: Revolutionizing Security, Personalization, and Compliance", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Sudeep_Meduri_ai_fintech

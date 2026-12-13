@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=85k01nwkN5s
 
 Discover how to shrink GPT‑2 for ultra‑weak hardware without sacrificing performance! We reveal how pruning, quantization, and fine‑tuning can unlock big large language model (LLM) power in tiny form.
 
+## Key takeaways
+
+- GPT-2 with 117 million parameters and about 500 MB is a good base for edge experiments because it is open source, uncompressed, well documented and still generates coherent text.
+- Combining architecture trimming from 12 to 6 layers and 768 to 384 dimensions, pruning 40% of the smallest weights, and int8 quantization shrank the model about five times and roughly halved CPU load.
+- The CPU savings cost about 200 MB of extra RAM, an acceptable trade-off on battery-powered devices where CPU time is the main energy drain.
+- Knowledge distillation fails after aggressive trimming because the student becomes too small to follow the teacher, producing hallucinations and repetition.
+- Fine-tuning on one narrow task, here generating ISO-compliant software requirements, makes a model resistant to compression, while the general-purpose GPT-2 broke under the same cuts.
+
 ## How to cite this talk
 
 Max Navrotsky and Oleksandr Gordieiev, "Aggressive LLMs Optimization: Making Them Work on Tiny Devices", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Max_Navrotsky_Oleksandr_Gordieiev_llms_optimization_devices

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=xtkgZxNbnPI
 
 Testing large systems with multiple microservices is hard. You need to understand the whole system, all connections, and how all services interconnect, making it hard to pinpoint issues. With distributed tracing, you get a map of everything which makes your whole system easier to understand.
 
+## Key takeaways
+
+- Observability-driven development means instrumenting code with OpenTelemetry while writing it, then using the trace spans as test assertions instead of building mocks.
+- In a classic backend integration test about 90% of the effort is plumbing such as mocks, auth and triggers; a trace-based test only needs the URL to call and assertions on span attributes.
+- Trace-based tests are language agnostic and can check values deep inside a transaction, such as a downstream availability service returning false while the top-level response is still HTTP 200.
+- Span assertions can enforce performance too, for example failing a test when the HTTP span duration exceeds 500 ms or when any database span takes longer than 100 ms.
+- Tracetest runs as a container next to an existing setup, triggers the app over HTTP or gRPC and reads traces from the OpenTelemetry Collector or a store like Jaeger or Tempo.
+
 ## How to cite this talk
 
 Adnan Rahic, "What is observability-driven development?", Conf42 Observability 2023, June 8 2023. https://www.conf42.com/Observability_2023_Adnan_Rahic_observabilitydriven_development

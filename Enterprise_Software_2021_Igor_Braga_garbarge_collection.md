@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=yAIb6GM3b5k
 
 Are you curious to know whats happening under the rood of a Java application in terms of memory management? How objects are managed (allocated deallocated), how Java abstracts away the illusion of not needing an explicit memory management allocator? Well, this talk is for you.
 
+## Key takeaways
+
+- OpenJ9 offers several GC policies: optthruput is fully stop-the-world mark, sweep and compact; gencon splits nursery and tenure; gencon with concurrent scavenge is pauseless; metronome is soft real-time; balanced is region based like G1.
+- Concurrent marking needs write barriers that record changed references in a card table, plus a barrier for old-to-new references, or the collector can wrongly free a live object.
+- Concurrent scavenge moves objects while the application runs, so both GC and application threads copy the object and then race to install the forwarding pointer with compare-and-swap, a read barrier similar to Shenandoah v2.
+- Region-based collectors split large arrays into arraylets, and double mapping two virtual address ranges onto the same physical memory gives JNI a contiguous view without copying, speeding array operations about 30 times.
+- No GC fits every workload: stop-the-world gives the highest throughput, pauseless collectors pay barrier overhead for short pauses, so test three or four policies on your own workload and inspect verbose GC logs with GCMV.
+
 ## How to cite this talk
 
 Igor Braga, "Demystifying Garbage Collection in Java", Conf42 Enterprise Software 2021, March 25 2021. https://www.conf42.com/Enterprise_Software_2021_Igor_Braga_garbarge_collection

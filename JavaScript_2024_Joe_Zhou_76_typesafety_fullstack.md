@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=rQ6lkzxWrsM
 
 Let's discover the power of TypeScript’s type system in this talk, showcasing how to achieve end-to-end type safety across both client and backend—without the need for domain-specific languages or tools like GraphQL or Swagger—all within your TypeScript codebase.
 
+## Key takeaways
+
+- TypeScript utility types such as Omit, Pick and Readonly derive new types from existing ones, for example a book request type that drops the server-generated ID.
+- Zod defines validator objects with rules like UUID formats or an ISBN regex, and z.infer derives the matching TypeScript type so types never need to be written by hand.
+- Drizzle ORM table definitions plus its Zod integration produce an insert schema that adds defaults like UUIDv7 and extra checks, from which a request schema can be derived by omitting and transforming fields.
+- Hono runs on Node.js, Deno and Bun using standard web APIs; its Zod validator rejects bad payloads, and exporting the app type gives a strongly typed client that catches wrong routes or fields at compile time.
+- Unlike GraphQL or Swagger there is no DSL or code generation, and unlike tRPC the API stays standard HTTP, so other consumers can still call it.
+
 ## How to cite this talk
 
 Joe Zhou, "TypeScript's Magic: Achieving End-to-End Type Safety Across the Full Stack", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Joe_Zhou_76_typesafety_fullstack

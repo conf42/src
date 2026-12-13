@@ -17,6 +17,14 @@ An article with tips written by me: https://www.linkedin.com/pulse/change-your-o
 An article about digital ecology written by me: https://www.linkedin.com/pulse/have-you-ever-wondered-how-much-carbon-emissions-your-wojdalska/
 Our GitHub: https://github.com/ec0lint/ec0lint
 
+## Key takeaways
+
+- The ICT industry accounts for about 4% of greenhouse gases, driven by data centres, network infrastructure and end devices, with data centres alone using about 1% of world electricity.
+- A page's emissions per visit can be estimated from its size, the share of first versus returning visits with cached data, and grid intensity, using a global average of 442 grams of CO2 per kWh.
+- Cut page weight by dropping unneeded libraries in favour of plain JavaScript or built-in fetch, caching API calls, and serving images as SVG or WebP, video as WebM and fonts as WOFF2 or system fonts.
+- Switching font files from TTF to WOFF2 alone can cut their emissions by up to 70% with no visible difference, and a dark mode saves energy on OLED screens.
+- Pick hosting with a low power usage effectiveness and renewable energy, limit tracking scripts, and lint for carbon-heavy patterns with the open-source ec0lint and ec0lint-style tools.
+
 ## How to cite this talk
 
 Katarzyna Wojdalska, "Digital ecology - Can you mitigate the carbon footprint of websites?", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Katarzyna_Wojdalska_digital_ecology_mitigate_carbon_footprint_websites

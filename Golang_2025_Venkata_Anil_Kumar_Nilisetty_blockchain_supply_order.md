@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=8B6ErNZX7_M
 
 Eliminate delays, cut costs by 40%, and boost trust in your supply chain! Discover how Golang-powered blockchain reconciliation automates order validation at 2,800 TPS, slashing disputes and maximizing efficiency. Future-proof your operations and stay ahead of disruptions today!
 
+## Key takeaways
+
+- Order discrepancies between trading partners take 48 to 72 hours to resolve on average, and 23% need extensive manual intervention.
+- The reconciliation system layers a Hyperledger Fabric network, Go chaincode smart contracts, Spring Boot microservices, Apache Kafka events and a GraphQL API, reaching up to 2,800 transactions per second.
+- Fabric channels keep each supply chain participant's data private, while Go smart contracts automate order validation and up to 85% of routine reconciliation work.
+- Deployment on AWS uses Amazon EKS for containers, multi-AZ Amazon RDS with automated failover in under 60 seconds, and ElastiCache to cut database load by over 60%.
+- Blockchain reconciliation cut dispute resolution from about 45 days to 5 and order processing error rates from 5% to 0.1%.
+
 ## How to cite this talk
 
 Venkata Anil Kumar Nilisetty, "Transforming Multi-Enterprise Supply Chains with Blockchain-Powered Order Reconciliation", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Venkata_Anil_Kumar_Nilisetty_blockchain_supply_order

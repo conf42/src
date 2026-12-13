@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=OGb1qcDo7yk
 
 Feature flags are commonly used to change application functionality, but what happens when the flagged behavior changes the data behind an important KPI? A seemingly small change in business logic can alter dashboards, reports, alerts, and executive metrics. This talk explores how data teams can treat analytics logic as a controlled deployment, using feature flags to introduce new calculations while comparing results against existing definitions. We will discuss metric versioning, reconciliation, data lineage, dashboard validation, and communicating changes to downstream consumers.
 
+## Key takeaways
+
+- A flag that looks application-only can change a KPI: a new checkout that changes which sessions count as eligible shifts the conversion rate denominator even when completed orders stay the same.
+- Before changing a metric, document its source events, filters, business rules, aggregation grain, downstream consumers and owner, then publish the change as a versioned metric such as conversion rate v1 and v2.
+- Run old and new logic in parallel over the same period and reconcile counts, populations, numerators, denominators and segments, treating a sudden gap, like 0.2 rising to 1.8 points, as an investigation signal.
+- Use the flag cohort as a lineage signal by comparing flagged and unflagged groups, and trace flag, events, pipelines, metric logic and dashboard to see what changed and who is affected.
+- Validate dashboards and alerts after the metric, send a change notice with the old and new definition, effective date, expected impact and owner, and keep v1 until the new definition is trusted.
+
 ## How to cite this talk
 
 Pratham Yadav, "When a Feature Flag Changes a KPI: Managing Analytics Logic Safely", Conf42 Feature Flags 2026, October 15 2026. https://www.conf42.com/Feature_Flags_2026_Pratham_Yadav_flag_kpi_analytics

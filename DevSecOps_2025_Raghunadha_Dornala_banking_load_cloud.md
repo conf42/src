@@ -8,6 +8,13 @@ Video: https://www.youtube.com/watch?v=FbOT1XTfqqQ
 
 Discover how an Ensemble Cloud Load-Balancing Algorithm transforms digital banking by cutting response times, boosting throughput, and ensuring secure, scalable transactions. Learn how predictive analytics and adaptive strategies keep cloud systems resilient under real-world pressure.
 
+## Key takeaways
+
+- Round robin ignores server capacity and least-connection ignores processing power and response times, so both leave banking workloads with bottlenecks and uneven utilization.
+- The Ensemble Cloud Banking Algorithm (ECBA) combines weighted round robin with adaptive load balancing, routing each request on live capacity, latency, throughput and transaction type.
+- In Python simulations from 1,000 to 10,000 transactions, ECBA beat round robin, least connection and standalone adaptive balancing on response time, keeping 83.3% utilization at 5,000 transactions.
+- Predictive analytics and reinforcement learning let the balancer anticipate traffic spikes, while built-in anomaly detection, audit trails and zero trust keep it aligned with banking compliance.
+
 ## How to cite this talk
 
 Raghunadha Dornala, "Ensemble Load Balancing in Cloud Banking: Secure, Scalable, and Reliable Transactions", Conf42 DevSecOps 2025, December 4 2025. https://www.conf42.com/DevSecOps_2025_Raghunadha_Dornala_banking_load_cloud

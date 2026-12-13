@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=8FZRHFqd3w4
 
 Never presented before at the time of writing. The idea is original, and the talk is about applying the power of rating to cybersecurity and its benefits, such as enhancing the security perimeter, getting closer to malicious attackers, and all the implications of embracing this approach. Really a disruptive talk.
 
+## Key takeaways
+
+- Defence only at the destination is not enough: rating the ISP networks that originate traffic extends the security perimeter out to where attackers connect.
+- Unlike IP reputation lists, which forget an address once it is cleaned, ISP network ratings keep a history of how each network behaved over time.
+- Ratings are built from worldwide probes, third-party IP abuse reports and proprietary algorithms, with the rating policy set by AI under light human oversight.
+- ISP rating feeds can be ingested into a SIEM such as Microsoft Sentinel, or used by banks to limit operations like transfers from poorly rated networks.
+- The root cause of rising attacks is cyber impunity: attacking costs nothing, so controls near the attacker's own ISP add a real deterrent.
+
 ## How to cite this talk
 
 Ramon Izaguirre Bilbao, "Introducing the power of Rating in Cybersecurity", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Ramon_Izaguirre_Bilbao_rating_cybersecurity_power

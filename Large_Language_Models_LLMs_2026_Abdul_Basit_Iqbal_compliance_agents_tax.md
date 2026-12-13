@@ -14,6 +14,14 @@ The session focuses on practical system design decisions, explainability mechani
 
 Attendees will gain insight into how agentic LLM systems can reduce compliance update cycles from months to hours while maintaining governance, auditability, and operational trust in real-world enterprise platforms.
 
+## Key takeaways
+
+- Turning a tax law change into deployed code usually takes three to six months across four human handoffs: legal interpretation, compliance translation, implementation and QA, which leaves enterprises exposed to compliance drift.
+- Encode regulations in a technology-independent domain-specific language so one versioned rule model can generate code for Java, Python and TypeScript systems and keep a full audit history.
+- Have the legal NLP agent score its own confidence: clear rate changes flow through automatically, while ambiguous statutes or contested rulings are escalated to human review before any rule is extracted.
+- Never deploy generated tax code directly: run static analysis, regression tests, differential tests and formal property checks, then roll out through shadow, canary and gradual activation with rollback ready.
+- Start with structured VAT and GST regimes to build organizational confidence, because governance maturity, defined approvers and escalation thresholds decide deployment success more than model accuracy.
+
 ## How to cite this talk
 
 Abdul Basit Iqbal, "Agentic AI for Autonomous Compliance in Enterprise Tax Systems Using LLM-Driven Tax-to-Code Pipelines", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Abdul_Basit_Iqbal_compliance_agents_tax

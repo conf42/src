@@ -22,6 +22,14 @@ Attendee takeaways include:
 2.  Skimmers are a new breed of APT
 3. Checklist for your own site
 
+## Key takeaways
+
+- Of about 690,000 scanned domains sending a CSP header, only around 17% use real source directives like default-src, and many policies contain invalid or unsafe-eval entries; validate yours with Google's CSP Evaluator.
+- CSP reports are noisy and differ by browser: Chrome reports a repeated block once, Firefox repeatedly, and Safari may truncate the blocked URI, so filter low-volume reports as likely noise.
+- An allowlisted generic domain such as Google Analytics lets attackers exfiltrate data to their own account, because CSP ignores query strings like the tracking ID.
+- Strict nonce or hash based policies also protected sites from a browser CSP bypass bug that affected looser policies.
+- Run a strict report-only policy alongside the blocking one to spot unused allowlisted domains, and apply the strictest policy to sensitive pages such as login and checkout.
+
 ## How to cite this talk
 
 Amir Shaked, "CSP is broken, let’s fix it", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Amir_Shaked_CSP_broken

@@ -10,6 +10,14 @@ Ever wondered how all the big frameworks make the "magic" called Dependency Inje
  
 Allow me to demystify Dependency Injection.
 
+## Key takeaways
+
+- Dependency injection is inversion of control: an outside container supplies a class's dependencies through its constructor, fields or setters instead of the class instantiating them with new.
+- The magic behind Spring's @Autowired and Jakarta's @Inject is the reflection API; a custom annotation needs RetentionPolicy.RUNTIME and targets for constructors, fields and methods to be visible to it.
+- A minimal framework maps interfaces to implementation classes in a configuration object, then recursively resolves each dependency's own dependencies when injecting.
+- Use getDeclaredFields to reach private annotated fields and call setAccessible(true), but only public getMethods for setters, and check the name starts with set and has exactly one parameter.
+- Prefer constructor injection, because a failing setter can leave a half-built object, and add a singleton option backed by a map so dependencies are not re-created on every injection as Spring avoids.
+
 ## How to cite this talk
 
 Mark Hendriks, "Let's build our own Dependency Injection framework!", Conf42 Enterprise Software 2021, March 25 2021. https://www.conf42.com/Enterprise_Software_2021_Mark_Hendriks_dependency_injection_framework

@@ -10,6 +10,14 @@ Functional components on React introduced hooks, a completely different approach
 
 In this talk we will discuss how they work in the inside, and how to take the most out of them, including a few tricks to level up your game.
 
+## Key takeaways
+
+- Internally each React hook is a linked list node holding memoized state and a pointer to the next hook, which is why hooks must always be called in the same order and never conditionally.
+- The memory, computation and garbage collection overhead of useCallback and useMemo is small; by Amdahl's Law, optimize real bottlenecks and favor readability instead.
+- Move constants and functions that use no props or state out of the component, and list direct dependencies only, so dependency arrays stay short, clear and future proof.
+- Derive values computable from props or state as intermediate variables instead of setting state in an effect, use a function initializer for expensive useState defaults, and keep render-irrelevant values like a page counter in useRef.
+- Memoize only reference types used as props or dependencies plus heavy calculations, and wrap functions returned from custom hooks in useCallback so the hooks stay stable for callers.
+
 ## How to cite this talk
 
 Daniel Espino Garcia, "Level up your react hooks", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Daniel_Espino_Garcia_18_reacthooks_improvement_development

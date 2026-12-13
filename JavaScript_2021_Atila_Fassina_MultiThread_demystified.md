@@ -10,6 +10,14 @@ JavaScript is not single-threaded anymore. And there is much we can learn from i
 
 Let's have a look on how we can do it better. By leveraging multi-threads we can ensure the User Experience will not ever be jeopardized by any computing and processing we perform, since as blocking as each task could be: they will still be contained within their own thread. Therefore, rendering performance will never drop  below the idea rate.
 
+## Key takeaways
+
+- Promises and setTimeout are concurrent, not parallel: a huge task inside a promise still freezes the UI, while a Web Worker keeps it fully responsive.
+- Data sent to a worker is copied with the structured clone algorithm rather than shared, so wait for results instead of mutating the data on either side.
+- Listen for error events from workers, because runtime errors in a background thread otherwise fail silently.
+- Workers do not inherit the page's Content Security Policy in most cases, so set CSP headers on the worker script request itself.
+- Comlink wraps a worker in a typed remote procedure call using the Proxy API, so main-thread code can simply await worker functions with TypeScript checks.
+
 ## How to cite this talk
 
 Atila Fassina, "Multi-Thread demystified", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Atila_Fassina_MultiThread_demystified

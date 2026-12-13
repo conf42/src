@@ -10,6 +10,14 @@ Browser and Web APIs along with JavaScript have seen an incredible amount of dev
 
 By the end of the talk attendees will have a throughout understanding of Web Assembly, and why it's such a great option for extending the capabilities of the browser and JavaScript via two real life examples where one project was brought from C++ to JavaScript and the other was a brand new project simple leveraging the capabilities of Go within a JavaScript context - both to work with images on the web.
 
+## Key takeaways
+
+- WebAssembly runs non-web code at near native speed in the browser and has been a W3C recommendation since 2019; it complements JavaScript through the WebAssembly JavaScript API rather than replacing it.
+- Compile C or C++ with Emscripten's emcc to get a .wasm module plus a JavaScript glue file, always load the glue code, and cache both as offline assets in a progressive web app.
+- Go compiles to WebAssembly directly, uses a glue file downloaded from the Go project, and can manipulate the DOM from Go code.
+- Good use cases are reusing existing native code, predictable performance and binary size, and features like threads and SIMD; a SIMD build of OpenCV doubled the frame rate in a video project.
+- Porting the SSIMULACRA C++ tool to the browser let it compare two images for visible quality loss, where scores below about 0.1 are invisible to the human eye.
+
 ## How to cite this talk
 
 Tamas Piros, "Supercharge your JavaScript with Web Assembly", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Tamas_Piros_Supercharge_Web_Assembly

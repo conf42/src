@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=gPi-ktY-sDY
 
 Discover how emotionally-intelligent cloud interfaces reduce errors by 40% and boost decision confidence in high-stakes environments. See real-world implementations that transform enterprise systems without biometrics—ethically enhancing both performance and wellbeing.
 
+## Key takeaways
+
+- Only about 18% of enterprise systems use affective computing versus nearly 69% of consumer apps, with adoption as low as 5.8% in healthcare management systems.
+- Cognitive and emotional state can be inferred without biometrics from typing rhythm, mouse movement, error patterns, dwell time and workflow deviations, reaching about 79.5% accuracy across five states.
+- Adaptations such as reducing information density during overload cut decision errors by 32.6%, and offering contextual help when confusion is detected reduced support tickets by 38.2%.
+- A four-layer architecture of data collection, inference engine, adaptation rules and interface adaptation can achieve around 285 ms from inference to adaptation.
+- Granular opt-in consent, confidence thresholds that fall back to a static interface, user override controls and safeguards against performance monitoring drive user acceptance.
+
 ## How to cite this talk
 
 Karthik Mohan Muralidharan, "Emotional Intelligence in the Cloud: Adaptive Interfaces for Enterprise Decision-Making", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Karthik_Mohan_Muralidharan_intelligence_adaptive_interfaces

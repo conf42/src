@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=AN7BjP28QSg
 Apps with AI superpower is inevitable but in order to use our creativity to leverage AI in our app, we must start exploring the future innovation that coming. I want to introduce recent AI APIs in Browsers to skyrocket excitement.
 We will explore different live demo + live coding.
 
+## Key takeaways
+
+- Local LLMs such as Mistral, Llama or Chrome's built-in Gemini Nano keep data on the device, cut network latency and need no subscription, at the cost of the smaller models cloud LLMs outperform.
+- Chrome's built-in Prompt API needs only two calls: create a session with window.ai.assistant.create, then call prompt with your text; promptStreaming returns tokens as they are generated.
+- Session options like temperature and topK control creativity, and N-shot prompting with a system persona and a few examples steers the format of answers.
+- A blog tag suggester needs about 30 lines: prompt for tags as JSON on input, strip the markdown backticks, parse the result and debounce keystrokes to avoid flooding the local model.
+- To try it, use Chrome Canary or Dev, enable the Prompt API for Gemini Nano and optimization guide on-device model flags, then download the model from chrome://components.
+
 ## How to cite this talk
 
 Mohamad Shiralizadeh, "Unlock the future: Built-in AI in browsers", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Mohamad_Shiralizadeh_40_aibrowsers_builtin_future

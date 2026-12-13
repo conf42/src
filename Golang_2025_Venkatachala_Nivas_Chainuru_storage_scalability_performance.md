@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=MEO_I8VGW-I
 
 Unlock the power of hybrid object storage! Learn how to optimize performance, reduce costs by 40%, and ensure compliance across on-premises and cloud environments. Discover real-world strategies to scale your data, improve throughput by 22.3%, and save thousands annually in operational costs!
 
+## Key takeaways
+
+- Hybrid object storage presents on-premises and multi-cloud capacity as one repository behind standard APIs, built from management, application, orchestration and storage layers.
+- An orchestration layer analyzes metadata and access patterns to move data automatically between hot flash or SSD storage on-premises, warm, cold cloud, and long-term archive tiers.
+- Automated tiering policies and careful choice of cloud storage classes and regions consistently cut cloud storage spend by 30% or more.
+- Start with non-critical workloads, document regulatory constraints, set performance baselines, and test failover against defined RPO and RTO before migrating sensitive data.
+- A financial firm keeping trading data on-premises flash and history in the cloud cut storage cost by 30% in year one, improved analytics performance by 35%, and reduced management overhead by 40%.
+
 ## How to cite this talk
 
 Venkatachala Nivas Chainuru, "Optimizing Hybrid Object Storage for Scalability, Performance, and Cost Across Environments", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Venkatachala_Nivas_Chainuru_storage_scalability_performance

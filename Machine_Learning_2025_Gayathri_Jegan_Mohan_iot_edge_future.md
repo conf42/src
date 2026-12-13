@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=NMTr3WnmXkg
 
 By 2025, 75% of enterprise data will be processed at the edge, revolutionizing AI-powered IoT. Discover how ML deployment is transforming smart cities, healthcare, and manufacturing, enabling real-time intelligence and thereby powering the future of IoT.
 
+## Key takeaways
+
+- Running inference on the edge device instead of the cloud cuts latency, bandwidth and energy use, keeps data local for privacy, and keeps working with limited or no connectivity.
+- Edge devices bring their own constraints: little compute, memory and battery, hard model rollouts across thousands of devices, public-network security risks and only basic observability.
+- Use portable formats like ONNX or TensorFlow Lite, accelerator runtimes such as NVIDIA Jetson or Arm NPUs, and containers so models run consistently across diverse hardware.
+- Update edge models with versioned over-the-air rollouts, A/B testing on a subset of devices, and digital twins to validate a new model before it reaches the fleet.
+- Shrink models with 8-bit quantization, pruning and knowledge distillation, and keep cloud MLOps pipelines such as Azure ML or SageMaker to retrain on edge telemetry.
+
 ## How to cite this talk
 
 Gayathri Jegan Mohan, "Bringing AI to the Edge: How ML is Powering the Future of IoT", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Gayathri_Jegan_Mohan_iot_edge_future

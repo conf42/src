@@ -16,6 +16,14 @@ Based on this corrected definition of SSR, I'll show you how you can solve the "
 
 **Segment your renders and make your customers rich again!**
 
+## Key takeaways
+
+- Using fast static renders for public pages and slow per-request rendering for personalised pages creates a rich guest, poor customer problem where paying users get the worse experience.
+- Putting the segment in a visible URL parameter works for languages but not for paid content or A/B tests, because users can see and change the bucket they are in.
+- Segmented rendering adds a tiny proxy that reads a cookie and rewrites the URL server-side, so each segment maps to a statically rendered page the user never sees in the address bar.
+- In Next.js, edge middleware does the cookie check and rewrite, getStaticPaths and getStaticProps prerender each variant, and incremental static regeneration builds rare variants on first request.
+- Static rendering is server rendering cached at build time, so the middleware is just computing a cache key per request, which Vercel calls edge personalization.
+
 ## How to cite this talk
 
 Eric Burel, "Treat your users right with segmented rendering", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Eric_Burel_segmented_rendering

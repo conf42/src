@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=bCylzkDFljI
 
 Your network is either your platform's superpower or its Achilles' heel. Discover how to architect infrastructure that scales from web apps to AI workloads without breaking—featuring real tactics that prevent the cascading failures keeping platform engineers awake at night.
 
+## Key takeaways
+
+- Web apps need two to four backend connections and tolerate 50 to 200 ms latency, while AI workloads connect 128 to 256+ nodes, need terabit-scale bandwidth and under 10 ms latency.
+- TCP incast, where many servers answer one aggregator at once, causes packet drops and retransmissions; RDMA over Converged Ethernet (RoCE) with flow control helps prevent the collapse.
+- In spine-leaf fabrics keep oversubscription below 3:1, spread traffic with ECMP, size buffers for microbursts and use BFD for sub-second failover.
+- Network latency is expensive for ML: even one millisecond can add minutes to training and wastes GPU cycles, so latency optimisation directly cuts cost.
+- An e-commerce platform that moved to spine-leaf with a 400 Gbps backbone cut network incidents by 98.5% and scaled to petabytes per day.
+
 ## How to cite this talk
 
 Bhaskararao Vakamullu, "Building Resilient Network Infrastructure for Modern Platform Engineering: From Legacy Systems to AI-Scale Architecture", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Bhaskararao_Vakamullu_legacy_network_modern

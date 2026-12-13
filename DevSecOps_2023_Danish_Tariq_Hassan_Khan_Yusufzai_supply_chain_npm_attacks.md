@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=hzzA9HoTbBo
 
 Supply chain attacks are spreading like no other disease. This talk would be focused on the account takeover vulnerability of NPM packages of JS and prevention techniques and our scripts. - Includes research of scanning over 2.1 million packages for account takeover vulnerability (non-intrusive).
 
+## Key takeaways
+
+- If an npm maintainer's email uses a custom domain that expires, an attacker can buy the domain, reset the npm password and push malicious updates to every dependent project.
+- Scanning 2.1 million npm packages yielded 6.7 million maintainer emails, about 600,000 unique, on 132,000 domains, of which 675 had expired.
+- The expired domains mapped to 2,843 vulnerable packages, which together had about 250,000 dependent repositories and 93,000 dependent packages.
+- Check your own exposure by listing dependencies from package-lock.json, pulling maintainer emails with npm view, and running WHOIS on their domains, ideally as an automated pipeline job.
+- Defend with maintainer MFA, checksum validation, CI dependency audits such as npm audit or bundler-audit, and an SBOM for every product.
+
 ## How to cite this talk
 
 Danish Tariq and Hassan Khan Yusufzai, "Supply Chain Attacks: Focused on NPM attacks", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Danish_Tariq_Hassan_Khan_Yusufzai_supply_chain_npm_attacks

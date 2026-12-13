@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=86xI0DzmZWk
 
 We are often tasked to create/maintain CI/CD pipelines which help streamline software delivery & continuously improve software quality. And what I realized is, from company to company, we are — actually — doing the same things over and over. What if I told you that I had a better way of doing this.
 
+## Key takeaways
+
+- Jenkinsfiles, GitHub Actions workflows and GitLab CI manifests reduce to the same stages and actions once the noise is removed, so pipelines can be expressed by intent alone.
+- A universal CI/CD pipeline uses a ubiquitous, semantically clear language, with stages such as source, create, verify, review, deliver and deploy, and is platform agnostic.
+- Hide implementation details behind a task manager such as make, with one generic makefile per step calling scripts, so the CI manifest only lists intent-named tasks.
+- Projen keeps generated projects in sync with their template as it evolves, unlike generators that only help when a project is first bootstrapped.
+- Dagger runs pipelines written with Go, CUE, Node.js or Python SDKs inside containers, so the same pipeline code is portable across CI platforms and can even be tested.
+
 ## How to cite this talk
 
 Lionel Lonkap Tsamba, "Building Universal CI/CD Pipelines", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Lionel_Lonkap_Tsamba_building_universal_cicd_pipelines

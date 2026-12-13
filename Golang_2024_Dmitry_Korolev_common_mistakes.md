@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=DMOFOIRZ42g
 
 Go, unlike many other low-level languages, is a fairly developer-friendly language, but even in it there are situations in which it is very easy to make a non-obvious mistake. In this talk we will look at such mistakes and learn how to avoid them.
 
+## Key takeaways
+
+- Passing or assigning a slice copies only its header, so writes may hit the shared array while append can reallocate; use copy for an independent slice, and copy small subslices to avoid keeping large arrays alive.
+- Slicing a string works on bytes, not characters, so multi-byte UTF-8 text such as Chinese gets cut; convert to a rune slice first, at the cost of extra memory.
+- Only the sending goroutine should close a channel, since writing to or re-closing a closed channel panics, and close it only when readers must react to it.
+- time.After in a select loop leaks a timer per iteration until it fires, about 200 MB per 15 minutes at a million events, so use time.NewTimer and Stop instead.
+- Copying a struct that holds a sync.Mutex breaks locking, and go vet flags such copies; also remember a typed nil pointer stored in an interface does not equal nil.
+
 ## How to cite this talk
 
 Dmitry Korolev, "Common Mistakes in Golang and How to Avoid Them", Conf42 Golang 2024, April 25 2024. https://www.conf42.com/Golang_2024_Dmitry_Korolev_common_mistakes

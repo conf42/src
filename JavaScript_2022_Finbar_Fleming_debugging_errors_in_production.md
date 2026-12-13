@@ -16,6 +16,14 @@ Reducing the time taken from the time and user first experiences and error to th
 
 Learn how to improve how quickly you can fix errors in Production
 
+## Key takeaways
+
+- In the Rollbar State of Software Code survey of about 950 developers, 88% said bugs are reported by customers first and 28% reported losing a significant number of users to errors.
+- Front-end teams lean on browser dev tools and console logs before release, so once real users hit errors in production there is often no visibility at all, and SRE teams rarely own client-side errors.
+- Error monitoring hooks the onerror event, captures the stack trace and gives each error a fingerprint immediately, so new errors and recurrences are told apart without writing queries afterwards.
+- Once monitoring is on, teams usually fix the low-hanging errors first: one customer went from 40,000 errors a month to 2,000 within six weeks.
+- Adoption is a journey: install, fix noisy errors, add notifications, enrich errors with context such as geography or customer tier, integrate with source control and session replay, then automate rollbacks or build gates.
+
 ## How to cite this talk
 
 Finbar Fleming, "Improving the process of debugging JavaScript errors in Production for better end user experience and happier developers", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Finbar_Fleming_debugging_errors_in_production

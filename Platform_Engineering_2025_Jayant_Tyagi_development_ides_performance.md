@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=d_QkKuPDuH0
 
 Learn how cloud IDEs and remote development environments can help businesses safely increase developer productivity. Discover practical methods to integrate with enterprise systems, expedite onboarding, and maximize performance, all without sacrificing velocity or control.
 
+## Key takeaways
+
+- Bake the common tooling of every environment flavour into hardened base images and keep a warm pool of VMs; at Slack, AWS Auto Scaling Groups gave about 90-second startup times.
+- One CLI command with a branch and a flavour such as frontend, backend or ML provisions a right-sized VM with dependencies, hooks, linters and secrets already set up.
+- For Git access from remote VMs, SSH agent forwarding over the encrypted tunnel avoids the token scope, rotation and leak risks of an OAuth app.
+- A custom-built platform enables features off-the-shelf cloud IDEs lack, such as frontend grafting that loads bundles from a dev VM onto staging or production to test against real data.
+- Control cost with ephemeral environments that expire after a week or two, suspend on idle and are sized per flavour, plus billing dashboards and budget alerts.
+
 ## How to cite this talk
 
 Jayant Tyagi, "Scaling Enterprise Development with Cloud IDEs: Security and Performance at Scale", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Jayant_Tyagi_development_ides_performance

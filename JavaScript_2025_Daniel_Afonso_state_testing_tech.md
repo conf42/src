@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=CRzEAv1GzSI
 
 This talk will go over what changed it the past decade regarding testing Web applications. We will focus on practices, patterns, and library changes and learn what the future holds for us around test runners, testing libraries, mocking, production practices, and AI-based tools.
 
+## Key takeaways
+
+- The State of JS survey ranks mocking as the top testing pain, followed by configuration, performance, ESM and CommonJS issues, with satisfaction around 2.5 out of 4.
+- Jest still has experimental TypeScript and ESM support, which is why Vitest, sharing Vite's bundling pipeline with the application, became the shift in test runners.
+- JSDOM runs in Node and only pretends to be a browser, so Vitest browser mode brings component tests back to a real browser at the cost of only two to three seconds in one migration.
+- Migrating to Vitest browser mode means using getBy queries with built-in retries instead of waitFor, running Mock Service Worker in worker mode, and deleting mocks for real APIs such as localStorage.
+- Natural language test tools such as Midscene can recover when a button moves, coming close to self-healing tests, but every step calls an LLM or vision model and runs slower.
+
 ## How to cite this talk
 
 Daniel Afonso, "The 2025 State of JavaScript Testing", Conf42 JavaScript 2025, October 30 2025. https://www.conf42.com/JavaScript_2025_Daniel_Afonso_state_testing_tech

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=vL9trJIS8eQ
 
 Want to slash cybersecurity costs by millions while boosting protection by 45%? Join me in discovering what strategic security initiatives I have implemented to protect financial transactions exceeding $500 million annually. Learn to reduce risks and optimize your budget!
 
+## Key takeaways
+
+- A five-part risk assessment, covering vulnerability scanning with Qualys or Acunetix, penetration testing, configuration audits, application security testing and phishing simulations, uncovered over 1,000 vulnerabilities.
+- Present risk to executives in money: potential losses above 500 million a year, regulatory fines up to 50 million and lost market share won support for the program.
+- Network segmentation with VLANs plus micro-segmentation with Illumio moved the company toward zero trust and cut lateral movement risk.
+- An ML-enhanced SIEM, user behaviour analytics, EDR with automatic endpoint isolation and SOAR playbooks stopped an APT spear-phishing attempt and a ransomware attack with zero data loss.
+- Gamified training and regular phishing simulations reduced the phishing click rate from 35 percent to 5 percent, and the program delivered over 90 million in savings plus ISO 27001 certification.
+
 ## How to cite this talk
 
 Mikhail Baranov, "The Financial Impact of Cybersecurity: How We Reduced Costs by Millions with Strategic Security Initiatives", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Mikhail_Baranov_29_cybersecurity_costs_initiatives

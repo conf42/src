@@ -14,6 +14,14 @@ This talk is about moving the check earlier. What it actually means to evaluate 
 
 Tool-agnostic, nothing to install, no product content. For anyone whose agents already have write access to something they care about.
 
+## Key takeaways
+
+- Alerting, code review and CI produce reports, which work only when an action can be undone; for an irreversible agent action, an alert is a receipt rather than a control.
+- Replace the question is this risky with can I take this back and how fast, then sort actions into freely reversible, reversible with effort, and irreversible.
+- Irreversible actions include sending messages, publishing externally, moving money, deleting without a snapshot, granting access, rotating credentials, merging to a deploying branch, and side-effecting third-party APIs.
+- List every action the agent is permitted to take, note how long undoing takes and who must be awake, then gate only the never row, bound the hours row, and leave the minutes row alone.
+- Put the check at the call site that performs the irreversible action, since it also catches actions triggered outside the pipeline, and avoid gating everything or people will route around it.
+
 ## How to cite this talk
 
 Artemis Leonardou, "Gate the Action, Not the Alert: Checking an Agent Before It Runs", Conf42 DevSecOps 2026, October 1 2026. https://www.conf42.com/DevSecOps_2026_Artemis_Leonardou_agents_guardrails_policy

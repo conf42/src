@@ -12,6 +12,14 @@ The presentation examines practical architectural patterns for building enterpri
 
 Drawing from enterprise architecture practices and production implementation patterns, the presentation highlights lessons learned in designing scalable, cloud-native AI knowledge systems that support engineering, operations, and security teams. Emerging approaches such as agentic workflows and graph-enhanced retrieval are also discussed to demonstrate how organizations can improve reasoning across complex information ecosystems. Attendees will leave with practical guidance for designing secure, trustworthy, and operationally resilient AI knowledge platforms that align with DevSecOps principles.
 
+## Key takeaways
+
+- Governance starts at ingestion: attach ownership, sensitivity and source metadata to chunks, and detect PII and secrets before creating embeddings.
+- Semantic search misses exact identifiers like CVE numbers, incident IDs and config keys, so combine dense retrieval with sparse BM25 and merge the rankings.
+- Retrieve broadly, re-rank intelligently and generate narrowly: pull around the top 50 candidates, score them with a cross-encoder, and pass only the best few to the LLM.
+- Authorization must filter chunks inside retrieval, before ranking, using the user's identity and policies, rather than retrieving sensitive data and hiding it in the UI.
+- Evaluate retrieval separately from generation with precision, recall and MRR, add RAGAS for faithfulness, and baseline against a small golden dataset before tuning anything.
+
 ## How to cite this talk
 
 Ananda Kumar Dey, "Secure Enterprise RAG: Building Trusted Vectorized Knowledge Systems for DevSecOps", Conf42 DevSecOps 2026, October 1 2026. https://www.conf42.com/DevSecOps_2026_Ananda_Kumar_Dey_rag_vectors_trust

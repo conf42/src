@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=8HFX9l0T3_c
 
 Learn how the world’s top platforms handle billions of API requests daily. This talk reveals real-world architectures, scaling algorithms, and chaos-tested strategies to keep your systems fast, resilient, and cost-efficient at massive scale.
 
+## Key takeaways
+
+- View extreme-scale APIs as four defensive layers: edge caching and geo routing, a gateway with distributed rate limiting, resilient microservices, and a sharded data layer.
+- Stale-while-revalidate at the CDN serves cached API responses instantly while refreshing in the background, and with adaptive TTLs can cut origin traffic by about 95%.
+- Request coalescing with the single-flight pattern turns 10,000 simultaneous cache misses for one item into a single database query, preventing thundering herds.
+- Use token bucket rate limiting for bursty web clients and leaky bucket for fragile downstreams, tracking limits locally and syncing periodically to a central Redis cluster.
+- Tail-based tracing buffers every trace but keeps only errors and slow requests, such as those over 200 ms, giving full visibility into failures at a fraction of the storage.
+
 ## How to cite this talk
 
 Nikhil Kokal, "Scaling APIs to Billions: Architectures and Algorithms for Extreme-Scale Reliability", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Nikhil_Kokal_apis_scalability_reliability

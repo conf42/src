@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=4zhBnBwPsm8
 
 This talk describes how software developers can use open source frameworks to ensure good quality code. It will also highlight the importance of writing clean code, what are the current challenges that exists and what is the possible solutions to overcome the same.
 
+## Key takeaways
+
+- Treat clean code as a habit built through cue, craving, response and reward, where git hooks and linting are the response that makes it routine.
+- Husky runs scripts on git events such as pre-commit and pre-push; set it up with npx husky init and prefer version 6, which is decoupled and simpler than version 4.
+- A pre-commit hook running eslint --fix catches common whitespace and variable declaration errors before code reaches review.
+- Configure ESLint rules in a root .eslintrc.js file or the package.json eslintConfig field, add Prettier for formatting, and use commitlint to enforce a commit message standard.
+- Use nvm install and nvm use to pin a Node version per project, so developers on Windows, Linux and macOS avoid dependency and version conflicts.
+
 ## How to cite this talk
 
 Karan Balkar, "Clean code is no longer a myth", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Karan_Balkar_Clean_code

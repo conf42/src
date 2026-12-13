@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=csyROTRzReQ
 
 Discover how AI is revolutionizing autonomous vehicles with 98.5% real-time object detection, 99.9999% reliability, and 97% pedestrian safety. Dive into cutting-edge sensor fusion, deep learning, and V2X innovations driving the future of safer, smarter transportation.
 
+## Key takeaways
+
+- Autonomous vehicles fuse 360-degree sensor data: LiDAR with 128-layer scanning up to 250 meters, high frame rate cameras, and radar detecting vehicles at 300 meters.
+- Tesla relies on a camera-only vision approach backed by its large fleet data, while Waymo combines LiDAR, radar and cameras with high-definition maps.
+- Autonomous systems react in about 300 milliseconds versus roughly 1,500 milliseconds for human drivers, a key reason for a reported 37 percent drop in collisions.
+- Pedestrian detection lags vehicle detection, around 95 versus 98 percent accuracy, because people move unpredictably and appear suddenly.
+- Safety compliance relies on ISO 26262 functional safety and SOTIF, plus real-world mileage, simulations and edge cases like snow, fog and hail.
+
 ## How to cite this talk
 
 Rajesh Kamisetty, "AI-Driven Safety Innovations: Advancing Autonomous Vehicle Technology Through Real-Time Intelligence", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Rajesh_Kamisetty_ai_safety_autonomous

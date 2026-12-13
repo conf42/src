@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=TF6Jff_D9UQ
 
 Unlock your data science career by mastering A/B testing at scale! Learn how to design high-impact experiments, apply advanced statistical methods like CUPED, and stand out with cloud-native, portfolio-ready skills that drive real business value.
 
+## Key takeaways
+
+- Let business constraints pick the experiment design: classic A/B for UI changes, switchback tests for marketplaces, geo experiments when user-level randomization causes spillover, and holdouts for long-term effects.
+- When true randomization is impossible, difference-in-differences, interrupted time series and synthetic control give credible causal estimates.
+- Required sample size scales with variance, so halving variance halves the users needed; CUPED does this by adjusting outcomes with highly correlated pre-experiment covariates, and CUPAC uses ML predictions instead.
+- Before trusting extreme results, check for sample ratio mismatch, logging gaps, a unit of randomization that differs from the unit of analysis, interference between groups, unadjusted peeking and seasonality.
+- For career growth, build a portfolio of documented end-to-end experiments with business rationale, contribute to libraries such as statsmodels, and prepare interview examples with measurable outcomes.
+
 ## How to cite this talk
 
 Bhavana Reddy Chadagonda, "Data Science Careers via A/B Testing: Scalable Experimentation in Cloud-Native Era", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Bhavana_Reddy_Chadagonda_abtesting_experimentation_careers

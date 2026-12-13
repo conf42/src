@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=zXF8g0TkugI
 
 ARIA (Accessible Rich Internet Applications) is a set of attributes that makes web content more accessible for people with disabilities, but it can be confusing for developers. This session will simplify ARIA, showing how to use it effectively to make web applications more inclusive for everyone.
 
+## Key takeaways
+
+- A div styled as a button looks identical to a real button but a screen reader only announces it as clickable text, with no role or meaning, so visual and semantic HTML must say the same thing.
+- ARIA adds three kinds of information for assistive technology: roles that define what an element is, properties such as aria-label that describe it, and states such as aria-pressed or aria-expanded.
+- No ARIA is better than bad ARIA: use native button, nav and input elements first and reach for ARIA only for widgets HTML lacks, such as tabs, carousels, modals and notifications.
+- A status message needs role status and aria-live polite to be announced, and a modal needs role dialog with aria-labelledby pointing to its heading and aria-describedby pointing to its description.
+- ARIA adds no keyboard behavior, so test by unplugging the mouse, listen with NVDA or VoiceOver, and run axe DevTools, WAVE or Lighthouse, including accessibility checks in pull requests.
+
 ## How to cite this talk
 
 Anisat Ahmed, "Introduction to ARIA: A Developer's Guide", Conf42 JavaScript 2025, October 30 2025. https://www.conf42.com/JavaScript_2025_Anisat_Ahmed_introduction_aria_guide

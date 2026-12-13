@@ -17,6 +17,14 @@ We'll then talk about how to get the best value from the incidents which you do 
 
 Finally, we'll discuss how to make this part of the culture of an organisation: as part of the leadership team, what can you do to encourage this across your teams?
 
+## Key takeaways
+
+- Incidents force engineers to open black boxes like Postgres query plans, giving a real-world reason and starting point for learning the parts of a system that matter.
+- Adding statement timeouts on every database call lets Postgres give up on a bad query after a few seconds, degrading a handful of requests instead of taking down the whole API.
+- Declare lots of low-severity incidents and stop counting them, so the process stays practiced and the problems become visible learning material for everyone.
+- Keep incident channels public by default and narrate your work there, including commands run and theories disproved, so others can learn and handovers are easy.
+- Watch for a hero engineer who quietly fixes everything: it risks burnout and takes learning opportunities away from the rest of the team.
+
 ## How to cite this talk
 
 Lisa Karlin Curtis, "Using incidents to level-up your teams", Conf42 Incident Management 2022, September 29 2022. https://www.conf42.com/Incident_Management_2022_Lisa_Karlin_Curtis_incidents_levelup_your_teams

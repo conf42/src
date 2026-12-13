@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=T4GaIhpzNtw
 
 Unlock Azure Data Factory’s potential! Streamline data orchestration, reduce maintenance costs, and speed up development. Learn best practices for automation, optimization, and error handling—empowering your business to scale efficiently and stay ahead in a data-driven world!
 
+## Key takeaways
+
+- Azure Data Factory is built from four core pieces: linked services that connect sources and targets, datasets that describe data structures, activities that transform data, and pipelines that orchestrate them end to end.
+- Reusable pipeline templates let one pipeline serve sales, HR and CRM data with small tweaks, cutting repeated manual work.
+- Event-triggered execution runs pipelines automatically when source data arrives or changes, and retries resume from the failed checkpoint with alerts by email or Teams.
+- In a financial services case study, a legacy eight-hour ETL job ran in 45 minutes on Azure Data Factory, a 91% improvement that cut maintenance costs by about 70%.
+- Organize pipelines by domain, keep pipeline code in Git, use integration runtimes and enable Azure Monitor to respond quickly to failures.
+
 ## How to cite this talk
 
 Lokeshkumar Madabathula, "Optimizing Data Pipelines with Azure Data Factory: Enhancing Efficiency and Reducing Maintenance Costs", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Lokeshkumar_Madabathula_maintenance_azure_efficiency

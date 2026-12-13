@@ -10,6 +10,14 @@ As a beginner myself (not so long ago) trying to learn this language, it always 
 
 This talk, I'll discuss "channels" and "go-routines" with an example of MergeSort to demonstrate the power of this language for beginners.
 
+## Key takeaways
+
+- Merge sort is a good first exercise in a new language because it touches functions, variable initialization and slice manipulation.
+- Launching the two half-sorts with the go keyword and a WaitGroup parallelizes merge sort, but waiting for both halves to finish still blocks the merge.
+- Replacing slices with channels lets the merge consume sorted values as they stream in, so sorting and merging run concurrently without blocking.
+- An unbuffered channel blocks the sender until the receiver reads, and the sender closes the channel to tell the receiver all data has been sent.
+- A progress channel from each backend to a CLI front end gave users live progress on half-hour jobs without any extra logging or database.
+
 ## How to cite this talk
 
 Jayaganesh Kalyanasundaram, "Concurrency for beginners", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Jayaganesh_Kalyanasundaram_concurrency_for_beginners

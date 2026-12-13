@@ -14,6 +14,14 @@ The session draws on a production enterprise platform to explain implementation 
 
 Attendees will gain practical techniques for debugging distributed Kubernetes systems, improving observability reliability, reducing diagnostic friction, and integrating security and resilience into DevSecOps workflows.
 
+## Key takeaways
+
+- Debugging distributed Kubernetes services is non-deterministic when logs, metrics and traces share no common identifier and sampling is decided per service rather than per trace.
+- W3C Trace Context gives a vendor-neutral traceparent header carrying version, trace ID, span ID and flags, so OpenTelemetry SDKs, service meshes and vendor agents interoperate.
+- Generate trace identity at the ingress gateway, make context propagation mandatory, and drive sampling and export targets from config so telemetry can be tuned without a redeploy.
+- Export spans asynchronously through a local buffer to the OpenTelemetry Collector so that a down collector or slow backend drops spans but never fails or slows a user request.
+- Allowlist trace metadata by default: nine fields such as trace and span IDs, service, operation, timings, status and HTTP code, keeping payloads, headers and PII out for SOC 2, HIPAA and PCI DSS.
+
 ## How to cite this talk
 
 Mridula Chilakamarri, "Deterministic Kubernetes Diagnostics with OpenTelemetry for Secure DevSecOps Operations", Conf42 DevSecOps 2026, October 1 2026. https://www.conf42.com/DevSecOps_2026_Mridula_Chilakamarri_kubernetes_opentelemetry_diagnostics

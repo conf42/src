@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=qbfExI9T1fM
 
 can your compliance systems keep up? Discover how AI-powered, cloud-based AML solutions slashed false positives by 40% and boosted detection by 60%! Learn how we built a scalable, real-time system monitoring 1M+ transactions daily. Don't miss this deep dive into the future of AML!
 
+## Key takeaways
+
+- Legacy AML systems create data silos, rely on manual processes and flood compliance teams with false positives while failing to keep up with new laundering tactics and regulations.
+- A unified data schema harmonized over 1 million transactions per day from core banking, trading and payment systems, mapping more than 200 critical data points such as customer profiles and risk indicators.
+- The NICE Actimize deployment combined suspicious activity monitoring, watch list filtering against global sanctions lists, and customer due diligence risk scoring.
+- Machine learning detection and custom scenarios, each rigorously tested and refined from analyst feedback, cut false positives by 40 percent and improved detection by 60 percent.
+- Moving AML to the cloud reduced infrastructure cost by about 35 percent, cut system maintenance by 75 percent, and the full rollout finished in eight months.
+
 ## How to cite this talk
 
 Vijaya Kumar Guntumadugu, "Revolutionizing Banking Compliance with AI: Cloud-Based Anti-Money Laundering Implementation Using NICE Actimize", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Vijaya_Kumar_Guntumadugu_banking_compliance_money

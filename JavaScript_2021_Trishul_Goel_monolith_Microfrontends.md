@@ -10,6 +10,14 @@ In the modern app architecture, the frontend contributes a major chunk of the se
 
 In this talk, we will discuss the complete Microfrontends architecture pattern, how to destructure an existing monolith into Microfrontends with help of module federation from webpack 5. By the end of this talk, the attendees will be having a new vision of how they architect their frontends.
 
+## Key takeaways
+
+- Frontend monoliths slow the development-to-deploy cycle and let one team's broken release block every other team; micro frontends give each part its own repo, CI pipeline and deployment.
+- Westwing turned each page into a micro frontend and kept header, footer, login, tracking, system config and routing in a shared app shell.
+- Same-stack micro frontends can share data through React props, while mixed stacks communicate with native custom DOM events created with CustomEvent and dispatched to subscribers.
+- Webpack 5 Module Federation lets the host reference remotes resolved only at runtime through a remoteEntry file, with shared settings so React and React DOM load once from the host.
+- A UI kit design system documented in Storybook, a template engine for new micro frontends, small npm utility packages and a Docker staging image with local overrides solved consistency and developer experience.
+
 ## How to cite this talk
 
 Trishul Goel, "Destructuring frontend monoliths with Microfrontends", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Trishul_Goel_monolith_Microfrontends

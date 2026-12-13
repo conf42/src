@@ -16,6 +16,14 @@ To achieve this, modern intelligence algorithms are increasingly used and become
 
 In the time available we will explore just how artificial intelligence can concretely support the organizational transformation process, also presenting the pilot project  Arinn.ia, which is a Digital Agile Master that supports teams in their first experiments in agile scope.
 
+## Key takeaways
+
+- Business agility rests on three pillars, enterprise agility, technical agility and process agility, and it is not the same thing as any one of them alone.
+- Enterprise agility means flexible funding beyond fixed yearly budgets and organizing around continuous value streams rather than projects with a start and end date.
+- Drive change through small experiments: pick a candidate option, run a minimum viable change with a clear metric, measure the outcome, then accelerate, retry or re-plan.
+- Intelligent business agility uses AI to analyze the data from those experiments and narrow the options, while people keep accountability for every final decision.
+- Adopt AI for agility with pre-built services instead of building from scratch, rigorous data practices, and guardrails for security, privacy, transparency, inclusiveness and reliability.
+
 ## How to cite this talk
 
 Felice Pescatore, "Intelligent Business Agility: Artificial Intelligence at the service of Business Agility", Conf42 Machine Learning 2022, May 19 2022. https://www.conf42.com/Machine_Learning_2022_Felice_Pescatore_intelligent_business_agility_ai

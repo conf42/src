@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=UYH8zZwUc54
 
 I'll demonstrate an industrial robot hack & hacks against traditional IT & cloud assets. Stories from the trenches—secrets & lies involving cybercriminals, nation-state actors & defenders—will be shared. Methods for weaponizing asset intelligence for staying “left of boom” will be detailed.
 
+## Key takeaways
+
+- Organizations typically have three to five XIoT devices per employee and underestimate the count by about 50 percent; these are mostly small Linux boxes that cannot run EDR.
+- About half of XIoT devices still use default passwords, 26 percent run end-of-life firmware, and the rest average six years old, often with CVSS 8 to 10 vulnerabilities.
+- In the QuietExit campaign, attackers phished a laptop, then hid a Dropbear SSH variant on unmanaged cameras and network devices to read mail for 18 to 24 months undetected.
+- An out-of-the-box Fanuc robot allowed anonymous FTP, so its program could be downloaded, altered and set as the default program to survive reboots, enabling sabotage or IP theft.
+- Correlating data from tools like EDR, vulnerability scanners and Active Directory exposes gaps, such as 600 devices that should run CrowdStrike when only 500 do.
+
 ## How to cite this talk
 
 Brian Contos, "Hacking Demos, Dirty Secrets, Dangerous Lies, and Asset Intelligence", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Brian_Contos_hacking_demos_secrets_asset_intelligence

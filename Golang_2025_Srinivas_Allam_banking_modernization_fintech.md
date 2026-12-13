@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=LwOgwRwdW7E
 
 Discover how Go transformed a tier-1 bank's legacy iSeries infrastructure, enabling faster transactions through innovative concurrency patterns. Learn battle-tested strategies for zero-downtime migrations and see real microservice architectures that process millions of daily banking transactions.
 
+## Key takeaways
+
+- Modernize iSeries (AS/400) banking without replacing the core: keep legacy systems running, put a Go API layer in front, and connect old and new through enterprise message brokers.
+- A tier-1 bank audit of 15+ years of customizations led to 50+ Go microservices handling 3,000+ transactions per second and a 78% cut in transaction processing time.
+- Key integration pieces are optimized Go drivers for Db2 for i with ACID transactions, EBCDIC-to-JSON or XML conversion without data loss, and linking legacy access control to OIDC.
+- Zero-downtime migration combined blue-green environments, canary rollouts, continuous validation across old and new systems, and circuit breakers for automatic rollback.
+- Cryptographically secured immutable audit logs across both systems support compliance with SOX, MiFID II, PCI-DSS and Basel III.
+
 ## How to cite this talk
 
 Srinivas Allam, "Go-Powered Banking: Modernizing iSeries Systems for the FinTech Era", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Srinivas_Allam_banking_modernization_fintech

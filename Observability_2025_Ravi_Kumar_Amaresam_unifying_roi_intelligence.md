@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=FMvcQLKdzms
 
 Unlock hidden ROI across your multi-cloud world! Learn how top organizations transform scattered telemetry into actionable intelligence, slashing detection times by 70% while cutting costs. Get a proven framework to turn observability from challenge to competitive advantage.
 
+## Key takeaways
+
+- 87% of enterprises run on multiple clouds, yet 42% report significant barriers to moving and joining data across AWS, Azure, Google Cloud and on-premises systems.
+- An AI-driven integration framework rests on three layers: standardized connectors between clouds, adaptive security with automated compliance, and intelligent orchestration that tunes workflows from live metrics.
+- Secure cross-cloud data by classifying sensitivity automatically, encrypting at rest and in transit across every cloud boundary, and applying zero trust at all touch points.
+- A global financial institution with data spread over six clouds built a cross-cloud data fabric for a unified customer view and reported 92% faster fraud detection.
+- Measure ROI across cost reduction, operational efficiency, decision velocity, risk mitigation and customer experience, since the highest returns often come from risk mitigation.
+
 ## How to cite this talk
 
 Ravi Kumar Amaresam, "Observability-Driven ROI: Unifying Multi-Cloud Data for Actionable Intelligence", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Ravi_Kumar_Amaresam_unifying_roi_intelligence

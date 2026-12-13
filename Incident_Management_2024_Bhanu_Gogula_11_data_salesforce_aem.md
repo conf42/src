@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=kaVbTudUtT4
 
 Discover how to seamlessly migrate content from Salesforce to AEM Guides while minimizing downtime and ensuring data integrity! In this talk, we'll share practical tips, code snippets, and automation hacks that streamline the process, reduce incidents, and keep your platform running smoothly.
 
+## Key takeaways
+
+- Linear documentation copies the same content into many documents, so every update must be repeated by hand and errors creep in.
+- A component content management system breaks content into reusable DITA topics combined by maps, so one edit updates every document that links the topic.
+- The Salesforce to AEM Guides migration runs in six steps: extract with Selenium Wire, build HTML pages, clean with JTidy, convert to DITA, upload, and validate.
+- Fix relative image and link paths before converting HTML to DITA, and use ACS Commons Asset Importer to bring titles, body, images and metadata into AEM.
+- DITA keys and variables make rebranding cheap: change a product name or style once and it propagates across thousands of articles and output formats.
+
 ## How to cite this talk
 
 Bhanu Gogula, "Data-Driven Incident Management: Streamlining Content Migration from Salesforce to AEM Guides", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Bhanu_Gogula_11_data_salesforce_aem

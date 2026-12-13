@@ -12,6 +12,14 @@ This workshop will explore some of the theory around user perception while learn
 
 Additional hands-on sections explore extending this environment to include live streaming media and communications between participants in that metaverse environment. For real-time interactivity with sub-second latency we'll cover some of the same techniques with WebRTC being used by major companies for broadcast quality workflows.
 
+## Key takeaways
+
+- BabylonJS is a Microsoft-backed JavaScript library for 3D rendering on HTML5 and WebGL, so a scene runs in any browser, and its online playground lets you edit code live and save shareable versions.
+- Every scene is built in a createScene function with a camera, lights and meshes placed by Vector3 coordinates; attachControl lets the mouse, keyboard or a gamepad move the camera.
+- Mesh options trade quality for performance: a sphere with 32 segments looks smooth, while lowering segments makes it blockier but lighter to render.
+- Artist-made models can be loaded directly, the inspector shows materials and positions and can export scenes, and WebXR support targets headsets such as Oculus, Valve Index and HTC Vive.
+- The onBeforeRenderObservable loop drives live animation from input, and HTML5 video textures can show recorded files or a low-latency WebRTC live stream on any mesh.
+
 ## How to cite this talk
 
 Griffin Solot-Kehl, "Learn BabylonJS to Create Your Own 3D Metaverse Environments", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Griffin_SolotKehl_babylonjs_create_3d_metaverse_environments

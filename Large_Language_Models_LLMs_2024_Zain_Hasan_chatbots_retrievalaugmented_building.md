@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=rCFcZDs4V14
 
 I will present how you can build realistic chatbots capable of handling authentic conversations using advanced retrieval augmented generation (RAG) techniques such as hybrid search, re-ranking, query generation, and semantic text chunking.
 
+## Key takeaways
+
+- A RAG medical assistant retrieves similar cases from the open PMC-Patients dataset (about 170,000 patient summaries and 1.4 million articles) in Weaviate, so every proposed diagnosis can cite its sources.
+- Domain-specific models improve each step: MedCPT query and article encoders for embeddings, and Meditron 70B, a Llama 2 fine-tune on about 50 billion medical tokens, which beats GPT-3.5 on medical reasoning.
+- Query rewriting lets an LLM turn a patient's description into terse search terms for the vector database, while DSPy iteratively optimizes the prompt given to the language model.
+- Hybrid search mixes vector similarity with keyword matching, which matters in medicine where exact drug, disease and compound names carry the signal.
+- Autocut drops results after a big jump in similarity score, and re-ranking over-fetches 20 to 40 candidates and re-scores them with a heavier model, so the LLM sees fewer irrelevant cases.
+
 ## How to cite this talk
 
 Zain Hasan, "Building Chatbots with Advanced Retrieval-Augmented Generation Techniques", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Zain_Hasan_chatbots_retrievalaugmented_building

@@ -14,6 +14,14 @@ A retail case study demonstrates the framework’s application within an Automot
 
 Attendees will learn how integrated Jira and Confluence environments can support scalable governance, real-time portfolio visibility, and more efficient program management in complex retail technology ecosystems.
 
+## Key takeaways
+
+- Spreadsheet-based PMO status tracking leaves no single source of truth, so cross-team dependencies surface late and leadership decides on stale reports.
+- A Digital PMO links strategy, delivery and governance in one system of record: themes, initiatives and OKRs, then epics with delivery telemetry, then risk signals and executive reporting.
+- Use Jira for execution with structured workflows, intake gating against scope creep, standard custom fields and a shared definition of done, and Confluence for templates and auditable decision logs.
+- Live Jira dashboards and JQL queries embedded in Confluence feed executive status pages automatically and can raise risk alerts when blocked or at-risk thresholds are crossed.
+- In an Automotive Care Center portfolio, manual PMO effort fell by 30% in six months and program manager roles went from eight to three at the same delivery velocity.
+
 ## How to cite this talk
 
 George Job, "Digital PMOs in Retail with Jira and Confluence: Governance Through Transparency", Conf42 Golang 2026, May 21 2026. https://www.conf42.com/Golang_2026_George_Job_digital_pmos_retail

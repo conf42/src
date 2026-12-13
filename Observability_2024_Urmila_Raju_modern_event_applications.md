@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=LM4osBlokfk
 
 Adopting Event-driven architecture helps to build agile modern applications. However, end-to-end observability of the loosely coupled components is critical to achieving operational excellence. Join this session to learn how to build observable event-driven applications using AWS native observability tools.
 
+## Key takeaways
+
+- Start event-driven observability from business SLAs, such as a 100 ms product eligibility check and an account live within 2 hours, and monitor each synchronous and asynchronous step against them.
+- Watch the SQS ApproximateAgeOfOldestMessage metric: a growing age means consumers are not keeping up, and alarming on it before the business SLA is breached catches stuck requests.
+- EventBridge is push-based, so configure retries and a dead-letter queue and track dead-letter invocations as failed business events.
+- Emit custom Lambda metrics with the CloudWatch embedded metric format instead of the synchronous PutMetricData API, which adds to function execution time.
+- Pass the X-Ray trace header from producers through EventBridge to get an end-to-end service map, and use CloudWatch anomaly detection and log pattern analysis to spot unusual traffic or new log shapes.
+
 ## How to cite this talk
 
 Urmila Raju, "Observability for Modern Event Driven Applications", Conf42 Observability 2024, June 13 2024. https://www.conf42.com/Observability_2024_Urmila_Raju_modern_event_applications

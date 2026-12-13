@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Pste7lY3oCI
 
 AI Agents are the next big thing everyone is talking about. They are expected to revolutionize various industries by automating routine tasks, mission critical business workflows, enhancing productivity, and enabling humans to focus on creative and strategic work
 
+## Key takeaways
+
+- Code benchmarks mostly test single-file function generation, while real development changes many files and sometimes several repositories, so benchmark gains rarely transfer one-to-one.
+- AI agents differ from classic software through four design patterns: tool use, planning, reflection and multi-agent collaboration.
+- A single ReAct system prompt looping thought, action, pause and observation lets GPT-4.1 ping hosts, run bash and search the web instead of only guessing commands.
+- Model Context Protocol abstracts tool definitions: a FastMCP server in Python turns any decorated function into a tool, and a JSON config wires file system, Brave search, fetch and bash servers.
+- A LangGraph supervisor agent can route a task to frontend, backend and DevOps agents plus a human tool, letting developers act as reviewers and managers of virtual juniors.
+
 ## How to cite this talk
 
 Alex Shershebnev, "AI Coding Agents and how to code them", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Alex_Shershebnev_code_agents_coding

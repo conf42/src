@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=4wPq5EtcYE8
 Case study of building Operations Team in MakoLab that covers both DevOps and Maintenance&Support area in 24/7.
 There is no standard scope of DevOps activities. Every project, environment, deployment model is different. DevOps is evolving and responding to more and more project needs. Extended DevOps, where activities (and thus competencies), are diversified can be the answer to the challenges of the future. Answer is to combine multiple activities in a single team, ensuring both technical balance and the ability to quickly support new technologies and diverse projects.
 
+## Key takeaways
+
+- One operations team can cover DevOps, operations and ITIL-based support around the clock, and can also plug into a project for a single task, such as rebuilding a manual AWS setup in Terraform, then step out.
+- Hiring junior and regular engineers who each specialize in a different area, such as databases or ITIL processes, lets them learn from each other while the team grows, here from one to ten people in two years.
+- Hire for personality and attitude over current technical skills when building for the long term, and add a senior expert only when something is needed immediately.
+- Independent application monitoring spotted production issues within 1 minute instead of 10 to 15, and log analysis found hundreds of defects before users noticed, with a 99.5 percent incident SLA.
+- Build cloud environments quickly first, codify them in CloudFormation, then run cost optimization, which cut one health client's bills by over 50 percent.
+
 ## How to cite this talk
 
 Grzegorz Sztandera, "DevOpsSup - Extended DevOps approach within one, competency-diverse team", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Grzegorz_Sztandera_devopssup_extended_devops_one_team

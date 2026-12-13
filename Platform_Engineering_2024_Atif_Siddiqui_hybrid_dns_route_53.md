@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=udSdbOzlLLM
 
 Nobody cares about DNS until it stops working. As platform engineers, we should accept this prevailing apathy. At the same time, building a robust Cloud (AWS) platform that addresses DNS management over a hybrid network remains a crucial tenet in sustaining this omnipresent apathy.
 
+## Key takeaways
+
+- Route 53 Resolver, announced in November 2018, replaced self-managed DNS servers on EC2 for hybrid DNS between on-prem networks and AWS.
+- Inbound resolver endpoints let on-prem DNS resolve VPC resources and need recursive queries, while outbound endpoints plus forwarding rules resolve on-prem private records.
+- Resolver endpoints are ENIs, so place them in every Availability Zone the VPC spans and open port 53 for TCP and UDP in their security groups.
+- Provision endpoints in a shared network account, share forwarding rules with spoke accounts through Resource Access Manager, and associate spoke private hosted zones with its VPC.
+- Enable GuardDuty to spot DNS data exfiltration and Route 53 Resolver DNS Firewall to allow, block or alert on outbound DNS queries; Route 53 Profiles bundle these settings for sharing.
+
 ## How to cite this talk
 
 Atif Siddiqui, "Conquering Hybrid DNS with Route 53 Resolver", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Atif_Siddiqui_hybrid_dns_route_53

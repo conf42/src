@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ZwwikVitVpU
 
 Unlock the Secrets to Securing Your Software Supply Chain! Join us for a deep dive into open-source vulnerability risk assessment in DevSecOps. Discover cutting-edge approaches, tools, and strategies to protect your software. Don't miss out on the future of secure software delivery!
 
+## Key takeaways
+
+- Knowing what is inside your software comes first: build an SBOM that follows transitive dependencies, not just the first-level libraries and drivers.
+- No third-party component is risk free, so score each one and the whole system together, much like CVSS environmental metrics add context to a single CVE.
+- Assess open source components on four dimensions: contributor profile, project activity, code quality and vulnerability dynamics.
+- Watch for silently abandoned projects and a bus factor of one: stars and open issues can hide years without merged fixes.
+- Check components at four touch points: architecture choice, version updates during builds, updates in production, and replacing a component that is no longer viable.
+
 ## How to cite this talk
 
 Marek Najmajer and Aleksander Baranowski, "Securing the software supply chain: beyond SBOM - Vulnerability Risk Assessment in DevSecOps Environments", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Marek_Najmajer_Aleksander_Baranowski_beyond_sbom_risk_assessment

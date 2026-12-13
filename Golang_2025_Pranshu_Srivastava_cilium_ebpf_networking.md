@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=kLR6hdQqmPg
 
 This talk is for people who are getting started with eBPF and they don’t want to use Rust for their user space code . I will go upon my personal experience of using Cilium, why exactly did I choose it, what challenges I faced, and what mistakes people should not make.
 
+## Key takeaways
+
+- eBPF attaches lightweight programs to kernel system calls and user functions with minimal performance overhead, which makes it a strong base for high-performance observability.
+- Cilium's eBPF library lets user space code be written in Go, with an active community and maintainers, while Aya for Rust and BCC for Python are alternatives with steeper learning curves or less support.
+- libbpf follows compile once, run everywhere, so only the compiled object files need to live in the main repository, unlike BCC which recompiles the kernel code on every run.
+- To read TLS traffic before encryption, attach uprobes to the OpenSSL SSL_read and SSL_write functions, because probes on send and receive system calls only see encrypted bytes.
+- Placing probes at both entry and exit of each function, storing data in a hash map keyed by TGID and polling a perf buffer streams captured events to the Go tracer.
+
 ## How to cite this talk
 
 Pranshu Srivastava, "The Power of Cilium For eBPF", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Pranshu_Srivastava_cilium_ebpf_networking

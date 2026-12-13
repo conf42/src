@@ -14,6 +14,14 @@ We’ll discuss how knowledge graphs differ from traditional observability platf
 
 The next bottleneck in AI adoption will not be model capability. It will be context.
 
+## Key takeaways
+
+- The next bottleneck in enterprise AI is context, not model capability: delivery data is siloed across CI/CD, security, observability, cloud and ticketing tools, and generic LLMs miss company-specific jargon and processes.
+- AI-assisted DevOps relies on humans pasting context into prompts and acting as the safety system, while AI-operational DevOps lets agents pull context from a shared model and run checks and policy evaluation before acting.
+- A software delivery knowledge graph models services, pipelines, builds, deployments, incidents and costs as nodes, events as connections, and relationships like depends on, triggered by and owned by as edges, exposed to agents through a graph API.
+- Knowledge graphs fail without well-defined use cases, through over-modeling an unused ontology, under-modeling flat data with no relationships, or serving stale context.
+- With a knowledge graph tool, an agent can answer cross-account questions such as which pipelines fail most and why, then orchestrate a dashboard agent to chart failures over 30 days or three months.
+
 ## How to cite this talk
 
 Prateek Mittal, "Shipping with Context: Knowledge Graphs as the Backbone of AI-First Software Delivery", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Prateek_Mittal_knowledge_graphs_delivery

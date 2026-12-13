@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=N6M9wIBqFwY
 
 Modern web applications often overload the browser’s main thread, causing sluggish interfaces and poor responsiveness. This talk explores how JavaScript’s single-threaded execution model contributes to that problem, and how the new `scheduler.yield()` API offers a clean, effective way to give control back to the browser without breaking your code flow. We’ll walk through the limitations of traditional approaches, introduce task prioritization with `scheduler.yield()`, and show practical examples of how to make apps feel faster and more responsive. By the end, you’ll know how to let your browser take a breather, and your users will feel the difference.
 
+## Key takeaways
+
+- Any task that keeps the main thread busy for more than 50 milliseconds is a long task; 200 items at 10 milliseconds each freeze the UI for two seconds, delaying clicks and repaints.
+- The classic workaround awaits a promise resolved by setTimeout with zero delay, but the continuation goes to the back of the task queue and can be delayed by other queued callbacks such as setInterval.
+- Calling await scheduler.yield() pauses a long-running function and gives control back to the browser, and its continuation runs ahead of other queued non-essential tasks.
+- The Prioritized Task Scheduling API defines user-blocking, user-visible and background priorities; scheduler.yield() defaults to user-visible and inherits the priority when called inside postTask.
+- Yield at regular intervals of progress, such as every 25 percent for small loops and around 5 percent for larger data sets, to balance responsiveness against total run time.
+
 ## How to cite this talk
 
 Aleksandr Tkachenko, "Let Your Browser Take a Breather with a Scheduler.yield()", Conf42 JavaScript 2025, October 30 2025. https://www.conf42.com/JavaScript_2025_Aleksandr_Tkachenko_let_browser_take

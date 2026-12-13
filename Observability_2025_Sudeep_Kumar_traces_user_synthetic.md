@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=1aGN1I3x0aE
 
 Imagine instantly seeing performance risks across critical user journeys without sifting through thousands of traces. In this talk, we’ll explore how scalable trace aggregation groups complex flows into clear, actionable insights - enabling faster detection, better prioritization, & issue resolution
 
+## Key takeaways
+
+- Critical user journeys are customer-facing, revenue-impacting request flows that cross many microservices, which makes distributed tracing the best way to find where they break.
+- Trace context travels between services in transport headers such as B3 or OpenTelemetry headers, and the sampling flag decides whether each hop emits its spans.
+- Run synthetic tests with 100% trace sampling so every emulated journey is captured, and template steps with variables to run the same test from Europe, Japan or the US.
+- Aggregate similar traces into a time series of per-service contribution to latency and errors, which quickly shows, for example, that authentication dominates a create-account call.
+- Add on-demand tracing for a single user, long-term tracing for sporadic issues and instance-based tracing for one tenant's instance to catch problems sampling would miss.
+
 ## How to cite this talk
 
 Sudeep Kumar, "Turning Synthetic Traces into Gold: Scalable Monitoring for Critical User Journeys", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Sudeep_Kumar_traces_user_synthetic

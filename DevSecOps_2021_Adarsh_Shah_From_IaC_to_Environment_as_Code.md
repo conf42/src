@@ -18,6 +18,14 @@ This talk digs into these challenges to try to better understand them and then l
 * What is Environment as Code?
 * How Environment as Code can help resolve those challenges?
 
+## Key takeaways
+
+- Teams that need a whole environment usually pick a monolith IaC with one large Terraform state, or hand-rolled Jenkins or CircleCI pipelines whose dependency logic is neither declarative nor idempotent; both slow delivery.
+- Environment as Code is an abstraction over IaC: a declarative definition of the whole environment plus a control plane that runs Terraform components in dependency order and tears them down from the leaves upward.
+- Keeping a state file for the entire environment, with each component's last operation and status, brings idempotency to whole environments, which pipelines cannot provide.
+- Apply immutability at environment level by bringing up a brand new environment and switching traffic instead of mutating a long-lived one, which prevents configuration drift.
+- A reconciler similar to a Kubernetes controller detects drift across the whole environment right away, and should show a plan for approval before recreating resources.
+
 ## How to cite this talk
 
 Adarsh Shah, "From Infrastructure as Code to Environment as Code: Challenges scaling IaC and how to resolve them", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Adarsh_Shah_From_IaC_to_Environment_as_Code

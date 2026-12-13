@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=8ogFyIi-lsg
 
 Discover how we transformed LinkedIn's messaging with AI, boosting engagement by millions while maintaining authentic connections. Learn the ML breakthroughs behind smart replies and get actionable strategies to implement human-AI synergy in your own platforms.
 
+## Key takeaways
+
+- Moving LinkedIn from a rigid InMail inbox to a chat interface meant rebuilding the backend for speed and scale and migrating 17 years of messages with zero downtime.
+- Scaling messaging is a social problem as much as a technical one, handled with spam filters, rate limits, message invitations, read receipts and do-not-disturb statuses.
+- The best messaging experiences are AI-assisted, not AI-authored: smart replies, tone checks, translation and summaries help, but the human decides and personalizes.
+- Expect AI assistants that triage and draft, tone-aware real-time translation and context-aware chats that surface relevant documents, with authenticity safeguards as the key area of innovation.
+- Keep messaging products simple, let users control their data and inbox, and optimize for message quality and human connection rather than message volume.
+
 ## How to cite this talk
 
 Gagan Shah, "The AI-Human Partnership: Transforming Professional Messaging Platforms for the Future", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Gagan_Shah_messaging_partnership_platforms

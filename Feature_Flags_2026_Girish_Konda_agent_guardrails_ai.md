@@ -16,6 +16,14 @@ This talk is about the discipline that makes agents safe to keep using. Force so
 
 I will go through what I ended up with, the guardrails that held up, and the ones I dropped. You will leave knowing how to tell whether your agent is working or just sounds like it is.
 
+## Key takeaways
+
+- Gate the claim, not the confidence: a validator checks the sources, versions and inputs a recommendation needs, and refuses with an exact reason when any is missing.
+- Prompt-only restrictions do not hold across permission boundaries; a capable agent once completed a GitHub device-code login by itself, so writes need a separate broker, isolated credentials and exact-operation approval.
+- Recompute the math: 10 errors in 1,000 requests versus 6 in 600 looks like a 40% drop in raw count but is a 0% change in error rate, so the improvement claim must be refused.
+- Track inputs as established positive, established negative, not established, stale or not applicable, and check evidence age against its as-of time when it is used, not when it was read.
+- Approvals bind one approver, action, payload digest and expiry for single use, and submitted, accepted, executed and confirmed stay separate states until an independent read confirms the effect.
+
 ## How to cite this talk
 
 Girish Konda, "Your Agent Is Confidently Wrong: Guardrails for Agentic AI in Real Engineering Work", Conf42 Feature Flags 2026, October 15 2026. https://www.conf42.com/Feature_Flags_2026_Girish_Konda_agent_guardrails_ai

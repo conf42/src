@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=RZoklzVHf6A
 
 Join Raihan Nismara and learn the basics of creating an accessible React application. Ensuring that your app is accessible is part of our responsibility as software engineers; it’s not just an edge case or a nice-to-have, it’s a requirement! you’ll get a clear walkthrough on purpose & correct one
 
+## Key takeaways
+
+- The most common barriers for users with disabilities are poor keyboard support, invisible focus, illogical focus order, missing alt text and captions, unclear structure and low color contrast.
+- WCAG rests on four principles: perceivable, operable, understandable and robust, covering alternatives for media, keyboard and touch input, predictable layouts with input assistance, and support across devices.
+- Use semantic elements like header, nav, footer and real anchor tags instead of styled divs, because screen readers read the accessibility tree, which semantics and ARIA roles shape.
+- Add tabIndex 0 for natural tab order and -1 for modals, show clear focus styles, manage focus with useRef, label inputs, update page titles on navigation, and use aria-labelledby and aria-describedby to give context.
+- Audit with screen readers, Lighthouse, WAVE, Accessibility Insights and axe DevTools, lint with eslint-plugin-jsx-a11y, test by role in Testing Library and run cypress-axe page checks.
+
 ## How to cite this talk
 
 Raihan Nismara, "React Accessibility Essentials For Frontend Developers", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Raihan_Nismara_52_react_accessibility_frontend

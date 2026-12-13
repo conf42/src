@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=L4EnFQ2a30k
 
 Journey into how we weaponized LLMs to revolutionize Product Lifecycle Management, slashing product launch times by 40%. From fine-tuning architecture to RAG implementation, discover how we turned complex PLM workflows into intelligent, automated systems that saved millions. Real code, real results.
 
+## Key takeaways
+
+- Legacy PLM systems scatter engineering change orders across departments, paper and software, and LLMs can make each revision traceable by recording what changed, why and when it was approved.
+- Capturing undocumented tribal knowledge as searchable data removes the risk of only one engineer knowing how to fix a critical issue.
+- AI-powered PLM is projected to cut time to market by about 30 percent and improve product quality metrics by up to 35 percent.
+- Boeing processed around two terabytes of sensor data from over a thousand aircraft through AI-driven PLM and reduced unplanned maintenance by 35 percent.
+- Start AI in PLM with small, focused projects and expect hurdles such as mismatched bill of materials formats between PLM and ERP systems, scarce PLM plus AI skills, and high implementation costs.
+
 ## How to cite this talk
 
 Krishna Baride, "LLM-Driven PLM Transformation: Architecting Intelligent Product Development Workflows with Large Language Models", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Krishna_Baride_transformation_development_workflows

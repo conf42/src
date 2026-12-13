@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=8tdE4LCQQIE
 
 Financial markets wait for no one—but most data pipelines can't keep up. Learn how we built a system processing 100K+ transactions per second with near-zero downtime, slashing costs while handling extreme market volatility. Real architecture, real results, real impact on the bottom line
 
+## Key takeaways
+
+- A canonical schema normalization stage maps SWIFT, JSON and file feeds arriving over FTP, MQ and Kafka into one standardized format with schema validation and configurable exception handling.
+- An enrichment framework adds security, account and FX reference data to raw transactions so analysts stop hopping between platforms for data points.
+- Partitioning Oracle datasets by query pattern and volume, with custom indexes and time-series optimization, cut average query latency by 78% for critical operations.
+- Predictive auto-scaling based on historical patterns and market conditions provisions resources before volume spikes, keeping latency SLAs during flash-crash simulations.
+- The redesign reported a 450% capacity increase, 99.99% availability, downtime cut from hours to under three minutes, and 68% lower per-transaction infrastructure cost.
+
 ## How to cite this talk
 
 Anandan Dhanaraj, "Building High-Performance Financial Data Pipelines: Architecture for the Modern Market", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Anandan_Dhanaraj_financial_architecture_market

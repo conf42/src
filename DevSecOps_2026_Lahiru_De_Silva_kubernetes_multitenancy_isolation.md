@@ -19,6 +19,14 @@ Key takeaways:
 - Where network-layer isolation stops and RBAC/ABAC needs to take over
 - Real tradeoffs from running this across single-cluster and multi-cluster deployment topologies
 
+## Key takeaways
+
+- Kubernetes has no built-in tenant isolation: control plane isolation comes from namespaces, RBAC and resource quotas, while data plane isolation needs network policies, sandboxes like gVisor or Kata Containers, and node pools.
+- Plain NetworkPolicies stop scaling as tenants spread across namespaces, because there is no default deny unless you write it, no identity, rules multiply per tenant, and the boundary cannot be reviewed.
+- A cell gives the tenant boundary a name, a shape and a default: components talk freely inside the cell, and all traffic in or out passes through a cell gateway.
+- Cell traffic has four directions: northbound public ingress, westbound ingress from the organization's other cells, southbound egress to external services, and eastbound egress to other internal cells.
+- In OpenChoreo, creating a project generates one cell per environment as Kubernetes or Cilium network policies, and developers only declare project, namespace, internal or public endpoints.
+
 ## How to cite this talk
 
 Lahiru De Silva, "Cell-Based Isolation for Multi-Tenant Platforms on Kubernetes", Conf42 DevSecOps 2026, October 1 2026. https://www.conf42.com/DevSecOps_2026_Lahiru_De_Silva_kubernetes_multitenancy_isolation

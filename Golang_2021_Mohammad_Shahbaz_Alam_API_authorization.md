@@ -12,6 +12,14 @@ The APIs keeps changing, and the programming languages like Go are shifting the 
 
 In this talk, we’ll look at proper ways to secure our Go APIs with Decentralised Identity Tokens. We’ll go from learning what Decentralised Identity standards are, how the users’ identities are self-sovereign by leveraging blockchain public-private key pairs, why they’re the future of API security, and to put theory into practice we will build a real-world implementation using Go where I’ll show common best practices.
 
+## Key takeaways
+
+- Password-based trust is broken: 59% of users reuse passwords, so one breached company exposes accounts across many other apps.
+- Key-based self-sovereign identity removes shared secrets, but users lose keys; delegated key management in cloud hardware security modules keeps the keys while offering passwordless login.
+- A DID token, inspired by JWT and the W3C DID standard, is a Base64-encoded proof and claim pair, where the claim is signed with Ethereum's personal_sign method.
+- Magic's client SDK returns a DID token valid for 15 minutes by default, and getIdToken accepts a lifespan in seconds for longer validity.
+- To protect a Go route, wrap the handler in middleware that reads the Bearer token from the Authorization header, validates it with the magic-admin-go SDK, then fetches the user's metadata by token.
+
 ## How to cite this talk
 
 Mohammad Shahbaz Alam, "Secure your Go APIs with Decentralised Identity Tokens", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Mohammad_Shahbaz_Alam_API_authorization

@@ -14,6 +14,14 @@ You’ll learn practical approaches including API orchestration, event-driven de
 
 Through real-world examples from e-commerce and service platforms, this session provides a blueprint for building AI systems that don’t just converse—but act.
 
+## Key takeaways
+
+- Chatbots fail in production not because of language understanding but because they are disconnected from CRM, order management, billing and refund systems, so they cannot complete actions.
+- Put a Go orchestration layer at the center that handles backend coordination, retries, caching, authentication, event handling and response aggregation.
+- A single request like cancel my order should fan out concurrent checks with goroutines, such as authentication, shipping status, refund eligibility and billing holds, instead of calling them in series.
+- Cache by safety: user profiles can tolerate longer TTLs, while payment state and inventory need live reads; long-running workflows should publish events and run asynchronously.
+- Once a bot executes transactions, the orchestration layer becomes a security boundary that needs scoped authorization, audit logging, rate limiting, idempotency and retries with back-off.
+
 ## How to cite this talk
 
 Swati Kumari, "Beyond Chatbots: Building Actionable AI with Scalable Backend Integrations in Go", Conf42 Golang 2026, May 21 2026. https://www.conf42.com/Golang_2026_Swati_Kumari_beyond_chatbots_building

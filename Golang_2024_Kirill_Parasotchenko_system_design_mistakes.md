@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=zi0X30n5QQI
 
 Uncover the intricacies of system design with my talk on "System Design: Simple But Common Mistakes" at the Golang conference. Learn to set up services, establish effective communication, and steer clear of pitfalls in distributed systems.
 
+## Key takeaways
+
+- Client retries after a timeout can double-count events, so send a unique event ID with every request and deduplicate on it at the database level.
+- Calling an external service inside a database transaction holds connections during slow requests and exhausts the pool; write a job to a queue table in the same transaction and let a worker send it.
+- Millions of clients polling on the same fixed schedule can cause an outage, so add random jitter to spread requests across the day, with a rate limiter as a backstop.
+- Limit request body size, for example with http.MaxBytesReader at 500 KB, so a huge payload returns an error instead of crashing the service with out-of-memory.
+- Retry failed calls with backoff rather than immediately: linear, linear with jitter, exponential doubling or exponential with jitter, so an overloaded dependency can recover.
+
 ## How to cite this talk
 
 Kirill Parasotchenko, "System Design: Simple But Common Mistakes", Conf42 Golang 2024, April 25 2024. https://www.conf42.com/Golang_2024_Kirill_Parasotchenko_system_design_mistakes

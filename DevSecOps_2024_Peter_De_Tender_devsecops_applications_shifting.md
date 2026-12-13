@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=pH2x4IlISSo
 
 Security is crucial in today's DevOps world, but it often only kicks in when the data center is already burning. I'll walk you through a massive amount of tools, easy to deploy and integrate into your existing Azure DevOps and GitHub Actions streams, to optimize security from the start.
 
+## Key takeaways
+
+- DevOps is about 60 percent culture and 40 percent tooling; shifting left means adding security to every stage of the cycle, not only the running production environment.
+- Split application code and infrastructure as code into separate repositories so each team gets only the permissions it needs, and protect main with branch policies that require reviewers on pull requests.
+- GitHub code scanning and Dependabot are built in for public and private repos, and GitHub secret scanning flagged a leaked Azure DevOps personal access token within minutes.
+- Keep secrets out of code and app settings: point app variables to Azure Key Vault references, grant apps only get permission, and automate key rotation so apps keep pointing to the same Key Vault object.
+- Use scanners such as Sonar in build pipelines and pre-deployment quality gates that block releases on failed scans or Azure Policy compliance checks, with Defender for Cloud giving a combined security posture view.
+
 ## How to cite this talk
 
 Peter De Tender, "DevSecOps as an approach to building and deploying secure applications by “shifting left”", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Peter_De_Tender_devsecops_applications_shifting

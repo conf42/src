@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Lae-19tGKfk
 
 Learn how implementing HSM encryption across 50 Oracle databases enhanced security and compliance. Explore the challenges, automation strategies, and seamless integration that ensured robust data protection and zero downtime. A must-see case study for scaling encryption in complex environments!
 
+## Key takeaways
+
+- Integrating a hardware security module with Oracle Transparent Data Encryption keeps master keys in tamper-resistant hardware while tablespaces and sensitive columns are encrypted with AES-256.
+- Before HSM integration, databases ranging from Oracle 11g to 19c had to be patched and upgraded to 19c, and a secure certificate-authenticated channel between the database and the HSM had to be configured.
+- Masking credit card and personal data when cloning production into non-production keeps developers and testers from ever seeing real customer records.
+- Key management follows a full lifecycle of generation in the HSM, automated distribution to Oracle wallets, automatic rotation, and geographically separated offline escrow backups for disaster recovery.
+- Shell and Python scripts turned a multi-team, hours-long manual rollout using the Luna client into one guided run, cutting implementation time by about 60 percent across 50+ databases with minimal downtime.
+
 ## How to cite this talk
 
 Krishna Anumula, "Enhancing Data Protection with HSM Encryption: A Case Study of Securing 50 Oracle Databases", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Krishna_Anumula_encryption_data_security

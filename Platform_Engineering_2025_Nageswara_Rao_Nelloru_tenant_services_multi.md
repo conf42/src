@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=WooIVOPbYfQ
 
 Learn how platform teams secure $155B in financial operations across 530+ orgs. Master Kubernetes hardening, GitOps security, and zero-trust architectures that cut incident detection from 21 days to 4 hours while achieving 99.91% uptime and 65% cost reduction
 
+## Key takeaways
+
+- Multi-tenant financial platforms need strict isolation boundaries, data segregation and micro-segmentation to build defense in depth at every layer of the stack.
+- A service mesh enforces mutual TLS for all service-to-service traffic and portable security policies that travel with workloads wherever they are deployed.
+- Kubernetes admission controllers act as gatekeepers that reject non-compliant workloads, checking resource limits and security contexts, and return clear remediation steps to developers.
+- GitOps with policy as code and progressive security gates scans for vulnerabilities throughout the pipeline and produces repeatable deployments that eliminate configuration drift.
+- Identity management at scale goes beyond role-based access to attribute-based, context-aware permissions, with automated provisioning and robust handling of service accounts, keys and other machine identities.
+
 ## How to cite this talk
 
 Nageswara Rao Nelloru, "Platform Engineering Security: Building Resilient Multi-Tenant Infrastructure for Financial Services", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Nageswara_Rao_Nelloru_tenant_services_multi

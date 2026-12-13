@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Ss3CcoULpgQ
 
 Your ML models are under attack! Learn how Zero Trust cuts AI security breaches by 73%. Real frameworks, live demos, battle-tested strategies from Fortune 500 deployments. Stop playing defense—make your pipelines unbreachable.
 
+## Key takeaways
+
+- The MLOps attack surface goes beyond code to training data, models, infrastructure and inference endpoints, with data poisoning, model theft and inference attacks as the top ML-specific threats.
+- Apply never trust, always verify at every stage, which is credited with a 73% reduction in security incidents: authenticate data sources, encrypt in transit and at rest, and verify lineage with checksums.
+- Run each training job in an isolated sandbox with least-privilege permissions, and digitally sign and version every model artifact in an audited model registry.
+- Harden serving with minimal container images, network policies, authenticated inference requests, rate limiting and input validation, keeping credentials in HashiCorp Vault or AWS Secrets Manager.
+- Avoid friction that pushes data scientists into shadow IT by baking security into CI/CD and secure-by-default templates, using tools like Trivy, Istio, Falco, DVC and MLflow.
+
 ## How to cite this talk
 
 Sudheer Obbu, "Zero Trust MLOps: Securing AI Pipelines from Development to Production", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Sudheer_Obbu_zero_trust_mlops

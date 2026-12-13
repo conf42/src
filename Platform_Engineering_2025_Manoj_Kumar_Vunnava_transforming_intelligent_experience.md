@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=zn5pzTTs9As
 
 Discover how AI is revolutionizing platform engineering! Learn practical strategies to automate infrastructure, boost developer productivity, and build self-managing platforms. Real case studies, actionable frameworks, and the future of intelligent DevOps.
 
+## Key takeaways
+
+- AI-driven platforms rest on five building blocks: smarter CI/CD pipelines, predictive analysis, automated remediation, dynamic resource optimization and intelligent observability.
+- Smart pipelines analyze each code change to run only the tests that matter, predict deployment risk and roll back automatically before customers notice.
+- Machine learning that forecasts demand from past usage and right-sizes resources has delivered 15 to 30% cloud cost savings while maintaining performance.
+- A global financial services firm using predictive scaling, ML anomaly detection and staged rollouts raised deployment speed by 65%, cut incidents by 42% and lowered infrastructure costs by 22%.
+- Introduce AI gradually: start with a low-risk area like test optimization, keep humans approving AI decisions at first, require explainability and manual overrides, then expand automation as trust grows.
+
 ## How to cite this talk
 
 Manoj Kumar Vunnava, "AI-Driven Platform Engineering: Transforming Developer Experience Through Intelligent Infrastructure Automation", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Manoj_Kumar_Vunnava_transforming_intelligent_experience

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=5tzUA38kNN8
 
 Discover how an explainable hybrid RAG–LLM system transforms supplier risk intelligence by fusing ERP data with real-time external signals. Learn to detect hidden financial, compliance, and ESG risks faster with transparent, auditable AI built for global supply chains.
 
+## Key takeaways
+
+- ERP data is lagging by design: a supplier can look green on delivery, audits and financials while already under regulatory investigation, because risk first appears in external unstructured sources.
+- Traditional supplier risk systems fail through static rule logic, reliance on internal structured data only, and threshold-based detection that fires after risk is already significant.
+- Separate responsibilities in a pipeline: a RAG layer retrieves evidence, an LLM reasons only over that evidence, and the output is a risk narrative showing sources and remaining uncertainty.
+- Combine ERP data with geopolitical, financial stability, regulatory compliance and ESG signals, enriched with recency and source credibility, to catch multi-factor risk no single threshold would flag.
+- Record every retrieval, extraction, synthesis and human review step for provenance, and keep bias monitoring and expert override so the system supports decisions rather than making them.
+
 ## How to cite this talk
 
 Sujith Vadakkepati, "Explainable Hybrid RAG–LLM Framework for Dynamic Supplier Risk Intelligence", Conf42 Machine Learning 2026, February 19 2026. https://www.conf42.com/Machine_Learning_2026_Sujith_Vadakkepati_deployment_containers_kubernetes

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=drry36s-cu4
 
 Discover how swarms of LLM agents running on Kubernetes are transforming real-time market prediction. Learn how our cloud-native SAFSO system achieves lightning-fast sentiment analysis, 95%+ forecast accuracy, and 21% annual returns all while preserving data privacy at scale.
 
+## Key takeaways
+
+- About 80% of market data is unstructured news, social posts, analyst reports and SEC filings, which traditional models cannot analyze fast enough to act on.
+- SAFSO pairs FinBERT for domain-specific financial sentiment with RoBERTa-large for broader context, and specialized agents for news, social media, regulatory filings and market data process about 1,200 documents per second under 45 ms.
+- A consensus oracle with 16-head attention weighs agent predictions, scores confidence dynamically and self-calibrates as conditions shift, reaching about 95% directional accuracy in backtests.
+- Federated learning across 47 institutions shares only homomorphically encrypted model weights, improving accuracy by almost 15% over isolated models without exposing raw data.
+- Each agent runs as a container scaled by the Horizontal Pod Autoscaler, with Istio for secure service traffic and Prometheus for health metrics, and the system can flag market stress events up to 36 hours ahead.
+
 ## How to cite this talk
 
 Kiran Purushotham, "Swarming LLM Agents for Real-Time Market Insight in Cloud-Native Trading Systems", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Kiran_Purushotham_trading_llm_insight

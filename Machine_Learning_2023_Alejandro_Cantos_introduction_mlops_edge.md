@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=d9sD-rVCALE
 
 With the exponential development in hardware processing capacity and the commoditization of AI models, the edge has emerged as an alternative to the cloud for secure and private real-time AI deployment. Thus, the efficient and automated control of models requires new specialized working methods.
 
+## Key takeaways
+
+- Cloud-only AI deployments suffer from eight weaknesses: Internet dependence, latency, service availability, loss of control, cost, vendor lock-in, security and privacy, and data compliance.
+- Edge computing brings four drivers: low latency for real-time control, lower bandwidth and cloud cost, data that never leaves the site, and autonomy when the connection or cloud goes down.
+- Water treatment plants can train per-sensor chemical dosing models on a local edge device, retraining them as sensors drift while keeping each plant's data on premises.
+- Most applications belong somewhere on an edge-to-cloud continuum, as Alexa shows: keyword spotting runs on the device while speech-to-text and response generation run in the cloud.
+- MLOps at the edge needs a central cloud panel and API plus a node agent on each device running Docker workloads, so models can be deployed, monitored and updated in batch across thousands of devices.
+
 ## How to cite this talk
 
 Alejandro Cantos, "Introduction to MLOps at the Edge", Conf42 Machine Learning 2023, May 18 2023. https://www.conf42.com/Machine_Learning_2023_Alejandro_Cantos_introduction_mlops_edge

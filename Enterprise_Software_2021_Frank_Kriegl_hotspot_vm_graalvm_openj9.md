@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=KcEDAMHvpis
 
 Are you new to the JVM? Did you just run your Java programs but never cared what the JVM does with your code under the hood? Want to learn about JVM internals, how to (not) write a Java benchmark test or are you simply curious about JVM performance? Then this talk is for you!
 
+## Key takeaways
+
+- Naive System.currentTimeMillis benchmarks fall to dead code elimination once the JIT sees a result is never used; JMH avoids this with Blackhole consumers, forks and configurable warm-up iterations.
+- To measure warm-up cleanly on JDK 11, run each fork in a fresh JVM, use the no-op Epsilon garbage collector, and pre-touch heap memory so GC and memory allocation do not distort results.
+- Across 5.4 million Sudoku solves per JVM, HotSpot and GraalVM averaged about 0.4 ms per operation, while OpenJ9 averaged nearly 0.5 ms, with its AOT mode faster than its JIT mode.
+- OpenJ9 warmed up fastest, reaching a 90 percent speed-up in about 150 iterations versus about 700 for HotSpot, but after roughly 600 iterations HotSpot and GraalVM overtook it.
+- JITWatch omits the early C1 inlining decisions from its XML log, so check PrintCompilation and PrintInlining output, where inlining shows up as the main driver of the first few hundred iterations' speed-up.
+
 ## How to cite this talk
 
 Frank Kriegl, "Benchmarking the Warm-Up Performance of HotSpot VM, GraalVM and OpenJ9 -- A Learner's Journey", Conf42 Enterprise Software 2021, March 25 2021. https://www.conf42.com/Enterprise_Software_2021_Frank_Kriegl_hotspot_vm_graalvm_openj9

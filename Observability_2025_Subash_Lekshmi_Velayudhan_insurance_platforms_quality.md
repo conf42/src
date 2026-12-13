@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Ul6aKdHKwKI
 
 Discover how cutting-edge observability transforms health insurance platforms from reactive to predictive! Learn proven strategies to implement telemetry that slashes MTTR, ensures compliance, and prevents costly outages.
 
+## Key takeaways
+
+- Mean time to resolve incidents drops from about 68 minutes without observability to about 12 minutes with it, against a 99.99% uptime expectation in health insurance.
+- Traces follow a claim end to end through 20 or more microservices covering eligibility, provider validation, pricing, benefits and authorization status.
+- Logs that record who accessed PHI and when double as HIPAA audit evidence, making observability a compliance requirement as well as a debugging aid.
+- Track domain KPIs such as auto-adjudication rate, first-pass resolution, member portal availability during open enrollment and provider search accuracy.
+- Start with one critical service like claims, eligibility or the member portal, prove value in a pilot, then scale while managing PHI protection, log retention costs and legacy systems.
+
 ## How to cite this talk
 
 Subash Lekshmi Velayudhan, "Observability-Driven Quality Assurance for Health Insurance Platforms", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Subash_Lekshmi_Velayudhan_insurance_platforms_quality

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=v8l2wwveOOI
 
 Discover the dynamic evolution of CMS, from early technologies to WordPress dominance, and explore the groundbreaking JAMstack approach. Gain practical insights and resources to supercharge your web projects. Don't miss this journey of web development innovation!
 
+## Key takeaways
+
+- The web began with fast static sites, then open source CMS products like WordPress, Drupal and Joomla on the LAMP stack brought dynamic, database-driven monolithic sites.
+- A CMS lets non-technical content creators control both content and appearance from a panel, which opened publishing to a far wider audience.
+- Mobile, IoT and voice devices broke the monolithic CMS model and led to the headless CMS, which serves content through an API to any device and any front-end framework.
+- JAMstack stands for JavaScript, APIs and Markup prebuilt by static site generators, a modular client-side architecture where even WordPress becomes just one consumable service.
+- Vercel's CMS templates with live demos and source repositories, plus the Next.js Learn course, are practical ways to start building JAMstack sites.
+
 ## How to cite this talk
 
 Juan Felipe Gomez, "CMS and JAMstack: A Tale of Innovation in Web Development", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Juan_Felipe_Gomez_cms_jamstack_innovation_web_dev

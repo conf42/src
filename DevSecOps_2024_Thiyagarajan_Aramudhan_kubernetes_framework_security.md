@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=WnKxcB9D7Hw
 
 Explore Kubernetes security on multiple levels: Start with the Infrastructure, using firewalls and patches. Move to the Cluster with RBAC and Calico. Containers with images scan for vulnerabilities. Secure applications with Istio, and ensure code compliance through reviews and Open Policy Agent.
 
+## Key takeaways
+
+- A Red Hat report found about 67% of organizations delayed deployments over Kubernetes security concerns and 46% lost revenue to a Kubernetes security incident.
+- Secure Kubernetes in five layers like an onion: infrastructure, cluster, container, application and code, with each layer adding protection.
+- At cluster level, set a Calico global default-deny policy, then allow only the pod-to-service traffic needed, and use Istio sidecars to encrypt pod communication.
+- Build containers from minimal base images, sign them, and scan them with tools like Trivy or Clair, or the cloud registry's built-in scanning.
+- Keep secrets in Azure Key Vault, AWS Secrets Manager or Vault, and enforce code-level compliance with code reviews, SonarQube and Open Policy Agent.
+
 ## How to cite this talk
 
 Thiyagarajan Aramudhan, "Securing the Kubernetes Ecosystem: A Comprehensive Multi-Level Framework", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Thiyagarajan_Aramudhan_kubernetes_framework_security

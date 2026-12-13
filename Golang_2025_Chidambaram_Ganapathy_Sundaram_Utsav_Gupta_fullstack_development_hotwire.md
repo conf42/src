@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=RfBrwC5b0yE
 
 Turbocharge your full-stack journey with Golang + Hotwire. Build lightweight, super-responsive apps by leveraging Golang’s raw power and Hotwire’s dynamic UI updates—without the burden of bulky frameworks. Enjoy a smoother coding experience that refreshes your passion for innovative development.
 
+## Key takeaways
+
+- Single page applications are often picked by default even when a project gains nothing from them; the ROCA style guide instead recommends semantic server-rendered HTML, unobtrusive JavaScript and progressive enhancement.
+- Hotwire has three parts: Turbo for updating page segments independently, Stimulus for attaching small JavaScript behaviors through HTML annotations, and Native for running the app on Android and iOS.
+- Wrapping a region in a turbo-frame with an ID lets a Go handler return only a partial template, and Turbo swaps that frame in place of a full page reload without custom JavaScript.
+- For appending content such as chat messages, return a turbo-stream element with action append and a target ID, wrap the content in template tags, and set the content type to text/vnd.turbo-stream.html.
+- Pairing Go templates with Hotwire gave the team one repository and one pipeline and cut effort by about 50 percent compared with their original SPA estimate.
+
 ## How to cite this talk
 
 Chidambaram Ganapathy Sundaram and Utsav Gupta, "Turbocharged Golang: Revolutionizing Full Stack Development with Hotwire", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Chidambaram_Ganapathy_Sundaram_Utsav_Gupta_fullstack_development_hotwire

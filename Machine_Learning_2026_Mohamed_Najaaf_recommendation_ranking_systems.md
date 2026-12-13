@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=iKuTx_0EtAk
 
 AI's carbon footprint is exploding—but it doesn't have to. Discover how to slash your generative AI workloads' environmental impact by up to 99% on AWS while cutting costs. Practical techniques you can implement today.
 
+## Key takeaways
+
+- Moving workloads from on-premises to renewable-powered AWS data centers can cut their carbon footprint by up to 99%, and managed or serverless services such as Amazon Bedrock add further efficiency.
+- Pick the lightest model that meets the use case, for example Claude Haiku 4.5 instead of Claude Opus, and verify the choice with Amazon Bedrock evaluations for faithfulness, correctness and harmfulness.
+- Customize models in order of energy cost: prompt engineering first, then RAG, then parameter-efficient fine-tuning, full fine-tuning, and training from scratch only as a last resort.
+- Choose efficient silicon: Trainium instances for training are up to 25% more energy efficient than comparable EC2 instances, and Graviton uses up to 60% less energy for non-GPU inference.
+- Shrink inference cost with compilation, compression, pruning and distillation into smaller student models, and monitor workloads continuously with CloudWatch, SageMaker Profiler and Neuron Monitor.
+
 ## How to cite this talk
 
 Mohamed Najaaf, "Building GenAI That Doesn't Cost the Earth", Conf42 Machine Learning 2026, February 19 2026. https://www.conf42.com/Machine_Learning_2026_Mohamed_Najaaf_recommendation_ranking_systems

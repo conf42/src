@@ -10,6 +10,14 @@ The main thread, on the web, has a lot of responsibilities. At the same time, we
 
 In this talk, we will go through the possibilities in browsers such as WebWorker, Worklet, and WebAssembly by introducing practical tools that allow us to boost our user experiences.
 
+## Key takeaways
+
+- Delivering 60 FPS leaves a frame budget of about 16.6 ms, shrinking to about 11 ms at 90 Hz and 8 ms at 120 Hz, so test on low-end phones as well as flagships.
+- Comlink wraps Web Worker postMessage in proxies and promises, so main-thread code can simply await functions exposed by a worker.
+- Treat the main thread as the UI thread and move business logic such as a Redux reducer and store into a Web Worker.
+- Moving work off the main thread is about reliability rather than raw speed: worker startup adds overhead, but the UI and animations no longer block.
+- AssemblyScript compiles a strict subset of TypeScript to WebAssembly, and the CSS Paint API worklet from Houdini can render graphics without blocking the main thread.
+
 ## How to cite this talk
 
 Majid Hajian, "Let the main thread breathe!", Conf42 JavaScript 2020, September 30 2020. https://www.conf42.com/JavaScript_2020_Majid_Hajian_main_thread

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Ct-qukdHdj0
 
 Software supply chain threats is on the rise. Existing dependency analyzers are looking to use static analysis to reduce false positives. I will hold a design discussion with practical examples on the promises & perils of moving towards adopting static analysis in package environments.
 
+## Key takeaways
+
+- Lock files and version pinning handle the moving target of version ranges, but finding malicious code or vulnerabilities still relies on dependency analyzers that read only metadata.
+- Metadata is not source code: knowing a package is vulnerable is rarely actionable unless a call graph shows a reachable path from the client's code to the vulnerable function.
+- In a study of the whole Rust ecosystem, declared direct dependencies closely matched those actually used, so counting direct dependencies needs no program analysis.
+- For transitive dependencies, metadata reported a median of 17 per package versus about 6 actually used in code, so static analysis is worth it for transitive dependencies.
+- Lightweight call graphs beat metadata even with false negatives from dynamic dispatch and class loading; for Python and JavaScript, hybrid static and dynamic analysis helps.
+
 ## How to cite this talk
 
 Joseph Hejderup, "Going Beyond Metadata: Why We Need to Think of Adopting Static Analysis in Dependency Tools", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Joseph_Hejderup_going_beyond_metadata_adopting_static_analysis_dependency_tools

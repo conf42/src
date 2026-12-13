@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=JHc2An3a0Ws
 
 AI algorithms are vulnerable by design and companies are catastrophically unprepared to defend their AI products from cyber threats. AI security expert reveals how to protect the AI development lifecycle and prevent the AI Apocalypse in the near future with many tech companies becoming AI companies.
 
+## Key takeaways
+
+- AI systems inherit traditional software flaws and add new threat classes: infection through poisoned data or models, manipulation with adversarial examples, and exfiltration of models or private data.
+- Shift security left in the ML pipeline, because a flaw found late forces retraining and redoing every stage from data packaging through experiments and model selection.
+- Start with risk assessment, threat modeling and security governance, producing a risk register, an attack surface map and security baselines that decide go or no-go for deployment.
+- Treat external datasets and pretrained models like external code: use reliable sources, verify hashes, keep secure version control, and avoid insecure Python pickle deserialization.
+- Monitor deployed models for drift and anomalous inputs, add rate limiting, mutual authentication and access control, because defenses are often more operational than algorithmic.
+
 ## How to cite this talk
 
 Eugene Neelou, "DevSecOps for AI: Introducing MLSecOps for Software 2.0", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Eugene_Neelou_ai_introducing_mlsecops_for_software_20

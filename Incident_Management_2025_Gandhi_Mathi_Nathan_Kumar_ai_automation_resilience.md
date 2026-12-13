@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=nzJHeYA24DM
 
 A deep dive on how using AI correctly can impact Incident Management, showcasing via a demo how effective AI in incident management can be in solving one of the hardest challenges of getting updates during an incident and bringing teams upto speed as they join an incident
 
+## Key takeaways
+
+- Incident commanders lose focus when they end up working the tools instead of the incident, juggling FireHydrant, PagerDuty, Zoom, Slack, Datadog, Statuspage and Confluence.
+- Poor communication during outages erodes customer trust far more than the outage itself: a green status page while customers suffer floods support with tickets.
+- A Twilio hackathon team built a Slack app with Windmill and OpenAI that pulls Zoom transcripts, Slack chat, FireHydrant data and wiki pages into answers in about 20 seconds.
+- Persona-based slash commands produce a technical customer summary, a status page title and body, or answers to basic questions people hesitate to ask on the triage bridge.
+- The next step is filtering internal from external details well enough to post status page updates automatically and draft post-incident retrospectives.
+
 ## How to cite this talk
 
 Gandhi Mathi Nathan Kumar, "AI for Incident Management", Conf42 Incident Management 2025, October 2 2025. https://www.conf42.com/Incident_Management_2025_Gandhi_Mathi_Nathan_Kumar_ai_automation_resilience

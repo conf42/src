@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=csfhFDygawQ
 
 In the fast-changing world of web development, bundlers are key for optimizing performance. Rspack, a Rust-based bundler offers a strong alternative to traditional tools. The talk covers the architecture, features, and performance benefits, giving you the knowledge to build high-performance web apps
 
+## Key takeaways
+
+- Rspack was built by ByteDance after Webpack production builds reached up to half an hour and cold starts took minutes; it is written in Rust and exposed to Node.js through NAPI-RS.
+- Rspack stays compatible with Webpack configs, loaders and most plugins, so a basic migration means swapping the CLI packages, changing npm scripts and renaming the config file.
+- For real speed gains replace babel-loader with the built-in SWC loader, and swap file-loader, url-loader and raw-loader for asset/resource, asset/inline and asset/source.
+- SCSS modules imported as a default export lose their styles after migration; enabling experimental built-in CSS with named exports off and type css/auto fixes it without touching source code.
+- Teams migrating from Webpack saw three to five times faster builds, and the Re.Pack bundler for React Native reported five times faster builds and hot module replacement.
+
 ## How to cite this talk
 
 Konstantinos Leimonis, "The Next Generation of Web Bundling with Rspack", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Konstantinos_Leimonis_34_rspack_bundling_webdevelopment

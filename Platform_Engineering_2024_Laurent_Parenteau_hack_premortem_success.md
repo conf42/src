@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=WBufyPvZq7U
 
 Discover powerful strategies for anticipating and avoiding project pitfalls with the proven Pre-Mortem Analysis method. Unleash your team's potential to innovate, excel, and elevate your tech projects to unprecedented success!
 
+## Key takeaways
+
+- A pre-mortem imagines the project has already failed after launch and asks the group what went wrong, a framing shown to surface more risks than asking what could go wrong.
+- Run it with a small but diverse group, such as a project manager, a salesperson and engineers from different areas, so more perspectives come out.
+- Do not problem-solve or reject any idea during the session; capture everything and keep asking why to turn vague risks like a server crash into specific causes.
+- Remind participants throughout that the goal is to list possible problems, not predict doom, so the exercise does not turn pessimistic.
+- Afterwards, group duplicate items, assess likelihood, address only the most probable risks, and share the mitigation plan with participants to raise confidence and morale.
+
 ## How to cite this talk
 
 Laurent Parenteau, "Hack the Future: Mastering Pre-Mortem Analysis for Success", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Laurent_Parenteau_hack_premortem_success

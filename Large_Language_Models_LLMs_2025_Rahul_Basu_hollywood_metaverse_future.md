@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=m9GteFbORic
 
 AI is redefining Hollywood & the Metaverse! From AI-generated scripts to LLM-powered virtual actors, entertainment is evolving fast. Led by Warner Bros. Discovery’s Rahul Basu, discover how AI is fueling storytelling, immersive characters & real-time content creation.
 
+## Key takeaways
+
+- AI already assists across filmmaking, from script analysis and pre-visualization to post-production tasks like color grading, VFX, sound editing, de-aging actors and removing unwanted objects.
+- An AI entertainment platform can be built in three layers: content creation and production, a metaverse experience layer with AI-driven characters and environments, and a distribution and personalization layer.
+- Real-time AI subtitles and dubbing let a film shot in English be released across many language markets, improving accessibility.
+- Predictive analytics can forecast box office results, identify target demographics and produce tailored trailer versions for different audience segments, lowering financial risk for studios.
+- Eye tracking in VR renders high resolution only where the viewer looks, improving immersion while cutting computational demands.
+
 ## How to cite this talk
 
 Rahul Basu, "AI, Hollywood, and the Metaverse: A Synergistic Future", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Rahul_Basu_hollywood_metaverse_future

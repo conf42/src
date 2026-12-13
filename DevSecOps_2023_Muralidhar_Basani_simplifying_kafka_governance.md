@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=x9lX7rJ6yN4
 Are you burdened by the governing a multitude of Kafka topics, numbering in thousands, uncertain whether security measures are adequately enforced and to monitor numerous producers consumers ?
 If any of these concerns resonate with you this presentation is precisely tailored to address your needs.
 
+## Key takeaways
+
+- Manual Kafka topic provisioning by email and spreadsheet can take ten emails and hours of commands, with no record of who created topics or ACLs.
+- Klaw, an open source Apache-licensed toolkit from Aiven, automates topics, ACLs, schemas and connectors around governance, self-service, security and automation.
+- Apply the four-eyes principle: every topic, ACL or schema change is requested by one user and approved by another before it reaches the cluster.
+- Give every topic and schema an owner team that approves access requests, and set schema compatibility so consumers avoid deserialization failures.
+- Keep topic and ACL configuration synced with the clusters so it can be restored after an outage; the sync covers configuration, not topic data.
+
 ## How to cite this talk
 
 Muralidhar Basani, "Simplifying Kafka Governance for Developers", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Muralidhar_Basani_simplifying_kafka_governance

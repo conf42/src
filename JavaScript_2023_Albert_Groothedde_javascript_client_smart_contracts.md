@@ -12,6 +12,14 @@ Discover how we expertly parse smart contracts written in Pact and generate Type
 
 Join to unravel the secrets behind @kadena/client's flexibility, adaptability, and seamless integration with the blockchain. Whether you're a blockchain enthusiast or a Javascript developer eager for new possibilities, this talk explains to you the principles of retrieving data from the blockchain.
 
+## Key takeaways
+
+- A smart contract is a set of secure serverless functions plus a schema on a decentralized platform, where records such as coin balances are looked up by key rather than queried.
+- Pact is Turing incomplete, with no recursion or unbounded loops, which rules out infinite loops and stack overflows and enables formal verification such as a conserve-mass property on transfers.
+- Pact's with-capability restricts a function body to run only when the signer has signed for that capability with those exact arguments, such as a coin transfer between two accounts.
+- Like Prisma for SQL, @kadena/client parses Pact contracts into TypeScript definitions, giving autocomplete and type checks for functions, arguments and required signers with no runtime code generation.
+- Sending a transaction means building the Pact code with signers and network metadata, signing it with a wallet such as Chainweaver, submitting it and listening until it is verified.
+
 ## How to cite this talk
 
 Albert Groothedde, "Typesafe Client for Smart Contracts", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Albert_Groothedde_javascript_client_smart_contracts

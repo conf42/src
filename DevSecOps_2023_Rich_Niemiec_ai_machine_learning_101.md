@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=AbEoMu7piQ4
 
 How to leverage AI and Machine Learning (ML) by understanding what you can do with them. Every app & product will start to leverage AI/ML! We'll look at algorithms (in English) & what they can do for you. We'll also briefly look at ChatGPT & Foundation Model basics. Not for the experts.
 
+## Key takeaways
+
+- Start machine learning from a specific business problem, pick the function such as classification, clustering or anomaly detection, then choose an algorithm.
+- Train a model on about 60% of the data and test it on the remaining 40% before running it against the full data set.
+- Data scientists do about 20% of an ML project; most of the work is finding, cleansing and de-biasing data, which DBAs and developers can own.
+- AutoML can try every algorithm for a task and produce a notebook with the most accurate model in minutes instead of days.
+- Retrieval augmented generation over a private vector database reduces large language model hallucinations by grounding answers in company documents.
+
 ## How to cite this talk
 
 Rich Niemiec, "Understand & Where to use AI & Machine Learning 101", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Rich_Niemiec_ai_machine_learning_101

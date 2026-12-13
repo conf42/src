@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=g5Lg5D0f1p4
 
 Learn the 5 things that you, as a software developer, need to know during an emergency. How not to ruin the chain of custody, follow ‘need to know’, how to spot an incident in progress, and why you should NOT try to be a hero.
 
+## Key takeaways
+
+- A security event is something strange that needs triage, while a security incident is when you are certain something bad has happened or is happening.
+- Report anything odd to the security team, such as an API that keeps crashing under unexplained load, because a false positive costs minutes and a false negative can cost hours of attack.
+- If pulled into a security incident, never leave for the day without telling responders and leaving a contact number, since an unpatched app can be exploited all night.
+- A security incident takes top priority over other work and deadlines, and details stay on a need-to-know basis, including with your own manager.
+- Do not investigate alone or play hero: deleting or handling evidence breaks the chain of custody and can let offenders go free, so call trained responders immediately.
+
 ## How to cite this talk
 
 Tanya Janca, "Incident Response, for Developers", Conf42 Incident Management 2023, October 19 2023. https://www.conf42.com/Incident_Management_2023_Tanya_Janca_incident_response_developers

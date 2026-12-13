@@ -10,6 +10,14 @@ Building and marinating a five 9s system isn’t just about the tools and techno
 A healthy learning culture, supporting the development, not repairing mistakes, and identifying weak points is another tool in the engineering toolbox.
 In this talk, we will discuss how to create a learning culture using debriefs, what to avoid, and how to instill change in an engineering organization.
 
+## Key takeaways
+
+- Fix the process, not the person: a buggy merge reached production through a new autoscale deploy step, and the real fix was agreeing that the main branch always equals production.
+- Run the debrief 24 to 72 hours after the incident, build a timeline from when the issue truly started, and hold a checkpoint two weeks later to confirm action items were done.
+- Ask fixed questions every time: did we identify the issue in under five minutes, and did we fix it in under an hour; any no becomes concrete work to change the system.
+- Label every debrief action item in Jira for a monthly review and publish all debriefs widely inside the company to build trust and transparency.
+- Go easy on the five whys, stop blame politely the moment it starts, split add-and-remove changes into two separate steps, and treat configuration as code with reviews and rollbacks.
+
 ## How to cite this talk
 
 Amir Shaked, "Create a learning culture", Conf42 Incident Management 2022, September 29 2022. https://www.conf42.com/Incident_Management_2022_Amir_Shaked_create_learning_culture

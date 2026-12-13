@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=mLuqyFSyBaU
 
 Test Driven Development is a process to convert software requirements into test cases first. In this session, I'll be sharing some ways to write test cases in Golang along with some best practices, that you can use within your company's project or even if you're just started to learn TDD in Golang.
 
+## Key takeaways
+
+- TDD cycles through writing a test, watching it fail, writing the production code, running all tests and then refactoring both test and production code.
+- Go's built-in testing package needs test files with the _test suffix and functions starting with Test that take a testing.T pointer, run with go test -v for verbose output.
+- HTTP handlers can be tested without a live client by using httptest.NewRecorder to capture the response and then asserting status codes or payload length.
+- Table-driven tests define a slice of cases with description, inputs and expected output, then loop over them with t.Run so each case reports pass or fail by name.
+- Use go test -cover for coverage, mock dependencies with testify or gomock, and run the suite in CI so tests stay current as requirements change.
+
 ## How to cite this talk
 
 Mohammad Quanit, "Test Driven Development & Golang", Conf42 Golang 2023, April 20 2023. https://www.conf42.com/Golang_2023_Mohammad_Quanit_test_driven_development

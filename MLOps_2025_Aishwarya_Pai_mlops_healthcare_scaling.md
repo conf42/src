@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=2YHCklhGJrU
 
 68% of healthcare ML projects fail in production! Learn the proven 4-phase framework that delivers 73% higher success rates, 41.7% faster deployment, and $4.32M annual savings. Real case studies from surgical AI to patient outcomes - transform your MLOps game!
 
+## Key takeaways
+
+- 68% of healthcare ML projects fail in production, while structured MLOps raises success rates by 73% and stabilizes models about 40% faster.
+- Healthcare MLOps faces four distinct hurdles: FDA and HIPAA regulation, sensitive patient data, fitting clinician workflows, and monitoring across many hospitals.
+- A four-phase framework covers model assessment for fairness and explainability, HIPAA-compliant infrastructure with EHR integration, automated pipelines, and real-time monitoring.
+- Automated pipelines handle de-identification, versioned training, canary deployments with rollbacks, and auto-generated documentation for regulators.
+- A typical rollout takes about a year: assess and plan in months one and two, build the foundation in three and four, pilot one model in five and six, then scale to more hospitals.
+
 ## How to cite this talk
 
 Aishwarya Pai, "MLOps in Healthcare: Scaling AI Model Deployment Through Strategic Automation and Monitoring Frameworks", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Aishwarya_Pai_mlops_healthcare_scaling

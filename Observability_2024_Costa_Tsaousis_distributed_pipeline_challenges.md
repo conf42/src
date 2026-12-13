@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=6mvPvqvLUYw
 
 Netdata: open-source, distributed observability pipeline. Higher fidelity, easier scalability, and lower cost of ownership, but there are challenges too. An overview of the journey and the challenges we face while building Netdata.
 
+## Key takeaways
+
+- Centralized monitoring forces lower granularity and cardinality to stay affordable; keeping data at the edge lets Netdata collect thousands of metrics per second per node and merge them at query time.
+- On an empty VM the Netdata agent collects over 2,000 time series per second with about 1% of one CPU core, around 120 MB of RAM and 3 GB of disk for two years of retention.
+- Netdata trains 18 machine learning models per metric on its own history and marks a sample anomalous only when all agree, storing the anomaly bit so past anomaly rates can be queried.
+- Its NIDL model (nodes, instances, dimensions, labels) produces dashboards and alerts automatically and lets users filter and group charts without learning a query language.
+- For logs, Netdata queries systemd-journal in place, which indexes all fields without splitting words, and its log2journal tool turns plain, JSON or logfmt files into journal entries.
+
 ## How to cite this talk
 
 Costa Tsaousis, "Netdata: Open Source, Distributed Observability Pipeline - Journey and Challenges", Conf42 Observability 2024, June 13 2024. https://www.conf42.com/Observability_2024_Costa_Tsaousis_distributed_pipeline_challenges

@@ -16,6 +16,14 @@ Rather than treating the model itself as the main challenge, the talk explores t
 
 Attendees will leave with a grounded perspective on voice AI systems, along with practical ideas for building AI products that feel more accessible, trustworthy, and human for everyday users.
 
+## Key takeaways
+
+- For users aged 55 and over, a plain phone number removes app downloads, accounts and registration, but brings new hurdles: dislike of AI, accent errors in speech-to-text and fear of scam calls.
+- Design for trust: a calm neutral voice, a human name like Sophie, a carefully worded upfront disclosure that it is AI, no visual avatar, caller name presentation, and memory of past conversations via Mem0.
+- Aim for 500 to 700 milliseconds end-to-end latency, covering voice activity detection, the first streamed LLM tokens and the first text-to-speech chunk, which feels like talking to a human on the phone.
+- Layer voicemail detection: start with the telephony provider's answering machine detection such as Twilio's, add heuristics for phrases like you have reached or strings of digits, then train LLM-based detection on collected examples.
+- Every call minute and SMS segment of about 160 characters costs money, so add guardrails that politely steer off-script talk back on track and expect low delivery rates for payment links sent by text.
+
 ## How to cite this talk
 
 Pavel Shchekotov, "Building Voice AI for People Who Don’t Trust AI", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Pavel_Shchekotov_voice_ai_trust

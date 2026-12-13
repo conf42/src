@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Op4682Q4ibI
 
 In our quest to secure all the things, do we jump in too quickly? We'll use Istio and Linkerd as example service meshes, and look at the features we would expect from a service mesh. You'll leave with a concrete understanding of the service mesh, and be ready to justify the investment.
 
+## Key takeaways
+
+- A service mesh answers how to observe, control and secure traffic between microservices, covering east-west traffic that an API gateway at the cluster edge cannot see.
+- Sidecar proxies check with the mesh control plane before each call and wrap pod-to-pod traffic in mutual TLS, without changing the application code.
+- Istio virtual services enable zero-downtime upgrades: route all traffic to v1, shift 20 percent to v2, move fully to v2, then send only a canary user to v3.
+- Linkerd focuses on a simple install with everything in the box, while Istio bundles best-of-breed open source parts you switch on by profile, including Jaeger traces and Kiali topology graphs.
+- A mesh adds roughly a third to a half more workload in proxy containers, so it pays off for mixed trusted and untrusted workloads, multi-tenancy, or mTLS combined with observability and routing.
+
 ## How to cite this talk
 
 Rob Richardson, "Service Mess to Service Mesh", Conf42 Kube Native 2023, September 28 2023. https://www.conf42.com/Kube_Native_2023_Rob_Richardson_service_mess_service_mesh

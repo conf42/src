@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=9tXkVHqOnqg
 
 Managing Observability in multi-cloud is challenging. This talk emphasizes the need for standardized, vendor-agnostic approaches to ensure scalable and usable observability. Learn how standard schemas and open source tools can enhance visibility and resilience in multi-cloud deployments.
 
+## Key takeaways
+
+- Companies go multi-cloud for data sovereignty under regional privacy laws, to avoid vendor lock-in from price or service changes, and to combine each provider's cheapest offerings.
+- Using each cloud's own monitoring SDK means maintaining several SDKs and dashboards with different aggregation intervals, so on-call engineers end up debugging dashboards during outages.
+- OpenTelemetry provides one vendor-agnostic standard for metrics, logs and traces, with semantic conventions that give a unified schema across providers.
+- With the OpenTelemetry SDK, sending data to a new backend means adding another exporter package, not a sidecar, while instrumentation code stays unchanged.
+- Grafana can pull metrics from every provider into a single pane of glass, with Prometheus for metrics, Loki for logs, and Jaeger or Zipkin for traces.
+
 ## How to cite this talk
 
 Siri Varma Vegiraju, "Simplifying Multi-Cloud Observability", Conf42 Kube Native 2024, September 26 2024. https://www.conf42.com/Kube_Native_2024_Siri_Varma_Vegiraju_multicloud_observability_simplification

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=qfUbp7uJqWw
 
 Evolution of kubernetes and uses cases is more valuable when your team can manage secrets in more secure context for all teams!! Involve secure team and dev team for this process is very essential because you need broke this dependency with external-secrets!
 
+## Key takeaways
+
+- AWS SSM Parameter Store, Azure Key Vault, GCP Secret Manager and HashiCorp Vault all let the security team own and update secrets while workloads get read-only access through IAM roles or RBAC.
+- Split responsibilities so the security team writes secret values, operations configures the connection to the store, and developers only reference the resulting Kubernetes Secret, never seeing the value.
+- The External Secrets Operator syncs values from AWS, Azure, GCP or Vault into native Kubernetes Secrets through a control loop, so secrets stay out of application code and repositories.
+- Install the operator with its Helm chart, define a SecretStore pointing at the Vault server, path and auth token, then an ExternalSecret mapping a remote key to a Kubernetes Secret.
+- Pods consume the synced secret as an environment variable through secretKeyRef, or as a mounted file or folder, depending on how the application reads configuration.
+
 ## How to cite this talk
 
 Jhonnatan Gil Chaves, "Manage secrets across cloud on Kubernetes", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Jhonnatan_Gil_Chaves_secrets_cloud_kuberentes

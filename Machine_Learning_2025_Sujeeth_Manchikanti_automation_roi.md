@@ -33,6 +33,14 @@ This session will provide practical strategies for adopting and scaling a **sust
 - **Reduce costs** - **Improve testing efficiency** - **Boost quality and ROI**
 Join us to discover how this innovative approach can drive better results in your test automation efforts.
 
+## Key takeaways
+
+- Teams that try to automate over 60% of test cases in the first year see about a 78% failure rate, and 67% of automation projects fail due to poor test case selection.
+- Only 62% of automated tests pass on first run, and the cost per test execution can rise from $2-3 to $8-10 within two years, a white elephant draining resources.
+- Build small utilities with clear entry and exit points that remove the hardest manual tasks, such as validating a million-record dataset with Python, then chain them through keyword-driven flows and shared logging.
+- Favor API and integration-level testing over UI testing, since most failures happen there, and keep UI testing in separate dedicated tools.
+- Scope automation down and cover that subset fully; independent utilities delivered around 300% ROI within a few months and cut maintenance costs sharply.
+
 ## How to cite this talk
 
 Sujeeth Manchikanti, "Rethinking Test Automation: A Modern Approach to Managing Complexity and Enhancing ROI", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Sujeeth_Manchikanti_automation_roi

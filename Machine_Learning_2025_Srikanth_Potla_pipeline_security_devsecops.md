@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=NYhDGMUrPLI
 
 Discover how ML is revolutionizing cloud security—cutting incidents by 71% while tripling deployment speed. Learn battle-tested techniques from 500+ enterprises that reduced remediation time from 38 to 4.2 days. Transform your security posture overnight!
 
+## Key takeaways
+
+- Data from over 500 enterprises shows ML-enhanced security tools bring 71% fewer incidents, three times faster secure deployments and remediation down from 38 to about 4 days.
+- Supervised models trained on known vulnerabilities catch issues at commit and build time, with Snyk detecting 78% of vulnerabilities before production versus 31% for static analysis.
+- Unsupervised anomaly detection builds behavioral baselines to spot novel attacks and zero-days at runtime, especially in container environments.
+- NLP applied to infrastructure as code understands configuration intent and finds overly permissive policies or insecure defaults that regex scanners miss.
+- A financial services firm cut security reviews from 27 days to 2 by prioritizing findings and auto-generating pull requests, with 76% of common issues fixed automatically.
+
 ## How to cite this talk
 
 Srikanth Potla, "Machine Learning in the DevSecOps Pipeline: Revolutionizing Predictive Security for Cloud-Native Applications", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Srikanth_Potla_pipeline_security_devsecops

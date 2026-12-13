@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=-VIsJfPngh8
 
 In the emerging field of LLM-based agent systems, coordinating multiple agents to solve complex tasks remains a significant challenge. This presentation demonstrates a practical implementation of hierarchical planning using Python and modern LLM APIs, drawing from real-world experience in building multi-agent task automation systems. By utilizing tools like LangChain, CrewAI, OpenAI's API, and custom prompt engineering techniques, we showcase how to create a robust hierarchy of specialized agents that can decompose complex tasks, manage dependencies, and adapt to changing requirements. The talk delves into implementing manager-worker agent patterns, handling inter-agent communication through structured prompts, and maintaining coherent long-term planning across multiple agents.
 
+## Key takeaways
+
+- Sequential agent chains saturate context windows, lack specialization and fail as a whole when one step breaks; in the benchmarks shown, performance dropped 40 to 60% when task complexity doubled.
+- In a hierarchical design, manager agents only decompose, assign and integrate work, while specialized workers with narrow system prompts execute, and tool agents call external APIs and data.
+- Structured message schemas for task assignment, status updates, dependency requests, verification and integration cut inter-agent error rates by 60 to 70% versus unstructured communication.
+- Manage context with hierarchical summarization, need-to-know sharing, vector storage for reference data and selective shared memory, which reduced token usage by 42 to 60% while keeping accuracy.
+- Hierarchical systems cost more for tasks with 1 to 3 subtasks but break even around 5 to 8 and scale to 50+, so start with a 2 or 3 worker manager-worker pattern in LangChain or CrewAI.
+
 ## How to cite this talk
 
 Aleksandr Khramogin, "Beyond Sequential Agents: Orchestrating Hierarchical LLM-Based Agents for Complex Task Decomposition", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Aleksandr_Khramogin_sequential_agents_hierarchical

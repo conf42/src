@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=nqRYT-FR0W4
 
 JavaScript programmers don't have to learn Python for machine learning. Learn how to use libraries like Transformers.js and TensorFlow.js in the browser to develop a wide range of AI applications.
 
+## Key takeaways
+
+- TensorFlow.js from Google and Transformers.js from Hugging Face run pre-trained models client side, so JavaScript developers can build AI features without Python or their own datasets.
+- Running models in the browser keeps user data on the device, cuts latency, works offline in progressive web apps and deploys like any static site with no API to maintain.
+- Trade-offs include a slow first model download, models that can be copied from the client, poor fit for very large models and the need to plan model updates and versioning.
+- The COCO-SSD object detection model in TensorFlow.js returns a class, a confidence score and a bounding box per object; transfer learning can retrain it to recognize things it misses, like a trophy.
+- The Transformers.js pipeline API bundles preprocessing and postprocessing, so tasks like sentiment analysis or image-to-text captioning take only a few lines, with models filtered by library on the Hugging Face hub.
+
 ## How to cite this talk
 
 Danielle Maxwell, "AI with JS: The Future is on the Browser", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Danielle_Maxwell_19_ai_browser

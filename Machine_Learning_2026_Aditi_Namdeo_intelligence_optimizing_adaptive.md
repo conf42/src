@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=LCtCKpAL8nk
 
 Discover how machine learning becomes the intelligence layer for automation enabling adaptive, self-healing systems that boost throughput, cut downtime, and transform operations. Learn practical frameworks to deploy scalable, ML-driven industrial intelligence.
 
+## Key takeaways
+
+- About 70% of unplanned downtime is linked to inflexible automation, which is why industrial systems are moving from static rule-based models to self-optimizing ones driven by machine learning.
+- Three core ML techniques drive adaptability: reinforcement learning for decisions in changing environments, predictive modeling for forecasting, and real-time anomaly detection for early fault response.
+- ML-driven predictive maintenance reduces unexpected equipment failures, emergency repairs and maintenance costs while extending machinery lifespan, compared with slow manual anomaly detection.
+- Keep AI and operational technology as separate layers with a well-managed data flow between them, so models can be updated independently without disrupting running operations.
+- Measure ML automation with KPIs tied to operational goals, such as throughput, downtime reduction and energy efficiency, and back it with standardized model validation, explainable pipelines and continuous feedback.
+
 ## How to cite this talk
 
 Aditi Namdeo, "Machine Learning as the Intelligence Layer for Adaptive, Self-Optimizing Systems", Conf42 Machine Learning 2026, February 19 2026. https://www.conf42.com/Machine_Learning_2026_Aditi_Namdeo_intelligence_optimizing_adaptive

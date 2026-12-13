@@ -14,6 +14,14 @@ We’ll review the concepts of Static and Dynamic security testing, and how the 
 
 At the end of the talk, you’ll have a clear understanding of the landscape of tools you can use today to help you secure your infrastructure, an understanding of why they can be valuable, and how to explain the business value of them to a non-technical leadership team.
 
+## Key takeaways
+
+- When first adding Snyk, GitHub dependency alerts or OWASP ZAP to a startup pipeline, expect hundreds of findings: report them without failing the build, set a deadline, then fail the pipeline from that date.
+- Triage the backlog with the most senior engineer for half a day, then double your fix estimate, because each upgrade tends to surface new vulnerabilities and broken dependencies.
+- Use a cloud security posture management tool to catch misconfigurations already live in AWS, GCP or Azure, and IaC scanners such as tfsec or Checkov to catch them before they reach production.
+- An annual penetration test costs roughly 7,000 to 50,000 dollars but finds issues a lone DevOps engineer has no time to hunt for.
+- Keep production infrastructure as simple as possible and prefer managed services such as ECS on Fargate over EC2-backed ECS, paying a little more to hand patching and outages to the provider.
+
 ## How to cite this talk
 
 Ryder Damen, "How to keep your startup’s cloud secure when your security team is just you", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Ryder_Damen_keep_your_startups_cloud_secure_solo

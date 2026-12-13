@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=7tAZrdT7vIU
 
 Discover how observability transforms asynchronous commerce platforms. Uncover the secrets to building resilient systems with event-driven insights. Learn to master asynchronous workflows, distributed tracing, and real-time diagnostics for reliable digital transactions.
 
+## Key takeaways
+
+- After a payment system outage blocked order submission during a launch day of around 100,000 orders, T-Mobile designed asynchronous payments that queue the payment, return an order number at once, and ask customers to re-enter payment only if it fails.
+- Async observability rests on four pillars: distributed tracing with OpenTelemetry context in every event, event audit and replay, consistency monitoring of whole business workflows, and domain dashboards in business language.
+- For Kafka, monitor queue depth, consumer lag with a tool such as Burrow, throughput and retry error rates to catch slow consumers before users notice.
+- Async systems trade strict consistency for availability, so build in idempotency, entity versioning and compensating transactions such as a cancellation event that restores inventory.
+- Design for traceability from the start with consistent trace IDs and structured logs, because a green dashboard of healthy services can still hide a broken event flow.
+
 ## How to cite this talk
 
 Anup Raja Sarabu, "Building Resilient Asynchronous Commerce Systems: Observability Lessons from Event-Driven Architectures", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Anup_Raja_Sarabu_asynchronous_eventdriven_commerce

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=6OupH-3bEuA
 
 There is a rise in monitoring key business metrics in real-time to make informed decisions whenever something goes wrong. Troubleshooting these metrics and identifying blindspots in real-time is challenging and resource-intensive. This talk focuses on how to close some of these gaps.
 
+## Key takeaways
+
+- Monitoring real-time business metrics is not enough: you need to catch spikes, drops and slow drifts automatically and get to the cause fast enough to act on it.
+- StarTree ThirdEye runs anomaly detection on Apache Pinot, and its Matrix Profile algorithm caught an odd spike in a seasonal rideshare wait-time metric with default settings.
+- A multidimensional alert watches every slice of a metric, such as each city and ride type or each IoT device ID, in one alert instead of one alert per series.
+- Root cause analysis uses dimension heat maps and related events like holidays to explain an anomaly, and the result can be saved as a shareable investigation.
+- Model data for frequent monitoring queries: store timestamps as longs rather than strings, add derived time-bucket columns, and use a star-tree index to avoid full table scans.
+
 ## How to cite this talk
 
 Madhumita Mantri and Suvodeep Pyne, "Troubleshooting real-time business metrics with StarTree ThirdEye", Conf42 Internet of Things (IoT) 2023, December 14 2023. https://www.conf42.com/Internet_of_Things_IoT_2023_Madhumita_Mantri_Suvodeep_Pyne_business_metrics_startree_thirdeye

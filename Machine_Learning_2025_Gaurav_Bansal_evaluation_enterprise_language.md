@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=uAxurOFtLL0
 
 Unlock the power of Large Language Models (LLMs) with advanced evaluation systems! Scalable, distributed testing frameworks ensure consistent performance, lower failure rates, and fuel innovation. Explore QA strategies to optimize enterprise AI and protect mission-critical applications.
 
+## Key takeaways
+
+- LLM outputs vary between runs, so exact-match assertions fail; instead evaluate responses on scored metrics such as similarity, context relevance and correctness.
+- Evaluation should go beyond accuracy to safety, logical coherence and instruction adherence, including multi-step instructions.
+- Run the same golden dataset before and after every model change and alert when scores degrade, using scalable infrastructure that can send thousands of utterances.
+- Keep human experts reviewing golden data and outputs for staleness and bias, and add edge-case generation, red-team exercises, guardrail checks and stress tests.
+- Define evaluation criteria first, then build the evaluation service, automate it in the CI/CD pipeline and avoid production data in test sets.
+
 ## How to cite this talk
 
 Gaurav Bansal, "Improving Large Language Model Performance: Scalable Evaluation & Advanced QA for Enterprise AI", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Gaurav_Bansal_evaluation_enterprise_language

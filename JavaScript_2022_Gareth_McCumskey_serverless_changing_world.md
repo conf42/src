@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=LpJon-mx-nI
 
 They say if something is too good to be true, it usually is … except now. Using the Serverless Framework (the most popular development tool for building serverless applications according to DataDog’s “state of serverless” report) and some JavaScript, you can rapidly spin up applications faster than ever before and get it deployed into a production ready state at the same time without needing to trudge through the maze of complexity that is AWS. Lets not forget to mention you’ll save money at the same time!
 
+## Key takeaways
+
+- A typical AWS serverless app serves its front end from S3 behind CloudFront, receives requests in API Gateway, runs code in Lambda and stores data in DynamoDB, with no web server to manage.
+- A Serverless Framework config file and one serverless deploy command create the API Gateway endpoint, upload the Lambda function and set the IAM permissions, so any teammate can deploy the same stack to their own account.
+- Instead of emulating cloud services locally, deploy to a real cloud environment in seconds with serverless deploy function, then invoke the function and tail its logs to test IAM, latency and concurrency the way production behaves.
+- Lambda limits the damage of slow code: Firecracker isolates each execution, a default timeout always applies, and short-lived instances reduce noisy-neighbour effects.
+- Letting managed services replace routing, file handling and database code means less code and fewer bugs, and small services that deploy with one command make continuous delivery practical.
+
 ## How to cite this talk
 
 Gareth McCumskey, "How Serverless Is Changing the World for Developers", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Gareth_McCumskey_serverless_changing_world

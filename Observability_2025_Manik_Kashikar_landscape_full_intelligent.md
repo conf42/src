@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=3sA4EzjJdT0
 
 Decision-making is shaped by data, and real-time data facilitates prompt decision-making. Simply monitoring and reacting to failures falls short. Hence, a strong strategy for full-stack observability, coupled with AIOps, is increasingly crucial to proactively prevent recurring failures in the future
 
+## Key takeaways
+
+- Full-stack observability stitches together infrastructure, application, digital experience and business KPIs, so a 40 ms response time increase can be tied to a 2% drop in conversion.
+- Combine an outside-in view of user experience such as slow pages and failed checkouts with an inside-out view of backend telemetry like database lock timeouts to find root causes fast.
+- On AWS, CloudWatch provides metrics and logs, X-Ray distributed tracing, CloudWatch Synthetics simulated user journeys, and CloudWatch RUM real user front-end visibility.
+- AIOps works in three steps: observe clean telemetry across metrics, events, logs and traces, learn patterns and seasonality with ML, then act with alert suppression, ticketing or rollbacks.
+- DevOps Guru, CloudWatch anomaly detection and X-Ray insights can be chained so a detected anomaly is linked to a failing trace segment and raised in incident management automatically.
+
 ## How to cite this talk
 
 Manik Kashikar, "Navigating the Digital Landscape with Intelligent Full Stack Observability", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Manik_Kashikar_landscape_full_intelligent

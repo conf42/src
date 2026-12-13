@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=tp61nlI8DDw
 
 Discover how WASM at the edge pushes beyond cloud limits, enabling low-latency, secure, and distributed computing. In this talk, we’ll explore Golang+Wasm patterns for edge deployments, covering performance, security, and real-world use cases that blend cloud and edge seamlessly.
 
+## Key takeaways
+
+- Between 2016 and 2019 CDNs added code execution on their points of presence, such as Cloudflare Workers, Lambda@Edge and Fastly Compute, and then key value stores, queues and storage, blurring edge and cloud.
+- Edge logic runs before and after every HTTP request on smaller compute, so it should finish in about 5 to 10 milliseconds, which rules out container-style cold starts.
+- Go has targeted Wasm since 1.11, but WASI Preview 2 and the component model come through TinyGo plus wit-bindgen-go, and Go 1.24 improved exporting Go functions to Wasm hosts.
+- WIT is an interface definition language, so a platform can define its own domain-specific interfaces and safely run third-party components that implement them inside the Wasm sandbox.
+- Edgee turns heavy client-side analytics SDKs into Wasm components that run at the edge before the page reaches the browser, with a CLI that builds, tests locally and pushes components to a registry.
+
 ## How to cite this talk
 
 Alex Casalboni, "From Cloud to Edge computing - Unleashing the power of WebAssembly at the edge", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Alex_Casalboni_cloud_edge_webassembly

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=MdqBaSDsA7Q
 
 This talk will explore how AI agents can be used to analyze logs and trace data, automatically tagging anomalies and alerting engineers only when critical outliers occur—making incident management much more efficient.
 
+## Key takeaways
+
+- Threshold rules, moving averages and basic isolation forest models fail on logs because they flood engineers with false positives, lack business context and break when new log types appear.
+- An embedded context agent runs inside the observability pipeline in four steps: ingest logs in real time, enrich them with service, deployment, user and region metadata, analyze them, then act.
+- A practical pipeline collects logs with Fluentd or OpenTelemetry, streams them through Kafka for durable, replayable high-throughput delivery, and routes classified anomalies to Grafana, Slack, storage and Kubernetes auto-mitigation.
+- Combining autoencoders, isolation forests, LogBERT and DeepLog lets agents handle structured and unstructured logs, including patterns never seen before, while specialized agents cover network, authentication and performance domains.
+- LLMs like ChatGPT are too slow, costly and privacy-sensitive to scan millions of log lines per minute, so the best setup is ML agents for real-time detection and an LLM for summarizing and suggesting root causes.
+
 ## How to cite this talk
 
 Konstantin Berezin, "Anomaly Detection for Platform Logs using Embedded Context Agents", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Konstantin_Berezin_context_agents

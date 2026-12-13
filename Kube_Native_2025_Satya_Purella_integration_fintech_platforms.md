@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=pwdrAMzIT1M
 
 Discover how to design FinTech integration platforms that are secure, compliant, and scalable. Learn best practices for identity management, API security, data protection, and high-performance architectures to power the next generation of financial services.
 
+## Key takeaways
+
+- Adopt zero trust with OAuth 2.0, OpenID Connect and JWTs so every service-to-service call is authenticated and authorized, with key rotation, short token lifetimes and scope-based access.
+- Use the API gateway for rate limiting, circuit breaking, request payload validation, TLS termination and a web application firewall against OWASP threats.
+- Layer data protection: AES-256 at rest with HSM-backed keys, TLS 1.3 in transit, tokenization for account numbers and SSNs, and dynamic masking in non-production environments.
+- Financial transactions need guaranteed delivery and exactly-once processing, so choose durable message brokers and idempotent consumers, with retries and dead letter queues.
+- Combine event-driven patterns such as saga, event sourcing and CQRS with a service mesh to get horizontal scale, mutual TLS and a complete audit trail for regulators.
+
 ## How to cite this talk
 
 Satya Purella, "Architecting Secure and Scalable Integration Platforms for FinTech", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Satya_Purella_integration_fintech_platforms

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=NVavxUL1zXo
 
 Unlock the future of search with privacy-preserving tech! Discover how federated learning, homomorphic encryption, and differential privacy revolutionize sectors like healthcare & finance. Explore success stories, performance benchmarks, and strategies to secure data without compromising relevance!
 
+## Key takeaways
+
+- Privacy-preserving search rests on three principles: privacy by design in every layer, data minimization that collects only what is essential, and encryption at rest, in transit and during processing.
+- Private information retrieval, built on lattice-based cryptography and homomorphic encryption, lets a client fetch data from a server without revealing what it searched for.
+- Federated learning, differential privacy, homomorphic encryption and secure enclaves together protect the whole machine learning pipeline behind search, from training to deployment.
+- Stronger privacy costs search relevance, query latency and compute, so real-time monitoring, automated resource allocation and adaptive tuning are needed to keep those trade-offs in check.
+- Roll out privacy-preserving search with a modular architecture and incremental upgrades around legacy systems, plus monitoring, incident response and granular access audit trails.
+
 ## How to cite this talk
 
 Siddharth Pratap Singh, "Privacy-Preserving Search: Innovations, Applications, and Performance Benchmarks", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Siddharth_Pratap_Singh_search_privacy_performance

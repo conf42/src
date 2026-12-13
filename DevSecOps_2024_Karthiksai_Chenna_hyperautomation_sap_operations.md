@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=W8auOXSDuAs
 
 Discover how hyperautomation is transforming SAP Production Planning with RPA, AI, ML, and Process Mining to boost efficiency, cut costs, and ensure secure, real-time operations. Learn from real-world success stories and unlock the secrets to driving 25-40% productivity gains.
 
+## Key takeaways
+
+- Hyperautomation in SAP production planning combines RPA for rule-based tasks, AI for demand forecasting, ML for adaptive scheduling and process mining to find workflow bottlenecks.
+- Using RPA to automate MRP runs cuts manual data handling by about 70 percent and errors by about 90 percent.
+- Process mining can shorten production cycle times by up to 15 percent by pinpointing bottlenecks, and overall lead times drop by 25 to 40 percent.
+- In an automotive case, AI predicted equipment failures with 90 percent accuracy, letting maintenance be scheduled instead of stopping lines, and unplanned downtime fell by 35 percent.
+- The main adoption hurdles are integrating machines and software through manufacturing execution systems and protecting sensitive production and customer data.
+
 ## How to cite this talk
 
 Karthiksai Chenna, "Revolutionizing SAP Production Planning with Hyperautomation: Secure, Efficient, and Insight-Driven Operations", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Karthiksai_Chenna_hyperautomation_sap_operations

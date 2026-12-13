@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=JadAZVXVFMU
 
 When financial risk systems fail, the cost is catastrophic. Learn how we turned a compliance black hole into a real-time, observable, serverless pipeline—boosting detection accuracy by 92%, cutting delays by 78%, and making risk visible before it strikes.
 
+## Key takeaways
+
+- A bankruptcy risk pipeline combined serverless event-driven ingestion, Apache Spark entity resolution and Apache Airflow orchestration, with observability built in from day one.
+- OpenTelemetry tracing follows every transaction from entry point to risk score, and logs are enriched with business context such as case type, risk level and client.
+- Processing time fell 78% from 2 hours 40 minutes to 31 minutes, detection accuracy rose 92%, and risk alerts reach decision makers in under 45 seconds.
+- Catching data mismatches early cut false positives by 87% and false negatives by 94%, while audit preparation time dropped by 71%.
+- Design dashboards per role, pairing every technical metric with a business indicator: KPIs for executives, task failures for engineers, traceability for compliance.
+
 ## How to cite this talk
 
 Diliprao Boinapally, "Observing the Invisible: Cloud-Native Observability for Real-Time Financial Risk Detection", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Diliprao_Boinapally_financial_risk_cloudnative

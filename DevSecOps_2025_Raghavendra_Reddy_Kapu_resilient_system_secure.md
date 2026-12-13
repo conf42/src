@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=sG_nE1W5nA0
 
 Learn how to build enterprise systems that stay secure, reliable, and fast no matter what breaks. Discover proven fault-tolerance patterns, chaos engineering tactics, and real-world DevSecOps strategies to prevent downtime, stop cascading failures, and keep your systems resilient at scale.
 
+## Key takeaways
+
+- A circuit breaker cycles through closed, open and half-open states: for example, open after five consecutive failures, then after 30 seconds send one or two test requests before restoring full traffic.
+- Retries should use exponential backoff with jitter, such as 100, 200 and 400 milliseconds, so clients do not retry at the same moment and create a thundering herd.
+- Chaos engineering works best as hypothesis-driven experiments with a gradually growing blast radius, from a single node failure to region partitions and simulated security breaches.
+- Under the CAP theorem, partition tolerance is non-negotiable for enterprises, so money-handling systems should choose consistency while social-style services choose availability.
+- Queuing theory and Markov chains turn capacity and resilience choices into numbers, and right-sizing with autoscaling while watching SLOs cut one platform's cost from 50K to 38K dollars a month.
+
 ## How to cite this talk
 
 Raghavendra Reddy Kapu, "Resilience Engineering for Secure and Fault-Tolerant Enterprise Systems", Conf42 DevSecOps 2025, December 4 2025. https://www.conf42.com/DevSecOps_2025_Raghavendra_Reddy_Kapu_resilient_system_secure

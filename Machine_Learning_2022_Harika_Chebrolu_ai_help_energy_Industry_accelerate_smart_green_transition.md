@@ -16,6 +16,14 @@ Furthermore, today’s techniques are susceptible to noise from varying bottom c
 
 Here, in the present idea, we will spot optimal locations for solar panels installation on the rooftop depending on shadowing and direction, amount of usage, surroundings, etc.
 
+## Key takeaways
+
+- High-potential rooftop solar projects go undeployed because investors and policymakers lack viable information, and manual rooftop assessment takes one to two days per roof.
+- Cost of sales can take 30 to 40 percent of total solar project cost, so automating rooftop analysis with computer vision directly improves solar unit economics.
+- The proposed pipeline annotates and cleans unlabeled rooftop images, then a segmentation model classifies roofs as flat, heavy industrial, low clutter or existing solar.
+- Available roof area comes from Mask R-CNN or grayscale methods, roof color from the CIE76 color difference formula, and material from k-means clustering on labeled data.
+- Area, material, color, orientation and surroundings feed an energy estimate that points property owners to the optimal panel locations, with a 70/30 train and test split used to validate the model.
+
 ## How to cite this talk
 
 Harika Chebrolu, "Using AI to help Energy Industry to Accelerate the Smart Green Transition", Conf42 Machine Learning 2022, May 19 2022. https://www.conf42.com/Machine_Learning_2022_Harika_Chebrolu_ai_help_energy_Industry_accelerate_smart_green_transition

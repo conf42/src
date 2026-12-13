@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=j-JAhJ5I8eQ
 
 Discover how automation-driven compliance powers resilient, scalable, and energy-efficient SaaS delivery. Learn practical frameworks that boost uptime, cut engineering waste, and turn DevOps compliance into a strategic advantage, not a bottleneck.
 
+## Key takeaways
+
+- Compliance belongs in every SDLC stage of SaaS delivery: SLA contracts at planning, license and security reviews at design, scanners and code review in CI, and audits in production.
+- Availability targets that look similar differ a lot: 99.95% allows roughly four hours of downtime a year, while 99.99% allows under an hour.
+- Automated linters, dependency scanners and AI review bots in CI catch outdated packages and leaks before merge, with test coverage held at 95% or above.
+- SOX requires documented acceptance criteria and test results for every feature, and VPAT requires accessibility testing with screen readers and a conformance report, both ready for audit.
+- Engineers at cloud providers spend over 30% of their time on maintenance, so automating compliance frees time, speeds multi-region rollout and shrinks the carbon footprint.
+
 ## How to cite this talk
 
 Pooja Ranjan, "Automating Continuous Compliance for Scalable and Sustainable SaaS Delivery", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Pooja_Ranjan_compliance_saas_governance

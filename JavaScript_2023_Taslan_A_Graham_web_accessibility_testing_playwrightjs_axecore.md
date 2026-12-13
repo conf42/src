@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=34LgjCjWoy4
 
 Inclusive design is crucial for accessible web applications. Accessibility (a11y) testing during development is necessary, but manual testing can be slow and ineffective. This presentation introduces Playwright.js, an open-source testing framework, to perform a11y testing in a CI/CD pipeline.
 
+## Key takeaways
+
+- WCAG rests on four principles, perceivable, operable, understandable and robust, and accessibility also improves user experience and SEO and is a legal requirement in some countries.
+- Common issues include missing alt text, poor color contrast below the 4.5 to 1 ratio, broken heading hierarchy, missing ARIA attributes and form labels, and pages that cannot be used by keyboard.
+- Automated accessibility tests catch common issues like missing page titles and contrast failures quickly, but they complement manual testing rather than replace it.
+- With the axe-core Playwright package, a test creates an AxeBuilder for the page, calls analyze and expects zero violations, and each violation reports its rule id, impact level, offending HTML and a help link.
+- Running the Playwright accessibility tests in a GitHub Actions workflow on every pull request, and later requiring them to pass before merge, keeps new accessibility regressions out.
+
 ## How to cite this talk
 
 Taslan A. Graham, "Automated Web Accessibility testing with playwright.js and axe-core", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Taslan_A_Graham_web_accessibility_testing_playwrightjs_axecore

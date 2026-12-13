@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=dvenEypvkyA
 
 Large Language Models have revolutionized content localization, enabling complex transformations while preserving nuanced context and style. In this talk, we'll explore a real-world implementation of an automated podcast localization system that leverages multiple LLM capabilities. Through a Kotlin-based solution, we'll demonstrate how different LLM strengths complement each other: Whisper for accurate speech recognition, GPT-4 for context-aware text refinement and translation, and an LLM-powered TTS for natural voice synthesis. We'll dive deep into prompt engineering practices that enable accurate transcription cleanup, style preservation during translation, and handling of mixed-language content. The session will highlight practical aspects of building production-ready LLM pipelines, including chunking strategies for token limitations and maintaining content authenticity across language barriers.
 
+## Key takeaways
+
+- The localization pipeline in Kotlin runs in sequence: fetch episodes via Podcast4j from the Podcast Index, transcribe with Whisper, clean up and translate with GPT-4o, synthesize Russian audio with TTS, then publish an RSS feed.
+- Whisper only accepts files under 25 megabytes and the TTS model takes about 4,000 characters per request, so long episodes must be split into independent chunks and merged afterwards.
+- Run two separate GPT-4o passes: first fix grammar and punctuation and translate any mixed-language parts into English, then translate into Russian while keeping tone and style close to the original.
+- Naively concatenating MP3 byte arrays breaks seeking in some players because of per-file metadata, so FFmpeg is the planned fix for merging chunks and leveling loudness.
+- Synthesized Russian voices still carry a slight American accent, and manual review is planned to be supplemented with BLEU scores and native speaker evaluation.
+
 ## How to cite this talk
 
 Rustam Musin, "From Podcast to Podcast: Automated Content Localization Using OpenAI API Stack", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Rustam_Musin_automated_content_localization

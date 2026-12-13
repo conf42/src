@@ -10,6 +10,14 @@ We have new powerful instruments to leverage current web apps and provide a rich
 
 We can directly use hardware devices and just through our browser! Let's explore some of the most exciting APIs and see how we can combine them to unlock new scenarios and give superpowers to our web apps
 
+## Key takeaways
+
+- The Page Visibility API fires a visibilitychange event, letting an app pause video, carousels or server polling while the page is hidden to save network traffic.
+- The Screen Wake Lock API keeps a phone screen on, for example for a recipe app; it needs HTTPS and a user gesture, and the lock must be requested again after navigating back.
+- The File System Access API returns a file handle from showOpenFilePicker or showSaveFilePicker, so later saves write straight to the file without another dialog.
+- The Web Share API opens the device's native share sheet from navigator.share; always set title, text and URL because you cannot know which app the user picks.
+- Experimental APIs such as Ambient Light Sensor and Contact Picker have limited browser support, so feature-detect them and fall back or hide the feature.
+
 ## How to cite this talk
 
 Francesco Leardini, "Wait...can my browser do that?", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Francesco_Leardini_browser_web_APIs

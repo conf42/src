@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=yarjb_O7fBw
 
 Zero trust security is one of the critical mandates for engineers. However, while implementing security in the network using service mesh, architects often struggle to optimize resource consumption. But with the new open-source Istio Mesh, the security goals can be met without high cloud bills.
 
+## Key takeaways
+
+- Sidecar-based Istio modifies every pod spec, consumes heavy resources across thousands of pods, needs application restarts for sidecar upgrades and handles server-first protocols poorly.
+- Ambient mesh splits the data plane into a per-node ztunnel, written in Rust, for mTLS and L4 authorization, and optional waypoint proxies, which are Envoy pods, for L7 policies and routing.
+- Ztunnels tunnel all traffic over HBONE on a single port, 15008, and request SPIFFE-style X.509 workload certificates from the Istio control plane acting as the certificate authority.
+- Adding a namespace to the mesh only needs the label istio.io/dataplane-mode=ambient, with no pod restarts or sidecar injection, and traffic is encrypted immediately.
+- Existing Istio resources keep working in ambient mode: L4 deny-all and allow policies, L7 rules limited to GET via a waypoint, and a 90/10 canary split with a VirtualService and DestinationRule.
+
 ## How to cite this talk
 
 Md Azmal, "Ambient Mesh: The new sidecar less & faster Istio for zero trust", Conf42 Kube Native 2023, September 28 2023. https://www.conf42.com/Kube_Native_2023_Md_Azmal_ambient_mesh_sidecar_zero_trust

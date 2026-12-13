@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=aMZWGhzzrZ0
 
 Step inside the high-speed world of AI-era networking—where billions of packets fly and milliseconds matter. Learn how deep observability is transforming networks from black boxes into transparent, self-healing systems powering today’s most demanding workloads.
 
+## Key takeaways
+
+- Network monitoring evolved from ARPANET-era ping-style tools through SNMP and NetFlow to cloud agents and today's OpenTelemetry-based, AI-assisted observability stacks.
+- AI networking pushes hardware to 800G ports and single switches processing 51.2 Tbps, where ultra-low latency is needed to keep distributed model training in sync.
+- Streaming telemetry over gRPC collects high-resolution data continuously from every layer, unlike traditional threshold checks on predefined metrics.
+- Self-healing networks run a detect, analyze, decide and execute loop, automatically rerouting traffic, restarting services or changing configuration without waiting for a human.
+- Open visibility challenges include opaque multi-vendor hardware, correlating data across domains and telemetry volume at scale, while chip-level telemetry, intent-based observability and digital twins are next.
+
 ## How to cite this talk
 
 Bhaskararao Vakamullu, "Invisible Highways: Observability in the Evolution of AI-Era Networking Infrastructure", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Bhaskararao_Vakamullu_networking_era_highways

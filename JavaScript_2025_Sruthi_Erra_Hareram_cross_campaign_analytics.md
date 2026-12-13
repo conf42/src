@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=GIdxSuuEbhg
 
 Explore how JavaScript and big data come together to build responsive, cloud-native analytics dashboards. From API orchestration to sleek React interfaces, learn how we turned backend complexity into front-end clarity for campaign intelligence.
 
+## Key takeaways
+
+- Partition the data lake by day and by source, and check incoming drops against manifest files so missing partitions and record count mismatches surface early.
+- Keep attribution, deduplication, joins and heavy aggregation in Azure Databricks on the server, and send the browser only small aggregates at the grain users need.
+- Enforce row-level security on the server from user identity claims at query time, and never rely on filters provided by the client.
+- Keep large data sets fast in React by virtualizing long tables, loading a summary first, running small roll-ups in a background worker and debouncing filter changes.
+- Track time to interactive, first contentful paint and p95 API latency, and treat performance regressions as product bugs to fix immediately.
+
 ## How to cite this talk
 
 Sruthi Erra Hareram, "Cross-Cloud Campaign Analytics Meets JavaScript: Building Scalable Frontends for Big Data Insights", Conf42 JavaScript 2025, October 30 2025. https://www.conf42.com/JavaScript_2025_Sruthi_Erra_Hareram_cross_campaign_analytics

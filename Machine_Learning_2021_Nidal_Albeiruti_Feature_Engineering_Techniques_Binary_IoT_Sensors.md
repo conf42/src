@@ -10,6 +10,14 @@ Binary and simple sensors are widely used in IoT and IIoT worlds. These sensors 
 
 This session will focus on data preparation and feature engineering techniques to extract additional features from binary sensors specifically.
 
+## Key takeaways
+
+- Binary sensors such as PIR motion, pressure, vibration and smoke detectors report only two states, but feature engineering can extract much more than on or off from their event streams.
+- Segment binary sensor events into time windows sized from exploratory analysis of typical activity durations, then summarize each window with a median, minimum or maximum, or treat it as a bag of features.
+- Useful derived features include the elapsed on-time of each event, the time between consecutive events, the activity level per region, and movement between regions shown by consecutive events from different sensors.
+- Periods with no sensor events at all are a valuable feature for ambient intelligence and behavioral modeling, since they indicate the monitored person is absent.
+- Amazon SageMaker Data Wrangler offers over 300 built-in transforms, custom PySpark, SQL or pandas transforms and analyses such as target leakage, and exports the flow to a SageMaker pipeline or Python script.
+
 ## How to cite this talk
 
 Nidal Albeiruti, "Feature Engineering Techniques for Binary IoT Sensors", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Nidal_Albeiruti_Feature_Engineering_Techniques_Binary_IoT_Sensors

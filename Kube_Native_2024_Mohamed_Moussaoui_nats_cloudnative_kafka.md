@@ -12,6 +12,14 @@ I'll present the future of cloud-native messaging in action. I'll :
 - Demonstrate how the NATS CLI can revolutionize the approach to distributed systems
 - How it compares to Kafka
 
+## Key takeaways
+
+- NATS subjects form a dot-separated hierarchy: publishers send to one subject, while subscribers use the asterisk wildcard to match one token or the greater-than wildcard to match one or more.
+- Queue groups give built-in load balancing: subscribers sharing a queue name split messages evenly, and the remaining members absorb the load when one goes down.
+- NATS clustering uses a gossip protocol for server discovery and Raft for leader election, while request-reply is built on pub-sub with a per-requester inbox subject.
+- JetStream adds persistence with replay and retention policies by time, count or size, plus a key-value store that can replace Redis for configuration, locks or caching, and an object store for large files.
+- JetStream decouples flow control, so a slow consumer can catch up on history without slowing producers or other consumers; security comes from TLS, NKeys, JWTs and per-account subject spaces.
+
 ## How to cite this talk
 
 Mohamed Moussaoui, "NATS: The Cloud-Native Challenger to Kafka's Messaging Throne", Conf42 Kube Native 2024, September 26 2024. https://www.conf42.com/Kube_Native_2024_Mohamed_Moussaoui_nats_cloudnative_kafka

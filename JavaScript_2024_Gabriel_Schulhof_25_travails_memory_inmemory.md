@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=96mm86QVmtg
 
 Ride along on the rollercoaster of improving the performance of the Auction.com graph service, our coherent interface between all our backend services and our clients. Watch as an onslaught of heap profile diffs, flame graphs, and async_hooks lead to a better, more performant graph.
 
+## Key takeaways
+
+- A local load test with 4,000 WebSockets and a Kafka flood via kcat showed the GraphQL subscription service handling just 16 messages in four minutes, which set the baseline to beat.
+- Building 160 backend wrapper objects per GraphQL context was wasteful; a JavaScript Proxy that creates backends, data loaders and primers lazily on first access cut idle memory sharply.
+- Memoizing the camelCase to snake_case key conversion, then converting arrays in place instead of via Object.entries and map, raised throughput to about 6.3 times the baseline.
+- Heap snapshot diffs in Chrome DevTools exposed hundreds of thousands of AST location objects; disabling locations in the parser, plus a query cache and JIT-compiled queries, halved idle memory from about 600 MB to 300 MB.
+- Target the server Babel build at the exact Node.js version instead of legacy browsers, avoid await on non-promise values, and upgrade dependencies: moving to Yarn 4 removed the wasteful package that caused the crashes.
+
 ## How to cite this talk
 
 Gabriel Schulhof, "In Memory Of Travails", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Gabriel_Schulhof_25_travails_memory_inmemory

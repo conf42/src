@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=-hrgO3xPUac
 
 Drive IoT success with tailored web experiences! Discover how customizing online touchpoints for varied customer segments boosts product adoption and retention. Join me to uncover actionable insights that transform IoT launches into thriving ecosystems.
 
+## Key takeaways
+
+- Users stuck with an IoT device go straight to a search engine rather than the manual, so the product website must work as the main guide for setup and troubleshooting.
+- A strong IoT web experience educates with short videos, clear FAQs and step-by-step guides, simplifies onboarding with interactive tutorials and virtual demos, and builds trust.
+- Be upfront on the website about what data the device collects, why, how it is protected, and how users can manage their privacy settings.
+- Localization means adapting imagery, tone and cultural details for each market, not just running copy through machine translation.
+- Nest's guided wiring and Wi-Fi setup and Philips Hue's virtual demo of lighting in your own room show how interactive tools remove guesswork before and after purchase.
+
 ## How to cite this talk
 
 Amanda Hunter, "Maximising IoT Product Adoption Through Targeted Web Experiences", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Amanda_Hunter_product_web

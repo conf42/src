@@ -16,6 +16,14 @@ In the demo, we’ll ask a coding agent the same question with and without the g
 
 Thanks!
 
+## Key takeaways
+
+- Agents working on delivery need context beyond the code: who owns a service, where it runs, what shipped recently, open incidents and artifact vulnerabilities.
+- The Harness knowledge graph models software delivery as entities, immutable events, aggregated metrics and relationships, so the path from PR to commit, artifact, pipeline, environment and running service is traversable.
+- Agents query the graph by discovering available types, narrowing to the relevant subgraph, reading declared dimensions, then building and validating queries in one SQL-like language before executing them.
+- Typed metadata exposed through MCP grounds agents better than long tool lists with raw API payloads, which pollute the context window and weaken reasoning.
+- Every graph query is scoped by tenant and user RBAC, and the same graph serves chat, coding agents via MCP or CLI, generated dashboards and pipeline worker agents such as failure triage.
+
 ## How to cite this talk
 
 Sunil Gattupalle, "What Your Agents Need to Know About Software Delivery", Conf42 MLOps 2026, November 19 2026. https://www.conf42.com/MLOps_2026_Sunil_Gattupalle_agents_software_delivery

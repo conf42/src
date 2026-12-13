@@ -10,6 +10,14 @@ I build solutions for the average US elderly citizen. I have been into web devel
 
 This talk is aimed at how developers can build better and awesome UI web applications using Vue. It breaks down how Vue works and why it is useful for frontend developers who use Vue or interested in learning Vue.
 
+## Key takeaways
+
+- Vue offers reactive data binding and composable components with an approachable API, and the core framework ships as a single small file you can add from a CDN or install with npm or yarn.
+- UI libraries such as Vuetify, Quasar, Element UI, Vue Material, Buefy and BootstrapVue add ready-made components without changing your project structure.
+- Keep pages in a separate views folder instead of mixing them into components, so large Vue projects stay easy to navigate.
+- Put components used across the whole app, like the nav bar, footer and sidebar, in a components/shared folder to separate them from feature-specific components.
+- Use the native loading="lazy" attribute for images and iframes, and lazy-load routes with dynamic imports so each page is split into its own bundle instead of one large file.
+
 ## How to cite this talk
 
 Ahmed Bankole, "Building Awesome UI Applications With Vue", Conf42 JavaScript 2020, September 30 2020. https://www.conf42.com/JavaScript_2020_Ahmed_Bankole_ui_applications_vue

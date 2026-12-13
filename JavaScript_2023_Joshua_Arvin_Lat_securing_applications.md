@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=VNXFx8sZnpY
 
 In this talk, we will explore relevant strategies for securing JavaScript applications. We will dive deep into the various practical solutions when dealing with the different threats, risks, and issues involved building and deploying JavaScript applications.
 
+## Key takeaways
+
+- Passing user input to eval in a Node.js app lets an attacker write files on the server and even open a reverse shell, so code reviews need someone who can demonstrate such attacks, not just forbid them.
+- Running a machine learning model in the browser gives offline use, better privacy and lower latency, but anyone can download the model, so keep proprietary models on the server.
+- Check libraries and framework settings, such as forgetting production mode, and use automated vulnerability scanning on servers and container images.
+- Network isolation with private and public subnets limits the blast radius, while tightly scoped IAM roles stop a compromised server from escalating privileges across the cloud account.
+- Serverless backends like AWS Lambda are exposed to denial-of-wallet attacks, where floods of requests auto-scale into an unpayable bill, so plan for DDoS in the architecture.
+
 ## How to cite this talk
 
 Joshua Arvin Lat, "Beyond the Basics: Securing JavaScript Applications", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Joshua_Arvin_Lat_securing_applications

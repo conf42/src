@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=0eiRkXjmCog
 
 With every commit, the threat landscape increases. Vulnerabilities have multiple sources. Plan to secure each potential risk vector and identify vulnerabilities early. Join me to discuss how you can practically deploy defensive coding techniques to identify vulnerabilities as early as possible.
 
+## Key takeaways
+
+- With around 570 times more developers than security researchers and 44% of developers untrained in secure coding, security checks have to be automated into the developer workflow.
+- Fixing a security defect in production costs about 60 times more than in development, and enterprises that extend security into development cut security incidents by about 80%.
+- Start at design time with threat modeling of public-facing endpoints, then add IDE security plugins, pre-commit hooks and organization-wide secure coding standards.
+- Core secure coding standards include validating all input, sanitizing data before passing it on, storing credentials in a vault, least privilege, deny by default and defense in depth.
+- CodeQL treats code as a database: build one with the CLI, then run community queries such as the CWE-79 cross-site scripting query in the IDE to find vulnerable lines before committing.
+
 ## How to cite this talk
 
 Joylynn Kirui, "The Art of Defensive Programming", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Joylynn_Kirui_defensive_programming

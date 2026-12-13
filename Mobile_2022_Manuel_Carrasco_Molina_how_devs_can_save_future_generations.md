@@ -16,6 +16,14 @@ The time is now where I would like to try a wake up call to all of us and explai
 
 We're the new dinosaurs, let's try to survive instead of writing the next feature in the next sprint. This sprint — the one for our future — is a way bigger story.
 
+## Key takeaways
+
+- Keeping warming below 1.5 degrees needs immediate, rapid and large-scale emission cuts, and the software industry can contribute at scale as well as through personal choices.
+- Profile energy use with the Xcode gauges and check the iOS battery settings list: an app that drained 27% of the battery in 18 minutes of use signals wasted energy to fix.
+- Keep apps and pages small: use a network inspector to find oversized assets, such as a 4 MB image that could be 600 KB, and drop large autoplay videos.
+- Dark pixels on OLED screens are switched off, so dark UI on OLED devices saves energy.
+- Run infrastructure and offices on 100% renewable energy from a dedicated green provider, and cut company emissions with remote work, train travel instead of flights, and plant-based lunches.
+
 ## How to cite this talk
 
 Manuel Carrasco Molina, "How Devs can save the future generations", Conf42 Mobile 2022, February 17 2022. https://www.conf42.com/Mobile_2022_Manuel_Carrasco_Molina_how_devs_can_save_future_generations

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=l7N532UDDck
 
 Transform your enterprise data chaos into Kubernetes-powered excellence! Learn how cloud-native MDM leverages K8s orchestration, Helm charts & microservices to achieve 99.9% uptime while processing millions of records. Real-world patterns for stateful data services at scale.
 
+## Key takeaways
+
+- Cloud-native MDM runs each capability, such as matching, merging, validation and governance, as its own containerized service rather than containerizing a legacy monolith.
+- Use StatefulSets with persistent volumes for core MDM stores; treating MDM as a stateless app leads to data loss on pod restarts.
+- Package the whole MDM stack as a parameterized Helm chart and keep matching, survivorship and validation rules in Git so changes are tracked and can be rolled back.
+- A global retailer running MDM microservices on StatefulSets with Kafka ingestion and Istio reached 99.9% uptime through Black Friday and cut costs by 30% with elastic scaling.
+- Start with one domain such as customer data, pick databases and consensus strategy upfront, and build Prometheus and Grafana dashboards for match latency and merge accuracy before going live.
+
 ## How to cite this talk
 
 Rahul Ameria, "Cloud-Native MDM: Kubernetes Orchestration for Enterprise Data Quality at Scale", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Rahul_Ameria_mdm_quality_orchestration

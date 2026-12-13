@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=FXIkMfkKmh4
 
 Learn how DevOps and MLOps turn predictive analytics into scalable, ethical systems that improve student success. From ML pipelines to model monitoring, discover how data-driven education works in production.
 
+## Key takeaways
+
+- Match the model to the education question: logistic regression for pass or fail and at-risk predictions, random forest and gradient boosting for accuracy, LSTMs for multi-semester trajectories, and K-means to cluster students.
+- Prediction quality depends on data preparation: impute missing numeric values with the mean, label missing categories as unknown, normalize with min-max, z-score or log transforms, and keep time-based records in order.
+- Version datasets with DVC and track experiments and models with MLflow so training is reproducible and feature logic stays identical between training and inference.
+- Detect drift by comparing statistical properties of the training data with production inference data, and flag deviations before they degrade the predictions advisors rely on.
+- Validate fairness across student subgroups, explain predictions with SHAP or LIME, document models in model cards, keep a human in the loop and enforce role-based access to comply with FERPA and GDPR.
+
 ## How to cite this talk
 
 Venkatesan Kandavelu, "Operationalizing Predictive Analytics in Education: MLOps Strategies for Scalable, Ethical Student Success", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Venkatesan_Kandavelu_education_mlops_ethics

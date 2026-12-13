@@ -12,6 +12,14 @@ At Teleport Cloud, we manage dedicated instances of Teleport using Kubernetes cl
 
 This talk covers our strategy for configuration management, multi-cluster coordination, and zero-downtime deployment with ultra-long-lived TCP connections on Kubernetes.
 
+## Key takeaways
+
+- Teleport Cloud runs a dedicated Teleport instance per customer on EKS clusters in six regions, with over 10,000 pods and more than 100,000 long-lived reverse tunnels.
+- Anycast through AWS Global Accelerator was not stable enough for long-lived tunnels and NGINX lacked in-process config reloads, so the team chose Route 53 latency records, NLBs and Envoy Gateway with ALPN routing.
+- Setting minReadySeconds on a Deployment keeps old and new proxy pods serving together so agents can open new tunnels before a controller flips the Service labels and old connections drain.
+- GitOps with Flux was one-way and cross-cluster reconcilers created a single point of failure, so a sync controller copies resource specs to regional clusters and copies status back.
+- Cilium global services with a dedicated etcd let proxies in every region reach auth servers that run in only one region and absorb heavy pod churn during large rollouts.
+
 ## How to cite this talk
 
 Stephen Levine, "Scaling Multi-cluster Kubernetes at Teleport Cloud", Conf42 Kube Native 2023, September 28 2023. https://www.conf42.com/Kube_Native_2023_Stephen_Levine_scaling_multi_cluster

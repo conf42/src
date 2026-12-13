@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=rWoNKcoEQdo
 
 Modern trends in app development focus on code and compute, often overlooking the importance of secrets and configuration management. Let’s explore “SecretOps,” a layered framework for automating secrets workflows.
 
+## Key takeaways
+
+- Code and compute have mature automation, but secrets often live in scattered stores, so SecretOps is a layered framework: storage, governance, orchestration and automated rotation.
+- Centralize secrets per project and environment so everyone knows where to put them and gets warned when a new key exists in dev but is missing in staging or production.
+- Governance means role-based access granted and revoked at onboarding and offboarding, versioned audit logs with one-click rollback, and change requests so developers can propose production changes for approval.
+- Orchestration syncs secrets from one source of truth to where they are consumed, such as a CLI, a Kubernetes operator or AWS Parameter Store, and can trigger redeploys when a value changes.
+- With orchestration in place, keys can rotate automatically, for example every 30 days, so no human sees them, and tracking secret reads shows exactly who had access when a leaked key turns up.
+
 ## How to cite this talk
 
 Nic Manoogian, "The Power of SecretOps: Automating Secrets Workflows", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Nic_Manoogian_secretops_automation_workflows

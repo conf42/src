@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=jhzJOXohIks
 
 Have you ever thought about the carbon footprint of your online activities? I want to show you how to check the CO2 emissions of your website and how to reduce them by introducing simple changes. I will also show you a tool called ec0lint, which helps in creating more sustainable websites.
 
+## Key takeaways
+
+- Digital technology accounts for about 4% of greenhouse gas emissions, spread across data centers, network transport and end devices.
+- An average web page view emits about 1.8 grams of CO2, and tools such as Website Carbon Calculator show the footprint of any URL.
+- Replace heavy libraries like Lodash or jQuery with vanilla JavaScript and fetch, cut and cache API queries, use SVG and WebP images, WebM video, system fonts or WOFF2, and offer a dark theme for OLED screens.
+- Choose hosting powered by renewable energy, listed by the Green Web Foundation, and drop tracking data collection, which made one news site 91% lighter in its GDPR version.
+- Applying Sustainable Web Design techniques can cut page size by up to 88% with no visible change, and the open source linter ec0lint flags greener alternatives while the code is written.
+
 ## How to cite this talk
 
 Julia Ziebinska, "Building a Better Web: The Role of Frontend Code and Resource Optimization in Reducing Carbon Emissions", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Julia_Ziebinska_better_web_reducing_carbon_emissions

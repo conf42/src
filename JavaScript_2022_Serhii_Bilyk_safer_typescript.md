@@ -12,6 +12,14 @@ You will learn how to write safer typescript:
 - permutations and combinations of argument types
 - type inference on function arguments
 
+## Key takeaways
+
+- Intersecting a generic with an empty object, as in Value & {}, lowers its inference priority so a select value is checked against the options instead of widening them.
+- A curried tuple helper that returns a type guard makes includes work on readonly tuples without type assertions, narrowing the string to the tuple's members.
+- Use interfaces rather than type aliases for object shapes: interfaces have no implicit index signature, so they cannot be passed to functions that accept and mutate any Record.
+- Tail-recursion optimization in TypeScript lets recursive utility types build unions of up to about 1000 elements, such as number ranges or repeated coordinate string patterns.
+- Validate strings like hex colors at the type level by composing validators that each return the input string or never, then intersecting them so any failure collapses to never.
+
 ## How to cite this talk
 
 Serhii Bilyk, "Safer TypeScript", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Serhii_Bilyk_safer_typescript

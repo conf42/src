@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=_2kXFTNXB3I
 
 Discover how Salesforce AI is transforming clinical trials! Explore AI-driven patient recruitment, predictive analytics, and supply chain optimization, all enhancing drug development. Learn how it improves efficiency, patient outcomes, and ensures compliance and cost savings.
 
+## Key takeaways
+
+- Machine learning on enrollment data predicts subject enrollment patterns and cut clinical trial site selection timelines by about 40 percent in a CTMS.
+- AI patient matching over electronic health records identifies eligible trial candidates with above 90 percent specificity, reducing screen failures, and NLP extracts clinical data from unstructured records at about 90 percent accuracy.
+- Natural language generation produces standard clinical trial reports at about 95 percent accuracy and automates roughly 70 percent of regulatory submission documentation.
+- Machine learning supply forecasting for multi-center trials predicts site-specific needs at over 80 percent accuracy, cutting stockouts while holding inventory about 30 percent below traditional methods.
+- Analyzing around 300 protocol-specific factors lets models predict patient dropout risk, and AI-driven protocol design reduces costly amendments compared with traditional methods.
+
 ## How to cite this talk
 
 Harsha Vardhan Reddy Yeddula, "Generative Artificial Intelligence for Life Sciences", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Harsha_Vardhan_Reddy_Yeddula_life_sciences

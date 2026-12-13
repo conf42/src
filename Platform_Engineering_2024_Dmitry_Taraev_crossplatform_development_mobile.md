@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=anxo4yYWSeM
 
 Join Dmitry, a seasoned iOS developer, as he shares his thrilling journey into cross-platform development with Yandex. Discover the challenges, advantages, and real-world insights of using Flutter, and explore other cross-platform options.
 
+## Key takeaways
+
+- Flutter, Google's cross-platform framework in Dart, builds one codebase for Android, iOS, web and desktop, which is faster and cheaper than two native apps though not twice as fast.
+- Hot reload, declarative UI built from widgets, easy modularization and async/await with isolates for background work make Flutter productive for developers.
+- Flutter developers still need platform knowledge, since SDKs that exist only for iOS and Android must be wrapped in plugins, as Yandex Pro did for its map, camera and Bluetooth SDKs.
+- Flutter suits quick MVPs and apps that should look the same everywhere, but a strict Apple Human Interface Guidelines look is very hard to achieve with it.
+- Yandex Pro reached a single Flutter codebase in 2022 by building features in parallel with the native Android app until it could replace it in Google Play.
+
 ## How to cite this talk
 
 Dmitry Taraev, "Cross-Platform Development from the Perspective of the Native Mobile Developer", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Dmitry_Taraev_crossplatform_development_mobile

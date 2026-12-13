@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=l96-Wvqy_zI
 
 Discover how leading enterprises slashed ML costs by 40% while doubling deployment speed using serverless architecture. I'll reveal the exact patterns that transformed AI delivery across industries, with practical steps you can implement immediately.
 
+## Key takeaways
+
+- Serverless ML deployments report about 40% lower costs, 65% less infrastructure management overhead and 3.4 times more models deployed per year.
+- Model deployment time drops from two to three weeks with traditional infrastructure to about two to four hours once fully serverless and automated.
+- A layered pattern works well: event-driven data ingestion, ephemeral on-demand GPU training, containerized inference behind an API gateway, and drift monitoring with retraining triggers.
+- Quantization, pruning and distillation can shrink models by 60 to 80%, while warm pools, right-sized memory, adaptive batching and multilevel caching tackle cold starts and latency.
+- Migrate in phases: assess workloads with variable inference traffic first, pilot non-critical models with CI/CD and baselines, then scale and document best practices.
+
 ## How to cite this talk
 
 Tarun Kumar Chatterjee, "Serverless AI: How Modern Architecture Slashed Costs and Doubled ML Model Deployment Speed", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Tarun_Kumar_Chatterjee_serverless_architecture_deployment

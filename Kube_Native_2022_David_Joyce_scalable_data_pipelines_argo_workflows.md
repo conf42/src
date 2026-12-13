@@ -12,6 +12,14 @@ Argo Workflows is chosen as our data pipeline framework as it provides a contain
 
 In this session, we will provide an overview of Argo Workflows and how we use it within Spectrum Labs to execute Spark jobs that process datasets that contain over 100 million records. We will demo our current pipelines and describe how we have built a framework that allows us to deploy a scalable Spark application with only a few lines of configuration. We will also provide an overview of Argo Events which allows us to orchestrate our pipelines in an automated manner. Lastly, we will discuss some of the advantages and challenges of using the Argo framework.
 
+## Key takeaways
+
+- Argo Workflows defines pipelines in YAML, packages them as Helm charts, runs each task in its own pod and passes data between tasks as string parameters or file artifacts.
+- Helm templating of workflow values lets one shared Spark job template turn a few lines of configuration into a full pipeline submitted through the Kubernetes Spark operator.
+- Configuring the time to process one record in milliseconds lets preprocessing steps estimate dataset size and pick executor count, partitions and spot or on-demand nodes.
+- Argo Events can trigger workflows automatically, for example an S3 upload that emits an SQS message the event source listens to.
+- The Spark operator is not native to Argo, so killed workflows can leave headless Spark jobs behind; cron cleanup jobs and local minikube testing of YAML help.
+
 ## How to cite this talk
 
 David Joyce, "Building Scalable Data Pipelines With Argo Workflows", Conf42 Kube Native 2022, October 20 2022. https://www.conf42.com/Kube_Native_2022_David_Joyce_scalable_data_pipelines_argo_workflows

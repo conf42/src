@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=z_rNQnU1xnU
 
 Security nowadays is just a buzzword. Even so, by joining this session, we discover together what are the most important security best practices that you need to have in mind when you work inside the cloud - inside Microsoft Azure.
 
+## Key takeaways
+
+- Around 80% of security breaches involve privileged credentials, so limit access to what each role really needs, including product managers who rarely need repos or pipelines.
+- Under the shared responsibility model the cloud provider secures data centers and fabric, while network, workload, data and identity security remain the customer's job.
+- Store secrets in Azure Key Vault and let services authenticate with managed identities and Azure RBAC scoped to specific operations, instead of usernames, passwords or storage account keys.
+- Scan every commit for secrets with tools like git-secrets, and keep application configuration in Azure App Configuration with Key Vault references so a leak there does not expose secrets.
+- Use short-lived SAS tokens of minutes, storage firewall rules, Azure SQL threat detection and column-level encryption, a WAF on Application Gateway, and Microsoft Defender for Cloud scanning.
+
 ## How to cite this talk
 
 Radu Vunvulea, "Top 13 best security practices for Azure", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Radu_Vunvulea_top_13_security_practices_azure

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=A43DG52tAvQ
 
 Transform incident response with Google Spanner Graph! Trace complex attacks across distributed systems in real-time, eliminate data silos, and slash investigation times. See revolutionary graph technology turn chaotic incidents into clear attack stories.
 
+## Key takeaways
+
+- Traditional incident response suffers from data fragmentation, unsynchronized timestamps, blindness to relationships between entities and heavy manual correlation.
+- Model security data as a graph: users, machines, IP addresses and processes as nodes, access and communication as edges, and timestamps and severity as properties.
+- Spanner Graph's TrueTime gives globally consistent timestamps with bounded clock uncertainty, so forensic attack timelines are ordered correctly across regions.
+- Graph traversal from the breach point reveals blast radius and lateral movement, while path analysis, centrality and community detection expose choke points and campaign scope.
+- Key design challenges are schema balance between entities and relationships, handling out-of-order events during ingestion, and tuning queries to stay within response thresholds.
+
 ## How to cite this talk
 
 Pushap Goyal, "Accelerating Incident Response with Distributed Graph Technology: Leveraging Google Spanner Graph for Complex Security Incident Investigation", Conf42 Incident Management 2025, October 2 2025. https://www.conf42.com/Incident_Management_2025_Pushap_Goyal_graph_spanner_security

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ueeS2C9d93k
 
 This talk will provide you with an example case that demonstrates how to deploy ShardingSphere-Operator, create a sharding table using DistSQL (Distributed SQL), and test the Scaling and high availability (HA) of your new ShardingSphere-Proxy cluster.
 
+## Key takeaways
+
+- A distributed database splits into stateless computing nodes that route and merge queries and stateful storage nodes that persist data, as in CockroachDB or MongoDB.
+- Instead of replacing PostgreSQL or MySQL, existing instances can become the storage nodes while Apache ShardingSphere-Proxy acts as the global computing layer.
+- Because the computing nodes are stateless, run ShardingSphere-Proxy on Kubernetes via its Operator and Helm charts, and keep storage in managed cloud RDS where Kubernetes handles state poorly.
+- DistSQL defines a sharding table so the application sees one logical table while rows live in several physical tables across PostgreSQL primary-replica clusters.
+- ShardingSphere adds read-write splitting, data masking, encryption, SQL audit and elastic scale-out on top of existing databases, through a JDBC driver or a language-agnostic proxy.
+
 ## How to cite this talk
 
 Trista Pan, "Create the distributed database on Kubernetes leveraging your existing monolithic database", Conf42 Golang 2023, April 20 2023. https://www.conf42.com/Golang_2023_Trista_Pan_distributed_database_kubernetes_leveraging_monolithic_database

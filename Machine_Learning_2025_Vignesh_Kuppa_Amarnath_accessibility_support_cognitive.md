@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=gIUjuZdgDj8
 
 Discover how AI is revolutionizing accessibility through adaptive voice, color, and screen technologies. See real implementations that slash support requests while boosting task completion for users with cognitive disabilities. The future of inclusive tech is here—where AI bridges gaps humans can't.
 
+## Key takeaways
+
+- Screen readers and keyboard navigation have matured, but cognitive accessibility tools remain underdeveloped, and accessible design with clear interactions and simple navigation benefits every user.
+- Voice interaction calibrated for speech variation and alternative communication patterns lets users with cognitive disabilities navigate interfaces by voice and raises task completion while reducing reliance on outside help.
+- CNN-based color optimization adapts to each user's color perception within two to three sessions and was linked to a 47% drop in eye strain during long screen use.
+- Adaptive layouts that learn from interaction history cut navigation time by up to 47% and reduced interface-related support tickets by 73%.
+- In a regional healthcare portal case study, combining voice interaction, adaptive layouts and color optimization raised engagement among users with cognitive disabilities by 89% and cut support requests by 64%.
+
 ## How to cite this talk
 
 Vignesh Kuppa Amarnath, "Beyond Barriers: AI-Powered Cognitive Support Systems Reshaping Digital Accessibility", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Vignesh_Kuppa_Amarnath_accessibility_support_cognitive

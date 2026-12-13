@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=mjPreuYaUqU
 
 End 3am pipeline firefighting forever, AI-powered self-healing systems autonomously fix production failures in seconds. See real Fortune 500 deployments achieving 99.9% uptime and 40% team productivity gains. Live demos and battle-tested code included
 
+## Key takeaways
+
+- Around 60% of platform engineers' operational bandwidth goes to troubleshooting and recovering failed pipeline jobs, and with hundreds of interconnected jobs at least one daily failure is near certain.
+- Self-healing pipelines rest on four capabilities: transformer-based anomaly detection, LLM-driven root cause analysis over logs and dependency graphs, autonomous remediation, and continuous learning from past fixes.
+- A global retailer ingesting two terabytes of data detected schema mismatches with 94% accuracy and cut workflow recovery from two hours to five minutes.
+- A healthcare platform using GPT-4 to parse logs and isolate failing nodes cut recovery times by 70% while keeping every AI action logged for compliance audits.
+- Keep engineers in a supervisory role: log every automated remediation with an explanation, run agents within guardrails, and require human review for high-impact actions.
+
 ## How to cite this talk
 
 Lakshmi Srinivasarao Kothamasu, "Beyond Manual Firefighting: Building Self-Healing Data Pipelines with AI for Platform Engineering", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Lakshmi_Srinivasarao_Kothamasu_firefighting_manual_pipelines

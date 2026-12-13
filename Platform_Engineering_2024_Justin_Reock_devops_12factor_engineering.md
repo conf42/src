@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=4Vh76B4t6SE
 
 Learn about the business wisdom of the 70s and 80s and how it laid the foundation for modern, cloud-native systems incorporating DevOps practices. Get a glimpse into what's next by exploring internal developer portals.
 
+## Key takeaways
+
+- DevOps traces back to Eli Goldratt's theory of constraints in The Goal, which The Phoenix Project retells for software delivery.
+- Mapped to software, cost is engineering time, inventory is code and throughput is money; any time code spends unreleased is waste, so prioritize throughput over cost cutting such as layoffs.
+- Work in progress decays through entropy like outdated dependencies and new vulnerabilities, so continuous improvement of anything keeps teams ahead of it.
+- The 12 factors, such as config in environment variables, stateless disposable processes, port binding, dev/prod parity and logs as event streams, keep apps portable; the less 12-factor an app, the more toil.
+- Spreadsheets and wikis tracking service ownership go stale, so an internal developer portal should act as a real-time system of record for ownership and standards.
+
 ## How to cite this talk
 
 Justin Reock, "DevOps, 12-Factor, and Platform Engineering", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Justin_Reock_devops_12factor_engineering

@@ -10,6 +10,14 @@ Data-Oriented programming is a paradigm that aims at reducing the complexity of 
 
 After attending this talk, you will be able to apply Data-Oriented programming principles in Java, and reduce the complexity of the systems you build.
 
+## Key takeaways
+
+- Data-Oriented programming targets system complexity, the human effort needed to understand a system, rather than computational complexity measured in CPU and memory.
+- Splitting each class into a data class and a code class turns one tangled object graph into two simpler graphs: code with only usage links, data with only association and composition.
+- In Java, data classes hold only fields with getters, and code classes hold only stateless static methods that take the data as an explicit argument, such as AuthorCode.fullName(author).
+- Treating data as immutable removes the need for defensive copies, avoids check-then-act race conditions and locks, and makes code thread-safe with no side effects.
+- Immutable data in Java can be expressed with Project Lombok's @Value annotation or with records, introduced in Java 14, which generate constructors, accessors, equals and hashCode.
+
 ## How to cite this talk
 
 Yehonathan Sharvit, "Data-Oriented programming", Conf42 Enterprise Software 2021, March 25 2021. https://www.conf42.com/Enterprise_Software_2021_Yehonathan_Sharvit_data_oriented_programming

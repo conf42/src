@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=YAg7Wt56VxY
 
 Handling inter-service HTTP calls properly is crucial for performance and reliability. In this talk, **we’ll explore patterns like circuit breakers, authentication, and health monitoring—using GoFr, an open-source Golang framework**, to simplify and streamline these challenges.
 
+## Key takeaways
+
+- Interservice HTTP calls bring four recurring risks: added latency that ripples through the system, cascading failures, unsecured calls between services, and poor visibility when things break.
+- In GoFr, register a downstream service once with app.AddHTTPService and call it anywhere through ctx.GetHTTPService, with outbound calls logged and traced under the parent's correlation ID.
+- GoFr supports API key, basic auth and OAuth for service-to-service calls, plus default headers that are added automatically to every request sent to a registered service.
+- Retries handle transient faults, but endless retries can overload a failing service; GoFr's circuit breaker opens past a failure threshold and polls the health endpoint before resuming.
+- Custom health checks with a timeout mark a service unavailable when it stops answering its health endpoint, so requests stop instead of waiting on a dead dependency.
+
 ## How to cite this talk
 
 Divya Darshana, "Interservice HTTP Communication in Golang : The GoFr Approach", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Divya_Darshana_http_communication_apis

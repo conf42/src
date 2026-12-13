@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=E86390EpwQ0
 
 From 1M papers per year to instant answers. See how we built production AI agents that revolutionized biomedical research. 90% accuracy, 80% time savings, 100% actionable MLOps blueprints with live demos
 
+## Key takeaways
+
+- Biomedical researchers can spend over 80% of their time on literature review, which is the problem AI literature agents built from domain-adapted LLMs, advanced RAG and biomedical NER are meant to remove.
+- Traditional NLP pipelines fail on biomedical text without domain adaptation, because vocabulary is highly specialized, gene and protein relationships need expertise, and meaning shifts across research areas.
+- Scaling a vector database to 30+ million citations works with asynchronous batch embedding generation, hierarchical indexing, read replicas with staged updates and query caching.
+- Track KPIs against a baseline, such as sub-second retrieval latency, 90% entity recognition accuracy and citation relevance above 85%, and monitor for drift so models get retuned when they deviate.
+- A/B testing by research-domain cohort, measuring both technical metrics and research outcomes, delivered an 80% reduction in literature search time while keeping scientific rigor.
+
 ## How to cite this talk
 
 Nishanth Joseph Paulraj, "Deploying AI Literature Agents at Scale: MLOps Strategies for Biomedical Research Platforms", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Nishanth_Joseph_Paulraj_deploying_ai_literature

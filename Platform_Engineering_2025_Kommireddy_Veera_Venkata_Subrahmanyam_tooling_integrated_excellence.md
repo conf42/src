@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=KlpECPb47Qg
 
 End the infrastructure nightmare! Discover how elite teams built platforms that slashed deployment time 60% and tripled feature velocity. Get the battle-tested frameworks, real metrics, and proven strategies that transform DevOps chaos into unstoppable competitive advantage
 
+## Key takeaways
+
+- Engineering teams spend around 40% of their time on infrastructure tasks, and an internal developer platform can cut that deployment effort by about 60% while tripling delivery rate.
+- A core internal developer platform combines self-service infrastructure, an integrated toolkit for scanning, testing and compliance checks, and observability with logs, metrics, traces and proactive alerting.
+- Typical tool choices per layer are Kubernetes, Terraform, Pulumi or Crossplane for provisioning, Argo CD, Tekton or GitHub Actions for CI/CD, Prometheus, Grafana and OpenTelemetry for observability, and Vault, OPA and Snyk for security.
+- A financial services firm that embedded compliance and policy as code into its platform cut regulatory overhead by 50%, while an e-commerce chain tripled feature velocity and cut production bugs by 75%.
+- Start a platform with a narrow scope, track adoption, productivity and satisfaction metrics, and run a continuous feedback loop with developers before scaling it up.
+
 ## How to cite this talk
 
 Kommireddy Veera Venkata Subrahmanyam, "Building Scalable Developer Platforms: Engineering Excellence Through Integrated Tooling and Infrastructure", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Kommireddy_Veera_Venkata_Subrahmanyam_tooling_integrated_excellence

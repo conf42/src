@@ -14,6 +14,14 @@ AMMF adopts a two-stage detection strategy. First, a deep neural similarity mode
 
 Experimental results show strong accuracy and recall across cross-architecture, cross-compiler, and cross-optimization scenarios. By combining semantic understanding with structural features under attention mechanisms, AMMF improves robustness in real-world settings, making it well-suited for securing software systems built with modern, cross-platform languages like Go.
 
+## Key takeaways
+
+- Go cross-compiles one codebase for many GOOS and GOARCH targets, but compilers, architectures and optimization levels produce very different binaries, so signature-based vulnerability detection breaks down.
+- AMMF fuses three feature streams: instruction semantics learned through embeddings, contextual flow modeled by a GRU with self-attention, and control-flow and function-level attributes such as argument counts.
+- Attention weights decide how much each stream contributes to the final verdict, so a vulnerability is only flagged when the expected behaviors appear together.
+- Detection runs in two stages: a neural similarity search surfaces candidate vulnerable functions, then control-flow graph matching confirms them, cutting false positives.
+- Running costly graph matching only on stage-one candidates saves compute and keeps accuracy across ARM, MIPS, GCC, Clang and optimization levels from O0 to O3.
+
 ## How to cite this talk
 
 Akshaya Jayaram, "AMMF: Attention-Based Fusion for Cross-Architecture Binary Vulnerability", Conf42 Golang 2026, May 21 2026. https://www.conf42.com/Golang_2026_Akshaya_Jayaram_ammf_attention_based

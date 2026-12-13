@@ -17,6 +17,14 @@ This session will highlight practical strategies for using AI to transform custo
 
 The aim is to provide attendees with a practical blueprint for embedding AI into their workflows, balancing automation with the human touch, and driving measurable impact.
 
+## Key takeaways
+
+- At Snowflake, thousands of weekly CSAT free-text responses were manually sorted by a team of three, taking weeks per batch and burning people out.
+- Feeding survey responses into a Snowflake table and calling an AI classification model on a weekly schedule labels sentiment and issue type overnight, ready for teams on Monday morning.
+- Modern AI agents differ from scripted FAQ chatbots: they read context and frustration, and hand off to a human with the full conversation instead of making the customer start over.
+- Data silos, training bias and over-personalization are the main risks, so invest in data integration and governance, audit training data for fairness, and let customers opt out of AI.
+- Start small by plugging AI into an existing manual workflow, keep a human in the loop, and measure CSAT, resolution time and retention before and after.
+
 ## How to cite this talk
 
 Rajanikant Vellaturi, "AI-Driven Customer Experience: How to Start, Scale, and Succeed in the Enterprise", Conf42 DevSecOps 2025, December 4 2025. https://www.conf42.com/DevSecOps_2025_Rajanikant_Vellaturi_start_scale_succeed

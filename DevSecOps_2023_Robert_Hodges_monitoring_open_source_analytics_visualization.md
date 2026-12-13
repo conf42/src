@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ItF7-ksHpJM
 
 Learn how to build a fast, cost-effective monitoring system for any software service using open-source tools ClickHouse and Grafana. Join us to discover the key elements of ingest, query, and visualization, and start monitoring your system like a pro!
 
+## Key takeaways
+
+- A DIY monitoring stack needs three parts: a collector that ingests data, an analytic database to store it, and a visualization layer.
+- ClickHouse suits monitoring because columnar, sorted storage often compresses observability data by 90 to 95% and vectorized queries run in parallel across nodes.
+- Design MergeTree tables with daily partitions and a sort order of host then timestamp so neighbouring rows are similar and compress well.
+- A 14-line Python script can turn vmstat output into JSONEachRow records that a single curl POST loads into ClickHouse.
+- The whole vmstat-to-Grafana monitoring system takes about 100 lines of code, and SQL lets you ask ad hoc questions such as which hosts ran hot.
+
 ## How to cite this talk
 
 Robert Hodges, "Fast, Cheap, DIY Monitoring with Open Source Analytics and Visualization", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Robert_Hodges_monitoring_open_source_analytics_visualization

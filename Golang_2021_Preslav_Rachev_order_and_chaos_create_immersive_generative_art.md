@@ -14,6 +14,14 @@ Go’s syntax is easy enough that virtually anyone can learn it quickly. The lan
 
 I am hoping that my talk will give the audience a new perspective about their favorite language, and the chance to discover an artistic side they did not know thy possessed.
 
+## Key takeaways
+
+- Generative art balances procedure and randomness: simple steps repeated many times, each building on the last, produce complex results without complex code.
+- Go's standard library graphics rest on a few small interfaces such as image.Image and color.Color, so a filter or a circular cut-out can wrap a source image and still be used anywhere an image is accepted.
+- The gg library gives Go a procedural 2D drawing API close to Processing's, with shapes, fonts and opacity, making old Processing sketches easy to port.
+- A sketch can pull a random photo from the Unsplash API as a colour palette, then draw polygons sampled from it while shrinking stroke size and raising alpha with each iteration.
+- Go sketches compile to WebAssembly to run as interactive generators in the browser, and Perlin noise can imitate natural, randomly scattered brush strokes.
+
 ## How to cite this talk
 
 Preslav Rachev, "Between Order and Chaos: Creating Immersive Generative Art With Go", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Preslav_Rachev_order_and_chaos_create_immersive_generative_art

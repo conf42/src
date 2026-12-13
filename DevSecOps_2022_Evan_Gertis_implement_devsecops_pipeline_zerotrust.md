@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=si5IgdpJy-U
 
 The purpose of this talk is to discuss how to implement a full scale Developer Security Operations into a DevOps pipeline secured with a zero-trust network.
 
+## Key takeaways
+
+- Combine static analysis, dynamic analysis and container scanning in Veracode, and back findings with executive dashboards so management can see progress.
+- Use Burp Suite's proxy, scanner, repeater and intruder for penetration tests that catch vulnerabilities such as SQL injection missed by automated scanning.
+- Start cloud compliance with the free CIS Foundations Benchmark, using Terraform, CloudTrail and Filebeat dashboards in the Elastic Stack as a SIEM to log and support pen-test findings.
+- Add JFrog Xray scanning to a Jenkins pipeline so builds with vulnerable third-party dependencies are stopped before production and come with downloadable fix reports.
+- Run weekly recorded application security reviews with a named security champion and automated ticketing; one organization raised its Veracode score from 58 to 94.
+
 ## How to cite this talk
 
 Evan Gertis, "How to implement a DevSecOps pipeline with zero-trust", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Evan_Gertis_implement_devsecops_pipeline_zerotrust

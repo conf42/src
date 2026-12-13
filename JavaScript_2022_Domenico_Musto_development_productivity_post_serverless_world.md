@@ -12,6 +12,14 @@ But what is coming next ? What’s beyond devops, containers and serveless ?
 In this session we will explore new emerging models for software development which aim to boost productivity and reduce time to market. 
 Warning: this talk might contain code
 
+## Key takeaways
+
+- Each step from physical servers to virtualization, Docker and functions as a service narrowed the gap between developers and operations, with Docker making environments ephemeral and having the largest impact.
+- Functions as a service still split infrastructure and application, for example YAML for the Serverless Framework next to TypeScript for the Lambda code.
+- Platform as code means one language and one deployment unit: Pulumi's cloud package defines an HTTP route or an SQS queue handler in a single TypeScript file and infers API Gateway, Lambda and queue resources.
+- Infrastructure from code goes further by inferring infrastructure from application code and hosting it for you, as with Serverless Cloud's API, data and schedule primitives syncing to a cloud sandbox on save.
+- Serverless Cloud can share a copy of a development environment including its data with a teammate or QA, while a deploy to production copies only the code.
+
 ## How to cite this talk
 
 Domenico Musto, "Development productivity in a post serverless world", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Domenico_Musto_development_productivity_post_serverless_world

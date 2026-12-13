@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=F0qacyTSkYs
 
 Transform chaotic ETL ops into self-service magic! Learn how 19+ years of enterprise experience turned complex data pipelines into developer-friendly platforms. Real stories from Fidelity, Southwest Airlines & more. Your devs will thank you!
 
+## Key takeaways
+
+- Metadata-driven ETL defines pipelines declaratively, describing transformations, data quality rules and operational parameters, so business logic stays separate from implementation details.
+- Rather than asking users to write Python DAGs, generate Apache Airflow DAGs from metadata definitions and address multi-tenancy and resource isolation up front.
+- Ship data pipelines through the same CI/CD path as application code: version control, automated testing, staged deployments with approvals and rollback to the last good version.
+- Data pipeline tests need representative datasets that capture production edge cases, plus schema validation for backward compatibility and performance regression checks against a baseline.
+- Bake governance into the platform with automatic data lineage capture, RBAC tied to enterprise identity, full audit logging and privacy controls for GDPR and CCPA.
+
 ## How to cite this talk
 
 Batchu Krishna, "Building Self-Service Data Platforms: Engineering Scalable ETL Infrastructure for Developer Experience", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Batchu_Krishna_etl_service_experience

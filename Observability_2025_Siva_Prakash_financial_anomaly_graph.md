@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=JFh9g7y8g6o
 
 Discover how graph-based monitoring and behavioral analytics achieve 99.4% anomaly detection accuracy in financial systems. Learn to slash false alerts by 87%, detect hidden failure patterns, and reduce MTTR by 59%. Transform your observability practices with cloud-native solutions
 
+## Key takeaways
+
+- Static threshold monitoring catches only 1 to 2% of critical anomalies in distributed financial systems and floods teams with false alerts.
+- Graph-based topology analysis maps every service dependency from logs, metrics and traces, so alerts carry blast radius context and odd links, like a service calling a new peer, stand out.
+- Behavioral analytics replaces fixed thresholds with machine-learned baselines over 300+ metrics that adapt to seasonality, such as Monday mornings versus options-expiry Fridays.
+- Combined, the two approaches reached 99.4% anomaly detection accuracy, 87% fewer false alerts and an average 59% drop in mean time to resolution across financial institutions.
+- Roll out in phases: a two to three week assessment, a pilot on the most critical services, an expanded rollout with alert tuning, then continuous optimization.
+
 ## How to cite this talk
 
 Siva Prakash, "Cloud-Native Observability for Financial Systems: Implementing Graph-Based Monitoring and Behavioral Analytics for 99% Anomaly Detection Accuracy", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Siva_Prakash_financial_anomaly_graph

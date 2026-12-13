@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=gWj0nun7lXw
 
 Building production-grade IP enforcement systems at scale requires more than ML—it demands battle-tested DevOps. Learn event-driven architectures, observable pipelines, and cloud-native practices that catch violations in real-time while keeping your team sane.
 
+## Key takeaways
+
+- Production ML is a systems problem: even a 99.9% accurate model fails if it cannot be rolled back instantly when bad actors find a new evasion tactic.
+- Separate image, text and seller behavior models in a weighted ensemble so each modality can be upgraded independently, lowering regression risk in CI/CD.
+- Approximate nearest neighbor search on embeddings in OpenSearch with immutable, versioned indexes gives sub-second P99 latency and instant rollback.
+- Map model confidence to enforcement tiers kept in app config, so legal and trust teams can change thresholds without retraining or redeploying models.
+- LLM-assisted verification of medium-confidence cases reached 78% auto verification and cut manual review by 68%, while shadow mode and auto rollback doubled release velocity.
+
 ## How to cite this talk
 
 Kanika Gupta, "ML-Driven IP Detection at Scale: CI/CD Meets Cloud-Native Enforcement", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Kanika_Gupta_intellectual_enforcement_pipelines

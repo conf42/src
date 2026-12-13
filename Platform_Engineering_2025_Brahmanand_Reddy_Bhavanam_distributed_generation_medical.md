@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=lcGqUq4QFME
 
 Revolutionize healthcare platforms with blockchain-powered infrastructure! Discover how to engineer immutable, secure systems that transform medical data management while meeting regulatory requirements.
 
+## Key takeaways
+
+- Keep sensitive patient data off-chain and store only cryptographic proofs and metadata on-chain, balancing privacy laws with an auditable record.
+- Healthcare blockchains often use proof of authority, where trusted institutions validate transactions, because it is faster than proof of work and fits compliance.
+- Smart contracts let patients grant temporary access to specialists, insurers or researchers, with the blockchain acting as a trust and access layer over FHIR-compatible EHRs rather than replacing them.
+- Provision with Terraform, Docker and Kubernetes, enforce policy with Ansible and version every change through GitOps so rollouts are reproducible and audit-ready for HIPAA.
+- Privacy techniques such as zero-knowledge proofs, differential privacy and secure multi-party computation let hospitals analyse data together without exposing raw records.
+
 ## How to cite this talk
 
 Brahmanand Reddy Bhavanam, "Secure Distributed Healthcare Platforms: Blockchain-Powered Infrastructure for Next-Generation Medical System", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Brahmanand_Reddy_Bhavanam_distributed_generation_medical

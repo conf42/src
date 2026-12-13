@@ -8,6 +8,13 @@ Video: https://www.youtube.com/watch?v=ouBBgadBCr0
 
 Unlock the power of cloud databases to revolutionize IoT data management! Learn how scalability and security can transform your IoT operations. Discover real-world case studies, key trends, and actionable strategies to harness cloud tech and stay ahead in the fast-evolving IoT landscape!
 
+## Key takeaways
+
+- Multi-cloud spreads workloads across several providers for redundancy, vendor flexibility and cost optimization, and about 76 percent of organizations already use it.
+- Hybrid cloud keeps sensitive data on premises or in a private cloud for data sovereignty while bursting peak workloads to public cloud resources.
+- Hybrid cloud supports gradual migration of legacy systems and cuts costs by archiving rarely accessed data in cheaper public storage.
+- Both models add complexity, inconsistent security policies and skill gaps, best handled with data governance, integration tools, cloud-agnostic technologies and continuous cost monitoring.
+
 ## How to cite this talk
 
 Prashanth Reddy Kora, "Optimizing IoT Data Management: Harnessing Cloud Database Systems for Scalability, Cost-Efficiency, and Security", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Prashanth_Reddy_Kora_cloud_database

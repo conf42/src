@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=8mejpGTmxgQ
 
 Learn how to build millisecond-response AI pricing platforms that handle millions of decisions daily. We'll cover edge computing, ML pipelines, circuit breakers, and MLOps patterns from real retail systems serving global customers at scale.
 
+## Key takeaways
+
+- Cache predictions for common pricing scenarios and reserve real-time model inference for edge cases to keep quote latency in milliseconds.
+- Set automated rollback triggers tied to KPIs and guardrails so a pricing experiment or model release that hurts outcomes is reverted without manual work.
+- Use circuit breakers and graceful degradation: when an AI pricing service or external data feed fails, serve cached prices, simpler algorithms or default pricing rules.
+- Replicate critical pricing data synchronously and less time-sensitive data asynchronously to balance performance against reliability.
+- Health checks for pricing systems should go beyond connectivity and verify model loading and prediction quality, since standard APM tools miss pricing-specific signals.
+
 ## How to cite this talk
 
 Amaresh Sahoo, "Building Resilient AI Pricing Platforms: Engineering Real-Time Decision Systems at Scale", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Amaresh_Sahoo_pricing_decision_time

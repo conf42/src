@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=VWVP6PTq0SU
 
 In our everyday experience, we frequently receive emails with attachments containing personal information. If these emails are mistakenly forwarded to the wrong person, it could compromise our data. To prevent such risks, I am keen to discuss implementing security measures for email attachments.
 
+## Key takeaways
+
+- Attachments carrying personal data such as insurance documents, medical receipts or e-visas are exposed to man-in-the-middle attacks and to emails forwarded to the wrong person.
+- The pyminizip Python library creates a password-protected zip with compression levels 0 to 9, using a password only the recipient knows, such as a date of birth, to avoid reset requests.
+- Package pyminizip as an AWS Lambda layer, then share the protected file through an S3 pre-signed URL instead of attaching it.
+- Pre-signed URL validity depends on how it is signed: up to 6 hours with an instance profile, 36 hours with STS, and 7 days with an IAM user.
+- Amazon SES allows about 40 emails per second, so add a short delay between sends to stay under the throttling limit; link-only emails also cut Lambda run time.
+
 ## How to cite this talk
 
 Gaurav Mittal, "Implementing Email Attachment Security", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Gaurav_Mittal_email_attachment_security

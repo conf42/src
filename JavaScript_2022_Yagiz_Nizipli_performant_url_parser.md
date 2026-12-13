@@ -10,6 +10,14 @@ Performance plays and important role in engineering. After looking for contribut
 
 I've been working on implementing the URL parser, currently written in C++, in Rust and WebAssembly. I want to share my experience working on it, and benchmarking with the native implementation. The first talk will cover implementing it in Rust and WebAssembly, which I wrote it on https://www.yagiz.co/implementing-node-js-url-parser-in-webassembly-with-rust/, and then I'll focus on implementing it using JavaScript and releasing it under github.com/anonrig/url-js.
 
+## Key takeaways
+
+- A spec-compliant URL parser is a state machine of around 20 states from the WHATWG URL specification, far too complex for a regex, and every network request depends on it.
+- Porting the Node.js URL parser to Rust and WebAssembly turned out slower than the native C++ version, because shared-memory communication requires costly UTF-16 to UTF-8 encoding and decoding.
+- The pure JavaScript url-state-machine package runs roughly five to six times faster than whatwg-url, yet stays well behind Node's native C++ implementation.
+- V8 micro-optimizations that paid off: functions instead of classes with private fields, switch over long if-else chains, numeric state constants instead of strings, and slice over substring.
+- Checking for undefined instead of isNaN and caching whether a scheme is special when it changes gave big speedups, and the parser passed 733 web platform tests at 99.9 percent compliance.
+
 ## How to cite this talk
 
 Yagiz Nizipli, "Implementing a performant URL parser from scratch", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Yagiz_Nizipli_performant_url_parser

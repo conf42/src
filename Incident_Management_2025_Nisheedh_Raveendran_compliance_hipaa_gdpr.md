@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=2qtmwfZKdVI
 
 System down. Regulators calling. Patients waiting. When compliance meets crisis, normal incident response fails spectacularly. Learn the battle-tested playbooks that prevented regulatory disasters at healthcare, fintech, and big tech companies.
 
+## Key takeaways
+
+- HIPAA requires reporting PHI breaches to HHS, and possibly the media, typically within 60 days, while GDPR gives only 72 hours to notify the supervisory authority.
+- Split the GDPR clock into phases: hours 0 to 24 to assess whether personal data was hit, 24 to 48 for risk assessment and drafts, and 48 to 72 to notify.
+- Run technical recovery and compliance as parallel work streams with synchronization checkpoints, a compliance liaison on every call and pre-approved notification templates.
+- Tools like AWS Systems Manager let responders mitigate incidents with full logging and auditing but no direct access to production data, satisfying data minimization rules.
+- Practice game days that combine fast technical recovery with evidence preservation and test notification procedures against regulatory deadlines.
+
 ## How to cite this talk
 
 Nisheedh Raveendran, "When Compliance Meets Crisis: Managing Regulatory Incidents in HIPAA, GDPR, and DMA Environments", Conf42 Incident Management 2025, October 2 2025. https://www.conf42.com/Incident_Management_2025_Nisheedh_Raveendran_compliance_hipaa_gdpr

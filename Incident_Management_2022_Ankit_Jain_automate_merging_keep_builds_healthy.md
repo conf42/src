@@ -14,6 +14,14 @@ Poly-repo setups present their own challenges: synchronizing merges when changes
 
 This talk will feature a distillation of various merge strategies that help teams scale, and their associated developer-productivity trade offs.
 
+## Key takeaways
+
+- Two pull requests can each pass CI yet break main together through stale dependencies or implicit conflicts, and these failures grow quickly with team size in a monorepo.
+- A merge queue rebases each PR on the latest main before running CI, but serially that means 50 hours for 100 PRs a day with 30-minute CI runs.
+- Batching four PRs per CI run and bisecting on failure cuts merge time from 50 to about 12.5 hours when nothing fails, though a 10% failure rate roughly doubles it.
+- Optimistic queues test each PR on top of the ones ahead of it in parallel, and combined with batching can merge 100 PRs in under an hour with only 25 CI runs.
+- Affected-target analysis from Bazel enables disjoint queues so a failing backend change does not block frontend PRs, and fast tests can run before merge with slower smoke tests after merge plus automatic rollback.
+
 ## How to cite this talk
 
 Ankit Jain, "Automate merging to keep builds healthy at scale", Conf42 Incident Management 2022, September 29 2022. https://www.conf42.com/Incident_Management_2022_Ankit_Jain_automate_merging_keep_builds_healthy

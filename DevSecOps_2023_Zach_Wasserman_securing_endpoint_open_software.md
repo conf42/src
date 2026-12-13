@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=3RzT-Yk8Hzg
 
 Endpoints are crucial for today's organizations. Join us to discover how osquery and Fleet revolutionize endpoint data collection and management. Enhance trust, integration, and reliability in your DevSecOps practices!
 
+## Key takeaways
+
+- osquery, an MIT-licensed agent for macOS, Linux and Windows, exposes system state, files, APIs and events as SQL tables anyone can query.
+- Joining osquery tables such as processes and process_open_sockets finds anomalies like sshd listening on a port other than 22.
+- Fleet manages osquery across hundreds of thousands of hosts, running live and scheduled queries, finding vulnerable software and tracking policy compliance.
+- Manage detections as code: define queries in YAML, review them in pull requests for an audit trail, and let CI apply them to Fleet and Matano on merge.
+- Package osquery with fleetctl as MSI, PKG, DEB or RPM and roll it out via MDM or Chef, or bake it into VM and container images so hosts enroll on boot.
+
 ## How to cite this talk
 
 Zach Wasserman, "Securing the endpoint with open software", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Zach_Wasserman_securing_endpoint_open_software

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=a71ig7N0Tug
 
 Most agentic AI demos never survive contact with production. Brittle prompts, no evaluation harness, no guardrails, no ownership model, and the prototype quietly dies after the demo. This case study walks through taking an agentic AI system from prototype to a production deployment serving merchants across more than 600 retail locations. It covers the architecture (multi-agent orchestration for assortment planning and optimization), the evaluation and data-contract testing that run in CI, the default-deny data governance layer, monitoring and cost/latency tradeoffs in production, and the failure modes that only appear at scale. Attendees leave with a concrete checklist for moving their own agent prototypes into production: what to instrument first, which gates actually caught bugs, and the organizational changes (ownership, on-call, stakeholder trust) that mattered as much as the technology.
 
+## Key takeaways
+
+- Fan out to sub-agents only for read-only, independently verifiable work, keep write paths single-threaded with full context, and have sub-agents return compressed findings rather than full transcripts.
+- Keep prompts cache-friendly: stable system prompt and tools at the top, volatile data like timestamps at the end, append-only history; a stable layout reached a 93% cache hit rate versus 33% for a volatile head.
+- Chain reliability compounds as r to the power n, so ten steps at 90% each succeed only 35% of the time; add retries with backoff and jitter, fallbacks, circuit breakers and idempotency keys on mutations.
+- Break hallucination loops structurally by requiring citations for claims, schema-checking every tool output before it enters context, and running a critic pass over the plan.
+- Gate every agent change with tiered evals (deterministic contract tests, LLM-as-judge on a golden set, shadow traffic, canaries with automatic rollback), and treat the evaluation function as a product decision.
+
 ## How to cite this talk
 
 Meher Bhaskar Madiraju, "From PoC to Production: Deploying Agentic AI at Enterprise Scale", Conf42 MLOps 2026, November 19 2026. https://www.conf42.com/MLOps_2026_Meher_Bhaskar_Madiraju_agentic_poc_deploying

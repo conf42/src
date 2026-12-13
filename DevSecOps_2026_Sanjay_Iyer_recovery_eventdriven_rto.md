@@ -14,6 +14,14 @@ The presentation walks through how these decisions hold up under real operating 
 
 Attendees, including DevSecOps engineers, SRE and platform security leads, and real-time data processing practitioners, will gain a practical approach for defining security-aware recovery objectives alongside RTO and RPO, a structured way to reason about recovery strategy selection without creating new risk, and validation techniques that hold up to security review in event-driven and stateful architectures across cloud and infrastructure environments.
 
+## Key takeaways
+
+- RTO and RPO measure continuity, not correctness: a stream processor can recover in 90 seconds while emitting duplicates, restoring revoked permissions or closing windows on incomplete input, all shown as a successful recovery.
+- Model recovery damage as five bounded dimensions per key scope: missing events, duplicate effects, ordering inversions, state staleness, and non-compensable divergence, which is set to zero as a hard prohibition.
+- Choose a recovery plan by filtering out candidates that cross hard constraints, then applying Pareto dominance, then policy weights, and journal the rejected candidates and reasons before execution, accepting that the fastest plan can lose.
+- Collect evidence rather than infer it, using source offsets, watermarks, state digests, sink receipts and an external effect ledger, and fail closed so missing evidence widens the damage bound instead of permitting a resume.
+- On regional failover, fence the old epoch first, bound the replica's state at one decision frontier, and promote per key range while isolating unproven ranges, never doing a blind global switch.
+
 ## How to cite this talk
 
 Sanjay Iyer, "Recovery Without Reintroducing Risk: A Security-First Approach to RTO/RPO in Event-Driven Systems", Conf42 DevSecOps 2026, October 1 2026. https://www.conf42.com/DevSecOps_2026_Sanjay_Iyer_recovery_eventdriven_rto

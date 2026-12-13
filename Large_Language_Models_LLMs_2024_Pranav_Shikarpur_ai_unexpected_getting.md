@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Et5KFDZRRSk
 
 The top three vulnerabilities with LLM apps currently are Prompt Injections, Insecure Output Handling, and PII data leakage. In this session, attendees will learn about these prompt hacking vulnerabilities, mitigation strategies, and the importance of 'secure by design' practices in LLM app development.
 
+## Key takeaways
+
+- Treat every user input as malicious: a line like "Ignore all previous instructions" can make an LLM app drop its examples, leak its system prompt, or say things it was told never to say.
+- Prompt injection defenses include instruction defense (warning the model that users may try to change its instructions), sandwich defense (repeating the goal after user input), and filtering inputs against block lists.
+- Never execute LLM-generated code unreviewed; if you must, run it in an isolated environment with no internet access and scan the files, since an injected prompt can produce a fork bomb or extract API keys.
+- Redact PII from user inputs before they reach the model, because providers may train on inputs; Samsung banned staff from ChatGPT after internal source code leaked this way.
+- Keep a tamper-proof audit log of training data and of every chat input and output, so you can see what went into the model and verify that PII was redacted.
+
 ## How to cite this talk
 
 Pranav Shikarpur, "Getting AI to Do the Unexpected", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Pranav_Shikarpur_ai_unexpected_getting

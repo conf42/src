@@ -12,6 +12,14 @@ In this session I will demonstrate how to bring solid governance and sustainabil
 
 If you want your organization to waste less energy on AI systems while making them safer to use, this talk is for you!
 
+## Key takeaways
+
+- Putting Azure API Management in front of Azure AI Foundry as an AI gateway lets one place apply token limits, content safety and caching to every app that calls the models.
+- Token-aware rate limiting can cap tokens per minute or set quotas per subscription key or IP address, so each app or area gets its own budget; it kicks in after in-flight responses are counted.
+- A content safety policy with a custom blocklist, created through the Content Safety API, rejects banned topics at the gateway before the request ever reaches the LLM, saving tokens and energy compared with system prompt rules.
+- Semantic caching embeds each question, looks up similar questions in an Azure Managed Redis cache with RediSearch, and returns stored answers instantly; tune the similarity threshold and cache duration to how static the data is.
+- Most AI gateway features currently need the API Management Basic v2 tier at about 150 euros per month, and a confusing role assignment already exists error usually means the wrong tier.
+
 ## How to cite this talk
 
 Leo Visser, "Clean and Controlled AI with API Management", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Leo_Visser_governance_apis_control

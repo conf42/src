@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=vSt7DWFwr64
 
 IT and IoT are transforming automotive—creating smart, connected vehicles and revolutionizing production. From predictive maintenance to enhanced safety and customer personalization, the IT revolution is reshaping the industry, driving efficiency, and redefining the driver experience.
 
+## Key takeaways
+
+- Automotive IT grew from engine ECUs in the 1980s, through ABS and airbag controllers in the 1990s, to GPS, Bluetooth and telematics like OnStar in the 2000s.
+- Over-the-air updates let cars receive navigation, infotainment, bug fixes and safety patches remotely, with Tesla setting the benchmark.
+- V2X communication lets vehicles exchange data with other cars, traffic lights and pedestrians, for example warning of sudden braking ahead.
+- Apple CarPlay and Android Auto brought smartphones into the dashboard, but adding features must be balanced against driver distraction.
+- Mobility as a service, from ride sharing to car subscriptions like Porsche's, is shifting automakers from selling cars toward selling services, while hacks like the 2015 Jeep Cherokee show the cybersecurity stakes.
+
 ## How to cite this talk
 
 Maksim Lykov, "IT Revolution in the automotive business", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Maksim_Lykov_it_automotive_business

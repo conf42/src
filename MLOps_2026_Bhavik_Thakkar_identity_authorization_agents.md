@@ -17,6 +17,14 @@ This talk walks through a practical identity architecture for ML and agent syste
 
 You'll leave with a reference architecture and a checklist you can apply to your own ML platform and agent deployments.
 
+## Key takeaways
+
+- Every model call should answer three questions: which workload is calling, proven cryptographically; on whose behalf; and what it is allowed to do and for how long, which shared API keys cannot answer.
+- Replace long-lived secrets with workload identity: SPIRE attests each job or agent and issues SPIFFE SVIDs rotated hourly or faster, which the auth server exchanges for scoped short-lived access tokens.
+- When an agent acts for a person, use OAuth token exchange (RFC 8693) so the token carries the user as subject and the agent as actor, and exchange tokens at every agent-to-agent hop.
+- Prompts are not a permission system: MCP servers act as OAuth resource servers that check token audience and per-tool scopes, so a prompt-injected agent still cannot call tools it lacks scope for.
+- Log caller, user, grant and scope, model version, data touched and approval on every call, and drill revoking one agent's SPIFFE ID or client ID in staging to time the kill switch.
+
 ## How to cite this talk
 
 Bhavik Thakkar, "Who Is Calling Your Model? Identity and Authorization for AI Agents and ML Pipelines", Conf42 MLOps 2026, November 19 2026. https://www.conf42.com/MLOps_2026_Bhavik_Thakkar_identity_authorization_agents

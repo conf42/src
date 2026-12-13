@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=uKpS8xTtEoU
 
 Great models don’t usually fail because they’re wrong - they fail because the world changes after they’re deployed. This talk explains why strong offline performance is often a poor predictor of real-world success, and how feedback loops, biased data, and misaligned metrics quietly break machine learning systems in production. Learn how to build systems that survive the real world!
 
+## Key takeaways
+
+- Detect data drift with the population stability index for key features, the Kolmogorov-Smirnov test for numerical features and Jensen-Shannon divergence for categorical ones.
+- Concept drift needs performance monitoring, adaptive windows and error-rate thresholds; label drift can be fixed post hoc by recalibrating with Platt scaling or isotonic regression.
+- Prevent train-serving skew with a feature store, data validation tools such as Great Expectations or Deequ, data contracts between teams and containerized environments.
+- Break feedback loops with exploration such as one or two random items per batch of ten, positional debiasing and fairness constraints, as the COMPAS case shows what happens without them.
+- Prefer hybrid retraining triggers that combine schedule, performance and drift signals, and roll new models out to about 5% of traffic before going to 100%.
+
 ## How to cite this talk
 
 Oleksandr Pyvovar, "Why Good Models Fail After Deployment", Conf42 Machine Learning 2026, February 19 2026. https://www.conf42.com/Machine_Learning_2026_Oleksandr_Pyvovar_robustness_reliability_models

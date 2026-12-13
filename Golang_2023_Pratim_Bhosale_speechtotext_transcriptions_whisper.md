@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=wGkaYfcHDfs
 
 You have to build the transcriptions feature as good as Google and Zoom but we don't have a similar budget". That was a challenge we faced and solved with hundreds of coffees and incredible hair loss, our solution is cost-effective, open-source, and fits within our Go stack.
 
+## Key takeaways
+
+- Managed speech-to-text APIs from Google and Amazon can cost over $1,000 a month past the free threshold, which makes the open-source Whisper model an attractive alternative.
+- Whisper splits audio into 30-second chunks and uses a transformer encoder-decoder that can transcribe, detect the language, add timestamps and translate into English.
+- whisper.cpp is a lightweight C/C++ port of Whisper with faster execution and lower resource use, and its Go bindings let a Go app call it directly.
+- A Go transcriber loads the model, creates a context, decodes a WAV file after checking its sample rate and channel count match what Whisper expects, then runs Process.
+- Dockerizing the whisper.cpp build avoids cross-platform compilation issues when shipping a CLI that transcribes YouTube audio.
+
 ## How to cite this talk
 
 Pratim Bhosale, "Whispering into the Future: Reinventing Speech-to-Text Transcriptions with Go and Whisper", Conf42 Golang 2023, April 20 2023. https://www.conf42.com/Golang_2023_Pratim_Bhosale_speechtotext_transcriptions_whisper

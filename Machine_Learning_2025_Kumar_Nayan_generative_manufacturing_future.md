@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=wo4kbQPxELU
 
 Discover how manufacturing leaders use generative AI to slash development cycles by 40% and boost efficiency by 35%. I'll share case studies showing 300% ROI within months and a practical roadmap for transforming operations beyond what predictive analytics alone can achieve.
 
+## Key takeaways
+
+- Predictive AI forecasts failures from historical data, while generative AI proposes new designs, process configurations and toolpaths, closing the gap between analysis and creation.
+- Generative design cut an aerospace supplier's concept-to-certification cycle from about 18 months to 11 while meeting FAA standards, and a generative scheduling agent raised a CPG plant's equipment efficiency by about 35%.
+- A generative energy optimizer that predicted furnace thermal inertia hours ahead saved a European glass maker about 2 million euros a year, and an AI process planner cut a 14-day changeover to overnight with 97% first-pass yield.
+- Expect three hurdles: messy legacy data such as unsynced PLC timestamps and inconsistent part IDs, leakage of process know-how without zero-trust controls, and bias or model drift.
+- Roll out in four phases, assessment, data preparation, a contained 8 to 12 week pilot such as one packaging line, then scaling with AIOps monitoring and rollback plans.
+
 ## How to cite this talk
 
 Kumar Nayan, "Beyond Prediction: How Generative AI is Reshaping the Future of Smart Manufacturing", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Kumar_Nayan_generative_manufacturing_future

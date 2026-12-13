@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=7Q41zlz_8Io
 
 Unlock the secrets to seamless developer experiences with insights from Facebook/Meta and Cloudera. This session will reveal strategies for intuitive UI design and effective automation, covering tools like deployment pipelines and orchestration frameworks.
 
+## Key takeaways
+
+- Developer changes are the main root cause of incidents, and the gaps fall into two buckets: not understanding the system and not testing it, including backup restores and failovers.
+- In the worked example, a storage size with the wrong units passed CI because test environments used different sizes, and reviewers trusted green checks over reading the YAML.
+- Turn scary, error-prone changes such as adding a database user or resizing storage into schema-aware tools that validate input and test in the right environment.
+- Add guardrails where a fall is costly, like harnesses on a mountain, but leave low-risk experimentation free, like bouldering over a padded floor.
+- Avoid confirmation modals for decisions that need accuracy, move validation as early as code-change linting, and show who changed what and when.
+
 ## How to cite this talk
 
 Elliott Clark, "Building Developer-Driven Platforms: Automation and UI Excellence", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Elliott_Clark_automation_ui_excellence

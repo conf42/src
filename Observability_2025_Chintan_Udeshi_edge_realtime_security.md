@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=jH0ztwU3vxI
 
 Discover how cutting-edge observability transforms edge security! Learn techniques that slash threat detection from 197 hours to just 3.8, catch 84% of anomalies within minutes, and prevent attacks before they happen.
 
+## Key takeaways
+
+- Edge devices sit outside traditional network boundaries, so cloud and on-prem monitoring tools miss them and attackers use them as an entry point for lateral movement.
+- Lightweight micro agents on edge devices should track behavior plus CPU and memory signals, correlate them across devices, and trigger automated isolation within milliseconds.
+- An automotive manufacturing plant using edge security monitoring for three months cut incident escalations by 78% and mean time to detection from 197 hours to about 4.
+- Monitoring is only the first step: add continuous authentication, least privilege, microsegmentation and runtime protection against unknown flaws like Log4j.
+- Roll out edge observability by assessing devices, piloting on the most critical one, measuring MTTD, integrating with cloud and on-prem monitoring, then expanding fleet-wide.
+
 ## How to cite this talk
 
 Chintan Udeshi, "Real-Time Edge Observability: The New Frontier of Security Monitoring and Threat Detection", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Chintan_Udeshi_edge_realtime_security

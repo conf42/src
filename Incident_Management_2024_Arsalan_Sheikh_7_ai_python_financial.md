@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=9IwiCaoqGEI
 
 I leverage the power of AI and Python to rapidly build prototypes for financial analysis solutions. If you're interested in streamlining your financial analysis process, let's chat!
 
+## Key takeaways
+
+- Generative AI lets someone with both business and technical knowledge prototype a financial analysis tool quickly without waiting for a full engineering team.
+- Mapping the CRISP-DM data science process onto lean development and giving it to the model as the workflow keeps an LLM disciplined and reduces drift and hallucination.
+- A custom GPT built on GPT-4o can be primed with a team structure, target system architecture, module list, and design patterns before it generates any trading code.
+- Grounding the model with historical time series data, a published trading strategy paper, and known-good starter code from earlier projects produces far better boilerplate.
+- Generated code moves into Visual Studio Code with GitHub Copilot for refactoring, testing, and parameter tuning, with configuration kept in JSON files separate from the code.
+
 ## How to cite this talk
 
 Arsalan Sheikh, "Using AI & Python to Prototype Financial Analysis Solutions", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Arsalan_Sheikh_7_ai_python_financial

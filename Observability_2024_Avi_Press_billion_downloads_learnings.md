@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=pEt9llGhqLE
 
 Walk away with actionable insights and best practices to optimize your open-source initiatives and excel in this competitive landscape.
 
+## Key takeaways
+
+- Across about 2,500 open source packages, downloads came from about 1.2 million businesses, including 95% of the Fortune 500, plus governments in most countries.
+- Raw downloads average about 100 per unique user, and spikes can be fake: for one LinuxServer.io WireGuard image about half the pulls came from 20 users with aggressive update tools.
+- Docker Hub dominates container registry traffic ahead of GHCR and Quay.io, AWS leads public cloud downloads, and only about 2% of downloads come through detectable VPNs.
+- The latest tag is the top version for more than three quarters of packages, and most users never download a second version, so shipping a security patch does not mean anyone runs it.
+- Pair download counts with a uniqueness measure, and put rich client details in user agents the way pip does with its JSON blob and CI flag, instead of a bare Go HTTP client string.
+
 ## How to cite this talk
 
 Avi Press, "Open Source Success: Learnings from 1 Billion Downloads", Conf42 Observability 2024, June 13 2024. https://www.conf42.com/Observability_2024_Avi_Press_billion_downloads_learnings

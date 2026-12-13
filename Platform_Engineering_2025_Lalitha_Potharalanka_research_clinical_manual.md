@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=zSj5xkYtRSU
 
 We turned clinical trial chaos into a low-code platform that saves lives faster. Massive paperwork reduction, rapid ROI, perfect compliance—in the most regulated industry on earth. Learn how we built platforms that doctors love and regulators approve. Real stories, real impact.
 
+## Key takeaways
+
+- Research coordinators spend about 60% of their time on documentation and manual data entry, and 25% of clinical trials are delayed by administrative bottlenecks rather than science.
+- Low-code platforms let research teams prototype and deploy new trial workflows in days, tailor them per study, and involve non-technical coordinators and regulatory leads in design.
+- A modular architecture of data capture, an integration engine for EHR and lab systems, workflow automation, built-in compliance monitoring and analytics lets each part scale or change independently.
+- Moving from periodic audits to continuous compliance, with real-time validation rules, automated cross-checks and generated audit trails, cut error rates by 87% and compliance preparation time by 65%.
+- Adoption in risk-averse clinical settings depends on early stakeholder buy-in, phased rollouts with training, small pilot programs that create internal champions, and executive sponsorship.
+
 ## How to cite this talk
 
 Lalitha Potharalanka, "Building Clinical Research Platforms: From Manual Chaos to Automated Excellence", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Lalitha_Potharalanka_research_clinical_manual

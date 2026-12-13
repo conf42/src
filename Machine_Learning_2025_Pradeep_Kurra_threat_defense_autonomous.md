@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=B_qojxbuYSg
 
 Learn how AI-driven threat detection, autonomous defense systems, and Zero Trust frameworks are transforming multi-cloud environments. Join us for insights into real-world use cases, cutting-edge tools, and the future of self-healing, predictive security!
 
+## Key takeaways
+
+- Legacy firewalls, VPNs and signature-based detection cannot keep up with polymorphic malware and advanced persistent threats, as the gap between exploit creation and attack keeps shrinking.
+- AI behavioral analytics learn what normal looks like, such as a user who always logs in from Austin during work hours, and automatically lock accounts or isolate devices on anomalies.
+- Adding AI to SIEM correlates events across clouds, for example an odd Azure sign-in, abnormal AWS API calls and a suspicious GitHub download, into one coordinated attack story.
+- In SOAR, AI can quarantine a phishing email, lock the affected account, flag similar emails and notify analysts within seconds, with alerts enriched by threat group tactics.
+- Start with AI-enhanced monitoring and detection, then move gradually toward autonomous response, using native tools like GuardDuty and Security Command Center and keeping skilled analysts in the loop.
+
 ## How to cite this talk
 
 Pradeep Kurra, "Harnessing AI for Autonomous Threat Defense in Multi-Cloud Security", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Pradeep_Kurra_threat_defense_autonomous

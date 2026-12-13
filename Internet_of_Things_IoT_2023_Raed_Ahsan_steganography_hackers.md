@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=3uEWNBpJd1k
 
 In this topic, I'll show one of the most sophisticated techniques that hackers can use to gain access to individual IoT devices in order to steal the confidential data of the user. This technique will include the use of steganography ( hiding stuff behind images ).
 
+## Key takeaways
+
+- Steganography hides data inside media files such as images, and comparing an embedded file with the original reveals it through a larger file size.
+- Hiding data in an image is weak protection when its passphrase is stored in clear text: in the demo, a passphrase in a text file on the web server let steghide extract login credentials from a JPEG.
+- Attackers find such files by scanning for an open web server and brute-forcing directories with tools like Gobuster or OWASP DirBuster from Kali Linux.
+- Once logged in, attackers read the shell history first, because typed commands often leak usernames and passwords, here leading to a root account.
+- Images are the first place attackers look for hidden data, while data hidden in audio, video or documents tends to get less attention.
+
 ## How to cite this talk
 
 Raed Ahsan, "Steganography and Hackers", Conf42 Internet of Things (IoT) 2023, December 14 2023. https://www.conf42.com/Internet_of_Things_IoT_2023_Raed_Ahsan_steganography_hackers

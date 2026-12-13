@@ -10,6 +10,14 @@ Already got bored of those using those default graphics libraries like Canvas? W
 
 This talk will show how to create a graphics library from scratch and how to best use the latest tools in Javascript to best add on to make it a ready-to-use product!
 
+## Key takeaways
+
+- A custom graphics library needs clear visuals and a novel reason to exist compared with standard options such as the Canvas library.
+- Plan the library around four points: its aim, the information it shows, resilience to unexpected value ranges, and the structure of the chart.
+- A custom library does not mean zero dependencies: the demo builds on jQuery and Canvas, and reusing Chart.js or Two.js is fine.
+- For resilience, adjust the y-axis minimum and maximum step by step when a reading falls outside the range, so outliers stay visible until they scroll off.
+- The sensor dashboard pulls ThingSpeak data over Ajax every 2 minutes, caches it in local storage and averages values per time period before plotting.
+
 ## How to cite this talk
 
 Renaldi Gondosubroto, "Using Our Own Custom Graphics Library to Show Them Analytics!", Conf42 JavaScript 2020, September 30 2020. https://www.conf42.com/JavaScript_2020_Renaldi_Gondosubroto_custom_graphics_library

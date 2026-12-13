@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=jMMt2llCY24
 
 Discover how serverless data integration is revolutionizing enterprises: 90% lower costs, 75% faster insights, and seamless scaling. See how industry leaders are transforming financial services, healthcare, and manufacturing with cloud platforms that deliver unprecedented ROI within months.
 
+## Key takeaways
+
+- Cloud data integration projects deploy in about six to eight weeks, compared with eight to 12 months for traditional on-premises ETL solutions.
+- Organizations moving to cloud integration report a 30 to 40% lower total cost of ownership, with maintenance costs falling the most.
+- AWS Glue, Azure Data Factory and Google Cloud Dataflow lead the market, adding machine learning based data quality monitoring and automated lineage tracking.
+- Serverless, event-driven pipelines trigger on data changes or schedules, scale automatically with load and deliver data for analytics within minutes.
+- Successful migrations follow a phased approach, keep a hybrid architecture during transition, design data governance early and secure executive sponsorship.
+
 ## How to cite this talk
 
 Sudhakar Guduri, "Serverless Revolution: How Cloud-Based Data Integration is Transforming Enterprise Data Management", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Sudhakar_Guduri_enterprise_management_serverless

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=6gzREjHAR2o
 
 Unlock AI-Driven OCR!  Explore how cutting-edge OCR achieves 99% accuracy, speeds processing, and enhances compliance. From real-time handwriting recognition to AI automation, discover the future of intelligent document processing!
 
+## Key takeaways
+
+- OCR image pre-processing runs in stages: binarization with adaptive thresholding, skew correction via Hough transforms, noise reduction with median filtering and Gaussian smoothing, then resolution enhancement.
+- Pre-processing raises OCR accuracy by about 35% and cuts error rates by 40 to 60%, especially on degraded or low-quality documents.
+- Post-processing with contextual understanding and probabilistic analysis refines raw OCR output to about 95.8% accuracy and removes roughly 82% of errors.
+- Financial services lead OCR results with 99.1% document accuracy and a 76.8% cut in processing time, and audit preparation time can drop by up to 70%.
+- Next steps for OCR include deeper deep learning integration, multilingual recognition, edge deployment on constrained devices and stronger security for sensitive documents.
+
 ## How to cite this talk
 
 Mohit Sachdeva, "Optimizing Business Operations with AI-Driven OCR: Enhancing Efficiency, Accuracy, and Compliance", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Mohit_Sachdeva_ocr_ai_automation

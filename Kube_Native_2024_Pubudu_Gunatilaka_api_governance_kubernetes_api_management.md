@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=m-C2dFqRIzw
 
 This talk explores how the Kubernetes Gateway API bridges the gap between traditional API management and Kubernetes. It covers the challenges, opportunities, and benefits of using Kubernetes for API management, driving digital innovation. Ideal for developers, architects, and tech enthusiasts.
 
+## Key takeaways
+
+- Kubernetes Ingress handles only HTTP and HTTPS with host and path routing, pushing features like path rewrites, CORS and timeouts into controller-specific annotations that become hard to maintain.
+- The Kubernetes Gateway API splits ownership by role: infrastructure providers manage GatewayClass, cluster administrators manage Gateway, and application developers write HTTPRoute resources.
+- An HTTPRoute combines hostnames, method and path rules, filters such as URL rewrite and request header modifier, and backend refs, so filters can act as API policies like rate limiting or authentication.
+- Gateway API is extensible: implementations such as WSO2 APK add custom resources for backends, rate limiting, authentication and scopes that HTTPRoutes can reference.
+- Because gateways share one standard, a single control plane can govern subscriptions, access and policies across many data planes and gateway implementations, with Envoy as the common runtime.
+
 ## How to cite this talk
 
 Pubudu Gunatilaka, "Streamlining API Governance: Kubernetes Native API Management", Conf42 Kube Native 2024, September 26 2024. https://www.conf42.com/Kube_Native_2024_Pubudu_Gunatilaka_api_governance_kubernetes_api_management

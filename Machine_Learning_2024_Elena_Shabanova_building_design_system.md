@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Bh-XYmuHKNI
 
 Gain insights on how designers in startups can efficiently create design systems despite time constraints. Gain practical strategies and AI tools for impactful designs in a sustainable manner.
 
+## Key takeaways
+
+- Early-stage startups can take the happy path and adopt an existing design system that ships Figma files, code and a repository instead of building one from scratch.
+- A design system needs real users such as designers, engineers, QA and marketing, a long-term roadmap, and metrics like user satisfaction plus an adoption plan.
+- Prioritize components with MoSCoW, atomic design or the product roadmap; colors, grid, icons and fonts are must-haves, while combo boxes and date pickers can wait.
+- Save time with Figma plugins for color palettes, type scales and icon sets, Figma Dev Mode for handoff to code, Storybook for shared visibility, and a ChatGPT plugin for documentation.
+- Keep components flexible and modular with versioning to avoid near-duplicates, and drive adoption through training, feedback loops and recognition for the people who build the system.
+
 ## How to cite this talk
 
 Elena Shabanova, "Building a Design System in Limited Timeframes", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Elena_Shabanova_building_design_system

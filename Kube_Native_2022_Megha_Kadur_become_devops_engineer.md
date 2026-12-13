@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=u-odNsW5qvI
 
 A story about a girl, who moved to Bengaluru to explore her career. That landed her into DevOps world. Yes, that’s me. I started as electronics engineer where I was managing an entire production floor that manufactures electronics product. With no prior experience in IT firm, I quit my current electronics job and started discovering options to join IT firm. That’s when I got to know about DevOps world that made me curious and wanted to know more about this world and how it actually works. I started searching about DevOps lifecycle, slowly I got to know about various DevOps tools that are used. My talk is all about my journey towards DevOps. Also I would like to share some insights on things to know before starting your DevOps career.
 
+## Key takeaways
+
+- DevOps is a culture of collaboration between development and operations, not a team or a person, aimed at ending the blame game over code versus environment.
+- Learn the concepts before the tools: version control with Git, infrastructure as code, containers, orchestration, configuration management and CI/CD, then map tools onto them.
+- Pick one cloud to start with, such as Azure, since AWS, GCP and Azure share the same concepts and differ mostly in naming and interfaces.
+- Learning a programming language helps tell whether a failing build pipeline is caused by the code or by the pipeline configuration.
+- A scripting language for automating pipeline steps, plus communication and collaboration skills, matter as much as knowing DevOps tools.
+
 ## How to cite this talk
 
 Megha Kadur, "How Did I Become Devops Engineer!", Conf42 Kube Native 2022, October 20 2022. https://www.conf42.com/Kube_Native_2022_Megha_Kadur_become_devops_engineer

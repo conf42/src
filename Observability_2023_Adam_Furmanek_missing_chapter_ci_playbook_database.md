@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=LUmTXMGIkp0
 
 CI/CD is now a part of software development. We review our code and make sure it is safe to deploy to production. However, what about SQL queries? Do we make sure they will work in a production environment? In this talk we’'ll track metrics, analyze queries, and use Metis for automation.
 
+## Key takeaways
+
+- Unit tests check logic against tiny databases, so slow queries, long schema migrations, missing indexes and changed execution plans only show up with production-sized data.
+- One ORM aggregate query that joined many detail tables returned 300,000 rows and took about 25 seconds to deduplicate; splitting it into several small queries made it far faster.
+- Adding or retyping a column can force a full table rewrite that takes minutes on millions of rows, and dropping a column breaks machines still running the old code during a rollout.
+- ORMs hide N+1 selects, lazy versus eager loading, transaction scope and migration behaviour in configuration far from the code, so these problems slip past CI.
+- Combining OpenTelemetry traces with the database's execution plans lets CI flag bad queries early, instead of relying on load tests that are slow, costly and come too late.
+
 ## How to cite this talk
 
 Adam Furmanek, "The missing chapter in your CI playbook: database guardrails", Conf42 Observability 2023, June 8 2023. https://www.conf42.com/Observability_2023_Adam_Furmanek_missing_chapter_ci_playbook_database

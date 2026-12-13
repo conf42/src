@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=-yw9kT-CD0I
 
 Elite teams like Netflix and Spotify use Internal Developer Platforms to boost delivery speed, reduce risk, and scale DevEx. Learn how to build high-impact IDPs with proven strategies, real metrics, and future-ready design.
 
+## Key takeaways
+
+- Treat infrastructure as a product with developers as customers, and give the platform a product owner who measures satisfaction and iterates on feedback.
+- Do not expose Kubernetes to developers: abstract the complex, expose the necessary, so a team asks for a scalable web service and gets it provisioned.
+- Compose rather than create: Backstage for the portal, Argo CD for GitOps and Istio for the service mesh, keeping custom work for what is unique to the business.
+- Building a custom platform from scratch needs at least 10 to 15 full-time engineers, and organisations often underestimate this by 50% or more.
+- Start with one MVP deliverable in six to eight weeks, such as environment provisioning, and track environment creation time, deployment frequency and developer satisfaction from day one.
+
 ## How to cite this talk
 
 Anil Kumar Veldurthi, "From Ops to Impact: Scaling Engineering Velocity with Internal Developer Platforms", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Anil_Kumar_Veldurthi_internal_ops_impact

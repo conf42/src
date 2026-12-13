@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=XOqpQIsbwvM
 
 Discover how a Kube-native, AI-powered platform is transforming U.S. healthcare by delivering real-time, personalized cost estimates, driving transparency, and cutting medical bills by 18%! Learn how AI, big data, and Kubernetes can revolutionize healthcare affordability and access for millions.
 
+## Key takeaways
+
+- Opaque U.S. healthcare pricing leads patients to delay or avoid care, which worsens conditions and drives up long-term costs.
+- Large language models make it practical to parse hospital charge masters and insurance claims into a structured pricing database that, with user-reported costs, feeds personalized estimates.
+- Cost models are trained on regional variation, provider pricing and insurance coverage, with older data weighted down so estimates reflect current prices.
+- AI-generated negotiation letters backed by billing and comparison data cut users' medical bills by about 18 percent, and delayed or avoided care fell by 20 percent.
+- Privacy and fairness rest on encryption, differential privacy, federated learning, discarding individual data after training, and never using personal identifiers as model features.
+
 ## How to cite this talk
 
 Deepak Talasila, "Revolutionizing U.S. Healthcare with AI-Driven Platforms: A Kube-Native Approach to Cost Transparency and Affordability", Conf42 Kube Native 2024, September 26 2024. https://www.conf42.com/Kube_Native_2024_Deepak_Talasila_ai_platforms_cost_transparency

@@ -10,6 +10,14 @@ This talk teaches the attendee what state machines are, how to draw state diagra
 
 It also touches upon how we can keep complexity manageable by creating state machines that can be composed together. This is a novel technique I have rarely seen discussed before, but it's incredibly powerful.
 
+## Key takeaways
+
+- A state machine represents a finite number of states and enforces known, named transitions between them, so no code can jump to an arbitrary state.
+- Loading remote content is an implicit state machine with loading, error, empty and data states; drawing the state diagram first makes those flows explicit.
+- Build it in two parts: a state definition enum with a nested event enum and a mutating handle(event) switch over state and event, plus a wrapper class that guards the state and notifies a delegate.
+- For invalid transitions, ignore and log the attempt rather than calling fatalError, since UI race conditions could crash the app unnecessarily.
+- Keep big state machines manageable by composing them: a parent loaded state can carry a child state machine as an associated value and forward events to it.
+
 ## How to cite this talk
 
 Frank Courville, "Leveraging the power of State Machines in Swift", Conf42 Mobile 2022, February 17 2022. https://www.conf42.com/Mobile_2022_Frank_Courville_swift_power_of_state_machines

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=QtjASbdAmAw
 
 Digital & Data/AI strategy and transformation with a focus on Large Language Models (LLMs) like GPT can be transformative for businesses, industries, and society.
 
+## Key takeaways
+
+- Design a generative AI platform around four principles: flexibility to swap in new LLMs without lock-in, cloud-based scalability, security from the first design step, and monitoring.
+- An AI ecosystem stacks infrastructure with GPUs, data management with vector databases, the LLM and model serving layer, AI applications and digital channels, with security cutting across every layer.
+- Unstructured data is the fuel of LLMs but has historically been governed far less than structured data, so it needs centralized, labeled storage and governed ETL pipelines.
+- Choose LLMs and embeddings by capability, security, ease of use and multilingual support, and choose vector databases such as Pinecone or Weaviate by latency, scalability, cloud availability and cost.
+- Scaling generative AI use cases starts with defining KPIs and value per use case, then data discovery, setup, development, deployment and monitoring, with a cross-functional team from data engineers to SREs.
+
 ## How to cite this talk
 
 Meethun Panda, "Digital & Data/AI Strategy and Transformation", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Meethun_Panda_strategy_data_transformation

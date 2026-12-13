@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=p4CVO3dLOPw
 
 Stop replacing humans with AI—amplify them instead! Learn production MLOps patterns that boost model performance 40% by keeping humans in the loop. Real architectures, battle-tested code, zero fluff. Transform your ML pipelines from black boxes into collaborative powerhouses.
 
+## Key takeaways
+
+- Both full automation and manual review of every decision fail; design autonomy as a spectrum where AI brings scale and humans bring judgment and context.
+- Tiered autonomy auto-approves low-risk, high-confidence cases, routes uncertain ones to analysts and escalates high-risk ones with AI insights attached, which cut analyst workload by 60% in one deployment.
+- Make models observable like any service, with structured decision logs, confidence distribution and drift dashboards, and layered explanations for engineers, business and end users.
+- Treat human corrections as first-class data tied to the model version and fed straight into retraining; in one content moderation system this lifted F1 from 0.72 to 0.84.
+- Scalable oversight oversamples low-confidence cases for human review, catching 90% of novel anomalies in a supply chain system while halving human workload.
+
 ## How to cite this talk
 
 Tejasvi Nuthalapati, "Human-in-the-Loop MLOps: Production Patterns That Boost Model Performance 40% While Maintaining Human Control", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Tejasvi_Nuthalapati_human_loop_mlops

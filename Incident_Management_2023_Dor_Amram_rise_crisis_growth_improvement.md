@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=V1IIQuBT4_0
 
 In a rapidly changing business landscape, survival isn't enough; it's time to thrive. Join me as I share real-world strategies that have helped my team to turn crises into catalysts for growth. Get actionable insights to elevate your team's resilience. Don't weather the storm—dance in the rain.
 
+## Key takeaways
+
+- Team resilience rests on three abilities: absorbing the shock through a growth culture, responding to the incident, and rising from it with lasting improvements.
+- Build a learning habit with guilds, design reviews before implementation, reading system documentation and tests, and a scheduled weekly slot, since unscheduled learning does not happen.
+- Let engineers pitch their own sprint tasks and lead hackathons or initiatives, which raises ownership and commitment compared with tasks handed down.
+- During an incident, identify it, activate the response team, contain it by shifting traffic or data so it cannot spread, find the root cause, recover, and update stakeholders throughout.
+- Every postmortem needs action items and a scheduled follow-up meeting, and a premortem on weak or new areas lets teams fix the next incident before it happens.
+
 ## How to cite this talk
 
 Dor Amram, "A Team That Rises From Crisis: Leveraging Incidents for Growth and Improvement", Conf42 Incident Management 2023, October 19 2023. https://www.conf42.com/Incident_Management_2023_Dor_Amram_rise_crisis_growth_improvement

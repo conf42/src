@@ -10,6 +10,14 @@ The web is advancing at an unprecedented rate, and we should be taking advantage
 
 Most people think if they want to build an app they must build two apps for Android or iOS. The web has become so much more powerful in what we can do though. JavaScript frameworks allow developers to build powerful web app with a fraction of the time and resources of native apps. While tools like Ionic are allowing developers to make beautiful web apps that look and behave so much like native application with their UI and offline capabilities; so much so that users might not even tell the difference. Even cooler is now you can install apps from the web onto your phone like a native app. The web is advancing at an unprecedented rate, and you should be taking advantage of this.
 
+## Key takeaways
+
+- A good PWA is fast, integrated, reliable and engaging, and Lighthouse can audit whether an app meets the PWA criteria.
+- A service worker acts as a client-side proxy: a cache-first strategy precaches key assets so the app loads instantly even offline.
+- Angular (ng add @angular/pwa), Create React App and the Vue CLI can add a service worker, and the React and Vue tooling builds on Workbox best practices.
+- 53% of mobile users abandon a site that takes longer than 3 seconds to load, and JavaScript bytes cost far more to process than the same bytes of JPEG.
+- A web app manifest sets the name, icons, theme colour, splash screen, display mode and orientation, which makes the app installable on the home screen.
+
 ## How to cite this talk
 
 Michael Solati, "Building (Progressive) Web Apps", Conf42 JavaScript 2020, September 30 2020. https://www.conf42.com/JavaScript_2020_Michael_Solati_progressive_web_app

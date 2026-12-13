@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=OjgSHChzT4I
 
 The cloud-native landscape brings advantages but also new security challenges. Manual policy management risks breaches. Policy-as-Code uses code to define and manage policies, preventing violations. Learn to implement PaC with Rönd and Open Policy Agent to secure your APIs with RBAC authorization.
 
+## Key takeaways
+
+- RBAC is simple but coarse and ABAC is granular but costly to design, so a hybrid works best: roles for broad access and attributes like environment or project for exceptions.
+- Authorization code mixed into business logic gets repeated across services; policy as code moves the rules into a separate repository enforced by an agent in front of the APIs.
+- Open Policy Agent, a CNCF graduated project, defines policies in Rego, for example allowing a POST only when the store in the body matches the user's store from the JWT.
+- Rönd runs as a sidecar that applies OPA and Rego policies declared through an x-rond property in the OpenAPI spec, so existing services need no code changes.
+- Rönd can also filter query results and strip sensitive fields from responses per role; at Mia-Platform it runs on over 30 microservices with more than 5,000 policies on 300 routes.
+
 ## How to cite this talk
 
 Graziano Casto, "A Policy-as-Code Approach to RBAC Authorization", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Graziano_Casto_policy_rbac_authorization

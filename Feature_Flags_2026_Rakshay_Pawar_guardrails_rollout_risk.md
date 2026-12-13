@@ -12,6 +12,14 @@ Using a rigorous, multi-decade financial dataset as a stress-test proxy — U.S.
 
 The results show a real tradeoff. A single guardrail built to cover every possible exposure shape closes the average-accuracy gap but still produces clustered failures during regime change — false confidence at exactly the moment a rollout is riskiest. A guardrail scoped to a known, bounded set of exposure scenarios is tighter and more reliable within that scope, but breaks its guarantee the moment a genuinely new configuration appears. The talk lands on a practical two-layer architecture: a broad, reusable guardrail for exposures you haven't anticipated, paired with a narrower, sharper guardrail for exposures you have. Attendees leave with a concrete framework for deciding when a guardrail can be trusted to generalize — and when it needs to be re-scoped as flags evolve.
 
+## Key takeaways
+
+- A guardrail calibrated on the first rollout cohort can stay green after targeting rules expand to new regions or segments, even though the assumptions behind its threshold have expired.
+- Average miss rate hides timing: ten isolated misses and ten consecutive misses both read as 10%, but a streak signals a regime change exactly when the rollout is riskiest.
+- On 6,502 walk-forward Treasury yield forecasts, rolling and adaptive conformal bounds hit the 1% target on average but failed conditional coverage tests because their misses clustered in time.
+- A bound scoped to a declared exposure family was 57% tighter than full-curve protection, yet its miss rate reached 2.19% in 2020 to 2021, so check reliability per regime, not only over the full sample.
+- Use two layers, a broad guardrail for unanticipated exposures plus a narrow one for declared cohorts, and treat each as a contract stating population, metric, calibration window, valid scope and response rule.
+
 ## How to cite this talk
 
 Rakshay Pawar, "Guardrails That Outlive the Rollout: Adaptive Statistical Risk Control for Feature Flags", Conf42 Feature Flags 2026, October 15 2026. https://www.conf42.com/Feature_Flags_2026_Rakshay_Pawar_guardrails_rollout_risk

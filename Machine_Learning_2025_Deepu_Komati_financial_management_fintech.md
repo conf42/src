@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=UttJUSEEMrE
 
 Discover how AI is transforming financial security with proven results! See how leading institutions use machine learning to detect invisible fraud patterns, revolutionize lending, and create smarter operations—all while maintaining compliance in today's complex environment.
 
+## Key takeaways
+
+- AI fraud detection that analyzes hundreds of variables per transaction reported 87% higher detection accuracy, 63% fewer false positives and responses up to 95% faster than rule-based systems.
+- Pattern recognition across bank, payment gateway and mobile app data exposes coordinated fraud, such as many small transactions spread across accounts that look harmless one by one.
+- Real-time monitoring compares amount, time, location and device against each customer's history and can pause or route a transaction for extra verification before it completes.
+- Personalized, AI-timed loan collection outreach raised personal loan recovery by up to 27 points and business loan recovery from 41% to 76%.
+- An ethical AI framework built on fairness audits, explainable decisions, encryption and anonymization, and full audit trails also makes regulatory reviews easier.
+
 ## How to cite this talk
 
 Deepu Komati, "AI at the Financial Frontier: Reimagining Risk Management for Modern FinTech", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Deepu_Komati_financial_management_fintech

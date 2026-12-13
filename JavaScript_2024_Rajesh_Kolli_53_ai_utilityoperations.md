@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=X1yBqzpnd28
 
 Discover how AI and JavaScript are revolutionizing utility operations! In this talk, we’ll explore AI-powered predictive analytics, real-time data processing, and customer service solutions, driving efficiency, reducing downtime, and boosting engagement.
 
+## Key takeaways
+
+- AI-driven predictive analytics forecasts equipment failures, such as transformers or meter head-end systems that stop sending reads, so utilities can schedule maintenance before costly outages.
+- Chatbots give customers round-the-clock access to bills and usage, recommend programs like time of use or net metering, and leave complex issues to human agents.
+- Real-time analytics on smart meter and sensor data helps balance loads, integrate renewables and spot anomalies like unusual water usage before the customer notices.
+- Humans stay in the loop: AI surfaces recommendations quickly while professionals validate them for accuracy, ethics and context, which shortens analysis time for analysts and service teams.
+- In the Catapult project at a Kansas public utility, AI edge computing processed smart meter data in real time for immediate anomaly response; edge computing, reinforcement learning and self-healing grids come next.
+
 ## How to cite this talk
 
 Rajesh Kolli, "AI and Human Expertise: Transforming Utility Operations with JavaScript-Driven Innovations", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Rajesh_Kolli_53_ai_utilityoperations

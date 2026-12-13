@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=sJePgiU7ecI
 
 Discover how Explainable AI (XAI) is transforming healthcare chatbots by making them transparent, secure, and ethically sound. Learn how to tackle data privacy and security challenges in DevSecOps while delivering context-aware, empathetic care.
 
+## Key takeaways
+
+- Healthcare chatbots give 24/7 support, triage symptoms and help manage chronic conditions, such as reminding a diabetic patient to check blood sugar after a glucose spike.
+- Generative AI chatbots retain context across conversations and turn medical jargon into plain language, so patients do not have to repeat their history.
+- Explainable AI lets clinicians verify the logic behind chatbot recommendations and helps meet regulatory requirements in healthcare.
+- Model-agnostic methods like LIME, SHAP and counterfactuals and model-specific ones like decision trees and layer-wise relevance propagation make outputs interpretable.
+- Patients must know they are talking to AI and give informed consent, and models need diverse training data and HIPAA-compliant handling to avoid unsafe bias.
+
 ## How to cite this talk
 
 Abhishek Vajpayee and Rathish Mohan, "Enhancing Healthcare Chatbot Transparency with Explainable AI (XAI): Addressing Security and Ethical Challenges", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Abhishek_Vajpayee_Rathish_Mohan_healthcare_chatbot_transparency

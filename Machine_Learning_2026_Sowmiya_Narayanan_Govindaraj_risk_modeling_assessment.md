@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=CASEFDC9FvQ
 
 Discover how unified perception models are replacing fragmented AV pipelines. Learn how next-gen fusion architectures deliver faster, smarter, end-to-end scene understanding for safer autonomous driving.
 
+## Key takeaways
+
+- Separate models for detection, segmentation and depth duplicate computation, add latency and let errors cascade, because each is optimized locally rather than for the whole scene.
+- Unified perception uses shared encoders with lightweight task heads, so improvements in one task such as detection also help segmentation and depth, all in a single forward pass.
+- Multi-sensor fusion transformers use cross-modal attention to align camera appearance with lidar geometry, plus temporal fusion because motion across frames reveals intent.
+- Weight sensors adaptively by reliability so the system leans on lidar when rain or darkness degrades cameras, giving graceful degradation instead of sudden failure.
+- Self-supervised learning, domain adaptation for new cities and foundation models with zero-shot generalization help cover long-tail cases like construction zones and emergency vehicles.
+
 ## How to cite this talk
 
 Sowmiya Narayanan Govindaraj, "Towards Unified Perception: End-to-End Scene Understanding Models for Autonomous Driving", Conf42 Machine Learning 2026, February 19 2026. https://www.conf42.com/Machine_Learning_2026_Sowmiya_Narayanan_Govindaraj_risk_modeling_assessment

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=uxGHNubWqFE
 
 Discover how voice biometrics are revolutionizing healthcare security and efficiency. Learn from real-world deployments using NICE and Omilia to cut breaches, speed up workflows, and boost compliance without sacrificing patient care. Future-proof your incident response strategy today!
 
+## Key takeaways
+
+- Healthcare records sell for far more than credit card data on the black market, and knowledge-based checks like date of birth and zip code rely on data already exposed online.
+- Voice biometrics builds a voiceprint from physiological vocal traits and behavioral speech patterns using fundamental frequency, spectral distribution and machine learning.
+- Voice authentication cut authentication time by 83 percent and authentication-related support requests by 67 percent in clinical operations.
+- Plan for noisy environments and voices changed by illness: tune match thresholds and keep knowledge-based authentication as a fallback so clinicians are never blocked.
+- Pick a vendor that integrates with the IVR and CRM and supports enrollment from historical recordings, and involve privacy teams early for HIPAA, BIPA and GDPR.
+
 ## How to cite this talk
 
 Sreenivasul Reddy Meegada, "Voice Biometrics in Healthcare: Securing Systems and Streamlining Workflows", Conf42 Incident Management 2025, October 2 2025. https://www.conf42.com/Incident_Management_2025_Sreenivasul_Reddy_Meegada_healthcare_biometrics_security

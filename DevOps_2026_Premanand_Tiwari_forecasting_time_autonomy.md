@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=3Xx9AH3onCk
 
 Watch AI completely automate time series forecasting! Live demos: capacity planning, performance monitoring, predictive maintenance - zero ML expertise required. The future of autonomous DevOps operations is here.
 
+## Key takeaways
+
+- AgentCast plugs into streaming or batch infrastructure data and picks a forecasting model on its own, so capacity planning no longer needs a dedicated data science team.
+- Different series need different models: ARIMA or Holt-Winters for simple forecasts, XGBoost when there are many independent variables, and Temporal Fusion Transformers or DeepAR for long horizons.
+- Probabilistic forecasts at P10, P50, P70 and P90 show expected variance in demand, which is more useful for capacity decisions than a single point forecast.
+- Monitoring WAPE, MAPE or RMSE on live forecasts lets the agent retrain, retune hyperparameters or swap to an ensemble when accuracy drifts past an acceptable norm.
+- Feeding forecasts into scaling configs can be cheaper than relying on reactive autoscaling, and supports horizons from sub-minute metrics up to three-year hardware plans.
+
 ## How to cite this talk
 
 Premanand Tiwari, "AgentCast: Autonomous AI-Driven Time Series Forecasting for DevOps at Scale", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Premanand_Tiwari_forecasting_time_autonomy

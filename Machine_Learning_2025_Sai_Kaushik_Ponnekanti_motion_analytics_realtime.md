@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Fv7tv1fs6sM
 
 Discover how sub-second streaming analytics delivers 35% faster insights and 42% better efficiency. Learn how financial firms cut fraud losses by $15M, e-commerce boosted conversions 18%, and manufacturers reduced downtime 31%. Transform your data strategy from reactive to revolutionary.
 
+## Key takeaways
+
+- Match processing to the business need: batch for daily or weekly reports, micro-batching for windowed user-path analysis, and true streaming under 10 milliseconds for trading, gaming and fraud.
+- Real-time fraud detection flags anomalies such as purchases in distant locations while the transaction is still in flight, cutting a mid-sized bank's fraud losses by about 27%, roughly 15 million dollars a year.
+- Around 15% of streaming events arrive out of order, so use event time with sliding windows and watermarking to reorder events before analysis.
+- Detect model drift from shifting data distributions, such as seasonal shopping, and retrain models automatically instead of relying on manual updates.
+- A common hybrid stack uses Kafka for ingestion, Flink for sub-millisecond processing, a real-time feature store and a model serving layer that monitors accuracy and triggers retraining.
+
 ## How to cite this talk
 
 Sai Kaushik Ponnekanti, "Real-Time ML in Motion: Architecting Sub-Second Analytics Pipelines for Predictive Business Value", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Sai_Kaushik_Ponnekanti_motion_analytics_realtime

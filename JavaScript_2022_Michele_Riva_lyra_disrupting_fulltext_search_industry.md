@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=A5raon-jtTU
 
 How can a JavaScript-based search engine retrieve millions of records in a matter of microseconds? Why is JavaScript the right language to implement a true isomorphic application to be deployed everywhere, from mobile applications to edge networks? In this talk, we will see how Lyra, a full-text search engine written in JavaScript, is challenging the search industry with an incredible combination of performance and developer experience.
 
+## Key takeaways
+
+- Elasticsearch is powerful but hard to deploy and upgrade, memory and CPU hungry, and costly, which motivated rebuilding a full-text search engine from scratch to learn how it works.
+- A JavaScript version came close to earlier Rust and Go prototypes, showing that algorithm and data structure design matters more than the language.
+- Lyra is a dependency-free TypeScript search engine with a typed schema and create, insert, remove and search functions that runs on Node.js, Deno, Bun, browsers, React Native, Lambda and Cloudflare Workers.
+- On 1 million movie titles, a single-term search took about 41 microseconds and a two-term search about 187 microseconds, with Snowball-based stemming in 23 languages and customisable stop words.
+- The data persistence plugin serialises an index to MessagePack, dpack or JSON for restore elsewhere, enabling offline mobile search or Lambda deploys, and the Nebula build tool bundles and deploys an index to Cloudflare Workers in seconds.
+
 ## How to cite this talk
 
 Michele Riva, "Lyra: Disrupting the full-text search industry with JavaScript", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Michele_Riva_lyra_disrupting_fulltext_search_industry

@@ -8,6 +8,13 @@ Video: https://www.youtube.com/watch?v=xCWEj__9ROQ
 
 Discover how AI and IoT are revolutionizing Unified Communications! From predictive call routing to real-time transcription, learn how these cutting-edge technologies are transforming industries, enhancing collaboration, and driving seamless, automated communication ecosystems.
 
+## Key takeaways
+
+- Unified communications combines voice, video, messaging and collaboration in one platform, and AI adds intelligent call routing, speech recognition and transcription.
+- With AI, first contact resolution rose from 45 to 80 percent and average response time fell from 15 to 9 minutes compared with traditional systems.
+- AI-enhanced routing accuracy improved from 75 to 95 percent and transcription accuracy from 85 to 98 percent, thanks largely to deep learning.
+- Roll out AI in unified communications in phases: start with a pilot, scale on feedback, give role-specific training, and apply privacy-first data governance.
+
 ## How to cite this talk
 
 Naga Praneeth Yerram and Vaishnav Yerram, "The Future of IoT and Unified Communications: AI-Driven Connectivity Enhancements", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Naga_Praneeth_Yerram_Vaishnav_Yerram_ai_communication

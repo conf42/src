@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=7d0NeC0VEw0
 
 Visibility into your federated multisig ecosystem! Discover how to implement monitoring for node operators using Grafana Alloy, revealing hidden bottlenecks, security anomalies, and insights locked in the black box of distributed signing. Transform trust assumptions into verifiable metrics.
 
+## Key takeaways
+
+- A multisig spreads the attack surface by requiring signatures from validators in different locations, hardware vendors and jurisdictions before a transaction executes.
+- Beyond wallet balances and signature counts, monitor the signature collection pattern: who signed what and when, which nodes are active, network topology and proof generation bottlenecks.
+- Untracked timeouts and slow signers lead to slow block production and chain halts, so operational silence in a federation means slow recovery.
+- Each independent operator runs Grafana Alloy tuned to its own Kubernetes, Docker or bare-metal setup while shipping data to shared Loki, Prometheus and Tempo endpoints.
+- Shared traces across signers reveal the slowest signer and failing requests in real time, turning trust assumptions into service level indicators and alerts.
+
 ## How to cite this talk
 
 Onyebuchi Mark Irozuru, "Seeing Beyond the Signatures: Federated Multisig Observability", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Onyebuchi_Mark_Irozuru_signatures_observability_federated

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ZPVNHoJ3c-A
 
 Discover how top retailers achieve 99.99% uptime, 50% lower infra costs, and real-time personalization at scale. This session dives into cloud-native strategies, incident resilience, and DevOps practices that drive agility, reliability, and customer loyalty.
 
+## Key takeaways
+
+- Elastic auto scaling replaces provisioning three to four times normal capacity for Black Friday, giving leading retailers 50 percent infrastructure savings at 99.99 percent uptime.
+- Event-driven inventory with Kafka or Kinesis streams, Redis caches and a GraphQL layer brings stock visibility under 200 milliseconds and cuts stockouts by 40 percent.
+- When a product detail service slows, serve cached or simplified pages behind circuit breakers and rate limiting so the purchase path stays open during partial outages.
+- Cloud-native SRE practices cut mean time to detect from over 45 minutes to under 60 seconds and improve resolution times by 75 to 80 percent with canary analysis and automated rollbacks.
+- Modernize legacy retail platforms with the strangler fig pattern: an API gateway shifts traffic gradually to new microservices until the old system can be retired.
+
 ## How to cite this talk
 
 Maruti Pradeep Pakalapati, "Cloud-Native Retail at Scale: Agility, Resilience, and Cost Efficiency", Conf42 Incident Management 2025, October 2 2025. https://www.conf42.com/Incident_Management_2025_Maruti_Pradeep_Pakalapati_retail_cloudnative_scalability

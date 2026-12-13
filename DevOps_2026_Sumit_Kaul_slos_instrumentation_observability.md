@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=pQBoWM78Q5w
 
 Stop treating observability as optional tooling. Learn how to build platform contracts that enforce zero-code instrumentation and CI/CD-gated SLOs—so every service ships with traces, metrics, and reliability guarantees baked in. Practical patterns from finance, logistics, and retail environments.
 
+## Key takeaways
+
+- Treat observability as a platform contract: services that follow the paved road get traces, metrics and logs without writing instrumentation code, instead of relying on opt-in manual instrumentation.
+- Zero-code instrumentation rests on OpenTelemetry auto-instrumentation agents, runtime sidecars that capture network and database traffic, and base container images with telemetry baked in.
+- Version SLO specs such as 99.9% availability and P95 latency next to manifests and fail the CI/CD pipeline when contract or instrumentation checks fail, just as low test coverage would.
+- Canary releases at 5% traffic compared against the baseline and burn-rate policies, with version tags tying degraded SLIs to a deployment, cut MTTR by 73% from 45 to 12 minutes.
+- Roll out in phases, a 2-3 service pilot over 4-6 weeks then 10-20 services, and run workshops built on two or three teams' own metrics so adoption spreads from early wins.
+
 ## How to cite this talk
 
 Sumit Kaul, "Observability as a Platform Contract: Zero-Code Instrumentation and CI/CD-Enforced SLOs", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Sumit_Kaul_slos_instrumentation_observability

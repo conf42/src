@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=qlP4kiwJt60
 
 Project employed MITRE's TTP-based hunting approach to develop detection analytics, tested on ad hoc machines to detect known unknowns, including reducing dwell time and single point of failure, and enhancing overall cyber defense posture.
 
+## Key takeaways
+
+- Following David Bianco's Pyramid of Pain, hunt for tactics, techniques and procedures rather than hashes and IPs, because attackers change indicators easily but must rework their whole approach to beat TTP detections.
+- Build detections with MITRE's TTP-based hunting method: model the threats relevant to your sector, write abstract analytics, check data requirements, fill visibility gaps, then develop, test and deploy rules.
+- Base the threat model on many vendor reports rather than one to reduce bias, and start with the most frequently used techniques.
+- Baseline the environment before deploying rules, whitelisting noise from GPO routines, new software rollouts and admin activity, to avoid floods of false positives.
+- Test rules in isolated detonation machines that mirror typical end-user devices; Atomic Red Team bitsadmin tests went undetected by both EDR and SIEM until custom rules were added.
+
 ## How to cite this talk
 
 Fulvio Colombrino, "Detect known unknowns", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Fulvio_Colombrino_detect_known_unknowns

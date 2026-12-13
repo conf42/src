@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=EMHkJQLDuwk
 
 OpenTelemetry promises unified observability, but often delivers chaos. This talk explores real-world lessons in taming OTel’s complexity—highlighting hidden pitfalls, what works, what doesn’t, and how to avoid turning your telemetry into a Telemessy nightmare.
 
+## Key takeaways
+
+- OpenTelemetry removes vendor lock-in: instrument an application once and route metrics, logs and traces through the Collector to any backend such as Grafana Cloud, Datadog or Splunk.
+- Signal maturity differs: tracing is the most mature OpenTelemetry signal, then metrics, while logging arrived recently, so start with traces and expand later.
+- Large Collector YAML files, mismatched component names and language-specific SDK inconsistencies are the main real-world adoption pains.
+- OpenTelemetry pays off for large polyglot or cloud native stacks that need vendor neutrality and control over filtering and routing; weigh the complexity against that value.
+- Adopt incrementally: begin with auto-instrumentation, follow semantic conventions, cover critical user flows first and consider vendor distributions like Grafana Alloy.
+
 ## How to cite this talk
 
 Narendra Reddy Sanikommu, "OpenTelemetry or OpenTeleMessy? Solving Observability Problems While Creating New Ones", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Narendra_Reddy_Sanikommu_opentelemetry_messy_problems

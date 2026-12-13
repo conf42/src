@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=QpsWvs4rnR8
 
 Discover how AI is revolutionizing FinTech! Join Andrei Alekseev as he shares cutting-edge AI strategies that are transforming marketing, customer service, and financial operations.
 
+## Key takeaways
+
+- At YouHodler, an AI support bot that solved common issues such as blockchain transaction lookups and KYC status, then learned from live agent chats, helped shrink the support team from 14 people to 3.
+- Roll out an AI support agent gradually: let it learn from human conversations first, then run it alone on night shifts when live agents are scarce.
+- Fintechs can run anti-money-laundering checks themselves with AI that screens clients against sanctions lists, checks crypto wallets, and flags suspicious trading such as similar trades from one IP on different devices.
+- eToro reported that almost all its website text, images and translations, and 95 percent of its Olympic Games campaign, were made with AI.
+- At Libertex, AI-generated trading signals, strategies and forecasts replaced most of a 12-person trading academy, with two people left writing prompts.
+
 ## How to cite this talk
 
 Andrei Alekseev, "Innovating FinTech: Leveraging AI for Transformative Financial Solutions", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Andrei_Alekseev_ai_fintech_financial

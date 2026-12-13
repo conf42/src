@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=72toD2I_P-4
 
 Learn how to embed FinOps into your cloud-native delivery pipeline! Discover how Kubernetes, IaC, and ML-driven automation enable proactive cost control, compliance, and optimization, turning FinOps into an engineering superpower for financial services.
 
+## Key takeaways
+
+- Traditional FinOps reviews cloud bills after the fact, so cost anomalies take weeks to surface, which in regulated finance becomes a governance failure, not just a budget issue.
+- Estimate costs before deployment by statically analyzing infrastructure-as-code templates against historical usage and cloud provider pricing APIs, giving confidence intervals and an audit trail for approvals.
+- Define granular YAML budget policies per team or application and enforce them at commit, build, deploy and scaling stages, with approval workflows and audit logging for exceptions.
+- Enforce tag schemas at resource creation, block untagged deployments with CI/CD validation gates, and let remediation bots fix mis-tagged resources for accurate cost allocation.
+- Use time-series anomaly detection and resource fingerprinting to trigger playbook-driven self-healing, such as rightsizing over-provisioned resources and applying reservation discounts automatically.
+
 ## How to cite this talk
 
 Manoj Kalakoti, "Autonomous FinOps for Cloud-Native Financial Services: Engineering Cost Governance at Scale", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Manoj_Kalakoti_finops_costgovernance_autonomous

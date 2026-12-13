@@ -12,6 +12,14 @@ In response, Software Bill of Materials or SBOMs are being quickly adopted by en
 
 You can tune into this session to learn about this emerging standard, how it can improve the security of your supply chain, and open source tools to help you generate and analyze SBOMs and the future of SBOMs.
 
+## Key takeaways
+
+- Software vulnerabilities were the suspected initial access vector in 31% of about 600 incidents in a Palo Alto Networks report, second only to phishing, with Log4Shell the most used open source flaw.
+- An SBOM lists every component including transitive dependencies with name, version and supplier; SPDX leans toward licensing and CycloneDX toward vulnerability management.
+- SBOMs can be generated from source, at build time as the NTIA recommends, from built artifacts, from container images with Syft or Trivy, or at runtime, each trading accuracy against how early it runs.
+- Roughly 90% of listed vulnerabilities are not exploitable, so CVSS and EPSS scores plus the emerging VEX standard help focus on the risky 10 percent.
+- A container workflow: generate an SBOM with Syft, sign and attach it to the image with Sigstore cosign, scan it with Grype, and automatically quarantine the image if findings exceed a threshold.
+
 ## How to cite this talk
 
 Ciara Carey, "Making Software Bill of Materials (SBOMs) Actionable", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Ciara_Carey_software_bill_of_materials_sboms_actionable

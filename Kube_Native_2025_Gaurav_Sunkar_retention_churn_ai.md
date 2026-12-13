@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=_IjcboEsOn4
 
 Discover how to build intelligent, real-time churn detection systems using AI on Kubernetes. Learn how to deploy ML models with Kubeflow, Kafka, and KNative to enable fast, adaptive customer retention across large-scale, cloud-native marketplaces.
 
+## Key takeaways
+
+- Traditional churn models are reactive, segment customers into static cohorts, use only transactional data and fixed thresholds, so they flag customers after they have already left.
+- Combine RNNs for recent sequential behavior, LSTMs for gradual disengagement over weeks or months, and ensemble models such as random forests and gradient boosting for a fuller risk score.
+- Micro-interactions like click-through rates, navigation patterns, cart abandonment and support tickets often precede visible churn by weeks, giving an intervention window.
+- The architecture streams events through Apache Kafka and Kafka Streams, trains and versions models with Kubeflow, and serves inference with Knative so it scales up for Black Friday and down on quiet days.
+- Audit predictions across customer segments for bias, explain risk scores with SHAP and LIME, log every intervention, and build GDPR and CCPA consent checks into the Kubeflow pipeline.
+
 ## How to cite this talk
 
 Gaurav Sunkar, "Building Intelligent Retention Engines: Real-Time Churn Detection with AI on Kubernetes", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Gaurav_Sunkar_retention_churn_ai

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=mV8LIhCz9D4
 
 This talk is about how we built a real-world data pipeline in Go to migrate Gigabytes of data from MongoDB to PostgreSQL in a streaming fashion. You'll learn how to use Go's concurrency features to build and scale such a system. If you want to see Go's concurrency in action, attend this talk.
 
+## Key takeaways
+
+- A MongoDB document maps to several PostgreSQL statements: top-level keys become columns, and nested arrays and objects become child tables linked by a logical foreign key.
+- The MongoDB oplog, a capped collection that logs every insert, update and delete, supports both a one-time bulk migration and ongoing streaming into PostgreSQL.
+- A naive worker pool sped migrating 3.6 million oplog entries from 9 h 20 min to about 2 h 18 min, but broke correctness because updates could run before their inserts.
+- Fanning out per database and collection keeps each document's operations in order, cutting the run to about 1 h 36 min while staying correct.
+- Fanning SQL writes back in to one goroutine per database cut PostgreSQL connections from 2,048 to 16, so build a correct sequential version first and weigh Amdahl's law before adding concurrency.
+
 ## How to cite this talk
 
 Chinmay Naik, "Go Concurrency powering a Gigabyte scale real-world data pipeline", Conf42 Golang 2024, April 25 2024. https://www.conf42.com/Golang_2024_Chinmay_Naik_concurrency_gigabyte_realworld

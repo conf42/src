@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=rjG2p_nW6D8
 
 If a deployed app error occurs, but is not observed does it happen? We've all been here before, apps that have been deployed but not optimised not only affect performance but can also cost you resources and money. Come with me on a journey, looking at some ways to debug and optimize NodeJS apps.
 
+## Key takeaways
+
+- An unobserved deployed app both has and does not have errors: without monitoring and tracing, users may silently hit failures they assume are normal, while the app also wastes resources and money.
+- Locally, Python's print, logging, warnings, pdb and pprint, plus IDE debuggers in VS Code or Eclipse, catch issues before they reach production, but they do not show behavior in the cloud.
+- Distributed tracing maps one transaction across every cloud service it touches, such as a Flask app on ECS sending messages to SQS, making the 2 a.m. error traceable.
+- OpenTelemetry, a CNCF project since 2019, provides vendor-neutral instrumentation for many languages, so you can switch observability backends without vendor lock-in.
+- A Python OpenTelemetry tracer can be added with pip, one import and environment variables such as OTEL_SERVICE_NAME, with no other code changes, and traces then show HTTP 4xx errors and downstream calls.
+
 ## How to cite this talk
 
 DeveloperSteve Coochin, "Debugging Schrodinger's App", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_DeveloperSteve_Coochin_debugging_schrodingers_app

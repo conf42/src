@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=9dcL-KqjBqA
 
 If you're struggling with reusing common components across teams and projects when developing applications with a shared architecture, ETG has a solution. In my talk, I'll share our experience with Git submodules. We discuss pros and cons, also technical details as well.
 
+## Key takeaways
+
+- A monorepo did not fit ETG's flight, rail and transfer products because they have different backends, suppliers and release cycles, and monorepo tooling would be one more thing a small team must maintain.
+- Shared packages in a separate repository work for isolated UI components but make it hard to test large shared logic such as a custom Next.js page without rebuilding project infrastructure.
+- A git submodule stores a commit reference instead of a package version, so shared TypeScript appears as a plain directory that is searched, built, linted and tested with the app, with no separate build step.
+- Giving each product its own core branch in the submodule, with main as the sync point, lets one product take shared changes without forcing an update on the others.
+- Keep submodule code independent of any app, split functions into small files for tree shaking, tag the submodule at each release to reproduce bugs later, and document every convention.
+
 ## How to cite this talk
 
 Vadim Tsaregorodtsev, "Git submodules: we have monorepo at home", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Vadim_Tsaregorodtsev_git_submodules_monorepo

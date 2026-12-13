@@ -10,6 +10,14 @@ We take for granted being able to find a gas station on our phone, but those map
 
 ​Working on building apps and interfaces is as challenging as it is rewarding. On one hand, being able to work on tools scientists use every day and giving first responders the ability to help save lives is rewarding in itself, but getting to those goals is technically challenging considering building an application with useful map features, making it intuitive, and having infrastructure behind it that gives the map the features needed to be useful in the first place.
 
+## Key takeaways
+
+- Map data comes from scientists, satellites such as ESA's CryoSat and NASA's MODIS, and community projects like OpenStreetMap, which also maps refugee camps for humanitarian aid.
+- A basic Leaflet map needs only a map instance mounted on a div, a center and zoom level, a tile layer URL with attribution, and markers with popups; React Leaflet offers the same as components.
+- Think of a map as a cake: a tiled base map covering the globe, overlays such as heat maps or high-resolution imagery, and data shapes like points, lines and polygons on top.
+- Base maps are split into small tiles addressed by zoom, x and y so users download only the fraction of a map that can exceed 1 GB in full.
+- Mapping apps fit the JAMstack: build with Create React App or Gatsby, serve the static output from object storage, and load GeoJSON with fitBounds and pointToLayer for custom popups.
+
 ## How to cite this talk
 
 Colby Fayock, "Building Maps with Impact on React and the JAMstack", Conf42 JavaScript 2020, September 30 2020. https://www.conf42.com/JavaScript_2020_Colby_Fayock_maps_impact_react_jamstack

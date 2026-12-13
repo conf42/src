@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=y4hSuAEs5uo
 
 Next-generation observability pipelines, powered by AI, are transforming how organizations manage complex systems by dramatically reducing both operational costs and MTTR. They filter out noise and self heal system with less human involved in incident management
 
+## Key takeaways
+
+- Informatica ingests about 60 TB of logs a day from over 600 Kubernetes clusters across four clouds, which drove up cost and slowed dashboards in a Kafka-centered pipeline.
+- Filtering noise at the source with OpenTelemetry-based agents cut data by about 20% and avoided network transfer and NAT gateway costs before data left the node.
+- A central telemetry pipeline converts logs used as metrics into metrics, down-samples health checks and masks PII before long-term storage, reducing cardinality and speeding up search.
+- An AI agent creates and optimizes telemetry pipelines from natural-language requests, with a human reviewing and approving each change before deployment.
+- An AI assistant translates plain questions into observability query languages, correlates traces, metrics and logs, and runs routine runbooks, reducing MTTR.
+
 ## How to cite this talk
 
 Kirti Ranjan Parida and Sarav Jagadeesan, "Next-Gen Observability: Leveraging AI and Data Pipelines to reduce Cost and MTTR", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Kirti_Ranjan_Parida_Sarav_Jagadeesan_mttr_pipelines_reduce

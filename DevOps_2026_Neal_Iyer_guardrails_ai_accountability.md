@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=89NFqpH865M
 
 Discover how to build trustworthy AI agents for your SOC with a “Guardrails First” approach—boosting triage speed and accuracy without sacrificing safety, compliance, or human control.
 
+## Key takeaways
+
+- The Guardrails First framework for SOC agents rests on four pillars: organizational context, policy constraints, trust through auditability, and humans in the loop for critical actions.
+- Train agents on your own case notes and analyst SOPs, rewrite jargon-heavy steps so an agent can follow them, and backtest every increment against alerts your team already labeled.
+- Scope each agent's tools to its job, so an enrichment agent cannot lock out users or a domain controller, and gate every proposed action through policy before it runs.
+- Require a full audit trail of the data used, the reasoning, every action taken and the final recommendation before trusting any built or bought SOC agent.
+- Roll out in stages: shadow mode with SOC leads, then optional suggestions to all analysts, then bounded autonomy for low-risk work such as employee-reported phishing.
+
 ## How to cite this talk
 
 Neal Iyer, "Guardrails First: Designing Safe, Scalable, and Accountable AI Agents for Security Operations", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Neal_Iyer_guardrails_ai_accountability

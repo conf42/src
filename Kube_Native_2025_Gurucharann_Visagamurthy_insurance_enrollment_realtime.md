@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Ikd283APUkQ
 
 Discover how real-time underwriting and Kubernetes-native enrollment workflows are transforming insurance! Learn to build scalable, AI-driven systems that cut delays, boost accuracy, and elevate CX turning digital transformation into a competitive edge.
 
+## Key takeaways
+
+- Traditional underwriting takes 5 to 15 days and up to 30% of applications stall on missing information, which drives abandonment and lost conversions.
+- An AI underwriting pipeline on Kubernetes scores risk from credit, medical history, pharmacy, lifestyle and wearable data in under 60 seconds, with monitoring for bias, compliance breaches and data drift.
+- Enrollment automation with ID verification, embedded e-signatures and validation APIs before submission cut application errors by up to 70%.
+- Exception-based review lets about 85% of applications complete automatically while the riskiest 15% go to human underwriters, which also reassures regulators.
+- Kafka events adapt applications mid-flight, hybrid cloud keeps sensitive data on-prem, and autoscaling, multi-region deployment and automated failover keep open enrollment peaks running.
+
 ## How to cite this talk
 
 Gurucharann Visagamurthy, "Cloud-Native Insurance: Real-Time Underwriting & Enrollment at Kubernetes Scale", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Gurucharann_Visagamurthy_insurance_enrollment_realtime

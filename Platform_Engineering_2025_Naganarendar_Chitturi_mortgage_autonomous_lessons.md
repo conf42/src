@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=UPhNv3VlkGI
 
 Ready to build AI platforms that think and act autonomously? Discover battle-tested architectural patterns from mortgage AI systems that process complex workflows with minimal human intervention.
 
+## Key takeaways
+
+- A typical mortgage process has 47 interconnected steps, and simple queue-based agent handoffs lock up when concurrent, interdependent tasks like flood zone inspection and insurance checks run on different timelines.
+- Design events with just enough context: an income verification completed event carries the verified amount, confidence score, method and anomalies, but never the raw bank statements, keeping agents loosely coupled.
+- Event sourcing lets agents rebuild state for applications that stay open 60 days or more, queues failed requests during outages, and provides a replayable record of every decision for regulators.
+- Versioned agent deployment lets in-flight applications finish on older agent versions while new ones get updated agents, and runtime configuration lets business rules change without redeploying code.
+- Track decision reversal rate, how often human underwriters overturn agent decisions, along with agent confidence patterns, and turn experienced underwriters into agent trainers rather than competitors.
+
 ## How to cite this talk
 
 Naganarendar Chitturi, "Building Agentic AI Platforms: Lessons from Autonomous Mortgage Processing at Scale", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Naganarendar_Chitturi_mortgage_autonomous_lessons

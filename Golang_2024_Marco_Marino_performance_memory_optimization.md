@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=KRX3pr5iR2E
 
 Have you ever asked yourself why Go is fast and how to squeeze more speed from you Go apps? This talks dive deep into Go memory model and runtime scheduler and which best practices to use to make your Go code lightning fast.
 
+## Key takeaways
+
+- Java maps each thread to a kernel thread, so at 1,000 threads only about 27% of CPU went to real work versus 51% at 100, because of context switching.
+- Go's M:N scheduler multiplexes goroutines onto few OS threads with work stealing, and goroutine stacks start around 2 KB and grow or shrink on demand.
+- Write benchmarks with testing.B, run them with -run=x and -benchmem, and compare before and after results with benchstat, which showed one pipeline 40% faster with 86% fewer allocations.
+- Use -cpuprofile and -memprofile with go tool pprof, then top and list, to find hot lines, such as a hand-written character loop slower than strings.ToLower.
+- Keep benchmark results so the compiler cannot eliminate the code under test, raise -benchtime for more profiler samples, and benchmark on a stable machine.
+
 ## How to cite this talk
 
 Marco Marino, "Go Performance Unleashed - Memory Model, Profiling and Optimization for your Go apps", Conf42 Golang 2024, April 25 2024. https://www.conf42.com/Golang_2024_Marco_Marino_performance_memory_optimization

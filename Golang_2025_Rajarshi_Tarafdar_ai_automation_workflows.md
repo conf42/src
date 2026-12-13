@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=--_J98nRWpo
 
 Unlock the future of work with AI and Golang! Learn how the Collaborative Workflow Intelligence Framework (CWIF) combines human expertise and AI to revolutionize industries like manufacturing, logistics, and finance. Discover real-time optimizations, scalable automation,
 
+## Key takeaways
+
+- The Collaborative Workflow Intelligence Framework draws explicit boundaries between AI and human decision authority, with AI handling data-heavy routine work and people making ethical and context-sensitive calls.
+- Go powers the performance-critical path of the framework, the data collection and transformation microservices, where goroutine concurrency and static typing matter most.
+- In manufacturing, Go microservices normalize data from heterogeneous factory sensors for predictive maintenance, cutting unplanned downtime by 23% and production delays by 17%.
+- A regional logistics provider cut costs by 8 to 12% and raised on-time delivery by 14%, and a mid-size bank improved loan approval efficiency by 25% while keeping its risk profile.
+- Adoption works best in four stages: map processes and decision boundaries, run AI in recommendation-only mode, move to supervised automation, then optimize continuously from feedback.
+
 ## How to cite this talk
 
 Rajarshi Tarafdar, "Optimizing Collaborative Workflows with AI and Golang: A Scalable Framework for Automation-Heavy Industries", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Rajarshi_Tarafdar_ai_automation_workflows

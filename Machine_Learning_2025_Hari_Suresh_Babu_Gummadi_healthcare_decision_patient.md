@@ -26,6 +26,14 @@ Attendees will gain actionable strategies to:
 - Optimize **preventive care** delivery - Address **healthcare disparities** - Drive improved **population health outcomes**
 By leveraging the power of data and AI, healthcare organizations can transform patient care, reduce costs, and advance equity at scale.
 
+## Key takeaways
+
+- Multimodal healthcare AI combines electronic health records, patient-reported outcomes, genomic profiles and wearable sensor data into one view for personalized care decisions.
+- Automating routine analysis cut clinical documentation time by 42%, saving about 3.5 hours per clinician weekly that can go back to patient care.
+- Analyzing subtle changes across multiple vital signs can flag patient deterioration up to 48 hours before conventional monitoring, with detection rates of 65 to 96% versus 10 to 65%.
+- Proactive care that targets AI-identified high-risk patients reduced potentially preventable hospital admissions by 27% in one intervention.
+- A five-year study across 27 healthcare systems reported a 34% gain in clinical efficiency, 41% fewer adverse events and 23% higher patient-reported satisfaction.
+
 ## How to cite this talk
 
 Hari Suresh Babu Gummadi, "From Data to Decision: How Multimodal AI Is Transforming Patient-Centered Healthcare", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Hari_Suresh_Babu_Gummadi_healthcare_decision_patient

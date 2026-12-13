@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=fCJIA2VX6P0
 
 Learn how automation transforms compliance from a bottleneck into a strategic advantage for ML-driven SaaS. This talk reveals practical, data-backed methods to scale securely, reduce engineering overhead, and build sustainable, high-trust platforms powered by continuous compliance.
 
+## Key takeaways
+
+- AI support assistants that pull together fragmented troubleshooting articles can automate around 70% of internal IT access and permission tickets.
+- Release management tools should run compliance, security and regression checks on every new design, whether it changes APIs, UI or Terraform infrastructure.
+- Keep a human code review on every pull request, then let automated gates enforce code coverage thresholds, generate tests and simulate attacks such as cross-site scripting before merge.
+- Roll out changes through Terraform to a production-like environment, then a small low-traffic region, and only then to the most popular regions.
+- Alert before the SLA breaks: for a 500 ms request target, expect 200 to 250 ms and start alarming at 300 ms, and use ML to right-size underused instances to cut cost and carbon.
+
 ## How to cite this talk
 
 Pooja Ranjan, "Stop Failures Before They Happen: Gradient Boosting for Perfect Flows", Conf42 Machine Learning 2026, February 19 2026. https://www.conf42.com/Machine_Learning_2026_Pooja_Ranjan_finetuning_foundation_models

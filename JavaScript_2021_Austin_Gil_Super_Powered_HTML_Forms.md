@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ATqDrIkA8fA
 
 I spent a year writing a series of articles that explored best practices for building HTML forms in terms of semantics, accessibility, styling, user experience, and security. I want to show you how to leverage those lessons with JavaScript to give your forms super powers without bloating your client-side bundles.
 
+## Key takeaways
+
+- Use native inputs instead of div-based controls: a 2019 survey of 1,400 developers found styling is the main reason controls get rebuilt, yet CSS pseudo-classes and appearance: none now cover most custom looks.
+- The ValidityState API on each input exposes which HTML validation constraints fail, letting you toggle aria-invalid and show custom messages linked with aria-describedby.
+- Add novalidate from JavaScript, call checkValidity on submit and focus the first invalid input, so custom validation keeps native behaviour and still works if scripts fail.
+- One generic submit handler can build any fetch request from the form's action, method, enctype and FormData, falling back to a normal HTML submission.
+- Prevent data loss with a beforeunload prompt when a form has changes, and back up non-sensitive form values to local storage until submission.
+
 ## How to cite this talk
 
 Austin Gil, "Building Super Powered HTML Forms with JavaScript", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Austin_Gil_Super_Powered_HTML_Forms

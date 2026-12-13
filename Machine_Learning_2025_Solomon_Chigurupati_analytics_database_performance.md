@@ -14,6 +14,14 @@ Furthermore, predictive models provide 97% accuracy in resource allocation forec
 The synergy between AI and DBAs fosters a collaborative approach, where AI automates routine tasks while humans focus on strategic decisions. This framework has demonstrated a 45% reduction in total cost of ownership for database infrastructure, enabling businesses to achieve operational resilience and improved performance, even during periods of high demand.
 This presentation will explore the integration of AI into database optimization and its transformative impact on enterprise performance management, highlighting the business value, enhanced decision-making, and cost-efficiency it offers to organizations.
 
+## Key takeaways
+
+- Reactive database tuning falls short: 87% of configuration parameters typically stay unchanged despite shifting workloads, and DBAs spend most tuning time on trial and error.
+- The framework layers data collection, analysis, optimization and implementation, learning from query statistics, resource metrics and logs with reinforcement learning.
+- Low-risk optimizations can be applied automatically, while complex changes such as larger index or resource shifts go through DBA review with safeguards.
+- In an e-commerce case study, 0.03% of distinct queries caused over 70% of peak database load, giving clear optimization targets.
+- After six months the platform saw a 40% cut in over-provisioning, 28% lower average query latency and 17 bottlenecks prevented before customers noticed.
+
 ## How to cite this talk
 
 Solomon Chigurupati, "Leveraging AI-Powered Predictive Analytics to Optimize Enterprise Database Performance", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Solomon_Chigurupati_analytics_database_performance

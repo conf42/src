@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=OZzch6Gm8LQ
 
 Transform incident management from reactive to proactive using AI-powered testing. Learn how predictive analytics and intelligent automation prevent SAP/Salesforce failures before they impact production, reducing incidents by 68%.
 
+## Key takeaways
+
+- Agents that read SAP transports, LiveCompare reports and Salesforce GitHub pull requests can work out the regression impact automatically, cutting manual testing by 40 to 50 percent.
+- Predictive models trained on past defect and production incident data point testing at high-risk modules such as sales and distribution or inventory before an SAP S/4HANA upgrade.
+- Machine learning can prune huge regression suites of redundant tests, shrinking test cycles from weeks to days while keeping coverage.
+- NLP can turn functional specs, user stories and change logs into precise test cases, with humans still reviewing the generated tests.
+- Start with a pilot on a single module, build a clean test data strategy, then put AI testing into CI/CD with real-time quality gates and automated rollback.
+
 ## How to cite this talk
 
 Vijay Kumar Kola, "AI-Powered Testing: Preventing SAP & Salesforce Incidents Before They Happen", Conf42 Incident Management 2025, October 2 2025. https://www.conf42.com/Incident_Management_2025_Vijay_Kumar_Kola_sap_salesforce_testing

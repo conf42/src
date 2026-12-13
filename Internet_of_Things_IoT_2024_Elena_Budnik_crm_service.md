@@ -8,6 +8,13 @@ Video: https://www.youtube.com/watch?v=TIVxHVsPzOE
 
 Integrating IoT with CRM empowers SMEs to predict customer needs, automate responses, and reduce service delays. With real-time data, SMEs can shift from reactive to proactive service, building loyalty and efficiency. It’s a game-changer for SMEs aiming to provide top-notch customer experiences.
 
+## Key takeaways
+
+- Feeding real-time IoT device data into a CRM lets SMEs automate alerts, schedule maintenance and fix issues before customers notice them.
+- Proactive service from IoT data cuts downtime costs through predictive maintenance and improves customer retention.
+- Typical stacks pair an IoT platform such as AWS IoT, Azure IoT Hub or Google Cloud with a CRM like Salesforce, HubSpot or Microsoft Dynamics.
+- Start with scalable, modular solutions, secure devices and CRM data, train staff, and audit privacy compliance such as GDPR regularly.
+
 ## How to cite this talk
 
 Elena Budnik, "The Future of IoT and CRM Integration: Enabling Proactive Customer Service for SMEs", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Elena_Budnik_crm_service

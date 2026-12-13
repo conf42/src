@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=5HmkGbF74qE
 
 Discover how modern JavaScript frameworks are revolutionizing healthcare claims! Learn to automate EDI 837 validation, boost accuracy, and build AI-ready systems that cut costs, reduce errors, and future-proof revenue ops—all in one powerful session.
 
+## Key takeaways
+
+- Studies show 15 to 20 percent of healthcare claims are denied on first submission and about a third of those are never recovered, while each denial takes 30 to 45 days to resolve.
+- Validating EDI 837 claims before they reach the payer covers four checks: real-time eligibility via payer APIs, provider credentialing against NPPES or CAQH, date logic and ICD-10, CPT and HCPCS code accuracy.
+- Parsing raw ANSI X12 837 segments and loops into structured JSON lets every downstream service read claim data as key-value pairs instead of fighting EDI syntax.
+- Keeping validation rules as metadata-driven configuration per claim type and payer lets teams update yearly code set changes without touching the codebase.
+- Institutional, professional and dental claims need different rules, such as revenue codes, place of service and telehealth modifiers, or tooth surface and CDT codes, on shared modular infrastructure.
+
 ## How to cite this talk
 
 Nachi Gudipudi, "AI-Ready EDI 837 Validation: Automating Claims with Modular JS Frameworks", Conf42 JavaScript 2025, October 30 2025. https://www.conf42.com/JavaScript_2025_Nachi_Gudipudi_edi_validation_automating

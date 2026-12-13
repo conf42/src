@@ -11,6 +11,14 @@ Are you a developer or an architect who’s curious about managing and securing 
 With an increase in the number of APIs, it complexities associated with managing the APIs increase proportionally. We need a sustainable solution to manage our entire API lifecycle efficiently. We can achieve this with the help of MuleSoft’s Universal API management. In this session, we shall learn more about Universal API management and how to manage, secure, and govern the APIs effectively throughout the lifecycle
 By the end of the presentation, you’ll have a fair idea about API Management and how to protect your API ecosystems
 
+## Key takeaways
+
+- API proliferation across clouds and platforms leaves APIs in silos with limited visibility and inconsistent security, so management needs one central plane that covers APIs regardless of where or how they were built.
+- Apply governance rule sets such as security best practices at design time, so a spec that skips authentication fails validation before any code is written, much like SonarQube does for code.
+- Mocking an API from its RAML or OAS spec lets developers try endpoints and responses during design, saving iterations before implementation.
+- API Governance profiles mark each API conformant or non-conformant against chosen rule sets and email the API contact when one falls out of compliance.
+- Policies such as basic authentication, IP allow and block lists, JSON threat protection, JWT validation and message logging can be added to a deployed API through a gateway without code changes.
+
 ## How to cite this talk
 
 Akshata Sawant, "Sustainable API Management", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Akshata_Sawant_sustainable_api_management

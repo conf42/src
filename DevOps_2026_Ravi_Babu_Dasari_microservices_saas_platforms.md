@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=jXqPIOcf6Tk
 
 Discover how a shared-cluster deployment platform slashes testing time, cuts infrastructure costs, and accelerates microservices delivery without sacrificing security or isolation.
 
+## Key takeaways
+
+- Dedicated clusters per feature branch waste money and provision slowly, and canary builds are built for production rollouts, not for many parallel development branches.
+- A shared cluster keeps a baseline of unchanged services, and each feature branch gets its own namespace with only the modified services deployed and its own URL.
+- Generated wildcard ingress rules route each branch's calls to its own services or the baseline, while network policies stop feature namespaces from talking to each other.
+- Analyze each branch's diff: a new endpoint without schema changes can share the baseline database, while a migration gets a replicated database in the branch namespace.
+- Add resource quotas per namespace, wire deployments into CI/CD, and adopt in phases, starting with stateless services like the UI before tackling stateful ones.
+
 ## How to cite this talk
 
 Ravi Babu Dasari, "Scaling Microservices Development: A Shared-Cluster Deployment Platform for Faster, Cost-Efficient SaaS Delivery", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Ravi_Babu_Dasari_microservices_saas_platforms

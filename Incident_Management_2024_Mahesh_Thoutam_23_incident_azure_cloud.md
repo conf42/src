@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=qW7BpWvJlT8
 
 Unlock the secrets to a smooth Azure cloud migration with top strategies for proactive incident management! Learn how to reduce downtime, enhance compliance, and cut costs by 50% using automation and real-time monitoring. Master your migration journey and ensure seamless cloud operations!
 
+## Key takeaways
+
+- Azure migrations commonly stumble on unexpected costs, performance degradation and incompatibilities between legacy systems and cloud platforms.
+- Pick per workload among rehosting, refactoring, re-architecting, rebuilding and replacing, trading speed against how much cloud-native benefit you gain.
+- Plan before moving: map application dependencies and criticality, assess team cloud skills, and project Azure costs and ROI to secure stakeholder buy-in.
+- Migrate in phases, testing and validating each stage before the next, to limit risk and disruption.
+- Use Azure Security Center for security and compliance monitoring, and audit data before, during and after migration with tools such as Azure Data Box.
+
 ## How to cite this talk
 
 Mahesh Thoutam, "Optimizing Incident Management in Azure Cloud Migrations: Best Practices and Pitfalls to Avoid", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Mahesh_Thoutam_23_incident_azure_cloud

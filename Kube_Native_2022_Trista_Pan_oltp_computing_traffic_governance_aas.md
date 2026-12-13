@@ -10,6 +10,14 @@ Although RDS allows you to quickly create a database cluster on the cloud, effic
 How to load balance and manage data traffic between apps and databases, to deliver optimal user experience while maintaining query cost awareness? How to SQL audit or block list apps’ visits?
 This talk will focus on providing you with a solution for elastic and secure OLTP cloud computing with your MySQL, PostgreSQL, SQLServer, and Oracle database.
 
+## Key takeaways
+
+- Every database has computing and storage parts; a distributed database separates them, while a monolithic one keeps both on one machine.
+- Existing MySQL or PostgreSQL instances can become the storage nodes of a distributed database by adding Apache ShardingSphere as the computing layer, without changing the databases.
+- Splitting compute and storage lets you scale independently: add ShardingSphere-Proxy instances for more computing power or add database instances and let ShardingSphere reshard the data.
+- ShardingSphere-Proxy routes SELECT statements to replicas and INSERT, UPDATE and other changes to primaries, and reroutes traffic when a primary fails.
+- Helm charts deploy ShardingSphere-Proxy on Kubernetes, with a governance node syncing metadata across proxies and an operator handling availability and scaling.
+
 ## How to cite this talk
 
 Trista Pan, "Online OLTP computing and traffic governance as a service for true digital transformation", Conf42 Kube Native 2022, October 20 2022. https://www.conf42.com/Kube_Native_2022_Trista_Pan_oltp_computing_traffic_governance_aas

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Zpe_4tsvoks
 
 Real IoT deployment: 157 medical devices, 97.8% uptime, $437K savings, 91.3% failure prediction accuracy. Edge computing + ML + Zero Trust security = proven results. Learn the architecture that transformed healthcare maintenance operations.
 
+## Key takeaways
+
+- Predictive maintenance for diagnostic devices replaces fix-after-failure with a pipeline of device telemetry, edge filtering, secure MQTT or HTTPS transport, time series storage and ML-driven maintenance recommendations.
+- Edge pre-processing reduces the data sent to the cloud while still flagging critical anomalies locally, close to the device.
+- Zero trust for medical devices means mutual TLS for every connection, scheduled automatic certificate rotation, real-time revocation of compromised credentials and audit trails for HIPAA and FDA reporting.
+- Failure prediction models must handle class imbalance from rare failure events, stay interpretable for software as a medical device rules, and keep learning from technician feedback.
+- Start with a pilot on a limited fleet before enterprise rollout, and wire predictions into automated ticketing so insights turn into maintenance work.
+
 ## How to cite this talk
 
 Ramakrishna Ambati, "Secure IoT Edge Architecture: Predictive Maintenance for Medical Diagnostic Systems", Conf42 Internet of Things (IoT) 2025, December 18 2025. https://www.conf42.com/Internet_of_Things_IoT_2025_Ramakrishna_Ambati_maintenance_predictive_medical

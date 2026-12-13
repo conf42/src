@@ -17,6 +17,14 @@ We'll dive into:
 
 This system processes millions of messages daily, reducing reviewer load by 60% while catching 95%+ of violations. Attendees will get a blueprint for LLM-powered moderation pipelines that balance safety, scale, and false positives — critical for LLM-generated content and agentic interactions.
 
+## Key takeaways
+
+- Treat moderation policy as the model specification: violation types become labels, severity becomes a risk score, and reviewer decisions become corrected training data.
+- Deduplicate exact, normalized and near-duplicate messages before training, otherwise the model memorizes scam templates and fails as soon as the wording changes.
+- For rare violations, let an LLM pre-label sampled batches as normal, violation or borderline with few-shot examples from a human-validated golden set, and skip already-labeled texts with a hash journal.
+- Use a hybrid stack as a division of labor: rules for obvious patterns, lightweight BERT-like classifiers for high-volume categories, LLM judges for gray zones such as grooming or romance fraud, and humans as policy authority.
+- Set thresholds per category and severity and recalibrate them when policy, abuse mix, model or reviewer capacity changes; the system cut reviewer load by 60 percent while catching over 90 percent of violations.
+
 ## How to cite this talk
 
 Andrei Shcherbinin, "Building an ML Automoderation System for LLM-Augmented Online Platforms", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Andrei_Shcherbinin_moderation_safety_platforms

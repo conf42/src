@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=gMyrTQ3QAUI
 
 In an ideal world, you wouldn't want a pager waking you, your dog, or your neighbors in the middle of the night! How could this have been handled differently? Drawing from real-life experiences, this talk will share valuable lessons to help keep those late-night pager alerts at bay
 
+## Key takeaways
+
+- Load test the maximum connections a host can handle and cap them, because hosts pinned at 100 percent CPU fail health checks and auto scaling keeps replacing them.
+- Retries multiply across microservice layers into retry storms, so standardize exponential backoff, respect HTTP 429 responses and add circuit breakers for dependencies.
+- Every bad commit that reaches production exposes a gap in code review, testing, gating or change management, so treat it as a process lesson rather than individual blame.
+- Treat production-impacting scripts, especially ones referenced in runbooks, with the same testing and code review rigor as production commits.
+- Run blameless SEV reviews with a full timeline, ask why repeatedly to find the root cause, and track every action item with a deadline.
+
 ## How to cite this talk
 
 Zuodong Xiang, "What can possibly go wrong: lessons in building resilient systems at Amazon and Meta", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Zuodong_Xiang_52_resilient_systems_amazon

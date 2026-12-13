@@ -18,6 +18,14 @@ of how to democratize SLOs, what objectives they should target for
 enterprise-level reliability, and how to communicate and implement
 error budgets across multiple teams.
 
+## Key takeaways
+
+- Define an SLI as a rule separating good from bad requests (metric, operator, value), and an SLO as the share of good requests against a success objective over a stated time period.
+- Enterprise customers expect about 99.95% success, so fix the objective there and calibrate the SLI by finding the latency threshold, such as 100 ms, met during a known-good period.
+- An SLO without a time period is not actionable; reuse one SLI with different windows, such as a week for managers, a month for directors and a quarter for executives.
+- Averaging p95 values from nodes with different latency profiles gave about 430 ms against a true aggregate of 230 ms, so use histograms that store raw counts per latency band instead.
+- For distributed services, give each tier including third-party dependencies its own error budget and add up error rates to see what customers experience and where to focus reliability work.
+
 ## How to cite this talk
 
 Fred Moyer, "Techniques for SLOs and Error Budgets at Scale", Conf42 Observability 2023, June 8 2023. https://www.conf42.com/Observability_2023_Fred_Moyer_slos_error_budgets_scale

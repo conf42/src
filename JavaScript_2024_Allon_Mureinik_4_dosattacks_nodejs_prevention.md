@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ICwdGUjpV-o
 
 Node.js’ single-threaded nature makes it very susceptible to DOS attacks. In this talk I’ll cover some common mistakes that could make a Node.js application may vulnerable to DoS attacks and some common best-practices to defend against such attacks.
 
+## Key takeaways
+
+- Node.js DoS is about blocking the single event loop, not raw speed: a slow request is fine as long as legitimate requests are still served meanwhile.
+- JSON.parse and express.json run on the event loop in time linear to input size, so set size limits that match real inputs and use streaming parsers such as BFJ for genuinely large payloads.
+- A billion laughs XML bomb of just 650 bytes with seven entity levels expands to about 30 MB in memory, so disable entity expansion in parsers like libxmljs, and remember that YAML bombs work the same way.
+- Backtracking regexes such as (a+)+ blow up exponentially, where around 35 characters can block the loop for minutes, so check regexes with SAST tools, limit input length, and prefer RE2 or Validator.js.
+- Never call synchronous APIs like fs.readFileSync while serving requests, because cloud storage can be slow, and review library defaults since they are rarely tuned for production.
+
 ## How to cite this talk
 
 Allon Mureinik, "This DoS goes loop-di-loop - preventing DoS attacks in your Node.js application", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Allon_Mureinik_4_dosattacks_nodejs_prevention

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=xo8usJEjcIQ
 
 As ML models power mission-critical applications, scalable MLOps is key to reliability and efficiency. This talk explores automating ML pipelines, CI/CD for ML, model monitoring, and governance. Learn best practices to streamline deployment and ensure responsible AI at an enterprise scale.
 
+## Key takeaways
+
+- Unmonitored models fail silently: a credit risk model trained on pre-2020 data kept misclassifying risk for months after COVID changed consumer behavior, causing large losses.
+- MLOps differs from DevOps because it manages code, data and models together, and LLM Ops extends it to prompt pipelines, retrieval augmentation and fine-tuning.
+- Prompts and prompt chains should be version-controlled and tested in CI/CD against historical interactions, with shadow deployments and rollbacks just like model releases.
+- LLM monitoring adds hallucination rate, toxicity, bias and grounding to classical metrics such as accuracy, drift, latency and cost, with unsafe outputs flagged for human review.
+- Automate pipelines with Airflow or Kubeflow so retraining and retrieval index refreshes happen without manual steps, and use feature stores for ML and prompt stores for LLMs.
+
 ## How to cite this talk
 
 Naveen Edapurath Vijayan, "MLOps at Scale", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Naveen_Edapurath_Vijayan_mlops_scale

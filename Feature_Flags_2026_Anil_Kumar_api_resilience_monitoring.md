@@ -18,6 +18,14 @@ Participants will leave with actionable patterns for integrating feature flags i
 
 This session is intended for platform engineers, SREs, architects, and engineering leaders responsible for building and operating reliable cloud-native systems.
 
+## Key takeaways
+
+- A self-healing control loop observes, detects, correlates, acts, validates and learns, and it must never assume that running a recovery action means the problem is solved.
+- Combine metrics, logs, distributed tracing and synthetic checks, and prefer anomaly detection over static thresholds, which miss gradual drift as workloads and deployments change.
+- Circuit breakers give immediate containment by stopping calls to a failing dependency, while feature flags give durable control by switching to an alternate workflow or disabling the dependent feature.
+- Safe auto-healing needs preconditions that confirm the diagnosis, cooldown periods before repeating actions, and escalation to a human when repeated actions fail.
+- Log the trigger, the signals used, the flag state before and after, and routing changes for every automated recovery, so engineers can tell why an action happened and whether it worked.
+
 ## How to cite this talk
 
 Anil Kumar, "Feature Flag–Driven API Resilience Through Autonomous Monitoring and Auto-Healing", Conf42 Feature Flags 2026, October 15 2026. https://www.conf42.com/Feature_Flags_2026_Anil_Kumar_api_resilience_monitoring

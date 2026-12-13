@@ -10,6 +10,14 @@ Static sites are great. They are fast, cheap, secure, and easy to maintain. But 
 
 We will talk about static web pages, static site generation and, in particular, Next.js. We will present Next.js Incremental Static Regeneration (ISR). We'll see how it works and code a little example.
 
+## Key takeaways
+
+- Static pages are fast, cheap, secure, easy to scale and stable because the same files go to every visitor without code running per request.
+- Static site generation builds every page at build time, so build times keep growing as a blog or store adds pages, and atomic deployment rolls back the whole build on any error.
+- Next.js lets each page choose static generation, server-side rendering or client-side rendering within the same project.
+- With Incremental Static Regeneration, setting revalidate in getStaticProps serves the cached page and rebuilds only that page in the background after the interval, so later visitors see the update.
+- ISR pages persist between deployments, which breaks atomic deployment and lets pages from different versions coexist, so weigh that trade-off.
+
 ## How to cite this talk
 
 Facundo Giuliani, "Incremental Static Regeneration: Static sites on steroids", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Facundo_Giuliani_Incremental_Static_Regeneration

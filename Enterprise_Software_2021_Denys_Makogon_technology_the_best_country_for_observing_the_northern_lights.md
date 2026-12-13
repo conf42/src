@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=9r5_L0vpIPc
 
 Having a background in data analysis, a bit of machine learning, I decided to solve this problem as a software engineer - define a problem, find consumable data sources and do some code for the sake of "The Best Country for observing Northern Lights".
 
+## Key takeaways
+
+- Northern lights visibility can be modelled as data: each country is a set of nine or more GPS locations, each with hourly weather forecasts over roughly 226 autumn-to-spring days, combined with solar and geomagnetic activity data.
+- Java streams suit data pipelines because intermediate operations are lazy, the stream stores only metadata rather than the collection, and parallel streams spread work over the common or a custom ForkJoinPool.
+- Use parallel streams only when per-item cost outweighs thread overhead and the source splits efficiently, as ArrayList and HashMap do; if partitioning costs more than processing, the effort is wasted.
+- The JDK 11 HTTP client offers synchronous and asynchronous requests over HTTP/1.1 and HTTP/2, which matters when a pipeline makes around 55,000 weather API calls that would otherwise block threads.
+- Project Loom virtual threads make blocking cheap, so fetch I/O-bound data on virtual threads first and keep CPU-bound processing on the smaller pool of OS threads.
+
 ## How to cite this talk
 
 Denys Makogon, "The technology behind "The Best Country for observing the Northern Lights”", Conf42 Enterprise Software 2021, March 25 2021. https://www.conf42.com/Enterprise_Software_2021_Denys_Makogon_technology_the_best_country_for_observing_the_northern_lights

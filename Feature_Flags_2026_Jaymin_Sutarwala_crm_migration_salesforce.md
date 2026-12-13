@@ -12,6 +12,14 @@ This session shares how feature-flag-driven rollout strategy was used to control
 
 Attendees will learn how progressive rollout patterns applied to a regulated, PHI-sensitive environment reduced the risk of duplicate records and broken personalization mid-migration, how flag-gated cutover supported governed, auditable rollback points at each stage, and how this approach let the team validate campaign performance and triggered communications on the new platform before fully decommissioning vendor dependencies. The talk translates feature-flag migration patterns more commonly seen in pure engineering contexts into a regulated, patient-data-heavy environment where governance and auditability carry as much weight as rollout speed.
 
+## Key takeaways
+
+- Treat a CRM migration as a feature release: deploy the new platform fully, then activate it per cohort, capability, channel and integration through a migration control plane.
+- Track each unit through explicit states: legacy only, shadow, dual run, pilot, new primary and legacy disabled, each with entry criteria, a way back and a recorded approver.
+- Choose cohorts deliberately by team, segment, data complexity or region rather than random percentages, and make assignments sticky by hashing a stable identifier.
+- Route integrations through the control plane with correlation IDs, idempotent writes, duplicate detection on business keys and a watched dead letter queue, and suppress all side effects in shadow mode.
+- In a regulated PHI environment, audit every flag change, carry consent with the record on both paths, keep sensitive data out of flag context, and tag telemetry with flag state via OpenTelemetry.
+
 ## How to cite this talk
 
 Jaymin Sutarwala, "De-Risking a Legacy CRM Migration in Life Sciences: Feature-Flag-Driven Rollout Strategy for a Governed Salesforce Patient Engagement Platform", Conf42 Feature Flags 2026, October 15 2026. https://www.conf42.com/Feature_Flags_2026_Jaymin_Sutarwala_crm_migration_salesforce

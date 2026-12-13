@@ -15,6 +15,14 @@ In a traditional native mobile app, the UI layout and presentation is created by
 
 User interfaces in these applications become dynamic by separating the UI from the data it displays. Although the UI is part of the application binary, the data is typically fetched from a server and embedded in the UI, so the user interface is built into the application, making it inflexible and difficult to update. In an SDUI implementation, the responsibility for describing screens is removed from the application, so when the application makes a request to the server, it returns not only the data but also the application's UI.
 
+## Key takeaways
+
+- Hypothesis testing needs a statement, a metric and a success criterion; on mobile, store releases make front-end tests like comparing value propositions slow, while back ends can deploy many times a day.
+- With server-driven UI the server returns the screen layout along with the data, so one app version can run several UI variants for A/B tests, regions or individual users without a store update.
+- Server-driven UI needs a design system where every UI element is a component, plus a JSON contract between back end and front end describing which components a screen shows.
+- Avoid server-driven UI for static screens, a design system that changes often, code without layers separating business rules from UI, or services that cannot scale or support A/B tests.
+- The open source Beagle framework lets a Kotlin back end describe screens, conditions and requests in a DSL serialized to JSON, rendered as native components laid out with Yoga flexbox.
+
 ## How to cite this talk
 
 Lucas Cesar Nogueira Fonseca, "How to update apps and perform rollouts without going through stores from a single code?", Conf42 Mobile 2022, February 17 2022. https://www.conf42.com/Mobile_2022_Lucas_Cesar_Nogueira_Fonseca_update_apps_perform_rollouts_no_going_through_stores__singl

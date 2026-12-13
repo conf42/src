@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Dzl9ipXv2g0
 
 Transform your AWS Well-Architected reviews with generative AI. Turn time-consuming manual assessments into automated, intelligent evaluations that deliver deeper insights and actionable recommendations in minutes instead of days. Save time, reduce oversights, and scale efficiently.
 
+## Key takeaways
+
+- Manual Well-Architected reviews across six pillars and lenses become slow and inconsistent as cloud footprints grow, which makes them a good candidate for generative AI assistance.
+- Plain prompting struggles with limited context, so the WAFR accelerator grounds Claude on Amazon Bedrock with a knowledge base built from the Well-Architected documentation in OpenSearch Serverless.
+- Quick mode groups all questions for a pillar into one prompt for fast self-checks, while deep mode answers each question separately and creates a workload with selected choices, notes and a milestone in the AWS Well-Architected Tool.
+- The review pipeline runs on Step Functions and Lambda: Textract extracts the uploaded architecture document, then relevant framework passages are retrieved, ranked and added to the prompt for each question.
+- The quality of the uploaded architecture document drives the assessment, and prompts are designed to report when the document lacks enough information rather than guess.
+
 ## How to cite this talk
 
 Shoeb Bustani, "Accelerate AWS Well-Architected reviews with Generative AI", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Shoeb_Bustani_aws_reviews_architecture

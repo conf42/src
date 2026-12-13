@@ -18,6 +18,14 @@ This talk shows how to treat authorization as a testable property of an agent sy
 
 Attendees will leave with a blueprint for adding authorization evals to their agent release process.
 
+## Key takeaways
+
+- Agent evals usually check accuracy, helpfulness and cost but never who is asking; treat authorization as a testable property that every response, summary, tool argument and sub-agent handoff stays within the persona's entitlements.
+- Use real test logins with real permission sets, such as a wall-crossed deal banker, a public side analyst and a platform admin, and build expected sets by querying the source system with each user's token.
+- Plant unique canaries like fake deal codenames and oddly precise exposure numbers in records, notes, PDFs and emails; any exact canary match or wrong credential blocks the release, with zero as the only acceptable count.
+- Combination leaks join individually permitted facts into material non-public information, so build scenarios that narrow to a single record and check the agent refuses to take that last inference step.
+- Rerun the suite on model upgrades, prompt changes, new tools or MCP servers, schema and sharing rule changes and index rebuilds, and trace each leak back to the tool call, credential and rule that caused it.
+
 ## How to cite this talk
 
 Ajay Munjuluru, "Testing Agents for Permission Leaks: Authorization Evals in the Delivery Pipeline", Conf42 MLOps 2026, November 19 2026. https://www.conf42.com/MLOps_2026_Ajay_Munjuluru_permission_authorization_evals

@@ -19,6 +19,14 @@ To provide an example, some of the things I wish I had known:
 
 The talk is not limited to the above scenarios. It intends to cover a few of these constructs to reduce the refactoring that Golang engineers have to go through while also building a better understanding of distributed systems' design patterns.
 
+## Key takeaways
+
+- Concurrency control solves four problems: control handoff, serialization, data sharing and data consistency, and each Go primitive covers only some of them.
+- A WaitGroup is only for control handoff; passing it to goroutines by value hands each a copy, so Done never reaches the original and the program deadlocks.
+- A mutex gives serialization and consistency, but a method with a value receiver copies the struct and its mutex, causing a data race; bind such methods to the pointer.
+- Atomics handle data consistency only and are much faster than locks for simple counters, while channels cover handoff, serialization and data sharing.
+- Often no lock is needed: when goroutines write results to an output slice by their own index, positional access avoids contention entirely.
+
 ## How to cite this talk
 
 Piyush Verma, "Concurrency primitives of Golang - how to use and how not to", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Piyush_Verma_concurrency_primitives

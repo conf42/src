@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=RFLefwDBR4Y
 
 We created an Observability Passport for every project — a single source of truth with links to logs, Sentry, telemetry, and security tools. I'll show how it simplifies diagnostics, speeds up incident response, and improves app stability and team transparency.
 
+## Key takeaways
+
+- An observability passport is one page per project linking every source of truth: the error tracker, logs, metrics, traces, vulnerability reports, SLOs, test coverage and Swagger docs.
+- SLA formalises the business promise, SLO sets an internal target such as 95% of API responses under 200 ms, and SLI measures how many requests actually meet it.
+- An error budget turns an SLO into a planning tool: at 99.9% availability the budget is 0.1%, and when it runs out feature work freezes until stability returns.
+- DefectDojo tracks vulnerabilities with severity-based SLAs, such as zero critical issues in production and seven days to fix those already found.
+- Product analytics events can expose broken components, like a currency switcher firing an extra trigger or a listing-page event sent from the booking page because of a cache bug.
+
 ## How to cite this talk
 
 Vadim Tsaregorodtsev, "Observability Passport: Navigating the What, Where, and When of Your Frontend App", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Vadim_Tsaregorodtsev_passport_frontend_navigating

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ADZwH-lsc2c
 
 AI predictive maintenance cuts downtime 50%, costs 31%, delivers 385% ROI. Yet 60% fail. My talk reveals why and how to succeed based on 143 facilities. Transform maintenance from crisis to advantage.
 
+## Key takeaways
+
+- Reactive maintenance costs three to ten times more than predictive maintenance, and unplanned downtime averages up to $50,000 per hour.
+- AI predictive maintenance programs report about 50% less downtime, around a third lower maintenance cost and eight to 12 days of advance warning before failures.
+- The stack layers IoT sensors capturing temperature, vibration and pressure, edge computing that pre-filters data for instant alerts, and a cloud platform for training and cross-facility benchmarking.
+- Autoencoders detect anomalies from learned normal behavior, random forests pinpoint specific failure modes, recurrent neural networks track degradation over time, and digital twins improve predictions through simulation.
+- About 60% of initiatives fail from legacy data integration, scope creep and technician resistance, so start with the most critical equipment, involve technicians early and scale only after proving ROI.
+
 ## How to cite this talk
 
 Muruga Angamuthu, "Transforming Manufacturing Through AI-Driven Predictive Maintenance: From Reactive Crisis to Proactive Excellence", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Muruga_Angamuthu_transforming_manufacturing_ai

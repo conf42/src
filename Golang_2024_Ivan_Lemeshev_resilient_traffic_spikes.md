@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=H5a6psrN0GM
 
 I want to talk about server overload, why it happens, and what happens with a service in such a situation. I will discuss two main techniques to prevent server overload and make the service more resilient such as rate limiting and load shedding.
 
+## Key takeaways
+
+- An overloaded server spends its time context switching until latency outgrows client timeouts, and autoscaling reacts too slowly for sudden bursts or a single user hogging resources.
+- A Grafana k6 test ramping to 2,000 virtual users against a container limited to 1 CPU and 300 MB showed latency rising many times once resources were saturated.
+- Fixed window counters are cheap but allow bursts at window edges, sliding window logs are precise but memory-hungry, and sliding window counters balance the two with a weighted count.
+- A token bucket rate limiter keyed by client IP, wrapped as HTTP middleware returning 429, is simple, but production needs shared state such as Redis or a gateway-level limiter.
+- Load shedding rejects random or non-critical requests when the system detects overload, keeping critical traffic served instead of letting the whole service crash.
+
 ## How to cite this talk
 
 Ivan Lemeshev, "How to make your service more resilient in case of traffic spikes", Conf42 Golang 2024, April 25 2024. https://www.conf42.com/Golang_2024_Ivan_Lemeshev_resilient_traffic_spikes

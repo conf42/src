@@ -16,6 +16,14 @@ We'll discuss how our Go-based architecture delivered significant economic impac
 
 Join us to learn how Go's simplicity, performance, and concurrency model make it an ideal language for building machine learning systems that transform healthcare delivery through quantifiable improvements in diagnostic accuracy, treatment optimization, and operational efficiency.
 
+## Key takeaways
+
+- The healthcare ML stack uses Go microservices to ingest and normalize 30+ medical data formats from devices, EHRs and wearables, custom Go wrappers around TensorFlow to orchestrate models, and WebSockets to deliver predictions.
+- Go services process 10,000+ vital sign data points per second, and optimized Go code running on IoT devices cut network bandwidth by 78 percent while keeping end-to-end encryption.
+- Patient privacy relies on differential privacy noise, federated learning on devices so raw records never cross the network, and computation directly on encrypted data.
+- Validation runs in four stages, load testing, accuracy checks against gold-standard clinical datasets with 97 percent agreement, clinical workflow studies, and long-term telemetry on 27 production metrics.
+- Calling TensorFlow from Go required custom bindings with careful memory management, and HIPAA audits were met by immutable logging of every system decision.
+
 ## How to cite this talk
 
 Kamal Gupta, "Building High-Performance Healthcare ML Systems with Go: A Journey from Development to Deployment", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Kamal_Gupta_healthcare_ml

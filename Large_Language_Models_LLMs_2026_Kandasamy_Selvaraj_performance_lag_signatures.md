@@ -14,6 +14,14 @@ The talk focuses on real implementation patterns: self-service Jenkins pipeline 
 
 A case study from an enterprise microservices environment demonstrates measurable outcomes, including reduced production performance incidents, faster response times, increased automated test frequency, and significantly improved mean time to detect. Attendees will leave with practical guidance for embedding repeatable, data-driven performance validation into CI/CD pipelines and building performance-first engineering practices for AI-era systems.
 
+## Key takeaways
+
+- Gate builds on a deviation score, the observed metric minus the learned baseline divided by the baseline standard deviation, and block when it exceeds two sigma, so the gate asks whether a number is normal rather than merely acceptable.
+- Agentic performance signatures need five dimensions with their own tolerances: total trace latency, per-tool response time, LLM calls per trace, tokens per trace, and tool error and retry rate.
+- Token cost compounds: 200 extra output tokens per call across three calls at 60,000 requests per hour adds 36 million tokens an hour, which a commit-time gate catches before the bill doubles.
+- Tag every LLM request with build ID, commit ID, model version and prompt hash so tools like Langfuse or LangSmith can trace a latency regression to the exact change.
+- Collect 10 to 20 runs before enabling the gate, use manual thresholds during cold start and wider sigma bands for nondeterministic LLM metrics; the rollout cut mean time to detect by 99 percent and improved response times by over 40 percent.
+
 ## How to cite this talk
 
 Kandasamy Selvaraj, "Shift-Left Performance Engineering for RAG and LLM Platforms with CI/CD Performance Signatures", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Kandasamy_Selvaraj_performance_lag_signatures

@@ -14,6 +14,14 @@ In this talk I will step through the evolution of devops and how the practice of
 
 Cloud Engineering isn’t “the new DevOps”. It’s the evolution of everything we have been talking about for the last ten years (and more). Let’s learn how we can provide innovation, scale, reliability, security, and compliance by harnessing the practices across all of the associate disciplines. And maybe, along the way, “take DevOps back” to what it’s really been about all this time.
 
+## Key takeaways
+
+- CALMS stands for culture, automation, lean, measurement and sharing, each equally important; reducing DevOps to automation or Kubernetes covers barely a fifth of the idea.
+- You cannot change culture directly, only behaviour, which comes largely from incentives, so leaders should shape the behaviours they want rather than declare a new culture.
+- Cloud engineering applies software engineering practices to infrastructure, apps and compliance across build, deploy and manage, using reusable components written in common languages with their IDEs and test tools.
+- Ship every change through a pipeline, even an emergency one; needing a break-glass bypass means the process is too slow, and checklists work best when humans define them and software runs them.
+- Express policy as code instead of prose so checks run before and after deployment, give an instant view of compliance and cannot be talked past the way a human approver can.
+
 ## How to cite this talk
 
 Matty Stratton, "The Journey From DevOps to Cloud Engineering", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Matty_Stratton_From_DevOps_to_Cloud_Engineering

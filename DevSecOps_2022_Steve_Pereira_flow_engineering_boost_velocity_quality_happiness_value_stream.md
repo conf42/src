@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=scvyet_EC8o
 
 This is an introduction to 4 valuable mapping techniques and models that build clarity, alignment, and confidence in teams using a combination of collaboration, visibility and measurement. I'll introduce 4 powerful maps: Outcome, Value Stream, Dependency, and Capability.
 
+## Key takeaways
+
+- Start with an outcome map: gather pains, goals and ideas from every stakeholder, then agree on one target, such as releasing twice as often, with its obstacles and investigations.
+- In a value stream map, measure both step time and the delay between steps, which quickly exposes the one hotspot that takes most of the time.
+- Map the dependencies behind a hotspot, then score capabilities by ownership, backup person, team skill and support to decide what to tackle now, next and later.
+- Put the results into a flow roadmap: a roadmap for how the team ships its feature roadmap, with milestones, measures of progress and an owner for each action.
+- Personal flow starts with collective flow; minimizing delays across the team is what lets individuals reach maximum engagement without constant interruptions.
+
 ## How to cite this talk
 
 Steve Pereira, "Flow Engineering - Boost velocity, quality and happiness through your entire value stream", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Steve_Pereira_flow_engineering_boost_velocity_quality_happiness_value_stream

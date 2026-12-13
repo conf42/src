@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=xax7Dt7MauA
 
 Learn how to connect the living DOM to your React codebase for a seamless, powerful dev experience. Bridge the gap, unleash AI, and elevate your UI game.
 
+## Key takeaways
+
+- Environments like Unity, Xcode Interface Builder and Windows Forms tie a visual editor to real code through a scene file, while browser DevTools and even React DevTools show a processed DOM far from the source.
+- Dreamweaver and Flash tried to unite visual design and code on the web, but Dreamweaver's code degraded with use and Flash lived in a closed box that never fit the open document model.
+- JSX finally gives the web something close to a scene file, cleanly separating what renders on screen from logic, which makes code-aware visual dev tools possible.
+- MightyMeld shows the live React app mapped to its JSX tree and props, and visual edits such as reordering, duplicating or changing styles become small, surgical commits to local source files.
+- Its architecture runs the app with a Vite or Next.js plugin that instruments the DOM, parses the front-end code into a JSX model, and relies on hot module reload to show each change instantly.
+
 ## How to cite this talk
 
 Steven Schkolne, "Why don’t browser dev tools understand your code?", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Steven_Schkolne_browser_dev_tools_code

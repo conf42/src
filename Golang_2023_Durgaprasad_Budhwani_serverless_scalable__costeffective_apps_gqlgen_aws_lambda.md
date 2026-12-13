@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=w31oh7ulXwI
 
 The combination of Golang GQLGen (focus on schema-first design) and AWS Lambda (serverless infrastructure) provides an effective platform for building serverless applications that can meet the scaling needs of any organization. with easy-to-maintain and manage infrastructure.
 
+## Key takeaways
+
+- An existing Gin router can run on AWS Lambda through the aws-lambda-go-api-proxy adapter, wrapping the router in a handler passed to lambda.Start.
+- Put one-time setup such as router and client creation in the init block so it is not repeated on every invocation, which reduces cold start cost for later calls.
+- Keeping routing and business logic in a shared router file with separate local and Lambda entry points lets the same code run on a laptop and in Lambda without deploying to test.
+- gqlgen generates Go models and resolver stubs from a GraphQL schema configured in gqlgen.yml, and its autobind option reuses existing model structs instead of generating new ones.
+- AWS SAM's template defines the Lambda function, ARM architecture, API Gateway GET and POST routes and a custom IAM role granting DynamoDB access.
+
 ## How to cite this talk
 
 Durgaprasad Budhwani, "Unleashing the Power of Serverless: Building Scalable and Cost-Effective Applications with GQLGen and AWS Lambda", Conf42 Golang 2023, April 20 2023. https://www.conf42.com/Golang_2023_Durgaprasad_Budhwani_serverless_scalable__costeffective_apps_gqlgen_aws_lambda

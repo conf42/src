@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=-7tXg8Apc0Y
 
 The Role of Machine Learning in Today’s Payment Ecosystems covers how machine learning is used across modern payment platforms to support intelligent transaction processing, operational efficiency, and system adaptability. The session explains where machine learning fits within payment flows.
 
+## Key takeaways
+
+- Rule-based payment systems with static thresholds, batch processing and committee-driven rule updates are too slow for fraud patterns that change monthly and decisions needed in under 100 milliseconds.
+- ML-driven merchant onboarding auto-approves low-risk applicants, declines clear high-risk ones with reasons, and routes edge cases to underwriters, cutting standard processing time by about 90% and manual reviews by 75%.
+- Real-time fraud models score each transaction on hundreds of features such as device, location, velocity and merchant category, returning a probability so mid-range scores trigger step-up authentication rather than a flat decline.
+- Across operations, ML forecasts traffic to scale capacity ahead of spikes, detects anomalies for root cause analysis and automated remediation, and cut manual intervention from about 50% of cases to under 5%.
+- Payment ML must handle data quality gaps, explainability for regulators, tight latency budgets that favor simpler or precomputed models, drift monitoring with retraining, and fallback to rule-based logic for legacy integrations.
+
 ## How to cite this talk
 
 Balakumaran Sugumar, "The Role of Machine Learning in Today’s Payment Ecosystems", Conf42 Machine Learning 2026, February 19 2026. https://www.conf42.com/Machine_Learning_2026_Balakumaran_Sugumar_anomaly_detection_signals

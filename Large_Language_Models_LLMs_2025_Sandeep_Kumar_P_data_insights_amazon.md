@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=El7svovB8sY
 
 “If you can't explain it simply, you don’t understand it well enough.” – Einstein. This session will prove that Prompt Engineering, Vector DBs, RAG, Agents, and Multi-Stage Flows are complex only because people did not do a good job at explaining them. Get ready to embrace AI, this time truly.
 
+## Key takeaways
+
+- The Amazon Bedrock chat playground compares models side by side on the same prompt with latency and token counts, which helps pick a model on both quality and cost.
+- A reliable prompt sets a persona, describes the action with positive and negative cases, declares variables and fixes the output format, such as JSON scores from one to five with minus one for unrelated comments.
+- Default chunking in a Bedrock knowledge base mixed feedback across all users, and switching to no chunking, so each user's file became one chunk, made per-person summaries accurate.
+- A Bedrock agent with an action group backed by a Lambda can enforce authorization, letting admins query anyone's feedback while regular users only see their own.
+- Prompt Flows split a complex task into small steps such as intent detection, role check, classification, knowledge base retrieval, data enrichment and summarization, each able to use a cheaper model where it suffices.
+
 ## How to cite this talk
 
 Sandeep Kumar P, "LamRAG : From Data to Constructive Insights using Amazon Bedrock", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Sandeep_Kumar_P_data_insights_amazon

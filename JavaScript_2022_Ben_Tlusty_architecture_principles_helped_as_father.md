@@ -12,6 +12,14 @@ Are you tired? Is your child keeping you up at night? This talk is for you! SRP,
 
 In this talk, we will go through real-life examples that will help us to better understand how to write better code. I will share with you how I used these principles as a new father so I can get more sleep and peace of mind.
 
+## Key takeaways
+
+- Single responsibility: a function name containing and or or is a warning sign, so split a getUserAndLocation-style function into one that loads the user and one that enriches a location from just an IP.
+- Boy Scout rule: while adding a new function, also fix nearby typos and rename cryptic variables like acc and r to names such as totalIncome and expense.
+- Keep it simple: replace one long function that calculates every invoice section with one small function per section, which can be tested and reordered on its own.
+- You ain't gonna need it: a single get-user-by-id feature does not need a base repository interface, an ORM or a class, and a plain function with SQL is enough.
+- Tell, don't ask: instead of querying a task's state and then closing it from outside, move that logic into the task so callers just tell it to close.
+
 ## How to cite this talk
 
 Ben Tlusty, "The 5 developers’ principles that helped me as a new father", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Ben_Tlusty_architecture_principles_helped_as_father

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=2JiR_gJ5fHg
 
 Transform your Kafka deployments with proven Kubernetes patterns that deliver million+ msg/sec throughput! Learn StatefulSet optimization, pod autoscaling, and GitOps workflows that slash deployment time while maintaining sub-50ms latency. Real-world strategies for production streaming at scale.
 
+## Key takeaways
+
+- Deploy Kafka brokers as StatefulSets on SSD-backed, high-IOPS storage classes, sizing persistent volume claims to retention policy and replication factor to avoid disk pressure.
+- Give each broker two to four CPU cores and an 8 to 16 GB heap, and use the Guaranteed QoS class so critical Kafka pods are not preempted under cluster pressure.
+- Using XFS with tuned mount options can improve Kafka write performance by 30 to 40% over default file system configurations.
+- Autoscale on Kafka-specific metrics such as consumer lag and partition throughput rather than CPU, and respect partition leadership transfer and replica reassignment when scaling brokers.
+- With these patterns, production clusters sustain 100,000 messages per second at 99.9% availability, backed by Prometheus JMX metrics, GitOps rollbacks and MirrorMaker cross-region replication.
+
 ## How to cite this talk
 
 Shalini Katyayani Koney, "Scaling Kafka on Kubernetes: Cloud-Native Streaming for 100,000+ Messages Per Second", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Shalini_Katyayani_Koney_kafka_streaming_scalable

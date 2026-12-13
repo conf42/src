@@ -16,6 +16,14 @@ Attendees will learn how to connect feature-flag decisions with monitoring for m
 
 By combining feature flags with machine learning observability and model governance, teams can introduce credit decisioning changes incrementally, reduce deployment risk, and respond quickly when results deviate from expectations. This session is especially relevant for professionals working in financial technology, credit risk, data science, MLOps, platform engineering, feature management, and regulated software delivery.
 
+## Key takeaways
+
+- Separate deployment from activation: a validated credit model can sit in production with logging and monitoring verified before an approved configuration change lets it affect customer decisions.
+- Run the challenger model in shadow mode next to the champion, recording its outputs without affecting customers, to find segments where the two disagree and data gaps offline testing missed.
+- A credit canary must watch more than latency and error rates: decision distributions, credit exposure, fairness indicators and customer and portfolio outcomes, with expansion and rollback criteria set in advance.
+- A kill switch only works if the previous model or rule-based policy stays production-ready during the rollout, with defined authority, trigger conditions and documentation for using it.
+- Log the flag, model version, cohort, timestamp and adverse action reasons for every decision, and give every flag an owner, approvals, clear naming and an expiry date.
+
 ## How to cite this talk
 
 Pavan Rupanguntla, "Feature Flags for Safer Machine Learning Credit Decisions and Controlled Model Rollouts", Conf42 Feature Flags 2026, October 15 2026. https://www.conf42.com/Feature_Flags_2026_Pavan_Rupanguntla_credit_model_rollouts

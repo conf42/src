@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=7tRgh5Yyvec
 
 Discover how AI-powered rate limiting transforms API security! Learn to dynamically detect malicious traffic, cut false positives by 68%, and reduce infrastructure costs by 27%. Gain a proven, cloud-ready roadmap for resilient, scalable, and cost-efficient API protection.
 
+## Key takeaways
+
+- Static rate limits fail both ways: they block legitimate surges from marketing campaigns while distributed bots stay under per-IP thresholds and scrape data unnoticed.
+- AI rate limiting scores behavior, not request counts, using timing patterns, payload characteristics, geography, user agents, response code sequences and session flow.
+- Decision tree ensembles such as random forest and gradient boosting work well for this, with sampling and cost-sensitive learning to handle scarce malicious examples.
+- Progressive throttling adds delays and lower limits as confidence grows and blocks only clearly malicious traffic, instead of a binary allow-or-deny decision.
+- One e-commerce platform analyzing over 50 behavioral indicators cut false positives by 92 percent, handled 300 percent flash-sale spikes and lowered infrastructure costs by 25 percent.
+
 ## How to cite this talk
 
 Rehana Sultana Khan, "AI-Driven Rate Limiting for Resilient and Cost-Efficient Cloud API Protection", Conf42 Incident Management 2025, October 2 2025. https://www.conf42.com/Incident_Management_2025_Rehana_Sultana_Khan_ratelimiting_api_protection

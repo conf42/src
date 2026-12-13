@@ -12,6 +12,13 @@ At Facebook, we tend to think about data modeling in graph concepts and as we we
 Ent is an entity framework built for Go programming language. This framework provides developers with a Graph-based, Object Relational Mapping. 
 In this talk, we will learn how to use Ent when dealing with data schemas, including types, relations and constraints. It’s a hands-on talk, so get ready to follow along!
 
+## Key takeaways
+
+- Ent is an entity framework for Go, open-sourced by Facebook, that gives developers graph-based object relational mapping so code works with entities instead of hand-written transactions and constraints.
+- Getting started takes a few commands: install the Ent CLI with go get, initialize a schema such as User, add fields like name and age, then run code generation to get a fully working client.
+- The generated client connects to a database such as SQLite and creates entities with chained setters, while queries use a Where clause in Go code rather than raw SQL.
+- Ent's documentation covers schemas, migrations, graph traversal, GraphQL and Relay integration and testing, and production data access code should always have tests even without 100% coverage.
+
 ## How to cite this talk
 
 Dmitry Vinnik, "Ent: Making Data Easy in Go", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Dmitry_Vinnik_ent_making_data_easy

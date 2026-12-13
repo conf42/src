@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=IfL6J_6el7E
 
 This talk will demonstrate how Go and Redis can work well together and are (probably) built for each other - Simplicity, Speed and Developer-productivity being their driving principles. I intend to help simplify the learning curve and reduce friction for developers in their journey with Redis and Go
 
+## Key takeaways
+
+- go-redis is the most popular Go client for Redis and now lives under the official Redis GitHub organization; Redigo lacks Redis Cluster support, while rueidis offers RESP3 client-side caching.
+- With go-redis, ping right after creating the client to fail fast, map structs to hashes with redis tags in HSet, and always call Exec on a pipeline or nothing is sent.
+- Adding 1 million IP addresses took about 50 MB as a set but only a tiny fraction of that as a HyperLogLog, which still counts unique items with high accuracy.
+- Redis lists make a horizontally scalable worker queue, and Redis pub/sub combined with WebSocket connections gives a simple multi-user chat server.
+- In Redis Cluster, enable ReadOnly or RouteByLatency so replicas actually serve reads, and use hashtags in curly braces to keep related keys or sharded pub/sub channels in the same hash slot.
+
 ## How to cite this talk
 
 Abhishek Gupta, "Go and Redis, better together!", Conf42 Golang 2023, April 20 2023. https://www.conf42.com/Golang_2023_Abhishek_Gupta_go_redis_better_together

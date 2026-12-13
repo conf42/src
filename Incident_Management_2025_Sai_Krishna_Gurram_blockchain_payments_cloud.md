@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=e-6DoPUGhfg
 
 Discover how blockchain transforms incident management in payment systems. Learn proven strategies that reduced our MTTR by 80% and automated response workflows. Real-world insights from processing millions of daily transactions at enterprise scale.
 
+## Key takeaways
+
+- Recording every detection, escalation, mitigation and recovery event on a ledger with cryptographic verification gives a tamper-evident timeline for postmortems and regulators.
+- Smart contracts can encode incident playbooks such as severity-aware paging, flag flips, traffic shifting and rollback to the last known good state.
+- Watch for drift in p50 latency that precedes p99 spikes and correlate it with deploys, feature flags and infrastructure changes to act before customers feel it.
+- Pilot on a non-critical but representative service first, recording response events to the ledger to validate latency and storage overhead before production rollout.
+- Generating compliance reports straight from the ledger and telemetry reduces manual compilation errors and speeds up audits.
+
 ## How to cite this talk
 
 Sai Krishna Gurram, "Blockchain-Cloud Integration: Revolutionizing Incident Response in Payment Networks", Conf42 Incident Management 2025, October 2 2025. https://www.conf42.com/Incident_Management_2025_Sai_Krishna_Gurram_blockchain_payments_cloud

@@ -13,6 +13,14 @@ Predictive resource optimization shifts management from reactive to proactive pa
 Finally, embedded governance transforms compliance from bottleneck to accelerator. Organizations implementing AI-driven governance frameworks reduce compliance audit preparation time while improving first-time audit success rates. These systems automatically detect and classify sensitive data with high accuracy, dramatically reducing data access request processing times.
 This presentation provides a roadmap for implementing these technologies in practical, scalable ways that simultaneously enhance operational efficiency, reduce costs, and accelerate innovation while maintaining appropriate controls.
 
+## Key takeaways
+
+- Self-optimizing data platforms rest on four pillars: metadata intelligence, self-healing pipelines, predictive resource optimization and embedded governance.
+- AI-driven metadata management gave 62% faster data discovery, 72% fewer data quality issues and 2.7x faster analytics project delivery; for one retailer it lifted search relevance 37% and conversion 24%.
+- Self-healing pipelines detect anomalies such as a batch 50% smaller than usual, adapt to schema changes, apply known fixes like retries on a backup server, and learn from each incident.
+- ML-based workload forecasting improved resource utilization by 43.8% over threshold autoscaling, cut overprovisioning from about 61% to 12.3% and reduced SLA violations by 76.2%.
+- Embedded governance classified sensitive data with 94.8% accuracy, cut audit prep time by 67% and shortened data access requests from about nine and a half days to 12 minutes.
+
 ## How to cite this talk
 
 Madhuri Koripalli, "AI-Driven Data Platforms: The Transition from Manual Management to Self-Optimizing Systems", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Madhuri_Koripalli_self_optimizing_systems

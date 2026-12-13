@@ -21,6 +21,14 @@ Attendees will leave this session with an understanding of:
 If you are in a space that requires real-time processing of data and want to use Go as the choice of programming language to develop your application, then this talk is definitely
  for you!
 
+## Key takeaways
+
+- An event-driven architecture has publishers send events on topics to an event broker, which routes them to subscribers asynchronously, so one order event can trigger inventory, payment, shipping and loyalty services at once.
+- With the Paho MQTT Go library you set the broker, credentials and callbacks for connect, connection lost and incoming messages, then publish and subscribe, using wildcards like # to match many topics.
+- Watermill abstracts messaging systems behind just two Go interfaces, Publisher and Subscriber, but only works across its supported integrations and only for Go applications.
+- A multi-protocol broker can translate between protocols, so a Go service publishing with the Solace PubSub+ Go API can be read by a JavaScript client subscribed over MQTT.
+- Production event-driven systems need more than pub/sub: design, documentation, discovery, governance, access control and security across hybrid and multicloud setups.
+
 ## How to cite this talk
 
 Tamimi, "Gopher in an Event-Driven playground", Conf42 Golang 2022, March 31 2022. https://www.conf42.com/Golang_2022_Tamimi_eventdriven_playground

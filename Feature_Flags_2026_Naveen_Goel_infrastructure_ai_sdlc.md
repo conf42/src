@@ -12,6 +12,14 @@ This session makes the case for AI as an operator rather than an observer, and w
 
 We'll cover the guardrails that make autonomous action safe in production: contained blast radius, reversibility, logged and reviewable actions, and where the human stays in the loop for high-stakes calls. Drawn from running service operations for a large-scale consumer IoT platform, where reliability isn't an SLA credit — it's whether the camera at someone's front door is working.
 
+## Key takeaways
+
+- Put AI inside the SDLC as an operator rather than on a dashboard, running a loop of observe, detect, correlate to a release, fix and revalidate.
+- Assess every pull request for CPU, memory, IO and latency impact, because a quiet 15 to 20% compute regression on a 200K requests per second fleet turns into on-demand cloud spend discovered only on the monthly bill.
+- Release in waves, from internal dogfooding to 1%, 10% and 100% of customers, with explicit exit criteria at each gate and an owner for every risk and issue.
+- Learn normal baselines instead of hard-coding thresholds, so anomaly detection catches quiet regressions and correlates them to the change that caused them, cutting MTTD and MTTR.
+- Give AI bounded authority, for example pausing a release automatically when compute usage spikes past an agreed tolerance, while humans keep high-stakes decisions.
+
 ## How to cite this talk
 
 Naveen Goel, "Self-Optimizing Infrastructure: Putting AI Inside the SDLC at 200K Requests per Second", Conf42 Feature Flags 2026, October 15 2026. https://www.conf42.com/Feature_Flags_2026_Naveen_Goel_infrastructure_ai_sdlc

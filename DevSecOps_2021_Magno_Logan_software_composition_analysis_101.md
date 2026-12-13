@@ -10,6 +10,14 @@ The term Software Composition Analysis (SCA) is relatively new to the security w
 
 These tools can also check for legal issues regarding the use of open-source software with different licensing terms and conditions. Nevertheless, how do those SCA tools work, and how can they help identify and remediate open source libraries used in a codebase? This talk focuses on and explains to the audience how these tools work and the main information that these tools rely on, such as the application manifest, vulnerability data sources, and dependency metadata.
 
+## Key takeaways
+
+- Software composition analysis needs three inputs: the application manifest, dependency metadata with exact versions, and a vulnerability data source; the public NVD alone is usually not enough.
+- A software bill of materials is the ingredient list of an application; CycloneDX and SPDX are the common SBOM standards, and OWASP Dependency-Track monitors SBOMs for risky components.
+- Open source makes up an estimated 70-90% of a typical codebase, average components per application grew from 84 in 2016 to 528 in 2020, and 84% of codebases had at least one known vulnerability.
+- Transitive dependencies are the hardest risk, because a vulnerable library pulled in indirectly cannot be updated until the direct dependency that imports it releases a fix.
+- Scanning OWASP Juice Shop with Snyk flagged a critical prototype pollution flaw in lodash with CVSS 9.8; update vulnerable packages, but run regression tests so the upgrade does not break the app.
+
 ## How to cite this talk
 
 Magno Logan, "Software Composition Analysis 101: Knowing what’s inside your apps", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Magno_Logan_software_composition_analysis_101

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=PqE11hbWs6Q
 
 Here’s the sobering reality: Across the Internet of Things (IoT), security has been overlooked. An amazing 1.51 billion IoT devices were breached in the first 6 months of 2021, an increase from 639 million in the same time period in 2020. With the anticipated number of connected devices worldwide predicted to reach 50B by 2030, there is still a lot that needs to be done to ensure that these devices are protected from attacks, this includes ensuring the security of your connected devices and data lives up to the promise you make to your customers. The impact of your devices being compromised is a big one and can often be ignored until it is too late.
 
+## Key takeaways
+
+- 1.51 billion IoT devices were breached in the first half of 2021, up from 639 million a year earlier, and retrofitting security into a shipped product is far harder and costlier than designing it in.
+- Hikvision cameras were exploited through weak passwords and a cookie backdoor, and the Colonial Pipeline ransomware attack cost $4.4 million, showing breaches bring both reputational and financial damage.
+- Start with a threat model: decide whether you defend against sloppy defaults, rogue employees and untrusted factory partners, or government-backed hackers, since each needs a different level of protection.
+- Microsoft's seven properties of highly secure devices are a good baseline: hardware root of trust, small trusted computing base, defense in depth, compartmentalization, certificate-based authentication, renewable security and failure reporting.
+- Add secure boot and secure factory provisioning so you can trust the device runs your code even when built in an untrusted factory; prototyping boards like the Raspberry Pi support neither.
+
 ## How to cite this talk
 
 Jonathan Williams, "Overcoming IoT Security Threats from the Start", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Jonathan_Williams_IoT_Security_Threats

@@ -14,6 +14,14 @@ This makes it possible to distinguish actual masking failures from legitimate di
 
 The session walks through the complete decision tree, SQL-oriented examples, architectural tradeoffs, and important limitations such as duplicate candidates and composite-key stability. Attendees will learn how to design a scalable validation layer that preserves evidence, reduces unnecessary computation, and supports repeatable privacy checks in complex test-data environments.
 
+## Key takeaways
+
+- Before shipping masked test data, check three things: row counts match per table rather than in total, database elements like indexes, constraints, triggers and grants survive, and every sensitive value actually changed.
+- Masking tools can silently skip rows, for example on memory exhaustion or text in a foreign script, leaving original values in place, so masking must be validated rather than trusted.
+- With a stable primary key, join source and target and flag rows whose sensitive value is unchanged; without one, build a composite key from stable unmasked columns, though searching combinations across hundreds of columns gets expensive.
+- When no key exists, intersect the source and masked columns: with random replacement any overlapping value is a failure, which can then be traced back to its row with a simple filter query.
+- For dictionary-based replacement, overlaps can be legitimate, so after intersecting, compare the remaining unmasked columns of the overlapping rows; if they differ, the value was genuinely remasked rather than skipped.
+
 ## How to cite this talk
 
 Siyuan Feng, "Trust but Verify: Catching Data Masking Failures Before Test Data Ships  Talk Type or Format:", Conf42 DevSecOps 2026, October 1 2026. https://www.conf42.com/DevSecOps_2026_Siyuan_Feng_datamasking_testdata_validation

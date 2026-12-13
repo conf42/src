@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=nIbJ6NnkAio
 How many external libraries do you use in your app? Have you ever wondered how they are there for you for free? Have you ever realized you can dive into the code and see what they do? And that you can patch them to make them do exactly what you want?
 Learn more about this in this talk!
 
+## Key takeaways
+
+- Open source means freedom to read, modify and redistribute code rather than zero cost, and models range from pure open source to open core with a thin closed layer, as at Mattermost.
+- Reading library code in node_modules helped trace an iOS-only image mix-up from react-native-fast-image down to an underlying native image view library.
+- Source code answers questions docs cannot: React Native core components already flatten styles, so calling flattenStyle yourself adds nothing, and useMemo overhead is small.
+- When a fix exists on main but is not released, patch-package applies the change on every install, which beats depending on an unstable main branch or maintaining a fork.
+- Patches can also tweak behaviour, such as custom haptic durations or relaxed WatermelonDB guards, but check your own patches before reporting a bug upstream and contribute fixes back.
+
 ## How to cite this talk
 
 Daniel Espino Garcia, "How the magic of open source helps our project", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Daniel_Espino_Garcia_magic_oss_project

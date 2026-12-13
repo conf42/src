@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Dun4JaOBM94
 
 Discover how Go powers military-grade security for telemedicine platforms protecting millions of patient records daily. Learn battle-tested strategies to build impenetrable healthcare systems that maintain compliance without sacrificing performance or user experience.
 
+## Key takeaways
+
+- Layer telemedicine defenses: OWASP-style input validation, AES-256 for data at rest, TLS 1.3 in transit, role-based access with MFA, zero trust network segmentation, and hardened immutable infrastructure.
+- Go suits healthcare security because memory safety removes buffer overflow bugs and the standard crypto library avoids risky third-party dependencies.
+- Authentication in Go combines MFA through the context package, JWT sessions on native crypto, strict session expiry, and SSO via OAuth, OpenID Connect and SAML.
+- Splitting a platform into Go microservices isolates a compromised service and lets security patches ship without downtime; one hospital network cut incidents by 94% within six months.
+- Roll out in five steps: security assessment, architecture design, prototype, penetration testing and hardening, then progressive deployment with monitoring, typically reaching HIPAA compliance in four to six months.
+
 ## How to cite this talk
 
 Smita Verma, "Go Secure: Building Resilient Telemedicine Platforms with Military-Grade Protection", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Smita_Verma_telemedicine_security_resilience

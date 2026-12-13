@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=z772CLcVUqM
 
 DevSecOps tries to make DevOps teams aware about integrating security into each and every step of the process. But this is complex, with a need to integrate a whole set of tools. But no more, thanks to GitHub Advanced Security, baked into your trusted DevOps environment. In this session, Peter will guide you through a full range of built-in GitHub security features, beyond the GHAS - GitHub Advanced Security plan you (might) already pay for.
 
+## Key takeaways
+
+- GitHub Advanced Security bundles three pillars: secret scanning backed by about 70 partner token formats, CodeQL code scanning that queries source code as data, and Dependabot vulnerability alerts drawn from CVE and the GitHub Advisory Database.
+- Enable push protection alongside secret scanning so a commit containing a detectable secret is blocked before it lands in the repo, rather than flagged afterwards.
+- Enabling code scanning creates an editable CodeQL Actions workflow with a language matrix, and custom queries can be written and run against a local CodeQL database using the CLI and the VS Code extension.
+- The dependency review action blocks vulnerable or license-conflicting packages at pull request time, while Dependabot adds automatic fix pull requests, so running both gives detection plus remediation.
+- Use OIDC for keyless cloud deployments from GitHub Actions and declare explicit read-only permissions for the GITHUB_TOKEN in the workflow YAML, elevating only the jobs that need to write.
+
 ## How to cite this talk
 
 Peter De Tender, "DevSecOps beyond GitHub Advanced Security", Conf42 DevSecOps 2026, October 1 2026. https://www.conf42.com/DevSecOps_2026_Peter_De_Tender_github_codescanning_sast

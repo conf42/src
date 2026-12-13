@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=DlRaIo86zq8
 
 Great observability doesn’t shout—it quietly enables clarity. This talk explores how to evaluate, select, and integrate AWS observability tools so your stack disappears into the background and data-driven decisions take the lead.
 
+## Key takeaways
+
+- Map each observability need to the right AWS service: CloudWatch for metrics, logs and alarms, X-Ray for tracing microservices, Managed Grafana for live dashboards and ADOT for vendor-neutral instrumentation.
+- QuickSight is a batch BI tool, so using it for real-time monitoring adds lag; keep it for periodic business reporting.
+- CloudTrail audits every API action, AWS Config tracks resource configuration and DevOps Guru uses machine learning to flag anomalies and suggest root causes.
+- Judge every tool by function versus friction: does it speed up insight and integrate cleanly, or add noise, lag, tool sprawl and cost.
+- Build observability in at design time, tie SLOs and SLIs to business KPIs, and automate remediation with Lambda and EventBridge.
+
 ## How to cite this talk
 
 Prudhvi Raj Atluri, "Function vs. Friction: Designing the Right Observability Stack in AWS Cloud", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Prudhvi_Raj_Atluri_stack_observability_aws

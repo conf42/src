@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=z0SOGYE72_0
 
 Discover the future of healthcare with AI-driven centralized patient data repositories! Learn to design secure, scalable systems that boost performance, cut costs, and improve patient outcomes. Explore how machine learning and FHIR standards transform data management and streamline operations.
 
+## Key takeaways
+
+- A centralized patient data repository consolidates EHRs, lab, pharmacy and claims data, using PostgreSQL for structured clinical data, MongoDB for unstructured data and a FHIR gateway plus HL7 message processing for integration.
+- Patient record de-duplication combines deterministic identifier matching, which keeps false positives very low, with ML-based probabilistic matching that copes with incomplete or inconsistent demographic data.
+- Change data capture with event publication and version-based conflict resolution keeps distributed healthcare systems synchronized in near real time.
+- Security combines RBAC with ABAC, AES-256 at rest, TLS 1.3 in transit, field-level encryption, break-glass emergency access within about 30 seconds, and tamper-evident audit logs.
+- Performance at scale comes from composite and partial indexes, text search optimization for clinical notes, write-through caching for consistency, and patient ID based sharding.
+
 ## How to cite this talk
 
 Vishal Kumar Jaiswal, "AI and ML for Centralized Patient Data Repositories: Architecture, Security, and Optimization", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Vishal_Kumar_Jaiswal_repositories_architecture_patient

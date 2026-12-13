@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=penoz7N1TLk
 
 Streamline your Go development with GoFr. Its advanced logging features go beyond basics, offering customizable levels for faster debugging and seamless integration with default and custom app performance data, including metrics and distributed tracing.
 
+## Key takeaways
+
+- A GoFr app built with a single new-app call exposes metrics on a separate port (2121 by default) with no extra code, covering memory, goroutines and per-route HTTP response times.
+- GoFr provides a built-in health check on the well-known alive endpoint that also reports the status of downstream services.
+- GoFr logs every step of the app, including config reading, database connections and server start, and can export them as structured JSON for filtering by key.
+- Setting a trace exporter in the GoFr config sends distributed traces to Zipkin, Jaeger or GoFr's own tracer, where a correlation ID shows a request's path across services.
+- In a two-service demo, Grafana dashboards of GoFr metrics showed a p99.9 latency spike that was traced to a database call taking about 4.5 seconds.
+
 ## How to cite this talk
 
 Srijan Rastogi, "No More Flying Blind - Unlock Observability for Smooth Sailing with GoFr", Conf42 Observability 2024, June 13 2024. https://www.conf42.com/Observability_2024_Srijan_Rastogi_smooth_unlock_sailing

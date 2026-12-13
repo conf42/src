@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=H1qmgvXrcjc
 
 Learn how IoT platforms achieve sub-100ms latency and scale to millions of devices with data-driven strategies in caching, load balancing, and anomaly detection delivering resilient, energy-efficient messaging at global scale.
 
+## Key takeaways
+
+- Reactive scaling fails for IoT, where real-time workloads need sub-100 ms latency across a million or more concurrent device connections, so scaling must be proactive and data-driven.
+- Latency drops with multi-tier caching at edge, regional and central layers, asynchronous event-driven services and prioritization that keeps actuator commands and safety alerts ahead of routine telemetry.
+- Throughput comes from health-aware load balancing, ML-based predictive autoscaling that adds capacity before surges, and queues partitioned by priority or destination for parallel processing.
+- Early horizontal scaling, circuit breakers and intelligent message buffering let a messaging pipeline absorb 3x traffic surges from firmware rollouts or reconnection storms without downtime.
+- Optimize one change at a time and measure its impact before the next, because stacking optimizations without data adds complexity that makes systems fragile.
+
 ## How to cite this talk
 
 Ketul Dusane, "Optimizing IoT Messaging at Scale: Data-Driven Strategies for Low Latency, High Throughput, and Resilience", Conf42 Internet of Things (IoT) 2025, December 18 2025. https://www.conf42.com/Internet_of_Things_IoT_2025_Ketul_Dusane_messaging_latency_throughput

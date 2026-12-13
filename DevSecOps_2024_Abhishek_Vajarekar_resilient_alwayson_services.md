@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=nZwCpAAbHdc
 
 In a world where system failures are inevitable, resilience is key. This talk explores strategies like redundancy, failover, chaos engineering, and automated recovery to design systems that remain reliable under pressure. Learn how to turn failures into opportunities and ensure seamless user experiences, even in the face of disruption.
 
+## Key takeaways
+
+- Build redundancy at three levels, infrastructure, data and service, using synchronous replication for critical data and asynchronous replication for less sensitive data.
+- Keep DNS time to live values low and test failover regularly, because DNS propagation and replication lag slow down failover.
+- Decide per feature whether to fail open or fail closed: a pricing engine can fall back to defaults, while payments should stop if fraud detection fails.
+- Shut down gracefully with connection draining, readiness probes that signal load balancers, state persistence and timeouts based on real request durations.
+- Circuit breakers move between closed, open and half-open states; set thresholds from historical data, use sliding windows, and pair them with exponential backoff and fallbacks.
+
 ## How to cite this talk
 
 Abhishek Vajarekar, "Designing for Failure: Strategies to Build Resilient, Always-On Services", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Abhishek_Vajarekar_resilient_alwayson_services

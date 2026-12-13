@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=oN5SkGPmMwc
 
 In our tech-driven world, engineers often deal with alert overload due to complex & distributed systems. This talk explores the fundamental ideas of O11Y & OTel, which are important in modern engineering. The industry is actively embracing and contributing to standardised telemetry practices.
 
+## Key takeaways
+
+- Companies typically run four to six tools to collect telemetry; OpenTelemetry, formed by merging OpenCensus and OpenTracing, offers one vendor-neutral standard.
+- Start with automatic instrumentation, which needs far fewer lines of code than manual instrumentation, and send data over OTLP to any backend.
+- The OpenTelemetry Collector runs receivers, processors and exporters as a standalone process, filtering, batching and enriching data before export.
+- Tail-based sampling decides after a whole trace is seen; a policy keeping only traces slower than 5,000 ms sharply cut ingestion volume and cost.
+- Skyscanner retired twelve internal and external systems and saved about 15 minutes per mobile merge request after adopting OpenTelemetry.
+
 ## How to cite this talk
 
 Siddhartha Khare, "The Road Ahead: OpenTelemetry's Path to Observability's Future", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Siddhartha_Khare_opentelemetry_path_observability

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=g6l7gbrmObo
 
 Are you tired of using Bash and Makefiles for automation? How about using Go instead? With Go it should be easier to create a cross-platform, portable, maintainable, and reusable automation. Use goyek library for creating build automation in an Go idiomatic way.
 
+## Key takeaways
+
+- Makefiles with Bash recipes are hard to debug, need lookups for anything complex and rarely work the same on Linux, macOS and Windows.
+- Writing build automation in Go makes it cross-platform, debuggable and reusable, the same way Ruby has Rake, Java has Gradle and .NET has NUKE.
+- Mage relies on magic build tags and imports, which breaks IDE IntelliSense, makes concurrent logs unsynchronized and gives little failure detail without verbose mode.
+- goyek is a plain library whose tasks look like unit tests, are registered like Cobra commands, take flags from the flag package and are extended with HTTP-style middleware.
+- Because a goyek pipeline is a normal Go program, breakpoints and IntelliSense work, and output behaves like go test: quiet on success, failing task's log on error, -v for everything.
+
 ## How to cite this talk
 
 Robert Pajak, "goyek - using Go for automation", Conf42 Golang 2023, April 20 2023. https://www.conf42.com/Golang_2023_Robert_Pajak_goyek_automation

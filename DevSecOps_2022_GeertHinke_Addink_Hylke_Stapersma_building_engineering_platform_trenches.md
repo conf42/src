@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=BjVIyVr3fVY
 
 Engineering Platforms provide a great way to promote secure & compliant software delivery while reducing cognitive load for DevOps teams. Our talk addresses how to build a platform that entices and helps teams, rather than being forced upon, complete with experiences from the trenches
 
+## Key takeaways
+
+- Treat an internal platform as a product: win adoption by making teams' lives easier rather than forcing it, and focus on capabilities instead of favorite tools.
+- For every new capability, find at least one launching customer team; if no team wants to use it, you are probably building the wrong thing.
+- Start measuring simply with users and projects, then move toward DORA metrics, capability instrumentation, surveys and net promoter score as the platform matures.
+- Make the authorization model the foundation of the platform, reduce touch points with an event-driven approach on top of existing tools, and avoid breaking what already works.
+- Run all platform communication through one open chat channel and ask people to repost direct questions there, so repeated questions reveal gaps in documentation or the platform.
+
 ## How to cite this talk
 
 Geert-Hinke Addink and Hylke Stapersma, "Building an engineering platform from the trenches", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_GeertHinke_Addink_Hylke_Stapersma_building_engineering_platform_trenches

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Dmnz66YWvrA
 
 Are you passionate about using technology to make a difference? Discover how JavaScript can be used for social impact through exploring unique real-world examples showcasing how JavaScript and Web Development driven innovation can lead to tangible social benefits and promote inclusivity.
 
+## Key takeaways
+
+- Audemy began as a small JavaScript project and grew into an educational game platform that has reached over 1,000 blind and visually impaired students through seven partner schools for the blind.
+- Start with a minimum viable product: the first version only read out basic math problems with text-to-speech and speech recognition, then teachers' feedback shaped what came next.
+- Software iterates far faster than hardware: requests like screen reader support or keyboard interaction could be shipped within a week of a teacher asking.
+- Recruit only the roles you need, and use 501(c)(3) status plus sites like VolunteerMatch and Idealist to find developers and designers; Audemy runs on over 30 volunteers.
+- Build with users instead of assumptions: reaching blind students through their schools and involving teachers in development made adoption much easier.
+
 ## How to cite this talk
 
 Crystal Yang, "JavaScript for Social Impact", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Crystal_Yang_16_socialimpact_programming

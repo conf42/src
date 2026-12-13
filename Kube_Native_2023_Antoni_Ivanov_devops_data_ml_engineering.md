@@ -12,6 +12,14 @@ Much more efficient ML and Data Engineering can be achieved by
 - automating and abstracting data infrastructure and DevOps processes as much as possible 
 And we will demo how.
 
+## Key takeaways
+
+- Treat datasets as APIs: an API for data consists of the schema, precise semantics for each column, and the access method such as SQL tables or Parquet and Arrow files.
+- Define SLOs for data, including accuracy rules derived from the semantics, availability and freshness targets such as data arriving within one hour, effectively forming a data contract.
+- The data journey maps onto the DevOps cycle: discovering data is planning, ingestion and transformation pipelines are code and build, then test, release, deploy and operate.
+- Versatile Data Kit plugins can intercept every query during local development, for example rejecting overly large SQL queries before they ever reach production.
+- A platform team can extend the Versatile Data Kit builder image to run system tests and strip permissions during build, so failing data jobs never deploy to Kubernetes.
+
 ## How to cite this talk
 
 Antoni Ivanov, "Applying DevOps practices in Data and ML Engineering", Conf42 Kube Native 2023, September 28 2023. https://www.conf42.com/Kube_Native_2023_Antoni_Ivanov_devops_data_ml_engineering

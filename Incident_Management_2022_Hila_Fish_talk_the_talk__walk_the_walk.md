@@ -14,6 +14,14 @@ I will also show the best practices I've finalized over the years that helped me
 
 Embracing the tips I'll give you will guarantee you'll not only talk the talk but also walk the walk when it comes to incident management.
 
+## Key takeaways
+
+- Since failures are a given, treat incidents as a structured process: identification and categorization, notification and escalation, investigation and diagnosis, resolve and recovery, then closure.
+- Ask set questions during an incident: do I understand the full extent, can this wait for business hours, did I hear about it from the expected channel, and have I found the root cause rather than a symptom.
+- A war room needs one calm incident manager who assigns tasks and releases people once their part is done, because too many voices slow resolution.
+- Write postmortem notes while the incident is still fresh, since people recall more detail during an ongoing event (the Zeigarnik effect), then fix noisy alerts and update runbooks.
+- Prepare before you are paged: read every on-call handoff, know the escalation contact for each service, learn the architecture and application flows, and follow teammates' production changes.
+
 ## How to cite this talk
 
 Hila Fish, "Incident Management - Talk the Talk, Walk the Walk", Conf42 Incident Management 2022, September 29 2022. https://www.conf42.com/Incident_Management_2022_Hila_Fish_talk_the_talk__walk_the_walk

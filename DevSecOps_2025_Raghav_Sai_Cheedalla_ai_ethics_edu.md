@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=5lmBGWbej3o
 
 AI is reshaping education for 7.5M+ U.S. students with special needs. This session shows how DevSecOps safeguards data, ensures equity, and powers adaptive learning systems that improve outcomes while keeping trust and compliance at the core.
 
+## Key takeaways
+
+- Over 7.5 million US students receive services under IDEA, and AI adaptive learning is cited as speeding skill acquisition by 41% and raising engagement by 35%.
+- Adaptive algorithms personalize through modality adaptation, difficulty calibration that keeps students in their optimal zone, and scaffolding that fades as mastery grows.
+- Integrating assistive technology such as screen readers and text-to-speech is linked to about 50% more independent task completion.
+- AI edtech threat models must cover student data exposure, model inversion, biased outcomes, spoofed assistive interfaces and insider threats.
+- Bake FERPA, GDPR, ADA and WCAG checks, fairness tests and model signing into CI/CD, and collect student data minimally, encrypted and with revocable consent.
+
 ## How to cite this talk
 
 Raghav Sai Cheedalla, "AI for Inclusive Education: Secure and Ethical Personalization of Learning Pathways", Conf42 DevSecOps 2025, December 4 2025. https://www.conf42.com/DevSecOps_2025_Raghav_Sai_Cheedalla_ai_ethics_edu

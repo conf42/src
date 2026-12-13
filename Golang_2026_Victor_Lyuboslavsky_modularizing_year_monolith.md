@@ -14,6 +14,14 @@ What began as an investigation into slow build and test times exposed deeper pro
 
 Whether you are working on a fast-growing Go project or maintaining a mature production system, this talk will give you concrete techniques and mental models for evolving your architecture safely. You’ll leave with a clearer understanding of how to introduce boundaries that hold, align ownership with code, and make a large system feel smaller, safer, and easier to change, so teams can move faster without needing to hold the entire system in their heads.
 
+## Key takeaways
+
+- A 30-second test recompile in one oversized Go service package came from the mostly serial linking phase; too many packages and dependencies in one place made linking dominate build time.
+- The first modularization attempt stalled because engineers felt surprised and unheard; later success came from a pilot ADR left open for four weeks and every PR reviewed by the four product tech leads.
+- Bounded contexts may call another context's public service API but never its persistence layer, and the team kept a single MySQL schema because splitting databases freezes boundaries early.
+- A hello-world scaffold pulled in half the monolith through utility packages and a god package, so a separate platform layer for HTTP, middleware and database wiring had to come first.
+- Boundaries were made enforceable with Go internal directories, one bootstrap entry point per context, an anti-corruption layer interface to legacy code, a dedicated CI workflow and import allow-list architecture tests.
+
 ## How to cite this talk
 
 Victor Lyuboslavsky, "Modularizing a 10-Year Monolith: The Architecture, The People, and the Pain", Conf42 Golang 2026, May 21 2026. https://www.conf42.com/Golang_2026_Victor_Lyuboslavsky_modularizing_year_monolith

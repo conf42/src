@@ -8,6 +8,13 @@ Video: https://www.youtube.com/watch?v=N0it3_YmwWI
 
 Discover how a global enterprise used Kubernetes-native microservices and embedded analytics to transform a legacy KMS into a dynamic, self-optimizing knowledge ecosystem cutting retrieval time by 33% and saving $3.7M annually. Learn the blueprint to do it yourself.
 
+## Key takeaways
+
+- Knowledge management systems fail mainly from siloed team repositories, monolithic architectures that cannot adapt, and poor adoption when search results are irrelevant.
+- The architecture keeps SharePoint Online as the content source and adds containerized analytics, search and automation services on Kubernetes, so each layer scales and modernizes independently.
+- Embedded analytics track user behavior, mine failed searches and feed real-time loops that adjust results, enabling natural language search, context-aware filtering and predictive recommendations.
+- Roll out in four phases, foundation, analytics, intelligence with NLP, then automated governance, which delivered 33% faster retrieval, 35% fewer support tickets and onboarding cut from 14 to 11 weeks.
+
 ## How to cite this talk
 
 Harshita Dubey, "Transforming Knowledge Systems with Embedded Analytics in Cloud-Native Architectures", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Harshita_Dubey_knowledge_analytics_architectures

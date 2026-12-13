@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=3kSAYOaXbR0
 
 Discover Trevor Project's global expansion for suicide prevention. On National Coming Out Day 2022, they expanded life-saving services to Mexico with ArgoCD, Kubernetes, and Redis. Explore their switch from Salesforce to an open-source stack, showcasing resilience and innovation on a tight budget.
 
+## Key takeaways
+
+- The Trevor Project narrowed 194 countries to Mexico and the Philippines using five criteria, safety, scale, equity, language and learning, and launched in Mexico first on October 11, 2022.
+- A managed Salesforce setup was too slow to scale across countries, so the team built an open-source crisis services platform on GCP, Kubernetes, MongoDB, Redis and Twilio for SMS, WhatsApp and web chat.
+- Terraform templates provision one cluster per environment, Kustomize bases and overlays generate the manifests, and Argo CD syncs them from GitHub following the GitOps pattern.
+- Learning open-source tools while building led to manual deploys, so teach the stack before the project and ship observability and cost tracking with the launch, not after.
+- The platform has supported more than 20,000 people in Mexico and scaled to over 1,500 chats per month, with pod autoscaling planned to cut compute costs.
+
 ## How to cite this talk
 
 Paul Pham and Jesus Alfredo Pizana Espinosa, "Utilizing ArgoCD & Kubernetes to provide and expand Suicide Prevention and Crisis Intervention Services for LGBTQ+ Youth", Conf42 Kube Native 2024, September 26 2024. https://www.conf42.com/Kube_Native_2024_Paul_Pham_Jesus_Alfredo_Pizana_Espinosa_argocd_kubernetes_crisis_intervention

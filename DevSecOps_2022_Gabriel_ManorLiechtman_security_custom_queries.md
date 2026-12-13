@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=z9FJgndJ8AQ
 
 Static analysis is a great tool that enable developers to create rules for their code base but the native rules, sometime just make extra noise and false alarms. We will demo how to create custom queries this with the open source tool KICS, but it is also applicable to other excellent SA tools.
 
+## Key takeaways
+
+- KICS scans infrastructure as code such as Terraform, Kubernetes, CloudFormation, Ansible and OpenAPI with more than 1,600 built-in checks, and runs from one Docker command in any CI.
+- KICS queries are written in Rego for Open Policy Agent; each query has a metadata JSON with name, severity, category and ID, and a Rego policy that returns a result when the check fails.
+- To cut noise, first exclude checks that do not apply, then customize a copied query, for example only flagging privilege escalation for containers with a given name prefix.
+- New queries start from the KICS template query folder, with positive and negative test cases written first, much like unit tests for every edge case.
+- Ship custom queries by copying them into the assets folder of the KICS Docker image or mounting them at runtime, so they override and extend the built-in queries.
+
 ## How to cite this talk
 
 Gabriel Manor-Liechtman, "Kick Your Security Up a Notch with Custom Queries", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Gabriel_ManorLiechtman_security_custom_queries

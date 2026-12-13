@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=m-VNtU9uzvk
 
 Unfortunately, the majority of data projects fail. Yet, they fail for the same reasons. This talk will explore the most common reasons data projects fail and how to avoid them. We will do this by introducing the who, what, when, where, and how of data projects.
 
+## Key takeaways
+
+- About 85% of data projects fail, and the cause is rarely the choice of Snowflake, Databricks or a programming language but unanswered questions of who, what, when, where and how.
+- Successful data efforts need data science, data engineering and operations together, with more data engineers than data scientists.
+- AI is not a business value: a data strategy needs a clear, measurable path to value, a feasible timeline and a focus on one to three projects instead of ten at once.
+- Do not copy vendor reference diagrams or other companies' architectures such as Uber's, which grew through several generations in response to real limits; get an architecture review instead.
+- Quantify value with the business and target about a 10x return, so a 100,000 euro investment should aim to return 1 million and still pays off if it reaches only 5x.
+
 ## How to cite this talk
 
 Jesse Anderson, "Why Most Data Projects Fail and How to Avoid It", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Jesse_Anderson_data_projects_failure

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=69XSds6sN0s
 
 Incidents are inevitable—but chaos isn’t. Learn how AI-driven contact centers reduce toil, speed up resolution, and stay resilient under pressure. This talk delivers real-world insights and proven patterns to turn your support systems into calm, coordinated incident-response engines.
 
+## Key takeaways
+
+- A CRM outage cascades through the contact center: agents lose order history, customers repeat themselves, hold times grow and frustration spills onto social media.
+- Multi-intent and emotion detection lets AI recognize both a login problem and the customer's frustration, so urgent interactions are prioritized with empathy.
+- Conversational AI handling password resets and account updates creates reserve agent capacity for complex, emotional cases during incidents.
+- Dynamic handoffs should carry interaction history, intent and emotional state to the human agent so customers never have to start over.
+- A sudden rise in password reset tickets can be an early signal of a broader outage, letting teams communicate proactively before a full incident.
+
 ## How to cite this talk
 
 Sujit Kumar, "Incident-Ready Contact Centers: AI, Automation, and Resilience at Scale", Conf42 Incident Management 2025, October 2 2025. https://www.conf42.com/Incident_Management_2025_Sujit_Kumar_contactcenters_automation_scale

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=bk-cddFdoSI
 
 Deploy AI that saves lives. Learn how DevOps practices power real-time sepsis detection in production healthcare environments. Kubernetes, observability, and CI/CD patterns for mission-critical ML systems where downtime means mortality. Healthcare DevOps challenges mirror fintech complexity.
 
+## Key takeaways
+
+- Sepsis claims about 11 million lives a year and mortality rises roughly 8% with every hour of delay, so a detection platform needs sub-second latency and effectively zero downtime.
+- Stream patient vitals, lab values and nursing data through Apache Kafka, pull EHR records via HL7 FHIR APIs, normalize terminology and missing values, and use back pressure to protect downstream services at peak load.
+- Release clinical models in stages: retrospective validation on holdout data across demographics, shadow mode with clinical review, a canary to small cohorts, then full production with drift detection.
+- Monitor more than uptime: track sensitivity, specificity, alert rates per demographic and unit, end-to-end latency to the clinician alert, and data completeness, and trigger retraining when drift breaches a threshold.
+- Apply SRE practices with error budgets aligned to clinical impact, such as 99.95% uptime for sepsis detection, on-call paths that include data scientists and clinical informatics, and blameless postmortems.
+
 ## How to cite this talk
 
 Swapna Chimanchodkar, "DevOps Pipelines for Clinical AI: Deploying Real-Time Sepsis Detection at Scale", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Swapna_Chimanchodkar_clinical_healthcare_ai

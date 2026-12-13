@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=GMMlSgerzwA
 In the old days, production was the machine we could kick. We could all check what was going on, debug, fix and observe. This was problematic and DevOps, SRE, etc. took the front stage. That's good.
 But it also has negative implications and Developer Observability is here to fix that.
 
+## Key takeaways
+
+- Logs, metrics and traces are static: adding one means a pull request, review, CI/CD and waiting for the bug to recur, often only to find the log still misses the needed data.
+- Logging everything just in case is costly, since log ingestion can be a third of total cloud spend and one team burned through $100,000 in days with a wrong log level.
+- Developer observability lets developers add logs, metrics and snapshots to specific lines of running production code from the IDE, without redeploying.
+- Safe injection relies on a management server so developers never touch production directly, a sandbox that throttles costly or state-changing expressions, an audit log, PII redaction and block lists.
+- Injected metrics on a code block show whether it is reached in production, which helps judge the risk of changing or removing it before doing so.
+
 ## How to cite this talk
 
 Shai Almog, "Developer Observability - the Forth Pillar", Conf42 Observability 2023, June 8 2023. https://www.conf42.com/Observability_2023_Shai_Almog_developer_forth_pillar

@@ -12,6 +12,14 @@ vLLM-Omni is the inference engine built for exactly this reality. In this talk, 
 
 You'll leave with a clear mental model of where multimodal inference is heading — and what it actually takes to serve it in production.
 
+## Key takeaways
+
+- Autoregressive text generation is memory-bound with variable sequence length and causal attention, while diffusion transformers are compute-bound, denoise over fixed steps with full attention, which is why teams historically ran two serving stacks.
+- vLLM-Omni keeps the vLLM autoregressive engine with paged attention and continuous batching, adds a native diffusion engine, and serves both through OpenAI-compatible endpoints by adding an omni flag to vllm serve.
+- Each model pipeline is split into stages such as thinker, talker and code-to-wave for Qwen Omni TTS, and each stage gets its own GPU memory budget and replica count in a deploy YAML, so only the bottleneck stage needs to scale out.
+- The Omni Connector separates metadata from tensor transfers, using shared memory on one machine and Mooncake over RDMA or TCP across nodes, switched in config rather than code.
+- Cache backends give easy diffusion speedups without code changes: Cache-DiT gave about four times faster video generation on Wan2.2 and Cosmos, while TeaCache suits images; sequence parallelism and HSDP handle 4K outputs and large weights.
+
 ## How to cite this talk
 
 Kosseila Haddalene, "From Diffusion to Production: How vLLM-Omni Unifies Multimodal Inference", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Kosseila_Haddalene_multimodal_inference_vllm

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=fNMUJ51d17A
 
 Discover how autonomous vehicles are set to revolutionize mobility, cut traffic accidents by 94%, and transform cities with safer roads and greener spaces. Explore the tech behind AVs, their economic impact, and the security challenges ahead. Join us to unlock the future of smarter mobility.
 
+## Key takeaways
+
+- Human error causes about 94% of serious traffic crashes, and autonomous vehicles using AI and sensor fusion can respond about 25% faster than human drivers.
+- Shared autonomous fleets could cut urban land used for parking from about 14% to 5%, freeing space for green areas and pedestrian zones.
+- Connected AVs talk to cloud systems and road infrastructure, so strong encryption and intrusion detection are essential against cyber attacks.
+- Adoption still needs global regulatory frameworks for safety, liability and insurance, plus investment in smart roads and 5G networks.
+- Ethical questions such as the trolley problem, privacy of collected location data and driver job displacement need retraining programs and equitable access.
+
 ## How to cite this talk
 
 Spandana Sagam and Govardhan Reddy Kothinti, "Securing the Future of Mobility: Autonomous Vehicles, Safety, and the Path to Smarter Transportation", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Spandana_Sagam_Govardhan_Reddy_Kothinti_mobility_vehicles_transportation

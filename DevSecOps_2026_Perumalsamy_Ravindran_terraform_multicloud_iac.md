@@ -16,6 +16,14 @@ Drawing on enterprise cloud implementations, the discussion shares lessons learn
 
 Attendees will leave with practical patterns, implementation guidance, and operational insights for building secure, automated multi-cloud platforms that strengthen DevSecOps practices while accelerating software delivery and improving long-term infrastructure reliability.
 
+## Key takeaways
+
+- Terraform's multi-cloud value is one workflow, language, state model and pipeline, not one API: build per-cloud modules that share a contract of input names, tag schema and secure defaults instead of one universal module.
+- Split Terraform state per environment and domain, encrypt it with your own KMS key, enable native S3 locking and versioning, and log every read, because state is effectively a plaintext secrets database.
+- Replace long-lived CI cloud keys with OIDC federation bound to repository and branch, and split a read-only plan role from a write-capable apply role that runs the exact saved plan after approval.
+- Evaluate policy against the plan JSON with OPA, Sentinel or native Terraform policy alongside static scanners like Checkov, starting with ten must-never-violate rules in advisory mode for two sprints before making them mandatory.
+- Treat the pipeline as attack surface after the tj-actions and malicious provider incidents: commit lock files with hashes, pin actions to commit SHAs, use a private mirror, and route every drift alert to a named owner with a one-day SLA.
+
 ## How to cite this talk
 
 Perumalsamy Ravindran, "Terraform for Secure Multi-Cloud DevSecOps: Automating Scalable Infrastructure as Code", Conf42 DevSecOps 2026, October 1 2026. https://www.conf42.com/DevSecOps_2026_Perumalsamy_Ravindran_terraform_multicloud_iac

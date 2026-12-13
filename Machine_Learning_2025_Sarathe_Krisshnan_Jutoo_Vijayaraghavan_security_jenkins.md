@@ -24,6 +24,14 @@ Through real-world examples, we'll demonstrate how integrating Jenkins and AI-po
 ## Looking Ahead: Intelligent and Scalable DevSecOps
 This talk offers a forward-looking perspective on building **resilient, scalable, and intelligent DevSecOps** practices. By embracing Security as Code in an AI-first environment, organizations can empower teams to deliver secure software faster—without compromising agility or innovation.
 
+## Key takeaways
+
+- Treat security controls as code: version them, peer review and test them, and deploy them immutably, which research links to 94% fewer misconfigurations across environments.
+- Shift left pays off: a vulnerability costs about 25 dollars to fix at design time versus roughly 75,000 dollars in production, a 3,000-fold difference.
+- In Jenkins, add SAST, software composition analysis, DAST and container scanning stages in declarative pipelines, plus policy as code, secure secret storage and compliance rules checked on every build.
+- Software composition analysis matters because third-party dependencies make up around 80% of modern application code, and container scanning prevents incidents from unscanned images.
+- Adoption runs through resistance, pilots with two or three tools, broad rollout and optimization; centers of excellence, about 32 hours of yearly developer security training and incentives speed it up.
+
 ## How to cite this talk
 
 Sarathe Krisshnan Jutoo Vijayaraghavan, "AI-Driven Security as Code in Jenkins: Pioneering DevSecOps for 2025", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Sarathe_Krisshnan_Jutoo_Vijayaraghavan_security_jenkins

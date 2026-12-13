@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=hHDpuSEOfBM
 
 What is your worst supply chain nightmare, and why is it somebody breaking into the backend of a popular package manager? Let's explore how we got our hands on the servers behind the PHP package managers Composer and PEAR, and how we should rethink our approach to supply chain security.
 
+## Key takeaways
+
+- Packagist, the Composer registry serving about 2 billion downloads a month, was compromised twice through argument injection into Mercurial commands, even though the input was shell-escaped.
+- Escaping protects against command injection but not argument injection; pass a double dash before user input, and where a tool such as git show breaks with it, reject values starting with a dash.
+- PEAR's password reset token was an MD5 of a value from only nine possible random numbers, the username, the server time from the Date header and the new password, so any account fell in about 50 tries.
+- An outdated Archive_Tar let a crafted archive with a symlink followed by a regular file of the same name write a PHP file into the web root, giving code execution on the PEAR server.
+- Mandatory code signing, for example with Sigstore's append-only ledger and ephemeral keys, removes the need to trust the package manager itself.
+
 ## How to cite this talk
 
 Thomas Chauchefoin and Paul Gerste, "Oops, there's somebody in my package manager!", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Thomas_Chauchefoin_Paul_Gerste_somebody_in_my_package_manager

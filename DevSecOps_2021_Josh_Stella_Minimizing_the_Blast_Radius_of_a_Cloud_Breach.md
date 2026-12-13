@@ -19,6 +19,14 @@ You’ll walk away from this session with an understanding of how to:
 * Employ penetration testing methodologies to assess the blast radius of public-facing resource misconfigurations
 * Harden your cloud security posture using policy as code to address complex, multi-resource “blast radius” risks
 
+## Key takeaways
+
+- Blast radius is measured by what stolen data enables, not its size: a small security clearance database combined with the Ashley Madison leak could be used to blackmail people with access to sensitive information.
+- IAM is the network of the cloud and topped the list of misconfiguration incidents in a 300-organization survey; attackers go after control plane APIs and data at rest rather than sniffing traffic in transit.
+- In the Twitch breach one misconfigured server led to about 6,000 git repositories, payout reports, clients, SDKs and reportedly Amazon source code, showing almost no segmentation between very different kinds of data.
+- Segment access like bulkheads in a ship: classify what is valuable, estimate the damage if each asset leaks, and make sure no single server or credential can reach everything high-impact.
+- Protect dev, staging and test as carefully as production, since long-lived, highly privileged keys used there for convenience make them attackers' preferred entry point.
+
 ## How to cite this talk
 
 Josh Stella, "Minimizing the Blast Radius of a Cloud Breach", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Josh_Stella_Minimizing_the_Blast_Radius_of_a_Cloud_Breach

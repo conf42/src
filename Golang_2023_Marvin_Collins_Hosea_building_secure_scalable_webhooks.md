@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=kmaaeJSuhHQ
 
 Webhook help improves applications' communication with third-party services but it is one of the most challenging services to build. Using Go one can create lightweight, secure, and scalable webhooks but how? In this talk, I discuss how to secure and build scalable webhooks with Go
 
+## Key takeaways
+
+- Webhooks replace resource-intensive polling with event-driven HTTP POST callbacks, but they have no native way for producer or consumer to verify each other.
+- One-time tokens, shared secrets and IP allowlists offer limited protection; IP allowlists can be spoofed and must be reconfigured whenever addresses change.
+- HMAC signatures with a timestamp, as used by GitHub, Shopify and Slack, let the receiver recompute the hash with the shared secret and reject stale messages to prevent replay attacks.
+- Mutual TLS is the strongest option because both sides verify certificates, but expiring and rotated certificates make it hard to maintain at scale.
+- To scale webhooks, keep payloads minimal so receivers fetch details through the API, and add load balancing, a message broker such as NATS, RabbitMQ or Kafka, caching, monitoring and event IDs.
+
 ## How to cite this talk
 
 Marvin Collins Hosea, "Art of building secure and scalable Webhooks", Conf42 Golang 2023, April 20 2023. https://www.conf42.com/Golang_2023_Marvin_Collins_Hosea_building_secure_scalable_webhooks

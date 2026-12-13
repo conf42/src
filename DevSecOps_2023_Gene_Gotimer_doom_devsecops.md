@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=EkF-wapfsY0
 
 Ten common organizational problems that virtually guarantee a less-than-successful DevSecOps adoption.
 
+## Key takeaways
+
+- Onboard new team members fast: have the workstation, tools and permissions ready on day one and pair or mob with them so they learn the process by doing it.
+- Self-service is the NIST cloud characteristic most often missing; putting cloud resources behind long ticketing and approval processes means you are not really using the cloud.
+- Change control boards that meet a few times a month block multiple daily releases, and DORA research shows they increase risk; rely on pull request reviews, quality gates and infrastructure as code instead.
+- Protect psychological safety and limit the blast radius of experiments, then share both failed and successful experiments publicly so other teams learn.
+- Improve one target metric at a time and protect it before moving on, because too many metrics turn management into whack-a-mole.
+
 ## How to cite this talk
 
 Gene Gotimer, "Ten Ways to Doom Your DevSecOps", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Gene_Gotimer_doom_devsecops

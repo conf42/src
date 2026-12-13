@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=LDYtrShQAMs
 
 Discover how generative AI is transforming predictive maintenance in Kubernetes-native automotive plants. Learn how factories are slashing downtime, boosting repair accuracy, and scaling intelligent systems all without overhauling legacy infrastructure.
 
+## Key takeaways
+
+- Calendar-based, usage-based and condition-based maintenance all stay reactive and ignore past data, so equipment gets serviced too early or too late.
+- The proposed framework feeds IoT sensor data such as vibration, temperature and pressure through a generative AI engine that tells the ERP system when to create maintenance work orders.
+- Generative AI models equipment behavior, generates synthetic failure scenarios for analysis, and keeps learning from live sensor data to forecast maintenance needs and resources.
+- Robotic welding and assembly cells and paint application lines are the best first targets, since failures there stall productivity and cause quality issues.
+- Roll out on existing sensors and infrastructure, starting with one plant or one product line, and report results such as 40% less downtime, 50% fewer false alarms and 30% lower maintenance cost.
+
 ## How to cite this talk
 
 Abhijit Joshi, "Generative AI for Predictive Maintenance in Kubernetes-Native Manufacturing Ops", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Abhijit_Joshi_maintenance_predictive_manufacturing

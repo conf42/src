@@ -10,6 +10,14 @@ This talk will introduce the audience to an exciting framework that leverages Mi
 
 I’ll illustrate via some examples and implementation options and discuss Backend for Frontend(BFF), sync and async services, event bus, federated modules, and other opportunities for decoupling your front-end architecture.
 
+## Key takeaways
+
+- Red Hat built the Multiplying Architecture so the same React tooling components, such as the DMN and BPMN editors, run as a web app and as VS Code, Chrome, Firefox and GitHub extensions.
+- Runtime integration lets teams deploy micro-frontends independently but is harder to set up, while build-time integration via npm packages is simple but forces a full rebuild on every change.
+- Giving each micro-frontend its own Backend for Frontend, and routing all communication between micro-frontends through the container app shell, keeps them decoupled.
+- The architecture splits code into channel, envelope, view and editor, with typed channel and envelope APIs, isolating context without iframes by rendering into plain divs.
+- Webpack 5 Module Federation removed duplicate React instances across micro-frontends by sharing dependencies, and React lazy imports load each micro-frontend only when its route is visited.
+
 ## How to cite this talk
 
 Saravana Balaji Srinivasan, "Platform freedom with Micro-frontends", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Saravana_Balaji_Srinivasan_platform_freedom_microfrontends

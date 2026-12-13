@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=GrBGFzq_pMM
 
 Dive into the world of multi-tenant frontend architecture with us. Discover how we built a secure, compliant e-commerce platform using React and Next.js, and gain practical insights for your own development journey.
 
+## Key takeaways
+
+- Running one React stack per customer on AWS Fargate drove up costs and slowed onboarding and deployments, which motivated a move to a single multi-tenant Next.js app on Vercel.
+- With customers on their own custom domains, tenants are resolved through a domain-to-tenant mapping table, and new domains are registered automatically through the Vercel domains API.
+- A Next.js middleware at the edge reads the host header, looks up the tenant and injects it as a request header, and that lookup should be cached in an edge key-value store to avoid added latency.
+- Incremental static regeneration can serve one tenant's cached page to another, so put a dynamic tenant segment at the root of the routes and hide it from the URL with rewrites.
+- Make observability tenant aware with per-tenant consumption metrics so noisy tenants can be spotted fast, and let metrics drive optimisation instead of optimising early.
+
 ## How to cite this talk
 
 Guilherme Dalla Rosa, "Building a Scalable Multi-Tenant Frontend Architecture for an E-Commerce Platform", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Guilherme_Dalla_Rosa_architecture_ecommerce_platform

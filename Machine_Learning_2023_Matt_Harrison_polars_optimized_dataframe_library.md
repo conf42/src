@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=BBQPeLYpdLY
 
 Get ready to revolutionize your data analysis with Polars - the newest, most highly optimized dataframe library on the market! In this talk, we'll introduce you to the power of Polars and show you how it compares to the popular Pandas library.
 
+## Key takeaways
+
+- Choosing tight types such as unsigned 8 and 16-bit integers and categoricals shrank the vehicle mileage dataset from about 8 MB to 2.5 MB without losing data, and Polars refuses lossy casts.
+- Chain Polars operations inside parentheses, one per line, so the code reads like a recipe; pipe lets you print shapes or capture intermediate state for debugging.
+- Lazy mode with scan_csv and collect lets the Polars query optimizer read only the columns used and apply predicate pushdown, which is a concrete reason to chain.
+- Avoid apply for math: crossing the Rust-to-Python boundary per value ran about 300 times slower than the equivalent vectorized expression.
+- Master group_by, agg, pl.when and pivot for aggregation, then convert with to_pandas and sort the index to plot, since Polars has no built-in plotting.
+
 ## How to cite this talk
 
 Matt Harrison, "Polars: A highly optimized dataframe library", Conf42 Machine Learning 2023, May 18 2023. https://www.conf42.com/Machine_Learning_2023_Matt_Harrison_polars_optimized_dataframe_library

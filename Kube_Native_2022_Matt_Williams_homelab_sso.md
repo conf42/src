@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=dhzREpvTdpw
 
 Users. Roles. Single-sign on. These are enterprise features. I don’t need them in my homelab, right? Everyone’s homelab is different and the reasons for building one are just as different. No matter why you built it, everyone should always be thinking least privilege. The problem is that least privilege, especially with Kubernetes, is hard. It doesn’t have to be. In this talk you will see what can happen when you don’t implement least privilege, how to configure roles, and how to use them. We will look at how to do this with a number of tools and end with a quick look at doing everything with Infra which is 100% open source. You will leave the session with actionable next steps to get single sign on up and running in minutes at home using only open source tools.
 
+## Key takeaways
+
+- Least privilege matters in a homelab too: if one tool running as admin is compromised, it can reach the secrets and data of every other service in the cluster.
+- Kubernetes has no user resource; users are certificates you create, sign through a CSR, approve with kubectl and distribute inside a kubeconfig file.
+- A Kubernetes role grants access as resources plus verbs, for example letting a user get, watch and list pods and nothing more.
+- Because holding the certificate means access, certificates should be regenerated and redistributed every five to 30 minutes, which is painful without automation.
+- Infra, a fully open source tool, installs via Helm as a server plus one connector per cluster, syncs users and groups from OIDC providers and grants roles per cluster or namespace.
+
 ## How to cite this talk
 
 Matt Williams, "It's My Homelab, Why Would I Want SSO?", Conf42 Kube Native 2022, October 20 2022. https://www.conf42.com/Kube_Native_2022_Matt_Williams_homelab_sso

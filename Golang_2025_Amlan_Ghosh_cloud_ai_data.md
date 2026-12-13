@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Edq7xfNQWHA
 
 From software engineer to Principal Cloud Architect - discover data-backed strategies for cloud success in the AI era. Learn how combining cloud architecture with AI led to 40% cost savings and 3x faster deployments, with real examples from healthcare and retail transformations.
 
+## Key takeaways
+
+- AI-driven predictive scaling forecasts demand spikes from historical and real-time usage patterns and can cut cloud infrastructure cost by about 30 percent.
+- A healthcare provider whose patient numbers grew 200 percent moved off a struggling legacy EHR to a hybrid cloud with end-to-end encryption and granular access control to satisfy HIPAA and GDPR.
+- A retail omnichannel platform used an AWS data platform with event-driven microservices for real-time inventory sync, reaching 28 percent higher conversion and 45 percent fewer stockouts.
+- Cloud migration works best in phases: assess and catalog workloads, plan timelines and compliance, migrate a pilot workload first, then optimize performance and cost.
+- For a cloud architect career, build hands-on with core services and infrastructure as code using CloudFormation or Terraform, keep a project portfolio, and add certifications like AWS Solutions Architect Professional.
+
 ## How to cite this talk
 
 Amlan Ghosh, "Architecting Cloud Success: Data-Driven Strategies for the AI Age", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Amlan_Ghosh_cloud_ai_data

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=CgZ_vvhj6LU
 
 In this talk, we will learn about the advantages of Apache Arrow and Arrow Flight as a data format and framework for transport of large datasets. Then we'll learn how to leverage the Arrow Flight Go Client to build an InfluxDB Go Client and use it.
 
+## Key takeaways
+
+- Time series data splits into regular metrics and unpredictable events, and an event becomes a metric when aggregated, such as a daily count of machine faults.
+- InfluxDB 3.0 is built on DataFusion for SQL, Apache Arrow for in-memory columnar data and Parquet for storage, which compresses repeated values and speeds min, max and aggregate scans.
+- The InfluxDB 3.0 Go client wraps the Arrow Flight client, using gRPC with efficient serialization and bidirectional streaming to return large result sets quickly.
+- Writes use line protocol with a measurement, tags, fields and a timestamp; NewPoint and WritePoints build and send points, and a point with the same tags and timestamp overwrites its field values.
+- Queries can run in SQL or InfluxQL by setting the query type option, for example SHOW MEASUREMENTS to list the tables in a database.
+
 ## How to cite this talk
 
 Anais Dotis-Georgiou, "Leveraging the Apache Flight Go Client and InfluxDB", Conf42 Golang 2024, April 25 2024. https://www.conf42.com/Golang_2024_Anais_DotisGeorgiou_leveraging_apache_flight

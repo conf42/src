@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=CJYDT6acbPM
 
 This talk explores the future of platform engineering, focusing on abstractions, standards, characteristics, and mechanisms. It discusses a decentralized platform approach and various platform levels.
 
+## Key takeaways
+
+- Standards like the A4 paper size or HTTP enable rather than limit innovation, which is why platforms built on abstractions and standards speed up development.
+- Great platforms are transparent and shared, extensible to new tools and patterns, and evolutionary through a product mindset and heavy automation such as AWS CDK.
+- A centralized platform team that builds every requested feature becomes a bottleneck; centralize expertise in blueprints and let app teams own and evolve their stacks.
+- Three ownership patterns can coexist: an account vending machine with preset networking, observability and security, managed clusters, and deployable application blueprints such as CDK constructs.
+- Build platform components like open source: versioned, independently released, documented, customizable with escape hatches and self-service, and keep evolving them as the underlying cloud evolves.
+
 ## How to cite this talk
 
 Marina Burkhardt and Martin Sakowski, "The Future of Platform Engineering", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Marina_Burkhardt_Martin_Sakowski_future_platform_engineering

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=r7uO0sPQV0c
 
 If data infrastructure is evolving to a dynamic nature, why are you still using static database credentials? This talk raises some difficult questions to the audience about long-lived static access and provides a tested approach to authenticate, authorize, and audit both user and application access
 
+## Key takeaways
+
+- A leaked national police database covering about a billion people traced back to an Elasticsearch credential posted in a blog, valid for a year on a publicly reachable service.
+- About 80% of data breaches come from poor or reused passwords, and secret sprawl, long-lived shared passwords and credentials handed to applications make it worse.
+- Dynamic credentials are generated on demand with a time to live, such as eight hours for engineers and a few minutes for an application call, and every use can be audited.
+- HashiCorp Vault's database secrets engine creates PostgreSQL users from a role's SQL grant, so a generated credential could read the metrics table but was denied the salary table.
+- Vault audit devices store secrets as salted HMAC-SHA256 hashes, and admins can hash a suspect username through the audit-hash endpoint to match it in the logs.
+
 ## How to cite this talk
 
 Dewan Ahmed, "Who's managing the credential for your data infrastructure?", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Dewan_Ahmed_managing_credential_managed_database

@@ -17,6 +17,14 @@ We will cover:
 * JSON schema generated forms
 * Composing the validation logic into custom components with Vue.js composition API
 
+## Key takeaways
+
+- vee-validate v4 tracks values from field names alone, and names such as links[0] create nested objects and arrays in the submitted form tree automatically.
+- Rules can be plain JavaScript functions returning true or an error string, globally defined Laravel-style strings like required|email, or yup schemas.
+- One object validation schema for the whole form keeps rules in a single place instead of spreading them across every field.
+- Without a submit handler, the Form component validates and then lets a valid form submit with a normal full page reload, so classic server-rendered forms can be enhanced gradually.
+- The useField and useForm composition functions turn custom inputs into one-line fields, and the Vue Devtools plugin shows each form and field state, errors and validity.
+
 ## How to cite this talk
 
 Abdelrahman Awad, "Vue.js form validation with vee-validate v4", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Abdelrahman_Awad_Vuejs_form_validation_veevalidate_v4

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=nkDGvtQzvZg
 
 Explore how next-gen AI pushes SerDes design to the edge higher speeds, tighter power, and smarter tuning. Learn practical strategies, dive into real-world SoC case studies, and discover how to scale high-speed interconnects for AI at massive scale.
 
+## Key takeaways
+
+- AI model sizes double every three to four months, pushing Ethernet SerDes from 112G to 224G and PCIe from 64G to 128G per lane while power must stay around four to five picojoules per bit.
+- Inference workloads are memory bound with variable, asymmetric bandwidth needs, while training is compute bound and needs very high bandwidth, so SerDes should be tuned to the specific workload.
+- At 224G, Ethernet SerDes must handle 45 to 50 dB of channel loss, which drives the move from NRZ to DSP-based PAM4 designs with multi-tap FFE and DFE equalization plus adaptive tuning.
+- Choose forward error correction such as Reed-Solomon or LDPC based on channel performance, power and latency constraints, and use DVFS, power islands and clock gating to cut power.
+- Co-packaged optics and SerDes for chiplets and 3D packaging promise five to eight times more bandwidth with two to three times lower power as Ethernet heads to 448G and PCIe Gen 8 to 256G.
+
 ## How to cite this talk
 
 Phani Paladugu, "Reimagining SerDes for Scalable AI: Architectures, Bottlenecks, and Breakthroughs", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Phani_Paladugu_serdes_ai_architectures

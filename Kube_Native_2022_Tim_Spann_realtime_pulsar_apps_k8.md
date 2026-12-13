@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=346PAVtrJNE
 
 I will get you started with real-time cloud native streaming programming with Java, Golang, Python and Apache NiFi.
 
+## Key takeaways
+
+- Apache Pulsar separates stateless brokers from Apache BookKeeper storage nodes, so each layer scales up or down independently on Kubernetes.
+- Protocol handlers let one Pulsar cluster accept Pulsar, Kafka, MQTT and AMQP clients, and etcd can replace ZooKeeper as the metadata store in Kubernetes.
+- Tiered storage offloads older topic data to S3-compatible stores, HDFS or Azure on a schedule, and topics move between nodes live without downtime.
+- Pulsar Functions in Java, Python or Go process each event from input topics, and the context object can log, use shared state and create new output topics dynamically.
+- Function Mesh runs functions and the source and sink connectors built on them as a pipeline on Kubernetes, keeping compute isolated from the data cluster.
+
 ## How to cite this talk
 
 Tim Spann, "Building Real-time Pulsar Apps on K8", Conf42 Kube Native 2022, October 20 2022. https://www.conf42.com/Kube_Native_2022_Tim_Spann_realtime_pulsar_apps_k8

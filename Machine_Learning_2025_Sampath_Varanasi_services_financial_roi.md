@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=6YJJrNi2-84
 
 Discover how AI is revolutionizing finance with concrete metrics: 35% operational efficiency gains, 83.5% improved fraud detection, and 167% productivity increases. Learn how leading institutions are leveraging AI to unlock $89B in sustainable investments while extending banking to 1.7B.
 
+## Key takeaways
+
+- AI-driven automation of account creation, transaction processing and data entry raised operational efficiency by about 35%, with loan approvals dropping from several weeks to under a week.
+- AI-based anti-money laundering reached 83.5% accuracy in threat detection, and banks such as Citibank cut false positives by 65% while speeding up risk assessments.
+- Automating routine transactions frees financial advisors for personal planning and complex customer needs, with AI projected to handle about 85% of routine banking transactions by 2027.
+- AI credit risk models used by fintechs like Affirm and Square, and mobile platforms like M-Pesa, extend fair lending and banking to underserved and previously unbanked people.
+- Effective AI deployment needs clear objectives with measurable outcomes, talent development, robust governance and ethics, and continuous ROI measurement aligned with regulation.
+
 ## How to cite this talk
 
 Sampath Varanasi, "Quantifying ROI: How AI Implementation Transformed Financial Services in 2025", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Sampath_Varanasi_services_financial_roi

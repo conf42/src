@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=QTqH2_Y9Kow
 
 As we begin to rely on machine learning for daily tasks, threat actors will begin to target machine learning. In this session, attendees will learn about adversarial machine learning and the different kinds of attacks on ML and about open-source industry solutions that aim to mitigate these attacks.
 
+## Key takeaways
+
+- Adversarial machine learning attacks hit both training and inference: poisoning, property inference, membership inference, model extraction and evasion.
+- Poisoning can flip labels to hurt availability or plant a backdoor to hurt integrity; Microsoft's Tay chatbot was taken offline within 24 hours after learning from poisoned tweets.
+- Evasion attacks use small perturbations, rotations or patches, such as adversarial sweaters hiding a person or noise making Tesla Autopilot switch on wipers or misread lane markings.
+- Mitigate with secure-by-design practices: least privilege for people and APIs, outlier detection to drop poisoned points, storing only necessary data, and anonymizing sensitive records.
+- Open source defenses include IBM's Adversarial Robustness Toolbox, whose backdoor demo poisoned fish images into dogs with 90% success, Protect AI's ModelScan, and MITRE ATLAS case studies.
+
 ## How to cite this talk
 
 Anmol Agarwal, "A Beginner's Guide to Adversarial Machine Learning", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Anmol_Agarwal_beginners_guide_adversarial

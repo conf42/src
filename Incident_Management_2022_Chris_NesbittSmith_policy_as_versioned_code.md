@@ -14,6 +14,14 @@ Key take aways:
 - Throwing some curly braces at a problem is not the solution. Policy if it is articulated as code, needs to embrace all the best practices of code.
 - Purposeless policy is potentially practically pointless. (now say it 5 times quickly)
 
+## Key takeaways
+
+- Writing policy in YAML or curly braces is not enough; policy as code must follow software practices: version control, visibility, semantic versioning, tests and release notes.
+- Keeping policy secret forces developers to reverse engineer it by hitting rejections, and a mid-deployment rejection can leave an application half deployed and cause downtime.
+- Version policy semantically: requiring a department label from a fixed list is a major change, fixing a spelling is minor, and adding a department is a patch.
+- Consume policy as a dependency, like ESLint in a JavaScript project, so teams can run it locally and in CI, and Renovate or Dependabot pull requests show who is not yet compliant with the latest version.
+- Attach the risk and rationale to each policy so teams can propose changes through pull requests instead of exemptions; purposeless policy is potentially practically pointless.
+
 ## How to cite this talk
 
 Chris Nesbitt-Smith, "Policy as [versioned] Code - you're doing it wrong", Conf42 Incident Management 2022, September 29 2022. https://www.conf42.com/Incident_Management_2022_Chris_NesbittSmith_policy_as_versioned_code

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=c2KkOjuUf4E
 
 Deploying AI in Kubernetes is easy. Making it trustworthy isn’t. Learn how to build cloud-native predictive systems that are explainable, traceable, and user-aligned—using telemetry, confidence scoring, feedback loops, and observability-driven design.
 
+## Key takeaways
+
+- Enterprise AI recommendations get ignored when users cannot see the logic, trace the data or judge certainty, so transparency matters more than raw prediction accuracy.
+- Replace flat confidence scores with contextual ones that show how reliable the model is for this specific case and how it compares to similar past scenarios.
+- Use adaptive thresholds tied to use case criticality and risk tolerance: a 60% confident prediction may be fine for marketing but not for healthcare.
+- Disclose explanations progressively: a summary and confidence score first, then key drivers and alternatives, then full lineage and feature importance for those who need it.
+- Map trust features to Kubernetes tooling: Istio or Linkerd for model traffic tracing, Argo CD or Flux for model versioning, and OpenTelemetry for end-to-end audit trails.
+
 ## How to cite this talk
 
 Raj Kommera, "Kube-Native Trust: Architecting Transparent AI Systems for Cloud-Native Environments", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Raj_Kommera_trust_transparency_cloudnative

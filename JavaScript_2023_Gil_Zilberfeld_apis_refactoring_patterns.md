@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=p-Tsw_QhXtg
 
 API code can get messy. If we want to maintain it easily for a long time, we should take care of it. In this session I'll show how to refactor code to familiar patterns so it can be extended easily and tested more thoroughly in different ways.
 
+## Key takeaways
+
+- Cohesion, separation of concerns and loose coupling through contracts make API code easy to change and cheap to test, which raises the odds it gets tested at all.
+- Move request validation out of the route into its own validator object, an anticorruption layer, so invalid entities never reach the domain and the rules become fully unit testable.
+- Wrap Mongoose behind a repository that speaks the domain's language, such as addMeeting and updateMeeting, so the database can be swapped without touching meeting logic.
+- Put Kafka behind an adapter with an invite-sender interface, applying the ports and adapters idea of keeping application logic clean of frameworks.
+- Factories that create repositories and adapters, with a settable instance for tests, decouple domain objects from their dependencies and let tests inject mocks.
+
 ## How to cite this talk
 
 Gil Zilberfeld, "APIs - Refactoring to Patterns", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Gil_Zilberfeld_apis_refactoring_patterns

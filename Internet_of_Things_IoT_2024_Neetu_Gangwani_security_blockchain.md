@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=tvop53CzL3g
 
 Discover how blockchain and federated learning are revolutionizing IoT security! This talk unveils a cutting-edge framework for privacy-focused AI in IoT, securing device data across clouds with tamper-proof transparency, resilience to attacks, and compliance with global standards innovation.
 
+## Key takeaways
+
+- Distributed AI faces sensitive data that cannot be centralized, adversarial attacks like model poisoning and Sybil attacks, trust gaps between clouds, and GDPR and HIPAA pressure.
+- Federated learning, introduced by Google in 2017, trains a shared model on local datasets and sends only model updates to a central server for aggregation.
+- Recording each federated model update as a blockchain transaction gives an immutable audit trail, with smart contracts automating validation and consensus.
+- Differential privacy and homomorphic encryption protect even shared updates, while layer 2 blockchain solutions handle high update volumes.
+- Hospitals can train diagnostic models on local patient data with blockchain-secured updates, accelerating research while staying compliant with GDPR and HIPAA.
+
 ## How to cite this talk
 
 Neetu Gangwani, "Enhancing IoT Security and Privacy in Cloud Environments: Integrating Blockchain and Federated Learning for Cross-Cloud Trust and Compliance", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Neetu_Gangwani_security_blockchain

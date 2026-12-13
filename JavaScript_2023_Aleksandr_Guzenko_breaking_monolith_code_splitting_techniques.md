@@ -10,6 +10,14 @@ Large monoliths have many problems: long builds, a large entry threshold, high c
 
 One of the most effective ways to solve these problems is to break the monolith. I will tell you what problems may arise during this process, how to solve them and which approach is right for you.
 
+## Key takeaways
+
+- A frontend monolith is cost-effective for small and medium projects; its cost per line rises sharply only as the codebase grows, while microservices cost more upfront but scale more gently.
+- Signals it is time to split: CI pipelines taking hours, fast-growing code complexity, onboarding that only works for senior developers, and a growing team working in one codebase.
+- Iframes suit embedding simple modules such as maps, and a proxy like Nginx can serve old and new framework pages side by side during a migration at the cost of performance.
+- Splitting into npm packages is usually the best first step before micro-frontends, speeding up pipelines and adding versioning, though debugging and release cycles get harder.
+- Use single-spa to combine apps on different frameworks with lifecycle hooks and URL routing, and Webpack 5 Module Federation to share libraries like React and expose individual modules.
+
 ## How to cite this talk
 
 Aleksandr Guzenko, "Breaking the Monolith: A Comprehensive Guide to Code Splitting Techniques", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Aleksandr_Guzenko_breaking_monolith_code_splitting_techniques

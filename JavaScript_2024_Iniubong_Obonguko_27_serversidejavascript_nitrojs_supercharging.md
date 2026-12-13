@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=8JYau_4BVRY
 
 Frustrated with the complexity of server-side development? You’re not alone. In this session, we’ll explore how Nitro.js streamlines the development process, enabling you to build scalable, universally deployable server applications in minutes—while delivering an exceptional developer experience.
 
+## Key takeaways
+
+- Nitro is a runtime and deployment agnostic server toolkit that runs on Node.js, Bun or service workers and powers Nuxt 3, Analog for Angular and Vinxi under SolidStart.
+- Nitro works with zero config: TypeScript, hot module reloading and auto imports come built in, and an API route is just a file named with its HTTP method, such as todos.post.ts.
+- The built-in storage layer saves to the project directory in development and switches to a remote key-value driver such as Vercel KV through the Nitro config before deploying.
+- defineCachedEventHandler adds response caching with a maxAge per route, and deployment presets target providers like Vercel, Cloudflare or Railway without code changes.
+- Nitro is built from UnJS packages such as h3, unstorage and unimport, and Nitro v3 plans to stabilize WebSockets, tasks and the database layer while dropping Node 18 fetch polyfills.
+
 ## How to cite this talk
 
 Iniubong Obonguko, "Supercharging Server side Javascript with NitroJS", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Iniubong_Obonguko_27_serversidejavascript_nitrojs_supercharging

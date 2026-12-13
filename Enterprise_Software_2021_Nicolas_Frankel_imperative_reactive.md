@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=EgSt47s8tFo
 
 While Reactive Programming is very different from the usual Imperative way, there's no denying it fits "the Cloud", as every bit of resource is used to its fullest. Let's see how to migrate from the latter to the former using a Spring Boot web app as an example.
 
+## Key takeaways
+
+- Web scale is usually the wrong reason to go reactive; the better one is cloud billing, since blocked threads waste CPU you pay for, weighed against harder debugging and framework-specific APIs.
+- Reactive Streams defines Publisher, Subscriber, Subscription and Processor, with back pressure built into Subscription.request, and Project Reactor builds Flux for many items and Mono for zero or one on top.
+- Migrate a Spring Boot app in steps: annotated Spring MVC controllers, then functional router functions with handler classes, then swap spring-boot-starter-web for spring-boot-starter-webflux and change packages.
+- A single blocking call makes the whole chain non-reactive, so JPA and JDBC must be replaced with Spring Data R2DBC and reactive repositories returning Flux and Mono.
+- Add BlockHound in development to throw on any hidden blocking call; it caught a synchronous Hazelcast cache lookup, fixed by using the async cache API bridged with Mono.fromCompletionStage and switchIfEmpty.
+
 ## How to cite this talk
 
 Nicolas Frankel, "Migrating from Imperative to Reactive", Conf42 Enterprise Software 2021, March 25 2021. https://www.conf42.com/Enterprise_Software_2021_Nicolas_Frankel_imperative_reactive

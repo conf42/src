@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=SeH45vvAAfY
 
 We've all been there: drowning in a sea of database metrics, struggling to find a needle in the haystack during an investigation. This talk breaks free from the "more data, more graphs" mentality. We'll explore how to move from information overload to actionable insights in database troubleshooting.
 
+## Key takeaways
+
+- Legacy database monitoring tools overload developers with graphs, support only one database each, and show problems without offering any way to act on them.
+- Monitoring the load balancer in front of database nodes, including traffic split, writer and reader roles, latency and throughput, is as important as monitoring the nodes themselves.
+- Query monitoring should rank top queries by count and execution time and flag outliers, such as tables read without an index, with a justification and a recommended fix.
+- ClusterControl advisors are scripts with editable thresholds, and its alarms caught a simulated long-running sleep query within seconds of it starting.
+- With auto recovery enabled, stopping a PostgreSQL primary promoted the replica automatically, and the availability report still showed zero minutes of downtime.
+
 ## How to cite this talk
 
 Divine Odazie, "From Metrics Tsunami to Actionable Insights: Simplifying Database Troubleshooting", Conf42 Observability 2024, June 13 2024. https://www.conf42.com/Observability_2024_Divine_Odazie_metrics_tsunami_troubleshooting

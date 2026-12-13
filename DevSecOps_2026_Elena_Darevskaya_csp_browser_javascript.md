@@ -16,6 +16,14 @@ Once we've seen how these policies break things, we'll look at how to catch thes
 
 The goal is to help developers treat security policies as part of the development process and catch possible issues earlier.
 
+## Key takeaways
+
+- When an identity provider adds a Cross-Origin-Opener-Policy header, window.opener becomes null and popup logins that rely on postMessage silently hang, so prefer redirects or a BroadcastChannel.
+- ESLint can ban eval, new Function and setTimeout with strings, and no-restricted-syntax can forbid innerHTML or outerHTML unless wrapped in a sanitize function.
+- Restrict risky APIs architecturally: let a single worker factory file own new Worker and blob URL creation, and allow window.open only with noopener and noreferrer.
+- Eval can reach production through the build, such as a webpack devtool source map setting starting with eval, so lint bundler configs and scan build artifacts, not just source code.
+- Run the same Playwright tests as separate projects with permissive and strict CSP headers, attach violation reports as annotations, and use report-only headers to watch production.
+
 ## How to cite this talk
 
 Elena Darevskaya, "When Working JavaScript Breaks: Browser Security Policies in Practice", Conf42 DevSecOps 2026, October 1 2026. https://www.conf42.com/DevSecOps_2026_Elena_Darevskaya_csp_browser_javascript

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=L8IBGQvNDo8
 
 In today’s complex threat landscape, safeguarding web applications and infrastructure requires an integrated security approach. Web Application and API Protection (WAAP) solutions are critical for defending against sophisticated application layers. However, without robust DDoS protection, organizations remain vulnerable to high-volume attacks that can cripple their infrastructure and render applications inaccessible.This presentation explores why combining WAAP with DDoS protection is essential for comprehensive security. Attendees will learn how this dual approach ensures both application-layer and network-layer resilience and minimizes risks. Case studies and actionable strategies will highlight how businesses can achieve a unified, scalable defense against modern cyber threats in 2025.
 
+## Key takeaways
+
+- DDoS attacks come in three main forms: volumetric floods such as UDP and ICMP that exhaust bandwidth, connection attacks that hold sessions open to drain server resources, and layer 7 application attacks that exploit expensive operations.
+- Mitigation must be always-on: a service that only cleans traffic after a minute still lets a terabit-scale burst take servers down, which game servers in particular cannot tolerate.
+- A WAF alone is not enough: attackers who cannot get through layer 7 will flood layers 3 and 4, so web apps and the infrastructure under them, such as a game server and its shop on one network, need protection together.
+- Game server protection combines geo-blocking per region, per-user connection caps such as six for a server that needs five, dropping malformed packets, and behaviour analysis that flags actions like adding 10,000 items to a cart.
+- Layer 7 protection should cover bot management that lets indexing bots through but blocks scrapers, HTTP flood mitigation and API security, with a protected CDN to cut latency.
+
 ## How to cite this talk
 
 Lukasz Karwacki, "Comprehensive protection for Infrastructure and Web Applications: Key Differences and Strategies", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Lukasz_Karwacki_protection_Infra_web_apps

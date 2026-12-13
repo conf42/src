@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=X5fR2SIS8x8
 
 The quick and easy way to run a true cloud native open source vector database for RAG, Semantic Search, Image Search and many more use cases the cloud native way.
 
+## Key takeaways
+
+- A vector database adds what plain ANN libraries lack: filtering, hybrid dense and sparse search, durability, replication, sharding, full CRUD and scale to billions of vectors.
+- Milvus separates compute and storage on Kubernetes, with proxies, query, data and index workers scaling independently, Kafka or Pulsar as the log, etcd for metadata and S3-style object storage.
+- Index choice is a trade-off: HNSW for fast graph search, NVIDIA CAGRA on GPUs, flat for exact results, IVF and product or scalar quantization for speed and disk savings, and DiskANN to avoid holding everything in RAM.
+- The same Milvus code runs from Milvus Lite in a notebook through Docker to a large Kubernetes cluster, and integrates with LangChain, LlamaIndex, OpenAI and Ollama.
+- RAG with a vector store retrieves domain-specific or private data before calling an LLM, improving relevance and reducing hallucination, and local models keep data under your control.
+
 ## How to cite this talk
 
 Tim Spann, "Unleashing the Potential of Cloud Native Open Source Vector Databases", Conf42 Kube Native 2024, September 26 2024. https://www.conf42.com/Kube_Native_2024_Tim_Spann_cloud_native_open_source_vector_databases

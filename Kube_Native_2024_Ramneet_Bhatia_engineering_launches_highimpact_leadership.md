@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=0CatCDwWmbk
 
 In this talk, I outline my learnings on leading critical and high impact engineering  launches based on my experience captaining the launch of paid sharing at Netflix.
 
+## Key takeaways
+
+- High-stakes, cross-functional launches such as paid sharing at Netflix need a dedicated launch captain, often a senior engineer, to avoid diffusion of responsibility, the bystander effect.
+- Before launch, run asynchronous readiness checks across teams, agree on metrics and expected trends with domain owners, and build dashboards with both high-level and troubleshooting views.
+- A launch runbook is the single source of truth: teams and owners, an ordered pre-launch checklist with go or no-go calls, launch-day steps with validations, dashboards, and rollback scenarios.
+- During a staged ramp, spot-check early successes and failures and track success and failure percentages, which should stay in range as traffic grows; send launch blockers to a separate war room.
+- After the launch stabilizes, move from active to passive monitoring by tuning pageable and email alerts, follow up on open issues, and run a retrospective.
+
 ## How to cite this talk
 
 Ramneet Bhatia, "Leading High-Impact Engineering Launches", Conf42 Kube Native 2024, September 26 2024. https://www.conf42.com/Kube_Native_2024_Ramneet_Bhatia_engineering_launches_highimpact_leadership

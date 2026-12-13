@@ -15,6 +15,14 @@ The participant will learn:
 - how to make error handling in complex processes fault-tolerant;
 - how to use this technique in distributed systems with synchronous, asynchronous, and event-driven communication.
 
+## Key takeaways
+
+- Give each domain in an aggregate (cluster, node group, node) its own state machine and store a state field per entity, so every element has a clear state between events.
+- Child domains escalate state changes and errors to their parent, which decides what to do, for example a node group replacing a failed node or rolling back the group.
+- Lock the aggregate root row in a single ACID transaction to avoid race conditions; locks may go on a parent but never on a child, or deadlocks follow.
+- Use the outbox pattern: store outgoing Kafka messages in Postgres within the same transaction and let a separate job send them, so rollbacks never leak messages.
+- State-matched error processing handles an error only as the current state defines and ignores it otherwise, so late or wrong error messages cannot corrupt data.
+
 ## How to cite this talk
 
 Ilya Kaznacheev, "DDD and FSM: tackling complexity with state machines", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Ilya_Kaznacheev_ddd_fsm_state_machine

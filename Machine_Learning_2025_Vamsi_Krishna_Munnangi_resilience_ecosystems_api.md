@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=CtubB2KG5EQ
 
 Discover how AI transforms APIs from fragile to invincible—predicting failures 30 minutes before they happen, slashing downtime 45%, and autonomously handling 70% of incidents. Learn to build self-healing systems that prevent problems, not just fix them.
 
+## Key takeaways
+
+- API resilience rests on three pillars: intelligent optimization of traffic and resources, preemptive security that catches threats before they escalate, and autonomous healing that fixes failures before users notice.
+- Reinforcement learning based caching that predicts frequently accessed content can cut database load by about 35%, while AI load balancing lowered latency by 25% under high traffic.
+- Baseline models that learn normal system behavior from around 50K events per second give early warnings about 30 minutes before conventional monitoring tools.
+- Automated resolution handled 70% of critical incidents and cut mean time to resolution by 85%, with predictive models improving 12 to 15% per quarter as they learn from past incidents.
+- Roll out predictive resilience in phases: assess the API estate, pilot on non-critical APIs with canary deployments and baselines, then expand to production with backup plans and a team of API developers, ML specialists and SREs.
+
 ## How to cite this talk
 
 Vamsi Krishna Munnangi, "From Reactive to Predictive: AI-Driven API Resilience in Cloud Ecosystems", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Vamsi_Krishna_Munnangi_resilience_ecosystems_api

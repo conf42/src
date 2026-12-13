@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ZTxBUi5YBX4
 
 Accessibility is important to better ensure your content is accessible and welcoming to all. But where do we even start with accomplishing that? I'm here to share what I have learned through my experience as an Accessibility Engineer and advocate to help you start your accessibility journey!
 
+## Key takeaways
+
+- Treat disability as a mismatch between a person and their environment, and consider hearing, vision, mobility and comprehension needs that can be temporary, situational or permanent.
+- About one in four people have a disability, and US adults with disabilities hold an estimated 490 billion dollars in disposable income, so inaccessible products lose real customers.
+- WCAG 2.1 underpins most regulations; aim for level AA, fix any level A failures, and treat the guidelines as a starting point rather than a complete test plan.
+- Automated checks catch only about 30 to 37 percent of accessibility issues, and a page built from divs with null alt text can pass axe DevTools with zero errors.
+- Shift accessibility left, involve people with lived disability experience early, and test with several screen readers such as JAWS, NVDA, Narrator, VoiceOver and TalkBack.
+
 ## How to cite this talk
 
 Erissa Duvall, "Accessibility Testing 101", Conf42 Kube Native 2023, September 28 2023. https://www.conf42.com/Kube_Native_2023_Erissa_Duvall_accessibility_testing_101

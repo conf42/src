@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=C1mQs9s88FA
 
 IoT devices generate massive streams of data, but the challenge is making that data reliable, secure, and usable at scale. Engineers face messy pipelines, outages, and governance needs. By improving how we manage streaming systems like Kafka, teamsfocus on building IoT apps that deliver real impact.
 
+## Key takeaways
+
+- Noisy sensors, calibration drift and packet loss corrupt every downstream system, so a miscount on one manufacturing robot can throw off procurement, shipping and supplier data across the supply chain.
+- Device heterogeneity brings schema mismatches and a wider attack surface, which calls for standardized interfaces and protocols so the least capable device does not bottleneck the rest.
+- Data provenance, meaning who gathered data, when, where and who transformed it last, is required to prove a verifiable chain of custody and pass audits in regulated environments.
+- Kafka governance should combine fine-grained role-based access tied to SSO or LDAP, immutable exportable audit logs, field-level encryption and dynamic data masking for sensitive streams.
+- Block bad data at the source with schema enforcement and quality gates, and protect clusters with producer rate limits, governed topic changes and consumer group policies on join rates and offset commits.
+
 ## How to cite this talk
 
 Rehmat Kharal, "Taming IoT Data Streams: Lessons in Managing Scale, Complexity, and Trust", Conf42 Internet of Things (IoT) 2025, December 18 2025. https://www.conf42.com/Internet_of_Things_IoT_2025_Rehmat_Kharal_streaming_scalability_governance

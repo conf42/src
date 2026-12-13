@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=6_kUviHU6cU
 
 Struggling with slow failures and system crashes at scale? Learn how cascading timeouts transformed our infrastructure into a high-speed, failure-resilient machine. Walk away with proven tactics to boost throughput, cut latency, and build bulletproof MLOps systems.
 
+## Key takeaways
+
+- Common timeout anti-patterns are uniform timeouts across layers, inverted timeouts where outer services give up before inner ones, and excessive 30-second-plus timeouts that exhaust thread and connection pools.
+- The cascading timeout rule: every upstream call must have a longer timeout than its downstream dependencies, with each inner layer at least 500 ms shorter than the one above.
+- An example chain sets the edge proxy at 3000 ms, the API gateway at 2000 ms with one retry and exponential backoff, the application at 1500 ms with Resilience4j circuit breakers, and database statement timeouts in the HikariCP pool.
+- ML inference needs separate timeouts for model loading and inference, longer limits for batch jobs, fallback models, a cache of recent predictions and per-model circuit breakers.
+- Design timeouts from the innermost layer outward after mapping service topology and measuring baselines, then validate with load and chaos tests and keep tuning from production data.
+
 ## How to cite this talk
 
 Madhavi Bhairavabhatla, "Fail Fast, Recover Faster: Harnessing Cascading Timeouts for Scalable System Resilience", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Madhavi_Bhairavabhatla_fail_fast_recover

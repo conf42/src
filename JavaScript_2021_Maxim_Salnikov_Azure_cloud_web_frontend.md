@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=fMAINcpXlIQ
 
 In my technical session & demo, let's go through the full development flow: we scaffold a web front-end app, push it to the GitHub, set up Azure Static Web App service, enjoy the fully automatic build, and deploy to global high-availability hosting - all in a few minutes!
 
+## Key takeaways
+
+- A frontend developer's wish list for hosting covers global distribution, single page app and server-side rendering support, custom domains with free SSL, automatic deploys, staging environments, APIs, authentication and a free tier.
+- Azure Static Web Apps can be created from the VS Code extension or the Azure portal by pointing at a GitHub repo, the app folder and the build artifacts folder, such as build for React.
+- After setup, deploying is just pushing code: a generated GitHub Actions workflow runs npm run build and copies the artifacts to multiple data centers, and Azure Repos with Azure Pipelines work too.
+- Install the Static Web Apps CLI globally and run swa start with the dev server, start command and API folder to emulate API endpoints and authentication locally.
+- The demo app counts beats per minute entirely in the browser with web audio APIs and works offline as a progressive web app with a service worker.
+
 ## How to cite this talk
 
 Maxim Salnikov, "Azure cloud for the web frontend developers", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Maxim_Salnikov_Azure_cloud_web_frontend

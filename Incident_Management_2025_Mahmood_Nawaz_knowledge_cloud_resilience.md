@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=5IkZFSr4J88
 
 Discover how AI-powered knowledge ecosystems revolutionize cloud incident response slashing resolution times, reducing cognitive load, and accelerating innovation. Learn how to turn every incident into a catalyst for continuous learning and resilience at scale.
 
+## Key takeaways
+
+- Troubleshooting knowledge has a short half-life in cloud-native systems: new services, cascading changes and continuous delivery make expertise obsolete within months.
+- An AI knowledge ecosystem has four layers: a vector database foundation, an NLP processing layer, a conversational interaction layer and an API integration layer.
+- NLP can turn unstructured logs, incident reports and chat threads into structured knowledge, and context-aware delivery surfaces it from active alerts without explicit queries.
+- Reported results include 99.8 percent processing accuracy, 90 percent lower latency to relevant information and a 75 percent drop in engineers' cognitive load.
+- Matching a live incident against similar historical incidents stops teams rediscovering known fixes and preserves expertise despite turnover.
+
 ## How to cite this talk
 
 Mahmood Nawaz, "AI-Powered Knowledge Systems for Resilient Cloud Incident Response", Conf42 Incident Management 2025, October 2 2025. https://www.conf42.com/Incident_Management_2025_Mahmood_Nawaz_knowledge_cloud_resilience

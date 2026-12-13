@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=CAXEaXLutSc
 
 This talk is crucial as it addresses the growing need for efficient data handling in robotics. It showcases how edge computing can support the broader adoption of robotic systems, overcoming latency and network issues, ultimately ensuring real-time data processing and improved robotic performance.
 
+## Key takeaways
+
+- The most common robot is a plain robotic or delta arm: over 541,000 were installed in factories in 2023, almost half in automotive and electronics, yet they rarely send data to the cloud.
+- Shop-floor data is too fast and too large to stream straight to the cloud without risking latency, cost and security, so an edge layer filters it and forwards only useful data such as wear sensors.
+- Build the edge layer on an existing application server rather than your own, getting resource management, security, scaling and monitoring without loading your own team.
+- Jakarta EE avoids vendor lock-in: every compatible server passes the same compatibility test kit, and applications written 15 years ago still run with only package renaming.
+- MicroProfile Metrics and Health expose Prometheus endpoints with just annotations; in the demo a stock Payara server took data from 100 simulated robots, monitored in Grafana.
+
 ## How to cite this talk
 
 Chiara Civardi and Petr Aubrecht, "At the Edge of Robotic Applications", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Chiara_Civardi_Petr_Aubrecht_robotics_applications_edge

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=fcFS2Z7UEis
 
 Imagine processing 8000 photos real-time in the way no one else ever did. I combined a puzzle of diverse technical opportunities into the technical miracle powered by AWS that worked together to sort photos, maintain socials, and deliver moments to the community during the Community Day DACH 2024.
 
+## Key takeaways
+
+- An event-driven AWS pipeline of S3 events, EventBridge, SQS with a dead letter queue and Step Functions processed over 8,000 RAW photos from AWS Community Day DACH 2024 into roughly 4,200 publishable candidates.
+- Claude 3.5 on Bedrock failed to judge whether people wearing glasses had their eyes open, while Rekognition DetectFaces returned sharpness, eyes-open and pose scores that could be thresholded.
+- Calibrating thresholds on past event photos and storing them in DynamoDB, such as sharpness above 80 for speakers and 65 for general shots, let a Lambda accept or reject each image automatically.
+- A custom LibRaw Lambda develops Sony ARW files with the AMaZE demosaicing algorithm, recovering 14-bit highlights and shadows that 8-bit camera JPEGs lose, and uses embedded previews to save Rekognition costs.
+- The whole run cost about 50 dollars, under one cent per picture, and saved over 60 hours of manual work, though an always-on AWS Transfer Family FTP endpoint alone cost over 220 dollars.
+
 ## How to cite this talk
 
 Dmytro Hlotenko, "Reinventing Event Photography: How AWS AI and Serverless Transform Community Moments", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Dmytro_Hlotenko_photography_community_serverless

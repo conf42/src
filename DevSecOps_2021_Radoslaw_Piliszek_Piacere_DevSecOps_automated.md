@@ -10,6 +10,14 @@ The unique and innovative DevSecOps process with supporting tools will be presen
 
 All the tools are created within the PIACERE project which aims to deliver the complete DevSecOps pipeline for devops and cloud developers.
 
+## Key takeaways
+
+- PIACERE, short for Programming trustworthy Infrastructure As Code in a secuRE framework, is a Horizon 2020 project with 12 organizations building an end-to-end DevSecOps framework for infrastructure as code.
+- Infrastructure is modeled once in DOML, a cloud-agnostic DevOps modeling language, and an infrastructure code generator turns it into runnable Terraform or Ansible.
+- A verification tool statically checks both the DOML model and the generated IaC for correctness, known vulnerabilities and security best practices before anything is deployed.
+- Keeping all infrastructure config in a Git repository as the single source of truth, with access controlled through repository permissions and merge requests, is the main defense against snowflake servers and config drift.
+- A Canary sandbox environment, with a one-click OpenStack or Kubernetes provisioner and mocked cloud APIs, tests the dynamic behavior of IaC that static analysis cannot observe.
+
 ## How to cite this talk
 
 Radoslaw Piliszek, "PIACERE - DevSecOps automated", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Radoslaw_Piliszek_Piacere_DevSecOps_automated

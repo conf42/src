@@ -11,6 +11,14 @@ We'll explore the three pillars of effective Zero Trust implementation: identity
 Despite clear benefits, only a small fraction of organizations have fully implemented Zero Trust enterprise-wide, with many citing legacy system integration as their primary barrier. This session will provide actionable strategies for overcoming these challenges, including proxy-based access controls for legacy systems, service mesh integration for microservice environments (with mTLS as a foundation), and risk-based authentication that adapts to threat intelligence.
 Drawing on implementation data from organizations across various maturity levels, attendees will learn how to navigate the technical complexities of Zero Trust while maintaining performance and aligning with DevSecOps practices. Whether you're still in planning stages or implementing in specific areas, this presentation offers a structured roadmap for securing your distributed enterprise in an environment where most breaches are attributable to human error despite existing perimeter controls.
 
+## Key takeaways
+
+- Perimeter defenses fail because around 70% of traffic moves east-west inside the network, so Zero Trust verifies every request continuously and bases trust on identity rather than location.
+- Continuous authentication during a session, not just at login, cut identity-based compromises by 37%, and machine identities now outnumber human ones at 73% of organizations.
+- Software-defined microsegmentation that only lets explicitly allowed services talk reduces breach scope by about 66% by stopping lateral movement.
+- Enforce policy at every layer: secure gateways and next-gen firewalls at the network, mTLS and explicit service policies in a service mesh such as Istio or Linkerd, and API gateways with schema validation and rate limits.
+- Only 8% of enterprises run Zero Trust everywhere and about 60% cite legacy systems as the main barrier, so roll it out in stages starting with high-value targets, backed by full observability.
+
 ## How to cite this talk
 
 Naveen Kumar Birru, "Beyond Perimeters: Implementing Zero Trust at Enterprise Scale", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Naveen_Kumar_Birru_zero_trust_enterprise

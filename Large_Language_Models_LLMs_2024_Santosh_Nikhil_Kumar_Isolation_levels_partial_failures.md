@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Fu6uaxwWVic
 
 Addressing isolation levels and partial failures in distributed systems with LLMs requires careful consideration of system architecture, fault tolerance mechanisms, and concurrency control strategies to ensure consistent and reliable operation despite the complexities of distributed environments.
 
+## Key takeaways
+
+- Read committed prevents dirty reads by never letting a transaction read uncommitted data, and releases locks quickly, giving a good balance of consistency, concurrency and performance.
+- Repeatable read holds read locks on every referenced row for the whole transaction, preventing non-repeatable reads at the cost of more contention, lower concurrency and possible deadlocks.
+- Snapshot isolation gives each transaction a copy-on-write versioned snapshot, preventing dirty, non-repeatable and phantom reads without read locks, but it needs extra storage for the versions.
+- Partial failures, where some nodes crash or a network partition splits the system while other parts keep running, are unique to distributed systems and cause inconsistency or degraded service.
+- Handle partial failures with replication: full or partial replication, sharding, replication chains, primary-backup with asynchronous replication and failover, or quorum-based reads and writes.
+
 ## How to cite this talk
 
 Santosh Nikhil Kumar, "Isolation levels and partial failures in distributed systems with LLMs", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Santosh_Nikhil_Kumar_Isolation_levels_partial_failures

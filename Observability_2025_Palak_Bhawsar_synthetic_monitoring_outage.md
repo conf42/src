@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=TG-z2QrLbPo
 
 What if you are asleep and your website fails? By the time you wake up, customers are frustrated and revenue is gone. In this talk, discover how synthetic monitoring lets you catch issues before users do, turning observability into a proactive shield, not just a postmortem tool.
 
+## Key takeaways
+
+- Synthetic monitoring runs scripted robot users against websites and APIs every few minutes from several regions, catching failures before customers report them.
+- A 2024 study found a two-second delay can drive away 20% of website visitors, and downtime can cost around $100,000 per hour.
+- Use the right monitor type: API monitors for endpoint health, browser and scripted monitors for user journeys, ping monitors for availability and SSL/TLS monitors for certificate expiry.
+- Start from critical user journeys, such as booking a doctor's appointment or transferring funds, script them end to end and schedule them around the clock from where users are.
+- Set realistic thresholds per service, alert only on critical issues to avoid fatigue, and validate the full login-to-payment flow rather than single features.
+
 ## How to cite this talk
 
 Palak Bhawsar, "Observability Starts Before the Outage: Synthetic Monitoring for Modern Systems", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Palak_Bhawsar_synthetic_monitoring_outage

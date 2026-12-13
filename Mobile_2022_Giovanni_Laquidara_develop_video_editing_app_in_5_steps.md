@@ -12,6 +12,14 @@ We will use the services provided by Huawei HMS Core to create in 5 steps a cool
 
 We all know video content is the king nowadays and we all know as a developer that building a Video Editing app could be hard, from design to development.  Using these SDK will make this process trivial.
 
+## Key takeaways
+
+- HMS Core Video Editor Kit adds video editing to Android apps running Android 7 and above, with a material library, multi-resolution export and import of many file types.
+- Setup takes five steps: enable the kit in AppGallery Connect and download agconnect-services.json, add the Huawei Maven repo and plugin, declare permissions, define a MediaExportCallback, then set the API key and license ID and launch the editor.
+- The kit needs internet, external storage read and write, microphone and vibrate permissions; vibration warns users who drag an asset outside the allowed video area.
+- The UI SDK gives a ready-made editor whose stickers and effects are picked in the AppGallery Connect console, while the fundamentals capability SDK lets you build a custom editing UI.
+- In the fundamentals SDK a HuaweiVideoEditor holds a timeline of video, audio, sticker and effect lanes, where you append assets, play a range and export the final video with chosen properties.
+
 ## How to cite this talk
 
 Giovanni Laquidara, "Develop a Video Editing app in 5 simple steps", Conf42 Mobile 2022, February 17 2022. https://www.conf42.com/Mobile_2022_Giovanni_Laquidara_develop_video_editing_app_in_5_steps

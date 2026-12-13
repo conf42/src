@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=5jg3kE2gC4g
 
 Discover how top public organizations balance AI innovation with ethics. Learn practical frameworks that reduce bias by 40%, enhance transparency, and build public trust. Get actionable strategies to transform AI-ERP from compliance risk to public service excellence.
 
+## Key takeaways
+
+- Trustworthy public sector AI rests on three pillars: comprehensive data privacy, algorithmic fairness across demographics, and interpretable decisions with accessible explanations.
+- A privacy framework starts with a full audit and classification of sensitive data, then adds multifactor and role-based access with logging, and automated removal of personal data.
+- Algorithmic fairness is a loop: define metrics per demographic group, measure outcomes across segments, gather community feedback and refine the model to remove detected bias.
+- Government AI needs guaranteed human review and clear appeal routes for automated decisions, plus mandatory quarterly bias audits with published findings.
+- Roll out by first auditing current systems and readiness, then designing governance and success metrics, and implementing in phases with staff ethics training and public communication.
+
 ## How to cite this talk
 
 Sanjiv Kumar Bhagat, "Beyond Algorithms: Building Trust in AI-Enhanced Public Sector Systems", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Sanjiv_Kumar_Bhagat_algorithms_trust_sector

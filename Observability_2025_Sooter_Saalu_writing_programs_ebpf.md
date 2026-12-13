@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=2BphcNlG4XY
 
 Is your observability deep enough? Getting critical insights too late or not at all? You need eBPF! Gain privileged, real-time visibility into system operations without code changes or heavy overhead. From tracing syscalls to profiling latency, learn to harness eBPF like a pro!
 
+## Key takeaways
+
+- eBPF runs sandboxed programs inside the kernel without changing kernel code: C source is compiled to bytecode, checked by the verifier for loops and unsafe memory access, then attached to hooks or syscalls.
+- Because eBPF code is compiled to machine code and runs alongside kernel operations, it gives kernel-level visibility and custom metrics with low overhead and no application instrumentation.
+- BPF maps are readable from both kernel and user space, so packet counts and sizes collected by an eBPF program can be exported to tools like Prometheus and Grafana.
+- Higher-level frameworks such as BCC for Python, or Go and Rust libraries, simplify eBPF development and attach programs at runtime, at the cost of slower execution and a bigger footprint than native C.
+- The eBPF ecosystem already covers many needs: Pixie for Kubernetes observability, Parca and Pyroscope for continuous profiling, DeepFlow for tracing and Cilium for networking.
+
 ## How to cite this talk
 
 Sooter Saalu, "Writing Custom eBPF Programs for Observability: What You Need to Know", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Sooter_Saalu_writing_programs_ebpf

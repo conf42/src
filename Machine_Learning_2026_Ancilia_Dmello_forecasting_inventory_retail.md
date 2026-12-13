@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=F6Okuh3Eqtg
 
 Shipping ML is harder than training it. Learn how to move models from notebooks to reliable production with a scalable, observable MLOps framework on Google Cloud, covering real-time, batch, and streaming inference, drift detection, CI/CD, and retraining.
 
+## Key takeaways
+
+- Production ML stalls on four barriers: infrastructure complexity, fragmented tooling, silent model degradation from drift and feature skew, and tightening governance requirements.
+- A standard Google Cloud stack gives teams one path: Vertex AI for training and pipelines, Dataflow for streaming and batch features, Cloud Run for autoscaling model serving, Cloud Monitoring for observability and BigQuery for data and prediction logs.
+- Vehicle oil change prognostics replaces fixed mileage rules by streaming engine temperature, RPM, trip and load telemetry to predict each vehicle's remaining oil life, combining streaming inputs, real-time inference and batch retraining.
+- Monitor both layers: data drift, training-serving feature skew, prediction drift and accuracy against ground truth for the model, plus availability, error rates, P95 latency and autoscaling for infrastructure, so model problems are told apart from slow systems.
+- Ship models with canary releases at about 5% of traffic and progressive rollout to 25, 50 and 100%, immutable versioned artifacts, audit logs and one-click rollback, with human approval gates for high-risk retraining.
+
 ## How to cite this talk
 
 Ancilia Dmello, "From Experiment to Enterprise: Building Scalable, Observable MLOps Systems on Google Cloud", Conf42 Machine Learning 2026, February 19 2026. https://www.conf42.com/Machine_Learning_2026_Ancilia_Dmello_forecasting_inventory_retail

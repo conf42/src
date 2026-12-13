@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=m22xoA_O9Ho
 
 Unlock the future of IoT with Identity Federation! Imagine seamless, secure access across devices and services—no more password chaos or security risks. Discover how Identity Federation transforms IoT, enhancing security, reducing breaches, and boosting interoperability.
 
+## Key takeaways
+
+- Users juggle around a hundred passwords and 61 percent of data breaches involve credentials, which makes password-based identity a weak point.
+- Identity federation combines single sign-on, standardized identity attributes, user consent management and an industry-specific trust framework.
+- Technically it extends OAuth 2.0 with industry-specific scopes, lets institutions act as both identity and service providers, and keeps members in a federation registry.
+- In banking, federated identity can cut onboarding time by 80 percent and reduce identity fraud by up to 90 percent.
+- Adoption depends on regulatory alignment such as GDPR, multi-factor or biometric authentication, privacy by design with granular consent, and industry-wide interoperable standards.
+
 ## How to cite this talk
 
 Mahesh Vankayala, "Identity Federation in IoT: Securing Seamless Digital Identities Across Connected Ecosystems", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Mahesh_Vankayala_identity_federation

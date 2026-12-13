@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=uCn2dcDKvAM
 
 Discover how to build notification systems that scale to millions of messages per second with Go's concurrency model. Learn architectural patterns that maintain millisecond latencies while handling extreme loads, and see how technical excellence translates directly to 42% higher user engagement.
 
+## Key takeaways
+
+- Notification platforms at Facebook scale deliver about 8 billion messages a day, around 100,000 per second, under 75 ms, and must absorb event spikes of 300 percent over baseline.
+- A common broker split uses Kafka to ingest high-throughput event streams and RabbitMQ for conditional, topic-based and priority routing to specific devices or user segments.
+- Circuit breakers, per-channel bulkheads, strict timeouts and retries with exponential backoff plus jitter keep a slow SMS provider or Redis instance from cascading into a full outage.
+- Adaptive rate limiting tracks CPU, latency and queue depth, sets soft ceilings from historical degradation points, and favors 2FA codes and alerts over newsletters under load, cutting overload incidents by up to 85 percent.
+- A three-level cache, in-process LRU, then Redis or Memcached with per-key TTLs, then the database as fallback, offloads about 95 percent of reads from the database.
+
 ## How to cite this talk
 
 Ankita Kamat, "Engineering Golang-Powered Notification Systems: Scaling to Millions While Preserving Millisecond Latency", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Ankita_Kamat_notification_latency_scaling

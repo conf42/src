@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Xrcq386sMD8
 
 Struggling with API sprawl? Discover how generative AI can revolutionize API governance! Learn how to cut API duplication by 50%, improve quality by 30%, and boost productivity by 60%. This talk unveils a transformative blueprint for creating a streamlined, secure, and AI-empowered API ecosystem.
 
+## Key takeaways
+
+- Distributed microservice development leads to API sprawl: duplicated APIs for common needs like address or user management, larger attack surfaces, and stale documentation.
+- Keep implementations in team repos but centralize all OpenAPI contracts in one monorepo with shared naming rules and custom tags for domains like payments or supply chain.
+- Starter kits generated from contracts can bake in standard logging, observability, auth, error handling, and container images, so developers write only functional code.
+- A CI pipeline can enforce compliance policies, lint and score each contract against a quality gate, and run an LLM similarity check to block duplicate APIs at commit time.
+- An API discovery tool combines an LLM, a vector database such as Pinecone or FAISS, and an OpenAPI parser, and usage data finds unused or similar APIs to retire or consolidate.
+
 ## How to cite this talk
 
 Anirudha Karandikar, "Leveraging Generative AI for Effective API Sprawl Management in Enterprise Microservices Architectures", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Anirudha_Karandikar_5_generative_api_microservices

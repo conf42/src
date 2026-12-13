@@ -12,6 +12,14 @@ We explore how AI-driven anomaly detection, predictive autoscaling, and automate
 
 Through real-world evaluation across diverse streaming workloads, we highlight measurable improvements in resilience, reduced recovery times, and stable throughput under burst conditions. Attendees will gain a practical, Go-centric blueprint for building autonomous, self-healing streaming infrastructures that combine cloud-native design with AI-driven operational intelligence—enabling resilient, adaptive data platforms for next-generation real-time systems.
 
+## Key takeaways
+
+- Keep business logic in the processing layer and put operational intelligence in a separate AI control plane that watches throughput, latency, queue depth, node health, schema integrity and error rates.
+- Run lightweight statistical anomaly models inline on the stream, not giant transformers, to catch latency outliers and silent schema drift before downstream consumers break.
+- A reinforcement learning controller can scale ahead of predicted load per tier (ingestion, processing, sink), with cooldown and back-off rules to prevent oscillation.
+- Native Go supervisor loops recover in milliseconds rather than waiting seconds for Kubernetes reconciliation; workers emit heartbeats and supervisors restart them when heartbeats stop.
+- Exactly-once under failure combines idempotent producers, transactional consumers and checkpoint hooks, and offsets are committed only after the sink has durably persisted the data.
+
 ## How to cite this talk
 
 Yogesh Pugazhendhi Duraisamy Rajamani, "Building Self-Healing Real-Time Streaming Pipelines with Go and AI", Conf42 Golang 2026, May 21 2026. https://www.conf42.com/Golang_2026_Yogesh_Pugazhendhi_Duraisamy_Rajamani_building_self_healing

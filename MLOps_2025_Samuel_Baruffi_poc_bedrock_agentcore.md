@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ZAqZDBADoKY
 
 Many AI agent projects stall at proof-of-concept because production demands security, scalability, and integration. Amazon Bedrock AgentCore changes this by providing managed services for identity, gateway-based tool access, runtime isolation, memory, and observability. In this talk, you’ll learn how to operationalize agents beyond chatbots: securely connecting to enterprise systems, handling long-running tasks, and migrating PoCs into production-ready deployments. We’ll explore patterns for authentication, memory, and monitoring—plus a blueprint you can apply to ship your next enterprise AI agent with confidence.
 
+## Key takeaways
+
+- Amazon Bedrock AgentCore is a set of independent primitives (runtime, identity, gateway, memory, browser, code interpreter, observability), so teams adopt only the pieces they need with any framework or model.
+- AgentCore Runtime runs agents built with Strands, LangGraph, CrewAI or custom code as serverless containers with true session isolation, sessions lasting up to eight hours, and pay-per-use billing.
+- AgentCore Identity handles inbound authentication through existing OAuth 2.0 providers like Okta or Cognito and outbound access to AWS resources, API keys or third-party OAuth services such as Salesforce.
+- AgentCore Gateway turns OpenAPI schemas and Lambda functions into MCP tools, and its semantic tool search returns only the few relevant tools out of hundreds, improving accuracy, speed and token cost.
+- Agent memory splits into short-term raw conversation history and long-term memory extracted asynchronously as semantic facts, user preferences or summaries, which must be fed back into new invocations.
+
 ## How to cite this talk
 
 Samuel Baruffi, "From PoC to Production: Shipping Enterprise AI Agents with Amazon Bedrock AgentCore", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Samuel_Baruffi_poc_bedrock_agentcore

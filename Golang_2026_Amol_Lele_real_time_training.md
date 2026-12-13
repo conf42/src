@@ -14,6 +14,14 @@ The session walks through the three most costly performance failure modes we enc
 
 Beyond detection, the talk covers an automated recommendation layer that achieved 85% accuracy in root-cause identification and delivered an average 32% throughput improvement without requiring deep performance engineering expertise. The concrete outcomes: training costs reduced by 30-50%, energy consumption cut by 40-60%, and total training time reduced by 20-35% while maintaining convergence quality.
 
+## Key takeaways
+
+- Framework profilers and cluster dashboards fall short for ML training: profilers are too heavy for continuous use, and low GPU utilization on a dashboard does not explain why.
+- Go fits a training profiler: goroutines run independent collectors, buffered channels carry telemetry with backpressure, and gRPC streaming moves data efficiently across the cluster.
+- Data pipeline stalls are the costliest failure mode; fix them with asynchronous prefetching, adaptive worker scaling based on queue pressure, and locality-aware storage scheduling.
+- For distributed training overhead and straggler workers, use gradient compression, hierarchical and topology-aware synchronization, and look for root causes such as thermal throttling or data imbalance.
+- Keep profiler overhead low with object pooling, reusable buffers, adaptive sampling and non-blocking channels, dropping low-priority telemetry under heavy load.
+
 ## How to cite this talk
 
 Amol Lele, "Real-Time ML Training Profiling in Go: Cut Costs by 50%", Conf42 Golang 2026, May 21 2026. https://www.conf42.com/Golang_2026_Amol_Lele_real_time_training

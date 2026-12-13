@@ -8,6 +8,13 @@ Video: https://www.youtube.com/watch?v=YgzqnyrThzw
 
 Unlock the secrets to scaling and maintaining Large Language Models! Discover how cutting-edge SRE practices can supercharge observability for AI systems. Learn how to ensure reliability, optimize performance, and keep these complex models running smoothly in production. Your AI future starts here!
 
+## Key takeaways
+
+- SRE core principles, SLIs, SLOs and error budgets, apply to LLM systems as a way to balance reliability with the speed of innovation.
+- LLMs are hard to observe because they run on huge data, respond non-deterministically, act as black boxes, and need scalable infrastructure to monitor.
+- Implement LLM observability step by step: define prediction latency, throughput and error rate metrics, log inputs and outputs, add distributed tracing, then build real-time dashboards such as Grafana.
+- SRE duties for LLMs include 24/7 availability through automated failover, runbooks for common incidents, automated scaling during demand peaks, and feedback to AI teams on model performance.
+
 ## How to cite this talk
 
 Ankush Sharma, "Observability for Large Language Models", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Ankush_Sharma_observability_models_predictions

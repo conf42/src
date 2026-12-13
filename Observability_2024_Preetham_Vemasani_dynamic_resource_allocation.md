@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=j_jpvkSjzhg
 
 Explore how auto-scaling transforms cloud computing efficiency and performance! Dive into real-world success stories from AWS, Netflix, and Airbnb, uncovering strategies that cut costs by 50% and enhance system responsiveness. Discover future trends like AI-driven scaling.
 
+## Key takeaways
+
+- Auto-scaling falls into two families: predictive scaling, which pre-allocates resources for forecast demand such as a sale event, and reactive scaling, which adds resources during a sudden rush.
+- Netflix relies mainly on predictive scaling on AWS, driven by its large dataset of viewing patterns.
+- An AWS study of its auto-scaling customers found average daily and monthly costs reduced by about 50%.
+- Always set upper and lower bounds on auto-scaling so a runaway scale-out cannot produce a huge bill, and use cooldown periods so capacity is not cut right after a peak.
+- Predictive scaling needs strong observability and alerting to catch forecasts that miss, and machine learning models trained on historical usage can make the schedule more accurate.
+
 ## How to cite this talk
 
 Preetham Vemasani, "Dynamic Resource Allocation and Cost Efficiency in Cloud Computing: Empirical Insights and Future Directions", Conf42 Observability 2024, June 13 2024. https://www.conf42.com/Observability_2024_Preetham_Vemasani_dynamic_resource_allocation

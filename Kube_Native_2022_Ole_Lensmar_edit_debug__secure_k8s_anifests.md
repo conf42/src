@@ -14,6 +14,14 @@ In a clear “how-to” tutorial, learn what’s needed for Development and DevO
 - Find & fix configuration errors. Diff local vs remote resources vs clusters before deployment
 - Leverage easy-to-use editors and templates to ensure best practices, security & consistency across Dev and DevOps teams
 
+## Key takeaways
+
+- Track API versions per kind separately from the Kubernetes version, since an upgrade can drop older versions such as batch/v1beta1 for CronJob.
+- Validate manifests in four layers: YAML syntax, OpenAPI-derived schema, references between objects such as ConfigMap names and selectors, and policies.
+- Open Policy Agent policies written in Rego catch issues like containers that allow privilege escalation, and running them in the editor is cheaper than an in-cluster gate.
+- Kustomize applies environment overlays to base manifests, Helm packages apps with values files, and combining them lets Kustomize patch runtime settings over Helm output.
+- Always validate the rendered output of Helm or Kustomize, not just their input, keep manifests free of unnecessary defaults, and adopt GitOps once the team is ready.
+
 ## How to cite this talk
 
 Ole Lensmar, "Edit, Debug, and Secure K8s Manifests: Why is it important and how can you get it right?", Conf42 Kube Native 2022, October 20 2022. https://www.conf42.com/Kube_Native_2022_Ole_Lensmar_edit_debug__secure_k8s_anifests

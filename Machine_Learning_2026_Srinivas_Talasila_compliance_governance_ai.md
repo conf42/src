@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=rpNkCUPGb14
 
 Production ML fails without resilient infrastructure. Learn how real-world teams redesigned compute platforms using HA, DR, and Zero Trust to keep training, inference, and data pipelines secure, available, and reliable at scale.
 
+## Key takeaways
+
+- Moving ML from lab to production adds drift management, varying use cases, scalability, latency and availability demands, so infrastructure must be planned at design time, not as an afterthought.
+- Build high availability with multi-zone deployments, load balancing across zones, stateless model serving, automated failover and fail-back, and disaster recovery from immutable, air-gapped backups.
+- Apply zero trust segmentation: separate training, QA and production environments, promote changes only upward after testing, and protect serving endpoints with API authentication and rate limits.
+- Enforce operational controls with privileged access and RBAC on model registries, audit logging across training and serving pipelines, and automated security scanning of container images.
+- Share resilience ownership across data scientists, ML engineers, MLOps and platform teams with a clear RACI, and set SLOs for availability, performance and security to iterate against.
+
 ## How to cite this talk
 
 Srinivas Talasila, "From Reliable Models to Resilient ML Platforms: Designing Secure, Highly Available Infrastructure for Production Machine Learning", Conf42 Machine Learning 2026, February 19 2026. https://www.conf42.com/Machine_Learning_2026_Srinivas_Talasila_compliance_governance_ai

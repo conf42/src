@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=RZ1tmO7Au5U
 
 Architectural debt accumulates through tangled dependencies and hard-to-maintain modules. This talk explores how Feature-Sliced Design (FSD) prevents architectural debt from the start by minimizing dependencies, enforces clean code practices and scalable architecture for long-term success
 
+## Key takeaways
+
+- Scalability means how fast new features can be added and maintainability means how cheaply the app can be changed over time; when maintainability fails, a full rewrite becomes the cheaper option.
+- Architecture is hard because the biggest decisions are made when least is known, requirements change mid-build, time is limited and every application is different.
+- Using an out-of-the-box methodology is more practical than becoming an architecture master or applying one pattern everywhere, and Feature-Sliced Design builds on SOLID, public APIs, and low coupling with high cohesion.
+- Feature-Sliced Design v2 splits an app into six layers, shared, entities, features, widgets, pages and app, each divided into slices and UI, model and API segments, and the processes layer is deprecated.
+- Entities hold business objects like users and posts, features hold user actions like liking or deleting, and widgets and pages compose them, a structure that fits projects from to-do lists to million-line dashboards.
+
 ## How to cite this talk
 
 Aleksandr Guzenko, "Preventing architectural debt with Feature-Sliced Design: a case for clean code", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Aleksandr_Guzenko_3_architecturaldebt_featuresliceddesign_cleancode

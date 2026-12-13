@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=I2wzU9gzRI8
 
 Dive into the architectural strategies that help a distributed job runner thrive on an unreliable network. Whether you’re dealing with distributed systems, multi-cloud environments, or hybrid infra, learn practical insights to design and test in resilience and high availability for CN services.
 
+## Key takeaways
+
+- Availability measures whether the front door accepts requests, while reliability measures whether whole business processes complete; manual recovery gets about two nines, and four nines needs automated recovery and monitoring.
+- Dependencies in series multiply, so two components at 80 and 85 percent give 68 percent, while redundant components in parallel push combined availability far higher.
+- Run a failure modes and effects analysis layer by layer: list every possible failure first, prioritize by likelihood, then choose redundancy, checkpointing or accepted risk for each.
+- Store and forward, which writes each request to disk before a long-running operation, keeps the API available and lets failed jobs restart deterministically; idempotency keys stop duplicate retries.
+- Test resilience with canary tenants and synthetic transactions in production, load tests with k6 and failure injection like Chaos Monkey, and track availability in Prometheus and Grafana from day one.
+
 ## How to cite this talk
 
 Brian Loomis, "Surviving the Real-World: Building Resilient Cloud-Native Platforms for Intermittent Networks", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Brian_Loomis_cloud_platforms_resilience

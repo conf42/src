@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=345dp7yeqo8
 
 Discover how Generative AI transforms ERP analytics with proven results in inventory savings, better forecasting, and cost reduction. Get the exact framework for rapid ROI that's revolutionizing business intelligence forever.
 
+## Key takeaways
+
+- Structure AI and ERP integration in five layers: security, technology, data, application and presentation, so system boundaries, integration points and data flows stay clear.
+- Use canonical data models and clear ownership, quality and permission policies so AI forecasts draw on consistent terminology across business units.
+- AI-driven supply chain forecasting that blends ERP data with external factors improved accuracy by about 23% on average over traditional time-series methods.
+- Keep AI components loosely coupled from the ERP core through middleware and event-driven APIs, so models can evolve without breaking transactional systems.
+- Govern models through a lifecycle of development, validation, monitored deployment, alerting on degradation and retirement, and roll out in phases led by a center of excellence.
+
 ## How to cite this talk
 
 Pavan Kumar Bollineni, "Beyond Prediction: How Generative AI is Revolutionizing Business Intelligence in Cloud ERP Ecosystems", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Pavan_Kumar_Bollineni_cloud_erp

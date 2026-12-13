@@ -16,6 +16,14 @@ We then address cross-platform consistency, outlining architectural patterns tha
 
 Finally, we explore governance models that enable sustainable scaling, including contribution workflows, review standards, accessibility enforcement, and decision frameworks that balance autonomy with alignment.
 
+## Key takeaways
+
+- Layer components as primitives, composites and feature modules so teams ship in parallel against a shared contract with one implementation per pattern.
+- Structure design tokens in three levels, global raw values, semantic aliases like color primary, and component tokens like button background, so one change propagates without touching component code.
+- Serve dashboards, embedded analytics and operational tools from one system: platform adapters compile tokens to CSS variables, iOS, Android and Figma, and Shadow DOM isolates embedded styles.
+- Use semantic versioning with stable and beta release channels plus time-bound deprecation notices and migration guides, or consumers stop upgrading.
+- A federated governance model works at scale: the platform team owns primitives, tokens and review standards, product teams own extensions, and automated WCAG checks run in CI.
+
 ## How to cite this talk
 
 Sonali Priya, "Scalable Design Systems for High-Performance Analytics Platforms", Conf42 Golang 2026, May 21 2026. https://www.conf42.com/Golang_2026_Sonali_Priya_scalable_design_systems

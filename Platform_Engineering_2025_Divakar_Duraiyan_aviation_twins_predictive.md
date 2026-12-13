@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=1QjoeWnIcXc
 
 Discover how aviation-grade digital twins process 1.2TB of data daily to predict failures 28 days in advance, cut downtime by 92.7%, and save $9.5M per aircraft. Learn how platform engineering is powering the future of real-time, predictive maintenance at global scale.
 
+## Key takeaways
+
+- A digital twin is a living virtual replica of an aircraft's systems, continuously updated from thousands of sensors, not just a 3D model or dashboard.
+- Split processing into three layers: onboard edge analysis during flight, ground-based edge analysis after landing and central fleet-wide historical analysis, kept in sync with event-driven messaging.
+- Store telemetry in tiers: hot storage for recent data, warm and cold tiers for history used in trend analysis and model training.
+- Wrap legacy maintenance, inventory and scheduling systems behind well-designed APIs so the twin platform can use their data without disrupting existing workflows.
+- FAA and EASA rules shape the architecture: keep maintenance records for decades and log every predictive recommendation alongside the maintenance action taken.
+
 ## How to cite this talk
 
 Divakar Duraiyan, "Engineering Predictive Platforms: How Digital Twins Are Transforming Aviation Maintenance at Scale", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Divakar_Duraiyan_aviation_twins_predictive

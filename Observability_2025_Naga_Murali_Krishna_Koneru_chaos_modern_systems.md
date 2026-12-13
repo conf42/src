@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=yFUfDdD46OY
 
 Monitoring shows you're broken - observability tells you why. In distributed systems, you need traces beyond logs/metrics to debug fast. Learn how to build truly observable systems that turn outages into insights.
 
+## Key takeaways
+
+- Pick a monitoring method per layer: RED (rate, errors, duration) for services, USE (utilization, saturation, errors) for resources, the four golden signals, and Core Web Vitals for front ends.
+- Monitoring tracks known issues and shows when something broke, while observability with metrics, logs, traces and profiles uncovers unknown unknowns and explains where and why.
+- Use scrape collection like Prometheus in Kubernetes when apps expose HTTP endpoints, and push collection for short-lived jobs or apps in restricted networks.
+- The OpenTelemetry Collector runs pipelines of receivers, processors and exporters over OTLP, so applications talk only to the collector and never to the backends directly.
+- A typical open-source stack pairs the OpenTelemetry Collector and Fluent Bit with Loki for logs, Prometheus or Mimir for metrics, Tempo for traces and Grafana for dashboards.
+
 ## How to cite this talk
 
 Naga Murali Krishna Koneru, "Observability: Seeing Through the Chaos of Modern Systems", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Naga_Murali_Krishna_Koneru_chaos_modern_systems

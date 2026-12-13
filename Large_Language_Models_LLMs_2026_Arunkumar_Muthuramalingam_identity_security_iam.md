@@ -14,6 +14,14 @@ The presentation highlights several infrastructure-level impacts. First, identit
 
 By positioning identity as the security boundary for AI ecosystems, this talk provides a strategic framework for building scalable, resilient, and trustworthy LLM-powered systems where identity, not the network perimeter, becomes the foundation of defense.
 
+## Key takeaways
+
+- With LLMs, agents, machine-to-machine APIs and serverless workloads, no network boundary can enforce consistent policy, so identity becomes the only control plane that travels with the workload.
+- Apply least privilege that is granular, context-aware and time-bound: an agent that summarizes documents at 2 p.m. gets just-in-time read access, not standing access around the clock.
+- Verify continuously at every hop across APIs, vector databases and compute instead of authenticating once per session, because single-gate trust is how lateral movement and privilege escalation happen.
+- Inventory every non-human identity, issue short-lived tokens, rotate credentials automatically and tie each credential's lifecycle to its service so the identity is decommissioned with it.
+- Give every agent its own non-shareable identity with task-scoped permissions and full audit trails, and keep a centralized governance plane that can revoke credentials as a kill switch within minutes.
+
 ## How to cite this talk
 
 Arunkumar Muthuramalingam, "Identity-Centric Security for AI Systems: IAM as Cybersecurity Infrastructure", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Arunkumar_Muthuramalingam_identity_security_iam

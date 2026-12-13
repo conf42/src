@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=GnMB8RUR640
 
 Discover how AI, edge, and serverless technologies are revolutionizing incident response in insurance slashing downtime, boosting agility, and transforming claims handling. Learn strategies to modernize, automate, and secure cloud-first operations at scale.
 
+## Key takeaways
+
+- Edge computing lets a home flood sensor or car telematics unit trigger alerts locally even when cloud connectivity is delayed, cutting response latency for insurers.
+- Serverless claim portals scale automatically during hurricane-driven surges, so they stay up when traditional systems collapse under disaster demand.
+- AI-driven claims triage lets chatbots gather information and algorithms rate severity, leaving human adjusters to handle exceptions and fraud.
+- A hybrid cloud keeps regulated data under GDPR and HIPAA in private systems while scalable analytics run in the public cloud.
+- Roll out AI, edge and serverless in phases: assess the current state, design a strategy, run small pilots, then scale what works.
+
 ## How to cite this talk
 
 Chandra Prakash Kathroju, "AI, Edge & Serverless: Reshaping Insurance Incident Response in the Cloud Era", Conf42 Incident Management 2025, October 2 2025. https://www.conf42.com/Incident_Management_2025_Chandra_Prakash_Kathroju_edge_serverless_insurance

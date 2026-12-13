@@ -12,6 +12,14 @@ Careful planning is needed to help manage risks, especially when suddenly introd
 
 Here, we will bridge the gap between reality and expectations especially on what really works in real-life projects.
 
+## Key takeaways
+
+- Do not reach for a state management library at the first sign of prop drilling: React context, useState and useEffect, Angular shared services, or a simple Vue global store often cover basic to medium projects.
+- State management libraries add boilerplate and learning time for the whole team, so weigh team size, deadlines and skills before adding Redux, MobX, NgRx, Vuex or Recoil.
+- Redux is explicit and easier to debug in large teams, while MobX means less boilerplate but more magic; Redux Toolkit can cut much of the Redux boilerplate.
+- Only some state belongs in a global store: keep local UI state in the component and treat server state, form submits and router state separately.
+- Test the team with a hands-on exercise of about 8 hours before committing to a stack, and try new tools on a pet project, never on a real client project.
+
 ## How to cite this talk
 
 Joshua Arvin Lat, "Pragmatic State Management in React, Angular, and Vue.js Applications", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Joshua_Arvin_Lat_State_Management_React__Angular_Vuejs

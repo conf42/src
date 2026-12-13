@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=m6rEiKAkWK8
 
 You scan your images? Good. You have set policies to block bad practices? Good too. But are you sure your applications are really secured and your containers do only what they are supposed to? No? There's a solution: Falco and eBPF. Let's see how it works!
 
+## Key takeaways
+
+- Runtime security watches what applications do in production with real traffic, which image scanning in CI and admission policies in Kubernetes cannot cover.
+- Falco reads system calls, the kernel's API, through an eBPF probe that the kernel verifies before running it in a sandbox, while the rule engine itself runs in user space with fewer privileges.
+- Falco rules are YAML with a condition, an output whose fields are filled in with container, pod and namespace context, a priority, and tags mapped to MITRE ATT&CK techniques.
+- Falcosidekick forwards alerts to chat, Elasticsearch, Loki, Kafka, PagerDuty or serverless functions, so a detection can trigger a response such as killing or isolating a pod.
+- Plugins extend Falco beyond syscalls to Kubernetes audit logs, AWS CloudTrail, GitHub webhooks and Nomad events, and falcoctl keeps plugins and rules up to date across the fleet.
+
 ## How to cite this talk
 
 Thomas Labarussias, "Use Falco and eBPF to protect your applications", Conf42 Observability 2023, June 8 2023. https://www.conf42.com/Observability_2023_Thomas_Labarussias_falco_ebpf_protect_applications

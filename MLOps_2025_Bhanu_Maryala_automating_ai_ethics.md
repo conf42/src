@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=KBNSRrFcdZs
 
 Transform generative AI from legal liability to competitive advantage! Learn to automate data governance in MLOps pipelines, ensuring compliance without sacrificing deployment velocity through proven frameworks.
 
+## Key takeaways
+
+- The Training Data Declarations framework embeds governance in CI/CD so compliance checks run automatically in real time without slowing deployments.
+- A four-tier classification ranks datasets from highly trusted to restricted, and a standard metadata schema carries licensing and transformation history with every dataset.
+- Automated license detection flags copyrighted or ambiguously licensed training data and triggers remediation before a generative model is deployed.
+- Container-native governance and Kubernetes policy enforcement let compliance checks travel with workloads across AWS, Azure, GCP, Snowflake and on-premise setups.
+- A financial institution deploying generative AI for customer service cut compliance review time by 87% while keeping full regulatory adherence.
+
 ## How to cite this talk
 
 Bhanu Maryala, "Automating AI Ethics: MLOps-Native Data Governance for Production-Ready Generative AI Pipelines", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Bhanu_Maryala_automating_ai_ethics

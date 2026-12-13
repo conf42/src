@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=3kjgVh7kDHc
 
 Discover how to build ML systems that thrive across cloud boundaries! Learn practical strategies for securing, scaling, and optimizing machine learning pipelines in multi-cloud environments while protecting your valuable ML assets.
 
+## Key takeaways
+
+- About 78% of ML deployments now span multiple clouds, which avoids vendor lock-in but adds operational, compliance and data privacy burdens that architecture must address.
+- Pick the integration style per need: REST for lightweight stateless calls, GraphQL to avoid over-fetching, gRPC for low-latency streaming, and event-driven pub/sub for asynchronous scale.
+- Apply least privilege, multi-factor authentication, role-based and centralized identity plus zero trust, verifying every user, device and request to ML resources regardless of source.
+- Protect training data with end-to-end encryption and key rotation, data sovereignty controls, dataset access alerts and differential privacy, while meeting GDPR, HIPAA, PCI, CCPA and the EU AI Act.
+- Cut cloud ML spend 30 to 40% with spot instances for non-critical training, cold storage tiers, auto-scaling and right-sized compute, and plan disaster recovery with registry replication and fallback models.
+
 ## How to cite this talk
 
 Naga Swetha Kattula, "Building Resilient ML Cloud Integrations: A Practical Guide to Secure, Scalable, and Cross-Platform Architectures", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Naga_Swetha_Kattula_integrations_resilient_cloud

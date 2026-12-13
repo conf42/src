@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=10wvHoa_32s
 
 AI is revolutionizing incident response. Learn how ML-driven detection, root cause analysis, and auto-remediation are cutting downtime and boosting resilience in cloud ops. A must-see for SREs and platform teams building fault-tolerant systems.
 
+## Key takeaways
+
+- Four AI capabilities change incident response: predictive alerting from learned baselines, graph-based root cause analysis, reinforcement learning remediation and context-aware escalation.
+- A practical stack collects telemetry with OpenTelemetry, correlates it in Elastic or Datadog, runs models on Spark ML or TensorFlow Serving and triggers runbooks through ServiceNow or PagerDuty.
+- Models trained on noisy, inconsistent observability data produce false positives, so clean and normalize pipelines before training and use postmortems as root cause training sets.
+- One financial services team detected database saturation 20 minutes before failure and auto-scaled the cluster, avoiding a multimillion-dollar outage.
+- Adopt in phases: data readiness, AI alert correlation and runbooks, graph-based root cause analysis with automated remediation, then predictive capacity planning.
+
 ## How to cite this talk
 
 Mallikarjun Ramasani, "Intelligent Incident Management: AI, ML, and the Future of Resilient Cloud Operations", Conf42 Incident Management 2025, October 2 2025. https://www.conf42.com/Incident_Management_2025_Mallikarjun_Ramasani_intelligence_cloud_future

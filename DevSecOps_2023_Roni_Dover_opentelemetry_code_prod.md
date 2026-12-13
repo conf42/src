@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=cHNmUU4bjYU
 
 Observability can be about more than pretty dashboards, it can be a powerful tool for designing better code. In this talk, we'll look at practical ways of leveraging OpenTelemetry and open-source tools to validate code changes, glean production insights and improve coding practices
 
+## Key takeaways
+
+- Continuous deployment without continuous feedback just throws features over the fence faster; one refactored data access layer shipped and never ran for a month.
+- OpenTelemetry merged OpenCensus and OpenTracing into a standard most libraries already support, so turning it on immediately exposes traces without code changes.
+- In Java, adding the OpenTelemetry agent through an environment variable is enough to start collecting traces in dev or test.
+- A single trace viewed in Jaeger can reveal N+1 queries, excessive hidden HTTP calls and the open session in view anti-pattern before code is checked in.
+- Manual trace review is rarely adopted, so analysis should be automatic, like tests, with tools such as the Digma IDE plugin flagging issues and scaling regressions.
+
 ## How to cite this talk
 
 Roni Dover, "Coding with the lights ON - OpenTelemetry from code to prod", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Roni_Dover_opentelemetry_code_prod

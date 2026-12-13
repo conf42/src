@@ -12,6 +12,14 @@ In order to advance your career in tech, you will likely need to raise your prof
 
 The worksheet is available [here](https://www.slideshare.net/LaurenHaywardSchaefe/how-to-raise-your-profile-worksheet)
 
+## Key takeaways
+
+- Doing your job well is rarely enough for promotion: career frameworks at Patreon, Medium and Khan Academy explicitly require growing influence or evangelism at higher levels.
+- Define your profile as who you are, what you can do and what you are known for, both inside your company and in the wider developer community.
+- Become the go-to person for a language, technology or customer problem, a kind of domain expertise Dropbox names in its career framework.
+- Write articles, give tech talks starting in small venues, answer one forum question a day, and repost the same content across LinkedIn, TikTok and other platforms.
+- Keep a document of every compliment you receive, forward them to your manager, and paste them into your performance review as tangible evidence.
+
 ## How to cite this talk
 
 Lauren Hayward Schaefer, "How to Raise Your Profile as a Developer (And Why You Should Bother!)", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Lauren_Hayward_Schaefer_Raise_Your_Profile

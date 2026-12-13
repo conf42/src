@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ZwrruQfPM1s
 
 Security tools base detection on "protect the conduit to protect the data inside". But can we trust correlation between APIs and data? High false positive rates that are killing SOC teams. A new approach is presented that avoids correlation to maximize real incident to false positive ratio.
 
+## Key takeaways
+
+- SANS reported a 95 percent false positive rate in 2023, up 20 percent since 2019, because tools alert on indicators instead of actual compromises of data.
+- Controlling access to APIs is used as a proxy for controlling access to the data inside them, yet nothing ties API parameters to who owns the payload, so authorization failures top the vulnerability lists.
+- Three problems block direct data access control: APIs drop ownership and permissions, service accounts hide the end-user identity, and deduplicated chunks such as those in RAG vector stores lose their true source.
+- Enterprise DRM breaks down at chunk level and Google's BeyondProd with Zanzibar requires re-engineering every service, so data lineage tracing with content-defined chunking is offered as a third option.
+- Matching byte sequences across API payloads to source objects gives deterministic, fine-grained authorization down to tens of bytes, and the traced call graph shows exactly which service leaked data.
+
 ## How to cite this talk
 
 Rob Quiros, "A New Architecture to Free Incident Responders from False Positives", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Rob_Quiros_39_architecture_false_positives

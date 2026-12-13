@@ -22,6 +22,14 @@ Web components have matured significantly over the last several year and are def
 
 [MDN](https://developer.mozilla.org/en-US/docs/Web/Web_Components)
 
+## Key takeaways
+
+- Framework code becomes tech debt: AngularJS loses all support at the end of 2021, forcing rewrites, while web components are maintained and patched by the browser platform.
+- Web components combine custom elements, Shadow DOM, slots and templates; custom element names must be lowercase and contain a hyphen.
+- Shadow DOM isolates styles from the rest of the page, so plain class names work without build-time obfuscation.
+- Web components ship as native ES modules in a script tag, and minified bundles need only about 9 lines of webpack or 13 lines of Rollup config.
+- lit-html adds data and event binding in about 6 KB, the Vaadin Router handles child routes and lazy loading, and simple singletons often cover state management.
+
 ## How to cite this talk
 
 Andrew Desmarais, "Build your next app with web components!", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Andrew_Desmarais_app_web_components

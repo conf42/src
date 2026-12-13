@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=6nC8EJnncRs
 
 Build AI translation platforms that process millions of conversations with sub-200ms latency! Learn edge computing secrets, GPU optimization tricks, and deployment patterns that reduced healthcare errors by 35%. Real production war stories + actionable infrastructure blueprints.
 
+## Key takeaways
+
+- Real-time translation targets: millions of daily conversations, 40+ languages, accuracy above 85% and responses under 200 ms.
+- Split the pipeline into separate microservices for speech recognition, preprocessing, neural machine translation, post-processing and text-to-speech so each scales and upgrades independently.
+- Deploying ASR, MT and TTS components at the edge cut latency by about 40% and upstream bandwidth by almost 60%, while keeping sensitive data inside local jurisdictions.
+- GPUs are the bottleneck: schedule them so models do not collide at peak, cache common phrases and domain terms, and fall back to simpler models when GPUs are scarce.
+- Domain-specific medical translation models deployed on edge nodes inside hospitals reduced critical medical communication errors by 35%.
+
 ## How to cite this talk
 
 Amit Arora, "Engineering Real-Time Translation Platforms: Building Scalable AI Infrastructure for Global Communication", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Amit_Arora_translation_communication_global

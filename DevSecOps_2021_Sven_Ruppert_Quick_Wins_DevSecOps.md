@@ -13,6 +13,14 @@ The question is almost always:
 
 And I want to answer this question right now!
 
+## Key takeaways
+
+- The SolarWinds attackers compromised the CI environment rather than the product, so every new Orion build shipped a backdoor through automatic updates; harden and scan your own CI agents, compilers and build tools.
+- Start with static application security testing on binaries and dependencies: known vulnerabilities far outnumber unknown ones and binaries make up about 99% of a typical tech stack.
+- Add DAST once a near-production system exists, IAST only when skilled security testers are available, and RASP last, since runtime protection catches attacks only when it is already too late.
+- Use a vulnerability database that merges several sources, because any single database covers only a subset of known vulnerabilities.
+- The US Executive Order on cybersecurity requires an SBOM, and build info, the full build context of dependencies, OS, agent and compiler versions, is a superset that also supports post-mortem analysis.
+
 ## How to cite this talk
 
 Sven Ruppert, "The Quick Wins of DevSecOps", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Sven_Ruppert_Quick_Wins_DevSecOps

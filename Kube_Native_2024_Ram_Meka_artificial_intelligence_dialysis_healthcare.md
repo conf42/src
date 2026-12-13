@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=J5rG5xUK37E
 
 Discover how AI is revolutionizing dialysis healthcare by predicting hospitalizations, personalizing treatment, and boosting clinic efficiency.Uncover case studies on AI-driven innovations,from predictive maintenance to wearables, and explore the future of AI in improving outcomes and access to care
 
+## Key takeaways
+
+- Chronic kidney disease affects over 700 million people, and dialysis care is strained by high costs, machine and staff shortages, and inconsistent outcomes.
+- Predictive models built on lab results, treatment responses and patient history can predict dialysis patient hospitalizations with over 80 percent accuracy, enabling earlier interventions.
+- Clinics that use AI for workflow automation and staff and equipment allocation can raise patient capacity by up to 20 percent while maintaining care quality.
+- Predictive maintenance spots early warning signs in dialysis machines so repairs can be scheduled before failures interrupt treatment.
+- AI in dialysis must address HIPAA-grade data privacy, bias from non-diverse training data, upfront implementation cost and regulatory compliance.
+
 ## How to cite this talk
 
 Ram Meka, "The Role of Artificial Intelligence in Transforming Dialysis Healthcare: Advancements, Applications, and Future Directions", Conf42 Kube Native 2024, September 26 2024. https://www.conf42.com/Kube_Native_2024_Ram_Meka_artificial_intelligence_dialysis_healthcare

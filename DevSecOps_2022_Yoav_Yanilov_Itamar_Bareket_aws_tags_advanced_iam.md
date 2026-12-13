@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=_BgGdrGo3Z8
 
 While AWS IAM is packed with ABAC features, enforcing who-can-tag-what at scale can be frustrating. We'll introduce the concept of "Control Tags" - a tag-based control plane for tagging operations and its applications in Similarweb, most notably enforcing the two-person rule for sensitive actions.
 
+## Key takeaways
+
+- Tag-based SCPs such as requiring isadmin=true to delete RDS clusters are only safe if you also control who can set that tag, otherwise an indirect path like a Lambda role can grant it.
+- Control tags separate the data plane, who can do what by tag, from the control plane, who can tag what, using a reserved prefix and a meta grant path tag that no principal can modify.
+- A single control tags SCP lets principals add or remove control tags only under their own grant path, so feature SCPs no longer repeat tagging integrity logic.
+- Two-person approval works in IAM by having one admin tag another's role with a ticket naming approver, receiver and a TTL, with the SCP blocking self-approval and forgery.
+- Seals on Secrets Manager secrets and role trust policies require an approval ticket to reveal, assume or change them, which also extends two-person approval to EKS and Vault.
+
 ## How to cite this talk
 
 Yoav Yanilov and Itamar Bareket, "The Power of AWS Tags (Advanced IAM Session)", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Yoav_Yanilov_Itamar_Bareket_aws_tags_advanced_iam

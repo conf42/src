@@ -10,6 +10,14 @@ The whole test coverage feature introduced a better visibility in Go projects. L
 
 ####[Alessio on GitHub](https://github.com/alegrey91)
 
+## Key takeaways
+
+- A Seccomp profile acts as a firewall for system calls, and one can be generated as a test pipeline artifact whose reliability matches the test coverage percentage.
+- Since Go 1.20 integration tests also produce coverage, and tracing the built binary with strace while running those tests collects the syscalls it actually uses.
+- For unit tests, build the test binary with go test -c, find the function symbol with objdump, and use eBPF uprobes to record syscalls only while that function runs.
+- uretprobes can corrupt Go programs because the runtime moves goroutine stacks; attaching a uprobe at every RET instruction offset simulates the return probe safely.
+- Moving from gobpf (BCC) to libbpfgo enabled offset-based uprobes and CO-RE builds, so the tracer compiles once in CI and runs anywhere without GCC.
+
 ## How to cite this talk
 
 Alessio Greggi, "How we almost secured our project by writing more tests", Conf42 Golang 2024, April 25 2024. https://www.conf42.com/Golang_2024_Alessio_Greggi_secured_project_tests

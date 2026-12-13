@@ -10,6 +10,14 @@ Code Reviews shouldn't hurt. They shouldn't be depressing or dissapointing. Inst
  
 Teaching one another and looking for issues along the way. Whenever regular Pair Programming is not feasible for your project, this talk gives many tricks you can use the next day.
 
+## Key takeaways
+
+- When a review is too complex for written comments, turn it into an ad hoc pair programming session, sketch the improvements live, then revert and let the author implement them.
+- Run complex remote reviews with video on, so both sides can read hesitation and reactions and soften or firm up feedback with nonverbal cues.
+- Review with the goal of understanding the code rather than hunting bugs, since readability is the real test and found defects are a side effect.
+- Move recurring review topics into a regular team design meeting or brown bag session of 30 to 60 minutes every two weeks, using distilled code samples.
+- Authors should run static analysis such as Sonar before review, make micro commits, keep automated IDE refactorings in separate commits, and ask for in-flight reviews on complex work.
+
 ## How to cite this talk
 
 Victor Rentea, "The Perfect Code Review", Conf42 Enterprise Software 2021, March 25 2021. https://www.conf42.com/Enterprise_Software_2021_Victor_Rentea_code_review

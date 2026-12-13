@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=zAM9-l7W2yY
 
 APIs power the modern web and JavaScript leads the way. Join this session to master REST, GraphQL, and event-driven integration. Learn proven patterns for scalability, security, and speed that will transform how you design future-ready applications.
 
+## Key takeaways
+
+- REST stays dominant because it uses standard HTTP methods, is stateless so each request carries everything the server needs, and has a huge tooling ecosystem.
+- SOAP still fits banking, healthcare and government systems that need WS-Security, reliable messaging and formal contracts, while GraphQL suits mobile and frontend apps that must fetch exactly the data they need.
+- Middleware platforms with prebuilt connectors to systems such as Salesforce, SAP and AWS, plus elastic scaling and real-time monitoring, replace weeks of custom point-to-point integration code.
+- API security works as defense in depth: OAuth for token-based access, API gateways for rate limiting, validation and threat detection, and lifecycle management for versioning and deprecation.
+- Event-driven architecture decouples services: producers emit state changes, brokers such as Kafka or RabbitMQ route them, and consumers react independently, isolating failures.
+
 ## How to cite this talk
 
 Darshini Jayaprakash, "API Integration with JavaScript: Scalable, Secure, and Future-Ready Systems", Conf42 JavaScript 2025, October 30 2025. https://www.conf42.com/JavaScript_2025_Darshini_Jayaprakash_integration_tech_tools

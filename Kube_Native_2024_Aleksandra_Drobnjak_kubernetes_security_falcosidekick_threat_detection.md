@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=CGmw9UIvwAI
 
 Jump right into Kubernetes security with this hands-on talk! Access a pre-configured Kali Purple VM loaded with Falcosidekick. Skip the setup and dive into real-world testing scenarios. Advance your skills in threat detection and ensure your cluster’s robust security in less than a lunchtime break.
 
+## Key takeaways
+
+- Not every attack uses a CVE: over-privileged identities, point-in-time compliance reports and insider threats make runtime threat detection essential for containers.
+- Falco, a CNCF graduated project, hooks into the Linux kernel through a kernel module or eBPF probe, applies rules to system calls, and tags events with container and Kubernetes metadata.
+- Falcosidekick fans Falco alerts out to more than 60 destinations across chat, logging, streaming and observability tools, and Falcosidekick UI tracks events by rule, severity and tag.
+- A lab built on Kali Purple, Minikube, Kubernetes Goat, Kubenomicon and Atomic Red Team lets you trigger realistic attacks, such as a shell in a container or API server access from a pod, and watch Falco detect them.
+- Over-privileged service account tokens let Metasploit's Kubernetes modules spawn a root pod, and Falco Talon can automate responses like network policies or pod termination.
+
 ## How to cite this talk
 
 Aleksandra Drobnjak, "Runtime Kubernetes Security: Hands-On Threat Detection with Falcosidekick", Conf42 Kube Native 2024, September 26 2024. https://www.conf42.com/Kube_Native_2024_Aleksandra_Drobnjak_kubernetes_security_falcosidekick_threat_detection

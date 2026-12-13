@@ -10,6 +10,14 @@ After Jetpack Compose was finally released, creators of new Android apps were no
 
 This talk will highlight that journey, Ahmed's learnings and advice for developers looking to migrate their existing Android apps to Jetpack Compose.
 
+## Key takeaways
+
+- Jetpack Compose interoperates with XML views, so an existing app can migrate gradually, bottom-up from small widgets or top-down from screens; this migration went screen by screen.
+- Host Compose inside an existing fragment with a ComposeView, and set the view composition strategy to DisposeOnViewTreeLifecycleDestroyed, since leaving it out crashed the app.
+- The MDC theme adapter reads an existing Material theme so composables match the app before the migration is finished.
+- Hoist state up to the screen-level caller so composables stay stateless and reusable: state flows down, events like onTextSubmit and onResultClick flow up.
+- LazyColumn, LazyRow and LazyVerticalGrid replace RecyclerView adapters and view holders, and observeAsState turns ViewModel LiveData into state that triggers recomposition.
+
 ## How to cite this talk
 
 Ahmed Tikiwa, "From XML to Compose, my journey of transforming an existing large app to Jetpack Compose", Conf42 Mobile 2022, February 17 2022. https://www.conf42.com/Mobile_2022_Ahmed_Tikiwa_xml_transforming_large_app_jetpack_compose

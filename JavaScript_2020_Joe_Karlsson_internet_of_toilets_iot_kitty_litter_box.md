@@ -10,6 +10,14 @@ My favorite things in life are cats 🐈, computers 🖥 and crappy ideas 💩, 
 
 Together, we will go through how I setup my IoT Litter Box from start to finish. Including how to setup Node.js on a Raspberry Pi and how to connect sensors to a Raspberry Pi and how to read the sensor inputs with Node.js.
 
+## Key takeaways
+
+- Node.js suits IoT because hardware is event-driven, garbage collection spares beginners manual memory management, and updates can be a git pull and npm install instead of reflashing the device.
+- Johnny-Five's hello world on a Raspberry Pi is a board instance, a ready callback and an LED on a GPIO pin set to blink.
+- The litter box uses a magnetic door switch to enter maintenance mode and re-zero the base weight, then load cells record the cat's weight and a timestamp for each visit to track health over time.
+- When no Node package supported the load cells, spawning a Python script with child_process and parsing its stdout every tenth of a second bridged the gap.
+- Sensor events are stored as one MongoDB document per day with an array of timestamped events, and the flexible schema let a new door sensor be added without migrating old data.
+
 ## How to cite this talk
 
 Joe Karlsson, "An Introduction To IoT (Internet of Toilets 🚽); Or How I Built an IoT Kitty Litter Box Using JavaScript", Conf42 JavaScript 2020, September 30 2020. https://www.conf42.com/JavaScript_2020_Joe_Karlsson_internet_of_toilets_iot_kitty_litter_box

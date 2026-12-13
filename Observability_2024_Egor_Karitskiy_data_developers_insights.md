@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=CkXgKuPtHZI
 
 Unlock the secrets of data center engineering! Join me at Observality to demystify complex systems, optimize performance, and bridge development with operations.
 
+## Key takeaways
+
+- The more critical a system is, the deeper its team's infrastructure awareness must go, from platform instances down to server age, cloud provider, data center quality and region.
+- Every data center rests on three pillars, electricity, cooling and connectivity, while fire suppression, physical access and automation systems are secondary.
+- Data centers are sized by power: small up to about 3 MW, medium 3 to 10 MW, large above 10 MW, while hyperscaler sites reach around a gigawatt.
+- Nearly all electricity a data center uses becomes heat, so cooling by air conditioning, chillers, adiabatic systems or highly efficient free cooling with outside air is essential.
+- Power usage effectiveness (PUE) compares total facility energy with IT energy, ideally 1.0, and GPU nodes for AI push power and cooling demands much higher per rack.
+
 ## How to cite this talk
 
 Egor Karitskiy, "Understanding Data Center Engineering Systems: A Concise Guide for Developers. Key Insights to Consider", Conf42 Observability 2024, June 13 2024. https://www.conf42.com/Observability_2024_Egor_Karitskiy_data_developers_insights

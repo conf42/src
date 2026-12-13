@@ -18,6 +18,14 @@ Furthermore, by implementing advanced monitoring systems, organizations can ensu
 By addressing these architectural challenges systematically, AI-powered summarization systems can enhance organizational productivity, reduce communication overload, and support efficient decision-making.
 This session will provide actionable insights for businesses aiming to develop scalable, fair, and context-aware summarization solutions tailored to their operational needs.
 
+## Key takeaways
+
+- Build summarization in three layers: text processing (normalization, tokenization, filtering), semantic analysis of actors and relationships, then summary generation.
+- Process large messaging volumes with message queues and parallel threads, with a governing thread that stitches partial insights back together.
+- Business summaries cannot tolerate hallucination, so add hallucination detection, automated regression tests for prompt changes, and human review.
+- Adding compute does not improve summary quality linearly; quality checks in the architecture matter more than horizontal scaling.
+- Insert logical checkpoints based on timestamps and actors to preserve context, since accuracy drops as threads span more actors and departments.
+
 ## How to cite this talk
 
 Swapnil Hemant Thorat, "Architectural Challenges & Solutions for AI-Based Message Summarization in Enterprises", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Swapnil_Hemant_Thorat_message_summarization

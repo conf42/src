@@ -16,6 +16,14 @@ The talk also covers agentic architectures: orchestrating LLM agents with Go-bas
 
 Attendees will leave with concrete architectural patterns, implementation considerations, and production lessons for building resilient, scalable cognitive commerce platforms in Go that move beyond automation toward fully integrated, multimodal intelligence.
 
+## Key takeaways
+
+- Layer an LLM commerce platform as a data layer (vector store, POS feeds), an inference layer and a Go orchestration layer that routes intent, assembles context and streams tokens straight to the client.
+- One commerce request can fan out to several LLM calls; bounded worker pools and context propagation in Go handle this without an external orchestrator.
+- An LLM-backed substitution service can rank alternatives for out-of-stock items by semantic similarity, dietary compatibility, price delta and margin in under 200 milliseconds.
+- Caching popular query embeddings with a short TTL and generating embeddings in Go worker pools keeps vector search fast.
+- Trace every LLM call end to end with OpenTelemetry, tie token cost to business outcomes, and build token budgets, model tiering and per-intent routing into the gateway before production.
+
 ## How to cite this talk
 
 Sanjay Basu, "Building Cognitive Commerce Platforms in Go: Architecting LLM-Driven Intelligence for Grocery Retail and E-Commerce", Conf42 Golang 2026, May 21 2026. https://www.conf42.com/Golang_2026_Sanjay_Basu_building_cognitive_commerce

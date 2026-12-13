@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=KCB4wynFdBY
 
 Ballerina, an open-source language, streamlines cloud app development. It abstracts networking complexities, eases deployment on cloud platforms like Kubernetes, and offers features for service/API development, JSON handling, and concurrency. Swan Lake release enhances these capabilities.
 
+## Key takeaways
+
+- Ballerina targets the integration gap between agile general-purpose languages that do not understand integration and integration platforms like ESBs that are not agile.
+- Every Ballerina program has both a text and a sequence-diagram view that stay in sync, so editing either one updates the other and doubles as documentation.
+- Built-in tools generate clients and service skeletons from OpenAPI, GraphQL and AsyncAPI contracts, and data mapping between types can be done in code or graphically.
+- bal build --cloud=k8s generates the Docker image plus Kubernetes deployment, service and autoscaler YAML, with settings such as readiness probes and ConfigMaps in Cloud.toml.
+- Ballerina compiles to an executable JAR or a GraalVM native image, deploys to Azure Functions or AWS Lambda, and publishes OpenTelemetry metrics and traces automatically.
+
 ## How to cite this talk
 
 Anuruddha Liyanarachchi, "Simplify Network Services for Real-World, Cloud Native Applications with Ballerina", Conf42 Kube Native 2023, September 28 2023. https://www.conf42.com/Kube_Native_2023_Anuruddha_Liyanarachchi_network_services_realworld_ballerina

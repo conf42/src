@@ -14,6 +14,14 @@ This talk is about verification timing. Not whether to verify, but when. Across 
 
 Attendees will leave with a way to think about where verification belongs in an agent-driven pipeline, which two numbers are worth putting on a dashboard, and what evidence to demand from any tool claiming to check an agent's work.
 
+## Key takeaways
+
+- Gate-time review no longer scales: AI coding agents run for hours and produce pull requests with tens of thousands of changed lines, so verification has to move into the agent's own loop.
+- In the CoderCup experiment, frontier agents got tasks right about 80 percent of the time on the first try and reached about 94 percent once a testing agent fed failures back into the loop.
+- Every agent broke previously working features roughly 40 times during a ten-phase build, and those regressions stayed hidden until something actually ran the application.
+- The loop mattered more than the model: the agent that finished with the highest correctness started near the bottom and was the cheapest one.
+- AI code review does not run the app and agent-written unit tests mirror the code rather than the spec, so keep the integration tests each iteration generates and rerun the growing suite every loop.
+
 ## How to cite this talk
 
 Yunhao Jiao, "Verification Timing: Why Checking AI-Written Code at the Gate Is Already Too Late", Conf42 DevSecOps 2026, October 1 2026. https://www.conf42.com/DevSecOps_2026_Yunhao_Jiao_aicoding_verification_gates

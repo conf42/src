@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=mBOzULTcWlg
 
 A journey filled with bold ideas, epic failures, brilliance. Started in 2016, I built a shoe to help the visually impaired navigate the world. Armed with an Arduino, an Android phone, and an unreasonable amount of optimism, I hacked together an obstruction-sensing prototype that actually worked!
 
+## Key takeaways
+
+- When no labeled dataset exists, as with classifying terms-and-conditions sentences into obligations, permissions and risks, a few hand-annotated examples can now seed an LLM to generate around 10,000 synthetic training sentences.
+- Text-to-image models only approximated character actors from written descriptions, and only very specific, richly detailed descriptions produced close likenesses.
+- Before transformer classifiers, misinformation and blame could be detected with spaCy and NLTK parsers using POS tagging, dependency parsing and the path model of blame.
+- The SNLI dataset of 570K labeled sentence pairs for entailment, contradiction and neutral can train contradiction detectors on BERT or GPT-2 embeddings to spot inconsistent statements.
+- Simple counts of gendered terms and adjective associations exposed bias in children's textbooks, such as female characters being as few as 30% in some mathematics books.
+
 ## How to cite this talk
 
 Aroma Rodrigues, "The Limits of Imagination : An Open Source journey", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Aroma_Rodrigues_imagination_source_journey

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=iNrGVuDMsTM
 
 Unlock the potential of Generative AI to transform your business! Join this session to learn how to implement cutting-edge AI models for text generation, summarization, and automation. Discover best practices for optimizing AI workflows, ensuring security, and maintaining ethical governance.
 
+## Key takeaways
+
+- About 90% of enterprise data is unstructured text, images, audio and video with no schema, which traditional databases struggle with and generative AI can summarize and classify.
+- A RAG chatbot embeds the user's question, searches a vector database of embedded document chunks, and passes the best-matching chunks to an LLM to compose the answer.
+- A minimal stack needs an LLM, an embedding store with vector search, chat history summarization for follow-up questions, and a UI layer such as a Streamlit app.
+- Clean ingested data before chunking, for example by stripping special characters, and expect a three to six month tuning period once users start asking real questions.
+- Adopt in crawl, walk, run phases: ingest and vectorize data, then build a decision engine for judging good and bad answers, then deploy with thumbs up and down feedback.
+
 ## How to cite this talk
 
 Shivali Naik, "Harnessing the Power of Generative AI for Intelligent Applications", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Shivali_Naik_intelligent_generative_applications

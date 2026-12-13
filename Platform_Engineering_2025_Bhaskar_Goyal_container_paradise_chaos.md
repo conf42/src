@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=1zzXcJciecU
 
 Turn AI deployment hell into heaven! Learn battle-tested patterns that slash deployment time 90%, eliminate 3AM firefights, and build platforms devs actually love. Real metrics, zero fluff—walk away with blueprints you'll use Monday morning.
 
+## Key takeaways
+
+- Use multi-stage Docker builds, CUDA-enabled base images for GPU workloads and CPU-optimised images for CPU inference to shrink images and improve performance.
+- Order Dockerfile layers with stable system packages first and frequently changing code and model artifacts last to maximise build cache hits.
+- On Kubernetes, autoscale inference on custom metrics such as prediction requests per second, share GPUs via node pools and quotas, and roll out new models as canaries.
+- Structure Terraform as reusable modules for model registries, inference clusters and feature stores, with remote state in a locked, encrypted and versioned bucket.
+- GitOps with Argo CD or Flux makes Git the single source of truth, detects and fixes drift automatically and turns rollback into reverting a commit.
+
 ## How to cite this talk
 
 Bhaskar Goyal, "Building Bulletproof AI Platforms: From Container Chaos to Production Paradise", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Bhaskar_Goyal_container_paradise_chaos

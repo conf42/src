@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=lWXHq3hze8A
 
 Unlock the future of data management! AI-optimized block storage revolutionizes enterprise storage, enhancing efficiency, cutting costs, and improving performance. Machine learning powers smarter, self-optimizing systems to manage explosive data growth and ensure operational excellence!
 
+## Key takeaways
+
+- Predictive analytics on historical usage, workload characteristics and infrastructure telemetry can raise storage utilization from an industry average of 48% to 72% and cut procurement costs by up to 35%.
+- Intelligent tiering treats a hybrid pool of 5 to 15% high-performance disks, standard SSDs, high-capacity drives and archive storage as one system and moves data by access pattern, cutting storage costs by roughly 19 to 37%.
+- Supervised learning on device health metrics predicts hardware failures before they hit operations, unsupervised learning tracks shifting I/O patterns such as request size and read-write ratios, and reinforcement learning tunes storage parameters.
+- Accurate models need multi-layered monitoring that combines infrastructure and application metrics with block-level metadata, using local aggregation and adaptive sampling to save bandwidth.
+- Introduce AI storage optimization through a virtualization layer and APIs, starting with monitoring and analytics before enabling automated actions, so model accuracy is validated and fallback procedures stay in place.
+
 ## How to cite this talk
 
 Venkatachala Nivas Chainuru, "Revolutionizing Data Management: The Role of AI-Optimized Block Storage in Exponential Growth", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Venkatachala_Nivas_Chainuru_storage_block_management

@@ -18,6 +18,14 @@ Finally, we’ll connect infrastructure signals—like tail latency and circuit 
 
 Attendees will leave with actionable patterns and design principles to build robust, user-centric search systems that fail gracefully without compromising experience.
 
+## Key takeaways
+
+- A search response with a 200 status and empty results is still a failure, so monitor zero-result queries, reformulations and abandonment alongside errors and latency.
+- Fan-out to many shards makes one slow node delay the whole query; every Go fan-out boundary needs context deadlines, timeout budgets, cancellation and worker limits.
+- Build the fallback index as a lightweight, isolated store of high-confidence data such as popular queries, common help articles and recent successful results, chosen from query logs.
+- Route traffic with a circuit breaker (closed, open, half-open with probe requests) and protect fallback capacity with bulkheads: separate goroutine pools, connection pools and semaphores.
+- Support escalations are lagging indicators; rising tail latency, circuit breaker trips and higher zero-result rates should trigger fallback routing and query relaxation before users notice.
+
 ## How to cite this talk
 
 Hima Bindu Yanala, "Designing Resilient Self-Service Search in Go: From Failure Modes to Intelligent Fallback Architectures", Conf42 Golang 2026, May 21 2026. https://www.conf42.com/Golang_2026_Hima_Bindu_Yanala_designing_resilient_self

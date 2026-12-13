@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Dg8JuIzPUvI
 
 Revolutionize IoT: Preventive Maintenance & Anomaly Detection with Ruby! Witness language-driven magic as we showcase live demos of Ruby-powered IoT devices detecting anomalies and ensuring optimal performance. Join us to discover how Language and AI empower IoT with preventive maintenance.
 
+## Key takeaways
+
+- Manual maintenance stops working as a water meter fleet grows from 1,000 to over 50,000 devices, which pushed the team to use anomaly detection on meter time series.
+- Machine learning works natively in Ruby: Numo::NArray for numerical computing, Rover for data frames, Rumale for scikit-learn style models, and IRuby to run Ruby in Jupyter notebooks.
+- Train models offline and save them to files, then load them for prediction; a support vector classifier pipeline in Rumale took about a dozen lines of code.
+- The type of anomaly points to the fix: isolated point outliers suggest power or support system problems, while repeated fluctuations suggest the meter hardware itself is faulty.
+- Spot abnormal water use by forecasting: Prophet learns daily consumption patterns, and readings far outside the forecast, like a midday spike, flag leaks or taps left open.
+
 ## How to cite this talk
 
 Vishwajeetsingh Desurkar, "Connecting the Dots: Unleash the Magic of Machine Learning in IoT with Ruby!", Conf42 Internet of Things (IoT) 2023, December 14 2023. https://www.conf42.com/Internet_of_Things_IoT_2023_Vishwajeetsingh_Desurkar_dots_magic_ruby

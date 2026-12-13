@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=2cGCqpuZoNU
 
 Learn how to embed security, compliance, and ethics into your AI pipelines. This talk shows how DevSecOps teams can safeguard ML systems from design to deployment using secure data flows, privacy-aware training, policy-as-code, and audit-ready pipelines for trustworthy AI.
 
+## Key takeaways
+
+- A small amount of poisoned training data can silently break a production model, so ingestion needs cryptographic verification of sources, anomaly detection, PII redaction and data lineage tracking.
+- Privacy-preserving training combines differential privacy to stop memorizing individuals, federated learning to keep data at its source, and homomorphic encryption to train on encrypted data.
+- ML CI/CD pipelines should run adversarial testing, static code analysis, input validation and dependency scanning of ML frameworks before any model ships.
+- Bias testing across demographic groups belongs in the pipeline as a governance gate, since models trained on narrow data, like one loan approval system, fail whole groups of applicants.
+- Policy as code, immutable audit trails and human-in-the-loop approval until a model is stable give regulator-ready evidence for audits such as HIPAA and SOC 2.
+
 ## How to cite this talk
 
 Rajkumar Sukumar, "DevSecOps for AI: Embedding Security and Ethics into the Machine Learning Pipeline", Conf42 DevSecOps 2025, December 4 2025. https://www.conf42.com/DevSecOps_2025_Rajkumar_Sukumar_ai_ml_ethics

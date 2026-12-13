@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=NYO2ROtL_nA
 
 Quantum computers will break RSA encryption within 10 years, threatening every Kubernetes cluster. Learn how to implement quantum-resistant cryptography in your K8s infrastructure, secure service meshes with post-quantum algorithms, and future-proof your cloud native workloads today!
 
+## Key takeaways
+
+- Kubernetes trust rests on PKI and TLS that Shor's algorithm can break: API server traffic, service mesh mTLS, ingress certificates, registry signatures and data stored for later decryption are all exposed.
+- NIST's post-quantum standards provide Kyber for key encapsulation and Dilithium for signatures, and hybrid handshakes combining classical and post-quantum algorithms keep backward compatibility during the transition.
+- Expect about 3.2x handshake overhead and certificates roughly 10x larger, which stresses etcd storage and replication, so budget for two to four times higher handshake latency.
+- Migrate in phases: hybrid crypto first, then external ingress controllers, then service mesh sidecars such as Envoy in Istio or Linkerd, and finally etcd and control plane traffic, always keeping classical fallback.
+- Manage post-quantum policy as code with Kubernetes operators, CRDs and Helm charts, and monitor which handshake algorithms are in use and the adoption rate across the cluster.
+
 ## How to cite this talk
 
 Derek Asir Muthurajan Caleb, "Quantum-Resistant Kubernetes: Securing Cloud Native Infrastructure for the Post-Quantum Era", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Derek_Asir_Muthurajan_Caleb_quantum_security_infrastructure

@@ -12,6 +12,14 @@ In this keynote, Dewan Ahmed will challenge the audience to look beyond vulnerab
 
 You will walk away with a framework for balancing automation with human oversight and examples from Harness’ work on building verifiable, auditable, AI-native delivery systems. In the new world of DevSecOps, safety is not a step; it is an outcome we continuously learn to improve.
 
+## Key takeaways
+
+- Pipelines automate whatever goes into them, so AI-generated code and configs amplify existing flaws such as stale base images, thin test coverage and skipped SAST and DAST.
+- Cited surveys show 76% of enterprises have had a prompt injection incident and 66% have shipped vulnerabilities introduced by AI-generated code suggestions.
+- The AI-era attack surface adds prompt injection, the AI supply chain of model weights and prompt libraries, machine-speed misconfiguration and model exploits like jailbreaking.
+- Secure-by-default delivery rests on four pillars: contextual intelligence, automatic verification of provenance and drift, behaviour-based anomaly detection and continuous learning loops.
+- Block deployments automatically when safety conditions fail, such as a missing signature, a config drifted from Git, a wrong version or an untrusted model.
+
 ## How to cite this talk
 
 Dewan Ahmed, "Secure by Default: Building Confidence in AI-Driven Delivery", Conf42 DevSecOps 2025, December 4 2025. https://www.conf42.com/DevSecOps_2025_Dewan_Ahmed_secure_ai_delivery

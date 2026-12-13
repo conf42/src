@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=CkVXjsTZeA0
 
 Discover how AI is revolutionizing utility operations! Learn how predictive analytics, real-time data, and AI-driven insights slash downtime, boost grid stability, and elevate customer experience. Explore a groundbreaking case study and emerging trends that promise a 40% efficiency leap by 2025!
 
+## Key takeaways
+
+- Legacy on-premises customer information systems in utilities struggle with scaling, integration, security and slow workflows, especially during high-demand periods.
+- A modern CIS sits at the heart of meter data management, GIS, CRM and Maximo, turning smart meter and IoT data into real-time analytics for demand forecasting and predictive maintenance.
+- Real-time usage data enables programs such as net metering for customer solar and rewards for customers who cut consumption at peak times.
+- Upgrade in phases: assess pain points and compliance gaps, align the roadmap with leadership goals, move functions gradually before cutover, and train users with regression tests before go-live.
+- In the Catapult project, upgrading head-end, MDM, CIS and Maximo together cut billing issues by 50 to 60 percent and reduced manual workflows and processing times.
+
 ## How to cite this talk
 
 Rajesh Kolli, "AI-Driven Innovations in Utility Operations: Enhancing Incident Management and Operational Efficiency", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Rajesh_Kolli_36_ai_utility_operations

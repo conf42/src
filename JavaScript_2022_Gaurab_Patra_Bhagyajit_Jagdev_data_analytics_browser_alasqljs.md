@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=ADbzspZrZu4
 Today's PCs are more powerful than the chips used in the Apollo mission. Participants will learn to implement a robust frontend data analytics framework using AlaSQL.JS. Data can be imported to AlaSQL very fast, then custom queries can be written to do different complex analytical functions without hitting the server. Participants will also learn to build a custom reporting framework that sits in the browser and is customized for different users' needs, which is highly desirable for multi-tenant architecture.
 In the end, participants will get to know about a few more interesting use cases and open source projects to contribute to.
 
+## Key takeaways
+
+- AlaSQL is an open-source, in-memory SQL database for browsers and Node.js that runs queries on relational tables, nested JSON and graph data without a round trip to the server.
+- It fits cases that need fast joins, filtering, grouping and search but no persistent storage, such as BI dashboards, ERP fat clients and ETL steps.
+- Data can be imported from CSV, Excel, JSON and SQLite and exported to local storage or IndexedDB, and user-defined JavaScript functions can be called inside SQL queries.
+- Statements are parsed into an abstract syntax tree and compiled, join tables are pre-indexed with hash-table indexes, and expressions are pre-filtered for speed.
+- Limits to plan for: moving a very large dataset from server to browser can cost more than it saves, joins across many files slow down, and joining a subselect is not supported.
+
 ## How to cite this talk
 
 Gaurab Patra and Bhagyajit Jagdev, "Data analytics in browser with AlaSQL.JS", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Gaurab_Patra_Bhagyajit_Jagdev_data_analytics_browser_alasqljs

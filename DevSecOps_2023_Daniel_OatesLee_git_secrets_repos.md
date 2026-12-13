@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=QxU3Bh_QUYc
 Why having secrets, passwords and certificates in your codebase is a bad idea (even if they’re private), and how can we detect and handle these secrets we find?
 With our lessons learnt while helping clients manage the detection at scale and how to implement automatic checks.
 
+## Key takeaways
+
+- Leaked secrets get exploited fast: attackers can find an uploaded AWS key within five to ten minutes, and searching GitHub commits for removed AWS keys returns around 15,000 hits.
+- Deleting a secret from a file does not remove it, because it stays in git history and even squash merges can be recovered by commit hash; the real fix is to rotate the secret.
+- Run secret scanning both as a pre-commit hook and in the CI pipeline on every push, since developers can disable local hooks, using tools such as Gitleaks or TruffleHog.
+- Fetch secrets from a vault such as AWS SSM Parameter Store at runtime, which enables audit logs of who accessed them and frequent rotation, even on every release.
+- Before enforcing scanning, audit all existing repositories in bulk with an open-source tool like SecretMagpie to tune rules and find old secrets.
+
 ## How to cite this talk
 
 Daniel Oates-Lee, "Git those secrets out your repos!", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Daniel_OatesLee_git_secrets_repos
