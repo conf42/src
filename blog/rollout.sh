@@ -16,10 +16,10 @@ while :; do
     git pull --rebase --autostash -q
     env/bin/python -m build.blog_plan orphan | tail -1   # purged talks/videos never go out
     LEFT=$(env/bin/python -m build.blog_plan release "$N" | tail -1)
-    if git diff --quiet _db/blog.csv; then
+    if git diff --quiet _db/blog.csv _db/blog_golive.json; then
         echo "$(date '+%F %T') nothing left to release"; break
     fi
-    git add _db/blog.csv
+    git add _db/blog.csv _db/blog_golive.json
     git commit -qm "Blog: release $N queued posts ($LEFT)"
     git push -q
     echo "$(date '+%F %T') released $N, $LEFT"
