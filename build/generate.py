@@ -644,7 +644,10 @@ for _c in context["speaker_dir"]["cards"]:
     _by_letter.setdefault(_letter(_c["name"]), []).append(_c)
 context["speaker_letters"] = [{"key": l, "label": l if l != "other" else "#", "slug": l.lower(), "n": len(_by_letter.get(l, []))}
                               for l in list(SPEAKER_LETTERS) + ["other"]]
-for page in ["index.html", "podcast.html", "sponsor.html", "sponsorship.html", "code-of-conduct.html", "blog.html", "seradio.html", "hall-of-fame.html", "speakers.html", "stats.html", "testimonials.html", "support.html", "about.html", "panels.html", "brands.html", "404.html"]:
+# /sponsor is gone (Marek 2026-12-13): the form and the calendar live on the home page; the old address redirects there
+with open(BASE_FOLDER + "/sponsor.html", "w") as f:
+    f.write(redirect_page(context["base_path"] + "#sponsors"))
+for page in ["index.html", "podcast.html", "sponsorship.html", "code-of-conduct.html", "blog.html", "seradio.html", "hall-of-fame.html", "speakers.html", "stats.html", "testimonials.html", "support.html", "about.html", "panels.html", "brands.html", "404.html"]:
     with open(BASE_FOLDER + "/" + page, "w") as f:
         print("Writing out", page)
         template = env.get_template(page)
