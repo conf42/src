@@ -4,6 +4,7 @@ from them; blog posts and topic hubs keep their own branches there.
 
 Also the site facts (events held, talks published, speakers): computed once here, printed in one format ("2,900+")
 wherever the same figure appears (home, /about, /brands, /sponsorship)."""
+import json
 import re
 
 from .blog import ORG_SENTENCE, long_date
@@ -14,6 +15,31 @@ def plus(n, step):
     return "{:,}+".format(n // step * step) if n >= step else "{:,}".format(n)
 
 
+def _short(n):
+    """1266198 -> "1.2M+", 2023002 -> "2M+", 18732 -> "18K+": a floor, same rule everywhere."""
+    if n >= 1_000_000:
+        v = n // 100_000 / 10
+        return ("%g" % v) + "M+"
+    if n >= 1_000:
+        return "{:,}K+".format(n // 1000)
+    return "{:,}".format(n)
+
+
+def _youtube(path="./_db/youtube_analytics.json"):
+    """The channel's real figures, the ones the Hall of Fame shows (factory pulls them daily; Marek 2026-12-12: "hall
+    of fame shows real yt numbers for conf"). Empty strings when the file is missing, so a page never prints a guess."""
+    try:
+        with open(path, encoding="utf-8") as f:
+            d = json.load(f)
+    except (OSError, ValueError):
+        return {"yt_views_s": "", "yt_minutes_s": "", "yt_hours_s": "", "yt_subs_s": "", "yt_as_of": ""}
+    t, ch = d.get("totals") or {}, d.get("channel") or {}
+    mins = t.get("estimatedMinutesWatched") or 0
+    return {"yt_views": t.get("views") or 0, "yt_views_s": _short(t.get("views") or 0),
+            "yt_minutes_s": _short(mins), "yt_hours_s": plus(round(mins / 60), 1000),
+            "yt_subs_s": plus(ch.get("subscribers") or 0, 100), "yt_as_of": d.get("updated") or ""}
+
+
 def site_facts(context):
     own = [e for e in context.get("events") or [] if "external_url" not in e and e.get("date")]
     held = [e for e in own if e.get("is_past") or e.get("released")]
@@ -21,7 +47,9 @@ def site_facts(context):
                 if (t.get("YouTubeId") or "").strip() and (t.get("Name1") or "").strip())
     speakers = len(context.get("speakers") or {})
     first = min((e["date"].year for e in own), default=2020)
+    yt = _youtube()
     return {
+        **yt,
         "events_held": len(held), "events_held_s": plus(len(held), 10),
         "talks": talks, "talks_s": plus(talks, 100),
         "speakers": speakers, "speakers_s": plus(speakers, 100),
