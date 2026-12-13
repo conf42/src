@@ -7,7 +7,8 @@ def parse_time_start(time_start):
     seconds = 0
     multiplier = 3600 # hours
     for elem in time_start.split(",")[0].split(":"):
-        seconds += multiplier * int(elem)
+        # stray characters in a hand-edited srt ("00:05`:12", kubenative2024 Leigh Capili) must not drop the whole file
+        seconds += multiplier * int("".join(ch for ch in elem if ch.isdigit()) or 0)
         multiplier /= 60
     return seconds
 
