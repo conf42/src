@@ -1,6 +1,6 @@
 # Daily routine: key takeaways + chapters for Conf42 talk pages (audit C7 + C8)
 
-This file is the full prompt for a daily cloud routine (Sonnet). Paste everything below the line as the routine's
+This file is the full prompt for the takeaways routine. Always Opus, never Sonnet (Marek 2026-12-13: "these takeaways have to be on point or they are useless"). After the 2026-12 backfill only new talks need it, about 50 a month. Paste everything below the line as the routine's
 prompt. It is self-contained.
 
 ---
