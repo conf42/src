@@ -1,6 +1,6 @@
 # Supply chain AI is only as good as your master data
 
-Conf42 Blog, 2024-12-05. https://www.conf42.com/blog/devsecops2024/supply-chain-ai-starts-with-master-data
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/devsecops2024/supply-chain-ai-starts-with-master-data
 
 In short: Madhusudan S Vadigicherla (Integra Lifesciences) at Conf42 DevSecOps 2024 on AI for demand sensing, supplier risk and inventory in supply chains
 

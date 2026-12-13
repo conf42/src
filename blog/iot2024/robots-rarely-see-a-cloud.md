@@ -1,6 +1,6 @@
 # Half a million new factory robots a year, and almost none see a cloud
 
-Conf42 Blog, 2024-12-19. https://www.conf42.com/blog/iot2024/robots-rarely-see-a-cloud
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/iot2024/robots-rarely-see-a-cloud
 
 In short: Chiara Civardi and Petr Aubrecht (Payara) at Conf42 Internet of Things (IoT) 2024 on putting a Jakarta EE edge server between robots and the cloud
 

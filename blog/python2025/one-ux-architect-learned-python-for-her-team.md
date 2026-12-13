@@ -1,6 +1,6 @@
 # One UX architect learned Python, and her whole team got faster
 
-Conf42 Blog, 2025-02-06, updated 2026-11-09. https://www.conf42.com/blog/python2025/one-ux-architect-learned-python-for-her-team
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/python2025/one-ux-architect-learned-python-for-her-team
 
 In short: Liv McFarlin of Wheels at Conf42 Python 2025 on fake prototype data, a Streamlit style guide and local LLMs for qualitative research.
 

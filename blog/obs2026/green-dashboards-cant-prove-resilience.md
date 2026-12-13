@@ -1,6 +1,6 @@
 # Green dashboards only show the paths you have already tested
 
-Conf42 Blog, 2026-09-10. https://www.conf42.com/blog/obs2026/green-dashboards-cant-prove-resilience
+Conf42 Blog, 2026-11-09. https://www.conf42.com/blog/obs2026/green-dashboards-cant-prove-resilience
 
 In short: Uma Mukkara of Harness at Conf42 Observability 2026 on why green dashboards can't prove resilience, and a four-step loop to test the untested paths.
 

@@ -1,6 +1,6 @@
 # People are the glue between apps, and agents want that job
 
-Conf42 Blog, 2025-03-20, updated 2026-11-09. https://www.conf42.com/blog/llms2025/agentic-automation-for-back-office-processes
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/llms2025/agentic-automation-for-back-office-processes
 
 In short: Manish Ballal, GenAI GTM lead at AWS, at Conf42 LLMs 2025 on agentic automation for invoices and claims, large action models, and why orchestration is the hard part.
 

@@ -1,6 +1,6 @@
 # Factories can run SRE too, with SLOs on the assembly line
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/sre-roadmap-for-manufacturing-reliability
+Conf42 Blog, 2026-11-30. https://www.conf42.com/blog/sre2025/sre-roadmap-for-manufacturing-reliability
 
 In short: Kumar Nayan at Conf42 SRE 2025 on bringing SLOs, observability and a four-phase rollout to manufacturing, from PLCs on the shop floor to the cloud.
 

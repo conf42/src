@@ -1,6 +1,6 @@
 # Self-driving cars react in 10 ms, regulation and security take years
 
-Conf42 Blog, 2024-12-05. https://www.conf42.com/blog/devsecops2024/autonomous-vehicles-react-in-ten-milliseconds
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/devsecops2024/autonomous-vehicles-react-in-ten-milliseconds
 
 In short: Spandana Sagam (General Motors) and Govardhan Reddy Kothinti (Aptiv) at Conf42 DevSecOps 2024 on what autonomous vehicles promise and what blocks them
 

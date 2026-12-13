@@ -1,6 +1,6 @@
 # AI in the cloud lands on the SRE's desk, ethics included
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/ai-in-cloud-security-ops-ethics-sre
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/sre2025/ai-in-cloud-security-ops-ethics-sre
 
 In short: Sanjeev Pellikoduku of SLB at Conf42 SRE 2025 on the security, operations and ethics work SREs inherit when AI moves into cloud systems.
 

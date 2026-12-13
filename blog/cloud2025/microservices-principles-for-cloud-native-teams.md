@@ -1,6 +1,6 @@
 # A field guide to microservices principles for cloud-native teams
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/microservices-principles-for-cloud-native-teams
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/cloud2025/microservices-principles-for-cloud-native-teams
 
 In short: Muhammad Rizwan of Procode at Conf42 Cloud Native 2025 covers when to leave the monolith, the core components of microservices and how to start small.
 

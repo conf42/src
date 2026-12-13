@@ -1,6 +1,6 @@
 # AI that helps licensing staff instead of replacing them
 
-Conf42 Blog, 2025-04-03, updated 2026-11-09. https://www.conf42.com/blog/golang2025/ai-assisted-elicensing-permitting
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/golang2025/ai-assisted-elicensing-permitting
 
 In short: Sneha Kalagarla of Cleveland State University at Conf42 Golang 2025 on an AI framework for e-licensing and e-permitting that augments human case workers.
 

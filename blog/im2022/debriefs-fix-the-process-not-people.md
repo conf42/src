@@ -1,6 +1,6 @@
 # The bug that shipped because main didn't mean production
 
-Conf42 Blog, 2022-09-30. https://www.conf42.com/blog/im2022/debriefs-fix-the-process-not-people
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/im2022/debriefs-fix-the-process-not-people
 
 In short: Amir Shaked (HUMAN) at Conf42 Incident Management 2022 on blameless debriefs that fix processes, not people, and the follow-up that makes them stick.
 

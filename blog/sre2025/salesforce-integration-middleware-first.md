@@ -1,6 +1,6 @@
 # Salesforce integration works best with middleware in the middle
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/salesforce-integration-middleware-first
+Conf42 Blog, 2026-12-02. https://www.conf42.com/blog/sre2025/salesforce-integration-middleware-first
 
 In short: Balaji Bodicherla of T-Mobile at Conf42 SRE 2025 on Salesforce APIs, MuleSoft, platform events and when batch beats real-time.
 

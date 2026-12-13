@@ -1,6 +1,6 @@
 # A SageMaker notebook a bank will sign off, built from guardrails
 
-Conf42 Blog, 2021-07-30. https://www.conf42.com/blog/ml2021/sagemaker-guardrails-regulated-ml-environment
+Conf42 Blog, 2026-11-12. https://www.conf42.com/blog/ml2021/sagemaker-guardrails-regulated-ml-environment
 
 In short: Suraj Muraleedharan (AWS) at Conf42 Machine Learning 2021 on private-VPC SageMaker, Service Catalog products and SCP guardrails for regulated ML teams
 

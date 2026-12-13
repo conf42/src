@@ -1,6 +1,6 @@
 # Secure IoT devices from the design stage, then keep patching
 
-Conf42 Blog, 2025-01-23, updated 2026-11-09. https://www.conf42.com/blog/devops2025/secure-iot-embedded-from-design-stage
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/devops2025/secure-iot-embedded-from-design-stage
 
 In short: Victor Oriakhi, design engineer at SONAE, at Conf42 DevOps 2025 on applying DevOps habits to embedded IoT security, from secure boot to remote patches.
 

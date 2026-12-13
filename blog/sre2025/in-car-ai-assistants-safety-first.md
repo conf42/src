@@ -1,6 +1,6 @@
 # In-car AI assistants have to earn their place behind safety
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/in-car-ai-assistants-safety-first
+Conf42 Blog, 2026-12-02. https://www.conf42.com/blog/sre2025/in-car-ai-assistants-safety-first
 
 In short: Ravinder Katla of General Motors at Conf42 SRE 2025 on AI in infotainment, from voice and driver monitoring to on-device privacy and a four-phase test regime.
 

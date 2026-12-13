@@ -1,6 +1,6 @@
 # Where AI fits in clinical trial statistical programming
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/ai-in-clinical-trial-statistical-programming
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/cloud2025/ai-in-clinical-trial-statistical-programming
 
 In short: Vamsi Upputuri of Gilead Sciences at Conf42 Cloud Native 2025 on AI and ML across clinical trials, from recruitment to CDISC mapping and submissions.
 

@@ -1,6 +1,6 @@
 # Conf42 Machine Learning 2026: shipping models is the hard part
 
-Conf42 Blog, 2026-02-20. https://www.conf42.com/blog/ml2026/conf42-machine-learning-2026-roundup
+Conf42 Blog, 2026-11-09. https://www.conf42.com/blog/ml2026/conf42-machine-learning-2026-roundup
 
 In short: Conf42 Machine Learning 2026 roundup - why models fail after deployment, switchback tests, explainable recommenders, ML security and agents, in 35 talks.
 

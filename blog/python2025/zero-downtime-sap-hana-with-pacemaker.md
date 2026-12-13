@@ -1,6 +1,6 @@
 # Zero-downtime SAP HANA starts with failover you have actually tested
 
-Conf42 Blog, 2025-02-06, updated 2026-11-09. https://www.conf42.com/blog/python2025/zero-downtime-sap-hana-with-pacemaker
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/python2025/zero-downtime-sap-hana-with-pacemaker
 
 In short: Lurduma Reddy Thirumala Reddy of Intone Networks at Conf42 Python 2025 on SAP HANA high availability with Pacemaker and system replication.
 

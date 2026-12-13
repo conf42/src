@@ -1,6 +1,6 @@
 # Copy-paste documentation is a bug - moving Salesforce articles to DITA
 
-Conf42 Blog, 2024-10-17. https://www.conf42.com/blog/im2024/salesforce-articles-to-aem-guides-dita
+Conf42 Blog, 2026-12-10. https://www.conf42.com/blog/im2024/salesforce-articles-to-aem-guides-dita
 
 In short: Bhanu Gogula at Conf42 Incident Management 2024 on a six-step automated pipeline that moves Salesforce articles into DITA topics in AEM Guides
 

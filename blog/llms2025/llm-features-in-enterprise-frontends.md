@@ -1,6 +1,6 @@
 # Four jobs an LLM can do in an enterprise front end
 
-Conf42 Blog, 2025-03-20, updated 2026-11-09. https://www.conf42.com/blog/llms2025/llm-features-in-enterprise-frontends
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/llms2025/llm-features-in-enterprise-frontends
 
 In short: Poornakumar Rasiraju of Highspot at Conf42 LLMs 2025 on conversational UIs, semantic search, generated content and the latency, cost and security work behind them.
 

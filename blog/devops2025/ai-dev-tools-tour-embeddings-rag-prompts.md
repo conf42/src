@@ -1,6 +1,6 @@
 # A map of AI developer tools, from package managers to RAG
 
-Conf42 Blog, 2025-01-23, updated 2026-11-09. https://www.conf42.com/blog/devops2025/ai-dev-tools-tour-embeddings-rag-prompts
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/devops2025/ai-dev-tools-tour-embeddings-rag-prompts
 
 In short: Kartheek Medhavi Penagamuri Shriram of Microsoft at Conf42 DevOps 2025 surveys AI across the dev lifecycle and why human judgement stays in charge.
 

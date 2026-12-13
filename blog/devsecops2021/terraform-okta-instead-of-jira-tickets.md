@@ -1,6 +1,6 @@
 # No changes outside code, no tickets - Terraform your Okta for SOC 2
 
-Conf42 Blog, 2021-12-02. https://www.conf42.com/blog/devsecops2021/terraform-okta-instead-of-jira-tickets
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/devsecops2021/terraform-okta-instead-of-jira-tickets
 
 In short: Travis Gary (Teleport) at Conf42 DevSecOps 2021 on passing SOC 2 audits with Terraform and pull requests instead of Jira tickets, down to Okta access
 

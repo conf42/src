@@ -1,6 +1,6 @@
 # GitOps: roll back the commit, not the server
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/gitops-roll-back-the-commit-not-the-server
+Conf42 Blog, 2026-12-02. https://www.conf42.com/blog/sre2025/gitops-roll-back-the-commit-not-the-server
 
 In short: Kowshik Sakinala at Conf42 SRE 2025 on GitOps with Argo CD, Flux and Jenkins X - the four pillars, the pull-request workflow and a pilot-first roadmap.
 

@@ -1,6 +1,6 @@
 # Ports and adapters let you change your cloud mind later
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/ports-and-adapters-keep-cloud-choices-open
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/cloud2025/ports-and-adapters-keep-cloud-choices-open
 
 In short: Asher Sterkin at Conf42 Cloud Native 2025 on using the Ports and Adapters pattern to keep cloud infrastructure choices reversible as a system grows.
 

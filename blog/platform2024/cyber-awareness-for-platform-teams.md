@@ -1,6 +1,6 @@
 # Security is everybody's job, including the people who build the platform
 
-Conf42 Blog, 2024-09-05. https://www.conf42.com/blog/platform2024/cyber-awareness-for-platform-teams
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/platform2024/cyber-awareness-for-platform-teams
 
 In short: Victor Onyenagubom (Teesside University) at Conf42 Platform Engineering 2024 on building a security-aware culture in platform development teams
 

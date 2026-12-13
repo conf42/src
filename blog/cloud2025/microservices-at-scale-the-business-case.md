@@ -1,6 +1,6 @@
 # The business case for microservices, told in deployment numbers
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/microservices-at-scale-the-business-case
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/cloud2025/microservices-at-scale-the-business-case
 
 In short: Abdul Hameed Mohammed of 7-Eleven at Conf42 Cloud Native 2025 makes the numbers case for microservices and a three-step audit, plan, migrate path.
 

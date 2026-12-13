@@ -1,6 +1,6 @@
 # Why Kubernetes tooling keeps getting written in Go
 
-Conf42 Blog, 2024-09-26. https://www.conf42.com/blog/kubenative2024/go-kubernetes-native-language-case
+Conf42 Blog, 2026-12-11. https://www.conf42.com/blog/kubenative2024/go-kubernetes-native-language-case
 
 In short: Abhinav Chunchu (Lowes) at Conf42 Kube Native 2024 on why Go's small binaries and 2 KB goroutines make it the default language for Kubernetes tooling.
 

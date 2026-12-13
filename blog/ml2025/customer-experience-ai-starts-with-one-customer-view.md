@@ -1,6 +1,6 @@
 # AI for customer experience starts with one view of the customer
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/customer-experience-ai-starts-with-one-customer-view
+Conf42 Blog, 2026-11-29. https://www.conf42.com/blog/ml2025/customer-experience-ai-starts-with-one-customer-view
 
 In short: Upwork's Mohan Krishna Mannava lays out a data-driven CX framework at Conf42 Machine Learning 2025, from integrated data to AI and measured outcomes.
 

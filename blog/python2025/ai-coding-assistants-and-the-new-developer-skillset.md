@@ -1,6 +1,6 @@
 # AI coding assistants, RAG over your codebase, and the skills to match
 
-Conf42 Blog, 2025-02-06, updated 2026-11-09. https://www.conf42.com/blog/python2025/ai-coding-assistants-and-the-new-developer-skillset
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/python2025/ai-coding-assistants-and-the-new-developer-skillset
 
 In short: Kartheek Medhavi Penagamuri Shriram of Microsoft at Conf42 Python 2025 surveys AI-assisted development, from code embeddings and RAG to ethics and new skills.
 

@@ -1,6 +1,6 @@
 # How Cummins rebuilt a PLM data platform around Go concurrency
 
-Conf42 Blog, 2025-04-03, updated 2026-11-09. https://www.conf42.com/blog/golang2025/go-channels-for-plm-data-at-cummins
+Conf42 Blog, 2026-12-01. https://www.conf42.com/blog/golang2025/go-channels-for-plm-data-at-cummins
 
 In short: Krishna Baride of Cummins at Conf42 Golang 2025 on goroutines, channels, zero-allocation parsing and gRPC behind a faster product lifecycle platform.
 

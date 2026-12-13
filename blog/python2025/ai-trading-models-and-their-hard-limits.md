@@ -1,6 +1,6 @@
 # Reinforcement learning, LSTMs and sentiment in AI trading, plus the catch
 
-Conf42 Blog, 2025-02-06, updated 2026-11-09. https://www.conf42.com/blog/python2025/ai-trading-models-and-their-hard-limits
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/python2025/ai-trading-models-and-their-hard-limits
 
 In short: Sunny Guntuka at Conf42 Python 2025 on reinforcement learning, LSTMs and sentiment analysis in algorithmic trading, and the bias and black-box problems.
 

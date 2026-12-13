@@ -1,6 +1,6 @@
 # Moving anti-money laundering to the cloud with NICE Actimize
 
-Conf42 Blog, 2025-03-20. https://www.conf42.com/blog/llms2025/cloud-aml-nice-actimize-case-study
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/llms2025/cloud-aml-nice-actimize-case-study
 
 In short: Vijaya Kumar Guntumadugu of CitiusTech at Conf42 LLMs 2025 on a cloud AML rollout with NICE Actimize, from data model to fewer false positives.
 

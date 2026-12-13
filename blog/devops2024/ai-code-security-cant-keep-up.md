@@ -1,6 +1,6 @@
 # AI writes code faster than security can read it
 
-Conf42 Blog, 2024-01-25. https://www.conf42.com/blog/devops2024/ai-code-security-cant-keep-up
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/devops2024/ai-code-security-cant-keep-up
 
 In short: Arshan Dabirsiaghi (Pixee) at Conf42 DevOps 2024 on why LLM coding tools outrun AppSec, and three ways to scale - paved roads, RASP and fix-bots.
 

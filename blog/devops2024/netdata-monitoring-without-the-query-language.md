@@ -1,6 +1,6 @@
 # Observability standards stop at data exchange, and that's the problem
 
-Conf42 Blog, 2024-01-26. https://www.conf42.com/blog/devops2024/netdata-monitoring-without-the-query-language
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/devops2024/netdata-monitoring-without-the-query-language
 
 In short: Costa Tsaousis (Netdata) at Conf42 DevOps 2024 on why open standards don't fix monitoring, and Netdata's per-second, zero-config, ML-at-the-edge answer.
 

@@ -1,6 +1,6 @@
 # Revenue management systems need security built in four layers
 
-Conf42 Blog, 2025-04-03, updated 2026-11-09. https://www.conf42.com/blog/golang2025/securing-revenue-management-systems
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/golang2025/securing-revenue-management-systems
 
 In short: Vikas Vallakonda of Discovery Analytics at Conf42 Golang 2025 on layered security, pricing integrity, incident response and compliance for revenue systems.
 

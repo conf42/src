@@ -1,6 +1,6 @@
 # Conf42 DevSecOps 2026 roundup: checking agents before they act
 
-Conf42 Blog, 2026-10-02. https://www.conf42.com/blog/devsecops2026/devsecops-2026-roundup-agents-at-the-gate
+Conf42 Blog, 2026-11-09. https://www.conf42.com/blog/devsecops2026/devsecops-2026-roundup-agents-at-the-gate
 
 In short: Conf42 DevSecOps 2026 in review, from hooks that gate coding agents and SBOMs that stop at the model to cell isolation, masking checks and safe recovery.
 

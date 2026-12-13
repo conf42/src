@@ -1,6 +1,6 @@
 # Food delivery at scale runs on AI, with humans kept in the loop
 
-Conf42 Blog, 2025-03-06. https://www.conf42.com/blog/cloud2025/human-ai-collaboration-food-delivery
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/cloud2025/human-ai-collaboration-food-delivery
 
 In short: Praveen Payili of Horizonsoft Solutions at Conf42 Cloud Native 2025 on chat safety, voice ordering and ML infrastructure for food delivery, humans in the loop.
 

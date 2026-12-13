@@ -1,6 +1,6 @@
 # Ten thousand findings at release, or one or two per commit?
 
-Conf42 Blog, 2022-12-02. https://www.conf42.com/blog/devsecops2022/ten-thousand-findings-or-one-per-commit
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/devsecops2022/ten-thousand-findings-or-one-per-commit
 
 In short: Stefania Chaplin (GitLab) at Conf42 DevSecOps 2022 on moving security scans into the developer's merge request, with culture first and tools second
 

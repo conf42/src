@@ -1,6 +1,6 @@
 # Conf42 Cloud Native 2026: agents become infrastructure
 
-Conf42 Blog, 2026-04-24. https://www.conf42.com/blog/cloud2026/conf42-cloud-native-2026-roundup
+Conf42 Blog, 2026-11-09. https://www.conf42.com/blog/cloud2026/conf42-cloud-native-2026-roundup
 
 In short: Conf42 Cloud Native 2026 roundup: 29 talks on running AI agents like services, securing MCP and cloud automation, migrations and EU compliance on AWS.
 

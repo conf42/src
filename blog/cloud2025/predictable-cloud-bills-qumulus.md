@@ -1,6 +1,6 @@
 # Cloud sanity is transparency, simplicity and no lock-in
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/predictable-cloud-bills-qumulus
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/cloud2025/predictable-cloud-bills-qumulus
 
 In short: Qumulus developer relations engineer Denish Tomar at Conf42 Cloud Native 2025 on taming surprise cloud bills with transparent, predictable pricing.
 

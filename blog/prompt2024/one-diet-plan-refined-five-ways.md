@@ -1,6 +1,6 @@
 # One balanced diet prompt, refined until it fits a 10-year-old's eyesight
 
-Conf42 Blog, 2024-11-14. https://www.conf42.com/blog/prompt2024/one-diet-plan-refined-five-ways
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/prompt2024/one-diet-plan-refined-five-ways
 
 In short: Reetha Vadakkekkara (Walgreens Boots Alliance) at Conf42 Prompt Engineering 2024 on refining one prompt with specifics, context, format and examples
 

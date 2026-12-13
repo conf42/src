@@ -1,6 +1,6 @@
 # OpenTelemetry already sees your code in prod. Nobody looks
 
-Conf42 Blog, 2022-12-01. https://www.conf42.com/blog/devsecops2022/opentelemetry-feedback-loop-developers-skip
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/devsecops2022/opentelemetry-feedback-loop-developers-skip
 
 In short: Roni Dover (Digma) at Conf42 DevSecOps 2022 on turning free OpenTelemetry data into continuous feedback developers actually use while coding
 

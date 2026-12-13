@@ -1,6 +1,6 @@
 # Do as much reliability engineering as you need, and no more
 
-Conf42 Blog, 2025-04-03, updated 2026-11-09. https://www.conf42.com/blog/golang2025/availability-reliability-intermittent-networks
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/golang2025/availability-reliability-intermittent-networks
 
 In short: Brian Loomis of Progress Chef at Conf42 Golang 2025 on designing availability and reliability into a distributed job runner that spans flaky networks.
 

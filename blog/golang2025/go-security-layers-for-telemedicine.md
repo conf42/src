@@ -1,6 +1,6 @@
 # Five security layers for a Go telemedicine platform
 
-Conf42 Blog, 2025-04-03, updated 2026-11-09. https://www.conf42.com/blog/golang2025/go-security-layers-for-telemedicine
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/golang2025/go-security-layers-for-telemedicine
 
 In short: Smita Verma of Adobe at Conf42 Golang 2025 on a defence-in-depth model for telemedicine apps in Go: TLS 1.3, AES-256, MFA, JWT, zero trust.
 

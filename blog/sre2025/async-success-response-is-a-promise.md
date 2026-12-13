@@ -1,6 +1,6 @@
 # An async success response is a promise your queue has to keep
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/async-success-response-is-a-promise
+Conf42 Blog, 2026-12-01. https://www.conf42.com/blog/sre2025/async-success-response-is-a-promise
 
 In short: Vignesh Kuppa Amarnath of MSRCOSMOS at Conf42 SRE 2025 on zero data loss in async messaging via replication, acknowledgement protocols and recovery.
 

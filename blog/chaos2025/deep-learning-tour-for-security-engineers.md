@@ -1,6 +1,6 @@
 # A deep learning field guide with a cybersecurity lens
 
-Conf42 Blog, 2025-02-20, updated 2026-11-09. https://www.conf42.com/blog/chaos2025/deep-learning-tour-for-security-engineers
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/chaos2025/deep-learning-tour-for-security-engineers
 
 In short: Chirag Gajiwala of Nutanix at Conf42 Chaos Engineering 2025 tours reinforcement learning, transformers, TimeGPT, VAEs and graph neural networks for threat detection.
 

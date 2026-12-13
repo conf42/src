@@ -1,6 +1,6 @@
 # Signature-based security can't see a zero-day; baselines can
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/security-ml-that-acts-before-the-breach
+Conf42 Blog, 2026-11-28. https://www.conf42.com/blog/ml2025/security-ml-that-acts-before-the-breach
 
 In short: Amazon's Dinesh Rajasekharan explained at Conf42 Machine Learning 2025 how anomaly detection, pattern mining and threat intel make security predictive.
 

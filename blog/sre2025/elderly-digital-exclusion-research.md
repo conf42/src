@@ -1,6 +1,6 @@
 # Who gets left offline? Digital exclusion among older adults
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/elderly-digital-exclusion-research
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/sre2025/elderly-digital-exclusion-research
 
 In short: Rinku Mohan of Bettercoach at Conf42 SRE 2025 on research comparing digital exclusion of older adults across ten countries, and what drives it.
 

@@ -1,6 +1,6 @@
 # Fairness belongs in the data pipeline, not the model review
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/ethics-gates-for-data-pipelines
+Conf42 Blog, 2026-11-29. https://www.conf42.com/blog/ml2025/ethics-gates-for-data-pipelines
 
 In short: Amazon's Arun Vivek Supramanian at Conf42 Machine Learning 2025 on privacy, bias and four ethics gates built into data pipelines.
 

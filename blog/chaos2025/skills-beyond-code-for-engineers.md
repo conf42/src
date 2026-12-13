@@ -1,6 +1,6 @@
 # Why engineers need skills beyond code to get heard
 
-Conf42 Blog, 2025-02-20. https://www.conf42.com/blog/chaos2025/skills-beyond-code-for-engineers
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/chaos2025/skills-beyond-code-for-engineers
 
 In short: Pierluigi Meloni of Utterskills at Conf42 Chaos Engineering 2025 on the soft-skill hacks that turn a capable engineer into the go-to expert.
 

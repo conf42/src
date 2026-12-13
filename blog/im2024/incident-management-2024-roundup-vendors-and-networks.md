@@ -1,6 +1,6 @@
 # Conf42 Incident Management 2024: vendors, networks and who watches the monitor
 
-Conf42 Blog, 2024-10-18. https://www.conf42.com/blog/im2024/incident-management-2024-roundup-vendors-and-networks
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/im2024/incident-management-2024-roundup-vendors-and-networks
 
 In short: The Conf42 Incident Management 2024 roundup - 35 talks on vendor outages, network incidents, monitoring the monitoring, AI for on-call and security response.
 

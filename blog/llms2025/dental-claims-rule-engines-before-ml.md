@@ -1,6 +1,6 @@
 # Dental Claims Run on Rule Engines First, Machine Learning Second
 
-Conf42 Blog, 2025-03-20, updated 2026-11-09. https://www.conf42.com/blog/llms2025/dental-claims-rule-engines-before-ml
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/llms2025/dental-claims-rule-engines-before-ml
 
 In short: Pravesh Nikhare of Delta Dental of California at Conf42 LLMs 2025 on rule-based AI for dental claims, from policy engines and validators to audit trails and costs.
 

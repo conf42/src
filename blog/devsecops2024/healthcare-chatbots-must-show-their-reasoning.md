@@ -1,6 +1,6 @@
 # A healthcare chatbot has to show its reasoning to the doctor
 
-Conf42 Blog, 2024-12-05. https://www.conf42.com/blog/devsecops2024/healthcare-chatbots-must-show-their-reasoning
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/devsecops2024/healthcare-chatbots-must-show-their-reasoning
 
 In short: Abhishek Vajpayee (Metropolis Technologies) and Rathish Mohan (Lore | Contagious Health) at Conf42 DevSecOps 2024 on explainable healthcare chatbots
 

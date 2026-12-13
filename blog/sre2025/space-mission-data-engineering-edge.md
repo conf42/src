@@ -1,6 +1,6 @@
 # Space missions run on data pipelines as much as on rockets
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/space-mission-data-engineering-edge
+Conf42 Blog, 2026-12-02. https://www.conf42.com/blog/sre2025/space-mission-data-engineering-edge
 
 In short: Siddhartha Parimi of Dell Technologies at Conf42 SRE 2025 on the data engineering behind space missions, from onboard filtering to James Webb pipelines.
 

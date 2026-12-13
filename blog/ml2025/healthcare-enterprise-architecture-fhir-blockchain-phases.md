@@ -1,6 +1,6 @@
 # Healthcare enterprise architecture, built in four phases
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/healthcare-enterprise-architecture-fhir-blockchain-phases
+Conf42 Blog, 2026-11-28. https://www.conf42.com/blog/ml2025/healthcare-enterprise-architecture-fhir-blockchain-phases
 
 In short: Suresh Kumar Gundala at Conf42 Machine Learning 2025 on FHIR, blockchain, cloud and compliance as code as the layers of a connected healthcare stack.
 

@@ -1,6 +1,6 @@
 # Go for real-time NLP pipelines, and where Python still wins
 
-Conf42 Blog, 2025-04-03, updated 2026-11-09. https://www.conf42.com/blog/golang2025/go-for-real-time-nlp-pipelines
+Conf42 Blog, 2026-12-02. https://www.conf42.com/blog/golang2025/go-for-real-time-nlp-pipelines
 
 In short: Sunil Kumar Mudusu of Church Mutual Insurance Company at Conf42 Golang 2025 on Go for real-time NLP with goroutines, Kafka and TensorFlow's Go API.
 

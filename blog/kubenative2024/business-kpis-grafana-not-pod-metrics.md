@@ -1,6 +1,6 @@
 # Green pod dashboards, broken checkout, and how Wix monitors the funnel
 
-Conf42 Blog, 2024-09-26. https://www.conf42.com/blog/kubenative2024/business-kpis-grafana-not-pod-metrics
+Conf42 Blog, 2026-12-11. https://www.conf42.com/blog/kubenative2024/business-kpis-grafana-not-pod-metrics
 
 In short: Or Rozenzweig (Wix) at Conf42 Kube Native 2024 on business-driven monitoring with Prometheus, Loki and Grafana, tracking funnel KPIs instead of pods
 

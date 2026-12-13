@@ -1,6 +1,6 @@
 # AI fraud detection cuts false positives by 60%, and regulators are catching up
 
-Conf42 Blog, 2024-12-19. https://www.conf42.com/blog/iot2024/ai-fintech-fraud-false-positives
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/iot2024/ai-fintech-fraud-false-positives
 
 In short: Sudeep Meduri (Google) at Conf42 Internet of Things (IoT) 2024 on AI across fintech, from fraud detection and robo-advisors to compliance and bias
 

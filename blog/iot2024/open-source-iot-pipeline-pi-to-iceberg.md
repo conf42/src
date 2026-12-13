@@ -1,6 +1,6 @@
 # From a $70 Raspberry Pi AI Kit to Iceberg tables, all on open source
 
-Conf42 Blog, 2024-12-19. https://www.conf42.com/blog/iot2024/open-source-iot-pipeline-pi-to-iceberg
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/iot2024/open-source-iot-pipeline-pi-to-iceberg
 
 In short: Tim Spann (Zilliz) at Conf42 Internet of Things (IoT) 2024 on building IoT apps with Raspberry Pi, MQTT, Kafka, Apache NiFi 2 and Flink SQL
 

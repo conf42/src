@@ -1,6 +1,6 @@
 # Kanister turns your backup scripts into Kubernetes custom resources
 
-Conf42 Blog, 2024-09-26. https://www.conf42.com/blog/kubenative2024/kanister-blueprints-actionsets-backup-restore
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/kubenative2024/kanister-blueprints-actionsets-backup-restore
 
 In short: Daniil Fedotov (Kasten by Veeam) at Conf42 Kube Native 2024 on Kanister, the CNCF project that runs application-consistent backup and restore as CRDs
 

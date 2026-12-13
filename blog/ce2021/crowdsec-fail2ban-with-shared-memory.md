@@ -1,6 +1,6 @@
 # CrowdSec, or Fail2ban with a crowd-sourced memory
 
-Conf42 Blog, 2021-02-26. https://www.conf42.com/blog/ce2021/crowdsec-fail2ban-with-shared-memory
+Conf42 Blog, 2026-11-13. https://www.conf42.com/blog/ce2021/crowdsec-fail2ban-with-shared-memory
 
 In short: Thibault Koechlin (CrowdSec) at Conf42 Chaos Engineering 2021 on detecting attacks from logs locally and sharing only blocked IPs to build a crowd-sourced reputation feed
 

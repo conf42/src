@@ -1,6 +1,6 @@
 # Conf42 Python 2025 roundup: dunders, concurrency, data and agents
 
-Conf42 Blog, 2025-02-07. https://www.conf42.com/blog/python2025/python-2025-roundup-dunders-concurrency-data
+Conf42 Blog, 2026-11-09. https://www.conf42.com/blog/python2025/python-2025-roundup-dunders-concurrency-data
 
 In short: Conf42 Python 2025 in review, from dunder methods, asyncio vs threads and FireDucks to fsspec, FastAPI fraud systems, agentic Django and WebAuthn.
 

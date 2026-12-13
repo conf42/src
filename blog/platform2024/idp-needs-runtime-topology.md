@@ -1,6 +1,6 @@
 # Your developer portal knows the plan, not what production did
 
-Conf42 Blog, 2024-09-05. https://www.conf42.com/blog/platform2024/idp-needs-runtime-topology
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/platform2024/idp-needs-runtime-topology
 
 In short: Amir Krayden (Senser) at Conf42 Platform Engineering 2024 on feeding real-time runtime topology back into the IDP so platform and SRE share one view
 

@@ -1,6 +1,6 @@
 # APISIX, Kong, Tyk, KrakenD and Gloo Edge, side by side
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/open-source-api-gateways-compared-hibob
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/cloud2025/open-source-api-gateways-compared-hibob
 
 In short: Roman Rastiehaiev of HiBob at Conf42 Cloud Native 2025 compares five open-source API gateways on plugins, storage, hot reload and speed.
 

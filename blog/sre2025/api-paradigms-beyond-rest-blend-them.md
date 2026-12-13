@@ -1,6 +1,6 @@
 # REST is one option among six, and the best designs blend them
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/api-paradigms-beyond-rest-blend-them
+Conf42 Blog, 2026-12-02. https://www.conf42.com/blog/sre2025/api-paradigms-beyond-rest-blend-them
 
 In short: Gokul Babu Kuttuva Ganesan of ComTec at Conf42 SRE 2025 compares GraphQL, events, API mesh, serverless, AI-assisted and hypermedia APIs.
 

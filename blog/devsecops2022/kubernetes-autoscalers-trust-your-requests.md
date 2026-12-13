@@ -1,6 +1,6 @@
 # Your autoscalers are only as good as your pod requests
 
-Conf42 Blog, 2022-12-02. https://www.conf42.com/blog/devsecops2022/kubernetes-autoscalers-trust-your-requests
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/devsecops2022/kubernetes-autoscalers-trust-your-requests
 
 In short: Eli Birger (PerfectScale) at Conf42 DevSecOps 2022 on why HPA and Cluster Autoscaler can't fix bad pod requests, and how to right-size them
 

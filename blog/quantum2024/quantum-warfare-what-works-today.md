@@ -1,6 +1,6 @@
 # Quantum warfare: QKD works, quantum radar is still a prototype
 
-Conf42 Blog, 2024-06-27. https://www.conf42.com/blog/quantum2024/quantum-warfare-what-works-today
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/quantum2024/quantum-warfare-what-works-today
 
 In short: Komal Pandya (Indian Institute of Technology, Patna) at Conf42 Quantum Computing 2024 on which military quantum tech works today, from QKD to radar
 

@@ -1,6 +1,6 @@
 # Health monitoring that keeps working when the grid is gone
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/ble-health-monitors-for-disaster-zones
+Conf42 Blog, 2026-12-01. https://www.conf42.com/blog/sre2025/ble-health-monitors-for-disaster-zones
 
 In short: Bhushan Gopala Reddy of Aruba Networks at Conf42 SRE 2025 on BLE health monitors for disaster zones, with mesh links, power budgets and error budgets.
 

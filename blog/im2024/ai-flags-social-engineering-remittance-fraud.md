@@ -1,6 +1,6 @@
 # When the customer authorises the fraud, the model has to notice
 
-Conf42 Blog, 2024-10-17. https://www.conf42.com/blog/im2024/ai-flags-social-engineering-remittance-fraud
+Conf42 Blog, 2026-12-10. https://www.conf42.com/blog/im2024/ai-flags-social-engineering-remittance-fraud
 
 In short: Ndubuisi Obirije (Afriex) at Conf42 Incident Management 2024 on AI that flags social-engineering-driven payments in remittance fintech
 

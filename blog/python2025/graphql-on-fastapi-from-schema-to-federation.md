@@ -1,6 +1,6 @@
 # GraphQL on FastAPI, from the first schema to federation
 
-Conf42 Blog, 2025-02-06. https://www.conf42.com/blog/python2025/graphql-on-fastapi-from-schema-to-federation
+Conf42 Blog, 2026-12-07. https://www.conf42.com/blog/python2025/graphql-on-fastapi-from-schema-to-federation
 
 In short: Aby M Joseph and Jayalekshmi K S of UST at Conf42 Python 2025 on pairing GraphQL with FastAPI and Graphene, then federating microservices behind one graph.
 

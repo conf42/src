@@ -1,6 +1,6 @@
 # Microfrontends work best when one team owns the slice top to bottom
 
-Conf42 Blog, 2024-09-05. https://www.conf42.com/blog/platform2024/microfrontends-split-monolith-vertically
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/platform2024/microfrontends-split-monolith-vertically
 
 In short: Venkata Sai Manoj Pasupuleti at Conf42 Platform Engineering 2024 on splitting monolithic web apps into microfrontends owned by vertical teams
 

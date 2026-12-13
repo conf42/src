@@ -1,6 +1,6 @@
 # Ransomware goes after your backups first, so lock and test them
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/ransomware-backups-air-gapped-vault-clean-room
+Conf42 Blog, 2026-12-01. https://www.conf42.com/blog/sre2025/ransomware-backups-air-gapped-vault-clean-room
 
 In short: Trader Interactive's Srihari Pakalapati at Conf42 SRE 2025 on the 3-2-1-1-0 rule, logically air-gapped vaults and restoring into a clean room account.
 

@@ -1,6 +1,6 @@
 # Chaos experiments become a release gate when SLOs decide the result
 
-Conf42 Blog, 2022-03-11. https://www.conf42.com/blog/ce2022/keptn-slo-quality-gates-chaos-stage
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/ce2022/keptn-slo-quality-gates-chaos-stage
 
 In short: Ana Margarita Medina (Gremlin) at Conf42 Chaos Engineering 2022 on continuous reliability with Keptn, SLO quality gates and a chaos stage before production
 

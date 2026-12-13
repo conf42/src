@@ -1,6 +1,6 @@
 # What a mobile-first rebuild did for a lender's loan portal
 
-Conf42 Blog, 2025-02-06. https://www.conf42.com/blog/python2025/mobile-first-loan-portal-temple-view
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/python2025/mobile-first-loan-portal-temple-view
 
 In short: Ravi Chandra Chinta of Temple View Capital at Conf42 Python 2025 on replacing a legacy loan application flow with a mobile-first borrower portal.
 

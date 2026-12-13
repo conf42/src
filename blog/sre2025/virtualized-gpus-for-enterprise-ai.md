@@ -1,6 +1,6 @@
 # Virtualised GPUs get close to bare metal for enterprise AI
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/virtualized-gpus-for-enterprise-ai
+Conf42 Blog, 2026-12-01. https://www.conf42.com/blog/sre2025/virtualized-gpus-for-enterprise-ai
 
 In short: Venkatachala Nivas Chainuru at Conf42 SRE 2025 on the Dell, VMware and NVIDIA virtual GPU stack and how close it gets to bare-metal AI performance.
 

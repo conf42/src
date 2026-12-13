@@ -1,6 +1,6 @@
 # At a billion rows, ALTER TABLE and mysqldump become your enemies
 
-Conf42 Blog, 2024-09-05. https://www.conf42.com/blog/platform2024/mysql-billions-of-rows-lessons
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/platform2024/mysql-billions-of-rows-lessons
 
 In short: Lukas Vileikis at Conf42 Platform Engineering 2024 on running MySQL and MariaDB with billions of rows, from bulk loads and schema changes to backups
 

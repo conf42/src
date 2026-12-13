@@ -1,6 +1,6 @@
 # TypeScript changes nothing at runtime, which is exactly the point
 
-Conf42 Blog, 2024-10-31. https://www.conf42.com/blog/js2024/typescript-types-grant-application-model
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/js2024/typescript-types-grant-application-model
 
 In short: Kacper Szewczyk (RST Software Master) at Conf42 JavaScript 2024 on TypeScript developer experience - Omit vs Pick, template literal types, type guards, DeepNullable
 

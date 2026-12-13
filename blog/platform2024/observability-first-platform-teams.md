@@ -1,6 +1,6 @@
 # Platform teams can't right-size what they can't see
 
-Conf42 Blog, 2024-09-05. https://www.conf42.com/blog/platform2024/observability-first-platform-teams
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/platform2024/observability-first-platform-teams
 
 In short: Neel Shah (Middleware) at Conf42 Platform Engineering 2024 on why observability is the platform team's tool for scaling, cost, troubleshooting and developer experience
 

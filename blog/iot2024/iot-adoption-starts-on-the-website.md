@@ -1,6 +1,6 @@
 # Your IoT product's real manual is the website, because the paper one is in the bin
 
-Conf42 Blog, 2024-12-19. https://www.conf42.com/blog/iot2024/iot-adoption-starts-on-the-website
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/iot2024/iot-adoption-starts-on-the-website
 
 In short: Amanda Hunter (Salesforce) at Conf42 Internet of Things (IoT) 2024 on the web experiences that turn hesitant buyers into confident IoT users
 

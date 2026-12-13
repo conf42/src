@@ -1,6 +1,6 @@
 # Your Dockerfile's line order decides how often you rebuild
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/docker-layer-order-decides-cache-hits
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/cloud2025/docker-layer-order-decides-cache-hits
 
 In short: Backend engineer Eti Ijeoma at Conf42 Cloud Native 2025 on Docker layer caching, instruction order, BuildKit cache mounts and registry caches.
 

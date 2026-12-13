@@ -1,6 +1,6 @@
 # A visual builder that keeps regenerating your React code, and stays out of your logic
 
-Conf42 Blog, 2020-09-30. https://www.conf42.com/blog/js2020/plasmic-visual-react-components-sync
+Conf42 Blog, 2026-11-13. https://www.conf42.com/blog/js2020/plasmic-visual-react-components-sync
 
 In short: Yang Zhang (Plasmic) at Conf42 JavaScript 2020 on building React components visually and keeping design and code in sync with Plasmic
 

@@ -1,6 +1,6 @@
 # Where JavaScript and AI fit into dialysis care
 
-Conf42 Blog, 2024-10-31. https://www.conf42.com/blog/js2024/javascript-ai-map-for-dialysis-care
+Conf42 Blog, 2026-12-10. https://www.conf42.com/blog/js2024/javascript-ai-map-for-dialysis-care
 
 In short: Ram Meka at Conf42 JavaScript 2024 on mapping predictive analytics, personalised treatment and JavaScript dashboards onto dialysis care
 

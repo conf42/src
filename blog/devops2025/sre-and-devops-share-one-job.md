@@ -1,6 +1,6 @@
 # In most large orgs, SRE and DevOps are one job wearing two badges
 
-Conf42 Blog, 2025-01-23, updated 2026-11-09. https://www.conf42.com/blog/devops2025/sre-and-devops-share-one-job
+Conf42 Blog, 2026-12-07. https://www.conf42.com/blog/devops2025/sre-and-devops-share-one-job
 
 In short: Nagarjuna Malladi of Oracle at Conf42 DevOps 2025 maps where SRE and DevOps meet: observability, capacity planning, automation and AI-assisted remediation.
 

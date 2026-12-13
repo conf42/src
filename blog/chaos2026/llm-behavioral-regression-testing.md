@@ -1,6 +1,6 @@
 # Nobody changed your code, and your LLM app still broke
 
-Conf42 Blog, 2026-12-03. https://www.conf42.com/blog/chaos2026/llm-behavioral-regression-testing
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/chaos2026/llm-behavioral-regression-testing
 
 In short: Anwar Khan (John Deere) at Conf42 Chaos Engineering 2026 on catching silent LLM behaviour changes with golden cases, eight-run gates and a nightly judge.
 

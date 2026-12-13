@@ -1,6 +1,6 @@
 # Clean up your alerts first, then let SLOs decide what wakes you
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/clean-up-alerts-then-let-slos-set-urgency
+Conf42 Blog, 2026-11-29. https://www.conf42.com/blog/sre2025/clean-up-alerts-then-let-slos-set-urgency
 
 In short: Mandi Walls of PagerDuty at Conf42 SRE 2025 on cutting alert fatigue. Delete junk alerts, route the rest, and page on error budget, not every 500.
 

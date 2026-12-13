@@ -1,6 +1,6 @@
 # Fix it before the customer calls - IoT data as a CRM input for SMEs
 
-Conf42 Blog, 2024-12-19. https://www.conf42.com/blog/iot2024/iot-data-makes-crm-proactive
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/iot2024/iot-data-makes-crm-proactive
 
 In short: Elena Budnik (PapaFinance) at Conf42 Internet of Things (IoT) 2024 on feeding device data into CRM so small businesses can serve customers proactively
 

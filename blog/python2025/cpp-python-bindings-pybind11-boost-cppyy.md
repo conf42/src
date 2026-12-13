@@ -1,6 +1,6 @@
 # Binding C++ to Python with pybind11, Boost.Python and cppyy
 
-Conf42 Blog, 2025-02-06, updated 2026-11-09. https://www.conf42.com/blog/python2025/cpp-python-bindings-pybind11-boost-cppyy
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/python2025/cpp-python-bindings-pybind11-boost-cppyy
 
 In short: At Conf42 Python 2025, Hariharan Ragothaman compares pybind11, Boost.Python and cppyy for moving compute-heavy Python code into C++ and back.
 

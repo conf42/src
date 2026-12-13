@@ -1,6 +1,6 @@
 # 100% coverage, zero assertions, and the mutants that catch it
 
-Conf42 Blog, 2021-03-26. https://www.conf42.com/blog/enterprise2021/mutation-testing-pit-assertionless-tests
+Conf42 Blog, 2026-11-12. https://www.conf42.com/blog/enterprise2021/mutation-testing-pit-assertionless-tests
 
 In short: Rafał Leszko (Hazelcast) at Conf42 Enterprise Software 2021 on mutation testing with PIT, and why code coverage thresholds get gamed
 

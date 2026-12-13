@@ -1,6 +1,6 @@
 # Azure Site Recovery, from replication to runbooks
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/azure-site-recovery-disaster-recovery-microsoft
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/cloud2025/azure-site-recovery-disaster-recovery-microsoft
 
 In short: Somaning Turwale of Microsoft at Conf42 Cloud Native 2025 on how Azure Site Recovery replicates VMs, hits low RTO and RPO targets, and how to plan DR.
 

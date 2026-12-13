@@ -1,6 +1,6 @@
 # Go microservices around TensorFlow for clinical ML
 
-Conf42 Blog, 2025-04-03, updated 2026-11-09. https://www.conf42.com/blog/golang2025/go-microservices-around-tensorflow-in-healthcare
+Conf42 Blog, 2026-12-02. https://www.conf42.com/blog/golang2025/go-microservices-around-tensorflow-in-healthcare
 
 In short: Kamal Gupta of Amazon at Conf42 Golang 2025 on using Go services to ingest medical data, wrap TensorFlow models and push predictions to clinicians.
 

@@ -1,6 +1,6 @@
 # One monitoring view for AWS, Azure, GCP and the private cloud
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/one-pane-for-many-clouds-monitoring
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/cloud2025/one-pane-for-many-clouds-monitoring
 
 In short: SRE Arun Pandiyan Perumal at Conf42 Cloud Native 2025 on a reference architecture for unified multi-cloud monitoring and the tools to build it.
 

@@ -1,6 +1,6 @@
 # Conf42 Chaos Engineering 2025: break it on purpose, everywhere
 
-Conf42 Blog, 2025-02-21. https://www.conf42.com/blog/chaos2025/conf42-chaos-engineering-2025-roundup
+Conf42 Blog, 2026-11-12. https://www.conf42.com/blog/chaos2025/conf42-chaos-engineering-2025-roundup
 
 In short: Conf42 Chaos Engineering 2025 roundup - socio-technical experiments, network faults on Fargate, chaos in platforms, mobile apps, AI monitoring and security.
 

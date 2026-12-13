@@ -1,6 +1,6 @@
 # Keep the monolith, call it the app shell, and carve pages out of it
 
-Conf42 Blog, 2021-10-28. https://www.conf42.com/blog/js2021/westwing-app-shell-module-federation
+Conf42 Blog, 2026-11-12. https://www.conf42.com/blog/js2021/westwing-app-shell-module-federation
 
 In short: Trishul Goel (Westwing) at Conf42 JavaScript 2021 on splitting a front-end monolith into micro frontends with webpack 5 Module Federation and an app shell
 

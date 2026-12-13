@@ -1,6 +1,6 @@
 # ERP testing breaks at the seams between modules, so orchestrate those
 
-Conf42 Blog, 2025-04-03, updated 2026-11-09. https://www.conf42.com/blog/golang2025/erp-test-orchestration-central-database
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/golang2025/erp-test-orchestration-central-database
 
 In short: Sridhar Dachepelly of Dell Technologies at Conf42 Golang 2025 on orchestrating per-module ERP test suites through one engine and a shared results database.
 

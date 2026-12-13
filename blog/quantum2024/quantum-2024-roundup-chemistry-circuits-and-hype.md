@@ -1,6 +1,6 @@
 # Conf42 Quantum Computing 2024: chemistry first, circuits second, hype last
 
-Conf42 Blog, 2024-06-28. https://www.conf42.com/blog/quantum2024/quantum-2024-roundup-chemistry-circuits-and-hype
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/quantum2024/quantum-2024-roundup-chemistry-circuits-and-hype
 
 In short: The Conf42 Quantum Computing 2024 roundup: 14 talks on quantum chemistry and materials, high-level circuit programming, the hardware stack and AI next door.
 

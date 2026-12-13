@@ -1,6 +1,6 @@
 # A data warehouse playbook for nonprofits, from governance to SCD2
 
-Conf42 Blog, 2025-02-06, updated 2026-11-09. https://www.conf42.com/blog/python2025/data-warehouse-playbook-for-nonprofits
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/python2025/data-warehouse-playbook-for-nonprofits
 
 In short: Rao Marapatla of BreakthroughT1D at Conf42 Python 2025 lays out how a nonprofit builds an enterprise data warehouse for donor, fundraising and finance data.
 

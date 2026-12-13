@@ -1,6 +1,6 @@
 # Microservices survived the hype cycle; use them where they fit
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/chad-green-in-defense-of-microservices
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/cloud2025/chad-green-in-defense-of-microservices
 
 In short: Chad Green of Jasper Engines & Transmissions at Conf42 Cloud Native 2025 answers the five big critiques of microservices with patterns and managed services.
 

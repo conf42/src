@@ -1,6 +1,6 @@
 # KubeVirt runs your stubborn VMs as pods, and Flux can ship them
 
-Conf42 Blog, 2024-09-26. https://www.conf42.com/blog/kubenative2024/kubevirt-vms-as-pods-gitops-demo
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/kubenative2024/kubevirt-vms-as-pods-gitops-demo
 
 In short: Koray Oksay (Kubermatic) and Batuhan Apaydin at Conf42 Kube Native 2024 on KubeVirt, running VMs as Kubernetes workloads and deploying them with GitOps
 

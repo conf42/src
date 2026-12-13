@@ -1,6 +1,6 @@
 # One monorepo, two clouds, and a pipeline per target, not one big YAML
 
-Conf42 Blog, 2023-03-30. https://www.conf42.com/blog/cloud2023/github-actions-reusable-workflows-monorepo-multicloud
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/cloud2023/github-actions-reusable-workflows-monorepo-multicloud
 
 In short: Rob Earlam (Sitecore) at Conf42 Cloud Native 2023 on deploying a headless CMS monorepo to Azure and Vercel with path-filtered, reusable GitHub Actions workflows
 

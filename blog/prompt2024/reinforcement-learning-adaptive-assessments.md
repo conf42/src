@@ -1,6 +1,6 @@
 # Treat the learner as the state and the next question as the action
 
-Conf42 Blog, 2024-11-14. https://www.conf42.com/blog/prompt2024/reinforcement-learning-adaptive-assessments
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/prompt2024/reinforcement-learning-adaptive-assessments
 
 In short: Vijay Valaboju (Microsoft) at Conf42 Prompt Engineering 2024 on reinforcement learning for adaptive assessments, learning paths and gamified feedback.
 

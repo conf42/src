@@ -1,6 +1,6 @@
 # Typing biometrics, the second factor you are already doing
 
-Conf42 Blog, 2021-07-29. https://www.conf42.com/blog/ml2021/typing-biometrics-second-factor-you-already-do
+Conf42 Blog, 2026-11-12. https://www.conf42.com/blog/ml2021/typing-biometrics-second-factor-you-already-do
 
 In short: Madalina Burci (TypingDNA) at Conf42 Machine Learning 2021 on keystroke dynamics as a second factor, with a live Postman demo of the TypingDNA API
 

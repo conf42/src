@@ -1,6 +1,6 @@
 # Put policy as code into every Jenkins stage, starting in warn mode
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/policy-as-code-gates-in-jenkins
+Conf42 Blog, 2026-12-02. https://www.conf42.com/blog/sre2025/policy-as-code-gates-in-jenkins
 
 In short: Sarathe Krisshnan Jutoo Vijayaraghavan of CGI at Conf42 SRE 2025 on wiring OPA, Conftest and Sentinel checks into Jenkins pipelines from IDE to runtime.
 

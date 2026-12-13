@@ -1,6 +1,6 @@
 # Stop printing pineapple coupons for people who bought one yesterday
 
-Conf42 Blog, 2024-10-31. https://www.conf42.com/blog/js2024/ai-coupon-personalization-retail-retention
+Conf42 Blog, 2026-12-10. https://www.conf42.com/blog/js2024/ai-coupon-personalization-retail-retention
 
 In short: Anandakumar Kumaravelu (Sada Systems, Inc) at Conf42 JavaScript 2024 on AI-personalised coupons that use purchase history to replace blanket retail offers
 

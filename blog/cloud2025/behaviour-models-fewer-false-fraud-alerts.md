@@ -1,6 +1,6 @@
 # Fraud detection gets better by flagging fewer innocent customers
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/behaviour-models-fewer-false-fraud-alerts
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/cloud2025/behaviour-models-fewer-false-fraud-alerts
 
 In short: Sandeep Jarugula of U.S. Bank at Conf42 Cloud Native 2025 on AI fraud detection with predictive analytics, behaviour models and real-time risk scoring.
 

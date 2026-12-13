@@ -1,6 +1,6 @@
 # Conf42 JavaScript 2025 - give the main thread a break, give the AI the docs
 
-Conf42 Blog, 2025-10-31. https://www.conf42.com/blog/js2025/javascript-2025-roundup-main-thread-and-ai
+Conf42 Blog, 2026-11-09. https://www.conf42.com/blog/js2025/javascript-2025-roundup-main-thread-and-ai
 
 In short: Conf42 JavaScript 2025 in review, 25 talks on scheduler.yield(), testing pain, accessible JS, web games, docs-as-context for AI and privacy in the browser.
 

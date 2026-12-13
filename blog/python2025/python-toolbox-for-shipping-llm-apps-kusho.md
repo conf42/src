@@ -1,6 +1,6 @@
 # The Python toolbox Kusho AI uses to keep LLM apps from falling over
 
-Conf42 Blog, 2025-02-06. https://www.conf42.com/blog/python2025/python-toolbox-for-shipping-llm-apps-kusho
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/python2025/python-toolbox-for-shipping-llm-apps-kusho
 
 In short: Sourabh Gawande of Kusho AI at Conf42 Python 2025 on Tenacity, Pydantic, server-sent events, RQ and promptfoo, plus how he picks a model provider.
 

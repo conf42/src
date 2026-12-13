@@ -1,6 +1,6 @@
 # The root account owner left, and the AWS access went with them
 
-Conf42 Blog, 2020-08-28. https://www.conf42.com/blog/sre2020/security-chaos-gamedays-evolve-phase
+Conf42 Blog, 2026-11-13. https://www.conf42.com/blog/sre2020/security-chaos-gamedays-evolve-phase
 
 In short: Yury Nino (Aval Digital Labs) at Conf42 Site Reliability Engineering 2020 on running chaos game days where the experiments are cyberattacks
 

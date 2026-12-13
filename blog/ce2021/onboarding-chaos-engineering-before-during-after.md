@@ -1,6 +1,6 @@
 # Chaos engineering needs a microscope and a scalpel, not a hammer
 
-Conf42 Blog, 2021-02-26. https://www.conf42.com/blog/ce2021/onboarding-chaos-engineering-before-during-after
+Conf42 Blog, 2026-11-13. https://www.conf42.com/blog/ce2021/onboarding-chaos-engineering-before-during-after
 
 In short: Karolina Rachwał (Nuaware) at Conf42 Chaos Engineering 2021 on onboarding chaos engineering - the business case, build vs buy, first experiments, game days
 

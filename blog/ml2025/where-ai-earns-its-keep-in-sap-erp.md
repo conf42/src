@@ -1,6 +1,6 @@
 # Where AI earns its keep inside SAP and ERP systems
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/where-ai-earns-its-keep-in-sap-erp
+Conf42 Blog, 2026-11-29. https://www.conf42.com/blog/ml2025/where-ai-earns-its-keep-in-sap-erp
 
 In short: SAP project manager Venkata Kalyan Chakravarthy Mandavilli of ITEK Software tours AI use in SAP and ERP at Conf42 Machine Learning 2025, from invoices to Joule.
 

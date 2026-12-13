@@ -1,6 +1,6 @@
 # OCR reads the receipt, the LLM files it into JSON
 
-Conf42 Blog, 2024-11-14. https://www.conf42.com/blog/prompt2024/receipt-to-json-ocr-plus-llm
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/prompt2024/receipt-to-json-ocr-plus-llm
 
 In short: Vladimir Pesterev at Conf42 Prompt Engineering 2024 on building a receipt-scanner API with Tesseract.js, Deno and OpenAI function calling in JSON mode
 

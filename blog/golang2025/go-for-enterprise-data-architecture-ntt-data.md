@@ -1,6 +1,6 @@
 # Go as the glue for enterprise data pipelines, from ingest to governance
 
-Conf42 Blog, 2025-04-03, updated 2026-11-09. https://www.conf42.com/blog/golang2025/go-for-enterprise-data-architecture-ntt-data
+Conf42 Blog, 2026-12-01. https://www.conf42.com/blog/golang2025/go-for-enterprise-data-architecture-ntt-data
 
 In short: Sanath Chilakala of NTT DATA at Conf42 Golang 2025 on Go-based ingestion, ETL and governance, with healthcare and finance case studies.
 

@@ -1,6 +1,6 @@
 # Telling the model it's a genius made it score worst
 
-Conf42 Blog, 2024-11-14. https://www.conf42.com/blog/prompt2024/persona-prompts-make-models-dumber-genius-test
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/prompt2024/persona-prompts-make-models-dumber-genius-test
 
 In short: Dan Cleary (PromptHub) at Conf42 Prompt Engineering 2024 on why persona prompts don't buy accuracy, and what works instead, from few-shot to meta prompting.
 

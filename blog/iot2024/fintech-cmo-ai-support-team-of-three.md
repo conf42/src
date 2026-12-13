@@ -1,6 +1,6 @@
 # A fintech support team went from 14 people to 3, and the bot works nights
 
-Conf42 Blog, 2024-12-19. https://www.conf42.com/blog/iot2024/fintech-cmo-ai-support-team-of-three
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/iot2024/fintech-cmo-ai-support-team-of-three
 
 In short: Andrei Alekseev (Weltrade) at Conf42 Internet of Things (IoT) 2024 on where AI already runs fintech, from support and fraud to trading signals
 

@@ -1,6 +1,6 @@
 # Conf42 JavaScript 2024: heap limits, local variables and AI in the browser
 
-Conf42 Blog, 2024-11-01. https://www.conf42.com/blog/js2024/javascript-2024-roundup-node-performance-browser-ai
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/js2024/javascript-2024-roundup-node-performance-browser-ai
 
 In short: The Conf42 JavaScript 2024 roundup - 36 talks on Node.js performance and security, AI in the browser, TypeScript, React, tooling and JavaScript in industry.
 

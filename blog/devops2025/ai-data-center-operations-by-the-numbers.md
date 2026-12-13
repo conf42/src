@@ -1,6 +1,6 @@
 # AI in the machine room, measured in failures, cooling and PUE
 
-Conf42 Blog, 2025-01-23, updated 2026-11-09. https://www.conf42.com/blog/devops2025/ai-data-center-operations-by-the-numbers
+Conf42 Blog, 2026-12-07. https://www.conf42.com/blog/devops2025/ai-data-center-operations-by-the-numbers
 
 In short: Ashok Jonnalagadda of Hilmar Cheese Company at Conf42 DevOps 2025 reports what AI changed in data center maintenance, capacity, cooling and security.
 

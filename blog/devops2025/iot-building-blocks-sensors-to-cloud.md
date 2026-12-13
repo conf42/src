@@ -1,6 +1,6 @@
 # Sensors, actuators, gateways, cloud: a quick tour of IoT's moving parts
 
-Conf42 Blog, 2025-01-23, updated 2026-11-09. https://www.conf42.com/blog/devops2025/iot-building-blocks-sensors-to-cloud
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/devops2025/iot-building-blocks-sensors-to-cloud
 
 In short: Abdul Hameed Mohammed of 7-Eleven at Conf42 DevOps 2025 breaks IoT into four components and gives a four-step roadmap for adopting it.
 

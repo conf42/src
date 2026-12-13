@@ -1,6 +1,6 @@
 # Catch insurance fraud before the payout, not after
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/catch-insurance-fraud-before-the-payout
+Conf42 Blog, 2026-12-01. https://www.conf42.com/blog/sre2025/catch-insurance-fraud-before-the-payout
 
 In short: Sasidhar Reddy Somula at Conf42 SRE 2025 on streaming ML fraud screening for Michigan MCCA reimbursement claims, with privacy-preserving federated learning.
 

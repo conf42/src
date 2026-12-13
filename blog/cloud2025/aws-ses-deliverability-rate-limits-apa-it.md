@@ -1,6 +1,6 @@
 # AWS SES is simple until you send 500,000 emails a day
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/aws-ses-deliverability-rate-limits-apa-it
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/cloud2025/aws-ses-deliverability-rate-limits-apa-it
 
 In short: Dmytro Hlotenko of APA-IT at Conf42 Cloud Native 2025 on SES domain setup, deliverability, rate limiting with Step Functions and using SES events.
 

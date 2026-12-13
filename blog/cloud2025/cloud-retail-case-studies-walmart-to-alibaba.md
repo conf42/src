@@ -1,6 +1,6 @@
 # In retail, you are either in the cloud or out of business
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/cloud-retail-case-studies-walmart-to-alibaba
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/cloud2025/cloud-retail-case-studies-walmart-to-alibaba
 
 In short: Rustam Orudzhev at Conf42 Cloud Native 2025 tours how Walmart, Nike, Netflix, Macy's, Alibaba and others use cloud for personalisation and omnichannel retail.
 

@@ -1,6 +1,6 @@
 # Monitors approved 51 of 55 harmful agent fixes
 
-Conf42 Blog, 2026-12-03. https://www.conf42.com/blog/chaos2026/agent-fixes-pass-every-monitor
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/chaos2026/agent-fixes-pass-every-monitor
 
 In short: Akshay Sharma (Salesforce) at Conf42 Chaos Engineering 2026 on PipeMend, a 64-pipeline benchmark where AI agent fixes passed monitors while the data was wrong.
 

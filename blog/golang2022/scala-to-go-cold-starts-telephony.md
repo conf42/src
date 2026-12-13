@@ -1,6 +1,6 @@
 # Scala cold starts of one to two seconds pushed a telecom team to Go
 
-Conf42 Blog, 2022-03-31. https://www.conf42.com/blog/golang2022/scala-to-go-cold-starts-telephony
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/golang2022/scala-to-go-cold-starts-telephony
 
 In short: Herve Ah-Leung (Smartnumbers) at Conf42 Golang 2022 on moving a fraud prevention team from Scala to Go microservices, and what Go did and did not fix
 

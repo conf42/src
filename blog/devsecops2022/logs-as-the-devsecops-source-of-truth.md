@@ -1,6 +1,6 @@
 # You can't SSH into a container that died an hour ago
 
-Conf42 Blog, 2022-12-01. https://www.conf42.com/blog/devsecops2022/logs-as-the-devsecops-source-of-truth
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/devsecops2022/logs-as-the-devsecops-source-of-truth
 
 In short: Arfan Sharif (CrowdStrike) at Conf42 DevSecOps 2022 on centralised log management as the shared source of truth for dev, ops and security teams
 

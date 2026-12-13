@@ -1,6 +1,6 @@
 # VK couldn't rewrite millions of lines of PHP, so it compiled them to C++
 
-Conf42 Blog, 2024-09-05. https://www.conf42.com/blog/platform2024/vk-compiled-its-way-out-of-php
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/platform2024/vk-compiled-its-way-out-of-php
 
 In short: Alexandr Kolobov (V Kontakte LLC) at Conf42 Platform Engineering 2024 on how VK scaled with custom storage engines, KPHP and heavy caching
 

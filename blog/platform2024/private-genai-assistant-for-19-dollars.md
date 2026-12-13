@@ -1,6 +1,6 @@
 # A private team GenAI assistant on AWS serverless for $19 a month
 
-Conf42 Blog, 2024-09-05. https://www.conf42.com/blog/platform2024/private-genai-assistant-for-19-dollars
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/platform2024/private-genai-assistant-for-19-dollars
 
 In short: Samuel Baruffi (AWS) at Conf42 Platform Engineering 2024 on an open-source, serverless Bedrock assistant with shared prompt templates for platform teams
 

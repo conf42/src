@@ -1,6 +1,6 @@
 # Security chaos needs a steady state, so borrow one from CIS and ATT&CK
 
-Conf42 Blog, 2022-03-10. https://www.conf42.com/blog/ce2022/security-chaos-steady-state-from-benchmarks
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/ce2022/security-chaos-steady-state-from-benchmarks
 
 In short: Sakshyam Shah (Teleport) at Conf42 Chaos Engineering 2022 on defining steady states for security chaos experiments from CIS benchmarks and MITRE ATT&CK
 

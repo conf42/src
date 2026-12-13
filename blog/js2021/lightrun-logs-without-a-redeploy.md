@@ -1,6 +1,6 @@
 # Your APM finds the crime scene, not the line of code
 
-Conf42 Blog, 2021-10-28. https://www.conf42.com/blog/js2021/lightrun-logs-without-a-redeploy
+Conf42 Blog, 2026-11-12. https://www.conf42.com/blog/js2021/lightrun-logs-without-a-redeploy
 
 In short: Shai Almog (Lightrun) at Conf42 JavaScript 2021 on adding logs, snapshots and metrics to running Node.js servers instead of a redeploy cycle
 

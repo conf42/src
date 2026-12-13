@@ -1,6 +1,6 @@
 # White-label Android apps - one codebase, many brands, sane releases
 
-Conf42 Blog, 2025-02-20, updated 2026-11-09. https://www.conf42.com/blog/chaos2025/white-label-android-apps-one-codebase-many-brands
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/chaos2025/white-label-android-apps-one-codebase-many-brands
 
 In short: Dmitrii Nikitin of Quadcode at Conf42 Chaos Engineering 2025 on modules, palette tokens, trunk-based on-demand releases and brand-only smoke tests.
 

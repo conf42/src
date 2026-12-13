@@ -1,6 +1,6 @@
 # Self-driving cars need inference in the car, not the cloud
 
-Conf42 Blog, 2025-04-03, updated 2026-11-09. https://www.conf42.com/blog/golang2025/edge-inference-for-autonomous-vehicles
+Conf42 Blog, 2026-12-02. https://www.conf42.com/blog/golang2025/edge-inference-for-autonomous-vehicles
 
 In short: Murali Krishna Reddy Mandalapu of Renesas Electronics at Conf42 Golang 2025 on edge AI inference for autonomous vehicles, from latency budgets to quantisation.
 

@@ -1,6 +1,6 @@
 # API-first is mostly about ending the frontend-backend waiting game
 
-Conf42 Blog, 2025-01-23, updated 2026-11-09. https://www.conf42.com/blog/devops2025/api-first-ends-frontend-backend-waiting-game
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/devops2025/api-first-ends-frontend-backend-waiting-game
 
 In short: Tiago Barbosa of Rely.io at Conf42 DevOps 2025: agree the API contract first, treat the API as a product, and new integrations come cheap.
 

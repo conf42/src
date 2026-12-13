@@ -1,6 +1,6 @@
 # Let an LLM do the first pass of your Well-Architected review
 
-Conf42 Blog, 2025-03-20. https://www.conf42.com/blog/llms2025/well-architected-reviews-with-bedrock-rag
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/llms2025/well-architected-reviews-with-bedrock-rag
 
 In short: Shoeb Bustani of AWS at Conf42 LLMs 2025 demos a Bedrock RAG sample that reads your architecture doc and drafts a Well-Architected review.
 

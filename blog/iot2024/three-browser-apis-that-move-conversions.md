@@ -1,6 +1,6 @@
 # Three browser APIs, and the conversion numbers each one moved
 
-Conf42 Blog, 2024-12-19. https://www.conf42.com/blog/iot2024/three-browser-apis-that-move-conversions
+Conf42 Blog, 2026-12-07. https://www.conf42.com/blog/iot2024/three-browser-apis-that-move-conversions
 
 In short: Karthik Vallamsetla (Cisco) at Conf42 Internet of Things (IoT) 2024 on Geolocation, Web Notifications and Intersection Observer in real projects
 

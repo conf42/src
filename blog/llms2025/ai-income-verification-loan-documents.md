@@ -1,6 +1,6 @@
 # Why most AI models never reach production in finance
 
-Conf42 Blog, 2025-03-20. https://www.conf42.com/blog/llms2025/ai-income-verification-loan-documents
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/llms2025/ai-income-verification-loan-documents
 
 In short: Jitender Jain, ex-Capital One, at Conf42 LLMs 2025 on AI in financial services and a six-step document pipeline for loan income verification.
 

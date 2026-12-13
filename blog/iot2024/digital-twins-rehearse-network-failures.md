@@ -1,6 +1,6 @@
 # Break the twin, not the network - digital twins for IoT resiliency
 
-Conf42 Blog, 2024-12-19. https://www.conf42.com/blog/iot2024/digital-twins-rehearse-network-failures
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/iot2024/digital-twins-rehearse-network-failures
 
 In short: Dileesh Chandra Bikkasani (AT&T Labs) at Conf42 Internet of Things (IoT) 2024 on using digital twins to rehearse IoT network failures before they happen
 

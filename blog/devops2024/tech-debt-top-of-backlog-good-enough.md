@@ -1,6 +1,6 @@
 # Put tech debt at the top of every sprint, and stop over-analysing the rest
 
-Conf42 Blog, 2024-01-26. https://www.conf42.com/blog/devops2024/tech-debt-top-of-backlog-good-enough
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/devops2024/tech-debt-top-of-backlog-good-enough
 
 In short: Ewald Verhoeven (TestCoders) at Conf42 DevOps 2024 on why teams slow down, paying tech debt every sprint, and scoring decisions with AHP and Pugh
 

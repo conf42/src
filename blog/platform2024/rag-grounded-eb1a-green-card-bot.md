@@ -1,6 +1,6 @@
 # Three specialists, one RAG bot for the EB-1A green card maze
 
-Conf42 Blog, 2024-09-05. https://www.conf42.com/blog/platform2024/rag-grounded-eb1a-green-card-bot
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/platform2024/rag-grounded-eb1a-green-card-bot
 
 In short: Ankit Virmani at Conf42 Platform Engineering 2024 on grounding an EB-1A guidance chatbot with RAG, and halving its response time with backoff
 

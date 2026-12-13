@@ -1,6 +1,6 @@
 # A Python engineer, a price recommender, and no Kafka cluster to babysit
 
-Conf42 Blog, 2024-09-26. https://www.conf42.com/blog/kubenative2024/python-streaming-pipelines-without-kafka
+Conf42 Blog, 2026-12-11. https://www.conf42.com/blog/kubenative2024/python-streaming-pipelines-without-kafka
 
 In short: Bobur Umurzokov (GlassFlow) at Conf42 Kube Native 2024 on building real-time Python data pipelines on serverless infra, skipping Kafka and the JVM
 

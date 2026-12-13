@@ -1,6 +1,6 @@
 # Conf42 Cloud Native 2025 - follow the packet, rotate the secret, read the bill
 
-Conf42 Blog, 2025-03-07. https://www.conf42.com/blog/cloud2025/cloud-native-2025-roundup-packets-secrets-and-bills
+Conf42 Blog, 2026-11-09. https://www.conf42.com/blog/cloud2025/cloud-native-2025-roundup-packets-secrets-and-bills
 
 In short: Conf42 Cloud Native 2025 in review, 81 talks on EKS networking, dynamic secrets, edge APIs, Wasm on Kubernetes, microservices, cloud costs and databases.
 

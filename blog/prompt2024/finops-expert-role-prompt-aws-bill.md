@@ -1,6 +1,6 @@
 # Your cloud bill is mostly housekeeping, then ask a FinOps expert prompt
 
-Conf42 Blog, 2024-11-14. https://www.conf42.com/blog/prompt2024/finops-expert-role-prompt-aws-bill
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/prompt2024/finops-expert-role-prompt-aws-bill
 
 In short: Hari Yerramsetty (Flexport) at Conf42 Prompt Engineering 2024 on cutting cloud waste with FinOps basics, role prompts and cost-watching AI agents
 

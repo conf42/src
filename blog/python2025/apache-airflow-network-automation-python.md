@@ -1,6 +1,6 @@
 # Apache Airflow as the scheduler for network automation in Python
 
-Conf42 Blog, 2025-02-06, updated 2026-11-09. https://www.conf42.com/blog/python2025/apache-airflow-network-automation-python
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/python2025/apache-airflow-network-automation-python
 
 In short: At Conf42 Python 2025, Dileesh Chandra Bikkasani of AT&T Labs uses Apache Airflow DAGs to orchestrate network provisioning, speed tests and config jobs.
 

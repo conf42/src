@@ -1,6 +1,6 @@
 # Three ways to build AIOps on AWS, from flip-a-switch to DIY
 
-Conf42 Blog, 2024-10-17. https://www.conf42.com/blog/im2024/three-ways-to-build-aiops-on-aws
+Conf42 Blog, 2026-12-11. https://www.conf42.com/blog/im2024/three-ways-to-build-aiops-on-aws
 
 In short: Indika Wimalasuriya (Virtusa) at Conf42 Incident Management 2024 compares CloudWatch, a data lake with SageMaker, and DevOps Guru for AIOps on AWS
 

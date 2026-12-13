@@ -1,6 +1,6 @@
 # Retail AI is a data problem wearing a chatbot costume
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/retail-ai-stack-data-before-models
+Conf42 Blog, 2026-11-30. https://www.conf42.com/blog/ml2025/retail-ai-stack-data-before-models
 
 In short: Hari Prasad Bomma of Risamsoft maps retail AI at Conf42 Machine Learning 2025, from inventory forecasting to the six kinds of data that feed it.
 

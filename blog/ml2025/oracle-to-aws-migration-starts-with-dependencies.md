@@ -1,6 +1,6 @@
 # Oracle-to-AWS migrations fail on dependencies you didn't map
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/oracle-to-aws-migration-starts-with-dependencies
+Conf42 Blog, 2026-11-29. https://www.conf42.com/blog/ml2025/oracle-to-aws-migration-starts-with-dependencies
 
 In short: LTIMindtree's Krishna Anumula at Conf42 Machine Learning 2025 on a phased framework for migrating Oracle databases to AWS, from assessment to cost tuning.
 

@@ -1,6 +1,6 @@
 # Read TLS traffic before it's encrypted, with eBPF uprobes and Go
 
-Conf42 Blog, 2025-04-03, updated 2026-11-09. https://www.conf42.com/blog/golang2025/read-tls-plaintext-with-ebpf-and-go
+Conf42 Blog, 2026-12-01. https://www.conf42.com/blog/golang2025/read-tls-plaintext-with-ebpf-and-go
 
 In short: Pranshu Srivastava of Cloudera at Conf42 Golang 2025 on writing eBPF user space code in Go with cilium/ebpf, and probing OpenSSL to see plaintext.
 

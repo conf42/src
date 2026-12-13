@@ -1,6 +1,6 @@
 # A tour of the AI underwriting stack, from random forests to SharePoint
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/ai-underwriting-stack-tour
+Conf42 Blog, 2026-12-01. https://www.conf42.com/blog/sre2025/ai-underwriting-stack-tour
 
 In short: Harsha Vardhan Reddy Yeddula at Conf42 SRE 2025 maps the ML, NLP and computer vision models behind AI insurance underwriting and where each one fits.
 

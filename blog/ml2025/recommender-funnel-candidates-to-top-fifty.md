@@ -1,6 +1,6 @@
 # Recommenders are a funnel: millions of items in, about 50 out
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/recommender-funnel-candidates-to-top-fifty
+Conf42 Blog, 2026-11-30. https://www.conf42.com/blog/ml2025/recommender-funnel-candidates-to-top-fifty
 
 In short: Microsoft's Sergey Polyashov explains at Conf42 Machine Learning 2025 how search and recommendation systems retrieve, rank and scale, and why they scale unlike LLMs.
 

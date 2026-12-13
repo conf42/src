@@ -1,6 +1,6 @@
 # How the car turned into a connected computer, from ECUs to Android Auto
 
-Conf42 Blog, 2024-12-19. https://www.conf42.com/blog/iot2024/car-became-a-phone-with-wheels
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/iot2024/car-became-a-phone-with-wheels
 
 In short: Maksim Lykov (Google) at Conf42 IoT 2024 on how IT turned cars into connected devices, from 1980s ECUs to OTA updates, V2X and mobility as a service
 

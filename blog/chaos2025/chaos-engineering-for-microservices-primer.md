@@ -1,6 +1,6 @@
 # Chaos engineering for microservices: what to break first
 
-Conf42 Blog, 2025-02-20. https://www.conf42.com/blog/chaos2025/chaos-engineering-for-microservices-primer
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/chaos2025/chaos-engineering-for-microservices-primer
 
 In short: Muhammad Ahmad Saeed at Conf42 Chaos Engineering 2025 on the failure types microservices face, the experiment loop, and tools from Chaos Monkey to Toxiproxy.
 

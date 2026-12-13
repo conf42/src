@@ -1,6 +1,6 @@
 # Real-time personalisation is a retrieve, rank and cache problem
 
-Conf42 Blog, 2025-02-06. https://www.conf42.com/blog/python2025/real-time-personalization-retrieve-rank-cache
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/python2025/real-time-personalization-retrieve-rank-cache
 
 In short: Vedant Agarwal of Walmart Global Tech at Conf42 Python 2025 on multi-tower ranking, semantic search, vector databases and caching for fast, accurate recommendations.
 

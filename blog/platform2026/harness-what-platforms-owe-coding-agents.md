@@ -1,6 +1,6 @@
 # What an engineering platform owes its AI agents
 
-Conf42 Blog, 2026-11-05, updated 2026-11-09. https://www.conf42.com/blog/platform2026/harness-what-platforms-owe-coding-agents
+Conf42 Blog, 2026-11-09. https://www.conf42.com/blog/platform2026/harness-what-platforms-owe-coding-agents
 
 In short: Jimmy Caputo of Harness at Conf42 Platform Engineering 2026 on the context layer, tools, guardrails and observability agents need to ship safely.
 

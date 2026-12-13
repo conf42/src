@@ -1,6 +1,6 @@
 # Infosys mined five years of build logs to let agents fix CI failures
 
-Conf42 Blog, 2025-01-23, updated 2026-11-09. https://www.conf42.com/blog/devops2025/agents-fix-build-failures-at-infosys
+Conf42 Blog, 2026-12-07. https://www.conf42.com/blog/devops2025/agents-fix-build-failures-at-infosys
 
 In short: Rajeshwari Ganesan and Chidambaram Ganapathy Sundaram of Infosys at Conf42 DevOps 2025 on a multi-agent LLM system for build failures across 100 apps.
 

@@ -1,6 +1,6 @@
 # Intelligent platforms start with governance, not models
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/ml-turns-cloud-platforms-into-business-drivers
+Conf42 Blog, 2026-11-29. https://www.conf42.com/blog/ml2025/ml-turns-cloud-platforms-into-business-drivers
 
 In short: Walmart's Baba Prasad Pendyala at Conf42 Machine Learning 2025 on turning cloud infrastructure into ML-driven platforms that predict and self-heal.
 

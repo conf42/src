@@ -1,6 +1,6 @@
 # Crashlytics is green and your iOS users are still stuck
 
-Conf42 Blog, 2024-09-05. https://www.conf42.com/blog/platform2024/ios-observability-beyond-crashlytics
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/platform2024/ios-observability-beyond-crashlytics
 
 In short: Siarhei Misko (Rakuten Viber) at Conf42 Platform Engineering 2024 on building observability into iOS apps with cheap logs, bitmask metrics and coordinators
 

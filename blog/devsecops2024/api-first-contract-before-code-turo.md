@@ -1,6 +1,6 @@
 # At Turo, the API contract comes before the code
 
-Conf42 Blog, 2024-12-05. https://www.conf42.com/blog/devsecops2024/api-first-contract-before-code-turo
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/devsecops2024/api-first-contract-before-code-turo
 
 In short: Nikhil Bharadwaj Ramashasthri (Turo) at Conf42 DevSecOps 2024 on API-first development with OpenAPI 3.0, stakeholders in the design room and strict versioning
 

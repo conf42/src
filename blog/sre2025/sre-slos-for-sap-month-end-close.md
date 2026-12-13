@@ -1,6 +1,6 @@
 # Treat the month-end close like a production service
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/sre-slos-for-sap-month-end-close
+Conf42 Blog, 2026-12-01. https://www.conf42.com/blog/sre2025/sre-slos-for-sap-month-end-close
 
 In short: Pavan Kumar Bollineni of Deloitte at Conf42 SRE 2025 on applying SLOs, playbooks and blameless postmortems to SAP S/4HANA finance systems.
 

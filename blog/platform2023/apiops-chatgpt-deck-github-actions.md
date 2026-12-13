@@ -1,6 +1,6 @@
 # From an empty folder to a rate-limited API, mostly by asking ChatGPT
 
-Conf42 Blog, 2023-09-07. https://www.conf42.com/blog/platform2023/apiops-chatgpt-deck-github-actions
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/platform2023/apiops-chatgpt-deck-github-actions
 
 In short: Rick Spurgeon (Kong) at Conf42 Platform Engineering 2023 on APIOps with ChatGPT, decK and GitHub Actions, from OpenAPI spec to a gateway via pull requests.
 

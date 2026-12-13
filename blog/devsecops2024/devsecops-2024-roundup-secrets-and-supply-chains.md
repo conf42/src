@@ -1,6 +1,6 @@
 # Conf42 DevSecOps 2024: secrets, supply chains and the race you lose
 
-Conf42 Blog, 2024-12-06. https://www.conf42.com/blog/devsecops2024/devsecops-2024-roundup-secrets-and-supply-chains
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/devsecops2024/devsecops-2024-roundup-secrets-and-supply-chains
 
 In short: The Conf42 DevSecOps 2024 roundup - 43 talks on secrets management, supply chain and policy, Kubernetes security, edge defence and AIOps.
 

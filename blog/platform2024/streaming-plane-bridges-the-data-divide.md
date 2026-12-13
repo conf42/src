@@ -1,6 +1,6 @@
 # Your analytics are clean, and stuck upstream of everything that needs them
 
-Conf42 Blog, 2024-09-05. https://www.conf42.com/blog/platform2024/streaming-plane-bridges-the-data-divide
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/platform2024/streaming-plane-bridges-the-data-divide
 
 In short: Hubert Dulay (StarTree) at Conf42 Platform Engineering 2024 on the streaming plane, the layer that bridges operational and analytical data
 

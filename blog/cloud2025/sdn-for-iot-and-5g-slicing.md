@@ -1,6 +1,6 @@
 # IoT and 5G need networks you program, not networks you rewire
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/sdn-for-iot-and-5g-slicing
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/cloud2025/sdn-for-iot-and-5g-slicing
 
 In short: Sai Charan Madugula at Conf42 Cloud Native 2025 on software-defined networking for IoT and 5G, from network slicing and OpenFlow to edge computing.
 

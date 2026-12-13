@@ -1,6 +1,6 @@
 # A healthcare platform blueprint, from GitHub Actions to Documentum
 
-Conf42 Blog, 2024-11-14. https://www.conf42.com/blog/prompt2024/healthcare-cloud-stack-cicd-documentum-ai
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/prompt2024/healthcare-cloud-stack-cicd-documentum-ai
 
 In short: Praveen Valaboju (LANDAUER) at Conf42 Prompt Engineering 2024 on one healthcare cloud platform with CI/CD, Kubernetes, Documentum and neural networks
 

@@ -1,6 +1,6 @@
 # One deployment path, with an OPA gate and an SBOM per artifact
 
-Conf42 Blog, 2025-01-23, updated 2026-11-09. https://www.conf42.com/blog/devops2025/one-deployment-path-with-opa-and-sboms
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/devops2025/one-deployment-path-with-opa-and-sboms
 
 In short: Hariharan Ragothaman at Conf42 DevOps 2025 on unifying team-by-team deployments into one pipeline with Xray scans, SBOMs, OPA rules and GitOps.
 

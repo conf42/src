@@ -1,6 +1,6 @@
 # A valid MCP tool call can still be the wrong one: seven CRM risks
 
-Conf42 Blog, 2026-12-03. https://www.conf42.com/blog/chaos2026/agentforce-mcp-seven-crm-risks
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/chaos2026/agentforce-mcp-seven-crm-risks
 
 In short: Krishna Istarla (Global Payments) at Conf42 Chaos Engineering 2026 on seven ways untrusted CRM text steers Agentforce MCP agents, and four layers that stop them.
 

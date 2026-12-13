@@ -1,6 +1,6 @@
 # Conf42 SRE 2025: postmortems, pit stops and SLOs over alerts
 
-Conf42 Blog, 2025-04-18. https://www.conf42.com/blog/sre2025/conf42-sre-2025-roundup
+Conf42 Blog, 2026-11-09. https://www.conf42.com/blog/sre2025/conf42-sre-2025-roundup
 
 In short: Conf42 SRE 2025 roundup - postmortem lessons from reality TV and Formula 1, SLOs against alert fatigue, databases without DBAs, and AI in incident response.
 

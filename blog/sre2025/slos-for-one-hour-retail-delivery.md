@@ -1,6 +1,6 @@
 # SRE for one-hour retail delivery starts with three layers of SLOs
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/slos-for-one-hour-retail-delivery
+Conf42 Blog, 2026-12-01. https://www.conf42.com/blog/sre2025/slos-for-one-hour-retail-delivery
 
 In short: Srinivas Ankam of Cloud5 Solutions at Conf42 SRE 2025 on applying SLOs, observability, chaos engineering and incident practice to AI retail logistics.
 

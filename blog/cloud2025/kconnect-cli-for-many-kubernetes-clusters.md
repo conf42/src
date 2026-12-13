@@ -1,6 +1,6 @@
 # kconnect turns kubeconfig juggling into one login command
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/kconnect-cli-for-many-kubernetes-clusters
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/cloud2025/kconnect-cli-for-many-kubernetes-clusters
 
 In short: Sai Sandeep Ogety of PeopleCert at Conf42 Cloud Native 2025 demos kconnect, an open-source CLI for discovering and logging into EKS, AKS and Rancher clusters.
 

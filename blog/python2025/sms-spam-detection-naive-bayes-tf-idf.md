@@ -1,6 +1,6 @@
 # SMS spam detection with TF-IDF, Naive Bayes and honest metrics
 
-Conf42 Blog, 2025-02-06. https://www.conf42.com/blog/python2025/sms-spam-detection-naive-bayes-tf-idf
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/python2025/sms-spam-detection-naive-bayes-tf-idf
 
 In short: Ajay Krishnan Prabhakaran of Meta at Conf42 Python 2025 on building an SMS spam classifier in Python, from text cleaning to precision and recall.
 

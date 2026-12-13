@@ -1,6 +1,6 @@
 # KitOps packages models, data and code as one OCI artifact
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/kitops-modelkits-package-ml-like-containers
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/cloud2025/kitops-modelkits-package-ml-like-containers
 
 In short: Shivay Lamba of Couchbase at Conf42 Cloud Native 2025 demos KitOps ModelKits: models, datasets and code in one OCI artifact for existing registries.
 

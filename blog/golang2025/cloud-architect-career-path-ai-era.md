@@ -1,6 +1,6 @@
 # From software engineer to principal cloud architect, with AI in the mix
 
-Conf42 Blog, 2025-04-03, updated 2026-11-09. https://www.conf42.com/blog/golang2025/cloud-architect-career-path-ai-era
+Conf42 Blog, 2026-12-02. https://www.conf42.com/blog/golang2025/cloud-architect-career-path-ai-era
 
 In short: Amlan Ghosh at Conf42 Golang 2025 on the skills ladder behind a principal cloud architect role, plus healthcare and retail migrations with AI.
 

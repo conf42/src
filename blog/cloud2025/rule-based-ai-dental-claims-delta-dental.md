@@ -1,6 +1,6 @@
 # Rule-based AI for dental claims, from a Delta Dental product manager
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/rule-based-ai-dental-claims-delta-dental
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/cloud2025/rule-based-ai-dental-claims-delta-dental
 
 In short: Pravesh Nikhare of Delta Dental of California at Conf42 Cloud Native 2025 on encoding dental insurance policy as rules to automate claims.
 

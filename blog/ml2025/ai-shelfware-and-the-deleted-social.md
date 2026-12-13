@@ -1,6 +1,6 @@
 # 1980s AI labs built shelfware by deleting the social
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/ai-shelfware-and-the-deleted-social
+Conf42 Blog, 2026-12-01. https://www.conf42.com/blog/ml2025/ai-shelfware-and-the-deleted-social
 
 In short: Lianne Potter at Conf42 Machine Learning 2025 revisits anthropologist Diana Forsythe's fieldwork in AI labs, and why its lessons on bias and power still apply.
 

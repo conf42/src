@@ -1,6 +1,6 @@
 # Faster mobile apps start with smaller bundles and better telemetry
 
-Conf42 Blog, 2025-01-23, updated 2026-11-09. https://www.conf42.com/blog/devops2025/mobile-app-speed-from-telemetry-to-ai
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/devops2025/mobile-app-speed-from-telemetry-to-ai
 
 In short: Jaspreet Kumar of Microsoft at Conf42 DevOps 2025 on mobile app performance, from app size and lazy loading to caching, telemetry, A/B tests and AI monitoring.
 

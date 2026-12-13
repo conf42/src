@@ -1,6 +1,6 @@
 # Battery chips need power estimates that update as the design does
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/adaptive-power-estimates-for-battery-chips
+Conf42 Blog, 2026-12-01. https://www.conf42.com/blog/sre2025/adaptive-power-estimates-for-battery-chips
 
 In short: Block's Puneet Gupta at Conf42 SRE 2025 on adaptive power calculation in battery-operated chip design, from architecture to sign-off.
 

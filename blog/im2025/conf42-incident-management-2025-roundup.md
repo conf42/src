@@ -1,6 +1,6 @@
 # Conf42 Incident Management 2025: work the incident, not the tools
 
-Conf42 Blog, 2025-10-03. https://www.conf42.com/blog/im2025/conf42-incident-management-2025-roundup
+Conf42 Blog, 2026-11-09. https://www.conf42.com/blog/im2025/conf42-incident-management-2025-roundup
 
 In short: Conf42 Incident Management 2025 roundup: Twilio on incident comms, AI for detection and RCA, incidents under HIPAA and GDPR, and the platforms underneath.
 

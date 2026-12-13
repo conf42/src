@@ -1,6 +1,6 @@
 # AI in data pipelines: start with the pain points, then scale
 
-Conf42 Blog, 2025-01-23, updated 2026-11-09. https://www.conf42.com/blog/devops2025/ai-assisted-data-pipelines-start-small
+Conf42 Blog, 2026-12-07. https://www.conf42.com/blog/devops2025/ai-assisted-data-pipelines-start-small
 
 In short: Srinivas Murri at Conf42 DevOps 2025 on using ML to catch data anomalies, scale pipelines and fix records, and how to adopt it in small steps.
 

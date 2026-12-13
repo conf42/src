@@ -1,6 +1,6 @@
 # Conf42 Feature Flags 2026: kill switches, migrations and model gates
 
-Conf42 Blog, 2026-10-16. https://www.conf42.com/blog/featureflags2026/conf42-feature-flags-2026-roundup
+Conf42 Blog, 2026-11-09. https://www.conf42.com/blog/featureflags2026/conf42-feature-flags-2026-roundup
 
 In short: Conf42 Feature Flags 2026 roundup: 16 talks from Harness, Capital One, Adobe, Bank of America, Confluent and more on flags for AI agents, migrations and models.
 

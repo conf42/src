@@ -1,6 +1,6 @@
 # TypeScript strict true is a start, not the whole rulebook
 
-Conf42 Blog, 2021-10-29. https://www.conf42.com/blog/js2021/typescript-strict-true-is-not-everything
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/js2021/typescript-strict-true-is-not-everything
 
 In short: Daniel Danielecki (Capgemini) at Conf42 JavaScript 2021 on what each TypeScript strict compiler option catches, and what strict mode still leaves off
 

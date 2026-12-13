@@ -1,6 +1,6 @@
 # WebAssembly is JavaScript's helper, not its replacement
 
-Conf42 Blog, 2021-10-29. https://www.conf42.com/blog/js2021/webassembly-ports-cpp-and-go-to-browser
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/js2021/webassembly-ports-cpp-and-go-to-browser
 
 In short: Tamas Piros (Cloudinary) at Conf42 JavaScript 2021 on using WebAssembly next to JavaScript, porting a C++ image tool and a Go analyser to the browser
 

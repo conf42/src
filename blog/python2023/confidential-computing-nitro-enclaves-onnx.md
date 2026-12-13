@@ -1,6 +1,6 @@
 # Encrypt the input, run the model in an enclave nobody can peek into
 
-Conf42 Blog, 2023-03-09. https://www.conf42.com/blog/python2023/confidential-computing-nitro-enclaves-onnx
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/python2023/confidential-computing-nitro-enclaves-onnx
 
 In short: Justin Patriquin (Cape Privacy) at Conf42 Python 2023 on confidential computing with AWS Nitro Enclaves, demoed with an ONNX image classifier and PyCape
 

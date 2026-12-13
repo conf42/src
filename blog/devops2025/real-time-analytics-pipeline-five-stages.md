@@ -1,6 +1,6 @@
 # A real-time analytics pipeline in five stages, from click to cart
 
-Conf42 Blog, 2025-01-23, updated 2026-11-09. https://www.conf42.com/blog/devops2025/real-time-analytics-pipeline-five-stages
+Conf42 Blog, 2026-12-07. https://www.conf42.com/blog/devops2025/real-time-analytics-pipeline-five-stages
 
 In short: Amarnath Immadisetty of Lowe's at Conf42 DevOps 2025 lays out collection, processing, storage, delivery and monitoring for real-time analytics.
 

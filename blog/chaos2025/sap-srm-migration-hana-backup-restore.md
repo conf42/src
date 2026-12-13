@@ -1,6 +1,6 @@
 # An SAP SRM migration to HANA in a single short downtime window
 
-Conf42 Blog, 2025-02-20, updated 2026-11-09. https://www.conf42.com/blog/chaos2025/sap-srm-migration-hana-backup-restore
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/chaos2025/sap-srm-migration-hana-backup-restore
 
 In short: Gopikrishna Yeturi of LTIMindtree at Conf42 Chaos Engineering 2025 on a homogeneous SAP SRM migration to HANA using backup and restore, SWPM and validation.
 

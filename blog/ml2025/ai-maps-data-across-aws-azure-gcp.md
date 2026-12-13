@@ -1,6 +1,6 @@
 # Let AI map customer_id to customer_number across your clouds
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/ai-maps-data-across-aws-azure-gcp
+Conf42 Blog, 2026-11-29. https://www.conf42.com/blog/ml2025/ai-maps-data-across-aws-azure-gcp
 
 In short: Prakash Vanga of Sriven Technologies at Conf42 Machine Learning 2025 on AI-driven data integration across AWS, Azure and Google Cloud.
 

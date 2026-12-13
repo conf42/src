@@ -1,6 +1,6 @@
 # Stop waiting for the build. Evaluate the module instead
 
-Conf42 Blog, 2022-11-17. https://www.conf42.com/blog/js2022/repl-driven-development-kills-the-build-wait
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/js2022/repl-driven-development-kills-the-build-wait
 
 In short: James Diacono (Equimaps) at Conf42 JavaScript 2022 on fast feedback loops, batch processing history and REPL-driven development in JavaScript
 

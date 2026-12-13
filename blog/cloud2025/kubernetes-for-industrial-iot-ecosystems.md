@@ -1,6 +1,6 @@
 # Why industrial IoT outgrows the monolith, and where Kubernetes fits
 
-Conf42 Blog, 2025-03-06. https://www.conf42.com/blog/cloud2025/kubernetes-for-industrial-iot-ecosystems
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/cloud2025/kubernetes-for-industrial-iot-ecosystems
 
 In short: Gayathri Jeganmohan of Microsoft at Conf42 Cloud Native 2025 on moving industrial IoT from monoliths to Kubernetes, with Azure IoT Operations as the case study.
 

@@ -1,6 +1,6 @@
 # Start with a modular monolith, extract microservices on purpose
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/monolith-or-microservices-decision-framework
+Conf42 Blog, 2026-11-29. https://www.conf42.com/blog/ml2025/monolith-or-microservices-decision-framework
 
 In short: Freeport's Asif Mehboob weighs monoliths against microservices on latency, failure modes, cost and team size at Conf42 Machine Learning 2025.
 

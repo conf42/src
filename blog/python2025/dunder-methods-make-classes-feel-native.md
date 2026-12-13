@@ -1,6 +1,6 @@
 # Dunder methods make your classes feel built in, if you show restraint
 
-Conf42 Blog, 2025-02-06. https://www.conf42.com/blog/python2025/dunder-methods-make-classes-feel-native
+Conf42 Blog, 2026-12-07. https://www.conf42.com/blog/python2025/dunder-methods-make-classes-feel-native
 
 In short: Eti Ijeoma of Manufactured Networks at Conf42 Python 2025 on using __add__, __eq__, __iter__ and friends to make custom classes intuitive, and when not to.
 

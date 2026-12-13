@@ -1,6 +1,6 @@
 # Four pillars of a self-driving data platform
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/four-pillars-of-self-driving-data-platforms
+Conf42 Blog, 2026-12-01. https://www.conf42.com/blog/ml2025/four-pillars-of-self-driving-data-platforms
 
 In short: Microsoft engineer Madhuri Koripalli at Conf42 Machine Learning 2025 on metadata intelligence, self-healing pipelines, predictive scaling and embedded governance.
 

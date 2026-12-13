@@ -1,6 +1,6 @@
 # "Isolated" subagents leaked two of two keys
 
-Conf42 Blog, 2026-12-03. https://www.conf42.com/blog/chaos2026/isolated-subagent-leaked-keys
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/chaos2026/isolated-subagent-leaked-keys
 
 In short: Nishant Kumar Thakur and Aishwarya Mathuria (Adobe) at Conf42 Chaos Engineering 2026 on what "isolated" means for AI subagents, run as a chaos experiment.
 

@@ -1,6 +1,6 @@
 # AIOps for AWS security - baseline, correlate, then let it heal itself
 
-Conf42 Blog, 2024-12-05. https://www.conf42.com/blog/devsecops2024/aiops-security-aws-baseline-correlate-heal
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/devsecops2024/aiops-security-aws-baseline-correlate-heal
 
 In short: Indika Wimalasuriya (Virtusa) at Conf42 DevSecOps 2024 on using CloudWatch, DevOps Guru and GuardDuty AIOps to detect, correlate and auto-fix AWS security incidents
 

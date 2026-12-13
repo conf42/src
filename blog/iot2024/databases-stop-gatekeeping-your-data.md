@@ -1,6 +1,6 @@
 # Your database is a gatekeeper. Type III architecture fires it
 
-Conf42 Blog, 2024-12-19. https://www.conf42.com/blog/iot2024/databases-stop-gatekeeping-your-data
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/iot2024/databases-stop-gatekeeping-your-data
 
 In short: Javier Ramirez (QuestDB) at Conf42 Internet of Things (IoT) 2024 on Type III databases that store Parquet, speak Arrow and get data out as fast as in
 

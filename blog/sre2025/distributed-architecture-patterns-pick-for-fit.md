@@ -1,6 +1,6 @@
 # Pick distributed architecture patterns for fit, then plan to change them
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/distributed-architecture-patterns-pick-for-fit
+Conf42 Blog, 2026-12-02. https://www.conf42.com/blog/sre2025/distributed-architecture-patterns-pick-for-fit
 
 In short: Ashis Chowdhury of Mastercard at Conf42 SRE 2025 tours microservices, event-driven design, CQRS and service mesh, and the trade-offs each one brings.
 

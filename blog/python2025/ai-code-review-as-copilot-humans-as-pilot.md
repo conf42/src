@@ -1,6 +1,6 @@
 # AI code review works as the co-pilot, with a human still flying
 
-Conf42 Blog, 2025-02-06. https://www.conf42.com/blog/python2025/ai-code-review-as-copilot-humans-as-pilot
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/python2025/ai-code-review-as-copilot-humans-as-pilot
 
 In short: Shubham Singh at Conf42 Python 2025 on how AI code review combines static and dynamic analysis, rules and LLMs, and why it still needs human context.
 

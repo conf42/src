@@ -1,6 +1,6 @@
 # Keeping 100k reverse tunnels alive across six EKS regions
 
-Conf42 Blog, 2023-09-28. https://www.conf42.com/blog/kubenative2023/teleport-cloud-100k-reverse-tunnels-six-regions
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/kubenative2023/teleport-cloud-100k-reverse-tunnels-six-regions
 
 In short: Stephen Levine (Teleport) at Conf42 Kube Native 2023 on the ingress, rollout and networking choices behind Teleport Cloud's multi-cluster Kubernetes.
 

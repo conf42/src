@@ -1,6 +1,6 @@
 # A meta operating system for the cloud-to-edge continuum
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/nebulous-meta-os-cloud-edge-continuum
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/cloud2025/nebulous-meta-os-cloud-edge-continuum
 
 In short: Pawel Skrzypek of 7bulls.com at Conf42 Cloud Native 2025 presents NebulOuS, an open source EU project that places apps across Kubernetes clusters from cloud to edge.
 

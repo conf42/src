@@ -1,6 +1,6 @@
 # Five pillars for securing enterprise generative AI workloads
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/five-pillars-for-securing-genai-workloads
+Conf42 Blog, 2026-11-28. https://www.conf42.com/blog/ml2025/five-pillars-for-securing-genai-workloads
 
 In short: Kalyan Madicharla (AWS) at Conf42 Machine Learning 2025 on a five-pillar security framework for GenAI, from IAM and prompt injection to the EU AI Act.
 

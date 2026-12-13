@@ -1,6 +1,6 @@
 # Conf42 Golang 2025: real dependencies in tests, hidden ones in go.mod
 
-Conf42 Blog, 2025-04-04. https://www.conf42.com/blog/golang2025/conf42-golang-2025-roundup
+Conf42 Blog, 2026-11-09. https://www.conf42.com/blog/golang2025/conf42-golang-2025-roundup
 
 In short: Conf42 Golang 2025 roundup: 64 talks on testing Go services, dependency hygiene, Wasm and eBPF, confidential computing and Go in banking and fintech.
 

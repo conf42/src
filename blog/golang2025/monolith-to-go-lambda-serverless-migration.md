@@ -1,6 +1,6 @@
 # Migrating a monolithic SaaS to Go on AWS Lambda, one slice at a time
 
-Conf42 Blog, 2025-04-03, updated 2026-11-09. https://www.conf42.com/blog/golang2025/monolith-to-go-lambda-serverless-migration
+Conf42 Blog, 2026-12-02. https://www.conf42.com/blog/golang2025/monolith-to-go-lambda-serverless-migration
 
 In short: Srikar Kompella of Prime Video & Amazon Studios at Conf42 Golang 2025 on moving a monolith to serverless Go on AWS with the strangler pattern.
 

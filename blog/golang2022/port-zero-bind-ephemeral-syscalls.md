@@ -1,6 +1,6 @@
 # What Go actually does when you listen on port 0
 
-Conf42 Blog, 2022-04-01. https://www.conf42.com/blog/golang2022/port-zero-bind-ephemeral-syscalls
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/golang2022/port-zero-bind-ephemeral-syscalls
 
 In short: Kazuki Higashiguchi (Autify) at Conf42 Golang 2022 on tracing net.Listen down to bind, listen and getsockname, and why port 0 means an ephemeral port
 

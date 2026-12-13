@@ -1,6 +1,6 @@
 # Try the framework before you install a state library
 
-Conf42 Blog, 2021-10-29. https://www.conf42.com/blog/js2021/try-the-framework-before-a-state-library
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/js2021/try-the-framework-before-a-state-library
 
 In short: Joshua Arvin Lat (NuWorks Interactive Labs) at Conf42 JavaScript 2021 on when React, Angular and Vue.js apps really need Redux, NgRx or Vuex.
 

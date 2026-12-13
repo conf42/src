@@ -1,6 +1,6 @@
 # Evals turn prompt tweaking into a repeatable experiment
 
-Conf42 Blog, 2025-03-20, updated 2026-11-09. https://www.conf42.com/blog/llms2025/evals-turn-prompt-guesswork-into-tests
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/llms2025/evals-turn-prompt-guesswork-into-tests
 
 In short: Hilik Paz of Arato.ai at Conf42 LLMs 2025 builds a support bot eval suite from vector similarity, JSON schema checks and LLM judges, then iterates to green.
 

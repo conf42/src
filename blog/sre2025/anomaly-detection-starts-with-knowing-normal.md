@@ -1,6 +1,6 @@
 # Anomaly detection starts with knowing what normal looks like
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/anomaly-detection-starts-with-knowing-normal
+Conf42 Blog, 2026-11-29. https://www.conf42.com/blog/sre2025/anomaly-detection-starts-with-knowing-normal
 
 In short: Gaurav Mittal of Nordstrom at Conf42 SRE 2025 maps point, contextual and collective anomalies, the methods that find them and the tools to start with.
 

@@ -1,6 +1,6 @@
 # Your APM ships raw spans home to compute a latency number
 
-Conf42 Blog, 2022-10-20. https://www.conf42.com/blog/kubenative2022/apm-should-decide-at-the-edge
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/kubenative2022/apm-should-decide-at-the-edge
 
 In short: Shahar Azulay (groundcover) at Conf42 Kube Native 2022 on why centralised APM can't scale with microservices and how eBPF moves decisions to the edge.
 

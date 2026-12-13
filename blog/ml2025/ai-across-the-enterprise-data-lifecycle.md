@@ -1,6 +1,6 @@
 # A tour of where AI fits in an enterprise data pipeline
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/ai-across-the-enterprise-data-lifecycle
+Conf42 Blog, 2026-11-29. https://www.conf42.com/blog/ml2025/ai-across-the-enterprise-data-lifecycle
 
 In short: Deloitte's Gopinath Govindarajan at Conf42 Machine Learning 2025 maps AI onto feature engineering, data cleansing, MLOps, enrichment and versioning.
 

@@ -1,6 +1,6 @@
 # SRE at the edge needs local SLOs, not a global average
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/sre-at-the-edge-local-slos
+Conf42 Blog, 2026-12-01. https://www.conf42.com/blog/sre2025/sre-at-the-edge-local-slos
 
 In short: Srinivas Vallabhaneni at Conf42 SRE 2025 on adapting error budgets, CI/CD, observability and GitOps to edge devices with patchy networks.
 

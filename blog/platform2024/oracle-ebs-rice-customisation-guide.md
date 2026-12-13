@@ -1,6 +1,6 @@
 # Customise Oracle EBS the supported way or redo it after every patch
 
-Conf42 Blog, 2024-09-05. https://www.conf42.com/blog/platform2024/oracle-ebs-rice-customisation-guide
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/platform2024/oracle-ebs-rice-customisation-guide
 
 In short: Harikrishna Reddy (Medical College of Wisconsin) at Conf42 Platform Engineering 2024 on customising Oracle EBS with reports, interfaces, conversions, extensions
 

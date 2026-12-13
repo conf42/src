@@ -1,6 +1,6 @@
 # Micro-segmentation means a hacked web server can't reach the database
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/micro-segmentation-stops-lateral-movement
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/cloud2025/micro-segmentation-stops-lateral-movement
 
 In short: Venkata Nedunoori of dentsu international at Conf42 Cloud Native 2025 on micro-segmentation in the cloud and a phased rollout that won't break your apps.
 

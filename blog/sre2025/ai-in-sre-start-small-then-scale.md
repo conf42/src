@@ -1,6 +1,6 @@
 # Adding AI to SRE practice is an evolution, so start small and scale
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/ai-in-sre-start-small-then-scale
+Conf42 Blog, 2026-11-29. https://www.conf42.com/blog/sre2025/ai-in-sre-start-small-then-scale
 
 In short: Umamaheswarareddy Chintam of Calance at Conf42 SRE 2025 on AI for observability, anomaly detection, chaos testing and postmortems in cloud-native platforms.
 

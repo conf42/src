@@ -1,6 +1,6 @@
 # A postmortem without action items is a wasted hour
 
-Conf42 Blog, 2023-10-20. https://www.conf42.com/blog/im2023/postmortems-premortems-team-resilience
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/im2023/postmortems-premortems-team-resilience
 
 In short: Dor Amram (SimilarWeb) at Conf42 Incident Management 2023 on building teams that absorb an incident, handle it, and come out of it better.
 

@@ -1,6 +1,6 @@
 # An iPad, a WKWebView and a Zebra printer make a shipping kiosk
 
-Conf42 Blog, 2024-10-31. https://www.conf42.com/blog/js2024/ios-kiosks-webview-nfc-bluetooth-printers
+Conf42 Blog, 2026-12-10. https://www.conf42.com/blog/js2024/ios-kiosks-webview-nfc-bluetooth-printers
 
 In short: Sai Krishna Paladugu (Fedex) at Conf42 JavaScript 2024 on contactless iOS kiosks: WKWebView, NFC and Apple Pay, Bluetooth printers and MDM
 

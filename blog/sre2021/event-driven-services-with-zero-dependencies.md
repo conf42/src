@@ -1,6 +1,6 @@
 # Nineteen services, zero calls between them, and nobody paged at 3 a.m.
 
-Conf42 Blog, 2021-09-30. https://www.conf42.com/blog/sre2021/event-driven-services-with-zero-dependencies
+Conf42 Blog, 2026-11-12. https://www.conf42.com/blog/sre2021/event-driven-services-with-zero-dependencies
 
 In short: Daniel Selans (Batch) at Conf42 Site Reliability Engineering 2021 on event-driven design as the route to self-healing services with tiny failure domains
 

@@ -1,6 +1,6 @@
 # Fine-tune for stable knowledge, retrieve for knowledge that moves
 
-Conf42 Blog, 2025-03-20, updated 2026-11-09. https://www.conf42.com/blog/llms2025/fine-tuning-vs-rag-business-cost
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/llms2025/fine-tuning-vs-rag-business-cost
 
 In short: Muddassar Sharif, CTO of Virtuans.ai, at Conf42 LLMs 2025 weighs prompting, RAG, fine-tuning and training from scratch on cost, data and accuracy.
 

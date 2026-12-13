@@ -1,6 +1,6 @@
 # Developers are the root cause, so build tools for the scary changes
 
-Conf42 Blog, 2024-09-05. https://www.conf42.com/blog/platform2024/turn-scary-changes-into-tools
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/platform2024/turn-scary-changes-into-tools
 
 In short: Elliott Clark (Batteries Included) at Conf42 Platform Engineering 2024 on turning incidents into platform tools and UI that keeps developers safe
 

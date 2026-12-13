@@ -1,6 +1,6 @@
 # Your click-through rate is measuring position, not relevance
 
-Conf42 Blog, 2025-02-06, updated 2026-11-09. https://www.conf42.com/blog/python2025/your-ctr-is-measuring-position-not-relevance
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/python2025/your-ctr-is-measuring-position-not-relevance
 
 In short: Aditya Singh of UW-Madison at Conf42 Python 2025 on correcting position bias, attention decay and format effects in search and recommendation metrics.
 

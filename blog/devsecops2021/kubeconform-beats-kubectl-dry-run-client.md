@@ -1,6 +1,6 @@
 # kubectl dry-run client mode needs your cluster anyway, so use kubeconform
 
-Conf42 Blog, 2021-12-02. https://www.conf42.com/blog/devsecops2021/kubeconform-beats-kubectl-dry-run-client
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/devsecops2021/kubeconform-beats-kubectl-dry-run-client
 
 In short: Eyar Zilberman (Datree) at Conf42 DevSecOps 2021 on Kubernetes schema validation, kubectl dry-run modes, kubeval vs kubeconform and filling the gaps
 

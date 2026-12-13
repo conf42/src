@@ -1,6 +1,6 @@
 # Where JavaScript sits in an SAP HR self-service app
 
-Conf42 Blog, 2024-10-31. https://www.conf42.com/blog/js2024/sapui5-employee-self-service-architecture
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/js2024/sapui5-employee-self-service-architecture
 
 In short: Lakshmi Gogula at Conf42 JavaScript 2024 on building SAP HR employee self-service with SAPUI5, OData services, a Java backend and async JavaScript
 

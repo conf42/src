@@ -1,6 +1,6 @@
 # Below every Kubernetes network sits a VLAN, a spanning tree and BGP
 
-Conf42 Blog, 2024-09-26. https://www.conf42.com/blog/kubenative2024/routing-switching-refresher-l2-l3
+Conf42 Blog, 2026-12-11. https://www.conf42.com/blog/kubenative2024/routing-switching-refresher-l2-l3
 
 In short: Ravi Theja Kambhampati (Reailize, a B-Yond company) at Conf42 Kube Native 2024 on Layer 2 and Layer 3 basics for resilient, scalable networks
 

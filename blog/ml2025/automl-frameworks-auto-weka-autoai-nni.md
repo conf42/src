@@ -1,6 +1,6 @@
 # Auto-WEKA, IBM AutoAI or Microsoft NNI? Picking an AutoML tool
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/automl-frameworks-auto-weka-autoai-nni
+Conf42 Blog, 2026-11-30. https://www.conf42.com/blog/ml2025/automl-frameworks-auto-weka-autoai-nni
 
 In short: Senior data scientist Suresh Kumar Maddala compares AutoML frameworks at Conf42 Machine Learning 2025 and shows where automation needs governance.
 

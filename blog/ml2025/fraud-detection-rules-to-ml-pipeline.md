@@ -1,6 +1,6 @@
 # Moving fraud detection from rules to a real-time ML pipeline
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/fraud-detection-rules-to-ml-pipeline
+Conf42 Blog, 2026-11-30. https://www.conf42.com/blog/ml2025/fraud-detection-rules-to-ml-pipeline
 
 In short: Sudhakar Kandhikonda of Lord Abbett walks through an AI fraud detection build at Conf42 Machine Learning 2025, from Kafka ingestion to graph analysis of fraud rings.
 

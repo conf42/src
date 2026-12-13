@@ -1,6 +1,6 @@
 # Azure Load Testing, from portal click to CI/CD gate
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/azure-load-testing-jmeter-locust-pipelines
+Conf42 Blog, 2026-12-02. https://www.conf42.com/blog/sre2025/azure-load-testing-jmeter-locust-pipelines
 
 In short: Peter De Tender of Microsoft at Conf42 SRE 2025 demos Azure Load Testing with URL tests, JMeter and Locust scripts, and runs from CI/CD pipelines or REST.
 

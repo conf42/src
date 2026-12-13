@@ -1,6 +1,6 @@
 # AutoML for SRE teams that do not have a data scientist on call
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/automl-for-sre-teams-without-data-scientists
+Conf42 Blog, 2026-11-29. https://www.conf42.com/blog/sre2025/automl-for-sre-teams-without-data-scientists
 
 In short: Swapna Anugu at Conf42 SRE 2025 on using AutoML for incident prediction, alert tuning and capacity planning, with a pilot-first rollout plan.
 

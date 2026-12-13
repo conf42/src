@@ -1,6 +1,6 @@
 # When QA has less than one environment, give everyone their own
 
-Conf42 Blog, 2023-03-31. https://www.conf42.com/blog/cloud2023/environments-as-a-service-remote-dev-debug
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/cloud2023/environments-as-a-service-remote-dev-debug
 
 In short: Sorin Dumitrescu (Bunnyshell) at Conf42 Cloud Native 2023 on environments as a service, from Docker Compose to remote development and debugging in Kubernetes
 

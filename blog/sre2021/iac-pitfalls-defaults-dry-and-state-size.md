@@ -1,6 +1,6 @@
 # Infrastructure as code inherits the bugs of both infrastructure and code
 
-Conf42 Blog, 2021-09-30. https://www.conf42.com/blog/sre2021/iac-pitfalls-defaults-dry-and-state-size
+Conf42 Blog, 2026-11-12. https://www.conf42.com/blog/sre2021/iac-pitfalls-defaults-dry-and-state-size
 
 In short: Tim Davis (env0) at Conf42 Site Reliability Engineering 2021 on IaC pitfalls, from framework lock-in and silent defaults to giant Terraform state files
 

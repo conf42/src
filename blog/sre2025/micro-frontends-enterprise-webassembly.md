@@ -1,6 +1,6 @@
 # Micro-frontends let enterprise teams ship without waiting in line
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/micro-frontends-enterprise-webassembly
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/sre2025/micro-frontends-enterprise-webassembly
 
 In short: Nasir Sayed of FINRA at Conf42 SRE 2025 on micro-frontend architecture for enterprise apps, integration patterns, pitfalls, and where WebAssembly fits.
 

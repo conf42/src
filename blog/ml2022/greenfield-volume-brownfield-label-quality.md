@@ -1,6 +1,6 @@
 # Greenfield labeling buys volume, brownfield labeling buys quality
 
-Conf42 Blog, 2022-05-20. https://www.conf42.com/blog/ml2022/greenfield-volume-brownfield-label-quality
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/ml2022/greenfield-volume-brownfield-label-quality
 
 In short: Johannes Hotter (Kern) at Conf42 Machine Learning 2022 on weak supervision for new labeling projects and confident learning to find label errors in old ones
 

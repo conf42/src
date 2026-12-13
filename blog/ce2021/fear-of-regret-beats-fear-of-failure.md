@@ -1,6 +1,6 @@
 # Fear regret more than failure, says Locelle's founder
 
-Conf42 Blog, 2021-02-25. https://www.conf42.com/blog/ce2021/fear-of-regret-beats-fear-of-failure
+Conf42 Blog, 2026-11-13. https://www.conf42.com/blog/ce2021/fear-of-regret-beats-fear-of-failure
 
 In short: Humaira Ahmed (Locelle) at Conf42 Chaos Engineering 2021 on fear of failure vs fear of regret - three personal stories and three lessons for women in tech
 

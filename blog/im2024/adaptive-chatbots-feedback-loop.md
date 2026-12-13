@@ -1,6 +1,6 @@
 # What makes a chatbot adaptive - the feedback loop, explained
 
-Conf42 Blog, 2024-10-17. https://www.conf42.com/blog/im2024/adaptive-chatbots-feedback-loop
+Conf42 Blog, 2026-12-10. https://www.conf42.com/blog/im2024/adaptive-chatbots-feedback-loop
 
 In short: Abhi Ram Reddy Salammagari ([24]7.ai) at Conf42 Incident Management 2024 on how adaptive chatbots learn from feedback where rule-based bots stall
 

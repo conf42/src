@@ -1,6 +1,6 @@
 # Synthetic data works best mixed with real data, not instead of it
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/synthetic-data-hybrid-beats-pure
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/sre2025/synthetic-data-hybrid-beats-pure
 
 In short: Pradeep Kumar Vattumilli at Conf42 SRE 2025 on synthetic data for AI training in healthcare and autonomous vehicles, and why hybrid sets win.
 

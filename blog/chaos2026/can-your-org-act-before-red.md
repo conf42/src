@@ -1,6 +1,6 @@
 # Can your organization act before the graph turns red?
 
-Conf42 Blog, 2026-12-03. https://www.conf42.com/blog/chaos2026/can-your-org-act-before-red
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/chaos2026/can-your-org-act-before-red
 
 In short: Ruby Agarwal (Avaya) at Conf42 Chaos Engineering 2026 on testing the decision gap between early degradation signals and an authorized response.
 

@@ -1,6 +1,6 @@
 # Make the platform cloud-native before you add the ML
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/ml-needs-a-cloud-native-base-first
+Conf42 Blog, 2026-11-29. https://www.conf42.com/blog/ml2025/ml-needs-a-cloud-native-base-first
 
 In short: Tejaswi Katta of Logicgate Technologies at Conf42 Machine Learning 2025 on embedding ML into microservices, containers and serverless architectures.
 

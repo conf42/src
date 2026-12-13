@@ -1,6 +1,6 @@
 # Conf42 IoT 2024: Postgres on 63 Raspberry Pis, and other edge truths
 
-Conf42 Blog, 2024-12-20. https://www.conf42.com/blog/iot2024/iot-2024-roundup-databases-at-the-edge
+Conf42 Blog, 2026-12-07. https://www.conf42.com/blog/iot2024/iot-2024-roundup-databases-at-the-edge
 
 In short: The Conf42 Internet of Things (IoT) 2024 roundup - 39 talks on databases at the edge, vehicles and robots, IoT security, telemetry and AI on device data.
 

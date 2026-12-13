@@ -1,6 +1,6 @@
 # One flat, five listings, three square footages, and the ML that merges them
 
-Conf42 Blog, 2024-11-14. https://www.conf42.com/blog/prompt2024/real-estate-metasearch-one-feed
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/prompt2024/real-estate-metasearch-one-feed
 
 In short: Kirill Mozheykin (Kalinka Group) at Conf42 Prompt Engineering 2024 on how ML-driven metasearch merges, dedupes and ranks real estate listings
 

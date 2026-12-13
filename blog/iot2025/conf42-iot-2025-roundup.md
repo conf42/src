@@ -1,6 +1,6 @@
 # Conf42 IoT 2025: from houseplants to Kafka, edge AI and payments
 
-Conf42 Blog, 2025-12-19. https://www.conf42.com/blog/iot2025/conf42-iot-2025-roundup
+Conf42 Blog, 2026-11-09. https://www.conf42.com/blog/iot2025/conf42-iot-2025-roundup
 
 In short: Conf42 IoT 2025 roundup - Grafana-monitored houseplants, IoT data pipelines and lakehouses, edge AI cameras, supply chain security and device payments.
 

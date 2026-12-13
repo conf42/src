@@ -1,6 +1,6 @@
 # Moving a scooter two blocks shouldn't pay like a rush-hour rescue
 
-Conf42 Blog, 2025-03-20. https://www.conf42.com/blog/llms2025/lime-dynamic-task-pricing-micromobility
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/llms2025/lime-dynamic-task-pricing-micromobility
 
 In short: Kaan Tas, General Manager at Lime, at Conf42 LLMs 2025 on replacing flat task prices with AI-driven dynamic pricing for micromobility operations.
 

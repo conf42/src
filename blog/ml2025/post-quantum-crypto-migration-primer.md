@@ -1,6 +1,6 @@
 # Shor's algorithm is coming for RSA, and the migration starts now
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/post-quantum-crypto-migration-primer
+Conf42 Blog, 2026-11-28. https://www.conf42.com/blog/ml2025/post-quantum-crypto-migration-primer
 
 In short: Cloud advisor Vishnuvardhana Reddy Veeraballi gave a primer on post-quantum cryptography, QKD and the NIST picks at Conf42 Machine Learning 2025.
 

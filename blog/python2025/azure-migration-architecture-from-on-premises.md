@@ -1,6 +1,6 @@
 # A checklist architecture for moving on-premises workloads to Azure
 
-Conf42 Blog, 2025-02-06, updated 2026-11-09. https://www.conf42.com/blog/python2025/azure-migration-architecture-from-on-premises
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/python2025/azure-migration-architecture-from-on-premises
 
 In short: At Conf42 Python 2025, Microsoft's Harikrishna Madathala walks through planning, tools and SAP-specific HA choices for on-premises to Azure migrations.
 

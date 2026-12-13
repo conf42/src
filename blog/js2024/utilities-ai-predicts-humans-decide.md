@@ -1,6 +1,6 @@
 # In utilities, AI predicts the transformer failure and humans decide
 
-Conf42 Blog, 2024-10-31. https://www.conf42.com/blog/js2024/utilities-ai-predicts-humans-decide
+Conf42 Blog, 2026-12-10. https://www.conf42.com/blog/js2024/utilities-ai-predicts-humans-decide
 
 In short: Rajesh Kolli (ykunt inc) at Conf42 JavaScript 2024 on pairing AI with human expertise for predictive maintenance, smart meter data and customer service
 

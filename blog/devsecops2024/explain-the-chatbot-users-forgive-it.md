@@ -1,6 +1,6 @@
 # Explain the chatbot's reasoning and users forgive its mistakes
 
-Conf42 Blog, 2024-12-05. https://www.conf42.com/blog/devsecops2024/explain-the-chatbot-users-forgive-it
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/devsecops2024/explain-the-chatbot-users-forgive-it
 
 In short: Shradha Kohli (Salesforce) at Conf42 DevSecOps 2024 on LIME, SHAP and counterfactuals for chatbot transparency, tested with 150 users
 

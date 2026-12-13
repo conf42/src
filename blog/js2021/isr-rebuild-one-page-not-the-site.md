@@ -1,6 +1,6 @@
 # Rebuild one page when someone asks for it, not the whole site
 
-Conf42 Blog, 2021-10-29. https://www.conf42.com/blog/js2021/isr-rebuild-one-page-not-the-site
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/js2021/isr-rebuild-one-page-not-the-site
 
 In short: Facundo Giuliani (Storyblok) at Conf42 JavaScript 2021 on Next.js Incremental Static Regeneration, static pages rebuilt per page in the background
 

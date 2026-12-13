@@ -1,6 +1,6 @@
 # Chet Gupta, the ChatGPT candidate who beat the interview rubric
 
-Conf42 Blog, 2024-11-14. https://www.conf42.com/blog/prompt2024/chet-gupta-passed-the-technical-screen
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/prompt2024/chet-gupta-passed-the-technical-screen
 
 In short: Daniel Pries at Conf42 Prompt Engineering 2024 on running interview questions through ChatGPT, and what fraud-proof technical hiring needs instead.
 

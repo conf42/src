@@ -1,6 +1,6 @@
 # Real-time AI has a half-second budget, and the network eats it first
 
-Conf42 Blog, 2024-05-30. https://www.conf42.com/blog/ml2024/half-second-budget-edge-inference
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/ml2024/half-second-budget-edge-inference
 
 In short: Michele Taroni (Gcore) at Conf42 Machine Learning 2024 on serving models at the edge to keep end-to-end inference under half a second
 

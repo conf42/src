@@ -1,6 +1,6 @@
 # A do-it-yourself agent built from Fabric, GPTScript and fzf
 
-Conf42 Blog, 2024-11-14. https://www.conf42.com/blog/prompt2024/gptscript-fabric-agents-from-the-terminal
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/prompt2024/gptscript-fabric-agents-from-the-terminal
 
 In short: Piotr Zaniewski (Loft Labs) at Conf42 Prompt Engineering 2024 on turning prompts into terminal automation with Fabric patterns, GPTScript tools and vipe.
 

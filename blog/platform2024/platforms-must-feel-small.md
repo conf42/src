@@ -1,6 +1,6 @@
 # Your platform became a monolith, so break it up like one
 
-Conf42 Blog, 2024-09-05. https://www.conf42.com/blog/platform2024/platforms-must-feel-small
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/platform2024/platforms-must-feel-small
 
 In short: Robert Kelly (Liatrio) at Conf42 Platform Engineering 2024 on why enterprise platforms must feel small, whatever their size, built as a platform of platforms
 

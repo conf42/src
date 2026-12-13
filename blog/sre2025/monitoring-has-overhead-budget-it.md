@@ -1,6 +1,6 @@
 # Monitoring has its own overhead, so budget for it
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/monitoring-has-overhead-budget-it
+Conf42 Blog, 2026-12-01. https://www.conf42.com/blog/sre2025/monitoring-has-overhead-budget-it
 
 In short: Sanjeev Kumar of Delta Dental at Conf42 SRE 2025 compares Prometheus, Datadog and New Relic, and measures what monitoring itself costs in CPU and cloud spend.
 

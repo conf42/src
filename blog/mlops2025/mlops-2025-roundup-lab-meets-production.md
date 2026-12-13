@@ -1,6 +1,6 @@
 # Conf42 MLOps 2025 roundup: where the lab meets production
 
-Conf42 Blog, 2025-09-19. https://www.conf42.com/blog/mlops2025/mlops-2025-roundup-lab-meets-production
+Conf42 Blog, 2026-11-09. https://www.conf42.com/blog/mlops2025/mlops-2025-roundup-lab-meets-production
 
 In short: Conf42 MLOps 2025 in review, from warehouse robots and vendor lockouts to trillion-parameter training, AgentCore, zero trust pipelines and fintech ML.
 

@@ -1,6 +1,6 @@
 # Chaos engineering won adoption, and its open source projects need help
 
-Conf42 Blog, 2025-03-06. https://www.conf42.com/blog/cloud2025/chaos-engineering-community-needs-contributors
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/cloud2025/chaos-engineering-community-needs-contributors
 
 In short: Prithvi Raj of Mirantis, ex-LitmusChaos community manager, at Conf42 Cloud Native 2025 on how the chaos community grew and why its projects need contributors.
 

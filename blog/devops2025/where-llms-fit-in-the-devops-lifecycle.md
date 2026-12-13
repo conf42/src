@@ -1,6 +1,6 @@
 # Where LLMs fit in each stage of the DevOps lifecycle
 
-Conf42 Blog, 2025-01-23, updated 2026-11-09. https://www.conf42.com/blog/devops2025/where-llms-fit-in-the-devops-lifecycle
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/devops2025/where-llms-fit-in-the-devops-lifecycle
 
 In short: Ajay Krishnan Prabhakaran of Meta at Conf42 DevOps 2025 maps LLM uses across DevOps: code generation, reviews, IaC templates, chatops and docs.
 

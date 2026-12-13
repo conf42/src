@@ -1,6 +1,6 @@
 # ML expense forecasting starts with your cost-centre hierarchy
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/expense-forecasting-starts-with-cost-centers
+Conf42 Blog, 2026-11-29. https://www.conf42.com/blog/ml2025/expense-forecasting-starts-with-cost-centers
 
 In short: Mizuho's Vishal Gangarapu at Conf42 Machine Learning 2025 on structuring expense data so ML can classify, flag anomalies and forecast costs.
 

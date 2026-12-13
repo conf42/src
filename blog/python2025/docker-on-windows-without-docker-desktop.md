@@ -1,6 +1,6 @@
 # Four ways to run containers on Windows without Docker Desktop
 
-Conf42 Blog, 2025-02-06, updated 2026-11-09. https://www.conf42.com/blog/python2025/docker-on-windows-without-docker-desktop
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/python2025/docker-on-windows-without-docker-desktop
 
 In short: At Conf42 Python 2025, Justin Dearing of Neudesic shows free ways to run Linux and Windows containers on Windows 10/11 without a Docker Desktop licence.
 

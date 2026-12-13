@@ -1,6 +1,6 @@
 # Observability pays off when app metrics line up with business ones
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/observability-contexts-correlate-business-metrics
+Conf42 Blog, 2026-11-30. https://www.conf42.com/blog/sre2025/observability-contexts-correlate-business-metrics
 
 In short: Kloudfuse's Swapnil Kulkarni at Conf42 SRE 2025 on the six contexts of observability and why correlating app and business metrics matters most.
 

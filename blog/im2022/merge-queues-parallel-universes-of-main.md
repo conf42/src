@@ -1,6 +1,6 @@
 # Merge queues, from 50 hours to under one: treat main as parallel universes
 
-Conf42 Blog, 2022-09-30. https://www.conf42.com/blog/im2022/merge-queues-parallel-universes-of-main
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/im2022/merge-queues-parallel-universes-of-main
 
 In short: Ankit Jain (Aviator Technologies) at Conf42 Incident Management 2022 on merge queue strategies that keep a busy monorepo's main branch green.
 

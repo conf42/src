@@ -1,6 +1,6 @@
 # An NLP primer for incident people - sentiment, generation and NER
 
-Conf42 Blog, 2024-10-17. https://www.conf42.com/blog/im2024/nlp-primer-sentiment-generation-ner
+Conf42 Blog, 2026-12-10. https://www.conf42.com/blog/im2024/nlp-primer-sentiment-generation-ner
 
 In short: Vishal Khadake (HYR Global source Inc) at Conf42 Incident Management 2024 on three NLP techniques - sentiment analysis, language generation and NER
 

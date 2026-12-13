@@ -1,6 +1,6 @@
 # Why data quality is a budget problem, and where AI helps
 
-Conf42 Blog, 2025-02-06, updated 2026-11-09. https://www.conf42.com/blog/python2025/ai-data-quality-management-walmart-engineer
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/python2025/ai-data-quality-management-walmart-engineer
 
 In short: At Conf42 Python 2025, Walmart software engineer Shashank Reddy Beeravelly surveys AI-driven data quality management, from deduplication to validation at scale.
 

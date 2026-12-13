@@ -1,6 +1,6 @@
 # Agents need a map of your delivery system, not a longer tool list
 
-Conf42 Blog, 2026-11-19. https://www.conf42.com/blog/mlops2026/harness-agents-need-delivery-knowledge-graph
+Conf42 Blog, 2026-11-25. https://www.conf42.com/blog/mlops2026/harness-agents-need-delivery-knowledge-graph
 
 In short: Sunil Gattupalle (Harness) at Conf42 MLOps 2026 on giving agents a typed knowledge graph of software delivery instead of raw API payloads and tool lists.
 

@@ -1,6 +1,6 @@
 # Postgres loves Kubernetes, as long as storage and huge pages are right
 
-Conf42 Blog, 2024-12-19. https://www.conf42.com/blog/iot2024/postgres-on-kubernetes-dos-and-donts
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/iot2024/postgres-on-kubernetes-dos-and-donts
 
 In short: Chris Engelbert (simplyblock) at Conf42 IoT 2024 on running PostgreSQL on Kubernetes - storage, backups, huge pages, pooling and operators
 

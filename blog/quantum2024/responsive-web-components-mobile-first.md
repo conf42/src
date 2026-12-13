@@ -1,6 +1,6 @@
 # Responsive components start on the smallest screen
 
-Conf42 Blog, 2024-06-27. https://www.conf42.com/blog/quantum2024/responsive-web-components-mobile-first
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/quantum2024/responsive-web-components-mobile-first
 
 In short: Nitish Mehrotra (Meta) at Conf42 Quantum Computing 2024 on adaptive web components built mobile first, with SSR, accessibility and design systems
 

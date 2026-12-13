@@ -1,6 +1,6 @@
 # An HR assistant that interrupts the workflow won't get used
 
-Conf42 Blog, 2024-11-14. https://www.conf42.com/blog/prompt2024/hr-assistants-fail-when-they-interrupt-work
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/prompt2024/hr-assistants-fail-when-they-interrupt-work
 
 In short: Marina Goplacheva (Sberbank) at Conf42 Prompt Engineering 2024 on designing conversational AI for HR, from micro UIs to how human the bot should seem.
 

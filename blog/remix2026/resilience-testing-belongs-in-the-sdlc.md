@@ -1,6 +1,6 @@
 # Reliability keeps your job, resilience gets you promoted
 
-Conf42 Blog, 2026-08-20, updated 2026-11-09. https://www.conf42.com/blog/remix2026/resilience-testing-belongs-in-the-sdlc
+Conf42 Blog, 2026-11-09. https://www.conf42.com/blog/remix2026/resilience-testing-belongs-in-the-sdlc
 
 In short: Uma Mukkara of Harness, co-creator of LitmusChaos, at Conf42 Remix 2026 on resilience gates, SLIs in chaos experiments and AI risk reports.
 

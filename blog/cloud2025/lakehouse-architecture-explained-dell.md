@@ -1,6 +1,6 @@
 # What a data lakehouse fixes, layer by layer
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/lakehouse-architecture-explained-dell
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/cloud2025/lakehouse-architecture-explained-dell
 
 In short: Siddhartha Parimi of Dell Technologies at Conf42 Cloud Native 2025 on lakehouses with Iceberg, Delta Lake and Spark, ACID tables and schema evolution.
 

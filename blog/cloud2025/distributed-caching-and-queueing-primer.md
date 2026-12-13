@@ -1,6 +1,6 @@
 # When one Redis isn't enough: a primer on caching and queues
 
-Conf42 Blog, 2025-03-06. https://www.conf42.com/blog/cloud2025/distributed-caching-and-queueing-primer
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/cloud2025/distributed-caching-and-queueing-primer
 
 In short: Wisdom Matthew of NALA at Conf42 Cloud Native 2025 explains distributed caching (sharding, replication, load balancing) and partitioned queues in the cloud.
 

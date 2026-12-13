@@ -1,6 +1,6 @@
 # Prompt Injection Is a Cat-and-Mouse Game, So Layer Your Defences
 
-Conf42 Blog, 2025-03-20, updated 2026-11-09. https://www.conf42.com/blog/llms2025/prompt-injection-cat-and-mouse-defences
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/llms2025/prompt-injection-cat-and-mouse-defences
 
 In short: Jorrik Kiijnsma of Sopra Steria at Conf42 LLMs 2025 breaks a demo chatbot, Midjourney and Suno with prompt injection, then layers input and output guards.
 

@@ -1,6 +1,6 @@
 # Rebuilding a desktop-only loan application for phones
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/mobile-first-loan-portal-salesforce
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/cloud2025/mobile-first-loan-portal-salesforce
 
 In short: Ravi Chandra Chinta of Temple View Capital at Conf42 Cloud Native 2025 on moving a desktop-only loan application to a mobile-first Salesforce portal.
 

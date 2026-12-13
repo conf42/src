@@ -1,6 +1,6 @@
 # WaitGroup, mutex, atomic or channel? Match the primitive to the job
 
-Conf42 Blog, 2021-06-24. https://www.conf42.com/blog/golang2021/go-concurrency-primitives-which-job
+Conf42 Blog, 2026-11-12. https://www.conf42.com/blog/golang2021/go-concurrency-primitives-which-job
 
 In short: Piyush Verma (Last9.io) at Conf42 Golang 2021 on which Go concurrency primitive solves which problem, and the copy and channel mistakes that bite
 

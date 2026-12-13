@@ -1,6 +1,6 @@
 # Integration platforms need SLOs for messages, not just endpoints
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/sre-principles-for-enterprise-integration-platforms
+Conf42 Blog, 2026-11-30. https://www.conf42.com/blog/sre2025/sre-principles-for-enterprise-integration-platforms
 
 In short: Logicgate's Tejaswi Katta at Conf42 SRE 2025 on applying SRE to cloud-native integration with SLOs, tracing, chaos tests and SLO-gated rollbacks.
 

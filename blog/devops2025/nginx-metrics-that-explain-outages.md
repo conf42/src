@@ -1,6 +1,6 @@
 # The NGINX metrics worth graphing, and what their spikes mean
 
-Conf42 Blog, 2025-01-23, updated 2026-11-09. https://www.conf42.com/blog/devops2025/nginx-metrics-that-explain-outages
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/devops2025/nginx-metrics-that-explain-outages
 
 In short: Dave McAllister of NGINX at Conf42 DevOps 2025 on the core NGINX metrics, how to read spikes in connections and blocked requests, and native OpenTelemetry tracing.
 

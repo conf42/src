@@ -1,6 +1,6 @@
 # Gateway API is how Kubernetes leaves the annotation Wild West
 
-Conf42 Blog, 2023-03-30. https://www.conf42.com/blog/cloud2023/gateway-api-ends-annotation-wild-west
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/cloud2023/gateway-api-ends-annotation-wild-west
 
 In short: Shane Utt (Kong) at Conf42 Cloud Native 2023 on why Gateway API succeeds Ingress, its role-based resources, conformance levels and the GA roadmap
 

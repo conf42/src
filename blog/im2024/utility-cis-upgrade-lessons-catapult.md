@@ -1,6 +1,6 @@
 # The billing system is the heart of a utility, so replace it carefully
 
-Conf42 Blog, 2024-10-17. https://www.conf42.com/blog/im2024/utility-cis-upgrade-lessons-catapult
+Conf42 Blog, 2026-12-11. https://www.conf42.com/blog/im2024/utility-cis-upgrade-lessons-catapult
 
 In short: Rajesh Kolli (ykunt inc) at Conf42 Incident Management 2024 on modernising a utility's customer information system, with Kansas City BPU's Catapult project
 

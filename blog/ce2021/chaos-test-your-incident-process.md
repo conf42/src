@@ -1,6 +1,6 @@
 # It took 30 seconds to learn the on-call could not update the status page
 
-Conf42 Blog, 2021-02-26. https://www.conf42.com/blog/ce2021/chaos-test-your-incident-process
+Conf42 Blog, 2026-11-13. https://www.conf42.com/blog/ce2021/chaos-test-your-incident-process
 
 In short: Robert Ross (FireHydrant) at Conf42 Chaos Engineering 2021 on chaos experiments for incident response - break things, watch people fix them, drill the techniques
 

@@ -1,6 +1,6 @@
 # No tool will digitally transform you, and the user is the star
 
-Conf42 Blog, 2023-03-30. https://www.conf42.com/blog/cloud2023/digital-transformation-end-user-is-the-star
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/cloud2023/digital-transformation-end-user-is-the-star
 
 In short: Zach Gardner (Keyhole Software) at Conf42 Cloud Native 2023 on four reasons digital transformations fail, from tool worship to the wrong people on the bus
 

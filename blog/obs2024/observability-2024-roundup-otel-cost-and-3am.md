@@ -1,6 +1,6 @@
 # Conf42 Observability 2024: OpenTelemetry pipelines, telemetry bills and 3am logs
 
-Conf42 Blog, 2024-06-14. https://www.conf42.com/blog/obs2024/observability-2024-roundup-otel-cost-and-3am
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/obs2024/observability-2024-roundup-otel-cost-and-3am
 
 In short: The Conf42 Observability 2024 roundup: 22 sessions on the OpenTelemetry Collector, where metrics should live, actionable alerts, AI on both ends and data centres.
 

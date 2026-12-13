@@ -1,6 +1,6 @@
 # Middleware is the layer that lets legacy and cloud-native coexist
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/middleware-bridges-legacy-and-cloud-native
+Conf42 Blog, 2026-12-01. https://www.conf42.com/blog/sre2025/middleware-bridges-legacy-and-cloud-native
 
 In short: Suman Neela of AppsTek at Conf42 SRE 2025 on middleware-driven hybrid integration, with ESBs, SOA, data consistency and security across old and new.
 

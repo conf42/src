@@ -1,6 +1,6 @@
 # Conf42 Kube Native 2024: frugal clusters, VMs in pods, business dashboards
 
-Conf42 Blog, 2024-09-27. https://www.conf42.com/blog/kubenative2024/kube-native-2024-roundup-frugal-clusters
+Conf42 Blog, 2026-12-10. https://www.conf42.com/blog/kubenative2024/kube-native-2024-roundup-frugal-clusters
 
 In short: The Conf42 Kube Native 2024 roundup - 31 talks on EKS cost, KubeVirt, GitOps at scale, schema migrations, business-driven monitoring and runtime security.
 

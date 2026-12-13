@@ -1,6 +1,6 @@
 # Azure AI Foundry is the governance layer for picking LLMs
 
-Conf42 Blog, 2025-03-20, updated 2026-11-09. https://www.conf42.com/blog/llms2025/azure-ai-foundry-one-portal-many-models
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/llms2025/azure-ai-foundry-one-portal-many-models
 
 In short: Peter De Tender of Microsoft at Conf42 LLMs 2025 tours Azure AI Foundry hubs, projects, model catalog, playground, RAG on your data and content safety.
 

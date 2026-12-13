@@ -1,6 +1,6 @@
 # AI fraud detection needs a roadmap, not just a model
 
-Conf42 Blog, 2025-02-06. https://www.conf42.com/blog/python2025/ai-fraud-detection-roadmap-mastercard
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/python2025/ai-fraud-detection-roadmap-mastercard
 
 In short: Vinod Upputuri of Mastercard at Conf42 Python 2025 on supervised, unsupervised and deep learning for fraud, real-time prevention and an implementation roadmap.
 

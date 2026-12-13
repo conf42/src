@@ -1,6 +1,6 @@
 # Feature-Sliced Design puts every front-end file in one of six layers
 
-Conf42 Blog, 2024-10-31. https://www.conf42.com/blog/js2024/feature-sliced-design-six-layers
+Conf42 Blog, 2026-12-10. https://www.conf42.com/blog/js2024/feature-sliced-design-six-layers
 
 In short: Aleksandr Guzenko (IT_ONE) at Conf42 JavaScript 2024 on Feature-Sliced Design as an off-the-shelf architecture that keeps front ends maintainable
 

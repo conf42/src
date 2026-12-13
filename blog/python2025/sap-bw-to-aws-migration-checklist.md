@@ -1,6 +1,6 @@
 # Moving SAP BW to AWS starts with an honest inventory
 
-Conf42 Blog, 2025-02-06. https://www.conf42.com/blog/python2025/sap-bw-to-aws-migration-checklist
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/python2025/sap-bw-to-aws-migration-checklist
 
 In short: Gopikrishna Yeturi of LTIMindtree at Conf42 Python 2025 on migrating SAP BW to AWS, from assessment and migration services to post-move testing.
 

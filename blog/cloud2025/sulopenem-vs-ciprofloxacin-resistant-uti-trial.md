@@ -1,6 +1,6 @@
 # What a Phase 3 UTI trial says about antibiotic resistance
 
-Conf42 Blog, 2025-03-06. https://www.conf42.com/blog/cloud2025/sulopenem-vs-ciprofloxacin-resistant-uti-trial
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/cloud2025/sulopenem-vs-ciprofloxacin-resistant-uti-trial
 
 In short: Karthik Akinapelli of Takeda at Conf42 Cloud Native 2025 walks through a Phase 3 trial of oral sulopenem vs ciprofloxacin and the resistance data it surfaced.
 

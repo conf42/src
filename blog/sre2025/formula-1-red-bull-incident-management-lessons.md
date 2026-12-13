@@ -1,6 +1,6 @@
 # What Red Bull's 20-minute car rebuild teaches incident response
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/formula-1-red-bull-incident-management-lessons
+Conf42 Blog, 2026-12-02. https://www.conf42.com/blog/sre2025/formula-1-red-bull-incident-management-lessons
 
 In short: Ricardo Castro (FanDuel / Blip.pt) at Conf42 SRE 2025 uses Red Bull's repair of Max Verstappen's crashed car in Hungary to teach incident management.
 

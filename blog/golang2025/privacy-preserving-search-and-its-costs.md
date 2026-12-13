@@ -1,6 +1,6 @@
 # Privacy-preserving search works, but it isn't free
 
-Conf42 Blog, 2025-04-03. https://www.conf42.com/blog/golang2025/privacy-preserving-search-and-its-costs
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/golang2025/privacy-preserving-search-and-its-costs
 
 In short: Siddharth Pratap Singh of Dell Technologies at Conf42 Golang 2025 on PIR, homomorphic encryption, federated learning and the latency they cost search.
 

@@ -1,6 +1,6 @@
 # Augment the legacy retail system instead of ripping it out
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/augment-legacy-retail-systems-with-ai
+Conf42 Blog, 2026-11-29. https://www.conf42.com/blog/ml2025/augment-legacy-retail-systems-with-ai
 
 In short: Rajkumar Chindanuru of Tailored Brands presents at Conf42 Machine Learning 2025 a framework for layering AI onto legacy retail systems instead of replacing them.
 

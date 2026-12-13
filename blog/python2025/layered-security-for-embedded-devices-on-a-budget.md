@@ -1,6 +1,6 @@
 # Layered security for embedded devices that can't afford much
 
-Conf42 Blog, 2025-02-06. https://www.conf42.com/blog/python2025/layered-security-for-embedded-devices-on-a-budget
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/python2025/layered-security-for-embedded-devices-on-a-budget
 
 In short: Mounika Ponugoti of Qualcomm at Conf42 Python 2025 on secure boot, CFI, ASLR, sanitizers and threat models for embedded devices with tight power and cost budgets.
 

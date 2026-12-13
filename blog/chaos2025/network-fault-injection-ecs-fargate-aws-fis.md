@@ -1,6 +1,6 @@
 # Injecting network faults into ECS on Fargate with AWS FIS
 
-Conf42 Blog, 2025-02-20. https://www.conf42.com/blog/chaos2025/network-fault-injection-ecs-fargate-aws-fis
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/chaos2025/network-fault-injection-ecs-fargate-aws-fis
 
 In short: Sunil Govindankutty of AWS at Conf42 Chaos Engineering 2025 demos latency, black hole and packet loss experiments on an ECS Fargate API with AWS FIS.
 

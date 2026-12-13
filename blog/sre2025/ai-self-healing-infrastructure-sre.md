@@ -1,6 +1,6 @@
 # AI self-healing infrastructure and the SRE 3.0 job description
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/ai-self-healing-infrastructure-sre
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/sre2025/ai-self-healing-infrastructure-sre
 
 In short: Vijaybhasker Pagidoju at Conf42 SRE 2025 on AI that detects, predicts and remediates failures, the risks it brings, and how the SRE role shifts as a result.
 

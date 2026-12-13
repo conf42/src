@@ -1,6 +1,6 @@
 # What Tesla and OpenAI show about Kubernetes for AI workloads
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/kubernetes-ai-workloads-tesla-openai-case-studies
+Conf42 Blog, 2026-11-28. https://www.conf42.com/blog/ml2025/kubernetes-ai-workloads-tesla-openai-case-studies
 
 In short: Praneel Madabushini (NVIDIA) at Conf42 Machine Learning 2025 on GPU scheduling, self-healing and distributed training on Kubernetes, via Tesla and OpenAI.
 

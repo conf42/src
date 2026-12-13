@@ -1,6 +1,6 @@
 # An enterprise AI tour, and why the loan model ran in shadow mode
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/enterprise-ai-tour-shadow-mode-loans
+Conf42 Blog, 2026-12-01. https://www.conf42.com/blog/ml2025/enterprise-ai-tour-shadow-mode-loans
 
 In short: Balakrishna Sudabathula of Delta Dental Ins. maps enterprise AI at Conf42 Machine Learning 2025, from pipelines and decision support to chatbots and risks.
 

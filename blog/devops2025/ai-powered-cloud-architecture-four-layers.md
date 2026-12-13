@@ -1,6 +1,6 @@
 # Four layers of an AI-powered cloud architecture, and a factory case
 
-Conf42 Blog, 2025-01-23, updated 2026-11-09. https://www.conf42.com/blog/devops2025/ai-powered-cloud-architecture-four-layers
+Conf42 Blog, 2026-12-07. https://www.conf42.com/blog/devops2025/ai-powered-cloud-architecture-four-layers
 
 In short: Babita Kumari of Microsoft at Conf42 DevOps 2025 on AI-driven resource management, hybrid multi-cloud layers and a manufacturer that cut downtime by 47%.
 

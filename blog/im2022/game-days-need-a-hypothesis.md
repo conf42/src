@@ -1,6 +1,6 @@
 # A game day without a hypothesis is just breaking things
 
-Conf42 Blog, 2022-09-29. https://www.conf42.com/blog/im2022/game-days-need-a-hypothesis
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/im2022/game-days-need-a-hypothesis
 
 In short: Mandi Walls (PagerDuty) at Conf42 Incident Management 2022 on running game days as deliberate incident-response practice, with goals, hypotheses and follow-up.
 

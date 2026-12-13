@@ -1,6 +1,6 @@
 # A pregnancy app whose data lives in your own node, built by an agent
 
-Conf42 Blog, 2024-11-14. https://www.conf42.com/blog/prompt2024/goose-builds-pregnancy-app-on-dwn
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/prompt2024/goose-builds-pregnancy-app-on-dwn
 
 In short: Rizel Scarlett (TBD, Block) at Conf42 Prompt Engineering 2024 on using the Goose agent to build a pregnancy app on decentralized web nodes
 

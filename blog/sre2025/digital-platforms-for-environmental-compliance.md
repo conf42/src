@@ -1,6 +1,6 @@
 # Environmental regulators are moving from paper files to live platforms
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/digital-platforms-for-environmental-compliance
+Conf42 Blog, 2026-12-01. https://www.conf42.com/blog/sre2025/digital-platforms-for-environmental-compliance
 
 In short: Sneha Kalagarla of Cleveland State University at Conf42 SRE 2025 on cloud platforms, sensors and community data for environmental compliance.
 

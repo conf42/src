@@ -1,6 +1,6 @@
 # A reference stack for real-time customer analytics in Python
 
-Conf42 Blog, 2025-02-06. https://www.conf42.com/blog/python2025/real-time-customer-analytics-python-stack
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/python2025/real-time-customer-analytics-python-stack
 
 In short: Amarnath Immadisetty of Lowe's at Conf42 Python 2025 on Kafka, Spark or Flink, feature stores and FastAPI for real-time customer analytics, and when to skip it.
 

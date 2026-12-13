@@ -1,6 +1,6 @@
 # Healthcare claims are a rules engine waiting for RPA, ML and NLP
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/ai-healthcare-claims-adjudication-rpa-nlp
+Conf42 Blog, 2026-11-30. https://www.conf42.com/blog/sre2025/ai-healthcare-claims-adjudication-rpa-nlp
 
 In short: Cognizant's Uday Bag at Conf42 SRE 2025 on applying RPA, machine learning and NLP to US healthcare claims adjudication and early fraud detection.
 

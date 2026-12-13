@@ -1,6 +1,6 @@
 # NATS in one CLI session - subjects, wildcards and free load balancing
 
-Conf42 Blog, 2024-09-26. https://www.conf42.com/blog/kubenative2024/nats-subjects-wildcards-queue-groups
+Conf42 Blog, 2026-12-11. https://www.conf42.com/blog/kubenative2024/nats-subjects-wildcards-queue-groups
 
 In short: Mohamed Moussaoui (Amadeus) at Conf42 Kube Native 2024 on NATS and JetStream as a simpler cloud-native messaging layer, shown live from the NATS CLI
 

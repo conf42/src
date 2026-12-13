@@ -1,6 +1,6 @@
 # How Kong made its gateway faster, and how it proves it every day
 
-Conf42 Blog, 2024-01-25. https://www.conf42.com/blog/devops2024/kong-gateway-performance-rust-router-lmdb
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/devops2024/kong-gateway-performance-rust-router-lmdb
 
 In short: Wenchao Xiang (Kong) at Conf42 DevOps 2024 on Kong Gateway's Rust router, LMDB config store, plugin fixes and daily performance tests
 

@@ -1,6 +1,6 @@
 # A chaos experiment that tests your on-call, not just your pods
 
-Conf42 Blog, 2025-02-20, updated 2026-11-09. https://www.conf42.com/blog/chaos2025/chaos-experiment-tests-the-on-call-steadybit
+Conf42 Blog, 2026-11-12. https://www.conf42.com/blog/chaos2025/chaos-experiment-tests-the-on-call-steadybit
 
 In short: Benjamin Wilms of Steadybit at Conf42 Chaos Engineering 2025 on testing socio-technical resilience, from pod redundancy to Datadog and PagerDuty response.
 

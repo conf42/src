@@ -1,6 +1,6 @@
 # A five-step plan for reliability across more than one cloud
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/multi-cloud-reliability-five-step-framework
+Conf42 Blog, 2026-12-02. https://www.conf42.com/blog/sre2025/multi-cloud-reliability-five-step-framework
 
 In short: Sai Prasad Mukala of Info Keys at Conf42 SRE 2025 on multi-cloud SRE, from removing single points of failure to SLO gates and chaos engineering.
 

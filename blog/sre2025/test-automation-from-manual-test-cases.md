@@ -1,6 +1,6 @@
 # Generate test automation from the manual test case itself
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/test-automation-from-manual-test-cases
+Conf42 Blog, 2026-12-01. https://www.conf42.com/blog/sre2025/test-automation-from-manual-test-cases
 
 In short: Sujeeth Manchikanti of Capgemini at Conf42 SRE 2025 presents a tool-agnostic framework that turns manual test cases into keyword-driven automation.
 

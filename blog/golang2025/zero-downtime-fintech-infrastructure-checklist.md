@@ -1,6 +1,6 @@
 # A zero-downtime checklist for FinTech infrastructure
 
-Conf42 Blog, 2025-04-03. https://www.conf42.com/blog/golang2025/zero-downtime-fintech-infrastructure-checklist
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/golang2025/zero-downtime-fintech-infrastructure-checklist
 
 In short: Srinivas Reddy Mosali of Visa at Conf42 Golang 2025 on high availability, scaling, disaster recovery, observability and Kubernetes for payment systems.
 

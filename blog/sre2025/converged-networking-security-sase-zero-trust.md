@@ -1,6 +1,6 @@
 # Merge the network and security teams before the tools
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/converged-networking-security-sase-zero-trust
+Conf42 Blog, 2026-12-02. https://www.conf42.com/blog/sre2025/converged-networking-security-sase-zero-trust
 
 In short: Senior product manager Sharanya Prasad at Conf42 SRE 2025 on converging networking and security with SDN, SASE and zero trust, and why people and process come first.
 

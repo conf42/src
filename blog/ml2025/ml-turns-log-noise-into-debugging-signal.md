@@ -1,6 +1,6 @@
 # Your logs already know what broke; ML helps you hear it
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/ml-turns-log-noise-into-debugging-signal
+Conf42 Blog, 2026-11-28. https://www.conf42.com/blog/ml2025/ml-turns-log-noise-into-debugging-signal
 
 In short: SRE architect Vijaybhasker Pagidoju showed at Conf42 Machine Learning 2025 how clustering, embeddings and LSTMs turn noisy logs into faster debugging.
 

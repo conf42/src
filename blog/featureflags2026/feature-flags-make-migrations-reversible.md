@@ -1,6 +1,6 @@
 # Feature flags turn a migration into a ramp you can walk back down
 
-Conf42 Blog, 2026-10-15, updated 2026-11-09. https://www.conf42.com/blog/featureflags2026/feature-flags-make-migrations-reversible
+Conf42 Blog, 2026-11-09. https://www.conf42.com/blog/featureflags2026/feature-flags-make-migrations-reversible
 
 In short: Ryan Vila of Harness at Conf42 Feature Flags 2026 on gradual, measurable, reversible cloud-native migrations, and the flag hygiene that keeps them safe.
 

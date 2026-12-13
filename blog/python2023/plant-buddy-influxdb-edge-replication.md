@@ -1,6 +1,6 @@
 # A houseplant, four sensors and InfluxDB replicating from edge to cloud
 
-Conf42 Blog, 2023-03-10. https://www.conf42.com/blog/python2023/plant-buddy-influxdb-edge-replication
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/python2023/plant-buddy-influxdb-edge-replication
 
 In short: Anais Dotis-Georgiou (InfluxData) at Conf42 Python 2023 on building a plant monitoring app with InfluxDB, Telegraf, Flask and edge to cloud replication
 

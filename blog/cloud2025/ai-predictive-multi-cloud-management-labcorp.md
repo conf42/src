@@ -1,6 +1,6 @@
 # Predictive scaling, placement and remediation across clouds
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/ai-predictive-multi-cloud-management-labcorp
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/cloud2025/ai-predictive-multi-cloud-management-labcorp
 
 In short: Veda Swaroop Meduri of Labcorp at Conf42 Cloud Native 2025 on using AI to forecast demand, place workloads and fix incidents in multi-cloud setups.
 

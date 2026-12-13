@@ -1,6 +1,6 @@
 # AI root cause analysis starts with humans labelling the logs
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/ai-root-cause-analysis-needs-clean-data
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/cloud2025/ai-root-cause-analysis-needs-clean-data
 
 In short: Nikhil Ramashasthri of Turo at Conf42 Cloud Native 2025 lays out an AI-powered RCA pipeline, from data collection and SHAP to a human feedback loop.
 

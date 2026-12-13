@@ -1,6 +1,6 @@
 # Kubernetes audit logs only help if you scope them and tie them to a person
 
-Conf42 Blog, 2023-03-31. https://www.conf42.com/blog/cloud2023/kubernetes-audit-policy-logs-tied-to-identity
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/cloud2023/kubernetes-audit-policy-logs-tied-to-identity
 
 In short: Kenneth DuMez (Teleport) at Conf42 Cloud Native 2023 on scoping the Kubernetes audit policy, centralising logs and tying every event to an identity
 

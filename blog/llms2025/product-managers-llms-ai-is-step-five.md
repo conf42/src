@@ -1,6 +1,6 @@
 # For product managers, AI is step five, not step one
 
-Conf42 Blog, 2025-03-20. https://www.conf42.com/blog/llms2025/product-managers-llms-ai-is-step-five
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/llms2025/product-managers-llms-ai-is-step-five
 
 In short: Waqas Khan of Kwalee at Conf42 LLMs 2025 on using LLMs for market research, feedback analysis and feature prioritisation, after the problem is defined.
 

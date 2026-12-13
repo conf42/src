@@ -1,6 +1,6 @@
 # Your app autoscales a thousandfold, your database does not
 
-Conf42 Blog, 2025-01-23, updated 2026-11-09. https://www.conf42.com/blog/devops2025/database-fleet-ops-rapydo
+Conf42 Blog, 2026-11-09. https://www.conf42.com/blog/devops2025/database-fleet-ops-rapydo
 
 In short: Matan Nataf of Rapydo at Conf42 DevOps 2025 on managing fleets of MySQL and Postgres databases, with a live demo of throttling a runaway query.
 

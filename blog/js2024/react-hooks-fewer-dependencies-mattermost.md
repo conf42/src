@@ -1,6 +1,6 @@
 # Most React hook fixes are about having fewer dependencies
 
-Conf42 Blog, 2024-10-31. https://www.conf42.com/blog/js2024/react-hooks-fewer-dependencies-mattermost
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/js2024/react-hooks-fewer-dependencies-mattermost
 
 In short: Daniel Espino Garcia (Mattermost) at Conf42 JavaScript 2024 on React hooks - what useCallback costs, when to memo, and when useState is the wrong tool
 

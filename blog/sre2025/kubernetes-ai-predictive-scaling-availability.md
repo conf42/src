@@ -1,6 +1,6 @@
 # Kubernetes plus ML models that scale before the spike lands
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/kubernetes-ai-predictive-scaling-availability
+Conf42 Blog, 2026-12-02. https://www.conf42.com/blog/sre2025/kubernetes-ai-predictive-scaling-availability
 
 In short: Nikhil Kassetty of Intuit at Conf42 SRE 2025 on pairing Kubernetes with LSTM forecasting, isolation forests and RL placement for availability and low latency.
 

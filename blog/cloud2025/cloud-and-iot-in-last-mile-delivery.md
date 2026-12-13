@@ -1,6 +1,6 @@
 # Last-mile delivery is where cloud and IoT pay for themselves
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/cloud-and-iot-in-last-mile-delivery
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/cloud2025/cloud-and-iot-in-last-mile-delivery
 
 In short: Maimoon Saleem, senior program manager at Amazon, at Conf42 Cloud Native 2025 on how cloud analytics and IoT cut last-mile delivery cost, and where drones fit.
 

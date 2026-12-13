@@ -1,6 +1,6 @@
 # Serving a PyTorch model from Lambda with the SAM CLI, and when not to
 
-Conf42 Blog, 2021-07-29. https://www.conf42.com/blog/ml2021/pytorch-model-lambda-container-sam-cli
+Conf42 Blog, 2026-11-12. https://www.conf42.com/blog/ml2021/pytorch-model-lambda-container-sam-cli
 
 In short: Nicola Pietroluongo (AWS) at Conf42 Machine Learning 2021 on serving an ML model as a serverless API with Lambda container images and the AWS SAM CLI
 

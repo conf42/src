@@ -1,6 +1,6 @@
 # Enterprise AI in four pillars: context, evals, memory, governance
 
-Conf42 Blog, 2026-09-24, updated 2026-11-09. https://www.conf42.com/blog/agents2026/enterprise-ai-four-pillars-harness
+Conf42 Blog, 2026-11-09. https://www.conf42.com/blog/agents2026/enterprise-ai-four-pillars-harness
 
 In short: Shubham Jindal of Harness at Conf42 AI Agents 2026 on why AI demos stall before production, and the four pillars that get agents there.
 

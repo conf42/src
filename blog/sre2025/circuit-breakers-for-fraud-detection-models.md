@@ -1,6 +1,6 @@
 # Fraud models need circuit breakers and a rule-based fallback
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/circuit-breakers-for-fraud-detection-models
+Conf42 Blog, 2026-12-01. https://www.conf42.com/blog/sre2025/circuit-breakers-for-fraud-detection-models
 
 In short: Prakash Vanga of Sriven Technologies at Conf42 SRE 2025 on SRE patterns for real-time AI fraud detection, from circuit breakers to multi-dimensional SLOs.
 

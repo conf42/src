@@ -1,6 +1,6 @@
 # Why your ML platform should probably be the Kubernetes you already run
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/kubernetes-machine-learning-kubeflow-salesforce
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/cloud2025/kubernetes-machine-learning-kubeflow-salesforce
 
 In short: Prashanth Josyula of Salesforce at Conf42 Cloud Native 2025 on running the ML lifecycle on Kubernetes with Kubeflow training, pipelines and KServe.
 

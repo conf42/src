@@ -1,6 +1,6 @@
 # setup() runs once, draw() runs forever, and that is enough to make art
 
-Conf42 Blog, 2024-10-31. https://www.conf42.com/blog/js2024/p5js-algorithmic-art-randomness-creative-coding
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/js2024/p5js-algorithmic-art-randomness-creative-coding
 
 In short: Francisca Beatriz Medina Concha (LATAM Airlines) at Conf42 JavaScript 2024 on algorithmic art with p5.js, from Processing's history to fractals and Game of Life
 

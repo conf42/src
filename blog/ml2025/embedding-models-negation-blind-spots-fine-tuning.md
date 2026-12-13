@@ -1,6 +1,6 @@
 # Your embedding model thinks "effective" and "ineffective" match
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/embedding-models-negation-blind-spots-fine-tuning
+Conf42 Blog, 2026-11-28. https://www.conf42.com/blog/ml2025/embedding-models-negation-blind-spots-fine-tuning
 
 In short: Ritesh Modi (Microsoft) at Conf42 Machine Learning 2025 on the 38 ways off-the-shelf embedding models misread language, and how fine-tuning fixes most of them.
 

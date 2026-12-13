@@ -1,6 +1,6 @@
 # MusicAgent turns a team of LLM agents into a Sonic Pi band
 
-Conf42 Blog, 2025-02-06, updated 2026-11-09. https://www.conf42.com/blog/python2025/musicagent-multi-agent-electronic-music-sonic-pi
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/python2025/musicagent-multi-agent-electronic-music-sonic-pi
 
 In short: At Conf42 Python 2025, Jan Van Wassenhove of Sopra Steria shows MusicAgent, a Python multi-agent system that writes, codes and records songs in Sonic Pi.
 

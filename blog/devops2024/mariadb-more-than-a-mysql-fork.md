@@ -1,6 +1,6 @@
 # MariaDB started as a MySQL fork and kept going
 
-Conf42 Blog, 2024-01-26. https://www.conf42.com/blog/devops2024/mariadb-more-than-a-mysql-fork
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/devops2024/mariadb-more-than-a-mysql-fork
 
 In short: Alejandro Duarte (MariaDB) at Conf42 DevOps 2024 on how MariaDB grew from a MySQL fork into pluggable storage engines, MaxScale and automatic failover.
 

@@ -1,6 +1,6 @@
 # AI in healthcare predicts well on average; the gaps are the story
 
-Conf42 Blog, 2025-02-06, updated 2026-11-09. https://www.conf42.com/blog/python2025/ai-in-healthcare-accuracy-bias-and-trust
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/python2025/ai-in-healthcare-accuracy-bias-and-trust
 
 In short: Veda Swaroop Meduri of Labcorp at Conf42 Python 2025 on AI diagnostics, readmission prediction, medical imaging and the bias and transparency gaps.
 

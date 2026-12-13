@@ -1,6 +1,6 @@
 # From rule-based workflows to ones that learn: AI and ML automation
 
-Conf42 Blog, 2024-12-19. https://www.conf42.com/blog/iot2024/ai-ml-workflow-automation-bny
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/iot2024/ai-ml-workflow-automation-bny
 
 In short: Kowsick Venkatachalapathi (BNY) at Conf42 IoT 2024 on moving workflow automation from fixed rules to ML and NLP that learn and adapt.
 

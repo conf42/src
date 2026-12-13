@@ -1,6 +1,6 @@
 # Make the LLM fill in a survey for every Linux kernel commit
 
-Conf42 Blog, 2024-11-14. https://www.conf42.com/blog/prompt2024/code-survey-llms-answer-commit-surveys
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/prompt2024/code-survey-llms-answer-commit-surveys
 
 In short: Yusheng Zheng (eunomia-bpf) at Conf42 Prompt Engineering 2024 on Code-Survey, which has LLMs answer surveys about commits to map how the eBPF subsystem evolved
 

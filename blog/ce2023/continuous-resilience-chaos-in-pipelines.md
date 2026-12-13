@@ -1,6 +1,6 @@
 # Measure resilience coverage like code coverage and let the pipeline roll back
 
-Conf42 Blog, 2023-02-16. https://www.conf42.com/blog/ce2023/continuous-resilience-chaos-in-pipelines
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/ce2023/continuous-resilience-chaos-in-pipelines
 
 In short: Uma Mukkara (Harness) at Conf42 Chaos Engineering 2023 on continuous resilience, chaos experiments in CD pipelines scored and gated like tests
 

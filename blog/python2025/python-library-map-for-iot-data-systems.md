@@ -1,6 +1,6 @@
 # A Python library map for IoT data, from sensor to dashboard
 
-Conf42 Blog, 2025-02-06, updated 2026-11-09. https://www.conf42.com/blog/python2025/python-library-map-for-iot-data-systems
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/python2025/python-library-map-for-iot-data-systems
 
 In short: Gokul Balaguruswamy Naidu of Amazon at Conf42 Python 2025 maps Python libraries onto every layer of an IoT data system, with smart city and factory examples.
 

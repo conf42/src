@@ -1,6 +1,6 @@
 # Lyra searches a million movie titles in 41 microseconds, in JavaScript
 
-Conf42 Blog, 2022-11-18. https://www.conf42.com/blog/js2022/lyra-full-text-search-in-microseconds
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/js2022/lyra-full-text-search-in-microseconds
 
 In short: Michele Riva (NearForm) at Conf42 JavaScript 2022 on Lyra, a dependency-free full-text search engine in TypeScript that runs on every JavaScript runtime
 

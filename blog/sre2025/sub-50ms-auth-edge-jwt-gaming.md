@@ -1,6 +1,6 @@
 # Sub-50ms authentication with edge proxies and stateless JWTs
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/sub-50ms-auth-edge-jwt-gaming
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/sre2025/sub-50ms-auth-edge-jwt-gaming
 
 In short: Aditi Mallesh at Conf42 SRE 2025 on an IAM design for gaming and betting platforms that keeps login under 50ms with edge proxies and short-lived JWTs.
 

@@ -1,6 +1,6 @@
 # When 100,000 agents check in, the agent is the riskiest part
 
-Conf42 Blog, 2022-03-10. https://www.conf42.com/blog/ce2022/osquery-fleet-agent-chaos-experiments-per-week
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/ce2022/osquery-fleet-agent-chaos-experiments-per-week
 
 In short: Zach Wasserman (Fleet) at Conf42 Chaos Engineering 2022 on keeping osquery agents and self-hosted Fleet servers resilient at 100,000-device scale
 

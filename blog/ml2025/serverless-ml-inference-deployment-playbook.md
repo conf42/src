@@ -1,6 +1,6 @@
 # Serverless ML pays off first on spiky inference workloads
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/serverless-ml-inference-deployment-playbook
+Conf42 Blog, 2026-11-30. https://www.conf42.com/blog/ml2025/serverless-ml-inference-deployment-playbook
 
 In short: Presidio's Tarun Kumar Chatterjee shows at Conf42 Machine Learning 2025 where serverless ML cuts cost and deploy time, and how to migrate in three phases.
 

@@ -1,6 +1,6 @@
 # Using Splunk ML to turn alert floods into automated remediation
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/splunk-ml-from-alert-floods-to-auto-remediation
+Conf42 Blog, 2026-12-01. https://www.conf42.com/blog/sre2025/splunk-ml-from-alert-floods-to-auto-remediation
 
 In short: Prabhu Govindasamy Varadaraj at Conf42 SRE 2025 on AI-powered observability with Splunk, cross-layer anomaly correlation and remediation loops.
 

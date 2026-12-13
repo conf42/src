@@ -1,6 +1,6 @@
 # Hyperautomation puts RPA, ML and process mining on the SAP MRP run
 
-Conf42 Blog, 2024-12-05. https://www.conf42.com/blog/devsecops2024/hyperautomation-for-sap-production-planning
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/devsecops2024/hyperautomation-for-sap-production-planning
 
 In short: Karthiksai Chenna (Rich Products) at Conf42 DevSecOps 2024 on hyperautomation in SAP production planning with RPA, AI, ML and process mining
 

@@ -1,6 +1,6 @@
 # Fraud detection moved from overnight batches to milliseconds
 
-Conf42 Blog, 2025-02-06, updated 2026-11-09. https://www.conf42.com/blog/python2025/cloud-fraud-detection-in-milliseconds
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/python2025/cloud-fraud-detection-in-milliseconds
 
 In short: Narendra Bhargav Boggarapu of Wells Fargo at Conf42 Python 2025 on cloud ML fraud detection, false positives and a 1.5M transactions/second case study.
 

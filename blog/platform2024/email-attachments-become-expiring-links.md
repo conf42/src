@@ -1,6 +1,6 @@
 # The safest email attachment is the one you never attach
 
-Conf42 Blog, 2024-09-05. https://www.conf42.com/blog/platform2024/email-attachments-become-expiring-links
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/platform2024/email-attachments-become-expiring-links
 
 In short: Gaurav Mittal (ThermoFisher Scientific) at Conf42 Platform Engineering 2024 on replacing PII attachments with zipped, password-locked, expiring S3 links
 

@@ -1,6 +1,6 @@
 # Healthcare IT by the numbers - AI, FHIR, cloud and blockchain
 
-Conf42 Blog, 2024-10-31. https://www.conf42.com/blog/js2024/healthcare-it-trends-ai-fhir-blockchain
+Conf42 Blog, 2026-12-10. https://www.conf42.com/blog/js2024/healthcare-it-trends-ai-fhir-blockchain
 
 In short: VijayaAshwin Jagadeesan at Conf42 JavaScript 2024 on the trends reshaping healthcare IT, from AI diagnostics and FHIR APIs to blockchain records
 

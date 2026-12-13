@@ -1,6 +1,6 @@
 # Where AI personalisation tips over into manipulation
 
-Conf42 Blog, 2024-10-17. https://www.conf42.com/blog/im2024/personalisation-versus-manipulation-ai-marketing
+Conf42 Blog, 2026-12-11. https://www.conf42.com/blog/im2024/personalisation-versus-manipulation-ai-marketing
 
 In short: Sravan Yella (Hewlett Packard) at Conf42 Incident Management 2024 on the ethics of AI marketing - manipulation, privacy, disinformation and bias
 

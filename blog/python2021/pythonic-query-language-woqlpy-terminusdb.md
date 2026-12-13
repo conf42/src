@@ -1,6 +1,6 @@
 # What happens when your query language needs a method called and()
 
-Conf42 Blog, 2021-05-27. https://www.conf42.com/blog/python2021/pythonic-query-language-woqlpy-terminusdb
+Conf42 Blog, 2026-11-12. https://www.conf42.com/blog/python2021/pythonic-query-language-woqlpy-terminusdb
 
 In short: Cheuk Ting Ho (TerminusDB) at Conf42 Python 2021 on designing WOQLpy, a Pythonic client and query language for the TerminusDB graph database
 

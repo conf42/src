@@ -1,6 +1,6 @@
 # Data scientists have the same problem ops had before DevOps
 
-Conf42 Blog, 2025-03-20. https://www.conf42.com/blog/llms2025/ml-teams-need-what-devops-gave-developers
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/llms2025/ml-teams-need-what-devops-gave-developers
 
 In short: Graziano Casto of Mia-Platform at Conf42 LLMs 2025 maps ML pain to cloud native fixes: data catalogs, Kubeflow, AI gateways, drift monitoring.
 

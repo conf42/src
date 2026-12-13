@@ -1,6 +1,6 @@
 # Build composite SLOs from user journeys, then pick the tool
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/composite-slos-from-user-journeys
+Conf42 Blog, 2026-12-01. https://www.conf42.com/blog/sre2025/composite-slos-from-user-journeys
 
 In short: Siddharth Joshi of Nagarro at Conf42 SRE 2025 on SLO management - critical user journeys, composite SLOs and how Harness and Nobl9 compare.
 

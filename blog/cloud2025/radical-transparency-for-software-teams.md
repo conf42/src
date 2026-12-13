@@ -1,6 +1,6 @@
 # Commit on day one - radical transparency for software teams
 
-Conf42 Blog, 2025-03-07. https://www.conf42.com/blog/cloud2025/radical-transparency-for-software-teams
+Conf42 Blog, 2026-11-09. https://www.conf42.com/blog/cloud2025/radical-transparency-for-software-teams
 
 In short: Gregory Lind of Buildly at Conf42 Cloud Native 2025 on radical transparency, one shared backlog, open decisions, admitted mistakes and fewer silos.
 

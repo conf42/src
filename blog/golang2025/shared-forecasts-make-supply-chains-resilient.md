@@ -1,6 +1,6 @@
 # Resilient supply chains start with everyone reading the same forecast
 
-Conf42 Blog, 2025-04-03. https://www.conf42.com/blog/golang2025/shared-forecasts-make-supply-chains-resilient
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/golang2025/shared-forecasts-make-supply-chains-resilient
 
 In short: Madhusudan S Vadigicherla of Integra Lifesciences at Conf42 Golang 2025 on shared production forecasts, standard calendars and SKU segmentation.
 

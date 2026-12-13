@@ -1,6 +1,6 @@
 # Terraform drift starts with someone clicking in the console
 
-Conf42 Blog, 2024-12-05. https://www.conf42.com/blog/devsecops2024/terraform-drift-starts-in-the-console
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/devsecops2024/terraform-drift-starts-in-the-console
 
 In short: Madhu Kumar Yeluri (Fortune Technologies) at Conf42 DevSecOps 2024 on Terraform basics that hold up, from modules and remote state to secrets and drift checks
 

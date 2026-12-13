@@ -1,6 +1,6 @@
 # A developer roadmap starts with sticky notes and a severity vote
 
-Conf42 Blog, 2024-09-05. https://www.conf42.com/blog/platform2024/developer-roadmap-pain-points-to-backlog
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/platform2024/developer-roadmap-pain-points-to-backlog
 
 In short: Ruby Kaur (Best Egg) at Conf42 Platform Engineering 2024 on building a developer roadmap from engineers' pain points, from journey map to backlog
 

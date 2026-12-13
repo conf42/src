@@ -1,6 +1,6 @@
 # Conf42 Observability 2025 roundup: instrument, tame OTel, cut costs
 
-Conf42 Blog, 2025-06-06. https://www.conf42.com/blog/obs2025/observability-2025-roundup-instrumentation-otel-bills
+Conf42 Blog, 2026-11-09. https://www.conf42.com/blog/obs2025/observability-2025-roundup-instrumentation-otel-bills
 
 In short: Conf42 Observability 2025 in review, from config-driven instrumentation and eBPF to honest OpenTelemetry lessons, smaller bills, Kafka signals and identity.
 

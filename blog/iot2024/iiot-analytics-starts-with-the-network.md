@@ -1,6 +1,6 @@
 # Real-time IIoT analytics needs a real-time network first
 
-Conf42 Blog, 2024-12-19. https://www.conf42.com/blog/iot2024/iiot-analytics-starts-with-the-network
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/iot2024/iiot-analytics-starts-with-the-network
 
 In short: Akshat Kapoor (Alcatel-Lucent Enterprise) at Conf42 IoT 2024 on why best-effort networks can't carry real-time IIoT analytics, and what TSN, 5G and edge fix
 

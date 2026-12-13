@@ -1,6 +1,6 @@
 # Follow one trace from the React click to the Node.js backend
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/one-trace-from-react-click-to-node-backend
+Conf42 Blog, 2026-12-01. https://www.conf42.com/blog/sre2025/one-trace-from-react-click-to-node-backend
 
 In short: Twilio staff engineer Mohit Menghnani at Conf42 SRE 2025 on unified full-stack observability for React and Node.js with trace propagation.
 

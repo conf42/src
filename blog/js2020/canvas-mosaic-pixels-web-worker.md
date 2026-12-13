@@ -1,6 +1,6 @@
 # Five million pixels, five seconds, and why the worker saved the UI
 
-Conf42 Blog, 2020-09-30. https://www.conf42.com/blog/js2020/canvas-mosaic-pixels-web-worker
+Conf42 Blog, 2026-11-13. https://www.conf42.com/blog/js2020/canvas-mosaic-pixels-web-worker
 
 In short: Victor Lebrun (Theodo) at Conf42 JavaScript 2020 on turning Mapbox maps into colour mosaics with the Canvas API, and moving the work to a web worker
 

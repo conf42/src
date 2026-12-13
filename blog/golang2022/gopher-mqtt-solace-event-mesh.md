@@ -1,6 +1,6 @@
 # One Go publisher, one JavaScript MQTT subscriber, same broker
 
-Conf42 Blog, 2022-03-31. https://www.conf42.com/blog/golang2022/gopher-mqtt-solace-event-mesh
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/golang2022/gopher-mqtt-solace-event-mesh
 
 In short: Tamimi (Solace) at Conf42 Golang 2022 on fitting Go into event-driven architecture, from Paho MQTT and Watermill to a multi-protocol broker
 

@@ -1,6 +1,6 @@
 # How Nx generators and migrations tamed 150 Angular projects
 
-Conf42 Blog, 2025-01-23, updated 2026-11-09. https://www.conf42.com/blog/devops2025/migrating-150-angular-projects-with-nx
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/devops2025/migrating-150-angular-projects-with-nx
 
 In short: Muhammad Ahsan Ayaz of Scania at Conf42 DevOps 2025: moving a book's Angular projects into Nx, then using a migration to fix all of them at once.
 

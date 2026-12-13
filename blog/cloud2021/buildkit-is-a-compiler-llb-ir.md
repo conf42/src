@@ -1,6 +1,6 @@
 # docker build is a compiler, and BuildKit's LLB is its LLVM IR
 
-Conf42 Blog, 2021-04-29. https://www.conf42.com/blog/cloud2021/buildkit-is-a-compiler-llb-ir
+Conf42 Blog, 2026-11-12. https://www.conf42.com/blog/cloud2021/buildkit-is-a-compiler-llb-ir
 
 In short: Adam Gordon Bell (Earthly) at Conf42 Cloud Native 2021 on BuildKit as a compiler with front ends, an IR called LLB and back ends, with live demos
 

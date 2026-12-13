@@ -1,6 +1,6 @@
 # Where Salesforce AI fits in clinical trial management
 
-Conf42 Blog, 2025-04-03, updated 2026-11-09. https://www.conf42.com/blog/golang2025/salesforce-ai-clinical-trial-management
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/golang2025/salesforce-ai-clinical-trial-management
 
 In short: Harsha Vardhan Reddy Yeddula at Conf42 Golang 2025 on generative AI and Salesforce in clinical trial management: patient matching, documents, supply chains.
 

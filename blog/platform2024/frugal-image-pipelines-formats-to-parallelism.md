@@ -1,6 +1,6 @@
 # Frugal image pipelines start with the file format
 
-Conf42 Blog, 2024-09-05. https://www.conf42.com/blog/platform2024/frugal-image-pipelines-formats-to-parallelism
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/platform2024/frugal-image-pipelines-formats-to-parallelism
 
 In short: Anna Heng Chi (Amazon) at Conf42 Platform Engineering 2024 on cutting image pipeline cost with formats, adaptive compression, serverless and parallelism
 

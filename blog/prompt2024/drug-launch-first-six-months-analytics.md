@@ -1,6 +1,6 @@
 # A drug launch is won or lost in its first six months
 
-Conf42 Blog, 2024-11-14. https://www.conf42.com/blog/prompt2024/drug-launch-first-six-months-analytics
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/prompt2024/drug-launch-first-six-months-analytics
 
 In short: Harpreet Singh (Gilead Sciences) at Conf42 Prompt Engineering 2024 on the sales analytics, KPIs and data stack pharma uses to steer a drug launch.
 

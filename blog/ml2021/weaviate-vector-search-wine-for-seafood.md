@@ -1,6 +1,6 @@
 # Why keyword search can't find a wine for your seafood dinner
 
-Conf42 Blog, 2021-07-30. https://www.conf42.com/blog/ml2021/weaviate-vector-search-wine-for-seafood
+Conf42 Blog, 2026-11-12. https://www.conf42.com/blog/ml2021/weaviate-vector-search-wine-for-seafood
 
 In short: Laura Ham (SeMI Technologies) at Conf42 Machine Learning 2021 on Weaviate, the open source vector search engine, with live semantic and question-answering queries
 

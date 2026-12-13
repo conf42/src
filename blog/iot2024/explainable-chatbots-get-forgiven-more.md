@@ -1,6 +1,6 @@
 # Explain the chatbot's reasoning and users forgive its mistakes 40% more
 
-Conf42 Blog, 2024-12-19. https://www.conf42.com/blog/iot2024/explainable-chatbots-get-forgiven-more
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/iot2024/explainable-chatbots-get-forgiven-more
 
 In short: Shradha Kohli (Salesforce) at Conf42 Internet of Things (IoT) 2024 on a 150-user study of LIME, SHAP and counterfactuals for chatbot transparency
 

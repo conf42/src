@@ -1,6 +1,6 @@
 # Kubernetes security, one layer at a time from etcd to ingress
 
-Conf42 Blog, 2024-10-17. https://www.conf42.com/blog/im2024/kubernetes-security-four-layers
+Conf42 Blog, 2026-12-10. https://www.conf42.com/blog/im2024/kubernetes-security-four-layers
 
 In short: Manpreet Singh Sachdeva (Walmart Global Tech) at Conf42 Incident Management 2024 on securing Kubernetes control plane, nodes, workloads and network
 

@@ -1,6 +1,6 @@
 # Real-time topology turns Kubernetes logs and metrics into a map
 
-Conf42 Blog, 2025-01-23, updated 2026-11-09. https://www.conf42.com/blog/devops2025/real-time-topology-for-kubernetes-debugging
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/devops2025/real-time-topology-for-kubernetes-debugging
 
 In short: Amir Krayden of Senser at Conf42 DevOps 2025 on why logs, metrics and traces miss Kubernetes failures, and how eBPF-built topology adds the missing context.
 

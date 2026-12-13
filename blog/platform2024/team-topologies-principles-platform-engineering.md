@@ -1,6 +1,6 @@
 # Build the thinnest viable platform, and measure it by the team
 
-Conf42 Blog, 2024-09-05. https://www.conf42.com/blog/platform2024/team-topologies-principles-platform-engineering
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/platform2024/team-topologies-principles-platform-engineering
 
 In short: Cansu Kavili Ornek (Red Hat) and Val Yonchev (Team Topologies) at Conf42 Platform Engineering 2024 on Team Topologies principles for platforms
 

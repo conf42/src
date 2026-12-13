@@ -1,6 +1,6 @@
 # Blockchain as a tamper-proof audit trail for regulated test data
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/blockchain-audit-trails-test-data
+Conf42 Blog, 2026-12-01. https://www.conf42.com/blog/sre2025/blockchain-audit-trails-test-data
 
 In short: Sridhar Dachepelly of Dell Technologies at Conf42 SRE 2025 on using blockchain audit trails and smart contracts for test data compliance under HIPAA, SOX and FDA rules.
 

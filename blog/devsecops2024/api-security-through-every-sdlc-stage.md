@@ -1,6 +1,6 @@
 # APIs are like teenagers - a stage-by-stage API security checklist
 
-Conf42 Blog, 2024-12-05. https://www.conf42.com/blog/devsecops2024/api-security-through-every-sdlc-stage
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/devsecops2024/api-security-through-every-sdlc-stage
 
 In short: Anirudha Karandikar at Conf42 DevSecOps 2024 on building API security into design, development, testing, release, operations and monitoring
 

@@ -1,6 +1,6 @@
 # DevOps is 60% culture, so security has to ride along at every step
 
-Conf42 Blog, 2024-12-05. https://www.conf42.com/blog/devsecops2024/shift-left-azure-devops-github-key-vault
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/devsecops2024/shift-left-azure-devops-github-key-vault
 
 In short: Peter De Tender (Microsoft) at Conf42 DevSecOps 2024 on shifting security left in Azure DevOps and GitHub, from branch policies to Key Vault
 

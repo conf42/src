@@ -1,6 +1,6 @@
 # An HD camera and LED on a 5 mm tip change flexible endoscopy
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/hd-flexible-endoscopy-camera-on-the-tip
+Conf42 Blog, 2026-11-28. https://www.conf42.com/blog/ml2025/hd-flexible-endoscopy-camera-on-the-tip
 
 In short: Santosh Suresh (Johnson & Johnson) at Conf42 Machine Learning 2025 on CMOS sensors, LED-on-tip lighting and imaging modes in modern flexible endoscopes.
 

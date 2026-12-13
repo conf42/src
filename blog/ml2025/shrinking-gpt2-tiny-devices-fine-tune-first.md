@@ -1,6 +1,6 @@
 # Shrinking GPT-2 for tiny devices works only if you fine-tune first
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/shrinking-gpt2-tiny-devices-fine-tune-first
+Conf42 Blog, 2026-11-28. https://www.conf42.com/blog/ml2025/shrinking-gpt2-tiny-devices-fine-tune-first
 
 In short: Max Navrotsky (VGS) and Oleksandr Gordieiev at Conf42 Machine Learning 2025 on trimming, pruning and quantising GPT-2, and why distillation broke.
 

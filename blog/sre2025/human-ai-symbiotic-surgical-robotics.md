@@ -1,6 +1,6 @@
 # Surgical robots work best as partners that learn from surgeons
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/human-ai-symbiotic-surgical-robotics
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/sre2025/human-ai-symbiotic-surgical-robotics
 
 In short: Rajarshi Tarafdar of JP Morgan Chase at Conf42 SRE 2025 on human-AI symbiotic robotics, from tremor filtering to bidirectional learning in surgery.
 

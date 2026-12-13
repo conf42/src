@@ -1,6 +1,6 @@
 # Rolling out HSM-backed encryption across 50 Oracle databases
 
-Conf42 Blog, 2025-04-03, updated 2026-11-09. https://www.conf42.com/blog/golang2025/hsm-encryption-for-50-oracle-databases
+Conf42 Blog, 2026-12-02. https://www.conf42.com/blog/golang2025/hsm-encryption-for-50-oracle-databases
 
 In short: Krishna Anumula of LTIMindtree at Conf42 Golang 2025 on HSM-backed Oracle TDE across 50 databases, with automated key rotation and minimal downtime.
 

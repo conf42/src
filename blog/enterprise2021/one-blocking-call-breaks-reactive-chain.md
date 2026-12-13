@@ -1,6 +1,6 @@
 # One blocking call and your reactive Spring app is not reactive
 
-Conf42 Blog, 2021-03-26. https://www.conf42.com/blog/enterprise2021/one-blocking-call-breaks-reactive-chain
+Conf42 Blog, 2026-11-13. https://www.conf42.com/blog/enterprise2021/one-blocking-call-breaks-reactive-chain
 
 In short: Nicolas Frankel (Hazelcast) at Conf42 Enterprise Software 2021 on migrating Spring Boot from imperative to reactive in steps, with BlockHound to catch blocking calls
 

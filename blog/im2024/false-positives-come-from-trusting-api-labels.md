@@ -1,6 +1,6 @@
 # Your false positives start with trusting the label on the API
 
-Conf42 Blog, 2024-10-17. https://www.conf42.com/blog/im2024/false-positives-come-from-trusting-api-labels
+Conf42 Blog, 2026-12-10. https://www.conf42.com/blog/im2024/false-positives-come-from-trusting-api-labels
 
 In short: Rob Quiros (Caber Systems) at Conf42 Incident Management 2024 on tracing data lineage through API payloads to make access control deterministic
 

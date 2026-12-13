@@ -1,6 +1,6 @@
 # When every dashboard shows a symptom, map the dependencies
 
-Conf42 Blog, 2026-03-19, updated 2026-11-17. https://www.conf42.com/blog/sre2026/when-the-stack-lies-root-cause-virtana
+Conf42 Blog, 2026-11-09, updated 2026-11-17. https://www.conf42.com/blog/sre2026/when-the-stack-lies-root-cause-virtana
 
 In short: David McNerney and Daniel Raskin (Virtana) at Conf42 SRE 2026 on finding root cause with a system dependency graph, agents and an MCP server.
 

@@ -1,6 +1,6 @@
 # Why LLMs that never write code still train on code
 
-Conf42 Blog, 2025-03-20, updated 2026-11-09. https://www.conf42.com/blog/llms2025/code-in-pretraining-helps-non-code-tasks
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/llms2025/code-in-pretraining-helps-non-code-tasks
 
 In short: Antara Raman Sahay of Helmerich and Payne at Conf42 LLMs 2025 walks through Cohere research on how code in pre-training lifts reasoning and knowledge tasks.
 

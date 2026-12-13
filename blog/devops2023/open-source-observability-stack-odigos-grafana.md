@@ -1,6 +1,6 @@
 # Day-one observability for microservices, built from open source only
 
-Conf42 Blog, 2023-01-27. https://www.conf42.com/blog/devops2023/open-source-observability-stack-odigos-grafana
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/devops2023/open-source-observability-stack-odigos-grafana
 
 In short: Shubham Srivastava (Zenduty) at Conf42 DevOps 2023 on wiring Odigos, Prometheus, Loki, Tempo and Grafana into day-one observability without code changes
 

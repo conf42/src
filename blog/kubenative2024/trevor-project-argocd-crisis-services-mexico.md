@@ -1,6 +1,6 @@
 # How The Trevor Project took crisis services to Mexico on Argo CD
 
-Conf42 Blog, 2024-09-26. https://www.conf42.com/blog/kubenative2024/trevor-project-argocd-crisis-services-mexico
+Conf42 Blog, 2026-12-11. https://www.conf42.com/blog/kubenative2024/trevor-project-argocd-crisis-services-mexico
 
 In short: Paul Pham and Alfredo Pizana (The Trevor Project) at Conf42 Kube Native 2024 on moving crisis services to Kubernetes and Argo CD to launch in Mexico.
 

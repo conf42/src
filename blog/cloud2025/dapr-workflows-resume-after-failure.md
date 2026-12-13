@@ -1,6 +1,6 @@
 # Dapr workflows let a crashed job resume instead of restarting
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/dapr-workflows-resume-after-failure
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/cloud2025/dapr-workflows-resume-after-failure
 
 In short: Siri Varma Vegiraju of Microsoft at Conf42 Cloud Native 2025 on Dapr workflows, activities and replay for long-running jobs that survive pod failures.
 

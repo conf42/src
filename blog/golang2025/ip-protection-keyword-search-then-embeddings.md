@@ -1,6 +1,6 @@
 # Catching IP infringement at scale - keywords first, embeddings second
 
-Conf42 Blog, 2025-04-03. https://www.conf42.com/blog/golang2025/ip-protection-keyword-search-then-embeddings
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/golang2025/ip-protection-keyword-search-then-embeddings
 
 In short: Hemang Shah of Amazon at Conf42 Golang 2025 on detecting IP infringement with ML, from hybrid search and YOLO logo detection to Go pipelines.
 

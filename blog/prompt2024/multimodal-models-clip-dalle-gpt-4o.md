@@ -1,6 +1,6 @@
 # Computers finally meet us halfway, with eyes, ears and text at once
 
-Conf42 Blog, 2024-11-14. https://www.conf42.com/blog/prompt2024/multimodal-models-clip-dalle-gpt-4o
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/prompt2024/multimodal-models-clip-dalle-gpt-4o
 
 In short: Bethany Jepchumba (Microsoft) at Conf42 Prompt Engineering 2024 on how multimodal models such as CLIP, DALL-E and GPT-4o work, with demos
 

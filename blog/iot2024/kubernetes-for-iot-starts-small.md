@@ -1,6 +1,6 @@
 # Containers and Kubernetes for IoT, explained from the sealed box up
 
-Conf42 Blog, 2024-12-19. https://www.conf42.com/blog/iot2024/kubernetes-for-iot-starts-small
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/iot2024/kubernetes-for-iot-starts-small
 
 In short: MK Sirajuddin (Five9) at Conf42 Internet of Things (IoT) 2024 on why containers and Kubernetes suit IoT fleets, and what they cost you
 

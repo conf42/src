@@ -1,6 +1,6 @@
 # Six models, one Walmart dataset, and why XGBoost won the forecast
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/xgboost-walmart-sales-forecast-bakeoff
+Conf42 Blog, 2026-11-30. https://www.conf42.com/blog/ml2025/xgboost-walmart-sales-forecast-bakeoff
 
 In short: Jubin Thomas of Signet Jewelers compares six regressors on Walmart weekly sales at Conf42 Machine Learning 2025; XGBoost tops the test set.
 

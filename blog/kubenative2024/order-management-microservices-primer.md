@@ -1,6 +1,6 @@
 # Carving an order management system into microservices, one capability at a time
 
-Conf42 Blog, 2024-09-26. https://www.conf42.com/blog/kubenative2024/order-management-microservices-primer
+Conf42 Blog, 2026-12-11. https://www.conf42.com/blog/kubenative2024/order-management-microservices-primer
 
 In short: Jubin Thomas (Signet Jewelers) at Conf42 Kube Native 2024 on splitting order management into capability-sized microservices on Docker and Kubernetes
 

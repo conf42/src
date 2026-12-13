@@ -1,6 +1,6 @@
 # Why WebAssembly fits the edge, and where Go stands with it
 
-Conf42 Blog, 2025-04-03, updated 2026-11-09. https://www.conf42.com/blog/golang2025/webassembly-at-the-edge-edgee
+Conf42 Blog, 2026-11-09. https://www.conf42.com/blog/golang2025/webassembly-at-the-edge-edgee
 
 In short: Alex Casalboni of Edgee at Conf42 Golang 2025 on how CDNs became compute platforms, why Wasm suits the edge, and Go's WASI support.
 

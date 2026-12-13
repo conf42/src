@@ -1,6 +1,6 @@
 # Every sensor in your supply chain is also a way in
 
-Conf42 Blog, 2025-01-23, updated 2026-11-09. https://www.conf42.com/blog/devops2025/iot-sensors-widen-supply-chain-attack-surface
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/devops2025/iot-sensors-widen-supply-chain-attack-surface
 
 In short: Nathalie Takpah of ParcelP at Conf42 DevOps 2025: IoT made supply chains visible and efficient, and widened the attack surface. How to balance the two.
 

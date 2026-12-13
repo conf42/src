@@ -1,6 +1,6 @@
 # Split the monolith one function at a time, with shadow traffic
 
-Conf42 Blog, 2024-12-05. https://www.conf42.com/blog/devsecops2024/split-the-monolith-one-function-at-a-time
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/devsecops2024/split-the-monolith-one-function-at-a-time
 
 In short: Daniil Koshelev (Tinkoff) at Conf42 DevSecOps 2024 on moving from monolith to microservices by copying one function, comparing outputs, then shifting traffic
 

@@ -1,6 +1,6 @@
 # On-device LLMs fix privacy today, but need 30B parameters to beat the cloud
 
-Conf42 Blog, 2024-11-14. https://www.conf42.com/blog/prompt2024/on-device-llms-need-30-billion-parameters
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/prompt2024/on-device-llms-need-30-billion-parameters
 
 In short: Rishab Mehra (Pinnacle) at Conf42 Prompt Engineering 2024 on why on-device LLMs are safer and greener, and what it takes to reach GPT-4o quality locally
 

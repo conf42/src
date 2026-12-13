@@ -1,6 +1,6 @@
 # Your database password is older than half your team
 
-Conf42 Blog, 2022-12-02. https://www.conf42.com/blog/devsecops2022/dynamic-database-credentials-with-vault
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/devsecops2022/dynamic-database-credentials-with-vault
 
 In short: Dewan Ahmed (Aiven) at Conf42 DevSecOps 2022 on replacing static database passwords with short-lived, audited credentials from HashiCorp Vault
 

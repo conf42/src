@@ -1,6 +1,6 @@
 # Most microservice slowness starts in the database layer
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/performance-engineering-starts-at-the-database
+Conf42 Blog, 2026-12-01. https://www.conf42.com/blog/sre2025/performance-engineering-starts-at-the-database
 
 In short: Sudhakar Reddy Narra of ServiceNow at Conf42 SRE 2025 on query tuning, concurrency, layered caching, smart load balancing and chaos tests for fast, resilient services.
 

@@ -1,6 +1,6 @@
 # Nix packages as container layers, and the 127-layer wall in between
 
-Conf42 Blog, 2024-09-26. https://www.conf42.com/blog/kubenative2024/nix-packages-as-container-layers
+Conf42 Blog, 2026-12-10. https://www.conf42.com/blog/kubenative2024/nix-packages-as-container-layers
 
 In short: Leigh Capili (Flox) at Conf42 Kube Native 2024 on using Nix through Flox for reproducible dev environments, then as container layers
 

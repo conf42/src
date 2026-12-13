@@ -1,6 +1,6 @@
 # Put a security layer between your sales agent and your database
 
-Conf42 Blog, 2024-11-14. https://www.conf42.com/blog/prompt2024/security-layer-between-agent-and-database
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/prompt2024/security-layer-between-agent-and-database
 
 In short: Batandwa Mgutsi (BBD) at Conf42 Prompt Engineering 2024 on layered AI agents, a proxy-to-experts pattern and hallucination limits for side hustles.
 

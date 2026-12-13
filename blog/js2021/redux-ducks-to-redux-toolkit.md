@@ -1,6 +1,6 @@
 # Redux Toolkit slices are ducks that finally won
 
-Conf42 Blog, 2021-10-28. https://www.conf42.com/blog/js2021/redux-ducks-to-redux-toolkit
+Conf42 Blog, 2026-11-12. https://www.conf42.com/blog/js2021/redux-ducks-to-redux-toolkit
 
 In short: Sergii Zhuravel (Absio) at Conf42 JavaScript 2021 on structuring React/Redux apps by feature, from ducks and re-ducks to Redux Toolkit slices.
 

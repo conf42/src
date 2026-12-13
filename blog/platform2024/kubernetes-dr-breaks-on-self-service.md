@@ -1,6 +1,6 @@
 # Kubernetes DR is easy until ExternalDNS and cert-manager meet a second cluster
 
-Conf42 Blog, 2024-09-05. https://www.conf42.com/blog/platform2024/kubernetes-dr-breaks-on-self-service
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/platform2024/kubernetes-dr-breaks-on-self-service
 
 In short: Lev Andelman (TeraSky) at Conf42 Platform Engineering 2024 on why self-service DNS and certificates make Kubernetes disaster recovery tricky
 

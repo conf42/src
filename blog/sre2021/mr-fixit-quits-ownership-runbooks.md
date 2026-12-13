@@ -1,6 +1,6 @@
 # When Mr. Fixit quits, ownership and runbooks are all you have
 
-Conf42 Blog, 2021-09-30. https://www.conf42.com/blog/sre2021/mr-fixit-quits-ownership-runbooks
+Conf42 Blog, 2026-11-12. https://www.conf42.com/blog/sre2021/mr-fixit-quits-ownership-runbooks
 
 In short: Cristina Buenahora Bustamante (Cortex) at Conf42 SRE 2021 on spreading the SRE mindset through ownership, runbooks, blameless retros and tech debt as debt.
 

@@ -1,6 +1,6 @@
 # 63 Raspberry Pis, one Postgres cluster, and a 300 Mbps bottleneck
 
-Conf42 Blog, 2024-12-19. https://www.conf42.com/blog/iot2024/raspberry-pi-postgres-cluster-hard-way
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/iot2024/raspberry-pi-postgres-cluster-hard-way
 
 In short: Guillermo Ruiz (AWS) at Conf42 Internet of Things (IoT) 2024 on building a 63-node Raspberry Pi K3s and StackGres cluster, and what broke on the way
 

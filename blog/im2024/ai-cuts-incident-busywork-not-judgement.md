@@ -1,6 +1,6 @@
 # At 2am, let the AI write the status update
 
-Conf42 Blog, 2024-10-17. https://www.conf42.com/blog/im2024/ai-cuts-incident-busywork-not-judgement
+Conf42 Blog, 2026-12-11. https://www.conf42.com/blog/im2024/ai-cuts-incident-busywork-not-judgement
 
 In short: Spiros Economakis (Mattermost) at Conf42 Incident Management 2024 on using GenAI to triage, write updates and draft postmortems so SREs can fix
 

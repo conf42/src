@@ -1,6 +1,6 @@
 # Conf42 Platform Engineering 2026: when agents become platform users
 
-Conf42 Blog, 2026-11-06. https://www.conf42.com/blog/platform2026/platform-engineering-2026-roundup-agents-as-users
+Conf42 Blog, 2026-11-09. https://www.conf42.com/blog/platform2026/platform-engineering-2026-roundup-agents-as-users
 
 In short: The Conf42 Platform Engineering 2026 roundup - 26 talks on agents as platform users, delegated authority, GenAI as a platform primitive and real-time data.
 

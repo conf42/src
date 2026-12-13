@@ -1,6 +1,6 @@
 # High availability survives a zone; fault tolerance survives the region
 
-Conf42 Blog, 2022-04-29. https://www.conf42.com/blog/cloud2022/multi-region-aws-checklist-layer-by-layer
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/cloud2022/multi-region-aws-checklist-layer-by-layer
 
 In short: Ana Van Straaten (Globant) at Conf42 Cloud Native 2022 on taking a single-region AWS service multi-region, layer by layer
 

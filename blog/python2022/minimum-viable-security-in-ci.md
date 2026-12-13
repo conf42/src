@@ -1,6 +1,6 @@
 # Minimum viable security is five jobs in your CI pipeline
 
-Conf42 Blog, 2022-01-27. https://www.conf42.com/blog/python2022/minimum-viable-security-in-ci
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/python2022/minimum-viable-security-in-ci
 
 In short: David Melamed (Jit) at Conf42 Python 2022 on minimum viable security, wiring Bandit, Gitleaks, Safety, ZAP and an MFA check into GitHub Actions
 

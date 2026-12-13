@@ -1,6 +1,6 @@
 # Teaching SageMaker BlazingText Tamil from a Wikipedia dump
 
-Conf42 Blog, 2021-07-30. https://www.conf42.com/blog/ml2021/tamil-word-embeddings-sagemaker-blazingtext
+Conf42 Blog, 2026-11-12. https://www.conf42.com/blog/ml2021/tamil-word-embeddings-sagemaker-blazingtext
 
 In short: Dinesh Subramani (AWS) at Conf42 Machine Learning 2021 on learning Tamil word embeddings with the SageMaker BlazingText algorithm, from wiki dump to endpoint
 

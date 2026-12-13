@@ -1,6 +1,6 @@
 # Smart city data is messy, and NiFi is how Tim Spann tames it
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/smart-city-data-pipelines-nifi-snowflake
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/cloud2025/smart-city-data-pipelines-nifi-snowflake
 
 In short: Tim Spann of Snowflake at Conf42 Cloud Native 2025 pipes transit, traffic and sensor feeds through Apache NiFi into Snowflake and Iceberg, with a live TRANSCOM demo.
 

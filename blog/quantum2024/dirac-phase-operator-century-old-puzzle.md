@@ -1,6 +1,6 @@
 # Quantum theory still has no clean phase operator, and Dirac knew it in 1927
 
-Conf42 Blog, 2024-06-27. https://www.conf42.com/blog/quantum2024/dirac-phase-operator-century-old-puzzle
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/quantum2024/dirac-phase-operator-century-old-puzzle
 
 In short: Pranav Srikanth (QuGain Quantum Technologies) at Conf42 Quantum Computing 2024 on why nobody has defined a proper quantum phase operator since Dirac
 

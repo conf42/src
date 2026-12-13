@@ -1,6 +1,6 @@
 # Conf42 Prompt Engineering 2025 roundup: framing, ranking, delivery
 
-Conf42 Blog, 2025-11-07. https://www.conf42.com/blog/prompt2025/prompt-engineering-2025-roundup-framing-ranking
+Conf42 Blog, 2026-11-09. https://www.conf42.com/blog/prompt2025/prompt-engineering-2025-roundup-framing-ranking
 
 In short: Conf42 Prompt Engineering 2025 in review, from prompt psychology and LLM pairwise ranking to Medicare compliance, eBay seller tools and AI networking.
 

@@ -1,6 +1,6 @@
 # Your cloud SIEM caught 30 secret reads and missed the batch call
 
-Conf42 Blog, 2024-03-22. https://www.conf42.com/blog/cloud2024/emulate-attack-find-detection-gap
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/cloud2024/emulate-attack-find-detection-gap
 
 In short: Kennedy Torkura (Mitigant) at Conf42 Cloud Native 2024 on testing cloud threat detections by emulating real attacker techniques
 

@@ -1,6 +1,6 @@
 # AI call routing takes first-contact resolution from 45% to 80%
 
-Conf42 Blog, 2024-12-19. https://www.conf42.com/blog/iot2024/ai-call-routing-first-contact-resolution
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/iot2024/ai-call-routing-first-contact-resolution
 
 In short: Naga Praneeth Yerram (Informatica) at Conf42 Internet of Things (IoT) 2024 on AI in unified communications, from call routing to transcription
 

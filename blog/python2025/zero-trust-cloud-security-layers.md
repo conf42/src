@@ -1,6 +1,6 @@
 # Cloud security in layers, from zero trust to post-quantum crypto
 
-Conf42 Blog, 2025-02-06. https://www.conf42.com/blog/python2025/zero-trust-cloud-security-layers
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/python2025/zero-trust-cloud-security-layers
 
 In short: Sandeep Batchu of Microsoft at Conf42 Python 2025 on zero trust, IAM, ML threat detection, micro-segmentation and compliance automation for cloud apps.
 

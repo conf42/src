@@ -1,6 +1,6 @@
 # A stockout is an incident, and forecasting is its early warning
 
-Conf42 Blog, 2024-10-17. https://www.conf42.com/blog/im2024/forecasting-turns-stockouts-into-early-warnings
+Conf42 Blog, 2026-12-10. https://www.conf42.com/blog/im2024/forecasting-turns-stockouts-into-early-warnings
 
 In short: Sijo Valayakkad Manikandan (Nike) at Conf42 Incident Management 2024 on demand forecasting that moves retail incident response from reactive to proactive
 

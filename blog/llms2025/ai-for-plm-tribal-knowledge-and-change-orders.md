@@ -1,6 +1,6 @@
 # AI's first job in PLM is recovering tribal knowledge
 
-Conf42 Blog, 2025-03-20, updated 2026-11-09. https://www.conf42.com/blog/llms2025/ai-for-plm-tribal-knowledge-and-change-orders
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/llms2025/ai-for-plm-tribal-knowledge-and-change-orders
 
 In short: Krishna Baride of Cummins at Conf42 LLMs 2025 on legacy PLM, untraceable change orders, tribal knowledge and where AI fits in product development.
 

@@ -1,6 +1,6 @@
 # Health insurance claims run in nightly batches, and Kubernetes fits that shape
 
-Conf42 Blog, 2024-09-26. https://www.conf42.com/blog/kubenative2024/healthcare-claims-ansible-to-argocd-eks
+Conf42 Blog, 2026-12-11. https://www.conf42.com/blog/kubenative2024/healthcare-claims-ansible-to-argocd-eks
 
 In short: Shiva Kumar Chinnam (Rialtic) at Conf42 Kube Native 2024 on moving healthcare claims processing from Ansible on bare metal to EKS and Argo CD
 

@@ -1,6 +1,6 @@
 # A 1999 threat model still fits your 2022 CI/CD pipeline
 
-Conf42 Blog, 2022-12-01. https://www.conf42.com/blog/devsecops2022/stride-threat-model-for-ci-cd-pipelines
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/devsecops2022/stride-threat-model-for-ci-cd-pipelines
 
 In short: Darren Richardson (Eficode) at Conf42 DevSecOps 2022 on applying Microsoft's STRIDE model to every trust boundary of a modern DevOps toolchain
 

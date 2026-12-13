@@ -1,6 +1,6 @@
 # Every bank call analysed, not sampled, on serverless AWS
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/serverless-call-center-analytics-on-aws
+Conf42 Blog, 2026-11-29. https://www.conf42.com/blog/ml2025/serverless-call-center-analytics-on-aws
 
 In short: Neha Thakur (AWS) at Conf42 Machine Learning 2025 builds a serverless pipeline that turns bank calls and chats into sentiment and topic dashboards.
 

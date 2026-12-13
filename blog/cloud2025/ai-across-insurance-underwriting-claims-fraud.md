@@ -1,6 +1,6 @@
 # AI in insurance, from underwriting to fraud, and the legacy in between
 
-Conf42 Blog, 2025-03-06. https://www.conf42.com/blog/cloud2025/ai-across-insurance-underwriting-claims-fraud
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/cloud2025/ai-across-insurance-underwriting-claims-fraud
 
 In short: Bhaskara Beeraka of American Family Insurance at Conf42 Cloud Native 2025 surveys AI in underwriting, claims and fraud, and the legacy data hurdles.
 

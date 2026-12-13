@@ -1,6 +1,6 @@
 # The SRE mindset starts with the customer and assumes failure
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/curious-sre-mindset-design-for-failure
+Conf42 Blog, 2026-12-01. https://www.conf42.com/blog/sre2025/curious-sre-mindset-design-for-failure
 
 In short: Google's Saurabh Phaltane at Conf42 SRE 2025 on the habits behind reliable systems: customer-first metrics, designing for failure, T-shaped learning.
 

@@ -1,6 +1,6 @@
 # K8sGPT turns cluster errors into fixes, and your LLM can stay local
 
-Conf42 Blog, 2025-01-23, updated 2026-11-09. https://www.conf42.com/blog/devops2025/k8sgpt-ai-triage-for-managed-kubernetes
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/devops2025/k8sgpt-ai-triage-for-managed-kubernetes
 
 In short: Kosseila Haddalene of cloudthrill at Conf42 DevOps 2025: K8sGPT's analyzers, AI backends, anonymisation and operator mode on a managed OCI cluster.
 

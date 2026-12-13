@@ -1,6 +1,6 @@
 # SecretOps, or how to stop asking Steve for the .env file
 
-Conf42 Blog, 2024-12-05. https://www.conf42.com/blog/devsecops2024/secretops-five-layers-past-the-env-file
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/devsecops2024/secretops-five-layers-past-the-env-file
 
 In short: Nic Manoogian (Doppler) at Conf42 DevSecOps 2024 on SecretOps, a five-layer framework for storing, governing, syncing, rotating and auditing secrets
 

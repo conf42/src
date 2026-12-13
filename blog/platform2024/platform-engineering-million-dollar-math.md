@@ -1,6 +1,6 @@
 # The million-dollar platform is a spreadsheet before it's a portal
 
-Conf42 Blog, 2024-09-05. https://www.conf42.com/blog/platform2024/platform-engineering-million-dollar-math
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/platform2024/platform-engineering-million-dollar-math
 
 In short: Krzysztof Halasa (BlueSoft) at Conf42 Platform Engineering 2024 on why a platform is an org change, and the $1.44M a year it saves
 

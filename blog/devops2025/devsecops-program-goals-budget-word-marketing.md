@@ -1,6 +1,6 @@
 # Start DevSecOps with performance goals, training money and nicer words
 
-Conf42 Blog, 2025-01-23, updated 2026-11-09. https://www.conf42.com/blog/devops2025/devsecops-program-goals-budget-word-marketing
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/devops2025/devsecops-program-goals-budget-word-marketing
 
 In short: Josh Hankins, Consulting CISO at CBTS, at Conf42 DevOps 2025 on launching DevSecOps with goals, training budget, champions and evaluation points.
 

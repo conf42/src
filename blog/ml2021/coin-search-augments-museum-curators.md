@@ -1,6 +1,6 @@
 # Teaching a model to read 2,000-year-old Roman coins
 
-Conf42 Blog, 2021-07-29. https://www.conf42.com/blog/ml2021/coin-search-augments-museum-curators
+Conf42 Blog, 2026-11-12. https://www.conf42.com/blog/ml2021/coin-search-augments-museum-curators
 
 In short: Nicolas Metallo (AWS) at Conf42 Machine Learning 2021 on cleaning up phone photos of ancient coins so visual search can match them to a museum collection
 

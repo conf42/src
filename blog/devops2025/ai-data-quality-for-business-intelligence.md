@@ -1,6 +1,6 @@
 # Bad data is the BI problem, and AI can clean it at scale
 
-Conf42 Blog, 2025-01-23, updated 2026-11-09. https://www.conf42.com/blog/devops2025/ai-data-quality-for-business-intelligence
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/devops2025/ai-data-quality-for-business-intelligence
 
 In short: Shashank Reddy Beeravelly of Walmart at Conf42 DevOps 2025 on using AI to find, fix and fill data quality gaps in finance and manufacturing.
 

@@ -1,6 +1,6 @@
 # What a decade of scrappy NLP side projects teaches about AI
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/nine-years-of-nlp-side-projects
+Conf42 Blog, 2026-12-01. https://www.conf42.com/blog/ml2025/nine-years-of-nlp-side-projects
 
 In short: Microsoft engineer Aroma Rodrigues at Conf42 Machine Learning 2025 replays her open source NLP projects, from blame parsers to SNLI bullshit detectors.
 

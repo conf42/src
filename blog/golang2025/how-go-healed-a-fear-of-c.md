@@ -1,6 +1,6 @@
 # How Go cured one engineer's fear of C and pointers
 
-Conf42 Blog, 2025-04-03, updated 2026-11-09. https://www.conf42.com/blog/golang2025/how-go-healed-a-fear-of-c
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/golang2025/how-go-healed-a-fear-of-c
 
 In short: Namkat Cedrick of Iknite Studio at Conf42 Golang 2025 on writing C on paper, finally getting pointers in Go, and building a Go community in Central Africa.
 

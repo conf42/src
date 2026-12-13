@@ -1,6 +1,6 @@
 # Multi-zone is the sweet spot of high availability, and physics explains why
 
-Conf42 Blog, 2021-10-01. https://www.conf42.com/blog/sre2021/five-levels-of-high-availability-trade-offs
+Conf42 Blog, 2026-11-12. https://www.conf42.com/blog/sre2021/five-levels-of-high-availability-trade-offs
 
 In short: Rafal Leszko (Hazelcast) at Conf42 Site Reliability Engineering 2021 on five high availability levels and what each costs in latency and consistency
 

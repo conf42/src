@@ -1,6 +1,6 @@
 # Stop sending pineapple coupons in winter, says the ML
 
-Conf42 Blog, 2024-10-17. https://www.conf42.com/blog/im2024/coupon-personalization-ml-retail
+Conf42 Blog, 2026-12-10. https://www.conf42.com/blog/im2024/coupon-personalization-ml-retail
 
 In short: Anandakumar Kumaravelu (SADA, An Insight company) at Conf42 Incident Management 2024 on machine learning that personalises retail coupons per customer
 

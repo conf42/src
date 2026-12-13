@@ -1,6 +1,6 @@
 # AI at every stage of the DevOps loop, plus a Kubernetes Alexa skill
 
-Conf42 Blog, 2025-01-23, updated 2026-11-09. https://www.conf42.com/blog/devops2025/ai-at-every-stage-of-the-devops-loop
+Conf42 Blog, 2026-12-07. https://www.conf42.com/blog/devops2025/ai-at-every-stage-of-the-devops-loop
 
 In short: Alejandro Mercado of KMMX at Conf42 DevOps 2025 tours AI tools across plan, code, test and operate, and demos an Alexa skill that manages Kubernetes.
 

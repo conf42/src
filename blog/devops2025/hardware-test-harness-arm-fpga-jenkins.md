@@ -1,6 +1,6 @@
 # How Analog Devices runs CI on real ARM and FPGA boards
 
-Conf42 Blog, 2025-01-23, updated 2026-11-09. https://www.conf42.com/blog/devops2025/hardware-test-harness-arm-fpga-jenkins
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/devops2025/hardware-test-harness-arm-fpga-jenkins
 
 In short: Stefan Raus of Analog Devices at Conf42 DevOps 2025 on a hardware test harness with Jenkins, Artifactory, NetBox, golden boot files and results on GitHub PRs.
 

@@ -1,6 +1,6 @@
 # Where serverless AWS bills leak, from CloudWatch logs to 10 GB Lambdas
 
-Conf42 Blog, 2025-01-23, updated 2026-11-09. https://www.conf42.com/blog/devops2025/frugal-serverless-aws-cost-tips-yan-cui
+Conf42 Blog, 2026-12-07. https://www.conf42.com/blog/devops2025/frugal-serverless-aws-cost-tips-yan-cui
 
 In short: Yan Cui, AWS Serverless Hero at Lumigo, at Conf42 DevOps 2025 on billing alarms, CloudWatch log costs, right-sizing Lambda memory and Lambda-to-Lambda calls.
 

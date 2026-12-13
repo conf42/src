@@ -1,6 +1,6 @@
 # Event-driven middleware for healthcare claims and eligibility
 
-Conf42 Blog, 2025-04-03. https://www.conf42.com/blog/golang2025/event-driven-claims-and-eligibility-for-payors
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/golang2025/event-driven-claims-and-eligibility-for-payors
 
 In short: Suman Neela of AppsTek at Conf42 Golang 2025 on real-time integration for payors, with event-driven claim status, message brokers and edge processing.
 

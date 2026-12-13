@@ -1,6 +1,6 @@
 # Conf42 SRE 2026 roundup: quiet failures, agentic ops, resilience
 
-Conf42 Blog, 2026-03-20. https://www.conf42.com/blog/sre2026/sre-2026-roundup-quiet-failures-agentic-ops
+Conf42 Blog, 2026-11-09. https://www.conf42.com/blog/sre2026/sre-2026-roundup-quiet-failures-agentic-ops
 
 In short: Conf42 Site Reliability Engineering 2026 in review, from HTTP/2 load balancing traps and in-place pod resize to MCP incident agents and resilience testing.
 

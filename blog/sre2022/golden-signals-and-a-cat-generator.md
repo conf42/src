@@ -1,6 +1,6 @@
 # Four golden signals, one Grafana dashboard and a cat generator
 
-Conf42 Blog, 2022-06-10. https://www.conf42.com/blog/sre2022/golden-signals-and-a-cat-generator
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/sre2022/golden-signals-and-a-cat-generator
 
 In short: Michael McAllister (Teleport) at Conf42 Site Reliability Engineering 2022 on latency, traffic, errors and saturation as the starting point for actionable monitoring
 

@@ -1,6 +1,6 @@
 # Notifications that know when, where and whether to arrive
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/notifications-that-know-when-to-arrive
+Conf42 Blog, 2026-11-29. https://www.conf42.com/blog/ml2025/notifications-that-know-when-to-arrive
 
 In short: Microsoft's Ankita Kamat at Conf42 Machine Learning 2025 on ML filtering, send-time prediction and adaptive throttling for notifications at scale.
 

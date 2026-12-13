@@ -1,6 +1,6 @@
 # Write the prompt for the priciest model, then walk it down the menu
 
-Conf42 Blog, 2024-11-14. https://www.conf42.com/blog/prompt2024/fewer-tokens-cheaper-model-same-answer
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/prompt2024/fewer-tokens-cheaper-model-same-answer
 
 In short: Maxim Salnikov (Microsoft) at Conf42 Prompt Engineering 2024 on prompt anatomy, token economics, LLMLingua compression and the tools for LLM apps.
 

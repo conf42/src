@@ -1,6 +1,6 @@
 # Twenty WAFs in a row won't save a server that is down at layer 4
 
-Conf42 Blog, 2024-12-05. https://www.conf42.com/blog/devsecops2024/waf-alone-wont-save-your-server
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/devsecops2024/waf-alone-wont-save-your-server
 
 In short: Lukasz Karwacki (Gcore) at Conf42 DevSecOps 2024 on why web app protection and L3/L4 DDoS protection only work together
 

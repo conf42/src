@@ -1,6 +1,6 @@
 # Catch the duplicate API at commit time, not three years later
 
-Conf42 Blog, 2024-10-17. https://www.conf42.com/blog/im2024/llm-similarity-check-stops-duplicate-apis
+Conf42 Blog, 2026-12-11. https://www.conf42.com/blog/im2024/llm-similarity-check-stops-duplicate-apis
 
 In short: Anirudha Karandikar (Fortune 500 Company) at Conf42 Incident Management 2024 on taming API sprawl with a central contract repo, CI gates and an LLM
 

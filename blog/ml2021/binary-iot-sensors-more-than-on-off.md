@@ -1,6 +1,6 @@
 # A motion sensor says more than on or off, if you engineer the features
 
-Conf42 Blog, 2021-07-29. https://www.conf42.com/blog/ml2021/binary-iot-sensors-more-than-on-off
+Conf42 Blog, 2026-11-12. https://www.conf42.com/blog/ml2021/binary-iot-sensors-more-than-on-off
 
 In short: Nidal Albeiruti (AWS) at Conf42 Machine Learning 2021 on time windows, elapsed times and region features from binary IoT sensors, plus SageMaker Data Wrangler
 

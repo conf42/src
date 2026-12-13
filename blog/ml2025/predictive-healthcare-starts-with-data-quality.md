@@ -1,6 +1,6 @@
 # Predicting cardiac events early starts with boring data quality
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/predictive-healthcare-starts-with-data-quality
+Conf42 Blog, 2026-11-30. https://www.conf42.com/blog/ml2025/predictive-healthcare-starts-with-data-quality
 
 In short: Darshan Patel explains at Conf42 Machine Learning 2025 the data pipeline and explainability work behind predictive healthcare AI.
 

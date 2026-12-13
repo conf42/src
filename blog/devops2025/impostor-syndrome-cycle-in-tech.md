@@ -1,6 +1,6 @@
 # Impostor syndrome runs in a loop, and you can break the loop
 
-Conf42 Blog, 2025-01-23, updated 2026-11-09. https://www.conf42.com/blog/devops2025/impostor-syndrome-cycle-in-tech
+Conf42 Blog, 2026-12-07. https://www.conf42.com/blog/devops2025/impostor-syndrome-cycle-in-tech
 
 In short: Pawel Zajaczkowski of Xebia at Conf42 DevOps 2025 maps the impostor cycle, the biases that feed it, and practical ways to step out of it.
 

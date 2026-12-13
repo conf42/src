@@ -1,6 +1,6 @@
 # A free invite-only site, and the Airtable injection hiding in it
 
-Conf42 Blog, 2022-11-17. https://www.conf42.com/blog/js2022/nextjs-airtable-invite-site-formula-injection
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/js2022/nextjs-airtable-invite-site-formula-injection
 
 In short: Luciano Mammino (fourTheorem) at Conf42 JavaScript 2022 on a zero-cost invite site with Next.js, Vercel and Airtable, plus the formula injection to avoid
 

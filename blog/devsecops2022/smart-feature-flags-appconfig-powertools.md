@@ -1,6 +1,6 @@
 # Test the feature flag when it's off, not just when it's on
 
-Conf42 Blog, 2022-12-02. https://www.conf42.com/blog/devsecops2022/smart-feature-flags-appconfig-powertools
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/devsecops2022/smart-feature-flags-appconfig-powertools
 
 In short: Ran Isenberg (CyberArk) at Conf42 DevSecOps 2022 on rule-based feature flags with AWS AppConfig and Lambda Powertools, from dev to retirement
 

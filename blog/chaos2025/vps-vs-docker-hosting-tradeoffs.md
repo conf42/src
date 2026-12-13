@@ -1,6 +1,6 @@
 # VPS or Docker? How to choose, and what one migration saved
 
-Conf42 Blog, 2025-02-20. https://www.conf42.com/blog/chaos2025/vps-vs-docker-hosting-tradeoffs
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/chaos2025/vps-vs-docker-hosting-tradeoffs
 
 In short: Vivek Kumar at Conf42 Chaos Engineering 2025 compares VPS hosting with Docker and Kubernetes, with the Swoo app's move from 85 to 67 EC2 instances.
 

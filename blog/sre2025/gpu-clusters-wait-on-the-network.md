@@ -1,6 +1,6 @@
 # Your GPU cluster is waiting on the network, not the GPUs
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/gpu-clusters-wait-on-the-network
+Conf42 Blog, 2026-12-01. https://www.conf42.com/blog/sre2025/gpu-clusters-wait-on-the-network
 
 In short: Murali Krishna Reddy Mandalapu of Renesas at Conf42 SRE 2025 on interconnect bottlenecks in GPU HPC clusters, RDMA, topologies and adaptive routing.
 

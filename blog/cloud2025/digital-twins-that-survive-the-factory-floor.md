@@ -1,6 +1,6 @@
 # Five patterns for digital twins that survive the factory floor
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/digital-twins-that-survive-the-factory-floor
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/cloud2025/digital-twins-that-survive-the-factory-floor
 
 In short: Vinoth Manamala of TIBCO Software at Conf42 Cloud Native 2025 on five patterns that keep AI digital twins useful in real factories.
 

@@ -1,6 +1,6 @@
 # Why BLEU gives a perfect answer 0.016, and what to measure instead
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/beyond-bleu-rouge-evaluating-llms-factscore-geval
+Conf42 Blog, 2026-11-28. https://www.conf42.com/blog/ml2025/beyond-bleu-rouge-evaluating-llms-factscore-geval
 
 In short: Alok Ranjan (Dropbox) and Saurabh Suman at Conf42 Machine Learning 2025 on replacing n-gram metrics with FactScore, LLM-as-judge, G-Eval and RAG evaluation.
 

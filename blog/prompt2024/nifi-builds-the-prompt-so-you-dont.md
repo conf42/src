@@ -1,6 +1,6 @@
 # Let Apache NiFi build the prompt, and let Milvus skip the LLM call
 
-Conf42 Blog, 2024-11-14. https://www.conf42.com/blog/prompt2024/nifi-builds-the-prompt-so-you-dont
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/prompt2024/nifi-builds-the-prompt-so-you-dont
 
 In short: Tim Spann (Zilliz) at Conf42 Prompt Engineering 2024 on automating prompt building with Apache NiFi 2.0 pipelines and Milvus vector search
 

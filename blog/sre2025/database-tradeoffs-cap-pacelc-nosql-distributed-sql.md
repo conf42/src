@@ -1,6 +1,6 @@
 # From Codd to ScyllaDB, every database step is a trade-off
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/database-tradeoffs-cap-pacelc-nosql-distributed-sql
+Conf42 Blog, 2026-12-02. https://www.conf42.com/blog/sre2025/database-tradeoffs-cap-pacelc-nosql-distributed-sql
 
 In short: Andrei Manakov of ShareChat at Conf42 SRE 2025 on CAP, PACELC, replication, sharding, tunable consistency and when relational is still the right call.
 

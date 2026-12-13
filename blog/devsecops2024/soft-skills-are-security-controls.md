@@ -1,6 +1,6 @@
 # Social engineers hack people, so defenders need people skills
 
-Conf42 Blog, 2024-12-05. https://www.conf42.com/blog/devsecops2024/soft-skills-are-security-controls
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/devsecops2024/soft-skills-are-security-controls
 
 In short: Victor Onyenagubom (Teesside University) at Conf42 DevSecOps 2024 on why communication, empathy and collaboration belong in a DevSecOps security culture
 

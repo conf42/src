@@ -1,6 +1,6 @@
 # Sofascore scaled to 25 million users on Varnish and bare metal
 
-Conf42 Blog, 2025-01-23, updated 2026-11-09. https://www.conf42.com/blog/devops2025/sofascore-scaling-on-varnish-and-bare-metal
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/devops2025/sofascore-scaling-on-varnish-and-bare-metal
 
 In short: Josip Stuhli, CTO of Sofascore, at Conf42 DevOps 2025 on scaling a live-score app with layered Varnish caching, Postgres, queues and a move off the cloud.
 

@@ -1,6 +1,6 @@
 # Go in healthcare, education and sustainability projects
 
-Conf42 Blog, 2025-04-03. https://www.conf42.com/blog/golang2025/golang-for-healthcare-education-and-sustainability
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/golang2025/golang-for-healthcare-education-and-sustainability
 
 In short: Satish Puram of Deloitte at Conf42 Golang 2025 on Go-based systems for telemedicine, learning platforms and energy monitoring, and what made them land.
 

@@ -1,6 +1,6 @@
 # Reinforcement learning makes the exam adapt to the learner
 
-Conf42 Blog, 2024-12-05. https://www.conf42.com/blog/devsecops2024/reinforcement-learning-for-adaptive-assessments
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/devsecops2024/reinforcement-learning-for-adaptive-assessments
 
 In short: Vijay Kumar Valaboju (Microsoft) at Conf42 DevSecOps 2024 on reinforcement learning for adaptive assessments, from K-12 to security certification prep
 

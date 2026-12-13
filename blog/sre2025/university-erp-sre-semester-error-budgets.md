@@ -1,6 +1,6 @@
 # University ERPs need error budgets that follow the semester
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/university-erp-sre-semester-error-budgets
+Conf42 Blog, 2026-12-02. https://www.conf42.com/blog/sre2025/university-erp-sre-semester-error-budgets
 
 In short: Sanjiv Bhagat at Conf42 SRE 2025 on semester-aware SLOs, chaos game days and immutable infrastructure for cloud ERP systems in higher education.
 

@@ -1,6 +1,6 @@
 # For now turns into forever, so make admin access expire
 
-Conf42 Blog, 2023-05-04. https://www.conf42.com/blog/sre2023/just-in-time-access-replaces-admin-accounts
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/sre2023/just-in-time-access-replaces-admin-accounts
 
 In short: Travis Rodgers (Teleport) at Conf42 Site Reliability Engineering 2023 on replacing standing admin accounts with approved, expiring just-in-time access
 

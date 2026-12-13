@@ -1,6 +1,6 @@
 # Grow a monolith until it hurts, then build a Stonehenge
 
-Conf42 Blog, 2021-04-30. https://www.conf42.com/blog/cloud2021/galls-law-stonehenge-self-sufficient-apps
+Conf42 Blog, 2026-11-12. https://www.conf42.com/blog/cloud2021/galls-law-stonehenge-self-sufficient-apps
 
 In short: Fabricio Buzeto (bxblue) at Conf42 Cloud Native 2021 on Gall's law, stretching simple systems, and splitting a Rails monolith into self-sufficient apps
 

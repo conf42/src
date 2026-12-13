@@ -1,6 +1,6 @@
 # A CFO's case for LLMs, from fraud to cash flow to compliance
 
-Conf42 Blog, 2025-03-20. https://www.conf42.com/blog/llms2025/cfo-llms-fraud-cash-flow-compliance
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/llms2025/cfo-llms-fraud-cash-flow-compliance
 
 In short: CFO and CLO Andriy Bagryantsev at Conf42 LLMs 2025 on LLMs reading the unstructured text finance ignored, for fraud, cash flow and compliance.
 

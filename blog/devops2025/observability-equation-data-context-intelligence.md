@@ -1,6 +1,6 @@
 # Observability's next decade runs on data, context and AI agents
 
-Conf42 Blog, 2025-01-23, updated 2026-11-09. https://www.conf42.com/blog/devops2025/observability-equation-data-context-intelligence
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/devops2025/observability-equation-data-context-intelligence
 
 In short: Shyam Sreevalsan of Netdata at Conf42 DevOps 2025 proposes a new observability equation of data, context and intelligence, and argues for decentralised stacks.
 

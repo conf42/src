@@ -1,6 +1,6 @@
 # Threat modeling for developers starts with three questions
 
-Conf42 Blog, 2025-01-23, updated 2026-11-09. https://www.conf42.com/blog/devops2025/threat-modeling-stride-in-devops-pipelines
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/devops2025/threat-modeling-stride-in-devops-pipelines
 
 In short: Krishna Chaitanya Rudraraju of Microsoft at Conf42 DevOps 2025 on fitting threat modeling and STRIDE into DevOps pipelines without slowing delivery.
 

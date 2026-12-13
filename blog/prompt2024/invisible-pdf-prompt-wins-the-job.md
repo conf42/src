@@ -1,6 +1,6 @@
 # White text in a PDF can make your résumé screener hire anyone
 
-Conf42 Blog, 2024-11-14. https://www.conf42.com/blog/prompt2024/invisible-pdf-prompt-wins-the-job
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/prompt2024/invisible-pdf-prompt-wins-the-job
 
 In short: Tomas Fernandez (Semaphore) at Conf42 Prompt Engineering 2024 on testing LLM apps with factual, property-based, BLEU/ROUGE, adversarial and LLM-judge tests.
 

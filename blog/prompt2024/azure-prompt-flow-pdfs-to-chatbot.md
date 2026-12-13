@@ -1,6 +1,6 @@
 # From a folder of PDFs to a cited chatbot with Azure Prompt Flow
 
-Conf42 Blog, 2024-11-14. https://www.conf42.com/blog/prompt2024/azure-prompt-flow-pdfs-to-chatbot
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/prompt2024/azure-prompt-flow-pdfs-to-chatbot
 
 In short: Konstantinos Passadis (EPAM) at Conf42 Prompt Engineering 2024 on a no-code RAG chatbot with Azure AI Studio, AI Search, Prompt Flow and a Flask web app.
 

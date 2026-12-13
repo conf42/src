@@ -1,6 +1,6 @@
 # OCR accuracy is won in preprocessing and post-processing
 
-Conf42 Blog, 2025-04-03, updated 2026-11-09. https://www.conf42.com/blog/golang2025/ocr-pipeline-preprocessing-to-postprocessing
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/golang2025/ocr-pipeline-preprocessing-to-postprocessing
 
 In short: Mohit Sachdeva at Conf42 Golang 2025 walks through the OCR pipeline, from binarisation and deskewing to contextual correction, and its use in four industries.
 

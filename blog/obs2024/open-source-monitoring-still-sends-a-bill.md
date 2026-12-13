@@ -1,6 +1,6 @@
 # Open source Kubernetes monitoring still sends you a bill
 
-Conf42 Blog, 2024-06-13. https://www.conf42.com/blog/obs2024/open-source-monitoring-still-sends-a-bill
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/obs2024/open-source-monitoring-still-sends-a-bill
 
 In short: Michael Levan at Conf42 Observability 2024 installs kube-prometheus and Datadog on EKS, and argues open source monitoring is never actually free
 

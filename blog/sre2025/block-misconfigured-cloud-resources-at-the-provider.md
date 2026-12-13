@@ -1,6 +1,6 @@
 # Block misconfigured cloud resources at the provider with native policy
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/block-misconfigured-cloud-resources-at-the-provider
+Conf42 Blog, 2026-11-29. https://www.conf42.com/blog/sre2025/block-misconfigured-cloud-resources-at-the-provider
 
 In short: Santosh Bompally of Humana demos Azure Policy and GCP org policies blocking bad deployments at Conf42 SRE 2025, as one pillar of cloud security posture.
 

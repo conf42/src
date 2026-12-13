@@ -1,6 +1,6 @@
 # From batch reports to real-time product insights, in five steps
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/real-time-cloud-native-analytics-booking
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/cloud2025/real-time-cloud-native-analytics-booking
 
 In short: Nimit Bhardwaj of Booking.com at Conf42 Cloud Native 2025 on cloud-native real-time analytics with Kafka, Flink, data lakes and serverless compute.
 

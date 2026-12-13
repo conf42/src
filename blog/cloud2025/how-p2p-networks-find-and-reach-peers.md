@@ -1,6 +1,6 @@
 # How peer-to-peer networks find, route and reach their peers
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/how-p2p-networks-find-and-reach-peers
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/cloud2025/how-p2p-networks-find-and-reach-peers
 
 In short: Akim Mamedov of 1tab at Conf42 Cloud Native 2025 breaks P2P networks into protocols, discovery, transports and NAT traversal, with IPFS, Fluence and libp2p.
 

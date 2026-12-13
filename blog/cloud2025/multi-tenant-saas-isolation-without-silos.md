@@ -1,6 +1,6 @@
 # Multi-tenant SaaS: share the building, never the apartment
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/multi-tenant-saas-isolation-without-silos
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/cloud2025/multi-tenant-saas-isolation-without-silos
 
 In short: Expedia Group's Shinu Pushpan at Conf42 Cloud Native 2025 on multi-tenant SaaS design, from data isolation patterns to security layers and noisy neighbours.
 

@@ -1,6 +1,6 @@
 # Chaos engineering is a people problem with a pager attached
 
-Conf42 Blog, 2020-01-23. https://www.conf42.com/blog/ce2020/failure-fridays-remember-the-humans
+Conf42 Blog, 2026-11-13. https://www.conf42.com/blog/ce2020/failure-fridays-remember-the-humans
 
 In short: Matty Stratton (PagerDuty) at Conf42 Chaos Engineering 2020 on the human side of chaos engineering, from careful words to Failure Fridays
 

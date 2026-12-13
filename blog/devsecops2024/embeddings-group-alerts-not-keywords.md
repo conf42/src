@@ -1,6 +1,6 @@
 # A full disk and storage at 90% are the same page
 
-Conf42 Blog, 2024-12-05. https://www.conf42.com/blog/devsecops2024/embeddings-group-alerts-not-keywords
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/devsecops2024/embeddings-group-alerts-not-keywords
 
 In short: Birol Yildiz (ilert) at Conf42 DevSecOps 2024 on grouping duplicate alerts by meaning, using text embeddings and a tunable similarity threshold
 

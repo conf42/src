@@ -1,6 +1,6 @@
 # Azure Virtual Desktop in Terraform, with no public IP and two roles
 
-Conf42 Blog, 2024-12-05. https://www.conf42.com/blog/devsecops2024/avd-terraform-least-privilege-no-public-ip
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/devsecops2024/avd-terraform-least-privilege-no-public-ip
 
 In short: Carlos Solis Salazar (OZ) at Conf42 DevSecOps 2024 on deploying a secure, repeatable Azure Virtual Desktop with Terraform, from init to destroy
 

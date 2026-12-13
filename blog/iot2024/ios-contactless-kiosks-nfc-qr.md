@@ -1,6 +1,6 @@
 # The kiosk is an iPhone now - NFC, Bluetooth and QR for touch-free service
 
-Conf42 Blog, 2024-12-19. https://www.conf42.com/blog/iot2024/ios-contactless-kiosks-nfc-qr
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/iot2024/ios-contactless-kiosks-nfc-qr
 
 In short: Sai Krishna Paladugu (FedEx) at Conf42 Internet of Things (IoT) 2024 on building contactless self-service kiosks on iOS with NFC, Bluetooth, QR and Apple Pay
 

@@ -1,6 +1,6 @@
 # 800 KB of auth library versus 9.5 KB of your own code
 
-Conf42 Blog, 2025-02-20, updated 2026-11-09. https://www.conf42.com/blog/chaos2025/skip-the-auth-library-nextjs
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/chaos2025/skip-the-auth-library-nextjs
 
 In short: Denis Ermakov of Techflow at Conf42 Chaos Engineering 2025 replaces NextAuth.js with 9.5 KB of session code and asks what a dependency is really doing for you.
 

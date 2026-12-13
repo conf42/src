@@ -1,6 +1,6 @@
 # Python processors in Apache NiFi, with Iceberg and Snowflake behind
 
-Conf42 Blog, 2025-02-06, updated 2026-11-09. https://www.conf42.com/blog/python2025/python-in-apache-nifi-iceberg-snowflake
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/python2025/python-in-apache-nifi-iceberg-snowflake
 
 In short: At Conf42 Python 2025, Snowflake's Tim Spann runs Python inside Apache NiFi flows, explains Apache Iceberg and pushes live transit and flight data to Snowflake.
 

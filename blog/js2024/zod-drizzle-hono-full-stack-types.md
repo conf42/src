@@ -1,6 +1,6 @@
 # Write the validator once, infer every type from client to database
 
-Conf42 Blog, 2024-10-31. https://www.conf42.com/blog/js2024/zod-drizzle-hono-full-stack-types
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/js2024/zod-drizzle-hono-full-stack-types
 
 In short: Joe Zhou (DragonflyDB) at Conf42 JavaScript 2024 on end-to-end TypeScript type safety with Zod, Drizzle and Hono, no GraphQL or Swagger DSL needed
 

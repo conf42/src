@@ -1,6 +1,6 @@
 # One SRE playbook, seven industries, very different pagers
 
-Conf42 Blog, 2024-11-14. https://www.conf42.com/blog/prompt2024/same-sre-pillars-seven-industries
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/prompt2024/same-sre-pillars-seven-industries
 
 In short: Nagarjuna Malladi (Oracle) at Conf42 Prompt Engineering 2024 on how SRE's reliability, scalability and security pillars bend to fit each industry
 

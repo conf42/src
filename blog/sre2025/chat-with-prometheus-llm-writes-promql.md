@@ -1,6 +1,6 @@
 # An LLM can write your PromQL if your metrics are documented
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/chat-with-prometheus-llm-writes-promql
+Conf42 Blog, 2026-11-30. https://www.conf42.com/blog/sre2025/chat-with-prometheus-llm-writes-promql
 
 In short: Nomba's David Asamu at Conf42 SRE 2025 on PromChat, an open-source tool that turns plain questions into PromQL and answers back in natural language.
 

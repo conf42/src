@@ -1,6 +1,6 @@
 # DataSense, a free Streamlit app for analysis without a Power BI login
 
-Conf42 Blog, 2025-02-06, updated 2026-11-09. https://www.conf42.com/blog/python2025/streamlit-eda-tool-for-beginners
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/python2025/streamlit-eda-tool-for-beginners
 
 In short: At Conf42 Python 2025, data scientist Daniel Emakporuena demos DataSense, a Streamlit and Plotly tool that gives beginners EDA and dashboards without an account.
 

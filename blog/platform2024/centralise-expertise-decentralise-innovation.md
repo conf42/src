@@ -1,6 +1,6 @@
 # Centralise the expertise, hand the innovation back to app teams
 
-Conf42 Blog, 2024-09-05. https://www.conf42.com/blog/platform2024/centralise-expertise-decentralise-innovation
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/platform2024/centralise-expertise-decentralise-innovation
 
 In short: Marina Burkhardt and Martin Sakowski (AWS) at Conf42 Platform Engineering 2024 on decentralised platforms built from blueprints, not one central bottleneck
 

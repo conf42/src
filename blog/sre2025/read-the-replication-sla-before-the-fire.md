@@ -1,6 +1,6 @@
 # Read the replication SLA before the data centre catches fire
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/read-the-replication-sla-before-the-fire
+Conf42 Blog, 2026-12-01. https://www.conf42.com/blog/sre2025/read-the-replication-sla-before-the-fire
 
 In short: RADAR DevOps engineer Pradeep Gaddamidi at Conf42 SRE 2025 on real SRE incidents with GCS replication, certificate chains, missing logs and Terraform habits.
 

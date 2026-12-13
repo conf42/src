@@ -1,6 +1,6 @@
 # Use your traces as test assertions and delete the mocks
 
-Conf42 Blog, 2023-06-09. https://www.conf42.com/blog/obs2023/trace-based-testing-instead-of-mocks
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/obs2023/trace-based-testing-instead-of-mocks
 
 In short: Adnan Rahic (Tracetest) at Conf42 Observability 2023 on observability-driven development, with OpenTelemetry spans as integration test assertions.
 

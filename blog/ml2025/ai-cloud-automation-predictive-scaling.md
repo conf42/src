@@ -1,6 +1,6 @@
 # From scripts to self-managing clouds, and the data that has to be right
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/ai-cloud-automation-predictive-scaling
+Conf42 Blog, 2026-11-29. https://www.conf42.com/blog/ml2025/ai-cloud-automation-predictive-scaling
 
 In short: Rahul Amte of Nivid Technologies at Conf42 Machine Learning 2025 on AI-powered cloud automation, from predictive scaling to automated remediation.
 

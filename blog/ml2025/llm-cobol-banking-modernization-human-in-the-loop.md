@@ -1,6 +1,6 @@
 # LLMs for COBOL migration, with humans reviewing every step
 
-Conf42 Blog, 2025-05-08. https://www.conf42.com/blog/ml2025/llm-cobol-banking-modernization-human-in-the-loop
+Conf42 Blog, 2026-11-29. https://www.conf42.com/blog/ml2025/llm-cobol-banking-modernization-human-in-the-loop
 
 In short: Sandeep Gourneni (Hitachi Digital Services) at Conf42 Machine Learning 2025 on a four-stage LLM framework for moving banking COBOL to microservices.
 

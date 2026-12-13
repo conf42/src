@@ -1,6 +1,6 @@
 # The best fix for money-moving race conditions is no concurrency at all
 
-Conf42 Blog, 2024-09-05. https://www.conf42.com/blog/platform2024/actor-model-kafka-kills-lost-updates
+Conf42 Blog, 2026-12-11. https://www.conf42.com/blog/platform2024/actor-model-kafka-kills-lost-updates
 
 In short: Nikita Melnikov (Atlantic Money) at Conf42 Platform Engineering 2024 on replacing row locks and distributed locks with Kafka-backed actors in Go
 

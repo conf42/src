@@ -1,6 +1,6 @@
 # Where the barrels go - SAP IS-Oil TSW for bulk oil and gas logistics
 
-Conf42 Blog, 2024-12-19. https://www.conf42.com/blog/iot2024/sap-is-oil-tsw-bulk-logistics
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/iot2024/sap-is-oil-tsw-bulk-logistics
 
 In short: Rajesh Guggilla (Energy Transfer) at Conf42 Internet of Things (IoT) 2024 on how IS-Oil TSW automates nominations, tickets and inventory reconciliation
 

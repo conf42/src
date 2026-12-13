@@ -1,6 +1,6 @@
 # Multi-cloud observability is an SDK problem before it's a dashboard one
 
-Conf42 Blog, 2024-09-26. https://www.conf42.com/blog/kubenative2024/multi-cloud-observability-one-sdk-many-exporters
+Conf42 Blog, 2026-12-11. https://www.conf42.com/blog/kubenative2024/multi-cloud-observability-one-sdk-many-exporters
 
 In short: Siri Varma Vegiraju (Microsoft) at Conf42 Kube Native 2024 on replacing per-cloud monitoring SDKs with OpenTelemetry plus one exporter per provider.
 

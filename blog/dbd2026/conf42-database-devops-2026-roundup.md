@@ -1,6 +1,6 @@
 # Conf42 Database DevOps 2026: migrations, operators and AI on call
 
-Conf42 Blog, 2026-06-05. https://www.conf42.com/blog/dbd2026/conf42-database-devops-2026-roundup
+Conf42 Blog, 2026-11-09. https://www.conf42.com/blog/dbd2026/conf42-database-devops-2026-roundup
 
 In short: Conf42 Database DevOps 2026 roundup - safe schema migrations, a 30-day Kubernetes operator test, serverless database lessons and AI-assisted tuning.
 

@@ -1,6 +1,6 @@
 # Static BI dashboards can't keep up with healthcare data
 
-Conf42 Blog, 2025-04-03. https://www.conf42.com/blog/golang2025/ai-business-intelligence-for-healthcare
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/golang2025/ai-business-intelligence-for-healthcare
 
 In short: Satya Manesh Veerapaneni of Dazzlon at Conf42 Golang 2025 on AI-augmented BI in healthcare, from claims fraud to readmission prediction and KPI alerts.
 

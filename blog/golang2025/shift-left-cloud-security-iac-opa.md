@@ -1,6 +1,6 @@
 # Catch cloud misconfigurations in the pipeline with IaC scans and OPA
 
-Conf42 Blog, 2025-04-03, updated 2026-11-09. https://www.conf42.com/blog/golang2025/shift-left-cloud-security-iac-opa
+Conf42 Blog, 2026-12-02. https://www.conf42.com/blog/golang2025/shift-left-cloud-security-iac-opa
 
 In short: Santosh Bompally of Humana at Conf42 Golang 2025 on shift-left cloud security with IaC scanning in OPA and KICS, native policies and auto-remediation.
 

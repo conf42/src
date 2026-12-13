@@ -1,6 +1,6 @@
 # LLMs in customer support work best wired into the product team
 
-Conf42 Blog, 2025-03-20, updated 2026-11-09. https://www.conf42.com/blog/llms2025/llms-in-cx-product-managers-call-center
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/llms2025/llms-in-cx-product-managers-call-center
 
 In short: Ed Fullman, CPO at Veritas Automata, at Conf42 LLMs 2025 on 30+ years of call centres and how product managers should bring LLMs into customer experience.
 

@@ -1,6 +1,6 @@
 # Application resilience is everyone's job, not one team's
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/application-resilience-shared-responsibility
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/sre2025/application-resilience-shared-responsibility
 
 In short: Veliswa Boya of AWS at Conf42 SRE 2025 on breaking silos so resilience and innovation coexist, plus the CI/CD, IaC and telemetry practices behind it.
 

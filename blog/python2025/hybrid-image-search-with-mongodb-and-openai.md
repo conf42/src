@@ -1,6 +1,6 @@
 # Hybrid image search in MongoDB: when keywords miss the Porsche
 
-Conf42 Blog, 2025-02-06, updated 2026-11-09. https://www.conf42.com/blog/python2025/hybrid-image-search-with-mongodb-and-openai
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/python2025/hybrid-image-search-with-mongodb-and-openai
 
 In short: Shannon Lal of Designstripe at Conf42 Python 2025 combines MongoDB text search, OpenAI embeddings and reciprocal rank fusion for image search.
 

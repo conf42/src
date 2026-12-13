@@ -1,6 +1,6 @@
 # The Twitch leak shows nobody cares about your servers, only what they can reach
 
-Conf42 Blog, 2021-12-03. https://www.conf42.com/blog/devsecops2021/twitch-breach-blast-radius-segment-access
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/devsecops2021/twitch-breach-blast-radius-segment-access
 
 In short: Josh Stella (Fugue) at Conf42 DevSecOps 2021 uses the 2021 Twitch leak to show cloud breach damage is set by IAM segmentation, not by how attackers got in
 

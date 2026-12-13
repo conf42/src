@@ -1,6 +1,6 @@
 # TDD works on legacy code once you pin down what already works
 
-Conf42 Blog, 2022-01-28. https://www.conf42.com/blog/python2022/tdd-legacy-code-characterization-tests-first
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/python2022/tdd-legacy-code-characterization-tests-first
 
 In short: Gil Zilberfeld (TestinGil) at Conf42 Python 2022 on TDD in messy legacy Python, starting with characterization tests that lock in what works
 

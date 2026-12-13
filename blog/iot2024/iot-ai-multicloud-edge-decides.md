@@ -1,6 +1,6 @@
 # Let the edge decide, let the cloud think - IoT and AI across multi-cloud
 
-Conf42 Blog, 2024-12-19. https://www.conf42.com/blog/iot2024/iot-ai-multicloud-edge-decides
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/iot2024/iot-ai-multicloud-edge-decides
 
 In short: Nandakumar Ramachandran Pezhery (Xoriant) at Conf42 IoT 2024 on IoT plus AI for real-time multi-cloud optimisation, edge-first, with Kubernetes in the middle
 

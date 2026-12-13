@@ -1,6 +1,6 @@
 # Security as code in Jenkins, and why the design phase is cheapest
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/security-as-code-in-jenkins-pipelines
+Conf42 Blog, 2026-11-29. https://www.conf42.com/blog/ml2025/security-as-code-in-jenkins-pipelines
 
 In short: CGI's Sarathe Krisshnan Jutoo Vijayaraghavan at Conf42 Machine Learning 2025 on security as code in Jenkins pipelines and the adoption curve.
 

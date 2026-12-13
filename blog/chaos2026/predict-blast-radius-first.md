@@ -1,6 +1,6 @@
 # Predict the blast radius first, then spend your one experiment
 
-Conf42 Blog, 2026-12-03. https://www.conf42.com/blog/chaos2026/predict-blast-radius-first
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/chaos2026/predict-blast-radius-first
 
 In short: Kevin Brown (Cloud World Model) at Conf42 Chaos Engineering 2026 on simulating a change first, then testing the prediction on DigitalOcean.
 

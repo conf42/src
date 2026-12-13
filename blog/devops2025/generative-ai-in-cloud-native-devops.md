@@ -1,6 +1,6 @@
 # Where generative AI fits in a cloud-native DevOps pipeline
 
-Conf42 Blog, 2025-01-23, updated 2026-11-09. https://www.conf42.com/blog/devops2025/generative-ai-in-cloud-native-devops
+Conf42 Blog, 2026-12-07. https://www.conf42.com/blog/devops2025/generative-ai-in-cloud-native-devops
 
 In short: Sai Sandeep Ogety, PeopleCert DevOps Institute Ambassador, at Conf42 DevOps 2025 maps generative AI onto code, CI/CD, security, scaling and monitoring.
 

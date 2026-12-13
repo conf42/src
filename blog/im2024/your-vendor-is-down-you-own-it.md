@@ -1,6 +1,6 @@
 # Your vendor is down, and your customers still blame you
 
-Conf42 Blog, 2024-10-17. https://www.conf42.com/blog/im2024/your-vendor-is-down-you-own-it
+Conf42 Blog, 2026-12-10. https://www.conf42.com/blog/im2024/your-vendor-is-down-you-own-it
 
 In short: Mandi Walls (PagerDuty) at Conf42 Incident Management 2024 on tiering vendors, writing vendor runbooks and running post-incident reviews on their outages
 

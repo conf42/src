@@ -1,6 +1,6 @@
 # Why Go fits the plumbing of enterprise AI platforms
 
-Conf42 Blog, 2025-04-03. https://www.conf42.com/blog/golang2025/go-as-the-backbone-of-enterprise-ai-platforms
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/golang2025/go-as-the-backbone-of-enterprise-ai-platforms
 
 In short: Baba Prasad Pendyala of Walmart Global Tech at Conf42 Golang 2025 on Go for AI cloud platforms, a healthcare case study and human-plus-AI decisions.
 

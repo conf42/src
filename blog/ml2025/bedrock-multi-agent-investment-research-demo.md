@@ -1,6 +1,6 @@
 # Amazon Bedrock Agents in practice, a 43-step multi-agent research run
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/bedrock-multi-agent-investment-research-demo
+Conf42 Blog, 2026-12-01. https://www.conf42.com/blog/ml2025/bedrock-multi-agent-investment-research-demo
 
 In short: AWS principal architect Samuel Baruffi at Conf42 Machine Learning 2025 shows Amazon Bedrock Agents and a supervisor-led multi-agent investment research demo.
 

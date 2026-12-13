@@ -1,6 +1,6 @@
 # A 202 Accepted proves nothing, so Form3 load tests the queue
 
-Conf42 Blog, 2022-03-31. https://www.conf42.com/blog/golang2022/f1-load-testing-async-in-go
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/golang2022/f1-load-testing-async-in-go
 
 In short: Adelina Simion and Andy Kuszyk (Form3) at Conf42 Golang 2022 on F1, their open source Go load tester for asynchronous systems
 

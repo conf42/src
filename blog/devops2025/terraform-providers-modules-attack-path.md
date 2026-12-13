@@ -1,6 +1,6 @@
 # Your Terraform providers and modules are an unscanned attack path
 
-Conf42 Blog, 2025-01-23, updated 2026-11-09. https://www.conf42.com/blog/devops2025/terraform-providers-modules-attack-path
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/devops2025/terraform-providers-modules-attack-path
 
 In short: Uri Aronovici, co-founder of ZEST Security, at Conf42 DevOps 2025 shows how a vulnerable provider or malicious module can hand over a cloud account.
 

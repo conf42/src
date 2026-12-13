@@ -1,6 +1,6 @@
 # Put the API gateway at the edge and keep the data near the database
 
-Conf42 Blog, 2025-03-06. https://www.conf42.com/blog/cloud2025/api-gateway-at-the-edge-data-stays-home
+Conf42 Blog, 2026-11-09. https://www.conf42.com/blog/cloud2025/api-gateway-at-the-edge-data-stays-home
 
 In short: Adrian Machado of Zuplo at Conf42 Cloud Native 2025 on which parts of an API belong at the edge, the data trade-offs, and a slow D1 demo debugged live.
 

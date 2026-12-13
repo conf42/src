@@ -1,6 +1,6 @@
 # What HPC hardware teaches cloud infrastructure about watts
 
-Conf42 Blog, 2025-01-23, updated 2026-11-09. https://www.conf42.com/blog/devops2025/hpc-hardware-lessons-for-cloud-infrastructure
+Conf42 Blog, 2026-12-07. https://www.conf42.com/blog/devops2025/hpc-hardware-lessons-for-cloud-infrastructure
 
 In short: FNU Parshant of Arm at Conf42 DevOps 2025 tours HPC interconnects, low-power SoCs and chiplets, and why the cloud inherits them.
 

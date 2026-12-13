@@ -1,6 +1,6 @@
 # Conf42 Rustlang 2025: Rust leaves the systems niche
 
-Conf42 Blog, 2025-08-22. https://www.conf42.com/blog/rustlang2025/conf42-rustlang-2025-roundup
+Conf42 Blog, 2026-11-09. https://www.conf42.com/blog/rustlang2025/conf42-rustlang-2025-roundup
 
 In short: Conf42 Rustlang 2025 roundup - Rust in data lakes, AWS Lambda, networks, 5G, factory vision, security pipelines and carbon-aware Kubernetes, in 27 talks.
 

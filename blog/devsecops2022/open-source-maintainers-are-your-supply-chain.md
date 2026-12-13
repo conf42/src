@@ -1,6 +1,6 @@
 # Your supply chain is 46% unpaid volunteers
 
-Conf42 Blog, 2022-12-02. https://www.conf42.com/blog/devsecops2022/open-source-maintainers-are-your-supply-chain
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/devsecops2022/open-source-maintainers-are-your-supply-chain
 
 In short: Floor Drees (Aiven) at Conf42 DevSecOps 2022 on why scanning is not enough and open source sustainability is a security problem
 

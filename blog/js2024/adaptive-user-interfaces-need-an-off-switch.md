@@ -1,6 +1,6 @@
 # Adaptive user interfaces work best with an off switch
 
-Conf42 Blog, 2024-10-31. https://www.conf42.com/blog/js2024/adaptive-user-interfaces-need-an-off-switch
+Conf42 Blog, 2026-12-10. https://www.conf42.com/blog/js2024/adaptive-user-interfaces-need-an-off-switch
 
 In short: Abhinav Chunchu (Lowes) at Conf42 JavaScript 2024 on adaptive user interfaces that learn from behaviour and context, and where they go wrong
 

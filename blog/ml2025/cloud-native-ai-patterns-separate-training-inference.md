@@ -1,6 +1,6 @@
 # Cloud-native AI patterns, from containers to drift detection
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/cloud-native-ai-patterns-separate-training-inference
+Conf42 Blog, 2026-11-28. https://www.conf42.com/blog/ml2025/cloud-native-ai-patterns-separate-training-inference
 
 In short: Bhaskar Goyal (Google) at Conf42 Machine Learning 2025 on the cloud-native patterns behind enterprise AI, from IaC and layered stacks to split training and inference.
 

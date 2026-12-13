@@ -1,6 +1,6 @@
 # Fraud adapts faster than your neural net trains, so stack boosting and humans
 
-Conf42 Blog, 2024-11-14. https://www.conf42.com/blog/prompt2024/anti-fraud-skip-neural-nets-add-humans
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/prompt2024/anti-fraud-skip-neural-nets-add-humans
 
 In short: Pavel Zapolskii (Exness) at Conf42 Prompt Engineering 2024 on building fintech anti-fraud with gradient boosting, market data and independent human filters
 

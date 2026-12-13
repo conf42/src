@@ -1,6 +1,6 @@
 # Detect, then respond is too slow for multi-cloud attacks
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/ai-threat-defense-acts-before-humans
+Conf42 Blog, 2026-11-29. https://www.conf42.com/blog/ml2025/ai-threat-defense-acts-before-humans
 
 In short: Trace3 Principal Architect Pradeep Kurra at Conf42 Machine Learning 2025 on AI-driven, autonomous threat defense across AWS, Azure and Google Cloud.
 

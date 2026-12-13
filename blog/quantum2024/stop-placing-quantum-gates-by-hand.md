@@ -1,6 +1,6 @@
 # Stop placing quantum gates by hand; describe the function instead
 
-Conf42 Blog, 2024-06-27. https://www.conf42.com/blog/quantum2024/stop-placing-quantum-gates-by-hand
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/quantum2024/stop-placing-quantum-gates-by-hand
 
 In short: Vincent van Wingerden (Classiq) at Conf42 Quantum Computing 2024 on high-level quantum programming that synthesises hardware-aware circuits for you
 

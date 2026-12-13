@@ -1,6 +1,6 @@
 # AI can pay a life insurance claim faster, never fully alone
 
-Conf42 Blog, 2024-10-17. https://www.conf42.com/blog/im2024/ai-claims-life-annuities-human-in-loop
+Conf42 Blog, 2026-12-11. https://www.conf42.com/blog/im2024/ai-claims-life-annuities-human-in-loop
 
 In short: Praveen Kumar (AllianzLife) at Conf42 Incident Management 2024 on AI and ML for life and annuities claims processing and consumer behaviour analysis
 

@@ -1,6 +1,6 @@
 # EdTech grew fast, now it owes students privacy, access and an explanation
 
-Conf42 Blog, 2024-11-14. https://www.conf42.com/blog/prompt2024/edtech-ethics-privacy-equity-oversight
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/prompt2024/edtech-ethics-privacy-equity-oversight
 
 In short: SantoshKumar Pulijala (HCL Global Systems Inc) at Conf42 Prompt Engineering 2024 on the ethics of AI in EdTech, from student data to grading algorithms
 

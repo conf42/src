@@ -1,6 +1,6 @@
 # Every dependency is code you outsourced to a stranger
 
-Conf42 Blog, 2022-12-01. https://www.conf42.com/blog/devsecops2022/every-dependency-is-outsourced-code
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/devsecops2022/every-dependency-is-outsourced-code
 
 In short: Ixchel Ruiz (JFrog) at Conf42 DevSecOps 2022 on vetting dependencies before you add them, and keeping the alerts that follow down to what matters
 

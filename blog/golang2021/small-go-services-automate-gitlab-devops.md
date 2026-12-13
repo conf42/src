@@ -1,6 +1,6 @@
 # Six tiny Go services that run a team's release process
 
-Conf42 Blog, 2021-06-24. https://www.conf42.com/blog/golang2021/small-go-services-automate-gitlab-devops
+Conf42 Blog, 2026-11-12. https://www.conf42.com/blog/golang2021/small-go-services-automate-gitlab-devops
 
 In short: Oliver Fuerst (Restorepoint) at Conf42 Golang 2021 on the small single-binary Go tools that automate releases, GitLab issues, data race reports and library tags
 

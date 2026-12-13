@@ -1,6 +1,6 @@
 # Using AI to read 5.2 million lines of COBOL before you migrate them
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/ai-assisted-mainframe-modernization-cobol
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/sre2025/ai-assisted-mainframe-modernization-cobol
 
 In short: Sanath Chilakala of NTT DATA at Conf42 SRE 2025 on AI-assisted mainframe modernization, from dependency mapping to generated tests.
 

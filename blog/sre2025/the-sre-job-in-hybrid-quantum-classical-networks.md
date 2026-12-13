@@ -1,6 +1,6 @@
 # The SRE job in hybrid quantum-classical neural networks is the handoff
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/the-sre-job-in-hybrid-quantum-classical-networks
+Conf42 Blog, 2026-11-29. https://www.conf42.com/blog/sre2025/the-sre-job-in-hybrid-quantum-classical-networks
 
 In short: Karthikeyan Rajamani, Lead SRE at Thomson Reuters, explains hybrid quantum-classical neural networks at Conf42 SRE 2025 and what SREs would need to run them.
 

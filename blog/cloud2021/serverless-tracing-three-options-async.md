@@ -1,6 +1,6 @@
 # Your failing Lambda sends email; is that payments or the lunch bot?
 
-Conf42 Blog, 2021-04-30. https://www.conf42.com/blog/cloud2021/serverless-tracing-three-options-async
+Conf42 Blog, 2026-11-12. https://www.conf42.com/blog/cloud2021/serverless-tracing-three-options-async
 
 In short: Aviad Mor (Lumigo) at Conf42 Cloud Native 2021 on tracing asynchronous serverless systems, comparing CloudWatch and X-Ray, home-brewed IDs and platforms
 

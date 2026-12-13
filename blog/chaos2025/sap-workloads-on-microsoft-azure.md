@@ -1,6 +1,6 @@
 # The case for running mission-critical SAP on Microsoft Azure
 
-Conf42 Blog, 2025-02-20, updated 2026-11-09. https://www.conf42.com/blog/chaos2025/sap-workloads-on-microsoft-azure
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/chaos2025/sap-workloads-on-microsoft-azure
 
 In short: Lurduma Reddy Thirumala Reddy of Intone Networks at Conf42 Chaos Engineering 2025 on HANA M-series VMs, Entra ID SSO, Power Platform and TCO for SAP on Azure.
 

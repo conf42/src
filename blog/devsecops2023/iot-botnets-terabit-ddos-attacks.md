@@ -1,6 +1,6 @@
 # Terabit DDoS attacks are built from unpatched IoT devices
 
-Conf42 Blog, 2023-11-30. https://www.conf42.com/blog/devsecops2023/iot-botnets-terabit-ddos-attacks
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/devsecops2023/iot-botnets-terabit-ddos-attacks
 
 In short: Andrey Slastenov (Gcore) at Conf42 DevSecOps 2023 on how insecure IoT and 5G devices power terabit-scale botnet DDoS attacks, and how to stop them.
 

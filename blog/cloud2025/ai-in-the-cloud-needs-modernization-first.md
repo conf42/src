@@ -1,6 +1,6 @@
 # Adding AI to a cloud system is mostly a modernisation job
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/ai-in-the-cloud-needs-modernization-first
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/cloud2025/ai-in-the-cloud-needs-modernization-first
 
 In short: Radu Vunvulea of Endava at Conf42 Cloud Native 2025 on the services around the model: scaling, data catalogs, events, gateways and FinOps on Azure.
 

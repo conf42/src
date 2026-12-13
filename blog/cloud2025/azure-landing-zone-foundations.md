@@ -1,6 +1,6 @@
 # An Azure landing zone is the foundation you pour before workloads
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/azure-landing-zone-foundations
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/cloud2025/azure-landing-zone-foundations
 
 In short: Srinivasarao Thumala of Microsoft at Conf42 Cloud Native 2025 explains Azure landing zones, management groups and the accelerator for greenfield and brownfield.
 

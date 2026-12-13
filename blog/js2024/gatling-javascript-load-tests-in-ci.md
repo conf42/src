@@ -1,6 +1,6 @@
 # Load tests in JavaScript, from npx to a GitHub Action
 
-Conf42 Blog, 2024-10-31. https://www.conf42.com/blog/js2024/gatling-javascript-load-tests-in-ci
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/js2024/gatling-javascript-load-tests-in-ci
 
 In short: Samir Akarioh (Gatling) at Conf42 JavaScript 2024 on writing Gatling load tests in JavaScript, reading the report and running them from CI
 

@@ -1,6 +1,6 @@
 # An empty data lake trains nothing - stream into it instead
 
-Conf42 Blog, 2021-07-30. https://www.conf42.com/blog/ml2021/fill-the-data-lake-with-nifi-pulsar-flink
+Conf42 Blog, 2026-11-12. https://www.conf42.com/blog/ml2021/fill-the-data-lake-with-nifi-pulsar-flink
 
 In short: Tim Spann (StreamNative) at Conf42 Machine Learning 2021 on filling a cloud data lake in real time with Apache NiFi, Pulsar and Flink SQL
 

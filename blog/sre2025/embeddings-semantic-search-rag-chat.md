@@ -1,6 +1,6 @@
 # Grounding a chat model in your documents with embeddings
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/embeddings-semantic-search-rag-chat
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/sre2025/embeddings-semantic-search-rag-chat
 
 In short: Pushpalatha KR of HP at Conf42 SRE 2025 on a retrieval approach that embeds uploaded documents, searches them semantically and feeds context to a chat model.
 

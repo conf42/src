@@ -1,6 +1,6 @@
 # A data warehouse scales compute; a data mesh scales ownership
 
-Conf42 Blog, 2025-04-03, updated 2026-11-09. https://www.conf42.com/blog/golang2025/data-mesh-scales-ownership-not-compute
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/golang2025/data-mesh-scales-ownership-not-compute
 
 In short: Arun Vivek Supramanian of Amazon at Conf42 Golang 2025 on data mesh principles, the tooling behind them and why the hard part is cultural.
 

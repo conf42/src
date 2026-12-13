@@ -1,6 +1,6 @@
 # Hybrid object storage works when tiering is automatic
 
-Conf42 Blog, 2025-04-03, updated 2026-11-09. https://www.conf42.com/blog/golang2025/hybrid-object-storage-tiering-strategy
+Conf42 Blog, 2026-12-02. https://www.conf42.com/blog/golang2025/hybrid-object-storage-tiering-strategy
 
 In short: Venkatachala Nivas Chainuru at Conf42 Golang 2025 on hybrid object storage across on-prem and cloud, with policy-driven tiering and a finance case study.
 

@@ -1,6 +1,6 @@
 # Validate the prompt input with a second prompt that has a secret
 
-Conf42 Blog, 2024-11-14. https://www.conf42.com/blog/prompt2024/allow-list-inputs-before-the-llm
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/prompt2024/allow-list-inputs-before-the-llm
 
 In short: Hilik Paz (Arato.ai) at Conf42 Prompt Engineering 2024 on stopping prompt injection with a meta-prompt that allow-lists each input field.
 

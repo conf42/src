@@ -1,6 +1,6 @@
 # How Azure Site Recovery handles failover for Azure, Hyper-V and VMware
 
-Conf42 Blog, 2025-02-20. https://www.conf42.com/blog/chaos2025/azure-site-recovery-disaster-recovery-setup
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/chaos2025/azure-site-recovery-disaster-recovery-setup
 
 In short: Somaning Turwale of Microsoft at Conf42 Chaos Engineering 2025 on RPO, RTO and the components Azure Site Recovery needs for each disaster recovery scenario.
 

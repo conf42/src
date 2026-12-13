@@ -1,6 +1,6 @@
 # Workflow automation moves from hard-coded rules to models that adapt
 
-Conf42 Blog, 2025-02-06. https://www.conf42.com/blog/python2025/workflow-automation-moves-from-rules-to-models
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/python2025/workflow-automation-moves-from-rules-to-models
 
 In short: Kowsick Venkatachalapathi of BNY at Conf42 Python 2025 on replacing script-driven workflows with ML, NLP and reinforcement learning, and how to roll it out.
 

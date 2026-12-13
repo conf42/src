@@ -1,6 +1,6 @@
 # Fix your dtypes, chain everything, and stop calling apply
 
-Conf42 Blog, 2021-05-28. https://www.conf42.com/blog/python2021/idiomatic-pandas-types-chains-no-apply
+Conf42 Blog, 2026-11-12. https://www.conf42.com/blog/python2021/idiomatic-pandas-types-chains-no-apply
 
 In short: Matt Harrison (MetaSnake) at Conf42 Python 2021 on idiomatic pandas - right types, method chains, no inplace, no apply for maths
 

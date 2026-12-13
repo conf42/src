@@ -1,6 +1,6 @@
 # One ETL tool got you hired; the second one gets you promoted
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/multi-tool-data-integration-careers
+Conf42 Blog, 2026-11-29. https://www.conf42.com/blog/ml2025/multi-tool-data-integration-careers
 
 In short: Sudhakar Guduri at Conf42 Machine Learning 2025 on why data engineers should master several integration platforms, from Informatica to NiFi and Talend.
 

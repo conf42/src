@@ -1,6 +1,6 @@
 # IT performance is a boulder you push forever, and why that is fine
 
-Conf42 Blog, 2024-11-14. https://www.conf42.com/blog/prompt2024/it-performance-sisyphean-never-done
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/prompt2024/it-performance-sisyphean-never-done
 
 In short: Ravitej Veeramachaneni (Oracle) at Conf42 Prompt Engineering 2024 on why IT performance problems never stay solved, and what to do about it
 

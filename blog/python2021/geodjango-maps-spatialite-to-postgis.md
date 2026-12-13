@@ -1,6 +1,6 @@
 # Your web map doesn't need a third-party service, just GeoDjango
 
-Conf42 Blog, 2021-05-27. https://www.conf42.com/blog/python2021/geodjango-maps-spatialite-to-postgis
+Conf42 Blog, 2026-11-12. https://www.conf42.com/blog/python2021/geodjango-maps-spatialite-to-postgis
 
 In short: Paolo Melchiorre (20tab) at Conf42 Python 2021 on building web maps with GeoDjango, from a SpatiaLite file to PostGIS and a bounding-box API
 

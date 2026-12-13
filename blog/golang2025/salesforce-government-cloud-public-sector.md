@@ -1,6 +1,6 @@
 # What Salesforce Government Cloud changes for public agencies
 
-Conf42 Blog, 2025-04-03. https://www.conf42.com/blog/golang2025/salesforce-government-cloud-public-sector
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/golang2025/salesforce-government-cloud-public-sector
 
 In short: Anirudh Peri of Lookout at Conf42 Golang 2025 on moving public sector services to Salesforce Government Cloud, with the metrics agencies reported.
 

@@ -1,6 +1,6 @@
 # The worst observability anti-pattern is not having a plan
 
-Conf42 Blog, 2024-06-13. https://www.conf42.com/blog/obs2024/no-plan-is-the-worst-observability-antipattern
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/obs2024/no-plan-is-the-worst-observability-antipattern
 
 In short: Indika Wimalasuriya (Virtusa) at Conf42 Observability 2024 maps log, metric and trace anti-patterns to AWS services, and names the missing plan as the worst
 

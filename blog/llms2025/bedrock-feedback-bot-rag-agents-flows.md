@@ -1,6 +1,6 @@
 # One feedback app, four Bedrock upgrades, and the chunking fix
 
-Conf42 Blog, 2025-03-20, updated 2026-11-09. https://www.conf42.com/blog/llms2025/bedrock-feedback-bot-rag-agents-flows
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/llms2025/bedrock-feedback-bot-rag-agents-flows
 
 In short: Sandeep Kumar P of AntStack at Conf42 LLMs 2025 grows an internal peer-feedback app from one prompt to RAG, an agent and Bedrock flows.
 

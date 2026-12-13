@@ -1,6 +1,6 @@
 # API sprawl needs one control plane, whatever the APIs run on
 
-Conf42 Blog, 2022-12-01. https://www.conf42.com/blog/devsecops2022/universal-api-management-three-personas
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/devsecops2022/universal-api-management-three-personas
 
 In short: Akshata Sawant (MuleSoft) at Conf42 DevSecOps 2022 on sustainable API management - design-time governance, policies and Flex Gateway for APIs on any cloud
 

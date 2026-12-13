@@ -1,6 +1,6 @@
 # Five ways to organise incident response, and none is always right
 
-Conf42 Blog, 2022-09-29. https://www.conf42.com/blog/im2022/five-ways-to-organise-incident-response
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/im2022/five-ways-to-organise-incident-response
 
 In short: Kurt Andersen (Blameless) at Conf42 Incident Management 2022 on the work inside every incident and five ways to organise it, from pass-the-baton to ICS.
 

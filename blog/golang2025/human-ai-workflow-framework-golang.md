@@ -1,6 +1,6 @@
 # A Go framework for deciding what AI decides and humans keep
 
-Conf42 Blog, 2025-04-03, updated 2026-11-09. https://www.conf42.com/blog/golang2025/human-ai-workflow-framework-golang
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/golang2025/human-ai-workflow-framework-golang
 
 In short: Rajarshi Tarafdar of JP Morgan Chase at Conf42 Golang 2025 on CWIF, a Go-based framework that splits decisions between AI and humans in automation-heavy industries.
 

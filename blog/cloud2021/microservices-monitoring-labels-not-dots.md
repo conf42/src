@@ -1,6 +1,6 @@
 # Microservices broke the dotted metric name; labels fixed it
 
-Conf42 Blog, 2021-04-29. https://www.conf42.com/blog/cloud2021/microservices-monitoring-labels-not-dots
+Conf42 Blog, 2026-11-12. https://www.conf42.com/blog/cloud2021/microservices-monitoring-labels-not-dots
 
 In short: Dotan Horovits (Logz.io) at Conf42 Cloud Native 2021 on why StatsD and Graphite stop scaling with microservices, and what to require instead
 

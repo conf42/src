@@ -1,6 +1,6 @@
 # ML in the data center, from failure prediction to PUE
 
-Conf42 Blog, 2025-02-06, updated 2026-11-09. https://www.conf42.com/blog/python2025/ml-driven-data-center-operations-results
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/python2025/ml-driven-data-center-operations-results
 
 In short: At Conf42 Python 2025, Ashok Jonnalagadda of Hilmar reports results from ML-driven data center ops across maintenance, cooling, security and capacity.
 

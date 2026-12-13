@@ -1,6 +1,6 @@
 # Moving databases to the cloud, and the trade-offs that come with it
 
-Conf42 Blog, 2025-02-20. https://www.conf42.com/blog/chaos2025/cloud-database-migration-tradeoffs
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/chaos2025/cloud-database-migration-tradeoffs
 
 In short: Prashanth Reddy Kora of Centene Corporation at Conf42 Chaos Engineering 2025 on cloud DBMS elasticity, migration risk, vendor lock-in and a pilot-first plan.
 

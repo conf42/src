@@ -1,6 +1,6 @@
 # How SAP S/4HANA Cloud and SAP BTP fit together
 
-Conf42 Blog, 2025-02-06, updated 2026-11-09. https://www.conf42.com/blog/python2025/sap-s4hana-cloud-and-btp-overview
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/python2025/sap-s4hana-cloud-and-btp-overview
 
 In short: At Conf42 Python 2025, SAP consultant Sravan Kumar Nendrambaka maps how S/4HANA Cloud, SAP BTP and SAP AI services combine in enterprise ERP projects.
 

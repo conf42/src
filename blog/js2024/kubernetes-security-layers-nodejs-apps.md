@@ -1,6 +1,6 @@
 # Your Node.js pod is only as safe as the kubelet nobody patched
 
-Conf42 Blog, 2024-10-31. https://www.conf42.com/blog/js2024/kubernetes-security-layers-nodejs-apps
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/js2024/kubernetes-security-layers-nodejs-apps
 
 In short: Manpreet Singh Sachdeva (Walmart Global Tech) at Conf42 JavaScript 2024 on securing Kubernetes for JavaScript apps, layer by layer from control plane to network
 

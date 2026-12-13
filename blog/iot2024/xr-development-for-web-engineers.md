@@ -1,6 +1,6 @@
 # From web to headset - what XR development asks of software engineers
 
-Conf42 Blog, 2024-12-19. https://www.conf42.com/blog/iot2024/xr-development-for-web-engineers
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/iot2024/xr-development-for-web-engineers
 
 In short: Gunjan Agarwal (Meta) at Conf42 Internet of Things (IoT) 2024 on the tools, constraints and AI shortcuts of building scalable AR/VR products
 

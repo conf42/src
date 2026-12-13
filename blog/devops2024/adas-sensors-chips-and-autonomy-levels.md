@@ -1,6 +1,6 @@
 # Driver assistance runs on chips rated in hundreds of TOPS
 
-Conf42 Blog, 2024-01-25. https://www.conf42.com/blog/devops2024/adas-sensors-chips-and-autonomy-levels
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/devops2024/adas-sensors-chips-and-autonomy-levels
 
 In short: Rajesh Reddy (ECARX) at Conf42 DevOps 2024 on ADAS and autonomous driving - the sensors, the compute, the software stack and the L0-L5 levels.
 

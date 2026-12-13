@@ -1,6 +1,6 @@
 # Zero trust for containers, mapped from build to runtime
 
-Conf42 Blog, 2024-10-31. https://www.conf42.com/blog/js2024/zero-trust-containers-build-to-runtime
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/js2024/zero-trust-containers-build-to-runtime
 
 In short: Ammar Khan (Auxin) at Conf42 JavaScript 2024 on zero trust for containers - image scanning, microsegmentation, least-privilege IAM, mTLS and runtime policy
 

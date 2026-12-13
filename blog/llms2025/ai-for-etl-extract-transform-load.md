@@ -1,6 +1,6 @@
 # Where AI earns its keep in an ETL pipeline
 
-Conf42 Blog, 2025-03-20, updated 2026-11-09. https://www.conf42.com/blog/llms2025/ai-for-etl-extract-transform-load
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/llms2025/ai-for-etl-extract-transform-load
 
 In short: Gaurav Mittal of Nordstrom at Conf42 LLMs 2025 on using AI in each ETL step, from extracting unstructured data to predicting failures and right-sizing infrastructure.
 

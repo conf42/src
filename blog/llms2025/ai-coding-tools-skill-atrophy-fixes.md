@@ -1,6 +1,6 @@
 # AI Coding Assistants Can Atrophy Your Skills, Unless You Train Them
 
-Conf42 Blog, 2025-03-20, updated 2026-11-09. https://www.conf42.com/blog/llms2025/ai-coding-tools-skill-atrophy-fixes
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/llms2025/ai-coding-tools-skill-atrophy-fixes
 
 In short: Huseyn Gorbani of Rider Levett Bucknall at Conf42 LLMs 2025 on skill atrophy from Copilot-style tools and the team habits that keep developers sharp.
 

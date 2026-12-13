@@ -1,6 +1,6 @@
 # Put the database in the test, not in the CI config
 
-Conf42 Blog, 2025-04-04, updated 2026-11-09. https://www.conf42.com/blog/golang2025/testcontainers-go-integration-tests-docker
+Conf42 Blog, 2026-11-09. https://www.conf42.com/blog/golang2025/testcontainers-go-integration-tests-docker
 
 In short: Manuel de la Pena of Docker, maintainer of Testcontainers for Go, at Conf42 Golang 2025 on integration tests against Postgres, Redis, Redpanda and LocalStack.
 

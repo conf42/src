@@ -1,6 +1,6 @@
 # Your customer data platform is your LLM's long-term memory
 
-Conf42 Blog, 2025-03-06. https://www.conf42.com/blog/cloud2025/llm-personalization-customer-data-platform
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/cloud2025/llm-personalization-customer-data-platform
 
 In short: Ankit Awasthi of Twilio at Conf42 Cloud Native 2025 on personalising LLM apps by retrieving the right slice of a customer data platform profile at runtime.
 

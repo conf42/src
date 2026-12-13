@@ -1,6 +1,6 @@
 # High availability is not disaster recovery for cloud SAP systems
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/sap-high-availability-is-not-disaster-recovery
+Conf42 Blog, 2026-11-29. https://www.conf42.com/blog/ml2025/sap-high-availability-is-not-disaster-recovery
 
 In short: Naveen Karuturi of Pacific Gas and Electric explains at Conf42 Machine Learning 2025 how to layer HA and DR for cloud SAP, with HANA, Oracle and SQL Server options.
 

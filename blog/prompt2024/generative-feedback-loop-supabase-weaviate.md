@@ -1,6 +1,6 @@
 # Write the LLM's output back to the vector DB, and keep it fresh in real time
 
-Conf42 Blog, 2024-11-14. https://www.conf42.com/blog/prompt2024/generative-feedback-loop-supabase-weaviate
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/prompt2024/generative-feedback-loop-supabase-weaviate
 
 In short: Bobur Umurzokov (GlassFlow) at Conf42 Prompt Engineering 2024 on generative feedback loops that stream Supabase changes into Weaviate
 

@@ -1,6 +1,6 @@
 # Identity orchestration in Go across 30-plus clouds
 
-Conf42 Blog, 2025-04-03, updated 2026-11-09. https://www.conf42.com/blog/golang2025/go-identity-orchestration-multi-cloud
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/golang2025/go-identity-orchestration-multi-cloud
 
 In short: Aditi Mallesh of Microsoft at Conf42 Golang 2025 on a four-stage Go identity service with zero trust, goroutine-heavy policy checks and an identity query DSL.
 

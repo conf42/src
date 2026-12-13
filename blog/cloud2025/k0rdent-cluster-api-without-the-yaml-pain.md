@@ -1,6 +1,6 @@
 # k0rdent wraps Cluster API so one manifest builds a cluster anywhere
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/k0rdent-cluster-api-without-the-yaml-pain
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/cloud2025/k0rdent-cluster-api-without-the-yaml-pain
 
 In short: Mirantis engineer Bharath Nallapeta at Conf42 Cloud Native 2025 demos k0rdent, open source multi-cloud Kubernetes provisioning on Cluster API and Sveltos.
 

@@ -1,6 +1,6 @@
 # Introversion is a spectrum, and quiet engineers can use it
 
-Conf42 Blog, 2025-01-23, updated 2026-11-09. https://www.conf42.com/blog/devops2025/quiet-engineers-introversion-at-work
+Conf42 Blog, 2026-12-07. https://www.conf42.com/blog/devops2025/quiet-engineers-introversion-at-work
 
 In short: Tomasz Manugiewicz of evoke at Conf42 DevOps 2025 on the strengths quiet engineers bring and the tactics that help them and their leads.
 

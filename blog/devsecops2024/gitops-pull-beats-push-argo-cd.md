@@ -1,6 +1,6 @@
 # Stop handing everyone kubectl, let Argo CD pull instead
 
-Conf42 Blog, 2024-12-05. https://www.conf42.com/blog/devsecops2024/gitops-pull-beats-push-argo-cd
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/devsecops2024/gitops-pull-beats-push-argo-cd
 
 In short: Megha Kadur (Barracuda) at Conf42 DevSecOps 2024 on why pull-based GitOps with Argo CD decouples CI from CD and closes your cluster to the pipeline
 

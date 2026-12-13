@@ -1,6 +1,6 @@
 # A self-service GenAI platform where anyone ships a bot in five minutes
 
-Conf42 Blog, 2024-09-05. https://www.conf42.com/blog/platform2024/genai-platform-in-five-minutes
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/platform2024/genai-platform-in-five-minutes
 
 In short: Murali Mallina (Softrams) at Conf42 Platform Engineering 2024 on a serverless GenAI platform for chatbots, agents, AI for BI and agent crews
 

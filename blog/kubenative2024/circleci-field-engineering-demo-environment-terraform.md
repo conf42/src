@@ -1,6 +1,6 @@
 # CircleCI built its sales demos like production, and customers asked in
 
-Conf42 Blog, 2024-09-26. https://www.conf42.com/blog/kubenative2024/circleci-field-engineering-demo-environment-terraform
+Conf42 Blog, 2026-12-11. https://www.conf42.com/blog/kubenative2024/circleci-field-engineering-demo-environment-terraform
 
 In short: Eddie Webbinaro and Moo Olaniyan (CircleCI) at Conf42 Kube Native 2024 on a Terraform and EKS demo platform in three regions that customers now run.
 

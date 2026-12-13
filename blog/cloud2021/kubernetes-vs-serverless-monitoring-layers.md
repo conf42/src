@@ -1,6 +1,6 @@
 # Kubernetes has five layers to watch; serverless leaves you one
 
-Conf42 Blog, 2021-04-29. https://www.conf42.com/blog/cloud2021/kubernetes-vs-serverless-monitoring-layers
+Conf42 Blog, 2026-11-12. https://www.conf42.com/blog/cloud2021/kubernetes-vs-serverless-monitoring-layers
 
 In short: Erez Berkner (Lumigo) at Conf42 Cloud Native 2021 comparing Kubernetes and serverless monitoring, from five Kubernetes layers to agentless tracing
 

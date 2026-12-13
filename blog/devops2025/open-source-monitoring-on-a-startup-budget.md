@@ -1,6 +1,6 @@
 # Open-source monitoring and logging on a startup budget
 
-Conf42 Blog, 2025-01-23, updated 2026-11-09. https://www.conf42.com/blog/devops2025/open-source-monitoring-on-a-startup-budget
+Conf42 Blog, 2026-12-07. https://www.conf42.com/blog/devops2025/open-source-monitoring-on-a-startup-budget
 
 In short: Pradeep Gaddamidi at Conf42 DevOps 2025 on building logging and monitoring with Elasticsearch, Prometheus and Grafana when money is tight.
 

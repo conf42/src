@@ -1,6 +1,6 @@
 # Green performance testing means running fewer, shorter load tests
 
-Conf42 Blog, 2024-10-17. https://www.conf42.com/blog/im2024/green-performance-testing-means-testing-less
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/im2024/green-performance-testing-means-testing-less
 
 In short: Arun Kumar Dutta (LTIMindtree) at Conf42 Incident Management 2024 on cutting the carbon cost of performance and resilience testing itself
 

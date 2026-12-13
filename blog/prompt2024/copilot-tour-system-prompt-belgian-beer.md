@@ -1,6 +1,6 @@
 # Every Microsoft Copilot in one sitting, and a system prompt that serves beer
 
-Conf42 Blog, 2024-11-14. https://www.conf42.com/blog/prompt2024/copilot-tour-system-prompt-belgian-beer
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/prompt2024/copilot-tour-system-prompt-belgian-beer
 
 In short: Peter De Tender (Microsoft) at Conf42 Prompt Engineering 2024 on prompting across Microsoft 365 Copilot, GitHub Copilot, Copilot Studio and Azure AI Studio
 

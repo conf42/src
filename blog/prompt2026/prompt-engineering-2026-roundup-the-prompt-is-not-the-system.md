@@ -1,6 +1,6 @@
 # Conf42 Prompt Engineering 2026 - the prompt is the smallest part
 
-Conf42 Blog, 2026-10-30. https://www.conf42.com/blog/prompt2026/prompt-engineering-2026-roundup-the-prompt-is-not-the-system
+Conf42 Blog, 2026-11-09. https://www.conf42.com/blog/prompt2026/prompt-engineering-2026-roundup-the-prompt-is-not-the-system
 
 In short: Conf42 Prompt Engineering 2026 in review, 18 talks on context contracts, prompt drift, injection defence, regulated workflows and agents in production.
 

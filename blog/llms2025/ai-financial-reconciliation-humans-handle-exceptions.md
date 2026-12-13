@@ -1,6 +1,6 @@
 # In AI reconciliation, the machine matches and humans judge
 
-Conf42 Blog, 2025-03-20. https://www.conf42.com/blog/llms2025/ai-financial-reconciliation-humans-handle-exceptions
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/llms2025/ai-financial-reconciliation-humans-handle-exceptions
 
 In short: Naveen Gowda of Couchbase at Conf42 LLMs 2025 on AI and RPA for financial reconciliation across ERPs, with people kept on exceptions and compliance.
 

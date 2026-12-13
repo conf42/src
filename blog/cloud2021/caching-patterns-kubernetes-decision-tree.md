@@ -1,6 +1,6 @@
 # Six places to put a cache in Kubernetes, and how to pick one
 
-Conf42 Blog, 2021-04-29. https://www.conf42.com/blog/cloud2021/caching-patterns-kubernetes-decision-tree
+Conf42 Blog, 2026-11-12. https://www.conf42.com/blog/cloud2021/caching-patterns-kubernetes-decision-tree
 
 In short: Rafal Leszko (Hazelcast) at Conf42 Cloud Native 2021 on embedded, client-server, cloud, sidecar and reverse proxy caching, with a decision tree
 

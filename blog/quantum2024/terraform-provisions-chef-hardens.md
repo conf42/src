@@ -1,6 +1,6 @@
 # Terraform builds the box, Chef locks it down
 
-Conf42 Blog, 2024-06-27. https://www.conf42.com/blog/quantum2024/terraform-provisions-chef-hardens
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/quantum2024/terraform-provisions-chef-hardens
 
 In short: Karthik Jataprole (Workday) at Conf42 Quantum Computing 2024 on splitting cloud security automation between Terraform provisioning and Chef config
 

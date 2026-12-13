@@ -1,6 +1,6 @@
 # Specialist AI agents for B2B integration, with an orchestrator on top
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/specialist-ai-agents-for-b2b-integration-failures
+Conf42 Blog, 2026-11-29. https://www.conf42.com/blog/sre2025/specialist-ai-agents-for-b2b-integration-failures
 
 In short: Balaprabunath Coimbatore Ramalingam of Pfizer at Conf42 SRE 2025 proposes agentic AI for EAI and EDI integration, with specialist agents and self-healing.
 

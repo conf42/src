@@ -1,6 +1,6 @@
 # Shard the mutex when your cache is write-heavy
 
-Conf42 Blog, 2025-01-23, updated 2026-11-09. https://www.conf42.com/blog/devops2025/shard-your-mutex-for-write-heavy-caches
+Conf42 Blog, 2026-12-07. https://www.conf42.com/blog/devops2025/shard-your-mutex-for-write-heavy-caches
 
 In short: Aleksander Iskhakov, CTO of Tools for Brokers, at Conf42 DevOps 2025 benchmarks sharded locking against mutexes and shared mutexes in C++.
 

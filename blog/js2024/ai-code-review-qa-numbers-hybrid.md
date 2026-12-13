@@ -1,6 +1,6 @@
 # The business case for AI code review, with the caveats left in
 
-Conf42 Blog, 2024-10-31. https://www.conf42.com/blog/js2024/ai-code-review-qa-numbers-hybrid
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/js2024/ai-code-review-qa-numbers-hybrid
 
 In short: Prakash Ojha (BNY) at Conf42 JavaScript 2024 on AI-driven code review and QA, the improvement figures behind it, and why to start small
 

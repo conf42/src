@@ -1,6 +1,6 @@
 # Conf42 AI Agents 2026: less LLM, more harness
 
-Conf42 Blog, 2026-09-25. https://www.conf42.com/blog/agents2026/conf42-ai-agents-2026-roundup
+Conf42 Blog, 2026-11-09. https://www.conf42.com/blog/agents2026/conf42-ai-agents-2026-roundup
 
 In short: Conf42 AI Agents 2026 roundup - planning without model calls, AI coding harnesses, LLM-as-judge testing, runaway token bills and agent security, in 22 talks.
 

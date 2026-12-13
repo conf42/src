@@ -1,6 +1,6 @@
 # Put chaos experiments inside your internal developer platform
 
-Conf42 Blog, 2025-02-20. https://www.conf42.com/blog/chaos2025/chaos-first-platform-engineering-litmus-backstage
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/chaos2025/chaos-first-platform-engineering-litmus-backstage
 
 In short: Sayan Mondal of Harness at Conf42 Chaos Engineering 2025 shows a chaos-first mindset for IDPs, with a LitmusChaos plugin demo running in Backstage.
 

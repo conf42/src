@@ -1,6 +1,6 @@
 # Retraining is the expensive fix for bias, prompts are the cheap one
 
-Conf42 Blog, 2024-11-14. https://www.conf42.com/blog/prompt2024/cheap-fixes-for-bias-and-hallucination
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/prompt2024/cheap-fixes-for-bias-and-hallucination
 
 In short: Parvin Gasimzade (Amazon) at Conf42 Prompt Engineering 2024 on few-shot, chain of thought and MRKL as low-cost fixes for bias and hallucination
 

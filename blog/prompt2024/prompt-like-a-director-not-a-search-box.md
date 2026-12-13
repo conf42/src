@@ -1,6 +1,6 @@
 # Prompt like a film director, not like a search box
 
-Conf42 Blog, 2024-11-14. https://www.conf42.com/blog/prompt2024/prompt-like-a-director-not-a-search-box
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/prompt2024/prompt-like-a-director-not-a-search-box
 
 In short: Charlie Reynolds (CTR Consulting) at Conf42 Prompt Engineering 2024 on clarity, imagination, orchestrating specialised AIs and iterating on prompts.
 

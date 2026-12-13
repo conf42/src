@@ -1,6 +1,6 @@
 # Moving telecom billing and support systems to Go microservices
 
-Conf42 Blog, 2025-04-03, updated 2026-11-09. https://www.conf42.com/blog/golang2025/go-telecom-bss-microservices
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/golang2025/go-telecom-bss-microservices
 
 In short: Bhaskara Beeraka of American Family Insurance at Conf42 Golang 2025 on rebuilding telecom BSS in Go with microservices, Kafka, gRPC and cloud-native deployment.
 

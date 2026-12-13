@@ -1,6 +1,6 @@
 # For EKS fleets, Git should be the source of truth, not of hope
 
-Conf42 Blog, 2024-09-26. https://www.conf42.com/blog/kubenative2024/gitops-bridge-terraform-hands-off-argocd
+Conf42 Blog, 2026-12-11. https://www.conf42.com/blog/kubenative2024/gitops-bridge-terraform-hands-off-argocd
 
 In short: Yuriy Bezsonov (AWS) at Conf42 Kube Native 2024 on the GitOps Bridge: Terraform builds EKS clusters, Argo CD runs add-ons and apps across a hub and spokes.
 

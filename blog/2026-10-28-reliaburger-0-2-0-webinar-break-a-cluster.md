@@ -1,6 +1,6 @@
 # Reliaburger 0.2.0: an hour spent breaking a cluster on purpose
 
-Conf42 Blog, 2026-10-28. https://www.conf42.com/blog/2026-10-28-reliaburger-0-2-0-webinar-break-a-cluster
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/2026-10-28-reliaburger-0-2-0-webinar-break-a-cluster
 
 In short: The Conf42 webinar with Reliaburger 0.2.0: a three-node laptop cluster, a real Kubernetes app, injected faults, and a cluster that heals itself.
 

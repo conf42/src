@@ -1,6 +1,6 @@
 # Multi-tenancy, explained by a product manager who has to pay for it
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/multi-tenancy-saas-product-management-kwalee
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/cloud2025/multi-tenancy-saas-product-management-kwalee
 
 In short: Waqas Khan of Kwalee at Conf42 Cloud Native 2025 on moving SaaS to multi-tenant, with shared instances, isolated data and feature flags.
 

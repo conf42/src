@@ -1,6 +1,6 @@
 # Wiring a private Jenkins to public GitHub repos without exposing it
 
-Conf42 Blog, 2025-01-23, updated 2026-11-09. https://www.conf42.com/blog/devops2025/private-jenkins-behind-public-github-repos
+Conf42 Blog, 2026-12-07. https://www.conf42.com/blog/devops2025/private-jenkins-behind-public-github-repos
 
 In short: Bianca Popu of Analog Devices at Conf42 DevOps 2025 on triggering a firewalled Jenkins from GitHub webhooks via ngrok and publishing sanitised results as Gists.
 

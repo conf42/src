@@ -1,6 +1,6 @@
 # An AI hiring pipeline built on the Microsoft stack, step by step
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/ai-recruitment-pipeline-microsoft-stack
+Conf42 Blog, 2026-12-01. https://www.conf42.com/blog/sre2025/ai-recruitment-pipeline-microsoft-stack
 
 In short: Tential Solutions' Sudeep Shanubhog at Conf42 SRE 2025 walks through an AI recruitment flow, from resume parsing and voice screening to Azure AI and Dynamics 365.
 

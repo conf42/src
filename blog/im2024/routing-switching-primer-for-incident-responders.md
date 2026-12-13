@@ -1,6 +1,6 @@
 # A routing and switching refresher for whoever gets the network page
 
-Conf42 Blog, 2024-10-17. https://www.conf42.com/blog/im2024/routing-switching-primer-for-incident-responders
+Conf42 Blog, 2026-12-10. https://www.conf42.com/blog/im2024/routing-switching-primer-for-incident-responders
 
 In short: Ravi Theja Kambhampati (Texas A&M University) at Conf42 Incident Management 2024 on the L2/L3 basics, VLANs, STP, OSPF and BGP, behind resilient networks
 

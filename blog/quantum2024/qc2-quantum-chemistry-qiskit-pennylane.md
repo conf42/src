@@ -1,6 +1,6 @@
 # qc2 glues classic quantum chemistry codes to Qiskit and PennyLane
 
-Conf42 Blog, 2024-06-27. https://www.conf42.com/blog/quantum2024/qc2-quantum-chemistry-qiskit-pennylane
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/quantum2024/qc2-quantum-chemistry-qiskit-pennylane
 
 In short: Carlos Murilo Romero Rocha (Netherlands eScience Center) at Conf42 Quantum Computing 2024 on qc2, open-source glue for VQE chemistry on quantum SDKs
 

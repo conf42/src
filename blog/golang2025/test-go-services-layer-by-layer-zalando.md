@@ -1,6 +1,6 @@
 # Test Go services layer by layer, against a real Postgres
 
-Conf42 Blog, 2025-04-03, updated 2026-11-09. https://www.conf42.com/blog/golang2025/test-go-services-layer-by-layer-zalando
+Conf42 Blog, 2026-12-01. https://www.conf42.com/blog/golang2025/test-go-services-layer-by-layer-zalando
 
 In short: Nikolay Kuznetsov of Zalando at Conf42 Golang 2025 on testing each layer of a Go service with Testcontainers, mockery, httptest, go-cmp and gofakeit.
 

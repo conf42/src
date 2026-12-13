@@ -1,6 +1,6 @@
 # Modernize legacy apps from a portfolio analysis, not a hunch
 
-Conf42 Blog, 2025-04-03, updated 2026-11-09. https://www.conf42.com/blog/golang2025/legacy-modernization-portfolio-first
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/golang2025/legacy-modernization-portfolio-first
 
 In short: Rajkumar Chindanuru of Tailored Brands at Conf42 Golang 2025 surveys cloud, containers, AI code analysis, low-code and microservices for legacy modernization.
 

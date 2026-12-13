@@ -1,6 +1,6 @@
 # Your loan model's labels arrive in a year, so estimate its accuracy now
 
-Conf42 Blog, 2022-05-19. https://www.conf42.com/blog/ml2022/estimate-performance-before-labels-arrive
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/ml2022/estimate-performance-before-labels-arrive
 
 In short: Wojtek Kuberski (NannyML) at Conf42 Machine Learning 2022 on catching silent model failures by estimating performance without ground truth
 

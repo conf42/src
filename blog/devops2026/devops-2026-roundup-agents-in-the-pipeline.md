@@ -1,6 +1,6 @@
 # Conf42 DevOps 2026 - agents joined the pipeline, failover got boring
 
-Conf42 Blog, 2026-01-23. https://www.conf42.com/blog/devops2026/devops-2026-roundup-agents-in-the-pipeline
+Conf42 Blog, 2026-11-09. https://www.conf42.com/blog/devops2026/devops-2026-roundup-agents-in-the-pipeline
 
 In short: Conf42 DevOps 2026 in review, 47 talks on agents in CI/CD and on-call, infrastructure as a graph, boring failover, CI-gated SLOs and what green CI misses.
 

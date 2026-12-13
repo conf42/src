@@ -1,6 +1,6 @@
 # Self-healing Bluetooth LE networks with a 4 KB anomaly model
 
-Conf42 Blog, 2025-04-03, updated 2026-11-09. https://www.conf42.com/blog/golang2025/self-healing-ble-networks-tiny-models
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/golang2025/self-healing-ble-networks-tiny-models
 
 In short: Bhushan Gopala Reddy at Conf42 Golang 2025 on BLE mesh networks that detect and recover from faults on-device, without draining the battery.
 

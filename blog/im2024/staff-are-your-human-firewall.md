@@ -1,6 +1,6 @@
 # Your staff are the firewall nobody patches
 
-Conf42 Blog, 2024-10-17. https://www.conf42.com/blog/im2024/staff-are-your-human-firewall
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/im2024/staff-are-your-human-firewall
 
 In short: Victor Onyenagubom (Teesside University) at Conf42 Incident Management 2024 on cyber-aware staff as the fastest detection and response layer
 

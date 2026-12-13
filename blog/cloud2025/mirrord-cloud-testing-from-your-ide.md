@@ -1,6 +1,6 @@
 # Test against the real cluster before you open the pull request
 
-Conf42 Blog, 2025-03-06. https://www.conf42.com/blog/cloud2025/mirrord-cloud-testing-from-your-ide
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/cloud2025/mirrord-cloud-testing-from-your-ide
 
 In short: Anita Ihuman of MetalBear at Conf42 Cloud Native 2025 on shifting cloud testing left with mirrord, which plugs a local process into a remote Kubernetes cluster.
 

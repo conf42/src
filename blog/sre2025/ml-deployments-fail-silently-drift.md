@@ -1,6 +1,6 @@
 # ML services fail silently, so SREs need drift metrics
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/ml-deployments-fail-silently-drift
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/sre2025/ml-deployments-fail-silently-drift
 
 In short: Payal Godhani of Oracle Cloud Infrastructure at Conf42 SRE 2025 on why green dashboards hide decaying ML models, and the four drifts SREs should track.
 

@@ -1,6 +1,6 @@
 # Write the play, let the compiler build the state machine
 
-Conf42 Blog, 2021-10-28. https://www.conf42.com/blog/js2021/reach-blockchain-programs-as-a-script
+Conf42 Blog, 2026-11-12. https://www.conf42.com/blog/js2021/reach-blockchain-programs-as-a-script
 
 In short: Jay McCarthy (Reach Platform) at Conf42 JavaScript 2021 on why smart contracts are low-level state machines and how Reach compiles them from JavaScript
 

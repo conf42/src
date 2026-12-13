@@ -1,6 +1,6 @@
 # An ex-iOS developer on replacing two native apps with Flutter
 
-Conf42 Blog, 2024-09-05. https://www.conf42.com/blog/platform2024/flutter-replaced-two-native-apps
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/platform2024/flutter-replaced-two-native-apps
 
 In short: Dmitry Taraev (Quadcode) at Conf42 Platform Engineering 2024 on moving from native iOS to Flutter, and two real migrations to a single codebase
 

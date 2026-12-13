@@ -1,6 +1,6 @@
 # During a major incident, the incident commander outranks the CEO
 
-Conf42 Blog, 2021-10-01. https://www.conf42.com/blog/sre2021/incident-commander-outranks-the-ceo
+Conf42 Blog, 2026-11-12. https://www.conf42.com/blog/sre2021/incident-commander-outranks-the-ceo
 
 In short: Quintessence Anx (PagerDuty) at Conf42 Site Reliability Engineering 2021 on the incident command system, its roles, and why a wrong call beats no call
 

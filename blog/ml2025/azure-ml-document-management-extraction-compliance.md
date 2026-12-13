@@ -1,6 +1,6 @@
 # Azure ML for document management, from extraction to compliance
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/azure-ml-document-management-extraction-compliance
+Conf42 Blog, 2026-11-28. https://www.conf42.com/blog/ml2025/azure-ml-document-management-extraction-compliance
 
 In short: Harsha Vardhan Reddy Yeddula at Conf42 Machine Learning 2025 on Azure AI Document Intelligence, semantic search, Logic Apps workflows and PII redaction.
 

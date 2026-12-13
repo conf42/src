@@ -1,6 +1,6 @@
 # Conf42 DevSecOps 2025: securing pipelines that AI now writes into
 
-Conf42 Blog, 2025-12-05. https://www.conf42.com/blog/devsecops2025/conf42-devsecops-2025-roundup
+Conf42 Blog, 2026-11-09. https://www.conf42.com/blog/devsecops2025/conf42-devsecops-2025-roundup
 
 In short: Conf42 DevSecOps 2025 roundup: 26 talks on AI in the delivery pipeline, SBOMs and provenance, safer deployments and security in finance and healthcare.
 

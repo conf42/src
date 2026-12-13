@@ -1,6 +1,6 @@
 # If your monitoring dies at 2am, does anyone get paged?
 
-Conf42 Blog, 2024-10-17. https://www.conf42.com/blog/im2024/who-monitors-your-monitoring
+Conf42 Blog, 2026-12-10. https://www.conf42.com/blog/im2024/who-monitors-your-monitoring
 
 In short: Mathias Palmersheim (VictoriaMetrics) at Conf42 Incident Management 2024 on monitoring your monitoring, from heartbeats to a second isolated system
 

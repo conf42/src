@@ -1,6 +1,6 @@
 # Python packaging for busy people: use uv, and maybe pixi for Conda
 
-Conf42 Blog, 2025-02-06. https://www.conf42.com/blog/python2025/python-packaging-advice-just-use-uv
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/python2025/python-packaging-advice-just-use-uv
 
 In short: Dmitriy Volkov of Palisade Research at Conf42 Python 2025 on the pain points of pip, Poetry and conda-lock, and why his one-line advice is to use uv.
 

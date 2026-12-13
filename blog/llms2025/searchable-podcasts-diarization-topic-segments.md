@@ -1,6 +1,6 @@
 # Make Podcasts Searchable With LLM Diarization and Topic Segments
 
-Conf42 Blog, 2025-03-20, updated 2026-11-09. https://www.conf42.com/blog/llms2025/searchable-podcasts-diarization-topic-segments
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/llms2025/searchable-podcasts-diarization-topic-segments
 
 In short: Waseem Syed at Conf42 LLMs 2025 designs a four-layer system that makes long audio searchable by speaker and topic using Whisper, TF-IDF and LLMs.
 

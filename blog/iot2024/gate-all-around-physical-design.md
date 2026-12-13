@@ -1,6 +1,6 @@
 # Gate-all-around fixes the transistor and hands the problems to layout
 
-Conf42 Blog, 2024-12-19. https://www.conf42.com/blog/iot2024/gate-all-around-physical-design
+Conf42 Blog, 2026-12-07. https://www.conf42.com/blog/iot2024/gate-all-around-physical-design
 
 In short: Ramalinga Reddy Kotapati (Infineon Technologies) at Conf42 Internet of Things (IoT) 2024 on what the move from FinFET to GAA means for chip physical design
 

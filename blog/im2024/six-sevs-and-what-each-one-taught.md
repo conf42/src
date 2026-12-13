@@ -1,6 +1,6 @@
 # Six sevs that page you at 3am, and the fix each one taught
 
-Conf42 Blog, 2024-10-17. https://www.conf42.com/blog/im2024/six-sevs-and-what-each-one-taught
+Conf42 Blog, 2026-12-10. https://www.conf42.com/blog/im2024/six-sevs-and-what-each-one-taught
 
 In short: Zuodong Xiang at Conf42 Incident Management 2024 on six real outage patterns, from retry storms to untested runbook scripts, and how to stop them
 

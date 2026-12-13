@@ -1,6 +1,6 @@
 # Serverless CI with no mocks, three AWS accounts and no extra bill
 
-Conf42 Blog, 2021-04-30. https://www.conf42.com/blog/cloud2021/serverless-cicd-no-mocks-parallel-accounts
+Conf42 Blog, 2026-11-12. https://www.conf42.com/blog/cloud2021/serverless-cicd-no-mocks-parallel-accounts
 
 In short: Efi Merdler-Kravitz (Lumigo) at Conf42 Cloud Native 2021 on a 100% serverless CI/CD flow, real-AWS integration tests in parallel, and skipping redeploys
 

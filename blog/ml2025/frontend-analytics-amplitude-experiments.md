@@ -1,6 +1,6 @@
 # Users don't report bugs, they leave, and analytics shows where
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/frontend-analytics-amplitude-experiments
+Conf42 Blog, 2026-11-29. https://www.conf42.com/blog/ml2025/frontend-analytics-amplitude-experiments
 
 In short: Raju Dandigam of Navan at Conf42 Machine Learning 2025 on front-end analytics with Amplitude, from event planning to funnels, A/B tests and debugging.
 

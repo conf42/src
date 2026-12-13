@@ -1,6 +1,6 @@
 # An Airflow ML pipeline that wakes up when an MRI lands in S3
 
-Conf42 Blog, 2023-05-18. https://www.conf42.com/blog/ml2023/airflow-datasets-brain-mri-classifier-pipeline
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/ml2023/airflow-datasets-brain-mri-classifier-pipeline
 
 In short: Tamara Janina Fingerlin (Astronomer) at Conf42 Machine Learning 2023 on orchestrating data and ML in one Airflow pipeline, from S3 to a fine-tuned ResNet-50.
 

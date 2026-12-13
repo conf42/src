@@ -1,6 +1,6 @@
 # DevOps engineers should enable more and do less
 
-Conf42 Blog, 2024-01-25. https://www.conf42.com/blog/devops2024/devops-engineers-enable-not-do
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/devops2024/devops-engineers-enable-not-do
 
 In short: Michael Zion (MeteorOps) at Conf42 DevOps 2024 on a CTO's DevOps handbook - developers operate, DevOps enables, and knowing when to do what.
 

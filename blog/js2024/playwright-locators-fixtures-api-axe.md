@@ -1,6 +1,6 @@
 # Playwright finds your locator when you use it, not when you write it
 
-Conf42 Blog, 2024-10-31. https://www.conf42.com/blog/js2024/playwright-locators-fixtures-api-axe
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/js2024/playwright-locators-fixtures-api-axe
 
 In short: Gil Zilberfeld (TestinGil) at Conf42 JavaScript 2024 on Playwright from zero, with getByRole, auto-waiting locators, API checks, axe and fixtures
 

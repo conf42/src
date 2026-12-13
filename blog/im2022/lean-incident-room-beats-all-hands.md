@@ -1,6 +1,6 @@
 # A crowded incident room is slower, not safer
 
-Conf42 Blog, 2022-09-29. https://www.conf42.com/blog/im2022/lean-incident-room-beats-all-hands
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/im2022/lean-incident-room-beats-all-hands
 
 In short: Nick Mason and Emily Arnott (Blameless) at Conf42 Incident Management 2022 on why crowded incidents slow down and how types, roles and comms keep teams lean.
 

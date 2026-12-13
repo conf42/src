@@ -1,6 +1,6 @@
 # SAP S/4HANA Cloud explained, RISE versus GROW
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/sap-s4hana-cloud-rise-versus-grow
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/cloud2025/sap-s4hana-cloud-rise-versus-grow
 
 In short: Sravan Kumar Nendrambaka of Nike at Conf42 Cloud Native 2025 compares RISE and GROW with SAP, private versus public S/4HANA Cloud, and SAP's AI features.
 

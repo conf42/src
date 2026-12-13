@@ -1,6 +1,6 @@
 # Cloud-native observability, the short version, and why OpenTelemetry won
 
-Conf42 Blog, 2025-03-06. https://www.conf42.com/blog/cloud2025/cloud-native-observability-primer-opentelemetry
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/cloud2025/cloud-native-observability-primer-opentelemetry
 
 In short: Sai Prakash Narasingu of ServiceNow at Conf42 Cloud Native 2025 gives a primer on metrics, logs and traces, the open-source stack, and OpenTelemetry.
 

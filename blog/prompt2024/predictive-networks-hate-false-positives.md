@@ -1,6 +1,6 @@
 # Predictive network maintenance should tolerate misses, not false alarms
 
-Conf42 Blog, 2024-11-14. https://www.conf42.com/blog/prompt2024/predictive-networks-hate-false-positives
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/prompt2024/predictive-networks-hate-false-positives
 
 In short: Akshat Kapoor (Alcatel-Lucent Enterprise) at Conf42 Prompt Engineering 2024 on building ML models that predict network faults, and why false positives hurt most.
 

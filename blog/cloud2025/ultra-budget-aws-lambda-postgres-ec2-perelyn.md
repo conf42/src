@@ -1,6 +1,6 @@
 # A production-ready AWS app for about $3 a month
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/ultra-budget-aws-lambda-postgres-ec2-perelyn
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/cloud2025/ultra-budget-aws-lambda-postgres-ec2-perelyn
 
 In short: Maksymilian Kalek of Perelyn at Conf42 Cloud Native 2025 on a cheap AWS stack with S3, CloudFront, Cognito, Lambda Powertools and Postgres on EC2.
 

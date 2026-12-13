@@ -1,6 +1,6 @@
 # Stitch your REST APIs into one graph and write queries, not more APIs
 
-Conf42 Blog, 2022-06-09. https://www.conf42.com/blog/sre2022/graphql-write-queries-not-more-apis
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/sre2022/graphql-write-queries-not-more-apis
 
 In short: Priya Singh (MuleSoft) at Conf42 Site Reliability Engineering 2022 on federating REST APIs behind one GraphQL endpoint, with a demo in Anypoint DataGraph
 

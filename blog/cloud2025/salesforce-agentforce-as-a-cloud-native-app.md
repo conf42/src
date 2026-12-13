@@ -1,6 +1,6 @@
 # Salesforce and Agentforce, read as a cloud-native application
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/salesforce-agentforce-as-a-cloud-native-app
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/cloud2025/salesforce-agentforce-as-a-cloud-native-app
 
 In short: Pradeep Reddy Guttha of Vertex Pharmaceuticals at Conf42 Cloud Native 2025 explains Salesforce's platform and Agentforce through cloud-native principles.
 

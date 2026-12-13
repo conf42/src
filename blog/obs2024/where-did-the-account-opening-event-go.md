@@ -1,6 +1,6 @@
 # Where did the account-opening event go? Observing event-driven apps on AWS
 
-Conf42 Blog, 2024-06-13. https://www.conf42.com/blog/obs2024/where-did-the-account-opening-event-go
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/obs2024/where-did-the-account-opening-event-go
 
 In short: Urmila Raju (AWS) at Conf42 Observability 2024 on observing event-driven apps on AWS - business SLAs first, then CloudWatch metrics, logs and X-Ray traces
 

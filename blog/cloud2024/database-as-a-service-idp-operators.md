@@ -1,6 +1,6 @@
 # An internal developer platform where a git push buys you a database
 
-Conf42 Blog, 2024-03-21. https://www.conf42.com/blog/cloud2024/database-as-a-service-idp-operators
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/cloud2024/database-as-a-service-idp-operators
 
 In short: George Hantzaras and Dan Mckean (MongoDB) at Conf42 Cloud Native 2024 on Kubernetes operators as the engine of an internal developer platform
 

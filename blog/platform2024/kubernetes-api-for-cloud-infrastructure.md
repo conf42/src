@@ -1,6 +1,6 @@
 # From days to minutes by making Kubernetes your infrastructure API
 
-Conf42 Blog, 2024-09-05. https://www.conf42.com/blog/platform2024/kubernetes-api-for-cloud-infrastructure
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/platform2024/kubernetes-api-for-cloud-infrastructure
 
 In short: Yuriy Bezsonov (AWS) at Conf42 Platform Engineering 2024 on infrastructure controllers and compositions with ACK, Crossplane and GitOps
 

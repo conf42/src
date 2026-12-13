@@ -1,6 +1,6 @@
 # Three test plans and a risk-based strategy for DevOps QA
 
-Conf42 Blog, 2025-01-23, updated 2026-11-09. https://www.conf42.com/blog/devops2025/three-test-plans-two-strategies-devops
+Conf42 Blog, 2026-12-07. https://www.conf42.com/blog/devops2025/three-test-plans-two-strategies-devops
 
 In short: QA consultant Clara Ramos Gonzalez at Conf42 DevOps 2025 on test plans at company, project and SDLC level, plus shift-left and risk-based testing together.
 

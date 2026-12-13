@@ -1,6 +1,6 @@
 # Conf42 Golang 2026 - Go as the boring backbone under AI and money
 
-Conf42 Blog, 2026-05-22. https://www.conf42.com/blog/golang2026/golang-2026-roundup-go-in-production
+Conf42 Blog, 2026-11-09. https://www.conf42.com/blog/golang2026/golang-2026-roundup-go-in-production
 
 In short: Conf42 Golang 2026 in review, 22 talks on MCP servers in Go, monolith surgery at Fleet, O(log N) leaderboards, fallback search at eBay and GPU profiling.
 

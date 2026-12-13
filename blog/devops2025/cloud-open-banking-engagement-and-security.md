@@ -1,6 +1,6 @@
 # The numbers behind cloud-powered open banking, in ten minutes
 
-Conf42 Blog, 2025-01-23, updated 2026-11-09. https://www.conf42.com/blog/devops2025/cloud-open-banking-engagement-and-security
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/devops2025/cloud-open-banking-engagement-and-security
 
 In short: Narendra Bhargav Boggarapu of Wells Fargo at Conf42 DevOps 2025 on how cloud platforms and APIs drive open banking engagement, access and security.
 

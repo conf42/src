@@ -1,6 +1,6 @@
 # Blackhole one widget, lose the whole shop
 
-Conf42 Blog, 2021-02-25. https://www.conf42.com/blog/ce2021/blackhole-one-widget-lose-whole-shop
+Conf42 Blog, 2026-11-13. https://www.conf42.com/blog/ce2021/blackhole-one-widget-lose-whole-shop
 
 In short: Tammy Bryant (Butow) (Gremlin) at Conf42 Chaos Engineering 2021 on live blackhole and packet-loss attacks against a Kubernetes demo store
 

@@ -1,6 +1,6 @@
 # LLMs are great at tests and terrible at refactoring
 
-Conf42 Blog, 2024-11-14. https://www.conf42.com/blog/prompt2024/llms-write-legacy-code-faster
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/prompt2024/llms-write-legacy-code-faster
 
 In short: Bohdan Snisar (ex-Revolut) at Conf42 Prompt Engineering 2024 on where generative AI helps the SDLC (tests, requirements, search) and where it breeds tech debt.
 

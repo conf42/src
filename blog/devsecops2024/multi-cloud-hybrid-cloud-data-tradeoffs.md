@@ -1,6 +1,6 @@
 # Multi-cloud buys you redundancy, hybrid buys you data sovereignty
 
-Conf42 Blog, 2024-12-05. https://www.conf42.com/blog/devsecops2024/multi-cloud-hybrid-cloud-data-tradeoffs
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/devsecops2024/multi-cloud-hybrid-cloud-data-tradeoffs
 
 In short: Prashanth Reddy Kora (Centene Corporation) at Conf42 DevSecOps 2024 on what multi-cloud and hybrid cloud give data teams, and what they cost
 

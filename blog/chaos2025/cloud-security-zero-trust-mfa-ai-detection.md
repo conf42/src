@@ -1,6 +1,6 @@
 # Cloud security after the perimeter - zero trust, MFA and AI detection
 
-Conf42 Blog, 2025-02-20, updated 2026-11-09. https://www.conf42.com/blog/chaos2025/cloud-security-zero-trust-mfa-ai-detection
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/chaos2025/cloud-security-zero-trust-mfa-ai-detection
 
 In short: Sandeep Batchu of Microsoft at Conf42 Chaos Engineering 2025 on zero trust, MFA, AI threat detection, micro-segmentation and compliance automation in the cloud.
 

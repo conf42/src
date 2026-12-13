@@ -1,6 +1,6 @@
 # 30,000 artifacts, one Mongo document, and every builder waiting on a lock
 
-Conf42 Blog, 2021-04-29. https://www.conf42.com/blog/cloud2021/addtoset-30000-artifacts-mongo-lock
+Conf42 Blog, 2026-11-12. https://www.conf42.com/blog/cloud2021/addtoset-30000-artifacts-mongo-lock
 
 In short: Rob Zuber (CircleCI) at Conf42 Cloud Native 2021 on three CircleCI incidents where the tools worked as built, just not for CircleCI's case
 

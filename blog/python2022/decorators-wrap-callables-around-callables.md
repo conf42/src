@@ -1,6 +1,6 @@
 # Python decorators are the foil, your function is the chocolate
 
-Conf42 Blog, 2022-01-27. https://www.conf42.com/blog/python2022/decorators-wrap-callables-around-callables
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/python2022/decorators-wrap-callables-around-callables
 
 In short: Andrew Knight (Applitools) at Conf42 Python 2022 on how Python decorators work, how to write and test them, and when not to use them
 

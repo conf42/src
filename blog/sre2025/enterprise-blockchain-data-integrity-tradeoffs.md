@@ -1,6 +1,6 @@
 # Enterprise blockchain buys tamper evidence and pays in throughput
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/enterprise-blockchain-data-integrity-tradeoffs
+Conf42 Blog, 2026-11-30. https://www.conf42.com/blog/sre2025/enterprise-blockchain-data-integrity-tradeoffs
 
 In short: Sharath Chandra Adupa at Conf42 SRE 2025 on blockchain for data integrity in finance, supply chain, healthcare and IoT, and the costs that slow adoption.
 

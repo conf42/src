@@ -1,6 +1,6 @@
 # Uplift modeling finds who actually needs the discount
 
-Conf42 Blog, 2025-03-20, updated 2026-11-09. https://www.conf42.com/blog/llms2025/uplift-modeling-who-needs-the-discount
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/llms2025/uplift-modeling-who-needs-the-discount
 
 In short: Dmitriy Zolotukhin, Chief Data Officer at START, at Conf42 LLMs 2025 on uplift models for subscription offers and the data splits that made them stable.
 

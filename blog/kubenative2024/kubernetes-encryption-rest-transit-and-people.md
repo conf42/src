@@ -1,6 +1,6 @@
 # Kubernetes data security is encryption plus the person on the train
 
-Conf42 Blog, 2024-09-26. https://www.conf42.com/blog/kubenative2024/kubernetes-encryption-rest-transit-and-people
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/kubenative2024/kubernetes-encryption-rest-transit-and-people
 
 In short: Victor Onyenagubom (Teesside University) at Conf42 Kube Native 2024 on encrypting Kubernetes data at rest and in transit, and training the humans around it
 

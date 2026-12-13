@@ -1,6 +1,6 @@
 # Your open source download count is mostly bots, and other lessons from Scarf
 
-Conf42 Blog, 2024-06-13. https://www.conf42.com/blog/obs2024/open-source-download-counts-mislead
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/obs2024/open-source-download-counts-mislead
 
 In short: Avi Press (Scarf) at Conf42 Observability 2024 on what a billion open source downloads reveal - 100 downloads per user, bots, and nobody upgrading
 

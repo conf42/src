@@ -1,6 +1,6 @@
 # From parameter servers to ZeRO, how distributed training got unstuck
 
-Conf42 Blog, 2025-04-03, updated 2026-11-09. https://www.conf42.com/blog/golang2025/parameter-servers-to-zero-training
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/golang2025/parameter-servers-to-zero-training
 
 In short: Aditya Singh of UW-Madison at Conf42 Golang 2025 traces distributed deep learning from parameter servers through Ring-AllReduce and pipelines to ZeRO.
 

@@ -1,6 +1,6 @@
 # Cloud-native building blocks for data and AI, ending in a RAG stack
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/cloud-native-foundations-for-data-and-ai
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/cloud2025/cloud-native-foundations-for-data-and-ai
 
 In short: Meethun Panda of Bain & Company at Conf42 Cloud Native 2025 maps microservices, serverless GPUs, MLOps and security onto a containerised RAG architecture.
 

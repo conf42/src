@@ -1,6 +1,6 @@
 # One shared staging environment is a bottleneck with a URL
 
-Conf42 Blog, 2023-03-30. https://www.conf42.com/blog/cloud2023/one-staging-environment-is-a-bottleneck
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/cloud2023/one-staging-environment-is-a-bottleneck
 
 In short: Lucas da Costa (Ergomake) at Conf42 Cloud Native 2023 on replacing the single staging environment with on-demand, observable, freshly seeded pre-production
 

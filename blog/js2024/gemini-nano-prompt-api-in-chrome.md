@@ -1,6 +1,6 @@
 # Two lines of JavaScript to prompt an LLM that lives in Chrome
 
-Conf42 Blog, 2024-10-31. https://www.conf42.com/blog/js2024/gemini-nano-prompt-api-in-chrome
+Conf42 Blog, 2026-12-10. https://www.conf42.com/blog/js2024/gemini-nano-prompt-api-in-chrome
 
 In short: Mohamad Shiralizadeh (ING) at Conf42 JavaScript 2024 on prompting Chrome's built-in Gemini Nano model from JavaScript, no ML skills needed
 

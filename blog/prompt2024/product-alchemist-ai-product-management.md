@@ -1,6 +1,6 @@
 # Meet the product alchemist, the PM who also designs and ships with AI
 
-Conf42 Blog, 2024-11-14. https://www.conf42.com/blog/prompt2024/product-alchemist-ai-product-management
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/prompt2024/product-alchemist-ai-product-management
 
 In short: Sabarinath Viji Selvam (daily.dev) at Conf42 Prompt Engineering 2024 on how AI reshapes product management, from PRDs and market research to churn analysis
 

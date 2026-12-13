@@ -1,6 +1,6 @@
 # Cloud security works in layers, so one miss is not a breach
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/layered-cloud-security-no-single-point-failure
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/cloud2025/layered-cloud-security-no-single-point-failure
 
 In short: Chakradhar Sunkesula of Compass at Conf42 Cloud Native 2025 on a layered cloud defense: zero trust, risk-based auth, API checks, AI detection, recovery.
 

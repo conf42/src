@@ -1,6 +1,6 @@
 # How banks build data warehouses that regulators can audit
 
-Conf42 Blog, 2025-01-23, updated 2026-11-09. https://www.conf42.com/blog/devops2025/banking-data-warehouse-architecture
+Conf42 Blog, 2026-12-07. https://www.conf42.com/blog/devops2025/banking-data-warehouse-architecture
 
 In short: Bharath Gaddam at Conf42 DevOps 2025 walks through banking data warehouse architecture, from staging and dimensional models to lineage and compliance.
 

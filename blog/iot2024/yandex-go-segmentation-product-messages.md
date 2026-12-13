@@ -1,6 +1,6 @@
 # The taxi ride is the targeting signal - Yandex Go's segmentation lessons
 
-Conf42 Blog, 2024-12-19. https://www.conf42.com/blog/iot2024/yandex-go-segmentation-product-messages
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/iot2024/yandex-go-segmentation-product-messages
 
 In short: Aliaksandr Zhastkou (Yandex) at Conf42 Internet of Things (IoT) 2024 on ML and location segmentation that turns product messages from spam into service
 

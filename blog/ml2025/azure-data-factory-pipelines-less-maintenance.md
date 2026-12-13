@@ -1,6 +1,6 @@
 # An eight-hour ETL job cut to 45 minutes with Azure Data Factory
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/azure-data-factory-pipelines-less-maintenance
+Conf42 Blog, 2026-11-29. https://www.conf42.com/blog/ml2025/azure-data-factory-pipelines-less-maintenance
 
 In short: Lokeshkumar Madabathula of Webilent Technology explains Azure Data Factory components, reusable pipelines, triggers and retries at Conf42 Machine Learning 2025.
 

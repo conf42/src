@@ -1,6 +1,6 @@
 # If secure access isn't the easy path, secrets.txt wins
 
-Conf42 Blog, 2022-12-02. https://www.conf42.com/blog/devsecops2022/kubernetes-access-secrets-txt-short-lived-certs
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/devsecops2022/kubernetes-access-secrets-txt-short-lived-certs
 
 In short: Kenneth DuMez (Teleport) at Conf42 DevSecOps 2022 on why Kubernetes access breaks at scale and how SSO-backed short-lived certificates replace shared kubeconfigs
 

@@ -1,6 +1,6 @@
 # Your VM flow logs are a security platform waiting to happen
 
-Conf42 Blog, 2024-09-05. https://www.conf42.com/blog/platform2024/network-telemetry-platform-security-baselines
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/platform2024/network-telemetry-platform-security-baselines
 
 In short: Siri Varma Vegiraju (Microsoft) at Conf42 Platform Engineering 2024 on building a network telemetry platform that checks traffic against security baselines
 

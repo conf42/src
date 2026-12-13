@@ -1,6 +1,6 @@
 # A ReAct agent in Python with LangGraph, Granite and three tools
 
-Conf42 Blog, 2025-02-06. https://www.conf42.com/blog/python2025/react-agent-in-python-with-langgraph-and-granite
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/python2025/react-agent-in-python-with-langgraph-and-granite
 
 In short: Anna Gutowska of IBM at Conf42 Python 2025 on what AI agents add to LLMs, then a live LangGraph ReAct agent on Granite 3.1 with three tools.
 

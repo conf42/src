@@ -1,6 +1,6 @@
 # An oven sold once costs cloud money forever, so Electrolux put cost next to latency
 
-Conf42 Blog, 2024-09-05. https://www.conf42.com/blog/platform2024/electrolux-idp-and-cloud-cost-exporters
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/platform2024/electrolux-idp-and-cloud-cost-exporters
 
 In short: Long Zhang and Vladimir Shcherbinin (Electrolux) at Conf42 Platform Engineering 2024 on a Backstage IDP for infrastructure and open source cost tools
 

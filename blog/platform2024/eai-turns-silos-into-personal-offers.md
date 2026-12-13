@@ -1,6 +1,6 @@
 # Personalised offers start with integrated systems, not better copy
 
-Conf42 Blog, 2024-09-05. https://www.conf42.com/blog/platform2024/eai-turns-silos-into-personal-offers
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/platform2024/eai-turns-silos-into-personal-offers
 
 In short: Vamsi Srivangipuram (DIRECTV) at Conf42 Platform Engineering 2024 on how enterprise application integration feeds offer management
 

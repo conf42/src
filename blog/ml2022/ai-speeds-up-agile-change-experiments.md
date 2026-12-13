@@ -1,6 +1,6 @@
 # Treat organisational change as small experiments, and let AI read the results
 
-Conf42 Blog, 2022-05-19. https://www.conf42.com/blog/ml2022/ai-speeds-up-agile-change-experiments
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/ml2022/ai-speeds-up-agile-change-experiments
 
 In short: Felice Pescatore (Inspearit) at Conf42 Machine Learning 2022 on Intelligent Business Agility, using AI to pick and measure small organisational changes faster
 

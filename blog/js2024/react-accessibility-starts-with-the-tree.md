@@ -1,6 +1,6 @@
 # Screen readers never see your React components, only the accessibility tree
 
-Conf42 Blog, 2024-10-31. https://www.conf42.com/blog/js2024/react-accessibility-starts-with-the-tree
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/js2024/react-accessibility-starts-with-the-tree
 
 In short: Raihan Nismara (Telkom Indonesia) at Conf42 JavaScript 2024 on React accessibility - WCAG basics, semantic HTML, WAI-ARIA, auditing tools and getByRole tests
 

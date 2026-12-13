@@ -1,6 +1,6 @@
 # Conf42 Prompt Engineering 2024: injection, testing and Chet Gupta
 
-Conf42 Blog, 2024-11-15. https://www.conf42.com/blog/prompt2024/prompt-engineering-2024-roundup-injection-and-testing
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/prompt2024/prompt-engineering-2024-roundup-injection-and-testing
 
 In short: The Conf42 Prompt Engineering 2024 roundup - 40 talks on prompt injection, testing LLM apps, prompts as automation, codebase understanding and domain use.
 

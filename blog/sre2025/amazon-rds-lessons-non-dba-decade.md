@@ -1,6 +1,6 @@
 # A decade on Amazon RDS as a non-DBA, and what broke
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/amazon-rds-lessons-non-dba-decade
+Conf42 Blog, 2026-12-02. https://www.conf42.com/blog/sre2025/amazon-rds-lessons-non-dba-decade
 
 In short: Renato Losio of Funambol at Conf42 SRE 2025 on storage autoscaling traps, backup costs, Graviton crashes, blue-green surprises and cold replicas on RDS.
 

@@ -1,6 +1,6 @@
 # Zero trust starts where the castle and moat stop working
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/zero-trust-after-the-moat-dried-up
+Conf42 Blog, 2026-11-28. https://www.conf42.com/blog/ml2025/zero-trust-after-the-moat-dried-up
 
 In short: AWS's Vaibhav Anil Vora walked through zero trust at Conf42 Machine Learning 2025, from least privilege and microsegmentation to adaptive authentication.
 

@@ -1,6 +1,6 @@
 # A self-healing supply chain needs detection, action and a human
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/self-healing-supply-chains-detect-then-act
+Conf42 Blog, 2026-12-01. https://www.conf42.com/blog/sre2025/self-healing-supply-chains-detect-then-act
 
 In short: Venkata Anil Kumar Nilisetty of Cognizant at Conf42 SRE 2025 on GNNs, transformers, Flink and Airflow for supply-chain anomaly detection and automated remediation.
 

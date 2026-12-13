@@ -1,6 +1,6 @@
 # A layer-by-layer blueprint for a central patient data repository
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/centralized-patient-data-repository-blueprint
+Conf42 Blog, 2026-11-30. https://www.conf42.com/blog/ml2025/centralized-patient-data-repository-blueprint
 
 In short: Optum's Vishal Kumar Jaiswal maps the storage, FHIR integration, matching and security layers of a central patient record at Conf42 Machine Learning 2025.
 

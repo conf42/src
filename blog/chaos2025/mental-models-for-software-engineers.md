@@ -1,6 +1,6 @@
 # Mental models that make you a better software designer
 
-Conf42 Blog, 2025-02-20. https://www.conf42.com/blog/chaos2025/mental-models-for-software-engineers
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/chaos2025/mental-models-for-software-engineers
 
 In short: Mihaela-Roxana Ghidersa of Signant Health at Conf42 Chaos Engineering 2025 on circle of competence, second-order thinking and inversion for developers.
 

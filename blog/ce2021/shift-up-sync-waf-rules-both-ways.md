@@ -1,6 +1,6 @@
 # Your staging has no WAF, so your tests never see what production sees
 
-Conf42 Blog, 2021-02-25. https://www.conf42.com/blog/ce2021/shift-up-sync-waf-rules-both-ways
+Conf42 Blog, 2026-11-13. https://www.conf42.com/blog/ce2021/shift-up-sync-waf-rules-both-ways
 
 In short: Swapnil Deshmukh (Certus Cybersecurity) at Conf42 Chaos Engineering 2021 on shift up, a feedback loop syncing security policy between production and non-production
 

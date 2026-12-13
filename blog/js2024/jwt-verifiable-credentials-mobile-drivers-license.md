@@ -1,6 +1,6 @@
 # Your mobile driver's license is a JWT with a better lawyer
 
-Conf42 Blog, 2024-10-31. https://www.conf42.com/blog/js2024/jwt-verifiable-credentials-mobile-drivers-license
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/js2024/jwt-verifiable-credentials-mobile-drivers-license
 
 In short: Rizel Scarlett (TBD, Block) at Conf42 JavaScript 2024 on how verifiable credentials, signed as JSON Web Tokens, power mobile driver's licenses
 

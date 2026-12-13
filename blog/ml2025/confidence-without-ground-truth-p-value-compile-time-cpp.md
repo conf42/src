@@ -1,6 +1,6 @@
 # Confidence without ground truth, via p-values and compile-time C++
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/confidence-without-ground-truth-p-value-compile-time-cpp
+Conf42 Blog, 2026-11-28. https://www.conf42.com/blog/ml2025/confidence-without-ground-truth-p-value-compile-time-cpp
 
 In short: Andrei Stroganov (Samsung Research) at Conf42 Machine Learning 2025 on a p-value confidence metric for predictions with a constant-time, compile-time C++ lookup.
 

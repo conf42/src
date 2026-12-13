@@ -1,6 +1,6 @@
 # Letting AI pick your chaos experiments
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/ai-driven-chaos-engineering-experiments
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/sre2025/ai-driven-chaos-engineering-experiments
 
 In short: Rahul Amte of Nivid Technologies at Conf42 SRE 2025 on adding ML to chaos engineering, from hypothesis generation to the tools that already support it.
 

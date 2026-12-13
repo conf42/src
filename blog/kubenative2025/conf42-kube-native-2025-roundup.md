@@ -1,6 +1,6 @@
 # Conf42 Kube Native 2025: GPUs, fewer clusters and regulated AI
 
-Conf42 Blog, 2025-10-17. https://www.conf42.com/blog/kubenative2025/conf42-kube-native-2025-roundup
+Conf42 Blog, 2026-11-09. https://www.conf42.com/blog/kubenative2025/conf42-kube-native-2025-roundup
 
 In short: Conf42 Kube Native 2025 roundup - GPU sharing with vCluster, fewer environments, Dapr and eBPF, defence in depth, and AI in regulated industries on Kubernetes.
 

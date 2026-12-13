@@ -1,6 +1,6 @@
 # You cannot protect software you have not inventoried
 
-Conf42 Blog, 2024-12-05. https://www.conf42.com/blog/devsecops2024/sbom-is-your-softwares-ingredient-list
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/devsecops2024/sbom-is-your-softwares-ingredient-list
 
 In short: Safeer C M at Conf42 DevSecOps 2024 on why supply chain attacks make SBOMs essential, SPDX vs CycloneDX, and a live Syft and Grype demo
 

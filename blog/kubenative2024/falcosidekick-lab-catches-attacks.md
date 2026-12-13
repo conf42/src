@@ -1,6 +1,6 @@
 # Hack your own minikube and watch Falcosidekick catch you doing it
 
-Conf42 Blog, 2024-09-26. https://www.conf42.com/blog/kubenative2024/falcosidekick-lab-catches-attacks
+Conf42 Blog, 2026-12-11. https://www.conf42.com/blog/kubenative2024/falcosidekick-lab-catches-attacks
 
 In short: Aleksandra Drobnjak (Sysdig) at Conf42 Kube Native 2024 on runtime Kubernetes threat detection with Falco and Falcosidekick in a ready-made Kali Purple lab
 

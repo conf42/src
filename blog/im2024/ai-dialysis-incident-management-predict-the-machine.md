@@ -1,6 +1,6 @@
 # In a dialysis clinic, the incident is a patient's blood pressure
 
-Conf42 Blog, 2024-10-17. https://www.conf42.com/blog/im2024/ai-dialysis-incident-management-predict-the-machine
+Conf42 Blog, 2026-12-10. https://www.conf42.com/blog/im2024/ai-dialysis-incident-management-predict-the-machine
 
 In short: Ram Meka at Conf42 Incident Management 2024 on using predictive maintenance, real-time sensors and automated reports to cut incidents in dialysis care
 

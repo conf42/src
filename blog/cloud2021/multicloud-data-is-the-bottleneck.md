@@ -1,6 +1,6 @@
 # Multi-cloud is a data problem first, and outages make the case
 
-Conf42 Blog, 2021-04-30. https://www.conf42.com/blog/cloud2021/multicloud-data-is-the-bottleneck
+Conf42 Blog, 2026-11-12. https://www.conf42.com/blog/cloud2021/multicloud-data-is-the-bottleneck
 
 In short: Adrienne Tacke (MongoDB) at Conf42 Cloud Native 2021 on real multi-cloud cluster use cases, from Canadian data residency to cross-cloud migrations
 

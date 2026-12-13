@@ -1,6 +1,6 @@
 # OpenTelemetry can bill your SaaS customers, not just debug it
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/opentelemetry-business-metrics-chef-360
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/cloud2025/opentelemetry-business-metrics-chef-360
 
 In short: Brian Loomis of Progress at Conf42 Cloud Native 2025 on tiered OpenTelemetry collectors that drive consumption billing and cluster bursting in Chef 360.
 

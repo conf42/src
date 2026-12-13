@@ -1,6 +1,6 @@
 # Breeding better security scanners with genetic algorithms
 
-Conf42 Blog, 2024-06-13. https://www.conf42.com/blog/obs2024/genetic-algorithms-tune-security-scanners
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/obs2024/genetic-algorithms-tune-security-scanners
 
 In short: Pratik Thantharate (Paycor) at Conf42 Observability 2024 on AI/ML for DevSecOps - evolved vulnerability detectors, LSTM monitoring and generated playbooks
 

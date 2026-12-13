@@ -1,6 +1,6 @@
 # AI-driven SRE, briefly: predict the outage, skip the page
 
-Conf42 Blog, 2025-04-17. https://www.conf42.com/blog/sre2025/ai-driven-sre-predict-before-pages
+Conf42 Blog, 2026-12-02. https://www.conf42.com/blog/sre2025/ai-driven-sre-predict-before-pages
 
 In short: Sidhartha Velishala of Humana at Conf42 SRE 2025 gives a short intro to AI-driven SRE via anomaly detection, predictive maintenance and forecasting.
 

@@ -1,6 +1,6 @@
 # Where AI pays off in healthcare, from paperwork to precision medicine
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/ai-precision-medicine-where-healthcare-roi-shows
+Conf42 Blog, 2026-11-28. https://www.conf42.com/blog/ml2025/ai-precision-medicine-where-healthcare-roi-shows
 
 In short: Peeyush Khandelwal at Conf42 Machine Learning 2025 on AI in documentation, claims, pharmacy, imaging and precision medicine, plus ethics and a rollout roadmap.
 

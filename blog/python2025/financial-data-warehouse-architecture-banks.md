@@ -1,6 +1,6 @@
 # How banks structure a data warehouse for financial reporting
 
-Conf42 Blog, 2025-02-06, updated 2026-11-09. https://www.conf42.com/blog/python2025/financial-data-warehouse-architecture-banks
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/python2025/financial-data-warehouse-architecture-banks
 
 In short: At Conf42 Python 2025, Bharath Gaddam of Campbellsville University maps financial data warehouse architecture, from staging and star schemas to compliance.
 

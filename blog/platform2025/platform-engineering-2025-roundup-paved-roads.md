@@ -1,6 +1,6 @@
 # Conf42 Platform Engineering 2025 - paved roads, self-healing and sane thresholds
 
-Conf42 Blog, 2025-09-05. https://www.conf42.com/blog/platform2025/platform-engineering-2025-roundup-paved-roads
+Conf42 Blog, 2026-11-09. https://www.conf42.com/blog/platform2025/platform-engineering-2025-roundup-paved-roads
 
 In short: Conf42 Platform Engineering 2025 in review, 83 talks on developer platforms, SCM at 50K engineers, ML inference, self-healing infra, zero trust and thresholds.
 

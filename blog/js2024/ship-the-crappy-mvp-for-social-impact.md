@@ -1,6 +1,6 @@
 # Ship the rough MVP, then let teachers tell you what to build
 
-Conf42 Blog, 2024-10-31. https://www.conf42.com/blog/js2024/ship-the-crappy-mvp-for-social-impact
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/js2024/ship-the-crappy-mvp-for-social-impact
 
 In short: Crystal Yang (Audemy) at Conf42 JavaScript 2024 on turning a small JavaScript project into games for 1,000+ blind students with MVPs, volunteers and users
 

@@ -1,6 +1,6 @@
 # Generative AI does the chores; data scientists still make the calls
 
-Conf42 Blog, 2025-03-20, updated 2026-11-09. https://www.conf42.com/blog/llms2025/ibm-data-scientists-on-genai-at-work
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/llms2025/ibm-data-scientists-on-genai-at-work
 
 In short: IBM's Omer Ali Omer and Syeda Narmeen at Conf42 LLMs 2025 on synthetic personas, augmented images and contract clauses, and where humans stayed in charge.
 

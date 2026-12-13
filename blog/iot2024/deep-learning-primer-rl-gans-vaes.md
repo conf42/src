@@ -1,6 +1,6 @@
 # A quick map of deep learning's three frontiers, from AlphaGo to anomaly detection
 
-Conf42 Blog, 2024-12-19. https://www.conf42.com/blog/iot2024/deep-learning-primer-rl-gans-vaes
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/iot2024/deep-learning-primer-rl-gans-vaes
 
 In short: Chirag Gajiwala (Nutanix) at Conf42 Internet of Things (IoT) 2024 on deep reinforcement learning, GANs, VAEs and what they mean for security
 

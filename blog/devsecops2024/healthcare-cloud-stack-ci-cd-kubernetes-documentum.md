@@ -1,6 +1,6 @@
 # A hospital cloud stack in four parts, and why downtime is the enemy
 
-Conf42 Blog, 2024-12-05. https://www.conf42.com/blog/devsecops2024/healthcare-cloud-stack-ci-cd-kubernetes-documentum
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/devsecops2024/healthcare-cloud-stack-ci-cd-kubernetes-documentum
 
 In short: Praveen Valaboju (Landauer INC) at Conf42 DevSecOps 2024 on combining CI/CD, Kubernetes, Documentum and neural networks into one healthcare platform
 

@@ -1,6 +1,6 @@
 # An incident log nobody can edit, built on blockchain
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/blockchain-audit-trails-for-incident-management
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/cloud2025/blockchain-audit-trails-for-incident-management
 
 In short: Jugnu Misal at Conf42 Cloud Native 2025 on blockchain for incident management: tamper-proof records, smart contract responses and audit-ready compliance.
 

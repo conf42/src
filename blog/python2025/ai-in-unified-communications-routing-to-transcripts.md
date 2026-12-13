@@ -1,6 +1,6 @@
 # Where AI earns its place in unified communications, from routing to transcripts
 
-Conf42 Blog, 2025-02-06. https://www.conf42.com/blog/python2025/ai-in-unified-communications-routing-to-transcripts
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/python2025/ai-in-unified-communications-routing-to-transcripts
 
 In short: Naga Praneeth Yerram of Informatica and Vaishnav Yerram at Conf42 Python 2025 on predictive call routing, live transcription and assistants in UC, and how to pilot them.
 

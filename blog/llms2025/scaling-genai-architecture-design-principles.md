@@ -1,6 +1,6 @@
 # Scaling generative AI means a portfolio, not one chatbot
 
-Conf42 Blog, 2025-03-20, updated 2026-11-09. https://www.conf42.com/blog/llms2025/scaling-genai-architecture-design-principles
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/llms2025/scaling-genai-architecture-design-principles
 
 In short: Meethun Panda, Associate Partner at Bain & Company, at Conf42 LLMs 2025 on design principles, a layered stack and team roles for scaling generative AI.
 

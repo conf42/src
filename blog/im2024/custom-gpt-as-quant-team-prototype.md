@@ -1,6 +1,6 @@
 # A custom GPT briefed like a whole quant team
 
-Conf42 Blog, 2024-10-17, updated 2026-11-11. https://www.conf42.com/blog/im2024/custom-gpt-as-quant-team-prototype
+Conf42 Blog, 2026-12-11. https://www.conf42.com/blog/im2024/custom-gpt-as-quant-team-prototype
 
 In short: Arsalan Sheikh (ex-Oracle) at Conf42 Incident Management 2024 on prototyping an algorithmic trading system with a custom GPT-4o and GitHub Copilot
 

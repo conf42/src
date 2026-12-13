@@ -1,6 +1,6 @@
 # A four-phase plan for AI in life insurance claims
 
-Conf42 Blog, 2024-10-31. https://www.conf42.com/blog/js2024/ai-claims-processing-life-annuities
+Conf42 Blog, 2026-12-10. https://www.conf42.com/blog/js2024/ai-claims-processing-life-annuities
 
 In short: Praveen Kumar (AllianzLife) at Conf42 JavaScript 2024 on using AI and ML to automate life and annuities claims and predict what policyholders want
 

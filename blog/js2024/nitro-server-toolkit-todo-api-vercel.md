@@ -1,6 +1,6 @@
 # Nitro is the server engine under Nuxt, and you can use it alone
 
-Conf42 Blog, 2024-10-31. https://www.conf42.com/blog/js2024/nitro-server-toolkit-todo-api-vercel
+Conf42 Blog, 2026-12-10. https://www.conf42.com/blog/js2024/nitro-server-toolkit-todo-api-vercel
 
 In short: Iniubong Obonguko at Conf42 JavaScript 2024 on Nitro, the runtime-agnostic UnJS server toolkit, live-coding a cached todo API and deploying it to Vercel
 

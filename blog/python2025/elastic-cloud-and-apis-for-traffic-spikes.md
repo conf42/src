@@ -1,6 +1,6 @@
 # Elastic cloud plus the right API protocol is how you survive the spike
 
-Conf42 Blog, 2025-02-06. https://www.conf42.com/blog/python2025/elastic-cloud-and-apis-for-traffic-spikes
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/python2025/elastic-cloud-and-apis-for-traffic-spikes
 
 In short: Himaja Sabbineni of Expedia Group at Conf42 Python 2025 on distributed computing, elasticity, gRPC, GraphQL and why REST still carries most integrations.
 

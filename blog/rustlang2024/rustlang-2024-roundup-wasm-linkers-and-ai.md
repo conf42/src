@@ -1,6 +1,6 @@
 # Conf42 Rustlang 2024: WebAssembly, linkers and Rust under AI workloads
 
-Conf42 Blog, 2024-08-23. https://www.conf42.com/blog/rustlang2024/rustlang-2024-roundup-wasm-linkers-and-ai
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/rustlang2024/rustlang-2024-roundup-wasm-linkers-and-ai
 
 In short: The Conf42 Rustlang 2024 roundup: 16 talks on Rust with WebAssembly, what rustc hands the linker, Rust in data and AI systems, edge security and the web.
 

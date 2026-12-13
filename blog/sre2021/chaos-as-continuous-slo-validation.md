@@ -1,6 +1,6 @@
 # Your dashboards observe SLOs, chaos experiments validate them
 
-Conf42 Blog, 2021-10-01. https://www.conf42.com/blog/sre2021/chaos-as-continuous-slo-validation
+Conf42 Blog, 2026-11-12. https://www.conf42.com/blog/sre2021/chaos-as-continuous-slo-validation
 
 In short: Uma Mukkara (Chaos Native) at Conf42 SRE 2021 on validating SLOs continuously with scheduled chaos experiments and LitmusChaos probes.
 

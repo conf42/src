@@ -1,6 +1,6 @@
 # Automate the tester's hardest jobs, not every test case
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/test-automation-utilities-not-full-coverage
+Conf42 Blog, 2026-11-29. https://www.conf42.com/blog/ml2025/test-automation-utilities-not-full-coverage
 
 In short: Capgemini test architect Sujeeth Manchikanti argues at Conf42 Machine Learning 2025 for small, reusable test utilities over chasing full automation coverage.
 

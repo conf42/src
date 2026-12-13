@@ -1,6 +1,6 @@
 # Every dismissed notification costs you 25 minutes of focus
 
-Conf42 Blog, 2021-02-25. https://www.conf42.com/blog/ce2021/alert-noise-costs-25-minutes
+Conf42 Blog, 2026-11-13. https://www.conf42.com/blog/ce2021/alert-noise-costs-25-minutes
 
 In short: Quintessence Anx (PagerDuty) at Conf42 Chaos Engineering 2021 on cutting alert noise by sorting sources, urgency and routing, then cleaning up every sprint
 

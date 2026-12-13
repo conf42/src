@@ -1,6 +1,6 @@
 # Mask, tokenize or anonymize? Picking the right tool for PII in cloud
 
-Conf42 Blog, 2025-04-03, updated 2026-11-09. https://www.conf42.com/blog/golang2025/mask-tokenize-or-anonymize-pii-fidelity
+Conf42 Blog, 2026-12-01. https://www.conf42.com/blog/golang2025/mask-tokenize-or-anonymize-pii-fidelity
 
 In short: Sharath Chandra Adupa of Fidelity Investments at Conf42 Golang 2025 maps encryption, masking, tokenization and differential privacy to the data you hold.
 

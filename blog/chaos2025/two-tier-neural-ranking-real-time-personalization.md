@@ -1,6 +1,6 @@
 # Two-tier neural ranking for recommendations under 50 ms
 
-Conf42 Blog, 2025-02-20, updated 2026-11-09. https://www.conf42.com/blog/chaos2025/two-tier-neural-ranking-real-time-personalization
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/chaos2025/two-tier-neural-ranking-real-time-personalization
 
 In short: Vedant Agarwal of Walmart Global Tech at Conf42 Chaos Engineering 2025 on L1 embedding retrieval, L2 sequence re-ranking and the ops that keep it under 50 ms.
 

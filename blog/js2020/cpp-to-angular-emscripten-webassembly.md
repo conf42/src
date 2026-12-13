@@ -1,6 +1,6 @@
 # A 1997 college graphics exercise, running inside Angular via WebAssembly
 
-Conf42 Blog, 2020-10-01. https://www.conf42.com/blog/js2020/cpp-to-angular-emscripten-webassembly
+Conf42 Blog, 2026-11-13. https://www.conf42.com/blog/js2020/cpp-to-angular-emscripten-webassembly
 
 In short: Alejandro Mercado (KMMX) at Conf42 JavaScript 2020 on compiling old C and C++ with Emscripten and wrapping the result as an Angular service
 

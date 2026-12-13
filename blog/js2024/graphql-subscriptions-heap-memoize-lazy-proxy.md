@@ -1,6 +1,6 @@
 # Two lines of memoization tripled a GraphQL subscription server
 
-Conf42 Blog, 2024-10-31. https://www.conf42.com/blog/js2024/graphql-subscriptions-heap-memoize-lazy-proxy
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/js2024/graphql-subscriptions-heap-memoize-lazy-proxy
 
 In short: Gabriel Schulhof (Intel) at Conf42 JavaScript 2024 on cutting a Node.js GraphQL subscription server's heap with lazy proxies, memoization and heap diffs
 

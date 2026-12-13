@@ -1,6 +1,6 @@
 # Design your outages like a dimmer, not a light switch
 
-Conf42 Blog, 2024-12-05. https://www.conf42.com/blog/devsecops2024/degrade-like-a-dimmer-not-a-switch
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/devsecops2024/degrade-like-a-dimmer-not-a-switch
 
 In short: Abhishek Vajarekar at Conf42 DevSecOps 2024 on designing for failure, from failover and fail-open choices to graceful shutdown and circuit breakers
 

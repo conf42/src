@@ -1,6 +1,6 @@
 # Run the postmortem before launch, and ban the engineers from fixing anything
 
-Conf42 Blog, 2024-09-05. https://www.conf42.com/blog/platform2024/run-the-postmortem-before-launch
+Conf42 Blog, 2026-12-11. https://www.conf42.com/blog/platform2024/run-the-postmortem-before-launch
 
 In short: Laurent Parenteau (Grow Great) at Conf42 Platform Engineering 2024 on running a pre-mortem that finds project risks without becoming a fix-it session
 

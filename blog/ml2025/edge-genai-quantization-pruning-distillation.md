@@ -1,6 +1,6 @@
 # Making generative AI fit on the edge, one bit at a time
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/edge-genai-quantization-pruning-distillation
+Conf42 Blog, 2026-11-29. https://www.conf42.com/blog/ml2025/edge-genai-quantization-pruning-distillation
 
 In short: Sai KR Pentaparthi of ST Engineering iDirect at Conf42 Machine Learning 2025 on quantization, pruning and distillation for low-latency edge GenAI.
 

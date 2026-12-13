@@ -1,6 +1,6 @@
 # AI in Hollywood and the Metaverse Is an Assistant, Not the Auteur
 
-Conf42 Blog, 2025-03-20, updated 2026-11-09. https://www.conf42.com/blog/llms2025/ai-in-hollywood-assistant-not-auteur
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/llms2025/ai-in-hollywood-assistant-not-auteur
 
 In short: Rahul Basu of Warner Bros. Discovery at Conf42 LLMs 2025 maps where AI fits in filmmaking, casting, distribution and metaverse storytelling.
 

@@ -1,6 +1,6 @@
 # Write the data strategy before you migrate a single table
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/cloud-migration-needs-a-data-strategy-first
+Conf42 Blog, 2026-11-29. https://www.conf42.com/blog/ml2025/cloud-migration-needs-a-data-strategy-first
 
 In short: UK Research and Innovation's Raman Kapoor at Conf42 Machine Learning 2025 on the data strategy that makes cloud migration safe and AI-ready.
 

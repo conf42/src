@@ -1,6 +1,6 @@
 # From on-prem ETL to cloud-native data integration
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/cloud-native-data-integration-adm
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/cloud2025/cloud-native-data-integration-adm
 
 In short: Srujan Reddy Anugu of ADM at Conf42 Cloud Native 2025 on how data integration moved from on-prem ETL to cloud-native platforms, and what to get right.
 

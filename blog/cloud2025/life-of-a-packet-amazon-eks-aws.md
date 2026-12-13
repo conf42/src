@@ -1,6 +1,6 @@
 # Following one packet through Amazon EKS, hop by hop
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/life-of-a-packet-amazon-eks-aws
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/cloud2025/life-of-a-packet-amazon-eks-aws
 
 In short: Dumlu Timuralp of AWS at Conf42 Cloud Native 2025 traces pod, Service, NLB and ALB traffic in EKS through routing tables, iptables and the VPC CNI.
 

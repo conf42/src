@@ -1,6 +1,6 @@
 # Population health with risk tiers, gradient boosting and maps
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/population-health-risk-tiers-geospatial-analytics
+Conf42 Blog, 2026-11-28. https://www.conf42.com/blog/ml2025/population-health-risk-tiers-geospatial-analytics
 
 In short: Satya Manesh Veerapaneni (Dazzlon) at Conf42 Machine Learning 2025 on predictive BI, four-tier risk stratification and geospatial analytics for population health.
 

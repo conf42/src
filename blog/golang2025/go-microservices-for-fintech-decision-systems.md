@@ -1,6 +1,6 @@
 # Building financial decision systems on Go microservices
 
-Conf42 Blog, 2025-04-03. https://www.conf42.com/blog/golang2025/go-microservices-for-fintech-decision-systems
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/golang2025/go-microservices-for-fintech-decision-systems
 
 In short: Deepu Komati of PenFed Credit Union at Conf42 Golang 2025 on Go microservices, ML fraud detection, APIs and DevOps for FinTech platforms.
 

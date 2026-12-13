@@ -1,6 +1,6 @@
 # If your platform only serves runtimes, you have rebuilt the ops wall
 
-Conf42 Blog, 2024-09-05. https://www.conf42.com/blog/platform2024/platforms-are-more-than-infrastructure
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/platform2024/platforms-are-more-than-infrastructure
 
 In short: Graziano Casto (Mia-Platform) at Conf42 Platform Engineering 2024 on why platforms must also serve data, APIs and composable business logic
 

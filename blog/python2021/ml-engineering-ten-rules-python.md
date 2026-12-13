@@ -1,6 +1,6 @@
 # Ten rules for ML engineering, starting with the apples you can't count
 
-Conf42 Blog, 2021-05-28. https://www.conf42.com/blog/python2021/ml-engineering-ten-rules-python
+Conf42 Blog, 2026-11-12. https://www.conf42.com/blog/python2021/ml-engineering-ten-rules-python
 
 In short: Joshua Arvin Lat (NuWorks Interactive Labs) at Conf42 Python 2021 on ten practices for building ML systems in Python, from coding rules to SageMaker
 

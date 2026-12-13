@@ -1,6 +1,6 @@
 # Fifteen years in, culture is still the hard part of DevOps
 
-Conf42 Blog, 2025-01-23, updated 2026-11-09. https://www.conf42.com/blog/devops2025/devops-culture-is-still-the-hard-part
+Conf42 Blog, 2026-12-07. https://www.conf42.com/blog/devops2025/devops-culture-is-still-the-hard-part
 
 In short: Mandi Walls of PagerDuty at Conf42 DevOps 2025 on why the C in CALMS stays hardest, and how Schein, Westrum and microcultures help teams fix what they can.
 

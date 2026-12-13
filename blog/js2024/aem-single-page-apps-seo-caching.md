@@ -1,6 +1,6 @@
 # Moving AEM to a single page app fixes speed and breaks SEO
 
-Conf42 Blog, 2024-10-31. https://www.conf42.com/blog/js2024/aem-single-page-apps-seo-caching
+Conf42 Blog, 2026-12-10. https://www.conf42.com/blog/js2024/aem-single-page-apps-seo-caching
 
 In short: Bhanu Gogula at Conf42 JavaScript 2024 on single page apps in Adobe Experience Manager, and fixing the SEO, caching and authoring gaps they open
 

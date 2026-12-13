@@ -1,6 +1,6 @@
 # Cloud Custodian turns cloud compliance into YAML instead of glue functions
 
-Conf42 Blog, 2021-12-02. https://www.conf42.com/blog/devsecops2021/cloud-custodian-yaml-instead-of-glue-functions
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/devsecops2021/cloud-custodian-yaml-instead-of-glue-functions
 
 In short: Ismael Hommani and Tanguy Combe (WeScale) at Conf42 DevSecOps 2021 on policy as code with Cloud Custodian across AWS, Azure and GCP, with a live GCP demo
 

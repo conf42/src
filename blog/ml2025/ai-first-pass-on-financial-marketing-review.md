@@ -1,6 +1,6 @@
 # AI takes first pass on financial marketing review, humans finish
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/ai-first-pass-on-financial-marketing-review
+Conf42 Blog, 2026-11-28. https://www.conf42.com/blog/ml2025/ai-first-pass-on-financial-marketing-review
 
 In short: Vijayakumar Jayaseelan (Cognizant) at Conf42 Machine Learning 2025 on a dual-persona AI and human workflow for financial marketing compliance.
 

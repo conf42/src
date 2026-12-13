@@ -1,6 +1,6 @@
 # Burn the plate on purpose, then taste and adjust
 
-Conf42 Blog, 2021-02-26. https://www.conf42.com/blog/ce2021/chaos-engineering-recipe-burn-the-plate
+Conf42 Blog, 2026-11-13. https://www.conf42.com/blog/ce2021/chaos-engineering-recipe-burn-the-plate
 
 In short: Ana Margarita Medina (Gremlin) at Conf42 Chaos Engineering 2021 on chaos engineering as a learning loop, with blast radius, magnitude and abort conditions
 

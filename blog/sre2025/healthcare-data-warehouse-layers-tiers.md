@@ -1,6 +1,6 @@
 # Healthcare data warehouses run on layers, partitions and tiers
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/healthcare-data-warehouse-layers-tiers
+Conf42 Blog, 2026-12-01. https://www.conf42.com/blog/sre2025/healthcare-data-warehouse-layers-tiers
 
 In short: Vishal Jaiswal of Optum at Conf42 SRE 2025 on the layered architecture, partitioning and hot/warm/cold storage behind predictive analytics in hospitals.
 

@@ -1,6 +1,6 @@
 # Test automation is the baseline, not a bug-free guarantee
 
-Conf42 Blog, 2025-01-23, updated 2026-11-09. https://www.conf42.com/blog/devops2025/test-automation-pitfalls-not-a-silver-bullet
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/devops2025/test-automation-pitfalls-not-a-silver-bullet
 
 In short: Mesut Durukal of Indeed at Conf42 DevOps 2025 on the pitfalls of test automation, from A/B instability and testability to slow suites and duplication.
 

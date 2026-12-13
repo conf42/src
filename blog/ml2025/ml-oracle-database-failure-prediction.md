@@ -1,6 +1,6 @@
 # Predicting Oracle outages before the archive logs fill up
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/ml-oracle-database-failure-prediction
+Conf42 Blog, 2026-11-29. https://www.conf42.com/blog/ml2025/ml-oracle-database-failure-prediction
 
 In short: Sunil Yadav at Conf42 Machine Learning 2025 on using pattern recognition, Data Guard tuning and predictive autoscaling to keep Oracle Cloud databases up.
 

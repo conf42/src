@@ -1,6 +1,6 @@
 # What Real Housewives reunions teach about running postmortems
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/real-housewives-postmortem-lessons
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/sre2025/real-housewives-postmortem-lessons
 
 In short: Paige Cruz of Chronosphere at Conf42 SRE 2025 on seven Real Housewives lessons for postmortems: receipts, feelings, facilitation, and no blame games.
 

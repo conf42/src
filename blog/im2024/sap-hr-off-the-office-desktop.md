@@ -1,6 +1,6 @@
 # Getting SAP HR off the office desktop and onto Fiori
 
-Conf42 Blog, 2024-10-17. https://www.conf42.com/blog/im2024/sap-hr-off-the-office-desktop
+Conf42 Blog, 2026-12-10. https://www.conf42.com/blog/im2024/sap-hr-off-the-office-desktop
 
 In short: Lakshmi Gogula at Conf42 Incident Management 2024 on moving legacy SAP HR to Fiori for security, mobile access and forms that guide the user
 

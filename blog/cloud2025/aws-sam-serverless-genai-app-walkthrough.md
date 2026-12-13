@@ -1,6 +1,6 @@
 # AWS SAM across the whole serverless lifecycle, not just templates
 
-Conf42 Blog, 2025-03-06. https://www.conf42.com/blog/cloud2025/aws-sam-serverless-genai-app-walkthrough
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/cloud2025/aws-sam-serverless-genai-app-walkthrough
 
 In short: Urmila Raju of AWS at Conf42 Cloud Native 2025 builds an event-driven GenAI app with AWS SAM, from sam init and local invokes to sam sync and pipelines.
 

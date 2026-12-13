@@ -1,6 +1,6 @@
 # Conf42 Machine Learning 2025 - when "don't" means nothing to your embeddings
 
-Conf42 Blog, 2025-05-09. https://www.conf42.com/blog/ml2025/machine-learning-2025-roundup-trust-the-model-less
+Conf42 Blog, 2026-11-09. https://www.conf42.com/blog/ml2025/machine-learning-2025-roundup-trust-the-model-less
 
 In short: Conf42 Machine Learning 2025 in review, 136 talks on embedding blind spots, LLM evaluation, tiny models, agents, guardrails and ML in finance and health.
 

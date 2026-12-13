@@ -1,6 +1,6 @@
 # The database bugs your unit tests are built not to see
 
-Conf42 Blog, 2023-06-08. https://www.conf42.com/blog/obs2023/database-guardrails-unit-tests-miss
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/obs2023/database-guardrails-unit-tests-miss
 
 In short: Adam Furmanek (Metis) at Conf42 Observability 2023 on database guardrails in CI, using execution plans and OpenTelemetry to catch bad SQL before production.
 

@@ -1,6 +1,6 @@
 # AI is moving upstream, from data consumer into the ETL itself
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/ai-moves-upstream-into-etl
+Conf42 Blog, 2026-11-29. https://www.conf42.com/blog/ml2025/ai-moves-upstream-into-etl
 
 In short: Janardhan Reddy Kasireddy (Reveal Global Consulting) at Conf42 Machine Learning 2025 on schema mapping, self-healing pipelines and starting small.
 

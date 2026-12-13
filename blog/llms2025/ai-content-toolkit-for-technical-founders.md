@@ -1,6 +1,6 @@
 # An AI content toolkit for founders who would rather ship
 
-Conf42 Blog, 2025-03-20, updated 2026-11-09. https://www.conf42.com/blog/llms2025/ai-content-toolkit-for-technical-founders
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/llms2025/ai-content-toolkit-for-technical-founders
 
 In short: Personal brand expert Yelyzaveta Didenko at Conf42 LLMs 2025 maps the AI tools founders can use for posts, visuals, video, SEO and email, with a human editing.
 

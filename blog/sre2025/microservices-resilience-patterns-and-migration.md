@@ -1,6 +1,6 @@
 # Microservices resilience comes from patterns, tests and a slow migration
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/microservices-resilience-patterns-and-migration
+Conf42 Blog, 2026-11-30. https://www.conf42.com/blog/sre2025/microservices-resilience-patterns-and-migration
 
 In short: Suresh Kumar Gundala at Conf42 SRE 2025 on circuit breakers, sagas, contract tests and strangling a monolith one service at a time.
 

@@ -1,6 +1,6 @@
 # Stop chasing zero failures and design systems that absorb them
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/stop-preventing-failure-start-designing-for-it
+Conf42 Blog, 2026-12-01. https://www.conf42.com/blog/sre2025/stop-preventing-failure-start-designing-for-it
 
 In short: AWS senior engineer Sai Sahiti Nemalikanti at Conf42 SRE 2025 on designing for failure with redundancy, bulkheads, circuit breakers and graceful degradation.
 

@@ -1,6 +1,6 @@
 # Space missions are data pipelines with a launch attached
 
-Conf42 Blog, 2025-04-03, updated 2026-11-09. https://www.conf42.com/blog/golang2025/space-mission-data-engineering-pipeline
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/golang2025/space-mission-data-engineering-pipeline
 
 In short: Siddhartha Parimi of Dell Technologies at Conf42 Golang 2025 on how mission data flows from 1,900 sensors to ground stations, and what changes next.
 

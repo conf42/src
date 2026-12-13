@@ -1,6 +1,6 @@
 # Pitch the security budget in lost revenue, not lateral movement
 
-Conf42 Blog, 2024-10-17. https://www.conf42.com/blog/im2024/security-budget-pitched-in-lost-revenue
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/im2024/security-budget-pitched-in-lost-revenue
 
 In short: Mikhail Baranov (ZFX) at Conf42 Incident Management 2024 on rebuilding a financial firm's security and pricing every risk in dollars for the board
 

@@ -1,6 +1,6 @@
 # Harmful-content moderation at scale lives or dies on the pipeline
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/harmful-content-moderation-is-a-pipeline
+Conf42 Blog, 2026-12-01. https://www.conf42.com/blog/ml2025/harmful-content-moderation-is-a-pipeline
 
 In short: Gcore ML engineer Georgina Tryfou at Conf42 Machine Learning 2025 on a modular, privacy-first AI pipeline that catches CSAM and abuse in video.
 

@@ -1,6 +1,6 @@
 # Tree ensembles on big.LITTLE CPUs need a worker pool, not more threads
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/tree-ensembles-on-big-little-cpus
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/cloud2025/tree-ensembles-on-big-little-cpus
 
 In short: Andrei Stroganov of Samsung Research at Conf42 Cloud Native 2025 shows why random forests stall on heterogeneous CPUs and how a worker pool gave a 4x speedup.
 

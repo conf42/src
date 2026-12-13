@@ -1,6 +1,6 @@
 # Cognitive accessibility is the gap screen readers left open
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/cognitive-accessibility-ai-voice-colour-layout
+Conf42 Blog, 2026-11-30. https://www.conf42.com/blog/ml2025/cognitive-accessibility-ai-voice-colour-layout
 
 In short: Vignesh Kuppa Amarnath of MSRcosmos shows at Conf42 Machine Learning 2025 how adaptive voice, colour and layout AI can support users with cognitive disabilities.
 

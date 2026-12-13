@@ -1,6 +1,6 @@
 # The best backend is the one nobody has to think about
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/low-maintenance-backend-architecture
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/cloud2025/low-maintenance-backend-architecture
 
 In short: Rinku Mohan of bettercoach at Conf42 Cloud Native 2025 on low-maintenance backends built from events, stateless services, autoscaling and restraint.
 

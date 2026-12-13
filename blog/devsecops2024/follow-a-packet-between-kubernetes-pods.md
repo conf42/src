@@ -1,6 +1,6 @@
 # Follow one packet from pod to pod and Kubernetes networking clicks
 
-Conf42 Blog, 2024-12-05. https://www.conf42.com/blog/devsecops2024/follow-a-packet-between-kubernetes-pods
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/devsecops2024/follow-a-packet-between-kubernetes-pods
 
 In short: Abdul Karim Memon (ReLambda) at Conf42 DevSecOps 2024 on pod IPs, CNI plugins, veth pairs, overlay networks and how services use iptables NAT
 

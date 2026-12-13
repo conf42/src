@@ -1,6 +1,6 @@
 # Your incident hero is hiding the need for incident management
 
-Conf42 Blog, 2022-06-09. https://www.conf42.com/blog/sre2022/incident-heroes-should-pass-the-ball
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/sre2022/incident-heroes-should-pass-the-ball
 
 In short: Malcolm Preston (FireHydrant) at Conf42 Site Reliability Engineering 2022 on why the 2am incident hero should pass the ball, and three steps to start
 

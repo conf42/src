@@ -1,6 +1,6 @@
 # AI in DevOps in five minutes, an overview for newcomers
 
-Conf42 Blog, 2025-03-06. https://www.conf42.com/blog/cloud2025/ai-in-devops-short-overview
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/cloud2025/ai-in-devops-short-overview
 
 In short: Lakshmi Supriya Namana of Web Creators UK at Conf42 Cloud Native 2025 gives a short overview of AI in DevOps, from failure prediction to self-healing.
 

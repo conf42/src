@@ -1,6 +1,6 @@
 # AI agents are plain Python plus one very magical REST call
 
-Conf42 Blog, 2025-02-06, updated 2026-11-09. https://www.conf42.com/blog/python2025/ai-agents-are-python-plus-rest-calls
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/python2025/ai-agents-are-python-plus-rest-calls
 
 In short: At Conf42 Python 2025, Craig West builds AI agents from scratch with requests and OpenAI to show they are ordinary Python around one LLM endpoint.
 

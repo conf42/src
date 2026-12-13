@@ -1,6 +1,6 @@
 # Single sign-on that is secure, fast and invisible to users
 
-Conf42 Blog, 2025-02-20. https://www.conf42.com/blog/chaos2025/designing-secure-fast-single-sign-on
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/chaos2025/designing-secure-fast-single-sign-on
 
 In short: Rinku Mohan of bettercoach at Conf42 Chaos Engineering 2025 on OAuth 2.0 vs SAML, token risks, SSO performance and bridging legacy apps.
 

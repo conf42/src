@@ -1,6 +1,6 @@
 # From coffee and tea vectors to RAG on Amazon Bedrock
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/vector-embeddings-rag-from-coffee-to-bedrock
+Conf42 Blog, 2026-11-28. https://www.conf42.com/blog/ml2025/vector-embeddings-rag-from-coffee-to-bedrock
 
 In short: Veliswa Boya of AWS gave a beginner-friendly tour of vector embeddings and RAG at Conf42 Machine Learning 2025, ending in Bedrock Knowledge Bases.
 

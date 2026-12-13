@@ -1,6 +1,6 @@
 # One YAML claim, 285 lines of Crossplane, zero tickets
 
-Conf42 Blog, 2024-09-05. https://www.conf42.com/blog/platform2024/platform-as-kubernetes-api-crossplane
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/platform2024/platform-as-kubernetes-api-crossplane
 
 In short: Piotr Zaniewski (Loft Labs) at Conf42 Platform Engineering 2024 on designing a platform as an API, demoed with Port, Argo CD, Crossplane and vCluster
 

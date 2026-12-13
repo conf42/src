@@ -1,6 +1,6 @@
 # Terraform builds the Lego pieces, Environment as Code builds the toy
 
-Conf42 Blog, 2021-12-03. https://www.conf42.com/blog/devsecops2021/environment-as-code-above-terraform-runs
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/devsecops2021/environment-as-code-above-terraform-runs
 
 In short: Adarsh Shah (CompuZest) at Conf42 DevSecOps 2021 on why scaling IaC breaks down and Environment as Code, a control plane over many Terraform runs
 

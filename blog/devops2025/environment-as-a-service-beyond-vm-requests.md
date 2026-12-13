@@ -1,6 +1,6 @@
 # An environment is more than a VM, so ship it as a product
 
-Conf42 Blog, 2025-01-23, updated 2026-11-09. https://www.conf42.com/blog/devops2025/environment-as-a-service-beyond-vm-requests
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/devops2025/environment-as-a-service-beyond-vm-requests
 
 In short: Caio Medeiros Pinto of Citi at Conf42 DevOps 2025 on environment as a service: infra, secrets, rights, docs and costs delivered in minutes, not months.
 

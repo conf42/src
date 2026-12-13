@@ -1,6 +1,6 @@
 # Observability is time to understanding, and OpenTelemetry shortens it
 
-Conf42 Blog, 2023-01-26. https://www.conf42.com/blog/devops2023/opentelemetry-collector-time-to-understanding
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/devops2023/opentelemetry-collector-time-to-understanding
 
 In short: Nočnica Mellifera (TelemetryHub) at Conf42 DevOps 2023 on why microservices hide the map, and how OpenTelemetry's collector and tracing bring it back
 

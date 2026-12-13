@@ -1,6 +1,6 @@
 # In healthcare IT, the legacy integration is the bottleneck
 
-Conf42 Blog, 2024-10-17. https://www.conf42.com/blog/im2024/healthcare-it-legacy-integration-bottleneck
+Conf42 Blog, 2026-12-10. https://www.conf42.com/blog/im2024/healthcare-it-legacy-integration-bottleneck
 
 In short: VijayaAshwin Jagadeesan at Conf42 Incident Management 2024 on AI, analytics, FHIR and cloud in healthcare IT, and why legacy integration gates all of it
 

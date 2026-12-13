@@ -1,6 +1,6 @@
 # AWS Step Functions done right starts with standard vs express
 
-Conf42 Blog, 2025-01-23, updated 2026-11-09. https://www.conf42.com/blog/devops2025/aws-step-functions-standard-vs-express
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/devops2025/aws-step-functions-standard-vs-express
 
 In short: Bharat Vishal Tiwary of Amazon at Conf42 DevOps 2025 on orchestration vs choreography and Step Functions practices for timeouts, retries, payloads and cost.
 

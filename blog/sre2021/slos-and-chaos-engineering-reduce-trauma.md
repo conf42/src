@@ -1,6 +1,6 @@
 # Set the SLO, then break things on purpose to see if it holds
 
-Conf42 Blog, 2021-10-01. https://www.conf42.com/blog/sre2021/slos-and-chaos-engineering-reduce-trauma
+Conf42 Blog, 2026-11-12. https://www.conf42.com/blog/sre2021/slos-and-chaos-engineering-reduce-trauma
 
 In short: Julie Gunderson (Gremlin) and Mandi Walls (PagerDuty) at Conf42 Site Reliability Engineering 2021 on SLOs as team tools and chaos experiments that test them
 

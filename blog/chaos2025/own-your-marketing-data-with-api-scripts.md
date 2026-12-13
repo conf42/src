@@ -1,6 +1,6 @@
 # Own your marketing data by pulling it from platform APIs yourself
 
-Conf42 Blog, 2025-02-20. https://www.conf42.com/blog/chaos2025/own-your-marketing-data-with-api-scripts
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/chaos2025/own-your-marketing-data-with-api-scripts
 
 In short: Rao Marapatla of BreakthroughT1D at Conf42 Chaos Engineering 2025 on replacing paid connectors with scheduled API scripts for nonprofit marketing analytics.
 

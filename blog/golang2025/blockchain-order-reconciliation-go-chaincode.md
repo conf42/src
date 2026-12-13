@@ -1,6 +1,6 @@
 # Reconciling supply chain orders on Hyperledger Fabric with Go chaincode
 
-Conf42 Blog, 2025-04-03, updated 2026-11-09. https://www.conf42.com/blog/golang2025/blockchain-order-reconciliation-go-chaincode
+Conf42 Blog, 2026-12-01. https://www.conf42.com/blog/golang2025/blockchain-order-reconciliation-go-chaincode
 
 In short: Venkata Anil Kumar Nilisetty of Cognizant at Conf42 Golang 2025 on Hyperledger Fabric, Go smart contracts and Kafka for multi-company order reconciliation.
 

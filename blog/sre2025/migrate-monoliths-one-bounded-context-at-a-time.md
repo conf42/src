@@ -1,6 +1,6 @@
 # Migrate a monolith one bounded context at a time, not in a big bang
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/migrate-monoliths-one-bounded-context-at-a-time
+Conf42 Blog, 2026-11-30. https://www.conf42.com/blog/sre2025/migrate-monoliths-one-bounded-context-at-a-time
 
 In short: Amlan Ghosh at Conf42 SRE 2025 lays out a four-phase, event-sourced path from monolith to event-driven microservices with zero-downtime traffic shifting.
 

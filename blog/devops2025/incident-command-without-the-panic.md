@@ -1,6 +1,6 @@
 # Incident response borrowed from wildfire crews, minus the panic
 
-Conf42 Blog, 2025-01-23, updated 2026-11-09. https://www.conf42.com/blog/devops2025/incident-command-without-the-panic
+Conf42 Blog, 2026-12-07. https://www.conf42.com/blog/devops2025/incident-command-without-the-panic
 
 In short: Daniel Afonso of PagerDuty at Conf42 DevOps 2025 on incident command roles, clear severity definitions, checklists and the executive swoop.
 

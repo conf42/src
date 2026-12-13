@@ -1,6 +1,6 @@
 # Give every test project its own custom GPT, fed with the real docs
 
-Conf42 Blog, 2024-11-14. https://www.conf42.com/blog/prompt2024/llm-qa-custom-gpt-per-project
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/prompt2024/llm-qa-custom-gpt-per-project
 
 In short: Ludovico Besana (Nearform) at Conf42 Prompt Engineering 2024 on using prompt engineering across QA, from test design to reports stakeholders can read.
 

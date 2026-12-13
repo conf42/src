@@ -1,6 +1,6 @@
 # Rushed cloud migrations skipped the boring security settings
 
-Conf42 Blog, 2022-01-28. https://www.conf42.com/blog/python2022/cloud-security-basics-teams-skip
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/python2022/cloud-security-basics-teams-skip
 
 In short: Radu Vunvulea (Endava) at Conf42 Python 2022 on the simple Azure security fixes rushed pandemic migrations skipped, from preview features to RBAC
 

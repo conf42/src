@@ -1,6 +1,6 @@
 # Payment fraud AI now has to beat adversarial AI too
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/ai-payment-fraud-adversarial-quantum
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/cloud2025/ai-payment-fraud-adversarial-quantum
 
 In short: Sandeep Katuri at Conf42 Cloud Native 2025 on AI fraud detection for digital payments, biometrics, federated learning, adversarial attacks and post-quantum crypto.
 

@@ -1,6 +1,6 @@
 # How Meta speeds up ML prototyping with Bento notebooks and Conda
 
-Conf42 Blog, 2025-02-06. https://www.conf42.com/blog/python2025/meta-speeds-ml-prototyping-with-bento-and-conda
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/python2025/meta-speeds-ml-prototyping-with-bento-and-conda
 
 In short: Parul Gupta of Meta at Conf42 Python 2025 on Bento, Meta's internal Jupyter, plus Conda environments as notebook kernels to shorten research-to-prod.
 

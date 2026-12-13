@@ -1,6 +1,6 @@
 # SRE and DevOps share goals but solve different problems
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/sre-devops-cousins-not-rivals
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/sre2025/sre-devops-cousins-not-rivals
 
 In short: Tajudeen Oyindamola Tajudeen of JP Morgan Chase at Conf42 SRE 2025 on where SRE and DevOps differ, where they overlap, and how to stop them fighting.
 

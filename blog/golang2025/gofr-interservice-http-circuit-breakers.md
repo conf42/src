@@ -1,6 +1,6 @@
 # GoFr makes inter-service HTTP calls fail politely
 
-Conf42 Blog, 2025-04-03, updated 2026-11-09. https://www.conf42.com/blog/golang2025/gofr-interservice-http-circuit-breakers
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/golang2025/gofr-interservice-http-circuit-breakers
 
 In short: Divya Darshana of GoFr at Conf42 Golang 2025 demos registered HTTP services with auth, retries, health checks and a circuit breaker in the open-source GoFr framework.
 

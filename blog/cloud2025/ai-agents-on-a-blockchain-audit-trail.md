@@ -1,6 +1,6 @@
 # Why AI agents and blockchains might need each other
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/ai-agents-on-a-blockchain-audit-trail
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/cloud2025/ai-agents-on-a-blockchain-audit-trail
 
 In short: Shubham Gupta of Noblesoft Solutions at Conf42 Cloud Native 2025 on pairing autonomous AI agents with blockchain for shared data, smart contracts and audit trails.
 

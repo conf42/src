@@ -1,6 +1,6 @@
 # API security is a lifecycle problem, from token server to version sunset
 
-Conf42 Blog, 2024-10-17. https://www.conf42.com/blog/im2024/api-security-starts-at-the-token-server
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/im2024/api-security-starts-at-the-token-server
 
 In short: Pavan Vovveti at Conf42 Incident Management 2024 on securing enterprise APIs across their lifecycle, from OAuth 2.0 tokens to N-1 versioning
 

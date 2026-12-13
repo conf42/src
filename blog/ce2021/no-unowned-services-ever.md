@@ -1,6 +1,6 @@
 # Two teams owning one service means nobody owns it
 
-Conf42 Blog, 2021-02-25. https://www.conf42.com/blog/ce2021/no-unowned-services-ever
+Conf42 Blog, 2026-11-13. https://www.conf42.com/blog/ce2021/no-unowned-services-ever
 
 In short: Joey Parsons (effx.com) at Conf42 Chaos Engineering 2021 on service ownership rules to settle before any game day - one owner, real contacts, reorged services
 

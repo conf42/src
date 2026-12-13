@@ -1,6 +1,6 @@
 # Cloud cost is a team sport - FinOps basics from Flexport
 
-Conf42 Blog, 2025-02-20, updated 2026-11-09. https://www.conf42.com/blog/chaos2025/finops-cloud-cost-rightsizing-tagging-reviews
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/chaos2025/finops-cloud-cost-rightsizing-tagging-reviews
 
 In short: Hari Yerramsetty of Flexport at Conf42 Chaos Engineering 2025 on right-sizing, reserved vs spot, tagging and joint FinOps reviews to cut cloud spend.
 

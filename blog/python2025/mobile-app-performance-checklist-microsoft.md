@@ -1,6 +1,6 @@
 # Mobile app speed is a stack of small, boring wins
 
-Conf42 Blog, 2025-02-06. https://www.conf42.com/blog/python2025/mobile-app-performance-checklist-microsoft
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/python2025/mobile-app-performance-checklist-microsoft
 
 In short: Jaspreet Kumar of Microsoft at Conf42 Python 2025 on mobile app performance, from app size and lazy loading to caching, async UI and A/B tests.
 

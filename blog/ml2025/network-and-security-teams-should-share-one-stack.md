@@ -1,6 +1,6 @@
 # Network and security teams belong on the same stack
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/network-and-security-teams-should-share-one-stack
+Conf42 Blog, 2026-11-28. https://www.conf42.com/blog/ml2025/network-and-security-teams-should-share-one-stack
 
 In short: Cisco product manager Sharanya Prasad argued at Conf42 Machine Learning 2025 for converging networking and security with SDN, SASE and zero trust.
 

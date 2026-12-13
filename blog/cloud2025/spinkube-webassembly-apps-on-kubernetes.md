@@ -1,6 +1,6 @@
 # SpinKube runs WebAssembly apps on Kubernetes like regular pods
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/spinkube-webassembly-apps-on-kubernetes
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/cloud2025/spinkube-webassembly-apps-on-kubernetes
 
 In short: Mikkel Mork Hegnhoj of Fermyon at Conf42 Cloud Native 2025 demos SpinKube, running Spin WebAssembly apps in Kubernetes via a containerd shim, with KEDA scaling.
 

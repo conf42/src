@@ -1,6 +1,6 @@
 # Fleet management as a stack of AI, IoT sensors and Kubernetes
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/fleet-management-ai-iot-kubernetes
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/cloud2025/fleet-management-ai-iot-kubernetes
 
 In short: Vamsi Anumolu of iCrossing at Conf42 Cloud Native 2025 on combining predictive AI, IoT telemetry and Kubernetes to run vehicle fleets.
 

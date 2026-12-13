@@ -1,6 +1,6 @@
 # Event-driven architecture as a fault-tolerance strategy
 
-Conf42 Blog, 2025-02-20. https://www.conf42.com/blog/chaos2025/event-driven-architecture-fault-tolerance
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/chaos2025/event-driven-architecture-fault-tolerance
 
 In short: Muhammad Rizwan of Procode at Conf42 Chaos Engineering 2025 on decoupling with events, .NET and Azure tooling, and taming ordering and consistency.
 

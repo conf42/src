@@ -1,6 +1,6 @@
 # Famous outages make a good syllabus for failure-resilient systems
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/public-outages-as-a-resilience-syllabus
+Conf42 Blog, 2026-12-01. https://www.conf42.com/blog/sre2025/public-outages-as-a-resilience-syllabus
 
 In short: Botanixlabs DevOps lead Onyebuchi Mark Irozuru at Conf42 SRE 2025 on antifragility, chaos engineering and the failure patterns behind public outages.
 

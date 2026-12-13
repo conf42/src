@@ -1,6 +1,6 @@
 # Multi-cloud ERP needs a canonical model for shared data
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/multi-cloud-erp-needs-a-canonical-model
+Conf42 Blog, 2026-11-29. https://www.conf42.com/blog/ml2025/multi-cloud-erp-needs-a-canonical-model
 
 In short: SPL Consulting's Srinivasan Pakkirisamy at Conf42 Machine Learning 2025 on syncing data across Oracle Cloud ERP, Workday, Salesforce and Blue Yonder.
 

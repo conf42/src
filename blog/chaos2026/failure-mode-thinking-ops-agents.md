@@ -1,6 +1,6 @@
 # Treat your ops agent as untrusted until proven otherwise
 
-Conf42 Blog, 2026-12-03. https://www.conf42.com/blog/chaos2026/failure-mode-thinking-ops-agents
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/chaos2026/failure-mode-thinking-ops-agents
 
 In short: Madhu Chenna (Electronic Arts) at Conf42 Chaos Engineering 2026 on failure-mode thinking for autonomous IT ops agents: stale telemetry, stale RAG, confidence gates.
 

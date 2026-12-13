@@ -1,6 +1,6 @@
 # Why Go fits V2X networks for connected vehicles
 
-Conf42 Blog, 2025-04-03, updated 2026-11-09. https://www.conf42.com/blog/golang2025/why-go-fits-v2x-vehicle-networks
+Conf42 Blog, 2026-12-02. https://www.conf42.com/blog/golang2025/why-go-fits-v2x-vehicle-networks
 
 In short: Utham Kumar at Conf42 Golang 2025 on building vehicle-to-everything systems in Go, from goroutines and channels to Kubernetes and pprof.
 

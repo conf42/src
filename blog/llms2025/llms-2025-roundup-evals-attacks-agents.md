@@ -1,6 +1,6 @@
 # Conf42 LLMs 2025 roundup: evals, attacks and agents in production
 
-Conf42 Blog, 2025-03-21. https://www.conf42.com/blog/llms2025/llms-2025-roundup-evals-attacks-agents
+Conf42 Blog, 2026-11-09. https://www.conf42.com/blog/llms2025/llms-2025-roundup-evals-attacks-agents
 
 In short: Conf42 Large Language Models 2025 in review, from evals and AI testing AI to BadGPT and prompt injection, hierarchical agents and fine-tuning economics.
 

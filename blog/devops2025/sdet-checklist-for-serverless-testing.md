@@ -1,6 +1,6 @@
 # An SDET's checklist for testing cloud and serverless systems
 
-Conf42 Blog, 2025-01-23, updated 2026-11-09. https://www.conf42.com/blog/devops2025/sdet-checklist-for-serverless-testing
+Conf42 Blog, 2026-12-07. https://www.conf42.com/blog/devops2025/sdet-checklist-for-serverless-testing
 
 In short: Saili Maliye at Conf42 DevOps 2025 maps what SDETs should automate in the cloud, from IaC checks, API contracts and cold starts to fault injection and cleanup.
 

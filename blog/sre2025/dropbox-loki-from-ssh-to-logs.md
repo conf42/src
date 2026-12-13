@@ -1,6 +1,6 @@
 # How Dropbox replaced SSH-and-grep with Grafana Loki
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/dropbox-loki-from-ssh-to-logs
+Conf42 Blog, 2026-12-01. https://www.conf42.com/blog/sre2025/dropbox-loki-from-ssh-to-logs
 
 In short: Alok Ranjan of Dropbox at Conf42 SRE 2025 on moving unstructured logs to Grafana Loki, with per-service tenants, break-glass access and memberlist.
 

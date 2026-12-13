@@ -1,6 +1,6 @@
 # Cloud-native uptime in one checklist, from failover to SLOs
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/cloud-native-reliability-checklist-failover-self-healing
+Conf42 Blog, 2026-11-30. https://www.conf42.com/blog/sre2025/cloud-native-reliability-checklist-failover-self-healing
 
 In short: Adobe's Viralkumar Ahire at Conf42 SRE 2025 gives a lightning tour of multi-region failover, self-healing automation and AI-assisted reliability.
 

@@ -1,6 +1,6 @@
 # Five fixes for slow backend APIs, shown in Spring Boot
 
-Conf42 Blog, 2025-03-06. https://www.conf42.com/blog/cloud2025/five-fixes-for-slow-backend-apis
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/cloud2025/five-fixes-for-slow-backend-apis
 
 In short: Garima Agarwal of Bank of America at Conf42 Cloud Native 2025 on pagination, async logging, caching, compression and connection pooling for faster APIs.
 

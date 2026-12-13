@@ -1,6 +1,6 @@
 # The ATM that hears you mutter is a feedback form nobody has to fill in
 
-Conf42 Blog, 2024-12-19. https://www.conf42.com/blog/iot2024/the-atm-that-hears-you-mutter
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/iot2024/the-atm-that-hears-you-mutter
 
 In short: Natalia Drazhnik (YCH Blue Digital Limited) at Conf42 Internet of Things (IoT) 2024 on IoT devices that collect customer feedback AI alone can't
 

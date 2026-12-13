@@ -1,6 +1,6 @@
 # What cloud AI and workflow orchestration promise military operations
 
-Conf42 Blog, 2025-02-06. https://www.conf42.com/blog/python2025/military-cloud-ai-workflow-orchestration
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/python2025/military-cloud-ai-workflow-orchestration
 
 In short: Sushil Prabhu Prabhakaran of Tata Consultancy Services at Conf42 Python 2025 surveys cloud AI and workflow orchestration in military operations.
 

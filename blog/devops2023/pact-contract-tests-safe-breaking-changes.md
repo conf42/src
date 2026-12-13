@@ -1,6 +1,6 @@
 # Contract tests tell you which breaking changes aren't breaking
 
-Conf42 Blog, 2023-01-26. https://www.conf42.com/blog/devops2023/pact-contract-tests-safe-breaking-changes
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/devops2023/pact-contract-tests-safe-breaking-changes
 
 In short: Frank Kilcommins (SmartBear) at Conf42 DevOps 2023 on bi-directional contract testing with Pact and OpenAPI to evolve microservice APIs safely
 

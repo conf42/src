@@ -1,6 +1,6 @@
 # Three API layers to connect hospital systems without replacing them
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/mulesoft-api-led-connectivity-in-healthcare
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/cloud2025/mulesoft-api-led-connectivity-in-healthcare
 
 In short: Venugopal Reddy Depa at Conf42 Cloud Native 2025 explains MuleSoft's system, process and experience APIs as a way to join fragmented healthcare systems.
 

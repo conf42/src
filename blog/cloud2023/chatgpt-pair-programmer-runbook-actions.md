@@ -1,6 +1,6 @@
 # ChatGPT as the pair programmer for your runbook automations
 
-Conf42 Blog, 2023-03-31. https://www.conf42.com/blog/cloud2023/chatgpt-pair-programmer-runbook-actions
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/cloud2023/chatgpt-pair-programmer-runbook-actions
 
 In short: Doug Sillars (unSkript) at Conf42 Cloud Native 2023 on growing runbooks into automations, with ChatGPT drafting the Python actions that get you there
 

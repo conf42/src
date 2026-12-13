@@ -1,6 +1,6 @@
 # AI finds the molecule, platform engineering carries the data
 
-Conf42 Blog, 2024-09-05. https://www.conf42.com/blog/platform2024/ai-drug-discovery-needs-platform-plumbing
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/platform2024/ai-drug-discovery-needs-platform-plumbing
 
 In short: Amit Taneja (UMB Bank) at Conf42 Platform Engineering 2024 on why AI drug discovery depends on pipelines, scalable compute and observability
 

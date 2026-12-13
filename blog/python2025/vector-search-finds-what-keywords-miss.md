@@ -1,6 +1,6 @@
 # Vector search finds the products your keywords never mention
 
-Conf42 Blog, 2025-02-06. https://www.conf42.com/blog/python2025/vector-search-finds-what-keywords-miss
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/python2025/vector-search-finds-what-keywords-miss
 
 In short: Siddharth Pratap Singh of Walmart Labs at Conf42 Python 2025 on how embedding-based search works, from document pipelines to nearest-neighbour indexes.
 

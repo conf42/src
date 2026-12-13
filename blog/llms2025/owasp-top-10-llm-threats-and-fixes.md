@@ -1,6 +1,6 @@
 # The OWASP Top 10 for LLMs, One Threat and One Fix at a Time
 
-Conf42 Blog, 2025-03-20, updated 2026-11-09. https://www.conf42.com/blog/llms2025/owasp-top-10-llm-threats-and-fixes
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/llms2025/owasp-top-10-llm-threats-and-fixes
 
 In short: Kartheek Medhavi Penagamuri Shriram of Microsoft at Conf42 LLMs 2025 walks the OWASP Top 10 for LLM apps with an example and mitigation for each risk.
 

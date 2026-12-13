@@ -1,6 +1,6 @@
 # The quantum computer is more than the golden chandelier
 
-Conf42 Blog, 2024-06-27. https://www.conf42.com/blog/quantum2024/quantum-computer-is-more-than-chandelier
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/quantum2024/quantum-computer-is-more-than-chandelier
 
 In short: Archit Srivastava (o9 Solutions) at Conf42 Quantum Computing 2024 on the full quantum hardware stack, the qubit architectures and India's quantum mission
 

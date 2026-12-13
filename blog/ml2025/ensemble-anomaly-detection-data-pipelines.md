@@ -1,6 +1,6 @@
 # Catching the data that turns a weird shade of green
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/ensemble-anomaly-detection-data-pipelines
+Conf42 Blog, 2026-11-29. https://www.conf42.com/blog/ml2025/ensemble-anomaly-detection-data-pipelines
 
 In short: Santosh Kumar Sana at Conf42 Machine Learning 2025 on an ensemble of statistics, VAEs and LSTMs that flags subtle anomalies in cloud data pipelines.
 

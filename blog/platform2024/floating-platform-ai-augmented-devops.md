@@ -1,6 +1,6 @@
 # Map the value stream first, then let AI float on a platform
 
-Conf42 Blog, 2024-09-05. https://www.conf42.com/blog/platform2024/floating-platform-ai-augmented-devops
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/platform2024/floating-platform-ai-augmented-devops
 
 In short: Romano Roth (Zuhlke Group) at Conf42 Platform Engineering 2024 on value stream mapping, floating platforms and AI as a platform capability
 

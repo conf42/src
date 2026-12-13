@@ -1,6 +1,6 @@
 # Keeping conversational AI under 300 ms when the model is a black box
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/reliability-for-conversational-ai-at-scale
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/sre2025/reliability-for-conversational-ai-at-scale
 
 In short: Raghu Chukkala of Verizon at Conf42 SRE 2025 on SRE for contact center AI with four-layer observability, automated remediation and AI-aware chaos tests.
 

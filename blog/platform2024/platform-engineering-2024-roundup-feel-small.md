@@ -1,6 +1,6 @@
 # Conf42 Platform Engineering 2024: big platforms that feel small
 
-Conf42 Blog, 2024-09-06. https://www.conf42.com/blog/platform2024/platform-engineering-2024-roundup-feel-small
+Conf42 Blog, 2026-12-11. https://www.conf42.com/blog/platform2024/platform-engineering-2024-roundup-feel-small
 
 In short: The Conf42 Platform Engineering 2024 roundup: 50 talks on platform as a product, Kubernetes APIs, observability inside the IDP, GenAI assistants and hard systems.
 

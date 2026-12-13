@@ -1,6 +1,6 @@
 # Test your ransomware defences before the ransom note does
 
-Conf42 Blog, 2022-03-10. https://www.conf42.com/blog/ce2022/ransomware-drills-with-security-chaos
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/ce2022/ransomware-drills-with-security-chaos
 
 In short: Kennedy Torkura (Mitigant) at Conf42 Chaos Engineering 2022 on using security chaos engineering to verify cloud ransomware controls, backups and runbooks
 

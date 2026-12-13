@@ -1,6 +1,6 @@
 # TinyML and edge computing: models in kilobytes, not gigabytes
 
-Conf42 Blog, 2025-04-03, updated 2026-11-09. https://www.conf42.com/blog/golang2025/tinyml-edge-computing-primer
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/golang2025/tinyml-edge-computing-primer
 
 In short: Pradeep Kumar Vattumilli at Conf42 Golang 2025 gives a primer on edge computing and TinyML, from quantisation and pruning to microcontroller deployment.
 

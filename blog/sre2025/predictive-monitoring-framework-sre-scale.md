@@ -1,6 +1,6 @@
 # A framework for moving infrastructure monitoring from reactive to predictive
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/predictive-monitoring-framework-sre-scale
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/sre2025/predictive-monitoring-framework-sre-scale
 
 In short: Jena Abraham of Intel at Conf42 SRE 2025 on a reliability framework of dynamic thresholds, alert consolidation and ML anomaly detection for fast-growing systems.
 

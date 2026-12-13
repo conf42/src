@@ -1,6 +1,6 @@
 # A field guide to moving a monolithic SaaS app onto AWS Lambda
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/monolith-to-serverless-saas-aws-roadmap
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/sre2025/monolith-to-serverless-saas-aws-roadmap
 
 In short: Srikar Kompella of Prime Video & Amazon Studio at Conf42 SRE 2025 on migrating SaaS monoliths to serverless microservices on AWS, step by step.
 

@@ -1,6 +1,6 @@
 # In a subscription business, a breach is a churn event
 
-Conf42 Blog, 2024-12-05. https://www.conf42.com/blog/devsecops2024/subscription-security-is-a-retention-metric
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/devsecops2024/subscription-security-is-a-retention-metric
 
 In short: Kiran Nagubandi (SPL Consulting) at Conf42 DevSecOps 2024 on why security, PCI DSS compliance and easy cancellation decide whether subscribers stay
 

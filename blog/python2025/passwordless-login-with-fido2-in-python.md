@@ -1,6 +1,6 @@
 # Passwordless login with FIDO2 and WebAuthn in a Flask app
 
-Conf42 Blog, 2025-02-06. https://www.conf42.com/blog/python2025/passwordless-login-with-fido2-in-python
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/python2025/passwordless-login-with-fido2-in-python
 
 In short: Sairam Durgaraju of Evernorth Health Services at Conf42 Python 2025 on building FIDO2 and WebAuthn passwordless authentication with Python.
 

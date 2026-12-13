@@ -1,6 +1,6 @@
 # Inside Aurora DSQL, where latency is paid only at commit
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/aurora-dsql-optimistic-concurrency-architecture
+Conf42 Blog, 2026-12-02. https://www.conf42.com/blog/sre2025/aurora-dsql-optimistic-concurrency-architecture
 
 In short: Samuel Baruffi of AWS at Conf42 SRE 2025 explains Aurora DSQL internals, from Firecracker query processors to adjudicators, journals and witness regions.
 

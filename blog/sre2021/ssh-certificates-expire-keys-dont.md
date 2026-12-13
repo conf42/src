@@ -1,6 +1,6 @@
 # SSH keys never expire, and OpenSSH certificates have existed since 2010
 
-Conf42 Blog, 2021-10-01. https://www.conf42.com/blog/sre2021/ssh-certificates-expire-keys-dont
+Conf42 Blog, 2026-11-12. https://www.conf42.com/blog/sre2021/ssh-certificates-expire-keys-dont
 
 In short: Allen Vailliencourt (Teleport) at Conf42 SRE 2021 on why short-lived SSH certificates beat public keys, with a ssh-keygen and bastion demo.
 

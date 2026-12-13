@@ -1,6 +1,6 @@
 # AI code review, by the numbers it claims
 
-Conf42 Blog, 2024-10-17. https://www.conf42.com/blog/im2024/ai-code-review-scorecard-75-percent
+Conf42 Blog, 2026-12-11. https://www.conf42.com/blog/im2024/ai-code-review-scorecard-75-percent
 
 In short: Prakash Raj Ojha (BNY) at Conf42 Incident Management 2024 on how AI code review and AI-driven testing change speed, coverage and quality
 

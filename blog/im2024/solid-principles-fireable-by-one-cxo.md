@@ -1,6 +1,6 @@
 # A class should be fireable by exactly one executive
 
-Conf42 Blog, 2024-10-17. https://www.conf42.com/blog/im2024/solid-principles-fireable-by-one-cxo
+Conf42 Blog, 2026-12-11. https://www.conf42.com/blog/im2024/solid-principles-fireable-by-one-cxo
 
 In short: Arpit Gaur (Microsoft) at Conf42 Incident Management 2024 on SOLID principles as loose-coupling rules for any code, not just OOP, with C# examples
 

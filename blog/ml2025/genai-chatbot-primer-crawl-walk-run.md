@@ -1,6 +1,6 @@
 # A first map of GenAI apps, from unstructured data to a RAG chatbot
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/genai-chatbot-primer-crawl-walk-run
+Conf42 Blog, 2026-12-01. https://www.conf42.com/blog/ml2025/genai-chatbot-primer-crawl-walk-run
 
 In short: Snowflake solutions consultant Shivali Naik at Conf42 Machine Learning 2025 gives an intro to RAG chatbots and a crawl-walk-deploy path to adoption.
 

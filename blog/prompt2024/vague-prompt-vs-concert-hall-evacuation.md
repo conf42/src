@@ -1,6 +1,6 @@
 # Write emergency evacuation instructions is not a prompt, it is a wish
 
-Conf42 Blog, 2024-11-14. https://www.conf42.com/blog/prompt2024/vague-prompt-vs-concert-hall-evacuation
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/prompt2024/vague-prompt-vs-concert-hall-evacuation
 
 In short: Aditi Godbole (SAP) at Conf42 Prompt Engineering 2024 on structuring prompts as context, task, format, examples and constraints, then testing them
 

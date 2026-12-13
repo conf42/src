@@ -1,6 +1,6 @@
 # LLMs that read hospital chargemasters so patients don't have to
 
-Conf42 Blog, 2024-09-26. https://www.conf42.com/blog/kubenative2024/healthcare-price-estimates-llm-parsed-chargemasters
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/kubenative2024/healthcare-price-estimates-llm-parsed-chargemasters
 
 In short: Deepak Talasila (Google) at Conf42 Kube Native 2024 on an AI platform that turns chargemasters and claims into personal US healthcare cost estimates
 

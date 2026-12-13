@@ -1,6 +1,6 @@
 # Zero-touch migration starts with the system nobody documented
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/zero-touch-ai-legacy-cloud-migration
+Conf42 Blog, 2026-11-29. https://www.conf42.com/blog/ml2025/zero-touch-ai-legacy-cloud-migration
 
 In short: Narendra Chennupati at Conf42 Machine Learning 2025 on an AI middleware framework that discovers, maps and migrates legacy workflows to the cloud.
 

@@ -1,6 +1,6 @@
 # Node.js stack traces can carry local variables, via the inspector
 
-Conf42 Blog, 2024-10-31. https://www.conf42.com/blog/js2024/nodejs-inspector-local-variables-stacktraces
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/js2024/nodejs-inspector-local-variables-stacktraces
 
 In short: Abhijeet Prasad (sentry.io) at Conf42 JavaScript 2024 on attaching local variables to Node.js production stack traces with the inspector API
 

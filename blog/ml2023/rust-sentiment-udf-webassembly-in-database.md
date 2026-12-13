@@ -1,6 +1,6 @@
 # Ship the sentiment model to the data, as a Rust Wasm UDF
 
-Conf42 Blog, 2023-05-19. https://www.conf42.com/blog/ml2023/rust-sentiment-udf-webassembly-in-database
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/ml2023/rust-sentiment-udf-webassembly-in-database
 
 In short: Akmal Chaudhri (SingleStore) at Conf42 Machine Learning 2023 on compiling a Rust VADER sentiment analyser to WebAssembly and running it inside SQL.
 

@@ -1,6 +1,6 @@
 # Federated learning keeps the data home, blockchain keeps the receipts
 
-Conf42 Blog, 2024-12-19. https://www.conf42.com/blog/iot2024/federated-learning-with-a-blockchain-audit-trail
+Conf42 Blog, 2026-12-07. https://www.conf42.com/blog/iot2024/federated-learning-with-a-blockchain-audit-trail
 
 In short: Neetu Gangwani (UBS) at Conf42 Internet of Things (IoT) 2024 on pairing federated learning with blockchain for private, auditable AI across clouds
 

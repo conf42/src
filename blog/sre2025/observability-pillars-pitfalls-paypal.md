@@ -1,6 +1,6 @@
 # Observability in distributed systems, and the four traps to skip
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/observability-pillars-pitfalls-paypal
+Conf42 Blog, 2026-12-01. https://www.conf42.com/blog/sre2025/observability-pillars-pitfalls-paypal
 
 In short: Hardik Patel of PayPal at Conf42 SRE 2025 on metrics, logs and traces, the signals that matter, and pitfalls from alert fatigue to vanity metrics.
 

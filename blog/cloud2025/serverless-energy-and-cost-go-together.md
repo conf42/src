@@ -1,6 +1,6 @@
 # In serverless, the energy bill and the cloud bill move together
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/serverless-energy-and-cost-go-together
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/cloud2025/serverless-energy-and-cost-go-together
 
 In short: UBS associate director Neetu Gangwani at Conf42 Cloud Native 2025 on energy-aware autoscaling, ARM hardware and carbon-aware pricing for serverless.
 

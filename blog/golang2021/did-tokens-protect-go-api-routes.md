@@ -1,6 +1,6 @@
 # Passwordless auth for a Go API, one bearer-token middleware at a time
 
-Conf42 Blog, 2021-06-25. https://www.conf42.com/blog/golang2021/did-tokens-protect-go-api-routes
+Conf42 Blog, 2026-11-12. https://www.conf42.com/blog/golang2021/did-tokens-protect-go-api-routes
 
 In short: Mohammad Shahbaz Alam (Magic) at Conf42 Golang 2021 on protecting Go API routes with signed decentralized identity tokens instead of passwords
 

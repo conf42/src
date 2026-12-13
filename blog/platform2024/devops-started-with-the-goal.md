@@ -1,6 +1,6 @@
 # DevOps started in a 1980s factory novel, not at DevOpsDays 2009
 
-Conf42 Blog, 2024-09-05. https://www.conf42.com/blog/platform2024/devops-started-with-the-goal
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/platform2024/devops-started-with-the-goal
 
 In short: Justin Reock (Cortex) at Conf42 Platform Engineering 2024 on how the theory of constraints, open source and 12-factor led to platform engineering
 

@@ -1,6 +1,6 @@
 # The chatbot as the platform's front door, layer by layer
 
-Conf42 Blog, 2024-09-05. https://www.conf42.com/blog/platform2024/chatbots-as-platform-front-door
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/platform2024/chatbots-as-platform-front-door
 
 In short: Nagarajan Madhavan (Intuit) at Conf42 Platform Engineering 2024 on AI chatbots for self-service provisioning, CI/CD and incidents, and how to build one
 

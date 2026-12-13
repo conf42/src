@@ -1,6 +1,6 @@
 # When one agent chain runs out of context, hire a manager agent
 
-Conf42 Blog, 2025-03-20, updated 2026-11-09. https://www.conf42.com/blog/llms2025/hierarchical-agents-manager-worker-pattern
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/llms2025/hierarchical-agents-manager-worker-pattern
 
 In short: Aleksandr Khramogin of LogicBoost at Conf42 LLMs 2025 on manager-worker agent hierarchies, structured messages, context budgets and failure recovery.
 

@@ -1,6 +1,6 @@
 # AI coding assistants are only as good as the context you feed them
 
-Conf42 Blog, 2024-12-19. https://www.conf42.com/blog/iot2024/ai-coding-assistants-need-your-context
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/iot2024/ai-coding-assistants-need-your-context
 
 In short: Kartheek Medhavi Penagamuri Shriram (Microsoft) at Conf42 IoT 2024 on getting more out of AI coding assistants by sharing repo and package context
 

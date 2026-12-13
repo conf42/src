@@ -1,6 +1,6 @@
 # One identity, many providers, and fewer than a hundred passwords
 
-Conf42 Blog, 2024-12-19. https://www.conf42.com/blog/iot2024/identity-federation-beyond-passwords
+Conf42 Blog, 2026-12-07. https://www.conf42.com/blog/iot2024/identity-federation-beyond-passwords
 
 In short: Mahesh Vankayala (Oracle) at Conf42 Internet of Things (IoT) 2024 on industry-wide identity federation built on SSO and extended OAuth 2.0 scopes
 

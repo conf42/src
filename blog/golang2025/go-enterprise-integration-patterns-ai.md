@@ -1,6 +1,6 @@
 # Go as the engine for AI-assisted enterprise integration
 
-Conf42 Blog, 2025-04-03, updated 2026-11-09. https://www.conf42.com/blog/golang2025/go-enterprise-integration-patterns-ai
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/golang2025/go-enterprise-integration-patterns-ai
 
 In short: Umamaheswarareddy Chintam of Calance at Conf42 Golang 2025 on Go integration patterns, AI data mapping, edge pipelines and a four-step rollout.
 

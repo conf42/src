@@ -1,6 +1,6 @@
 # A checklist for running Apache Spark on Kubernetes for ML
 
-Conf42 Blog, 2025-03-06. https://www.conf42.com/blog/cloud2025/spark-on-kubernetes-for-ml-workloads
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/cloud2025/spark-on-kubernetes-for-ml-workloads
 
 In short: Anant Kumar of Salesforce at Conf42 Cloud Native 2025 on Spark on Kubernetes for ML, covering the Spark Operator, autoscaling, Iceberg and spot instances.
 

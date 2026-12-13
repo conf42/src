@@ -1,6 +1,6 @@
 # Generative AI in factories should start on the packaging line
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/generative-ai-manufacturing-lighthouse-pilot
+Conf42 Blog, 2026-11-30. https://www.conf42.com/blog/ml2025/generative-ai-manufacturing-lighthouse-pilot
 
 In short: Kumar Nayan of the University of Illinois Urbana-Champaign argues at Conf42 Machine Learning 2025 that generative AI moves manufacturing beyond prediction.
 

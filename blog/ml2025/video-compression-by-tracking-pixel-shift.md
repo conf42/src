@@ -1,6 +1,6 @@
 # Compressing video by tracking where the pixels went
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/video-compression-by-tracking-pixel-shift
+Conf42 Blog, 2026-11-29. https://www.conf42.com/blog/ml2025/video-compression-by-tracking-pixel-shift
 
 In short: Expedia's Hitesh Saai Mananchery at Conf42 Machine Learning 2025 on R2S, an ML compression method that drops pixels a point tracker says are redundant.
 

@@ -1,6 +1,6 @@
 # Three browser APIs an e-commerce site should already be using
 
-Conf42 Blog, 2024-12-05. https://www.conf42.com/blog/devsecops2024/geolocation-notifications-intersection-observer-ecommerce
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/devsecops2024/geolocation-notifications-intersection-observer-ecommerce
 
 In short: Karthik Vallamsetla (Cisco) at Conf42 DevSecOps 2024 on Geolocation, Web Notifications and Intersection Observer for e-commerce, with consent done right
 

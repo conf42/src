@@ -1,6 +1,6 @@
 # Change metadata, not code: modernizing enterprise finance systems
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/metadata-driven-finance-platform
+Conf42 Blog, 2026-11-28. https://www.conf42.com/blog/ml2025/metadata-driven-finance-platform
 
 In short: Srinivasa Rao Akyana at Conf42 Machine Learning 2025 on consolidating enterprise finance systems on Azure, adding AI, and making metadata the design principle.
 

@@ -1,6 +1,6 @@
 # There is no smooth Azure migration, only a mitigated one
 
-Conf42 Blog, 2024-10-17. https://www.conf42.com/blog/im2024/no-such-thing-as-smooth-azure-migration
+Conf42 Blog, 2026-12-10. https://www.conf42.com/blog/im2024/no-such-thing-as-smooth-azure-migration
 
 In short: Mahesh Thoutam (FM Global) at Conf42 Incident Management 2024 on picking an Azure migration strategy and moving in phases to keep incidents small
 

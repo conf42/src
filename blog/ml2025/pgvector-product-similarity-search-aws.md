@@ -1,6 +1,6 @@
 # You may not need a separate vector database for product search
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/pgvector-product-similarity-search-aws
+Conf42 Blog, 2026-11-29. https://www.conf42.com/blog/ml2025/pgvector-product-similarity-search-aws
 
 In short: Sowjanya Pandruju of AWS at Conf42 Machine Learning 2025 on product similarity search with Bedrock embeddings and PostgreSQL pgvector on RDS or Aurora.
 

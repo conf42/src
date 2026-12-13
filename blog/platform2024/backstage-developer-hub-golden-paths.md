@@ -1,6 +1,6 @@
 # Golden path templates that hand developers a VM or an AI app
 
-Conf42 Blog, 2024-09-05. https://www.conf42.com/blog/platform2024/backstage-developer-hub-golden-paths
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/platform2024/backstage-developer-hub-golden-paths
 
 In short: Cedric Clyburn and Valentina Rodriguez Sosa (Red Hat) at Conf42 Platform Engineering 2024 on platform as a product, Backstage and golden paths
 

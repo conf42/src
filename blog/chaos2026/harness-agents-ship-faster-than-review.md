@@ -1,6 +1,6 @@
 # When agents ship faster than you can review, prove it with chaos
 
-Conf42 Blog, 2026-12-03. https://www.conf42.com/blog/chaos2026/harness-agents-ship-faster-than-review
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/chaos2026/harness-agents-ship-faster-than-review
 
 In short: Uma Mukkara (Harness) at Conf42 Chaos Engineering 2026 on six practices for resilience testing when the developer is an agent - predict, prove, gate.
 

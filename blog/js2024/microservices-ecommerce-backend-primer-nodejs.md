@@ -1,6 +1,6 @@
 # An e-commerce backend split by business capability, not by tech stack
 
-Conf42 Blog, 2024-10-31. https://www.conf42.com/blog/js2024/microservices-ecommerce-backend-primer-nodejs
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/js2024/microservices-ecommerce-backend-primer-nodejs
 
 In short: Jubin Thomas (Signet Jewelers) at Conf42 JavaScript 2024 on sizing e-commerce microservices by business domain and building them with Node.js, Express and MongoDB
 

@@ -1,6 +1,6 @@
 # Multi-hop data pipelines and the three ways they break at scale
 
-Conf42 Blog, 2025-04-03. https://www.conf42.com/blog/golang2025/multi-hop-data-pipelines-design-and-scaling
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/golang2025/multi-hop-data-pipelines-design-and-scaling
 
 In short: Hardik R Patel of PayPal at Conf42 Golang 2025 on multi-hop pipelines, from Kafka and Flink to fixing data skew, state and back pressure.
 

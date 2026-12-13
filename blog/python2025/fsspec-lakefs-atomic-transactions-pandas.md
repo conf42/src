@@ -1,6 +1,6 @@
 # fsspec makes cloud storage feel local, and lakeFS adds transactions
 
-Conf42 Blog, 2025-02-06, updated 2026-11-09. https://www.conf42.com/blog/python2025/fsspec-lakefs-atomic-transactions-pandas
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/python2025/fsspec-lakefs-atomic-transactions-pandas
 
 In short: At Conf42 Python 2025, Guy Hardonag of Treeverse shows how fsspec unifies storage for Pandas and PyArrow, and how lakefs-spec turns branches into transactions.
 

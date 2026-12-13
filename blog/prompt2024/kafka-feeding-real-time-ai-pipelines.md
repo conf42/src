@@ -1,6 +1,6 @@
 # Batch jobs are too slow for fraud, so put Kafka in front of the model
 
-Conf42 Blog, 2024-11-14. https://www.conf42.com/blog/prompt2024/kafka-feeding-real-time-ai-pipelines
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/prompt2024/kafka-feeding-real-time-ai-pipelines
 
 In short: SreenivasaRao Jagarlamudi (JPMorgan Chase & Co) at Conf42 Prompt Engineering 2024 on Kafka, secure proxies and zero trust for real-time AI pipelines.
 

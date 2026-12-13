@@ -1,6 +1,6 @@
 # Perses wants to be Prometheus's Grafana, with dashboards in Git
 
-Conf42 Blog, 2024-09-26. https://www.conf42.com/blog/kubenative2024/perses-dashboards-as-code-gitops
+Conf42 Blog, 2026-12-11. https://www.conf42.com/blog/kubenative2024/perses-dashboards-as-code-gitops
 
 In short: Erwin de Keijzer (TrueFullstaq) at Conf42 Kube Native 2024 on Perses, the GitOps-native CNCF dashboard tool: live demo, CUE and Go, and honest gotchas.
 

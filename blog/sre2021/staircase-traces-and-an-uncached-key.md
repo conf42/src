@@ -1,6 +1,6 @@
 # Logs could not find it, a Jaeger trace found an uncached key
 
-Conf42 Blog, 2021-09-30. https://www.conf42.com/blog/sre2021/staircase-traces-and-an-uncached-key
+Conf42 Blog, 2026-11-12. https://www.conf42.com/blog/sre2021/staircase-traces-and-an-uncached-key
 
 In short: Dotan Horovits (Logz.io) at Conf42 Site Reliability Engineering 2021 on how distributed tracing found two latency bugs that logs had hidden for years
 

@@ -1,6 +1,6 @@
 # Personalisation wins the Spotify switch, but only if users trust the data deal
 
-Conf42 Blog, 2024-11-14. https://www.conf42.com/blog/prompt2024/personalization-that-earns-trust
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/prompt2024/personalization-that-earns-trust
 
 In short: Olanrewaju Oyedele (Codeweavers) at Conf42 Prompt Engineering 2024 on AI-powered personalisation, the models behind it and the privacy rules it has to follow
 

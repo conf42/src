@@ -1,6 +1,6 @@
 # Conf42 Quantum Computing 2025: hybrid sidecars, cloud QPUs and PQC
 
-Conf42 Blog, 2025-06-20. https://www.conf42.com/blog/quantum2025/conf42-quantum-computing-2025-roundup
+Conf42 Blog, 2026-11-09. https://www.conf42.com/blog/quantum2025/conf42-quantum-computing-2025-roundup
 
 In short: Conf42 Quantum Computing 2025 roundup: 19 talks on preparing architecture and cryptography, cloud quantum services, hybrid sidecars and finance use cases.
 

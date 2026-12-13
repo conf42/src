@@ -1,6 +1,6 @@
 # Conf42 Robotics 2025: the software and rules around the robots
 
-Conf42 Blog, 2025-11-21. https://www.conf42.com/blog/robotics2025/conf42-robotics-2025-roundup
+Conf42 Blog, 2026-11-09. https://www.conf42.com/blog/robotics2025/conf42-robotics-2025-roundup
 
 In short: Conf42 Robotics 2025 roundup - post-quantum robot networks, DO-178C for electric aircraft, compliance-by-design, and AI in clinics and disaster response.
 

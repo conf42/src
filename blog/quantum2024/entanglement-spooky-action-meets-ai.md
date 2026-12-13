@@ -1,6 +1,6 @@
 # Einstein's spooky action, Bohr's comeback and why it matters for AI
 
-Conf42 Blog, 2024-06-27. https://www.conf42.com/blog/quantum2024/entanglement-spooky-action-meets-ai
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/quantum2024/entanglement-spooky-action-meets-ai
 
 In short: Rich Niemiec (Viscosity) at Conf42 Quantum Computing 2024 on entanglement, from the 1927 Solvay debates to quantum-accelerated AI and robots
 

@@ -1,6 +1,6 @@
 # An SRE field guide, from Terraform to HIPAA, in one sitting
 
-Conf42 Blog, 2024-12-05. https://www.conf42.com/blog/devsecops2024/sre-field-guide-cloud-to-compliance
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/devsecops2024/sre-field-guide-cloud-to-compliance
 
 In short: Nagarjuna Malladi (Oracle) at Conf42 DevSecOps 2024 on the building blocks of SRE - cloud, networking, databases, observability, automation and industry rules
 

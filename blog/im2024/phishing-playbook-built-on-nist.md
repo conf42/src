@@ -1,6 +1,6 @@
 # Write the incident playbook before the incident writes it for you
 
-Conf42 Blog, 2024-10-17. https://www.conf42.com/blog/im2024/phishing-playbook-built-on-nist
+Conf42 Blog, 2026-12-10. https://www.conf42.com/blog/im2024/phishing-playbook-built-on-nist
 
 In short: Chinyere Chinekezi (Sapphire) at Conf42 Incident Management 2024 on building security incident playbooks on NIST phases, with a full phishing example
 

@@ -1,6 +1,6 @@
 # A guided tour of the Spring Boot toolbox, from Initializr to circuit breakers
 
-Conf42 Blog, 2025-04-17. https://www.conf42.com/blog/sre2025/spring-boot-developer-toolbox-tour
+Conf42 Blog, 2026-12-01. https://www.conf42.com/blog/sre2025/spring-boot-developer-toolbox-tour
 
 In short: Krishna Rao Vemula of Ikon Tech Services at Conf42 SRE 2025 tours Spring Boot tooling, from start.spring.io and DevTools to Eureka and circuit breakers.
 

@@ -1,6 +1,6 @@
 # Five ways to stop mashing retry on flaky tests
 
-Conf42 Blog, 2025-01-23, updated 2026-11-09. https://www.conf42.com/blog/devops2025/flaky-tests-five-strategies-buildkite
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/devops2025/flaky-tests-five-strategies-buildkite
 
 In short: Mike Morgan of Buildkite at Conf42 DevOps 2025 on finding, fixing and quarantining flaky tests, from atomic test design to clean CI environments.
 

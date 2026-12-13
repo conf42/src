@@ -1,6 +1,6 @@
 # Conf42 Observability 2026 - when green stopped meaning healthy
 
-Conf42 Blog, 2026-09-11. https://www.conf42.com/blog/obs2026/observability-2026-roundup-agents-green-lies
+Conf42 Blog, 2026-11-09. https://www.conf42.com/blog/obs2026/observability-2026-roundup-agents-green-lies
 
 In short: Conf42 Observability 2026 in review, 20 talks on tracing AI agents, dashboards that lie, eBPF, telemetry pipelines and using signals to test.
 

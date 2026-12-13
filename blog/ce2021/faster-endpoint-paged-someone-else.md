@@ -1,6 +1,6 @@
 # We made our API twice as fast and paged someone else's on-call
 
-Conf42 Blog, 2021-02-26. https://www.conf42.com/blog/ce2021/faster-endpoint-paged-someone-else
+Conf42 Blog, 2026-11-13. https://www.conf42.com/blog/ce2021/faster-endpoint-paged-someone-else
 
 In short: Lisa Karlin Curtis (GoCardless) at Conf42 Chaos Engineering 2021 on why almost any API change can break an integrator, and how to ship them more safely
 

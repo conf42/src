@@ -1,6 +1,6 @@
 # Software-defined networking as the control plane for IoT and 5G
 
-Conf42 Blog, 2025-02-20, updated 2026-11-09. https://www.conf42.com/blog/chaos2025/software-defined-networking-iot-5g
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/chaos2025/software-defined-networking-iot-5g
 
 In short: Sai Charan Madugula of the University of Central Missouri at Conf42 Chaos Engineering 2025 on SDN, 5G network slicing, smart grids and deployment hurdles.
 

@@ -1,6 +1,6 @@
 # Conf42 Remix 2026: 52 talks from every corner of the series
 
-Conf42 Blog, 2026-08-21. https://www.conf42.com/blog/remix2026/conf42-remix-2026-roundup
+Conf42 Blog, 2026-11-09. https://www.conf42.com/blog/remix2026/conf42-remix-2026-roundup
 
 In short: Conf42 Remix 2026 roundup: resilience, AI agents in production, Kubernetes GPUs, Go monoliths, security basics and accessible JavaScript in 52 talks.
 

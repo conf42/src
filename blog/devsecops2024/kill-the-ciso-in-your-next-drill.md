@@ -1,6 +1,6 @@
 # Kill the CISO in your next drill, then see who signs off
 
-Conf42 Blog, 2024-12-05. https://www.conf42.com/blog/devsecops2024/kill-the-ciso-in-your-next-drill
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/devsecops2024/kill-the-ciso-in-your-next-drill
 
 In short: Ilan Finkelstein (Owndata) and Pieter VanIperen (Own Company) at Conf42 DevSecOps 2024 on random, unscripted DR, IR and BCP exercises
 

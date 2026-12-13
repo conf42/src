@@ -1,6 +1,6 @@
 # How the Salesforce ecosystem runs on partners and Trailhead
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/how-salesforce-ecosystem-runs-on-partners
+Conf42 Blog, 2026-11-29. https://www.conf42.com/blog/ml2025/how-salesforce-ecosystem-runs-on-partners
 
 In short: Northern Trust's Sekhar Midathana at Conf42 Machine Learning 2025 on AppExchange, Trailhead, the Trailblazer Community and Salesforce partner types.
 

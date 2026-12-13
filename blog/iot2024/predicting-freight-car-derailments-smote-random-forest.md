@@ -1,6 +1,6 @@
 # Predicting freight car derailments with SMOTE, a random forest and one decision tree
 
-Conf42 Blog, 2024-12-19. https://www.conf42.com/blog/iot2024/predicting-freight-car-derailments-smote-random-forest
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/iot2024/predicting-freight-car-derailments-smote-random-forest
 
 In short: Maksim Kariagin (Metyis) at Conf42 IoT 2024 on a derailment model for a big European railway that cut accidents 80% and saved $12M a year
 

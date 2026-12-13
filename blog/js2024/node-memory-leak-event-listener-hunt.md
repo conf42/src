@@ -1,6 +1,6 @@
 # The Node.js memory leak was an event listener, as usual
 
-Conf42 Blog, 2024-10-31. https://www.conf42.com/blog/js2024/node-memory-leak-event-listener-hunt
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/js2024/node-memory-leak-event-listener-hunt
 
 In short: Muhammad Yasir Rafique (Find My Facility) at Conf42 JavaScript 2024 on finding Node.js memory leaks with heap snapshots, --inspect and clinic.js
 

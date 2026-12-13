@@ -1,6 +1,6 @@
 # Mobile app speed is a retention problem, so measure it like one
 
-Conf42 Blog, 2025-02-20. https://www.conf42.com/blog/chaos2025/data-driven-mobile-app-performance
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/chaos2025/data-driven-mobile-app-performance
 
 In short: Jaspreet Kumar of Microsoft at Conf42 Chaos Engineering 2025 on data-driven mobile performance with smaller apps, caching, APM, anomaly detection and A/B tests.
 

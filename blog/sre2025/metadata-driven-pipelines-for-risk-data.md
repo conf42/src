@@ -1,6 +1,6 @@
 # Risk analytics starts with metadata-driven Azure pipelines
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/metadata-driven-pipelines-for-risk-data
+Conf42 Blog, 2026-12-01. https://www.conf42.com/blog/sre2025/metadata-driven-pipelines-for-risk-data
 
 In short: Lokeshkumar Madabathula at Conf42 SRE 2025 on Azure Data Factory pipelines, governance and real-time Power BI dashboards as the base for financial risk analytics.
 

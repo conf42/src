@@ -1,6 +1,6 @@
 # If developers can deploy, let them roll back
 
-Conf42 Blog, 2021-09-30. https://www.conf42.com/blog/sre2021/developers-who-deploy-should-roll-back
+Conf42 Blog, 2026-11-12. https://www.conf42.com/blog/sre2021/developers-who-deploy-should-roll-back
 
 In short: Itiel Shwartz (Komodor) at Conf42 SRE 2021 on getting developers to troubleshoot Kubernetes themselves - buy-in, training, tools and permissions.
 

@@ -1,6 +1,6 @@
 # One DITA source, many partner brands, no copy-paste docs
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/one-dita-source-many-partner-brands
+Conf42 Blog, 2026-11-29. https://www.conf42.com/blog/ml2025/one-dita-source-many-partner-brands
 
 In short: RingCentral's Rakesh Konda at Conf42 Machine Learning 2025 on co-branded documentation with DITA, AEM Guides, key maps and DITAVAL filters.
 

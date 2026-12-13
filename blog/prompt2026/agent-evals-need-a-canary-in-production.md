@@ -1,6 +1,6 @@
 # Your agent's evals passed. The canary is where it actually gets tested
 
-Conf42 Blog, 2026-10-29. https://www.conf42.com/blog/prompt2026/agent-evals-need-a-canary-in-production
+Conf42 Blog, 2026-11-09. https://www.conf42.com/blog/prompt2026/agent-evals-need-a-canary-in-production
 
 In short: Nicolas Zelaya of Harness at Conf42 Prompt Engineering 2026 on offline evals, versioned AI configs and agent canaries as one release loop.
 

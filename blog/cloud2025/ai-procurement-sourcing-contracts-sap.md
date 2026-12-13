@@ -1,6 +1,6 @@
 # Where AI earns its keep in procurement, per an SAP data scientist
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/ai-procurement-sourcing-contracts-sap
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/cloud2025/ai-procurement-sourcing-contracts-sap
 
 In short: Parameswara Rao Tatini of SAP at Conf42 Cloud Native 2025 on AI for supplier selection, contract review, demand forecasting and supply risk.
 

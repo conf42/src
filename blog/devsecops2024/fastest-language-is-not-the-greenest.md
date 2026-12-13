@@ -1,6 +1,6 @@
 # The fastest language is not the greenest, and idle servers are the reason
 
-Conf42 Blog, 2024-12-05. https://www.conf42.com/blog/devsecops2024/fastest-language-is-not-the-greenest
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/devsecops2024/fastest-language-is-not-the-greenest
 
 In short: Clifton Reddy (American National) at Conf42 DevSecOps 2024 on measuring software carbon with SCI and cutting idle waste with serverless, Wasm and GraalVM
 

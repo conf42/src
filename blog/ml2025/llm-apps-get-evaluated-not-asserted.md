@@ -1,6 +1,6 @@
 # You can't assertEqual an LLM, so evaluate it instead
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/llm-apps-get-evaluated-not-asserted
+Conf42 Blog, 2026-11-28. https://www.conf42.com/blog/ml2025/llm-apps-get-evaluated-not-asserted
 
 In short: At Conf42 Machine Learning 2025, Gaurav Bansal explained why LLM apps need scored evaluation, golden datasets and humans in the loop, not plain asserts.
 

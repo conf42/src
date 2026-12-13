@@ -1,6 +1,6 @@
 # A 99% accurate policy can fail every time it matters
 
-Conf42 Blog, 2026-12-03. https://www.conf42.com/blog/chaos2026/the-experience-gap-for-agents
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/chaos2026/the-experience-gap-for-agents
 
 In short: Kaan Ozdogru (Wayve) at Conf42 Chaos Engineering 2026 on the experience gap, why imitation breaks in closed loops, and how world models give agents imagined experience.
 

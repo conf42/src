@@ -1,6 +1,6 @@
 # Gate every RAG pull request on accuracy, with Ragas in CI
 
-Conf42 Blog, 2025-01-23, updated 2026-11-09. https://www.conf42.com/blog/devops2025/rag-accuracy-gate-in-ci-with-ragas
+Conf42 Blog, 2026-12-07. https://www.conf42.com/blog/devops2025/rag-accuracy-gate-in-ci-with-ragas
 
 In short: Nirhoshan Sivaroopan of WSO2 at Conf42 DevOps 2025 on scoring RAG retrievers and generators with Ragas metrics and failing PRs that drop below thresholds.
 

@@ -1,6 +1,6 @@
 # Bring compliance in at the idea stage, not the week before launch
 
-Conf42 Blog, 2024-10-17. https://www.conf42.com/blog/im2024/compliance-in-the-room-from-ideation
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/im2024/compliance-in-the-room-from-ideation
 
 In short: Kira Balabanova (Nebeus) at Conf42 Incident Management 2024 on pulling compliance into fintech product work from ideation, with a 30-minute biweekly review
 

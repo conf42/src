@@ -1,6 +1,6 @@
 # Moving from Webpack to Rspack starts with renaming one file
 
-Conf42 Blog, 2024-10-31. https://www.conf42.com/blog/js2024/rspack-webpack-migration-rename-config
+Conf42 Blog, 2026-12-10. https://www.conf42.com/blog/js2024/rspack-webpack-migration-rename-config
 
 In short: Konstantinos Leimonis (Bit.dev) at Conf42 JavaScript 2024 on Rspack, the Rust bundler that speaks Webpack config, and how to migrate to it
 

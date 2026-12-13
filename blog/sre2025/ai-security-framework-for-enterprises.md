@@ -1,6 +1,6 @@
 # A layered framework for putting AI into security operations
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/ai-security-framework-for-enterprises
+Conf42 Blog, 2026-12-01. https://www.conf42.com/blog/sre2025/ai-security-framework-for-enterprises
 
 In short: Venkata Krishna Ramesh Kumar Koppireddy at Conf42 SRE 2025 on AI for anomaly detection, incident response, risk-based patching and compliance.
 

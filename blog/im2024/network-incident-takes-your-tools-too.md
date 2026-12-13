@@ -1,6 +1,6 @@
 # When the network goes, it takes your monitoring with it
 
-Conf42 Blog, 2024-10-17. https://www.conf42.com/blog/im2024/network-incident-takes-your-tools-too
+Conf42 Blog, 2026-12-10. https://www.conf42.com/blog/im2024/network-incident-takes-your-tools-too
 
 In short: Maksim Kupriianov (Meta) at Conf42 Incident Management 2024 on why network incidents cascade, and the out-of-band prep that keeps you able to respond
 

@@ -1,6 +1,6 @@
 # Zero trust, post-quantum crypto and compliance as code in one map
 
-Conf42 Blog, 2025-01-23, updated 2026-11-09. https://www.conf42.com/blog/devops2025/zero-trust-post-quantum-cloud-security-map
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/devops2025/zero-trust-post-quantum-cloud-security-map
 
 In short: Sandeep Batchu of Microsoft at Conf42 DevOps 2025 surveys cloud security beyond the perimeter, from zero trust and AI detection to post-quantum keys.
 

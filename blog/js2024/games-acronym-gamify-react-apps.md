@@ -1,6 +1,6 @@
 # GAMES, a five-letter checklist for gamifying a React app
 
-Conf42 Blog, 2024-10-31. https://www.conf42.com/blog/js2024/games-acronym-gamify-react-apps
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/js2024/games-acronym-gamify-react-apps
 
 In short: Courtney Yatteau (Esri) at Conf42 JavaScript 2024 on gamifying React apps with XP bars, Context API, memoization, Suspense and social sharing
 

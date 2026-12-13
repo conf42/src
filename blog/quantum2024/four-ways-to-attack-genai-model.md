@@ -1,6 +1,6 @@
 # Four ways to break a GenAI model, and what GRC can do about it
 
-Conf42 Blog, 2024-06-27. https://www.conf42.com/blog/quantum2024/four-ways-to-attack-genai-model
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/quantum2024/four-ways-to-attack-genai-model
 
 In short: Akshay Sekar (Intuit) at Conf42 Quantum Computing 2024 on poisoning, inversion, adversarial and backdoor attacks on GenAI, and AI in governance and compliance
 

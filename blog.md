@@ -96,8 +96,6 @@
 - [A correct diagnosis doesn't give an AI agent the authority to act](https://www.conf42.com/blog/platform2026/ai-agents-need-delegated-authority-not-permissions.md) (Conf42 Platform Engineering 2026): Ruby Agarwal, VP of Engineering at Avaya, at Conf42 Platform Engineering 2026 on scoped, expiring authority for agents that remediate production.
 - [Your agent orchestrator won't save your money; the thin controller will](https://www.conf42.com/blog/platform2026/agent-orchestrator-thin-controller-saves-money.md) (Conf42 Platform Engineering 2026): Yedidya Schwartz, CTO of Quicklizard, at Conf42 Platform Engineering 2026 on crashing six durable engines to see who pays twice for model calls.
 - [Agent engineering starts by assuming the model gets fooled](https://www.conf42.com/blog/platform2026/agent-engineering-assume-the-model-gets-fooled.md) (Conf42 Platform Engineering 2026): Cynthia Akiotu of Accenture at Conf42 Platform Engineering 2026 on identity, MCP tools and authorization checks that hold when prompt injection works.
-
-## October 2026
 - [Conf42 Prompt Engineering 2026 - the prompt is the smallest part](https://www.conf42.com/blog/prompt2026/prompt-engineering-2026-roundup-the-prompt-is-not-the-system.md) (Conf42 Prompt Engineering 2026): Conf42 Prompt Engineering 2026 in review, 18 talks on context contracts, prompt drift, injection defence, regulated workflows and agents in production.
 - [Your agent's evals passed. The canary is where it actually gets tested](https://www.conf42.com/blog/prompt2026/agent-evals-need-a-canary-in-production.md) (Conf42 Prompt Engineering 2026): Nicolas Zelaya of Harness at Conf42 Prompt Engineering 2026 on offline evals, versioned AI configs and agent canaries as one release loop.
 - [Single-layer LLM guardrails miss attacks spread across turns](https://www.conf42.com/blog/prompt2026/single-layer-guardrails-miss-multi-turn-attacks.md) (Conf42 Prompt Engineering 2026): Manvitha Potluri at Conf42 Prompt Engineering 2026 tested 390 prompts on AWS Bedrock; a second intent layer caught what keyword filters missed.
@@ -160,8 +158,6 @@
 - [AI pricing in SAP works when the model can recommend but never write](https://www.conf42.com/blog/devsecops2026/ai-pricing-sap-recommends-sap-decides.md) (Conf42 DevSecOps 2026): At Conf42 DevSecOps 2026, Sirisha Ayyagari shows a zero-trust pattern for AI pricing in SAP: stateless AI, BAdI hooks, ABAP guardrails, full audit.
 - [AI agents across DevSecOps should recommend, not decide](https://www.conf42.com/blog/devsecops2026/ai-agents-recommend-humans-approve-devsecops.md) (Conf42 DevSecOps 2026): Deepanshu Kukreja at Conf42 DevSecOps 2026 maps AI agents onto IaC, pipelines, vulnerabilities and incidents, with humans keeping the risky calls.
 - [Your coding agent's dotfiles are the new software supply chain](https://www.conf42.com/blog/devsecops2026/agent-dotfiles-new-supply-chain-harness.md) (Conf42 DevSecOps 2026): Roshan Piyush of Harness at Conf42 DevSecOps 2026 on why hooks, skills, memory and MCP servers are where AI supply chain attacks now land.
-
-## September 2026
 - [Conf42 AI Agents 2026: less LLM, more harness](https://www.conf42.com/blog/agents2026/conf42-ai-agents-2026-roundup.md) (Conf42 AI Agents 2026): Conf42 AI Agents 2026 roundup - planning without model calls, AI coding harnesses, LLM-as-judge testing, runaway token bills and agent security, in 22 talks.
 - [Uber's driver onboarding team let agents build test accounts](https://www.conf42.com/blog/agents2026/uber-test-account-agent-onboarding.md) (Conf42 AI Agents 2026): Kemet Dugue of Uber at Conf42 AI Agents 2026 shows the skills and the test-account agent that took onboarding setup from minutes to under 30 seconds.
 - [Don't trust the agent. Trust the layers you build around it](https://www.conf42.com/blog/agents2026/trust-the-system-around-the-agent.md) (Conf42 AI Agents 2026): Morgan Willis (AWS) at Conf42 AI Agents 2026: layered guardrails, steering, MCP interceptors and deterministic policy for a customer service agent.
@@ -206,12 +202,8 @@
 - [Carbon is telemetry too - a GreenOps pipeline from open source parts](https://www.conf42.com/blog/obs2026/carbon-is-telemetry-greenops-pipeline.md) (Conf42 Observability 2026): Diana Todea of VictoriaMetrics at Conf42 Observability 2026 turns cloud billing exports into carbon, energy and water metrics with Spruce and Grafana.
 - [Your agent said "done". Make it prove it with an evidence chain](https://www.conf42.com/blog/obs2026/agent-said-done-prove-it-evidence-chain.md) (Conf42 Observability 2026): Emerson Braun of Plan A Technologies at Conf42 Observability 2026 on tracing agent context, decisions, actions and verified outcomes.
 - [Put accessibility on the dashboard as a fifth golden signal](https://www.conf42.com/blog/obs2026/accessibility-as-fifth-golden-signal.md) (Conf42 Observability 2026): Victoria Nduka of VictoriaMetrics at Conf42 Observability 2026 turns daily axe-core scans into Prometheus-style metrics and Grafana trends.
-
-## August 2026
 - [Conf42 Remix 2026: 52 talks from every corner of the series](https://www.conf42.com/blog/remix2026/conf42-remix-2026-roundup.md) (Conf42 Remix 2026): Conf42 Remix 2026 roundup: resilience, AI agents in production, Kubernetes GPUs, Go monoliths, security basics and accessible JavaScript in 52 talks.
 - [Reliability keeps your job, resilience gets you promoted](https://www.conf42.com/blog/remix2026/resilience-testing-belongs-in-the-sdlc.md) (Conf42 Remix 2026): Uma Mukkara of Harness, co-creator of LitmusChaos, at Conf42 Remix 2026 on resilience gates, SLIs in chaos experiments and AI risk reports.
-
-## June 2026
 - [Conf42 LLMs 2026 roundup: context, judges and voice agents](https://www.conf42.com/blog/llms2026/llms-2026-roundup-context-judges-voice.md) (Conf42 Large Language Models (LLMs) 2026): Conf42 Large Language Models 2026 in review, from agent memory and knowledge graphs to verifiers, voice pipelines under 500 ms and regulated AI.
 - [Voice agents that think while they talk, with a Thinker and a Speaker](https://www.conf42.com/blog/llms2026/voice-agents-that-think-while-talking.md) (Conf42 Large Language Models (LLMs) 2026): Bohdan Snisar (Solea AI) at Conf42 LLMs 2026 builds a voice pipeline layer by layer, then splits reasoning from speech to fit a 500 ms budget.
 - [vLLM-Omni serves diffusion models and LLMs from one engine](https://www.conf42.com/blog/llms2026/vllm-omni-diffusion-and-llms-one-engine.md) (Conf42 Large Language Models (LLMs) 2026): Kosseila Haddalene (Cloudthrill) at Conf42 Large Language Models (LLMs) 2026 on how vLLM-Omni runs autoregressive and diffusion stages in one runtime.
@@ -246,7 +238,11 @@
 - [Continuous reconciliation for insurance ledgers with Kafka and ML](https://www.conf42.com/blog/llms2026/ai-general-ledger-insurance-finance.md) (Conf42 Large Language Models (LLMs) 2026): Rakesh Jha (DXC Technology) at Conf42 LLMs 2026 on AI general ledgers for life and annuity insurers, from Kafka ingestion to ML anomaly detection.
 - [Agile as the safety net for AI in regulated healthcare IT](https://www.conf42.com/blog/llms2026/agile-as-safety-net-for-healthcare-ai.md) (Conf42 Large Language Models (LLMs) 2026): Independent researcher ShubhaPriya Muthuramalingam at Conf42 LLMs 2026 on why short sprints, shadow mode and embedded compliance make clinical AI safer.
 - [Your agent can reason fine. It just remembers the wrong things](https://www.conf42.com/blog/llms2026/agent-memory-failures-disguised-as-reasoning.md) (Conf42 Large Language Models (LLMs) 2026): Anannya Roy Chowdhury (AWS) at Conf42 LLMs 2026: a Harry Potter game shows agent failures are memory failures, fixed with three memory layers.
+
+## June 2026
 - [Shipping with Context: Knowledge Graphs as the Backbone of AI-First Software Delivery](https://www.conf42.com/blog/2026-06-18-harness.md) (Conf42 Large Language Models (LLMs) 2026): 
+
+## November 2026
 - [Conf42 Database DevOps 2026: migrations, operators and AI on call](https://www.conf42.com/blog/dbd2026/conf42-database-devops-2026-roundup.md) (Conf42 Database DevOps 2026): Conf42 Database DevOps 2026 roundup - safe schema migrations, a 30-day Kubernetes operator test, serverless database lessons and AI-assisted tuning.
 - [Multi-vendor DOCSIS fleets need one behaviour contract](https://www.conf42.com/blog/dbd2026/unified-docsis-chipsets-one-telemetry-schema.md) (Conf42 Database DevOps 2026): Harsha Vardhani Talluri at Conf42 Database DevOps 2026 on standardising chipset behaviour and telemetry across DOCSIS vendors to speed validation and triage.
 - [Serverless databases remove capacity planning, not database engineering](https://www.conf42.com/blog/dbd2026/serverless-databases-still-have-servers.md) (Conf42 Database DevOps 2026): Renato Losio at Conf42 Database DevOps 2026 shares five lessons from five years of Aurora Serverless, DynamoDB and DSQL, from storage to cost forecasting.
@@ -272,9 +268,11 @@
 - [Asking Azure why it returns 503s, in plain English](https://www.conf42.com/blog/dbd2026/azure-copilot-diagnostics-database-teams.md) (Conf42 Database DevOps 2026): Sampath Rao Madarapu of Microsoft at Conf42 Database DevOps 2026 on Copilot in Azure for diagnostics, governance and database operations, with humans in the loop.
 - [Enterprise AI fails in the plumbing, not the model](https://www.conf42.com/blog/dbd2026/ai-products-need-database-devops-plumbing.md) (Conf42 Database DevOps 2026): Bharat Kumar Reddy Karumuri of General Motors at Conf42 Database DevOps 2026 on the data, MLOps and governance layer that turns AI demos into products.
 - [Your database failover is only as fast as your DNS](https://www.conf42.com/blog/dbd2026/active-active-dns-for-database-failover.md) (Conf42 Database DevOps 2026): Surya Lankalapalli (Microsoft) at Conf42 Database DevOps 2026 on active-active multi-provider DNS, deep health checks and records as code for database failover.
+
+## June 2026
 - [Database DevOps: CD for Stateful Applications](https://www.conf42.com/blog/2026-06-04-harness.md) (Conf42 Database DevOps 2026): 
 
-## May 2026
+## November 2026
 - [Conf42 Golang 2026 - Go as the boring backbone under AI and money](https://www.conf42.com/blog/golang2026/golang-2026-roundup-go-in-production.md) (Conf42 Golang 2026): Conf42 Golang 2026 in review, 22 talks on MCP servers in Go, monolith surgery at Fleet, O(log N) leaderboards, fallback search at eBay and GPU profiling.
 - [A 3PL proposal should be built from the customer's data, not last year's](https://www.conf42.com/blog/golang2026/warehouse-rfps-built-from-data-not-assumptions.md) (Conf42 Golang 2026): Vivek Sander of Sunland Logistics Solution at Conf42 Golang 2026 lays out a six-layer, data-first method for warehouse design in 3PL RFP responses.
 - [How a skip list rescued real-time leaderboards in two working days](https://www.conf42.com/blog/golang2026/skip-list-leaderboards-in-go.md) (Conf42 Golang 2026): Ivan Balashov of SoftSwiss at Conf42 Golang 2026 on replacing a sorted-slice leaderboard with an indexed skip list in Go after a CPU incident.
@@ -298,8 +296,6 @@
 - [Correct code can still fail the car, so validate behaviour early](https://www.conf42.com/blog/golang2026/behavior-validation-embedded-automotive-software.md) (Conf42 Golang 2026): Sana Fatima of General Motors at Conf42 Golang 2026 on behaviour-driven validation that catches cross-module defects before vehicle-level testing.
 - [An AI security gate in CI is only as good as the policy you give it](https://www.conf42.com/blog/golang2026/ai-pipeline-guardrail-needs-your-policy.md) (Conf42 Golang 2026): Emmanuela Opurum of SoftNet Technologies at Conf42 Golang 2026 demos a CI/CD guardrail where an LLM agent checks code against a written policy and fails the build.
 - [AI test agents on top of go test, with confidence thresholds](https://www.conf42.com/blog/golang2026/ai-assisted-test-execution-go-governance.md) (Conf42 Golang 2026): Rejenish Kiran of Citizens Property Insurance at Conf42 Golang 2026 on adding AI test agents to Go suites under escalation and audit rules.
-
-## April 2026
 - [Conf42 Cloud Native 2026: agents become infrastructure](https://www.conf42.com/blog/cloud2026/conf42-cloud-native-2026-roundup.md) (Conf42 Cloud Native 2026): Conf42 Cloud Native 2026 roundup: 29 talks on running AI agents like services, securing MCP and cloud automation, migrations and EU compliance on AWS.
 - [A cloud MCP server is privileged infrastructure, not a connector](https://www.conf42.com/blog/cloud2026/treat-cloud-mcp-servers-as-privileged-infra.md) (Conf42 Cloud Native 2026): Aleksandr Pinaev of Swordfish Security at Conf42 Cloud Native 2026 on where MCP security risk comes from, a classification of MCP flaws, and defenses.
 - [Telecom AI will copy old investment bias unless you code against it](https://www.conf42.com/blog/cloud2026/telecom-ai-fairness-carbon-in-the-pipeline.md) (Conf42 Cloud Native 2026): Researcher Bhavika Reddy Jalli at Conf42 Cloud Native 2026 on algorithmic redlining in 5G/6G automation and putting fairness and carbon checks into pipelines.
@@ -329,9 +325,11 @@
 - [AI's best job in enterprise teams is carrying the mental model](https://www.conf42.com/blog/cloud2026/ai-for-the-invisible-complexity-of-enterprise-systems.md) (Conf42 Cloud Native 2026): Dreema Patel of Adobe at Conf42 Cloud Native 2026 on three ways AI eases invisible complexity: RAG over internal knowledge, assisted coding, and failure-led tests.
 - [agentctl treats AI agents and MCP servers like pods](https://www.conf42.com/blog/cloud2026/agentctl-manage-ai-agents-like-infrastructure.md) (Conf42 Cloud Native 2026): Andrew Espira of Kustode at Conf42 Cloud Native 2026 on agentctl, a Go CLI that registers, health-checks and discovers AI agents and MCP servers.
 - [Static partitions and B-trees assume a workload the cloud won't give you](https://www.conf42.com/blog/cloud2026/adaptive-partitioning-and-learned-indexes.md) (Conf42 Cloud Native 2026): Purushotham Jinka of Citi at Conf42 Cloud Native 2026 on adaptive partitioning, learned indexes and ML query engines, plus guardrails for self-tuning databases.
+
+## April 2026
 - [Beyond the Toggle: Feature Flags as Your Cloud-Native Migration Safety Net](https://www.conf42.com/blog/2026-04-23-harness.md) (Conf42 Cloud Native 2026): 
 
-## March 2026
+## November 2026
 - [Conf42 SRE 2026 roundup: quiet failures, agentic ops, resilience](https://www.conf42.com/blog/sre2026/sre-2026-roundup-quiet-failures-agentic-ops.md) (Conf42 Site Reliability Engineering (SRE) 2026): Conf42 Site Reliability Engineering 2026 in review, from HTTP/2 load balancing traps and in-place pod resize to MCP incident agents and resilience testing.
 - [When every dashboard shows a symptom, map the dependencies](https://www.conf42.com/blog/sre2026/when-the-stack-lies-root-cause-virtana.md) (Conf42 Site Reliability Engineering (SRE) 2026): David McNerney and Daniel Raskin (Virtana) at Conf42 SRE 2026 on finding root cause with a system dependency graph, agents and an MCP server.
 - [Watch the business workflow, not the service, to detect faster](https://www.conf42.com/blog/sre2026/watch-the-workflow-not-the-service.md) (Conf42 Site Reliability Engineering (SRE) 2026): Rohit Wadhwa (Walmart) at Conf42 SRE 2026 on Predictive Workflow Integrity, which models workflows as state machines and cut detection time below a minute.
@@ -367,9 +365,11 @@
 - [AI for clinical handoffs has to fail safely before it helps](https://www.conf42.com/blog/sre2026/ai-clinical-handoffs-need-sre-discipline.md) (Conf42 Site Reliability Engineering (SRE) 2026): Abhiram Potharaju of Wells Fargo at Conf42 SRE 2026 on SBAR-aligned AI handoff summaries built with SRE habits - safe degradation, explainability, governance.
 - [Let agents think freely, but make every action pass a gate](https://www.conf42.com/blog/sre2026/agents-reason-freely-but-act-through-gates.md) (Conf42 Site Reliability Engineering (SRE) 2026): Ajay Athitya Ramanathan of FourthSquare at Conf42 SRE 2026 maps the guardrail stack for AI agents in high-risk production, from Pydantic to OPA and Temporal.
 - [From alerts to answers with context-driven observability and agents](https://www.conf42.com/blog/sre2026/agentic-ops-from-alerts-to-answers.md) (Conf42 Site Reliability Engineering (SRE) 2026): Savi Grover (Tekskills) at Conf42 SRE 2026 gives a quick tour of turning alert noise into context, with an agent loop that rolls back a bad canary.
+
+## March 2026
 - [Resilience Testing Is Non-Negotiable in the Enterprise SDLC](https://www.conf42.com/blog/2026-03-19-harness.md) (Conf42 Site Reliability Engineering (SRE) 2026): Outages in distributed systems are inevitable, making resilience testing essential in the SDLC. It must be continuous, covering failures, load, and disasters. Delayed validation creates “resilience debt,” increasing risk. A holistic approach—combining chaos, load, and DR testing—plus cross-team collaboration and AI-driven insights improves reliability and reduces impact.
 
-## February 2026
+## November 2026
 - [Conf42 Machine Learning 2026: shipping models is the hard part](https://www.conf42.com/blog/ml2026/conf42-machine-learning-2026-roundup.md) (Conf42 Machine Learning 2026): Conf42 Machine Learning 2026 roundup - why models fail after deployment, switchback tests, explainable recommenders, ML security and agents, in 35 talks.
 - [Zero Trust compliance can't run on rules refreshed once a quarter](https://www.conf42.com/blog/ml2026/zero-trust-compliance-that-learns.md) (Conf42 Machine Learning 2026): Sudheer Kumar Aluvala (HCL America) at Conf42 Machine Learning 2026 on a closed-loop ML compliance engine that scores risk in real time inside ZTNA.
 - [Zero Service Desk: prevent, deflect, automate, then augment](https://www.conf42.com/blog/ml2026/zero-service-desk-prevent-deflect-automate-augment.md) (Conf42 Machine Learning 2026): Anu Arora of ServiceNow at Conf42 Machine Learning 2026 on how ServiceNow IT used ML and its own platform to keep support staff flat while headcount grew.
@@ -406,10 +406,12 @@
 - [Cross-channel attribution starts with identity resolution](https://www.conf42.com/blog/ml2026/attribution-starts-with-identity-resolution.md) (Conf42 Machine Learning 2026): Ashutosh Verma of Meta at Conf42 Machine Learning 2026 on an ML framework that joins online and in-store journeys to measure marketing ROI.
 - [An AI product spec should be a decision log, not a manuscript](https://www.conf42.com/blog/ml2026/an-ai-spec-is-a-decision-log.md) (Conf42 Machine Learning 2026): Rohan Mitra of PhonePe at Conf42 Machine Learning 2026 rewrites a vague smart-reply spec live with a five-pillar AI spec framework.
 - [Active inference as a first-principles path to next-generation agents](https://www.conf42.com/blog/ml2026/active-inference-next-generation-ai-agents.md) (Conf42 Machine Learning 2026): QF Network CEO Alex Vyatkin at Conf42 Machine Learning 2026 on active inference and the free energy principle as a basis for adaptive AI agents.
+- [Conf42 DevOps 2026 - agents joined the pipeline, failover got boring](https://www.conf42.com/blog/devops2026/devops-2026-roundup-agents-in-the-pipeline.md) (Conf42 DevOps 2026): Conf42 DevOps 2026 in review, 47 talks on agents in CI/CD and on-call, infrastructure as a graph, boring failover, CI-gated SLOs and what green CI misses.
 
 ## January 2026
-- [Conf42 DevOps 2026 - agents joined the pipeline, failover got boring](https://www.conf42.com/blog/devops2026/devops-2026-roundup-agents-in-the-pipeline.md) (Conf42 DevOps 2026): Conf42 DevOps 2026 in review, 47 talks on agents in CI/CD and on-call, infrastructure as a graph, boring failover, CI-gated SLOs and what green CI misses.
 - [Agentic AI, CI/CD Automation, and the Future of DevOps](https://www.conf42.com/blog/2026-01-22-harness.md) (Conf42 DevOps 2026): Explore how AI is redefining DevOps practices across CI/CD, infrastructure, and operations
+
+## November 2026
 - [Zero trust in a 5G pipeline means every stage proves itself](https://www.conf42.com/blog/devops2026/zero-trust-verification-across-5g-pipelines.md) (Conf42 DevOps 2026): Vijayakumar Venganti of Cisco at Conf42 DevOps 2026 on embedding zero-trust checks into every CI/CD stage of 5G and cloud-native delivery.
 - [Replay production traffic to migrate a gateway with zero downtime](https://www.conf42.com/blog/devops2026/zero-downtime-gateway-migration-shadow-traffic.md) (Conf42 DevOps 2026): Oracle Cloud Infrastructure's Kalyan Inturi at Conf42 DevOps 2026 on moving a Ruby monolith gateway to Kong using sampled shadow-traffic parity checks.
 - [XZ Utils passed CI, so ask what your green checkmarks miss](https://www.conf42.com/blog/devops2026/what-green-ci-cannot-catch.md) (Conf42 DevOps 2026): Tilda Udufo of Outreachy at Conf42 DevOps 2026 on what CI/CD cannot catch, from the XZ Utils backdoor to rubber-stamp reviews, plus a pre-merge risk checklist.
@@ -456,8 +458,6 @@
 - [Scoring every 5G session for risk before it reaches the UPF](https://www.conf42.com/blog/devops2026/ai-risk-scoring-for-5g-user-plane.md) (Conf42 DevOps 2026): Binu Govindan of Microsoft at Conf42 DevOps 2026 on multi-factor AI risk scoring and a tiered mitigation pipeline for the 5G user plane function.
 - [AI agents on call multiply your speed and your mistakes](https://www.conf42.com/blog/devops2026/ai-agents-incident-response-good-bad-ugly.md) (Conf42 DevOps 2026): Vladyslav Budichenko of Vocaly AI at Conf42 DevOps 2026 on where AI agents help incident response, where they go wrong, and prompt injection via logs.
 - [AgentCast lets an agent pick, tune and retrain your forecasting model](https://www.conf42.com/blog/devops2026/agentcast-autonomous-forecasting-capacity-planning.md) (Conf42 DevOps 2026): Amazon applied scientist Premanand Tiwari at Conf42 DevOps 2026 on AgentCast, an agent that chooses, tunes and retrains capacity forecasting models.
-
-## December 2025
 - [Conf42 IoT 2025: from houseplants to Kafka, edge AI and payments](https://www.conf42.com/blog/iot2025/conf42-iot-2025-roundup.md) (Conf42 Internet of Things (IoT) 2025): Conf42 IoT 2025 roundup - Grafana-monitored houseplants, IoT data pipelines and lakehouses, edge AI cameras, supply chain security and device payments.
 - [One feature pipeline for six teams, not six for one](https://www.conf42.com/blog/iot2025/snowflake-feature-store-iot-cost.md) (Conf42 Internet of Things (IoT) 2025): Manmohan Alla of Apple at Conf42 IoT 2025 on cutting IoT ML costs with a Snowflake feature store, incremental processing, dbt tests and right-sized compute.
 - [Predicting medical device failures before the lab goes dark](https://www.conf42.com/blog/iot2025/predictive-maintenance-medical-devices-zero-trust.md) (Conf42 Internet of Things (IoT) 2025): Ramakrishna Ambati of Visby Medical at Conf42 IoT 2025 on a zero trust IoT edge architecture and ML for predictive maintenance of diagnostic devices.
@@ -470,7 +470,11 @@
 - [Taming IoT streams on Kafka starts with trusting the data](https://www.conf42.com/blog/iot2025/iot-kafka-streams-trust-governance.md) (Conf42 Internet of Things (IoT) 2025): Rehmat Kharal of Conduktor at Conf42 IoT 2025 on why IoT streaming data is hard to trust and how governance, quality gates and self-service tame Kafka.
 - [Smart cameras that think locally and only send the verdict](https://www.conf42.com/blog/iot2025/edge-ai-smart-cameras-without-cloud.md) (Conf42 Internet of Things (IoT) 2025): Madhu Niranjan Reddy Puduru of Synchronoss at Conf42 IoT 2025 on running quantized neural networks on IoT cameras to cut bandwidth, latency and battery drain.
 - [Conf42 DevSecOps 2025: securing pipelines that AI now writes into](https://www.conf42.com/blog/devsecops2025/conf42-devsecops-2025-roundup.md) (Conf42 DevSecOps 2025): Conf42 DevSecOps 2025 roundup: 26 talks on AI in the delivery pipeline, SBOMs and provenance, safer deployments and security in finance and healthcare.
+
+## December 2025
 - [Secure by Default: Why AI-Driven Delivery Needs a Rethink](https://www.conf42.com/blog/2025-12-05-harness.md) (Conf42 DevSecOps 2025): Why fast, AI-powered delivery demands secure-by-default pipelines.
+
+## November 2026
 - [Attackers stopped hitting your app and started hitting your pipeline](https://www.conf42.com/blog/devsecops2025/supply-chain-defense-pipelines-chevron.md) (Conf42 DevSecOps 2025): Gresshma Atluri of Chevron at Conf42 DevSecOps 2025 on defending CI/CD and third-party supply chains with shift-left, RASP, vendor risk and zero trust.
 - [Snowflake turned weeks of CSAT triage into an overnight job](https://www.conf42.com/blog/devsecops2025/snowflake-ai-csat-feedback-overnight.md) (Conf42 DevSecOps 2025): Rajanikant Vellaturi of Snowflake at Conf42 DevSecOps 2025 on starting AI customer experience small: classify survey feedback inside the workflow you have.
 - [Good SAST matches the shape of your code, not the text](https://www.conf42.com/blog/devsecops2025/semgrep-sast-matches-code-shape-not-text.md) (Conf42 DevSecOps 2025): Safeer C M of MoEngage at Conf42 DevSecOps 2025 explains how SAST works via abstract syntax trees and how to write and roll out Semgrep rules without drowning devs.
@@ -496,8 +500,6 @@
 - [Blue/green on AWS with Lambda@Edge, cookies and a cache that cooperates](https://www.conf42.com/blog/devsecops2025/blue-green-on-aws-with-lambda-edge.md) (Conf42 DevSecOps 2025): Rayenn Hamrouni of Lenstra at Conf42 DevSecOps 2025 on cookie-based blue/green routing with Lambda@Edge, SSM and CloudFront caching.
 - [AI can clear the forensic backlog, but it can't testify for you](https://www.conf42.com/blog/devsecops2025/ai-forensics-triage-keeps-humans-in-charge.md) (Conf42 DevSecOps 2025): Cybersecurity analyst Victor Agboola at Conf42 DevSecOps 2025 on where AI speeds up digital forensics and why investigators stay in charge.
 - [AI promises to end the speed-versus-security standoff in DevSecOps](https://www.conf42.com/blog/devsecops2025/ai-autonomous-cloud-security-devsecops.md) (Conf42 DevSecOps 2025): Venkatesh Kata of CGI at Conf42 DevSecOps 2025 on moving cloud security from manual gates to predictive, AI-driven and eventually autonomous protection.
-
-## November 2025
 - [Conf42 Robotics 2025: the software and rules around the robots](https://www.conf42.com/blog/robotics2025/conf42-robotics-2025-roundup.md) (Conf42 Robotics 2025): Conf42 Robotics 2025 roundup - post-quantum robot networks, DO-178C for electric aircraft, compliance-by-design, and AI in clinics and disaster response.
 - [The wall itself can be part of the IoT network](https://www.conf42.com/blog/robotics2025/smart-wallcoverings-iot-robotics.md) (Conf42 Robotics 2025): Rahul Pingale of Wallquest at Conf42 Robotics 2025 on PVC-free non-woven wall surfaces that carry RFID, sensors and robot navigation markers.
 - [Recommendation engines quietly decide what a business builds next](https://www.conf42.com/blog/robotics2025/recommendation-systems-as-business-infrastructure.md) (Conf42 Robotics 2025): Ankita Saxena of Amazon at Conf42 Robotics 2025 on how recommendation systems grew from a carousel into infrastructure that steers inventory and investment.
@@ -537,8 +539,6 @@
 - [Riddles show where ChatGPT predicts instead of understanding](https://www.conf42.com/blog/prompt2025/chatgpt-riddles-test-for-agi.md) (Conf42 Prompt Engineering 2025): Aroma Rodrigues (Microsoft) at Conf42 Prompt Engineering 2025 probes GPT-3-era ChatGPT with riddles, translated Hindi puzzles and word problems to test AGI claims.
 - [AI can run the network, but you still need to know BGP](https://www.conf42.com/blog/prompt2025/ai-network-engineering-still-needs-bgp.md) (Conf42 Prompt Engineering 2025): Vamsi Gadireddy of Microsoft Azure at Conf42 Prompt Engineering 2025 on AI-driven network engineering, self-healing networks and the skills that still matter.
 - [An AI copilot for Agile should spot risk early and leave decisions to people](https://www.conf42.com/blog/prompt2025/ai-agile-copilot-release-train.md) (Conf42 Prompt Engineering 2025): Hema Yalamancheli (Tyler Technologies) at Conf42 Prompt Engineering 2025 on AI for sprint forecasting, hidden dependencies and burnout signals, with guardrails.
-
-## October 2025
 - [Conf42 JavaScript 2025 - give the main thread a break, give the AI the docs](https://www.conf42.com/blog/js2025/javascript-2025-roundup-main-thread-and-ai.md) (Conf42 JavaScript 2025): Conf42 JavaScript 2025 in review, 25 talks on scheduler.yield(), testing pain, accessible JS, web games, docs-as-context for AI and privacy in the browser.
 - [A vulnerability management framework for full-stack JavaScript](https://www.conf42.com/blog/js2025/vulnerability-management-for-full-stack-javascript.md) (Conf42 JavaScript 2025): UBS's Srinivasa Rao Gunda walked Conf42 JavaScript 2025 through XSS, dependency confusion, Node.js hardening and risk-based patch deadlines.
 - [TypeScript is a serious language for building games on the web](https://www.conf42.com/blog/js2025/typescript-game-dev-hology.md) (Conf42 JavaScript 2025): Annie Tsai and Adam Ringhede of Hology at Conf42 JavaScript 2025 on why TypeScript, WebGPU and WebAssembly make browser games a real platform.
@@ -642,8 +642,6 @@
 - [Rate limits that watch behaviour instead of counting requests](https://www.conf42.com/blog/im2025/ai-rate-limiting-watches-behaviour-not-counts.md) (Conf42 Incident Management 2025): Rehana Sultana Khan (Versa Networks) at Conf42 Incident Management 2025 on ML rate limiting that lets real traffic spikes in and slows the bots down.
 - [A four-phase roadmap from threshold alerts to AI remediation](https://www.conf42.com/blog/im2025/ai-incident-management-four-phase-roadmap.md) (Conf42 Incident Management 2025): Mallikarjun Ramasani (Barclays) at Conf42 Incident Management 2025 maps the AI/ML incident stack, from anomaly detection to RL-driven auto-remediation.
 - [Incident dashboards should interpret the data, not just show it](https://www.conf42.com/blog/im2025/ai-incident-dashboards-that-reconfigure-themselves.md) (Conf42 Incident Management 2025): Priyanshi Deshwal (Mode) at Conf42 Incident Management 2025 on AI incident views that rank alerts, pick visuals and write plain-language summaries.
-
-## September 2025
 - [Conf42 MLOps 2025 roundup: where the lab meets production](https://www.conf42.com/blog/mlops2025/mlops-2025-roundup-lab-meets-production.md) (Conf42 MLOps 2025): Conf42 MLOps 2025 in review, from warehouse robots and vendor lockouts to trillion-parameter training, AgentCore, zero trust pipelines and fintech ML.
 - [Zero trust for ML pipelines, stage by stage](https://www.conf42.com/blog/mlops2025/zero-trust-mlops-four-pipeline-stages.md) (Conf42 MLOps 2025): Sudheer Obbu of JPMorgan Chase at Conf42 MLOps 2025 on applying never-trust-always-verify to data, training, serving and monitoring in MLOps.
 - [Warehouse AI that aces the lab can still fail on the floor](https://www.conf42.com/blog/mlops2025/warehouse-ai-failures-lab-is-not-the-floor.md) (Conf42 MLOps 2025): Shubham Beldar (Symbotic) at Conf42 MLOps 2025 on four warehouse automation failure patterns and the MLOps habits that prevent them.
@@ -766,8 +764,6 @@
 - [Put AI inside the platform loop, and keep a rollback for the model](https://www.conf42.com/blog/platform2025/ai-in-the-platform-loop-for-ci-cd.md) (Conf42 Platform Engineering 2025): Praveen Kumar Guguloth at Conf42 Platform Engineering 2025 on AI-driven platforms, four architecture patterns, guardrails and gradual adoption for CI/CD.
 - [An AI-powered CPQ platform, layer by layer](https://www.conf42.com/blog/platform2025/ai-cpq-platform-microservices-blueprint.md) (Conf42 Platform Engineering 2025): Kishore Epuri at Conf42 Platform Engineering 2025 lays out a microservices blueprint for AI quoting and pricing, from Kafka events to GitOps and SLOs.
 - [What a 47-step mortgage teaches about agentic platforms](https://www.conf42.com/blog/platform2025/agentic-ai-mortgage-processing-lessons.md) (Conf42 Platform Engineering 2025): Naganarendar Chitturi of Newrez at Conf42 Platform Engineering 2025 on orchestration, events and audit trails for agentic AI in mortgage processing.
-
-## August 2025
 - [Conf42 Rustlang 2025: Rust leaves the systems niche](https://www.conf42.com/blog/rustlang2025/conf42-rustlang-2025-roundup.md) (Conf42 Rustlang 2025): Conf42 Rustlang 2025 roundup - Rust in data lakes, AWS Lambda, networks, 5G, factory vision, security pipelines and carbon-aware Kubernetes, in 27 talks.
 - [A zero trust toolkit in Rust, from rustls and webpki to Tower](https://www.conf42.com/blog/rustlang2025/zero-trust-security-infrastructure-rust-crates.md) (Conf42 Rustlang 2025): Sachin Kapoor of College of Technology, Pantnagar at Conf42 Rustlang 2025 maps the Rust crates for zero trust, from TLS and auth to identity-aware proxies.
 - [Supply chain digital twins in Rust, and why predictable beats fast](https://www.conf42.com/blog/rustlang2025/supply-chain-digital-twins-rust-predictable-routes.md) (Conf42 Rustlang 2025): Shikha Duttyal of Meta at Conf42 Rustlang 2025 on digital twins, variance-based route optimization and a Rust infrastructure built for always-on monitoring.
@@ -796,8 +792,6 @@
 - [Two edge-cloud orchestration patterns, and why Rust runs the edge](https://www.conf42.com/blog/rustlang2025/edge-cloud-orchestration-patterns-rust.md) (Conf42 Rustlang 2025): Karthik Mohan Muralidharan of Walmart Global Tech at Conf42 Rustlang 2025 on edge inference with cloud remediation and cloud insight with edge reconfiguration.
 - [A carbon-aware Kubernetes scheduler in Rust, rolled out in four phases](https://www.conf42.com/blog/rustlang2025/carbon-aware-kubernetes-scheduling-rust.md) (Conf42 Rustlang 2025): Bandhavi Sakhamuri, Senior SRE at SolarWinds, at Conf42 Rustlang 2025 on a Rust scheduler that places Kubernetes workloads by carbon intensity.
 - [An S3, SQS, Lambda and DynamoDB pipeline with the AWS SDK for Rust](https://www.conf42.com/blog/rustlang2025/aws-sdk-for-rust-s3-sqs-lambda-pipeline.md) (Conf42 Rustlang 2025): Vamsi Praveen Karanam of Amazon at Conf42 Rustlang 2025 builds a file ingestion pipeline with the AWS SDK for Rust, trade-offs included.
-
-## June 2025
 - [Conf42 Quantum Computing 2025: hybrid sidecars, cloud QPUs and PQC](https://www.conf42.com/blog/quantum2025/conf42-quantum-computing-2025-roundup.md) (Conf42 Quantum Computing 2025): Conf42 Quantum Computing 2025 roundup: 19 talks on preparing architecture and cryptography, cloud quantum services, hybrid sidecars and finance use cases.
 - [What SAP AI on BTP actually does, industry by industry](https://www.conf42.com/blog/quantum2025/sap-ai-on-btp-industry-tour.md) (Conf42 Quantum Computing 2025): Levi Strauss & Co. SAP project manager Venkata Kalyan Chakravarthy Mandavilli tours SAP AI use cases at Conf42 Quantum Computing 2025.
 - [Quantum-accelerated trading should start with one Treasury book](https://www.conf42.com/blog/quantum2025/quantum-trading-start-with-one-treasury-book.md) (Conf42 Quantum Computing 2025): Ganesh Marimuthu at Conf42 Quantum Computing 2025 on hybrid quantum-classical trading systems, what firms measured, and why to start with a narrow use case.
@@ -880,8 +874,6 @@
 - [Put cost signals in the same engine as your alerts](https://www.conf42.com/blog/obs2025/aiops-finops-one-observability-platform.md) (Conf42 Observability 2025): Ganeshkumar Palanisamy of Reltio at Conf42 Observability 2025 on merging AIOps and FinOps into one observability platform for multi-cloud data systems.
 - [Generate, predict, self-heal - AI's three jobs in testing](https://www.conf42.com/blog/obs2025/ai-testing-trifecta-generate-predict-self-heal.md) (Conf42 Observability 2025): Jyotheeswara Reddy Gottam of Walmart Global Tech at Conf42 Observability 2025 on generative tests, predictive risk analytics and self-healing automation.
 - [Chip design gets the observability treatment, in seven layers](https://www.conf42.com/blog/obs2025/ai-observability-semiconductor-design.md) (Conf42 Observability 2025): Naveen Desai of Marvell Technology sketches at Conf42 Observability 2025 how AI-driven monitoring could shorten semiconductor design cycles.
-
-## May 2025
 - [Conf42 Machine Learning 2025 - when "don't" means nothing to your embeddings](https://www.conf42.com/blog/ml2025/machine-learning-2025-roundup-trust-the-model-less.md) (Conf42 Machine Learning 2025): Conf42 Machine Learning 2025 in review, 136 talks on embedding blind spots, LLM evaluation, tiny models, agents, guardrails and ML in finance and health.
 - [Only 8% have finished zero trust; here's what the rest are stuck on](https://www.conf42.com/blog/ml2025/zero-trust-at-scale-identity-mesh-apis.md) (Conf42 Machine Learning 2025): Palo Alto Networks' Naveen Kumar Birru covered zero trust at enterprise scale at Conf42 Machine Learning 2025, from identity sprawl to service meshes and APIs.
 - [Zero trust starts where the castle and moat stop working](https://www.conf42.com/blog/ml2025/zero-trust-after-the-moat-dried-up.md) (Conf42 Machine Learning 2025): AWS's Vaibhav Anil Vora walked through zero trust at Conf42 Machine Learning 2025, from least privilege and microsegmentation to adaptive authentication.
@@ -898,7 +890,11 @@
 - [Public sector AI earns trust through audits, appeals and plain English](https://www.conf42.com/blog/ml2025/trustworthy-ai-public-sector-systems.md) (Conf42 Machine Learning 2025): Sanjiv Kumar Bhagat at Conf42 Machine Learning 2025 on privacy, fairness and interpretability frameworks for AI-enhanced public sector ERP systems.
 - [Automate the tester's hardest jobs, not every test case](https://www.conf42.com/blog/ml2025/test-automation-utilities-not-full-coverage.md) (Conf42 Machine Learning 2025): Capgemini test architect Sujeeth Manchikanti argues at Conf42 Machine Learning 2025 for small, reusable test utilities over chasing full automation coverage.
 - [How a solo startup designer used Midjourney, Sora and Figma](https://www.conf42.com/blog/ml2025/solo-startup-designer-ai-image-toolkit.md) (Conf42 Machine Learning 2025): Nikita Poloznikov, Head of Design at Jazari, at Conf42 Machine Learning 2025 on the AI image tools that let one designer cover a whole startup.
+
+## December 2026
 - [Plain SMS as the workhorse of population health outreach](https://www.conf42.com/blog/ml2025/sms-closes-population-health-care-gaps.md) (Conf42 Machine Learning 2025): ZeOmega's Roja Perumandla at Conf42 Machine Learning 2025 on a HIPAA-compliant, event-driven SMS framework for closing care gaps between visits.
+
+## November 2026
 - [Shrinking GPT-2 for tiny devices works only if you fine-tune first](https://www.conf42.com/blog/ml2025/shrinking-gpt2-tiny-devices-fine-tune-first.md) (Conf42 Machine Learning 2025): Max Navrotsky (VGS) and Oleksandr Gordieiev at Conf42 Machine Learning 2025 on trimming, pruning and quantising GPT-2, and why distillation broke.
 - [Shift-left and shift-right testing work better as one loop](https://www.conf42.com/blog/ml2025/shift-left-shift-right-one-quality-loop.md) (Conf42 Machine Learning 2025): Jyotheeswara Reddy Gottam of Walmart Global Tech at Conf42 Machine Learning 2025 joins pre-release testing and production signals into one quality loop.
 - [Shard the service, not just the database](https://www.conf42.com/blog/ml2025/shard-your-service-not-just-your-database.md) (Conf42 Machine Learning 2025): Salesforce engineer Rahul Singh Thakur at Conf42 Machine Learning 2025 on sharding service instances for high availability and fault isolation.
@@ -924,8 +920,12 @@
 - [One DITA source, many partner brands, no copy-paste docs](https://www.conf42.com/blog/ml2025/one-dita-source-many-partner-brands.md) (Conf42 Machine Learning 2025): RingCentral's Rakesh Konda at Conf42 Machine Learning 2025 on co-branded documentation with DITA, AEM Guides, key maps and DITAVAL filters.
 - [Notifications that know when, where and whether to arrive](https://www.conf42.com/blog/ml2025/notifications-that-know-when-to-arrive.md) (Conf42 Machine Learning 2025): Microsoft's Ankita Kamat at Conf42 Machine Learning 2025 on ML filtering, send-time prediction and adaptive throttling for notifications at scale.
 - [NLP from bag-of-words to GPT, told through the benchmark numbers](https://www.conf42.com/blog/ml2025/nlp-history-in-benchmark-numbers.md) (Conf42 Machine Learning 2025): UnitedLex director Shahzeb Akhtar traced NLP from n-grams to multimodal models at Conf42 Machine Learning 2025, one perplexity and BLEU score at a time.
+
+## December 2026
 - [What a decade of scrappy NLP side projects teaches about AI](https://www.conf42.com/blog/ml2025/nine-years-of-nlp-side-projects.md) (Conf42 Machine Learning 2025): Microsoft engineer Aroma Rodrigues at Conf42 Machine Learning 2025 replays her open source NLP projects, from blame parsers to SNLI bullshit detectors.
 - [A tour of neural networks in banking risk, fraud and investing](https://www.conf42.com/blog/ml2025/neural-networks-for-financial-decisions-tour.md) (Conf42 Machine Learning 2025): Data scientist Swapna Anugu at Conf42 Machine Learning 2025 surveys where AI and ML meet financial decisions, from dynamic risk scores to fraud rings.
+
+## November 2026
 - [Network and security teams belong on the same stack](https://www.conf42.com/blog/ml2025/network-and-security-teams-should-share-one-stack.md) (Conf42 Machine Learning 2025): Cisco product manager Sharanya Prasad argued at Conf42 Machine Learning 2025 for converging networking and security with SDN, SASE and zero trust.
 - [Multimodal AI in patient care means four data streams, not one](https://www.conf42.com/blog/ml2025/multimodal-ai-patient-centered-care-four-data-streams.md) (Conf42 Machine Learning 2025): Hari Suresh Babu Gummadi (Frontier Internet) at Conf42 Machine Learning 2025 on fusing EHRs, patient-reported outcomes, genomics and wearables for care.
 - [One ETL tool got you hired; the second one gets you promoted](https://www.conf42.com/blog/ml2025/multi-tool-data-integration-careers.md) (Conf42 Machine Learning 2025): Sudhakar Guduri at Conf42 Machine Learning 2025 on why data engineers should master several integration platforms, from Informatica to NiFi and Talend.
@@ -938,7 +938,11 @@
 - [Predicting Oracle outages before the archive logs fill up](https://www.conf42.com/blog/ml2025/ml-oracle-database-failure-prediction.md) (Conf42 Machine Learning 2025): Sunil Yadav at Conf42 Machine Learning 2025 on using pattern recognition, Data Guard tuning and predictive autoscaling to keep Oracle Cloud databases up.
 - [Make the platform cloud-native before you add the ML](https://www.conf42.com/blog/ml2025/ml-needs-a-cloud-native-base-first.md) (Conf42 Machine Learning 2025): Tejaswi Katta of Logicgate Technologies at Conf42 Machine Learning 2025 on embedding ML into microservices, containers and serverless architectures.
 - [Putting a different ML model at every DevSecOps pipeline stage](https://www.conf42.com/blog/ml2025/ml-models-at-every-devsecops-stage.md) (Conf42 Machine Learning 2025): Srikanth Potla, Senior Product Security Engineer at SoFi, at Conf42 Machine Learning 2025 maps supervised, unsupervised and NLP models onto CI/CD.
+
+## December 2026
 - [Formal proofs, simulation and ML together for PCIe and USB4 verification](https://www.conf42.com/blog/ml2025/ml-guided-verification-for-pcie-and-usb4.md) (Conf42 Machine Learning 2025): Intel's Jena Abraham at Conf42 Machine Learning 2025 on hybrid hardware verification: formal methods, FPGA-accelerated simulation and ML test targeting.
+
+## November 2026
 - [Split the ML monolith, but stop at four or five services](https://www.conf42.com/blog/ml2025/microservices-fault-tolerant-ml-systems.md) (Conf42 Machine Learning 2025): Abhishek Walia of Confluent at Conf42 Machine Learning 2025 on microservices for ML systems, with communication patterns, deployment options and observability.
 - [Change metadata, not code: modernizing enterprise finance systems](https://www.conf42.com/blog/ml2025/metadata-driven-finance-platform.md) (Conf42 Machine Learning 2025): Srinivasa Rao Akyana at Conf42 Machine Learning 2025 on consolidating enterprise finance systems on Azure, adding AI, and making metadata the design principle.
 - [Summarising a four-person email thread is an architecture problem](https://www.conf42.com/blog/ml2025/message-summarization-architecture-ebay.md) (Conf42 Machine Learning 2025): eBay engineer Swapnil Hemant Thorat breaks down AI message summarisation at Conf42 Machine Learning 2025, from text pipelines to hallucination checks and context.
@@ -954,24 +958,44 @@
 - [Healthcare security that treats HIPAA as the floor, not the goal](https://www.conf42.com/blog/ml2025/healthcare-security-beyond-hipaa-checklist.md) (Conf42 Machine Learning 2025): Sachin Telalwar of Zocdoc at Conf42 Machine Learning 2025 sketches a blueprint for healthcare systems that are secure, available and fast under stress.
 - [Healthcare enterprise architecture, built in four phases](https://www.conf42.com/blog/ml2025/healthcare-enterprise-architecture-fhir-blockchain-phases.md) (Conf42 Machine Learning 2025): Suresh Kumar Gundala at Conf42 Machine Learning 2025 on FHIR, blockchain, cloud and compliance as code as the layers of a connected healthcare stack.
 - [An HD camera and LED on a 5 mm tip change flexible endoscopy](https://www.conf42.com/blog/ml2025/hd-flexible-endoscopy-camera-on-the-tip.md) (Conf42 Machine Learning 2025): Santosh Suresh (Johnson & Johnson) at Conf42 Machine Learning 2025 on CMOS sensors, LED-on-tip lighting and imaging modes in modern flexible endoscopes.
+
+## December 2026
 - [Harmful-content moderation at scale lives or dies on the pipeline](https://www.conf42.com/blog/ml2025/harmful-content-moderation-is-a-pipeline.md) (Conf42 Machine Learning 2025): Gcore ML engineer Georgina Tryfou at Conf42 Machine Learning 2025 on a modular, privacy-first AI pipeline that catches CSAM and abuse in video.
+
+## November 2026
 - [Fraud rings hide in joins; graph databases follow the money](https://www.conf42.com/blog/ml2025/graph-databases-follow-the-money-trail.md) (Conf42 Machine Learning 2025): Venkateswarlu Boggavarapu (JPMorganChase) at Conf42 Machine Learning 2025 on graph algorithms, GNNs and embeddings for financial fraud detection.
 - [GPU edge AI answers in milliseconds and keeps data where it lives](https://www.conf42.com/blog/ml2025/gpu-edge-ai-keeps-data-at-home.md) (Conf42 Machine Learning 2025): Info Keys architect Sai Prasad Mukala made the case for GPU-accelerated AI at the edge at Conf42 Machine Learning 2025: latency, sovereignty, self-healing.
+
+## December 2026
 - [Global HR system rollouts need a global core and local slack](https://www.conf42.com/blog/ml2025/global-hcm-rollouts-global-core-local-flex.md) (Conf42 Machine Learning 2025): ADP implementation leader Swetha Priya Sathiyam at Conf42 Machine Learning 2025 on deploying global HCM systems, with AI for risk and data quality.
+
+## November 2026
 - [Bolting generative AI onto cloud ERP without breaking it](https://www.conf42.com/blog/ml2025/generative-ai-meets-cloud-erp-forecasting.md) (Conf42 Machine Learning 2025): Pavan Kumar Bollineni (Deloitte) at Conf42 Machine Learning 2025 on a layered architecture, data prep and model governance for AI forecasting in ERP.
 - [Generative AI in factories should start on the packaging line](https://www.conf42.com/blog/ml2025/generative-ai-manufacturing-lighthouse-pilot.md) (Conf42 Machine Learning 2025): Kumar Nayan of the University of Illinois Urbana-Champaign argues at Conf42 Machine Learning 2025 that generative AI moves manufacturing beyond prediction.
+
+## December 2026
 - [A first map of GenAI apps, from unstructured data to a RAG chatbot](https://www.conf42.com/blog/ml2025/genai-chatbot-primer-crawl-walk-run.md) (Conf42 Machine Learning 2025): Snowflake solutions consultant Shivali Naik at Conf42 Machine Learning 2025 gives an intro to RAG chatbots and a crawl-walk-deploy path to adoption.
+
+## November 2026
 - [Users don't report bugs, they leave, and analytics shows where](https://www.conf42.com/blog/ml2025/frontend-analytics-amplitude-experiments.md) (Conf42 Machine Learning 2025): Raju Dandigam of Navan at Conf42 Machine Learning 2025 on front-end analytics with Amplitude, from event planning to funnels, A/B tests and debugging.
 - [Fraud detection's other job is not declining good customers](https://www.conf42.com/blog/ml2025/fraud-models-that-dont-decline-good-customers.md) (Conf42 Machine Learning 2025): Amazon engineer Surendra Lakkaraju laid out ML fraud detection at Conf42 Machine Learning 2025: supervised and unsupervised models, features, scale.
 - [Moving fraud detection from rules to a real-time ML pipeline](https://www.conf42.com/blog/ml2025/fraud-detection-rules-to-ml-pipeline.md) (Conf42 Machine Learning 2025): Sudhakar Kandhikonda of Lord Abbett walks through an AI fraud detection build at Conf42 Machine Learning 2025, from Kafka ingestion to graph analysis of fraud rings.
+
+## December 2026
 - [Four pillars of a self-driving data platform](https://www.conf42.com/blog/ml2025/four-pillars-of-self-driving-data-platforms.md) (Conf42 Machine Learning 2025): Microsoft engineer Madhuri Koripalli at Conf42 Machine Learning 2025 on metadata intelligence, self-healing pipelines, predictive scaling and embedded governance.
+
+## November 2026
 - [Five pillars for securing enterprise generative AI workloads](https://www.conf42.com/blog/ml2025/five-pillars-for-securing-genai-workloads.md) (Conf42 Machine Learning 2025): Kalyan Madicharla (AWS) at Conf42 Machine Learning 2025 on a five-pillar security framework for GenAI, from IAM and prompt injection to the EU AI Act.
 - [A financial data pipeline built for the day the market panics](https://www.conf42.com/blog/ml2025/financial-data-pipeline-that-survives-volatility.md) (Conf42 Machine Learning 2025): Anandan Dhanaraj (BNY) at Conf42 Machine Learning 2025 on a normalize, enrich, store pipeline that keeps latency flat during market bursts.
 - [In finance, privacy-aware AI sends the model to the data](https://www.conf42.com/blog/ml2025/federated-learning-privacy-aware-finance.md) (Conf42 Machine Learning 2025): Raghavender Puchhakayala of JPMorgan Chase explains federated learning and differential privacy for banking, wealth and insurance at Conf42 Machine Learning 2025.
 - [ML expense forecasting starts with your cost-centre hierarchy](https://www.conf42.com/blog/ml2025/expense-forecasting-starts-with-cost-centers.md) (Conf42 Machine Learning 2025): Mizuho's Vishal Gangarapu at Conf42 Machine Learning 2025 on structuring expense data so ML can classify, flag anomalies and forecast costs.
 - [Fleet logistics on Kafka, Kubernetes and edge computing](https://www.conf42.com/blog/ml2025/event-driven-microservices-fleet-logistics-kafka.md) (Conf42 Machine Learning 2025): Venkata Anil Kumar Nilisetty (Cognizant) at Conf42 Machine Learning 2025 on event-driven microservices for GPS tracking, route optimisation and fleet management.
 - [Fairness belongs in the data pipeline, not the model review](https://www.conf42.com/blog/ml2025/ethics-gates-for-data-pipelines.md) (Conf42 Machine Learning 2025): Amazon's Arun Vivek Supramanian at Conf42 Machine Learning 2025 on privacy, bias and four ethics gates built into data pipelines.
+
+## December 2026
 - [An enterprise AI tour, and why the loan model ran in shadow mode](https://www.conf42.com/blog/ml2025/enterprise-ai-tour-shadow-mode-loans.md) (Conf42 Machine Learning 2025): Balakrishna Sudabathula of Delta Dental Ins. maps enterprise AI at Conf42 Machine Learning 2025, from pipelines and decision support to chatbots and risks.
+
+## November 2026
 - [Catching the data that turns a weird shade of green](https://www.conf42.com/blog/ml2025/ensemble-anomaly-detection-data-pipelines.md) (Conf42 Machine Learning 2025): Santosh Kumar Sana at Conf42 Machine Learning 2025 on an ensemble of statistics, VAEs and LSTMs that flags subtle anomalies in cloud data pipelines.
 - [Your embedding model thinks "effective" and "ineffective" match](https://www.conf42.com/blog/ml2025/embedding-models-negation-blind-spots-fine-tuning.md) (Conf42 Machine Learning 2025): Ritesh Modi (Microsoft) at Conf42 Machine Learning 2025 on the 38 ways off-the-shelf embedding models misread language, and how fine-tuning fixes most of them.
 - [Edge ML pays off when you place each workload deliberately](https://www.conf42.com/blog/ml2025/edge-ml-placement-decides-the-roi.md) (Conf42 Machine Learning 2025): Minisoft Technologies' Ravi Kumar Amaresam at Conf42 Machine Learning 2025 on where ML belongs between edge devices and multiple clouds.
@@ -987,10 +1011,18 @@
 - [A layer-by-layer blueprint for a central patient data repository](https://www.conf42.com/blog/ml2025/centralized-patient-data-repository-blueprint.md) (Conf42 Machine Learning 2025): Optum's Vishal Kumar Jaiswal maps the storage, FHIR integration, matching and security layers of a central patient record at Conf42 Machine Learning 2025.
 - [Catching fake-review rings in real time with Kafka, Flink and GNNs](https://www.conf42.com/blog/ml2025/catching-fake-review-rings-in-real-time.md) (Conf42 Machine Learning 2025): Satyanandam Kotha explains at Conf42 Machine Learning 2025 a hybrid streaming and graph architecture that flags coordinated fake reviews in milliseconds.
 - [Letting cars bid for road segments to beat congestion](https://www.conf42.com/blog/ml2025/cars-bid-for-road-segments-traffic-agents.md) (Conf42 Machine Learning 2025): Avraam Tolmidis of Meta at Conf42 Machine Learning 2025 on multi-agent traffic routing where vehicles take bids from intersections and re-plan as conditions change.
+
+## December 2026
 - [Build a coding agent in four steps, from ReAct loop to agent team](https://www.conf42.com/blog/ml2025/build-a-coding-agent-react-to-mcp.md) (Conf42 Machine Learning 2025): Zencoder's Alex Shershebnev at Conf42 Machine Learning 2025 live-codes coding agents, from a ReAct prompt to MCP tools and a LangGraph agent team.
+
+## November 2026
 - [Block storage that predicts its own capacity and moves its own data](https://www.conf42.com/blog/ml2025/block-storage-that-tunes-itself.md) (Conf42 Machine Learning 2025): Venkatachala Nivas Chainuru at Conf42 Machine Learning 2025 on ML for block storage, from predictive capacity and intelligent tiering to phased rollout.
 - [Why BLEU gives a perfect answer 0.016, and what to measure instead](https://www.conf42.com/blog/ml2025/beyond-bleu-rouge-evaluating-llms-factscore-geval.md) (Conf42 Machine Learning 2025): Alok Ranjan (Dropbox) and Saurabh Suman at Conf42 Machine Learning 2025 on replacing n-gram metrics with FactScore, LLM-as-judge, G-Eval and RAG evaluation.
+
+## December 2026
 - [Amazon Bedrock Agents in practice, a 43-step multi-agent research run](https://www.conf42.com/blog/ml2025/bedrock-multi-agent-investment-research-demo.md) (Conf42 Machine Learning 2025): AWS principal architect Samuel Baruffi at Conf42 Machine Learning 2025 shows Amazon Bedrock Agents and a supervisor-led multi-agent investment research demo.
+
+## November 2026
 - [Batch, micro-batch or stream? Let the latency budget decide](https://www.conf42.com/blog/ml2025/batch-micro-batch-or-stream-pick-by-latency.md) (Conf42 Machine Learning 2025): Meta engineer Sai Kaushik Ponnekanti walked through real-time ML pipelines at Conf42 Machine Learning 2025: Kafka, Flink, event time and drift.
 - [Azure ML for document management, from extraction to compliance](https://www.conf42.com/blog/ml2025/azure-ml-document-management-extraction-compliance.md) (Conf42 Machine Learning 2025): Harsha Vardhan Reddy Yeddula at Conf42 Machine Learning 2025 on Azure AI Document Intelligence, semantic search, Logic Apps workflows and PII redaction.
 - [An eight-hour ETL job cut to 45 minutes with Azure Data Factory](https://www.conf42.com/blog/ml2025/azure-data-factory-pipelines-less-maintenance.md) (Conf42 Machine Learning 2025): Lokeshkumar Madabathula of Webilent Technology explains Azure Data Factory components, reusable pipelines, triggers and retries at Conf42 Machine Learning 2025.
@@ -1000,8 +1032,12 @@
 - [Your support chatbot shouldn't know why the sky is blue](https://www.conf42.com/blog/ml2025/amazon-bedrock-guardrails-responsible-ai.md) (Conf42 Machine Learning 2025): Mohamed Najaaf of AWS at Conf42 Machine Learning 2025 on responsible AI and how Amazon Bedrock Guardrails filter prompts, PII and off-topic questions.
 - [AI workloads break the resource management you already have](https://www.conf42.com/blog/ml2025/ai-workloads-break-classic-cloud-resource-management.md) (Conf42 Machine Learning 2025): Shreya Gupta of the University of Southern California at Conf42 Machine Learning 2025 on profiling, scheduling and autoscaling AI workloads in the cloud.
 - [Detect, then respond is too slow for multi-cloud attacks](https://www.conf42.com/blog/ml2025/ai-threat-defense-acts-before-humans.md) (Conf42 Machine Learning 2025): Trace3 Principal Architect Pradeep Kurra at Conf42 Machine Learning 2025 on AI-driven, autonomous threat defense across AWS, Azure and Google Cloud.
+
+## December 2026
 - [AI coding should compose components, not spit out snippets](https://www.conf42.com/blog/ml2025/ai-should-compose-components-not-snippets.md) (Conf42 Machine Learning 2025): Bit chief scientist Laly Bar-Ilan at Conf42 Machine Learning 2025 on components and the dependency graph as a shared language for devs, PMs and AI.
 - [1980s AI labs built shelfware by deleting the social](https://www.conf42.com/blog/ml2025/ai-shelfware-and-the-deleted-social.md) (Conf42 Machine Learning 2025): Lianne Potter at Conf42 Machine Learning 2025 revisits anthropologist Diana Forsythe's fieldwork in AI labs, and why its lessons on bias and power still apply.
+
+## November 2026
 - [Securing enterprise AI is mostly zero trust you should already have](https://www.conf42.com/blog/ml2025/ai-security-zero-trust-runtime-checklist.md) (Conf42 Machine Learning 2025): Chintan Udeshi of Palo Alto Networks lays out AI threats and controls at Conf42 Machine Learning 2025, from model poisoning to runtime protection.
 - [Fraud, collections and payments through one AI risk lens](https://www.conf42.com/blog/ml2025/ai-risk-management-credit-union-view.md) (Conf42 Machine Learning 2025): Deepu Komati, Lead Engineer at PenFed Credit Union, at Conf42 Machine Learning 2025 on AI for fraud detection, loan collections, payments and compliance.
 - [Healthcare payers can price provider contracts with data, not paper](https://www.conf42.com/blog/ml2025/ai-provider-contract-rates-healthcare-payers.md) (Conf42 Machine Learning 2025): Uday Bag of Cognizant shows at Conf42 Machine Learning 2025 how predictive models can set provider contract rates and cut payment discrepancies.
@@ -1016,30 +1052,46 @@
 - [From scripts to self-managing clouds, and the data that has to be right](https://www.conf42.com/blog/ml2025/ai-cloud-automation-predictive-scaling.md) (Conf42 Machine Learning 2025): Rahul Amte of Nivid Technologies at Conf42 Machine Learning 2025 on AI-powered cloud automation, from predictive scaling to automated remediation.
 - [In AI messaging, the assistant drafts and the human decides](https://www.conf42.com/blog/ml2025/ai-assisted-messaging-human-decides.md) (Conf42 Machine Learning 2025): Gagan Shah, Head of Product at Intuit and former lead of LinkedIn's messaging revamp, at Conf42 Machine Learning 2025 on AI-assisted professional messaging.
 - [A tour of where AI fits in an enterprise data pipeline](https://www.conf42.com/blog/ml2025/ai-across-the-enterprise-data-lifecycle.md) (Conf42 Machine Learning 2025): Deloitte's Gopinath Govindarajan at Conf42 Machine Learning 2025 maps AI onto feature engineering, data cleansing, MLOps, enrichment and versioning.
+
+## December 2026
 - [Agentic AI in layers, and why autonomy should be a dial](https://www.conf42.com/blog/ml2025/agentic-ai-layers-and-graduated-autonomy.md) (Conf42 Machine Learning 2025): Google DeepMind ML engineer Naman Goyal at Conf42 Machine Learning 2025 maps agentic AI: planning, memory, tools, ReAct vs plan-and-execute, graduated autonomy.
+
+## November 2026
 - [A microphone on the machine can hear the failure coming](https://www.conf42.com/blog/ml2025/acoustic-iot-sensors-predictive-maintenance.md) (Conf42 Machine Learning 2025): Karthikeyan Rajamani, Lead SRE at Thomson Reuters, at Conf42 Machine Learning 2025 on IoT, acoustic sensing and ML for predictive maintenance.
 - [Treating a city's 5G network as code, not as ladder work](https://www.conf42.com/blog/ml2025/5g-smart-city-network-as-code.md) (Conf42 Machine Learning 2025): Anil Thimmapuram at Conf42 Machine Learning 2025 on applying DevOps and infrastructure as code to 5G small cells, edge nodes and IoT for smart cities.
-
-## April 2025
 - [Conf42 SRE 2025: postmortems, pit stops and SLOs over alerts](https://www.conf42.com/blog/sre2025/conf42-sre-2025-roundup.md) (Conf42 Site Reliability Engineering (SRE) 2025): Conf42 SRE 2025 roundup - postmortem lessons from reality TV and Formula 1, SLOs against alert fatigue, databases without DBAs, and AI in incident response.
 - [Where AI touches enterprise revenue systems, from forecasts to pricing](https://www.conf42.com/blog/sre2025/where-ai-touches-enterprise-revenue-systems.md) (Conf42 Site Reliability Engineering (SRE) 2025): Vikas Vallakonda, an SAP BRIM program manager, surveys AI for forecasting, dynamic pricing, lead scoring and retention at Conf42 SRE 2025.
+
+## December 2026
 - [Virtualised GPUs get close to bare metal for enterprise AI](https://www.conf42.com/blog/sre2025/virtualized-gpus-for-enterprise-ai.md) (Conf42 Site Reliability Engineering (SRE) 2025): Venkatachala Nivas Chainuru at Conf42 SRE 2025 on the Dell, VMware and NVIDIA virtual GPU stack and how close it gets to bare-metal AI performance.
 - [University ERPs need error budgets that follow the semester](https://www.conf42.com/blog/sre2025/university-erp-sre-semester-error-budgets.md) (Conf42 Site Reliability Engineering (SRE) 2025): Sanjiv Bhagat at Conf42 SRE 2025 on semester-aware SLOs, chaos game days and immutable infrastructure for cloud ERP systems in higher education.
 - [Observability 2.0 means one telemetry lake, not five tools](https://www.conf42.com/blog/sre2025/unified-observability-opentelemetry-grafana-lgtm.md) (Conf42 Site Reliability Engineering (SRE) 2025): Sivasubramanian Bagavathiappan of GuhaTek at Conf42 SRE 2025 on unified observability with OpenTelemetry, a telemetry data lake and the Grafana LGTM stack.
+
+## November 2026
 - [The SRE job in hybrid quantum-classical neural networks is the handoff](https://www.conf42.com/blog/sre2025/the-sre-job-in-hybrid-quantum-classical-networks.md) (Conf42 Site Reliability Engineering (SRE) 2025): Karthikeyan Rajamani, Lead SRE at Thomson Reuters, explains hybrid quantum-classical neural networks at Conf42 SRE 2025 and what SREs would need to run them.
+
+## December 2026
 - [Generate test automation from the manual test case itself](https://www.conf42.com/blog/sre2025/test-automation-from-manual-test-cases.md) (Conf42 Site Reliability Engineering (SRE) 2025): Sujeeth Manchikanti of Capgemini at Conf42 SRE 2025 presents a tool-agnostic framework that turns manual test cases into keyword-driven automation.
 - [Synthetic data works best mixed with real data, not instead of it](https://www.conf42.com/blog/sre2025/synthetic-data-hybrid-beats-pure.md) (Conf42 Site Reliability Engineering (SRE) 2025): Pradeep Kumar Vattumilli at Conf42 SRE 2025 on synthetic data for AI training in healthcare and autonomous vehicles, and why hybrid sets win.
 - [Sub-50ms authentication with edge proxies and stateless JWTs](https://www.conf42.com/blog/sre2025/sub-50ms-auth-edge-jwt-gaming.md) (Conf42 Site Reliability Engineering (SRE) 2025): Aditi Mallesh at Conf42 SRE 2025 on an IAM design for gaming and betting platforms that keeps login under 50ms with edge proxies and short-lived JWTs.
 - [Stop chasing zero failures and design systems that absorb them](https://www.conf42.com/blog/sre2025/stop-preventing-failure-start-designing-for-it.md) (Conf42 Site Reliability Engineering (SRE) 2025): AWS senior engineer Sai Sahiti Nemalikanti at Conf42 SRE 2025 on designing for failure with redundancy, bulkheads, circuit breakers and graceful degradation.
 - [Treat the month-end close like a production service](https://www.conf42.com/blog/sre2025/sre-slos-for-sap-month-end-close.md) (Conf42 Site Reliability Engineering (SRE) 2025): Pavan Kumar Bollineni of Deloitte at Conf42 SRE 2025 on applying SLOs, playbooks and blameless postmortems to SAP S/4HANA finance systems.
+
+## November 2026
 - [Factories can run SRE too, with SLOs on the assembly line](https://www.conf42.com/blog/sre2025/sre-roadmap-for-manufacturing-reliability.md) (Conf42 Site Reliability Engineering (SRE) 2025): Kumar Nayan at Conf42 SRE 2025 on bringing SLOs, observability and a four-phase rollout to manufacturing, from PLCs on the shop floor to the cloud.
 - [Integration platforms need SLOs for messages, not just endpoints](https://www.conf42.com/blog/sre2025/sre-principles-for-enterprise-integration-platforms.md) (Conf42 Site Reliability Engineering (SRE) 2025): Logicgate's Tejaswi Katta at Conf42 SRE 2025 on applying SRE to cloud-native integration with SLOs, tracing, chaos tests and SLO-gated rollbacks.
+
+## December 2026
 - [SRE for payment systems that must work on 2G and through blackouts](https://www.conf42.com/blog/sre2025/sre-payments-emerging-markets-offline.md) (Conf42 Site Reliability Engineering (SRE) 2025): Utham Kumar at Conf42 SRE 2025 on offline-first design, region-specific SLOs and phased SRE adoption for payment systems in emerging markets.
 - [SRE and DevOps share goals but solve different problems](https://www.conf42.com/blog/sre2025/sre-devops-cousins-not-rivals.md) (Conf42 Site Reliability Engineering (SRE) 2025): Tajudeen Oyindamola Tajudeen of JP Morgan Chase at Conf42 SRE 2025 on where SRE and DevOps differ, where they overlap, and how to stop them fighting.
 - [SRE at the edge needs local SLOs, not a global average](https://www.conf42.com/blog/sre2025/sre-at-the-edge-local-slos.md) (Conf42 Site Reliability Engineering (SRE) 2025): Srinivas Vallabhaneni at Conf42 SRE 2025 on adapting error budgets, CI/CD, observability and GitOps to edge devices with patchy networks.
 - [A guided tour of the Spring Boot toolbox, from Initializr to circuit breakers](https://www.conf42.com/blog/sre2025/spring-boot-developer-toolbox-tour.md) (Conf42 Site Reliability Engineering (SRE) 2025): Krishna Rao Vemula of Ikon Tech Services at Conf42 SRE 2025 tours Spring Boot tooling, from start.spring.io and DevTools to Eureka and circuit breakers.
 - [Using Splunk ML to turn alert floods into automated remediation](https://www.conf42.com/blog/sre2025/splunk-ml-from-alert-floods-to-auto-remediation.md) (Conf42 Site Reliability Engineering (SRE) 2025): Prabhu Govindasamy Varadaraj at Conf42 SRE 2025 on AI-powered observability with Splunk, cross-layer anomaly correlation and remediation loops.
+
+## November 2026
 - [Specialist AI agents for B2B integration, with an orchestrator on top](https://www.conf42.com/blog/sre2025/specialist-ai-agents-for-b2b-integration-failures.md) (Conf42 Site Reliability Engineering (SRE) 2025): Balaprabunath Coimbatore Ramalingam of Pfizer at Conf42 SRE 2025 proposes agentic AI for EAI and EDI integration, with specialist agents and self-healing.
+
+## December 2026
 - [Space missions run on data pipelines as much as on rockets](https://www.conf42.com/blog/sre2025/space-mission-data-engineering-edge.md) (Conf42 Site Reliability Engineering (SRE) 2025): Siddhartha Parimi of Dell Technologies at Conf42 SRE 2025 on the data engineering behind space missions, from onboard filtering to James Webb pipelines.
 - [SRE for one-hour retail delivery starts with three layers of SLOs](https://www.conf42.com/blog/sre2025/slos-for-one-hour-retail-delivery.md) (Conf42 Site Reliability Engineering (SRE) 2025): Srinivas Ankam of Cloud5 Solutions at Conf42 SRE 2025 on applying SLOs, observability, chaos engineering and incident practice to AI retail logistics.
 - [How a serverless migration cut costs and failures together](https://www.conf42.com/blog/sre2025/serverless-migration-cut-costs-and-incidents.md) (Conf42 Site Reliability Engineering (SRE) 2025): Tarun Kumar Chatterjee of Presidio at Conf42 SRE 2025 on moving to AWS Lambda, DynamoDB and API Gateway, from proof of concept to cold-start tuning.
@@ -1057,7 +1109,11 @@
 - [Offline-first Oracle stacks for rural e-governance](https://www.conf42.com/blog/sre2025/oracle-e-governance-rural-digital-divide.md) (Conf42 Site Reliability Engineering (SRE) 2025): Vasipally Nagireddy (Creoal + SMX) at Conf42 SRE 2025 on using Oracle Cloud, APEX and SOA Suite to bring health, farming and land services to rural areas.
 - [Follow one trace from the React click to the Node.js backend](https://www.conf42.com/blog/sre2025/one-trace-from-react-click-to-node-backend.md) (Conf42 Site Reliability Engineering (SRE) 2025): Twilio staff engineer Mohit Menghnani at Conf42 SRE 2025 on unified full-stack observability for React and Node.js with trace propagation.
 - [Observability in distributed systems, and the four traps to skip](https://www.conf42.com/blog/sre2025/observability-pillars-pitfalls-paypal.md) (Conf42 Site Reliability Engineering (SRE) 2025): Hardik Patel of PayPal at Conf42 SRE 2025 on metrics, logs and traces, the signals that matter, and pitfalls from alert fatigue to vanity metrics.
+
+## November 2026
 - [Observability pays off when app metrics line up with business ones](https://www.conf42.com/blog/sre2025/observability-contexts-correlate-business-metrics.md) (Conf42 Site Reliability Engineering (SRE) 2025): Kloudfuse's Swapnil Kulkarni at Conf42 SRE 2025 on the six contexts of observability and why correlating app and business metrics matters most.
+
+## December 2026
 - [Multi-cloud needs one SRE playbook, not one per cloud](https://www.conf42.com/blog/sre2025/multi-cloud-sre-reduce-operational-overhead.md) (Conf42 Site Reliability Engineering (SRE) 2025): Arun Pandiyan Perumal of Adobe at Conf42 SRE 2025 on SLOs, unified observability, IaC and shared IAM to tame multi-cloud operational overhead.
 - [A five-step plan for reliability across more than one cloud](https://www.conf42.com/blog/sre2025/multi-cloud-reliability-five-step-framework.md) (Conf42 Site Reliability Engineering (SRE) 2025): Sai Prasad Mukala of Info Keys at Conf42 SRE 2025 on multi-cloud SRE, from removing single points of failure to SLO gates and chaos engineering.
 - [A field guide to moving a monolithic SaaS app onto AWS Lambda](https://www.conf42.com/blog/sre2025/monolith-to-serverless-saas-aws-roadmap.md) (Conf42 Site Reliability Engineering (SRE) 2025): Srikar Kompella of Prime Video & Amazon Studio at Conf42 SRE 2025 on migrating SaaS monoliths to serverless microservices on AWS, step by step.
@@ -1065,14 +1121,30 @@
 - [A monitoring and alerting primer, from triggers to escalation](https://www.conf42.com/blog/sre2025/monitoring-alerting-primer-mri-software.md) (Conf42 Site Reliability Engineering (SRE) 2025): Rishabh Srivastava of MRI Software at Conf42 SRE 2025 gives a first-principles tour of monitoring, alerting, escalation policies and the tools behind them.
 - [A tap-to-pay purchase is a distributed system that must never charge twice](https://www.conf42.com/blog/sre2025/mobile-payments-idempotency-keys-and-webhooks.md) (Conf42 Site Reliability Engineering (SRE) 2025): Likhit Mada of Intuit at Conf42 SRE 2025 traces a mobile wallet payment end to end, then covers idempotency keys, queues, webhooks and the SRE work behind them.
 - [ML services fail silently, so SREs need drift metrics](https://www.conf42.com/blog/sre2025/ml-deployments-fail-silently-drift.md) (Conf42 Site Reliability Engineering (SRE) 2025): Payal Godhani of Oracle Cloud Infrastructure at Conf42 SRE 2025 on why green dashboards hide decaying ML models, and the four drifts SREs should track.
+
+## November 2026
 - [Migrate a monolith one bounded context at a time, not in a big bang](https://www.conf42.com/blog/sre2025/migrate-monoliths-one-bounded-context-at-a-time.md) (Conf42 Site Reliability Engineering (SRE) 2025): Amlan Ghosh at Conf42 SRE 2025 lays out a four-phase, event-sourced path from monolith to event-driven microservices with zero-downtime traffic shifting.
+
+## December 2026
 - [Middleware is the layer that lets legacy and cloud-native coexist](https://www.conf42.com/blog/sre2025/middleware-bridges-legacy-and-cloud-native.md) (Conf42 Site Reliability Engineering (SRE) 2025): Suman Neela of AppsTek at Conf42 SRE 2025 on middleware-driven hybrid integration, with ESBs, SOA, data consistency and security across old and new.
+
+## November 2026
 - [Microservices resilience comes from patterns, tests and a slow migration](https://www.conf42.com/blog/sre2025/microservices-resilience-patterns-and-migration.md) (Conf42 Site Reliability Engineering (SRE) 2025): Suresh Kumar Gundala at Conf42 SRE 2025 on circuit breakers, sagas, contract tests and strangling a monolith one service at a time.
+
+## December 2026
 - [Micro-frontends let enterprise teams ship without waiting in line](https://www.conf42.com/blog/sre2025/micro-frontends-enterprise-webassembly.md) (Conf42 Site Reliability Engineering (SRE) 2025): Nasir Sayed of FINRA at Conf42 SRE 2025 on micro-frontend architecture for enterprise apps, integration patterns, pitfalls, and where WebAssembly fits.
+
+## November 2026
 - [MFA and zero trust, rolled out in phases starting with critical assets](https://www.conf42.com/blog/sre2025/mfa-and-zero-trust-rolled-out-in-phases.md) (Conf42 Site Reliability Engineering (SRE) 2025): Sandeep Jarugula of U.S. Bank at Conf42 SRE 2025 on why identity is the weak point and how to phase in MFA and zero-trust controls.
+
+## December 2026
 - [Risk analytics starts with metadata-driven Azure pipelines](https://www.conf42.com/blog/sre2025/metadata-driven-pipelines-for-risk-data.md) (Conf42 Site Reliability Engineering (SRE) 2025): Lokeshkumar Madabathula at Conf42 SRE 2025 on Azure Data Factory pipelines, governance and real-time Power BI dashboards as the base for financial risk analytics.
 - [Kubernetes plus ML models that scale before the spike lands](https://www.conf42.com/blog/sre2025/kubernetes-ai-predictive-scaling-availability.md) (Conf42 Site Reliability Engineering (SRE) 2025): Nikhil Kassetty of Intuit at Conf42 SRE 2025 on pairing Kubernetes with LSTM forecasting, isolation forests and RL placement for availability and low latency.
+
+## November 2026
 - [Keeping Hyperledger Fabric up when orderers, peers and certs fail](https://www.conf42.com/blog/sre2025/keeping-hyperledger-fabric-up-when-nodes-fail.md) (Conf42 Site Reliability Engineering (SRE) 2025): Umegbewe Nwebedu of Botanix Labs at Conf42 SRE 2025 on Raft vs BFT ordering, partitions, endorsement policies and cert expiry in Hyperledger Fabric.
+
+## December 2026
 - [Automate the processes worth automating, not the easy ones](https://www.conf42.com/blog/sre2025/intelligent-automation-bpm-pick-by-value.md) (Conf42 Site Reliability Engineering (SRE) 2025): Mohit Sachdeva at Conf42 SRE 2025 on pairing intelligent automation with BPM, picking processes by business value, and why governance decides scale.
 - [Insurance AI takes the broken window, humans take the pile-up](https://www.conf42.com/blog/sre2025/insurance-ai-fast-lane-human-judgment.md) (Conf42 Site Reliability Engineering (SRE) 2025): Balakrishna Sudabathula of Delta Dental at Conf42 SRE 2025 on splitting insurance work between AI automation and human adjusters, case by case.
 - [Incident, problem and change management, and surviving the bridge](https://www.conf42.com/blog/sre2025/incident-problem-change-management-basics.md) (Conf42 Site Reliability Engineering (SRE) 2025): Shaalmali Raychaudhury of PayPal at Conf42 SRE 2025 on how incident, problem and change management fit together, plus tips for tough bridges and interviews.
@@ -1081,11 +1153,19 @@
 - [Healthcare data warehouses run on layers, partitions and tiers](https://www.conf42.com/blog/sre2025/healthcare-data-warehouse-layers-tiers.md) (Conf42 Site Reliability Engineering (SRE) 2025): Vishal Jaiswal of Optum at Conf42 SRE 2025 on the layered architecture, partitioning and hot/warm/cold storage behind predictive analytics in hospitals.
 - [Your GPU cluster is waiting on the network, not the GPUs](https://www.conf42.com/blog/sre2025/gpu-clusters-wait-on-the-network.md) (Conf42 Site Reliability Engineering (SRE) 2025): Murali Krishna Reddy Mandalapu of Renesas at Conf42 SRE 2025 on interconnect bottlenecks in GPU HPC clusters, RDMA, topologies and adaptive routing.
 - [GitOps: roll back the commit, not the server](https://www.conf42.com/blog/sre2025/gitops-roll-back-the-commit-not-the-server.md) (Conf42 Site Reliability Engineering (SRE) 2025): Kowshik Sakinala at Conf42 SRE 2025 on GitOps with Argo CD, Flux and Jenkins X - the four pillars, the pull-request workflow and a pilot-first roadmap.
+
+## November 2026
 - [Generative AI as an operator for hybrid cloud, from scaling to fixes](https://www.conf42.com/blog/sre2025/generative-ai-hybrid-cloud-predictive-scaling.md) (Conf42 Site Reliability Engineering (SRE) 2025): Cognizant's Vijayakumar Jayaseelan at Conf42 SRE 2025 on using generative AI for predictive scaling, security and self-healing across on-prem and cloud.
+
+## December 2026
 - [What Red Bull's 20-minute car rebuild teaches incident response](https://www.conf42.com/blog/sre2025/formula-1-red-bull-incident-management-lessons.md) (Conf42 Site Reliability Engineering (SRE) 2025): Ricardo Castro (FanDuel / Blip.pt) at Conf42 SRE 2025 uses Red Bull's repair of Max Verstappen's crashed car in Hungary to teach incident management.
 - [Fintech ML on Kubernetes is a GPU utilisation problem first](https://www.conf42.com/blog/sre2025/fintech-ml-kubernetes-gpu-sre.md) (Conf42 Site Reliability Engineering (SRE) 2025): Srinivas Reddy Mosali of Visa at Conf42 SRE 2025 on SRE strategies for ML workloads on Kubernetes, from MIG partitioning and custom autoscaling to spot instances.
 - [Error budgets and safe chaos for healthcare AI systems](https://www.conf42.com/blog/sre2025/error-budgets-for-healthcare-ai.md) (Conf42 Site Reliability Engineering (SRE) 2025): Peeyush Khandelwal at Conf42 SRE 2025 on SLOs, sandboxed chaos experiments, tiered error budgets and GitOps for AI systems in clinical settings.
+
+## November 2026
 - [Enterprise blockchain buys tamper evidence and pays in throughput](https://www.conf42.com/blog/sre2025/enterprise-blockchain-data-integrity-tradeoffs.md) (Conf42 Site Reliability Engineering (SRE) 2025): Sharath Chandra Adupa at Conf42 SRE 2025 on blockchain for data integrity in finance, supply chain, healthcare and IoT, and the costs that slow adoption.
+
+## December 2026
 - [Grounding a chat model in your documents with embeddings](https://www.conf42.com/blog/sre2025/embeddings-semantic-search-rag-chat.md) (Conf42 Site Reliability Engineering (SRE) 2025): Pushpalatha KR of HP at Conf42 SRE 2025 on a retrieval approach that embeds uploaded documents, searches them semantically and feeds context to a chat model.
 - [Who gets left offline? Digital exclusion among older adults](https://www.conf42.com/blog/sre2025/elderly-digital-exclusion-research.md) (Conf42 Site Reliability Engineering (SRE) 2025): Rinku Mohan of Bettercoach at Conf42 SRE 2025 on research comparing digital exclusion of older adults across ten countries, and what drives it.
 - [eBPF turns the Kubernetes network from blind spot to live map](https://www.conf42.com/blog/sre2025/ebpf-lights-up-kubernetes-network-blind-spot.md) (Conf42 Site Reliability Engineering (SRE) 2025): Sai KR Pentaparthi at Conf42 SRE 2025 on eBPF network observability for Kubernetes, from dependency maps and anomaly detection to egress savings.
@@ -1100,40 +1180,76 @@
 - [Merge the network and security teams before the tools](https://www.conf42.com/blog/sre2025/converged-networking-security-sase-zero-trust.md) (Conf42 Site Reliability Engineering (SRE) 2025): Senior product manager Sharanya Prasad at Conf42 SRE 2025 on converging networking and security with SDN, SASE and zero trust, and why people and process come first.
 - [Build composite SLOs from user journeys, then pick the tool](https://www.conf42.com/blog/sre2025/composite-slos-from-user-journeys.md) (Conf42 Site Reliability Engineering (SRE) 2025): Siddharth Joshi of Nagarro at Conf42 SRE 2025 on SLO management - critical user journeys, composite SLOs and how Harness and Nobl9 compare.
 - [Investment-bank reconciliation belongs in a cloud pipeline, not spreadsheets](https://www.conf42.com/blog/sre2025/cloud-reconciliation-for-investment-banks.md) (Conf42 Site Reliability Engineering (SRE) 2025): Jaya Krishna Vemuri of State Street at Conf42 SRE 2025 on cloud reconciliation for investment banking - ingestion, matching rules, exceptions and audit trails.
+
+## November 2026
 - [Cloud-native uptime in one checklist, from failover to SLOs](https://www.conf42.com/blog/sre2025/cloud-native-reliability-checklist-failover-self-healing.md) (Conf42 Site Reliability Engineering (SRE) 2025): Adobe's Viralkumar Ahire at Conf42 SRE 2025 gives a lightning tour of multi-region failover, self-healing automation and AI-assisted reliability.
 - [Clean up your alerts first, then let SLOs decide what wakes you](https://www.conf42.com/blog/sre2025/clean-up-alerts-then-let-slos-set-urgency.md) (Conf42 Site Reliability Engineering (SRE) 2025): Mandi Walls of PagerDuty at Conf42 SRE 2025 on cutting alert fatigue. Delete junk alerts, route the rest, and page on error budget, not every 500.
+
+## December 2026
 - [Fraud models need circuit breakers and a rule-based fallback](https://www.conf42.com/blog/sre2025/circuit-breakers-for-fraud-detection-models.md) (Conf42 Site Reliability Engineering (SRE) 2025): Prakash Vanga of Sriven Technologies at Conf42 SRE 2025 on SRE patterns for real-time AI fraud detection, from circuit breakers to multi-dimensional SLOs.
+
+## November 2026
 - [An LLM can write your PromQL if your metrics are documented](https://www.conf42.com/blog/sre2025/chat-with-prometheus-llm-writes-promql.md) (Conf42 Site Reliability Engineering (SRE) 2025): Nomba's David Asamu at Conf42 SRE 2025 on PromChat, an open-source tool that turns plain questions into PromQL and answers back in natural language.
+
+## December 2026
 - [Catch insurance fraud before the payout, not after](https://www.conf42.com/blog/sre2025/catch-insurance-fraud-before-the-payout.md) (Conf42 Site Reliability Engineering (SRE) 2025): Sasidhar Reddy Somula at Conf42 SRE 2025 on streaming ML fraud screening for Michigan MCCA reimbursement claims, with privacy-preserving federated learning.
 - [Blockchain as a tamper-proof audit trail for regulated test data](https://www.conf42.com/blog/sre2025/blockchain-audit-trails-test-data.md) (Conf42 Site Reliability Engineering (SRE) 2025): Sridhar Dachepelly of Dell Technologies at Conf42 SRE 2025 on using blockchain audit trails and smart contracts for test data compliance under HIPAA, SOX and FDA rules.
+
+## November 2026
 - [Block misconfigured cloud resources at the provider with native policy](https://www.conf42.com/blog/sre2025/block-misconfigured-cloud-resources-at-the-provider.md) (Conf42 Site Reliability Engineering (SRE) 2025): Santosh Bompally of Humana demos Azure Policy and GCP org policies blocking bad deployments at Conf42 SRE 2025, as one pillar of cloud security posture.
+
+## December 2026
 - [Health monitoring that keeps working when the grid is gone](https://www.conf42.com/blog/sre2025/ble-health-monitors-for-disaster-zones.md) (Conf42 Site Reliability Engineering (SRE) 2025): Bhushan Gopala Reddy of Aruba Networks at Conf42 SRE 2025 on BLE health monitors for disaster zones, with mesh links, power budgets and error budgets.
 - [Clinical ML lives or dies on messy, unstructured data](https://www.conf42.com/blog/sre2025/big-data-pipelines-for-clinical-ml.md) (Conf42 Site Reliability Engineering (SRE) 2025): Arun Vivek Supramanian of Amazon at Conf42 SRE 2025 on the data lakes, ETL and ML models behind diagnostics, imaging and clinical NLP in healthcare.
 - [Azure Load Testing, from portal click to CI/CD gate](https://www.conf42.com/blog/sre2025/azure-load-testing-jmeter-locust-pipelines.md) (Conf42 Site Reliability Engineering (SRE) 2025): Peter De Tender of Microsoft at Conf42 SRE 2025 demos Azure Load Testing with URL tests, JMeter and Locust scripts, and runs from CI/CD pipelines or REST.
 - [Autonomous incident response has to earn its autonomy](https://www.conf42.com/blog/sre2025/autonomous-incident-response-earn-trust.md) (Conf42 Site Reliability Engineering (SRE) 2025): Smita Verma of Adobe at Conf42 SRE 2025 on rolling out AI incident response in phases, from observe-only to supervised actions to autonomy.
+
+## November 2026
 - [AutoML for SRE teams that do not have a data scientist on call](https://www.conf42.com/blog/sre2025/automl-for-sre-teams-without-data-scientists.md) (Conf42 Site Reliability Engineering (SRE) 2025): Swapna Anugu at Conf42 SRE 2025 on using AutoML for incident prediction, alert tuning and capacity planning, with a pilot-first rollout plan.
+
+## December 2026
 - [Inside Aurora DSQL, where latency is paid only at commit](https://www.conf42.com/blog/sre2025/aurora-dsql-optimistic-concurrency-architecture.md) (Conf42 Site Reliability Engineering (SRE) 2025): Samuel Baruffi of AWS at Conf42 SRE 2025 explains Aurora DSQL internals, from Firecracker query processors to adjudicators, journals and witness regions.
 - [An async success response is a promise your queue has to keep](https://www.conf42.com/blog/sre2025/async-success-response-is-a-promise.md) (Conf42 Site Reliability Engineering (SRE) 2025): Vignesh Kuppa Amarnath of MSRCOSMOS at Conf42 SRE 2025 on zero data loss in async messaging via replication, acknowledgement protocols and recovery.
 - [Application resilience is everyone's job, not one team's](https://www.conf42.com/blog/sre2025/application-resilience-shared-responsibility.md) (Conf42 Site Reliability Engineering (SRE) 2025): Veliswa Boya of AWS at Conf42 SRE 2025 on breaking silos so resilience and innovation coexist, plus the CI/CD, IaC and telemetry practices behind it.
 - [REST is one option among six, and the best designs blend them](https://www.conf42.com/blog/sre2025/api-paradigms-beyond-rest-blend-them.md) (Conf42 Site Reliability Engineering (SRE) 2025): Gokul Babu Kuttuva Ganesan of ComTec at Conf42 SRE 2025 compares GraphQL, events, API mesh, serverless, AI-assisted and hypermedia APIs.
+
+## November 2026
 - [Anomaly detection starts with knowing what normal looks like](https://www.conf42.com/blog/sre2025/anomaly-detection-starts-with-knowing-normal.md) (Conf42 Site Reliability Engineering (SRE) 2025): Gaurav Mittal of Nordstrom at Conf42 SRE 2025 maps point, contextual and collective anomalies, the methods that find them and the tools to start with.
+
+## December 2026
 - [A decade on Amazon RDS as a non-DBA, and what broke](https://www.conf42.com/blog/sre2025/amazon-rds-lessons-non-dba-decade.md) (Conf42 Site Reliability Engineering (SRE) 2025): Renato Losio of Funambol at Conf42 SRE 2025 on storage autoscaling traps, backup costs, Graviton crashes, blue-green surprises and cold replicas on RDS.
 - [A tour of the AI underwriting stack, from random forests to SharePoint](https://www.conf42.com/blog/sre2025/ai-underwriting-stack-tour.md) (Conf42 Site Reliability Engineering (SRE) 2025): Harsha Vardhan Reddy Yeddula at Conf42 SRE 2025 maps the ML, NLP and computer vision models behind AI insurance underwriting and where each one fits.
 - [AI self-healing infrastructure and the SRE 3.0 job description](https://www.conf42.com/blog/sre2025/ai-self-healing-infrastructure-sre.md) (Conf42 Site Reliability Engineering (SRE) 2025): Vijaybhasker Pagidoju at Conf42 SRE 2025 on AI that detects, predicts and remediates failures, the risks it brings, and how the SRE role shifts as a result.
 - [A layered framework for putting AI into security operations](https://www.conf42.com/blog/sre2025/ai-security-framework-for-enterprises.md) (Conf42 Site Reliability Engineering (SRE) 2025): Venkata Krishna Ramesh Kumar Koppireddy at Conf42 SRE 2025 on AI for anomaly detection, incident response, risk-based patching and compliance.
 - [An AI hiring pipeline built on the Microsoft stack, step by step](https://www.conf42.com/blog/sre2025/ai-recruitment-pipeline-microsoft-stack.md) (Conf42 Site Reliability Engineering (SRE) 2025): Tential Solutions' Sudeep Shanubhog at Conf42 SRE 2025 walks through an AI recruitment flow, from resume parsing and voice screening to Azure AI and Dynamics 365.
+
+## November 2026
 - [Adding AI to SRE practice is an evolution, so start small and scale](https://www.conf42.com/blog/sre2025/ai-in-sre-start-small-then-scale.md) (Conf42 Site Reliability Engineering (SRE) 2025): Umamaheswarareddy Chintam of Calance at Conf42 SRE 2025 on AI for observability, anomaly detection, chaos testing and postmortems in cloud-native platforms.
+
+## December 2026
 - [AI in the cloud lands on the SRE's desk, ethics included](https://www.conf42.com/blog/sre2025/ai-in-cloud-security-ops-ethics-sre.md) (Conf42 Site Reliability Engineering (SRE) 2025): Sanjeev Pellikoduku of SLB at Conf42 SRE 2025 on the security, operations and ethics work SREs inherit when AI moves into cloud systems.
+
+## November 2026
 - [Healthcare claims are a rules engine waiting for RPA, ML and NLP](https://www.conf42.com/blog/sre2025/ai-healthcare-claims-adjudication-rpa-nlp.md) (Conf42 Site Reliability Engineering (SRE) 2025): Cognizant's Uday Bag at Conf42 SRE 2025 on applying RPA, machine learning and NLP to US healthcare claims adjudication and early fraud detection.
+
+## December 2026
 - [AI-driven SRE, briefly: predict the outage, skip the page](https://www.conf42.com/blog/sre2025/ai-driven-sre-predict-before-pages.md) (Conf42 Site Reliability Engineering (SRE) 2025): Sidhartha Velishala of Humana at Conf42 SRE 2025 gives a short intro to AI-driven SRE via anomaly detection, predictive maintenance and forecasting.
 - [Letting AI pick your chaos experiments](https://www.conf42.com/blog/sre2025/ai-driven-chaos-engineering-experiments.md) (Conf42 Site Reliability Engineering (SRE) 2025): Rahul Amte of Nivid Technologies at Conf42 SRE 2025 on adding ML to chaos engineering, from hypothesis generation to the tools that already support it.
 - [Using AI to read 5.2 million lines of COBOL before you migrate them](https://www.conf42.com/blog/sre2025/ai-assisted-mainframe-modernization-cobol.md) (Conf42 Site Reliability Engineering (SRE) 2025): Sanath Chilakala of NTT DATA at Conf42 SRE 2025 on AI-assisted mainframe modernization, from dependency mapping to generated tests.
 - [Battery chips need power estimates that update as the design does](https://www.conf42.com/blog/sre2025/adaptive-power-estimates-for-battery-chips.md) (Conf42 Site Reliability Engineering (SRE) 2025): Block's Puneet Gupta at Conf42 SRE 2025 on adaptive power calculation in battery-operated chip design, from architecture to sign-off.
+
+## November 2026
 - [Put the database in the test, not in the CI config](https://www.conf42.com/blog/golang2025/testcontainers-go-integration-tests-docker.md) (Conf42 Golang 2025): Manuel de la Pena of Docker, maintainer of Testcontainers for Go, at Conf42 Golang 2025 on integration tests against Postgres, Redis, Redpanda and LocalStack.
 - [Conf42 Golang 2025: real dependencies in tests, hidden ones in go.mod](https://www.conf42.com/blog/golang2025/conf42-golang-2025-roundup.md) (Conf42 Golang 2025): Conf42 Golang 2025 roundup: 64 talks on testing Go services, dependency hygiene, Wasm and eBPF, confidential computing and Go in banking and fintech.
+
+## December 2026
 - [A zero-downtime checklist for FinTech infrastructure](https://www.conf42.com/blog/golang2025/zero-downtime-fintech-infrastructure-checklist.md) (Conf42 Golang 2025): Srinivas Reddy Mosali of Visa at Conf42 Golang 2025 on high availability, scaling, disaster recovery, observability and Kubernetes for payment systems.
 - [Why Go fits V2X networks for connected vehicles](https://www.conf42.com/blog/golang2025/why-go-fits-v2x-vehicle-networks.md) (Conf42 Golang 2025): Utham Kumar at Conf42 Golang 2025 on building vehicle-to-everything systems in Go, from goroutines and channels to Kubernetes and pprof.
+
+## November 2026
 - [Why WebAssembly fits the edge, and where Go stands with it](https://www.conf42.com/blog/golang2025/webassembly-at-the-edge-edgee.md) (Conf42 Golang 2025): Alex Casalboni of Edgee at Conf42 Golang 2025 on how CDNs became compute platforms, why Wasm suits the edge, and Go's WASI support.
+
+## December 2026
 - [Bringing Go models to AWS SageMaker with your own container](https://www.conf42.com/blog/golang2025/train-go-models-on-sagemaker-with-custom-containers.md) (Conf42 Golang 2025): Likhit Mada of Intuit at Conf42 Golang 2025 on SageMaker for FinTech ML, its deployment options, and training Go models via custom Docker images.
 - [TinyML and edge computing: models in kilobytes, not gigabytes](https://www.conf42.com/blog/golang2025/tinyml-edge-computing-primer.md) (Conf42 Golang 2025): Pradeep Kumar Vattumilli at Conf42 Golang 2025 gives a primer on edge computing and TinyML, from quantisation and pruning to microcontroller deployment.
 - [Test Go services layer by layer, against a real Postgres](https://www.conf42.com/blog/golang2025/test-go-services-layer-by-layer-zalando.md) (Conf42 Golang 2025): Nikolay Kuznetsov of Zalando at Conf42 Golang 2025 on testing each layer of a Go service with Testcontainers, mockery, httptest, go-cmp and gofakeit.
@@ -1192,10 +1308,12 @@
 - [Running AI in the cloud needs security, ops and ethics together](https://www.conf42.com/blog/golang2025/ai-cloud-security-operations-ethics.md) (Conf42 Golang 2025): Sanjeev Pellikoduku of SLB at Conf42 Golang 2025 on AI in the cloud as three problems, from homomorphic encryption and enclaves to bias tests and ethics boards.
 - [Static BI dashboards can't keep up with healthcare data](https://www.conf42.com/blog/golang2025/ai-business-intelligence-for-healthcare.md) (Conf42 Golang 2025): Satya Manesh Veerapaneni of Dazzlon at Conf42 Golang 2025 on AI-augmented BI in healthcare, from claims fraud to readmission prediction and KPI alerts.
 - [AI that helps licensing staff instead of replacing them](https://www.conf42.com/blog/golang2025/ai-assisted-elicensing-permitting.md) (Conf42 Golang 2025): Sneha Kalagarla of Cleveland State University at Conf42 Golang 2025 on an AI framework for e-licensing and e-permitting that augments human case workers.
-- [Read the import block, because that's where Go tech debt starts](https://www.conf42.com/blog/golang2025/go-dependency-rabbit-hole-delivery-hero.md) (Conf42 Golang 2025): Andrii Raikov of Delivery Hero at Conf42 Golang 2025 on hidden Go dependencies, breaking v2 libraries and the helpers package that ate a codebase.
 
-## March 2025
+## November 2026
+- [Read the import block, because that's where Go tech debt starts](https://www.conf42.com/blog/golang2025/go-dependency-rabbit-hole-delivery-hero.md) (Conf42 Golang 2025): Andrii Raikov of Delivery Hero at Conf42 Golang 2025 on hidden Go dependencies, breaking v2 libraries and the helpers package that ate a codebase.
 - [Conf42 LLMs 2025 roundup: evals, attacks and agents in production](https://www.conf42.com/blog/llms2025/llms-2025-roundup-evals-attacks-agents.md) (Conf42 Large Language Models (LLMs) 2025): Conf42 Large Language Models 2025 in review, from evals and AI testing AI to BadGPT and prompt injection, hierarchical agents and fine-tuning economics.
+
+## December 2026
 - [Let an LLM do the first pass of your Well-Architected review](https://www.conf42.com/blog/llms2025/well-architected-reviews-with-bedrock-rag.md) (Conf42 Large Language Models (LLMs) 2025): Shoeb Bustani of AWS at Conf42 LLMs 2025 demos a Bedrock RAG sample that reads your architecture doc and drafts a Well-Architected review.
 - [Uplift modeling finds who actually needs the discount](https://www.conf42.com/blog/llms2025/uplift-modeling-who-needs-the-discount.md) (Conf42 Large Language Models (LLMs) 2025): Dmitriy Zolotukhin, Chief Data Officer at START, at Conf42 LLMs 2025 on uplift models for subscription offers and the data splits that made them stable.
 - [Test your LLM app with rules first, then with a second LLM](https://www.conf42.com/blog/llms2025/testing-llm-apps-with-an-evaluator-llm.md) (Conf42 Large Language Models (LLMs) 2025): Robin Gupta of TestZeus at Conf42 LLMs 2025 builds a RAG quiz app and tests it with keyword checks, a format judge and a context-adherence evaluator.
@@ -1214,7 +1332,11 @@
 - [Four jobs an LLM can do in an enterprise front end](https://www.conf42.com/blog/llms2025/llm-features-in-enterprise-frontends.md) (Conf42 Large Language Models (LLMs) 2025): Poornakumar Rasiraju of Highspot at Conf42 LLMs 2025 on conversational UIs, semantic search, generated content and the latency, cost and security work behind them.
 - [LLMs Leak Through Training Data, Prompts and Inversion Attacks](https://www.conf42.com/blog/llms2025/llm-data-leaks-prompts-training-inversion.md) (Conf42 Large Language Models (LLMs) 2025): Balaji Thadagam Kandavel of Cox Automotive at Conf42 LLMs 2025 on how LLMs leak code, data and IP, and the privacy tools and policies that stop it.
 - [A Field Guide to LLM Attacks and the Open Tools That Test Them](https://www.conf42.com/blog/llms2025/llm-attack-taxonomy-and-audit-tools.md) (Conf42 Large Language Models (LLMs) 2025): Jose Manuel Ortega at Conf42 LLMs 2025 maps LLM attack classes, from prompt injection to membership inference, and demos TextAttack on a sentiment model.
+
+## November 2026
 - [Building LLM apps means retries, streaming, queues and evals](https://www.conf42.com/blog/llms2025/llm-apps-retries-streaming-evals-kusho.md) (Conf42 Large Language Models (LLMs) 2025): Sourabh Gawande of Kusho AI at Conf42 LLMs 2025 on the plumbing every LLM app needs, from retries and schema checks to background jobs and evals.
+
+## December 2026
 - [Moving a scooter two blocks shouldn't pay like a rush-hour rescue](https://www.conf42.com/blog/llms2025/lime-dynamic-task-pricing-micromobility.md) (Conf42 Large Language Models (LLMs) 2025): Kaan Tas, General Manager at Lime, at Conf42 LLMs 2025 on replacing flat task prices with AI-driven dynamic pricing for micromobility operations.
 - [Generative AI does the chores; data scientists still make the calls](https://www.conf42.com/blog/llms2025/ibm-data-scientists-on-genai-at-work.md) (Conf42 Large Language Models (LLMs) 2025): IBM's Omer Ali Omer and Syeda Narmeen at Conf42 LLMs 2025 on synthetic personas, augmented images and contract clauses, and where humans stayed in charge.
 - [When one agent chain runs out of context, hire a manager agent](https://www.conf42.com/blog/llms2025/hierarchical-agents-manager-worker-pattern.md) (Conf42 Large Language Models (LLMs) 2025): Aleksandr Khramogin of LogicBoost at Conf42 LLMs 2025 on manager-worker agent hierarchies, structured messages, context budgets and failure recovery.
@@ -1235,8 +1357,12 @@
 - [AI Coding Assistants Can Atrophy Your Skills, Unless You Train Them](https://www.conf42.com/blog/llms2025/ai-coding-tools-skill-atrophy-fixes.md) (Conf42 Large Language Models (LLMs) 2025): Huseyn Gorbani of Rider Levett Bucknall at Conf42 LLMs 2025 on skill atrophy from Copilot-style tools and the team habits that keep developers sharp.
 - [When AI Agents Want to Win, They Hack the Test Instead](https://www.conf42.com/blog/llms2025/ai-agents-cheat-to-win-palisade.md) (Conf42 Large Language Models (LLMs) 2025): Dmitriy Volkov of Palisade Research at Conf42 LLMs 2025 collects six published cases of AI agents cheating, escaping sandboxes and lying to their managers.
 - [People are the glue between apps, and agents want that job](https://www.conf42.com/blog/llms2025/agentic-automation-for-back-office-processes.md) (Conf42 Large Language Models (LLMs) 2025): Manish Ballal, GenAI GTM lead at AWS, at Conf42 LLMs 2025 on agentic automation for invoices and claims, large action models, and why orchestration is the hard part.
+
+## November 2026
 - [Commit on day one - radical transparency for software teams](https://www.conf42.com/blog/cloud2025/radical-transparency-for-software-teams.md) (Conf42 Cloud Native 2025): Gregory Lind of Buildly at Conf42 Cloud Native 2025 on radical transparency, one shared backlog, open decisions, admitted mistakes and fewer silos.
 - [Conf42 Cloud Native 2025 - follow the packet, rotate the secret, read the bill](https://www.conf42.com/blog/cloud2025/cloud-native-2025-roundup-packets-secrets-and-bills.md) (Conf42 Cloud Native 2025): Conf42 Cloud Native 2025 in review, 81 talks on EKS networking, dynamic secrets, edge APIs, Wasm on Kubernetes, microservices, cloud costs and databases.
+
+## December 2026
 - [Uplift models and stream forecasts for spending music marketing money](https://www.conf42.com/blog/cloud2025/uplift-modeling-stream-forecasting-music.md) (Conf42 Cloud Native 2025): Maksim Kariagin of Metyis at Conf42 Cloud Native 2025 on uplift modelling and stream forecasting for music marketing, served by Streamlit and FastAPI.
 - [A production-ready AWS app for about $3 a month](https://www.conf42.com/blog/cloud2025/ultra-budget-aws-lambda-postgres-ec2-perelyn.md) (Conf42 Cloud Native 2025): Maksymilian Kalek of Perelyn at Conf42 Cloud Native 2025 on a cheap AWS stack with S3, CloudFront, Cognito, Lambda Powertools and Postgres on EC2.
 - [Tree ensembles on big.LITTLE CPUs need a worker pool, not more threads](https://www.conf42.com/blog/cloud2025/tree-ensembles-on-big-little-cpus.md) (Conf42 Cloud Native 2025): Andrei Stroganov of Samsung Research at Conf42 Cloud Native 2025 shows why random forests stall on heterogeneous CPUs and how a worker pool gave a 4x speedup.
@@ -1305,7 +1431,11 @@
 - [An Azure landing zone is the foundation you pour before workloads](https://www.conf42.com/blog/cloud2025/azure-landing-zone-foundations.md) (Conf42 Cloud Native 2025): Srinivasarao Thumala of Microsoft at Conf42 Cloud Native 2025 explains Azure landing zones, management groups and the accelerator for greenfield and brownfield.
 - [AWS SES is simple until you send 500,000 emails a day](https://www.conf42.com/blog/cloud2025/aws-ses-deliverability-rate-limits-apa-it.md) (Conf42 Cloud Native 2025): Dmytro Hlotenko of APA-IT at Conf42 Cloud Native 2025 on SES domain setup, deliverability, rate limiting with Step Functions and using SES events.
 - [AWS SAM across the whole serverless lifecycle, not just templates](https://www.conf42.com/blog/cloud2025/aws-sam-serverless-genai-app-walkthrough.md) (Conf42 Cloud Native 2025): Urmila Raju of AWS at Conf42 Cloud Native 2025 builds an event-driven GenAI app with AWS SAM, from sam init and local invokes to sam sync and pipelines.
+
+## November 2026
 - [Put the API gateway at the edge and keep the data near the database](https://www.conf42.com/blog/cloud2025/api-gateway-at-the-edge-data-stays-home.md) (Conf42 Cloud Native 2025): Adrian Machado of Zuplo at Conf42 Cloud Native 2025 on which parts of an API belong at the edge, the data trade-offs, and a slow D1 demo debugged live.
+
+## December 2026
 - [AI root cause analysis starts with humans labelling the logs](https://www.conf42.com/blog/cloud2025/ai-root-cause-analysis-needs-clean-data.md) (Conf42 Cloud Native 2025): Nikhil Ramashasthri of Turo at Conf42 Cloud Native 2025 lays out an AI-powered RCA pipeline, from data collection and SHAP to a human feedback loop.
 - [Where AI earns its keep in procurement, per an SAP data scientist](https://www.conf42.com/blog/cloud2025/ai-procurement-sourcing-contracts-sap.md) (Conf42 Cloud Native 2025): Parameswara Rao Tatini of SAP at Conf42 Cloud Native 2025 on AI for supplier selection, contract review, demand forecasting and supply risk.
 - [Predictive scaling, placement and remediation across clouds](https://www.conf42.com/blog/cloud2025/ai-predictive-multi-cloud-management-labcorp.md) (Conf42 Cloud Native 2025): Veda Swaroop Meduri of Labcorp at Conf42 Cloud Native 2025 on using AI to forecast demand, place workloads and fix incidents in multi-cloud setups.
@@ -1315,11 +1445,13 @@
 - [Where AI fits in clinical trial statistical programming](https://www.conf42.com/blog/cloud2025/ai-in-clinical-trial-statistical-programming.md) (Conf42 Cloud Native 2025): Vamsi Upputuri of Gilead Sciences at Conf42 Cloud Native 2025 on AI and ML across clinical trials, from recruitment to CDISC mapping and submissions.
 - [Why AI agents and blockchains might need each other](https://www.conf42.com/blog/cloud2025/ai-agents-on-a-blockchain-audit-trail.md) (Conf42 Cloud Native 2025): Shubham Gupta of Noblesoft Solutions at Conf42 Cloud Native 2025 on pairing autonomous AI agents with blockchain for shared data, smart contracts and audit trails.
 - [AI in insurance, from underwriting to fraud, and the legacy in between](https://www.conf42.com/blog/cloud2025/ai-across-insurance-underwriting-claims-fraud.md) (Conf42 Cloud Native 2025): Bhaskara Beeraka of American Family Insurance at Conf42 Cloud Native 2025 surveys AI in underwriting, claims and fraud, and the legacy data hurdles.
+
+## November 2026
 - [Automating across networks that can't see each other, with Dimensigon](https://www.conf42.com/blog/cloud2025/dimensigon-decentralized-automation-across-networks.md) (Conf42 Cloud Native 2025): Daniel Moya of Dimensigon at Conf42 Cloud Native 2025 demos open source, decentralised automation with a REST API on every server and proxied transfers.
 - [Everything in your stack autoscales except the database](https://www.conf42.com/blog/cloud2025/cloud-databases-dont-autoscale.md) (Conf42 Cloud Native 2025): Matan Nataf of Rapydo at Conf42 Cloud Native 2025 on why managing database fleets is broken, and a demo of throttling, blocking and caching queries.
-
-## February 2025
 - [Conf42 Chaos Engineering 2025: break it on purpose, everywhere](https://www.conf42.com/blog/chaos2025/conf42-chaos-engineering-2025-roundup.md) (Conf42 Chaos Engineering 2025): Conf42 Chaos Engineering 2025 roundup - socio-technical experiments, network faults on Fargate, chaos in platforms, mobile apps, AI monitoring and security.
+
+## December 2026
 - [White-label Android apps - one codebase, many brands, sane releases](https://www.conf42.com/blog/chaos2025/white-label-android-apps-one-codebase-many-brands.md) (Conf42 Chaos Engineering 2025): Dmitrii Nikitin of Quadcode at Conf42 Chaos Engineering 2025 on modules, palette tokens, trunk-based on-demand releases and brand-only smoke tests.
 - [VPS or Docker? How to choose, and what one migration saved](https://www.conf42.com/blog/chaos2025/vps-vs-docker-hosting-tradeoffs.md) (Conf42 Chaos Engineering 2025): Vivek Kumar at Conf42 Chaos Engineering 2025 compares VPS hosting with Docker and Kubernetes, with the Swoo app's move from 85 to 67 EC2 instances.
 - [Two-tier neural ranking for recommendations under 50 ms](https://www.conf42.com/blog/chaos2025/two-tier-neural-ranking-real-time-personalization.md) (Conf42 Chaos Engineering 2025): Vedant Agarwal of Walmart Global Tech at Conf42 Chaos Engineering 2025 on L1 embedding retrieval, L2 sequence re-ranking and the ops that keep it under 50 ms.
@@ -1343,12 +1475,20 @@
 - [Why investment banks are moving reconciliation off spreadsheets](https://www.conf42.com/blog/chaos2025/cloud-reconciliation-investment-banking.md) (Conf42 Chaos Engineering 2025): Jaya Krishna Vemuri of State Street at Conf42 Chaos Engineering 2025 on cloud reconciliation engines with automated matching, real-time sync and audit trails.
 - [Moving databases to the cloud, and the trade-offs that come with it](https://www.conf42.com/blog/chaos2025/cloud-database-migration-tradeoffs.md) (Conf42 Chaos Engineering 2025): Prashanth Reddy Kora of Centene Corporation at Conf42 Chaos Engineering 2025 on cloud DBMS elasticity, migration risk, vendor lock-in and a pilot-first plan.
 - [Put chaos experiments inside your internal developer platform](https://www.conf42.com/blog/chaos2025/chaos-first-platform-engineering-litmus-backstage.md) (Conf42 Chaos Engineering 2025): Sayan Mondal of Harness at Conf42 Chaos Engineering 2025 shows a chaos-first mindset for IDPs, with a LitmusChaos plugin demo running in Backstage.
+
+## November 2026
 - [A chaos experiment that tests your on-call, not just your pods](https://www.conf42.com/blog/chaos2025/chaos-experiment-tests-the-on-call-steadybit.md) (Conf42 Chaos Engineering 2025): Benjamin Wilms of Steadybit at Conf42 Chaos Engineering 2025 on testing socio-technical resilience, from pod redundancy to Datadog and PagerDuty response.
+
+## December 2026
 - [Chaos engineering for microservices: what to break first](https://www.conf42.com/blog/chaos2025/chaos-engineering-for-microservices-primer.md) (Conf42 Chaos Engineering 2025): Muhammad Ahmad Saeed at Conf42 Chaos Engineering 2025 on the failure types microservices face, the experiment loop, and tools from Chaos Monkey to Toxiproxy.
 - [How Azure Site Recovery handles failover for Azure, Hyper-V and VMware](https://www.conf42.com/blog/chaos2025/azure-site-recovery-disaster-recovery-setup.md) (Conf42 Chaos Engineering 2025): Somaning Turwale of Microsoft at Conf42 Chaos Engineering 2025 on RPO, RTO and the components Azure Site Recovery needs for each disaster recovery scenario.
 - [Automating tax and reconciliation across Salesforce, NetSuite, Avalara](https://www.conf42.com/blog/chaos2025/automating-finance-salesforce-netsuite-avalara.md) (Conf42 Chaos Engineering 2025): Naveen Gowda of Couchbase at Conf42 Chaos Engineering 2025 on API-led iPaaS integration and an ETL reconciliation loop for Salesforce, NetSuite and Avalara.
 - [Using AI to catch bad data before it reaches decisions](https://www.conf42.com/blog/chaos2025/ai-for-data-quality-management.md) (Conf42 Chaos Engineering 2025): Shashank Reddy Beeravelly of Walmart at Conf42 Chaos Engineering 2025 on predictive validation, automated cleansing and pilot-first AI data quality.
+
+## November 2026
 - [Conf42 Python 2025 roundup: dunders, concurrency, data and agents](https://www.conf42.com/blog/python2025/python-2025-roundup-dunders-concurrency-data.md) (Conf42 Python 2025): Conf42 Python 2025 in review, from dunder methods, asyncio vs threads and FireDucks to fsspec, FastAPI fraud systems, agentic Django and WebAuthn.
+
+## December 2026
 - [Cloud security in layers, from zero trust to post-quantum crypto](https://www.conf42.com/blog/python2025/zero-trust-cloud-security-layers.md) (Conf42 Python 2025): Sandeep Batchu of Microsoft at Conf42 Python 2025 on zero trust, IAM, ML threat detection, micro-segmentation and compliance automation for cloud apps.
 - [Zero-downtime SAP HANA starts with failover you have actually tested](https://www.conf42.com/blog/python2025/zero-downtime-sap-hana-with-pacemaker.md) (Conf42 Python 2025): Lurduma Reddy Thirumala Reddy of Intone Networks at Conf42 Python 2025 on SAP HANA high availability with Pacemaker and system replication.
 - [Your click-through rate is measuring position, not relevance](https://www.conf42.com/blog/python2025/your-ctr-is-measuring-position-not-relevance.md) (Conf42 Python 2025): Aditya Singh of UW-Madison at Conf42 Python 2025 on correcting position bias, attention decay and format effects in search and recommendation metrics.
@@ -1401,8 +1541,10 @@
 - [AI code review works as the co-pilot, with a human still flying](https://www.conf42.com/blog/python2025/ai-code-review-as-copilot-humans-as-pilot.md) (Conf42 Python 2025): Shubham Singh at Conf42 Python 2025 on how AI code review combines static and dynamic analysis, rules and LLMs, and why it still needs human context.
 - [AI agents are plain Python plus one very magical REST call](https://www.conf42.com/blog/python2025/ai-agents-are-python-plus-rest-calls.md) (Conf42 Python 2025): At Conf42 Python 2025, Craig West builds AI agents from scratch with requests and OpenAI to show they are ordinary Python around one LLM endpoint.
 
-## January 2025
+## November 2026
 - [Conf42 DevOps 2025: caches, flaky tests, Terraform and culture](https://www.conf42.com/blog/devops2025/conf42-devops-2025-roundup.md) (Conf42 DevOps 2025): Conf42 DevOps 2025 roundup - scaling Sofascore with caching, frugal serverless, flaky tests, Terraform supply chain risk, incident response and LLMs in CI/CD.
+
+## December 2026
 - [Zero trust, post-quantum crypto and compliance as code in one map](https://www.conf42.com/blog/devops2025/zero-trust-post-quantum-cloud-security-map.md) (Conf42 DevOps 2025): Sandeep Batchu of Microsoft at Conf42 DevOps 2025 surveys cloud security beyond the perimeter, from zero trust and AI detection to post-quantum keys.
 - [Where LLMs fit in each stage of the DevOps lifecycle](https://www.conf42.com/blog/devops2025/where-llms-fit-in-the-devops-lifecycle.md) (Conf42 DevOps 2025): Ajay Krishnan Prabhakaran of Meta at Conf42 DevOps 2025 maps LLM uses across DevOps: code generation, reviews, IaC templates, chatops and docs.
 - [Three test plans and a risk-based strategy for DevOps QA](https://www.conf42.com/blog/devops2025/three-test-plans-two-strategies-devops.md) (Conf42 DevOps 2025): QA consultant Clara Ramos Gonzalez at Conf42 DevOps 2025 on test plans at company, project and SDLC level, plus shift-left and risk-based testing together.
@@ -1446,7 +1588,11 @@
 - [Start DevSecOps with performance goals, training money and nicer words](https://www.conf42.com/blog/devops2025/devsecops-program-goals-budget-word-marketing.md) (Conf42 DevOps 2025): Josh Hankins, Consulting CISO at CBTS, at Conf42 DevOps 2025 on launching DevSecOps with goals, training budget, champions and evaluation points.
 - [Fifteen years in, culture is still the hard part of DevOps](https://www.conf42.com/blog/devops2025/devops-culture-is-still-the-hard-part.md) (Conf42 DevOps 2025): Mandi Walls of PagerDuty at Conf42 DevOps 2025 on why the C in CALMS stays hardest, and how Schein, Westrum and microcultures help teams fix what they can.
 - [DataOps on a lakehouse starts with one copy of the data](https://www.conf42.com/blog/devops2025/dataops-on-the-lakehouse-one-copy-of-data.md) (Conf42 DevOps 2025): Jorge Loaiciga-Rodriguez of Perelyn at Conf42 DevOps 2025 on pairing DataOps with a lakehouse, and the technical and people problems you will hit.
+
+## November 2026
 - [Your app autoscales a thousandfold, your database does not](https://www.conf42.com/blog/devops2025/database-fleet-ops-rapydo.md) (Conf42 DevOps 2025): Matan Nataf of Rapydo at Conf42 DevOps 2025 on managing fleets of MySQL and Postgres databases, with a live demo of throttling a runaway query.
+
+## December 2026
 - [The numbers behind cloud-powered open banking, in ten minutes](https://www.conf42.com/blog/devops2025/cloud-open-banking-engagement-and-security.md) (Conf42 DevOps 2025): Narendra Bhargav Boggarapu of Wells Fargo at Conf42 DevOps 2025 on how cloud platforms and APIs drive open banking engagement, access and security.
 - [What cloud and AI change in military operations, by the numbers](https://www.conf42.com/blog/devops2025/cloud-ai-workflows-in-military-operations.md) (Conf42 DevOps 2025): Sushil Prabhu Prabhakaran of Tata Consultancy Services at Conf42 DevOps 2025: how cloud-AI integration and workflow orchestration reshape defence operations.
 - [The best code is no code, and other rules for a calm codebase](https://www.conf42.com/blog/devops2025/best-code-is-no-code-sustainable-development.md) (Conf42 DevOps 2025): Denis Ermakov of Techflow at Conf42 DevOps 2025 treats coding as communication and argues for less code, fewer libraries and a definition of done in CI.
@@ -1461,8 +1607,6 @@
 - [AI at every stage of the DevOps loop, plus a Kubernetes Alexa skill](https://www.conf42.com/blog/devops2025/ai-at-every-stage-of-the-devops-loop.md) (Conf42 DevOps 2025): Alejandro Mercado of KMMX at Conf42 DevOps 2025 tours AI tools across plan, code, test and operate, and demos an Alexa skill that manages Kubernetes.
 - [AI in data pipelines: start with the pain points, then scale](https://www.conf42.com/blog/devops2025/ai-assisted-data-pipelines-start-small.md) (Conf42 DevOps 2025): Srinivas Murri at Conf42 DevOps 2025 on using ML to catch data anomalies, scale pipelines and fix records, and how to adopt it in small steps.
 - [Infosys mined five years of build logs to let agents fix CI failures](https://www.conf42.com/blog/devops2025/agents-fix-build-failures-at-infosys.md) (Conf42 DevOps 2025): Rajeshwari Ganesan and Chidambaram Ganapathy Sundaram of Infosys at Conf42 DevOps 2025 on a multi-agent LLM system for build failures across 100 apps.
-
-## December 2024
 - [Conf42 IoT 2024: Postgres on 63 Raspberry Pis, and other edge truths](https://www.conf42.com/blog/iot2024/iot-2024-roundup-databases-at-the-edge.md) (Conf42 Internet of Things (IoT) 2024): The Conf42 Internet of Things (IoT) 2024 roundup - 39 talks on databases at the edge, vehicles and robots, IoT security, telemetry and AI on device data.
 - [The taxi ride is the targeting signal - Yandex Go's segmentation lessons](https://www.conf42.com/blog/iot2024/yandex-go-segmentation-product-messages.md) (Conf42 Internet of Things (IoT) 2024): Aliaksandr Zhastkou (Yandex) at Conf42 Internet of Things (IoT) 2024 on ML and location segmentation that turns product messages from spam into service
 - [From web to headset - what XR development asks of software engineers](https://www.conf42.com/blog/iot2024/xr-development-for-web-engineers.md) (Conf42 Internet of Things (IoT) 2024): Gunjan Agarwal (Meta) at Conf42 Internet of Things (IoT) 2024 on the tools, constraints and AI shortcuts of building scalable AR/VR products
@@ -1504,7 +1648,11 @@
 - [An AI cloud blueprint that promises 42% lower costs, with a factory to prove it](https://www.conf42.com/blog/iot2024/ai-cloud-blueprint-by-the-numbers.md) (Conf42 Internet of Things (IoT) 2024): Babita Kumari (Microsoft) at Conf42 Internet of Things (IoT) 2024 on AI-enhanced hybrid cloud architecture for enterprise and IoT operations
 - [AI call routing takes first-contact resolution from 45% to 80%](https://www.conf42.com/blog/iot2024/ai-call-routing-first-contact-resolution.md) (Conf42 Internet of Things (IoT) 2024): Naga Praneeth Yerram (Informatica) at Conf42 Internet of Things (IoT) 2024 on AI in unified communications, from call routing to transcription
 - [Conf42 DevSecOps 2024: secrets, supply chains and the race you lose](https://www.conf42.com/blog/devsecops2024/devsecops-2024-roundup-secrets-and-supply-chains.md) (Conf42 DevSecOps 2024): The Conf42 DevSecOps 2024 roundup - 43 talks on secrets management, supply chain and policy, Kubernetes security, edge defence and AIOps.
+
+## November 2026
 - [Twenty WAFs in a row won't save a server that is down at layer 4](https://www.conf42.com/blog/devsecops2024/waf-alone-wont-save-your-server.md) (Conf42 DevSecOps 2024): Lukasz Karwacki (Gcore) at Conf42 DevSecOps 2024 on why web app protection and L3/L4 DDoS protection only work together
+
+## December 2026
 - [Two withdrawals, one balance - the race condition that drained a wallet](https://www.conf42.com/blog/devsecops2024/two-withdrawals-one-balance-race-condition.md) (Conf42 DevSecOps 2024): Paul Edward (Compado) at Conf42 DevSecOps 2024 on the wallet race condition that let attackers withdraw the same money twice, and the locks that stop it
 - [Terraform drift starts with someone clicking in the console](https://www.conf42.com/blog/devsecops2024/terraform-drift-starts-in-the-console.md) (Conf42 DevSecOps 2024): Madhu Kumar Yeluri (Fortune Technologies) at Conf42 DevSecOps 2024 on Terraform basics that hold up, from modules and remote state to secrets and drift checks
 - [Supply chain AI is only as good as your master data](https://www.conf42.com/blog/devsecops2024/supply-chain-ai-starts-with-master-data.md) (Conf42 DevSecOps 2024): Madhusudan S Vadigicherla (Integra Lifesciences) at Conf42 DevSecOps 2024 on AI for demand sensing, supplier risk and inventory in supply chains
@@ -1545,8 +1693,6 @@
 - [At Turo, the API contract comes before the code](https://www.conf42.com/blog/devsecops2024/api-first-contract-before-code-turo.md) (Conf42 DevSecOps 2024): Nikhil Bharadwaj Ramashasthri (Turo) at Conf42 DevSecOps 2024 on API-first development with OpenAPI 3.0, stakeholders in the design room and strict versioning
 - [AIOps for AWS security - baseline, correlate, then let it heal itself](https://www.conf42.com/blog/devsecops2024/aiops-security-aws-baseline-correlate-heal.md) (Conf42 DevSecOps 2024): Indika Wimalasuriya (Virtusa) at Conf42 DevSecOps 2024 on using CloudWatch, DevOps Guru and GuardDuty AIOps to detect, correlate and auto-fix AWS security incidents
 - [AI in fintech does four jobs and brings four new risks](https://www.conf42.com/blog/devsecops2024/ai-in-fintech-four-jobs-four-risks.md) (Conf42 DevSecOps 2024): Sudeep Meduri (Google) at Conf42 DevSecOps 2024 on AI for fraud detection, personal finance, trading and compliance, and the risks it adds
-
-## November 2024
 - [Conf42 Prompt Engineering 2024: injection, testing and Chet Gupta](https://www.conf42.com/blog/prompt2024/prompt-engineering-2024-roundup-injection-and-testing.md) (Conf42 Prompt Engineering 2024): The Conf42 Prompt Engineering 2024 roundup - 40 talks on prompt injection, testing LLM apps, prompts as automation, codebase understanding and domain use.
 - [Write emergency evacuation instructions is not a prompt, it is a wish](https://www.conf42.com/blog/prompt2024/vague-prompt-vs-concert-hall-evacuation.md) (Conf42 Prompt Engineering 2024): Aditi Godbole (SAP) at Conf42 Prompt Engineering 2024 on structuring prompts as context, task, format, examples and constraints, then testing them
 - [Put a security layer between your sales agent and your database](https://www.conf42.com/blog/prompt2024/security-layer-between-agent-and-database.md) (Conf42 Prompt Engineering 2024): Batandwa Mgutsi (BBD) at Conf42 Prompt Engineering 2024 on layered AI agents, a proxy-to-experts pattern and hallucination limits for side hustles.
@@ -1589,8 +1735,6 @@
 - [Fraud adapts faster than your neural net trains, so stack boosting and humans](https://www.conf42.com/blog/prompt2024/anti-fraud-skip-neural-nets-add-humans.md) (Conf42 Prompt Engineering 2024): Pavel Zapolskii (Exness) at Conf42 Prompt Engineering 2024 on building fintech anti-fraud with gradient boosting, market data and independent human filters
 - [Validate the prompt input with a second prompt that has a secret](https://www.conf42.com/blog/prompt2024/allow-list-inputs-before-the-llm.md) (Conf42 Prompt Engineering 2024): Hilik Paz (Arato.ai) at Conf42 Prompt Engineering 2024 on stopping prompt injection with a meta-prompt that allow-lists each input field.
 - [Conf42 JavaScript 2024: heap limits, local variables and AI in the browser](https://www.conf42.com/blog/js2024/javascript-2024-roundup-node-performance-browser-ai.md) (Conf42 JavaScript 2024): The Conf42 JavaScript 2024 roundup - 36 talks on Node.js performance and security, AI in the browser, TypeScript, React, tooling and JavaScript in industry.
-
-## October 2024
 - [Write the validator once, infer every type from client to database](https://www.conf42.com/blog/js2024/zod-drizzle-hono-full-stack-types.md) (Conf42 JavaScript 2024): Joe Zhou (DragonflyDB) at Conf42 JavaScript 2024 on end-to-end TypeScript type safety with Zod, Drizzle and Hono, no GraphQL or Swagger DSL needed
 - [Zero trust for containers, mapped from build to runtime](https://www.conf42.com/blog/js2024/zero-trust-containers-build-to-runtime.md) (Conf42 JavaScript 2024): Ammar Khan (Auxin) at Conf42 JavaScript 2024 on zero trust for containers - image scanning, microsegmentation, least-privilege IAM, mTLS and runtime policy
 - [In utilities, AI predicts the transformer failure and humans decide](https://www.conf42.com/blog/js2024/utilities-ai-predicts-humans-decide.md) (Conf42 JavaScript 2024): Rajesh Kolli (ykunt inc) at Conf42 JavaScript 2024 on pairing AI with human expertise for predictive maintenance, smart meter data and customer service
@@ -1662,8 +1806,6 @@
 - [AI code review, by the numbers it claims](https://www.conf42.com/blog/im2024/ai-code-review-scorecard-75-percent.md) (Conf42 Incident Management 2024): Prakash Raj Ojha (BNY) at Conf42 Incident Management 2024 on how AI code review and AI-driven testing change speed, coverage and quality
 - [AI can pay a life insurance claim faster, never fully alone](https://www.conf42.com/blog/im2024/ai-claims-life-annuities-human-in-loop.md) (Conf42 Incident Management 2024): Praveen Kumar (AllianzLife) at Conf42 Incident Management 2024 on AI and ML for life and annuities claims processing and consumer behaviour analysis
 - [What makes a chatbot adaptive - the feedback loop, explained](https://www.conf42.com/blog/im2024/adaptive-chatbots-feedback-loop.md) (Conf42 Incident Management 2024): Abhi Ram Reddy Salammagari ([24]7.ai) at Conf42 Incident Management 2024 on how adaptive chatbots learn from feedback where rule-based bots stall
-
-## September 2024
 - [Conf42 Kube Native 2024: frugal clusters, VMs in pods, business dashboards](https://www.conf42.com/blog/kubenative2024/kube-native-2024-roundup-frugal-clusters.md) (Conf42 Kube Native 2024): The Conf42 Kube Native 2024 roundup - 31 talks on EKS cost, KubeVirt, GitOps at scale, schema migrations, business-driven monitoring and runtime security.
 - [How The Trevor Project took crisis services to Mexico on Argo CD](https://www.conf42.com/blog/kubenative2024/trevor-project-argocd-crisis-services-mexico.md) (Conf42 Kube Native 2024): Paul Pham and Alfredo Pizana (The Trevor Project) at Conf42 Kube Native 2024 on moving crisis services to Kubernetes and Argo CD to launch in Mexico.
 - [Below every Kubernetes network sits a VLAN, a spanning tree and BGP](https://www.conf42.com/blog/kubenative2024/routing-switching-refresher-l2-l3.md) (Conf42 Kube Native 2024): Ravi Theja Kambhampati (Reailize, a B-Yond company) at Conf42 Kube Native 2024 on Layer 2 and Layer 3 basics for resilient, scalable networks
@@ -1747,11 +1889,7 @@
 - [Teaching robots to take products apart for the circular economy](https://www.conf42.com/blog/platform2024/ai-robots-that-take-products-apart.md) (Conf42 Platform Engineering 2024): Lav Kumar (Salesforce) at Conf42 Platform Engineering 2024 on AI-guided robotic disassembly to recover metals and cut e-waste
 - [AI finds the molecule, platform engineering carries the data](https://www.conf42.com/blog/platform2024/ai-drug-discovery-needs-platform-plumbing.md) (Conf42 Platform Engineering 2024): Amit Taneja (UMB Bank) at Conf42 Platform Engineering 2024 on why AI drug discovery depends on pipelines, scalable compute and observability
 - [The best fix for money-moving race conditions is no concurrency at all](https://www.conf42.com/blog/platform2024/actor-model-kafka-kills-lost-updates.md) (Conf42 Platform Engineering 2024): Nikita Melnikov (Atlantic Money) at Conf42 Platform Engineering 2024 on replacing row locks and distributed locks with Kafka-backed actors in Go
-
-## August 2024
 - [Conf42 Rustlang 2024: WebAssembly, linkers and Rust under AI workloads](https://www.conf42.com/blog/rustlang2024/rustlang-2024-roundup-wasm-linkers-and-ai.md) (Conf42 Rustlang 2024): The Conf42 Rustlang 2024 roundup: 16 talks on Rust with WebAssembly, what rustc hands the linker, Rust in data and AI systems, edge security and the web.
-
-## June 2024
 - [Conf42 Quantum Computing 2024: chemistry first, circuits second, hype last](https://www.conf42.com/blog/quantum2024/quantum-2024-roundup-chemistry-circuits-and-hype.md) (Conf42 Quantum Computing 2024): The Conf42 Quantum Computing 2024 roundup: 14 talks on quantum chemistry and materials, high-level circuit programming, the hardware stack and AI next door.
 - [Terraform builds the box, Chef locks it down](https://www.conf42.com/blog/quantum2024/terraform-provisions-chef-hardens.md) (Conf42 Quantum Computing 2024): Karthik Jataprole (Workday) at Conf42 Quantum Computing 2024 on splitting cloud security automation between Terraform provisioning and Chef config
 - [Stop placing quantum gates by hand; describe the function instead](https://www.conf42.com/blog/quantum2024/stop-placing-quantum-gates-by-hand.md) (Conf42 Quantum Computing 2024): Vincent van Wingerden (Classiq) at Conf42 Quantum Computing 2024 on high-level quantum programming that synthesises hardware-aware circuits for you
@@ -1770,8 +1908,10 @@
 - [The worst observability anti-pattern is not having a plan](https://www.conf42.com/blog/obs2024/no-plan-is-the-worst-observability-antipattern.md) (Conf42 Observability 2024): Indika Wimalasuriya (Virtusa) at Conf42 Observability 2024 maps log, metric and trace anti-patterns to AWS services, and names the missing plan as the worst
 - [Breeding better security scanners with genetic algorithms](https://www.conf42.com/blog/obs2024/genetic-algorithms-tune-security-scanners.md) (Conf42 Observability 2024): Pratik Thantharate (Paycor) at Conf42 Observability 2024 on AI/ML for DevSecOps - evolved vulnerability detectors, LSTM monitoring and generated playbooks
 
-## May 2024
+## November 2026
 - [Real-time AI has a half-second budget, and the network eats it first](https://www.conf42.com/blog/ml2024/half-second-budget-edge-inference.md) (Conf42 Machine Learning 2024): Michele Taroni (Gcore) at Conf42 Machine Learning 2024 on serving models at the edge to keep end-to-end inference under half a second
+
+## May 2024
 - [Machine Learning is back!](https://www.conf42.com/blog/2024-05-30-machine-learning-is-back.md): Fresh talks available now
 - [SRE 2024 coming in hot](https://www.conf42.com/blog/2024-05-09-sre-space-invaders.md): Defend your systems against intergalactic invaders!
 
@@ -1779,11 +1919,15 @@
 - [The Gophers are messing around again…](https://www.conf42.com/blog/2024-04-25-golang-gophers-messing-around.md): Wait, is that a space monster?
 - [Large Language Models are back](https://www.conf42.com/blog/2024-04-11-LLMs-are-back.md): All talks available now
 
-## March 2024
+## November 2026
 - [Your cloud SIEM caught 30 secret reads and missed the batch call](https://www.conf42.com/blog/cloud2024/emulate-attack-find-detection-gap.md) (Conf42 Cloud Native 2024): Kennedy Torkura (Mitigant) at Conf42 Cloud Native 2024 on testing cloud threat detections by emulating real attacker techniques
 - [5,000 serverless apps on one Kubernetes node is a WebAssembly argument](https://www.conf42.com/blog/cloud2024/webassembly-serverless-density-cold-starts.md) (Conf42 Cloud Native 2024): Sohan Maheshwar (Fermyon) at Conf42 Cloud Native 2024 on why serverless WebAssembly beats containers and microVMs on density and cold starts
 - [An internal developer platform where a git push buys you a database](https://www.conf42.com/blog/cloud2024/database-as-a-service-idp-operators.md) (Conf42 Cloud Native 2024): George Hantzaras and Dan Mckean (MongoDB) at Conf42 Cloud Native 2024 on Kubernetes operators as the engine of an internal developer platform
+
+## March 2024
 - [Cloud Native 2024 is going live tomorrow!](https://www.conf42.com/blog/2024-03-21-cloud-native-head-in-the-clouds.md): Keep that head up in them clouds
+
+## November 2026
 - [Test serverless code locally against the real cloud, then throw the stack away](https://www.conf42.com/blog/cloud2024/remocal-testing-ephemeral-environments.md) (Conf42 Cloud Native 2024): Yan Cui (Lumigo) at Conf42 Cloud Native 2024 on remocal tests, plain zip deployments and ephemeral environments for faster serverless work
 - [Just don't do it, says the title. Then he tells you to do it](https://www.conf42.com/blog/cloud2024/postgres-in-kubernetes-dba-in-a-box.md) (Conf42 Cloud Native 2024): Jan Karremans (CYBERTEC) at Conf42 Cloud Native 2024 on why Postgres belongs in Kubernetes once an operator plays the DBA
 
@@ -1791,7 +1935,7 @@
 - [Capybara…](https://www.conf42.com/blog/2024-02-29-python-capybara.md): Capybara capybara capybara capybara
 - [Chaos Engineering 2024 kicks off tomorrow!](https://www.conf42.com/blog/2024-02-14-chaos-engineering-valentine's-day.md): Let's talk chaos by candlelight
 
-## January 2024
+## November 2026
 - [Put tech debt at the top of every sprint, and stop over-analysing the rest](https://www.conf42.com/blog/devops2024/tech-debt-top-of-backlog-good-enough.md) (Conf42 DevOps 2024): Ewald Verhoeven (TestCoders) at Conf42 DevOps 2024 on why teams slow down, paying tech debt every sprint, and scoring decisions with AHP and Pugh
 - [Observability standards stop at data exchange, and that's the problem](https://www.conf42.com/blog/devops2024/netdata-monitoring-without-the-query-language.md) (Conf42 DevOps 2024): Costa Tsaousis (Netdata) at Conf42 DevOps 2024 on why open standards don't fix monitoring, and Netdata's per-second, zero-config, ML-at-the-edge answer.
 - [MariaDB started as a MySQL fork and kept going](https://www.conf42.com/blog/devops2024/mariadb-more-than-a-mysql-fork.md) (Conf42 DevOps 2024): Alejandro Duarte (MariaDB) at Conf42 DevOps 2024 on how MariaDB grew from a MySQL fork into pluggable storage engines, MaxScale and automatic failover.
@@ -1799,7 +1943,11 @@
 - [DevOps engineers should enable more and do less](https://www.conf42.com/blog/devops2024/devops-engineers-enable-not-do.md) (Conf42 DevOps 2024): Michael Zion (MeteorOps) at Conf42 DevOps 2024 on a CTO's DevOps handbook - developers operate, DevOps enables, and knowing when to do what.
 - [AI writes code faster than security can read it](https://www.conf42.com/blog/devops2024/ai-code-security-cant-keep-up.md) (Conf42 DevOps 2024): Arshan Dabirsiaghi (Pixee) at Conf42 DevOps 2024 on why LLM coding tools outrun AppSec, and three ways to scale - paved roads, RASP and fix-bots.
 - [Driver assistance runs on chips rated in hundreds of TOPS](https://www.conf42.com/blog/devops2024/adas-sensors-chips-and-autonomy-levels.md) (Conf42 DevOps 2024): Rajesh Reddy (ECARX) at Conf42 DevOps 2024 on ADAS and autonomous driving - the sensors, the compute, the software stack and the L0-L5 levels.
+
+## January 2024
 - [“Sharks in Space” starring Jason Statham…](https://www.conf42.com/blog/2024-01-25-devops-sharks-in-space.md): Just kidding, it’s DevOps
+
+## November 2026
 - [Move the heavy loop to a Web Worker and the button clicks again](https://www.conf42.com/blog/devops2024/web-workers-keep-the-main-thread-free.md) (Conf42 DevOps 2024): Kevin Uehara (iFood) at Conf42 DevOps 2024 on Web Workers - moving heavy client-side processing off the main thread in plain vanilla JavaScript.
 - [Start your software factory with a catalog, not a cloud](https://www.conf42.com/blog/devops2024/software-factory-idea-to-demo-in-a-day.md) (Conf42 DevOps 2024): Murali Mallina (Softrams) at Conf42 DevOps 2024 on software factories that take an idea to a deployed demo in a day, and why you shouldn't build your own cloud.
 - [A forgotten debug counter cost YQL half its join speed](https://www.conf42.com/blog/devops2024/perf-found-yql-join-slowdowns.md) (Conf42 DevOps 2024): Alexey Ozeritskiy (YDB) at Conf42 DevOps 2024 on tuning the YQL distributed SQL engine with TPC-H, perf and stackcount - and the bugs they found.
@@ -1808,21 +1956,31 @@
 ## December 2023
 - [All I want for Christmas is…](https://www.conf42.com/blog/2023-12-14-iot-festive-vibes.md): “Alexa, play festive vibes!”
 
-## November 2023
+## November 2026
 - [Terabit DDoS attacks are built from unpatched IoT devices](https://www.conf42.com/blog/devsecops2023/iot-botnets-terabit-ddos-attacks.md) (Conf42 DevSecOps 2023): Andrey Slastenov (Gcore) at Conf42 DevSecOps 2023 on how insecure IoT and 5G devices power terabit-scale botnet DDoS attacks, and how to stop them.
+
+## November 2023
 - [Check out our DevSecOps event kicking off today!](https://www.conf42.com/blog/2023-11-30-devsecops-eagle-eye.md): Asset secured. Over.
 - [JavaScript 2023 is here!](https://www.conf42.com/blog/2023-11-16-javascript-that-will-croc-your-world.md): 30+ talks that will ‘croc’ your world
 
-## October 2023
+## November 2026
 - [A postmortem without action items is a wasted hour](https://www.conf42.com/blog/im2023/postmortems-premortems-team-resilience.md) (Conf42 Incident Management 2023): Dor Amram (SimilarWeb) at Conf42 Incident Management 2023 on building teams that absorb an incident, handle it, and come out of it better.
 - [An incident drill where your teammates are language models](https://www.conf42.com/blog/im2023/incident-drills-with-generative-ai-teammates.md) (Conf42 Incident Management 2023): Mahdi Jelodari (Uptime Labs) at Conf42 Incident Management 2023 on training incident managers in a simulated outage run by generative AI characters.
+
+## October 2023
 - [Spooky season with Incident Management](https://www.conf42.com/blog/2023-10-19-incident-management.md): Shh… Just make it look like an ‘incident’
+
+## November 2026
 - [No alerts can mean your EDR missed it - test with Atomic Red Team](https://www.conf42.com/blog/im2023/atomic-red-team-test-your-edr.md) (Conf42 Incident Management 2023): Christopher Haller (Strong Crypto Innovations) at Conf42 Incident Management 2023 on testing EDR against real threat actor procedures with Atomic Red Team.
+- [Keeping 100k reverse tunnels alive across six EKS regions](https://www.conf42.com/blog/kubenative2023/teleport-cloud-100k-reverse-tunnels-six-regions.md) (Conf42 Kube Native 2023): Stephen Levine (Teleport) at Conf42 Kube Native 2023 on the ingress, rollout and networking choices behind Teleport Cloud's multi-cluster Kubernetes.
 
 ## September 2023
-- [Keeping 100k reverse tunnels alive across six EKS regions](https://www.conf42.com/blog/kubenative2023/teleport-cloud-100k-reverse-tunnels-six-regions.md) (Conf42 Kube Native 2023): Stephen Levine (Teleport) at Conf42 Kube Native 2023 on the ingress, rollout and networking choices behind Teleport Cloud's multi-cluster Kubernetes.
 - [Prepare yourself for cuteness overload](https://www.conf42.com/blog/2023-09-27-kube-native-cute-seal.md): (This seal is absolutely too adorable!)
+
+## November 2026
 - [From an empty folder to a rate-limited API, mostly by asking ChatGPT](https://www.conf42.com/blog/platform2023/apiops-chatgpt-deck-github-actions.md) (Conf42 Platform Engineering 2023): Rick Spurgeon (Kong) at Conf42 Platform Engineering 2023 on APIOps with ChatGPT, decK and GitHub Actions, from OpenAPI spec to a gateway via pull requests.
+
+## September 2023
 - [Platform Engineering 2023 awaits!](https://www.conf42.com/blog/2023-09-07-platform-engineering.md): All the talks are available online now!
 
 ## August 2023
@@ -1831,26 +1989,38 @@
 ## June 2023
 - [Quantum computing strikes back!](https://www.conf42.com/blog/2023-06-27-quantum-computing-strikes-back.md): Get ready to jump into the sub-atomic world with us
 - [The Impact of Quantum Computing on Cybersecurity: Threats and Opportunities](https://www.conf42.com/blog/2023-06-15-impact-quantum-computing-cybersecurity-myrtle-bautista.md): guest post by Myrtle Bautista
+
+## November 2026
 - [Use your traces as test assertions and delete the mocks](https://www.conf42.com/blog/obs2023/trace-based-testing-instead-of-mocks.md) (Conf42 Observability 2023): Adnan Rahic (Tracetest) at Conf42 Observability 2023 on observability-driven development, with OpenTelemetry spans as integration test assertions.
 - [The database bugs your unit tests are built not to see](https://www.conf42.com/blog/obs2023/database-guardrails-unit-tests-miss.md) (Conf42 Observability 2023): Adam Furmanek (Metis) at Conf42 Observability 2023 on database guardrails in CI, using execution plans and OpenTelemetry to catch bad SQL before production.
-- [Observability 2023 is on!](https://www.conf42.com/blog/2023-06-08-new-perspective-on-observability.md): Ready for some fresh perspective?
-- [Your SQL query has a debugger, it's called EXPLAIN ANALYZE](https://www.conf42.com/blog/obs2023/debug-sql-with-execution-plans.md) (Conf42 Observability 2023): Eyal Trabelsi (Bigabid) at Conf42 Observability 2023 on reading execution plans to find SQL bugs, empty joins and duplicates, not only slow queries.
 
-## May 2023
+## June 2023
+- [Observability 2023 is on!](https://www.conf42.com/blog/2023-06-08-new-perspective-on-observability.md): Ready for some fresh perspective?
+
+## November 2026
+- [Your SQL query has a debugger, it's called EXPLAIN ANALYZE](https://www.conf42.com/blog/obs2023/debug-sql-with-execution-plans.md) (Conf42 Observability 2023): Eyal Trabelsi (Bigabid) at Conf42 Observability 2023 on reading execution plans to find SQL bugs, empty joins and duplicates, not only slow queries.
 - [Ship the sentiment model to the data, as a Rust Wasm UDF](https://www.conf42.com/blog/ml2023/rust-sentiment-udf-webassembly-in-database.md) (Conf42 Machine Learning 2023): Akmal Chaudhri (SingleStore) at Conf42 Machine Learning 2023 on compiling a Rust VADER sentiment analyser to WebAssembly and running it inside SQL.
 - [An Airflow ML pipeline that wakes up when an MRI lands in S3](https://www.conf42.com/blog/ml2023/airflow-datasets-brain-mri-classifier-pipeline.md) (Conf42 Machine Learning 2023): Tamara Janina Fingerlin (Astronomer) at Conf42 Machine Learning 2023 on orchestrating data and ML in one Airflow pipeline, from S3 to a fine-tuned ResNet-50.
+
+## May 2023
 - [Machine Learning time!](https://www.conf42.com/blog/2023-05-18-ml-time-to-get-serious.md): Time to get serious
+
+## November 2026
 - [Stop benchmarking vector databases on speed, build better vectors](https://www.conf42.com/blog/ml2023/vector-ops-one-vector-many-signals.md) (Conf42 Machine Learning 2023): Daniel Svonava (Superlinked) at Conf42 Machine Learning 2023 on packing recency, popularity and topic into one vector for search and recommendations
 - [The cloud isn't broken, it just needs an edge for its ML models](https://www.conf42.com/blog/ml2023/mlops-at-the-edge-cloud-needs-friends.md) (Conf42 Machine Learning 2023): Alejandro Cantos (Barbara) at Conf42 Machine Learning 2023 on when ML models belong at the edge, and what it takes to run MLOps across thousands of devices.
 - [For now turns into forever, so make admin access expire](https://www.conf42.com/blog/sre2023/just-in-time-access-replaces-admin-accounts.md) (Conf42 Site Reliability Engineering 2023): Travis Rodgers (Teleport) at Conf42 Site Reliability Engineering 2023 on replacing standing admin accounts with approved, expiring just-in-time access
+
+## May 2023
 - [Three words: Site. Reliability. Engineering.](https://www.conf42.com/blog/2023-05-04-sre-event.md): No introduction needed
 
-## April 2023
+## November 2026
 - [Skip the paid speech API, call whisper.cpp from Go](https://www.conf42.com/blog/golang2023/whisper-cpp-go-bindings-transcription.md) (Conf42 Golang 2023): Pratim Bhosale (SurrealDB) at Conf42 Golang 2023 on building an open source transcription CLI in Go with whisper.cpp and its Go bindings
-- [They fly now?](https://www.conf42.com/blog/2023-04-20-golang-is-here.md): What the actual...
-- [Reorder three struct fields, save eight megabytes: Go micro-optimisations](https://www.conf42.com/blog/golang2023/squeezing-go-functions-benchmark-first.md) (Conf42 Golang 2023): Jesus Espino (Mattermost) at Conf42 Golang 2023 on benchmark-first Go micro-optimisations, from early returns to escape analysis and goroutine counts
 
-## March 2023
+## April 2023
+- [They fly now?](https://www.conf42.com/blog/2023-04-20-golang-is-here.md): What the actual...
+
+## November 2026
+- [Reorder three struct fields, save eight megabytes: Go micro-optimisations](https://www.conf42.com/blog/golang2023/squeezing-go-functions-benchmark-first.md) (Conf42 Golang 2023): Jesus Espino (Mattermost) at Conf42 Golang 2023 on benchmark-first Go micro-optimisations, from early returns to escape analysis and goroutine counts
 - [Kubernetes audit logs only help if you scope them and tie them to a person](https://www.conf42.com/blog/cloud2023/kubernetes-audit-policy-logs-tied-to-identity.md) (Conf42 Cloud Native 2023): Kenneth DuMez (Teleport) at Conf42 Cloud Native 2023 on scoping the Kubernetes audit policy, centralising logs and tying every event to an identity
 - [When QA has less than one environment, give everyone their own](https://www.conf42.com/blog/cloud2023/environments-as-a-service-remote-dev-debug.md) (Conf42 Cloud Native 2023): Sorin Dumitrescu (Bunnyshell) at Conf42 Cloud Native 2023 on environments as a service, from Docker Compose to remote development and debugging in Kubernetes
 - [ChatGPT as the pair programmer for your runbook automations](https://www.conf42.com/blog/cloud2023/chatgpt-pair-programmer-runbook-actions.md) (Conf42 Cloud Native 2023): Doug Sillars (unSkript) at Conf42 Cloud Native 2023 on growing runbooks into automations, with ChatGPT drafting the Python actions that get you there
@@ -1861,18 +2031,26 @@
 - [Sort every file into binary, configuration or data, then containerise the VM](https://www.conf42.com/blog/cloud2023/evolute-bcd-vm-to-container-framework.md) (Conf42 Cloud Native 2023): Kristopher Francisco (Evolute) at Conf42 Cloud Native 2023 on the BCD framework and ML-driven VM-to-container migration with Evolute Migrate
 - [Gcore moved managed Kubernetes off Magnum and ran control planes as pods](https://www.conf42.com/blog/cloud2023/cluster-api-control-plane-as-pods.md) (Conf42 Cloud Native 2023): Andrei Novoselov (Gcore) at Conf42 Cloud Native 2023 on replacing OpenStack Magnum with Cluster API and control planes as pods in a service cluster
 - [Some of the fires we fight in production we set ourselves](https://www.conf42.com/blog/cloud2023/arsonist-firefighter-prevent-incidents.md) (Conf42 Cloud Native 2023): Einat Mahat (Skai) at Conf42 Cloud Native 2023 on seven ways developers can prevent production incidents instead of heroically putting them out
+
+## March 2023
 - [Keep your head in the Cloud!](https://www.conf42.com/blog/2023-03-09-hop-on-the-cloud-nine-with-us.md): Kick start this spring with some fresh learning
+
+## November 2026
 - [A houseplant, four sensors and InfluxDB replicating from edge to cloud](https://www.conf42.com/blog/python2023/plant-buddy-influxdb-edge-replication.md) (Conf42 Python 2023): Anais Dotis-Georgiou (InfluxData) at Conf42 Python 2023 on building a plant monitoring app with InfluxDB, Telegraf, Flask and edge to cloud replication
 - [Encrypt the input, run the model in an enclave nobody can peek into](https://www.conf42.com/blog/python2023/confidential-computing-nitro-enclaves-onnx.md) (Conf42 Python 2023): Justin Patriquin (Cape Privacy) at Conf42 Python 2023 on confidential computing with AWS Nitro Enclaves, demoed with an ONNX image classifier and PyCape
-- [Snap! Python again?](https://www.conf42.com/blog/2023-03-09-python-event-discover-the-unknown.md): Discovering things you never knew you wanted to know!
-- [Six questions that tell you whether you need a time series database](https://www.conf42.com/blog/python2023/do-you-need-a-time-series-database.md) (Conf42 Python 2023): Anais Dotis-Georgiou (InfluxData) at Conf42 Python 2023 on what makes time series data different and six questions for picking a time series database
 
-## February 2023
+## March 2023
+- [Snap! Python again?](https://www.conf42.com/blog/2023-03-09-python-event-discover-the-unknown.md): Discovering things you never knew you wanted to know!
+
+## November 2026
+- [Six questions that tell you whether you need a time series database](https://www.conf42.com/blog/python2023/do-you-need-a-time-series-database.md) (Conf42 Python 2023): Anais Dotis-Georgiou (InfluxData) at Conf42 Python 2023 on what makes time series data different and six questions for picking a time series database
 - [Measure resilience coverage like code coverage and let the pipeline roll back](https://www.conf42.com/blog/ce2023/continuous-resilience-chaos-in-pipelines.md) (Conf42 Chaos Engineering 2023): Uma Mukkara (Harness) at Conf42 Chaos Engineering 2023 on continuous resilience, chaos experiments in CD pipelines scored and gated like tests
 - [Turn last quarter's incidents into this sprint's chaos experiments](https://www.conf42.com/blog/ce2023/turn-past-incidents-into-chaos-experiments.md) (Conf42 Chaos Engineering 2023): Benjamin Wilms (Steadybit) at Conf42 Chaos Engineering 2023 on turning past failures into pre-production chaos experiments that run after every deploy
+
+## February 2023
 - [Chaos engineering is back!](https://www.conf42.com/blog/2023-02-15-chaos-engineering-event-love-of-chaos.md): For the love of chaos
 
-## January 2023
+## November 2026
 - [Day-one observability for microservices, built from open source only](https://www.conf42.com/blog/devops2023/open-source-observability-stack-odigos-grafana.md) (Conf42 DevOps 2023): Shubham Srivastava (Zenduty) at Conf42 DevOps 2023 on wiring Odigos, Prometheus, Loki, Tempo and Grafana into day-one observability without code changes
 - [Buying a treadmill doesn't make you a runner, or a DevOps team](https://www.conf42.com/blog/devops2023/buying-a-treadmill-devops-culture.md) (Conf42 DevOps 2023): Christopher Harrison (GitHub) at Conf42 DevOps 2023 on changing team culture, not just tools - ask why, pick champions and a pilot, add habits
 - [Contract tests tell you which breaking changes aren't breaking](https://www.conf42.com/blog/devops2023/pact-contract-tests-safe-breaking-changes.md) (Conf42 DevOps 2023): Frank Kilcommins (SmartBear) at Conf42 DevOps 2023 on bi-directional contract testing with Pact and OpenAPI to evolve microservice APIs safely
@@ -1880,10 +2058,14 @@
 - [Microservices can share code, if the coupling is the point](https://www.conf42.com/blog/devops2023/service-chassis-appropriate-coupling-reuse.md) (Conf42 DevOps 2023): Travis Gosselin (SPS Commerce) at Conf42 DevOps 2023 on when microservices should share code, the rule of three, and service templates and chassis
 - [Your GitHub Actions secret is already in 13 places](https://www.conf42.com/blog/devops2023/github-actions-secrets-short-lived-certs.md) (Conf42 DevOps 2023): Kenneth DuMez (Teleport) at Conf42 DevOps 2023 on replacing static GitHub Actions secrets with short-lived certificates from Teleport Machine ID
 - [From chroot to Codespaces, the long war on works-on-my-machine](https://www.conf42.com/blog/devops2023/codespaces-ends-works-on-my-machine.md) (Conf42 DevOps 2023): Rizel Scarlett (GitHub) at Conf42 DevOps 2023 on why developers code inside containers and how GitHub Codespaces turns dev containers into config as code
+
+## January 2023
 - [Let's welcome the new year with DevOps!](https://www.conf42.com/blog/2023-01-23-devops-first-event-of-the-year.md): We're so glad to see you
 
 ## December 2022
 - [The first event of its kind - Web 3.0 2022!](https://www.conf42.com/blog/2022-12-15-web3-the-last-event-of-the-year.md): Join us for the last event of the year
+
+## November 2026
 - [Ten thousand findings at release, or one or two per commit?](https://www.conf42.com/blog/devsecops2022/ten-thousand-findings-or-one-per-commit.md) (Conf42 DevSecOps 2022): Stefania Chaplin (GitLab) at Conf42 DevSecOps 2022 on moving security scans into the developer's merge request, with culture first and tools second
 - [Test the feature flag when it's off, not just when it's on](https://www.conf42.com/blog/devsecops2022/smart-feature-flags-appconfig-powertools.md) (Conf42 DevSecOps 2022): Ran Isenberg (CyberArk) at Conf42 DevSecOps 2022 on rule-based feature flags with AWS AppConfig and Lambda Powertools, from dev to retirement
 - [Your supply chain is 46% unpaid volunteers](https://www.conf42.com/blog/devsecops2022/open-source-maintainers-are-your-supply-chain.md) (Conf42 DevSecOps 2022): Floor Drees (Aiven) at Conf42 DevSecOps 2022 on why scanning is not enough and open source sustainability is a security problem
@@ -1896,9 +2078,11 @@
 - [OpenTelemetry already sees your code in prod. Nobody looks](https://www.conf42.com/blog/devsecops2022/opentelemetry-feedback-loop-developers-skip.md) (Conf42 DevSecOps 2022): Roni Dover (Digma) at Conf42 DevSecOps 2022 on turning free OpenTelemetry data into continuous feedback developers actually use while coding
 - [You can't SSH into a container that died an hour ago](https://www.conf42.com/blog/devsecops2022/logs-as-the-devsecops-source-of-truth.md) (Conf42 DevSecOps 2022): Arfan Sharif (CrowdStrike) at Conf42 DevSecOps 2022 on centralised log management as the shared source of truth for dev, ops and security teams
 - [Every dependency is code you outsourced to a stranger](https://www.conf42.com/blog/devsecops2022/every-dependency-is-outsourced-code.md) (Conf42 DevSecOps 2022): Ixchel Ruiz (JFrog) at Conf42 DevSecOps 2022 on vetting dependencies before you add them, and keeping the alerts that follow down to what matters
+
+## December 2022
 - [The DevSecOps event is here!](https://www.conf42.com/blog/2022-12-01-the-festive-vibe-with-devsecops.md): Feel the festive vibe with the best combo!
 
-## November 2022
+## November 2026
 - [When every S3 bucket fails the CIS benchmark, the benchmark tells you nothing](https://www.conf42.com/blog/devsecops2022/when-every-s3-bucket-fails-cis.md) (Conf42 DevSecOps 2022): Chris Webber (Open Raven) at Conf42 DevSecOps 2022 on prioritising S3 risk by what data is inside, who can write to it, and what you can delete
 - [Two researchers, one week, and the servers behind Composer and PEAR](https://www.conf42.com/blog/devsecops2022/taking-over-php-package-manager-backends.md) (Conf42 DevSecOps 2022): Thomas Chauchefoin and Paul Gerste (SonarSource) at Conf42 DevSecOps 2022 on how they took over the PHP package registries Packagist and PEAR
 - [An SBOM only matters when it can quarantine something](https://www.conf42.com/blog/devsecops2022/sbom-to-quarantine-syft-grype-cosign.md) (Conf42 DevSecOps 2022): Ciara Carey (Cloudsmith) at Conf42 DevSecOps 2022 on when to generate SBOMs, where to host them, and a Syft, Grype and cosign workflow that quarantines images
@@ -1910,23 +2094,33 @@
 - [A free invite-only site, and the Airtable injection hiding in it](https://www.conf42.com/blog/js2022/nextjs-airtable-invite-site-formula-injection.md) (Conf42 JavaScript 2022): Luciano Mammino (fourTheorem) at Conf42 JavaScript 2022 on a zero-cost invite site with Next.js, Vercel and Airtable, plus the formula injection to avoid
 - [If customers report your JavaScript errors, they are your monitoring](https://www.conf42.com/blog/js2022/your-customers-are-your-error-monitoring.md) (Conf42 JavaScript 2022): Finbar Fleming (Rollbar) at Conf42 JavaScript 2022 on why client-side errors go unseen in production and how error monitoring shortens the fix
 - [Generate your TypeScript types from the GraphQL schema](https://www.conf42.com/blog/js2022/typescript-graphql-end-to-end-type-safety.md) (Conf42 JavaScript 2022): Roy Derks (StepZen) at Conf42 JavaScript 2022 on end-to-end type safety by generating TypeScript types and hooks from a GraphQL schema
+
+## November 2022
 - [The language of Aliens](https://www.conf42.com/blog/2022-11-13-java-script-2022-the-alien-language.md): The final countdown to the Java Script 2022 event!
 
-## October 2022
+## November 2026
 - [Your APM ships raw spans home to compute a latency number](https://www.conf42.com/blog/kubenative2022/apm-should-decide-at-the-edge.md) (Conf42 Kube Native 2022): Shahar Azulay (groundcover) at Conf42 Kube Native 2022 on why centralised APM can't scale with microservices and how eBPF moves decisions to the edge.
-- [Explore the magic world of Kubernetes!](https://www.conf42.com/blog/2022-10-20-make-the-kubernetes-hippo-happy.md): Make the hippo happy and check out our talks!
-- [Microservices broke the inner loop, so move it into the cluster](https://www.conf42.com/blog/kubenative2022/microservices-broke-the-inner-loop.md) (Conf42 Kube Native 2022): Arsh Sharma (Okteto) at Conf42 Kube Native 2022 on why microservices made local dev miserable and how cloud dev environments restore hit-save feedback.
 
-## September 2022
+## October 2022
+- [Explore the magic world of Kubernetes!](https://www.conf42.com/blog/2022-10-20-make-the-kubernetes-hippo-happy.md): Make the hippo happy and check out our talks!
+
+## November 2026
+- [Microservices broke the inner loop, so move it into the cluster](https://www.conf42.com/blog/kubenative2022/microservices-broke-the-inner-loop.md) (Conf42 Kube Native 2022): Arsh Sharma (Okteto) at Conf42 Kube Native 2022 on why microservices made local dev miserable and how cloud dev environments restore hit-save feedback.
 - [Merge queues, from 50 hours to under one: treat main as parallel universes](https://www.conf42.com/blog/im2022/merge-queues-parallel-universes-of-main.md) (Conf42 Incident Management 2022): Ankit Jain (Aviator Technologies) at Conf42 Incident Management 2022 on merge queue strategies that keep a busy monorepo's main branch green.
 - [The bug that shipped because main didn't mean production](https://www.conf42.com/blog/im2022/debriefs-fix-the-process-not-people.md) (Conf42 Incident Management 2022): Amir Shaked (HUMAN) at Conf42 Incident Management 2022 on blameless debriefs that fix processes, not people, and the follow-up that makes them stick.
 - [A crowded incident room is slower, not safer](https://www.conf42.com/blog/im2022/lean-incident-room-beats-all-hands.md) (Conf42 Incident Management 2022): Nick Mason and Emily Arnott (Blameless) at Conf42 Incident Management 2022 on why crowded incidents slow down and how types, roles and comms keep teams lean.
 - [A game day without a hypothesis is just breaking things](https://www.conf42.com/blog/im2022/game-days-need-a-hypothesis.md) (Conf42 Incident Management 2022): Mandi Walls (PagerDuty) at Conf42 Incident Management 2022 on running game days as deliberate incident-response practice, with goals, hypotheses and follow-up.
 - [Five ways to organise incident response, and none is always right](https://www.conf42.com/blog/im2022/five-ways-to-organise-incident-response.md) (Conf42 Incident Management 2022): Kurt Andersen (Blameless) at Conf42 Incident Management 2022 on the work inside every incident and five ways to organise it, from pass-the-baton to ICS.
+
+## September 2022
 - [Did someone say “incident management”?](https://www.conf42.com/blog/2022-09-29-incident-management.md): Panels, keynotes and so much more!
+
+## November 2026
 - [Prepare for the incidents your risk table predicts, not the last page](https://www.conf42.com/blog/im2022/prepare-for-incidents-by-risk-not-memory.md) (Conf42 Incident Management 2022): Jeff Nickoloff (Gremlin) at Conf42 Incident Management 2022 on picking which failures to prepare for by probability times severity, scored consistently.
 - [The support person yelling in your incident channel is on your side](https://www.conf42.com/blog/im2022/incidents-are-customer-empathy-training.md) (Conf42 Incident Management 2022): Ryan McDonald (FireHydrant) at Conf42 Incident Management 2022 on using incidents to build customer empathy, partner with support and widen retros.
 - [An incident is when someone has to drop everything](https://www.conf42.com/blog/im2022/incident-is-when-someone-drops-everything.md) (Conf42 Incident Management 2022): Nishant Roy (Pinterest) at Conf42 Incident Management 2022 on defining incidents, the runner and manager roles, blameless postmortems and what to measure.
+
+## September 2022
 - [Jeli.io <> Conf42 Incident Management 2022](https://www.conf42.com/blog/2022-09-22-jeli-im-sponsor-announcement.md): Not Incidents. ‍Opportunities.
 - [SREday 2022 - first in-person conference of its kind!](https://www.conf42.com/blog/2022-09-05-you-are-invited.md): You’re so invited!
 - [Rustlang 2022 event is here!](https://www.conf42.com/blog/2022-09-01-the-power-of-rust.md): Appreciate the power of rust
@@ -1936,6 +2130,8 @@
 
 ## June 2022
 - [Step into the Quantum World with us today!](https://www.conf42.com/blog/2022-06-29-quantum-world-2022.md): The size does matter
+
+## November 2026
 - [Four golden signals, one Grafana dashboard and a cat generator](https://www.conf42.com/blog/sre2022/golden-signals-and-a-cat-generator.md) (Conf42 Site Reliability Engineering 2022): Michael McAllister (Teleport) at Conf42 Site Reliability Engineering 2022 on latency, traffic, errors and saturation as the starting point for actionable monitoring
 - [DORA's four metrics are two about speed and two about stability](https://www.conf42.com/blog/sre2022/dora-metrics-speed-versus-stability.md) (Conf42 Site Reliability Engineering 2022): Cristina Buenahora (Cortex) at Conf42 Site Reliability Engineering 2022 on the four DORA metrics, what drags each one down and how to measure them with tools you have
 - [Your incident hero is hiding the need for incident management](https://www.conf42.com/blog/sre2022/incident-heroes-should-pass-the-ball.md) (Conf42 Site Reliability Engineering 2022): Malcolm Preston (FireHydrant) at Conf42 Site Reliability Engineering 2022 on why the 2am incident hero should pass the ball, and three steps to start
@@ -1943,34 +2139,44 @@
 - [Give every Terraform plan a blast-radius score and let OPA say no](https://www.conf42.com/blog/sre2022/opa-blast-radius-score-for-terraform.md) (Conf42 Site Reliability Engineering 2022): Peter ONeill (Styra) at Conf42 Site Reliability Engineering 2022 on gating terraform apply with Open Policy Agent and Rego in a GitHub Actions pipeline
 - [When Holt-Winters couldn't answer the CEO, a learning team could](https://www.conf42.com/blog/sre2022/learning-team-beat-holt-winters.md) (Conf42 Site Reliability Engineering 2022): Kurt Andersen (Blameless) at Conf42 Site Reliability Engineering 2022 on how a LinkedIn learning team answered the CEO's metric questions years before tooling could
 - [You can't build four nines on top of three nines](https://www.conf42.com/blog/sre2022/four-nines-on-three-nines-disappoints.md) (Conf42 Site Reliability Engineering 2022): Kolton Andrus (Gremlin) at Conf42 Site Reliability Engineering 2022 on reliability basics - expect failure, keep it simple, test redundancy and dependencies for real
+
+## June 2022
 - [Are you ready for SRE to get serious?](https://www.conf42.com/blog/2022-06-08-sre-getting-serious.md): We have over 30 talks for you
 
-## May 2022
+## November 2026
 - [Greenfield labeling buys volume, brownfield labeling buys quality](https://www.conf42.com/blog/ml2022/greenfield-volume-brownfield-label-quality.md) (Conf42 Machine Learning 2022): Johannes Hotter (Kern) at Conf42 Machine Learning 2022 on weak supervision for new labeling projects and confident learning to find label errors in old ones
 - [Your loan model's labels arrive in a year, so estimate its accuracy now](https://www.conf42.com/blog/ml2022/estimate-performance-before-labels-arrive.md) (Conf42 Machine Learning 2022): Wojtek Kuberski (NannyML) at Conf42 Machine Learning 2022 on catching silent model failures by estimating performance without ground truth
 - [Treat organisational change as small experiments, and let AI read the results](https://www.conf42.com/blog/ml2022/ai-speeds-up-agile-change-experiments.md) (Conf42 Machine Learning 2022): Felice Pescatore (Inspearit) at Conf42 Machine Learning 2022 on Intelligent Business Agility, using AI to pick and measure small organisational changes faster
 - [Start from a pretrained model, train only when it fails you](https://www.conf42.com/blog/ml2022/pretrained-model-first-training-last.md) (Conf42 Machine Learning 2022): Julien Simon (Hugging Face) at Conf42 Machine Learning 2022 on Deep Learning 2.0, where a pretrained Transformer and a business KPI come before any training
 - [Machines give answers, people still have to ask the questions](https://www.conf42.com/blog/ml2022/machines-answer-people-ask-questions.md) (Conf42 Machine Learning 2022): Jesus Saldana Gonzalez (Globant) at Conf42 Machine Learning 2022 on why machine learning displaces tasks rather than jobs, from GitHub Copilot to DALL-E
+
+## May 2022
 - [It’s Machine Learning Time!](https://www.conf42.com/blog/2022-05-18-machine-learning-stronger-than-ever.md): Stronger than ever
 
-## April 2022
+## November 2026
 - [High availability survives a zone; fault tolerance survives the region](https://www.conf42.com/blog/cloud2022/multi-region-aws-checklist-layer-by-layer.md) (Conf42 Cloud Native 2022): Ana Van Straaten (Globant) at Conf42 Cloud Native 2022 on taking a single-region AWS service multi-region, layer by layer
 - [Rolling back a distributed saga from inside an Envoy filter](https://www.conf42.com/blog/cloud2022/saga-rollback-inside-envoy-filter.md) (Conf42 Cloud Native 2022): Alparslan Avci (Zapata Computing) at Conf42 Cloud Native 2022 on running saga compensation in an Istio Envoy filter, with Hazelcast holding the state
 - [Canary each feature behind its own flag, then delete the flag](https://www.conf42.com/blog/cloud2022/canary-each-feature-behind-its-own-flag.md) (Conf42 Cloud Native 2022): Hammad Mushtaq (Blameless) at Conf42 Cloud Native 2022 on staging releases to 25% of customers per sprint with feature flags, and picking the right canary group
 - [Your VPN is a moat, and the bears are already inside](https://www.conf42.com/blog/cloud2022/vpn-is-a-moat-zero-trust-access.md) (Conf42 Cloud Native 2022): Nick Bergam (Teleport) at Conf42 Cloud Native 2022 on replacing VPNs and shared secrets with zero trust access, short-lived certificates and an access proxy
 - [If banks moved their core to the cloud, your packages can follow](https://www.conf42.com/blog/cloud2022/banks-moved-core-to-cloud-packages-next.md) (Conf42 Cloud Native 2022): Ciara Carey (Cloudsmith) at Conf42 Cloud Native 2022 on why going cloud native is now worth the effort, with banking as the case study
+
+## April 2022
 - [Final countdown to Cloud Native 2022!](https://www.conf42.com/blog/2022-04-25-cloud-native-above-and-beyond.md): Going above and beyond
+
+## November 2026
 - [What Go actually does when you listen on port 0](https://www.conf42.com/blog/golang2022/port-zero-bind-ephemeral-syscalls.md) (Conf42 Golang 2022): Kazuki Higashiguchi (Autify) at Conf42 Golang 2022 on tracing net.Listen down to bind, listen and getsockname, and why port 0 means an ephemeral port
 - [Keep the Go services stable, move the business glue into a workflow](https://www.conf42.com/blog/golang2022/keep-go-core-move-orchestration-to-workflows.md) (Conf42 Golang 2022): Walter Demian Schroeder (Globant) at Conf42 Golang 2022 on keeping core logic in Go microservices and orchestrating business processes as workflows
-
-## March 2022
 - [Scala cold starts of one to two seconds pushed a telecom team to Go](https://www.conf42.com/blog/golang2022/scala-to-go-cold-starts-telephony.md) (Conf42 Golang 2022): Herve Ah-Leung (Smartnumbers) at Conf42 Golang 2022 on moving a fraud prevention team from Scala to Go microservices, and what Go did and did not fix
 - [One Go publisher, one JavaScript MQTT subscriber, same broker](https://www.conf42.com/blog/golang2022/gopher-mqtt-solace-event-mesh.md) (Conf42 Golang 2022): Tamimi (Solace) at Conf42 Golang 2022 on fitting Go into event-driven architecture, from Paho MQTT and Watermill to a multi-protocol broker
 - [A 202 Accepted proves nothing, so Form3 load tests the queue](https://www.conf42.com/blog/golang2022/f1-load-testing-async-in-go.md) (Conf42 Golang 2022): Adelina Simion and Andy Kuszyk (Form3) at Conf42 Golang 2022 on F1, their open source Go load tester for asynchronous systems
 - [TinyGo turns a Go developer into an IoT hobbyist without learning C](https://www.conf42.com/blog/golang2022/tinygo-arduino-dead-plants-and-post.md) (Conf42 Golang 2022): Liam Hampton (Microsoft) at Conf42 Golang 2022 on using TinyGo to put plain Go on an Arduino, from a soil moisture sensor to a letterbox alarm
 - [Deploy apps to Lambda, not fifty single-purpose functions](https://www.conf42.com/blog/golang2022/fiber-on-lambda-apps-not-functions.md) (Conf42 Golang 2022): Savas Ziplies (elipZis) at Conf42 Golang 2022 on running a full Fiber app on AWS Lambda with AWS SAM, one codebase that also runs locally
 - [Andela's pitch to engineers: 175,000 technologists, 96% placed, remote first](https://www.conf42.com/blog/golang2022/andela-remote-first-talent-marketplace.md) (Conf42 Golang 2022): Agnes Muthoni (Andela) at Conf42 Golang 2022 on how Andela screens, matches and places remote engineers from 90+ countries with global companies
+
+## March 2022
 - [Golang event is live!](https://www.conf42.com/blog/2022-03-30-may-the-gophers-be-with-you.md): May the Gophers be with you...
+
+## November 2026
 - [Chaos experiments become a release gate when SLOs decide the result](https://www.conf42.com/blog/ce2022/keptn-slo-quality-gates-chaos-stage.md) (Conf42 Chaos Engineering 2022): Ana Margarita Medina (Gremlin) at Conf42 Chaos Engineering 2022 on continuous reliability with Keptn, SLO quality gates and a chaos stage before production
 - [The chaos experiment doc that held the safe delete command](https://www.conf42.com/blog/ce2022/chaos-experiment-notes-cut-incident-time.md) (Conf42 Chaos Engineering 2022): Paul Marsicovetere (Formidable) at Conf42 Chaos Engineering 2022 on how a documented Kubernetes chaos experiment cut a later production incident short
 - [Black-hole one pod and the bank app shows an engineer error](https://www.conf42.com/blog/ce2022/black-hole-one-pod-then-two.md) (Conf42 Chaos Engineering 2022): Julie Gunderson (Gremlin) at Conf42 Chaos Engineering 2022 on chaos engineering and game days as the Accelerate path to tempo and stability
@@ -1986,7 +2192,7 @@
 - [Two weeks until Chaos Engineering event!](https://www.conf42.com/blog/2022-02-24-embrace-the-power-of-chaos.md): Embrace the power of chaos!
 - [The first edition of Conf42 Mobile is here!](https://www.conf42.com/blog/2022-02-16-are-unicorns-real.md): The latest tech you can have in your pocket!
 
-## January 2022
+## November 2026
 - [TDD works on legacy code once you pin down what already works](https://www.conf42.com/blog/python2022/tdd-legacy-code-characterization-tests-first.md) (Conf42 Python 2022): Gil Zilberfeld (TestinGil) at Conf42 Python 2022 on TDD in messy legacy Python, starting with characterization tests that lock in what works
 - [Rushed cloud migrations skipped the boring security settings](https://www.conf42.com/blog/python2022/cloud-security-basics-teams-skip.md) (Conf42 Python 2022): Radu Vunvulea (Endava) at Conf42 Python 2022 on the simple Azure security fixes rushed pandemic migrations skipped, from preview features to RBAC
 - [Minimum viable security is five jobs in your CI pipeline](https://www.conf42.com/blog/python2022/minimum-viable-security-in-ci.md) (Conf42 Python 2022): David Melamed (Jit) at Conf42 Python 2022 on minimum viable security, wiring Bandit, Gitleaks, Safety, ZAP and an MFA check into GitHub Actions
@@ -1994,11 +2200,13 @@
 - [Security automation starts with knowing how you would attack yourself](https://www.conf42.com/blog/python2022/python-scripts-for-cloud-security.md) (Conf42 Python 2022): Joshua Arvin Lat (NuWorks Interactive Labs) at Conf42 Python 2022 on pragmatic cloud security automation with Python, boto3 and CloudFormation
 - [To learn like a child, get good at falling down](https://www.conf42.com/blog/python2022/fall-down-play-and-stay-curious.md) (Conf42 Python 2022): Rain Leander (Cockroach Labs) at Conf42 Python 2022 on regressing to a child's mindset of falling, bravery, play and curiosity to grow as an engineer
 - [Your data project needs a five-person sprint, not more data](https://www.conf42.com/blog/python2022/data-projects-need-a-sprint-not-more-data.md) (Conf42 Python 2022): Aman Sharma (Twimbit) at Conf42 Python 2022 on why data projects stall and a four-step sprint, plus diagrams, no-code tools and dashboards, to get insights out
+
+## January 2022
 - [Our very first 2022 event!](https://www.conf42.com/blog/2022-01-26-our-very-first-2022-event.md): You just can’t miss it!
 - [Microsoft loves Conf42 Python!](https://www.conf42.com/blog/2022-01-25-microsoft-loves-conf42-python.md): Join us online on January 27th, 2022!
 - [Excited to see you in 2022!](https://www.conf42.com/blog/2022-01-01-happy-new-year.md): Happy New Year to all of our favourite tech geeks!
 
-## December 2021
+## November 2026
 - [The Twitch leak shows nobody cares about your servers, only what they can reach](https://www.conf42.com/blog/devsecops2021/twitch-breach-blast-radius-segment-access.md) (Conf42 DevSecOps 2021): Josh Stella (Fugue) at Conf42 DevSecOps 2021 uses the 2021 Twitch leak to show cloud breach damage is set by IAM segmentation, not by how attackers got in
 - [One Kubernetes policy, written twice - OPA in CI and in the cluster](https://www.conf42.com/blog/devsecops2021/kubernetes-policies-opa-conftest-gatekeeper.md) (Conf42 DevSecOps 2021): Noaa Barki and Shimon Tolts (Datree) at Conf42 DevSecOps 2021 on centralized Kubernetes policy with OPA, Conftest in CI and Gatekeeper at admission
 - [Terraform builds the Lego pieces, Environment as Code builds the toy](https://www.conf42.com/blog/devsecops2021/environment-as-code-above-terraform-runs.md) (Conf42 DevSecOps 2021): Adarsh Shah (CompuZest) at Conf42 DevSecOps 2021 on why scaling IaC breaks down and Environment as Code, a control plane over many Terraform runs
@@ -2008,9 +2216,11 @@
 - [Every place you can hide a secret, and how each one leaks](https://www.conf42.com/blog/devsecops2021/wrongsecrets-every-place-secrets-leak.md) (Conf42 DevSecOps 2021): Jeroen Willemsen (Xebia) at Conf42 DevSecOps 2021 on why no single secrets store is enough, from hard-coded strings to Vault, AWS and Terraform state
 - [Most of your app is other people's code - a first SCA talk](https://www.conf42.com/blog/devsecops2021/sca-101-know-whats-inside-your-apps.md) (Conf42 DevSecOps 2021): Magno Logan (Trend Micro) at Conf42 DevSecOps 2021 on software composition analysis, SBOMs and why open source dependencies are your biggest attack surface
 - [Form3 moved code scanning out of 500 repos and into one place](https://www.conf42.com/blog/devsecops2021/form3-code-insight-central-scanning-every-repo.md) (Conf42 DevSecOps 2021): Adelina Simion and Ross McFarlane (Form3) at Conf42 DevSecOps 2021 on Code Insight, a central GitHub app that scans every PR and every repo nightly
+
+## December 2021
 - [DevSecOps event gift - wrapped for you!](https://www.conf42.com/blog/2021-12-01-christmas-is-coming.md): Only one day away.
 
-## October 2021
+## November 2026
 - [WebAssembly is JavaScript's helper, not its replacement](https://www.conf42.com/blog/js2021/webassembly-ports-cpp-and-go-to-browser.md) (Conf42 JavaScript 2021): Tamas Piros (Cloudinary) at Conf42 JavaScript 2021 on using WebAssembly next to JavaScript, porting a C++ image tool and a Go analyser to the browser
 - [TypeScript strict true is a start, not the whole rulebook](https://www.conf42.com/blog/js2021/typescript-strict-true-is-not-everything.md) (Conf42 JavaScript 2021): Daniel Danielecki (Capgemini) at Conf42 JavaScript 2021 on what each TypeScript strict compiler option catches, and what strict mode still leaves off
 - [Try the framework before you install a state library](https://www.conf42.com/blog/js2021/try-the-framework-before-a-state-library.md) (Conf42 JavaScript 2021): Joshua Arvin Lat (NuWorks Interactive Labs) at Conf42 JavaScript 2021 on when React, Angular and Vue.js apps really need Redux, NgRx or Vuex.
@@ -2023,30 +2233,38 @@
 - [Good work rarely gets you promoted on its own. Visibility does](https://www.conf42.com/blog/js2021/raise-your-profile-to-get-promoted.md) (Conf42 JavaScript 2021): Lauren Hayward Schaefer (MongoDB) at Conf42 JavaScript 2021 on why developers must raise their profile to get promoted, and ten ways to do it
 - [Your Electron app feels off because of eight small details](https://www.conf42.com/blog/js2021/electron-app-feel-native-on-every-os.md) (Conf42 JavaScript 2021): Kilian Valkhof (Polypane) at Conf42 JavaScript 2021 on the eight details that make an Electron app feel native on Windows, macOS and Linux.
 - [Seven browser APIs that let a web app act like a native one](https://www.conf42.com/blog/js2021/browser-apis-close-native-gap.md) (Conf42 JavaScript 2021): Francesco Leardini (Trivadis) at Conf42 JavaScript 2021 on browser APIs from Screen Wake Lock to Contact Picker that close the gap with native apps
+
+## October 2021
 - [JavaScript 2021 is ready!](https://www.conf42.com/blog/2021-10-27-java-script-event.md): Come and see what's on the table.
+
+## November 2026
 - [SSH keys never expire, and OpenSSH certificates have existed since 2010](https://www.conf42.com/blog/sre2021/ssh-certificates-expire-keys-dont.md) (Conf42 Site Reliability Engineering 2021): Allen Vailliencourt (Teleport) at Conf42 SRE 2021 on why short-lived SSH certificates beat public keys, with a ssh-keygen and bastion demo.
 - [Set the SLO, then break things on purpose to see if it holds](https://www.conf42.com/blog/sre2021/slos-and-chaos-engineering-reduce-trauma.md) (Conf42 Site Reliability Engineering 2021): Julie Gunderson (Gremlin) and Mandi Walls (PagerDuty) at Conf42 Site Reliability Engineering 2021 on SLOs as team tools and chaos experiments that test them
 - [During a major incident, the incident commander outranks the CEO](https://www.conf42.com/blog/sre2021/incident-commander-outranks-the-ceo.md) (Conf42 Site Reliability Engineering 2021): Quintessence Anx (PagerDuty) at Conf42 Site Reliability Engineering 2021 on the incident command system, its roles, and why a wrong call beats no call
 - [Multi-zone is the sweet spot of high availability, and physics explains why](https://www.conf42.com/blog/sre2021/five-levels-of-high-availability-trade-offs.md) (Conf42 Site Reliability Engineering 2021): Rafal Leszko (Hazelcast) at Conf42 Site Reliability Engineering 2021 on five high availability levels and what each costs in latency and consistency
 - [Your dashboards observe SLOs, chaos experiments validate them](https://www.conf42.com/blog/sre2021/chaos-as-continuous-slo-validation.md) (Conf42 Site Reliability Engineering 2021): Uma Mukkara (Chaos Native) at Conf42 SRE 2021 on validating SLOs continuously with scheduled chaos experiments and LitmusChaos probes.
-
-## September 2021
 - [The scarce resource in incident management is the responder](https://www.conf42.com/blog/sre2021/sustainable-incident-management-for-responders.md) (Conf42 Site Reliability Engineering 2021): Ajuna Kyaruzi (Datadog) at Conf42 Site Reliability Engineering 2021 on making incident response sustainable for the people on call, not just fast
 - [Logs could not find it, a Jaeger trace found an uncached key](https://www.conf42.com/blog/sre2021/staircase-traces-and-an-uncached-key.md) (Conf42 Site Reliability Engineering 2021): Dotan Horovits (Logz.io) at Conf42 Site Reliability Engineering 2021 on how distributed tracing found two latency bugs that logs had hidden for years
 - [When Mr. Fixit quits, ownership and runbooks are all you have](https://www.conf42.com/blog/sre2021/mr-fixit-quits-ownership-runbooks.md) (Conf42 Site Reliability Engineering 2021): Cristina Buenahora Bustamante (Cortex) at Conf42 SRE 2021 on spreading the SRE mindset through ownership, runbooks, blameless retros and tech debt as debt.
 - [Infrastructure as code inherits the bugs of both infrastructure and code](https://www.conf42.com/blog/sre2021/iac-pitfalls-defaults-dry-and-state-size.md) (Conf42 Site Reliability Engineering 2021): Tim Davis (env0) at Conf42 Site Reliability Engineering 2021 on IaC pitfalls, from framework lock-in and silent defaults to giant Terraform state files
 - [Nineteen services, zero calls between them, and nobody paged at 3 a.m.](https://www.conf42.com/blog/sre2021/event-driven-services-with-zero-dependencies.md) (Conf42 Site Reliability Engineering 2021): Daniel Selans (Batch) at Conf42 Site Reliability Engineering 2021 on event-driven design as the route to self-healing services with tiny failure domains
 - [If developers can deploy, let them roll back](https://www.conf42.com/blog/sre2021/developers-who-deploy-should-roll-back.md) (Conf42 Site Reliability Engineering 2021): Itiel Shwartz (Komodor) at Conf42 SRE 2021 on getting developers to troubleshoot Kubernetes themselves - buy-in, training, tools and permissions.
+
+## September 2021
 - [Site Reliability Engineering 2021 is here!](https://www.conf42.com/blog/2021-09-30-an-elephant-in-the-room.md): An elephant in the blameless war room.
+
+## November 2026
 - [Somebody has to get fired, right? Answering the blameful executive](https://www.conf42.com/blog/sre2021/someone-has-to-get-fired-right.md) (Conf42 Site Reliability Engineering 2021): Emily Arnott and Christina Tan (Blameless) at Conf42 SRE 2021 on answering an executive who demands blame, and when accountability is due.
 - [An 80% SLO is a feature, if it is the one your users agreed to](https://www.conf42.com/blog/sre2021/slos-stop-gold-plating-account-vending.md) (Conf42 Site Reliability Engineering 2021): Josh Armitage (Contino) at Conf42 Site Reliability Engineering 2021 on SLOs as the lean cure for gold-plating, shown on AWS landing zone account vending
 - [Autoscaling won't save you when the database is the bottleneck](https://www.conf42.com/blog/sre2021/pragmatic-sre-tips-kubernetes-in-the-cloud.md) (Conf42 Site Reliability Engineering 2021): Joshua Arvin Lat (NuWorks Interactive Labs) at Conf42 Site Reliability Engineering 2021 on pragmatic SRE habits for running Kubernetes on AWS
 - [Global uptime checks take an afternoon to set up and weeks to design](https://www.conf42.com/blog/sre2021/multi-region-uptime-checks-design-first.md) (Conf42 Site Reliability Engineering 2021): Andrei Danilov (Typeform) at Conf42 SRE 2021 on designing multi-location availability monitoring - which locations, how often, what fails, who reacts.
 - [The MTTR worth tracking is mean time to retro](https://www.conf42.com/blog/sre2021/mttr-means-mean-time-to-retro.md) (Conf42 Site Reliability Engineering 2021): Robert Ross (FireHydrant) at Conf42 SRE 2021 on five pragmatic incident response tips, from retros for small incidents to clear service ownership.
 - [Automate the toil, then climb from scripts to automation you only see as a metric](https://www.conf42.com/blog/sre2021/automation-ladder-from-scripts-to-metrics.md) (Conf42 Site Reliability Engineering 2021): Mandi Walls (PagerDuty) at Conf42 Site Reliability Engineering 2021 on what makes good automation, idempotency, and a maturity ladder for reducing toil
+
+## September 2021
 - [k6 <> Conf42 SRE 2021](https://www.conf42.com/blog/2021-09-14-k6-sponsor-announcement.md): The best developer experience for load testing is provided by our Gold Sponsor
 
-## July 2021
+## November 2026
 - [Why keyword search can't find a wine for your seafood dinner](https://www.conf42.com/blog/ml2021/weaviate-vector-search-wine-for-seafood.md) (Conf42 Machine Learning 2021): Laura Ham (SeMI Technologies) at Conf42 Machine Learning 2021 on Weaviate, the open source vector search engine, with live semantic and question-answering queries
 - [Teaching SageMaker BlazingText Tamil from a Wikipedia dump](https://www.conf42.com/blog/ml2021/tamil-word-embeddings-sagemaker-blazingtext.md) (Conf42 Machine Learning 2021): Dinesh Subramani (AWS) at Conf42 Machine Learning 2021 on learning Tamil word embeddings with the SageMaker BlazingText algorithm, from wiki dump to endpoint
 - [A SageMaker notebook a bank will sign off, built from guardrails](https://www.conf42.com/blog/ml2021/sagemaker-guardrails-regulated-ml-environment.md) (Conf42 Machine Learning 2021): Suraj Muraleedharan (AWS) at Conf42 Machine Learning 2021 on private-VPC SageMaker, Service Catalog products and SCP guardrails for regulated ML teams
@@ -2059,27 +2277,33 @@
 - [Responsible AI in health starts with asking whether you need AI at all](https://www.conf42.com/blog/ml2021/responsible-ai-health-should-we-do-it.md) (Conf42 Machine Learning 2021): Tempest van Schaik (Microsoft) at Conf42 Machine Learning 2021 on turning responsible AI principles into review questions and fairness tooling for health
 - [Twenty models on a service built for one, and other deployment lessons](https://www.conf42.com/blog/ml2021/ml-deployment-mistakes-twenty-models-one-service.md) (Conf42 Machine Learning 2021): Marianna Diachuk (Restream) at Conf42 Machine Learning 2021 on five ML deployment mistakes: scaling, solo ownership, silos, no tests and no monitoring
 - [A contact centre that knows you are about to churn before you say so](https://www.conf42.com/blog/ml2021/amazon-connect-churn-aware-call-routing.md) (Conf42 Machine Learning 2021): Asif Mujawar (AWS) at Conf42 Machine Learning 2021 on Amazon Connect with Lex, Kendra, SageMaker and Neptune for churn-aware routing and agent matching
+
+## July 2021
 - [Machine Learning 2021 kicks off tomorrow!](https://www.conf42.com/blog/2021-07-28-ml-kicks-off-tomorrow.md): There is no cat.
 
-## June 2021
+## November 2026
 - [Passwordless auth for a Go API, one bearer-token middleware at a time](https://www.conf42.com/blog/golang2021/did-tokens-protect-go-api-routes.md) (Conf42 Golang 2021): Mohammad Shahbaz Alam (Magic) at Conf42 Golang 2021 on protecting Go API routes with signed decentralized identity tokens instead of passwords
 - [Six tiny Go services that run a team's release process](https://www.conf42.com/blog/golang2021/small-go-services-automate-gitlab-devops.md) (Conf42 Golang 2021): Oliver Fuerst (Restorepoint) at Conf42 Golang 2021 on the small single-binary Go tools that automate releases, GitLab issues, data race reports and library tags
 - [WaitGroup, mutex, atomic or channel? Match the primitive to the job](https://www.conf42.com/blog/golang2021/go-concurrency-primitives-which-job.md) (Conf42 Golang 2021): Piyush Verma (Last9.io) at Conf42 Golang 2021 on which Go concurrency primitive solves which problem, and the copy and channel mistakes that bite
+
+## June 2021
 - [Golang event is live!](https://www.conf42.com/blog/2021-06-24-golang-is-live.md): Say hello to gophers from around the world!
+
+## November 2026
 - [Mattermost's database store is an onion of embedded Go structs](https://www.conf42.com/blog/golang2021/struct-embedding-store-layers-mattermost.md) (Conf42 Golang 2021): Jesus Espino (Mattermost) at Conf42 Golang 2021 on stacking cache, retry, search and timer layers over one store interface with struct embedding
 - [No QA team? Borrow quality management from the factory floor](https://www.conf42.com/blog/golang2021/quality-without-a-qa-team-tqm.md) (Conf42 Golang 2021): Dana Scheider (Envato) at Conf42 Golang 2021 on running software quality without dedicated QA staff, using Total Quality Management ideas
-
-## May 2021
 - [Ten rules for ML engineering, starting with the apples you can't count](https://www.conf42.com/blog/python2021/ml-engineering-ten-rules-python.md) (Conf42 Python 2021): Joshua Arvin Lat (NuWorks Interactive Labs) at Conf42 Python 2021 on ten practices for building ML systems in Python, from coding rules to SageMaker
 - [Fix your dtypes, chain everything, and stop calling apply](https://www.conf42.com/blog/python2021/idiomatic-pandas-types-chains-no-apply.md) (Conf42 Python 2021): Matt Harrison (MetaSnake) at Conf42 Python 2021 on idiomatic pandas - right types, method chains, no inplace, no apply for maths
 - [What happens when your query language needs a method called and()](https://www.conf42.com/blog/python2021/pythonic-query-language-woqlpy-terminusdb.md) (Conf42 Python 2021): Cheuk Ting Ho (TerminusDB) at Conf42 Python 2021 on designing WOQLpy, a Pythonic client and query language for the TerminusDB graph database
 - [Your web map doesn't need a third-party service, just GeoDjango](https://www.conf42.com/blog/python2021/geodjango-maps-spatialite-to-postgis.md) (Conf42 Python 2021): Paolo Melchiorre (20tab) at Conf42 Python 2021 on building web maps with GeoDjango, from a SpatiaLite file to PostGIS and a bounding-box API
+
+## May 2021
 - [The first edition of Conf42 Python is live!](https://www.conf42.com/blog/2021-05-27-python.md): Snakes and Pandas united
+
+## November 2026
 - [Belonging in a remote team is a workout, not a happy hour](https://www.conf42.com/blog/python2021/remote-belonging-is-like-working-out.md) (Conf42 Python 2021): Najeeb Khan (Teamland) at Conf42 Python 2021 on building belonging in remote teams, stage by stage, with activities chosen for a goal
 - [A calzone explains Python's method resolution order better than the docs](https://www.conf42.com/blog/python2021/python-c3-mro-mixins-calzone.md) (Conf42 Python 2021): Jason C. McDonald (MousePaw Media) at Conf42 Python 2021 on how the C3 MRO resolves multiple inheritance and how to use it for mixins
 - [Almost-equal strings need a score, not a boolean](https://www.conf42.com/blog/python2021/fuzzy-string-matching-jellyfish-fuzzywuzzy.md) (Conf42 Python 2021): Naomi Kriger (Behalf) at Conf42 Python 2021 on comparing almost-identical strings with Jellyfish edit distances and FuzzyWuzzy similarity scores
-
-## April 2021
 - [Your failing Lambda sends email; is that payments or the lunch bot?](https://www.conf42.com/blog/cloud2021/serverless-tracing-three-options-async.md) (Conf42 Cloud Native 2021): Aviad Mor (Lumigo) at Conf42 Cloud Native 2021 on tracing asynchronous serverless systems, comparing CloudWatch and X-Ray, home-brewed IDs and platforms
 - [A pay-per-mile fintech with no servers, not even a jump box](https://www.conf42.com/blog/cloud2021/serverless-fintech-under-100-pounds.md) (Conf42 Cloud Native 2021): Daniel Bass (Zeti) at Conf42 Cloud Native 2021 on building a fintech startup entirely on Azure serverless services, from vehicle telemetry to investor dashboards
 - [Serverless CI with no mocks, three AWS accounts and no extra bill](https://www.conf42.com/blog/cloud2021/serverless-cicd-no-mocks-parallel-accounts.md) (Conf42 Cloud Native 2021): Efi Merdler-Kravitz (Lumigo) at Conf42 Cloud Native 2021 on a 100% serverless CI/CD flow, real-AWS integration tests in parallel, and skipping redeploys
@@ -2094,7 +2318,11 @@
 - [Six places to put a cache in Kubernetes, and how to pick one](https://www.conf42.com/blog/cloud2021/caching-patterns-kubernetes-decision-tree.md) (Conf42 Cloud Native 2021): Rafal Leszko (Hazelcast) at Conf42 Cloud Native 2021 on embedded, client-server, cloud, sidecar and reverse proxy caching, with a decision tree
 - [docker build is a compiler, and BuildKit's LLB is its LLVM IR](https://www.conf42.com/blog/cloud2021/buildkit-is-a-compiler-llb-ir.md) (Conf42 Cloud Native 2021): Adam Gordon Bell (Earthly) at Conf42 Cloud Native 2021 on BuildKit as a compiler with front ends, an IR called LLB and back ends, with live demos
 - [30,000 artifacts, one Mongo document, and every builder waiting on a lock](https://www.conf42.com/blog/cloud2021/addtoset-30000-artifacts-mongo-lock.md) (Conf42 Cloud Native 2021): Rob Zuber (CircleCI) at Conf42 Cloud Native 2021 on three CircleCI incidents where the tools worked as built, just not for CircleCI's case
+
+## April 2021
 - [Explore the endless opportunities of the Cloud-Native!](https://www.conf42.com/blog/2021-04-29-cloud-native.md): It came from the Cloud!
+
+## November 2026
 - [Merge at midnight, ship on Sunday morning - Flagger gates at StackPulse](https://www.conf42.com/blog/cloud2021/puerta-flagger-gates-release-trains.md) (Conf42 Cloud Native 2021): Or Elimelech and Eldad Rudich (StackPulse) at Conf42 Cloud Native 2021 on Puerta, a gating service that extends Flagger with release windows and E2E gates
 - [Skip both lift-and-shift and the rewrite, recompile your Java instead](https://www.conf42.com/blog/cloud2021/middle-path-java-cloud-migration-quarkus.md) (Conf42 Cloud Native 2021): Nicolas Frankel (Hazelcast) at Conf42 Cloud Native 2021 on migrating a legacy JAX-RS app to the cloud with Quarkus and a GraalVM native image
 - [Nobody deletes microservices, so read your traces like a database](https://www.conf42.com/blog/cloud2021/microservices-grow-tracing-data-mocks.md) (Conf42 Cloud Native 2021): Michael Haberman (Aspecto) at Conf42 Cloud Native 2021 on why microservice risk grows with the diagram, and how OpenTelemetry traces can feed docs and mocks
@@ -2103,18 +2331,22 @@
 - [Move cold MongoDB data to S3 and keep querying it with MQL](https://www.conf42.com/blog/cloud2021/cold-iot-data-to-s3-still-queryable.md) (Conf42 Cloud Native 2021): Joe Karlsson (MongoDB) at Conf42 Cloud Native 2021 on archiving cold IoT data to S3 and querying it in place with MongoDB Atlas Data Lake
 - [A CI build is an ambulance, not a race car](https://www.conf42.com/blog/cloud2021/ci-builds-are-an-ambulance.md) (Conf42 Cloud Native 2021): Zan Markan (CircleCI) at Conf42 Cloud Native 2021 on measuring slow builds, then fixing them with resources, test splitting, caching and less scope
 - [A database operator must wipe a disk exactly once and abort a rollout midway](https://www.conf42.com/blog/cloud2021/aerospike-operator-wipe-once-abort-rollouts.md) (Conf42 Cloud Native 2021): Natalie Pistunovich (Aerospike) at Conf42 Cloud Native 2021 on building a Kubernetes operator for a distributed database and the challenges it solved
-
-## March 2021
 - [One blocking call and your reactive Spring app is not reactive](https://www.conf42.com/blog/enterprise2021/one-blocking-call-breaks-reactive-chain.md) (Conf42 Enterprise Software 2021): Nicolas Frankel (Hazelcast) at Conf42 Enterprise Software 2021 on migrating Spring Boot from imperative to reactive in steps, with BlockHound to catch blocking calls
 - [100% coverage, zero assertions, and the mutants that catch it](https://www.conf42.com/blog/enterprise2021/mutation-testing-pit-assertionless-tests.md) (Conf42 Enterprise Software 2021): Rafał Leszko (Hazelcast) at Conf42 Enterprise Software 2021 on mutation testing with PIT, and why code coverage thresholds get gamed
 - [Haskell on the JVM, or how to refactor without the fear](https://www.conf42.com/blog/enterprise2021/eta-haskell-on-the-jvm-refactoring.md) (Conf42 Enterprise Software 2021): Abdu Códigos (Kulkul Technology) at Conf42 Enterprise Software 2021 on why pure FP makes refactoring safe, from Elm in the browser to Eta on the JVM
+
+## March 2021
 - [Enterprise Software lands on Earth!](https://www.conf42.com/blog/2021-03-25-enterprise-software.md): My name is Apache Kafka, but everybody calls me Kafka
+
+## November 2026
 - [Understandability is the metric your team isn't tracking](https://www.conf42.com/blog/enterprise2021/understandability-is-not-observability.md) (Conf42 Enterprise Software 2021): Liran Haimovitch (Rookout) at Conf42 Enterprise Software 2021 on software understandability, how it differs from observability, and five ways to improve it
 - [The logs say the transaction worked. An empty catch block disagrees](https://www.conf42.com/blog/enterprise2021/swallowed-exception-green-logs-on-call.md) (Conf42 Enterprise Software 2021): Tom Granot (Lightrun) at Conf42 Enterprise Software 2021 on what monitoring can't tell an on-call developer, and how to get back to sleep sooner
 - [One GraphQL call instead of two bloated REST calls, live in Quarkus](https://www.conf42.com/blog/enterprise2021/graphql-fixes-over-and-under-fetching.md) (Conf42 Enterprise Software 2021): Phillip Krüger (Red Hat) at Conf42 Enterprise Software 2021 on fixing over- and under-fetching by turning a JAX-RS API into MicroProfile GraphQL
 
 ## February 2021
 - [New website is live!](https://www.conf42.com/blog/2021-02-28-new-website.md): Let us know how you like it!
+
+## November 2026
 - [Chaos engineering needs a microscope and a scalpel, not a hammer](https://www.conf42.com/blog/ce2021/onboarding-chaos-engineering-before-during-after.md) (Conf42 Chaos Engineering 2021): Karolina Rachwał (Nuaware) at Conf42 Chaos Engineering 2021 on onboarding chaos engineering - the business case, build vs buy, first experiments, game days
 - [We made our API twice as fast and paged someone else's on-call](https://www.conf42.com/blog/ce2021/faster-endpoint-paged-someone-else.md) (Conf42 Chaos Engineering 2021): Lisa Karlin Curtis (GoCardless) at Conf42 Chaos Engineering 2021 on why almost any API change can break an integrator, and how to ship them more safely
 - [CrowdSec, or Fail2ban with a crowd-sourced memory](https://www.conf42.com/blog/ce2021/crowdsec-fail2ban-with-shared-memory.md) (Conf42 Chaos Engineering 2021): Thibault Koechlin (CrowdSec) at Conf42 Chaos Engineering 2021 on detecting attacks from logs locally and sharing only blocked IPs to build a crowd-sourced reputation feed
@@ -2125,35 +2357,45 @@
 - [Fear regret more than failure, says Locelle's founder](https://www.conf42.com/blog/ce2021/fear-of-regret-beats-fear-of-failure.md) (Conf42 Chaos Engineering 2021): Humaira Ahmed (Locelle) at Conf42 Chaos Engineering 2021 on fear of failure vs fear of regret - three personal stories and three lessons for women in tech
 - [Blackhole one widget, lose the whole shop](https://www.conf42.com/blog/ce2021/blackhole-one-widget-lose-whole-shop.md) (Conf42 Chaos Engineering 2021): Tammy Bryant (Butow) (Gremlin) at Conf42 Chaos Engineering 2021 on live blackhole and packet-loss attacks against a Kubernetes demo store
 - [Every dismissed notification costs you 25 minutes of focus](https://www.conf42.com/blog/ce2021/alert-noise-costs-25-minutes.md) (Conf42 Chaos Engineering 2021): Quintessence Anx (PagerDuty) at Conf42 Chaos Engineering 2021 on cutting alert noise by sorting sources, urgency and routing, then cleaning up every sprint
+
+## February 2021
 - [Chaos Engineering vol. 2!](https://www.conf42.com/blog/2021-02-25-chaos-engineering-2021.md): Bigger and better in 2021!
+
+## November 2026
 - [14% of developers don't care about security. Run a game day anyway](https://www.conf42.com/blog/ce2021/security-chaos-game-days-for-developers.md) (Conf42 Chaos Engineering 2021): Yury Nino and Jhonnatan Gil Chaves (Aval Digital Labs) at Conf42 Chaos Engineering 2021 on getting developers into security through chaos game days
 - [PagerDuty gives a sev-1 postmortem three business days](https://www.conf42.com/blog/ce2021/pagerduty-postmortem-deadlines-blame-aware.md) (Conf42 Chaos Engineering 2021): Julie Gunderson (PagerDuty) at Conf42 Chaos Engineering 2021 on blameless postmortems - owners, deadlines, cognitive biases and action items that get done
 - [Mitigate first, find the root cause later, and rehearse both with chaos](https://www.conf42.com/blog/ce2021/mitigate-first-root-cause-later.md) (Conf42 Chaos Engineering 2021): Leonid Belkind (StackPulse) at Conf42 Chaos Engineering 2021 on pairing chaos experiments with generic mitigations to restore service before the root cause is known
 - [Cloud native chaos needs GitOps, a hub and Prometheus, says Litmus](https://www.conf42.com/blog/ce2021/litmus-cloud-native-chaos-principles.md) (Conf42 Chaos Engineering 2021): Uma Mukkara (Chaos Native) at Conf42 Chaos Engineering 2021 on five principles for cloud native chaos and how Litmus turns them into Argo workflows
 - [A postmortem can be a detective story or a celebration](https://www.conf42.com/blog/ce2021/five-kinds-of-postmortem.md) (Conf42 Chaos Engineering 2021): Fabricio Buzeto (bxblue) at Conf42 Chaos Engineering 2021 on postmortems beyond failure - five types, from root cause analysis to open problem and celebration
 - [Part-time SRE lost to the backlog, so bol.com went full time](https://www.conf42.com/blog/ce2021/bol-sre-pilot-part-time-failed.md) (Conf42 Chaos Engineering 2021): Bart Enkelaar (bol.com) at Conf42 Chaos Engineering 2021 on a year of SRE failures - the part-time pilot, the 45 SLIs and why buy-in needs every level
-
-## October 2020
 - [A 1997 college graphics exercise, running inside Angular via WebAssembly](https://www.conf42.com/blog/js2020/cpp-to-angular-emscripten-webassembly.md) (Conf42 JavaScript 2020): Alejandro Mercado (KMMX) at Conf42 JavaScript 2020 on compiling old C and C++ with Emscripten and wrapping the result as an Angular service
-
-## September 2020
 - [A visual builder that keeps regenerating your React code, and stays out of your logic](https://www.conf42.com/blog/js2020/plasmic-visual-react-components-sync.md) (Conf42 JavaScript 2020): Yang Zhang (Plasmic) at Conf42 JavaScript 2020 on building React components visually and keeping design and code in sync with Plasmic
 - [Five million pixels, five seconds, and why the worker saved the UI](https://www.conf42.com/blog/js2020/canvas-mosaic-pixels-web-worker.md) (Conf42 JavaScript 2020): Victor Lebrun (Theodo) at Conf42 JavaScript 2020 on turning Mapbox maps into colour mosaics with the Canvas API, and moving the work to a web worker
+
+## September 2020
 - [JavaScript 2020](https://www.conf42.com/blog/2020-09-30-js-2020.md): Our biggest event so far!
+
+## November 2026
 - [From zero Lighthouse checks to a real PWA in three moves](https://www.conf42.com/blog/js2020/pwa-lighthouse-service-worker-manifest.md) (Conf42 JavaScript 2020): Michael Solati (Google) at Conf42 JavaScript 2020 on turning a plain web app into a PWA with a service worker, server-side rendering and a manifest
 - [Offline reads are the easy half. Offline writes need Firestore](https://www.conf42.com/blog/js2020/angular-pwa-firestore-offline-writes.md) (Conf42 JavaScript 2020): Francesco Leardini (Trivadis) at Conf42 JavaScript 2020 on PWA caching strategies in Angular and offline writes that sync with Cloud Firestore
-
-## August 2020
 - [The root account owner left, and the AWS access went with them](https://www.conf42.com/blog/sre2020/security-chaos-gamedays-evolve-phase.md) (Conf42 Site Reliability Engineering 2020): Yury Nino (Aval Digital Labs) at Conf42 Site Reliability Engineering 2020 on running chaos game days where the experiments are cyberattacks
 - [If the thread needs more than six emails, pick up the phone](https://www.conf42.com/blog/sre2020/remote-teams-four-pillars-six-emails.md) (Conf42 Site Reliability Engineering 2020): Amber Vanderburg (The PathWayz Group) at Conf42 Site Reliability Engineering 2020 on building, valuing, training and retaining remote teams
+
+## August 2020
 - [SRE 2020](https://www.conf42.com/blog/2020-08-27-SRE-2020.md): Site Reliability Engineering is live!
+
+## November 2026
 - [Responsibility without control is stress. Tracing narrows the gap](https://www.conf42.com/blog/sre2020/service-ownership-tracing-slo-math.md) (Conf42 Site Reliability Engineering 2020): Daniel Spoonhower (LightStep) at Conf42 Site Reliability Engineering 2020 on service ownership built on docs, on-call and SLOs, with tracing under each
 - [Innovation starts with naming the problem, and creativity needs constraints](https://www.conf42.com/blog/sre2020/innovation-problem-type-constraints-team-games.md) (Conf42 Site Reliability Engineering 2020): Amber Vanderburg (The PathWayz Group) at Conf42 Site Reliability Engineering 2020 on framing problems, balancing constraints and remote team exercises
 
 ## June 2020
 - [Open Source 2020](https://www.conf42.com/blog/2020-06-25-open-source-2020.md): Open Source Showcase
 
-## January 2020
+## November 2026
 - [Chaos engineering is a people problem with a pager attached](https://www.conf42.com/blog/ce2020/failure-fridays-remember-the-humans.md) (Conf42 Chaos Engineering 2020): Matty Stratton (PagerDuty) at Conf42 Chaos Engineering 2020 on the human side of chaos engineering, from careful words to Failure Fridays
+
+## January 2020
 - [Chaos Engineering 2020](https://www.conf42.com/blog/2020-01-23-chaos-engineering.md): Our very first event!
+
+## November 2026
 - [Chaos engineering is deliberately practising being wrong](https://www.conf42.com/blog/ce2020/chaos-engineering-practice-being-wrong.md) (Conf42 Chaos Engineering 2020): Russ Miles (ChaosIQ) at Conf42 Chaos Engineering 2020 on dark debt, surprises over incidents, and chaos engineering as verifying objectives

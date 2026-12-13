@@ -1,6 +1,6 @@
 # Fintech ML on Kubernetes is a GPU utilisation problem first
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/fintech-ml-kubernetes-gpu-sre
+Conf42 Blog, 2026-12-01. https://www.conf42.com/blog/sre2025/fintech-ml-kubernetes-gpu-sre
 
 In short: Srinivas Reddy Mosali of Visa at Conf42 SRE 2025 on SRE strategies for ML workloads on Kubernetes, from MIG partitioning and custom autoscaling to spot instances.
 

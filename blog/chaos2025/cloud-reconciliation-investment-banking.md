@@ -1,6 +1,6 @@
 # Why investment banks are moving reconciliation off spreadsheets
 
-Conf42 Blog, 2025-02-20, updated 2026-11-09. https://www.conf42.com/blog/chaos2025/cloud-reconciliation-investment-banking
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/chaos2025/cloud-reconciliation-investment-banking
 
 In short: Jaya Krishna Vemuri of State Street at Conf42 Chaos Engineering 2025 on cloud reconciliation engines with automated matching, real-time sync and audit trails.
 

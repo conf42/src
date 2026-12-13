@@ -1,6 +1,6 @@
 # Zero trust means the breach stays in one room
 
-Conf42 Blog, 2024-10-17. https://www.conf42.com/blog/im2024/zero-trust-primer-for-incident-responders
+Conf42 Blog, 2026-12-10. https://www.conf42.com/blog/im2024/zero-trust-primer-for-incident-responders
 
 In short: Samikya Reddy Balguri (Caterpillar) at Conf42 Incident Management 2024 on zero trust - continuous verification, microsegmentation, least privilege
 

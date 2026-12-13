@@ -1,6 +1,6 @@
 # Keep the Go services stable, move the business glue into a workflow
 
-Conf42 Blog, 2022-04-01. https://www.conf42.com/blog/golang2022/keep-go-core-move-orchestration-to-workflows
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/golang2022/keep-go-core-move-orchestration-to-workflows
 
 In short: Walter Demian Schroeder (Globant) at Conf42 Golang 2022 on keeping core logic in Go microservices and orchestrating business processes as workflows
 

@@ -1,6 +1,6 @@
 # Terraform builds the box, Chef locks it down
 
-Conf42 Blog, 2024-10-17. https://www.conf42.com/blog/im2024/terraform-builds-it-chef-locks-it-down
+Conf42 Blog, 2026-12-10. https://www.conf42.com/blog/im2024/terraform-builds-it-chef-locks-it-down
 
 In short: Karthik Jataprole (Workday Inc) at Conf42 Incident Management 2024 on pairing Terraform and Chef so security config ships with every deployment
 

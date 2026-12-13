@@ -1,6 +1,6 @@
 # Statistical programming is the quiet engine of clinical trials
 
-Conf42 Blog, 2025-02-06. https://www.conf42.com/blog/python2025/statistical-programming-speeds-clinical-trials
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/python2025/statistical-programming-speeds-clinical-trials
 
 In short: Vamsi Upputuri of Gilead Sciences at Conf42 Python 2025 on how SAS, R and Python programmers turn trial data into regulator-ready evidence.
 

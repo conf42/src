@@ -1,6 +1,6 @@
 # Running AI in the cloud needs security, ops and ethics together
 
-Conf42 Blog, 2025-04-03, updated 2026-11-09. https://www.conf42.com/blog/golang2025/ai-cloud-security-operations-ethics
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/golang2025/ai-cloud-security-operations-ethics
 
 In short: Sanjeev Pellikoduku of SLB at Conf42 Golang 2025 on AI in the cloud as three problems, from homomorphic encryption and enclaves to bias tests and ethics boards.
 

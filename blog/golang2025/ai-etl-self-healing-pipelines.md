@@ -1,6 +1,6 @@
 # Self-healing ETL pipelines and the metadata they need
 
-Conf42 Blog, 2025-04-03, updated 2026-11-09. https://www.conf42.com/blog/golang2025/ai-etl-self-healing-pipelines
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/golang2025/ai-etl-self-healing-pipelines
 
 In short: Sudhakar Kandhikonda of Lord Abbett at Conf42 Golang 2025 on AI across extract, transform and load, from source detection to self-healing pipelines.
 

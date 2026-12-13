@@ -1,6 +1,6 @@
 # Value-based care is a data integration problem first
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/value-based-care-cloud-data-fragmentation
+Conf42 Blog, 2026-11-28. https://www.conf42.com/blog/ml2025/value-based-care-cloud-data-fragmentation
 
 In short: Bandanawaz Mulla (Health Care Service Corporation) at Conf42 Machine Learning 2025 on how cloud platforms tackle the data and reporting work behind value-based care.
 

@@ -1,6 +1,6 @@
 # Threads, asyncio or processes? A short Python concurrency primer
 
-Conf42 Blog, 2025-02-06, updated 2026-11-09. https://www.conf42.com/blog/python2025/python-concurrency-threads-asyncio-or-processes
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/python2025/python-concurrency-threads-asyncio-or-processes
 
 In short: Iyanuoluwa Ajao of Fyyne at Conf42 Python 2025 explains when to use threading, asyncio or multiprocessing, with a two-YouTube-videos analogy.
 

@@ -1,6 +1,6 @@
 # Every third-party service you plug into IoT widens the blast radius
 
-Conf42 Blog, 2024-11-14. https://www.conf42.com/blog/prompt2024/iot-third-party-integrations-attack-surface
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/prompt2024/iot-third-party-integrations-attack-surface
 
 In short: Pavan Vovveti at Conf42 Prompt Engineering 2024 on a framework for securing IoT integrations with third-party services in smart cities, healthcare and mobility.
 

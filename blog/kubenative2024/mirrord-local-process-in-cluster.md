@@ -1,6 +1,6 @@
 # Run one service on your laptop and let the cluster think it is home
 
-Conf42 Blog, 2024-09-26. https://www.conf42.com/blog/kubenative2024/mirrord-local-process-in-cluster
+Conf42 Blog, 2026-12-11. https://www.conf42.com/blog/kubenative2024/mirrord-local-process-in-cluster
 
 In short: Anita Ihuman (MetalBear) at Conf42 Kube Native 2024 on remote-to-local Kubernetes development with mirrord, cutting the build-push-deploy loop
 

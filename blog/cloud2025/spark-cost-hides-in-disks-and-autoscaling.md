@@ -1,6 +1,6 @@
 # Where Spark bills hide on Databricks and AWS EMR
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/spark-cost-hides-in-disks-and-autoscaling
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/cloud2025/spark-cost-hides-in-disks-and-autoscaling
 
 In short: Comcast's Seshendranath Balla Venkata at Conf42 Cloud Native 2025 on cutting Databricks and AWS EMR costs via EBS, autoscaling, instance choice and shuffles.
 

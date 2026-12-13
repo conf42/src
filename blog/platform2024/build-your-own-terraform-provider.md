@@ -1,6 +1,6 @@
 # Your infrastructure has an API but no Terraform provider? Write one
 
-Conf42 Blog, 2024-09-05. https://www.conf42.com/blog/platform2024/build-your-own-terraform-provider
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/platform2024/build-your-own-terraform-provider
 
 In short: Harel Safra (Riskified) at Conf42 Platform Engineering 2024 on building a Terraform provider in Go, from scaffolding to a published registry release
 

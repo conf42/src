@@ -1,6 +1,6 @@
 # A monitoring and alerting primer, from triggers to escalation
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/monitoring-alerting-primer-mri-software
+Conf42 Blog, 2026-12-01. https://www.conf42.com/blog/sre2025/monitoring-alerting-primer-mri-software
 
 In short: Rishabh Srivastava of MRI Software at Conf42 SRE 2025 gives a first-principles tour of monitoring, alerting, escalation policies and the tools behind them.
 

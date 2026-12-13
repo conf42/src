@@ -1,6 +1,6 @@
 # Shard the service, not just the database
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/shard-your-service-not-just-your-database
+Conf42 Blog, 2026-11-29. https://www.conf42.com/blog/ml2025/shard-your-service-not-just-your-database
 
 In short: Salesforce engineer Rahul Singh Thakur at Conf42 Machine Learning 2025 on sharding service instances for high availability and fault isolation.
 

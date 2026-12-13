@@ -1,6 +1,6 @@
 # One request is enough to stall a Node.js app
 
-Conf42 Blog, 2024-10-31. https://www.conf42.com/blog/js2024/one-request-can-stall-your-node-app
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/js2024/one-request-can-stall-your-node-app
 
 In short: Allon Mureinik (Black Duck) at Conf42 JavaScript 2024 on how JSON, XML bombs, ReDoS and sync I/O let a single request block the Node.js event loop
 

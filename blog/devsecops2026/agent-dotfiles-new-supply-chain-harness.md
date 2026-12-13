@@ -1,6 +1,6 @@
 # Your coding agent's dotfiles are the new software supply chain
 
-Conf42 Blog, 2026-10-01. https://www.conf42.com/blog/devsecops2026/agent-dotfiles-new-supply-chain-harness
+Conf42 Blog, 2026-11-09. https://www.conf42.com/blog/devsecops2026/agent-dotfiles-new-supply-chain-harness
 
 In short: Roshan Piyush of Harness at Conf42 DevSecOps 2026 on why hooks, skills, memory and MCP servers are where AI supply chain attacks now land.
 

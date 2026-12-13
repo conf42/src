@@ -1,6 +1,6 @@
 # Notification systems that survive a flash sale
 
-Conf42 Blog, 2025-04-03, updated 2026-11-09. https://www.conf42.com/blog/golang2025/notification-systems-millisecond-latency
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/golang2025/notification-systems-millisecond-latency
 
 In short: Ankita Kamat of Microsoft at Conf42 Golang 2025 on scaling notifications with events, Kafka and RabbitMQ, sharding, adaptive rate limits and three cache tiers.
 

@@ -1,6 +1,6 @@
 # A spinning box to a flying bird in one React Three Fiber session
 
-Conf42 Blog, 2024-10-31. https://www.conf42.com/blog/js2024/react-three-fiber-3d-website-from-scratch
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/js2024/react-three-fiber-3d-website-from-scratch
 
 In short: Alok Kumar (UtkalLabs) at Conf42 JavaScript 2024 on building a 3D scene with React Three Fiber and Drei, from mesh basics to models and Netlify deploys
 

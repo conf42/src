@@ -1,6 +1,6 @@
 # What cloud and AI change in military operations, by the numbers
 
-Conf42 Blog, 2025-01-23, updated 2026-11-09. https://www.conf42.com/blog/devops2025/cloud-ai-workflows-in-military-operations
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/devops2025/cloud-ai-workflows-in-military-operations
 
 In short: Sushil Prabhu Prabhakaran of Tata Consultancy Services at Conf42 DevOps 2025: how cloud-AI integration and workflow orchestration reshape defence operations.
 

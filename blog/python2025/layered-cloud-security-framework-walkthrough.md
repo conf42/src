@@ -1,6 +1,6 @@
 # A layered cloud security framework, from micro-segmentation to kill switch
 
-Conf42 Blog, 2025-02-06, updated 2026-11-09. https://www.conf42.com/blog/python2025/layered-cloud-security-framework-walkthrough
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/python2025/layered-cloud-security-framework-walkthrough
 
 In short: Chakradhar Sunkesula of Compass at Conf42 Python 2025 walks through a multi-layered cloud security framework with zero trust, ML detection and API defence.
 

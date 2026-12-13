@@ -1,6 +1,6 @@
 # How a serverless migration cut costs and failures together
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/serverless-migration-cut-costs-and-incidents
+Conf42 Blog, 2026-12-01. https://www.conf42.com/blog/sre2025/serverless-migration-cut-costs-and-incidents
 
 In short: Tarun Kumar Chatterjee of Presidio at Conf42 SRE 2025 on moving to AWS Lambda, DynamoDB and API Gateway, from proof of concept to cold-start tuning.
 

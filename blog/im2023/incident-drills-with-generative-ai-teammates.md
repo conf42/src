@@ -1,6 +1,6 @@
 # An incident drill where your teammates are language models
 
-Conf42 Blog, 2023-10-19. https://www.conf42.com/blog/im2023/incident-drills-with-generative-ai-teammates
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/im2023/incident-drills-with-generative-ai-teammates
 
 In short: Mahdi Jelodari (Uptime Labs) at Conf42 Incident Management 2023 on training incident managers in a simulated outage run by generative AI characters.
 

@@ -1,6 +1,6 @@
 # Using AI to catch bad data before it reaches decisions
 
-Conf42 Blog, 2025-02-20. https://www.conf42.com/blog/chaos2025/ai-for-data-quality-management
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/chaos2025/ai-for-data-quality-management
 
 In short: Shashank Reddy Beeravelly of Walmart at Conf42 Chaos Engineering 2025 on predictive validation, automated cleansing and pilot-first AI data quality.
 

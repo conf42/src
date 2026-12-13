@@ -1,6 +1,6 @@
 # Bringing Go models to AWS SageMaker with your own container
 
-Conf42 Blog, 2025-04-03. https://www.conf42.com/blog/golang2025/train-go-models-on-sagemaker-with-custom-containers
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/golang2025/train-go-models-on-sagemaker-with-custom-containers
 
 In short: Likhit Mada of Intuit at Conf42 Golang 2025 on SageMaker for FinTech ML, its deployment options, and training Go models via custom Docker images.
 

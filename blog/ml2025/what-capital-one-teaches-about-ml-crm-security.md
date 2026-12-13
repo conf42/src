@@ -1,6 +1,6 @@
 # What Starbucks, Mayo Clinic and Capital One teach about ML security
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/what-capital-one-teaches-about-ml-crm-security
+Conf42 Blog, 2026-11-29. https://www.conf42.com/blog/ml2025/what-capital-one-teaches-about-ml-crm-security
 
 In short: Okta's Nagasruthi Kattula at Conf42 Machine Learning 2025 on ML-driven security in cloud CRM systems, from Starbucks to the Capital One breach.
 

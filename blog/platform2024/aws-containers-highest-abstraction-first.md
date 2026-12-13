@@ -1,6 +1,6 @@
 # Containers on AWS, picked by where the responsibility line sits
 
-Conf42 Blog, 2024-09-05. https://www.conf42.com/blog/platform2024/aws-containers-highest-abstraction-first
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/platform2024/aws-containers-highest-abstraction-first
 
 In short: Chakkree Tipsupa (AWS) at Conf42 Platform Engineering 2024 on choosing between App Runner, ECS, EKS, Fargate and EC2 by shared responsibility
 

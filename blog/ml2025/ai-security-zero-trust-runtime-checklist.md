@@ -1,6 +1,6 @@
 # Securing enterprise AI is mostly zero trust you should already have
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/ai-security-zero-trust-runtime-checklist
+Conf42 Blog, 2026-11-30. https://www.conf42.com/blog/ml2025/ai-security-zero-trust-runtime-checklist
 
 In short: Chintan Udeshi of Palo Alto Networks lays out AI threats and controls at Conf42 Machine Learning 2025, from model poisoning to runtime protection.
 

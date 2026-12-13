@@ -1,6 +1,6 @@
 # Haskell on the JVM, or how to refactor without the fear
 
-Conf42 Blog, 2021-03-25. https://www.conf42.com/blog/enterprise2021/eta-haskell-on-the-jvm-refactoring
+Conf42 Blog, 2026-11-13. https://www.conf42.com/blog/enterprise2021/eta-haskell-on-the-jvm-refactoring
 
 In short: Abdu Códigos (Kulkul Technology) at Conf42 Enterprise Software 2021 on why pure FP makes refactoring safe, from Elm in the browser to Eta on the JVM
 

@@ -1,6 +1,6 @@
 # Two withdrawals, one balance - the race condition that drained a wallet
 
-Conf42 Blog, 2024-12-05. https://www.conf42.com/blog/devsecops2024/two-withdrawals-one-balance-race-condition
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/devsecops2024/two-withdrawals-one-balance-race-condition
 
 In short: Paul Edward (Compado) at Conf42 DevSecOps 2024 on the wallet race condition that let attackers withdraw the same money twice, and the locks that stop it
 

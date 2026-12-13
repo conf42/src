@@ -1,6 +1,6 @@
 # Contact tracing over BLE, and the iOS background quirk that shaped it
 
-Conf42 Blog, 2024-12-19. https://www.conf42.com/blog/iot2024/ble-contact-tracing-android-ios
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/iot2024/ble-contact-tracing-android-ios
 
 In short: Parth Menon (Meta) at Conf42 IoT 2024 on a BLE contact tracing app built at SAP Labs India that worked around Android and iOS GATT limits for 7,000+ staff
 

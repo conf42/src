@@ -1,6 +1,6 @@
 # Investment-bank reconciliation belongs in a cloud pipeline, not spreadsheets
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/cloud-reconciliation-for-investment-banks
+Conf42 Blog, 2026-12-01. https://www.conf42.com/blog/sre2025/cloud-reconciliation-for-investment-banks
 
 In short: Jaya Krishna Vemuri of State Street at Conf42 SRE 2025 on cloud reconciliation for investment banking - ingestion, matching rules, exceptions and audit trails.
 

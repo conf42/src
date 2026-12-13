@@ -1,6 +1,6 @@
 # In AWS, IAM is the network attackers actually move through
 
-Conf42 Blog, 2021-04-29. https://www.conf42.com/blog/cloud2021/iam-is-the-network-hackers-use
+Conf42 Blog, 2026-11-12. https://www.conf42.com/blog/cloud2021/iam-is-the-network-hackers-use
 
 In short: Josh Stella (Fugue) at Conf42 Cloud Native 2021 on a mental model for AWS IAM, why wildcards age badly, and where tags and bucket policies help
 

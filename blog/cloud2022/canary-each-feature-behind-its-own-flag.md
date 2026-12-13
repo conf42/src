@@ -1,6 +1,6 @@
 # Canary each feature behind its own flag, then delete the flag
 
-Conf42 Blog, 2022-04-28. https://www.conf42.com/blog/cloud2022/canary-each-feature-behind-its-own-flag
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/cloud2022/canary-each-feature-behind-its-own-flag
 
 In short: Hammad Mushtaq (Blameless) at Conf42 Cloud Native 2022 on staging releases to 25% of customers per sprint with feature flags, and picking the right canary group
 

@@ -1,6 +1,6 @@
 # Your scanner matches names; the vulnerability lives in a method
 
-Conf42 Blog, 2022-12-01. https://www.conf42.com/blog/devsecops2022/reachability-beats-package-name-matching
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/devsecops2022/reachability-beats-package-name-matching
 
 In short: Henrik Plate (Endor Labs) at Conf42 DevSecOps 2022 on code-centric vulnerability management with Eclipse Steady - fix commits, call graphs and bloat
 

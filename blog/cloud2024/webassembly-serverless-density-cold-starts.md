@@ -1,6 +1,6 @@
 # 5,000 serverless apps on one Kubernetes node is a WebAssembly argument
 
-Conf42 Blog, 2024-03-21. https://www.conf42.com/blog/cloud2024/webassembly-serverless-density-cold-starts
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/cloud2024/webassembly-serverless-density-cold-starts
 
 In short: Sohan Maheshwar (Fermyon) at Conf42 Cloud Native 2024 on why serverless WebAssembly beats containers and microVMs on density and cold starts
 

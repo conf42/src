@@ -1,6 +1,6 @@
 # Breaking a Linux distro release into packages that ship alone
 
-Conf42 Blog, 2025-01-23, updated 2026-11-09. https://www.conf42.com/blog/devops2025/modular-releases-for-a-custom-linux-distro
+Conf42 Blog, 2026-12-07. https://www.conf42.com/blog/devops2025/modular-releases-for-a-custom-linux-distro
 
 In short: Andreea Andrisan of Analog Devices at Conf42 DevOps 2025 on splitting Kuiper Linux releases into Debian packages, stable branches and GitHub Actions.
 

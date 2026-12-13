@@ -1,6 +1,6 @@
 # Building your own web server in C# teaches you what Nginx hides
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/build-your-own-web-server-in-csharp
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/cloud2025/build-your-own-web-server-in-csharp
 
 In short: Lucas Girardin at Conf42 Cloud Native 2025 builds a .NET web server from a TCP listener up: connection limits, middleware, an admin API and per-module logs.
 

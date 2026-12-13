@@ -1,6 +1,6 @@
 # Skip the paid speech API, call whisper.cpp from Go
 
-Conf42 Blog, 2023-04-20. https://www.conf42.com/blog/golang2023/whisper-cpp-go-bindings-transcription
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/golang2023/whisper-cpp-go-bindings-transcription
 
 In short: Pratim Bhosale (SurrealDB) at Conf42 Golang 2023 on building an open source transcription CLI in Go with whisper.cpp and its Go bindings
 

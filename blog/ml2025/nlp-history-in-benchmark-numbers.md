@@ -1,6 +1,6 @@
 # NLP from bag-of-words to GPT, told through the benchmark numbers
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/nlp-history-in-benchmark-numbers
+Conf42 Blog, 2026-11-28. https://www.conf42.com/blog/ml2025/nlp-history-in-benchmark-numbers
 
 In short: UnitedLex director Shahzeb Akhtar traced NLP from n-grams to multimodal models at Conf42 Machine Learning 2025, one perplexity and BLEU score at a time.
 

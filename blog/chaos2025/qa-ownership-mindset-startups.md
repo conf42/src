@@ -1,6 +1,6 @@
 # In a startup, QA should test the requirements before the code
 
-Conf42 Blog, 2025-02-20. https://www.conf42.com/blog/chaos2025/qa-ownership-mindset-startups
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/chaos2025/qa-ownership-mindset-startups
 
 In short: Vitali Shchur of Check Point Software at Conf42 Chaos Engineering 2025 on startup QA ownership, from requirement analysis to shared quality.
 

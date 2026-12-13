@@ -1,6 +1,6 @@
 # Cloud data engineering, from four-week servers to autoscaling pipelines
 
-Conf42 Blog, 2025-04-03, updated 2026-11-09. https://www.conf42.com/blog/golang2025/cloud-data-engineering-from-iac-to-edge
+Conf42 Blog, 2026-12-02. https://www.conf42.com/blog/golang2025/cloud-data-engineering-from-iac-to-edge
 
 In short: Sai Sravan Gudipati at Conf42 Golang 2025 on what cloud data engineering changes, from IaC and autoscaling pipelines to storage tiering and edge.
 

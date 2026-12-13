@@ -1,6 +1,6 @@
 # Don't ask the baker for a recipe, ask the songwriter for a song
 
-Conf42 Blog, 2024-11-14. https://www.conf42.com/blog/prompt2024/context-belongs-inside-the-conversation
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/prompt2024/context-belongs-inside-the-conversation
 
 In short: Jorrik Klijnsma (Sopra Steria) at Conf42 Prompt Engineering 2024 on putting the context inside the conversation instead of bolting on act-as roles.
 

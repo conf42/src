@@ -1,6 +1,6 @@
 # A PaaS that has isolated customers with plain cgroups for 15 years
 
-Conf42 Blog, 2021-04-30. https://www.conf42.com/blog/cloud2021/paas-isolation-with-cgroups-no-containers
+Conf42 Blog, 2026-11-12. https://www.conf42.com/blog/cloud2021/paas-isolation-with-cgroups-no-containers
 
 In short: M4dz (alwaysdata) at Conf42 Cloud Native 2021 on running a PaaS on POSIX permissions and Linux cgroups instead of Docker or Kubernetes
 

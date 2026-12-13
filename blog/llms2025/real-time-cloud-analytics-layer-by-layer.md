@@ -1,6 +1,6 @@
 # Real-time analytics in the cloud, one layer at a time
 
-Conf42 Blog, 2025-03-20. https://www.conf42.com/blog/llms2025/real-time-cloud-analytics-layer-by-layer
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/llms2025/real-time-cloud-analytics-layer-by-layer
 
 In short: Prithvi Raju Rudraraju of IT America at Conf42 LLMs 2025 on the ingestion, processing and storage layers behind real-time cloud analytics.
 

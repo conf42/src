@@ -1,6 +1,6 @@
 # DevSecOps across AWS, Azure and GCP starts with policy as code
 
-Conf42 Blog, 2025-02-20, updated 2026-11-09. https://www.conf42.com/blog/chaos2025/devsecops-multi-cloud-policy-as-code
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/chaos2025/devsecops-multi-cloud-policy-as-code
 
 In short: Vamsi Anumolu of iCrossing at Conf42 Chaos Engineering 2025 on shift-left security, policy as code, CI/CD scanning, CSPM and container security for multi-cloud.
 

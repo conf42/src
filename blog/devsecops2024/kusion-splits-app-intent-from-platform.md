@@ -1,6 +1,6 @@
 # Kusion lets developers ask for a database without knowing the instance class
 
-Conf42 Blog, 2024-12-05. https://www.conf42.com/blog/devsecops2024/kusion-splits-app-intent-from-platform
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/devsecops2024/kusion-splits-app-intent-from-platform
 
 In short: Hoang Dinh Nguyen (Viettel Group) at Conf42 DevSecOps 2024 on Kusion, an open-source platform orchestrator that merges app intent with platform config
 

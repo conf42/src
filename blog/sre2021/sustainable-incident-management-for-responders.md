@@ -1,6 +1,6 @@
 # The scarce resource in incident management is the responder
 
-Conf42 Blog, 2021-09-30. https://www.conf42.com/blog/sre2021/sustainable-incident-management-for-responders
+Conf42 Blog, 2026-11-12. https://www.conf42.com/blog/sre2021/sustainable-incident-management-for-responders
 
 In short: Ajuna Kyaruzi (Datadog) at Conf42 Site Reliability Engineering 2021 on making incident response sustainable for the people on call, not just fast
 

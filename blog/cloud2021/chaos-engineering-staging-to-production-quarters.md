@@ -1,6 +1,6 @@
 # Chaos engineering takes quarters, not sprints, to reach production
 
-Conf42 Blog, 2021-04-30. https://www.conf42.com/blog/cloud2021/chaos-engineering-staging-to-production-quarters
+Conf42 Blog, 2026-11-12. https://www.conf42.com/blog/cloud2021/chaos-engineering-staging-to-production-quarters
 
 In short: Uma Mukkara (Chaos Native) at Conf42 Cloud Native 2021 on why cloud native needs chaos engineering, a staged rollout for SREs, and LitmusChaos
 

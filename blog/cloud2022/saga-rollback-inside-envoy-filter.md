@@ -1,6 +1,6 @@
 # Rolling back a distributed saga from inside an Envoy filter
 
-Conf42 Blog, 2022-04-28. https://www.conf42.com/blog/cloud2022/saga-rollback-inside-envoy-filter
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/cloud2022/saga-rollback-inside-envoy-filter
 
 In short: Alparslan Avci (Zapata Computing) at Conf42 Cloud Native 2022 on running saga compensation in an Istio Envoy filter, with Hazelcast holding the state
 

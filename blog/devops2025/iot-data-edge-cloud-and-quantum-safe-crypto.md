@@ -1,6 +1,6 @@
 # IoT data belongs at the edge first, and its crypto needs a quantum plan
 
-Conf42 Blog, 2025-01-23, updated 2026-11-09. https://www.conf42.com/blog/devops2025/iot-data-edge-cloud-and-quantum-safe-crypto
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/devops2025/iot-data-edge-cloud-and-quantum-safe-crypto
 
 In short: Gokul Balaguruswamy Naidu of Amazon at Conf42 DevOps 2025 maps IoT data from sensor to cloud and argues lightweight post-quantum crypto is next.
 

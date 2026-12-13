@@ -1,6 +1,6 @@
 # Healthcare data security is a patient safety problem
 
-Conf42 Blog, 2025-02-06, updated 2026-11-09. https://www.conf42.com/blog/python2025/healthcare-data-security-zero-trust-and-legacy
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/python2025/healthcare-data-security-zero-trust-and-legacy
 
 In short: Avinash Mavireddi of CareDx at Conf42 Python 2025 on healthcare data growth, ransomware, legacy systems, zero trust and federated learning.
 

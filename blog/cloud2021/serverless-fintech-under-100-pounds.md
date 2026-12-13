@@ -1,6 +1,6 @@
 # A pay-per-mile fintech with no servers, not even a jump box
 
-Conf42 Blog, 2021-04-30. https://www.conf42.com/blog/cloud2021/serverless-fintech-under-100-pounds
+Conf42 Blog, 2026-11-12. https://www.conf42.com/blog/cloud2021/serverless-fintech-under-100-pounds
 
 In short: Daniel Bass (Zeti) at Conf42 Cloud Native 2021 on building a fintech startup entirely on Azure serverless services, from vehicle telemetry to investor dashboards
 

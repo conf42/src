@@ -1,6 +1,6 @@
 # If the thread needs more than six emails, pick up the phone
 
-Conf42 Blog, 2020-08-27. https://www.conf42.com/blog/sre2020/remote-teams-four-pillars-six-emails
+Conf42 Blog, 2026-11-13. https://www.conf42.com/blog/sre2020/remote-teams-four-pillars-six-emails
 
 In short: Amber Vanderburg (The PathWayz Group) at Conf42 Site Reliability Engineering 2020 on building, valuing, training and retaining remote teams
 

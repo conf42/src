@@ -1,6 +1,6 @@
 # DORA's four metrics are two about speed and two about stability
 
-Conf42 Blog, 2022-06-10. https://www.conf42.com/blog/sre2022/dora-metrics-speed-versus-stability
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/sre2022/dora-metrics-speed-versus-stability
 
 In short: Cristina Buenahora (Cortex) at Conf42 Site Reliability Engineering 2022 on the four DORA metrics, what drags each one down and how to measure them with tools you have
 

@@ -1,6 +1,6 @@
 # Eight levels of anti-bot, beaten one header at a time
 
-Conf42 Blog, 2024-10-31. https://www.conf42.com/blog/js2024/scrapy-scrapoxy-eight-levels-of-anti-bot
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/js2024/scrapy-scrapoxy-eight-levels-of-anti-bot
 
 In short: Fabien Vauchelles (Scrapoxy) at Conf42 JavaScript 2024 live-codes past user-agent checks, rate limits, ASN blocks, fingerprints and obfuscated JS
 

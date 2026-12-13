@@ -1,6 +1,6 @@
 # The best code is no code, and other rules for a calm codebase
 
-Conf42 Blog, 2025-01-23, updated 2026-11-09. https://www.conf42.com/blog/devops2025/best-code-is-no-code-sustainable-development
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/devops2025/best-code-is-no-code-sustainable-development
 
 In short: Denis Ermakov of Techflow at Conf42 DevOps 2025 treats coding as communication and argues for less code, fewer libraries and a definition of done in CI.
 

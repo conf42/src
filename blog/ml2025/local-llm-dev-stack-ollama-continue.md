@@ -1,6 +1,6 @@
 # A local LLM dev stack, from Ollama to Continue in VS Code
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/local-llm-dev-stack-ollama-continue
+Conf42 Blog, 2026-11-30. https://www.conf42.com/blog/ml2025/local-llm-dev-stack-ollama-continue
 
 In short: Hashnode engineer Ayodele Samuel Adebayo shows at Conf42 Machine Learning 2025 how open-source LLMs run locally to take boilerplate off your plate.
 

@@ -1,6 +1,6 @@
 # An AI tutor that refuses to write the essay for you
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/an-ai-tutor-that-refuses-to-write-the-essay
+Conf42 Blog, 2026-11-29. https://www.conf42.com/blog/ml2025/an-ai-tutor-that-refuses-to-write-the-essay
 
 In short: Universitio founder Vahid Mohammadi at Conf42 Machine Learning 2025 on students, AI detectors and humanizers, and AI that teaches instead.
 

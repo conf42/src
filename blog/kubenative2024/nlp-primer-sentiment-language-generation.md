@@ -1,6 +1,6 @@
 # A first look at sentiment analysis and language generation
 
-Conf42 Blog, 2024-09-26. https://www.conf42.com/blog/kubenative2024/nlp-primer-sentiment-language-generation
+Conf42 Blog, 2026-12-11. https://www.conf42.com/blog/kubenative2024/nlp-primer-sentiment-language-generation
 
 In short: Vishal Khadake (HYR Global Source Inc) at Conf42 Kube Native 2024 with a beginner tour of NLP: sentiment analysis, language generation and their uses.
 

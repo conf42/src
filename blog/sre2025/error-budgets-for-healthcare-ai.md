@@ -1,6 +1,6 @@
 # Error budgets and safe chaos for healthcare AI systems
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/error-budgets-for-healthcare-ai
+Conf42 Blog, 2026-12-01. https://www.conf42.com/blog/sre2025/error-budgets-for-healthcare-ai
 
 In short: Peeyush Khandelwal at Conf42 SRE 2025 on SLOs, sandboxed chaos experiments, tiered error budgets and GitOps for AI systems in clinical settings.
 

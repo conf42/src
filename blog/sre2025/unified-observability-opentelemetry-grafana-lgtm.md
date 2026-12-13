@@ -1,6 +1,6 @@
 # Observability 2.0 means one telemetry lake, not five tools
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/unified-observability-opentelemetry-grafana-lgtm
+Conf42 Blog, 2026-12-02. https://www.conf42.com/blog/sre2025/unified-observability-opentelemetry-grafana-lgtm
 
 In short: Sivasubramanian Bagavathiappan of GuhaTek at Conf42 SRE 2025 on unified observability with OpenTelemetry, a telemetry data lake and the Grafana LGTM stack.
 

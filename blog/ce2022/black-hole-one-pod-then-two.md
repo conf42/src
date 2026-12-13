@@ -1,6 +1,6 @@
 # Black-hole one pod and the bank app shows an engineer error
 
-Conf42 Blog, 2022-03-11. https://www.conf42.com/blog/ce2022/black-hole-one-pod-then-two
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/ce2022/black-hole-one-pod-then-two
 
 In short: Julie Gunderson (Gremlin) at Conf42 Chaos Engineering 2022 on chaos engineering and game days as the Accelerate path to tempo and stability
 

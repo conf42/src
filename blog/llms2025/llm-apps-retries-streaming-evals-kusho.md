@@ -1,6 +1,6 @@
 # Building LLM apps means retries, streaming, queues and evals
 
-Conf42 Blog, 2025-03-20. https://www.conf42.com/blog/llms2025/llm-apps-retries-streaming-evals-kusho
+Conf42 Blog, 2026-11-09. https://www.conf42.com/blog/llms2025/llm-apps-retries-streaming-evals-kusho
 
 In short: Sourabh Gawande of Kusho AI at Conf42 LLMs 2025 on the plumbing every LLM app needs, from retries and schema checks to background jobs and evals.
 

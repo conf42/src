@@ -1,6 +1,6 @@
 # Your platform is generic; RAG is where the banking knowledge goes in
 
-Conf42 Blog, 2024-09-05. https://www.conf42.com/blog/platform2024/rag-for-domain-platforms-bfsi
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/platform2024/rag-for-domain-platforms-bfsi
 
 In short: Ajay Chankramath (Brillio) at Conf42 Platform Engineering 2024 on augmenting domain-specific platforms with LLMs and RAG, with a banking case study
 

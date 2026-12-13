@@ -1,6 +1,6 @@
 # AI in fintech does four jobs and brings four new risks
 
-Conf42 Blog, 2024-12-05. https://www.conf42.com/blog/devsecops2024/ai-in-fintech-four-jobs-four-risks
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/devsecops2024/ai-in-fintech-four-jobs-four-risks
 
 In short: Sudeep Meduri (Google) at Conf42 DevSecOps 2024 on AI for fraud detection, personal finance, trading and compliance, and the risks it adds
 

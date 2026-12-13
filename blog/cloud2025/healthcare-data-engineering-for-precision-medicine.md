@@ -1,6 +1,6 @@
 # Precision medicine is a data engineering problem first
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/healthcare-data-engineering-for-precision-medicine
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/cloud2025/healthcare-data-engineering-for-precision-medicine
 
 In short: Santhosh Kumar Rai of Xpress Global IT Solutions at Conf42 Cloud Native 2025 on the pipelines, data types and compliance work behind AI-driven diagnosis.
 

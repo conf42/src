@@ -1,6 +1,6 @@
 # Automating tax and reconciliation across Salesforce, NetSuite, Avalara
 
-Conf42 Blog, 2025-02-20, updated 2026-11-09. https://www.conf42.com/blog/chaos2025/automating-finance-salesforce-netsuite-avalara
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/chaos2025/automating-finance-salesforce-netsuite-avalara
 
 In short: Naveen Gowda of Couchbase at Conf42 Chaos Engineering 2025 on API-led iPaaS integration and an ETL reconciliation loop for Salesforce, NetSuite and Avalara.
 

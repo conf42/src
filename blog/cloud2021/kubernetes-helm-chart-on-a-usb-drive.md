@@ -1,6 +1,6 @@
 # Kubernetes won't fix a problem you framed wrong
 
-Conf42 Blog, 2021-04-29. https://www.conf42.com/blog/cloud2021/kubernetes-helm-chart-on-a-usb-drive
+Conf42 Blog, 2026-11-12. https://www.conf42.com/blog/cloud2021/kubernetes-helm-chart-on-a-usb-drive
 
 In short: Lian Li (Container Solutions) at Conf42 Cloud Native 2021 on why cloud native transformations fail on culture and problem framing, not on Kubernetes
 

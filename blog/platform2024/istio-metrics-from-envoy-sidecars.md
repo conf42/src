@@ -1,6 +1,6 @@
 # Your Istio mesh is already emitting the metrics you need
 
-Conf42 Blog, 2024-09-05. https://www.conf42.com/blog/platform2024/istio-metrics-from-envoy-sidecars
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/platform2024/istio-metrics-from-envoy-sidecars
 
 In short: Siddhartha Khare (New Relic) at Conf42 Platform Engineering 2024 on the Envoy metrics every Istio mesh exposes and how to chart them
 

@@ -1,6 +1,6 @@
 # Human-in-the-loop AI that learns when to stop asking humans
 
-Conf42 Blog, 2025-01-23, updated 2026-11-09. https://www.conf42.com/blog/devops2025/human-in-the-loop-ai-for-ip-monitoring
+Conf42 Blog, 2026-12-07. https://www.conf42.com/blog/devops2025/human-in-the-loop-ai-for-ip-monitoring
 
 In short: Hemang Shah of Amazon at Conf42 DevOps 2025 on IP and logo monitoring that pairs ML models with expert reviewers, then routes only the hard cases to people.
 

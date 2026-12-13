@@ -1,6 +1,6 @@
 # Multimodal AI in patient care means four data streams, not one
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/multimodal-ai-patient-centered-care-four-data-streams
+Conf42 Blog, 2026-11-28. https://www.conf42.com/blog/ml2025/multimodal-ai-patient-centered-care-four-data-streams
 
 In short: Hari Suresh Babu Gummadi (Frontier Internet) at Conf42 Machine Learning 2025 on fusing EHRs, patient-reported outcomes, genomics and wearables for care.
 

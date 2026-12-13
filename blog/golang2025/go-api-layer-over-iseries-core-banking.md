@@ -1,6 +1,6 @@
 # Putting a Go API layer in front of an iSeries core bank
 
-Conf42 Blog, 2025-04-03. https://www.conf42.com/blog/golang2025/go-api-layer-over-iseries-core-banking
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/golang2025/go-api-layer-over-iseries-core-banking
 
 In short: Srinivas Allam of Core ITS at Conf42 Golang 2025 on modernising IBM iSeries banking systems with Go microservices, EBCDIC conversion and zero-downtime rollout.
 

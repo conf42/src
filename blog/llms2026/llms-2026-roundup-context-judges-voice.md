@@ -1,6 +1,6 @@
 # Conf42 LLMs 2026 roundup: context, judges and voice agents
 
-Conf42 Blog, 2026-06-19. https://www.conf42.com/blog/llms2026/llms-2026-roundup-context-judges-voice
+Conf42 Blog, 2026-11-09. https://www.conf42.com/blog/llms2026/llms-2026-roundup-context-judges-voice
 
 In short: Conf42 Large Language Models 2026 in review, from agent memory and knowledge graphs to verifiers, voice pipelines under 500 ms and regulated AI.
 

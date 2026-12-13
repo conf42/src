@@ -1,6 +1,6 @@
 # Take authorization out of your services and put it in a sidecar
 
-Conf42 Blog, 2024-12-05. https://www.conf42.com/blog/devsecops2024/rond-sidecar-moves-authz-out-of-code
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/devsecops2024/rond-sidecar-moves-authz-out-of-code
 
 In short: Graziano Casto (Mia-Platform) at Conf42 DevSecOps 2024 on policy-as-code RBAC with Open Policy Agent, Rego and the Rönd sidecar
 

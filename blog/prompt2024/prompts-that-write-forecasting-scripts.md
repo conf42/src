@@ -1,6 +1,6 @@
 # Use prompts to write the forecasting scaffolding, not the forecast
 
-Conf42 Blog, 2024-11-14. https://www.conf42.com/blog/prompt2024/prompts-that-write-forecasting-scripts
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/prompt2024/prompts-that-write-forecasting-scripts
 
 In short: Sijo Valayakkad Manikandan (Nike) at Conf42 Prompt Engineering 2024 on chain-of-thought, tree-of-thought and self-refine prompts for retail forecasting code.
 

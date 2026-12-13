@@ -1,6 +1,6 @@
 # The NLP building blocks behind every cloud-native text feature
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/nlp-building-blocks-for-cloud-native-apps
+Conf42 Blog, 2026-12-05. https://www.conf42.com/blog/cloud2025/nlp-building-blocks-for-cloud-native-apps
 
 In short: Mohit Mittal of NASCO at Conf42 Cloud Native 2025 tours NLP from the Turing test to GPT-4, covering tokenization, tagging, NER, sentiment and deployment.
 

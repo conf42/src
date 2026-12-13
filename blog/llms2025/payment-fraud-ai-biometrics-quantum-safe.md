@@ -1,6 +1,6 @@
 # AI Payment Security Runs From Biometrics to Quantum-Safe Crypto
 
-Conf42 Blog, 2025-03-20, updated 2026-11-09. https://www.conf42.com/blog/llms2025/payment-fraud-ai-biometrics-quantum-safe
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/llms2025/payment-fraud-ai-biometrics-quantum-safe
 
 In short: Sandeep Katuri at Conf42 LLMs 2025 surveys AI in payment security, from real-time monitoring and biometrics to federated learning and post-quantum encryption.
 

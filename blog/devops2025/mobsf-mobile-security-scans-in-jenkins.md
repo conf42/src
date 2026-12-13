@@ -1,6 +1,6 @@
 # Wire MobSF into Jenkins and every mobile build gets a security scan
 
-Conf42 Blog, 2025-01-23, updated 2026-11-09. https://www.conf42.com/blog/devops2025/mobsf-mobile-security-scans-in-jenkins
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/devops2025/mobsf-mobile-security-scans-in-jenkins
 
 In short: Sheshananda Reddy Kandula of Adobe at Conf42 DevOps 2025 demos automating mobile app security scans with open source MobSF and a Jenkins pipeline.
 

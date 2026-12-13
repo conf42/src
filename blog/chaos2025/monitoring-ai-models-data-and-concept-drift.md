@@ -1,6 +1,6 @@
 # Monitoring AI in production: watch what goes in and what comes out
 
-Conf42 Blog, 2025-02-20. https://www.conf42.com/blog/chaos2025/monitoring-ai-models-data-and-concept-drift
+Conf42 Blog, 2026-12-06. https://www.conf42.com/blog/chaos2025/monitoring-ai-models-data-and-concept-drift
 
 In short: Muddassar Sharif of Virtuans.ai at Conf42 Chaos Engineering 2025 on data drift, concept drift and alerting for ML models and LLM apps in production.
 

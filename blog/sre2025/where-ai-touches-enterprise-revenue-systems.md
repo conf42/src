@@ -1,6 +1,6 @@
 # Where AI touches enterprise revenue systems, from forecasts to pricing
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/where-ai-touches-enterprise-revenue-systems
+Conf42 Blog, 2026-11-30. https://www.conf42.com/blog/sre2025/where-ai-touches-enterprise-revenue-systems
 
 In short: Vikas Vallakonda, an SAP BRIM program manager, surveys AI for forecasting, dynamic pricing, lead scoring and retention at Conf42 SRE 2025.
 

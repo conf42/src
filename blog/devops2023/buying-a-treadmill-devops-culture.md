@@ -1,6 +1,6 @@
 # Buying a treadmill doesn't make you a runner, or a DevOps team
 
-Conf42 Blog, 2023-01-27. https://www.conf42.com/blog/devops2023/buying-a-treadmill-devops-culture
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/devops2023/buying-a-treadmill-devops-culture
 
 In short: Christopher Harrison (GitHub) at Conf42 DevOps 2023 on changing team culture, not just tools - ask why, pick champions and a pilot, add habits
 

@@ -1,6 +1,6 @@
 # The real secret to dynamic secrets is developer enablement
 
-Conf42 Blog, 2025-03-06, updated 2026-11-09. https://www.conf42.com/blog/cloud2025/dynamic-secrets-need-developer-enablement
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/cloud2025/dynamic-secrets-need-developer-enablement
 
 In short: HashiCorp's Rosemary Wang at Conf42 Cloud Native 2025 on application-agnostic vs application-aware patterns for rotating secrets without restarts.
 

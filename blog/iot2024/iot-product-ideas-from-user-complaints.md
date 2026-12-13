@@ -1,6 +1,6 @@
 # Your next IoT product is hiding in your users' complaints
 
-Conf42 Blog, 2024-12-19. https://www.conf42.com/blog/iot2024/iot-product-ideas-from-user-complaints
+Conf42 Blog, 2026-12-08. https://www.conf42.com/blog/iot2024/iot-product-ideas-from-user-complaints
 
 In short: Daria Novosad (Tele2) at Conf42 Internet of Things (IoT) 2024 on finding IoT product ideas in behavioural data, complaints and community feedback
 

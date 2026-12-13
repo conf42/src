@@ -1,6 +1,6 @@
 # Trust is a line item, and losing ten engineers costs $3.5 million
 
-Conf42 Blog, 2024-09-05. https://www.conf42.com/blog/platform2024/engaged-leaders-trust-retention
+Conf42 Blog, 2026-12-12. https://www.conf42.com/blog/platform2024/engaged-leaders-trust-retention
 
 In short: Leslie Martinich (Competitive Focus) at Conf42 Platform Engineering 2024 on trust, ethics and engaged leadership as the fix for disengaged teams
 

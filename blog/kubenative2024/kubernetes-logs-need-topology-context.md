@@ -1,6 +1,6 @@
 # The Kubernetes log that errors first is rarely the one to blame
 
-Conf42 Blog, 2024-09-26. https://www.conf42.com/blog/kubenative2024/kubernetes-logs-need-topology-context
+Conf42 Blog, 2026-12-11. https://www.conf42.com/blog/kubenative2024/kubernetes-logs-need-topology-context
 
 In short: Amir Krayden (Senser) at Conf42 Kube Native 2024 on enriching Kubernetes logs with topology, metrics and deploy history to find the root cause next door.
 

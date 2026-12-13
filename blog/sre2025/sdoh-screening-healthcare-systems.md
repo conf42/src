@@ -1,6 +1,6 @@
 # Building social determinants of health into clinical workflows
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/sdoh-screening-healthcare-systems
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/sre2025/sdoh-screening-healthcare-systems
 
 In short: Roja Perumandla of ZeOmega at Conf42 SRE 2025 on screening, data standards and partnerships that bring social determinants of health into care systems.
 

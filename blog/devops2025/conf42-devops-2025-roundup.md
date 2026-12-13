@@ -1,6 +1,6 @@
 # Conf42 DevOps 2025: caches, flaky tests, Terraform and culture
 
-Conf42 Blog, 2025-01-24. https://www.conf42.com/blog/devops2025/conf42-devops-2025-roundup
+Conf42 Blog, 2026-11-09. https://www.conf42.com/blog/devops2025/conf42-devops-2025-roundup
 
 In short: Conf42 DevOps 2025 roundup - scaling Sofascore with caching, frugal serverless, flaky tests, Terraform supply chain risk, incident response and LLMs in CI/CD.
 

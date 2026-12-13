@@ -1,6 +1,6 @@
 # AI workloads break the resource management you already have
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/ai-workloads-break-classic-cloud-resource-management
+Conf42 Blog, 2026-11-29. https://www.conf42.com/blog/ml2025/ai-workloads-break-classic-cloud-resource-management
 
 In short: Shreya Gupta of the University of Southern California at Conf42 Machine Learning 2025 on profiling, scheduling and autoscaling AI workloads in the cloud.
 

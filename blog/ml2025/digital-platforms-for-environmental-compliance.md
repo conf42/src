@@ -1,6 +1,6 @@
 # Environmental regulators need platforms, not paperwork
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/digital-platforms-for-environmental-compliance
+Conf42 Blog, 2026-11-29. https://www.conf42.com/blog/ml2025/digital-platforms-for-environmental-compliance
 
 In short: Sneha Deepika Kalagarla of Cleveland State University at Conf42 Machine Learning 2025 on digital platforms for environmental compliance and monitoring.
 

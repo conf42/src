@@ -1,6 +1,6 @@
 # A tap-to-pay purchase is a distributed system that must never charge twice
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/mobile-payments-idempotency-keys-and-webhooks
+Conf42 Blog, 2026-12-01. https://www.conf42.com/blog/sre2025/mobile-payments-idempotency-keys-and-webhooks
 
 In short: Likhit Mada of Intuit at Conf42 SRE 2025 traces a mobile wallet payment end to end, then covers idempotency keys, queues, webhooks and the SRE work behind them.
 

@@ -1,6 +1,6 @@
 # A RAG copilot's road to production starts with eyeballing and an eval set
 
-Conf42 Blog, 2024-11-14. https://www.conf42.com/blog/prompt2024/rag-copilot-eyeballing-to-llm-judge
+Conf42 Blog, 2026-12-09. https://www.conf42.com/blog/prompt2024/rag-copilot-eyeballing-to-llm-judge
 
 In short: Chaitanya Pathak (LEAPS by Analyttica) at Conf42 Prompt Engineering 2024 on taking a RAG copilot from POC to production with metrics-driven development
 

@@ -1,6 +1,6 @@
 # Plain SMS as the workhorse of population health outreach
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/sms-closes-population-health-care-gaps
+Conf42 Blog, 2026-12-01. https://www.conf42.com/blog/ml2025/sms-closes-population-health-care-gaps
 
 In short: ZeOmega's Roja Perumandla at Conf42 Machine Learning 2025 on a HIPAA-compliant, event-driven SMS framework for closing care gaps between visits.
 

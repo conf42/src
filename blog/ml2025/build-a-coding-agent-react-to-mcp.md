@@ -1,6 +1,6 @@
 # Build a coding agent in four steps, from ReAct loop to agent team
 
-Conf42 Blog, 2025-05-08, updated 2026-11-09. https://www.conf42.com/blog/ml2025/build-a-coding-agent-react-to-mcp
+Conf42 Blog, 2026-12-01. https://www.conf42.com/blog/ml2025/build-a-coding-agent-react-to-mcp
 
 In short: Zencoder's Alex Shershebnev at Conf42 Machine Learning 2025 live-codes coding agents, from a ReAct prompt to MCP tools and a LangGraph agent team.
 

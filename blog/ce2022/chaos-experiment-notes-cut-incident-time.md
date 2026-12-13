@@ -1,6 +1,6 @@
 # The chaos experiment doc that held the safe delete command
 
-Conf42 Blog, 2022-03-11. https://www.conf42.com/blog/ce2022/chaos-experiment-notes-cut-incident-time
+Conf42 Blog, 2026-11-11. https://www.conf42.com/blog/ce2022/chaos-experiment-notes-cut-incident-time
 
 In short: Paul Marsicovetere (Formidable) at Conf42 Chaos Engineering 2022 on how a documented Kubernetes chaos experiment cut a later production incident short
 

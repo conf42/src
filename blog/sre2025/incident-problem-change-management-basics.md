@@ -1,6 +1,6 @@
 # Incident, problem and change management, and surviving the bridge
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/incident-problem-change-management-basics
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/sre2025/incident-problem-change-management-basics
 
 In short: Shaalmali Raychaudhury of PayPal at Conf42 SRE 2025 on how incident, problem and change management fit together, plus tips for tough bridges and interviews.
 

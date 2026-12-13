@@ -1,6 +1,6 @@
 # Automate the processes worth automating, not the easy ones
 
-Conf42 Blog, 2025-04-17, updated 2026-11-09. https://www.conf42.com/blog/sre2025/intelligent-automation-bpm-pick-by-value
+Conf42 Blog, 2026-12-02. https://www.conf42.com/blog/sre2025/intelligent-automation-bpm-pick-by-value
 
 In short: Mohit Sachdeva at Conf42 SRE 2025 on pairing intelligent automation with BPM, picking processes by business value, and why governance decides scale.
 

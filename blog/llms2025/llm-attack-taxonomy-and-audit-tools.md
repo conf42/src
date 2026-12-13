@@ -1,6 +1,6 @@
 # A Field Guide to LLM Attacks and the Open Tools That Test Them
 
-Conf42 Blog, 2025-03-20, updated 2026-11-09. https://www.conf42.com/blog/llms2025/llm-attack-taxonomy-and-audit-tools
+Conf42 Blog, 2026-12-04. https://www.conf42.com/blog/llms2025/llm-attack-taxonomy-and-audit-tools
 
 In short: Jose Manuel Ortega at Conf42 LLMs 2025 maps LLM attack classes, from prompt injection to membership inference, and demos TextAttack on a sentiment model.
 
