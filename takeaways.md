@@ -1,6 +1,6 @@
 # Key takeaways from Conf42 talks
 
-> What each Conf42 talk teaches, in 3-5 sentences, written from the talk's transcript. 2975 talks from 97 events, newest first. Every talk links to its page with the video, abstract and full transcript.
+> What each Conf42 talk teaches, in 3-5 sentences, written from the talk's transcript. 2979 talks from 97 events, newest first. Every talk links to its page with the video, abstract and full transcript.
 
 ## Conf42 Chaos Engineering 2026 (2026-12-03)
 
@@ -17074,6 +17074,46 @@ By Venkatesh Kunchenapalli.
 - When DevOps owns the templates, adding a security scanner or raising memory limits happens once in the template and reaches every new project without chasing each team.
 - Backstage reads a catalog-info.yaml file in each repository to populate its software catalog with owners, types and docs, and offers templates such as a Spring Boot gRPC service or a Next.js site.
 - Treat the portal as a product: collect developer feedback and quarterly surveys, fix failing templates at the source, keep docs current and monitor the portal's availability with alerting.
+
+### [Using Rust and WASM](https://www.conf42.com/Rustlang_2024_Andrey_Makarov_wasm_assembly_code_web)
+
+By Andrey Makarov.
+
+- WebAssembly complements JavaScript rather than replacing it, so use Rust compiled to Wasm for compute-heavy work like games, video filters, graphs and neural network inference.
+- Getting started takes adding the wasm32 compile target, installing wasm-pack, setting the crate type to cdylib and adding wasm-bindgen as a dependency.
+- wasm-pack builds npm-compatible packages with JS wrappers and TypeScript .d.ts types, while js-sys and web-sys give Rust access to JavaScript and browser APIs such as the DOM.
+- Shrink binaries with wasm-opt to strip unused code and with the wee_alloc allocator, which cut the example file size roughly threefold; Twiggy helps analyse what takes the space.
+- Calls across the JS-Wasm boundary are costly, so batch them, pass data in one go or via shared buffers, and use web workers for multithreaded tasks.
+
+### [Cybersecurity Awareness for Small and Medium Enterprises (SMEs)](https://www.conf42.com/Rustlang_2024_Nkorom_Ezekiel_cyber_awareness_small_enterprises)
+
+By Nkorom Ezekiel.
+
+- Apply strict access control so each department only reaches the data and dashboards it needs, keeping customer PII and financial records away from unrelated staff.
+- Require multi-factor authentication, such as one-time codes, for both employee dashboards and customer accounts.
+- Keep operating systems and applications patched, since attackers often get in through old software versions with known vulnerabilities.
+- Protect the network with firewalls and intrusion detection and prevention systems, including internal segmentation between departments.
+- Back up critical data offsite or in the cloud, test that backups restore, and train staff on phishing and social engineering every three to six months.
+
+### [Rust in Edge Computing: Enhancing Performance and Security](https://www.conf42.com/Rustlang_2024_Venukumar_Chirlawar_edge_computing_security)
+
+By Venukumar Chirlawar.
+
+- Edge computing processes data near sensors and users, cutting latency and bandwidth because only processed results travel to the cloud, as Netflix does by caching content close to viewers.
+- Distributed edge nodes widen the attack surface, so memory-safe code matters: buffer overflows, data races and null pointers make up roughly 35, 25 and 20 percent of the vulnerabilities cited.
+- Rust gives memory safety without a garbage collector and catches data races at compile time, avoiding the manual memory management of C++ and the GC latency of Go.
+- For secure edge communication use the rustls crate for TLS and the ring library for encryption and integrity checks, and compile to WebAssembly for resource-constrained devices.
+- Share sensor data safely across threads with Arc and Mutex, and lean on async runtimes like Tokio for efficient edge services, as Cloudflare and Dropbox did in production.
+
+### [Quantum Leap: Revolutionizing Rust Software Development with Quantum Computing](https://www.conf42.com/Rustlang_2024_Abhinav_Chunchu_quantum_software_development_computing)
+
+By Abhinav Chunchu.
+
+- Quantum computers do not replace classical ones; qubits in superposition and entanglement target specific problems such as factoring, unstructured search and molecular simulation.
+- Grover's algorithm gives a quadratic speed-up, finding an item among one million unsorted entries in about 1,000 quantum operations instead of roughly 500,000 classical checks.
+- Shor's algorithm threatens RSA, yet breaking a 2048-bit key needs on the order of 20 million qubits, so preparing with post-quantum schemes like CRYSTALS-Kyber and CRYSTALS-Dilithium is the practical step.
+- Near-term NISQ devices work best in hybrid models where a classical computer orchestrates the workflow, and frameworks like Qiskit, Q# and Cirq let developers write quantum code without deep physics.
+- Error correction is the main hurdle: the surface code needs about 1,000 physical qubits per logical qubit, and probabilistic results call for verification methods like randomized benchmarking.
 
 ## Conf42 Quantum Computing 2024 (2024-06-27)
 
