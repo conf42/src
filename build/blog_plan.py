@@ -55,7 +55,8 @@ import sys
 
 import yaml
 
-from .blog import BLOG_CSV, SISTER_JSON, WEBINARS_CSV, YOUTUBE_IN_BODY, Resolver, _norm, video_purged
+from .blog import (BLOG_CSV, GOLIVE_JSON, SISTER_JSON, WEBINARS_CSV, YOUTUBE_IN_BODY, Resolver, _norm, is_visible_status,
+                   load_golive, video_purged)
 from .shared import read_csv
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))   # the conf42 repo
@@ -726,6 +727,67 @@ def write_blog_rows(rows):
         w.writeheader()
         for r in rows:
             w.writerow({k: r.get(k) or "" for k in COLUMNS})
+    record_golive(rows)
+
+
+def write_golive(days):
+    with open(GOLIVE_JSON, "w", encoding="utf-8") as f:
+        json.dump(dict(sorted(days.items())), f, indent=0, ensure_ascii=False)
+        f.write("\n")
+
+
+def record_golive(rows, today=None):
+    """GOLIVE_JSON gets today for every row that is out now (Ref set, visible Status, Date today or earlier) and has no
+    day yet. Runs on every write of blog.csv (add, release, ...) - release runs every 4 h in blog-rollout.yml, so a
+    post pushed live some other way is caught within hours. The build never dates a post before its Date or its
+    talk's release, so a row recorded before its event released still shows the release day."""
+    today = (today or datetime.datetime.now(datetime.timezone.utc).date()).isoformat()
+    days = load_golive()
+    new = 0
+    for r in rows:
+        slug = (r.get("ShortURL") or "").strip()
+        if not slug or slug in days or not (r.get("Ref") or "").strip() or not is_visible_status(r.get("Status")):
+            continue
+        if (r.get("Date") or "")[:10] > today:
+            continue   # a future-dated row goes live on its Date: recorded on the first run that day or after
+        days[slug] = today
+        new += 1
+    if new:
+        write_golive(days)
+        print("go-live day recorded for %d posts" % new)
+
+
+def golive_from_git(args):
+    """One-off backfill of GOLIVE_JSON from the history of blog.csv (laptop only, needs the full history): a post's day
+    is the first commit (UTC) since the living blog began in which its row is visible. Rows already visible before
+    that are legacy posts and keep their Date. Existing entries win unless --force."""
+    start = "7e73bb1867d"   # "Living blog, core logic" (2026-11-08)
+    log = subprocess.run(["git", "log", "--reverse", "--format=%H %ct", start + "^..HEAD", "--", BLOG_CSV.lstrip("./")],
+                         capture_output=True, text=True, check=True).stdout.split("\n")
+    def rows_at(rev):
+        text = subprocess.run(["git", "show", "%s:%s" % (rev, BLOG_CSV.lstrip("./"))], capture_output=True, text=True).stdout
+        return read_blog_rows(text) if text else []
+    legacy = {(r.get("ShortURL") or "").strip() for r in rows_at(start + "^") if is_visible_status(r.get("Status"))}
+    found = {}
+    for line in filter(None, log):
+        sha, ts = line.split()
+        day = datetime.datetime.fromtimestamp(int(ts), datetime.timezone.utc).date().isoformat()
+        for r in rows_at(sha):
+            slug = (r.get("ShortURL") or "").strip()
+            if slug and slug not in found and slug not in legacy and (r.get("Ref") or "").strip() and is_visible_status(r.get("Status")):
+                found[slug] = day
+    days = {} if args.force else load_golive()
+    for slug, day in found.items():
+        days.setdefault(slug, day)
+    current = read_blog_rows()
+    for r in current:   # legacy posts that got a Ref later: their Date is real, and the sweep must not stamp them today
+        slug = (r.get("ShortURL") or "").strip()
+        if slug in legacy and (r.get("Ref") or "").strip():
+            days.setdefault(slug, (r.get("Date") or "")[:10])
+    keep = {(r.get("ShortURL") or "").strip() for r in current}
+    days = {s: d for s, d in days.items() if s in keep}   # ShortURLs no longer in blog.csv
+    write_golive(days)
+    print("go-live days: %d from git (%d legacy rows skipped), %d in %s" % (len(found), len(legacy), len(days), GOLIVE_JSON))
 
 
 def parse_draft(path):
@@ -996,6 +1058,8 @@ def main():
     rl = sub.add_parser("release")
     rl.add_argument("n", type=int)
     sub.add_parser("descript")
+    g = sub.add_parser("golive", help="backfill _db/blog_golive.json from the git history of blog.csv")
+    g.add_argument("--force", action="store_true", help="recompute every day, not only the missing ones")
     e = sub.add_parser("export")
     e.add_argument("out")
     args = ap.parse_args()
@@ -1010,7 +1074,8 @@ def main():
     elif args.cmd == "check":
         sys.exit(check(args))
     else:
-        {"add": add, "orphan": orphan, "export": export, "descript": descript, "release": release, "replace": replace}[args.cmd](args)
+        {"add": add, "orphan": orphan, "export": export, "descript": descript, "release": release, "replace": replace,
+         "golive": golive_from_git}[args.cmd](args)
 
 
 if __name__ == "__main__":

@@ -37,6 +37,24 @@ FEED_FILE = "blog.xml"
 FEED_SIZE = 50
 TRANSCRIPT_LD_CHARS = 20000
 VISIBLE_STATUSES = {"", "published"}
+# The day each post really went live (ShortURL -> YYYY-MM-DD), written by blog_plan (release/add record it; the past
+# came from the git history of blog.csv). The CSV's Date is the talk's day for posts written long after the talk
+# (2026 posts about 2020-25 talks); Google wants datePublished / sitemap lastmod / IndexNow to be the real day
+# (2026-12-12 audit). blog.csv itself stays untouched: it is mirrored to the Excels_for_WWW "blog" tab.
+GOLIVE_JSON = "./_db/blog_golive.json"
+
+
+def load_golive(path=GOLIVE_JSON):
+    try:
+        with open(path, encoding="utf-8") as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return {}
+
+
+def is_visible_status(status):
+    status = (status or "").strip().lower()
+    return status in VISIBLE_STATUSES or status.startswith("replaced:")
 # IndexNow (Bing, Yandex, Seznam, Naver; Bing feeds ChatGPT/Copilot search): the key is public by design - it is served
 # at /<key>.txt to prove the site owns the pings. The morning cron run pings the posts that went live / changed today.
 INDEXNOW_KEY = "fcd04983393834bd2826cd6a2f8503d1"
@@ -523,6 +541,7 @@ def load_posts(context, base_folder, today=None, path=BLOG_CSV):
         print("Couldn't read blog posts", e)
         return [], []
     resolver = Resolver(context.get("events") or [], context.get("sponsors") or [])
+    golive = load_golive()
     visible, dropped = [], []
     # a post replaced by one that is not out yet (queued, or dated later) stays up until its replacement is, then turns
     # into the redirect (Marek 2026-11-10: the 2020-24 announcements give way to the new roundups as they roll out)
@@ -566,14 +585,24 @@ def load_posts(context, base_folder, today=None, path=BLOG_CSV):
                 dropped.append((slug, "talk not released yet (%s)" % event["release_at"].date()))
                 continue
             date = max(date, event["release_at"].date())
+        # published = the day the post really went live (GOLIVE_JSON), never before its Date / its talk's release.
+        # Date (the talk's day for back-written posts) still orders the /blog index and its archive pages; the
+        # post page shows the talk's day in its dateline. Legacy rows (no Ref) keep their Date.
+        published = date
+        if post.get("Ref") and golive.get(post.get("ShortURL")):
+            try:
+                published = max(date, datetime.date.fromisoformat(golive[post["ShortURL"]][:10]))
+            except ValueError:
+                pass
         try:
-            updated = max(_date(post.get("Updated")) or date, date)
+            updated = max(_date(post.get("Updated")) or published, published)
         except (ValueError, OverflowError):
-            updated = date
+            updated = published
         post["linked"] = linked
         post["conf_pill"], post["card_title"] = _card_title(post, linked)
         post["Date"] = datetime.datetime.combine(date, datetime.time())
-        post["date_iso"] = date.isoformat()
+        post["published"] = published
+        post["date_iso"] = published.isoformat()
         post["updated_iso"] = updated.isoformat()
         post["updated"] = updated
         post["Body"] = _body(post.get("Body"))
@@ -629,8 +658,9 @@ def _rfc3339(iso_date):
 
 
 def write_feed(posts, base_folder, now):
-    """Atom feed of the newest posts, full content (conf42.com/blog.xml)."""
-    items = [p for p in posts if not p.get("ExternalURL")][:FEED_SIZE]
+    """Atom feed of the newest posts, full content (conf42.com/blog.xml): newest by the day they went live, so a post
+    written today about a 2021 talk is in it."""
+    items = sorted([p for p in posts if not p.get("ExternalURL")], key=lambda p: (p["date_iso"], p["Date"]), reverse=True)[:FEED_SIZE]
     updated = max((p["updated_iso"] for p in items), default=now.date().isoformat())
     out = ['<?xml version="1.0" encoding="utf-8"?>',
            '<feed xmlns="http://www.w3.org/2005/Atom">',
@@ -920,11 +950,15 @@ def blog_periods(posts, limit=200):
 
 def write_indexnow(posts, base_folder, today=None, lastmod=None):
     """docs/<key>.txt + ./_indexnow.json (the URLs dated or updated today, for the workflow's ping step): posts, plus any
-    sitemap page whose lastmod is today (talks and events released today, their speakers, topic hubs)."""
-    today = (today or datetime.datetime.now(datetime.timezone.utc).date()).isoformat()
+    sitemap page whose lastmod is today (talks and events released today, their speakers, topic hubs).
+    Posts: published (the real go-live day) or updated today or yesterday - the rollout releases a slice every 4 h
+    but only the 06:00 and 17:30 runs ping, so the 20:20 slice is pinged the next morning."""
+    today = today or datetime.datetime.now(datetime.timezone.utc).date()
+    days = {today.isoformat(), (today - datetime.timedelta(days=1)).isoformat()}
+    today = today.isoformat()
     with open(os.path.join(base_folder, INDEXNOW_KEY + ".txt"), "w") as f:
         f.write(INDEXNOW_KEY)
-    urls = [p["canonical"] for p in posts if not p.get("ExternalURL") and today in (p["date_iso"], p["updated_iso"])]
+    urls = [p["canonical"] for p in posts if not p.get("ExternalURL") and days & {p["date_iso"], p["updated_iso"]}]
     if urls:
         urls += [SITE + "blog", SITE + FEED_FILE]
     urls += sorted(SITE + u for u, d in (lastmod or {}).items() if d == today and SITE + u not in urls)
