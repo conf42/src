@@ -8,6 +8,7 @@ fetched falls back to brands.yaml, so the build never fails on a sister site bei
 import datetime
 import re
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 
 import yaml
 
@@ -55,12 +56,23 @@ def live(site):
     return out
 
 
+def _live_or_error(site):
+    try:
+        return live(site)
+    except Exception as ex:
+        return ex
+
+
 def brands_context(path, events, facts=None):
     with open(path, encoding="utf-8") as f:
         data = yaml.safe_load(f)
     own = [e for e in events if "external_url" not in e]
     talks = sum(len(e.get("talks_raw") or []) for e in own)
     years = [int(str(e.get("date"))[:4]) for e in own if str(e.get("date") or "")[:4].isdigit()]
+    # every sister site at once (one by one took ~13 s of the deploy); results and log lines stay in brands.yaml order
+    sites = [b["site"] for b in data["brands"] if b.get("key") != "conf42"]
+    with ThreadPoolExecutor(max_workers=max(1, len(sites))) as pool:
+        fetched = dict(zip(sites, pool.map(_live_or_error, sites)))
     for b in data["brands"]:
         if b.get("key") == "conf42":
             # the same figures as the home page and /about (build/meta.py site_facts): events held, talks published
@@ -72,7 +84,9 @@ def brands_context(path, events, facts=None):
             continue
         fb = b.get("fallback") or {}
         try:
-            got = live(b["site"])
+            got = fetched[b["site"]]
+            if isinstance(got, Exception):
+                raise got
             print("  brands: %s live - %s events, next %s" % (b["name"], got["events"], (got["next"] or {}).get("name")))
         except Exception as ex:
             print("  brands: %s not reachable (%s) - using brands.yaml" % (b["name"], str(ex)[:60]))

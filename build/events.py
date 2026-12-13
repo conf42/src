@@ -28,13 +28,43 @@ _CFP_NINJA_CACHE = {}
 def cfp_ninja_is_open(url):
     """Build-time look at cfp.ninja: False when the CFP is closed / reviewing / complete or cfp_close_at has passed.
     Anything uncertain (other host, network error, unknown slug, SKIP_CFP_CHECK=1) keeps the CFP button."""
-    import json, os, urllib.request
+    import os
     m = re.match(r"^https?://(www[.])?cfp[.]ninja/e/([^/?#]+)", str(url or "").strip())
     if not m or os.environ.get("SKIP_CFP_CHECK"):
         return True
     slug = m.group(2)
     if slug in _CFP_NINJA_CACHE:
         return _CFP_NINJA_CACHE[slug]
+    is_open, line = _CFP_NINJA_PREFETCHED.pop(slug, None) or _cfp_ninja_fetch(slug)
+    print(line)
+    _CFP_NINJA_CACHE[slug] = is_open
+    return is_open
+
+
+_CFP_NINJA_PREFETCHED = {}
+
+
+def cfp_ninja_prefetch(urls):
+    """Ask cfp.ninja about every slug at once (one by one took ~15 s of the deploy). cfp_ninja_is_open then answers
+    from these results and prints its line when it is called, so the log reads as before."""
+    import os
+    from concurrent.futures import ThreadPoolExecutor
+    if os.environ.get("SKIP_CFP_CHECK"):
+        return
+    slugs = set()
+    for url in urls:
+        m = re.match(r"^https?://(www[.])?cfp[.]ninja/e/([^/?#]+)", str(url or "").strip())
+        if m and m.group(2) not in _CFP_NINJA_CACHE:
+            slugs.add(m.group(2))
+    slugs = sorted(slugs)
+    if slugs:
+        with ThreadPoolExecutor(max_workers=min(16, len(slugs))) as pool:
+            _CFP_NINJA_PREFETCHED.update(zip(slugs, pool.map(_cfp_ninja_fetch, slugs)))
+
+
+def _cfp_ninja_fetch(slug):
+    """(is_open, log line) for one cfp.ninja slug; True on any doubt"""
+    import json, urllib.request
     is_open = True
     try:
         req = urllib.request.Request("https://cfp.ninja/api/v0/e/%s" % slug, headers={"User-Agent": "Mozilla/5.0"})
@@ -52,11 +82,10 @@ def cfp_ninja_is_open(url):
                 is_open = datetime.datetime.now(datetime.timezone.utc) < close_dt
             except ValueError:
                 pass
-        print("  CFP %s: %s (status=%s, closes %s)" % (slug, "open" if is_open else "closed", status or "?", close_at or "?"))
+        line = "  CFP %s: %s (status=%s, closes %s)" % (slug, "open" if is_open else "closed", status or "?", close_at or "?")
     except Exception as e:
-        print("  WARN: could not check cfp.ninja for %s (%s); keeping the CFP button" % (slug, e))
-    _CFP_NINJA_CACHE[slug] = is_open
-    return is_open
+        line = "  WARN: could not check cfp.ninja for %s (%s); keeping the CFP button" % (slug, e)
+    return is_open, line
 
 
 
@@ -148,6 +177,7 @@ def get_enriched_metadata(base_folder):
 
     # read in the talks database
     about_config = load_about_config()
+    cfp_ninja_prefetch(e.get("cfp_url") for e in events if "external_url" not in e and e.get("cfp_url") and not e.get("cfp_closed"))
     for event in events:
         # for external URLs, just use that as url
         if "external_url" in event:

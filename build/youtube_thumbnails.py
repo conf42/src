@@ -35,6 +35,7 @@ import re
 import shutil
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 import warnings
@@ -68,6 +69,10 @@ def photo(url):
                 req = urllib.request.Request(url, headers={"User-Agent": "conf42-youtube-thumbnails"})
                 _photos[url] = urllib.request.urlopen(req, timeout=20).read()
                 break
+            except urllib.error.HTTPError as e:
+                if e.code == 404:                           # not uploaded: asking again only waits (6 s a photo)
+                    break
+                time.sleep(1 + attempt)
             except Exception:
                 time.sleep(1 + attempt)
     return _photos[url]
@@ -431,15 +436,17 @@ def main():
         cuts = json.load(open(cuts_file))
     except Exception:
         cuts = {}
+    pages = []
     for page in sorted(glob.glob(os.path.join(ROOT, "*", "teasers.html"))):
-        here = os.path.dirname(page)
         m = DATA_RE.search(open(page, encoding="utf-8").read())
-        if not m:
-            continue
-        data = json.loads(m.group(1))
-        talks = (data.get("talks") or []) + (data.get("purged") or [])   # purged talks keep theirs (Marek 2026-11-01)
-        with ThreadPoolExecutor(max_workers=8) as pool:
-            list(pool.map(photo, [t["photo"] for t in talks]))
+        if m:
+            data = json.loads(m.group(1))
+            pages.append((page, (data.get("talks") or []) + (data.get("purged") or [])))   # purged talks keep theirs (Marek 2026-11-01)
+    # every event's headshots at once (event by event took ~25 s of the deploy)
+    with ThreadPoolExecutor(max_workers=32) as pool:
+        list(pool.map(photo, list({t["photo"] for _, talks in pages for t in talks})))
+    for page, talks in pages:
+        here = os.path.dirname(page)
         keyed, ev_sky, n_drawn, n_left = {}, False, 0, 0
 
         def analysed(url):

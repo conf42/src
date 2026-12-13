@@ -134,11 +134,32 @@ jobs:
           } >> "$GITHUB_STEP_SUMMARY"
           if [ "$mb" -gt 900 ]; then echo "::warning::The published site is ${mb} MB; GitHub Pages' limit is 1,000 MB"; fi
 
+      # docs/ goes out as one new commit on top of gh-pages, as the deploy action did, only faster (~1m40s at worst
+      # with the action, 2026-12-13): the live branch is fetched without file contents (seconds; the action downloaded
+      # the whole site), files are hashed without compressing them again (most are images), and the push sends only new
+      # or changed files. The live CNAME is kept when docs/ has none, and .git/.github/.ssh are left out, as the action did.
       - name: Deploy 🚀
-        uses: JamesIves/github-pages-deploy-action@v4.9.0
-        with:
-          branch: gh-pages
-          folder: docs
+        env:
+          GH_PAGES_TOKEN: ${{ github.token }}
+        run: |
+          export GIT_DIR=$RUNNER_TEMP/pages/.git GIT_WORK_TREE=$PWD/docs GIT_INDEX_FILE=$RUNNER_TEMP/pages.index
+          git init -q "$RUNNER_TEMP/pages"
+          printf '.github/\n.ssh/\n' > "$GIT_DIR/info/exclude"
+          git remote add origin "https://x-access-token:${GH_PAGES_TOKEN}@github.com/${{ github.repository }}.git"
+          old=""
+          if git fetch -q --filter=blob:none --depth=1 origin gh-pages; then old=$(git rev-parse FETCH_HEAD); fi
+          git -c core.looseCompression=0 add -A
+          if [ ! -e docs/CNAME ] && [ -n "$old" ] && cname=$(git rev-parse -q --verify "$old:CNAME"); then
+            git update-index --add --cacheinfo "100644,$cname,CNAME"
+          fi
+          tree=$(git write-tree --missing-ok)   # the kept CNAME is listed by id only: its file was never downloaded
+          if [ -n "$old" ] && [ "$tree" = "$(git rev-parse "$old^{tree}")" ]; then
+            echo "Nothing changed: gh-pages already holds these files"; exit 0
+          fi
+          commit=$(git -c user.name="${{ github.actor }}" -c user.email="${{ github.actor_id }}+${{ github.actor }}@users.noreply.github.com" \
+            commit-tree "$tree" ${old:+-p "$old"} -m "Deploying to gh-pages from @ ${{ github.repository }}@${{ github.sha }} 🚀")
+          git push -q --force origin "$commit:refs/heads/gh-pages"
+          echo "Deployed $commit"
 
       # the pages dated / updated today (_indexnow.json from build/blog.py): blog posts on the morning run, talks and
       # events released at 17:00 UTC (plus their speakers) on the 17:30 run
@@ -182,8 +203,10 @@ jobs:
           sha=$(gh api "$api/commits/gh-pages" --jq .sha)
           echo "gh-pages is at $sha"
           retries=0; handled=""; deadline=$(( $(date +%s) + 45*60 ))
+          start=$(date +%s)
           while [ "$(date +%s)" -lt "$deadline" ]; do
-            sleep 30
+            # every 10 s while a normal Pages build would finish (it takes ~1.5 min), then every 30 s (API rate limit)
+            if [ $(( $(date +%s) - start )) -lt 300 ]; then sleep 10; else sleep 30; fi
             head=$(gh api "$api/commits/gh-pages" --jq .sha || echo "")
             if [ -n "$head" ] && [ "$head" != "$sha" ]; then
               echo "A newer deploy pushed $head: its own check takes over."; exit 0
@@ -224,10 +247,11 @@ jobs:
           done
           echo "::error::No finished Pages build for $sha after 45 minutes."; exit 1
 
-  # the teaser pictures, after the deploy (as on the sister sites): real Chrome draws the new or changed cards only,
-  # saves them to the cache and queues one more deploy to publish them; when it drew nothing it stops there
+  # the teaser pictures, beside the deploy (it waited for the deploy until 2026-12-13, which kept every run ~3 min
+  # longer; the deploy only copies what the cache already has, so neither needs the other): real Chrome draws the new
+  # or changed cards only, saves them to the cache and queues one more deploy to publish them; when it drew nothing it
+  # stops there
   render-teasers:
-    needs: build-and-deploy
     runs-on: ubuntu-latest
     timeout-minutes: 40
     concurrency:
