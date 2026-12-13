@@ -16,6 +16,14 @@ In this session, we’ll discuss and demo on how you can leverage AWS stack to c
 * seamless integration with AWS Services
 * pay for what you use
 
+## Key takeaways
+
+- Data loses value over time, so streaming systems must produce, capture and process records in milliseconds, scale with ingestion and preserve event ordering.
+- Kinesis Data Streams makes collected data available to consumers within about 70 milliseconds and can retain records for up to 365 days for replay.
+- CloudFront real-time logs can stream every request, at a chosen sampling rate and with fields such as URI query parameters, straight into a Kinesis data stream as clickstream data.
+- Kinesis Data Firehose can transform each record with a Lambda function and write it to S3 under year, month, day and hour prefixes, with a separate bucket for processing errors.
+- A Glue crawler workflow catalogs the S3 data with partitions, and Athena with QuickSight turns website clicks into business dashboards within about five minutes, with Lambda as the only code.
+
 ## How to cite this talk
 
 Shubhankar Sumar, "Building Near Real-time Fully Managed Analytics Solution with Minimum to No Coding on AWS", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Shubhankar_Sumar_ecommerce_data_analytics_solution_no_coding

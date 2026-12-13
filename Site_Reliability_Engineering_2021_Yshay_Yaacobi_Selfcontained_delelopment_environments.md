@@ -15,6 +15,14 @@ We'll explore the idea of a development container and how we can use free OSS te
 
 Live code examples will be showcased as part of this talk.
 
+## Key takeaways
+
+- Development environments should be consistent, reproducible, isolated and self-contained, which is exactly what Docker containers already give applications.
+- VS Code dev containers keep the editor front end on the host while language servers, terminals and extensions run in a container defined in the repository's .devcontainer folder.
+- Mozilla SOPS lets teams commit encrypted secrets to the repository, using GPG keys to start or cloud key services such as AWS KMS so private keys never leave the provider.
+- For full-stack projects, Docker Compose can add databases with seed data and a Traefik reverse proxy with a wildcard localhost domain, so every service gets a subdomain instead of a port.
+- Docker in Docker with Tilt and a k3s cluster gives each project its own Kubernetes environment that starts in under 20 seconds and rebuilds images on every code change.
+
 ## How to cite this talk
 
 Yshay Yaacobi, "Instant Self-contained Development Environments for Everyone", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Yshay_Yaacobi_Selfcontained_delelopment_environments

@@ -11,6 +11,14 @@ We took on the challenge of adding observability to NGINX MARA, investigating ch
 You'll come away with an understanding of how the three classes of data (Metrics, Traces, Logs) work together, why we chose the solutions we used and how we extended past the normal space into health checks, introspection and core dumps.
 Come learn from our experience in dealing with OpenTelemetry and related tools, from traces, metrics and logs, in working with production class apps and discover what approach finally worked for us.
 
+## Key takeaways
+
+- Feature checklists comparing tools like Zipkin and Elastic APM were meaningless; judging projects against real needs led to OpenTelemetry, which merged OpenTracing and OpenCensus.
+- The OpenTelemetry Collector made the project work: it receives traces and metrics from Prometheus, StatsD or OTLP, aggregates them and exports to any back end such as Jaeger.
+- Python tracing was straightforward, while Spring-based Java needed workarounds because Spring Cloud Sleuth's OpenTelemetry support lagged behind current versions.
+- Attach trace IDs to log lines and to comments before SQL statements, so logs, traces and database queries can be correlated back to the request that caused them.
+- OpenTelemetry logging was still too early for production, so logs went through Filebeat to Elasticsearch and Kibana, which worked but proved very resource hungry.
+
 ## How to cite this talk
 
 Dave McAllister, "Adding OpenTelemetry to Production Apps: Lessons Learned", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Dave_McAllister_opentelemetry_production_apps

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=sbR0zEDZYGY
 
 In this session, Uma Mukkara will talk about how Site Reliability Engineers can use Chaos Engineering to do continuous validation of Service-level Objectives and thereby improve the resilience of the systems they are operating on.
 
+## Key takeaways
+
+- In cloud native systems the application code is often under 10% of the service, so testing must cover failures in Kubernetes, platform and infrastructure dependencies, not just application negative cases.
+- SLO observation tells you how a service performed so far, while SLO validation continuously injects dependent failures to check the service will keep meeting its objectives.
+- Chaos engineering is incremental: start with game days, then move experiments into CI and quality pipelines and continuous validation in operations.
+- Begin chaos experiments at the infrastructure layer, then move up through message queues and proxies such as Kafka, API servers, databases and finally the application.
+- A LitmusChaos experiment pairs a declarative fault with probes that check the steady-state hypothesis before, during and after chaos, and scheduling them randomly also tests observability.
+
 ## How to cite this talk
 
 Uma Mukkara, "Improving resilience through continuous SLO validation using chaos engineering", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Uma_Mukkara_continuous_SLO_validation_using_chaos_engineering

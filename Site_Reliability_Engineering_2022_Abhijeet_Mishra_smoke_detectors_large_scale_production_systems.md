@@ -20,6 +20,14 @@ In this talk, I will talk about:
 - How known theoretical models map to real world workloads e.g. streaming services, high frequency trading applications etc.
 - The science that goes behind choosing and calculating the right SLOs for different SLIs and sending out early warnings and how to measure and improve leading and lagging indicators pertaining to system health.
 
+## Key takeaways
+
+- Static thresholds fail in modern distributed systems because whether 5xx errors, container restarts or latency matter depends on throughput, desired replicas and the workload.
+- SLOs are lagging indicators, and request-based SLOs can hide a 30-minute total outage, so use windowed SLOs for services like streaming and request-based ones for payments.
+- Dynamic alerting does not need costly machine learning: standard deviation over a sliding window catches rate changes and percentile-based cutoffs catch unusual spikes.
+- Add seasonality by comparing a value only with data from the same time window in past weeks, using a narrow window for predictable traffic and three to five hours for e-commerce.
+- Detect missing metrics too: track the gap between consecutive data points with percentile cutoffs, so a silent hourly Lambda or a broken metrics pipeline raises an alert.
+
 ## How to cite this talk
 
 Abhijeet Mishra, "Smoke detectors in large scale production systems", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Abhijeet_Mishra_smoke_detectors_large_scale_production_systems

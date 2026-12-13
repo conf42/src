@@ -11,6 +11,14 @@ The popularity of Kubernetes changed the way how people deploy and run the softw
 The talk will cover what are monitoring challenges when operating Kubernetes, such as increased metrics volume, services ephemerality, pods churn, distributed tracing, etc. And
 how modern monitoring solutions are designed specifically to address these challenges and at what cost.
 
+## Key takeaways
+
+- Kubernetes components grew from about 150 unique metric names in version 1.10 to more than 500 in 1.24, and each node exposes around 4,000 series before any application metrics.
+- Frequent deployments and pod autoscaling create high time series churn, because every new pod name registers a fresh set of series that costs monitoring systems memory and CPU.
+- Only about 24% of the metrics collected by kube-prometheus-stack are used by alerts, recording rules and dashboards, so most monitoring spend goes on unused data.
+- Grafana Mimirtool scans rules and dashboard queries to build an allow list of used metrics, cutting a small cluster from 40,000 to 8,000 active series.
+- The fix is fewer exposed metrics, fewer histograms, not copying every pod label onto every metric, and a shared lightweight standard for Kubernetes monitoring.
+
 ## How to cite this talk
 
 Aliaksandr Valialkin, "Kubernetes monitoring - why it is difficult and how to improve it", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Aliaksandr_Valialkin_kubernetes_monitoring

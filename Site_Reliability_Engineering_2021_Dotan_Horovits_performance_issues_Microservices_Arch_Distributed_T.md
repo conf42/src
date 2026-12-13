@@ -10,6 +10,14 @@ Running a multi-tenant SaaS at scale is no easy task. With the massive scale-out
 
 In this talk I’ll share our journey to distributed tracing and Jaeger open source project, how it helped us overcome our performance issues in our application across the stack from the Node.js down to the Java and database backends, and how it has become an integral part of our daily routine. If you’re battling performance issues, if you’re considering making your first steps into distributed tracing - this talk is for you. I’ll show useful examples, best practices and tips to make your life easier in battling performance issues and gaining better observability into your system, as well as how to make this a gradual and smooth journey, even into high-scale production systems.
 
+## Key takeaways
+
+- Adding a request ID to logs and grouping them in Kibana falls short: propagating the ID by hand is painful and the view cannot show which service called which.
+- Jaeger tracing exposed a serial staircase of calls that could run concurrently, and a user-data request varying from 100 ms to 10 s caused by one key that was mistakenly not cached.
+- Instrument gradually, starting with critical services such as front-end endpoints, and use OpenTelemetry with auto-instrumentation to minimise code changes and stay backend agnostic.
+- Filter traces by minimum duration to find problem requests fast, and embed the trace ID in logs so traces and logs can be correlated.
+- Watch for timeline patterns: staircases mean serial calls, span spikes mean slow queries or caching issues, gaps mean slow communication or missing instrumentation, and simultaneous finishes mean timeouts or locks.
+
 ## How to cite this talk
 
 Dotan Horovits, "Investigating Performance Issues In Microservices Arch. With Distributed Tracing", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Dotan_Horovits_performance_issues_Microservices_Arch_Distributed_T

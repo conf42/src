@@ -18,6 +18,14 @@ The survey analyzes topics such as:
 - Who is responsible for ensuring observability? 
 - How do enterprises handle shared services? And much more.
 
+## Key takeaways
+
+- AWS still leads among respondents, rising from 66% to 71%, while Google Cloud at 32% and Azure at 29% roughly tripled their adoption since the previous survey.
+- Containers are mainstream: over half of respondents run more than half their apps in containers, and 30% have containerized over three quarters.
+- Kubernetes in production is far from easy, with security and monitoring and troubleshooting reported as the top challenges, followed by networking, cluster management and storage.
+- Distributed tracing adoption climbed from 19% to 26% to 48% over three surveys, 70% of non-users plan to adopt it, and 21% already combine logs, metrics, traces and APM.
+- Although 68% feel they are improving MTTR, 64% report production incidents taking over an hour to resolve, up from 47% the year before.
+
 ## How to cite this talk
 
 Dotan Horovits, "The State of DevOps and Observability in 2022", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Dotan_Horovits_devops_observability_in_2022

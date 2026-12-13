@@ -12,6 +12,14 @@ The same theory is also true for Software Development. How many times have you l
 
 In this talk, we discuss how to break away from bad development practices and how to address major gaps in your legacy and current systems. We look at ways to successfully lead-by-example and to introduce refactoring culture into your team and organization. We cover tips and tricks that help to improve the development culture and to emphasize the general health of the codebase.
 
+## Key takeaways
+
+- Legacy code is code without tests, which creates a catch-22: refactoring needs tests to preserve behavior, yet untestable code must be refactored before tests can be added.
+- Before reworking a legacy system, weigh the cost of transition and return on investment, avoid rewrites driven by new frameworks, and always keep doing nothing as an option.
+- Change legacy code incrementally with single-goal pull requests, avoid glue patterns such as singletons, and treat code smells like duplication and YAGNI violations as broken windows.
+- A domain-driven test pyramid of property-based unit tests, approval tests such as snapshot or screenshot testing with BackstopJS, and task-focused end-to-end tests preserves user-facing behavior.
+- Protect individuals from long-term stress: favour asynchronous communication, set office hours for legacy experts, and remember 150% effort today leaves only 50% tomorrow.
+
 ## How to cite this talk
 
 Dmitry Vinnik, "Fixing Broken Windows: Dealing with Legacy Systems, Poor Quality and Gaps", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Dmitry_Vinnik_broken_windows_legacy_systems__poor_quality_gaps

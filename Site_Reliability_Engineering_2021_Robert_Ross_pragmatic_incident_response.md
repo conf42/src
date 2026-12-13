@@ -10,6 +10,14 @@ Incident response is overwhelming. So where do you start? There's a lot of advic
 
 In this session, FireHydrant CEO and Co-Founder, Robert Ross, will share stories (good and bad) from his experience as an SRE and what 5 pragmatic tips he’s learned along the way on building a successful incident response process.
 
+## Key takeaways
+
+- Start running retrospectives on small, low-stakes incidents, where action items stay small and actionable instead of tickets like rearchitecting a whole pipeline.
+- Track mean time to retro: memory fades fast, so a Sev 1 retrospective should happen the next day, and the ratio of retrospectives to incidents should keep rising.
+- Alert on degraded customer experience through service level objectives, not on CPU or disk vitals, because paging people for pain nobody feels burns out good teammates.
+- Keep incident response to a small focused team and push updates to support and success teams, since over-communicating causes distraction and mitigation by committee.
+- Define service ownership in a service catalog before outages happen, so the team that knows the dependencies is routed to the fire immediately.
+
 ## How to cite this talk
 
 Robert Ross, "Pragmatic Incident Response: 5 lessons learned from failures", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Robert_Ross_pragmatic_incident_response

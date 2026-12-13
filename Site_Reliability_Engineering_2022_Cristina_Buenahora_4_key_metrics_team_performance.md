@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=AzUe2PsDXCQ
 
 DORA metrics have become the standard for gauging the efficacy of your software development teams, and can provide crucial insights into areas for growth. These metrics are essential for organizations looking to modernize, as well as those looking to gain an edge against competitors. In this talk, we’ll dive into each one, and discuss what these metrics can reveal about your development teams (and my engineering skills).
 
+## Key takeaways
+
+- The four DORA metrics balance speed, measured by lead time for changes and deployment frequency, against stability, measured by mean time to recovery and change failure rate.
+- Per the 2021 State of DevOps report, elite teams have lead times under an hour and deploy multiple times a day, while low performers take six months or more.
+- Shorten lead time by keeping pull requests small, rejecting tickets that are not fully fleshed out, moving extra requests into follow-up tickets and splitting the time into coding, review and post-merge buckets.
+- The Meta and Roblox outages show that tooling and observability must not depend on the system that failed; even a status page should not share DNS with the main site.
+- Track change failure rate as a percentage rather than a raw count, with 0 to 15% considered elite, and check whether a unit test, end-to-end test or better staging data would have caught each failure.
+
 ## How to cite this talk
 
 Cristina Buenahora, "Is your team any good? 4 key metrics for measuring your team's performance", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Cristina_Buenahora_4_key_metrics_team_performance

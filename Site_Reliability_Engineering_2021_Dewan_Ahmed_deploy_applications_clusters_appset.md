@@ -12,6 +12,14 @@ Starting with a brief introduction to GitOps and Argo CD, you will learn about t
 
 You will leave the talk with the necessary resources and knowledge on Argo CD, ApplicationSets and OpenShift GitOps, and learn how these tools can help you manage large numbers of applications through templating and automation.
 
+## Key takeaways
+
+- GitOps rests on three principles: Git is the single source of truth, all changes are made in Git rather than directly on clusters, and every change is observable and verifiable.
+- Argo CD is a Kubernetes controller that compares live cluster state with the desired state in Git, flags drift as out of sync, and shows the difference with argocd app diff.
+- Enabling automated sync with prune and self heal makes Argo CD remove resources deleted from Git and recreate resources someone deletes directly on the cluster.
+- An Argo CD Application deploys one repository to one cluster, while an ApplicationSet uses templates and generators to create many Applications across clusters and namespaces.
+- The list generator targets named clusters and the Git directory generator turns each folder in a monorepo into an Application; remote clusters must first be added with argocd cluster add.
+
 ## How to cite this talk
 
 Dewan Ahmed, "Deploy N applications to N clusters using Argo CD ApplicationSet", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Dewan_Ahmed_deploy_applications_clusters_appset

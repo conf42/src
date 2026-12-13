@@ -33,6 +33,14 @@ You'll learn:
 * Tips and tricks for defining SLOs for low frequency usecases
 * How to drive more impactful conversations
 
+## Key takeaways
+
+- User stories describe what to enable but not how well, so SLOs turn implicit consumer expectations into explicit, measurable definitions of good enough and curb gold plating.
+- An SLA or SLO with no measurable SLI behind it is a Schrodinger's SLA: without defining success and failure, nobody knows whether the system is healthy.
+- Negotiate SLOs with consumers: for AWS account vending, a five-minute ask and a one-week offer settled on one business day, 80% of the time over a rolling 30-day window.
+- Set targets from realistic volume: at about ten accounts a month, a 99% SLO allows almost no failures, and each extra nine is roughly ten times harder to build and maintain.
+- Review an SLO dashboard every sprint and use error budget to decide between new features, refactoring or stability work, while reminding consumers that systems will fail.
+
 ## How to cite this talk
 
 Josh Armitage, "Lean Product Development Through SLOs", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Josh_Armitage_lean_product_development_SLOs

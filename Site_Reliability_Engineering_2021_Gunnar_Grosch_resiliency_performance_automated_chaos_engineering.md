@@ -10,6 +10,14 @@ The transition into more complex systems is accelerating, and chaos engineering 
 
 In this session, we'll look at how automated chaos experiments help us cover a more extensive set of experiments than we can cover manually and how it allows us to verify our assumptions over time as unknown parts of the system change.
 
+## Key takeaways
+
+- Manual one-off chaos experiments cannot keep pace with frequent deployments, interdependent services owned by different teams, and systems too complex for any one mental model.
+- Scheduled chaos experiments, built with an EventBridge rule triggering a Lambda that starts an AWS Fault Injection Simulator template, re-verify assumptions as other parts of the system change.
+- Event-triggered experiments answer what-if questions, for example injecting CPU and memory stress whenever an auto scaling event launches a new EC2 instance.
+- Adding an experiment stage after deploying to staging, orchestrated with AWS Step Functions, stops the pipeline from promoting a change to production when the experiment fails.
+- Stop conditions tied to alarms, from business metrics like fewer cart additions to CPU thresholds, are essential so automated experiments halt before customers are affected.
+
 ## How to cite this talk
 
 Gunnar Grosch, "Improve Resilience with automated chaos engineering", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Gunnar_Grosch_resiliency_performance_automated_chaos_engineering

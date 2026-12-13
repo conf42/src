@@ -10,6 +10,14 @@ In this session, we will go through an introduction to observability and how to 
 
 We will cover the key services and tools and how to implement observability at both the infrastructure and application layers
 
+## Key takeaways
+
+- Good observability lets you answer questions you did not know you needed to ask, using three pillars: metrics, logs and traces.
+- Lambda, API Gateway and DynamoDB publish built-in CloudWatch metrics such as invocations, errors, throttles, duration, latency and consumed capacity, but business metrics need custom metrics.
+- CloudWatch Embedded Metric Format embeds custom metrics in structured JSON logs, so CloudWatch extracts them without a synchronous PutMetricData call for each value.
+- CloudWatch Logs Insights can query up to 20 log groups, for example to find the 100 most expensive Lambda invocations or p90 duration in five-minute windows.
+- AWS X-Ray traces requests across API Gateway, Lambda and DynamoDB, ServiceLens ties traces to metrics and logs, and the AWS Distro for OpenTelemetry adds collection as a Lambda layer.
+
 ## How to cite this talk
 
 Ozioma Uzoegwu, "Observability in Serverless Application", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Ozioma_Uzoegwu_observability_serverless_application

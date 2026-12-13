@@ -10,6 +10,14 @@ Incidents are the pits. They're frequently unexpected and many of us scramble to
 
 Today I'll be talking about how to do just that - by adding formalized structure to your process.
 
+## Key takeaways
+
+- Incident response borrows from the Incident Command System built for California wildfires; a standardized process lets responders spend their energy on the problem, not on inventing a process.
+- Define incidents and major incidents in short, shared terms, such as any incident needing coordinated response across teams, and tie severity to business metrics like outbound notifications per second.
+- Let anyone trigger an incident at any time, for example with a Slack command, since opening and closing a false alarm is less risky than waiting.
+- The incident commander is the highest authority during an incident, need not be an engineer, breaks ties with an any-strong-objections check, and assigns time-boxed tasks to named people.
+- Supporting roles include a deputy, a scribe and internal and external liaisons sending updates about every 30 minutes; practice major incidents as a team and always write the post-mortem.
+
 ## How to cite this talk
 
 Quintessence Anx, "Don't Panic! Effective Incident Response", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Quintessence_Anx_dont_panic_effective_incident_response

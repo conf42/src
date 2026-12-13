@@ -16,6 +16,14 @@ In this talk, we’ll cover some things to keep in mind when you’re building o
 
 Build automation that works for you and gives you your time back!
 
+## Key takeaways
+
+- Toil is repetitive, tactical work that grows linearly with the environment, such as patching, adding accounts or testing backups; like brushing teeth, skipping it eventually hurts.
+- Good automation is testable, flexible with API queries instead of hard-coded host lists, kept in version control with code review, reusable across systems, and repeatable and auditable.
+- Make automation idempotent: check whether the desired state already exists, such as a user account or rotated logs, and report success instead of erroring or duplicating work.
+- Prioritize tasks you do most often or that take the longest, and start with simple, no-impact tasks before automating high-impact ones like firewall changes or rollbacks.
+- Automation matures from human-initiated scripts to automation with oversight, then with fallback, and finally to monitor-and-evaluate, where tasks emit metrics instead of tickets.
+
 ## How to cite this talk
 
 Mandi Walls, "Improve Your Automation to Reduce Toil", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Mandi_Walls_automation_toil

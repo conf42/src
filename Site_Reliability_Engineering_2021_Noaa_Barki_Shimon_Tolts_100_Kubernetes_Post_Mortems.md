@@ -12,6 +12,14 @@ When launching our product, we wanted to learn as much as possible about typical
 
 In this talk we have aggregated for you the insights we gathered, and in particular will review the most obvious DON'Ts and some less obvious ones, that may help you prevent your next production outage by learning from others' real world (horror) stories.
 
+## Key takeaways
+
+- Never trust default configurations: a CronJob running every minute with the default Allow concurrency policy spawned over 4,300 restarting pods and took down a cluster at Target.
+- Validate YAML structure automatically, because a correct concurrency setting placed at the wrong level of a CronJob spec is silently ignored, as in an API server outage at Zalando.
+- Block wildcard hosts in Ingress resources unless intended, since a single star routed all cluster traffic to one container and brought the cluster down.
+- Always set resource requests and limits, especially for third-party applications such as RabbitMQ, which by default grabs as much memory as it can.
+- Define Kubernetes policies and enforce them on every change: Conftest and Datree shift checks left into local runs and CI, while Gatekeeper only blocks changes at the cluster admission stage.
+
 ## How to cite this talk
 
 Noaa Barki and Shimon Tolts, "What we learned from reading 100+ Kubernetes Post-Mortems", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Noaa_Barki_Shimon_Tolts_100_Kubernetes_Post_Mortems

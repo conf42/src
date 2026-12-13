@@ -1,6 +1,6 @@
 # Key takeaways from Conf42 talks
 
-> What each Conf42 talk teaches, in 3-5 sentences, written from the talk's transcript. 2916 talks from 96 events, newest first. Every talk links to its page with the video, abstract and full transcript.
+> What each Conf42 talk teaches, in 3-5 sentences, written from the talk's transcript. 2964 talks from 96 events, newest first. Every talk links to its page with the video, abstract and full transcript.
 
 ## Conf42 Chaos Engineering 2026 (2026-12-03)
 
@@ -24811,6 +24811,16 @@ By Malcolm Preston.
 - Skipping on-call for a while and working on documentation instead shows leadership what happens when the hero is not there, which helps direct resources to incident management.
 - Question the status quo on on-call and observability: alert only on customer-impacting issues, adopt service level objectives and check whether teammates can find triage data themselves.
 
+### [Is your team any good? 4 key metrics for measuring your team's performance](https://www.conf42.com/Site_Reliability_Engineering_2022_Cristina_Buenahora_4_key_metrics_team_performance)
+
+By Cristina Buenahora.
+
+- The four DORA metrics balance speed, measured by lead time for changes and deployment frequency, against stability, measured by mean time to recovery and change failure rate.
+- Per the 2021 State of DevOps report, elite teams have lead times under an hour and deploy multiple times a day, while low performers take six months or more.
+- Shorten lead time by keeping pull requests small, rejecting tickets that are not fully fleshed out, moving extra requests into follow-up tickets and splitting the time into coding, review and post-merge buckets.
+- The Meta and Roblox outages show that tooling and observability must not depend on the system that failed; even a status page should not share DNS with the main site.
+- Track change failure rate as a percentage rather than a raw count, with 0 to 15% considered elite, and check whether a unit test, end-to-end test or better staging data would have caught each failure.
+
 ### [Reliability 101](https://www.conf42.com/Site_Reliability_Engineering_2022_Kolton_Andrus_reliability_101)
 
 By Kolton Andrus.
@@ -24860,6 +24870,16 @@ By Niladri Choudhuri.
 - Measure reliability at the customer, not at your edge: 99.99% server availability means little if the user's last-mile network delivers 95%, so use end-user performance monitoring.
 - Replace tiered L1 to L4 support with one cross-functional team that swarms incidents, uses an incident command framework and runs blameless postmortems shared across the organization.
 - Automation is only valuable when measured against its goal; prioritize it on data, and let SREs offer the CI/CD pipeline as a platform instead of acting as a release gatekeeper.
+
+### [Optimize end user connectivity for multi-region architectures](https://www.conf42.com/Site_Reliability_Engineering_2022_Christian_Elsen_Lerna_Ekmekcioglu_reliable_multiregion_arch)
+
+By Christian Elsen & Lerna Ekmekcioglu.
+
+- AWS Global Accelerator gives an application two static anycast IP addresses announced from edge locations worldwide, so users enter the AWS backbone close to home instead of crossing the public internet.
+- Global Accelerator traffic dials act as valves per regional endpoint group, while endpoint weights split traffic within a region down to 1/256, enabling blue-green deployments in one or many regions.
+- For a multi-region upgrade, dial one region to 0%, upgrade it while the other serves all users, then repeat for the other region, with no downtime.
+- Recovery should depend on the data plane, which favors availability, rather than the control plane, which favors consistency and may be impaired during a large event.
+- Amazon Route 53 Application Recovery Controller provides routing controls mapped to Route 53 health checks, a manual failover switch backed by a five-region cluster that works even when DNS records cannot be edited.
 
 ### [What is Data Reliability Engineering? and Why it is Crucial to any Data Organization?](https://www.conf42.com/Site_Reliability_Engineering_2022_Miriah_Peterson_data_reliability_engineering)
 
@@ -24941,6 +24961,16 @@ By Peter ONeill.
 - A Rego blast radius policy weights deletes at 10, creates at 2 and modifies at 1 against a limit of 30, so creating 16 EC2 instances scores 32 and fails while three instances score 6 and pass.
 - In GitHub Actions, convert the binary Terraform plan to JSON and evaluate it with OPA; engineers can run the same opa eval locally before submitting changes.
 
+### [Hodor: Detecting and addressing overload in LinkedIn microservices](https://www.conf42.com/Site_Reliability_Engineering_2022_Bryan_Barkley_Vivek_Deshpande_hodor_overload_linkedin)
+
+By Bryan Barkley & Vivek Deshpande.
+
+- Hodor detects CPU overload with a heartbeat thread that wakes every 10 ms; if the 99th percentile delay in a one-second window exceeds 55 ms for eight consecutive windows, the service is overloaded.
+- GC overload is flagged from the amortized percentage of time spent in garbage collection, using tiers such as 10% overhead for 30 seconds or 8% for 60 seconds, which works across applications.
+- Rising thread pool queue wait time reveals backpressure from slow downstream services without knowing anything about those downstreams.
+- Limiting concurrent requests, shedding aggressively and readmitting traffic cautiously worked better than percentage-based shedding, with early 503s that clients retry within retry budgets.
+- Running detectors in monitoring mode for at least a week before enabling load shedding made rollout to hundreds of services safe and surfaced hidden issues like GC problems and forgotten periodic thread dumps.
+
 ### [Building Openmetrics Exporter](https://www.conf42.com/Site_Reliability_Engineering_2022_Piyush_Verma_openmetrics_exporter)
 
 By Piyush Verma.
@@ -24960,6 +24990,46 @@ By Samuel Arogbonlo.
 - Prometheus accepts metrics, not logs, so Vector parses logs first and then transforms them into metrics, for example counters of 200, 404 or failed responses.
 - Configure Vector in its TOML file and use its Prometheus exporter sink to expose an endpoint that Prometheus scrapes.
 - Set actionable alerts, such as service down or CrashLoopBackOff, instead of paging on every pod restart or scaling event, and route them to the right on-call team.
+
+### [The State of DevOps and Observability in 2022](https://www.conf42.com/Site_Reliability_Engineering_2022_Dotan_Horovits_devops_observability_in_2022)
+
+By Dotan Horovits.
+
+- AWS still leads among respondents, rising from 66% to 71%, while Google Cloud at 32% and Azure at 29% roughly tripled their adoption since the previous survey.
+- Containers are mainstream: over half of respondents run more than half their apps in containers, and 30% have containerized over three quarters.
+- Kubernetes in production is far from easy, with security and monitoring and troubleshooting reported as the top challenges, followed by networking, cluster management and storage.
+- Distributed tracing adoption climbed from 19% to 26% to 48% over three surveys, 70% of non-users plan to adopt it, and 21% already combine logs, metrics, traces and APM.
+- Although 68% feel they are improving MTTR, 64% report production incidents taking over an hour to resolve, up from 47% the year before.
+
+### [Smoke detectors in large scale production systems](https://www.conf42.com/Site_Reliability_Engineering_2022_Abhijeet_Mishra_smoke_detectors_large_scale_production_systems)
+
+By Abhijeet Mishra.
+
+- Static thresholds fail in modern distributed systems because whether 5xx errors, container restarts or latency matter depends on throughput, desired replicas and the workload.
+- SLOs are lagging indicators, and request-based SLOs can hide a 30-minute total outage, so use windowed SLOs for services like streaming and request-based ones for payments.
+- Dynamic alerting does not need costly machine learning: standard deviation over a sliding window catches rate changes and percentile-based cutoffs catch unusual spikes.
+- Add seasonality by comparing a value only with data from the same time window in past weeks, using a narrow window for predictable traffic and three to five hours for e-commerce.
+- Detect missing metrics too: track the gap between consecutive data points with percentile cutoffs, so a silent hourly Lambda or a broken metrics pipeline raises an alert.
+
+### [Kubernetes monitoring - why it is difficult and how to improve it](https://www.conf42.com/Site_Reliability_Engineering_2022_Aliaksandr_Valialkin_kubernetes_monitoring)
+
+By Aliaksandr Valialkin.
+
+- Kubernetes components grew from about 150 unique metric names in version 1.10 to more than 500 in 1.24, and each node exposes around 4,000 series before any application metrics.
+- Frequent deployments and pod autoscaling create high time series churn, because every new pod name registers a fresh set of series that costs monitoring systems memory and CPU.
+- Only about 24% of the metrics collected by kube-prometheus-stack are used by alerts, recording rules and dashboards, so most monitoring spend goes on unused data.
+- Grafana Mimirtool scans rules and dashboard queries to build an allow list of used metrics, cutting a small cluster from 40,000 to 8,000 active series.
+- The fix is fewer exposed metrics, fewer histograms, not copying every pod label onto every metric, and a shared lightweight standard for Kubernetes monitoring.
+
+### [Adding OpenTelemetry to Production Apps: Lessons Learned](https://www.conf42.com/Site_Reliability_Engineering_2022_Dave_McAllister_opentelemetry_production_apps)
+
+By Dave McAllister.
+
+- Feature checklists comparing tools like Zipkin and Elastic APM were meaningless; judging projects against real needs led to OpenTelemetry, which merged OpenTracing and OpenCensus.
+- The OpenTelemetry Collector made the project work: it receives traces and metrics from Prometheus, StatsD or OTLP, aggregates them and exports to any back end such as Jaeger.
+- Python tracing was straightforward, while Spring-based Java needed workarounds because Spring Cloud Sleuth's OpenTelemetry support lagged behind current versions.
+- Attach trace IDs to log lines and to comments before SQL statements, so logs, traces and database queries can be correlated back to the request that caused them.
+- OpenTelemetry logging was still too early for production, so logs went through Filebeat to Elasticsearch and Kibana, which worked but proved very resource hungry.
 
 ### [A One Woman Show of Migrating an Entire R&D SCM From Bitbucket to GitLab](https://www.conf42.com/Site_Reliability_Engineering_2022_Hila_Fish_migrating_entire_rd_scmbitbucket_gitlab)
 
@@ -25001,6 +25071,26 @@ By Ramon Medrano Llamas.
 - Classify action items as mitigation or prevention, ask five whys until root causes are actionable, and treat places where you got lucky as action item candidates.
 - A postmortem without followed-up action items is indistinguishable from no postmortem for customers; share them through review clubs and replay them in wheel of misfortune training.
 
+### [On Call Like a King - How do we utilize Chaos Engineering to become better cloud native engineers?](https://www.conf42.com/Site_Reliability_Engineering_2022_Eran_Levy_chaos_engineering_enhance_cloud_native_practices)
+
+By Eran Levy.
+
+- Cloud native engineers own the full lifecycle and must understand the platform too, such as availability zones, pod affinity, scheduling and cluster events, not just their own service code.
+- Chaos engineering can double as training: simulating recent production incidents in a non-production environment builds on-call confidence and cloud native skills.
+- Keep each workshop to at most two incident simulations and under 60 minutes, ideally in person, because longer sessions lose engineers' focus.
+- Start each challenge with only minimal alerts and dashboards, give engineers time to investigate alone, and discuss the customer impact and any workaround.
+- Feed what engineers share in workshops into incident playbooks, have someone present an end-to-end analysis, and record sessions for onboarding; no chaos tool is needed at first.
+
+### [The Freedom of Kubernetes requires Chaos Engineering to shine in production](https://www.conf42.com/Site_Reliability_Engineering_2022_Henrik_Rexed_kubernetes_chaos_engineering_production)
+
+By Henrik Rexed.
+
+- Kubernetes evicts pods by quality of service class, best effort first, then burstable, then guaranteed, so set requests and limits and add resource quotas per namespace.
+- Requests tell the scheduler the shape of a workload; memory limits set too low trigger OOM kills, and CPU limits set too low cause CFS throttling.
+- In one test, adding CPU limits raised response times from about 100 ms to 3.6 seconds purely because of CPU throttling, so limits must be validated under load.
+- Validate eviction and node maintenance by draining nodes and running CPU and memory hog experiments with LitmusChaos alongside a steady k6 load test, keeping the tools on dedicated nodes.
+- Watch user response times and errors, node and pod resource usage, container CPU throttling and Kubernetes events, and let Keptn score the run against SLOs as an automatic quality gate.
+
 ### [Unleashing Deploy Velocity with Feature Flags](https://www.conf42.com/Site_Reliability_Engineering_2022_Travis_Gosselin_unleashing_deploy_velocity_feature_flags)
 
 By Travis Gosselin.
@@ -25010,6 +25100,16 @@ By Travis Gosselin.
 - With feature flags and contextual targeting, SPS Commerce cut its environments from five to two and keeps a change failure rate around 2% across about 1000 production changes a month.
 - Flags shift complexity into the code: system state is no longer binary, so you need observability of which flag was on for which user, plus lifecycle management to remove old flags.
 - For monolith migrations, a write flag that writes to both old and new databases plus a read flag that shifts read traffic per user lets you find production load issues while affecting few or no users.
+
+### [Open Testing: What if we open our tests like we open our source?](https://www.conf42.com/Site_Reliability_Engineering_2022_Andrew_Knight_open_testing)
+
+By Andrew Knight.
+
+- Open source helps people learn, become better developers and become better maintainers, and opening tests the same way could bring those benefits to testing.
+- Test suites often suffer from poor quality themselves: copy-pasted setup steps across hundreds of cases, global singletons instead of dependency injection, and 90% pass rates accepted as normal.
+- Bring the three amigos of business, development and testing together early with example mapping, where stories become work items, rules become acceptance criteria and examples become test cases.
+- Writing behaviors as Gherkin given-when-then scenarios with real data creates living documentation, and SpecFlow LivingDoc turns them into a searchable site with results that can be shared with customers.
+- Common behaviors like login, search and shopping carts are retested by every team, so shared generic test suites, possibly driven by machine learning, could remove that duplication.
 
 ### [Combat sports principles that apply to Site Reliability Engineering](https://www.conf42.com/Site_Reliability_Engineering_2022_Paul_Marsicovetere_combat_sports_principles_sre)
 
@@ -27014,6 +27114,46 @@ By Rob Richardson.
 
 ## Conf42 Site Reliability Engineering 2021 (2021-09-30)
 
+### [Elephant in the Blameless War Room - Accountability](https://www.conf42.com/Site_Reliability_Engineering_2021_Emily_Arnott_Christina_Tan_elephant_in_the_room)
+
+By Emily Arnott & Christina Tan.
+
+- Blameless culture drives psychological safety, which drives developer velocity, so framing blamelessness as business value helps persuade executives who ask who should be fired.
+- Leaders demanding blame usually share the engineers' goals; uncover their assumptions later, in a calm moment, with open questions such as whether 100% reliability is possible or worth the cost.
+- During an incident, ask leadership to give engineers space, since people in fight-or-flight mode solve problems poorly, and commit to a contributing factor analysis afterwards.
+- Investigate systemic causes instead of the individual: why production and test admin panels look alike, whether production needs a banner, and whether one person alone should make changes.
+- Accountability faces forward: the team owns improving reliability after an incident, while dismissal belongs to separate performance management, never as a shortcut for incident analysis.
+
+### [Evangelizing the SRE mindset: Building a culture of reliability and ownership](https://www.conf42.com/Site_Reliability_Engineering_2021_Cristina_Buenahora_Bustamante_evangelizing_culture_ownership)
+
+By Cristina Buenahora Bustamante.
+
+- Make sure every engineer knows who the application serves, what the explicit uptime expectation is, and how incidents are handled, and revisit this every couple of months.
+- Clear ownership is the foundation of reliability: each service owner keeps documentation, runbooks and dependency definitions up to date and is empowered to fix recurring problems.
+- Run blameless retros after every incident as a routine part of the work, asking how code was tested, reviewed and released so the team learns instead of pointing fingers.
+- Without runbooks and owners, on-call engineers fall back on a single Mr. Fixit, which burns that person out and leaves the team stranded when they quit.
+- Frame tech debt for leadership as financial debt and pay it down steadily, for example with 10% of capacity each sprint, handled by the team that created it.
+
+### [Improving resilience through continuous SLO validation using chaos engineering](https://www.conf42.com/Site_Reliability_Engineering_2021_Uma_Mukkara_continuous_SLO_validation_using_chaos_engineering)
+
+By Uma Mukkara.
+
+- In cloud native systems the application code is often under 10% of the service, so testing must cover failures in Kubernetes, platform and infrastructure dependencies, not just application negative cases.
+- SLO observation tells you how a service performed so far, while SLO validation continuously injects dependent failures to check the service will keep meeting its objectives.
+- Chaos engineering is incremental: start with game days, then move experiments into CI and quality pipelines and continuous validation in operations.
+- Begin chaos experiments at the infrastructure layer, then move up through message queues and proxies such as Kafka, API servers, databases and finally the application.
+- A LitmusChaos experiment pairs a declarative fault with probes that check the steady-state hypothesis before, during and after chaos, and scheduling them randomly also tests observability.
+
+### [Pragmatic Incident Response: 5 lessons learned from failures](https://www.conf42.com/Site_Reliability_Engineering_2021_Robert_Ross_pragmatic_incident_response)
+
+By Robert Ross.
+
+- Start running retrospectives on small, low-stakes incidents, where action items stay small and actionable instead of tickets like rearchitecting a whole pipeline.
+- Track mean time to retro: memory fades fast, so a Sev 1 retrospective should happen the next day, and the ratio of retrospectives to incidents should keep rising.
+- Alert on degraded customer experience through service level objectives, not on CPU or disk vitals, because paging people for pain nobody feels burns out good teammates.
+- Keep incident response to a small focused team and push updates to support and success teams, since over-communicating causes distraction and mitigation by committee.
+- Define service ownership in a service catalog before outages happen, so the team that knows the dependencies is routed to the fire immediately.
+
 ### [SLI Negotiation Tactics for Engineers](https://www.conf42.com/Site_Reliability_Engineering_2021_Alayshia_Knighten_SLI_negociation)
 
 By Alayshia Knighten.
@@ -27023,6 +27163,16 @@ By Alayshia Knighten.
 - A personal readme that explains how you work, your values and acceptable ways to reach you sets boundaries in a meaningful way.
 - Protect focus with a no-meeting day each week, and plan the coming week's tasks in advance to drop meetings that do not need you.
 - Nudge colleagues who have not taken time off or seem to be struggling, and keep a hobby unrelated to work to restore your me factor.
+
+### [How to Empower Developers to Troubleshoot K8s Independently](https://www.conf42.com/Site_Reliability_Engineering_2021_Itiel_Shwartz_troubleshoot_K8s_independently)
+
+By Itiel Shwartz.
+
+- Kubernetes makes it easy to build very complex systems, where one small change in a microservice can crash the whole application and many cluster changes go unnoticed.
+- Start shifting Kubernetes troubleshooting to developers by winning buy-in from a few champions who want more ownership, rather than simply handing the problem over.
+- Train developers with playbooks covering both Kubernetes itself and how the company runs it, since they are used to a narrow code-level view rather than an operations view.
+- Give developers tailored dashboards in tools like Datadog or Prometheus plus the permissions to act, such as rolling back or scaling replicas, not just the ability to deploy.
+- Treat developer empowerment as a marathon: operations teams should automate themselves out of troubleshooting, which raises velocity for developers and SREs alike.
 
 ### [Keys or Certs for SSH Access? Why should I care?](https://www.conf42.com/Site_Reliability_Engineering_2021_Allen_Vailliencourt_Keys_Certs_SSH_Access)
 
@@ -27034,6 +27184,26 @@ By Allen Vailliencourt.
 - Certificates carry principals, key IDs and a validity window set with ssh-keygen -V, so short-lived user certificates expire on their own and access is refused afterwards.
 - Host certificates trusted through known_hosts remove the unknown host prompt, and a bastion with ProxyJump works with certificates in the same way as with keys.
 
+### [Improve Resilience with automated chaos engineering](https://www.conf42.com/Site_Reliability_Engineering_2021_Gunnar_Grosch_resiliency_performance_automated_chaos_engineering)
+
+By Gunnar Grosch.
+
+- Manual one-off chaos experiments cannot keep pace with frequent deployments, interdependent services owned by different teams, and systems too complex for any one mental model.
+- Scheduled chaos experiments, built with an EventBridge rule triggering a Lambda that starts an AWS Fault Injection Simulator template, re-verify assumptions as other parts of the system change.
+- Event-triggered experiments answer what-if questions, for example injecting CPU and memory stress whenever an auto scaling event launches a new EC2 instance.
+- Adding an experiment stage after deploying to staging, orchestrated with AWS Step Functions, stops the pipeline from promoting a change to production when the experiment fails.
+- Stop conditions tied to alarms, from business metrics like fewer cart additions to CPU thresholds, are essential so automated experiments halt before customers are affected.
+
+### [Peek into Observability from testers lens](https://www.conf42.com/Site_Reliability_Engineering_2021_Parveen_Khan_peek_into_observability_testers_lens)
+
+By Parveen Khan.
+
+- Distributing a system also distributes the places where things go wrong, so microservices need observability the way pilots need instruments to fly through clouds.
+- Production tickets stayed blocked for days or weeks because logs were stored separately per service and searched with Ctrl+F in Notepad++; centralized, structured logs fixed the first gap.
+- Metrics are good at aggregation, such as memory use, requests per second or error rate, but traces are needed to show a single request's end-to-end path for a specific customer.
+- Testers can use logs, metrics and traces to look under the hood of unexpected behavior, add richer evidence to bug reports, and point out where more instrumentation is needed.
+- Observability is a cultural change rather than a set of tools, and it supports testers in shifting both left and right, including testing in production.
+
 ### [Go global or go home! Monitoring your platform from multiple locations](https://www.conf42.com/Site_Reliability_Engineering_2021_Andrei_Danilov_go_global_monitoring_platform_multiple_locations)
 
 By Andrei Danilov.
@@ -27044,6 +27214,116 @@ By Andrei Danilov.
 - Start with the tool's default failure definition of HTTP errors and timeouts, then add custom error codes, latency thresholds or response assertions once you understand normal behavior.
 - Keep regional availability monitors simple, usually a GET or ping on a few key URLs chosen from the architecture, rather than full user journeys or every microservice endpoint.
 
+### [The Murphy's Laws of Observability](https://www.conf42.com/Site_Reliability_Engineering_2021_Dave_McAllister_murphys_law_observability)
+
+By Dave McAllister.
+
+- Observability is not limited to metrics, traces and logs; use any data that helps infer internal system behavior, since it acts as a proxy for customer happiness.
+- Observability lets teams investigate unknown unknowns forensically and move them into known categories they can watch for, which matters in elastic, ephemeral cloud systems.
+- Head-based sampling can hide real problems: one sampled view showed 1 to 2 second latency while the unsampled 95th percentile traces ran 29 to 40 seconds.
+- Aggregates such as a 10 second average can mask individual data points that cross an alert threshold, so alerting needs both accuracy and precision at full resolution.
+- OpenTelemetry unifies traces, metrics and logs, and its collector can ingest existing protocols like Prometheus or Fluentd and export to Jaeger or others without disrupting current tooling.
+
+### [Observability in Serverless Application](https://www.conf42.com/Site_Reliability_Engineering_2021_Ozioma_Uzoegwu_observability_serverless_application)
+
+By Ozioma Uzoegwu.
+
+- Good observability lets you answer questions you did not know you needed to ask, using three pillars: metrics, logs and traces.
+- Lambda, API Gateway and DynamoDB publish built-in CloudWatch metrics such as invocations, errors, throttles, duration, latency and consumed capacity, but business metrics need custom metrics.
+- CloudWatch Embedded Metric Format embeds custom metrics in structured JSON logs, so CloudWatch extracts them without a synchronous PutMetricData call for each value.
+- CloudWatch Logs Insights can query up to 20 log groups, for example to find the 100 most expensive Lambda invocations or p90 duration in five-minute windows.
+- AWS X-Ray traces requests across API Gateway, Lambda and DynamoDB, ServiceLens ties traces to metrics and logs, and the AWS Distro for OpenTelemetry adds collection as a Lambda layer.
+
+### [System State Clustering using eBPF data](https://www.conf42.com/Site_Reliability_Engineering_2021_Sujith_Samuel_System_State_Clustering_eBPF_data)
+
+By Sujith Samuel.
+
+- eBPF programs run when the kernel passes hook points such as system calls, function entries, trace points and network events, and pass data back to user space through maps.
+- A verifier checks compiled eBPF bytecode before it runs in the kernel, rejecting any program that goes outside the allowed bounds.
+- Data points generated by eBPF can be labeled and fed to a clustering model, which then classifies live system behavior as normal or abnormal, for example to spot a building DDoS attack.
+- Cilium with its Hubble UI and Pixie use eBPF probes on every node to give cluster-wide observability of network traffic, metrics and events.
+- An eBPF program on the XDP hook can drop packets from malicious IPs held in a BPF map before socket buffers are allocated, and the block list updates just by changing the map.
+
+### [Investigating Performance Issues In Microservices Arch. With Distributed Tracing](https://www.conf42.com/Site_Reliability_Engineering_2021_Dotan_Horovits_performance_issues_Microservices_Arch_Distributed_T)
+
+By Dotan Horovits.
+
+- Adding a request ID to logs and grouping them in Kibana falls short: propagating the ID by hand is painful and the view cannot show which service called which.
+- Jaeger tracing exposed a serial staircase of calls that could run concurrently, and a user-data request varying from 100 ms to 10 s caused by one key that was mistakenly not cached.
+- Instrument gradually, starting with critical services such as front-end endpoints, and use OpenTelemetry with auto-instrumentation to minimise code changes and stay backend agnostic.
+- Filter traces by minimum duration to find problem requests fast, and embed the trace ID in logs so traces and logs can be correlated.
+- Watch for timeline patterns: staircases mean serial calls, span spikes mean slow queries or caching issues, gaps mean slow communication or missing instrumentation, and simultaneous finishes mean timeouts or locks.
+
+### [Improve observability and operational performance for your container workloads](https://www.conf42.com/Site_Reliability_Engineering_2021_Suraj_Muraleedharan_performance_container_workloads)
+
+By Suraj Muraleedharan.
+
+- Observability is the correlation of logs, metrics and traces, not any one of them alone, so you can tell whether a system is up, fast and meeting its SLAs.
+- Keep only error logs in production, never print sensitive data, use one consistent log format, and have containers log to stdout so a Fluent Bit daemon set can ship them centrally.
+- Amazon CloudWatch covers logs and metrics with Logs Insights queries, Container Insights for ECS and EKS, alarms that trigger SNS or auto scaling, and anomaly detection bands.
+- CloudWatch alarms can drive automated remediation, for example a Lambda function that fixes a misconfigured security group when an API behind a load balancer starts timing out.
+- AWS X-Ray traces requests across microservices with a trace ID header and builds a service map, while SLOs should be few, agreed with stakeholders and backed by an error budget.
+
+### [Reducing Trauma in Production with SLOs and Chaos Engineering](https://www.conf42.com/Site_Reliability_Engineering_2021_Julie_Gunderson_Mandi_Walls_trauma_production_SLOs_chaos_engineeri)
+
+By Julie Gunderson & Mandi Walls.
+
+- Choose SLIs from what users actually experience, such as slow searches or the main module loading first, rather than internal signals like CPU utilization that users never see.
+- An SLI is good events divided by all events over a period; with a 99% objective on 100,000 requests, 1,000 can fall outside the goal, and that error budget is room to experiment.
+- Keep a buffer between the contractual SLA and the internal SLO, for example a 95% SLO against a 90% SLA, and never use SLOs as a cudgel against teams.
+- Use chaos engineering to validate monitoring and SLOs, such as injecting latency into dependencies, which can reveal hidden critical paths like a cache thought to be optional.
+- A service cannot be more reliable than its dependencies, so check their published SLOs, code defensively around poor performance, and include error budget burn in post-mortems.
+
+### [Incident Response, Incident Management, and Alerts - Where do they fit in CloudOps](https://www.conf42.com/Site_Reliability_Engineering_2021_Chris_Riley_incident_response_incident_management_alerts_CloudOps)
+
+By Chris Riley.
+
+- Alerts, incident response and incident management are different things: an alert is a check engine light, incident response is roadside assistance, and incident management is the long-term record like a Carfax.
+- In microservices architectures alerts alone lack context, because the first component to scream, such as an API gateway, is often not the cause of a cascading failure.
+- Incidents should aggregate many alerts using rules and correlate them with runbooks and past incidents, which cuts noise and gives responders enough context to act.
+- Avoid using a ticketing system as the incident response tool; ticket-driven spray-and-pray mobilization averaged about 6 hours and five reroutes in observed customer data.
+- A healthy flow goes from alert to incident to dashboard to logs or traces to action, and the goal is to compress the time between each step while reducing noise.
+
+### [Shift Left your Performance Testing](https://www.conf42.com/Site_Reliability_Engineering_2021_Hari_Krishnan_shift_left_performance_testing)
+
+By Hari Krishnan.
+
+- A production-scale load cannot be reproduced on a laptop, but the trend can: test whether latency degrades logarithmically as throughput grows from 1 to 10 to 100 RPS locally.
+- Use falsifiability locally and verifiability in higher environments: a local test can cheaply disprove a hypothesis, while a local pass is inconclusive and still needs confirming at scale.
+- A with-and-without experiment checks whether a cache actually raises RPS at the same CPU on a local machine, before spending time in staging on a cache that makes no difference.
+- Handing features to a separate performance tester leads to a hardening sprint of fixes; reuse Karate API tests as Gatling performance tests to remove duplicated scripts.
+- Containerize the performance stack, including Gatling, Prometheus and Grafana, so the same setup runs on a developer laptop and is promoted unchanged to higher environments.
+
+### [Lean Product Development Through SLOs](https://www.conf42.com/Site_Reliability_Engineering_2021_Josh_Armitage_lean_product_development_SLOs)
+
+By Josh Armitage.
+
+- User stories describe what to enable but not how well, so SLOs turn implicit consumer expectations into explicit, measurable definitions of good enough and curb gold plating.
+- An SLA or SLO with no measurable SLI behind it is a Schrodinger's SLA: without defining success and failure, nobody knows whether the system is healthy.
+- Negotiate SLOs with consumers: for AWS account vending, a five-minute ask and a one-week offer settled on one business day, 80% of the time over a rolling 30-day window.
+- Set targets from realistic volume: at about ten accounts a month, a 99% SLO allows almost no failures, and each extra nine is roughly ten times harder to build and maintain.
+- Review an SLO dashboard every sprint and use error budget to decide between new features, refactoring or stability work, while reminding consumers that systems will fail.
+
+### [One Metric to Rule them All: Cycle Time](https://www.conf42.com/Site_Reliability_Engineering_2021_Yishai_Beeri_Metric_Cycle_Time)
+
+By Yishai Beeri.
+
+- Measure the team and the process rather than individual output such as lines of code or commits, which are easy to game and create a toxic stack-ranking culture.
+- Cycle time runs from the first commit to production and splits into coding, pickup, review and deploy, each with its own causes and fixes.
+- Coding time shrinks with clear requirements up front, smaller standalone pieces of work and refactoring brittle areas of the code base.
+- Cut pickup time by reviewing code at natural context switches such as the start of the day or after lunch, and cut review time by valuing done over started and spreading review load.
+- Dashboards are a lagging indicator; real-time alerts on a specific pull request that has waited too long for review fix delays as they happen and can cut cycle time by up to 75%.
+
+### [Avoiding Goodhart's Law - Use SLO's as Tools Not Cudgels](https://www.conf42.com/Site_Reliability_Engineering_2021_Marco_Coulter_aviuding_Goodharts_Law_SLOs_Tools_Cudgels)
+
+By Marco Coulter.
+
+- Goodhart's law says a measure that becomes a target stops being a good measure: a hospital team kept message queues below 100 while lab transactions timed out before reaching the queue.
+- Build nested SLIs across three dimensions, code, infrastructure and business or customer experience, using percentiles rather than averages and a single shared source of SLI truth.
+- Talk to real users before setting targets: nurses compared results with the ten minutes it took to run to the lab, so a five-minute commitment kept them happy without extra infrastructure.
+- Behavioral signals can serve as customer SLIs, such as counting repeated patient record lookups more than 10 seconds apart as a sign of unmet expectations.
+- Treat SLO negotiation as a facilitated process from warm-up through proposal to on-the-record agreement, and favour predictability, since high response time variance hurts user experience.
+
 ### [Self-service PR-based automated Terraform](https://www.conf42.com/Site_Reliability_Engineering_2021_Andrew_Kirkpatrick_selfservice_PRbased_Terraform)
 
 By Andrew Kirkpatrick.
@@ -27053,6 +27333,46 @@ By Andrew Kirkpatrick.
 - Atlantis runs plan and apply from PR comments, posts the output back as comments and status checks, uses the VCS approval and code owner rules, and locks a project while an unapplied plan exists.
 - Terraform Cloud needs its enhanced backend and confirms applies in its own UI, while env0 targets ephemeral environments with cost limits, time-to-live and per-user environment caps.
 - A central executor moves security controls into version control and holds credentials to everything, so inject secrets with tools like Vault or external secrets and run it outside the infrastructure it manages.
+
+### [Keep your code safe during the development path using Opensource tools](https://www.conf42.com/Site_Reliability_Engineering_2021_Filipi_Pires_safe_code_development_path_Opensource_tools)
+
+By Filipi Pires.
+
+- SAST scans source code, byte code or binaries before release, while DAST tests exposed interfaces of a running application, and IAST combines both approaches.
+- Horusec is an open source SAST tool covering languages such as C#, Java, Kotlin, Python, Ruby, Go, JavaScript, Terraform and Kubernetes manifests, and it also searches Git history for leaked keys.
+- Beyond code analysis, run leak checks for hard-coded passwords and private keys, and dependency audits for vulnerable third-party libraries.
+- Each finding links to its CWE entry, giving developers a description, examples and mitigations even when no security specialist is on the team.
+- The same scan can run locally from the CLI, in the VS Code extension, or in a CI pipeline such as GitHub Actions, where a non-zero exit on findings blocks vulnerable code from production.
+
+### [Level-up Your DevOps with GitHub Actions and Kubernetes](https://www.conf42.com/Site_Reliability_Engineering_2021_Rob_Richardson_levelup_DevOps_GitHub_Actions_Kubernetes)
+
+By Rob Richardson.
+
+- A multi-stage Dockerfile builds with the .NET SDK Alpine image and copies only the published output into a small ASP.NET runtime image, leaving source code and build tools out of production.
+- Copy the .csproj and run dotnet restore before copying the rest of the source, so Docker caches the dependency layer and only rebuilds from the changed files.
+- Tag each container image with the GitHub commit SHA so any container running in production traces straight back to the source that built it.
+- Substitute registry and cluster secrets into the Kubernetes YAML only after the image is pushed, so they can never leak into the container image.
+- Use a separate pull request workflow that only builds and tests, and GitHub environment-specific secrets so one workflow file can deploy both main and develop branches.
+
+### [Instant Self-contained Development Environments for Everyone](https://www.conf42.com/Site_Reliability_Engineering_2021_Yshay_Yaacobi_Selfcontained_delelopment_environments)
+
+By Yshay Yaacobi.
+
+- Development environments should be consistent, reproducible, isolated and self-contained, which is exactly what Docker containers already give applications.
+- VS Code dev containers keep the editor front end on the host while language servers, terminals and extensions run in a container defined in the repository's .devcontainer folder.
+- Mozilla SOPS lets teams commit encrypted secrets to the repository, using GPG keys to start or cloud key services such as AWS KMS so private keys never leave the provider.
+- For full-stack projects, Docker Compose can add databases with seed data and a Traefik reverse proxy with a wildcard localhost domain, so every service gets a subdomain instead of a port.
+- Docker in Docker with Tilt and a k3s cluster gives each project its own Kubernetes environment that starts in under 20 seconds and rebuilds images on every code change.
+
+### [Deploy N applications to N clusters using Argo CD ApplicationSet](https://www.conf42.com/Site_Reliability_Engineering_2021_Dewan_Ahmed_deploy_applications_clusters_appset)
+
+By Dewan Ahmed.
+
+- GitOps rests on three principles: Git is the single source of truth, all changes are made in Git rather than directly on clusters, and every change is observable and verifiable.
+- Argo CD is a Kubernetes controller that compares live cluster state with the desired state in Git, flags drift as out of sync, and shows the difference with argocd app diff.
+- Enabling automated sync with prune and self heal makes Argo CD remove resources deleted from Git and recreate resources someone deletes directly on the cluster.
+- An Argo CD Application deploys one repository to one cluster, while an ApplicationSet uses templates and generators to create many Applications across clusters and namespaces.
+- The list generator targets named clusters and the Git directory generator turns each folder in a monorepo into an Application; remote clusters must first be added with argocd cluster add.
 
 ### [How To Use Voice AI For Incident Reporting, Monitoring and Alerts](https://www.conf42.com/Site_Reliability_Engineering_2021_Arthur_Grishkevich_voice_AI_Incident_reporting_monitoring_alerts)
 
@@ -27074,6 +27394,16 @@ By Ajuna Kyaruzi.
 - Ramp up new responders with shadowing and reverse shadowing, runbooks for common incidents, incident command training, game days and reading old postmortems.
 - Keep incident updates in one shared channel rather than direct messages, and automate draft postmortems that pull in metrics, logs, dashboards and the chat timeline.
 
+### [Don't Panic! Effective Incident Response](https://www.conf42.com/Site_Reliability_Engineering_2021_Quintessence_Anx_dont_panic_effective_incident_response)
+
+By Quintessence Anx.
+
+- Incident response borrows from the Incident Command System built for California wildfires; a standardized process lets responders spend their energy on the problem, not on inventing a process.
+- Define incidents and major incidents in short, shared terms, such as any incident needing coordinated response across teams, and tie severity to business metrics like outbound notifications per second.
+- Let anyone trigger an incident at any time, for example with a Slack command, since opening and closing a false alarm is less risky than waiting.
+- The incident commander is the highest authority during an incident, need not be an engineer, breaks ties with an any-strong-objections check, and assigns time-boxed tasks to named people.
+- Supporting roles include a deputy, a scribe and internal and external liaisons sending updates about every 30 minutes; practice major incidents as a team and always write the post-mortem.
+
 ### [Games We Play to Improve on Incident Response](https://www.conf42.com/Site_Reliability_Engineering_2021_Austin_King_games_improve_incident_response)
 
 By Austin King.
@@ -27083,6 +27413,86 @@ By Austin King.
 - Tabletop exercises need only a scenario and a call, expose missing metrics and stale runbooks, and benefit from inviting executives, legal and marketing.
 - Fire drills raise fidelity by paging the on-call engineer to execute a runbook or by deliberately breaking a node in staging to test alerting and failover.
 - Chaos testing and production game days, like cutting power to a building or simulating Prime Day traffic with feature flags, find bugs that only appear under real failure conditions.
+
+### [Fixing Broken Windows: Dealing with Legacy Systems, Poor Quality and Gaps](https://www.conf42.com/Site_Reliability_Engineering_2021_Dmitry_Vinnik_broken_windows_legacy_systems__poor_quality_gaps)
+
+By Dmitry Vinnik.
+
+- Legacy code is code without tests, which creates a catch-22: refactoring needs tests to preserve behavior, yet untestable code must be refactored before tests can be added.
+- Before reworking a legacy system, weigh the cost of transition and return on investment, avoid rewrites driven by new frameworks, and always keep doing nothing as an option.
+- Change legacy code incrementally with single-goal pull requests, avoid glue patterns such as singletons, and treat code smells like duplication and YAGNI violations as broken windows.
+- A domain-driven test pyramid of property-based unit tests, approval tests such as snapshot or screenshot testing with BackstopJS, and task-focused end-to-end tests preserves user-facing behavior.
+- Protect individuals from long-term stress: favour asynchronous communication, set office hours for legacy experts, and remember 150% effort today leaves only 50% tomorrow.
+
+### [Improve Your Automation to Reduce Toil](https://www.conf42.com/Site_Reliability_Engineering_2021_Mandi_Walls_automation_toil)
+
+By Mandi Walls.
+
+- Toil is repetitive, tactical work that grows linearly with the environment, such as patching, adding accounts or testing backups; like brushing teeth, skipping it eventually hurts.
+- Good automation is testable, flexible with API queries instead of hard-coded host lists, kept in version control with code review, reusable across systems, and repeatable and auditable.
+- Make automation idempotent: check whether the desired state already exists, such as a user account or rotated logs, and report success instead of erroring or duplicating work.
+- Prioritize tasks you do most often or that take the longest, and start with simple, no-impact tasks before automating high-impact ones like firewall changes or rollbacks.
+- Automation matures from human-initiated scripts to automation with oversight, then with fallback, and finally to monitor-and-evaluate, where tasks emit metrics instead of tickets.
+
+### [Building Near Real-time Fully Managed Analytics Solution with Minimum to No Coding on AWS](https://www.conf42.com/Site_Reliability_Engineering_2021_Shubhankar_Sumar_ecommerce_data_analytics_solution_no_coding)
+
+By Shubhankar Sumar.
+
+- Data loses value over time, so streaming systems must produce, capture and process records in milliseconds, scale with ingestion and preserve event ordering.
+- Kinesis Data Streams makes collected data available to consumers within about 70 milliseconds and can retain records for up to 365 days for replay.
+- CloudFront real-time logs can stream every request, at a chosen sampling rate and with fields such as URI query parameters, straight into a Kinesis data stream as clickstream data.
+- Kinesis Data Firehose can transform each record with a Lambda function and write it to S3 under year, month, day and hour prefixes, with a separate bucket for processing errors.
+- A Glue crawler workflow catalogs the S3 data with partitions, and Athena with QuickSight turns website clicks into business dashboards within about five minutes, with Lambda as the only code.
+
+### [Chasing the Grail](https://www.conf42.com/Site_Reliability_Engineering_2021_Dmitry_Chuyko_chasing_the_grail)
+
+By Dmitry Chuyko.
+
+- A generic OpenJDK container image can take more than half a gigabyte uncompressed, so a thousand simultaneous deploys move about a quarter of a terabyte and risk hitting network quotas.
+- Check slim base images carefully: some small Java images lag a year of security updates or drop diagnostics such as JDK Flight Recorder.
+- Alpine Linux with musl, natively supported since JDK 16, gives one of the smallest Java base images, pulling in about 4 seconds on a 100 megabit network.
+- Compressed standard library jars in a Java 8 image shrink disk size but slow class loading and make the image larger to transfer once the registry compresses it again.
+- Spring Native with a GraalVM-based native image kit can produce a container under 60 MB on Alpine that starts in about one twentieth of a second and uses less memory than the JVM.
+
+### [Engineering Reliable Mobile Applications](https://www.conf42.com/Site_Reliability_Engineering_2021_Pranjal_Deo_reliable_mobile_applications)
+
+By Pranjal Deo.
+
+- Server-side availability alone can look healthy while users see blank screens, crashes or worse battery life, so mobile reliability needs client-side telemetry on critical user journeys.
+- Native mobile binaries cannot be rolled back, so release through staged rollouts, randomized A/B experiments and feature flags that ship off by default and can be ramped down.
+- Include config state or experiment ID as a metric dimension to watch error rates only on devices that have picked up a fix, since polling-based config can take hours to propagate.
+- Client-side fixes never reach every device: after a Doodle config without a color field crashed the Android Google Search app, server-side guardrails were needed to stop a repeat on old versions.
+- Validate cached configs before activating them, monitor crash recovery rates, and never make service calls at upgrade time, as upgrade-proportional load can exhaust backend quotas.
+
+### [Let the machines optimize the machines: ML-driven automated performance tuning](https://www.conf42.com/Site_Reliability_Engineering_2021_Stefano_Doni_MLdriven_automated_performance_tuning)
+
+By Stefano Doni.
+
+- Configuration tuning is too big for manual work: a JVM has over 800 parameters and MySQL over 500, and effects can be counterintuitive, like a MongoDB running faster with less memory.
+- Automated optimization loops through applying a configuration, running a load test, collecting KPIs, scoring against a goal and letting machine learning pick the next configuration to try.
+- The SRE's role is to define the goal and constraints, for example maximizing throughput per cloud dollar while keeping 90th percentile latency under 500 ms and errors under 2%.
+- Tuning Kubernetes CPU and memory limits on the Online Boutique demo raised cost efficiency by 77% in about 24 hours, from 0.29 to 0.52 transactions per second per dollar per month.
+- Tuning 32 JVM options of one microservice, including a larger heap and switching from G1 to Parallel GC, raised throughput within the 100 ms SLO by 28%, from 74 to 95 transactions per second.
+
+### [Pitfalls of Infrastructure as Code (And how to avoid them!)](https://www.conf42.com/Site_Reliability_Engineering_2021_Tim_Davis_pitfalls_Infrastructure_as_Code)
+
+By Tim Davis.
+
+- Infrastructure as code inherits both infrastructure and coding pitfalls, so bring development and operations teams together instead of treating DevOps as just tooling.
+- Choose the framework with the future in mind: CloudFormation locks you into AWS, while Terraform, Pulumi or Terragrunt keep the same language and workflow across clouds.
+- Shift security left with scanners such as Terrascan or Checkov in the pipeline, so an insecure resource like a publicly readable S3 bucket blocks the deployment.
+- Know which values a resource takes by default, and use Open Policy Agent to enforce policy as code guardrails such as allowed regions, instance types or bucket policies.
+- Follow don't repeat yourself with Terraform modules or Terragrunt, which also keeps state files small and avoids deployments that take one to two hours to check one giant state.
+
+### [Enterprise SRE adoption framework](https://www.conf42.com/Site_Reliability_Engineering_2021_Vishnu_Vardhan_Chikoti_enterprise_SRE_adoption_framework)
+
+By Vishnu Vardhan Chikoti.
+
+- Arctic is an SRE adoption framework, similar in spirit to Scrum for Agile, built on two pillars: visibility and accountability.
+- Visibility means auditing which SRE practices, tools and policies already exist, from SLOs, error budgets and blameless postmortems to toil tracking and chaos engineering, instead of starting everything on day one.
+- Measure the transformation through toil eliminated, lower mean time to acknowledge and recover, longer time between failures, faster closing of postmortem action items and fewer SLO breaches.
+- Accountability means picking a team model, whether central, split by function, embedded or federated, and defining clear roles for service onboarding, launch communication and conflict resolution.
+- Avoid bandwagon tool choices and over-engineering, since 100% reliability is the wrong target, and do not keep old operations policies running alongside the new SRE ones.
 
 ### [Microsoft SQL Server HA/DR on AWS](https://www.conf42.com/Site_Reliability_Engineering_2021_Asif_Mujawar_Microsoft_SQL_server_HADR)
 
@@ -27094,6 +27504,26 @@ By Asif Mujawar.
 - Failover cluster instances can span Availability Zones using shared storage such as FSx for Windows with a file share witness in a third AZ, which makes stretch clusters practical in the cloud.
 - RDS Multi-AZ failover takes one to two minutes with database mirroring but under 10 seconds with Always On, and keeping the secondary passive avoids licensing its cores.
 
+### [5 Levels of High Availability: from Multi-instance to Hybrid Cloud](https://www.conf42.com/Site_Reliability_Engineering_2021_Rafal_Leszko_high_availability_multiinstance_hybrid_cloud)
+
+By Rafal Leszko.
+
+- Stateless services are the easy part of high availability; the real design work is replicating the stateful data stores behind them.
+- Multi-zone is the recommended default level: synchronous backups across availability zones still keep latency under one millisecond per entry while surviving a zone outage.
+- Moving from multi-instance to multi-zone silently breaks if the data store is not zone aware, because a partition and its backup can land in the same zone; Hazelcast solves this with zone-aware partition groups.
+- Synchronous replication across geographic regions is too slow, which is why a single Kubernetes cluster with its consistent etcd store spans zones but never regions.
+- Multi-region needs asynchronous geo-replication such as Hazelcast WAN replication, so teams must plan for data loss, eventual consistency and conflict resolution in active-active setups.
+
+### [Pragmatic Site Reliability Engineering for Kubernetes in the Cloud](https://www.conf42.com/Site_Reliability_Engineering_2021_Joshua_Arvin_Lat_Pragmatic_Site_Reliability_Engineering_Kubernetes)
+
+By Joshua Arvin Lat.
+
+- Give both software engineers and SREs access to monitoring tools with appropriate permissions, since detecting issues such as a broken checkout flow is a shared responsibility.
+- Tools like Prometheus, Istio or Helm are only enablers; if most of the team cannot use them to troubleshoot, invest in training rather than assuming familiarity.
+- Not everything belongs inside the Kubernetes cluster: offload databases to RDS, logs to CloudWatch, and ML workloads to SageMaker to reduce management burden.
+- Find the real bottleneck before autoscaling, because when unoptimized database queries are the cause, adding pods will not reduce latency, while read replicas might.
+- Simulate common failure modes such as node failure, packet loss and CPU throttling before production, and plan for log storage costs and blast radius while there is no pressure.
+
 ### [Top new CNCF projects to look out for](https://www.conf42.com/Site_Reliability_Engineering_2021_Annie_Talvasto_new_CNCG_projects)
 
 By Annie Talvasto.
@@ -27103,6 +27533,56 @@ By Annie Talvasto.
 - Linkerd is a lightweight, security-first service mesh with its own purpose-built proxy that installs in seconds and gives per-service success rates, request volume and latency out of the box.
 - KEDA adds event-driven autoscaling to Kubernetes, scaling on event rates from pluggable scalers before CPU or memory is affected, without rebuilding what Kubernetes already offers.
 - Flux applies GitOps so the desired cluster state lives in Git and can be restored to a new cluster, KUDO builds operators declaratively, and Meshery manages multiple service meshes.
+
+### [Migrating a monolith to Cloud-Native and the stumbling blocks that you don’t know about](https://www.conf42.com/Site_Reliability_Engineering_2021_JJ_Asghar_migrating_monolith_cloudnative_stumbling_blocks)
+
+By JJ Asghar.
+
+- Wrapping a WAR file in a container and shipping it to Kubernetes or OpenShift is only a first replatforming step; real gains come from repackaging into microservices and refactoring with the strangler pattern.
+- Audit for duplicated functionality: one team ran a Java scheduler inside a single pod, leaving two of three cluster nodes idle because the Kubernetes scheduler was never used.
+- A change control board that approves each release cannot work when teams ship 10 to 15 times a day; replace it with CI/CD pipelines and self-service rollouts.
+- Enforce formatting and linting standards in the pipeline, as gofmt does for Go, so code read during a 3 a.m. incident is easy to follow.
+- Cloud costs are operational expenses that cannot be depreciated, so build a relationship with finance, and expect no single pane of glass to cover cloud-native monitoring.
+
+### [Reliability Nirvana](https://www.conf42.com/Site_Reliability_Engineering_2021_Daniel_Selans_reliability_nirvana)
+
+By Daniel Selans.
+
+- In an event-driven system, services never call each other: each one consumes events from a message bus, knows only its own state, and treats events as the source of truth.
+- Make every consumer idempotent by tracking processed events, ignoring duplicates and applying business logic to out-of-order events, and accept eventual consistency in exchange.
+- A practical stack is RabbitMQ as the event bus, etcd for per-service checkpoint state, S3 as the event store, and an archiver that groups and compresses events into it.
+- With no inter-service calls, a blanket firewall rule allowing only outbound traffic to the bus and etcd replaces service meshes, service discovery and per-service holes.
+- Migrate existing systems gradually, using change data capture as a helper rather than the source of truth, and never let one service depend half on CDC and half on events.
+
+### [What we learned from reading 100+ Kubernetes Post-Mortems](https://www.conf42.com/Site_Reliability_Engineering_2021_Noaa_Barki_Shimon_Tolts_100_Kubernetes_Post_Mortems)
+
+By Noaa Barki & Shimon Tolts.
+
+- Never trust default configurations: a CronJob running every minute with the default Allow concurrency policy spawned over 4,300 restarting pods and took down a cluster at Target.
+- Validate YAML structure automatically, because a correct concurrency setting placed at the wrong level of a CronJob spec is silently ignored, as in an API server outage at Zalando.
+- Block wildcard hosts in Ingress resources unless intended, since a single star routed all cluster traffic to one container and brought the cluster down.
+- Always set resource requests and limits, especially for third-party applications such as RabbitMQ, which by default grabs as much memory as it can.
+- Define Kubernetes policies and enforce them on every change: Conftest and Datree shift checks left into local runs and CI, while Gatekeeper only blocks changes at the cluster admission stage.
+
+### [Microservices above the Cloud - Designing the International Space Station for Reliability](https://www.conf42.com/Site_Reliability_Engineering_2021_Robert_Barron_MicroservicesCloud_International_Space_Station_for_R)
+
+By Robert Barron.
+
+- A one-off spacecraft mission behaves like a stateless CI/CD run, while a space station is a stateful application that must be repaired and retried in place rather than relaunched.
+- Skylab shows that monoliths are simpler to launch but wasteful, while the ISS was assembled over nearly 50 flights from small modules that each have a dedicated role.
+- The ISS oxygen supply layers redundant systems over time, ending with a carbon dioxide based system that removes the old electrolysis technical debt instead of patching it.
+- Knowledge transfer matters: the aging Russian Elektron oxygen system now has few experts left who can support it, a warning for any long-lived legacy component.
+- Blameless post-incident analysis has limits when politics are involved, as the unexplained drilled hole behind the 2018 ISS air leak showed, so keep reviews process driven.
+
+### [GitOps: yea or nay?](https://www.conf42.com/Site_Reliability_Engineering_2021_Ricardo_Castro_GitOps)
+
+By Ricardo Castro.
+
+- Infrastructure as code alone does not guarantee recovery: disabled pipelines and undocumented manual changes can block rebuilding a lost Kubernetes cluster.
+- GitOps keeps the whole system declared in Git as the single source of truth, so rollbacks become a git revert and every cluster change leaves an audit trail.
+- Agents such as Flux, Argo CD and Jenkins X watch Git repositories, alert on drift from the declared state and reconcile the cluster automatically.
+- Flux Kustomizations can declare dependsOn ordering, so a common namespace deploys before the backend and the backend before the frontend.
+- The pull model improves security because the in-cluster agent fetches changes and no outside tool needs cluster credentials; secrets can be handled with Sealed Secrets, SOPS or the Vault agent injector.
 
 ### [Fault isolation using shuffle sharding](https://www.conf42.com/Site_Reliability_Engineering_2021_Andrew_Robinson_fault_isolation_shuffle_sharding)
 

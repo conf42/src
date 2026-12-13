@@ -12,6 +12,14 @@ GitOps software agents (e.g. ArgoCD, Flux and Jenkins X) can alert on any diverg
 
 This talk will include a demo of ArgoCD/Flux/Jenkins X on how to configure and use it to accelerate and simplify application deployments.
 
+## Key takeaways
+
+- Infrastructure as code alone does not guarantee recovery: disabled pipelines and undocumented manual changes can block rebuilding a lost Kubernetes cluster.
+- GitOps keeps the whole system declared in Git as the single source of truth, so rollbacks become a git revert and every cluster change leaves an audit trail.
+- Agents such as Flux, Argo CD and Jenkins X watch Git repositories, alert on drift from the declared state and reconcile the cluster automatically.
+- Flux Kustomizations can declare dependsOn ordering, so a common namespace deploys before the backend and the backend before the frontend.
+- The pull model improves security because the in-cluster agent fetches changes and no outside tool needs cluster credentials; secrets can be handled with Sealed Secrets, SOPS or the Vault agent injector.
+
 ## How to cite this talk
 
 Ricardo Castro, "GitOps: yea or nay?", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Ricardo_Castro_GitOps

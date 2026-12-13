@@ -21,6 +21,14 @@ This talk suits various audience - who have already started their SRE journeuy, 
 What is the problem that I am trying to address?
 Currently, there is no standard framework for SRE adoption similar to the frameworks like Scrum, XP, Kanban, etc that exist for Agile Adoption. Having a standardised framework will eliminate quite a bit of upfront effort thinking about "how to adopt SRE" at enterprises.
 
+## Key takeaways
+
+- Arctic is an SRE adoption framework, similar in spirit to Scrum for Agile, built on two pillars: visibility and accountability.
+- Visibility means auditing which SRE practices, tools and policies already exist, from SLOs, error budgets and blameless postmortems to toil tracking and chaos engineering, instead of starting everything on day one.
+- Measure the transformation through toil eliminated, lower mean time to acknowledge and recover, longer time between failures, faster closing of postmortem action items and fewer SLO breaches.
+- Accountability means picking a team model, whether central, split by function, embedded or federated, and defining clear roles for service onboarding, launch communication and conflict resolution.
+- Avoid bandwagon tool choices and over-engineering, since 100% reliability is the wrong target, and do not keep old operations policies running alongside the new SRE ones.
+
 ## How to cite this talk
 
 Vishnu Vardhan Chikoti, "Enterprise SRE adoption framework", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Vishnu_Vardhan_Chikoti_enterprise_SRE_adoption_framework

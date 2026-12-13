@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=iIr5xgwJWAI
 
 Does your team have to deal with performance issues late in their dev cycle? Does this lead to a lot of unplanned work in your sprints? What if I told you, that your team can validate performance-related hypotheses right within your sprints and on their local machines? Attend this talk to know more.
 
+## Key takeaways
+
+- A production-scale load cannot be reproduced on a laptop, but the trend can: test whether latency degrades logarithmically as throughput grows from 1 to 10 to 100 RPS locally.
+- Use falsifiability locally and verifiability in higher environments: a local test can cheaply disprove a hypothesis, while a local pass is inconclusive and still needs confirming at scale.
+- A with-and-without experiment checks whether a cache actually raises RPS at the same CPU on a local machine, before spending time in staging on a cache that makes no difference.
+- Handing features to a separate performance tester leads to a hardening sprint of fixes; reuse Karate API tests as Gatling performance tests to remove duplicated scripts.
+- Containerize the performance stack, including Gatling, Prometheus and Grafana, so the same setup runs on a developer laptop and is promoted unchanged to higher environments.
+
 ## How to cite this talk
 
 Hari Krishnan, "Shift Left your Performance Testing", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Hari_Krishnan_shift_left_performance_testing

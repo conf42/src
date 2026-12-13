@@ -13,6 +13,14 @@ High performing teams know it’s a marathon and not a sprint, that a steady and
 This talk will focus on how to fine-tune and get Cycle Time right.  It’s a mix of improving your planning, interfaces between product and engineering, communication, review and quality gates and release mechanisms, essentially everything your engineering process encompasses.
 If you can game this metric, then you will realize huge gains for your entire dev process and engineering organization.
 
+## Key takeaways
+
+- Measure the team and the process rather than individual output such as lines of code or commits, which are easy to game and create a toxic stack-ranking culture.
+- Cycle time runs from the first commit to production and splits into coding, pickup, review and deploy, each with its own causes and fixes.
+- Coding time shrinks with clear requirements up front, smaller standalone pieces of work and refactoring brittle areas of the code base.
+- Cut pickup time by reviewing code at natural context switches such as the start of the day or after lunch, and cut review time by valuing done over started and spreading review load.
+- Dashboards are a lagging indicator; real-time alerts on a specific pull request that has waited too long for review fix delays as they happen and can cut cycle time by up to 75%.
+
 ## How to cite this talk
 
 Yishai Beeri, "One Metric to Rule them All: Cycle Time", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Yishai_Beeri_Metric_Cycle_Time

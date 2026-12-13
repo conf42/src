@@ -10,6 +10,14 @@ The concepts of SLI, SLO and Error Budget are there to balance risk (rates of ch
 
 This session takes Goodhart’s law from economic policy as a frame for reconsidering SLI’s and SLO’s, and offers a few hints for approaching the negotiation meetings. Leave this session inspired to approach your SLO negotiations in the best possible way.
 
+## Key takeaways
+
+- Goodhart's law says a measure that becomes a target stops being a good measure: a hospital team kept message queues below 100 while lab transactions timed out before reaching the queue.
+- Build nested SLIs across three dimensions, code, infrastructure and business or customer experience, using percentiles rather than averages and a single shared source of SLI truth.
+- Talk to real users before setting targets: nurses compared results with the ten minutes it took to run to the lab, so a five-minute commitment kept them happy without extra infrastructure.
+- Behavioral signals can serve as customer SLIs, such as counting repeated patient record lookups more than 10 seconds apart as a sign of unmet expectations.
+- Treat SLO negotiation as a facilitated process from warm-up through proposal to on-the-record agreement, and favour predictability, since high response time variance hurts user experience.
+
 ## How to cite this talk
 
 Marco Coulter, "Avoiding Goodhart's Law - Use SLO's as Tools Not Cudgels", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Marco_Coulter_aviuding_Goodharts_Law_SLOs_Tools_Cudgels

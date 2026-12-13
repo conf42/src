@@ -15,6 +15,14 @@ Responding to incidents is not just about wiring up the right tools, it's also a
 
 We will also talk about on-call scheduling, shift-left, and how machine learning supports incident response strategies.
 
+## Key takeaways
+
+- Alerts, incident response and incident management are different things: an alert is a check engine light, incident response is roadside assistance, and incident management is the long-term record like a Carfax.
+- In microservices architectures alerts alone lack context, because the first component to scream, such as an API gateway, is often not the cause of a cascading failure.
+- Incidents should aggregate many alerts using rules and correlate them with runbooks and past incidents, which cuts noise and gives responders enough context to act.
+- Avoid using a ticketing system as the incident response tool; ticket-driven spray-and-pray mobilization averaged about 6 hours and five reroutes in observed customer data.
+- A healthy flow goes from alert to incident to dashboard to logs or traces to action, and the goal is to compress the time between each step while reducing noise.
+
 ## How to cite this talk
 
 Chris Riley, "Incident Response, Incident Management, and Alerts - Where do they fit in CloudOps", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Chris_Riley_incident_response_incident_management_alerts_CloudOps

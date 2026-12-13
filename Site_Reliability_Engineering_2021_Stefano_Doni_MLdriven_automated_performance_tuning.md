@@ -13,6 +13,14 @@ We show examples of optimizing Kubernetes microservices for cost efficiency and 
 
 With the help of ML, SREs can achieve higher application performance, in days instead of months, and have a lot of fun in the process!
 
+## Key takeaways
+
+- Configuration tuning is too big for manual work: a JVM has over 800 parameters and MySQL over 500, and effects can be counterintuitive, like a MongoDB running faster with less memory.
+- Automated optimization loops through applying a configuration, running a load test, collecting KPIs, scoring against a goal and letting machine learning pick the next configuration to try.
+- The SRE's role is to define the goal and constraints, for example maximizing throughput per cloud dollar while keeping 90th percentile latency under 500 ms and errors under 2%.
+- Tuning Kubernetes CPU and memory limits on the Online Boutique demo raised cost efficiency by 77% in about 24 hours, from 0.29 to 0.52 transactions per second per dollar per month.
+- Tuning 32 JVM options of one microservice, including a larger heap and switching from G1 to Parallel GC, raised throughput within the 100 ms SLO by 28%, from 74 to 95 transactions per second.
+
 ## How to cite this talk
 
 Stefano Doni, "Let the machines optimize the machines: ML-driven automated performance tuning", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Stefano_Doni_MLdriven_automated_performance_tuning

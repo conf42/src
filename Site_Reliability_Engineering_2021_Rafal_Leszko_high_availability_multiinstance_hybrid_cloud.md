@@ -23,6 +23,14 @@ In this session you'll learn:
 * What are the trade-offs when choosing between high availability and strict consistency?
 * What are the best practices for deploying consistent systems in Hybrid Cloud?
 
+## Key takeaways
+
+- Stateless services are the easy part of high availability; the real design work is replicating the stateful data stores behind them.
+- Multi-zone is the recommended default level: synchronous backups across availability zones still keep latency under one millisecond per entry while surviving a zone outage.
+- Moving from multi-instance to multi-zone silently breaks if the data store is not zone aware, because a partition and its backup can land in the same zone; Hazelcast solves this with zone-aware partition groups.
+- Synchronous replication across geographic regions is too slow, which is why a single Kubernetes cluster with its consistent etcd store spans zones but never regions.
+- Multi-region needs asynchronous geo-replication such as Hazelcast WAN replication, so teams must plan for data loss, eventual consistency and conflict resolution in active-active setups.
+
 ## How to cite this talk
 
 Rafal Leszko, "5 Levels of High Availability: from Multi-instance to Hybrid Cloud", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Rafal_Leszko_high_availability_multiinstance_hybrid_cloud

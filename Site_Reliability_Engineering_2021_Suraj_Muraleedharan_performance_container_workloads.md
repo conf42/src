@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=m4DjN-VkeAY
 
 In this session we will see how to improve observability of container workloads focusing on the three pillars of monitoring, logging and traceability. In the operational performance, we will discuss how to detect behaviours that deviate from normal operating patterns.
 
+## Key takeaways
+
+- Observability is the correlation of logs, metrics and traces, not any one of them alone, so you can tell whether a system is up, fast and meeting its SLAs.
+- Keep only error logs in production, never print sensitive data, use one consistent log format, and have containers log to stdout so a Fluent Bit daemon set can ship them centrally.
+- Amazon CloudWatch covers logs and metrics with Logs Insights queries, Container Insights for ECS and EKS, alarms that trigger SNS or auto scaling, and anomaly detection bands.
+- CloudWatch alarms can drive automated remediation, for example a Lambda function that fixes a misconfigured security group when an API behind a load balancer starts timing out.
+- AWS X-Ray traces requests across microservices with a trace ID header and builds a service map, while SLOs should be few, agreed with stakeholders and backed by an error budget.
+
 ## How to cite this talk
 
 Suraj Muraleedharan, "Improve observability and operational performance for your container workloads", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Suraj_Muraleedharan_performance_container_workloads

@@ -20,6 +20,14 @@ In this talk, we will look at ways a team could be more open about testing in se
 
 Not every team may be able to open up in all these ways, but any team could still benefit from the openings that shift-left practices can bring. Open Testing could be revolutionary. Let’s make it a reality!
 
+## Key takeaways
+
+- Open source helps people learn, become better developers and become better maintainers, and opening tests the same way could bring those benefits to testing.
+- Test suites often suffer from poor quality themselves: copy-pasted setup steps across hundreds of cases, global singletons instead of dependency injection, and 90% pass rates accepted as normal.
+- Bring the three amigos of business, development and testing together early with example mapping, where stories become work items, rules become acceptance criteria and examples become test cases.
+- Writing behaviors as Gherkin given-when-then scenarios with real data creates living documentation, and SpecFlow LivingDoc turns them into a searchable site with results that can be shared with customers.
+- Common behaviors like login, search and shopping carts are retested by every team, so shared generic test suites, possibly driven by machine learning, could remove that duplication.
+
 ## How to cite this talk
 
 Andrew Knight, "Open Testing: What if we open our tests like we open our source?", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Andrew_Knight_open_testing

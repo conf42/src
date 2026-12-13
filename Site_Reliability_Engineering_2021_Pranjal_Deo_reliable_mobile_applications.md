@@ -23,6 +23,14 @@ Video: https://www.youtube.com/watch?v=p_QBnEC-5o0
 * Find and react to issues before the user does
 * Measure SLIs throughout the product stack (from client to service)
 
+## Key takeaways
+
+- Server-side availability alone can look healthy while users see blank screens, crashes or worse battery life, so mobile reliability needs client-side telemetry on critical user journeys.
+- Native mobile binaries cannot be rolled back, so release through staged rollouts, randomized A/B experiments and feature flags that ship off by default and can be ramped down.
+- Include config state or experiment ID as a metric dimension to watch error rates only on devices that have picked up a fix, since polling-based config can take hours to propagate.
+- Client-side fixes never reach every device: after a Doodle config without a color field crashed the Android Google Search app, server-side guardrails were needed to stop a repeat on old versions.
+- Validate cached configs before activating them, monitor crash recovery rates, and never make service calls at upgrade time, as upgrade-proportional load can exhaust backend quotas.
+
 ## How to cite this talk
 
 Pranjal Deo, "Engineering Reliable Mobile Applications", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Pranjal_Deo_reliable_mobile_applications

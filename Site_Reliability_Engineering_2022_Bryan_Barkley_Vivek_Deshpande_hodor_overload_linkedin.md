@@ -12,6 +12,14 @@ As the name suggests, it is designed to detect service overloads from multiple p
 
 Hodor then maintains an optimal traffic level to prevent the service from reentering overload. All of this is done without manual tuning or specifying thresholds. In this talk, we will introduce Hodor, provide an overview of the framework, describe how it detects overloads, and how requests are dropped to provide relief.
 
+## Key takeaways
+
+- Hodor detects CPU overload with a heartbeat thread that wakes every 10 ms; if the 99th percentile delay in a one-second window exceeds 55 ms for eight consecutive windows, the service is overloaded.
+- GC overload is flagged from the amortized percentage of time spent in garbage collection, using tiers such as 10% overhead for 30 seconds or 8% for 60 seconds, which works across applications.
+- Rising thread pool queue wait time reveals backpressure from slow downstream services without knowing anything about those downstreams.
+- Limiting concurrent requests, shedding aggressively and readmitting traffic cautiously worked better than percentage-based shedding, with early 503s that clients retry within retry budgets.
+- Running detectors in monitoring mode for at least a week before enabling load shedding made rollout to hundreds of services safe and surfaced hidden issues like GC problems and forgotten periodic thread dumps.
+
 ## How to cite this talk
 
 Bryan Barkley and Vivek Deshpande, "Hodor: Detecting and addressing overload in LinkedIn microservices", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Bryan_Barkley_Vivek_Deshpande_hodor_overload_linkedin

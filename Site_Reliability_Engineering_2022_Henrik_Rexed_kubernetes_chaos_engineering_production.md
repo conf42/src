@@ -22,6 +22,14 @@ During this presentation we will use real production stories to explain:
 - The importance of combining Load testing and Chaos engineering
 - The Observability pillars that we will help us validating our experiments
 
+## Key takeaways
+
+- Kubernetes evicts pods by quality of service class, best effort first, then burstable, then guaranteed, so set requests and limits and add resource quotas per namespace.
+- Requests tell the scheduler the shape of a workload; memory limits set too low trigger OOM kills, and CPU limits set too low cause CFS throttling.
+- In one test, adding CPU limits raised response times from about 100 ms to 3.6 seconds purely because of CPU throttling, so limits must be validated under load.
+- Validate eviction and node maintenance by draining nodes and running CPU and memory hog experiments with LitmusChaos alongside a steady k6 load test, keeping the tools on dedicated nodes.
+- Watch user response times and errors, node and pod resource usage, container CPU throttling and Kubernetes events, and let Keptn score the run against SLOs as an automatic quality gate.
+
 ## How to cite this talk
 
 Henrik Rexed, "The Freedom of Kubernetes requires Chaos Engineering to shine in production", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Henrik_Rexed_kubernetes_chaos_engineering_production

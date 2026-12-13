@@ -13,6 +13,14 @@ In order to enhance engineers' cloud native knowledge and best practices to deal
 
 In this talk I will share how we got there, what we are doing and how it improves our engineering teams expertise.
 
+## Key takeaways
+
+- Cloud native engineers own the full lifecycle and must understand the platform too, such as availability zones, pod affinity, scheduling and cluster events, not just their own service code.
+- Chaos engineering can double as training: simulating recent production incidents in a non-production environment builds on-call confidence and cloud native skills.
+- Keep each workshop to at most two incident simulations and under 60 minutes, ideally in person, because longer sessions lose engineers' focus.
+- Start each challenge with only minimal alerts and dashboards, give engineers time to investigate alone, and discuss the customer impact and any workaround.
+- Feed what engineers share in workshops into incident playbooks, have someone present an end-to-end analysis, and record sessions for onboarding; no chaos tool is needed at first.
+
 ## How to cite this talk
 
 Eran Levy, "On Call Like a King - How do we utilize Chaos Engineering to become better cloud native engineers?", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Eran_Levy_chaos_engineering_enhance_cloud_native_practices

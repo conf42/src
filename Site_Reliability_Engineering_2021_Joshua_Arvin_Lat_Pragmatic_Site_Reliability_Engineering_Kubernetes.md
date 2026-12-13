@@ -10,6 +10,14 @@ Managing infrastructure resources in the cloud becomes more challenging once we 
 
 In this session, we will discuss the different solutions when dealing with production SRE requirements for Kubernetes in the cloud.
 
+## Key takeaways
+
+- Give both software engineers and SREs access to monitoring tools with appropriate permissions, since detecting issues such as a broken checkout flow is a shared responsibility.
+- Tools like Prometheus, Istio or Helm are only enablers; if most of the team cannot use them to troubleshoot, invest in training rather than assuming familiarity.
+- Not everything belongs inside the Kubernetes cluster: offload databases to RDS, logs to CloudWatch, and ML workloads to SageMaker to reduce management burden.
+- Find the real bottleneck before autoscaling, because when unoptimized database queries are the cause, adding pods will not reduce latency, while read replicas might.
+- Simulate common failure modes such as node failure, packet loss and CPU throttling before production, and plan for log storage costs and blast radius while there is no pressure.
+
 ## How to cite this talk
 
 Joshua Arvin Lat, "Pragmatic Site Reliability Engineering for Kubernetes in the Cloud", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Joshua_Arvin_Lat_Pragmatic_Site_Reliability_Engineering_Kubernetes

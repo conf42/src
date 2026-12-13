@@ -10,6 +10,14 @@ Customer experience is the responsibility of the entire team. Many organizations
 
 In this talk Julie and Mandi will discuss what Service Levels Objectives are, why they are important to the organization, and how to define and set them. Going beyond SLOs, attendees will learn what Chaos Engineering is and practical ways to ensure compliance and resilience with best practices. We’ll show you how to focus your goals and error budgets with examples that will lead to reliability and improved user experience.
 
+## Key takeaways
+
+- Choose SLIs from what users actually experience, such as slow searches or the main module loading first, rather than internal signals like CPU utilization that users never see.
+- An SLI is good events divided by all events over a period; with a 99% objective on 100,000 requests, 1,000 can fall outside the goal, and that error budget is room to experiment.
+- Keep a buffer between the contractual SLA and the internal SLO, for example a 95% SLO against a 90% SLA, and never use SLOs as a cudgel against teams.
+- Use chaos engineering to validate monitoring and SLOs, such as injecting latency into dependencies, which can reveal hidden critical paths like a cache thought to be optional.
+- A service cannot be more reliable than its dependencies, so check their published SLOs, code defensively around poor performance, and include error budget burn in post-mortems.
+
 ## How to cite this talk
 
 Julie Gunderson and Mandi Walls, "Reducing Trauma in Production with SLOs and Chaos Engineering", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Julie_Gunderson_Mandi_Walls_trauma_production_SLOs_chaos_engineeri

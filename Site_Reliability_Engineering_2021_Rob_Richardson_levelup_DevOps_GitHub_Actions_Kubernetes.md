@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=bb1zekbC9hQ
 Are you looking to rapidly deploy your content? Are Docker containers in your future? Come for this demo-only presentation where we start from scratch, build up a DevOps pipeline in GitHub Actions, and deploy to Kubernetes. Once setup, commit, and watch the magic flow into place. 
 You too can automate your deployments.
 
+## Key takeaways
+
+- A multi-stage Dockerfile builds with the .NET SDK Alpine image and copies only the published output into a small ASP.NET runtime image, leaving source code and build tools out of production.
+- Copy the .csproj and run dotnet restore before copying the rest of the source, so Docker caches the dependency layer and only rebuilds from the changed files.
+- Tag each container image with the GitHub commit SHA so any container running in production traces straight back to the source that built it.
+- Substitute registry and cluster secrets into the Kubernetes YAML only after the image is pushed, so they can never leak into the container image.
+- Use a separate pull request workflow that only builds and tests, and GitHub environment-specific secrets so one workflow file can deploy both main and develop branches.
+
 ## How to cite this talk
 
 Rob Richardson, "Level-up Your DevOps with GitHub Actions and Kubernetes", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Rob_Richardson_levelup_DevOps_GitHub_Actions_Kubernetes

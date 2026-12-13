@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=c74D17JsWTc
 Practical demonstration of how a Developer can use a SAST tool for static analysis in code vulnerability, executing it in source code, byte code and/or binary and identifying security holes during the development process, analyzing many languages and codes, like as, C, C #, Java, Kotlin, Python, Ruby, Golang, Javascript, JSON... 
 And searching for key leaks and security flaws in all files of your project, as well as in Git history and in addition to receiving a managerial view  with all this analysis information.
 
+## Key takeaways
+
+- SAST scans source code, byte code or binaries before release, while DAST tests exposed interfaces of a running application, and IAST combines both approaches.
+- Horusec is an open source SAST tool covering languages such as C#, Java, Kotlin, Python, Ruby, Go, JavaScript, Terraform and Kubernetes manifests, and it also searches Git history for leaked keys.
+- Beyond code analysis, run leak checks for hard-coded passwords and private keys, and dependency audits for vulnerable third-party libraries.
+- Each finding links to its CWE entry, giving developers a description, examples and mitigations even when no security specialist is on the team.
+- The same scan can run locally from the CLI, in the VS Code extension, or in a CI pipeline such as GitHub Actions, where a non-zero exit on findings blocks vulnerable code from production.
+
 ## How to cite this talk
 
 Filipi Pires, "Keep your code safe during the development path using Opensource tools", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Filipi_Pires_safe_code_development_path_Opensource_tools

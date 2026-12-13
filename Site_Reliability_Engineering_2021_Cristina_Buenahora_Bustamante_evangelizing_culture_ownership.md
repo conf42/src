@@ -22,6 +22,14 @@ This talk will take a deep dive into the core principles of SRE thinking and how
 
 #### [Cortex](https://www.cortex.io) is Platinum Sponsor of the conference. [Visit the subpage](https://www.conf42.com/cortex)
 
+## Key takeaways
+
+- Make sure every engineer knows who the application serves, what the explicit uptime expectation is, and how incidents are handled, and revisit this every couple of months.
+- Clear ownership is the foundation of reliability: each service owner keeps documentation, runbooks and dependency definitions up to date and is empowered to fix recurring problems.
+- Run blameless retros after every incident as a routine part of the work, asking how code was tested, reviewed and released so the team learns instead of pointing fingers.
+- Without runbooks and owners, on-call engineers fall back on a single Mr. Fixit, which burns that person out and leaves the team stranded when they quit.
+- Frame tech debt for leadership as financial debt and pay it down steadily, for example with 10% of capacity each sprint, handled by the team that created it.
+
 ## How to cite this talk
 
 Cristina Buenahora Bustamante, "Evangelizing the SRE mindset: Building a culture of reliability and ownership", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Cristina_Buenahora_Bustamante_evangelizing_culture_ownership

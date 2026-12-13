@@ -14,6 +14,14 @@ Despite the many (minor) reliability issues which have occurred over the decades
 
 In this session I will describe the way the space station was developed and the lessons Site Reliability and DevOps Engineers can learn from it.
 
+## Key takeaways
+
+- A one-off spacecraft mission behaves like a stateless CI/CD run, while a space station is a stateful application that must be repaired and retried in place rather than relaunched.
+- Skylab shows that monoliths are simpler to launch but wasteful, while the ISS was assembled over nearly 50 flights from small modules that each have a dedicated role.
+- The ISS oxygen supply layers redundant systems over time, ending with a carbon dioxide based system that removes the old electrolysis technical debt instead of patching it.
+- Knowledge transfer matters: the aging Russian Elektron oxygen system now has few experts left who can support it, a warning for any long-lived legacy component.
+- Blameless post-incident analysis has limits when politics are involved, as the unexplained drilled hole behind the 2018 ISS air leak showed, so keep reviews process driven.
+
 ## How to cite this talk
 
 Robert Barron, "Microservices above the Cloud - Designing the International Space Station for Reliability", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Robert_Barron_MicroservicesCloud_International_Space_Station_for_R

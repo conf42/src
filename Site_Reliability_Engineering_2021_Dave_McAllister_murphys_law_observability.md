@@ -15,6 +15,14 @@ Within Observability, the extension of data and monitoring focused on deep insig
 
 We’ll look into examples of the laws in practice and highlight practices that might just give you the one-up on Murphy.
 
+## Key takeaways
+
+- Observability is not limited to metrics, traces and logs; use any data that helps infer internal system behavior, since it acts as a proxy for customer happiness.
+- Observability lets teams investigate unknown unknowns forensically and move them into known categories they can watch for, which matters in elastic, ephemeral cloud systems.
+- Head-based sampling can hide real problems: one sampled view showed 1 to 2 second latency while the unsampled 95th percentile traces ran 29 to 40 seconds.
+- Aggregates such as a 10 second average can mask individual data points that cross an alert threshold, so alerting needs both accuracy and precision at full resolution.
+- OpenTelemetry unifies traces, metrics and logs, and its collector can ingest existing protocols like Prometheus or Fluentd and export to Jaeger or others without disrupting current tooling.
+
 ## How to cite this talk
 
 Dave McAllister, "The Murphy's Laws of Observability", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Dave_McAllister_murphys_law_observability

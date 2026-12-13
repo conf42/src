@@ -15,6 +15,14 @@ How do you reconcile the ideals of blamelessness with a demand for blame? When i
 
 #### [Blameless](https://www.blameless.com) is Platinum Sponsor of the conference. [Visit the subpage](https://www.conf42.com/blameless)
 
+## Key takeaways
+
+- Blameless culture drives psychological safety, which drives developer velocity, so framing blamelessness as business value helps persuade executives who ask who should be fired.
+- Leaders demanding blame usually share the engineers' goals; uncover their assumptions later, in a calm moment, with open questions such as whether 100% reliability is possible or worth the cost.
+- During an incident, ask leadership to give engineers space, since people in fight-or-flight mode solve problems poorly, and commit to a contributing factor analysis afterwards.
+- Investigate systemic causes instead of the individual: why production and test admin panels look alike, whether production needs a banner, and whether one person alone should make changes.
+- Accountability faces forward: the team owns improving reliability after an incident, while dismissal belongs to separate performance management, never as a shortcut for incident analysis.
+
 ## How to cite this talk
 
 Emily Arnott and Christina Tan, "Elephant in the Blameless War Room - Accountability", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Emily_Arnott_Christina_Tan_elephant_in_the_room

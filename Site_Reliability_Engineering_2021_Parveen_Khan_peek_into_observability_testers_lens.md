@@ -22,6 +22,14 @@ Key takeaways
 * How does it help the team
 * How observability can support testing.
 
+## Key takeaways
+
+- Distributing a system also distributes the places where things go wrong, so microservices need observability the way pilots need instruments to fly through clouds.
+- Production tickets stayed blocked for days or weeks because logs were stored separately per service and searched with Ctrl+F in Notepad++; centralized, structured logs fixed the first gap.
+- Metrics are good at aggregation, such as memory use, requests per second or error rate, but traces are needed to show a single request's end-to-end path for a specific customer.
+- Testers can use logs, metrics and traces to look under the hood of unexpected behavior, add richer evidence to bug reports, and point out where more instrumentation is needed.
+- Observability is a cultural change rather than a set of tools, and it supports testers in shifting both left and right, including testing in production.
+
 ## How to cite this talk
 
 Parveen Khan, "Peek into Observability from testers lens", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Parveen_Khan_peek_into_observability_testers_lens

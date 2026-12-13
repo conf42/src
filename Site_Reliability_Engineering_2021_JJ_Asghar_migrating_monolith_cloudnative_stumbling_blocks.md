@@ -27,6 +27,14 @@ Introductions
 * Visibility and Monitoring
 * Conclusion and where you can go from here
 
+## Key takeaways
+
+- Wrapping a WAR file in a container and shipping it to Kubernetes or OpenShift is only a first replatforming step; real gains come from repackaging into microservices and refactoring with the strangler pattern.
+- Audit for duplicated functionality: one team ran a Java scheduler inside a single pod, leaving two of three cluster nodes idle because the Kubernetes scheduler was never used.
+- A change control board that approves each release cannot work when teams ship 10 to 15 times a day; replace it with CI/CD pipelines and self-service rollouts.
+- Enforce formatting and linting standards in the pipeline, as gofmt does for Go, so code read during a 3 a.m. incident is easy to follow.
+- Cloud costs are operational expenses that cannot be depreciated, so build a relationship with finance, and expect no single pane of glass to cover cloud-native monitoring.
+
 ## How to cite this talk
 
 JJ Asghar, "Migrating a monolith to Cloud-Native and the stumbling blocks that you don’t know about", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_JJ_Asghar_migrating_monolith_cloudnative_stumbling_blocks

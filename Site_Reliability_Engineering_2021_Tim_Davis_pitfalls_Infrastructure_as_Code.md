@@ -17,6 +17,14 @@ We'll go over:
 
 We'll go over all kinds of things that you may or may not have even thought of yet. Get your questions ready, because I'm here to help you be successful in your IaC journey!
 
+## Key takeaways
+
+- Infrastructure as code inherits both infrastructure and coding pitfalls, so bring development and operations teams together instead of treating DevOps as just tooling.
+- Choose the framework with the future in mind: CloudFormation locks you into AWS, while Terraform, Pulumi or Terragrunt keep the same language and workflow across clouds.
+- Shift security left with scanners such as Terrascan or Checkov in the pipeline, so an insecure resource like a publicly readable S3 bucket blocks the deployment.
+- Know which values a resource takes by default, and use Open Policy Agent to enforce policy as code guardrails such as allowed regions, instance types or bucket policies.
+- Follow don't repeat yourself with Terraform modules or Terragrunt, which also keeps state files small and avoids deployments that take one to two hours to check one giant state.
+
 ## How to cite this talk
 
 Tim Davis, "Pitfalls of Infrastructure as Code (And how to avoid them!)", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Tim_Davis_pitfalls_Infrastructure_as_Code

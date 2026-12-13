@@ -15,6 +15,14 @@ Join us as Itiel Shwartz, co-founding CTO at Komodor, discusses:
 * What culture and mindset changes are needed to succeed
 * The link between chainge management and troubleshooting
 
+## Key takeaways
+
+- Kubernetes makes it easy to build very complex systems, where one small change in a microservice can crash the whole application and many cluster changes go unnoticed.
+- Start shifting Kubernetes troubleshooting to developers by winning buy-in from a few champions who want more ownership, rather than simply handing the problem over.
+- Train developers with playbooks covering both Kubernetes itself and how the company runs it, since they are used to a narrow code-level view rather than an operations view.
+- Give developers tailored dashboards in tools like Datadog or Prometheus plus the permissions to act, such as rolling back or scaling replicas, not just the ability to deploy.
+- Treat developer empowerment as a marathon: operations teams should automate themselves out of troubleshooting, which raises velocity for developers and SREs alike.
+
 ## How to cite this talk
 
 Itiel Shwartz, "How to Empower Developers to Troubleshoot K8s Independently", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Itiel_Shwartz_troubleshoot_K8s_independently

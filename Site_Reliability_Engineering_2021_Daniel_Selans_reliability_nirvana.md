@@ -10,6 +10,14 @@ You've heard of event-driven architectures but what do they actually look like?
 
 Learn what is involved in building and operating an event-driven distributed system and why your next high-scale project should make use of this exciting tech.
 
+## Key takeaways
+
+- In an event-driven system, services never call each other: each one consumes events from a message bus, knows only its own state, and treats events as the source of truth.
+- Make every consumer idempotent by tracking processed events, ignoring duplicates and applying business logic to out-of-order events, and accept eventual consistency in exchange.
+- A practical stack is RabbitMQ as the event bus, etcd for per-service checkpoint state, S3 as the event store, and an archiver that groups and compresses events into it.
+- With no inter-service calls, a blanket firewall rule allowing only outbound traffic to the bus and etcd replaces service meshes, service discovery and per-service holes.
+- Migrate existing systems gradually, using change data capture as a helper rather than the source of truth, and never let one service depend half on CDC and half on events.
+
 ## How to cite this talk
 
 Daniel Selans, "Reliability Nirvana", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Daniel_Selans_reliability_nirvana

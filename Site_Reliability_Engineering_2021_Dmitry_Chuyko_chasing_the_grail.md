@@ -11,6 +11,14 @@ The GraalVM licensing model is changing, and alternatives appear fast. In his ta
 
 The future is now. Don't miss it!
 
+## Key takeaways
+
+- A generic OpenJDK container image can take more than half a gigabyte uncompressed, so a thousand simultaneous deploys move about a quarter of a terabyte and risk hitting network quotas.
+- Check slim base images carefully: some small Java images lag a year of security updates or drop diagnostics such as JDK Flight Recorder.
+- Alpine Linux with musl, natively supported since JDK 16, gives one of the smallest Java base images, pulling in about 4 seconds on a 100 megabit network.
+- Compressed standard library jars in a Java 8 image shrink disk size but slow class loading and make the image larger to transfer once the registry compresses it again.
+- Spring Native with a GraalVM-based native image kit can produce a container under 60 MB on Alpine that starts in about one twentieth of a second and uses less memory than the JVM.
+
 ## How to cite this talk
 
 Dmitry Chuyko, "Chasing the Grail", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Dmitry_Chuyko_chasing_the_grail
