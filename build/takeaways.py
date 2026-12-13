@@ -38,7 +38,7 @@ SRT_DIR = "./srt"
 
 TAKEAWAYS_MIN, TAKEAWAYS_MAX = 3, 5
 CHAPTERS_MIN, CHAPTERS_MAX = 4, 8
-CHAPTERS_MAX_FACTORY = 12          # the factory's YouTube chapters are reused as they are (Descript wrote up to 12)
+CHAPTERS_MAX_FACTORY = 20          # the factory's YouTube chapters are reused as they are (Descript wrote up to 14 seen)
 CHAPTER_GAP_S = 20                 # YouTube needs 10 s; 20 keeps chapters meaningful
 BAD = re.compile(r"(https?://|www\.|@[a-z0-9-]+\.[a-z]|\bsponsored\b|\b\+?\d[\d -]{8,}\d\b)", re.I)
 
@@ -156,7 +156,7 @@ def validate(entry, length_s=None, factory=False):
             errs.append("first chapter must start at 0:00")
         if prev is not None and s - prev < (10 if factory else CHAPTER_GAP_S):
             errs.append("chapter %s too close to the one before" % at)
-        if length_s and i and s >= length_s - 5:
+        if length_s and i and not factory and s >= length_s - 5:   # factory chapters match the YouTube video, which can run longer than the srt
             errs.append("chapter %s is after the end of the talk (%s)" % (at, stamp(length_s)))
         if not (2 <= len(title) <= 70) or BAD.search(title):
             errs.append("chapter title %r" % title)
