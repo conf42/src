@@ -1,0 +1,2531 @@
+{
+ "DevOps_2024_Adam_Furmanek_observability_postgresql_mysql": {
+  "title": "Effective Observability in PostgreSQL, MySQL, and Other SQL Databases",
+  "takeaways": [
+   "Unit, integration and end-to-end tests check only that query results are correct, not how fast they run, so performance regressions surface only in production with millions of rows.",
+   "One query joining many tables returned nearly 300,000 mostly duplicate rows and took about 25 seconds; splitting it into eight small queries and joining in code ran in milliseconds.",
+   "Rewriting a query with a CTE for readability made it run 13 seconds instead of 8 on an 8-million-row table, while the returned data and tests stayed identical.",
+   "Schema migrations can rewrite and lock tables, indexes speed up reads but slow writes and may silently stop being used, and lazy ORM loading causes N+1 queries.",
+   "Database guardrails capture OpenTelemetry traces in dev and CI, fetch execution plans with EXPLAIN, and compare them with production statistics to flag slow queries before deployment."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "From Monoliths to Microservices"
+   },
+   {
+    "at": "5:21",
+    "title": "Conway's Law and Team Structure"
+   },
+   {
+    "at": "8:02",
+    "title": "Shift Left and Self Service"
+   },
+   {
+    "at": "14:29",
+    "title": "What Breaks in Databases"
+   },
+   {
+    "at": "21:36",
+    "title": "Migrations, Indexes and ORMs"
+   },
+   {
+    "at": "28:47",
+    "title": "Why Tests and Load Tests Fall Short"
+   },
+   {
+    "at": "33:32",
+    "title": "Database Guardrails and Query Plans"
+   },
+   {
+    "at": "46:56",
+    "title": "Tool Walkthrough and Summary"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ },
+ "DevOps_2024_Alejandro_Duarte_mariadb_fork_mysql": {
+  "title": "The MariaDB Evolution: Just a Fork of MySQL?",
+  "takeaways": [
+   "MariaDB was forked from MySQL by its original creator after Oracle acquired Sun, and many original MySQL developers moved to it; both stay GPL-licensed and highly compatible but have diverged.",
+   "MariaDB lets each table pick a storage engine, such as MyRocks for write-heavy comments and Aria or InnoDB for rarely changing categories, and one SQL query can join across engines.",
+   "ColumnStore handles analytical workloads, Spider shards data across nodes, and an S3 engine optimizes storage in the cloud.",
+   "The MaxScale database proxy understands SQL, so it can split writes to the primary and reads to replicas behind one connection string, and promote a new primary automatically when the primary fails.",
+   "MaxScale can also translate MongoDB queries into SQL and stream change data capture through Kafka, while SQL_MODE settings for Oracle, PostgreSQL and SQL Server ease migrations."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Introduction and Agenda"
+   },
+   {
+    "at": "1:40",
+    "title": "A Short History of Relational Databases"
+   },
+   {
+    "at": "7:29",
+    "title": "From MySQL to MariaDB"
+   },
+   {
+    "at": "14:22",
+    "title": "Storage Engines"
+   },
+   {
+    "at": "17:48",
+    "title": "MariaDB Enterprise and MaxScale"
+   },
+   {
+    "at": "22:45",
+    "title": "Read-Write Splitting and Failover"
+   },
+   {
+    "at": "26:17",
+    "title": "Deployment, Migration and Users"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ },
+ "DevOps_2024_Aleksandr_Tarasov_Dmitry_Ulianov_cocktail_of_environments_mixtest": {
+  "title": "Cocktail of Environments: How to Mix Test and Development Environments and Stay Alive",
+  "takeaways": [
+   "Instead of a separate staging cluster, one Kubernetes cluster can hold a stable dev environment mirroring production versions, plus logical environments for release candidates and feature branches.",
+   "A routing header or cookie naming the service and branch lets Istio send requests to a branch version, with a VirtualService merge operator adding routes from each branch's Helm chart.",
+   "For third-party webhooks, either build a fake of the external service or put a smart proxy in between that uses a correlation ID such as an order ID to route callbacks to the right version.",
+   "Event routing uses one topic with a subscription per branch and per release candidate, plus a shared library that propagates the routing key and lets the stable version handle events for branches that do not exist.",
+   "Per-branch databases restored from nightly dumps isolate test data; the approach cuts infrastructure costs by about 10 to 20 percent but raises cognitive load for developers and QA engineers."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "The Problem with Typical Environments"
+   },
+   {
+    "at": "1:49",
+    "title": "Goals: Stability and Parallel Testing"
+   },
+   {
+    "at": "4:34",
+    "title": "Stable Dev and Logical Environments"
+   },
+   {
+    "at": "7:19",
+    "title": "Request Routing with Istio"
+   },
+   {
+    "at": "11:13",
+    "title": "Handling Third-Party Webhooks"
+   },
+   {
+    "at": "15:54",
+    "title": "Event Routing"
+   },
+   {
+    "at": "24:08",
+    "title": "Data Isolation"
+   },
+   {
+    "at": "28:37",
+    "title": "Ephemeral Environments and Trade-offs"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ },
+ "DevOps_2024_Alexey_Ozeritskiy_distributed_sql_database_optimization": {
+  "title": "Enhancing a Distributed SQL Database Engine: A Case Study on Performance Optimization",
+  "takeaways": [
+   "A benchmark-driven approach with TPC-H, data generated by dbgen and stored as Parquet on S3, gives vendor-neutral metrics, exposes bottlenecks and lets you compare against competitors on similar hardware.",
+   "Daily CI runs at scale factor 10 with per-commit comparisons track performance, and each test is run several times, the lowest third discarded and a geometric mean taken.",
+   "perf report exposed forgotten debug atomic counters in the grace join's add-tuple path; removing them roughly halved the time of every join query.",
+   "Frequent mmap calls from a per-query memory allocator were fixed by requesting 32 pages at once and caching the spare pages.",
+   "Running each task's computation in its own container over Unix pipes first took 561 seconds; profiling showed costly per-message statistics with string-keyed hash maps, and removing them brought it to 223 seconds."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Introduction and Agenda"
+   },
+   {
+    "at": "1:52",
+    "title": "The YQL Engine and Its Users"
+   },
+   {
+    "at": "4:29",
+    "title": "Engine Architecture and Plans"
+   },
+   {
+    "at": "7:05",
+    "title": "Benchmark-Driven Testing with TPC-H"
+   },
+   {
+    "at": "10:28",
+    "title": "CI and Measurement Method"
+   },
+   {
+    "at": "18:01",
+    "title": "Linux Profiling Tools"
+   },
+   {
+    "at": "21:05",
+    "title": "Join and Allocator Fixes"
+   },
+   {
+    "at": "29:29",
+    "title": "Containers and Pipe Performance"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ },
+ "DevOps_2024_Aliaksandr_Sheliutsin_leverage_airflow_pipelines": {
+  "title": "4 Tricks That Help You Leverage Your Airflow Pipelines",
+  "takeaways": [
+   "A DAG factory reading a CSV file can generate one Airflow DAG per entity with its own IDs and start date, so adding a pipeline is one config line and data validation picks it up automatically.",
+   "When near-identical pipelines start needing many special cases, a DAG factory turns into a spaghetti of if conditions and separate DAGs become clearer.",
+   "Letting non-engineers define pipelines in a shared Google Sheet removes deployments, but validate the sheet data into a local file first, keep API calls fast, and alert on errors so bad input cannot crash the scheduler.",
+   "DAGs can be generated from Airflow connections with a common prefix by querying the metadata database with SQLAlchemy, keeping credentials out of config files; back up that database.",
+   "For low-volume events, Pub/Sub can trigger a Cloud Function that starts an unscheduled DAG through the Airflow API, avoiding once-a-minute polling runs that bloat the metadata database."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Introduction"
+   },
+   {
+    "at": "1:52",
+    "title": "Tip 1: DAGs from a CSV File"
+   },
+   {
+    "at": "7:26",
+    "title": "Tip 2: Shared Google Sheet Config"
+   },
+   {
+    "at": "12:36",
+    "title": "Tip 3: DAGs from Airflow Connections"
+   },
+   {
+    "at": "16:32",
+    "title": "Tip 4: Event-Driven Pipelines"
+   },
+   {
+    "at": "20:47",
+    "title": "Summary"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ },
+ "DevOps_2024_Andrew_Murphy_athens__algorithms__zeno__tech_leader": {
+  "title": "Athens to Algorithms: Zeno as a Tech Leader",
+  "takeaways": [
+   "Stoicism, founded by Zeno of Citium, rests on three tenets: the dichotomy of control, taking responsibility for your judgments, and living with arete, which together lead toward eudaimonia.",
+   "Leaders control how they manage and develop their team, but not inherited team dynamics, market conditions or client decisions, so energy belongs where it can make a difference.",
+   "Instead of resenting client decisions, build teams, systems and software that respond well to change.",
+   "Events and the emotions they trigger are hard to control, but the actions and reactions that follow are yours, which is the core of emotional resilience.",
+   "Openly working on your own improvement sets an example and shows the team that admitting flaws and growing is expected."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Two Different Zenos"
+   },
+   {
+    "at": "2:50",
+    "title": "Learning to Lead the Hard Way"
+   },
+   {
+    "at": "4:53",
+    "title": "Zeno of Citium and His Ideas"
+   },
+   {
+    "at": "7:07",
+    "title": "The Three Tenets of Stoicism"
+   },
+   {
+    "at": "10:11",
+    "title": "Dichotomy of Control for Leaders"
+   },
+   {
+    "at": "15:47",
+    "title": "Taking Responsibility for Judgments"
+   },
+   {
+    "at": "18:12",
+    "title": "Living with Arete"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ },
+ "DevOps_2024_Antoinette_Hodes_iot_devices_saving_toasters": {
+  "title": "Why IoT Devices Mandate a Zero Tolerance Security Architecture. Saving Our Toasters, and Possibly the World!",
+  "takeaways": [
+   "IoT devices need preventive rather than detective security controls, because a compromised device becomes a jump host for lateral movement, ransomware or data theft, as in the casino fish tank thermometer hack.",
+   "Default and weak credentials are a top IoT risk, since public lists of default passwords combined with Shodan or Google dorks enable automated attacks.",
+   "Protect all three states of device data: at rest on the device, in transit to the cloud, and in use, which is the most exposed to memory attacks and remote code execution.",
+   "Embedding security in the device itself helps meet regulations such as the US Cyber Trust Mark and the EU Cyber Resilience Act, which share requirements for access control, authentication with brute-force protection, and data protection.",
+   "Recent vulnerability data averages about 72 new vulnerabilities a day, about 11 of them critical, so devices must be hardened from within to stay safe against tomorrow's flaws."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Why Prevention Pays"
+   },
+   {
+    "at": "2:19",
+    "title": "Why IoT Needs Zero Tolerance"
+   },
+   {
+    "at": "4:58",
+    "title": "The 2023 Threat Landscape"
+   },
+   {
+    "at": "7:49",
+    "title": "Challenges and Data States"
+   },
+   {
+    "at": "10:21",
+    "title": "Benefits and Regulations"
+   },
+   {
+    "at": "13:00",
+    "title": "Vulnerability Numbers and Closing"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ },
+ "DevOps_2024_Anupam_Phoghat_demystifying_modernisation_cloud": {
+  "title": "Demystifying Modernisation: True Potential of Cloud Technology",
+  "takeaways": [
+   "Digital modernization is more than migrating to the cloud: it combines application, infrastructure and data modernization as interconnected parts.",
+   "Infrastructure modernization means containers on Kubernetes, infrastructure as code with Terraform and Packer, and serverless platforms such as Cloud Run and Cloud Functions.",
+   "Data modernization moves workloads to warehouses like BigQuery, data lakes on Cloud Storage with Dataflow and Dataproc, and real-time streaming with Pub/Sub.",
+   "The migration Rs range from retire, retain and rehost (lift and shift) to replatform, repurchase with SaaS, and rearchitect, which costs the most but delivers cloud-native benefits.",
+   "Cloud migration is usually triggered by an expiring data center lease, while application modernization is driven by performance problems or the need for new capabilities."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Introduction"
+   },
+   {
+    "at": "1:39",
+    "title": "Beyond Simple Migration"
+   },
+   {
+    "at": "5:18",
+    "title": "Three Facets of Modernization"
+   },
+   {
+    "at": "6:35",
+    "title": "Infrastructure and Data Modernization"
+   },
+   {
+    "at": "9:13",
+    "title": "Application Modernization"
+   },
+   {
+    "at": "10:20",
+    "title": "The Migration Rs"
+   },
+   {
+    "at": "16:36",
+    "title": "Reference Architecture on Google Cloud"
+   },
+   {
+    "at": "19:00",
+    "title": "Modernization vs Migration"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ },
+ "DevOps_2024_Arshan_Dabirsiaghi_army_of_robots": {
+  "title": "Who Secures Our Code When an Army of Robots Is Writing It?",
+  "takeaways": [
+   "Controlled studies found developers using AI coding assistants wrote more insecure code than a control group, yet believed their code was more secure.",
+   "LLMs mirror the vulnerable human code they were trained on, and cannot reason about multi-step data flows across libraries, frameworks and runtime, so they will not produce secure code on their own.",
+   "Paved roads, such as framework types that enforce authentication or force access-control roles to compile, make secure code the default, and AI assistants tend to follow those patterns.",
+   "Runtime application self-protection (RASP) watches application behavior, like a SQL query crossing a token boundary, and is far more accurate than WAF traffic signatures; it blocked Log4j exploits.",
+   "Codemodder is an open source codemod library for Java and Python that takes findings from tools like Semgrep or Sonar and automatically rewrites code, for example replacing weak random calls with secure ones."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "AI Coding Throughput Gains"
+   },
+   {
+    "at": "5:32",
+    "title": "LLMs Produce Insecure Code"
+   },
+   {
+    "at": "12:25",
+    "title": "Manual Work in the Secure SDLC"
+   },
+   {
+    "at": "17:42",
+    "title": "Security Is Outnumbered"
+   },
+   {
+    "at": "22:49",
+    "title": "Paved Roads"
+   },
+   {
+    "at": "27:24",
+    "title": "Runtime Protection with RASP"
+   },
+   {
+    "at": "33:48",
+    "title": "Security Tools Copilot"
+   },
+   {
+    "at": "37:01",
+    "title": "Codemods and Codemodder"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ },
+ "DevOps_2024_Brian_Walter_river_runs_through_it": {
+  "title": "A River Runs Through It: What I Learned About DevOps Ecologies from Standing in Cold Water",
+  "takeaways": [
+   "Sociotechnical systems theory treats people, teams, code and infrastructure as one interconnected system, and DevOps has its roots in it.",
+   "A volunteer-run fish hatchery answering to more than a dozen agencies and interest groups shows the same stakeholder politics DevOps teams face, where shared goals and compromise keep work moving.",
+   "Introverts can thrive in collaboration-heavy DevOps work by leaning on asynchronous communication, deliberate writing and real-time context maps instead of large incident bridges.",
+   "Like anglers reading water flow, insects and fish behavior, DevOps teams should view the whole delivery lifecycle as one system and adjust in small steps based on monitoring and user feedback.",
+   "Failures are often human rather than technical, so resilience comes from documenting incidents, learning from them and treating colleagues with empathy."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Fly Fishing Meets DevOps"
+   },
+   {
+    "at": "3:00",
+    "title": "The Wilson River and the Hatchery"
+   },
+   {
+    "at": "7:22",
+    "title": "Sociotechnical Systems Theory"
+   },
+   {
+    "at": "8:44",
+    "title": "Introverts and Collaboration"
+   },
+   {
+    "at": "10:57",
+    "title": "DevOps Principles"
+   },
+   {
+    "at": "13:01",
+    "title": "Systems Thinking on the River"
+   },
+   {
+    "at": "16:51",
+    "title": "Collaboration and Adaptability"
+   },
+   {
+    "at": "20:10",
+    "title": "Resilience, Ethics and Sustainability"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ },
+ "DevOps_2024_Bruno_Ferreira_observability_opentelemetry_collector": {
+  "title": "Optimizing Observability with OpenTelemetry Collector for Budget-Friendly Insights",
+  "takeaways": [
+   "Default OpenTelemetry auto instrumentation sends spans you rarely need: the AWS SDK adds HTTP, DNS, TLS and TCP child spans to every S3 call, and Koa creates a span per middleware.",
+   "Tail-based sampling in the OpenTelemetry Collector decides after a trace completes, so you can keep every trace with an error, latency over 100 ms, or a key attribute such as a specific GraphQL operation.",
+   "Synthetic monitor traffic can be sampled at 1% when successful, with an inverted-match failover policy so non-synthetic traces are not silently discarded.",
+   "The AWS Distro for OpenTelemetry lacked the transform processor and log support at the time, so TheyDo moved to the upstream contrib collector; a custom build keeps the image slim and more secure.",
+   "Span-level filters drop individual spans rather than whole traces, so only drop childless spans, like trivial GraphQL field resolvers, to avoid orphaned spans."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Observability Bills and Throttling"
+   },
+   {
+    "at": "3:25",
+    "title": "Taming Auto Instrumentation"
+   },
+   {
+    "at": "6:09",
+    "title": "Choosing a Collector Distribution"
+   },
+   {
+    "at": "11:11",
+    "title": "Sidecar Collector Architecture"
+   },
+   {
+    "at": "14:08",
+    "title": "Batch and Tail Sampling Policies"
+   },
+   {
+    "at": "18:21",
+    "title": "Sampling Synthetic Traffic"
+   },
+   {
+    "at": "20:12",
+    "title": "Filtering Childless Spans"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ },
+ "DevOps_2024_Caio_Medeiros_Pinto_smooth_platform_engineering_adoption": {
+  "title": "3 Practices to Ensure a Smooth Platform Engineering Adoption",
+  "takeaways": [
+   "Platform teams, first described in Team Topologies, run the toolchain as an internal self-service product so stream-aligned teams can focus on their own product.",
+   "Without a platform team, teams in one company pick different tools for the same job, such as Jenkins versus Travis CI, and lose the chance to share fixes and lessons.",
+   "Customer-centric leadership means a platform lead with a design thinking mindset who maps internal users with empathy maps or personas and sets priorities from their real needs.",
+   "Practice what you preach: the platform team should use its own platform, track usage metrics, run usability tests and hold demo days and tech talks.",
+   "Form champions instead of hiring expensive experts: build T-shaped generalists with a deep owner per tool, backed by career paths, certifications, game days and chaos engineering sessions."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Introduction"
+   },
+   {
+    "at": "2:29",
+    "title": "What DevOps Means"
+   },
+   {
+    "at": "6:06",
+    "title": "Platform Engineering Defined"
+   },
+   {
+    "at": "8:51",
+    "title": "Benefits of Platform Teams"
+   },
+   {
+    "at": "14:43",
+    "title": "Adoption Challenges"
+   },
+   {
+    "at": "19:18",
+    "title": "Customer-Centric Leadership"
+   },
+   {
+    "at": "21:47",
+    "title": "Practice What You Preach"
+   },
+   {
+    "at": "23:23",
+    "title": "Form Champions"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ },
+ "DevOps_2024_Costa_Tsaousis_observability_standardization": {
+  "title": "Observability Standardization: the elephant is still in the room!",
+  "takeaways": [
+   "Standards like OpenTelemetry and CNCF projects cover data exchange, but the real complexity of monitoring, such as query languages, cardinality, dashboards and alert design, remains unstandardized.",
+   "Because infrastructures share the same building blocks, monitoring can be opinionated: Netdata collects every metric per second and ships automatic dashboards and 344 dynamic alerts out of the box.",
+   "In a test with 500 servers, 40,000 containers and 2.7 million metrics per second, Netdata used about 35% less CPU, half the memory and 98% less disk I/O than Prometheus.",
+   "Netdata trains 18 unsupervised models per metric at the edge on about 57 hours of data, and flags a sample as anomalous only when all 18 agree, which cuts false positives.",
+   "Highlighting a spike in the host anomaly rate chart ranks every metric by anomaly rate for that window, so the root cause should appear within the top 10 to 20 results."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "The Hidden Complexity of Monitoring"
+   },
+   {
+    "at": "8:31",
+    "title": "What Standards Leave Out"
+   },
+   {
+    "at": "13:34",
+    "title": "Expensive and Illusional Monitoring"
+   },
+   {
+    "at": "15:24",
+    "title": "Netdata's Opinionated Approach"
+   },
+   {
+    "at": "27:22",
+    "title": "Parents, Streaming and Scale"
+   },
+   {
+    "at": "29:42",
+    "title": "Netdata vs Prometheus Benchmark"
+   },
+   {
+    "at": "33:06",
+    "title": "Unsupervised Anomaly Detection"
+   },
+   {
+    "at": "36:22",
+    "title": "Dashboard and Anomaly Advisor"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ },
+ "DevOps_2024_Daniel_Paulus_releases_weekly_small_startup": {
+  "title": "Going from Quarterly to Weekly Releases in a Small Startup Company",
+  "takeaways": [
+   "Track all four DORA metrics together, lead time, deployment frequency, time to restore and change failure rate, because any single metric is easy to game.",
+   "Synthetic monitoring, end-to-end tests of critical flows like login run on a schedule, can be set up in days and gives the safety net needed to change and simplify a system.",
+   "Start with easy wins, CI pipelines on GitHub Actions or an existing Jenkins plus removing unused code, branches and dependencies, then automate deploys and make services zero-downtime deployable.",
+   "Trunk-based development with small reviewed changes keeps main stable and makes failures easy to trace; the first weekly deploy took a day and dropped to hours after a retrospective.",
+   "Cross-functional you-build-it-you-run-it teams remove dependency meetings, and manual QA should move from a release gate to exploratory testing; the approach raised velocity by 70% in a 40-person team."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Why DORA Metrics Matter"
+   },
+   {
+    "at": "5:10",
+    "title": "Retrospective Anti-Patterns"
+   },
+   {
+    "at": "6:53",
+    "title": "Culture and Change Management"
+   },
+   {
+    "at": "8:51",
+    "title": "CI and Simplification"
+   },
+   {
+    "at": "10:25",
+    "title": "Synthetic Monitoring as Foundation"
+   },
+   {
+    "at": "11:57",
+    "title": "Automated Zero-Downtime Deploys"
+   },
+   {
+    "at": "16:54",
+    "title": "Trunk-Based Development"
+   },
+   {
+    "at": "21:45",
+    "title": "Organizational Change"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ },
+ "DevOps_2024_Debosmit_Ray_gitops_automation_efficient_platforms": {
+  "title": "Declarative everything: a GitOps/automation-based approach to building efficient developer platforms",
+  "takeaways": [
+   "GitOps keeps environment configuration right next to the application source code, so every stage of the software development lifecycle can be created and torn down automatically from the same golden path.",
+   "Shared pre-production environments cause confusing failures when one engineer's front-end change meets another's database migration; ephemeral per-branch environments test each change in isolation.",
+   "When an ephemeral environment is built from unchanged config, any test failure must come from the engineer's own change, not from drift in shared infrastructure.",
+   "Containerizing the inner dev loop can stretch a 5-minute iteration to 9 minutes, cutting a 6-hour day from 72 to 40 iterations, a 45% loss of productive cycles.",
+   "Production-like environments where a service running in the IDE with a debugger sits inside the real microservice call chain catch issues in the inner loop, before costly context switches."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "What a Developer Platform Is"
+   },
+   {
+    "at": "2:40",
+    "title": "Inner and Outer Dev Loops"
+   },
+   {
+    "at": "6:00",
+    "title": "Where Automation Helps"
+   },
+   {
+    "at": "8:14",
+    "title": "GitOps and Environments"
+   },
+   {
+    "at": "13:43",
+    "title": "From Source to Production"
+   },
+   {
+    "at": "15:35",
+    "title": "Ephemeral Pre-Production Environments"
+   },
+   {
+    "at": "20:46",
+    "title": "Inner Loop Productivity Cost"
+   },
+   {
+    "at": "25:00",
+    "title": "Takeaways"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ },
+ "DevOps_2024_Dmytro_Prekrasnyi_multiple_terraform_projects": {
+  "title": "Multiple Terraform Projects in a Mono-Repo. How to Survive a Mess?",
+  "takeaways": [
+   "Mono-repos with many Terraform projects suffer from mixed Terraform versions, inconsistent workspace names and folder layouts, and workspace combinations nobody can see in version control.",
+   "Terraform Cloud is pricey and still leaves workspaces hard to see, while Terragrunt, Terramate and Terraspace add their own required files and structure overhead.",
+   "Borrowing the Docker Compose idea, a YAML config of defaults and per-project aliases can run Terraform inside Docker, so each alias pins its own Terraform version, path, workspace and tfvars file.",
+   "Wrapping plan and apply to chain init, workspace selection, format check and validation shifts checks left and reduces CI validation failures.",
+   "Before and after hooks handle edge cases, such as deleting the .terraform folder when switching between different backend configs for an experimental state."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Infrastructure as Code Reality"
+   },
+   {
+    "at": "2:53",
+    "title": "Mono-Repo Pain Points"
+   },
+   {
+    "at": "6:12",
+    "title": "Existing Tools Compared"
+   },
+   {
+    "at": "8:21",
+    "title": "The Docker Compose Idea"
+   },
+   {
+    "at": "12:22",
+    "title": "Config File and Hooks"
+   },
+   {
+    "at": "14:52",
+    "title": "Demo: Common VPC Project"
+   },
+   {
+    "at": "22:21",
+    "title": "Demo: Backend Config and Shell"
+   },
+   {
+    "at": "29:21",
+    "title": "Results and Future Plans"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ },
+ "DevOps_2024_Dylan_Etkin_dont_toil_automate": {
+  "title": "Developers, don't toil, Automate!",
+  "takeaways": [
+   "Developer toil shows up as repeated manual steps, context switches like pinging everyone involved before a deploy, and keeping state in sync across Jira, Slack and wikis.",
+   "Good developer experience automations enforce agreed team norms, are low lift so they can be treated as experiments, and work across the existing toolchain from issue tracker to CI/CD and PagerDuty.",
+   "Guardrails set binary boundaries, such as requiring an issue key in every pull request title or capping changed files per pull request to keep batch size small.",
+   "Notifications should nudge behavior at the right moment, for example warning at day eight when draft pull requests should close by day ten, or before a 10-hour review goal expires.",
+   "Using PagerDuty as the source of truth to block merges in GitHub during an incident stops developers from deploying on top of a fire, which Slack announcements alone fail to do."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "What Developer Toil Is"
+   },
+   {
+    "at": "2:47",
+    "title": "How Automation Moved the Industry"
+   },
+   {
+    "at": "5:10",
+    "title": "Traits of Good Automations"
+   },
+   {
+    "at": "11:38",
+    "title": "Pre-Production Smoke Test Workflow"
+   },
+   {
+    "at": "13:53",
+    "title": "Guardrails"
+   },
+   {
+    "at": "16:14",
+    "title": "Notifications and Actions"
+   },
+   {
+    "at": "19:59",
+    "title": "Workflows and Incident Merge Locks"
+   },
+   {
+    "at": "22:57",
+    "title": "Measure and Repeat"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ },
+ "DevOps_2024_Ewald_Verhoeven_software_delivery_team": {
+  "title": "Accelerating Software Delivery: Why Your Team is Slowing Down",
+  "takeaways": [
+   "Warning signs of a slowing team include dedicated bug sprints, backlog items older than twelve months, work piling up in the testing column, and finishing less than 90% of planned work.",
+   "Technical debt falls into a prudent-reckless and deliberate-accidental quadrant; only take it on deliberately with a plan to pay it back, and never ignore debt once discovered.",
+   "Put technical debt items at the top of the sprint backlog every sprint and finish them first, because unpaid debt, like a disabled flaky test, feeds a cycle of more bugs and hotfixes.",
+   "The definition of done is a good place to find automation candidates, such as release notes, manual tests, quality gates and peer review checks.",
+   "An AHP matrix turns pairwise team comparisons into criteria weights, and a Pugh matrix then scores options like Pact, PactFlow and Postman against a baseline to replace opinion-driven decisions."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Same Problems Everywhere"
+   },
+   {
+    "at": "2:49",
+    "title": "Signs of a Struggling Team"
+   },
+   {
+    "at": "5:54",
+    "title": "Bugs and Legacy Defined"
+   },
+   {
+    "at": "8:29",
+    "title": "The Technical Debt Quadrant"
+   },
+   {
+    "at": "10:58",
+    "title": "Paying Back the Debt"
+   },
+   {
+    "at": "15:47",
+    "title": "DevOps Teams and Automation"
+   },
+   {
+    "at": "19:29",
+    "title": "Data-Driven Decisions with AHP and Pugh"
+   },
+   {
+    "at": "28:53",
+    "title": "Good Is Good Enough"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ },
+ "DevOps_2024_Gianluca_Mardente_centralised_access_management": {
+  "title": "A Centralised Solution for Access Management Across Multitude of Clusters and Tenants",
+  "takeaways": [
+   "Sveltos runs in a management cluster and deploys add-ons to a fleet of managed Kubernetes clusters, auto-discovering Cluster API clusters and accepting registered ones like GKE or Rancher.",
+   "A ClusterProfile pairs a Kubernetes label selector with Helm charts, Kustomize sources from Git, and ConfigMaps or Secrets holding raw YAML or JSON resources to deploy on every matching cluster.",
+   "Helm values and resources can be written as templates filled from management cluster objects, such as the Cluster API pod CIDR block used when installing Calico.",
+   "To give each tenant its own clusters, assign each tenant a namespace and let them use namespaced Profiles, which only match clusters in that same namespace.",
+   "For clusters shared across tenants, a RoleRequest grants an admin specific roles on selected clusters, and a Kyverno policy labels each ClusterProfile with its creator so unauthorized deployments are blocked."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Managing Add-ons Across a Fleet"
+   },
+   {
+    "at": "1:40",
+    "title": "How Sveltos Works"
+   },
+   {
+    "at": "2:58",
+    "title": "The ClusterProfile CRD"
+   },
+   {
+    "at": "6:09",
+    "title": "Templated Helm Values"
+   },
+   {
+    "at": "8:33",
+    "title": "Dedicated Clusters per Tenant"
+   },
+   {
+    "at": "11:40",
+    "title": "Shared Clusters with RoleRequest"
+   },
+   {
+    "at": "13:00",
+    "title": "Admin Labels and Enforcement"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ },
+ "DevOps_2024_Gregorio_Palama_k8s_gateway_api": {
+  "title": "K8s Gateway API 101",
+  "takeaways": [
+   "The Ingress API was designed around a single owner persona and HTTP/HTTPS only, and its vendor-specific annotations make extensions non-portable between implementations.",
+   "Gateway API separates concerns across three personas: the infrastructure provider owns GatewayClasses, the cluster operator owns Gateways and TLS, and application developers own Routes.",
+   "Gateways can restrict which route kinds and namespaces may attach, giving security boundaries Ingress lacks, and routes cover HTTP, TLS, TCP, UDP and gRPC.",
+   "HTTPRoute rules support weighted backends for traffic splits like 90/10 or 20/80, exact header matches, path rewrites and header-adding filters, all configurable by application teams.",
+   "The GAMMA initiative extends Gateway API to east-west mesh traffic by letting a route attach directly to a Service; Ingress will not be deprecated but will not get new features."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Exposing Services with Ingress"
+   },
+   {
+    "at": "4:34",
+    "title": "Ingress Limitations"
+   },
+   {
+    "at": "7:27",
+    "title": "Gateway API and Its Personas"
+   },
+   {
+    "at": "12:18",
+    "title": "GatewayClass, Gateway and Routes"
+   },
+   {
+    "at": "18:01",
+    "title": "Routing Rules and Filters"
+   },
+   {
+    "at": "22:57",
+    "title": "Live Demo on GKE"
+   },
+   {
+    "at": "32:31",
+    "title": "The GAMMA Initiative"
+   },
+   {
+    "at": "37:05",
+    "title": "Implementations and Takeaways"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ },
+ "DevOps_2024_Harsh_Mishra_shift_left_chaos_testing": {
+  "title": "Shift Left Cloud Chaos Testing on Your Local Machine!",
+  "takeaways": [
+   "Chaos testing managed cloud services usually means deploying to staging or production, which is costly and slow, so cloud emulators let you shift those experiments to the developer machine and CI.",
+   "Mock libraries like Moto and single-service emulators like DynamoDB Local diverge from real cloud behavior or lack integration between services, while a full cloud emulator like LocalStack runs interacting AWS services in one container.",
+   "A global RDS cluster failover that takes over an hour to set up on real AWS can be tested with boto3 assertions against LocalStack in a minute or two, with all resources disappearing on shutdown.",
+   "With AWS Fault Injection Simulator experiments on LocalStack, you can make Lambda unavailable, take down a whole region like us-east-1 or add API latency to see how a serverless app reacts.",
+   "Before chaos experiments, define a steady state from throughput, error rate or latency, write a hypothesis, target known issues first, then run the failover tests repeatedly in CI."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Agenda"
+   },
+   {
+    "at": "2:12",
+    "title": "Chaos Engineering Recap"
+   },
+   {
+    "at": "5:35",
+    "title": "Chaos Tools and Cloud Limits"
+   },
+   {
+    "at": "7:57",
+    "title": "Mocks vs Emulators"
+   },
+   {
+    "at": "11:52",
+    "title": "LocalStack with Fault Injection"
+   },
+   {
+    "at": "12:55",
+    "title": "Demo: RDS Global Failover"
+   },
+   {
+    "at": "16:55",
+    "title": "Demo: Injecting Faults Locally"
+   },
+   {
+    "at": "26:08",
+    "title": "Building a Chaos Test Suite"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ },
+ "DevOps_2024_Indika_Wimalasuriya_aws_elastic_cache_serverless": {
+  "title": "Maximizing Speed, Costs and UX with AWS ElastiCache Serverless",
+  "takeaways": [
+   "Speed ties directly to revenue: Walmart found every 1 second of page load improvement raised conversions by 2%.",
+   "Server-based caches with Memcached or Redis force a capacity plan that ends in either over-provisioning, which wastes money, or under-provisioning, which hurts customers at every traffic spike.",
+   "ElastiCache Serverless creates a Redis or Memcached cache in about a minute with no capacity management, a single endpoint, up to 5 TB of data, 99.99% availability and about 700 microseconds p50 latency.",
+   "Pricing combines data stored, around 0.125 US dollars per GB-hour in us-east-1, with ElastiCache Processing Units, where each read or write consumes one ECPU per kilobyte.",
+   "Avoid caching just because it is easy, handle cache misses, secure the cached data, and use patterns like cache-aside or write-behind with efficient serialization, clear key names and hit-rate monitoring."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Introduction"
+   },
+   {
+    "at": "3:00",
+    "title": "Why Performance Drives Revenue"
+   },
+   {
+    "at": "5:17",
+    "title": "Caching Fundamentals"
+   },
+   {
+    "at": "8:09",
+    "title": "AWS Caching Options"
+   },
+   {
+    "at": "10:09",
+    "title": "Challenges of Server-Based Caches"
+   },
+   {
+    "at": "15:44",
+    "title": "ElastiCache Serverless Features"
+   },
+   {
+    "at": "19:25",
+    "title": "Pricing and Setup"
+   },
+   {
+    "at": "23:19",
+    "title": "Anti-Patterns and Best Practices"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ },
+ "DevOps_2024_Israel_Heringer_efficient_code_reviews_codebase": {
+  "title": "Mastering Efficient Code Reviews: A Path to Superior Codebase",
+  "takeaways": [
+   "Before setting review rules, look at the team's seniority, time zones and work style, the code's standards, risky paths and legacy status, and the current goal, which may change over time.",
+   "Code review is not a stamp competition: read the code carefully and leave clear, actionable comments, labeling optional suggestions as nits so authors know what is blocking.",
+   "Automate style checks with auto-formatters, linters and CI warnings so reviewers never spend time on things like tabs versus spaces.",
+   "Authors share responsibility: split work into small meaningful pull requests, write for readers, and attach test evidence, while reviewers phrase feedback as questions like have you considered.",
+   "Avoid gatekeepers, plan workarounds such as on-call fixes with no approver around, and ease adoption by reviewing only critical paths, sampling reviews randomly or allowing non-blocking reviews at first."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "What Code Review Is and Isn't"
+   },
+   {
+    "at": "1:52",
+    "title": "Review Approaches and Context"
+   },
+   {
+    "at": "5:01",
+    "title": "Reviewing Efficiently"
+   },
+   {
+    "at": "9:39",
+    "title": "A Shared Team Effort"
+   },
+   {
+    "at": "11:52",
+    "title": "Kicking Off the Process"
+   },
+   {
+    "at": "14:45",
+    "title": "Easing Adoption"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ },
+ "DevOps_2024_Jhonnatan_Gil_Chaves_agile_efficiency_git": {
+  "title": "Unlocking Agile Efficiency: DevOps Speedup with GIT",
+  "takeaways": [
+   "DevOps only works on top of an agile culture of small requirements, small teams, fast customer feedback and quick releases; it rests on culture, automation, lean, measurement and sharing.",
+   "A version control system is not just for developers: once infrastructure, automation and security live as code in Git, every team can collaborate through the same workflow.",
+   "Continuous integration ends when code pulled from version control is compiled, tested and packaged as an artifact; continuous delivery then deploys that artifact to Kubernetes, Docker or VMs.",
+   "GitHub organizations can be managed as code with OpenTofu, Terraform or Pulumi via the GitHub API, creating template repositories, teams, access and branch protection rules in minutes.",
+   "Pin tool versions per repository with an asdf .tool-versions file and generate module documentation automatically with terraform-docs."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Introduction"
+   },
+   {
+    "at": "2:05",
+    "title": "From Waterfall to Agile"
+   },
+   {
+    "at": "4:45",
+    "title": "Agile Values and DevOps Pillars"
+   },
+   {
+    "at": "7:41",
+    "title": "SDLC and Version Control"
+   },
+   {
+    "at": "10:29",
+    "title": "Git, CI and CD"
+   },
+   {
+    "at": "12:59",
+    "title": "Deployment and Demo Setup"
+   },
+   {
+    "at": "19:06",
+    "title": "Demo: GitHub as Code with OpenTofu"
+   },
+   {
+    "at": "28:39",
+    "title": "Demo: Same Setup with Pulumi"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ },
+ "DevOps_2024_Joe_Pelletier_kubernetes_benchmark_report": {
+  "title": "The 2024 Kubernetes Benchmark Report",
+  "takeaways": [
+   "37% of organizations have 50% or more of their containers over-provisioned, largely because developers guess resource requests and limits without feedback loops.",
+   "78% of organizations have at least 10% of workloads missing CPU requests, up from about 50% the year before, a gap that pull request or admission-time guardrails can close.",
+   "About 66% of liveness and 69% of readiness probes are missing in deployments, and missing replicas or risky settings often spread when teams copy and paste manifests.",
+   "Running as root is declining: 30% of organizations run 70% or more of containers as root, down from 44%, while near-complete image scan coverage rose from 64% to about 84% of organizations.",
+   "Network policy adoption is split: about a third of organizations have under 10% of workloads without one, but most still leave over half their workloads able to talk to any pod."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "About the Benchmark Report"
+   },
+   {
+    "at": "2:45",
+    "title": "How to Read the Charts"
+   },
+   {
+    "at": "4:03",
+    "title": "Right-Sizing and CPU Requests"
+   },
+   {
+    "at": "6:22",
+    "title": "Reliability Findings"
+   },
+   {
+    "at": "10:08",
+    "title": "Security Configuration Findings"
+   },
+   {
+    "at": "12:11",
+    "title": "Image Vulnerabilities and Scanning"
+   },
+   {
+    "at": "14:31",
+    "title": "Network Policies"
+   },
+   {
+    "at": "16:21",
+    "title": "Guardrails and Next Steps"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ },
+ "DevOps_2024_Joe_Skeen_love_unit_testing": {
+  "title": "Falling in love with Unit Testing!",
+  "takeaways": [
+   "Unit tests should be the base of the testing pyramid because isolating components and mocking dependencies covers every use case with far less code than end-to-end tests.",
+   "Unit testing is aligning requirements with reality: write plain sentences of the form subject, when condition, should outcome, and the outline doubles as a spec you can review with non-technical stakeholders.",
+   "Writing requirements precisely enough for an AI is already about 90% of the unit testing work, so keep the requirement sentences human-owned and only let AI help with the code.",
+   "In Pester, nest Describe and Context blocks with a BeforeEach in each one for arrange steps, define the action as a script block, and keep each It to a one-line assertion run with detailed verbosity.",
+   "Avoid over-testing by covering classes of input, such as null or whitespace, only vowels, no vowels, very large strings and Unicode or emoji, rather than every combination."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "What Unit Testing Is"
+   },
+   {
+    "at": "4:13",
+    "title": "Aligning Requirements with Reality"
+   },
+   {
+    "at": "6:31",
+    "title": "Why AI Should Not Write Your Tests"
+   },
+   {
+    "at": "9:32",
+    "title": "Requirements for a Doorknob"
+   },
+   {
+    "at": "19:01",
+    "title": "Arrange, Act, Assert in Pester"
+   },
+   {
+    "at": "26:39",
+    "title": "Intuitive Unit Testing with BeforeEach"
+   },
+   {
+    "at": "37:34",
+    "title": "Recap of the Pattern"
+   },
+   {
+    "at": "41:01",
+    "title": "Avoiding Over-Testing"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ },
+ "DevOps_2024_Jonathan_Mounty_automared_grenade_testing_platform": {
+  "title": "Automated ‘Grenade Testing’ for Platform Components",
+  "takeaways": [
+   "At the scale of hundreds of Kubernetes clusters, version combinations of Terraform, Ansible, Kubespray and Helm tooling become a critical failure point that unit tests and per-team integration environments cannot cover affordably.",
+   "Grenade testing automatically spins up a minimal cluster whenever a core component like the base image or provisioning tool is released, using the latest versions of everything else, and checks the control plane is healthy.",
+   "Automating this pipeline shortens the time to detect incompatible versions from potentially weeks to hours and produces a record of version combinations known to work together.",
+   "Keeping the latest successful grenade cluster running lets new Helm chart versions and plug-in checks be tested against a real cluster, with passing bumps auto-merged into the integration environment.",
+   "Grenade testing complements rather than replaces integration, system and acceptance testing: it does not validate application behavior, and large version deltas still need engineers to pinpoint the faulting change."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Platform Scale and Version Risk"
+   },
+   {
+    "at": "1:40",
+    "title": "The Platform Stack"
+   },
+   {
+    "at": "3:24",
+    "title": "Why Traditional Testing Falls Short"
+   },
+   {
+    "at": "4:50",
+    "title": "How Grenade Testing Works"
+   },
+   {
+    "at": "7:05",
+    "title": "Where It Fits Among Test Types"
+   },
+   {
+    "at": "9:35",
+    "title": "Implementation with GitOps"
+   },
+   {
+    "at": "12:24",
+    "title": "Challenges and Limits"
+   },
+   {
+    "at": "14:58",
+    "title": "Results and Benefits"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ },
+ "DevOps_2024_Julien_Jakubowski_right_messaging_platform_rabbitmq": {
+  "title": "Choosing the Right Messaging Platform for Your Event-Driven Application: RabbitMQ, Kafka, or Pulsar?",
+  "takeaways": [
+   "Data streaming needs strict ordering, high throughput, retention and big catch-up reads, as in Kafka, while message queuing needs dynamic consumers, non-blocking delivery, redelivery and dead letter queues, as in RabbitMQ.",
+   "Apache Pulsar handles both streaming and queuing semantics on one platform, so teams learn one SDK and run one broker instead of two systems.",
+   "Pulsar scales consumers by adding them to a shared or key-shared subscription, avoiding the Kafka need to add partitions and rebalance data.",
+   "Stateless brokers and Apache BookKeeper storage nodes scale separately, so new brokers take load without data movement and new bookies accept messages immediately.",
+   "Segment-based storage enables replication across bookies and transparent offload of old data to cheaper cloud storage, plus built-in geo-replication, multi-tenancy and protocol handlers for Kafka, RabbitMQ and MQTT clients."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Introducing Apache Pulsar"
+   },
+   {
+    "at": "2:07",
+    "title": "What Data Streaming Is"
+   },
+   {
+    "at": "3:21",
+    "title": "Messaging and Work Queues"
+   },
+   {
+    "at": "7:43",
+    "title": "One Platform for Both"
+   },
+   {
+    "at": "8:54",
+    "title": "Scalability and Elasticity"
+   },
+   {
+    "at": "14:27",
+    "title": "Durability, Offload and Geo-Replication"
+   },
+   {
+    "at": "16:45",
+    "title": "Multi-Tenancy and Compatibility"
+   },
+   {
+    "at": "19:09",
+    "title": "Open Source and Recap"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ },
+ "DevOps_2024_Karamveer_Kaur_Sangha_platform_engineering_github_actions_prometheus": {
+  "title": "Platform Engineering with GitHub Actions: A Prometheus Deployment Example",
+  "takeaways": [
+   "Bitovi's open source Deploy Prometheus GitHub Action deploys Prometheus and Grafana to an AWS EC2 instance from a workflow that only passes AWS credentials, region, instance type and config paths.",
+   "Keeping Prometheus scrape targets and Grafana data sources in an observability folder of the deployment repository lets a simple commit to main trigger the whole deployment.",
+   "Bitovi's Commons framework, a wrapper around BitOps with Terraform and Ansible baked in as containers, merges the deployment and action repositories so users never install IaC tools themselves.",
+   "Wrapping complex infrastructure as code behind a GitHub Action with exposed inputs is a practical platform engineering pattern for a pleasant developer experience."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Agenda"
+   },
+   {
+    "at": "1:52",
+    "title": "The Deployment Repository"
+   },
+   {
+    "at": "3:22",
+    "title": "Inside the Action Repository"
+   },
+   {
+    "at": "4:45",
+    "title": "The Commons Framework"
+   },
+   {
+    "at": "6:32",
+    "title": "Verifying the Deployment"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ },
+ "DevOps_2024_Karol_Pieciukiewicz_azure_devops_private_agents": {
+  "title": "Azure DevOps - Easy to Build Private Agents at Scale",
+  "takeaways": [
+   "Self-hosted Azure DevOps agents are required when builds must reach network-isolated resources or need more CPU and memory; extra self-hosted licenses cost 15 US dollars a month versus 40 for Microsoft-hosted.",
+   "Azure Container Instances agents are a one-command setup but cannot build Docker images, AKS with KEDA scales on queue length but is complex, and virtual machine scale sets balance ease, Docker support and cost.",
+   "The open source runner-images repository that builds GitHub-hosted runners and Microsoft-hosted agents can be built with Packer into a golden image, including tests that fail the build if a tool breaks.",
+   "Store each golden image as a version in an Azure Compute Gallery so teams can move between agent pools gradually; the scale set needs overprovisioning off and manual upgrade mode.",
+   "Enable tearing down each VM after use so every build gets a clean agent; a pool of up to 15 agents cost about 150 US dollars a month, roughly 10 dollars per agent."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Introduction"
+   },
+   {
+    "at": "1:51",
+    "title": "Self-Hosted vs Microsoft-Hosted Agents"
+   },
+   {
+    "at": "5:29",
+    "title": "Container Instances, AKS or Scale Sets"
+   },
+   {
+    "at": "11:14",
+    "title": "Building a Universal Golden Image"
+   },
+   {
+    "at": "16:51",
+    "title": "Demo: Runner Images and Packer"
+   },
+   {
+    "at": "22:01",
+    "title": "Demo: Terraform Gallery and Scale Set"
+   },
+   {
+    "at": "33:31",
+    "title": "Configuring the Agent Pool"
+   },
+   {
+    "at": "39:34",
+    "title": "Troubleshooting and Costs"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ },
+ "DevOps_2024_Kaye_Alvarado_loadtesting_pipeline": {
+  "title": "Load Testing from Multiple Clients with a Pipeline",
+  "takeaways": [
+   "JMeter, Locust and Gatling offer similar features, so the choice can rest on team preference and familiar languages; this team chose Gatling.",
+   "A Gatling project sets simulation and resource directories in its config file, feeds test data such as credentials from resource files, and defines scenarios with HTTP calls, headers, expected results and open or closed user injection.",
+   "Running the load test as parallel GitHub Actions jobs spins up multiple runners with different IP addresses, simulating distributed real-world traffic better than one heavy client.",
+   "Workflow inputs and simple sed edits select the simulation and target environment automatically, and the Gatling HTML report is uploaded as a workflow artifact.",
+   "Design load tests to approach the system's breaking point or mirror production data, and consider scheduled runs with heavier traffic at peak hours."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Why Load Test as Code"
+   },
+   {
+    "at": "1:32",
+    "title": "Choosing a Load Testing Tool"
+   },
+   {
+    "at": "2:14",
+    "title": "Gatling Config and Simulations"
+   },
+   {
+    "at": "4:25",
+    "title": "Running and Reading Reports"
+   },
+   {
+    "at": "5:30",
+    "title": "Multiple Clients with GitHub Actions"
+   },
+   {
+    "at": "7:10",
+    "title": "Automation Details and Tips"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ },
+ "DevOps_2024_Kevin_Uehara_webworkers_heavy_processing": {
+  "title": "Web Workers: Handling Heavy Processing on the Client Side",
+  "takeaways": [
+   "JavaScript runs on a single main thread, so a heavy loop such as incrementing a value a hundred million times blocks the page and users cannot click anything until it finishes.",
+   "Web Workers are a browser API that runs heavy operations off the main thread, keeping the UI responsive while the work completes in the background.",
+   "To offload work, move the heavy function into a separate worker file, handle the request in its onmessage listener, and return the result with postMessage.",
+   "In the main script, create the worker with new Worker and the file path, send a named operation with postMessage, and render the result in the worker's onmessage callback.",
+   "A vanilla JavaScript demo with one button for the heavy task and one for changing the background color shows the page stays interactive once the work moves to a worker."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Introduction"
+   },
+   {
+    "at": "3:18",
+    "title": "What Web Workers Are"
+   },
+   {
+    "at": "6:46",
+    "title": "Demo App Without Workers"
+   },
+   {
+    "at": "11:22",
+    "title": "Refactoring with a Web Worker"
+   },
+   {
+    "at": "14:58",
+    "title": "Resources and Contacts"
+   },
+   {
+    "at": "16:51",
+    "title": "Live Coding the Example"
+   },
+   {
+    "at": "22:14",
+    "title": "Live Refactor to a Worker"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ },
+ "DevOps_2024_Kyle_Kelly_minefield_opensource_software": {
+  "title": "Mapping the Minefield of Open Source Software Risks",
+  "takeaways": [
+   "Any project typically uses only about 10% of an imported dependency's functionality, so most reported dependency vulnerabilities never touch code you actually run.",
+   "Code scanning reachability narrows hundreds of version-matched alerts to the few that are actually called; studies found only about 2% of alerts reachable, roughly a 98% false positive cut.",
+   "Prioritize high and critical advisories first; lower severities can usually wait, and EPSS and the CISA KEV catalog mostly cover commercial products rather than open source packages.",
+   "Use semantic versioning to find easy wins: patch and minor upgrades can usually be applied quickly, while major upgrades deserve a changelog review since about 20% of non-major Maven releases still broke things.",
+   "Keep manifest version ranges meaningful and regenerate lock files regularly, and treat transitive vulnerabilities as mostly ignorable since a ten-dependency JavaScript project pulls in hundreds of indirect packages."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "What Software Dependencies Are"
+   },
+   {
+    "at": "3:01",
+    "title": "Vulnerabilities and CVE Data"
+   },
+   {
+    "at": "7:19",
+    "title": "Prioritizing with Reachability"
+   },
+   {
+    "at": "9:24",
+    "title": "Software Composition Analysis Types"
+   },
+   {
+    "at": "14:06",
+    "title": "Semantic Versioning Easy Wins"
+   },
+   {
+    "at": "15:22",
+    "title": "Manifests and Version Ranges"
+   },
+   {
+    "at": "18:17",
+    "title": "Transitive Vulnerabilities"
+   },
+   {
+    "at": "20:55",
+    "title": "Key Takeaways"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ },
+ "DevOps_2024_Leo_Diaz_Longhi_github_platform_engineering": {
+  "title": "GitHub as a Platform Engineering Platform",
+  "takeaways": [
+   "Wrapping Terraform and Ansible in a Docker container with pre and post hooks removes local installs and compatibility issues from repeated infrastructure deployments.",
+   "A GitHub Action works like a Terraform module: the action YAML exposes only chosen inputs and outputs, isolating developers from the infrastructure code underneath.",
+   "Developers can deploy to an EC2 instance or GitHub Pages by adding one more workflow with a few inputs, keeping everything traceable inside their own repository.",
+   "Deriving variables from repository details such as repo name and branch, with sane defaults for the rest, lets a resource come up in minutes with little manual input.",
+   "An environment-per-repository layout with one workflow per resource lets platform engineers copy dev to QA and production by adjusting only a few variables."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "From Sysadmins to Platform Engineering"
+   },
+   {
+    "at": "3:11",
+    "title": "Limits of Infrastructure as Code"
+   },
+   {
+    "at": "4:13",
+    "title": "Containerized Deployment Tool"
+   },
+   {
+    "at": "6:47",
+    "title": "Actions from Each Perspective"
+   },
+   {
+    "at": "8:11",
+    "title": "Environment-Based Repository Strategy"
+   },
+   {
+    "at": "9:19",
+    "title": "Example Actions and Defaults"
+   },
+   {
+    "at": "11:37",
+    "title": "Results and Wrap-Up"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ },
+ "DevOps_2024_Leon_Adato_poor_tech_choices": {
+  "title": "Looking Back at a Lifetime of Poor Tech Choices",
+  "takeaways": [
+   "Some choices really are bad: having no backups, treating replicas, mirrors or RAID as backups, and moving fast and breaking things in production instead of a test environment.",
+   "Skills from seemingly dead-end technology carry forward: learning vi opened a Unix job, and WordPerfect reveal codes made HTML easy to pick up later.",
+   "Struggling with a poorly integrated monitoring stack teaches lasting lessons about integration, data types, transforms and how a tool's underlying architecture limits what it can do.",
+   "When a change breaks production, own it immediately and stay to help; trying to hide a mistake fails because there is always a log file.",
+   "Technical fear of missing out causes hesitation, but working with the technology available now offers more opportunity than waiting for the next thing."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "The Fear of Choosing Wrong"
+   },
+   {
+    "at": "3:35",
+    "title": "Choices That Really Are Bad"
+   },
+   {
+    "at": "4:41",
+    "title": "Free-Net, vi and WordPerfect"
+   },
+   {
+    "at": "10:22",
+    "title": "Perl, Tivoli and Monitoring"
+   },
+   {
+    "at": "14:39",
+    "title": "Moving to Switzerland and the Crash"
+   },
+   {
+    "at": "16:01",
+    "title": "Owning Production Mistakes"
+   },
+   {
+    "at": "18:25",
+    "title": "Technical FOMO"
+   },
+   {
+    "at": "21:11",
+    "title": "It Was Never About the Tech"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ },
+ "DevOps_2024_Mandi_Walls_improve_automation_reduce_toil": {
+  "title": "Reduce Toil by Improving Your Automation",
+  "takeaways": [
+   "Turning cloud ops and FinOps expertise into self-service jobs lets a developer request an environment with one click, with the budget check automated and every run logged for audit.",
+   "Good automation follows software practices: testable, flexible rather than hard coded, kept in version control, consistent across related systems, repeatable and auditable.",
+   "Automation for delegation is an internal product: support how users work, return helpful errors such as being over budget, avoid jargon and keep naming and options consistent.",
+   "Pick what to automate by plotting tasks from simple to complex and from read-only to high impact, or by how often a task runs and how long it takes; rare quarterly jobs benefit too.",
+   "Automation matures from human initiated, to triggered with oversight, to running with a human fallback, and finally to tasks reported only as metrics rather than tickets."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Alice Needs an Environment"
+   },
+   {
+    "at": "3:15",
+    "title": "Siloed Team Expertise"
+   },
+   {
+    "at": "5:55",
+    "title": "What Automation Is, and AI"
+   },
+   {
+    "at": "11:21",
+    "title": "Drawbacks of Automation"
+   },
+   {
+    "at": "14:27",
+    "title": "Characteristics of Good Automation"
+   },
+   {
+    "at": "16:29",
+    "title": "Automating for Delegation"
+   },
+   {
+    "at": "21:00",
+    "title": "Choosing What to Automate"
+   },
+   {
+    "at": "26:00",
+    "title": "Evolution of Automation"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ },
+ "DevOps_2024_Maria_Rogova_faulttolerant_systems": {
+  "title": "Architecting for Resilience: Strategies for Fault-Tolerant Systems",
+  "takeaways": [
+   "Rank system features against each other, for example checkout above search suggestions in an online shop, to decide which parts are worth making redundant with limited resources.",
+   "Test your tools as well as your system: confirm monitoring actually alerts and recovery scripts actually work, and keep runbooks so an incident never waits on recalling a command.",
+   "After drafting a design, ask what happens if each component fails, including external APIs; any answer other than the system keeps working points to a single point of failure.",
+   "Graceful degradation keeps the system usable with a reduced experience, such as simplified responses under memory pressure or hiding a broken find similar button.",
+   "Diversity adds resilience: a backup chat channel for when internal tools go down, or a second cloud provider, protects against rare events like lightning strikes on a data center."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Types of Failures"
+   },
+   {
+    "at": "2:30",
+    "title": "Defining Requirements"
+   },
+   {
+    "at": "5:11",
+    "title": "Monitoring and Testing"
+   },
+   {
+    "at": "9:05",
+    "title": "Chaos Engineering and Rollouts"
+   },
+   {
+    "at": "11:17",
+    "title": "Modular Design and Dependencies"
+   },
+   {
+    "at": "13:24",
+    "title": "Graceful Degradation and Diversity"
+   },
+   {
+    "at": "17:04",
+    "title": "Kinds of Redundancy"
+   },
+   {
+    "at": "20:14",
+    "title": "Real Low-Probability Outages"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ },
+ "DevOps_2024_Melissa_McKay_addressing_security_concerns": {
+  "title": "Addressing Security Concerns in Every Stage of the Software Supply Chain",
+  "takeaways": [
+   "Secure code is not enough: one component in a small project pulled 114 direct and indirect Maven dependencies seven layers deep, and SolarWinds showed builds can be tampered with after compilation.",
+   "Prevent dependency confusion attacks by configuring your artifact manager so internal package names resolve only from internal repositories, since public higher versions win by default.",
+   "Store every build artifact in a local artifact management system instead of relying solely on public registries; the left-pad removal broke React builds through transitive dependencies.",
+   "In Dockerfiles, pin base images and packages to exact versions or SHA digests, copy external install scripts in house, and avoid running as root, which 83% of observed containers still did.",
+   "Enforce least privilege, since about 90% of granted permissions go unused, scan libraries regularly, and keep a tested plan to patch and redeploy quickly when a vulnerability hits production."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Why Security Matters"
+   },
+   {
+    "at": "3:41",
+    "title": "Famous Hacks and Breach Costs"
+   },
+   {
+    "at": "8:30",
+    "title": "How to Write Insecure Code"
+   },
+   {
+    "at": "14:07",
+    "title": "Open Source Iceberg"
+   },
+   {
+    "at": "17:28",
+    "title": "SolarWinds and Supply Chain Gaps"
+   },
+   {
+    "at": "19:59",
+    "title": "Dependency Confusion and Left-Pad"
+   },
+   {
+    "at": "26:10",
+    "title": "Dockerfile Pitfalls"
+   },
+   {
+    "at": "30:40",
+    "title": "Practical Solutions"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ },
+ "DevOps_2024_Mesut_Durukal_quality_assurance_touchstone": {
+  "title": "Quality Assurance as a DevOps Touchstone",
+  "takeaways": [
+   "Speed up pipelines by profiling slow tests, removing unnecessary fixed waits, and making tests independent so the suite can run in parallel subsets.",
+   "Flaky tests cost delivery time twice: false alarms force retries and pipeline stops, while silent failures let real bugs pass into production unnoticed.",
+   "Apply quality gates such as static analysis and peer review to test code, and improve maintainability by keeping UI locators out of spec files and removing duplication.",
+   "Reduce escaped bugs by validating against requirements, not just the implementation, and by using equivalence partitioning, boundary value analysis, varied test data and persona-based scenarios.",
+   "Hold post-mortems on bugs and chart their distribution by severity and component to reveal process weaknesses and prevent similar defects later."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "QA's Role in DevOps"
+   },
+   {
+    "at": "4:54",
+    "title": "Challenges and Quality Metrics"
+   },
+   {
+    "at": "6:30",
+    "title": "Speed of Test Execution"
+   },
+   {
+    "at": "8:41",
+    "title": "Flaky Tests and Test Smells"
+   },
+   {
+    "at": "13:27",
+    "title": "Maintainable Test Code"
+   },
+   {
+    "at": "14:51",
+    "title": "Effective Testing and Escaped Bugs"
+   },
+   {
+    "at": "19:36",
+    "title": "Monitoring and Bug Post-Mortems"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ },
+ "DevOps_2024_Michael_Zion_cto_handbook_principles_examples": {
+  "title": "The CTO DevOps Handbook: Simple Principles and Examples",
+  "takeaways": [
+   "A practical definition of DevOps: developers operate the system, meaning provision, deploy, monitor, secure, configure and scale, while DevOps engineers enable them and operate part of it themselves.",
+   "Balance the DevOps engineer's time between enabler, doer and automator; tools give more leverage than knowledge, and enabling others gives far more leverage than doing tasks by hand.",
+   "The biggest time-saving tools have native state management like Terraform, Kubernetes or Pulumi, a large community with good docs, and multiple interfaces such as API, CLI and UI.",
+   "Set a one-click environment as a goal so anyone can spin up a full copy of the system to test a change, which suits B2B clients needing their own cloud accounts.",
+   "When end-to-end tests per pull request get slow and costly, split deployments into shared resources like the database and cluster and environment-specific resources like the application."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Handbook Goals"
+   },
+   {
+    "at": "2:56",
+    "title": "Software Engineering as Science"
+   },
+   {
+    "at": "5:52",
+    "title": "A Simple Definition of DevOps"
+   },
+   {
+    "at": "8:41",
+    "title": "Enabler, Doer and Automator"
+   },
+   {
+    "at": "11:42",
+    "title": "Choosing the Right Tools"
+   },
+   {
+    "at": "15:30",
+    "title": "Setting Useful Goals"
+   },
+   {
+    "at": "19:12",
+    "title": "When to Do What"
+   },
+   {
+    "at": "22:35",
+    "title": "Recap"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ },
+ "DevOps_2024_MihaelaRoxana_Ghidersa_integration_leveraging_chatgpt": {
+  "title": "AI Integration for Developers: Leveraging ChatGPT and Copilot in Your Long-Term Projects",
+  "takeaways": [
+   "Effective prompting needs clear instructions, specific criteria, the desired format such as JSON, and often a persona like an experienced software architect to shape the answer.",
+   "ChatGPT keeps conversation context, so follow-ups like make it shorter or a presentation outline for the first principle build on earlier answers without restating them.",
+   "GitHub Copilot reads surrounding code and comments to suggest completions, explain selected code, write unit tests and generate sample data, but gives generic output in projects with little context.",
+   "Integrate AI tools gradually: try them on small projects first, check they fit the team's expertise and existing systems, and apply quality control to every output.",
+   "Use AI to enhance rather than replace developer skills, while addressing data privacy, bias, security risks and the environmental cost of scaling AI infrastructure."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Introduction"
+   },
+   {
+    "at": "2:26",
+    "title": "AI in Modern Development"
+   },
+   {
+    "at": "6:29",
+    "title": "ChatGPT Features"
+   },
+   {
+    "at": "10:50",
+    "title": "GitHub Copilot Features"
+   },
+   {
+    "at": "12:35",
+    "title": "Prompting Fundamentals"
+   },
+   {
+    "at": "17:52",
+    "title": "ChatGPT Demo"
+   },
+   {
+    "at": "22:34",
+    "title": "Copilot Demo"
+   },
+   {
+    "at": "28:38",
+    "title": "Integration Best Practices"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ },
+ "DevOps_2024_Murali_Mallina_060_on_day1": {
+  "title": "0 to 60 on Day 1: The Promise of Software Factories",
+  "takeaways": [
+   "A software factory lets a team request a project by name and pick a boilerplate, then get a repository, branch, CI/CD hooks, a deployed environment and a DNS name for the service on day one.",
+   "Cover the full lifecycle, not just build and deploy: add research capabilities like data analytics and policies, and design capabilities like a design system and branding, to knowledge, infrastructure, workflow and governance.",
+   "Start with the catalog: gather scripts, generators, starters and wiki pages into one self-service place, then add automated infrastructure and finally governance guardrails that do not slow innovation.",
+   "Prefer managed and serverless cloud services, such as AWS Service Catalog, over self-hosting many CNCF projects, since each extra service raises total cost of ownership sharply.",
+   "Map the current idea-to-deployment journey with a value stream map, automate the most expensive steps first, and win buy-in by showing a working MVP rather than pitching the whole platform."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Introduction and Personas"
+   },
+   {
+    "at": "5:04",
+    "title": "From Idea to Deployment Scenarios"
+   },
+   {
+    "at": "11:05",
+    "title": "The 2018 End-to-End Request"
+   },
+   {
+    "at": "13:43",
+    "title": "Capability Segments"
+   },
+   {
+    "at": "18:41",
+    "title": "Defining a Software Factory"
+   },
+   {
+    "at": "24:27",
+    "title": "Building Your Own Factory"
+   },
+   {
+    "at": "28:56",
+    "title": "Managed Services and Tooling"
+   },
+   {
+    "at": "31:44",
+    "title": "What Works"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ },
+ "DevOps_2024_Naresh_Waswani_continuous_delivery_stability": {
+  "title": "Efficiency in Motion: Mastering Continuous Delivery without Compromising Stability",
+  "takeaways": [
+   "Deploying many microservices together on release day is a distributed monolith, caused by wrong service boundaries, shared data stores, too many shared libraries or a fixed release cadence.",
+   "Separate deployment from release: put every feature behind a feature flag that defaults to off, deploy each service as soon as its code is ready, and turn the flag on when the business is ready.",
+   "Feature flags enable trunk-based development, dark and beta launches for selected customers, and testing in production for a single test user when lower environments cannot cover an integration.",
+   "Testing every flag combination is impossible, so pick core use cases and services and verify they work with their flags both on and off.",
+   "Govern flags with clear naming, a planned lifetime enforced by fitness functions, product owners controlling production toggles, and observability and resiliency built in from day zero."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Continuous Delivery and Microservices"
+   },
+   {
+    "at": "6:58",
+    "title": "The Distributed Monolith Trap"
+   },
+   {
+    "at": "10:37",
+    "title": "Problems with Bulk Deployments"
+   },
+   {
+    "at": "14:37",
+    "title": "Deployment Is Not Release"
+   },
+   {
+    "at": "20:10",
+    "title": "Benefits of Feature Flags"
+   },
+   {
+    "at": "24:36",
+    "title": "Challenges and Testing Effort"
+   },
+   {
+    "at": "28:31",
+    "title": "Governance, Ownership and Observability"
+   },
+   {
+    "at": "34:10",
+    "title": "Summary"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ },
+ "DevOps_2024_Natalie_Lunbeck_e2e_test_merge": {
+  "title": "E2E Test Before Merge",
+  "takeaways": [
+   "Unit tests run easily on every commit, but end-to-end tests usually wait for staging because they need a production-like environment with the latest changes.",
+   "Testing several merged branches on staging leaves days between merge and test run and makes releases hard to estimate, as QA sends bugs back long after the code was written.",
+   "Attach a full-stack ephemeral environment, including the database, to every pull request so end-to-end tests run on each commit before code review and merge.",
+   "Request peer review only after end-to-end tests pass, so reviewers check best practices instead of hunting for bugs in someone else's code.",
+   "A GitHub Actions workflow can authenticate to a PR environment and run Cypress tests against its URL, while database snapshots reset the environment to an identical state for every run."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Three Types of Automated Testing"
+   },
+   {
+    "at": "2:43",
+    "title": "The Default E2E Workflow"
+   },
+   {
+    "at": "4:01",
+    "title": "Testing Before Merge"
+   },
+   {
+    "at": "5:32",
+    "title": "Ephemeral PR Environments"
+   },
+   {
+    "at": "7:30",
+    "title": "Demo: Cypress Tests Locally"
+   },
+   {
+    "at": "10:22",
+    "title": "Demo: Running in GitHub Actions"
+   },
+   {
+    "at": "13:49",
+    "title": "Catching a Bug Before Merge"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ },
+ "DevOps_2024_Neel_Shah_green_sustainable_software": {
+  "title": "Green DevOps: Building Sustainable Software",
+  "takeaways": [
+   "Hosting in the cloud still emits carbon through data centers; under the GHG Protocol, private cloud usage counts as scope 2 emissions and public or hybrid cloud as scope 3.",
+   "Measure emissions with the AWS, Google Cloud and Azure carbon calculators or the open source Cloud Carbon Footprint dashboard, and prefer regions the providers mark as low CO2.",
+   "Cut energy and cost together by caching static data, deleting unused storage, queueing non-urgent requests, right-sizing instances, using serverless and scaling down idle infrastructure.",
+   "Carbon-aware computing shifts non-urgent jobs to times of low carbon intensity, lowers output quality during high intensity, and routes requests to regions with cleaner electricity.",
+   "Green DevOps overlaps with FinOps: scaling a service from five nodes by day to two or three at night saves money and reduces emissions at the same time."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Cloud Still Emits Carbon"
+   },
+   {
+    "at": "1:58",
+    "title": "What Green DevOps Is"
+   },
+   {
+    "at": "4:21",
+    "title": "GHG Protocol Scopes"
+   },
+   {
+    "at": "6:40",
+    "title": "Measuring Carbon Intensity"
+   },
+   {
+    "at": "9:09",
+    "title": "Reducing Your Carbon Footprint"
+   },
+   {
+    "at": "11:22",
+    "title": "Carbon-Aware Computing"
+   },
+   {
+    "at": "13:55",
+    "title": "FinOps Meets GreenOps"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ },
+ "DevOps_2024_Prathamesh_Sonpatki_handbook_opentelemetry_metrics": {
+  "title": "The Complete Handbook to OpenTelemetry Metrics",
+  "takeaways": [
+   "OpenTelemetry has no storage backend of its own; it standardizes APIs, SDKs and semantic conventions so metrics correlate with logs and traces, and Prometheus is the natural backend.",
+   "The OpenTelemetry Collector's Prometheus receiver can replace a Prometheus scraper, reusing the same scrape config and service discovery YAML.",
+   "Collector processors can rename, drop, aggregate and derive metrics, such as pod CPU utilization from usage divided by limit, replacing many recording rules before data reaches storage.",
+   "Prometheus uses cumulative temporality, which tolerates dropped samples, while delta temporality is stateless but loses data permanently when samples drop; Prometheus does not yet accept delta.",
+   "OpenTelemetry metric names use dots and required units while Prometheus uses underscores, so normalization during export can break existing dashboards built on the old names."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Why OpenTelemetry Metrics Matter"
+   },
+   {
+    "at": "3:56",
+    "title": "Prometheus Architecture"
+   },
+   {
+    "at": "5:02",
+    "title": "OpenTelemetry Architecture"
+   },
+   {
+    "at": "9:29",
+    "title": "Collector Receivers"
+   },
+   {
+    "at": "13:11",
+    "title": "Processors and Exporters"
+   },
+   {
+    "at": "17:10",
+    "title": "Metric Types and Temporality"
+   },
+   {
+    "at": "19:45",
+    "title": "Naming Conventions"
+   },
+   {
+    "at": "22:32",
+    "title": "Prometheus Roadmap and Recap"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ },
+ "DevOps_2024_Rajesh_Reddy_computing_software_vehicles": {
+  "title": "Introduction to ADAS and Autonomous Driving",
+  "takeaways": [
+   "ADAS combines long and short range radars, cameras, infrared cameras, ultrasonic sensors and lidar, each covering a different range, from distant objects to blind spots and parking.",
+   "ADAS functions are grouped into safety, comfort and parking packages, such as automatic emergency braking, lane keeping assist, adaptive cruise control and cross traffic alert.",
+   "Compute needs span three dimensions, CPU, GPU and machine learning inference, with machine learning acceleration the most demanding and several SoCs combined for higher autonomy levels.",
+   "Automotive chips specialize: NVIDIA Orin and Thor for parallel neural networks, Texas Instruments TDA4 for sensor fusion, and Mobileye EyeQ for vision-based functions.",
+   "The software stack covers fusion, perception, planning and middleware such as QNX and AUTOSAR, all built to functional safety standards like ISO 26262 across autonomy levels L0 to L5."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "What ADAS and AD Are"
+   },
+   {
+    "at": "2:30",
+    "title": "Sensors Behind ADAS"
+   },
+   {
+    "at": "4:36",
+    "title": "ADAS Functions"
+   },
+   {
+    "at": "7:09",
+    "title": "Compute Requirements"
+   },
+   {
+    "at": "9:58",
+    "title": "Automotive Chipsets"
+   },
+   {
+    "at": "11:58",
+    "title": "Software Elements and Safety"
+   },
+   {
+    "at": "13:12",
+    "title": "Levels of Autonomy"
+   },
+   {
+    "at": "14:40",
+    "title": "Impact on Road Safety"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ },
+ "DevOps_2024_Rich_Niemiec_player_piano_adw_atp": {
+  "title": "Player Piano - The World of ADW & ATP",
+  "takeaways": [
+   "Oracle Autonomous Data Warehouse uses columnar, in-memory storage suited to analytics and summaries, while Autonomous Transaction Processing uses row format, caching and automatic indexing for fast single-record lookups.",
+   "An autonomous database provisioned in about two minutes in the demo, stopped in 25 seconds and scaled CPUs from a menu, with automatic patching, tuning, backups and encryption built in.",
+   "Real Application Clusters and Active Data Guard give automatic node and cross-region failover, and refreshable clones keep a copy updated from the main database.",
+   "Start machine learning from the business problem, pick a function such as classification or anomaly detection, then an algorithm like a support vector machine, training on 60% of the data and testing on 40%.",
+   "Even with autonomous databases, DBAs and DevOps engineers stay essential: tune before moving to the cloud, watch cloud spend, shut down unused resources and own security policies."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Autonomous Database Overview"
+   },
+   {
+    "at": "2:43",
+    "title": "Will Robots Take the DBA's Job"
+   },
+   {
+    "at": "4:27",
+    "title": "Data-Driven Organizations"
+   },
+   {
+    "at": "8:39",
+    "title": "ATP vs ADW and Availability"
+   },
+   {
+    "at": "11:24",
+    "title": "Provisioning and Managing Demo"
+   },
+   {
+    "at": "21:04",
+    "title": "Machine Learning in the Database"
+   },
+   {
+    "at": "34:42",
+    "title": "Robots, AI and Jobs"
+   },
+   {
+    "at": "47:45",
+    "title": "Gartner Hype Cycle Trends"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ },
+ "DevOps_2024_Rohit_Mishra_deepdive_kubernetes_operators": {
+  "title": "Deep Dive into Kubernetes Operators: Learning the \"Why\", \"How\" & \"What\" of DevOps's Best Friend",
+  "takeaways": [
+   "Kubernetes control loops watch API objects and reconcile the desired state stored in etcd with the observed state, such as recreating a crashed replica so a deployment keeps three pods.",
+   "Every controller is built from informers that watch state changes, work queues that queue and retry them, and events that represent create, update and delete operations.",
+   "Kubernetes avoids locking through optimistic concurrency: writes carry a resource version, stale updates are rejected, and the controller requeues, refetches and retries.",
+   "An operator pairs a custom resource, defined and validated by a CustomResourceDefinition schema, with a custom controller that encodes operational knowledge like backups and point-in-time recovery.",
+   "Operator SDK, built on Kubebuilder, scaffolds CRDs, RBAC and controller code in Go, Ansible or Helm, and Python developers can use Kopf; set owner references so child resources are deleted with the custom resource."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Kubernetes Architecture Primer"
+   },
+   {
+    "at": "4:24",
+    "title": "Controllers and Control Loops"
+   },
+   {
+    "at": "16:41",
+    "title": "What Happens When You Create a Deployment"
+   },
+   {
+    "at": "25:38",
+    "title": "Optimistic Concurrency"
+   },
+   {
+    "at": "29:16",
+    "title": "Why Operators Exist"
+   },
+   {
+    "at": "33:38",
+    "title": "Custom Resources and CRDs"
+   },
+   {
+    "at": "45:03",
+    "title": "Kubebuilder and Operator SDK"
+   },
+   {
+    "at": "53:56",
+    "title": "Redis Operator Walkthrough and Demo"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ },
+ "DevOps_2024_Samuel_Baruffi_bootstrapping_clusters_eks_blueprints": {
+  "title": "Bootstrapping Clusters with EKS Blueprints",
+  "takeaways": [
+   "Amazon EKS runs the control plane for you, with etcd replicated across availability zones and a 99.95% SLA, leaving the data plane to managed node groups, Fargate or Karpenter.",
+   "Karpenter can launch a mix of EC2 instance types, including Spot, based on workload needs, while each managed node group is tied to a single instance type family.",
+   "EKS Blueprints is an open source framework in Terraform or CDK that creates the VPC and cluster, installs add-ons like Metrics Server or Kubecost in a couple of lines, and sets up teams.",
+   "Team definitions give the platform team admin access and dev teams read-only namespaces with resource quotas and limit ranges, leaving writes to GitOps tools like Argo CD or Flux.",
+   "Adding an add-on such as the AWS Load Balancer Controller means uncommenting one line and re-running Terraform, and the same code replicates clusters across accounts and regions."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Why Kubernetes"
+   },
+   {
+    "at": "3:57",
+    "title": "Amazon EKS Control Plane"
+   },
+   {
+    "at": "8:18",
+    "title": "Data Plane Options and Karpenter"
+   },
+   {
+    "at": "12:38",
+    "title": "Add-Ons and Day Two Operations"
+   },
+   {
+    "at": "15:23",
+    "title": "What EKS Blueprints Is"
+   },
+   {
+    "at": "20:22",
+    "title": "Teams, GitOps and Resources"
+   },
+   {
+    "at": "24:24",
+    "title": "Demo: Terraform Blueprint"
+   },
+   {
+    "at": "31:46",
+    "title": "Demo: Deploying as a Team"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ },
+ "DevOps_2024_Saurav_Panda_catalyst_resource_management": {
+  "title": "AI as a Catalyst: Redefining Resource Management in DevOps",
+  "takeaways": [
+   "AI can turn a natural language request into infrastructure as code, for example identifying the DynamoDB table, Lambda functions, API Gateway and IAM policies for a serverless API and producing a roughly 400-line Terraform file.",
+   "Feeding historical usage patterns and performance metrics to AI helps anticipate demand and right-size resource allocation with minimal human intervention.",
+   "AI can generate least privilege IAM policies from a plain description of the services and permissions needed, and analyze how services connect to tighten access.",
+   "AI speeds security and compliance work by scanning large codebases for vulnerabilities and automating both standard and custom compliance checks.",
+   "Self-healing systems combine predictive analytics and anomaly detection to flag or fix issues before they escalate, reducing downtime and manual intervention."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Agenda and Introduction"
+   },
+   {
+    "at": "2:01",
+    "title": "DevOps and Its History"
+   },
+   {
+    "at": "4:30",
+    "title": "AI and Infrastructure as Code"
+   },
+   {
+    "at": "7:24",
+    "title": "Automated Optimization"
+   },
+   {
+    "at": "8:33",
+    "title": "AI for Security and IAM"
+   },
+   {
+    "at": "10:49",
+    "title": "Error Detection and Self-Healing"
+   },
+   {
+    "at": "12:42",
+    "title": "Conclusion"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ },
+ "DevOps_2024_Siddhant_Khisty_Aakansha_Priya_kubenation_exploring_k8s": {
+  "title": "Kube-Nation: Exploring the Land of Kubernetes",
+  "takeaways": [
+   "A Kubernetes cluster maps onto a country: servers with CPU, memory and storage are the land, each node is a city, and the control plane node is the capital where the authorities live.",
+   "The kube-apiserver is the president and single entry point for every request, the controller manager keeps the cluster healthy, and the kube-scheduler decides which node runs each task.",
+   "etcd is the country's central archive, a database built specifically for Kubernetes that stores the state and history of the cluster.",
+   "Containers are the people, pods are the homes they live in, and Services such as ClusterIP, NodePort and LoadBalancer act as telephones letting pods talk to each other.",
+   "The kubelet builds pods and runs their containers while kube-proxy handles networking, and both run on every node, including the control plane node."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "What Kubernetes Is"
+   },
+   {
+    "at": "2:53",
+    "title": "Building a Nation Checklist"
+   },
+   {
+    "at": "5:13",
+    "title": "Stakeholders of the Nation"
+   },
+   {
+    "at": "7:13",
+    "title": "Homes, Communication and Builders"
+   },
+   {
+    "at": "9:27",
+    "title": "Land and Cities as Nodes"
+   },
+   {
+    "at": "11:39",
+    "title": "Control Plane Components"
+   },
+   {
+    "at": "13:28",
+    "title": "Pods, Services, Kubelet and Kube-Proxy"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ },
+ "DevOps_2024_Tomasz_Manugiewicz_cto_view_transformation": {
+  "title": "CTO View on DevOps Transformation",
+  "takeaways": [
+   "DevOps is both a mindset and a toolchain; learning tools is easy, while the hard part is deciding who uses which tool and how development and operations collaborate.",
+   "Use Kurt Lewin's model to transform: unfreeze by creating a climate for change, change by enabling people with tools, training and one-on-ones, then freeze so new ways of working stick.",
+   "Break silos gradually by making deployment, containers and orchestration a shared responsibility of development and operations, built on trust and a no-blame culture.",
+   "The iceberg of ignorance suggests executives know only about 4% of an organization's problems, so building cognitive and emotional trust is what lets problems surface.",
+   "Watch for common executive biases such as choice-supportive bias, conservatism, confirmation bias, overconfidence and groupthink, and help your CTO by bringing alternatives and business context."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "What DevOps Means"
+   },
+   {
+    "at": "5:09",
+    "title": "Why Transformation Is Hard"
+   },
+   {
+    "at": "8:03",
+    "title": "Unfreeze, Change, Freeze"
+   },
+   {
+    "at": "12:12",
+    "title": "The Broader Organizational View"
+   },
+   {
+    "at": "17:05",
+    "title": "Mindset and Technology Buses"
+   },
+   {
+    "at": "21:58",
+    "title": "The Iceberg of Ignorance"
+   },
+   {
+    "at": "23:18",
+    "title": "Executive Needs and Biases"
+   },
+   {
+    "at": "32:25",
+    "title": "Tips for Advising Your CTO"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ },
+ "DevOps_2024_Travis_Gosselin_cicd_efficiency_templates_azure": {
+  "title": "Maximize CI/CD Efficiency: Reusable Templates with Azure Pipelines",
+  "takeaways": [
+   "Most pipeline steps such as versioning, private package access, artifact pushes, tagging and notifications are identical across services, so put them in YAML templates instead of copying them between repositories.",
+   "In Azure Pipelines, stages run in sequence and jobs run in parallel by default; use deployment jobs for deploys so they connect to environments and their checks.",
+   "Know the three variable syntaxes: template expressions render first at compile time, runtime expressions in between, and macro syntax last at task execution.",
+   "Host shared templates in a locked-down repository referenced as a resource, and version them by putting the major version in the file name so each template evolves independently without explicit refs.",
+   "Extending a base template lets the platform team inject required steps into every job and reject disallowed tasks such as raw bash, codifying security and best practices; one company runs over 2,000 pipeline definitions this way."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Developer Experience and CI/CD"
+   },
+   {
+    "at": "4:12",
+    "title": "Why Azure Pipelines"
+   },
+   {
+    "at": "9:17",
+    "title": "Template Requirements and Anatomy"
+   },
+   {
+    "at": "16:01",
+    "title": "Parameters and Template Expressions"
+   },
+   {
+    "at": "20:40",
+    "title": "Variable Syntax and Including Templates"
+   },
+   {
+    "at": "25:35",
+    "title": "Remote Templates and Versioning"
+   },
+   {
+    "at": "29:25",
+    "title": "Extending Templates for Security"
+   },
+   {
+    "at": "35:10",
+    "title": "Real-World Architecture and Lessons"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ },
+ "DevOps_2024_Wenchao_Xiang_kong_gateway_performance_enhancement": {
+  "title": "Elevating Excellence of Kong Gateway: Performance Enhancement and Best Practices",
+  "takeaways": [
+   "The Prometheus plugin in Kong 3.4 cut P99 latency with large route counts by pooling temporary tables, yielding the CPU in hot paths and replacing functions LuaJIT cannot compile.",
+   "The rate limiting plugin buffers counters in an in-memory batch queue and flushes them to external storage asynchronously at a configurable sync rate instead of on every request.",
+   "The expression-based ATC router written in Rust, with smarter conditional rebuilds, reduced P99 latency from 1.5 seconds to 0.1 seconds in a test with 10,000 routes.",
+   "Moving configuration from shared memory to LMDB lowered memory use and added transactional storage, and a pure Lua publish-subscribe event library removed shared memory lock overhead between workers.",
+   "Daily benchmarks on dedicated bare metal compare results statistically to catch regressions, then flame graphs pinpoint the cause; for large payloads, raise the request and response buffer sizes to avoid disk buffering."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Kong Gateway Overview"
+   },
+   {
+    "at": "3:19",
+    "title": "Prometheus Plugin Improvements"
+   },
+   {
+    "at": "6:16",
+    "title": "Rate Limiting Batch Queue"
+   },
+   {
+    "at": "8:18",
+    "title": "Rust-Based ATC Router"
+   },
+   {
+    "at": "13:49",
+    "title": "LMDB Configuration Storage"
+   },
+   {
+    "at": "16:00",
+    "title": "New Event Library"
+   },
+   {
+    "at": "18:44",
+    "title": "Performance Testing System"
+   },
+   {
+    "at": "22:19",
+    "title": "Tuning Buffers for Large Payloads"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ },
+ "DevOps_2024_Yasia_Romanets_positive_constructive_feedback": {
+  "title": "Positive and Constructive Feedback - How You Had It All Wrong!",
+  "takeaways": [
+   "The standards-devotion matrix places you by how high your standards are and how devoted you are to someone's success; high standards with high devotion is the goal, while most managers swing between severity and fidelity.",
+   "Raise devotion through inquiry: ask people how you can help them succeed and what opportunities you can create, because the currency of care is attention.",
+   "Feedback norms vary by culture, from very direct in the Netherlands to very indirect in Japan, so avoid techniques like the compliment sandwich.",
+   "Reframe feedback as positive reinforcement, catching someone doing well and saying do more of this, and constructive advice: specific, non-judgmental, about ten seconds long and given as soon as possible.",
+   "Keep a five to one ratio of positive reinforcement to constructive advice, so advice given once a day needs reinforcement five times a day to stay credible."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Introduction"
+   },
+   {
+    "at": "1:45",
+    "title": "The Standards-Devotion Matrix"
+   },
+   {
+    "at": "4:59",
+    "title": "Oscillating Between Severity and Fidelity"
+   },
+   {
+    "at": "6:17",
+    "title": "Inquiry to Show Devotion"
+   },
+   {
+    "at": "7:24",
+    "title": "Feedback Across Cultures"
+   },
+   {
+    "at": "9:20",
+    "title": "Positive Reinforcement vs Constructive Advice"
+   },
+   {
+    "at": "13:07",
+    "title": "Summary and Homework"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ },
+ "DevOps_2024_Yuri_Bacciarini_kubernetes_ingress_gateway_api": {
+  "title": "Bye Kubernetes Ingress, Long Life to Gateway API",
+  "takeaways": [
+   "Kubernetes Ingress API has been frozen since October 2023: no new features will be added, in favour of the Gateway API standard, which reached its first stable release on 31 October 2023.",
+   "Ingress lacks native path rewriting and header manipulation, so teams fall back on controller-specific annotations that lock them into one Ingress controller implementation.",
+   "Gateway API is role-oriented: infrastructure providers supply the GatewayClass, cluster operators own the Gateway with hostnames and TLS, and developers only write HTTPRoute rules.",
+   "A Gateway can reference a TLS secret from another namespace and restrict which namespaces may attach routes, letting a separate team manage certificates.",
+   "On GKE, native HTTPRoute filters and rules handle header modification, URL rewrites, header-based canary routing and 50/50 weighted blue-green splits without any annotations."
+  ],
+  "chapters": [
+   {
+    "at": "0:00",
+    "title": "Ingress Frozen in Favour of Gateway API"
+   },
+   {
+    "at": "3:57",
+    "title": "A Brief History of Ingress"
+   },
+   {
+    "at": "6:49",
+    "title": "Limits of Ingress and Annotations"
+   },
+   {
+    "at": "10:37",
+    "title": "Introducing Gateway API"
+   },
+   {
+    "at": "18:04",
+    "title": "GKE Demo: Ingress Baseline"
+   },
+   {
+    "at": "23:40",
+    "title": "Gateway and HTTPRoute Setup"
+   },
+   {
+    "at": "38:49",
+    "title": "Canary and Blue-Green Routing"
+   },
+   {
+    "at": "44:53",
+    "title": "Summary and Service Mesh Future"
+   }
+  ],
+  "source": "claude",
+  "written": "2026-12-13"
+ }
+}
