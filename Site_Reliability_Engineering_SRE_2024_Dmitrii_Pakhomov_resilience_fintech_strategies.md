@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=00erK_Js9Yg
 
 Explore the forefront of fintech SRE with Dmitry Pakhomov from Tinkoff, as he shares Scala-based methodologies for crafting resilient, high-performance APIs. Learn how to leverage observability, resilience, and fault tolerance patterns to ensure your systems thrive under pressure.
 
+## Key takeaways
+
+- Use the bulkhead pattern to give each HTTP client its own concurrent-request limit, so one slow backend cannot exhaust a shared connection pool and take down the whole application.
+- A simple bulkhead can be built in Scala with one semaphore limiting concurrent requests and a second one forming a small queue that smooths short traffic spikes.
+- In-memory caches lower the error rate below that of the backends; for personalized data, consistent hashing at the load balancer gives enough stickiness without complex session management.
+- Reloading configuration on the fly from a concurrent variable lets teams change timeouts and cache settings without a slow rolling restart, and can also power feature flags.
+- Pair retries with a circuit breaker, and move both into the application when the infrastructure lacks the context to tell retryable errors from expected ones.
+
 ## How to cite this talk
 
 Dmitrii Pakhomov, "Resilience in Fintech: Scala-Powered Strategies for Building Fault-Tolerant Systems", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Dmitrii_Pakhomov_resilience_fintech_strategies

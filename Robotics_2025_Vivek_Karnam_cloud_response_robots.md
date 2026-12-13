@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=jsKYM0mdayY
 
 Discover how AI, robotics, and cloud-powered predictive analytics are transforming disaster response. From real-time data to autonomous systems, learn how smarter emergency frameworks can save lives and build resilient cities.
 
+## Key takeaways
+
+- Traditional emergency response relies on manual coordination, siloed communication and fragmented data, leaving dangerous gaps in response time and resource allocation.
+- Machine learning on historical disaster data, computer vision on satellite and drone imagery, and NLP on emergency calls and social media together turn fragmented inputs into actionable intelligence.
+- Serverless functions scale data stream processing during crisis spikes, while Kubernetes deployments across multiple regions keep systems running when local infrastructure fails.
+- In flood scenarios, predictive models combine rainfall, soil saturation, river flow and tide data to forecast flood extent and drive dynamic evacuation routes before water arrives.
+- Emergency AI should follow data minimization with automatic purging after the crisis, provide explainable decisions with audit trails, and involve communities in system governance.
+
 ## How to cite this talk
 
 Vivek Karnam, "AI-Driven Emergency Response: Cloud, Robotics, and Predictive Analytics", Conf42 Robotics 2025, November 20 2025. https://www.conf42.com/Robotics_2025_Vivek_Karnam_cloud_response_robots

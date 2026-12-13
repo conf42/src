@@ -18,6 +18,14 @@ Participants will learn:
 - strengths and applicability for learning teams,
 - how to foster a more humane and effective workplace by appreciating the importance of "work as done" above _work as imagined_.
 
+## Key takeaways
+
+- When an hourly key business metrics report raised questions at shift change, more data and Holt-Winters seasonality forecasting did not explain the anomalies; bringing the teams together did.
+- Weekly calibration meetings reviewed the past week's data to ask what was seen, what was missed and what knowledge would have answered the question in the moment.
+- Environmental factors such as national holidays and sporting events like the Super Bowl or the World Cup cause regional traffic anomalies that on-call engineers must learn to anticipate.
+- Responders were qualified in stages: an experienced engineer leads, then reviews drafts from learners, then gives offline feedback, until first-line engineers answer the CEO on their own.
+- Learning teams cover four of the five traits of high reliability organizations, and they bridged the three to four years it took for tooling like LinkedIn's open-source ThirdEye to arrive.
+
 ## How to cite this talk
 
 Kurt Andersen, "Implementing a Learning Team: A real-world case-study", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Kurt_Andersen_learning_team_casestudy

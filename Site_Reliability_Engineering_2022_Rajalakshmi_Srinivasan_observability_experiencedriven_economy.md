@@ -12,6 +12,14 @@ In the next few years, the observability’s future will be determined by shrewd
 
 What does this mean to DevOps and SRE teams? This talk will discuss what vendors and IT teams ought to do in preparing for an experience economy.
 
+## Key takeaways
+
+- Users who feel the product makes them awesome evangelize it, stay loyal, tolerate problems and resist competitors, so digital experience is a key business differentiator.
+- Observability is the base layer that makes systems measurable, monitoring collects metrics on top of it, and analysis turns the data into value; data that will never be analyzed should not be collected.
+- Collect availability, security, performance, scalability and cost metrics across every layer, including the roughly 30% of cloud resources that surveys find go unused.
+- Distributed tracing pinpoints where time is spent across microservices, while log management turns unstructured logs into queryable data that also answers audit questions of who changed what and when.
+- AIOps can forecast capacity from past events like a sale, set dynamic thresholds, group and route alerts and correlate data across tools, but it is only as good as its training data.
+
 ## How to cite this talk
 
 Rajalakshmi Srinivasan, "Future of observability in an experience-driven economy", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Rajalakshmi_Srinivasan_observability_experiencedriven_economy

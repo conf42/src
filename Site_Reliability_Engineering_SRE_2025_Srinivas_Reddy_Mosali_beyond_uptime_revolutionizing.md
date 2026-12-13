@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=wAWyJMwWuO4
 
 Discover how a high-growth fintech startup mastered system reliability during a viral surge, slashed incident recovery times, and maintained perfect uptime through SRE innovation. Learn battle-tested strategies for balancing aggressive growth with regulatory compliance in the financial sector.
 
+## Key takeaways
+
+- Multi-Instance GPU partitioning on NVIDIA A100 and H100 splits one GPU into isolated instances, giving up to 7x better utilization for varied inference loads.
+- Running inference at FP16 or INT8 instead of FP32 shrinks the memory footprint, and CUDA memory tuning adds 15 to 30% throughput for vision models.
+- Feed ML signals such as queue depth, batch duration and GPU memory pressure to the Kubernetes HPA through a Prometheus adapter, and pre-warm pools to cut cold starts by up to 85%.
+- Topology-aware scheduling on NVLink-connected nodes, tuned distributed training and priority-based preemption can cut training time by 30 to 50%.
+- Run fault-tolerant, checkpointed jobs on spot instances and split node pools by GPU type with taints and tolerations to save 60 to 80% on suitable workloads.
+
 ## How to cite this talk
 
 Srinivas Reddy Mosali, "Beyond Uptime: Revolutionizing Fintech Reliability Through SRE Innovation", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Srinivas_Reddy_Mosali_beyond_uptime_revolutionizing

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=LekPIu5h3QM
 
 The operation and control of Nuclear Reactors is highly regulated and controlled making innovation difficult. Learn how we successfully used Rust to build a functional digital twin of a live nuclear reactor and how we've introduced and incorporated Rust in our digital engineering efforts.
 
+## Key takeaways
+
+- Memory safety drove the choice of Rust: about 70% of Microsoft CVEs and over 80% of exploited zero-days stem from memory safety bugs, a whole class Rust's compiler rules out.
+- Node.js struggled with CPU-bound data work and Python's runtime cannot fit microcontrollers or lightweight data acquisition systems, while C++ tooling was hard to learn.
+- A Rust fast loader for TimescaleDB-backed Postgres shipped as a native Node module, adding speed inside the existing DeepLynx codebase without standing up a separate service.
+- One Rust library exposed as both a Python and a C# module caches DeepLynx time series locally in DuckDB for data scientists and drives the same data on HoloLens AR headsets.
+- Rust let a small team deliver a working digital twin of the AGN-201 research reactor in under six months, including a lightweight data acquisition tool and an ML pipeline running Jupyter notebooks.
+
 ## How to cite this talk
 
 John Darrington, "Nuclear Rust", Conf42 Rustlang 2023, August 24 2023. https://www.conf42.com/Rustlang_2023_John_Darrington_nuclear_rust

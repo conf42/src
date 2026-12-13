@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=T5Kpdb7iEJs
 
 This talk explores the foundational mindset for building reliable systems. We'll share practical experiences, examine the balance between breadth and depth in SRE, and emphasize holistic system thinking.
 
+## Key takeaways
+
+- Match the reliability story to the company's stage: early startups optimize for delivery speed, while growth-stage companies invest in SLOs, published reliability metrics and stronger compliance.
+- Start from the customer experience: a search product optimizes for delivering accurate results within about a second, while a platform may care most about 99.99% availability.
+- Define success metrics and SLOs in writing before diving into a project, and design for failure by simulating failure scenarios and checking alerting and mitigations before launch.
+- Reliability is a continuous process: start with a hacky script or a 99% target and raise it step by step, knowing each extra nine costs exponentially more effort.
+- Follow a T-shaped learning model, run blameless postmortems, move from firefighting to long-term prevention, and invest in principles over tools.
+
 ## How to cite this talk
 
 Saurabh Phaltane, "The Curious SRE: Cultivating a Mindset for System Resilience", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Saurabh_Phaltane_curious_sre_cultivating

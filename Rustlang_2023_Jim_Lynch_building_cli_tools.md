@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=MgaXliEYVCU
 
 Want to finally graduate from "learning" Rust to really "building" cool things? These exercises and examples allow you to explore the language in a low-stakes setting where you can accomplish your goals quickly and add skills to your Rust tool box.
 
+## Key takeaways
+
+- CLI tools are a good way to learn Rust because cargo new creates one by default and each tool is a small, isolated project focused on practicing one skill.
+- Rust suits real CLI tools because there is no garbage collector or virtual machine to boot, avoiding the split-second startup delay common in Node.js or Python tools.
+- Put unit tests in the same file as the code under a cfg(test) module and integration tests in the tests folder next to src, where cargo expects them.
+- Each exercise can be run with cargo run and cargo test, with code coverage from tarpaulin and optional mutation testing for extra confidence in your tests.
+- The 20 exercises progress from hello world and argument parsing through environment variables, JSON APIs, dates and interactive prompts to S3 access, database CRUD and a traveling salesman solver.
+
 ## How to cite this talk
 
 Jim Lynch, "Learn Rust By Building CLI Tools", Conf42 Rustlang 2023, August 24 2023. https://www.conf42.com/Rustlang_2023_Jim_Lynch_building_cli_tools

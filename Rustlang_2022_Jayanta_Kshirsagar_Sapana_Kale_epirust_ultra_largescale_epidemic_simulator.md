@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=LPqdiDEv6zQ
 
 EpiRust is an open-source, large-scale, distributed agent-based epidemic simulation framework. It follows a minimalist approach for modeling an epidemic in a virtual society. An agent in the simulation is an individual person with certain characteristics and behaviours attached to it. These agents interact with the environment and among themselves giving rise to various different emergent phenomena. In this talk, we would be sharing our journey about, how we started from serial implementation representing one city with 5 million agents to distributed setup which can simulate more than 100+ million agents depicting multiple cities and even larger geographical areas. More about EpiRust can be found [here](https://github.com/thoughtworks/epirust).
 
+## Key takeaways
+
+- EpiRust is an agent-based simulator that at its core runs two loops: an outer hourly clock tick and an inner loop asking every agent to perform its routine and checking for disease spread.
+- Replacing the dense 2D grid matrix with a hash map from grid point to citizen cut memory for a 3.2 million agent city from 5 to 10 GB down to a few hundred MB, with FNV giving the best hashing speed.
+- Double buffering with separate read and write grids removes the order dependency of the agent loop, so agent updates can run in parallel with Rayon and a concurrent DashMap.
+- Splitting a region into separate engines that exchange travelling commuters over Kafka, synchronized by an orchestrator, doubled throughput again over the parallel version.
+- Running 100 engines of 100k agents each gave six times the throughput of 24 larger engines, deployed as Kubernetes jobs packaged with a Helm chart and monitored with Prometheus and Grafana.
+
 ## How to cite this talk
 
 Jayanta Kshirsagar and Sapana Kale, "EpiRust - Building ultra large-scale epidemic simulator using Rust", Conf42 Rustlang 2022, September 1 2022. https://www.conf42.com/Rustlang_2022_Jayanta_Kshirsagar_Sapana_Kale_epirust_ultra_largescale_epidemic_simulator

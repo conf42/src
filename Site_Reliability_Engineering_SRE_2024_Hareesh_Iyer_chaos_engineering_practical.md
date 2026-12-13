@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Pps07QsyvzU
 
 This session explores chaos engineering, a proactive approach to identifying and resolving vulnerabilities in distributed systems. We will dive deep about techniques for injecting controlled failures into environments, simulating real-world disruptions, and observing system behavior under stress.
 
+## Key takeaways
+
+- Traditional testing covers cases where both input and output are known; chaos engineering experiments explore the known unknowns and unknown unknowns behind outages like the 2022 Southwest Airlines meltdown.
+- Chaos engineering grew out of Netflix's Chaos Monkey, which randomly terminated EC2 instances in production to push resilience ownership to application teams.
+- Run chaos as a cycle: observe the steady state with correlated logs, metrics and traces, form a hypothesis, run the experiment, act on deviations and repeat.
+- Start experiments with common failures such as single points of failure, excess load, injected latency and misconfiguration, in a lower environment with limited scope and rollback guardrails before moving to production.
+- Automate experiments with tools like AWS Fault Injection Service, Azure Chaos Studio, Gremlin or the open source LitmusChaos, and prioritise findings by business impact.
+
 ## How to cite this talk
 
 Hareesh Iyer, "Chaos Engineering in Action: Practical Techniques for Building Fault-Tolerant Systems", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Hareesh_Iyer_chaos_engineering_practical

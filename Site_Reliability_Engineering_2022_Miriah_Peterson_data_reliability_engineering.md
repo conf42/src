@@ -14,6 +14,14 @@ Data Reliability Engineering is the practice of building resilient systems. By t
 - Data Service Level Metrics: We will talk about metadata for your Data pipeline? How to report on pipeline transactions that can lead to preventative data engineering practices.
 - Data monitoring: What to look out for and how to be aware of system failure verse data failures.
 
+## Key takeaways
+
+- Data downtime covers more than unavailable data: erroneous, partial, stale, duplicated or inaccurate data all count, and error budgets give room to respond before users notice.
+- Apply the golden signals to data services, tracking query latency, model training time, gateway errors and traffic, then turn them into SLAs, SLOs and SLIs.
+- For a CRM pipeline that trains a lead-scoring model and feeds sales dashboards, an SLA of data no older than 24 hours becomes an SLO of at least one daily run, with SLIs alerting on failed transforms, training or connections.
+- Software data stores are usually covered by SREs and enterprise warehouses by DBAs, while pipelines, ETL, ML workflows and data mesh gateways need a dedicated data reliability engineer.
+- Data reliability engineers focus on data in motion, streaming and batch ETL, storage types and governance, so outdated dashboards are caught before anyone calls about them.
+
 ## How to cite this talk
 
 Miriah Peterson, "What is Data Reliability Engineering? and Why it is Crucial to any Data Organization?", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Miriah_Peterson_data_reliability_engineering

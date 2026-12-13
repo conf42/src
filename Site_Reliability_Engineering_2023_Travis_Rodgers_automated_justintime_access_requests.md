@@ -13,6 +13,14 @@ look at how we can use an open-source access platform like Teleport to securely 
 
 Combined with the right role-based access control (RBAC) in place, teams can drastically reduce, or even eliminate, the need for admin accounts.
 
+## Key takeaways
+
+- The ideal access model has four parts: least privilege for everyone, privilege elevation on request and approval, access that is temporary rather than standing, and automation to ease the workflow.
+- Instead of a super admin account, define a privileged role, for example for production Kubernetes clusters, that nobody holds by default and that must be requested temporarily, shrinking the attack surface.
+- Shared secrets like kubeconfigs, PEM keys and passwords break identity and make audit trails show the wrong person, so access should rely on proven identity and short-lived certificates.
+- Teleport puts an identity-aware proxy with RBAC in front of servers, databases, Kubernetes, desktops and apps; users request roles with tsh request create and admins approve with tctl, with access expiring after the set time.
+- Access request plugins for Slack, PagerDuty, Jira and others let approvers approve with one click, and resource-based requests let a contractor request one server while every session is recorded for audit playback.
+
 ## How to cite this talk
 
 Travis Rodgers, "Replacing Privileged Users With Automated Just-in-Time Access Requests", Conf42 Site Reliability Engineering 2023, May 4 2023. https://www.conf42.com/Site_Reliability_Engineering_2023_Travis_Rodgers_automated_justintime_access_requests

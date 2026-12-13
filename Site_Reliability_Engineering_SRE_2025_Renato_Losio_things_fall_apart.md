@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=FYaK3g5uj8g
 
 Learn to navigate database benchmarks wisely! From crashing managed instances to skyrocketing storage costs, I'll share hard-earned lessons from a decade of managing production databases on the cloud without DBA expertise.
 
+## Key takeaways
+
+- Turn off RDS storage autoscaling before heavy ALTER TABLE or OPTIMIZE operations: the table copy can trigger a hard-to-reverse storage increase that also eats IOPS mid-operation.
+- Backups can cost almost as much as compute; periodically optimizing InnoDB tables shrinks incremental backups, saving around 20% on a large backup bill.
+- Avoid over-tuning parameter groups to one instance type: settings tuned on Intel caused out-of-memory crashes after switching to Graviton, which has a different memory-to-CPU ratio.
+- Warm up a new replica or blue/green target before sending traffic to it, since storage restored from snapshots starts cold and replica lag can take hours or days to clear.
+- Use io2 Block Express instead of io1 at the same price: a simple single-threaded insert test ran in about 2 minutes 20 seconds on io2 versus nearly 6 minutes on io1.
+
 ## How to cite this talk
 
 Renato Losio, "Things Fall Apart: Navigating Managed Databases for Over a Decade as a Non-DBA", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Renato_Losio_things_fall_apart

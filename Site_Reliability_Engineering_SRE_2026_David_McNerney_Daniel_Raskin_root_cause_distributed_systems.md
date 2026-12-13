@@ -14,6 +14,14 @@ In this session, we explore a system-aware approach to operations. We will demon
 
 Attendees will leave with a clearer understanding of why modern outages are system problems, not application problems, and how SRE teams can use relationship-aware observability and agentic intelligence to diagnose them.
 
+## Key takeaways
+
+- Siloed application, infrastructure and AI observability each show a symptom of an incident but rarely the cause, such as an APM alert that cannot see an LLM inference delay.
+- A system dependency graph that continuously maps relationships across services, Kubernetes, network and storage turns raw metrics, logs and traces into cross-layer correlation.
+- AI agents placed on top of a single-layer monitoring tool inherit the same blind spots as humans and make the same mistakes at machine speed, so the data model matters first.
+- In the demo, a checkout response-time breach of 3 seconds against a 0.09 second SLO was traced to disk errors and slow queries in the database service in about two minutes.
+- Automate low-risk fixes like deleting unattached volumes, but keep a human in the loop for production changes, for example a Jira approval before an Ansible playbook runs.
+
 ## How to cite this talk
 
 David McNerney and Daniel Raskin, "When the Stack Lies: Finding Root Cause in Distributed Systems", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_David_McNerney_Daniel_Raskin_root_cause_distributed_systems

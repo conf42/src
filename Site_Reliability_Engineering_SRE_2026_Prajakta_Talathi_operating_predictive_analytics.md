@@ -16,6 +16,14 @@ The session also highlights how automation and AI-enabled workflows improve oper
 
 Looking ahead, the talk demonstrates how combining predictive intelligence with SRE discipline enables a shift from reactive incident response to proactive, resilient operations. Attendees will gain practical insights into running data-driven financial systems as reliable production services where real-time analytics, automation, and reliability engineering work together to support long-term sustainability and student success.
 
+## Key takeaways
+
+- A forecast with 96% offline accuracy has zero decision value if it is stale or unavailable when cash planning happens, so predictions should be operated as a production service.
+- Define SLOs beyond accuracy for predictive systems, such as P99 forecast latency under 120 seconds at peak, data age under 24 hours, and a population stability index of 0.2 or less over a rolling window.
+- Use a degradation ladder when live inference fails: short-TTL cached snapshots, confidence flags that annotate freshness and uncertainty, and rule-based fallbacks when model health drops below SLO.
+- Silent wrongness is the most expensive failure mode, so put quality gates with schema and null checks at every pipeline stage and run anomaly detection on output distributions.
+- Alert on SLO burn rate and data quality rather than raw infrastructure signals, and validate changes continuously through shadow deployments and canaries.
+
 ## How to cite this talk
 
 Prajakta Talathi, "Operating Predictive Analytics at Scale: Reliability Engineering for Data-Driven Education Finance", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Prajakta_Talathi_operating_predictive_analytics

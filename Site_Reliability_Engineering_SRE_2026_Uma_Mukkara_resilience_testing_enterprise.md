@@ -12,6 +12,14 @@ He defines resilience as the ability of business services to withstand system fa
 
 By combining chaos testing, load testing, and disaster recovery testing into a unified resilience strategy, Uma emphasizes that resilience is not optional. It must be proactively validated as a core practice of modern software delivery.
 
+## Key takeaways
+
+- Resilience means how gracefully business services withstand and recover from system failures, high load and disasters, not merely that systems stay up.
+- Untested resilience risk accumulates like technical debt, and in dynamic cloud native systems failure is a mathematical certainty, so resilience must be verified with every release rather than once at design time.
+- Treat chaos, load and disaster recovery testing as one integrated practice: running chaos under load finds risks neither finds alone, and chaos experiments can be reused to check RPO and RTO targets more often.
+- Bring developers, QA, platform teams and SREs together to share test environments and validate DR tests in QA before they run in production.
+- AI agents fed with incident history, CI/CD pipelines, wikis and infrastructure data can recommend which load, chaos and DR tests to run and when.
+
 ## How to cite this talk
 
 Uma Mukkara, "Why Is Resilience Testing Non-Negotiable in an Enterprise SDLC?", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Uma_Mukkara_resilience_testing_enterprise

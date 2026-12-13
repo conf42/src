@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=s2O-zbLan9w
 
 How can software and SRE teams learn about incident management from Formula 1? This talk will discuss the key takeaways from a real-life incident where Red Bull Racing performed a miraculous repair on Max Verstappen’s car in Hungary,  turning a potential disaster into a podium finish.
 
+## Key takeaways
+
+- Act decisively with limited information: Red Bull chose to repair Max Verstappen's crashed car on the grid within minutes, before any mechanic had even seen the damage.
+- Clear, calm communication of the right information to the right people at the right time prevents confusion and speeds up incident resolution.
+- Define and rehearse incident processes before incidents happen, and build composure through simulations such as game days and chaos engineering.
+- Incident response is teamwork: diverse skills, shared responsibility and strong technical proficiency let a team fix problems faster than any individual.
+- Start with blameless postmortems that dig into why an incident happened, and review successes as well as failures, as F1 teams famously do.
+
 ## How to cite this talk
 
 Ricardo Castro, "What Can We Learn from Formula 1 Incident Management", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Ricardo_Castro_what_can_we

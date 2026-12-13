@@ -13,6 +13,14 @@ This lightning talk focuses on the four golden signals of monitoring that serve 
 
 In this talk we'll explore what the signals are, what they mean for you and your customers, and put what we've learnt into action with monitoring a demo application.
 
+## Key takeaways
+
+- The four golden signals, latency, traffic, errors and saturation, give a focused starting point for actionable alerts instead of paging on every host metric, as old Nagios setups did.
+- Track latency of successful and failed requests separately, because a broken backend can return errors quickly and make latency graphs look misleadingly good.
+- Errors include implicit failures: a request slower than the SLO threshold or an HTTP 200 serving the wrong content should count as an error too.
+- Measure saturation on the most constrained resource, such as disk I/O queue depth for a database, or set static limits from load testing, like 500 requests per second, and alert as traffic approaches them.
+- A Grafana dashboard with Nginx request rate, status codes, a Prometheus latency histogram as a heat map and CPU per component showed a bot hammering the frontend while the backend stayed idle.
+
 ## How to cite this talk
 
 Michael McAllister, "Four Golden Signals: Monitoring the health of your service", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Michael_McAllister_four_golden_signals_monitoring_health_service

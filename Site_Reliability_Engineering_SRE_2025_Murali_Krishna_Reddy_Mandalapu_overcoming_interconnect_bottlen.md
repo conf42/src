@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=32JsOcwb-mY
 
 Unlock GPU-accelerated HPC systems' full potential! Tackle interconnect bottlenecks with RDMA & advanced topologies. Explore how hardware & software innovations drive exascale performance and the future of ultra-low-latency, high-bandwidth interconnects.
 
+## Key takeaways
+
+- GPU compute capacity grows three to four times faster per hardware generation than interconnect bandwidth, so interconnect latency and congestion can eat 30 to 50% of execution time.
+- Fat tree, 3D torus and dragonfly topologies trade off bisection bandwidth, wiring complexity and cost; dragonfly minimizes network diameter with high-radix routers.
+- RDMA bypasses the CPU for direct memory-to-memory transfers, cutting end-to-end latency by up to 55% and reaching 97% protocol efficiency for medium-sized messages.
+- Frontier gained 24.8% from dynamic adaptive routing on Slingshot with a dragonfly topology, while NVIDIA Selene relies on 200 Gb/s InfiniBand HDR, RDMA and NCCL tuning.
+- Profile application communication patterns first, then choose a topology that fits the workload and tune collective operations for that specific network.
+
 ## How to cite this talk
 
 Murali Krishna Reddy Mandalapu, "Overcoming Interconnect Bottlenecks in GPU-Accelerated HPC Clusters for Scalable Exascale Performance", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Murali_Krishna_Reddy_Mandalapu_overcoming_interconnect_bottlen

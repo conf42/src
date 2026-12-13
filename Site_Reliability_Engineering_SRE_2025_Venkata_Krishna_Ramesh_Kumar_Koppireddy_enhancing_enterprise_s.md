@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=U2RdHKTx8z4
 
 Unlock the future of cybersecurity with AI! Leverage automation, real-time threat detection, and proactive defense strategies to transform your security. Build resilient, efficient infrastructures that stay ahead of evolving threats. Secure your future today!
 
+## Key takeaways
+
+- Build AI security in layers: data collection feeding ML anomaly detection, automated incident response through orchestration, and predictive defense on top, combined with zero trust.
+- Behavioral baselines let AI flag logins from an unusual country or at 3 AM for an employee who normally works eight to five, even before an attack happens.
+- Prioritize vulnerabilities by exploitability, attacker behavior and asset criticality instead of CVSS scores alone, such as deprioritizing flaws only exploitable from inside the network.
+- Continuously monitor configurations against NIST, PCI DSS, HIPAA and ISO 27001, detect drift and generate audit documentation automatically.
+- Just-in-time remediation applies temporary access controls, adaptive boundaries and on-demand isolation only when risk rises, shrinking the attack surface in cloud environments.
+
 ## How to cite this talk
 
 Venkata Krishna Ramesh Kumar Koppireddy, "Enhancing Enterprise Security with AI: A Strategic Framework for Automation and Threat Management", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Venkata_Krishna_Ramesh_Kumar_Koppireddy_enhancing_enterprise_s

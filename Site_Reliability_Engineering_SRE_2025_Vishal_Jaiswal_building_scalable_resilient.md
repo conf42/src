@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Xe2Yc-CH2Js
 
 Unlock predictive analytics in healthcare with scalable, resilient data warehouses! Discover how SRE principles boost operational efficiency, enhance patient care, and ensure high availability. Learn to optimize performance, security, and integration for the future of healthcare data.
 
+## Key takeaways
+
+- A healthcare predictive analytics warehouse works best as layers: an ingestion layer for streaming monitoring data and batch records, a storage layer, and an analytics layer for ML models.
+- Star-schema dimensional models keep sub-second responses for most analytical queries even across three to five years of patient history.
+- Unstructured clinical content makes up roughly two thirds of healthcare data, so pair a flexible JSON document store with structured tables linked by reference pointers.
+- Partitioning by time pays off because time-series queries are most of the healthcare analytical workload, cutting their execution time by around 60%.
+- Tier storage by access need: in-memory hot data for real-time monitoring and emergencies, SSD warm data for 30 to 90 days of history, and encrypted cloud archive for compliance records.
+
 ## How to cite this talk
 
 Vishal Jaiswal, "Building Scalable, Resilient Predictive Analytics Data Warehouses in Healthcare: SRE Focus", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Vishal_Jaiswal_building_scalable_resilient

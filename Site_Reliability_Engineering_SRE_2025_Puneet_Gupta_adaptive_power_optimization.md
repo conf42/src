@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=orlZ0ZybIXE
 
 Power inefficiencies can hinder battery-operated chip designs. What if power calculations adapted in real time for precision and reliability? This talk reveals a data-driven approach to optimize power distribution, cut failures, and enhance efficiency—automating smarter, scalable chip design!
 
+## Key takeaways
+
+- Static power estimates made at architecture time drift as RTL, area, load capacitance and cell choices change; leaky LVT or ULVT cells used to close area can quietly raise power.
+- Recalculate power adaptively at each milestone, from architecture and RTL through physical design to sign-off, refining statistical estimates with real toggle files and parasitics.
+- Track input quality per stage, for example aiming for about 95 to 100% toggle-rate annotation and 85 to 100% parasitic completeness by place and route.
+- Automate the flow to use FSDB activity files when they exist, fall back to pessimistic toggle rates when not, and flag missing inputs back to the owning team.
+- Accurate power numbers and a calibrated power network delivered 37% power savings, 42% better performance efficiency without area penalty, and 2.8 times longer battery life.
+
 ## How to cite this talk
 
 Puneet Gupta, "Adaptive Power Optimization: Enhancing Efficiency and Reliability in Battery-Operated Chip Design", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Puneet_Gupta_adaptive_power_optimization

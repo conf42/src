@@ -14,6 +14,14 @@ From an SRE perspective, the presentation focuses on the architectural foundatio
 
 Accessibility and inclusivity are treated as reliability concerns, with ADA-compliant design and multilingual localization ensuring consistent service quality across diverse user populations. Attendees will gain practical insights into designing and operating mobile ecosystems that balance AI personalization with compliance, observability, and scalability—demonstrating how reliability engineering directly enables both clinical impact and commercial performance.
 
+## Key takeaways
+
+- Domain-scoped microservices with circuit breakers and bulkheads kept the platform serving users when a pharmacy partner API failed, with errors detected in about 30 seconds and traffic moved to a backup partner.
+- Every AI feature needs a tested fallback: when the refill prediction model failed and returned nothing, it was worse than a simple rule-based reminder, so ML predictions now fall back to rules and fixed intervals.
+- Keep health and commerce data on separate encrypted pipelines and database clusters with their own audit logs, which let one incident be scoped to the commerce side in hours instead of days.
+- Outcome SLIs such as a 95% refill completion rate and accessibility task success caught problems 30 to 60 minutes before operational metrics did.
+- Treat localization as code with review and staging gates: a date format mismatch once sent prescription reminders on the wrong day, fixed by standardizing on ISO 8601.
+
 ## How to cite this talk
 
 Dipta Rakshit, "Building Reliable AI-Driven Mobile Platforms for Healthcare and Commerce", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Dipta_Rakshit_building_reliable_driven

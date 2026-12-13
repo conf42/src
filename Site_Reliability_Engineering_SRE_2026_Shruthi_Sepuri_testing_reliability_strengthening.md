@@ -20,6 +20,14 @@ The presentation outlines practical methods to:
 
 Using real-world enterprise scenarios, this talk provides a structured yet accessible approach for engineers and QA professionals seeking to extend testing practices into sustained production reliability. Attendees will gain a foundational understanding of how reliability engineering can enhance governance, reduce compliance exposure, and support resilient operations in regulated systems.
 
+## Key takeaways
+
+- A regulated system can show 99.99% uptime and green dashboards while a rule misconfiguration silently changes approval thresholds and no infrastructure alert ever fires.
+- Add workflow-level reliability indicators alongside uptime and latency: decision accuracy rate, approval and rejection anomalies, compliance field completion, and rule execution correctness.
+- Replay production-representative synthetic transactions continuously against live rule engines, and compare rule outputs to expected baselines after every deployment.
+- Alert on statistical deviation in automated decision outcomes, because the first sign of a problem is often a strange approval pattern rather than a 500 error.
+- Feed real production decision distributions back into testing to update expected thresholds and validate rule changes before they are deployed.
+
 ## How to cite this talk
 
 Shruthi Sepuri, "From Testing to Reliability: Strengthening Regulated Production Systems", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Shruthi_Sepuri_testing_reliability_strengthening

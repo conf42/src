@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=2keh5BniAes
 
 In this talk I describe how functional programming patterns and conditional compilation in Rust can result in the same code being compiled to both native and wasm targets. This has applications in some blockchain-powered software because smart contracts can be reused as indexers.
 
+## Key takeaways
+
+- Indexers keep a query-optimized view of blockchain state, such as reverse token lookups, because querying a decentralized RPC is slow and only eventually consistent.
+- Sharing one codebase between a smart contract and its indexer cuts maintenance and lets the indexer simulate full transactions off-chain for low-latency error feedback.
+- Keep conditional compilation minimal by putting platform effects like storage behind a trait and writing business logic generic over it, so the same code compiles to Wasm and native.
+- Aurora's EVM contract on NEAR implements its storage trait with host functions in Wasm and with RocksDB plus an in-memory diff in the indexer, enabling historical and uncommitted simulations.
+- Effects such as environment data and asynchronous cross-contract promises become traits too, with no-op implementations on the indexer side, which also makes logic testable with in-memory mocks.
+
 ## How to cite this talk
 
 Michael Birch, "Turning smart contracts into indexers with cross-compilation in Rust", Conf42 Rustlang 2023, August 24 2023. https://www.conf42.com/Rustlang_2023_Michael_Birch_smart_contracts_indexers_crosscompilation

@@ -12,6 +12,14 @@ Imagine a world where outages are a myth. Where a failure occurs, but there is n
 
 In this 101 talk, I will share the basics every team should know to start their reliability journey off on the right foot.
 
+## Key takeaways
+
+- Only accept extra complexity when it brings an order-of-magnitude improvement; for incremental gains, the side effects of a more complex system usually outweigh the benefit.
+- Test redundancy by asking whether you are comfortable bringing down a host, a zone or a region, starting with a single host and graduating to a full zone or data center.
+- Shed load you cannot complete and use circuit breakers on dependencies, so consumers fail fast and your service can gracefully degrade instead of waiting on a failing call.
+- Find out which dependencies are truly critical by failing them on purpose, turning as many critical failures as possible into non-critical ones, such as hiding a recommendation service.
+- Composing services lowers availability, so a four-nines service built on three-nines dependencies will disappoint, and recovery mechanisms that are never exercised will likely fail when needed.
+
 ## How to cite this talk
 
 Kolton Andrus, "Reliability 101", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Kolton_Andrus_reliability_101

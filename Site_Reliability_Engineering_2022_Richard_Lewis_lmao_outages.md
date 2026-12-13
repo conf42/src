@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=cxMG6lfwjKo
 
 This short fast pace talk is aimed towards those who might be on pager duty. Richard will cover the four things that will help you survive any outage nightmare. Cause when your company has an outage no need to sweat just remember to LMAO and you’ll get through it.
 
+## Key takeaways
+
+- LMAO stands for logs, metrics, alerts and an observability tool, the four things a team needs in place to get through outages calmly.
+- Split alerts into pages for critical events like a site being offline and tickets for issues like a disk at 80% full, and replace recurring alerts with auto scaling or self-healing runbooks.
+- Never leave one person on call around the clock; spread rotations across the team, or burnout will drive them out along with their tribal knowledge.
+- Keep one playbook per application, reachable even if your SSO provider is down, with dashboard links, golden signal norms, past postmortems and escalation contacts for cloud and third-party providers.
+- Run readiness drills and chaos engineering experiments, hold postmortems within a day of an outage, and date your documents so stale ones stand out.
+
 ## How to cite this talk
 
 Richard Lewis, "LMAO Helps During Outages", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Richard_Lewis_lmao_outages

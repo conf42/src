@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=mdnELawhXaM
 
 Discover how Rust's memory safety prevents AI bias at compile-time! Learn to build ethical AI systems that are 70% more compliant with privacy laws. From zero-cost abstractions to fairness guarantees—see how Rust revolutionizes responsible AI. Code demos included
 
+## Key takeaways
+
+- GDPR, CCPA and the EU AI Act require clear consent, a right to refuse and proof that AI behaves properly, so privacy rules are best enforced in the code rather than added later.
+- Differential privacy, homomorphic encryption, secure multi-party computation and federated learning let CRM AI learn from customer data without exposing who the customers are.
+- AI copies past patterns, so a lead scoring model may keep favoring big cities and a chatbot may answer English faster than Spanish; bias metrics and fairness rules must be monitored continuously.
+- Explainability works at three levels: local (why this lead scored 92), global (what drives sales overall) and counterfactual (whether one more support ticket would change a churn prediction).
+- A Rust CRM recommendation engine combining federated learning, differential privacy, fairness rules and explanations reached full GDPR and CCPA compliance and 27% higher customer trust scores.
+
 ## How to cite this talk
 
 Ketankumar Patel, "Building Ethical AI in Rust: A Framework for Trust and Performance", Conf42 Rustlang 2025, August 21 2025. https://www.conf42.com/Rustlang_2025_Ketankumar_Patel_memory_safety_zero

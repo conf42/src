@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=5ft35itbye0
 
 Short talk refresher for those who work within Enterprises and large organizations. The end goal of the talk will be to mitigate the organizational issues with the SRE and the DevOps cultural practices to foster a collaborative workplace. A collaborative environment = highly efficient systems!
 
+## Key takeaways
+
+- Practices such as separation of duties and least privilege from ISO 27001 are sound security policy but split developers and operators into groups with opposing incentives of velocity and stability.
+- Undocumented gray areas between teams are unowned risks, and with around 70% of outages caused by changes, uncoordinated change between upstream and downstream teams almost guarantees incidents.
+- Start with a blameless culture that fixes processes rather than people, rewards curiosity and learning, and stops celebrating heroic recoveries.
+- Agree on shared metrics, change management rules and joint documentation and roadmaps, and revisit these agreements after every reorganization.
+- Prefer two-way channels like chat threads over tickets and email for collaboration, and align maintenance windows so dependent teams do not cause downtime on three different days of one week.
+
 ## How to cite this talk
 
 Saurabh Bangad, "Divided by responsibilities united by the DevOps and SRE cultures!", Conf42 Site Reliability Engineering 2023, May 4 2023. https://www.conf42.com/Site_Reliability_Engineering_2023_Saurabh_Bangad_divided_responsibilities_united_devops__cultures

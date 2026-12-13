@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=BdD8RcNayps
 
 There are so many programming languages out there, yet i felt need for writing another one, specially for catering Testing needs. And then I chose rust which I had no idea about. And it turned out as successful choice as the language is being consumed for testing needs by my past clients.
 
+## Key takeaways
+
+- Journey turns repetitive testing chores into parameterized commands: any value the script does not know, such as a to-do title, is asked from the person running it at runtime.
+- A first Java version driven by folder conventions and config files was hard to author and required a specific Java install, prompting a rewrite as a code-driven language producing native binaries.
+- Rust was chosen over C++ and Go because it enforces memory safety through the borrow checker, has no garbage collector to skew load tests, and produces cross-platform executables.
+- The implementation uses nom for parsing, Tokio as async runtime, hyper for servers, serde for serialization, clap for the CLI, and async-trait and async-recursion for async code.
+- Beyond test data, the language grew service virtualization for ten-plus third-party systems, direct database seeding and WebSocket load testing, guarded by 263 unit, integration and end-to-end tests.
+
 ## How to cite this talk
 
 Atmaram Naik, "A journey of Journey Programming Language written in Rust by Tester", Conf42 Rustlang 2023, August 24 2023. https://www.conf42.com/Rustlang_2023_Atmaram_Naik_journey_programming_tester

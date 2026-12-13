@@ -10,6 +10,14 @@ While handling an incident, have you ever wished you could simply ask questions 
 
 As SREs, we know every second counts during an incident. So, what if we could skip over the complex queries and multiple dashboards to quick insights?  I set out to answer the simple question: “What if you could chat with your monitoring metrics?” In this presentation, I will be sharing what I learnt working building an open source project that allows you to do just that!
 
+## Key takeaways
+
+- PromChat turns a natural language question into PromQL with an LLM, runs it against Prometheus via tool calling, and explains the result back in natural language.
+- Sending the Prometheus metadata API output, with metric names, types and help text, as context lets an off-the-shelf LLM write valid PromQL without fine-tuning.
+- One-shot prompting with an example of the expected output stops the LLM from wrapping queries in extra text that Prometheus cannot parse.
+- Gemini 1.5 Flash produced a valid but empty latency query, while the Gemini 2.0 Flash Thinking model wrote a correct histogram rate query and found the endpoint with 500 errors.
+- Answer quality depends on metric documentation: add help text explaining values and labels, and ask questions with an explicit timeframe for consistent results.
+
 ## How to cite this talk
 
 David Asamu, "AI in SRE: Unlocking Prometheus Insights with Natural Language", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_David_Asamu_ai_sre_prometheus_nl

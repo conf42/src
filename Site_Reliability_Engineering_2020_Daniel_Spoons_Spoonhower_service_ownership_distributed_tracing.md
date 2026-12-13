@@ -10,6 +10,14 @@ While many organizations are rolling out Kubernetes, breaking up their monoliths
 
 In this talk, I’ll cover how distributed tracing can serve as the backbone of service ownership. For SRE teams that are setting standards for their organizations, it can help drive things like documentation, communication, on-call processes, and SLOs by providing a single source of truth for what’s happening across the entire application. For embedded SRE teams, it can also accelerate root cause analysis and make alerts more actionable by showing developers what’s changed – even if that change was a dozen services away. Throughout the talk, I’ll use examples drawn from more than a decade of experience with SRE teams in organizations big and small.
 
+## Key takeaways
+
+- Kubernetes and DevOps give each team control of its own service, but teams stay responsible for latency caused by dependencies they cannot roll back; service ownership closes that gap with accountability plus agency.
+- Keep service documentation in one templated, machine-readable place and make it required for the deploy pipeline, but generate service dependency maps from traces instead of asking humans to maintain them.
+- Zalando routes pages by walking traces from the alerting service down through dependencies with errors until it finds the deepest failing services, then pages those teams first.
+- An SLO has three parts: the indicator such as p99 latency, the threshold, and an evaluation window like the last five minutes, so everyone measures it the same way.
+- Derive internal SLOs from real traces: if service B calls C twice in series to meet a 5 second p99, C needs roughly a 2.5 second bound at about the 99.5th percentile.
+
 ## How to cite this talk
 
 Daniel "Spoons" Spoonhower, "Driving Service Ownership with Distributed Tracing", Conf42 Site Reliability Engineering 2020, August 27 2020. https://www.conf42.com/Site_Reliability_Engineering_2020_Daniel_Spoons_Spoonhower_service_ownership_distributed_tracing

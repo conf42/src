@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=PlEt2TaUJUU
 
 Unlock the future of SaaS by migrating from monolithic apps to scalable, cost-efficient serverless architectures on AWS! Discover how serverless microservices, AWS Lambda, and event-driven models can boost agility, cut costs by up to 60%, and accelerate your development cycles.
 
+## Key takeaways
+
+- Organizations migrating from monoliths to serverless typically report 30 to 60% lower operational costs and about 40% higher developer productivity.
+- Decompose monoliths by business domain rather than technical layer, using domain-driven design and event storming to find service boundaries.
+- Extract services incrementally with the strangler pattern, starting with high-value, low-risk components, behind versioned OpenAPI contracts.
+- Combine AWS Lambda with Aurora Serverless, API Gateway, EventBridge, S3 and CloudWatch, and deploy through CloudFormation or the Serverless Framework with canary releases.
+- Secure each Lambda function with its own least-privilege IAM role, keep secrets in AWS Secrets Manager with rotation, and validate input at API Gateway.
+
 ## How to cite this talk
 
 Srikar Kompella, "Transforming SaaS with Serverless Architectures: A Data-Driven Approach to Migrating from Monoliths to AWS Cloud Microservices", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Srikar_Kompella_transforming_saas_serverless

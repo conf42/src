@@ -14,6 +14,14 @@ The framework incorporates explicit reliability feedback loops. Expert correctio
 
 Attendees will gain architectural insights into designing AI-driven support systems that scale across enterprise environments while maintaining operational integrity, governance, and trust.
 
+## Key takeaways
+
+- API support fails in two ways: stale static documentation that leads developers into production misconfigurations, and ungrounded LLM chatbots that confidently describe API behavior that does not exist.
+- Build a federated retrieval layer over API docs, versioned changelogs, incident reports and curated FAQs, tagging each source with version and last-verified date, and combine dense embeddings with sparse keyword search for exact error codes.
+- The agent produces a provisional answer with evidence and a low, medium or high confidence score; nothing reaches the developer until an API owner approves, edits or rejects it, for example in Microsoft Teams.
+- Every expert correction becomes a labeled training signal for re-ranking and the knowledge base, so confidence rises and the expert review burden falls as the system earns autonomy.
+- Start by auditing three months of support tickets for the top 10 recurring errors, and get retrieval right first, measured with precision at K and mean reciprocal rank, before adding the LLM layer.
+
 ## How to cite this talk
 
 Vishal Shah, "Reliable API Support: Human-in-the-Loop Agentic RAG for SRE", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Vishal_Shah_reliable_support_human

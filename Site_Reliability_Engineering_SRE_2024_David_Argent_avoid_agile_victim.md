@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=_eWEfXOs51M
 
 Agile's planning cycles can easily emphasize short-term deliverables at the expense of long-term success. Take a tour of how to avoid running into that major pitfall, and get the benefits of Agile without sacrificing your long-term vision.
 
+## Key takeaways
+
+- Agile is a set of principles, not a methodology, and prioritising working software and responding to change does not remove the need for long-term planning.
+- Define success up front: what makes people use the product, what drives them away, and what would make you stop developing it.
+- Do not design for more reliability or performance than needed, since each extra nine costs roughly an order of magnitude more.
+- Plan for failure, including cold starts from a complete outage with cold caches, degraded modes that still serve some traffic, and automated responses to bad deployments.
+- Treat monitoring, runbooks, documentation, SLOs and deployment tools as deliverables in the backlog, and consider a release sprint with game days before a major release.
+
 ## How to cite this talk
 
 David Argent, "How to Avoid Being an Agile Victim", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_David_Argent_avoid_agile_victim

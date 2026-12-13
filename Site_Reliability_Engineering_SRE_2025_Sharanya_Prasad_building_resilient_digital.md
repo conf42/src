@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ng47D7y57PQ
 
 Unlock the power of converging networking & security to build resilient infrastructures. Discover how SDN, SASE, & Zero Trust streamline operations, reduce risks, and accelerate incident response, empowering your organization to stay secure & innovative in a digital-first world!
 
+## Key takeaways
+
+- Unifying networking and security teams and tools is linked to a 15% reduction in breach costs and faster containment, such as automatically segmenting spreading ransomware.
+- Software-defined networking, SASE and zero trust architecture together form the backbone of a converged infrastructure, with identity becoming the security control plane.
+- Convergence climbs from siloed operations to common tools, then aligned processes, and finally integrated teams, because people and processes matter more than tools.
+- Only 24% of IT professionals are proficient in both networking and security, so skills gaps, legacy systems and organizational resistance must be planned for explicitly.
+- A global bank cut threat detection from hours to minutes by rolling out SASE with integrated SD-WAN and a joint network operations center for both teams.
+
 ## How to cite this talk
 
 Sharanya Prasad, "Building Resilient Digital Infrastructures: Integrating Networking and Security for Agile, Secure Operations", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sharanya_Prasad_building_resilient_digital

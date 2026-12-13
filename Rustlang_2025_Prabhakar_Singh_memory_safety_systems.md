@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=O78C-GDKd-s
 
 Rust shields billion-dollar gig platforms from fraud attacks processing thousands of AI decisions per minute. Discover battle-tested architectures where memory safety meets machine learning. Learn patterns that eliminate costly bugs in mission-critical systems.
 
+## Key takeaways
+
+- Gig platform fraud checks must finish in milliseconds because payouts are instant and a slow approval loses the order, while account takeover, synthetic identities, collusion and GPS spoofing change weekly.
+- In a food delivery benchmark, Rust reached 93% of C++ speed, ran 6.2 times faster than Java and kept P99 latency under 35 ms.
+- The detection pipeline stacks five layers: Tokio stream processing, rule-based pattern matching, statistical anomaly detection, Candle ML classification on CUDA and petgraph graph analysis.
+- Candle runs PyTorch or ONNX models in pure Rust on CUDA or Metal, so production inference needs no Python, no GIL and no cross-language overhead.
+- Graph analysis with petgraph caught a ring of 32 drivers and 18 customers faking orders that standard ML missed, and a ride sharing migration cut fraud losses by 87%.
+
 ## How to cite this talk
 
 Prabhakar Singh, "Building Real-Time AI Fraud Prevention Systems for Gig Platforms in Rust", Conf42 Rustlang 2025, August 21 2025. https://www.conf42.com/Rustlang_2025_Prabhakar_Singh_memory_safety_systems

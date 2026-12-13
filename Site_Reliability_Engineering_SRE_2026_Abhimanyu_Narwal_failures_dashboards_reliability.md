@@ -12,6 +12,14 @@ Using anonymized examples, we revisit familiar SRE practices and show how they a
 
 Attendees will gain practical strategies for defining meaningful SLIs and SLOs, understanding 'silent' failure modes, and designing systems that fail visibly and explain themselves under pressure.
 
+## Key takeaways
+
+- The four golden signals can all look healthy while a silently failed telemetry agent drops logs, as when a gateway counted 100,000 events but the analysis view showed only 90,000.
+- Measure workflow latency, the time from an event entering ingestion to a human confidently acting on it, and track its P50 and P95 instead of only API response time.
+- Compare event counts across pipeline stages against explicit expected lag windows, for example tolerating 2% divergence for five minutes but alerting on 10% for an hour.
+- Inject a known-good synthetic canary event continuously and verify it at every stage to prove the workflow produces observable, trustworthy output end to end.
+- Treat partial degradation as a first-class state the UI shows, and measure human friction such as repeated queries, escalations and reopen rates as a real error rate.
+
 ## How to cite this talk
 
 Abhimanyu Narwal, "The Failures You Don’t See on Dashboards - A reliability case study in workflow latency and response time", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Abhimanyu_Narwal_failures_dashboards_reliability

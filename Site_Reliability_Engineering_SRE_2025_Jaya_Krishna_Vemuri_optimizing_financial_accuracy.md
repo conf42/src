@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=eID6oWAWJNQ
 
 Optimize financial data accuracy in investment banking! Cloud-powered reconciliation cuts errors, automates compliance, and scales effortlessly. Top firms reduced manual effort by 75% & costs by 40% while boosting accuracy. Join us to transform financial data integrity!
 
+## Key takeaways
+
+- Traditional reconciliation suffers from manual matching, human error, siloed legacy systems and batch data delays, which together raise the risk of failed audits.
+- A cloud reconciliation architecture has four layers: API-based data ingestion, an ETL transformation engine, a rules-driven matching engine, and reporting and analytics.
+- Automated matching against bank, custodian and ledger records with real-time synchronization cut exception handling time from about six hours to 18 minutes.
+- Microservices with independent scaling and active configurations across several regions give reconciliation platforms high availability and disaster recovery.
+- Immutable audit trails with long retention give regulators instant access, while automated regulatory reporting reduces compliance cost.
+
 ## How to cite this talk
 
 Jaya Krishna Vemuri, "Optimizing Financial Accuracy: Cloud-Driven Reconciliation for Scalable and Resilient Investment Banking", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Jaya_Krishna_Vemuri_optimizing_financial_accuracy

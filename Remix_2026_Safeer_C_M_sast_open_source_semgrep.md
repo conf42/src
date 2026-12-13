@@ -12,6 +12,14 @@ On that foundation, we will start with Semgrep (semgrep.dev), a fast, open-sourc
 
 Attendees leave with a clear mental model of how SAST works and a practical, open-source starting point to add precise, maintainable code checks to their DevSecOps workflows.
 
+## Key takeaways
+
+- SAST parses source code into tokens and an Abstract Syntax Tree, then applies rules with control-flow and data-flow analysis, so differently formatted but equivalent statements match the same pattern.
+- Semgrep rules are YAML files with an id, a code-like pattern, a message, languages and severity, and metadata such as CWE links, so developers can review them without learning a complex DSL.
+- Combine patterns with pattern-either, patterns, pattern-not and pattern-inside, and use metavariables with metavariable-regex to flag cases like string-built SQL queries or hardcoded AWS access keys.
+- Start with the 3,000-plus community rules via semgrep --config=auto, which covers OWASP Top 10 and common CWEs, then fork and tweak rules for local coding standards.
+- Roll Semgrep out across the IDE, pre-commit hooks and CI with soft fails first, SARIF output for reporting, baseline scans focused on new issues and a small rule set to avoid alert fatigue.
+
 ## How to cite this talk
 
 Safeer C M, "Understanding SAST Foundations with Open-Source Semgrep", Conf42 Remix 2026, August 20 2026. https://www.conf42.com/Remix_2026_Safeer_C_M_sast_open_source_semgrep

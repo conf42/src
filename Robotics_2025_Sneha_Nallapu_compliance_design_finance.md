@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=zJ216IULjYs
 
 Robotics in finance is under mounting regulatory pressure. Learn how compliance-by-design powered by audit trails, bi-temporal data, and adaptive workflows transforms compliance from a burden into a structural advantage for resilient automation.
 
+## Key takeaways
+
+- Compliance-by-design treats regulation as a structural architecture principle, like security or scalability, instead of controls bolted on after each new rule.
+- Event sourcing keeps every change as an immutable, append-only event with replayable history, giving regulators full traceability and non-repudiation.
+- Bitemporal data models track both when something happened and when the system learned of it, so reality can be reconstructed at any point even after corrections.
+- Graph-based lineage maps data flow across microservices so a reported number can be traced back to its source, while CQRS separates rule-enforcing writes from audit-optimized reads.
+- Attribute-based access control evaluates user attributes, data sensitivity and context in real time, and adoption should be phased: assess gaps, design, pilot one domain, then scale.
+
 ## How to cite this talk
 
 Sneha Nallapu, "Demystifying Compliance-by-Design: Architecting Regulatory-Resilient Robotics and Financial Systems", Conf42 Robotics 2025, November 20 2025. https://www.conf42.com/Robotics_2025_Sneha_Nallapu_compliance_design_finance

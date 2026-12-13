@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=SvF9KxT0C4c
 
 Unlock the future of mobile payments! Explore the breakthroughs in security, scalability, and reliability driving global adoption. Learn how platforms like Apple Pay and UPI are reshaping commerce, and discover the challenges and innovations shaping the future of FinTech on a global scale.
 
+## Key takeaways
+
+- Digital wallets such as Apple Pay replace the card number with a device-bound token from a token service provider, with the token-to-card mapping kept in a token vault.
+- A wallet payment flows from NFC or online checkout through the merchant gateway and card network to the issuer for authorization, while settlement and payout to the merchant happen later via the acquirer.
+- Prevent duplicate charges with an idempotency key stored alongside transaction state, a deduplication window, retries with exponential backoff, and disabling the pay button after one click.
+- Message queues with dead letter queues absorb traffic spikes, and webhooks, registered once and retried on failure, are more reliable than per-request callbacks for payment status updates.
+- Define payment SLOs on transaction success rate, processing latency and uptime, and forecast capacity for peaks like Black Friday.
+
 ## How to cite this talk
 
 Likhit Mada, "Technical deep dive of Mobile Payment Systems and its Rise", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Likhit_Mada_evolution_mobile_payment

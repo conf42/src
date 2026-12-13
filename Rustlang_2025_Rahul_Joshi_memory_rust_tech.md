@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=_ik05WKiMnE
 
 See how Rust is crushing JVM performance in data processing! Learn why Apache Arrow, DataFusion & modern lakehouses choose Rust, and discover practical ways to build blazing-fast, memory-safe data infrastructure.
 
+## Key takeaways
+
+- Hadoop-era JVM processing paid for 12 to 16 bytes of object overhead per instance, serialization between map and reduce tasks, and unpredictable garbage collection pauses of several seconds.
+- Cloud warehouses such as Snowflake and Redshift stored data in proprietary formats, causing vendor lock-in, egress costs, coupled storage and compute, and weak support for machine learning.
+- Lakehouses use open table formats such as Delta Lake, Iceberg and Hudi on object storage, giving ACID transactions, schema evolution and time travel with storage and compute scaled separately.
+- Rust-native Apache Arrow, DataFusion, Parquet-rs, Lance and Polars let engines read Delta and Iceberg tables without Spark, with benchmarks showing Polars using 85% less memory than pandas on 100 GB.
+- Start by replacing known bottlenecks such as high-throughput ingestion, ML feature engineering or interactive SQL with Rust services or Python and JVM extensions before considering a full rewrite.
+
 ## How to cite this talk
 
 Rahul Joshi, "Rust-Powered Data Lakes: Building High-Performance Infrastructure for the Modern Lakehouse Era", Conf42 Rustlang 2025, August 21 2025. https://www.conf42.com/Rustlang_2025_Rahul_Joshi_memory_rust_tech

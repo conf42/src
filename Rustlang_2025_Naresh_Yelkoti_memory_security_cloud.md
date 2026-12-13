@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=16Tc0QrLz-I
 
 Watch Rust eliminate ENTIRE vulnerability classes! See live demos of security scanners 10x faster than Python, processing 1000+ containers/min. Learn how Discord & Cloudflare use Rust to catch bugs others miss. Zero crashes, maximum speed, bulletproof security.
 
+## Key takeaways
+
+- Many security tools are written in C or C++, so the scanners meant to protect systems can add memory safety vulnerabilities themselves; Rust removes that risk at compile time.
+- The syn and proc-macro2 crates make it practical to build static analysis tools that flag patterns such as SQL injection and block insecure commits before they reach the repository.
+- A Rust container scanner uses zero-copy parsing with the bytes crate, Rayon for parallel layer scanning and Tokio for async reporting, and blocks images with critical CVEs before they reach the registry.
+- The ring and rustls crates give memory-safe artifact signing and verification against supply chain attacks, avoiding the pitfalls of C-based OpenSSL.
+- Bring Rust tools in gradually through pre-commit hooks, CI jobs, Kubernetes admission controllers and API gateway middleware, starting with cargo audit for dependency scanning.
+
 ## How to cite this talk
 
 Naresh Yelkoti, "Rust-Powered Security Pipelines: Building Memory-Safe DevSecOps at Enterprise Scale", Conf42 Rustlang 2025, August 21 2025. https://www.conf42.com/Rustlang_2025_Naresh_Yelkoti_memory_security_cloud

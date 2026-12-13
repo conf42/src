@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=vvnI3mtHQVc
 
 This talk shares the secrets of observability with React and Node.js! We will discuss practical strategies for debugging, monitoring performance, and delivering seamless user experiences. The session will end with tips for reforming your dev workflow and ensuring your apps run flawlessly.
 
+## Key takeaways
+
+- Treating the React front end and Node.js backend as separate systems hides their interactions, so a slow page cannot be traced to rendering, network, server or database.
+- Propagate a trace ID from each user action into backend requests with W3C traceparent and tracestate headers, using OpenTelemetry for vendor-neutral context propagation.
+- Track user-perceived latency, front-end and backend error rates, end-to-end request latency, throughput, resource utilization and Core Web Vitals on one dashboard.
+- Distributed tracing visualized in Jaeger or Zipkin shows whether a slow API call stalls in the browser, the Node.js handler, a database query or a third-party payment gateway.
+- Alert on correlated signals, such as a front-end error spike together with rising backend latency, and use consistent tagging so telemetry can be filtered and joined.
+
 ## How to cite this talk
 
 Mohit Menghnani, "Unlocking Observability with React & Node.js", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Mohit_Menghnani_unlocking_observability_react

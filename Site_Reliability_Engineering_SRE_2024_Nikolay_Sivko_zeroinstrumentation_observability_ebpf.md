@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=i_VbzftcDvk
 
 Join us as we explore leveraging eBPF for gathering telemetry data like metrics, logs, and traces, enabling efficient troubleshooting of container activities.
 
+## Key takeaways
+
+- Manual OpenTelemetry instrumentation is slow, never finished, and leaves blind spots in legacy and third-party services; eBPF-based agents cover every service without code changes.
+- Prefer kernel tracepoints over kprobes for eBPF programs because tracepoint arguments stay stable across kernel versions, and use maps and perf buffers to keep state and pass data to user space.
+- The open source Coroot node agent tracks TCP connects, retransmissions and OOM kills, and parses protocols such as HTTP, Postgres, gRPC, Redis and Cassandra to build a live service map with latency and errors.
+- Encrypted traffic is captured by hooking OpenSSL and the Go crypto library before encryption, and the kernel verifier plus lossy buffers mean an overloaded agent drops telemetry instead of slowing the system.
+- eBPF traces are individual spans without a propagated trace ID, so combine them with OpenTelemetry traces where possible, and use eBPF-based continuous profiling to explain CPU spikes with flame graphs.
+
 ## How to cite this talk
 
 Nikolay Sivko, "Zero-instrumentation observability based on eBPF", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Nikolay_Sivko_zeroinstrumentation_observability_ebpf

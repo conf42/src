@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=IXu91eoXL1I
 
 Battle-tested JVM patterns → Rust crate design! Learn how Capital One's production library architecture translates: provider interfaces→traits, error handling→Results. Bridge ecosystems & build better Rust libraries!
 
+## Key takeaways
+
+- The provider interface pattern used with dependency injection in the Capital One Spark JMS Connector maps naturally onto Rust traits, which give zero-cost compile-time polymorphism.
+- Keep connection management, acknowledgement strategies, error handlers and configuration validation separate so each piece can be swapped without touching message processing.
+- Translate JVM checked and unchecked exceptions into Rust Result with custom error enums, add context with anyhow and thiserror, and use exhaustive match to handle every case.
+- Testing strategies carry across languages: Mockito becomes mock trait implementations, Testcontainers covers broker integration, and jqwik or QuickTheories become proptest and QuickCheck.
+- Use builder patterns with sensible defaults in both ecosystems, but in Rust push more validation to compile time with the Default trait, typed config structs and const generics.
+
 ## How to cite this talk
 
 Venkata Appalapuram, "Cross-Language Library Design: Lessons from Building JVM Data Connectors That Translate to Rust Crate Development", Conf42 Rustlang 2025, August 21 2025. https://www.conf42.com/Rustlang_2025_Venkata_Appalapuram_systems_architecture_ai

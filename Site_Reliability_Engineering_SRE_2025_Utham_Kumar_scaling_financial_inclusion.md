@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=H-MbxXhcQzg
 
 Discover how SRE transforms payment systems in emerging markets, delivering 99.95% reliability despite unstable networks. Learn practical techniques for scaling financial services to millions of unbanked users while maintaining security and resilience in challenging environments.
 
+## Key takeaways
+
+- Payment systems in emerging markets must survive 2G and 3G networks and hours-long power outages, so they need offline capabilities and local processing that syncs once connectivity returns.
+- Hybrid cloud-edge designs keep transaction success rates at 97% or higher, and distributed tracing, automated remediation, chaos engineering and precise SLOs cut payment failures by over 60%.
+- Set context-adjusted SLOs, such as 97% success in rural zones instead of 99.95%, so teams stay accountable for what they can actually influence.
+- A rural healthcare payments platform using offline-first architecture and regional SLOs raised transaction reliability from 78% to over 99%.
+- Adopt SRE in phases: baseline metrics and simple monitoring first, then distributed tracing and chaos testing, then AI-driven predictive analytics.
+
 ## How to cite this talk
 
 Utham Kumar, "Scaling Financial Inclusion: SRE Practices for High-Performance Payment Systems in Emerging Markets", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Utham_Kumar_scaling_financial_inclusion

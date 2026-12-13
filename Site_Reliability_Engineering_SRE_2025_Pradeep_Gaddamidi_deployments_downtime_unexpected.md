@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=VHlNNDyGC7k
 
 Unlock real-world SRE lessons from enterprise banking to startups! Learn to tackle deployment challenges, avoid cloud misconfigurations, and cut costs. This talk blends engaging stories with technical insights, offering practical takeaways for engineers managing infrastructure efficiently.
 
+## Key takeaways
+
+- Read cloud replication terms before going live: GCS dual-region buckets by default replicate 99.9% of new objects within an hour and all within 12 hours, while turbo replication guarantees 15 minutes.
+- Track certificate expiry with synthetic monitoring in Datadog or the Infinity plugin in Grafana, and after every renewal verify the full chain with SSL Labs or openssl s_client -showcerts.
+- Make logging, log forwarding to a central platform, and disk alerts part of the pre-deployment checklist; Elasticsearch stops ingesting once disk usage hits its watermark.
+- Prefer well-maintained public modules from the Terraform Registry, run plan and apply in CI/CD for peer review, and scan the code with Trivy for misconfigurations and secrets.
+- Pilot tools in a dev environment before production to catch surprises, such as Slack alerting sitting behind a paid tier.
+
 ## How to cite this talk
 
 Pradeep Gaddamidi, "Deployments, Downtime, and Unexpected Fires: An SRE Survival Story", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Pradeep_Gaddamidi_deployments_downtime_unexpected

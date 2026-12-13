@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=poy6W3ULKPA
 
 How we embarked on a platform engineering journey & used a product management mindset to scale to almost every team in Dynatrace.
 
+## Key takeaways
+
+- The hands-on demo platform combined GitLab, Argo CD, Argo Workflows and Argo Rollouts for GitOps, Backstage as the UI, Keptn for DORA metrics, OpenTelemetry, OpenFeature and security scanners, all runnable in a GitHub Codespace.
+- Across Dynatrace, the common platform needs were disposable environments for sales demos, starter templates for new developers, infrastructure provisioning, and reproducible environments for support tickets.
+- Treat the platform as a product with a roadmap, a product manager and outreach to other teams, since time and attention are the currency it competes for.
+- Simple opt-in checkboxes for DORA metrics, security scans and observability, pre-selected by default, guide teams toward best practices without requiring expertise.
+- Keep the platform small because every feature today is a support ticket tomorrow, and build to the Minimal Viable Secure Product checklist unless the system is throwaway and touches no real data.
+
 ## How to cite this talk
 
 Adam Gardner, "The reality of Platform Engineering at Enterprise Scale", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Adam_Gardner_reality_platform_engineering

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=nIf8wXzezNE
 
 Unlock microservices to boost system resilience and efficiency! Learn how companies achieve faster development, reduced costs, and scalability. Discover strategies to optimize distributed systems and elevate your SRE practices—transform your business today!
 
+## Key takeaways
+
+- Microservices rest on service independence, modularity around business capabilities, fault isolation and loose coupling through well-defined APIs.
+- Circuit breakers stop cascading failures, the saga pattern keeps distributed transactions consistent with compensating actions, and an API gateway centralizes routing, auth and rate limits.
+- A luxury e-commerce retailer moved off a monolith with six-week deployment cycles, dropping infrastructure utilization from 87% to 42% and operating costs by 35%.
+- Test microservices in layers: unit tests per service, integration tests across services, contract tests for API stability and chaos tests for resilience.
+- Migrate by analyzing bounded contexts, starting with a non-critical pilot service and replacing monolith functions incrementally with the strangler pattern.
+
 ## How to cite this talk
 
 Suresh Kumar Gundala, "Enhancing System Resilience and Efficiency with Microservices: Practical Applications and Real-World Impact", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Suresh_Kumar_Gundala_enhancing_system_resilience

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=EjX9yS2sxgM
 
 Unlock the secrets to a resilient cloud security posture! Learn how to leverage Infrastructure as Code, AI-driven monitoring, and reactive security to prevent vulnerabilities and automate compliance. Gain practical insights and actionable strategies to protect your cloud environment
 
+## Key takeaways
+
+- Cloud security posture management rests on four pillars: IaC scanning in the pipeline, cloud-native policy validation, runtime remediation and compliance reporting.
+- Scanning infrastructure as code on every pull request, for example with OPA policies, stops misconfigurations before they reach the cloud, where fixing them costs far more.
+- An Azure Policy set to deny, rather than audit, blocks a storage account with minimum TLS 1.0 at deployment and only lets a TLS 1.2 configuration through.
+- GCP organization policy constraints and AWS Service Control Policies enforce the same guardrails, such as blocking public storage access or oversized VM machine types.
+- Event-driven remediation should balance target MTTR against the cost of real-time automation, and security exceptions need documented risk acceptance and scope monitoring.
+
 ## How to cite this talk
 
 Santosh Bompally, "A Comprehensive Approach to Cloud Security Posture Management: Integrating Infrastructure as Code, AI-Driven Monitoring, and Reactive Security", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Santosh_Bompally_comprehensive_approach_cloud

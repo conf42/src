@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=anVYWRi7JL8
 
 Step into the world of innovation as I unveil our SRE team's strategy for Cisco's 'Resource Connector.' Witness how we integrate GitHub Actions, Packer, Ansible, Python, Golang, and bash, revolutionizing multi-cloud delivery. Real-world examples highlight our commitment to efficiency and reliability.
 
+## Key takeaways
+
+- Cisco's Resource Connector images are built in stages, each in its own repo: a hardened Ubuntu image, a base image with OS upgrades, and a product image per cloud and boot mode such as secure boot or BIOS.
+- GitHub Actions composite actions and reusable workflows act like functions with input and output contracts, keeping each cloud's specifics self-contained so adding a provider does not affect the others.
+- Packer builds the images in parallel, Terraform deploys test environments and its state file enables clean teardown, and agentless Ansible runs both provisioning and tests over SSH.
+- Pinning every version makes builds reproducible and lets a breaking change be traced to a single commit; a change to the hardened stage triggers a full regression run of temporary images across all clouds.
+- The worst-case full rebuild and test takes about 3 hours, and developers can request an ephemeral test VM with SSH access that tears itself down after the time they choose.
+
 ## How to cite this talk
 
 Ederson Brilhante, "Building Secure and Flexible Multi-Cloud Images with Multi-Boot Mode: A Comprehensive CI/CD Approach", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Ederson_Brilhante_building_secure_flexible

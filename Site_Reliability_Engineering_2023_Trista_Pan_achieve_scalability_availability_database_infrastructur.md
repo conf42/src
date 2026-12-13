@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ITLrpJzicPo
 
 This topic will present a solution to distribute your database clusters and make them scalable, elastic, and highly available by governing the traffic among your applications and databases.
 
+## Key takeaways
+
+- Databases need their own reliability indicators beyond latency and throughput, including handling huge data volumes, elastic scaling, data security, backup and recovery, metrics and portable automated deployment.
+- Distributed databases split into computing nodes that accept queries and do global computation and storage nodes that persist data, the same pattern MongoDB and CockroachDB use.
+- Apache ShardingSphere acts as the computing layer in front of existing PostgreSQL or MySQL instances, adding sharding, read/write splitting, encryption and SQL audit without replacing the databases.
+- Choose ShardingSphere-JDBC as a lightweight driver for Java applications, or deploy ShardingSphere-Proxy as a standalone database server for Go, Rust and other languages.
+- DistSQL statements configure the cluster, for example creating a user table sharded by user id with a mod algorithm into four shards, or a random read strategy across three replicas, while ShardingSphere-on-Cloud deploys it on Kubernetes with Helm charts and operators.
+
 ## How to cite this talk
 
 Trista Pan, "How to achieve the scalability, high availability, and elastic ability of your database infrastructure on Kubernetes", Conf42 Site Reliability Engineering 2023, May 4 2023. https://www.conf42.com/Site_Reliability_Engineering_2023_Trista_Pan_achieve_scalability_availability_database_infrastructur

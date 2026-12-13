@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=tp_2ZTXLiM8
 
 I have been on-call numerous times in my current SRE role in the last 5 years, and I understand the true potential of guided automation. With this talk, I'll discuss a few of the solutions which have helped me in administering and remediating some of the complex issues even with the help of a single command.
 
+## Key takeaways
+
+- On-call work follows a pattern: acknowledge and verify the alert, analyse its impact, communicate through the agreed channels, then apply a corrective fix.
+- Common Kubernetes cluster issues include pods stuck in Pending or Terminating, slow API endpoints, unavailable etcd pods, disks near 90% capacity and failing liveness or readiness probes.
+- Start debugging by reading the error message and narrowing the blast radius, then check metrics and logs from before the failure and the state of control plane components.
+- Write well-documented runbooks that link to automation such as Jenkins jobs, and use ChatOps bots like Botkube to gather cluster stats and run kubectl commands or node reboots from Slack.
+- Deploy remediation scripts as DaemonSets or sidecars, for example to clean up a filling disk, and still investigate alerts that auto-resolve.
+
 ## How to cite this talk
 
 Pravar Agrawal, "Debugging cluster issues as an on-call SRE", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Pravar_Agrawal_debugging_cluster_oncall

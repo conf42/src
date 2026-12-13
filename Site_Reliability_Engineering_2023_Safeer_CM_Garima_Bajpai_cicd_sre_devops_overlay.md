@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=lL_vsqhja3U
 
 Site reliability engineering and DevOps practice boundaries merge and are often intertwined in most organizations.  We are here to highlight one of the most critical aspects of this overlap - continuous integration and continuous delivery-  and how it is a prerequisite for many core SRE practices
 
+## Key takeaways
+
+- Change in code, configuration or infrastructure is what brings business value and also what causes most incidents, so CI/CD is the shared vehicle where SRE and DevOps practices meet.
+- Small incremental changes need a fully automated pipeline, where DevOps usually drives functional tests like unit and integration tests and SRE drives non-functional tests for stability, scalability and security.
+- GitOps declares the desired state in Git, keeps it versioned and immutable, and uses agents or CI/CD to apply changes and continuously reconcile drift.
+- The same as-code approach extends to policy as code, SLOs as code, dashboards as code in tools like Grafana, and the CI/CD pipelines themselves.
+- Measuring delivery should go beyond DORA metrics to include SBOM adoption, portability, observable flow and resource optimization, with Gartner predicting 60% of buyers of critical software will mandate SBOMs by 2025.
+
 ## How to cite this talk
 
 Safeer CM and Garima Bajpai, "CICD - The SRE-DevOps Overlay", Conf42 Site Reliability Engineering 2023, May 4 2023. https://www.conf42.com/Site_Reliability_Engineering_2023_Safeer_CM_Garima_Bajpai_cicd_sre_devops_overlay

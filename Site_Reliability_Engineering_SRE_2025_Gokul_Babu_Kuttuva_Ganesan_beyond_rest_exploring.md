@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=j-ox6wDP0kk
 
 Discover how top organizations are revolutionizing integration by moving beyond REST APIs. Explore six cutting-edge approaches that slash development time, reduce costs, and boost scalability. Get a practical framework to select the right API technology for your specific challenges.
 
+## Key takeaways
+
+- REST struggles with complex data through many endpoints and calls, over-fetching for mobile clients, painful versioning and high-throughput loads.
+- GraphQL lets one client query return exactly the fields needed, which cut data transfer volume by 60-70% at some companies.
+- An API mesh replaces ad hoc point-to-point integrations with one gateway that routes, composes, secures and caches calls across microservices.
+- Serverless APIs can cut costs by up to 78%, with warm responses around 250 ms but cold starts of about three seconds.
+- No single API paradigm fits all: blend REST, GraphQL, events, serverless and hypermedia by use case, starting small from one pain point.
+
 ## How to cite this talk
 
 Gokul Babu Kuttuva Ganesan, "Beyond REST: Exploring Modern API Paradigms for Enhanced Enterprise Integration", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Gokul_Babu_Kuttuva_Ganesan_beyond_rest_exploring

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=GRX3OAWtLfo
 
 Rust's greatest strength is arguably its support for zero-overhead abstractions. This was crucial when creating a blazing fast smart contract framework on whose shoulders people entrust millions of dollars worth of assets. We almost broke Rust in the process. Almost.
 
+## Key takeaways
+
+- Elrond compiles Rust smart contracts to WebAssembly and runs them on the Arwen VM with Wasmer, keeping bytecode to a few kilobytes because JIT compilation and replicated storage are costly.
+- Moving big-number arithmetic and crypto into the VM and exposing them through integer handles lets contracts stay tiny, while Rust operator overloading keeps the code readable.
+- Defining contracts as traits with auto-generated implementations makes the same code deployable to WebAssembly, runnable as a library for unit tests, and callable through generated proxies.
+- Generating an ABI generator in macros and assembling it in a meta crate removes stray endpoints from unused modules, so callers cannot reach functions the contract never meant to expose.
+- Replacing Result with an error type based on the never type lets the compiler drop error-checking branches, which shrank some contracts by around 20%.
+
 ## How to cite this talk
 
 Andrei Marinica, "Pushing Rust to the limit in a Blockchain Environment", Conf42 Rustlang 2022, September 1 2022. https://www.conf42.com/Rustlang_2022_Andrei_Marinica_blockchain_environment

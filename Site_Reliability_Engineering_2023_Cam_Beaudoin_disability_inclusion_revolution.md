@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=nVjl4Y0h03k
 
 This conversation brings in the facts to tell companies and leaders who care about their bottom line need to focus on accessibility and disability inclusion. If your organization believes in diversity, equity, and inclusion, then it’s time to include persons with disabilities to that conversation.
 
+## Key takeaways
+
+- Start an accessibility program by knowing your current situation: the laws that apply, such as Section 508 and the ADA in the US, a maturity model assessment and links to existing DEI initiatives.
+- Secure executive buy-in early, plan a 6 to 18 month rollout and pick one measurable outcome, such as adding automated accessibility checks to CI/CD to cut defects from 300 to 80 in six months.
+- Target faced a 6 million dollar class action after blind users could not complete checkout with screen readers, and responded by building a structured accessibility program with the community.
+- Following the HTML standard, instead of building buttons from divs, solves most accessibility problems; Intuit added release gates and design system guidelines and grew from 3 to over 1200 accessibility champions.
+- About one in seven people worldwide has a disability, and a VPAT is often required to sell to government, higher education and large enterprises, making accessibility a market and revenue opportunity.
+
 ## How to cite this talk
 
 Cam Beaudoin, "The Disability Inclusion Revolution - It’s a Smart Business Conversation", Conf42 Site Reliability Engineering 2023, May 4 2023. https://www.conf42.com/Site_Reliability_Engineering_2023_Cam_Beaudoin_disability_inclusion_revolution

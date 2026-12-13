@@ -19,6 +19,14 @@ In this talk, Navendu will talk about best practices for API design that lean to
 - Modern API development best practices using API gateways.
 - How SREs can combine DevOps practices to build more reliable services.
 
+## Key takeaways
+
+- API reliability is more than uptime: it also means consistency, availability, low latency, security and clear status for both developers and consumers.
+- Adding monitoring, security and authentication to each service separately, often in different languages, does not scale; an API gateway centralizes them at a single entry point.
+- Rate limiting at the gateway protects against intentional or accidental misuse such as denial of service, either rejecting excess requests or delaying them when clients tolerate latency.
+- Canary releases through the gateway send a small share of traffic to a new upstream version and increase it gradually, keeping the old version on standby for an instant rollback.
+- Circuit breaking cuts traffic to a failing or slow upstream to prevent cascading failures, and gateway redirects keep clients working when an API path changes or is deprecated.
+
 ## How to cite this talk
 
 Navendu Pottekkat, "SRE Best Practices for API Design", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Navendu_Pottekkat_sre_best_practices_api_design

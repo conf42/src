@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=avuPa3ldmCc
 
 Join Kevin Jones for a session on Scaffold-ETH, an off-the-shelf stack for rapid prototyping on Ethereum, giving developers access to state-of-the-art tools to quickly learn and ship an Ethereum-based dApp.
 
+## Key takeaways
+
+- Scaffold-ETH bundles a local Hardhat EVM chain, a React front end and the Solidity compiler; run yarn chain, yarn start and yarn deploy in three terminals and the generated ABI is injected into the UI automatically.
+- The Debug Contracts tab rebuilds its UI from the deployed contract, and each incognito window gets a new burner wallet, so access control can be tested quickly with multiple identities.
+- Instead of hard-coding an owner address, inherit OpenZeppelin's Ownable to get the onlyOwner modifier plus transferOwnership and renounceOwnership functions.
+- Optimize Solidity contracts because every stored byte on Ethereum is paid for up front, and remember that payable functions transact in wei, where one ether is 10 to the 18th wei.
+- Ship by generating your own deployer account with yarn generate, deploying to a testnet such as Goerli, verifying the source on Etherscan with yarn verify, and publishing the front end with yarn surge or IPFS.
+
 ## How to cite this talk
 
 Kevin Jones, "Build on Ethereum Quickly and Easily with Scaffold-ETH", Conf42 Web 3.0 2022, December 15 2022. https://www.conf42.com/Web_30_2022_Kevin_Jones_build_ethereum_easily_scaffoldeth

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=R_nV0otZXWw
 
 Discover how big data and machine learning are revolutionizing healthcare!Learn how these technologies are transforming patient care, improving clinical outcomes, and optimizing operations. Explore the challenges and opportunities of implementing AI-driven solutions in real-world healthcare settings
 
+## Key takeaways
+
+- About 80% of healthcare data is unstructured, from imaging and clinical notes to wearables, so SQL warehouses alone cannot handle it and schema-on-read data lakes fit better.
+- Moving clinical model training from disk-based systems to Apache Spark in-memory processing cut training time by 88% at one provider.
+- Healthcare ETL must preserve clinical meaning by normalizing to SNOMED CT, LOINC and RxNorm; one hospital cut pipeline latency from 2.5 days to 11 hours.
+- LSTM networks trained on ICU time series flagged patient deterioration six to ten hours earlier than manual methods.
+- Over 60% of healthcare breaches stem from access control misconfigurations, so HIPAA systems need encryption, role-based access and audit logs.
+
 ## How to cite this talk
 
 Arun Vivek Supramanian, "Revolutionizing Healthcare with Big Data and Machine Learning: Transforming Patient Care", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Arun_Vivek_Supramanian_revolutionizing_healthcare_big

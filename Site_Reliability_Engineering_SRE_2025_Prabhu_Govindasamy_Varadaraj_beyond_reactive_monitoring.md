@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=06Q3PANzLpA
 
 Discover how we slashed incident resolution time by 87% using Splunk's AI capabilities. Learn practical strategies that transformed our e-commerce platform from reactive firefighting to automated remediation, even during 3x traffic spikes. Real solutions, real results.
 
+## Key takeaways
+
+- Splunk applies machine learning per layer: adaptive baselines on metrics, NLP pattern analysis on logs to spot rare entries, and latency anomaly detection on traces.
+- The real value comes from correlating anomalies across layers, for example tying a response-time spike to an error log burst and a slow backend microservice.
+- Collect logs with Splunk universal forwarders and metrics and traces with OpenTelemetry, then enrich, normalize and inject correlation IDs so all signals can be joined end to end.
+- During a 10x sales traffic spike, AI detection flagged a payment-processing bottleneck 15 minutes before traditional alerting and triggered autoscaling.
+- Autonomous remediation follows a loop of anomaly detection, root cause analysis, choosing a response that worked historically, executing it and verifying the result.
+
 ## How to cite this talk
 
 Prabhu Govindasamy Varadaraj, "Beyond Reactive Monitoring: Implementing AI-Powered Observability with Splunk for Sub-Minute Incident Resolution", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Prabhu_Govindasamy_Varadaraj_beyond_reactive_monitoring

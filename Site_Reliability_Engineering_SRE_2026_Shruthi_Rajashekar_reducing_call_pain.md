@@ -14,6 +14,14 @@ Drawing from large-scale production environments, the session will highlight rea
 
 Attendees will leave with practical guidance on building and operating hybrid Kubernetes platforms that are easier to support on-call, more predictable under failure, and better aligned with SRE reliability goals.
 
+## Key takeaways
+
+- Running containers through Kubernetes tooling and VMs through a separate virtualization stack fragments alerts, troubleshooting and automation, which raises on-call cognitive load.
+- VM Service in VCF makes virtual machines first-class Kubernetes resources, so a VM is declared, deployed, scaled and reconciled with manifests just like a pod or deployment.
+- Declaring VM specifications in Kubernetes manifests enables GitOps workflows where VM infrastructure is version controlled alongside application code.
+- One control plane for VMs and containers standardizes alerts, metrics and incident playbooks, and lets SREs plan capacity across a single resource pool instead of two.
+- Bringing legacy VMs under Kubernetes governance enables safe rollouts, policy-based blast radius limits and unified telemetry without containerizing every application first.
+
 ## How to cite this talk
 
 Shruthi Rajashekar, "Reducing On-Call Pain in Hybrid Platforms: Operating VMs and Containers Reliably on Kubernetes", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Shruthi_Rajashekar_reducing_call_pain

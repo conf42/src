@@ -26,6 +26,14 @@ In this keynote, I will explore:
 
 As AI continues to transform infrastructure reliability, this talk will outline practical strategies for embracing these advancements and preparing for the next wave of SRE innovation.
 
+## Key takeaways
+
+- SRE has moved from manual on-call operations (1.0) through automation, chaos engineering and observability (2.0) to autonomous, predictive self-healing systems (3.0).
+- Self-healing infrastructure is built in four stages that feed each other: anomaly detection, ML-based failure prediction, automated remediation, and optimization from postmortem data.
+- Netflix's Chaos Automation Platform (ChAP) uses risk models to choose which faults to inject, targeting the most likely failure points instead of random chaos.
+- Explainability, the balance between automation and human oversight, new attack surfaces such as model poisoning, and biased training data are the main risks of AI in SRE.
+- Start small with the biggest pain point, such as observability or remediation, and treat AI as a force multiplier while engineers tune models and validate decisions.
+
 ## How to cite this talk
 
 Vijaybhasker Pagidoju, "AI-Driven Self-Healing Infrastructure: The Next Evolution of SRE", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Vijaybhasker_Pagidoju_selfhealing_infrastructure

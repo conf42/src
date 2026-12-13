@@ -12,6 +12,14 @@ In-place pod resize makes it possible to update CPU requests without recreating 
 
 In this talk, we share how we built CruiseKube, a runtime CPU optimization system that continuously right-sizes pods in place and takes node context into account. We discuss the key design choices, tradeoffs, and lessons learned from running this approach in real clusters.
 
+## Key takeaways
+
+- Over-provisioning at the pod request level cascades into underutilized nodes and costly cluster autoscaler decisions, so cost has to be fixed at the request level first.
+- In-place pod resize, generally available in Kubernetes 1.35, lets CPU and memory requests change without a restart, and PSI metrics, beta in 1.34, expose real per-container CPU contention.
+- CruiseKube differs from VPA by making short-horizon, per-pod recommendations in node context, sharing burst headroom across the pods on a node instead of reserving it for each one.
+- Recommendations are applied at admission through a mutating webhook and continuously by a runtime optimizer, with an OOM-kill feedback loop and eviction priorities that protect critical workloads.
+- Start in recommend-only mode and enable active resizing for stateless, dev, staging and short-lived workloads; keep latency-sensitive, stateful and HPA-managed workloads on recommendations only.
+
 ## How to cite this talk
 
 Raman Tehlan and Shubham Rai, "Unlocking Just-in-Time CPU Optimization with In-Place Pod Resize", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Raman_Tehlan_Shubham_Rai_unlocking_just_time

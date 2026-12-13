@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=wpgmR6j4cjI
 
 In this lightning talk I'm going to cover why code review is crucial to successful development of your project. We are going to go over different approaches to code review and see when and which make more sense. I will also touch on how to adjust review style to different levels of colleagues' seniority. And finally, I'm going to share some tips about how to make code review successful and impactful - all of this without dealing severe emotional damage to your colleagues.
 
+## Key takeaways
+
+- Code review is an extra layer of testing that catches bugs, privacy and security issues early, spreads best practices, and stops one developer from pushing changes to production unchecked.
+- For a thorough review, check out the author's branch locally in your editor and book a distraction-free slot; for a syntax-only pass, tell the author that the business logic was not reviewed.
+- Adapt comment style to the person: give polite, full context to juniors and newcomers, and short pointers to seniors who already have the context.
+- Keep only the most significant comments, since ten or more can overwhelm even experienced developers, and add positive comments when something is done well.
+- Move back-and-forth disagreements offline to chat or a call, then note in the review that it was resolved offline.
+
 ## How to cite this talk
 
 German Urikh, "Code Review: Best Practices, Tips or How To Not Drive Your Colleagues Into Depression With Your Comments", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_German_Urikh_code_review_tips

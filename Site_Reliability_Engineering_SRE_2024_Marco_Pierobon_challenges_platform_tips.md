@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=zKnW0FkP0EQ
 
 If you are a platform engineer or a platform manager and you want to improve the efficiency of your team, this talk is for you.
 
+## Key takeaways
+
+- Platform teams face developer experience, business and technology challenges: little insight into product roadmaps, constant firefighting interruptions, high cognitive load across many stacks and vendors, and vendor lock-in.
+- Treat developers as customers with personas and continuous feedback, start with the smallest feature that meets their needs, and favour usability over simplicity when the two conflict.
+- An internal developer portal, good documentation and self-service onboarding should aim for a new developer to commit and deploy to production on their first day.
+- Prefer vendor-agnostic tools such as Terraform over CloudFormation or Bicep, apply a test pyramid to infrastructure code, and use feature toggles to ship platform changes safely.
+- Define done as internal teams actually adopting a new version, act as an enabling team only temporarily, and manage platform products as a portfolio with cost, adoption and ROI metrics.
+
 ## How to cite this talk
 
 Marco Pierobon, "The challenges of Platform teams (and a few tips & tricks to overcome them)", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Marco_Pierobon_challenges_platform_tips

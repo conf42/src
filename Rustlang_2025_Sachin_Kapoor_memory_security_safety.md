@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=QniXguUMaY0
 
 Why choose between security and speed? Rust's Zero Trust implementations crush traditional C++ solutions while eliminating memory bugs that cause 70% of security breaches. See how top companies build unhackable infrastructure with blazing performance
 
+## Key takeaways
+
+- Zero trust starts from assuming a breach: verify every component's identity, grant least-privilege access and monitor and validate continuously.
+- Tokio, Rustls, WebPKI and Quinn give memory-safe TLS and QUIC channels, while ring, JSON Web Token and OAuth2 crates provide the authentication primitives.
+- Identity-aware proxies can be built as Tower middleware, with Rust traits expressing authorization policies so their logic is checked at compile time.
+- The tracing and metrics crates gather telemetry with little overhead, enabling near real-time anomaly detection, and Cargo tooling helps keep dependencies secure against supply chain attacks.
+- Rust JWT validation took about 0.3 ms, and Cloudflare's Pingora shows a Rust proxy delivering security and performance together without GC pauses.
+
 ## How to cite this talk
 
 Sachin Kapoor, "Building Zero Trust Security Infrastructure in Rust: Memory Safety Meets Network Security", Conf42 Rustlang 2025, August 21 2025. https://www.conf42.com/Rustlang_2025_Sachin_Kapoor_memory_security_safety

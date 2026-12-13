@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=PaA5I4lkvxo
 
 Elevate your SRE 2.0 practices with GenAI integration. Discover how GenAI addresses traditional challenges, amplifying reliability, scalability, and efficiency. Explore real-world use cases, implementation strategies, and future trends for navigating reliability enhancements in the digital age.
 
+## Key takeaways
+
+- A KPMG survey found 77% of participants expect generative AI to have the largest impact of all emerging technologies, with IT, tech and operations the top business function for adoption.
+- Retrieval augmented generation keeps an LLM grounded in organisation data by retrieving observability data, design documents, ITSM tickets and CMDB records from a vector database to enrich the prompt.
+- LLM agents, shown with Amazon Bedrock, break a task into steps that call APIs for real-time data, such as looking up the exact server in a CMDB before generating a remediation script.
+- High-value GenAI use cases for SRE include analysing logs for root causes, predicting resource trends and scaling needs, generating automation scripts, automating chaos experiments, and finding recurring incident patterns from past postmortems.
+- Validate generative AI output with feedback loops, consider ethics and training data from day one, and treat models as evolving systems that need regular refinement rather than static solutions.
+
 ## How to cite this talk
 
 Indika Wimalasuriya, "SRE 2.0: Amplifying Reliability with GenAI", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Indika_Wimalasuriya_amplifying_genai_reliability

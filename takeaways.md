@@ -1,6 +1,6 @@
 # Key takeaways from Conf42 talks
 
-> What each Conf42 talk teaches, in 3-5 sentences, written from the talk's transcript. 2604 talks from 84 events, newest first. Every talk links to its page with the video, abstract and full transcript.
+> What each Conf42 talk teaches, in 3-5 sentences, written from the talk's transcript. 2916 talks from 96 events, newest first. Every talk links to its page with the video, abstract and full transcript.
 
 ## Conf42 Chaos Engineering 2026 (2026-12-03)
 
@@ -1818,6 +1818,36 @@ By Sumaiyya Fatima.
 
 ## Conf42 Remix 2026 (2026-08-20)
 
+### [Why Is Resilience Testing Non-Negotiable in an Enterprise SDLC?](https://www.conf42.com/Remix_2026_Uma_Mukkara_resilience_testing_enterprise)
+
+By Uma Mukkara.
+
+- Reliability is about staying available, resilience is about how fast you recover; even four nines leaves room for hours of downtime, and outages at AWS or other providers will eventually hit you.
+- Chaos engineering is not breaking things for fun but gathering data on hidden weaknesses, so teams can fix them, improve runbooks or warn key customers before an incident.
+- Realistic chaos experiments recreate incidents by injecting several faults in sequence, such as a memory leak during a network slowdown, and check SLIs like latency and error rates for subtle degradation.
+- SREs should define the SLIs and blast radius for experiments, push chaos tests into staging, and add resilience gates to deployment pipelines alongside code coverage and regression checks.
+- LLMs fed deployment, configuration and incident data through MCP can produce passive resilience risk reports without running experiments, giving SREs evidence to win approval for chaos testing.
+
+### [Beyond Static Dashboards: How Rust-Powered Dynamic UIs Transform Cloud Infrastructure Management](https://www.conf42.com/Remix_2026_Tashi_Garg_cloud_ai_rust)
+
+By Tashi Garg.
+
+- Polling-based static dashboards create data staleness, with detection delays averaging about 8.5 minutes, and threshold health checks miss intermittent packet loss and degraded latency.
+- Rust suits real-time telemetry because zero-cost abstractions and memory safety without garbage collection give predictable latency with no GC pauses during spikes.
+- A production Rust monitoring stack uses Tokio for async ingestion, zero-copy serialization, Actix for live updates and crossbeam for multi-core concurrency, pushing events to the UI via WebSockets or SSE.
+- In one multi-cloud deployment of over 12,000 instances, a Rust pipeline handled 3.2 million data points per second under 5 ms latency, cutting detection from 11 minutes to 47 seconds.
+- Adopt in phases: audit blind spots and baseline MTTR, validate agents in staging, roll out to production, and bridge legacy systems with Rust FFI or gRPC instead of replacing everything.
+
+### [Building the Future of HR Tech with Rust: Revolutionizing Employee Experience](https://www.conf42.com/Remix_2026_Swetha_Priya_Sathiyam_systems_memory_code)
+
+By Swetha Priya Sathiyam.
+
+- Even modern cloud HRIS platforms hit performance bottlenecks during peaks like open enrollment, when thousands of employees log in at once and pages take minutes to load.
+- Rust's memory safety removes whole bug classes such as buffer overflows and dangling pointers, which matters for systems holding social security numbers and bank details.
+- Rust's strong type system can encode HR rules directly, for example a job grade tied to bands and locations, and explicit error handling forces logic for missing tax files or vendor API outages.
+- A Rust HRIS can use compile-time checked queries, Actix Web for self-service APIs, role-based access modeled in code, and async background jobs for per-jurisdiction payroll calculations.
+- Succeed with Rust in HR by modeling processes with domain-driven design, surfacing payroll failures early, testing for compliance end to end, minimizing unsafe code and auditing third-party crates.
+
 ### [Building the Edge AI Revolution with Rust: Zero-Cost Abstractions Meet Real-World Performance](https://www.conf42.com/Remix_2026_Anushree_Nagvekar_edge_memory_safety)
 
 By Anushree Nagvekar.
@@ -1878,6 +1908,26 @@ By Brian Irish.
 - Former Slurm users can keep familiar workflows on SkyPilot: interactive GPU shells, Jupyter on GPU clusters, managed jobs with automatic restart, and models served as FastAPI endpoints for evaluation.
 - An intercloud broker lets one ML pipeline split stages across providers, for example training on Google Cloud TPUs, inference on AWS Inferentia and preprocessing on Azure, for cost, speed and data residency.
 
+### [From PoC to Production: Shipping Enterprise AI Agents with Amazon Bedrock AgentCore](https://www.conf42.com/Remix_2026_Samuel_Baruffi_poc_bedrock_agentcore)
+
+By Samuel Baruffi.
+
+- Agent PoCs stall on performance, scalability, security and governance; AgentCore offers these as separate primitives you can adopt one at a time with any framework or model.
+- AgentCore Runtime runs containerized agents built with Strands, LangGraph, CrewAI or custom code with per-session isolation, sessions of up to eight hours, and can also host remote MCP servers.
+- AgentCore Identity handles inbound authentication through existing OAuth 2.0 providers such as Okta, Azure AD or Cognito, and outbound access to AWS resources, API keys or third-party OAuth services.
+- AgentCore Gateway turns OpenAPI endpoints and Lambda functions into MCP tools, and its semantic tool search returns only relevant tools, cutting context size to improve accuracy, latency and token cost.
+- AgentCore Memory separates short-term raw conversation history from long-term memories extracted asynchronously as semantic facts, user preferences or summaries, with per-customer namespaces and encryption.
+
+### [Reimagining Incident Response with AI-Powered Visual Interfaces: From Static Dashboards to Real-Time Intelligence](https://www.conf42.com/Remix_2026_Priyanshi_Deshwal_visual_interfaces_intelligence)
+
+By Priyanshi Deshwal.
+
+- Static dashboards are built for monitoring, not crisis response: they show history, overload responders with charts and force manual correlation across siloed tools.
+- AI-powered incident interfaces rest on three capabilities: alert prioritization that ranks the few alerts that matter, automated visual recommendations such as auto-built topology maps, and plain-language contextual summaries.
+- Before adding AI, measure mean time to detection, mean time to resolution and hand-offs per incident, then build unified pipelines feeding logs, metrics and alerts into one system.
+- Run the AI in shadow mode first, offering recommendations alongside human decisions so responders can compare results and build trust before relying on it.
+- Data quality limits model quality, so standardize logging practices, naming conventions and validation pipelines, and retrain on every incident retrospective.
+
 ### [AI, Edge & Serverless: Reshaping Insurance Incident Response in the Cloud Era](https://www.conf42.com/Remix_2026_Chandra_Prakash_Kathroju_edge_serverless_insurance)
 
 By Chandra Prakash Kathroju.
@@ -1928,6 +1978,16 @@ By Alejandro Mercado.
 - In Kubernetes, eBPF powers Cilium networking, Falco, Tetragon and Tracee runtime security, Pixie observability, per-pod network statistics via cgroups, and auditing of kubectl exec sessions.
 - Combine OpenTelemetry, which captures application-layer data, with eBPF's low-level network and kernel data to correlate traces, metrics and logs for deeper Kubernetes observability.
 
+### [Making Docs and AI Work Together: Improving Context, Accuracy, and Agentic Coding in the IDE](https://www.conf42.com/Remix_2026_Sharon_Yelenik_ai_docs_accuracy)
+
+By Sharon Yelenik.
+
+- Hallucinations are a symptom of missing context: the AI client does not know your architecture, conventions or API rules, and better context is what builds team trust and adoption.
+- Connect API MCP servers such as Cloudinary's to IDEs like Cursor, Claude Code or VS Code Copilot so the AI can run agentic tasks like uploading assets without leaving the editor.
+- Index the API's documentation site in the IDE and add the Context7 MCP server so generated code comes from documented examples rather than guesses.
+- Write rules files around the four Cs, compatibility, conventions, constraints and canon examples, for instance always applying f_auto and q_auto and never pairing g_face with c_pad.
+- Keep rules files short, one to three pages, review them often and link to official docs, as in a demo where Cursor reused or created named transformations as the rules required.
+
 ### [Accessible JavaScript: it's easier than you think!](https://www.conf42.com/Remix_2026_Gian_Wild_accessible_easier_than)
 
 By Gian Wild.
@@ -1957,6 +2017,16 @@ By Cynthia Akiotu.
 - In Microsoft Purview, Security Copilot can summarize a DLP alert and a user's activity sequence in seconds, revealing exfiltration patterns like uploads, external emails and deletions.
 - Treat Security Copilot as a privileged access surface: audit every prompt and cover it with proper policies, because the prompt is the new perimeter.
 - Use AI as augmentation for analysts drowning in alerts, asking natural-language questions such as which users are highest risk instead of hunting manually.
+
+### [Transforming Enterprise Data with Lakehouse Architecture at Scale](https://www.conf42.com/Remix_2026_Richa_Solanki_data_lakehouse_enterprise)
+
+By Richa Solanki.
+
+- A lakehouse combines warehouse reliability and governance with data lake scale and cost, built on ACID transactions, flexible schemas, real-time analytics and unified governance.
+- Organize the lakehouse into raw, refined and curated zones: keep data as it arrives for auditability, apply cleansing and business rules in refined, and serve analytics-ready sets from curated.
+- Data Vault modeling with hubs, links and satellites lets schemas evolve without breaking downstream systems while keeping full history for audit and compliance.
+- Replacing multi-system ETL with in-place ELT, columnar Parquet or ORC files, caching and dynamic partitioning cut maintenance by about 60%, sped workflows by 45% and lowered cost of ownership by roughly 40%.
+- Pick open table formats such as Delta Lake, Apache Iceberg or Hudi to avoid lock-in, migrate non-critical workloads first, and train engineers in both warehouse and lake principles.
 
 ### [Beyond semantic retrievers: leveraging LLMs for question-based document ranking](https://www.conf42.com/Remix_2026_Maximilian_Schattauer_retrievers_documents_ranking)
 
@@ -1988,6 +2058,26 @@ By Nehal Singh.
 - Offload heavy post-quantum operations to edge gateways, keep lightweight checks on the robot, and sign all OTA firmware with Dilithium so it stays trusted for years.
 - Start with a cryptographic inventory, prioritize firmware, command channels and OTA, pilot hybrid TLS on one gateway-to-cloud link, and wrap legacy systems in secure gateways.
 
+### [Demystifying Compliance-by-Design: Architecting Regulatory-Resilient Robotics and Financial Systems](https://www.conf42.com/Remix_2026_Sneha_Nallapu_compliance_design_finance)
+
+By Sneha Nallapu.
+
+- Compliance-by-design treats regulation as a structural architecture principle from day one instead of bolting on controls after every new rule.
+- Event sourcing keeps an append-only, replayable log with cryptographic integrity, giving regulators full traceability and non-repudiation because no change is ever overwritten.
+- Bitemporal data models track both when something happened and when the system recorded it, so the state at any past moment can be reconstructed even after corrections.
+- Graph-based lineage traces a reported number back to its sources, CQRS separates rule-enforcing writes from audit-optimized reads, and ABAC grants access on user, data and context attributes.
+- Adopt in phases: assess gaps against current obligations, design around the core patterns, pilot one domain, then scale, starting with lighter lifts like ABAC and bitemporal models.
+
+### [How AI can enhance digital forensic analysis and evidence collection](https://www.conf42.com/Remix_2026_Victor_Agboola_forensic_ai_analysis)
+
+By Victor Agboola.
+
+- AI-driven triage scans seized phones, laptops and USB devices on ingestion and ranks artifacts by relevance, cutting forensic backlogs of three to four weeks down to a few days in some agencies.
+- Machine learning flags anomalies and clusters malware families, deep learning handles image analysis and tamper detection, and NLP extracts entities and relationships from chats and emails.
+- Deep learning file recovery reconstructs fragmented or partly overwritten files where pattern-based carving fails, and automated CSAM classification spares investigators from first-pass exposure.
+- Court admissibility requires transparent, reproducible workflows, so validate AI findings against raw evidence, flag low-confidence results for human review and retest models after every update.
+- Govern forensic AI with clear policies on who may run tools, how outputs are interpreted and documented, regular audits for drift and bias, and human experts responsible for final interpretation.
+
 ### [A lap around GitHub Dependabot, CodeQL and other built-in security features](https://www.conf42.com/Remix_2026_Peter_De_Tender_github_dependabot_codeql)
 
 By Peter De Tender.
@@ -1997,6 +2087,16 @@ By Peter De Tender.
 - Dependabot checks dependencies against CVE records and the GitHub Advisory Database, suggests the fixing version, and the dependency graph can export an SBOM as JSON.
 - Enabling code scanning creates a CodeQL GitHub Actions workflow you can edit, with triggers, read-only permissions and one analysis per language such as C# and JavaScript.
 - The CodeQL VS Code extension runs queries on a developer machine before merge, catching secrets even when push protection was bypassed.
+
+### [Understanding SAST Foundations with Open-Source Semgrep](https://www.conf42.com/Remix_2026_Safeer_C_M_sast_open_source_semgrep)
+
+By Safeer C M.
+
+- SAST parses source code into tokens and an Abstract Syntax Tree, then applies rules with control-flow and data-flow analysis, so differently formatted but equivalent statements match the same pattern.
+- Semgrep rules are YAML files with an id, a code-like pattern, a message, languages and severity, and metadata such as CWE links, so developers can review them without learning a complex DSL.
+- Combine patterns with pattern-either, patterns, pattern-not and pattern-inside, and use metavariables with metavariable-regex to flag cases like string-built SQL queries or hardcoded AWS access keys.
+- Start with the 3,000-plus community rules via semgrep --config=auto, which covers OWASP Top 10 and common CWEs, then fork and tweak rules for local coding standards.
+- Roll Semgrep out across the IDE, pre-commit hooks and CI with soft fails first, SARIF output for reporting, baseline scans focused on new issues and a small rule set to avoid alert fatigue.
 
 ### [STEM in the Garden: How to Monitor Plants with IoT Sensors and Grafana Cloud](https://www.conf42.com/Remix_2026_Marie_Cruz_sensors_gardening_analytics)
 
@@ -2018,6 +2118,16 @@ By Bhanudeepti Chinta.
 - A medallion layout keeps raw telemetry in bronze for replay, validated data in silver and business-ready aggregates in gold, applying expensive compute only where it adds value.
 - A Kappa-style single streaming pipeline over Kafka, Kinesis or Event Hubs serves real-time and batch, while a Snowflake feature store stops teams duplicating feature engineering.
 
+### [IoT Payment Systems: Microservices Architecture for Connected Devices](https://www.conf42.com/Remix_2026_Silpa_Potluri_payments_microservices_architecture)
+
+By Silpa Potluri.
+
+- IoT breaks the assumptions of legacy payment monoliths, which expect human-initiated, infrequent, relatively large transactions, and their vertical scaling and slow deployments cannot keep up.
+- Split the payment platform into single-responsibility services for authentication, authorization, fraud detection and settlement so each deploys independently and failures stay isolated.
+- Devices need cryptographic credentials embedded at manufacturing, secure elements for tamper resistance, and remote credential rotation across ownership changes and decommissioning.
+- Aggregate sub-cent micro-transactions, such as thousands of daily smart meter readings, by threshold or schedule into one payment while keeping detailed logs for transparency.
+- Use event-driven communication with Kafka and an API gateway that translates MQTT, CoAP and HTTP, enforces security and rate limits, and shields backend services from spikes.
+
 ### [Observing Agentic/MCP Traffic & Keeping Costs Low](https://www.conf42.com/Remix_2026_Michael_Levan_agents_telemetry_costs)
 
 By Michael Levan.
@@ -2027,6 +2137,26 @@ By Michael Levan.
 - Claude accepts the OpenAI chat completions format, so a route can rewrite the long completions path to a short one like /anthropic and still work.
 - kube-prometheus installs Prometheus and Grafana with Kubernetes dashboards out of the box, and a PodMonitor per gateway scrapes its metrics endpoint every 30 seconds.
 - Gateway metrics expose token usage by gateway, model and origin, and a custom Grafana dashboard turns them into cost per gateway and in total.
+
+### [Context Engineering for DevOps: Turning Your Infrastructure into a Reasoning Graph](https://www.conf42.com/Remix_2026_Roxane_Fischer_context_reasoning_infrastructure)
+
+By Roxane Fischer.
+
+- LLMs like GitHub Copilot write clean Terraform for a VPC peering connection but invent missing resources, because they lack context about IDs defined in other repositories or hardcoded from the cloud console.
+- AI IDEs such as Cursor cannot reconcile a hardcoded cloud ID with code in another repository, since they see code but not live cloud data.
+- Modeling infrastructure as a knowledge graph of resources and relationships, enriched with ownership, commits and timelines, lets AI answer multi-hop dependency questions.
+- Building the graph means choosing a graph database such as Neo4j or Neptune, defining a common ontology across AWS, GCP and Azure, and keeping it fresh with scans plus CloudTrail events.
+- MCP servers are an easy way to give LLMs live cloud context at small scale, but per-call API limits make a prebuilt graph necessary for large infrastructures.
+
+### [How AI is redefining SRE and Customer Experience](https://www.conf42.com/Remix_2026_Spiros_Economakis_sre_experience_ai)
+
+By Spiros Economakis.
+
+- Reliability gets harder because production now changes faster than engineers can build a stable mental model, and AI-generated code speeds this up further.
+- Most reliability pain lives in the gaps between teams and tools, where each hand-off loses context and a few engineers become burned-out single points of failure.
+- More dashboards, correlation and extra tools fall into visibility, correlation and tooling traps: they raise mental load and show patterns but not what changed.
+- During incidents ask what changed and what that change affected rather than what broke, by continuously linking code, config and dependency changes to system behaviour.
+- Persistent system memory lets teams assess risky changes on every pull request before deployment, so every incident adds knowledge instead of restarting from zero.
 
 ### [Minimum Viable AIMS: ISO 42001 Required Documentation Artifacts for Beginners](https://www.conf42.com/Remix_2026_Aleksandra_Drobnjak_documentation_artifacts_beginners)
 
@@ -2068,6 +2198,26 @@ By Oreoluwa Omoike.
 - Retrain weekly on a rolling window and watch the population stability index to catch model drift after campaigns, launches or seasonal spikes.
 - Roll out in log-only mode for two weeks, then allow autoscaling, then paging, always with a human override, and skip scoring when too much metric data is missing.
 
+### [Scale or Fail as Spotify's Growth Exposed the Abstraction Paradox](https://www.conf42.com/Remix_2026_Stuart_Clark_scale_fail_spotify)
+
+By Stuart Clark.
+
+- During Spotify's 2014 hyper-growth the time for a new engineer to reach their tenth pull request ballooned to almost 60 days, despite clean APIs and well-documented interfaces.
+- Abstractions optimized for the 90% of normal operations become opaque walls during incidents, which happen in the edge cases they were never designed to illuminate.
+- Good abstraction reduces cognitive load while preserving the ability to dig deeper; oversimplification hides complexity until it explodes and quietly creates knowledge silos.
+- Backstage reveals complexity in layers, a happy path, a context layer and full deep-dive access, through Golden Path templates, a service catalog with dependency failure modes, and TechDocs.
+- Before building an abstraction, ask three questions: can I trace through it when something goes wrong, does it teach me about the system, and can I graduate to deeper understanding.
+
+### [From Vibes to Outages: When AI Writes the Code You Debug](https://www.conf42.com/Remix_2026_Sylvain_Kalache_vibes_outages_writes)
+
+By Sylvain Kalache.
+
+- Incident rate grows with the number of changes times the probability each change causes a failure; AI coding drives changes up, and Rootly saw average incidents per customer roughly triple since 2023.
+- SREs face more incidents with less help, as authors of AI-written code cannot explain it and practitioners become generalists rather than Postgres or networking experts.
+- AI-generated tests can mirror broken logic or test syntax rather than intent, and slopsquatting exploits hallucinated package names, as a fake huggingface-cli package drew 30,000 downloads in three months.
+- Apply blameless culture to LLMs: treat AI mistakes like human ones and invest in guardrails, since fundamentals that keep the per-change failure probability low matter more than ever.
+- Use AI to lower failure probability: LLM-generated mutation tests, of which Meta engineers accepted over 70%, LLM code review helpers, MCP access to observability tools, and AI SRE agents for lower-severity incidents.
+
 ### [Reduce AI Agents Costs and Mistakes with Semantic tool Selection](https://www.conf42.com/Remix_2026_Elizabeth_Fuentes_Leone_ai_llm_applications)
 
 By Elizabeth Fuentes Leone.
@@ -2077,6 +2227,16 @@ By Elizabeth Fuentes Leone.
 - GraphRAG turns documents into a knowledge graph, and the agent writes a Cypher query so the database computes exact aggregations instead of the LLM estimating them.
 - Neo4j SimpleKGPipeline uses an LLM to discover entity types and relationships without a hand-written schema, and entity resolution merges duplicates like outdoor pool and swimming pool.
 - When data is missing, GraphRAG returns empty rather than fabricating; use it for counts, aggregation and multi-hop questions and keep vector RAG for fuzzy semantic search.
+
+### [Design Systems for Scalable Cloud-Native Analytics Platforms](https://www.conf42.com/Remix_2026_Sonali_Priya_data_pipelines_processing)
+
+By Sonali Priya.
+
+- The classic three-layer design system of tokens, components and patterns fails for enterprise analytics because it ignores data volume, metric semantics and governance.
+- A seven-layer model adds data-aware components, visualization primitives, a semantic layer, workflow patterns and governance on top of design tokens and UI components.
+- Analytics tokens need sequential, diverging and categorical data palettes, density modes and semantic tokens like threshold exceeded, compiled from one source to CSS, iOS, Android and Figma.
+- A semantic layer gives each metric one definition, calculation, unit and threshold, ending cases where three dashboards compute revenue three different ways.
+- Adopt incrementally: start with tokens and governance, then data components and visualization primitives, then semantics, and codify workflow patterns only after several teams repeat them.
 
 ### [Keep Calm and Run on AWS: Engineering Compliance Without Abandoning Your Stack](https://www.conf42.com/Remix_2026_Dmytro_Hlotenko_distributed_systems_resilience)
 
@@ -2097,6 +2257,16 @@ By Ivan Balashov.
 - An indexed skip list with span counters on each level gives O(log N) inserts, deletes and rank lookups, with a biased coin flip deciding how many levels a node joins.
 - When a player moves, the node keeps its previous levels instead of flipping again, and a hash of customer-provided IDs deduplicates users sent twice.
 - The in-process fix shipped in two working days, ended OOM kills and CPU throttling, and Pyroscope flame graphs now confirm production behavior.
+
+### [Modularizing a 10-Year Monolith: The Architecture, The People, and the Pain](https://www.conf42.com/Remix_2026_Victor_Lyuboslavsky_modularizing_year_monolith)
+
+By Victor Lyuboslavsky.
+
+- In a large Go codebase, linking runs largely single-threaded, so one oversized package with many dependencies made each test recompile take about 30 seconds, slowing both humans and AI agents.
+- The first modularization attempt stalled and leaked back into legacy code because the team was surprised by it; lasting change needed early one-on-one feedback, ADRs and commitment from engineers and managers.
+- Citing GitLab's documented choice of a modular monolith over microservices turned the proposal from a personal idea into a proven pattern and shifted the burden of proof.
+- Each bounded context owns its controller, service and persistence layers in one shared MySQL schema, exposes provider-owned contracts, and reaches legacy code only through a narrow anti-corruption layer.
+- Enforce boundaries in code with Go internal packages, a single bootstrap entry point, per-context CI workflows and architecture fitness tests with import allow lists, catching shortcuts from humans and AI alike.
 
 ### [Building Secure CI/CD Pipelines with Go-Based Automation](https://www.conf42.com/Remix_2026_Emmanuela_Opurum_building_secure_pipelines)
 
@@ -2128,6 +2298,16 @@ By Jason Lester.
 - Loading regularly scraped IAM data into a database lets you join groups and policies to see a user's effective privileges and answer who had access last month.
 - An Oracle APEX app over that metadata lets developers start non-production environments on demand with manager approval and ordered start and stop groups.
 
+### [Five Hard Lessons from Five Years of So-Called Serverless Databases](https://www.conf42.com/Remix_2026_Renato_Losio_mistakes_lessons_scaling)
+
+By Renato Losio.
+
+- Serverless databases remove capacity management but not database engineering: behind Aurora Serverless v2 there is still a MySQL or PostgreSQL engine you need to understand.
+- Judge a database by its elasticity, not by the serverless label: DocumentDB Serverless does not scale to zero, while DynamoDB On-Demand and Athena are effectively serverless without the name.
+- Storage architecture often matters more than compute: inserting 100,000 rows one at a time took 2 to 4 seconds on Aurora but about 5 minutes on RDS for MySQL with gp3 storage.
+- Serverless costs cannot be forecast from a provisioned baseline, since a single Aurora cluster bill has over a thousand line items; trial it, for example with a serverless read replica.
+- Compatibility claims cover wire protocol and SQL but may miss extensions, behaviour, versions and operational tooling, and relational serverless offerings such as Aurora DSQL are converging on PostgreSQL.
+
 ### [Beyond the Context Window: Building a "Mental Model" for Your AI Agents](https://www.conf42.com/Remix_2026_Lior_Schejter_context_agents_reasoning)
 
 By Lior Schejter.
@@ -2137,6 +2317,16 @@ By Lior Schejter.
 - Requiring every documented claim to cite a file name and line numbers did the most to reduce hallucination and lets humans and agents jump straight to the code.
 - Mechanical checks such as broken links and front matter moved from LLM self-verification into a script, making them deterministic, cheaper and reliable.
 - A GitHub Actions job updates the hub on merges to main and opens a pull request for human review, which caught missed Kafka events sent with a non-standard pattern.
+
+### [Automating Database Operations with Cortex Code](https://www.conf42.com/Remix_2026_Tim_Spann_sql_automation_operations)
+
+By Tim Spann.
+
+- Before letting Cortex Code touch Snowflake, give it a dedicated role with only the permissions it needs, such as no drops, one schema or read-only, and its own warehouse for tracking cost.
+- An agents markdown file, connected MCP servers and skills give the AI consistent context and best practices; Cortex Code ships with over a hundred built-in skills and a skill for creating skills.
+- Cortex Code can turn a source file or spreadsheet of entities into schemas, tests, procedures, dbt projects, semantic views and agents, then commit everything to version control.
+- Semantic views add a human-reviewed layer that explains cryptically named tables to AI, so generated queries use the right business meaning.
+- Use the CLI to audit an account in natural language, for example listing running tasks, dynamic tables and services, spotting unused objects to drop, and writing the findings to a markdown report.
 
 ### [Clean and Controlled AI with API Management](https://www.conf42.com/Remix_2026_Leo_Visser_governance_apis_control)
 
@@ -3255,6 +3445,357 @@ By Anton Solomonov.
 - Instead of a yes or no answer, the matcher returned a confidence level, the most likely part number, close alternatives and the features the operator should check.
 - Human-in-the-loop thresholds confirmed high-confidence matches, asked for extra checks at medium confidence and sent low-confidence cases to an exception flow, which also produced new training examples.
 - Keeping reference data, matching logic, workflow, exception handling and quality monitoring as separate components let the system scale with the catalog, and it cut receiving mismatches by 99 percent.
+
+## Conf42 Site Reliability Engineering (SRE) 2026 (2026-03-19)
+
+### [Why Is Resilience Testing Non-Negotiable in an Enterprise SDLC?](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Uma_Mukkara_resilience_testing_enterprise)
+
+By Uma Mukkara.
+
+- Resilience means how gracefully business services withstand and recover from system failures, high load and disasters, not merely that systems stay up.
+- Untested resilience risk accumulates like technical debt, and in dynamic cloud native systems failure is a mathematical certainty, so resilience must be verified with every release rather than once at design time.
+- Treat chaos, load and disaster recovery testing as one integrated practice: running chaos under load finds risks neither finds alone, and chaos experiments can be reused to check RPO and RTO targets more often.
+- Bring developers, QA, platform teams and SREs together to share test environments and validate DR tests in QA before they run in production.
+- AI agents fed with incident history, CI/CD pipelines, wikis and infrastructure data can recommend which load, chaos and DR tests to run and when.
+
+### [When the Stack Lies: Finding Root Cause in Distributed Systems](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_David_McNerney_Daniel_Raskin_root_cause_distributed_systems)
+
+By David McNerney & Daniel Raskin.
+
+- Siloed application, infrastructure and AI observability each show a symptom of an incident but rarely the cause, such as an APM alert that cannot see an LLM inference delay.
+- A system dependency graph that continuously maps relationships across services, Kubernetes, network and storage turns raw metrics, logs and traces into cross-layer correlation.
+- AI agents placed on top of a single-layer monitoring tool inherit the same blind spots as humans and make the same mistakes at machine speed, so the data model matters first.
+- In the demo, a checkout response-time breach of 3 seconds against a 0.09 second SLO was traced to disk errors and slow queries in the database service in about two minutes.
+- Automate low-risk fixes like deleting unattached volumes, but keep a human in the loop for production changes, for example a Jira approval before an Ansible playbook runs.
+
+### [Human-Governed Automation Loops for Reliable AI at Planet Scale](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Suganya_Nagarajan_human_governed_automation)
+
+By Suganya Nagarajan.
+
+- Offline, asynchronous governance works like a postmortem: it explains last week's outage, while unguarded automation such as a retry storm can burn the error budget in seconds.
+- Human-Governed Automation Loops separate decision generation from decision authorization, so AI keeps proposing actions at scale while a control plane enforces human-defined policy as code.
+- Decision delegation boundaries based on confidence, impact and context decide what runs alone, like disk cleanup at 80% usage, and what escalates, like a database failover.
+- Tighten delegation boundaries when the system is already fragile, for example a policy that blocks automated restarts when less than 10% of the error budget remains.
+- Logging why each automated action was authorized or denied against the SLIs at that moment makes blameless postmortems auditable.
+
+### [Operating Predictive Analytics at Scale: Reliability Engineering for Data-Driven Education Finance](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Prajakta_Talathi_operating_predictive_analytics)
+
+By Prajakta Talathi.
+
+- A forecast with 96% offline accuracy has zero decision value if it is stale or unavailable when cash planning happens, so predictions should be operated as a production service.
+- Define SLOs beyond accuracy for predictive systems, such as P99 forecast latency under 120 seconds at peak, data age under 24 hours, and a population stability index of 0.2 or less over a rolling window.
+- Use a degradation ladder when live inference fails: short-TTL cached snapshots, confidence flags that annotate freshness and uncertainty, and rule-based fallbacks when model health drops below SLO.
+- Silent wrongness is the most expensive failure mode, so put quality gates with schema and null checks at every pipeline stage and run anomaly detection on output distributions.
+- Alert on SLO burn rate and data quality rather than raw infrastructure signals, and validate changes continuously through shadow deployments and canaries.
+
+### [Operationalizing LLMs at Scale: Reliability, Resilience, and Cognitive Commerce in Grocery Retail](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Sanjay_Basu_operationalizing_llms_scale)
+
+By Sanjay Basu.
+
+- LLMs break classic SRE assumptions through non-deterministic outputs, latency that scales with output length, and prompts, embeddings and context windows that change continuously.
+- Redefine SLOs for probabilistic systems around semantic accuracy against ground truth, time to first token, a hallucination rate budget and cost per inference.
+- Use a hybrid decision layer: a deterministic rule engine enforces hard business constraints, the LLM reasons within that space, and outputs are rechecked against the rules before reaching customers.
+- Handle AI-induced incidents in five stages: detect with semantic evaluation, contain by shifting traffic to the rule-based fallback, diagnose with prompt telemetry replay, roll back the prompt version, then harden.
+- Put guardrails on both sides of the model: prompt injection classifiers and named entity recognition PII scrubbing on input, and regulatory filters for alcohol, pharmacy and age-restricted products on output.
+
+### [Compute-Sharded Stream Processing for Petabyte-Scale Real-Time Cybersecurity Analytics](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Abhishek_Suman_compute_sharded_stream)
+
+By Abhishek Suman.
+
+- Batch-based SIEM pipelines add minutes to hours of structural latency, enough for attackers to complete lateral movement and persistence before an alert fires.
+- Consistent hashing on a virtual ring assigns both data streams and compute to nodes, so adding or removing a node remaps only a small key range and a failure affects only its own shard.
+- Schema-agnostic ingestion with runtime schema inference and light normalization lets new telemetry sources such as firewall, EDR and cloud audit logs onboard without pipeline halts.
+- Combine rule-based detection for known signatures with ML anomaly detection on behavioral baselines to catch both known attacks and novel or zero-day behavior.
+- Define SLOs for processing lag, shard rebalance duration and pipeline depth before rollout, and test node loss, region partitions and back-pressure cascades, not just the happy path.
+
+### [Autonomy with Guardrails: Operating Agentic Automation in High-Risk Production Systems](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Ajay_Athitya_Ramanathan_autonomy_guardrails_operating)
+
+By Ajay Athitya Ramanathan.
+
+- Give agents maximum reasoning freedom but strict execution boundaries: every proposed action passes guardrails and a policy engine and reaches enterprise systems only through secure tool APIs.
+- Traditional automation assumes deterministic, predefined workflows, so plugging probabilistic agents that plan dynamically and discover tools into RPA-style architectures causes reliability problems.
+- Validate agent output with structured JSON checked by Pydantic, business-rule checks such as invoice line items summing to the total, and an LLM-as-a-judge evaluation step.
+- Treat agents like employees with least-privilege identities: managed identities, session-scoped and time-bound credentials, and fine-grained policies in Open Policy Agent.
+- Require human approval before irreversible actions using interrupt-and-resume checkpoints in LangGraph or Temporal, and log every step with OpenTelemetry-based tracing and offline evals.
+
+### [Reliability-First Architectures for AI Analytics in Mission-Critical Platforms](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Ajay_Srinivas_Kiran_Gemidi_reliability_first_architectures)
+
+By Ajay Srinivas Kiran Gemidi.
+
+- A recommendation service that took 40% of shared compute at peak slowed checkout; dedicated compute pools, CPU limits and circuit breakers restored reliability within one release.
+- Isolate inference from transactional services with namespace resource quotas, network segmentation and priority-aware scheduling that favors mission-critical workloads.
+- Make inference pipelines deterministic with early input validation, execution timeouts and output schema validation, plus explicit latency budgets and rate limits.
+- Keep input snapshots, version-pinned model artifacts and distributed trace IDs so any automated decision can be replayed during an incident.
+- Monitor AI-specific signals like prediction confidence, feature distribution drift and inference latency percentiles, and roll out models via shadow, canary or champion-challenger releases.
+
+### [SRE Driven Frontend Architecture for High Performance and Reliable Web Systems](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Murali_Varma_driven_frontend_architecture)
+
+By Murali Varma.
+
+- Treat frontend latency as an operational reliability problem: in agent-facing B2B tools slow rendering silently adds handle time, errors and fatigue across thousands of daily interactions.
+- SPA bundles of 2 to 3 MB gave 3 to 4 second first contentful paint and high variance on poor networks, which made meaningful frontend SLOs impossible.
+- Move computation from the browser you do not control to servers you do: Server Components send minimal serialized UI and make hydration selective.
+- Streaming SSR sends HTML progressively, giving 42% better time to first meaningful paint and 45% faster initial loads, and its lower variance makes SLOs workable.
+- Rust-based Turbopack gave 10x faster cold-start builds, which means shorter feedback loops and faster rollbacks; overall bundles shrank 60% and cache hit rate rose from 65% to 89%.
+
+### [Building Highly Available Databases with Cloud Native Reliability Practices](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Rajesh_Kumar_Balusu_building_highly_available)
+
+By Rajesh Kumar Balusu.
+
+- Define SLOs, RTO, RPO and P99 latency thresholds before any architecture change; a five nines target leaves only about five minutes of downtime a year.
+- Infrastructure reviews should hunt for standalone database nodes, single-region deployments, end-of-support software, IOPS ceilings, unencrypted connections and overprivileged service accounts.
+- Use NGINX for layer 7 load balancing with health checks and read replica routing, or HAProxy for TCP-level active-passive failover.
+- Kubernetes liveness probes, HPA or KEDA scaling and CI/CD pipelines with rollback triggers on error rate breaches directly lower MTTR and change failure rate.
+- Pick a migration path with the 6 Rs framework (rehost, replatform, repurchase, refactor, retain, retire), since not every database needs refactoring, and test failover with regular chaos drills.
+
+### [SRE-Driven Automation of FLEX2 Analytics in AMBR250 Upstream Biologics Workflows](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Amogha_Tenneti_driven_automation_flex)
+
+By Amogha Tenneti.
+
+- Manual analytics behind the high-throughput AMBR250 microbioreactor created operator-dependent variability, heavy toil and audit exposure, which SRE thinking frames as a large error surface.
+- The BioProfile FLEX2 analyzer consolidates metabolites, blood gases, electrolytes, osmolality and cell health metrics into one automated run from a single small sample, replacing several instruments.
+- Before retiring the old analyzers, four equivalency studies tested each sample on FLEX2 and the standard analyzers against predefined acceptance criteria, and all four passed.
+- The rollout followed a phase-gated path of evaluation, IQ/OQ/PQ qualification, equivalency studies and validation, mirroring a controlled production migration.
+- Automation cut manual labor per AMBR250 run by about 40%, and training 12 super users across two Pennsylvania sites removed single-person knowledge dependencies.
+
+### [AI-Assisted Incident Response Using LLMs and MCP in Distributed Systems](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Makarand_Gujarathi_assisted_incident_response)
+
+By Makarand Gujarathi.
+
+- Non-trivial incidents in microservice systems often take two to four hours of investigation alone, much of it manually correlating logs, metrics and traces across separate tools.
+- The Model Context Protocol lets an AI agent introspect real telemetry schemas and run only safe, read-only queries with PII masking and an audit trail, instead of having raw database access.
+- Given a plain-language incident description, the agent generates SQL, reads the results and iterates, for example narrowing a 500 error spike to one region, one version and one endpoint.
+- Context engineering makes or breaks the approach: document field meanings and units, provide a curated library of tested queries, and give machine-readable architecture diagrams of dependencies.
+- Start with read-only diagnostics on one or two services, keep rollbacks and traffic shifts under human control, and fix inconsistent telemetry labels first if correlation is not yet reliable.
+
+### [AI-Driven Risk-Aware Decision-Making for Scalable Reliability Systems](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Oreoluwa_Omoike_driven_risk_aware)
+
+By Oreoluwa Omoike.
+
+- Score risk as probability of failure times business impact divided by time to impact, so a breach 10 minutes away outranks one six hours out and drives an observe, score, decide, act loop.
+- Layer anomaly detection (Isolation Forest for lightweight, interpretable alerts or LSTMs for subtle temporal patterns), SLO burn-rate forecasting and change-risk scoring as sidecars on Prometheus and OpenTelemetry.
+- On an e-commerce platform handling 50 million events a day, mean time to detect fell from 14 to 2.3 minutes, false positives from 70% to 18%, and resolution time from 45 to 11 minutes.
+- Retrain weekly on a rolling window and track drift with the population stability index, and roll out in log-only mode for two weeks before enabling autoscaling and then paging.
+- Monitor data quality before building scoring: if a large share of metric data is missing, return no score, because a bad score is worse than none.
+
+### [Building Reliable AI-Driven Mobile Platforms for Healthcare and Commerce](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Dipta_Rakshit_building_reliable_driven)
+
+By Dipta Rakshit.
+
+- Domain-scoped microservices with circuit breakers and bulkheads kept the platform serving users when a pharmacy partner API failed, with errors detected in about 30 seconds and traffic moved to a backup partner.
+- Every AI feature needs a tested fallback: when the refill prediction model failed and returned nothing, it was worse than a simple rule-based reminder, so ML predictions now fall back to rules and fixed intervals.
+- Keep health and commerce data on separate encrypted pipelines and database clusters with their own audit logs, which let one incident be scoped to the commerce side in hours instead of days.
+- Outcome SLIs such as a 95% refill completion rate and accessibility task success caught problems 30 to 60 minutes before operational metrics did.
+- Treat localization as code with review and staging gates: a date format mismatch once sent prescription reminders on the wrong day, fixed by standardizing on ISO 8601.
+
+### [AI-Governed Lakehouse Ingestion with Flink on Kubernetes for Reliable DataOps](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Jyothish_Sreedharan_governed_lakehouse_ingestion)
+
+By Jyothish Sreedharan.
+
+- Schema registries only validate structure, so a field that silently switches from dollars to cents passes validation while corrupting every downstream dashboard.
+- Semantic contracts learn value distributions, relationships between attributes such as tax versus total, and temporal patterns from history to catch errors structural checks miss.
+- Embedding similarity can recognize that a renamed field like customer ID and client identifier mean the same thing, and an LLM can then generate the mapping transformation automatically.
+- Apache Flink provides exactly-once writes through checkpoints and two-phase commit, RocksDB-backed state for contract baselines, and Chandy-Lamport asynchronous snapshots without pausing processing.
+- On Kubernetes, scale Flink with KEDA on Kafka consumer lag rather than CPU, fall back to the last known good contracts when AI inference fails, and send failing records to a dead letter queue.
+
+### [Reliable AI-Driven UM Letters: Automating Compliance in Healthcare Systems](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Prakash_Easwaran_reliable_driven_letters)
+
+By Prakash Easwaran.
+
+- Utilization Management letters are regulatory artifacts with turnaround times as tight as 24 to 72 hours, and a matrix of decision types and state-specific language, so treat them as a reliability problem.
+- Approval letters were automated end to end with zero manual intervention: the UM decision triggers rule-driven template selection, real-time generation and direct transmission to the print-and-mail vendor.
+- A denial matrix rule engine maps decision type, state and plan to the correct template, language blocks and regulatory citations, removing manual template selection and copy-paste errors.
+- Generative AI rewrites denial letters into plain, empathetic language and flags missing appeal rights, but it can never publish a letter on its own: a human reviewer approves every one.
+- Log every step with timestamps, including what the AI changed and why, so a full audit trail can be produced instantly for regulators.
+
+### [Reliable Data at Scale: ETL vs. Unified Platforms in Modern SRE](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Venkata_Kundavaram_reliable_data_scale)
+
+By Venkata Kundavaram.
+
+- For SRE teams, data availability also means the data is correct and fresh enough to act on, because incident response depends on pipelines that correlate signals like app latency, checkouts and inventory updates.
+- Traditional ETL tools fit stable, structured, batch workloads such as end-of-day finance summaries, compliance reporting and weekly dashboards, where predictability matters more than latency.
+- ETL usually scales vertically until it hits a bottleneck, while unified data platforms scale horizontally by adding nodes, handling spikes, real-time ingestion and unstructured data more gracefully.
+- Unified platforms often build in monitoring and fault tolerance that can lower MTTR, whereas ETL pipelines need extra tooling and tighter operational discipline to match.
+- Compare total cost of ownership, including compute, people, incident time and training, and choose by scale, reliability targets and integration needs rather than trends.
+
+### [Reliable API Support: Human-in-the-Loop Agentic RAG for SRE](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Vishal_Shah_reliable_support_human)
+
+By Vishal Shah.
+
+- API support fails in two ways: stale static documentation that leads developers into production misconfigurations, and ungrounded LLM chatbots that confidently describe API behavior that does not exist.
+- Build a federated retrieval layer over API docs, versioned changelogs, incident reports and curated FAQs, tagging each source with version and last-verified date, and combine dense embeddings with sparse keyword search for exact error codes.
+- The agent produces a provisional answer with evidence and a low, medium or high confidence score; nothing reaches the developer until an API owner approves, edits or rejects it, for example in Microsoft Teams.
+- Every expert correction becomes a labeled training signal for re-ranking and the knowledge base, so confidence rises and the expert review burden falls as the system earns autonomy.
+- Start by auditing three months of support tickets for the top 10 recurring errors, and get retrieval right first, measured with precision at K and mean reciprocal rank, before adding the LLM layer.
+
+### [Reducing On-Call Pain in Hybrid Platforms: Operating VMs and Containers Reliably on Kubernetes](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Shruthi_Rajashekar_reducing_call_pain)
+
+By Shruthi Rajashekar.
+
+- Running containers through Kubernetes tooling and VMs through a separate virtualization stack fragments alerts, troubleshooting and automation, which raises on-call cognitive load.
+- VM Service in VCF makes virtual machines first-class Kubernetes resources, so a VM is declared, deployed, scaled and reconciled with manifests just like a pod or deployment.
+- Declaring VM specifications in Kubernetes manifests enables GitOps workflows where VM infrastructure is version controlled alongside application code.
+- One control plane for VMs and containers standardizes alerts, metrics and incident playbooks, and lets SREs plan capacity across a single resource pool instead of two.
+- Bringing legacy VMs under Kubernetes governance enables safe rollouts, policy-based blast radius limits and unified telemetry without containerizing every application first.
+
+### [Why Kubernetes Default Load Balancing Doesn’t Work for HTTP/2 Traffic](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Mariem_Sboui_kubernetes_default_load)
+
+By Mariem Sboui.
+
+- Kubernetes Services balance at Layer 4: kube-proxy picks a pod per new TCP connection, and every request on that connection goes to the same pod.
+- HTTP/2 multiplexes many requests over one long-lived connection, so after enabling it one pod took all traffic and CPU throttled while the other pods sat idle.
+- Spare cluster capacity, a working HPA and even killing the hot pod did not fix the imbalance, because the cause was connection-level routing rather than resources.
+- A short-term fix was tuning client keep-alive settings, reducing HTTP/2 connection reuse and opening more active connections to spread load.
+- For HTTP/2 and gRPC, add Layer 7 request-level balancing through a service mesh such as Istio, an L7 proxy, or an ingress or API gateway; the Istio rollout took about six months.
+
+### [Migration from On-Prem Messaging System to The Cloud: What, How and Why](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Ran_Tao_migration_prem_messaging)
+
+By Ran Tao.
+
+- Rehosting a broker like RabbitMQ on EC2 is fast but leaves OS patching, broker maintenance and monitoring integration with your team, while replatforming to Amazon MQ hands those to the service.
+- Use Amazon MQ single-node brokers only for proof of concept or development; production should use cluster deployment, which mirrors messages across three nodes in three availability zones.
+- Connection-based clients must acknowledge messages and close channels and connections, or broker memory and CPU creep up; SQS instead uses stateless API calls where consumers delete messages after processing.
+- Before refactoring to serverless, separate producers from consumers so they scale independently, and map point-to-point delivery to SQS and publish-subscribe to SNS.
+- Plan for SQS limits and choices: FIFO queues keep strict order while standard queues scale almost infinitely, and the AWS extended client libraries move payloads up to 2 GB through S3 pointers.
+
+### [Predictive Workflow Integrity for SRE: Autonomous Triage at Global Scale](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Rohit_Wadhwa_predictive_workflow_integrity)
+
+By Rohit Wadhwa.
+
+- Predictive Workflow Integrity shifts observability from individual services to end-to-end business workflows modeled as distributed state machines.
+- Watch workflow transitions for three red flags: delayed convergence past an expected time, conflicting ownership between teams, and abnormal execution paths that detour from the expected route.
+- Moving to workflow-level anomaly detection cut mean time to detection from about 12 minutes to 58 seconds across deployments spanning thousands of edge and cloud nodes.
+- Autonomous incident triage correlates logs, metrics and traces into one causal map, then prioritizes incidents by severity and triggers automated remediation.
+- Ring-based geolocation routing keeps event processing close to users, cutting edge-to-cloud latency from roughly 5 seconds to under 1 second and containing regional failures.
+
+### [Correlation Over Collection: A Layered Observability Framework for SREs](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Khushboo_Nigam_correlation_over_collection)
+
+By Khushboo Nigam.
+
+- Most teams do not have a telemetry volume problem but a clarity problem, and the key incident question is usually what changed, not what happened.
+- Organize telemetry by the question it answers: application traces for where the failure is, Kubernetes metrics and events for platform health, and CI/CD telemetry for what changed.
+- Enrich trace spans in the OpenTelemetry Collector with Kubernetes metadata such as node, pod name and pod IP so you can pivot from a slow span straight to the infrastructure that served it.
+- Include the service version and error message in span metadata so an incident that starts after a deploy links directly to the release that introduced it.
+- In managed Kubernetes the provider runs the control plane, including the API server and etcd, while nodes and workloads are yours, so know which telemetry the provider exposes and when to escalate.
+
+### [From Alerts to Answers: Modern SRE with Observability, AI, and Agentic Ops](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Savi_Grover_alerts_answers_modern)
+
+By Savi Grover.
+
+- The move from monoliths to microservices raised telemetry volume about a hundredfold, and static thresholds now produce around 80% flapping, non-actionable alerts.
+- Siloed metrics, logs and traces and dozens of dashboards during an outage raise cognitive load; correlate them with consistent tags for application, environment, service tier and owner.
+- Read the golden signals of latency, errors, traffic and saturation through SLOs, and use distributed trace IDs to stitch the user journey across the service mesh.
+- Use AI to collapse thousands of similar logs, such as connection refusals, into a single database connectivity event instead of thousands of alerts.
+- An agentic ops loop can observe a spike in 500 errors, trace it to a timing-out downstream API, find a bad canary in recent CI/CD logs, trigger a rollback and report the cause to the team.
+
+### [Beyond Observability: Proactive SRE for AI-Driven Personalisation](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Yury_Lysak_beyond_observability_proactive)
+
+By Yury Lysak.
+
+- AI personalization fails silently: dashboards stay green while model drift and stale embeddings can erode client lifetime value by 1 to 2% a month until a quarterly review exposes it.
+- With only around 50 clients, A/B tests and standard ML break down, so use Bayesian priors from telco or retail, Thompson sampling, transfer learning, and relationship manager notes as a structured human signal.
+- A three-level circuit breaker flags a market regime change when volatility exceeds twice the 90-day average, suppresses low-confidence recommendations for human sign-off, and falls back to pre-approved conservative defaults.
+- Tier monitoring into daily data quality and confidence checks, weekly PSI drift and relationship manager override rate, where overrides above 30% signal misalignment, and monthly business metrics.
+- Compliance as code logs every recommendation's inputs and model version, validates it against concentration limits and client restrictions, and turns regulator requests from weeks of work into a download.
+
+### [Unlocking Just-in-Time CPU Optimization with In-Place Pod Resize](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Raman_Tehlan_Shubham_Rai_unlocking_just_time)
+
+By Raman Tehlan & Shubham Rai.
+
+- Over-provisioning at the pod request level cascades into underutilized nodes and costly cluster autoscaler decisions, so cost has to be fixed at the request level first.
+- In-place pod resize, generally available in Kubernetes 1.35, lets CPU and memory requests change without a restart, and PSI metrics, beta in 1.34, expose real per-container CPU contention.
+- CruiseKube differs from VPA by making short-horizon, per-pod recommendations in node context, sharing burst headroom across the pods on a node instead of reserving it for each one.
+- Recommendations are applied at admission through a mutating webhook and continuously by a runtime optimizer, with an OOM-kill feedback loop and eviction priorities that protect critical workloads.
+- Start in recommend-only mode and enable active resizing for stateless, dev, staging and short-lived workloads; keep latency-sensitive, stateful and HPA-managed workloads on recommendations only.
+
+### [SRE for National-Scale Regulatory Reporting: HA, DR, and Audit-Ready Design](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Bhargavaram_Potharaju_national_scale_regulatory)
+
+By Bhargavaram Potharaju.
+
+- In regulatory reporting a missed deadline or wrong output becomes a compliance failure, so SLOs, error budgets and incident response should be aligned to filing deadlines.
+- Set disaster recovery objectives against the time left before a submission cutoff, leaving room to recover, revalidate and submit, and test failover under realistic peak load.
+- Audit readiness requires immutable logs, full data lineage and deterministic replay so any submission can be rerun and reproduce the same result on request.
+- Add business-level telemetry such as record counts, validation pass and fail rates, queue depth, stage latency and acknowledgement status, because server metrics cannot show deadline risk.
+- Silent failures like dropped records or unconfirmed acknowledgements are more dangerous than outages, so put validation gates and explicit confirmations at each pipeline stage.
+
+### [SRE-Ready NDC Shopping: Caching at Scale Without Pricing Drift](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Mukul_Kumar_Gaur_ready_shopping_caching)
+
+By Mukul Kumar Gaur.
+
+- Much NDC shopping traffic from OTAs, metasearch and repricing bots is near-duplicate searches, so recomputing every offer scales infrastructure to process repetition instead of revenue.
+- Full offer caching returns the complete precomputed offer for the fastest responses, but fits best where pricing is stable or the cache window is short.
+- Hybrid anchored caches keep stable parts such as fare structure while recomputing availability and dynamic price adjustments, and partial caches store components like taxes, fare rules or schedules separately.
+- Prevent pricing drift with freshness thresholds on cached offers and real-time invalidation triggered by pricing or inventory changes.
+- Track cache hit rates, performance and pricing alignment on BI dashboards with automated alerts on price discrepancies so caching stays trustworthy during promotion spikes.
+
+### [The Failures You Don’t See on Dashboards - A reliability case study in workflow latency and response time](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Abhimanyu_Narwal_failures_dashboards_reliability)
+
+By Abhimanyu Narwal.
+
+- The four golden signals can all look healthy while a silently failed telemetry agent drops logs, as when a gateway counted 100,000 events but the analysis view showed only 90,000.
+- Measure workflow latency, the time from an event entering ingestion to a human confidently acting on it, and track its P50 and P95 instead of only API response time.
+- Compare event counts across pipeline stages against explicit expected lag windows, for example tolerating 2% divergence for five minutes but alerting on 10% for an hour.
+- Inject a known-good synthetic canary event continuously and verify it at every stage to prove the workflow produces observable, trustworthy output end to end.
+- Treat partial degradation as a first-class state the UI shows, and measure human friction such as repeated queries, escalations and reopen rates as a real error rate.
+
+### [Reliable AI for Clinical Handoffs: SRE Lessons for Safer Care Transitions](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Abhiram_Potharaju_reliable_clinical_handoffs)
+
+By Abhiram Potharaju.
+
+- Clinical handoffs break down for three main reasons: cognitive overload, EHR data fragmented across notes, labs, vitals and medication lists, and uneven execution of frameworks like SBAR.
+- An AI handoff assistant should combine structured EHR data such as vitals, orders and labs with unstructured provider notes into one concise summary.
+- Aligning AI-generated summaries to SBAR (Situation, Background, Assessment, Recommendation) fits an existing clinical habit instead of forcing a new format.
+- Clinical AI must degrade safely when data is incomplete or delayed, with observability, fault tolerance and explainable outputs so clinicians can see what drove a flagged risk.
+- Start with pilot programs on clearly defined use cases, involve clinicians early, and build validation, monitoring and escalation paths into governance from day one.
+
+### [From Testing to Reliability: Strengthening Regulated Production Systems](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Shruthi_Sepuri_testing_reliability_strengthening)
+
+By Shruthi Sepuri.
+
+- A regulated system can show 99.99% uptime and green dashboards while a rule misconfiguration silently changes approval thresholds and no infrastructure alert ever fires.
+- Add workflow-level reliability indicators alongside uptime and latency: decision accuracy rate, approval and rejection anomalies, compliance field completion, and rule execution correctness.
+- Replay production-representative synthetic transactions continuously against live rule engines, and compare rule outputs to expected baselines after every deployment.
+- Alert on statistical deviation in automated decision outcomes, because the first sign of a problem is often a strange approval pattern rather than a 500 error.
+- Feed real production decision distributions back into testing to update expected thresholds and validate rule changes before they are deployed.
+
+### [Program Leadership in AI-Enabled Platform Systems: Reliability Signals from Complex Organizations](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Sonali_Galhotra_profitability_reliability_signal)
+
+By Sonali Galhotra.
+
+- Financial ratios can act as high-level telemetry for socio-technical systems: gross margin hints at production efficiency, operating margin at operational discipline, and net margin at long-term sustainability.
+- Tesla shows statistically significantly higher gross profitability than General Motors, consistent with a vertically integrated stack that has fewer external dependencies.
+- Tesla's operating and net margins are more volatile while General Motors stays stable, mirroring the tradeoff between innovation-heavy architectures and mature, scale-optimized systems.
+- Set reliability goals to match the organization's risk tolerance: experimental AI platforms can accept more volatility, while customer-facing platforms serving millions of users should prioritize stability.
+
+### [Resilient AI Platforms for Crisis-Ready Health and Financial Systems](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Rakesh_Kumar_Kavsari_Gopal_resilient_platforms_crisis)
+
+By Rakesh Kumar Kavsari Gopal.
+
+- Legacy health and financial platforms are sized for average load, while hospitals see surges three to five times above baseline during regional disasters.
+- Predictive load balancing models use historical crisis data and real-time signals to pre-scale capacity before demand peaks, and context-aware reconfiguration applies a different workload profile for hurricanes, pandemics or economic shocks.
+- Edge clusters with local inference, ruggedized servers and mesh networking across satellite, LTE and fiber keep essential services running when cloud connectivity is lost, then resync state once it returns.
+- Encode equity-aware routing that prioritizes bandwidth and compute for elderly, disabled and low-income users, and build aid apps for low-end devices and low-bandwidth networks.
+- Migrate in stages: run offline-first modules alongside legacy systems, let AI take over non-critical then mission-critical workloads, and retire legacy only once fallback protocols are proven.
+
+### [Scale or Fail as Spotify's Growth Exposed the Abstraction Paradox](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Stuart_Clark_scale_fail_spotify)
+
+By Stuart Clark.
+
+- During Spotify's 2014 hyper-growth, the time for a new engineer to reach their tenth pull request ballooned to almost 60 days despite clean APIs and well-documented interfaces.
+- Abstractions optimized for the 90% of normal operations became opaque walls during incidents, which happen in the 10% of edge cases they were never designed to illuminate.
+- Abstraction should reduce cognitive load while preserving the ability to dig deeper; oversimplification hides complexity until it explodes, and quietly creates knowledge silos.
+- Backstage organizes complexity in three layers, a happy path, a context layer and a full deep dive, backed by Golden Path software templates, a service catalog with dependency failure scenarios, and TechDocs.
+- Before building an abstraction, ask three questions: can I trace through it when something goes wrong, does it teach me something, and can I graduate to deeper understanding.
+
+### [From Vibes to Outages: When AI Writes the Code You Debug](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Sylvain_Kalache_vibes_outages_writes)
+
+By Sylvain Kalache.
+
+- Incident volume can be framed as a baseline rate plus the number of changes times the probability each change fails; AI coding drives the number of changes up, so SREs must keep the failure probability low.
+- Developers using generative AI produced 15% more commits and completed 25% more tasks, and the average number of incidents per Rootly customer roughly tripled from 2023.
+- AI-written unit tests can mirror broken logic or test syntax instead of intent, so generated tests need review against what the code is supposed to do.
+- Slopsquatting exploits hallucinated package names: a researcher's huggingface-cli package was downloaded 30,000 times in three months without any promotion.
+- Use LLMs to push failure probability down: Meta's mutation-testing compliance tool had engineers accept over 70% of generated tests, and MCP-connected AI SRE agents can triage SEV2 and SEV3 incidents and draft postmortems.
 
 ## Conf42 Machine Learning 2026 (2026-02-19)
 
@@ -4442,6 +4983,98 @@ By Mahendar Ramidi.
 - Patient data is encrypted on the device, in transit with certificate pinning and at rest with hierarchical key management, decryptable only on authorized devices.
 - Compliance as code makes infrastructure tooling refuse to provision storage or networks without the encryption HIPAA requires, explaining which rule was violated.
 - Offline-first health apps need application-level encryption with keys derived from patient credentials, vector clocks for conflict resolution and full audit trails.
+
+## Conf42 Robotics 2025 (2025-11-20)
+
+### [Strategic Role of AI-Powered Recommendation Systems in Shaping Industries](https://www.conf42.com/Robotics_2025_Ankita_Saxena_ai_insights_industry)
+
+By Ankita Saxena.
+
+- Recommendation systems have grown from 'you may also like' widgets into business infrastructure whose signals drive inventory, bundling, private-label and content investment decisions.
+- E-commerce recommenders chain real-time behavior capture, item-to-item collaborative filtering and a personalization engine, then feed aggregated insights into supply and product planning.
+- Streaming platforms add multimodal analysis on top of collaborative filtering: thousands of micro-genre tags, computer vision and audio features for pacing and mood, and NLP on plot and themes.
+- In digital retail, visual similarity and virtual try-on tackle fit uncertainty, cutting return rates by about 5 to 8% and lifting conversion by 15 to 25% on average.
+- Enterprise marketplaces need two-sided optimization with multi-agent reinforcement learning, balancing buyer, seller, platform and regulatory agents, such as pairing a buyer wanting low shipping with a nearby seller clearing stock.
+
+### [Securing Robot Networks for the Quantum Era](https://www.conf42.com/Robotics_2025_Nehal_Singh_robotics_quantum_security)
+
+By Nehal Singh.
+
+- Robots deployed today will run for 10 to 15 years, and harvest-now-decrypt-later attacks already collect telemetry, maps and firmware to break once quantum computers defeat RSA and ECC.
+- NIST's post-quantum standards are ready now: Kyber for key exchange in place of RSA and ECC, and Dilithium signatures for command authentication and firmware signing.
+- Migrate with hybrid TLS or SSH that runs classical and post-quantum algorithms in parallel, keeping legacy compatibility while adding a quantum-safe layer.
+- Offload heavy post-quantum operations to edge gateways since robots have tight compute and power budgets, and sign OTA updates with quantum-safe signatures so they stay trusted for years.
+- Start with a cryptographic inventory, prioritize firmware, command channels and OTA, pilot hybrid TLS on a gateway-to-cloud link, check HSM and TPM support, and wrap legacy systems in secure gateways.
+
+### [Demystifying Compliance-by-Design: Architecting Regulatory-Resilient Robotics and Financial Systems](https://www.conf42.com/Robotics_2025_Sneha_Nallapu_compliance_design_finance)
+
+By Sneha Nallapu.
+
+- Compliance-by-design treats regulation as a structural architecture principle, like security or scalability, instead of controls bolted on after each new rule.
+- Event sourcing keeps every change as an immutable, append-only event with replayable history, giving regulators full traceability and non-repudiation.
+- Bitemporal data models track both when something happened and when the system learned of it, so reality can be reconstructed at any point even after corrections.
+- Graph-based lineage maps data flow across microservices so a reported number can be traced back to its source, while CQRS separates rule-enforcing writes from audit-optimized reads.
+- Attribute-based access control evaluates user attributes, data sensitivity and context in real time, and adoption should be phased: assess gaps, design, pilot one domain, then scale.
+
+### [Optimizing Oracle & SQL Server in the Cloud: A Practical Framework for High-Performance Database Management on AWS & Azure](https://www.conf42.com/Robotics_2025_Adithya_Sirimalla_oracle_azure_cloud)
+
+By Adithya Sirimalla.
+
+- Combine traditional tuning tools such as Oracle AWR reports and SQL Server Query Store with cloud-native ones like AWS Performance Insights and Azure's machine-learning based automatic tuning.
+- Keep execution plans stable by capturing and enforcing known-good plans with Oracle SQL Plan Management and Query Store plan forcing, preventing performance regressions.
+- Range, hash or list partitioning targets specific data sets and shortens maintenance windows, while Oracle Resource Manager and SQL Server Resource Governor reserve CPU, memory and sessions for critical workloads.
+- Compare AWS and Azure with standardized benchmarks on KPIs like query response time and transactions per second before deciding where each workload runs.
+- Control cloud database spend by right-sizing instances, committing to reserved capacity, optimizing storage and setting monitoring alerts, and treat optimization as a continuous process.
+
+### [DO-178C in Multicore Avionics: Certification Paths for Electric Aircraft](https://www.conf42.com/Robotics_2025_Charles_Antony_Raj_avionics_certify_flight)
+
+By Charles Antony Raj.
+
+- Multicore processors let electric aircraft run more avionics functions on fewer boards, cutting weight and wiring, but shared caches, memory buses and I/O create interference that threatens determinism.
+- DO-178C sets the baseline for airborne software while CAST-32A, now superseded by EASA AMC 20-193 and FAA AC 20-193, defines multicore objectives for interference, timing and resource usage.
+- Never reuse single-core worst-case execution times on multicore hardware; validate WCET with measurement-based analysis under interference generators and hardware tracing.
+- Protect flight-critical control with spatial and temporal partitioning, dedicated cores for sensor fusion and safety monitors, and isolation of heavy autonomy workloads from control loops.
+- The PU-3000 achieved DO-178C DAL A multicore certification using the INTEGRITY-178 tuMP RTOS, showing that early platform selection, CAST-32A evidence and early authority engagement make it achievable.
+
+### [Smart Non-Woven Surfaces: IoT-Enabled Materials Engineering for Sustainable, Connected Environments](https://www.conf42.com/Robotics_2025_Rahul_Pingale_iot_materials_smart)
+
+By Rahul Pingale.
+
+- Traditional vinyl wall coverings hold back smart buildings because they emit VOCs, block wireless signals and are hard to replace when sensors or automation need upgrading.
+- A water-based nano barrier coating replaces solvent-based vinyl coatings with comparable moisture protection validated to ASTM E96, with zero solvent and no VOC emissions.
+- Microsphere pressure-sensitive adhesive bonds through tiny contact points, giving strong hold yet clean removal so sensors, panels and displays can be repositioned without wall repairs.
+- Substrates built for gravure, flexo, inkjet and UV digital printing can carry RFID antennas, QR codes and conductive traces, turning walls into navigation markers for robots.
+- Roll out smart surfaces by matching material capabilities to automation needs, involving facility, IT and sustainability teams early, and running small pilots before scaling.
+
+### [Harnessing Advanced Analytics and AI to Transform Clinical Robotics and Healthcare](https://www.conf42.com/Robotics_2025_Srinivasa_SKN_Ambati_healthcare_analytics_ai)
+
+By Srinivasa SKN Ambati.
+
+- A five-layer architecture of ingestion, processing, AI and analytics, integration and presentation brings robot, EHR, IoT and imaging data together to deliver insights at the point of care.
+- Apache Kafka streams robotic telemetry and patient vitals, Apache Spark processes them in parallel, Hadoop HDFS stores them, SAS Viya models them, and HL7 and FHIR connect to hospital EHRs.
+- Machine learning in clinical settings needs an automated ML lifecycle, hybrid cloud for PHI control plus scale, GPU clusters for imaging, and drift monitoring that triggers retraining.
+- AI-assisted robotic surgery was cited as cutting operating times by 23% and complications by about one third, with predictive maintenance forecasting robot component failures at over 90% accuracy.
+- Adopt responsibly: start with a small clinically validated pilot, use HL7 and FHIR with API-first design, monitor for bias, add ethics committees, and explain model decisions with SHAP or LIME.
+
+### [Unified AI Data Governance for Scalable, Compliant Robotics in Modern Banking](https://www.conf42.com/Robotics_2025_Vinaya_Nadig_governance_banking_robots)
+
+By Vinaya Nadig.
+
+- 80% of financial institutions name data governance as the biggest barrier to scaling AI, with compliance reviews delaying deployments by six to nine months.
+- Legacy governance tools were built for static warehouses and batch reports, so they cannot trace model lineage across auto-retraining pipelines fed by dozens of sources.
+- A unified AI data governance framework rests on four pillars: metadata management, end-to-end lineage tracking, automated quality and drift monitoring, and cloud-native oversight.
+- Regulations such as BCBS 239, Basel III, GDPR and CCPA demand accurate, complete and timely risk data, which is nearly impossible without automated lineage and validation.
+- A tier one bank adopting the framework reported 30% faster AI deployment and 40% stronger audit readiness, tracing a fraud model to its training data in 0.3 seconds.
+
+### [AI-Driven Emergency Response: Cloud, Robotics, and Predictive Analytics](https://www.conf42.com/Robotics_2025_Vivek_Karnam_cloud_response_robots)
+
+By Vivek Karnam.
+
+- Traditional emergency response relies on manual coordination, siloed communication and fragmented data, leaving dangerous gaps in response time and resource allocation.
+- Machine learning on historical disaster data, computer vision on satellite and drone imagery, and NLP on emergency calls and social media together turn fragmented inputs into actionable intelligence.
+- Serverless functions scale data stream processing during crisis spikes, while Kubernetes deployments across multiple regions keep systems running when local infrastructure fails.
+- In flood scenarios, predictive models combine rainfall, soil saturation, river flow and tide data to forecast flood extent and drive dynamic evacuation routes before water arrives.
+- Emergency AI should follow data minimization with automatic purging after the crisis, provide explainable decisions with audit trails, and involve communities in system governance.
 
 ## Conf42 Prompt Engineering 2025 (2025-11-06)
 
@@ -6931,6 +7564,277 @@ By Anjan Kaleru.
 - Treat compliance as code with checklists in workflows, automated reminders and always audit-ready reports instead of yearly spreadsheet review cycles.
 - Governance must extend to non-human identities, since AI agents are being spun up daily and need the same access controls as people.
 
+## Conf42 Rustlang 2025 (2025-08-21)
+
+### [Beyond Static Dashboards: How Rust-Powered Dynamic UIs Transform Cloud Infrastructure Management](https://www.conf42.com/Rustlang_2025_Tashi_Garg_cloud_ai_rust)
+
+By Tashi Garg.
+
+- Polling dashboards that refresh every 30 to 60 seconds leave blind spots: operators reported an average detection delay of 8.5 minutes, and threshold checks never flagged 73% of anomalies such as intermittent packet loss.
+- Replacing static dashboards with a Rust event-driven monitoring system cut mean time to resolution by 63%, from 52 to 19 minutes, with 44% fewer operator errors.
+- A financial services provider with over 12,000 cloud instances processed 3.2 million telemetry points per second under 5 ms pipeline latency, cutting incident detection from 11 minutes to 47 seconds.
+- A Rust monitoring stack uses Tokio for ingestion, zero-copy serialization, Actix for live updates and crossbeam for multi-core processing, with agents under 15 MB streaming over gRPC or WebSockets.
+- Bridge legacy systems with FFI or gRPC, filter and aggregate telemetry at the agent, and roll out in phases from a baseline audit to staging, production and then ML anomaly detection.
+
+### [Transforming Supply Chain Performance Through Digital Twin Technology, Advanced Route Optimization & Rust-Powered Infrastructure](https://www.conf42.com/Rustlang_2025_Shikha_Duttyal_ml_ai_rust)
+
+By Shikha Duttyal.
+
+- Digital twins let teams test new product launches and supply chain configurations virtually, cutting time to market by 30 to 45% and improving resource utilization by 15 to 25%.
+- Variance-based route optimization favors the most predictable transit time over the fastest, improving shipment tracking accuracy by 37% and letting a manufacturer save about $3.2M a year in safety stock.
+- A Rust trait such as RouteOptimizer lets teams swap optimization strategies with static dispatch, so the flexibility costs nothing at runtime.
+- A Rust edge digital twin monitored over 1,200 parameters per vessel across 147 container ships with an 8 MB footprint, cutting satellite transmission costs by 76% and operating costs by 18%.
+- Digital twin success rests on data integration, algorithm optimization and change management, rolled out in four phases over 18 months starting with a high-visibility pilot.
+
+### [Building Ultra-Low Latency 5G Systems in Rust: Memory Safety Meets Performance](https://www.conf42.com/Rustlang_2025_Riddhi_Patel_memory_safety_zero)
+
+By Riddhi Patel.
+
+- 5G needs end-to-end latency under 5 ms with massive concurrency, which C and C++ reach only by giving up memory safety and Java or Go miss because of garbage collection pauses.
+- The 5G traffic manager splits into an async radio interface layer with zero-copy buffers, a type-driven traffic classification engine and a lock-free routing core with memory-safe DMA.
+- Rust slices give zero-copy views of packet data that are freed automatically when they leave scope, avoiding the leaks and crashes of manual memory management in C++.
+- The Rust system reached 4.2 ms end-to-end latency under heavy load, 300% more throughput than a similar C++ implementation and 65% lower CPU usage.
+- Wrapping DMA buffers in safe Rust abstractions and using the type state pattern brings direct hardware access and system states under compile-time checks.
+
+### [Building the Future of HR Tech with Rust: Revolutionizing Employee Experience](https://www.conf42.com/Rustlang_2025_Swetha_Priya_Sathiyam_systems_memory_code)
+
+By Swetha Priya Sathiyam.
+
+- Even modern cloud HR platforms hit bottlenecks at peak moments such as open enrollment, when thousands of employees log in at once and a single benefits page can take minutes to load.
+- Rust's type system can model HR rules directly, such as a job grade tied to bands and locations or a state machine that stops a candidate being marked hired before the background check is complete.
+- A Rust HRIS can use compile-time checked database queries, Actix Web for self-service portals, role-based access modeled in code, and async background jobs that calculate payroll per tax jurisdiction concurrently.
+- A financial services payroll system migrated from COBOL to Rust cut processing from six hours to under 45 minutes, making mid-cycle payroll corrections possible.
+- Succeed with Rust in HR tech through domain-driven design, consistent error handling that surfaces payroll failures early, end-to-end compliance tests, minimal unsafe code and audited dependencies.
+
+### [Cross-Language Library Design: Lessons from Building JVM Data Connectors That Translate to Rust Crate Development](https://www.conf42.com/Rustlang_2025_Venkata_Appalapuram_systems_architecture_ai)
+
+By Venkata Appalapuram.
+
+- The provider interface pattern used with dependency injection in the Capital One Spark JMS Connector maps naturally onto Rust traits, which give zero-cost compile-time polymorphism.
+- Keep connection management, acknowledgement strategies, error handlers and configuration validation separate so each piece can be swapped without touching message processing.
+- Translate JVM checked and unchecked exceptions into Rust Result with custom error enums, add context with anyhow and thiserror, and use exhaustive match to handle every case.
+- Testing strategies carry across languages: Mockito becomes mock trait implementations, Testcontainers covers broker integration, and jqwik or QuickTheories become proptest and QuickCheck.
+- Use builder patterns with sensible defaults in both ecosystems, but in Rust push more validation to compile time with the Default trait, typed config structs and const generics.
+
+### [Rust-Powered Data Lakes: Building High-Performance Infrastructure for the Modern Lakehouse Era](https://www.conf42.com/Rustlang_2025_Rahul_Joshi_memory_rust_tech)
+
+By Rahul Joshi.
+
+- Hadoop-era JVM processing paid for 12 to 16 bytes of object overhead per instance, serialization between map and reduce tasks, and unpredictable garbage collection pauses of several seconds.
+- Cloud warehouses such as Snowflake and Redshift stored data in proprietary formats, causing vendor lock-in, egress costs, coupled storage and compute, and weak support for machine learning.
+- Lakehouses use open table formats such as Delta Lake, Iceberg and Hudi on object storage, giving ACID transactions, schema evolution and time travel with storage and compute scaled separately.
+- Rust-native Apache Arrow, DataFusion, Parquet-rs, Lance and Polars let engines read Delta and Iceberg tables without Spark, with benchmarks showing Polars using 85% less memory than pandas on 100 GB.
+- Start by replacing known bottlenecks such as high-throughput ingestion, ML feature engineering or interactive SQL with Rust services or Python and JVM extensions before considering a full rewrite.
+
+### [Building High-Performance Data Mesh with Rust: From Monolithic Bottlenecks to Distributed Excellence](https://www.conf42.com/Rustlang_2025_Narendra_Reddy_Mudiyala_memory_safety_systems)
+
+By Narendra Reddy Mudiyala.
+
+- Data mesh replaces the monolithic data platform with domain-owned data products, and Rust's ownership model makes the concurrent pipelines behind them safe from data races.
+- Tokio for async processing, Serde to avoid extra copies during serialization and Apache Arrow for columnar operations together give fast, memory-efficient pipelines.
+- The rdkafka crate over librdkafka handles millions of events per second, while iterators and zero-allocation transformations keep memory flat, and Axum with Tower middleware serves the data APIs.
+- Benchmark Rust against Python, Java and Scala on real production workloads, then use Rust for latency-critical stages and keep other languages where development speed matters more.
+- Actors isolate domains, custom derive macros enforce validation across the codebase, WebAssembly sandboxes cross-domain processing and compile-time data contracts stop malformed data between services.
+
+### [Rust in the Cloud: Building AWS Applications That Scale](https://www.conf42.com/Rustlang_2025_Vamsi_Praveen_Karanam_aws_cloud_scale)
+
+By Vamsi Praveen Karanam.
+
+- Small Rust binaries cut Lambda cold start times and lean memory use lowers cost on Lambda, ECS and EKS compared with Java or .NET runtimes.
+- The AWS SDK for Rust ships each service as its own crate, uses aws-config for shared credentials and regions, and builds retries, pagination and streaming on Tokio.
+- A reference file pipeline uploads to S3, routes events through EventBridge into SQS, processes them with async Rust workers using Serde, and stores results in DynamoDB.
+- Use the tracing crate with OpenTelemetry and CloudWatch for observability, and anyhow plus thiserror to capture detailed error context.
+- For deployment, cross-compile Lambda functions to musl for small static binaries, use multi-stage container builds, least-privilege IAM roles and KMS encryption.
+
+### [Bridging the Edge-Cloud Divide: Orchestration Patterns for Real-Time Enterprise Systems](https://www.conf42.com/Rustlang_2025_Karthik_Mohan_Muralidharan_edge_cloud_divide)
+
+By Karthik Mohan Muralidharan.
+
+- Cloud-only IoT breaks down on latency, bandwidth and availability: a 100 to 200 ms round trip is too slow when a robot or medical monitor needs a decision in under 20 ms.
+- In the edge inference, cloud remediation pattern, lightweight models decide locally and send only anomalies to the cloud, which handles larger actions such as dispatching a technician.
+- In the cloud insight, edge reconfiguration pattern, the cloud learns across the whole fleet and pushes new policies to devices, such as retail price changes or traffic light timing.
+- Edge state stays consistent with a hybrid model: strong consistency for financial transactions, eventual consistency for analytics, and CRDTs to merge conflicting versions.
+- Start from a business KPI, design edge apps to keep working when the network fails, add telemetry from day one, and deploy edge workloads in containers for safer updates.
+
+### [Rust-Powered Data Engineering: Building Performance-Critical Systems for Global Impact](https://www.conf42.com/Rustlang_2025_Ritesh_Kumar_Sinha_memory_safety_zero)
+
+By Ritesh Kumar Sinha.
+
+- Garbage collection makes JVM and Python pipelines unpredictable at petabyte scale, while Rust's ownership model catches null pointer bugs and data races at compile time with no runtime overhead.
+- Tokio for async I/O, Apache Arrow for columnar data and DataFusion as a Rust query engine make the Rust data engineering stack practical today.
+- An edge pipeline for satellite climate data on limited hardware processed data 65% faster with 40% cheaper infrastructure, reaching remote monitoring sites.
+- A Tokio pipeline reads streams without blocking, transforms batches in parallel without locks, reuses buffers and hands zero-copy Arrow batches to Python and DataFusion SQL queries.
+
+### [AI-Powered Machine Vision in Rust: Transforming EV Manufacturing Quality & Automation](https://www.conf42.com/Rustlang_2025_Sankar_Subramanian_memory_safety_zero)
+
+By Sankar Subramanian.
+
+- EV production needs micron-level precision and 100% inspection of safety-critical battery parts at over 10 parts per second, which traditional inspection methods cannot deliver.
+- Rust vision systems resolve down to 5 microns at 4K, use visible, IR and UV imaging, and process multi-camera arrays concurrently without dropped frames or data races.
+- A pipeline of high-speed capture, SIMD pre-processing, neural network classification and automated rejection detected 37% more defects than conventional machine vision.
+- Battery inspection covers electrode alignment with structured light, AI surface checks for cracks that could cause thermal runaway, and IR thermal mapping to catch hotspots during formation cycling.
+- Rust FFI connects to TensorFlow and ONNX Runtime for edge inference on the line, while vision data feeds MES traceability, ADAS calibration under 90 seconds per vehicle and digital twins.
+
+### [Building Rust-Powered AI for Telecom: From Reactive to Predictive Systems](https://www.conf42.com/Rustlang_2025_Venu_Madhav_Nadella_memory_safety_zero)
+
+By Venu Madhav Nadella.
+
+- Garbage collection pauses in Java or Python can reach around 200 milliseconds, long enough to miss a critical failure signal, while Rust's ownership model avoids them.
+- Isolation forests flag anomalies such as DDoS traffic within seconds, and LSTM models predict hardware failures like degrading cell tower power supplies weeks in advance.
+- In a cell tower case study, LSTM predictions flagged failing hardware 14 days ahead with 89% accuracy, giving 60% fewer outages and 42% fewer truck rolls.
+- Rust FFI can wrap legacy C and COBOL systems without a rewrite, and fuzz testing those wrappers catches memory leaks before production.
+- Roll out in phases: Rust data collectors on one tower type, then isolation-forest anomaly detection, then LSTM prediction on non-safety-critical systems, then automation.
+
+### [Building the Edge AI Revolution with Rust: Zero-Cost Abstractions Meet Real-World Performance](https://www.conf42.com/Rustlang_2025_Anushree_Nagvekar_edge_memory_safety)
+
+By Anushree Nagvekar.
+
+- Edge AI targets under 50 ms latency, which cloud inference cannot reliably deliver, so models must run on device where every byte and CPU cycle counts.
+- Rust production deployments reported a 92% performance improvement, 73.2% lower memory usage and 82% cost reduction, which can decide whether a model fits on a device at all.
+- An autonomous vehicle case study reached 12.7 ms inference against a 15 ms obstacle detection budget, with compile-time guarantees removing runtime errors common in C++.
+- Candle Core for inference, Burn for training with modular backends, and SmartCore for classic ML algorithms in no_std form the main Rust edge AI crate ecosystem.
+- Custom neural network operators run fastest with no heap allocation, cache-friendly access, manual loop unrolling, portable SIMD and cfg attributes targeting ARM or RISC-V instruction sets.
+
+### [Building Mission-Critical Emergency Response Systems in Rust: Memory Safety Meets Life-Critical Performance](https://www.conf42.com/Rustlang_2025_Lakshmi_Vara_Prasad_Adusumilli_memory_safety_systems)
+
+By Lakshmi Vara Prasad Adusumilli.
+
+- Emergency systems must absorb call spikes of around 800% and over 100,000 messages per second, where Java garbage collection pauses and C++ memory bugs are unacceptable.
+- A Rust emergency dispatch system built on async/await, Tokio scheduling, Kafka event streaming and WebAssembly at the edge ran 42% faster than its Java equivalent with lower memory use.
+- Kafka topics and partitions decouple producers from consumers, keep events durable and replicated, and let a consumer in the same group resume from the last committed offset after a crash.
+- Encoding domain rules in types, such as a PatientId that can only be built when valid, moves errors from runtime failures to compile-time checks.
+- Circuit breakers isolate failing components and fallbacks keep critical operations running, which gave 18 months of operation with zero memory-related crashes.
+
+### [Building Next-Generation Network Infrastructure in Rust: From Zero-Copy Packet Processing to AI-Driven Routing at Scale](https://www.conf42.com/Rustlang_2025_Rahul_Tavva_memory_code_zero)
+
+By Rahul Tavva.
+
+- A packet can be copied around five times between NIC, kernel and user space; mapping NIC buffers into user space and passing borrowed references in Rust cut packet processing latency by 40 to 65%.
+- At a major US exchange, a Rust routing rewrite cut routing decisions from 120 ms to 32 ms and handled 3.4 times more transactions per second on the same hardware.
+- ML inference can run directly in the forwarding path, with models trained offline on utilization, jitter and drop data and hot swapped without stopping traffic.
+- Pre-allocated buffers with custom allocators and lock-free ring buffers with atomic indexes keep latency deterministic at 400 Gbps line rates.
+- Adopt Rust gradually: target bottlenecks first, bridge to C and C++ through FFI, run parallel deployments under production load, and move core routing last.
+
+### [Rust-Powered Network Infrastructure: Performance & Safety in Critical Systems](https://www.conf42.com/Rustlang_2025_Prasanth_Kosaraju_memory_safety_systems)
+
+By Prasanth Kosaraju.
+
+- Compile-time validated configuration templates in Rust catch protocol and configuration errors before they reach switches and routers, instead of causing an outage in production.
+- The Tokio async runtime enables non-blocking provisioning and QoS policies that prioritize latency-sensitive traffic, and Rust tooling integrates with SDN controllers such as ONOS and OpenDaylight.
+- Zero trust networks combine microsegmentation with VRF-Lite and TrustSec, 802.1X certificate authentication and TLS or IPsec tunnels built on memory-safe cryptography libraries.
+- A New York City public schools rollout of about 50,000 endpoints across 75 locations, with VLANs separating admin, student and IoT traffic, cut security incidents by 47%.
+- Adopt Rust in phases: inventory end-of-life devices, wrap legacy systems that lack modern APIs, prioritize high-impact security components and start with monitoring for quick visibility gains.
+
+### [Building High-Performance Financial APIs with Rust: Claims Management at Scale](https://www.conf42.com/Rustlang_2025_Nageswara_Rao_Nelloru_memory_ai_zero)
+
+By Nageswara Rao Nelloru.
+
+- Rust-based claims processing across insurers cut processing time by 85%, served 26 million daily requests at around 90 ms and lowered infrastructure costs by 40%.
+- A fraud check analyzing 140 data points per claim used Tokio to evaluate signals concurrently with zero-copy deserialization and custom memory pools, finishing 99.96% of checks under 80 ms.
+- Removing garbage collection pauses eliminated the latency spikes that caused transaction timeouts at peak, while the type system prevents data races without coarse locks.
+- Adopt Rust incrementally: replace hot spots such as fraud detection or payments with microservices, put a Rust API gateway in front, or expose Rust to Java through FFI.
+- Tokio, OpenTelemetry tracing and memory-safe TLS libraries cover the async runtime, monitoring and in-transit security needs of production financial APIs.
+
+### [Rust-Powered Security Pipelines: Building Memory-Safe DevSecOps at Enterprise Scale](https://www.conf42.com/Rustlang_2025_Naresh_Yelkoti_memory_security_cloud)
+
+By Naresh Yelkoti.
+
+- Many security tools are written in C or C++, so the scanners meant to protect systems can add memory safety vulnerabilities themselves; Rust removes that risk at compile time.
+- The syn and proc-macro2 crates make it practical to build static analysis tools that flag patterns such as SQL injection and block insecure commits before they reach the repository.
+- A Rust container scanner uses zero-copy parsing with the bytes crate, Rayon for parallel layer scanning and Tokio for async reporting, and blocks images with critical CVEs before they reach the registry.
+- The ring and rustls crates give memory-safe artifact signing and verification against supply chain attacks, avoiding the pitfalls of C-based OpenSSL.
+- Bring Rust tools in gradually through pre-commit hooks, CI jobs, Kubernetes admission controllers and API gateway middleware, starting with cargo audit for dependency scanning.
+
+### [Rust-Powered Business Intelligence: Building High-Performance User-Centric Dashboard](https://www.conf42.com/Rustlang_2025_Shahzeb_Akhtar_memory_security_rust)
+
+By Shahzeb Akhtar.
+
+- Slow dashboards usually come from heavy aggregation and calculation in interpreted JavaScript; moving only those hot paths to Rust compiled to WebAssembly gives near-native speed in a sandbox.
+- The workflow keeps React or Vue for rendering: write the performance-critical logic in Rust, build it with wasm-pack and import the generated module as just another JavaScript library.
+- SQLx and Polars cover the data layer, Rayon and ndarray the processing layer, and wasm-bindgen, Plotters, Charming and Tauri the visualization layer of a Rust dashboard stack.
+- Figma's Rust multiplayer engine cut memory 3.8 times and CPU 6 times, and moving a Spotify artist graph's calculations to Rust and WebAssembly raised it from under 10 to 60 frames per second.
+- Good dashboards start from the audience's decisions, show metrics against benchmarks or targets, use visual hierarchy, allow drill-down and customization, and use colorblind-safe palettes.
+
+### [Building Zero Trust Security Infrastructure in Rust: Memory Safety Meets Network Security](https://www.conf42.com/Rustlang_2025_Sachin_Kapoor_memory_security_safety)
+
+By Sachin Kapoor.
+
+- Zero trust starts from assuming a breach: verify every component's identity, grant least-privilege access and monitor and validate continuously.
+- Tokio, Rustls, WebPKI and Quinn give memory-safe TLS and QUIC channels, while ring, JSON Web Token and OAuth2 crates provide the authentication primitives.
+- Identity-aware proxies can be built as Tower middleware, with Rust traits expressing authorization policies so their logic is checked at compile time.
+- The tracing and metrics crates gather telemetry with little overhead, enabling near real-time anomaly detection, and Cargo tooling helps keep dependencies secure against supply chain attacks.
+- Rust JWT validation took about 0.3 ms, and Cloudflare's Pingora shows a Rust proxy delivering security and performance together without GC pauses.
+
+### [Rust-Based AI-Driven Carbon-Aware Kubernetes Scheduling for Sustainable Cloud Infrastructure](https://www.conf42.com/Rustlang_2025_Bandhavi_Sakhamuri_cloud_ai_rust)
+
+By Bandhavi Sakhamuri.
+
+- Data centers use about 1% of global electricity, yet the default Kubernetes scheduler places pods only on performance and availability, never on the carbon intensity of the power behind a node.
+- A Rust carbon-aware scheduler replaces the default one and combines carbon intensity APIs, a workload analyzer that classifies and estimates energy per workload, and a metrics collector tracking each workload's energy source.
+- Gradient boosted trees, RNNs for temporal patterns and reinforcement learning feedback loops predict workload energy use so the scheduler can shift jobs in time and place.
+- Temporal optimization moves deferrable batch jobs to low-carbon periods, while spatial optimization places them on nodes powered by wind, solar or hydro, keeping critical workloads within their SLAs.
+- Roll out in four phases: batch jobs first, then monitoring-only mode in production, then stateless services with canary deployments, and full rollout only after reviewing the metrics, aiming for 40% carbon and 15% cost reduction.
+
+### [Rust in the Wild: Powering Multi-Cloud Excellence in Enterprise Environments](https://www.conf42.com/Rustlang_2025_Uday_Kiran_Yedluri_cloud_security_rust)
+
+By Uday Kiran Yedluri.
+
+- Rust runs close to C speed without C's memory risks, which makes it a strong fit for tools that must behave the same on AWS, Azure and GCP.
+- Containers and services written in Rust start faster and use less memory because there are no garbage collection pauses, giving more predictable latency.
+- About 70% of high-severity CVEs in cloud infrastructure come from memory safety issues, the class of bug Rust prevents by design.
+- Rust's Result type, pattern matching and the question mark operator force explicit error handling, so services recover cleanly from cross-cloud failures.
+- Adopt Rust by starting with small non-critical services that have clear performance pain, building reusable cross-cloud libraries and measuring gains from day one.
+
+### [Building High-Performance Multi-Agentic AI Systems in Rust: 40% Faster Enterprise Transformation with Memory Safety Guarantees](https://www.conf42.com/Rustlang_2025_Sidhanta_Panigrahy_memory_safety_zero)
+
+By Sidhanta Panigrahy.
+
+- Monolithic AI platforms create a single point of failure, and garbage-collected runtimes add unpredictable latency spikes, which a distributed Rust multi-agent design avoids.
+- The architecture has four agent layers: perception for ingestion and normalization, cognitive for inference and decisions, action for executing business logic, and coordination for orchestrating workflows.
+- A Tokio-based async runtime ran 250% more concurrent agents than equivalent Python or Go, with no memory leaks across more than 50 million agent interactions.
+- Static dispatch through custom traits gives zero-overhead agent polymorphism, while PyO3 and WebAssembly bindings connect Rust agents to legacy systems.
+- A manufacturer's quality control system rebuilt as 22 Rust agents cut inspection time by 43% and stayed under 50 ms latency at three times normal load, after a roughly 20-week rollout.
+
+### [Building Rust-Powered Copilot Automation: Cross-Industry AI Process Systems](https://www.conf42.com/Rustlang_2025_Sarat_Piridi_agents_zero_systems)
+
+By Sarat Piridi.
+
+- A Rust AI copilot has three parts: a data extraction engine that parses spreadsheets, documents, databases and old file formats, an agent system that decides and can roll back actions, and an integration layer.
+- Reusable Rust components such as parsers, reporting tools and decision models can be configured for other industries, which cut development time for new automation workflows by 62 to 75%.
+- In loan processing, Rust handles document extraction and validation in real time while approvals can stay in existing tools such as Power Platform, avoiding backlogs at peak load.
+- A Rust integration layer can connect legacy point-of-sale and SCADA systems that lack APIs, enabling real-time inventory updates across stores and fault-tolerant monitoring without disrupting operations.
+- Actor, type state, command, repository and feature flag patterns combined with Tokio, Serde, rust-bert, Rayon and Tonic make automation systems maintainable and safe to roll out gradually.
+
+### [Building Real-Time AI Fraud Prevention Systems for Gig Platforms in Rust](https://www.conf42.com/Rustlang_2025_Prabhakar_Singh_memory_safety_systems)
+
+By Prabhakar Singh.
+
+- Gig platform fraud checks must finish in milliseconds because payouts are instant and a slow approval loses the order, while account takeover, synthetic identities, collusion and GPS spoofing change weekly.
+- In a food delivery benchmark, Rust reached 93% of C++ speed, ran 6.2 times faster than Java and kept P99 latency under 35 ms.
+- The detection pipeline stacks five layers: Tokio stream processing, rule-based pattern matching, statistical anomaly detection, Candle ML classification on CUDA and petgraph graph analysis.
+- Candle runs PyTorch or ONNX models in pure Rust on CUDA or Metal, so production inference needs no Python, no GIL and no cross-language overhead.
+- Graph analysis with petgraph caught a ring of 32 drivers and 18 customers faking orders that standard ML missed, and a ride sharing migration cut fraud losses by 87%.
+
+### [Building High-Performance Healthcare AI Systems in Rust: A Senior Travel Safety Platform](https://www.conf42.com/Rustlang_2025_Raphael_Shobi_Thomas_memory_safety_code)
+
+By Raphael Shobi Thomas.
+
+- A custom Serde serialization pipeline processed medical records about 340% faster than an equivalent Python implementation, with Tokio handling continuous biosensor streams.
+- Health risk models run through ONNX Runtime and tch-rs bindings, shared safely across user sessions with Arc and Mutex and the Send and Sync traits.
+- Rust compiled to WebAssembly translates medical terminology across 23 languages on the device, keeping health data local and cutting latency by up to 60% versus server-side translation.
+- Biosensor firmware uses no_std Rust with embedded-hal, and a custom protocol buffers data locally and forwards it with cryptographic checks when connectivity returns.
+- Medical records stored on a Substrate blockchain give tamper-proof access logs and patient-managed consent through smart contracts for GDPR compliance across 34 countries.
+
+### [Building Ethical AI in Rust: A Framework for Trust and Performance](https://www.conf42.com/Rustlang_2025_Ketankumar_Patel_memory_safety_zero)
+
+By Ketankumar Patel.
+
+- GDPR, CCPA and the EU AI Act require clear consent, a right to refuse and proof that AI behaves properly, so privacy rules are best enforced in the code rather than added later.
+- Differential privacy, homomorphic encryption, secure multi-party computation and federated learning let CRM AI learn from customer data without exposing who the customers are.
+- AI copies past patterns, so a lead scoring model may keep favoring big cities and a chatbot may answer English faster than Spanish; bias metrics and fairness rules must be monitored continuously.
+- Explainability works at three levels: local (why this lead scored 92), global (what drives sales overall) and counterfactual (whether one more support ticket would change a churn prediction).
+- A Rust CRM recommendation engine combining federated learning, differential privacy, fairness rules and explanations reached full GDPR and CCPA compliance and 27% higher customer trust scores.
+
 ## Conf42 Quantum Computing 2025 (2025-06-19)
 
 ### [Quantum Algorithms in Action: Revolutionizing Problem Solving](https://www.conf42.com/Quantum_Computing_2025_Sarah_Choudhary_quantum_algorithms_problem)
@@ -9095,6 +9999,1077 @@ By Anil Thimmapuram.
 - AI video analysis that adapts traffic lights in real time, creates green waves and opens emergency corridors reduced commute times by about 25% and halved idle time.
 - IoT smart meters balancing solar, EV charging and battery-powered street lights led to a 35% energy reduction and a 28% drop in carbon output.
 - Rolling out in phases, from mapping every pole and duct to a dense downtown pilot and then parallel citywide rollout, let each deployment validate itself before scaling.
+
+## Conf42 Site Reliability Engineering (SRE) 2025 (2025-04-17)
+
+### [What Real Housewives Taught Me About Postmortem Meetings](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Paige_Cruz_what_real_housewives)
+
+By Paige Cruz.
+
+- An effective postmortem does not hunt for one objective truth; it gathers multiple valid, incomplete and sometimes competing perspectives to learn about the system and the response.
+- Bring receipts but never weaponize them: link dashboards pinned to the incident time range so future engineers can explore the data, and add context for readers outside the team.
+- Counter negativity bias by asking what prevented the incident from getting worse, what the team is most proud of, and where it got lucky.
+- Ask how questions instead of why questions, balance airtime so senior voices do not dominate, and use the Etsy debriefing facilitation guide to build facilitation skills.
+- Hold one-on-one debriefs before the group meeting, time-box the postmortem, skip the I-told-you-so moments, and practice a blame-aware, restorative culture.
+
+### [Zero Downtime ML Deployments: SRE Techniques for Seamless Reliability](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Payal_Godhani_zero_downtime_ml)
+
+By Payal Godhani.
+
+- Logs, metrics and traces show a service is up and meeting its SLOs, but they miss silent ML failures such as biased predictions, stale models and data drift.
+- Place a monitoring service next to the prediction service that ingests both the inputs and the predictions, and track quality metrics such as RMSE alongside latency and conversion.
+- Watch four kinds of drift: prediction drift, data drift, feature drift and feature attribution drift; prediction drift can be detected without any ground truth.
+- Track drift on the most heavily weighted features, version every model across retraining, and use tools such as Evidently, Vertex AI or Amazon SageMaker.
+- For zero-downtime model rollouts, send live traffic to a shadow model first, keep monitoring off the inference path, degrade gracefully, and build observability into CI/CD.
+
+### [Zero to Fifty: Engineering Sub-50ms IAM Architecture for High-Stakes Gaming Platforms](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Aditi_Mallesh_zero_fifty_engineering)
+
+By Aditi Mallesh.
+
+- When authentication takes more than 100 ms, transaction completion drops sharply on gaming and betting platforms, where faster auth brought an 18% cut in abandonment and 27% higher retention.
+- Edge-deployed identity proxies cut network transmission time by an average of 65 ms, and short-lived ES256-signed JWTs verify thousands of transactions per second with zero database lookups.
+- Because JWTs cannot be revoked instantly, use a five-minute lifetime with silent background refresh plus a distributed revocation list for compromised tokens.
+- Keep auth policy consistent across regions with central policy management and versioned updates pushed to edge nodes, and run KYC in region-specific compliance modules outside the core login path.
+- The edge JWT design averaged 32 ms globally, cut infrastructure cost by 43% and account takeover attempts by 67%; roll it out first as a pilot in the highest-value region.
+
+### [Application Resilience - Whose Job Is It Anyway?](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Veliswa_Boya_application_resilience_whose)
+
+By Veliswa Boya.
+
+- Continuous resilience means accepting that applications will fail and building capabilities to cope with failure, instead of chasing robustness alone.
+- Silos between roles slow innovation and breed 'that is not my job' conflicts; collaboration tools such as GitHub code reviews and Trello boards help break them down.
+- Make quality a shared responsibility across code quality, performance, security and functional suitability, and organize teams around products instead of projects.
+- Support shared responsibility technically with microservices, continuous integration through GitHub Actions, infrastructure as code with Terraform, and OpenTelemetry for metrics, logs and traces.
+- Treat security as a cross-cutting concern: protect CI/CD pipelines with proper access control and use the OWASP Top 10 to guide a more secure development culture.
+
+### [Reliability at Scale: SRE Principles for High-Speed Infrastructure Monitoring and Incident Prevention](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Jena_Abraham_reliability_scale_sre)
+
+By Jena Abraham.
+
+- Incomplete visibility is behind 68% of extended service outages, and alerts trail incidents by about 42 minutes on average.
+- Dynamic thresholds that adapt to traffic patterns, plus ML-based analysis, catch subtle deviations early without firing during expected load swings.
+- Consolidating alerts from many services hit by one issue cut duplicate notifications by 75%, with dependency mapping and a correlation engine pointing to the root cause.
+- Contain cascading failures with circuit breakers between services, load shedding that protects mission-critical paths, and recovery ordered by dependencies.
+- Roll out in three phases: assess monitoring gaps and define SLOs, deploy the observability platform and train models, then tune alerts and automate runbooks.
+
+### [Applying SRE Principles to SDOH: Building Resilient, Equitable Healthcare Systems](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Roja_Perumandla_applying_sre_principles)
+
+By Roja Perumandla.
+
+- Standardized SDOH screening with a Core Five questionnaire covers food insecurity, housing instability, transportation, utilities and interpersonal safety, with high-risk patients screened quarterly.
+- Embedding SDOH screening in the EHR at annual wellness visits, care transitions and chronic disease follow-ups raised screening completion to 86% and cut emergency visits by 28%.
+- Adding social workers and community health workers to clinical teams, with clear roles and protocols, brought about 75% participation in recommended interventions.
+- Structured SDOH data using LOINC, SNOMED and ICD-10 codes plus FHIR-based APIs makes social needs data interoperable between health systems and community organizations.
+- A phased roadmap runs program design in months 1-3, infrastructure in months 4-6, a pilot in months 7-9, then scale-out with advanced analytics and sustainable funding.
+
+### [Navigating SRE/Incident Management](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Shaalmali_Raychaudhury_navigating_sre_incident)
+
+By Shaalmali Raychaudhury.
+
+- Incident management restores service within agreed SLAs, and lost access to a tool should be logged as a request ticket, not an incident.
+- Problem management uses incident patterns and root cause analysis to permanently fix systemic issues, such as repeated outages traced to a misconfigured application.
+- Change management deploys fixes safely through risk assessment, testing in controlled environments and phased rollouts, closing the loop with incident and problem management.
+- Standardize logging, categorization and priority definitions so a P1 means the same to everyone, and automate incident communications and escalations to meet SLAs.
+- On tense incident bridges, explain priority by actual impact, guide users to next steps with empathy, and hold boundaries on escalation procedures.
+
+### [AI-Driven Self-Healing Infrastructure: The Next Evolution of SRE](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Vijaybhasker_Pagidoju_selfhealing_infrastructure)
+
+By Vijaybhasker Pagidoju.
+
+- SRE has moved from manual on-call operations (1.0) through automation, chaos engineering and observability (2.0) to autonomous, predictive self-healing systems (3.0).
+- Self-healing infrastructure is built in four stages that feed each other: anomaly detection, ML-based failure prediction, automated remediation, and optimization from postmortem data.
+- Netflix's Chaos Automation Platform (ChAP) uses risk models to choose which faults to inject, targeting the most likely failure points instead of random chaos.
+- Explainability, the balance between automation and human oversight, new attack surfaces such as model poisoning, and biased training data are the main risks of AI in SRE.
+- Start small with the biggest pain point, such as observability or remediation, and treat AI as a force multiplier while engineers tune models and validate decisions.
+
+### [Ensuring Sustainable Digital Inclusion for Elderly Users](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Rinku_Mohan_ensuring_sustainable_digital)
+
+By Rinku Mohan.
+
+- The study compared five high-income and five middle-income countries over 2019 to 2023, using principal component analysis, chi-square and ANOVA tests to find drivers of digital exclusion among older adults.
+- Digital exclusion varies hugely by country: about 11% of older adults in the UK versus about 91% in India, with Mexico lowest among middle-income countries at 33%.
+- Older age and living without a partner are the strongest predictors of exclusion, and both gaps are much wider in middle-income countries.
+- Factor analysis grouped the causes into socioeconomic factors, health-related barriers and age-related limitations, each calling for different interventions.
+- Expand digital literacy programs to rural areas, provide affordable devices and internet access, and target the most excluded groups, such as people aged 75 and over.
+
+### [Scaling Financial Inclusion: SRE Practices for High-Performance Payment Systems in Emerging Markets](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Utham_Kumar_scaling_financial_inclusion)
+
+By Utham Kumar.
+
+- Payment systems in emerging markets must survive 2G and 3G networks and hours-long power outages, so they need offline capabilities and local processing that syncs once connectivity returns.
+- Hybrid cloud-edge designs keep transaction success rates at 97% or higher, and distributed tracing, automated remediation, chaos engineering and precise SLOs cut payment failures by over 60%.
+- Set context-adjusted SLOs, such as 97% success in rural zones instead of 99.95%, so teams stay accountable for what they can actually influence.
+- A rural healthcare payments platform using offline-first architecture and regional SLOs raised transaction reliability from 78% to over 99%.
+- Adopt SRE in phases: baseline metrics and simple monitoring first, then distributed tracing and chaos testing, then AI-driven predictive analytics.
+
+### [AI and Chaos Engineering: Smarter Failure Testing for Resilient Systems](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Rahul_Amte_smarter_failure_testing)
+
+By Rahul Amte.
+
+- Chaos engineering rests on a steady-state hypothesis, real-world disruptions, running in production, automation, and always minimizing the blast radius.
+- Traditional chaos engineering relies on manual scenario selection and manual result analysis, which slows learning and limits scale.
+- AI adds anomaly detection, failure forecasting, reinforcement learning for scenario planning, and NLP over past incident reports to generate hypotheses and experiments.
+- AI can enhance existing tools rather than replace them: Chaos Toolkit with AI-based probes, Gremlin with ML-targeted attacks, and Kubernetes-native LitmusChaos workflows.
+- Start small in dev or sandbox environments, keep a human in the loop, make AI decisions explainable, and track availability, latency and MTTR to measure impact.
+
+### [Contextual understanding and response generation with high-dimensional embeddings using Generative Artificial Intelligence](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Pushpalatha_KR_contextual_understanding_response)
+
+By Pushpalatha KR.
+
+- Encode uploaded documents into high-dimensional text embeddings and store them in a vector database so user queries can be answered from domain-specific content.
+- For each new prompt, run a similarity search over the stored embeddings and add the most relevant passages to the prompt sent to the chat completion model.
+- A similarity threshold keeps only closely matching context in the prompt, which makes answers more accurate for the domain of the uploaded documents.
+- Generic sentiment analysis and NLP models handle domain context poorly, which is the gap that retrieval of document context into prompts addresses.
+
+### [SRE vs DevOps: What’s the Difference and Why It Matters](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Tajudeen_Oyindamola_Tajudeen_sre_vs_devops)
+
+By Tajudeen Oyindamola Tajudeen.
+
+- DevOps and SRE share goals but solve different problems: DevOps breaks down dev and ops silos for speed, while SRE, born at Google, engineers reliability in.
+- DevOps typically measures success by deployment frequency through CI/CD, while SRE measures uptime through SLIs, SLOs and monitoring dashboards.
+- Error budgets quantify risk, so an SRE team may pause feature releases once downtime exceeds the budget, a tension best aligned early.
+- Startups often lean on DevOps for speed and enterprises on SRE for reliability, but teams can mix both, as Netflix uses SRE for streaming and DevOps for internal tools.
+- Bridge the gap by inviting SREs to sprint planning and DevOps retros, adding SLOs to the next sprint and tracking error budgets in the CI/CD pipeline.
+
+### [Scaling Conversational AI: SRE Challenges and Solutions for High-Availability CCAI Systems](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Raghu_Chukkala_scaling_conversational_ai)
+
+By Raghu Chukkala.
+
+- CCAI systems target 99.99% uptime and a maximum 300 ms response time, and threshold-based alerting fails because traffic spikes from launches, sales or social trends are irregular.
+- A four-layer observability model links business metrics like completion rate and CSAT, model metrics like intent accuracy and fallback rate, system performance, and infrastructure health.
+- Automated remediation that detects anomalies with ML, classifies the issue, then scales, reroutes, throttles or restarts services cut MTTR by more than 70%.
+- Handle peaks with predictive autoscaling, token-based routing, conversation sharding and temporary switches to lighter models to stay under 300 ms during 10x bursts.
+- Roll out new models through shadow testing, canary traffic, gradual expansion and automated rollback, and use SLOs to right-size GPUs for 30 to 40% cost savings.
+
+### [AI-Powered Mainframe Modernization: Enhancing Reliability in Legacy System Transformation](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sanath_Chilakala_ai_powered_mainframe)
+
+By Sanath Chilakala.
+
+- Mainframe modernization is held back by undocumented legacy dependencies, a shrinking pool of COBOL skills, high operational risk and strict performance expectations.
+- NLP over existing manuals and documentation can build semantic dependency maps and knowledge graphs of legacy systems before migration starts.
+- In a 30-year-old core banking system with 5.2 million lines of COBOL, AI-driven migration cut critical production incidents by 72%, saved $4.3 million and kept 99.998% uptime.
+- AI-generated test scenarios, automated execution, pattern recognition across results and continuous test refinement replace slow manual testing during code migration.
+- Roll out in phases: assess and baseline systems, run an MVP pilot, integrate AI into existing SRE practices, then scale with continuous learning loops.
+
+### [AI-Driven Cloud Solutions: Overcoming Challenges and Ensuring Ethical Deployment in Site Reliability Engineering](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sanjeev_Pellikoduku_ai_driven_cloud)
+
+By Sanjeev Pellikoduku.
+
+- Homomorphic encryption, secure enclaves and differential privacy protect sensitive training data and AI models in the cloud, with a reported 92% drop in privacy incidents.
+- AI-powered monitoring, service mesh architectures, MLOps frameworks and dynamic resource optimization address AI integration gaps, with MLOps cutting model deployment time by 78%.
+- Ethical AI deployment rests on fairness and bias mitigation, built-in explainability, regulatory compliance and human oversight, worked out jointly by SREs and AI ethics specialists.
+- In a financial services case, involving SREs early in AI system design rather than reactively helped reduce operational costs by 31%.
+- Shift security left, define AI deployments as infrastructure as code, use AIOps for automated remediation and share knowledge between data science and SRE teams.
+
+### [Human-AI Symbiotic Robotics: Revolutionizing Precision in Collaborative Systems with Data-Driven Advancements](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Rajarshi_Tarafdar_human_ai_symbiotic)
+
+By Rajarshi Tarafdar.
+
+- Human-AI symbiotic robots are built from four integrated subsystems: multimodal sensor fusion, AI prediction engines, precision physical actuators, and bidirectional human-AI interfaces.
+- AI-assisted surgical platforms reported about 41% fewer minor complications, roughly 25% fewer unnecessary instrument movements and a 28% lower cognitive load for surgeons.
+- Tremor filtering, motion scaling and magnified visual feedback let robotic systems hold sub-millimeter precision beyond natural human limits in microsurgery.
+- Intent prediction reaches about 94% accuracy in predictable scenarios but struggles with novel situations, and latency and formal safety verification remain open challenges.
+- Multimodal interfaces combining voice, gaze tracking, gesture recognition and haptic feedback cut cognitive workload, and need ethical rules for autonomy, data privacy and accountability.
+
+### [Synthetic Data in AI: Enhancing Privacy, Efficiency, and Accuracy for Future-Ready Solutions](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Pradeep_Kumar_Vattumilli_synthetic_data_ai)
+
+By Pradeep Kumar Vattumilli.
+
+- Synthetic data generated with GANs, variational autoencoders and transformer models lets teams train AI on large, diverse datasets without collecting personal data.
+- In healthcare, synthetic data can keep about 90% of the statistical value of patient data while removing re-identification risk and halving data preparation time.
+- For autonomous vehicles, synthetic generation of over 50,000 traffic scenarios, including rare events and adverse weather, improves responses to unexpected obstacles.
+- Generative models for medical imaging need at least around 1,000 diverse real patient cases; quality metrics degrade sharply on smaller seed datasets.
+- Hybrid training on real plus synthetic data performed best, with cited CT scan accuracy rising from 82% to 94% and rare disease representation from 61% to 88%.
+
+### [Real-time earthquake alert system: Leveraging Serverless architecture with Confluent Kafka](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Vlad_Onetiu_serverless_confluent_kafka)
+
+By Vlad Onetiu.
+
+- Seismic sensors roughly 500 km from Bucharest give one to three minutes of warning before the strong waves arrive, which is the window the alert system must deliver within.
+- AWS Lambda suits an alert system that sits idle most of the time but must scale in milliseconds when an earthquake hits, avoiding the cost of servers running 24/7.
+- Multithreaded Lambda producers write to separate Confluent Kafka partitions, and each partition triggers its own Lambda consumer so notifications fan out in parallel.
+- Per-subscriber timestamp locks and optimistic versioning in DynamoDB stop parallel consumers from notifying one person twice while missing another.
+- Segmenting the subscriber list and assigning several workers per segment removed race conditions, and Terraform plus GitHub Actions scale threads, partitions and consumers to subscriber count.
+
+### [Site Reliability at Scale: Architecting Resilient Multi-Cloud Infrastructure](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sai_Prasad_Mukala_site_reliability_scale)
+
+By Sai Prasad Mukala.
+
+- Spreading workloads across several cloud providers with a vendor-agnostic architecture removes single points of failure and lets each workload run where pricing fits best.
+- AI-powered incident management is reported to cut MTTR by 68%, operational costs by 47% and speed up incident response 3.2x through precise diagnostics and automated triage.
+- Distributed observability needs uniform telemetry across heterogeneous infrastructure, scalable log aggregation from edge points and trace context propagated through multi-cloud service meshes.
+- Integrated DevSecOps embeds security controls in infrastructure as code and automated compliance checks in CI/CD pipelines instead of leaving security teams in silos.
+- A reliability roadmap goes from auditing the current state to defining SLOs, building a unified observability platform, automating remediation and practicing chaos engineering.
+
+### [Transforming SaaS with Serverless Architectures: A Data-Driven Approach to Migrating from Monoliths to AWS Cloud Microservices](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Srikar_Kompella_transforming_saas_serverless)
+
+By Srikar Kompella.
+
+- Organizations migrating from monoliths to serverless typically report 30 to 60% lower operational costs and about 40% higher developer productivity.
+- Decompose monoliths by business domain rather than technical layer, using domain-driven design and event storming to find service boundaries.
+- Extract services incrementally with the strangler pattern, starting with high-value, low-risk components, behind versioned OpenAPI contracts.
+- Combine AWS Lambda with Aurora Serverless, API Gateway, EventBridge, S3 and CloudWatch, and deploy through CloudFormation or the Serverless Framework with canary releases.
+- Secure each Lambda function with its own least-privilege IAM role, keep secrets in AWS Secrets Manager with rotation, and validate input at API Gateway.
+
+### [Transforming Enterprise Frontends with Micro-Frontend Architectures: ADP’s Client Engagement Hub Journey](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Nasir_Sayed_transforming_enterprise_frontends)
+
+By Nasir Sayed.
+
+- Split a monolithic frontend along business domains, keep the parts loosely coupled, and give each team end-to-end ownership of its piece so it can ship independently.
+- The three main ways to build micro-frontends are web components with shadow DOM, webpack Module Federation for sharing JavaScript at runtime, and server-side composition for SEO and fast loads.
+- Teams adopting micro-frontends report deployment time cut by about 60%, around 40% fewer bugs, and release speed roughly tripled.
+- Avoid a messy user experience with a shared design system and component library, and protect performance with progressive lazy loading, shared modules and real-time monitoring.
+- Migrate step by step: map natural boundaries, start with a simple low-risk pilot, set up pipelines, then carve off pieces by business value while monitoring results.
+
+### [Unlocking the Cosmos: Revolutionizing Data Engineering for Space Exploration](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Siddhartha_Parimi_unlocking_cosmos_revolutionizing)
+
+By Siddhartha Parimi.
+
+- The International Space Station generates nearly a terabyte of data per day, and the James Webb Space Telescope sends back about 40 GB daily.
+- Distributed architectures with parallel processing across many nodes let space agencies scale on demand and serve many simultaneous data requests from multiple missions.
+- Onboard edge processing filters, compresses and prioritizes data on the spacecraft at under five watts per node, sending only what matters over limited bandwidth.
+- Real-time processing with under 10 ms latency lets spacecraft act autonomously on solar flares or system faults instead of waiting up to 20 minutes for a signal from Mars.
+- Space computing works in three tiers: radiation-hardened processors in orbit, supercomputers on Earth and cloud platforms coordinating between them.
+
+### [Accelerating Operational Excellence: Integrating Automation, BPM, and SRE for Digital Enterprise](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Mohit_Sachdeva_accelerating_operational_excellence)
+
+By Mohit Sachdeva.
+
+- Deloitte research cited shows 73% of organizations have started an intelligent automation journey, with an average ROI time of about 11 months.
+- Combining intelligent automation with BPM can cut process cycle times by up to 90% and free around 30% of employee time spent on repetitive tasks.
+- Pick processes to automate by business value rather than technical ease, starting with finance, HR or tax, and use a formal selection framework.
+- Governance matters: 69% of high-performing organizations run an automation center of excellence that balances central standards with local execution.
+- Change management is foundational: involve teams early, be transparent about role impacts, invest in reskilling, and redesign workflows for humans and machines together.
+
+### [Driving Digital Transformation: Using Oracle Tech for E-Governance & Digital Inclusion in Rural Areas](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Vasipally_Nagireddy_driving_digital_transformation)
+
+By Vasipally Nagireddy.
+
+- An Oracle e-governance stack combines Oracle Cloud Infrastructure, Oracle Database and analytics, SOA Suite for integration, and APEX and E-Business Suite for applications.
+- Offline-capable Oracle APEX health record apps improved data accuracy by 40% and cut record retrieval from hours to seconds in clinics with intermittent connectivity.
+- A land registration project using Oracle Blockchain and APEX grew to over 50,000 transactions a month and reduced land-related corruption complaints.
+- Pairing new technology with digital literacy programs raised adoption by 25% compared with technology-only rollouts.
+- Across a 24-month study, administrative processing times fell by an average of 65% and reported corruption incidents dropped by over 30%.
+
+### [Managing Multi-Cloud Complexity: How Effective SRE Can Reduce Operational Overhead and Improve Performance](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Arun_Pandiyan_Perumal_managing_multi_cloud)
+
+By Arun Pandiyan Perumal.
+
+- Multi-cloud setups suffer from different APIs per provider, observability gaps and fragmented logging data, so SRE teams need one standard set of processes and tools across clouds.
+- Infrastructure as code plus standardized CI/CD pipelines across providers reduce manual work, prevent configuration drift and speed up releases.
+- Unified monitoring with OpenTelemetry, Prometheus and Grafana, plus distributed tracing, gives a single pane of glass across cloud vendors.
+- Active-active or active-passive designs across clouds, with regularly tested failover and fault injection, keep services available during provider outages.
+- Centralized IAM with least privilege, encryption at rest and in transit, and zero trust principles keep a consistent security baseline across providers.
+
+### [Azure Load Testing in action](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Peter_De_Tender_azure_load_testing)
+
+By Peter De Tender.
+
+- Azure Load Testing is a managed service that can hammer any HTTP or HTTPS endpoint, in Azure, another cloud or on-premises, ideally a staging environment rather than production.
+- Tests can be URL-based from the portal, written as Apache JMeter JMX scripts, or written in Python with Locust; portal-built URL tests are converted into a JMeter script behind the scenes.
+- Each test engine instance runs up to 250 virtual users, so simulating 1,000 users needs four instances; load patterns can be linear, stepped or spike.
+- Use a managed identity with role-based access when tests need Key Vault secrets or certificates, and connect Application Insights to capture server-side metrics.
+- Automate tests in CI/CD with the Azure Load Testing task for Azure DevOps, the azure/load-testing GitHub Action, or REST API calls, with pass/fail criteria such as response time.
+
+### [Ensuring High Availability and Low Latency in Distributed Systems Using Kubernetes](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Nikhil_Kassetty_ensuring_high_availability)
+
+By Nikhil Kassetty.
+
+- Kubernetes provides the resilience baseline: autoscaling, self-healing, rolling updates without downtime, service discovery with load balancing, affinity rules and resource limits.
+- Use LSTM models to forecast resource spikes and scale before latency creeps in, instead of waiting for CPU thresholds to trigger reactive scaling.
+- A PPO reinforcement learning model for workload placement improved cluster resource usage by 18%, while isolation forests flag anomalies such as cryptojacking or container escapes.
+- AI-driven disaster recovery generates plans from the live cluster state and orchestrates failover, keeping RTO under 15 minutes and RPO under five minutes with real-time replication.
+- Reported results include 31% lower infrastructure cost at 99.99% uptime in e-commerce and 45% fewer incidents with five-nines availability in financial services.
+
+### [Revolutionizing Legacy Systems with .NET and Microservices: Enhancing Scalability and Agility](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Asif_Mehboob_revolutionizing_legacy_systems)
+
+By Asif Mehboob.
+
+- Legacy modernization has four paths of rising effort: rehosting (lift and shift), refactoring, re-architecting and rebuilding, chosen per component by goals and resources.
+- Before migrating, map stakeholders, draw architecture and dependency diagrams, and assess technical debt and performance bottlenecks.
+- Split a monolith along bounded contexts, design each microservice around one business capability, and use service templates to keep teams consistent.
+- Moving to modern .NET with microservices sped up development by 67% and improved resource efficiency by 40% in the speaker's organization.
+- Start with small pilot projects, upskill the team early, embed security at every stage, and use observability data to refine the migration.
+
+### [SRE at Scale: Building Resilient Cloud Infrastructure for Higher Education ERPs](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sanjiv_Bhagat_sre_scale_building)
+
+By Sanjiv Bhagat.
+
+- Breaking monolithic university ERPs into containerized microservices on Kubernetes with Istio lets registration and financial aid services scale independently during peak periods.
+- Education-specific SLOs follow the academic calendar: 99.99% student portal uptime with 500 ms responses during registration, 99.999% financial transaction consistency, looser targets off-peak.
+- Error budgets that vary through the semester allow experimental deployments in quiet periods and enforce change freezes during critical academic events.
+- Tiered automated remediation, with level one fixes running unattended and higher levels needing approval, reduced MTTR by 65%.
+- Security as code with OPA guardrails, Vault dynamic credentials and automated FERPA and GLBA compliance evidence reduced security incidents by 78%.
+
+### [What Can We Learn from Formula 1 Incident Management](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Ricardo_Castro_what_can_we)
+
+By Ricardo Castro.
+
+- Act decisively with limited information: Red Bull chose to repair Max Verstappen's crashed car on the grid within minutes, before any mechanic had even seen the damage.
+- Clear, calm communication of the right information to the right people at the right time prevents confusion and speeds up incident resolution.
+- Define and rehearse incident processes before incidents happen, and build composure through simulations such as game days and chaos engineering.
+- Incident response is teamwork: diverse skills, shared responsibility and strong technical proficiency let a team fix problems faster than any individual.
+- Start with blameless postmortems that dig into why an incident happened, and review successes as well as failures, as F1 teams famously do.
+
+### [Building Resilient Digital Infrastructures: Integrating Networking and Security for Agile, Secure Operations](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sharanya_Prasad_building_resilient_digital)
+
+By Sharanya Prasad.
+
+- Unifying networking and security teams and tools is linked to a 15% reduction in breach costs and faster containment, such as automatically segmenting spreading ransomware.
+- Software-defined networking, SASE and zero trust architecture together form the backbone of a converged infrastructure, with identity becoming the security control plane.
+- Convergence climbs from siloed operations to common tools, then aligned processes, and finally integrated teams, because people and processes matter more than tools.
+- Only 24% of IT professionals are proficient in both networking and security, so skills gaps, legacy systems and organizational resistance must be planned for explicitly.
+- A global bank cut threat detection from hours to minutes by rolling out SASE with integrated SD-WAN and a joint network operations center for both teams.
+
+### [Modern Database Architectures: From SQL to NoSQL and Distributed SQL](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Andrei_Manakov_tradeoffs_distributed_nosql)
+
+By Andrei Manakov.
+
+- A relational database is the right default unless load is extreme; at around a thousand requests per second, logical splits by domain and caching usually suffice.
+- PACELC extends the CAP theorem: even without a network partition, a distributed system must trade latency against consistency.
+- Read replicas give near-unlimited read scaling but add replication lag, while sharding scales writes at the cost of multi-shard transactions and simple aggregate queries.
+- ScyllaDB and Cassandra offer tunable consistency per query: ALL suits payments, ONE suits feeds and analytics, and QUORUM balances speed, availability and consistency.
+- Choose the storage engine by workload: B-trees fit read-heavy systems, while LSM trees with memtables and Bloom filters fit write-heavy ones.
+
+### [Things Fall Apart: Navigating Managed Databases for Over a Decade as a Non-DBA](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Renato_Losio_things_fall_apart)
+
+By Renato Losio.
+
+- Turn off RDS storage autoscaling before heavy ALTER TABLE or OPTIMIZE operations: the table copy can trigger a hard-to-reverse storage increase that also eats IOPS mid-operation.
+- Backups can cost almost as much as compute; periodically optimizing InnoDB tables shrinks incremental backups, saving around 20% on a large backup bill.
+- Avoid over-tuning parameter groups to one instance type: settings tuned on Intel caused out-of-memory crashes after switching to Graviton, which has a different memory-to-CPU ratio.
+- Warm up a new replica or blue/green target before sending traffic to it, since storage restored from snapshots starts cold and replica lag can take hours or days to clear.
+- Use io2 Block Express instead of io1 at the same price: a simple single-threaded insert test ran in about 2 minutes 20 seconds on io2 versus nearly 6 minutes on io1.
+
+### [Amazon Aurora DSQL: The Future of Scalable, Distributed Relational Databases](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Samuel_Baruffi_amazon_aurora_dsql)
+
+By Samuel Baruffi.
+
+- Amazon Aurora DSQL is a serverless, Postgres-compatible distributed SQL database: single-region clusters run active across three availability zones for 99.99% availability, multi-region clusters reach 99.999%.
+- Multi-region linked clusters have equal peer regions with their own endpoints plus a witness region that only replicates the journal, giving synchronous replication with an RPO of zero.
+- DSQL uses optimistic concurrency with snapshot isolation, so reads and writes run locally in the query processor and cross-region latency of roughly 15 to 100+ ms is paid only at commit.
+- Adjudicators detect conflicting writes to the same rows at commit time and abort the later transaction, so applications built on DSQL must be ready to retry aborted transactions.
+- Each transaction runs its Postgres-based query processor in a Firecracker micro VM, and durability comes from the replicated journal rather than the storage layer.
+
+### [Unified Observability-A Single Pane of Glass and Single Source of truth](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sivasubramanian_Bagavathiappan_unified_observability_single)
+
+By Sivasubramanian Bagavathiappan.
+
+- Observability 1.0 collected metrics, traces, logs, profiles and real user data in siloed tools, forcing manual correlation and leaving blind spots during incidents.
+- Observability 2.0 adds contextual traces with business attributes, structured events, data stream visibility, business metrics and composite alarms that collapse multi-layer failures into one alert.
+- A reference architecture sends telemetry through a collector and a pipeline that enriches, masks PII and converts data into a single enterprise telemetry data lake as the source of truth.
+- OpenTelemetry auto-instrumentation covers HTTP and gRPC calls with little code, but business metrics and custom spans still need SDK calls added to the code.
+- The Grafana LGTM stack (Loki, Grafana, Tempo, Mimir) plus Pyroscope for continuous profiling and k6 for load testing gives a single pane of glass for all signals.
+
+### [Designing Robust and Scalable Distributed Applications – Architectural Patterns, Challenges, and Best Practices](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Ashis_Chowdhury_robust_distributed_apps)
+
+By Ashis Chowdhury.
+
+- Microservices give each service its own database and independent scaling, but bring orchestration complexity, harder testing, data consistency issues and extra network latency.
+- Event-driven architecture uses a pub/sub broker so producers and consumers stay decoupled, which suits real-time fraud detection, IoT and order processing but makes event ordering and debugging harder.
+- CQRS separates commands from queries so read and write models can be optimized, secured and scaled independently, avoiding lock contention on a single data model.
+- A service mesh splits into a data plane of sidecar proxies and a control plane for routing, load balancing and security policies, at the cost of performance and operational overhead.
+- Design for failure from the start: prefer stateless components, invest in observability early, and adopt chaos engineering to test resilience.
+
+### [Optimizing Salesforce Integration for Scalable, Real-Time Performance: APIs, Middleware, & Event-Driven Architectures](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Balaji_Bodicherla_optimizing_salesforce_integration)
+
+By Balaji Bodicherla.
+
+- Put middleware such as MuleSoft between Salesforce and external systems so replacing one system does not force rework of every integration.
+- Use the Bulk API for large volumes, typically scheduled overnight with parallel batches, and REST or SOAP APIs for record-by-record sync.
+- Platform Events, Change Data Capture and the Streaming API provide low-latency event-driven integration, with high-volume platform events scaling to millions of events per day with replay.
+- MuleSoft API-led connectivity organizes integrations into system, process and experience layers to maximize reuse and cut point-to-point dependencies.
+- Make integrations resilient with retries using exponential backoff, dead letter queues and detailed logging, and track Experienced Page Time to find bottlenecks.
+
+### [Enhancing Security and Compliance with Policy as Code (PaC) in Jenkins for DevOps Pipelines](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sarathe_Krisshnan_Jutoo_Vijayaraghavan_enhancing_security_comp)
+
+By Sarathe Krisshnan Jutoo Vijayaraghavan.
+
+- About 60% of security breaches come from misconfigured infrastructure and 87% of security issues from human error, which policy as code automates away.
+- Policies written in Rego, JSON or YAML and stored in Git get version history, review, rollback and an audit trail just like application code.
+- In Jenkins, run Open Policy Agent checks before the build, Conftest on YAML and JSON configs after testing, and validate the Terraform plan before deploying.
+- Critical security or compliance violations should stop the pipeline, while minor style or configuration issues should only be reported so delivery keeps moving.
+- Start with the most critical policies in a non-production environment or warn-only mode, then switch to hard failures and expand the policy set iteratively.
+
+### [Beyond REST: Exploring Modern API Paradigms for Enhanced Enterprise Integration](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Gokul_Babu_Kuttuva_Ganesan_beyond_rest_exploring)
+
+By Gokul Babu Kuttuva Ganesan.
+
+- REST struggles with complex data through many endpoints and calls, over-fetching for mobile clients, painful versioning and high-throughput loads.
+- GraphQL lets one client query return exactly the fields needed, which cut data transfer volume by 60-70% at some companies.
+- An API mesh replaces ad hoc point-to-point integrations with one gateway that routes, composes, secures and caches calls across microservices.
+- Serverless APIs can cut costs by up to 78%, with warm responses around 250 ms but cold starts of about three seconds.
+- No single API paradigm fits all: blend REST, GraphQL, events, serverless and hypermedia by use case, starting small from one pain point.
+
+### [Revolutionizing Infrastructure Management: The Future of GitOps in Modern DevOps](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Kowshik_Sakinala_revolutionizing_infrastructure_management)
+
+By Kowshik Sakinala.
+
+- GitOps rests on four pillars: Git as the version-controlled source of truth, declarative config, continuous reconciliation by agents like Argo CD, and pull-request collaboration.
+- Infrastructure changes go through review and merge, a GitOps controller applies them to the cluster, and rollback is a git revert instead of SSH into servers.
+- Argo CD offers a clear UI of deployed versus desired state, Flux CD is lightweight and fits Helm and Kustomize, and Jenkins X combines GitOps with CI pipelines.
+- One team cut post-deployment incidents by 40% in the first quarter of GitOps adoption because everyone knew exactly what was running.
+- Adopt GitOps with a pilot app, least-privilege secrets handling via tools like HashiCorp Vault, and track deployment frequency, MTTR and incident count.
+
+### [The Evolution of AI-Enhanced Automotive Infotainment Systems: Technical Innovations and Future Prospects](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Ravinder_Katla_evolution_ai_enhanced)
+
+By Ravinder Katla.
+
+- In-car voice recognition accuracy rose from about 82% in 2020 to about 96% in 2023, making voice the fastest and safest way to control infotainment.
+- Infotainment compute grew from one or two processing units in 2018 to five to eight by 2023, while staying within strict cost, space and power budgets for EV range.
+- Camera-based driver monitoring reads eye movement and facial expression to detect fatigue, distraction or distress and can alert emergency services after an incident.
+- Protect driver data with on-device processing of sensitive data, differential privacy, federated learning across the fleet, and time-limited storage that deletes personal data.
+- Workload-adaptive interfaces simplify the UI in demanding driving conditions, validated through NHTSA guideline checks, controlled tests, driving simulators and real-world test fleets.
+
+### [SRE and Healthcare Data Compliance: Balancing Security and Reliability](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sidhartha_Velishala_sre_healthcare_data)
+
+By Sidhartha Velishala.
+
+- AI-driven SRE combines classic monitoring and alerting with machine learning, anomaly detection and forecasting to move from reacting to outages to preventing them.
+- AI-powered anomaly detection watches thousands of metrics and logs at once and collapses hundreds of alerts into one clear signal before users notice a problem.
+- Predictive maintenance uses anomaly detection, remaining useful life estimation and condition-based monitoring to fix failing disks or servers during planned downtime.
+- Forecasting infrastructure demand from past usage, traffic patterns and seasonal spikes avoids both under-provisioning crashes and wasted over-provisioned capacity.
+- At one tech company, rolling out AI-based SRE tooling with trained models and better dashboards cut downtime by over 60% within eight months.
+
+### [Optimizing Financial Accuracy: Cloud-Driven Reconciliation for Scalable and Resilient Investment Banking](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Jaya_Krishna_Vemuri_optimizing_financial_accuracy)
+
+By Jaya Krishna Vemuri.
+
+- Traditional reconciliation suffers from manual matching, human error, siloed legacy systems and batch data delays, which together raise the risk of failed audits.
+- A cloud reconciliation architecture has four layers: API-based data ingestion, an ETL transformation engine, a rules-driven matching engine, and reporting and analytics.
+- Automated matching against bank, custodian and ledger records with real-time synchronization cut exception handling time from about six hours to 18 minutes.
+- Microservices with independent scaling and active configurations across several regions give reconciliation platforms high availability and disaster recovery.
+- Immutable audit trails with long retention give regulators instant access, while automated regulatory reporting reduces compliance cost.
+
+### [Reliability Excellence with SLO Management Products](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Siddharth_Joshi_reliability_excellence_slo)
+
+By Siddharth Joshi.
+
+- Aiming for 100% reliability blocks feature work, so error budgets define how much unavailability teams can tolerate before shifting focus from features to reliability.
+- SLOs in complex systems often fail because they are not aligned with business goals, ignore historical data, set unrealistic targets or miss interdependencies between microservices.
+- Start SLO design from critical user journeys: in a shopping flow, website and payment availability matter most, while a delayed confirmation email is acceptable.
+- Composite SLOs aggregate individual service SLOs into pre-purchase and post-purchase journeys to give a holistic view of system reliability.
+- Dedicated SLO management products such as Harness and Nobl9 offer composite SLOs and user journey mapping, while incident and monitoring tools cover only part of the lifecycle.
+
+### [Beyond Optimization: Engineering Resilient Cloud Microservices with SRE Principles at Scale](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sudhakar_Reddy_Narra_beyond_optimization_engineering)
+
+By Sudhakar Reddy Narra.
+
+- Most bottlenecks sit in the database: fixing N+1 queries, adding composite indexes and fetching only displayed rows took one query from two seconds to under 50 milliseconds.
+- Separate connection pools for read-heavy and write-heavy services, non-blocking code with RxJava or Spring WebFlux, and cascading timeouts with circuit breakers keep systems responsive under load.
+- Layer caching from client headers and ETags through API gateway edge caching to Redis cache-aside with per-dataset TTLs, and write-through for expensive database results.
+- Use RED metrics for services, USE metrics for infrastructure, correlation IDs in structured logs, OpenTelemetry or Jaeger tracing, and SLO-driven alerts with alert correlation.
+- Put performance tests into CI/CD from unit benchmarks to JMeter or Gatling load tests mapped to SLOs, pausing deployment automatically when a target is missed.
+
+### [AI-Powered Anomaly Detection and Self-Healing Systems for Resilient and Efficient Supply Chains](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Venkata_Anil_Kumar_Nilisetty_ai_powered_anomaly)
+
+By Venkata Anil Kumar Nilisetty.
+
+- Real-time supply chain event processing with Apache Flink and Kafka Streams on Kubernetes with Knative handles millions of events per minute at millisecond latency.
+- Graph neural networks fit the network shape of supply chains, detecting anomalies with 92.7% accuracy and 68.3% fewer false positives, while transformers flag many anomalies 14 days earlier.
+- SHAP values, counterfactual what-if scenarios and attention visualizations make model predictions explainable and roughly halve investigation time.
+- Self-healing workflows orchestrated with Apache Airflow cut mean time to resolution from 27.3 to 4.8 hours, and AI inventory rebalancing reduced stockouts by 64.7%.
+- Hyperledger Fabric smart contracts automate compliance checks and settle disputes, while ChatOps alerts in Slack and Microsoft Teams cut awareness time from 73 to about 9 minutes.
+
+### [Technical deep dive of Mobile Payment Systems and its Rise](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Likhit_Mada_evolution_mobile_payment)
+
+By Likhit Mada.
+
+- Digital wallets such as Apple Pay replace the card number with a device-bound token from a token service provider, with the token-to-card mapping kept in a token vault.
+- A wallet payment flows from NFC or online checkout through the merchant gateway and card network to the issuer for authorization, while settlement and payout to the merchant happen later via the acquirer.
+- Prevent duplicate charges with an idempotency key stored alongside transaction state, a deduplication window, retries with exponential backoff, and disabling the pay button after one click.
+- Message queues with dead letter queues absorb traffic spikes, and webhooks, registered once and retried on failure, are more reliable than per-request callbacks for payment status updates.
+- Define payment SLOs on transaction success rate, processing latency and uptime, and forecast capacity for peaks like Black Friday.
+
+### [Real-Time Fraud Prevention at Scale: SRE + Advanced ML for MCCA Reimbursement Protection ​​](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sasidhar_Reddy_Somula_real_time_fraud)
+
+By Sasidhar Reddy Somula.
+
+- Rule-based systems and manual review catch MCCA reimbursement fraud late or not at all, because rules go stale, manual work does not scale and data sits in silos.
+- Computer vision on medical documents, pattern analysis of claim histories and transformer models reading claim narratives improved fraud detection accuracy by 23%.
+- Streaming claims through Kafka and Flink screens them in real time before payment, shifting fraud prevention from post-payment recovery to proactive intervention.
+- Federated learning lets insurers and regulators train shared models without exchanging raw data, reaching 85-90% of centralized accuracy while keeping data in its jurisdiction.
+- Pilots cut fraudulent payouts by about 50% and manual review by 70%, and rollout should start with high-risk claim types, keep human review of model decisions and scale gradually.
+
+### [Ensuring Financial System Reliability: SRE Principles in SAP S/4HANA Implementation](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Pavan_Kumar_Bollineni_ensuring_financial_system)
+
+By Pavan Kumar Bollineni.
+
+- Treat financial transactions and reporting as services with explicit reliability targets, just like customer-facing applications, rather than as back-office systems.
+- Set finance SLOs such as 99.99% availability and 95% of transactions completing within two seconds, and raise the availability target further during month-end close.
+- Prioritize alerts that affect month-end close, and monitor completion rates of reconciliations and report generation, not only uptime and latency.
+- Finance-specific playbooks, cross-functional IT and finance response teams, and blameless postmortems cut average incident resolution from four hours to one hour.
+- Automating around 90% of recovery procedures and cross-training SREs in finance processes made month-end close predictable and on time.
+
+### [AI-Powered Risk Management: Leveraging Predictive Models for Financial Stability Amid Market Uncertainty](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Lokeshkumar_Madabathula_ai_powered_risk)
+
+By Lokeshkumar Madabathula.
+
+- A metadata-driven Azure Data Factory architecture lets business logic, source types and schema mappings change without code changes or redeployments.
+- Dynamic scaling and optimized scheduling in Azure Data Factory cut operational costs by 40% and raised pipeline success rates to 99.9%.
+- Build pipelines from modular stages for ingestion, cleansing, transformation and loading, with parameterized templates and incremental delta loads.
+- Lineage tracking, searchable audit logs, and Power BI plus Log Analytics dashboards with threshold alerts catch pipeline problems before they hit the business.
+- Secure financial data with keys in Azure Key Vault, least-privilege access, version-controlled config, data masking and GDPR consent tracking.
+
+### [Building Financial Fortresses: Scaling Cloud-Native AI for Real-Time Fraud Detection](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Prakash_Vanga_building_financial_fortresses)
+
+By Prakash Vanga.
+
+- Moving fraud detection from batch processing to streaming with Kafka, a low-latency feature store and autoscaling microservice models enables real-time scoring of every transaction.
+- Protect ML scoring with circuit breakers that fall back to rule-based checks, graceful degradation that keeps critical checks running, and canary analysis of latency and false positives.
+- Fraud SLOs should be multi-dimensional: 99.9% availability, detection latency under 200 ms, false positives below 0.5%, detection above 98%, and a reason code for every decision.
+- Run chaos experiments in production-like replica environments with synthetic fraudulent and normal transactions, testing hypotheses about degradation paths and recovery.
+- The approach cut detection time by 78% and false positives by 63% while holding 99.99% availability and reducing infrastructure cost by 42%.
+
+### [Overcoming Interconnect Bottlenecks in GPU-Accelerated HPC Clusters for Scalable Exascale Performance](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Murali_Krishna_Reddy_Mandalapu_overcoming_interconnect_bottlen)
+
+By Murali Krishna Reddy Mandalapu.
+
+- GPU compute capacity grows three to four times faster per hardware generation than interconnect bandwidth, so interconnect latency and congestion can eat 30 to 50% of execution time.
+- Fat tree, 3D torus and dragonfly topologies trade off bisection bandwidth, wiring complexity and cost; dragonfly minimizes network diameter with high-radix routers.
+- RDMA bypasses the CPU for direct memory-to-memory transfers, cutting end-to-end latency by up to 55% and reaching 97% protocol efficiency for medium-sized messages.
+- Frontier gained 24.8% from dynamic adaptive routing on Slingshot with a dragonfly topology, while NVIDIA Selene relies on 200 Gb/s InfiniBand HDR, RDMA and NCCL tuning.
+- Profile application communication patterns first, then choose a topology that fits the workload and tune collective operations for that specific network.
+
+### [Streamlining AI Infrastructure for Enterprises: Virtualized GPUs for Scalable, Cost-Efficient AI Solutions](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Venkatachala_Nivas_Chainuru_streamlining_ai_infrastructure)
+
+By Venkatachala Nivas Chainuru.
+
+- Virtualized GPUs built on VMware vSphere and NVIDIA AI Enterprise reach about 96% of bare-metal performance for deep learning training and up to 98% for inference.
+- Virtual GPU setups carry an average overhead of around 18%, which better resource utilization, flexibility and lower cost more than offset for most enterprise AI workloads.
+- Memory-intensive workloads keep roughly 92% of bare-metal performance, so they are the case to benchmark most carefully before virtualizing.
+- Moving AI infrastructure to virtualized GPUs cut deployment time by up to 60%, turning provisioning from weeks into days or hours.
+- Sharing one virtualized GPU platform across departments gave about three times better utilization and roughly 40% lower total cost of ownership over five years.
+
+### [Resilient Health Monitoring: Engineering BLE Systems for Disaster Zone Reliability](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Bhushan_Gopala_Reddy_resilient_health_monitoring)
+
+By Bhushan Gopala Reddy.
+
+- Multi-path BLE communication with automatic reconnection and mesh relaying raised connection reliability from 92.4% to 99.7% in field tests.
+- Sampling sensors less often for stable patients cut their power use by 62.4%, and edge processing reduced idle current from 4.2 mA to 0.8 mA.
+- Delta OTA updates with checkpointed resume and automatic rollback shrank payloads to about 8-12 KB and reached a 92.2% first-attempt success rate.
+- Tiered error budgets put critical alert delivery above overall system uptime, and non-critical features at 98.5%, so reliability work goes where patient safety depends on it.
+- Healthcare SLOs target vital-sign latency under one second and alert delivery under 200 ms, with graceful degradation that sheds non-essential features before vital-sign monitoring.
+
+### [Ensuring Reliability in Healthcare Data Engineering: Building Scalable and Resilient Systems for Precision Medicine](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Santhosh_Kumar_Rai_ensuring_reliability_healthcare)
+
+By Santhosh Kumar Rai.
+
+- A single hospital typically runs over 50 disparate clinical information systems, and up to 80% of clinically relevant information is unstructured and needs NLP to extract.
+- Data quality for precision medicine rests on lineage tracking, master data management, standardization and validation of clinical data.
+- NLP systems now exceed 90% accuracy extracting clinical concepts, data provenance frameworks reduce errors by 35% and FHIR-based data models improve query performance by about 50%.
+- Streamlined genomic pipelines cut whole-genome analysis from two to three days to around eight hours and narrow millions of variants to a few dozen clinically significant ones.
+- Early warning systems that combine hundreds of variables per patient, including continuous waveform data, with time series analytics can flag clinical deterioration hours before traditional signs.
+
+### [Revolutionizing Healthcare with Big Data and Machine Learning: Transforming Patient Care](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Arun_Vivek_Supramanian_revolutionizing_healthcare_big)
+
+By Arun Vivek Supramanian.
+
+- About 80% of healthcare data is unstructured, from imaging and clinical notes to wearables, so SQL warehouses alone cannot handle it and schema-on-read data lakes fit better.
+- Moving clinical model training from disk-based systems to Apache Spark in-memory processing cut training time by 88% at one provider.
+- Healthcare ETL must preserve clinical meaning by normalizing to SNOMED CT, LOINC and RxNorm; one hospital cut pipeline latency from 2.5 days to 11 hours.
+- LSTM networks trained on ICU time series flagged patient deterioration six to ten hours earlier than manual methods.
+- Over 60% of healthcare breaches stem from access control misconfigurations, so HIPAA systems need encryption, role-based access and audit logs.
+
+### [Implementing AI-Driven Observability: SRE Practices for Reliable Healthcare Systems](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Peeyush_Khandelwal_implementing_ai_driven)
+
+By Peeyush Khandelwal.
+
+- Healthcare AI SLIs should mix technical targets such as inference latency under 200 ms and model drift below 0.5% with clinical and operational indicators like clinician override frequency.
+- Clinician override frequency proved more informative than raw model accuracy, because it directly signals trust in the system and eventual adoption.
+- Run chaos engineering safely with graduated fault injection in sandboxes using synthetic patient data and clinical review; this exposed a cascading failure risk in a sepsis decision model.
+- Allocate error budgets by clinical risk and tie alerting and deployment pace to budget consumption; one hospital cut non-actionable alerts by 64%.
+- Verify models continuously through benchmark validation, shadow deployments, canary rollouts with rollback triggers and live drift monitoring, with GitOps tools like Argo CD or Flux CD for auditability.
+
+### [From Complexity to Clarity: Our Serverless Journey That Slashed Costs While Boosting Developer Velocity](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Tarun_Kumar_Chatterjee_complexity_clarity_our)
+
+By Tarun Kumar Chatterjee.
+
+- Moving from underutilized servers to AWS Lambda, DynamoDB, API Gateway, S3 and CloudWatch cut infrastructure costs by 62% and operational failures by 78%.
+- Win over skeptical engineers with proof-of-concept projects, visible early adopters and metrics on cost, incidents and deployment frequency.
+- Migrate step by step: break the monolith into functions, pilot on non-critical workloads, refactor code to be stateless and build serverless-specific CI/CD pipelines.
+- Make serverless observable with end-to-end correlation IDs, structured centralized logging, per-function dashboards and alerts based on statistical baselines.
+- Control serverless cost by testing memory settings per function, shrinking deployment packages, using provisioned concurrency on critical paths and enforcing tagging standards.
+
+### [Enhancing Enterprise Security with AI: A Strategic Framework for Automation and Threat Management](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Venkata_Krishna_Ramesh_Kumar_Koppireddy_enhancing_enterprise_s)
+
+By Venkata Krishna Ramesh Kumar Koppireddy.
+
+- Build AI security in layers: data collection feeding ML anomaly detection, automated incident response through orchestration, and predictive defense on top, combined with zero trust.
+- Behavioral baselines let AI flag logins from an unusual country or at 3 AM for an employee who normally works eight to five, even before an attack happens.
+- Prioritize vulnerabilities by exploitability, attacker behavior and asset criticality instead of CVSS scores alone, such as deprioritizing flaws only exploitable from inside the network.
+- Continuously monitor configurations against NIST, PCI DSS, HIPAA and ISO 27001, detect drift and generate audit documentation automatically.
+- Just-in-time remediation applies temporary access controls, adaptive boundaries and on-demand isolation only when risk rises, shrinking the attack surface in cloud environments.
+
+### [Edge Intelligence: Optimizing Distributed Systems with Real-Time Analytics at the Source](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Srinivas_Vallabhaneni_edge_intelligence_optimizing)
+
+By Srinivas Vallabhaneni.
+
+- Adapt SRE practices to the edge: error budgets should account for connectivity gaps and power limits, and SLOs should be set per location or device type, not as a global average.
+- Use lightweight Alpine-based or distroless container images and resumable CI/CD pipelines with canaries and rollbacks for devices on patchy networks.
+- Aggregate telemetry and detect anomalies locally, forwarding only summarized or critical data upstream instead of every log line.
+- Build edge resilience with circuit breakers, intelligent failover, data replication and self-healing mesh networks that route around failed links.
+- Keep real-time control, anomaly detection and basic analytics at the edge and leave historical analysis and model training to the cloud, cutting latency about 40%.
+
+### [Harnessing AI and Human Expertise to Drive Operational Excellence in Insurance](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Balakrishna_Sudabathula_harnessing_ai_human)
+
+By Balakrishna Sudabathula.
+
+- Let AI approve routine claims, such as a broken window, within minutes, and route complex cases like multi-vehicle accidents or liability disputes to human adjusters.
+- OCR plus AI extraction on uploaded claim documents replaces a manual review that took three to five business days and raised customer satisfaction by about 30%.
+- Fraud detection combines pattern spotting, network analysis of claimants and providers, and behavior analysis of claim stories, raising detection rates by about 35%.
+- Telematics, fitness trackers and smart home devices let insurers price risk per customer and send proactive alerts, for example before storms.
+- Humans stay essential for empathy, negotiation and disputes; AI supplies the data while people handle the conversation.
+
+### [Harnessing AI for Next-Gen Underwriting in Insurance: Boosting Efficiency, Precision, and Innovation](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Harsha_Vardhan_Reddy_Yeddula_harnessing_ai_next)
+
+By Harsha Vardhan Reddy Yeddula.
+
+- AI underwriting systems analyze over 200 data points per application in real time, against 40 to 50 in traditional underwriting.
+- Gradient boosting reached about 90% precision in risk classification, while logistic regression keeps about 78% accuracy with full transparency for regulators.
+- BERT models trained on insurance documents analyze a 25-page policy in about 20 seconds instead of 52 minutes, and entity recognition reaches about 94% accuracy.
+- Graph neural networks improved fraud detection while cutting false positives by 62%, and autoencoders spot unknown anomalous claim patterns.
+- Computer vision with YOLOv5 and CNN damage models cut property assessment from about 50 minutes to 8.5 minutes per property.
+
+### [From Alerts to Action: Building SRE-Focused AI-Powered Autonomous Incident Response Systems at Scale](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Smita_Verma_alerts_action_building)
+
+By Smita Verma.
+
+- AI-powered autonomous incident response has cut MTTR by over 60% with false positive rates as low as 5%, providing round-the-clock coverage without fatigue.
+- Autonomous responses include isolating compromised network segments, quarantining suspicious containers, reallocating compute and rolling back faulty deployments within seconds.
+- In one database incident, an anomalous query pattern was classified in 1.5 s, non-critical queries throttled at 3 s, traffic moved to replicas at 6 s and SREs alerted with diagnostics at 30 s.
+- Build trust with confidence scoring that escalates uncertain cases to humans, read-only rollout first, tiered autonomy and full decision tracing with one-click overrides.
+- Roll out in phases: catalog incident types, improve telemetry, run the AI in observation mode, allow actions with human approval, then grant autonomy for well-understood incidents.
+
+### [Mastering Monitoring and Alerting: The Key to Seamless System Performance](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Rishabh_Srivastava_mastering_monitoring_alerting)
+
+By Rishabh Srivastava.
+
+- Cover four monitoring areas together: infrastructure such as CPU and disk, application performance with response times and queries, network latency and packet loss, and security anomalies.
+- An alerting system needs three parts: triggers on clear thresholds, notification channels such as Slack, SMS or PagerDuty, and escalation policies that forward unacknowledged alerts.
+- Fight alert fatigue by tuning thresholds, prioritizing by severity, giving every alert enough context to act on, and automating fixes for common, repetitive issues.
+- Choose tools by team expertise, budget and integration needs, from Prometheus and Grafana to Datadog, New Relic, or native options like CloudWatch and Azure Monitor.
+- Revisit monitoring as architecture changes; moving from a monolith to microservices means tracking inter-service communication and dependencies.
+
+### [Ensuring IT Infrastructure Reliability Through Robust Monitoring and Actionable Alerting](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sanjeev_Kumar_monitoring_alerting)
+
+By Sanjeev Kumar.
+
+- Prometheus, Datadog and New Relic were evaluated across AWS, Azure and Google Cloud and in a health insurance company running on Azure under real claim-processing load.
+- Integrating monitoring tools cut AWS latency from 100 ms to 80 ms, raised Azure throughput from 1,900 to 2,400 requests per second and reduced overall downtime by around 15%.
+- Monitoring has a price: CPU usage rose 5-8% and operating cost about 12%, so tune collection intervals and track critical KPIs instead of enabling everything.
+- Prevent alert fatigue with sustained thresholds such as CPU above 90% for a period, dynamic baselines, alert correlation and routing to the right team with context.
+- Prometheus suits Kubernetes environments while Datadog fits hybrid cloud setups, and alerts should flow into PagerDuty, Slack or ServiceNow and be reviewed regularly.
+
+### [Building Scalable, Resilient Predictive Analytics Data Warehouses in Healthcare: SRE Focus](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Vishal_Jaiswal_building_scalable_resilient)
+
+By Vishal Jaiswal.
+
+- A healthcare predictive analytics warehouse works best as layers: an ingestion layer for streaming monitoring data and batch records, a storage layer, and an analytics layer for ML models.
+- Star-schema dimensional models keep sub-second responses for most analytical queries even across three to five years of patient history.
+- Unstructured clinical content makes up roughly two thirds of healthcare data, so pair a flexible JSON document store with structured tables linked by reference pointers.
+- Partitioning by time pays off because time-series queries are most of the healthcare analytical workload, cutting their execution time by around 60%.
+- Tier storage by access need: in-memory hot data for real-time monitoring and emergencies, SSD warm data for 30 to 90 days of history, and encrypted cloud archive for compliance records.
+
+### [From Fragmented Logs to Unified Insights: A Personal Journey in Scaling Observability](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Alok_Ranjan_fragmented_logs_unified)
+
+By Alok Ranjan.
+
+- Before Grafana Loki, Dropbox engineers SSHed into hosts to read unstructured logs that vanished with a seven-day host rotation and the move to ephemeral containers.
+- Loki was chosen over SaaS, managed cloud, self-hosted enterprise and build-your-own options for its low cost, native Grafana integration and multi-tenancy, with requirements like P99 ingestion under 30 seconds and queries under 10 seconds.
+- Loki indexes only labels, not log content, so keep labels low cardinality, such as cluster, app or file name, and avoid trace IDs or user IDs that explode the number of streams.
+- Dropbox ingests around 10 GB of logs per second, keeps 30 days in about 10 PB of its own object storage instead of S3, and enforces per-service tenancy through a custom query auth proxy with an audited break-glass option.
+- Replacing etcd with memberlist for the ingester hash ring removed write contention and a single point of failure, allowing the number of ingesters to double.
+
+### [Optimizing System Performance: The Power of Observability in Distributed Environments](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Hardik_Patel_optimizing_system_performance)
+
+By Hardik Patel.
+
+- Combine all three pillars of observability: metrics for trends and anomalies, logs for context and forensics, and traces for the end-to-end path of a request.
+- Track latency at P95 and P99, error rates with stricter thresholds for mission-critical services, resource utilization, and user experience metrics tied to the backend.
+- Distributed tracing propagates a correlation ID from the front-end request through every microservice, so a slow database span over its threshold stands out.
+- Roll out observability in four steps: define key metrics, instrument code with standard conventions, centralize collection, then build dashboards and low-noise alerts.
+- Avoid alert fatigue, runaway telemetry costs, tool sprawl and vanity metrics by sampling high-volume data and focusing on metrics tied to business outcomes.
+
+### [Leveraging Blockchain for Test Data Integrity and Regulatory Compliance in Healthcare, Finance, and Pharmaceuticals](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sridhar_Dachepelly_leveraging_blockchain_test)
+
+By Sridhar Dachepelly.
+
+- Blockchain immutability, decentralization and smart contracts map directly onto audit demands of HIPAA, Sarbanes-Oxley and FDA 21 CFR Part 11.
+- Financial organizations using blockchain for compliance reported a 72.8% drop in compliance costs and an 86.3% reduction in data integrity incidents.
+- Immutable audit trails record what changed, who changed it and when with cryptographic proof, cutting audit preparation time by about 85%.
+- Integrate with legacy systems through hybrid, API-connected phased rollouts, and use newer consensus mechanisms and sidechains for high transaction volumes.
+- Start with a controlled proof of concept in one regulatory area with clear success metrics, then scale based on measured compliance gains.
+
+### [Beyond Uptime: Revolutionizing Fintech Reliability Through SRE Innovation](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Srinivas_Reddy_Mosali_beyond_uptime_revolutionizing)
+
+By Srinivas Reddy Mosali.
+
+- Multi-Instance GPU partitioning on NVIDIA A100 and H100 splits one GPU into isolated instances, giving up to 7x better utilization for varied inference loads.
+- Running inference at FP16 or INT8 instead of FP32 shrinks the memory footprint, and CUDA memory tuning adds 15 to 30% throughput for vision models.
+- Feed ML signals such as queue depth, batch duration and GPU memory pressure to the Kubernetes HPA through a Prometheus adapter, and pre-warm pools to cut cold starts by up to 85%.
+- Topology-aware scheduling on NVLink-connected nodes, tuned distributed training and priority-based preemption can cut training time by 30 to 50%.
+- Run fault-tolerant, checkpointed jobs on spot instances and split node pools by GPU type with taints and tolerations to save 60 to 80% on suitable workloads.
+
+### [Building Resilient Test Automation: A Universal Framework for SRE Success](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sujeeth_Manchikanti_building_resilient_test)
+
+By Sujeeth Manchikanti.
+
+- Testing takes 30 to 35% of project cost, and tool fragmentation plus maintenance of ever-growing test code leaves automation suites partly broken at release time.
+- The Universal Automation Framework keeps one tool-agnostic architecture: a standalone object repository generates a virtual application model of the UI.
+- Manual testers enter steps and data into the virtual application, reusing common flows as routines, and the framework generates keyword-driven data sheets that drive any tool.
+- Because automation follows the manual test case, maintenance dropped about 78%, development ran 65% faster and executable coverage rose to 82%.
+- AI fits best around a standardized testing process: generating tests from usage patterns, migrating scripts between tools and predicting failure points from reports.
+
+### [Bridging Legacy and Cloud-Native Systems: Middleware Strategies for Scalable, Secure, and Resilient Enterprise Integration](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Suman_Neela_bridging_legacy_cloud)
+
+By Suman Neela.
+
+- Enterprise architecture has moved from monoliths through service-oriented architecture to hybrid integration and distributed microservices, with middleware bridging legacy and cloud.
+- 72% of technology leaders call system integration a critical priority, and 65% of organizations are modernizing integration to support real-time data processing.
+- An enterprise service bus provides message routing, data transformation and quality-of-service management across protocols that point-to-point connections cannot handle.
+- Middleware integration cut manual processing time by 48% on average, and organizations using it were 42% more likely to meet compliance requirements.
+- Before implementing middleware, analyze existing systems and scalability needs, choose tools by security and monitoring capability, add comprehensive logging and train the team.
+
+### [Unlocking Observability with React & Node.js](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Mohit_Menghnani_unlocking_observability_react)
+
+By Mohit Menghnani.
+
+- Treating the React front end and Node.js backend as separate systems hides their interactions, so a slow page cannot be traced to rendering, network, server or database.
+- Propagate a trace ID from each user action into backend requests with W3C traceparent and tracestate headers, using OpenTelemetry for vendor-neutral context propagation.
+- Track user-perceived latency, front-end and backend error rates, end-to-end request latency, throughput, resource utilization and Core Web Vitals on one dashboard.
+- Distributed tracing visualized in Jaeger or Zipkin shows whether a slow API call stalls in the browser, the Node.js handler, a database query or a third-party payment gateway.
+- Alert on correlated signals, such as a front-end error spike together with rising backend latency, and use consistent tagging so telemetry can be filtered and joined.
+
+### [Network X-Ray Vision: Harnessing eBPF for Cloud-Native Observability Superpowers](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sai_KR_Pentaparthi_xray_ebpf_o11y)
+
+By Sai KR Pentaparthi.
+
+- eBPF runs verified, sandboxed programs inside the Linux kernel, capturing every network event at microsecond resolution instead of sampling, with near-zero overhead.
+- Organizations using eBPF-based network observability report cutting MTTR for complex networking issues by over 70%.
+- Because eBPF sees all kernel-level traffic, it can build a live service dependency map that reveals relationships missing from Kubernetes manifests.
+- A global payment processor mapped 200+ microservices with eBPF and triggered automated self-healing for about 85% of common network issues.
+- Start small with one cluster or namespace, try open source tools like Cilium, Hubble or Pixie on kernel 4.18 or later, and feed alerts into Grafana, Datadog or PagerDuty.
+
+### [Spring Boot Observability: Building Self-Healing Microservices for Modern SRE Practices](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Krishna_Rao_Vemula_spring_boot_observability)
+
+By Krishna Rao Vemula.
+
+- Spring Initializr generates a ready project with the needed starters, and Spring Boot DevTools watches the classpath to reload code changes automatically.
+- Spring Boot apps embed their server, so a simple Docker file on an OpenJDK image plus Spring profiles gives the same build across dev, SIT and production.
+- Each microservice owns its database and server, so one failing service such as a department service does not stop an employee service from answering.
+- Use a Eureka service registry for discovery and an API gateway as the single entry point for routing, load balancing and security between services.
+- Circuit breakers stop calls to a failing service once failures pass a limit, and rate limiters protect services from exhaustion during traffic spikes.
+
+### [Beyond Reactive Monitoring: Implementing AI-Powered Observability with Splunk for Sub-Minute Incident Resolution](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Prabhu_Govindasamy_Varadaraj_beyond_reactive_monitoring)
+
+By Prabhu Govindasamy Varadaraj.
+
+- Splunk applies machine learning per layer: adaptive baselines on metrics, NLP pattern analysis on logs to spot rare entries, and latency anomaly detection on traces.
+- The real value comes from correlating anomalies across layers, for example tying a response-time spike to an error log burst and a slow backend microservice.
+- Collect logs with Splunk universal forwarders and metrics and traces with OpenTelemetry, then enrich, normalize and inject correlation IDs so all signals can be joined end to end.
+- During a 10x sales traffic spike, AI detection flagged a payment-processing bottleneck 15 minutes before traditional alerting and triggered autoscaling.
+- Autonomous remediation follows a loop of anomaly detection, root cause analysis, choosing a response that worked historically, executing it and verifying the result.
+
+### [Scaling Reliability: SRE Principles in AI-Driven Retail Logistics Platforms](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Srinivas_Ankam_scaling_reliability_sre)
+
+By Srinivas Ankam.
+
+- Set SLOs in three tiers: technical (99.99% availability, sub-100 ms APIs), customer experience (delivery within five minutes, 99.5% order accuracy) and business outcomes.
+- Micro fulfillment centers combine AI-driven inventory placement and demand forecasting with fault-tolerant microservices, regional failover and Kubernetes.
+- Distributed tracing and anomaly detection let logistics platforms absorb 10x peak-season traffic spikes and alert engineers before customers notice.
+- Run incidents through automated detection with PagerDuty and synthetic canaries, structured incident command, playbook-driven rollbacks and blameless postmortems.
+- Practice chaos engineering by forming hypotheses, injecting calibrated failures and correlating technical metrics with customer experience indicators.
+
+### [Zero Data Loss at Scale: Building Resilient Asynchronous Messaging Systems for Modern Distributed Architectures](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Vignesh_Kuppa_Amarnath_zero_data_loss)
+
+By Vignesh Kuppa Amarnath.
+
+- Asynchronous APIs that acknowledge a request once it is queued can lose events silently if the messaging system fails before processing, so the success response is not a delivery guarantee.
+- Prevent message loss by replicating each message across nodes, collecting acknowledgements from every destination, and persisting to multiple nodes before confirming distribution.
+- Combine snapshot-based recovery, replay of transaction logs, and peer-assisted rebuilding from healthy nodes to make recovery fast and predictable.
+- Choose the consistency model per data path: strong or quorum consistency for critical writes, read-your-writes for user-facing views, and eventual consistency where throughput matters most.
+- A regional outage that lost data was fixed with multi-region replication using quorum writes plus end-to-end message tracking, starting with the most critical data paths.
+
+### [Adaptive Power Optimization: Enhancing Efficiency and Reliability in Battery-Operated Chip Design](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Puneet_Gupta_adaptive_power_optimization)
+
+By Puneet Gupta.
+
+- Static power estimates made at architecture time drift as RTL, area, load capacitance and cell choices change; leaky LVT or ULVT cells used to close area can quietly raise power.
+- Recalculate power adaptively at each milestone, from architecture and RTL through physical design to sign-off, refining statistical estimates with real toggle files and parasitics.
+- Track input quality per stage, for example aiming for about 95 to 100% toggle-rate annotation and 85 to 100% parasitic completeness by place and route.
+- Automate the flow to use FSDB activity files when they exist, fall back to pessimistic toggle rates when not, and flag missing inputs back to the owning team.
+- Accurate power numbers and a calibrated power network delivered 37% power savings, 42% better performance efficiency without area penalty, and 2.8 times longer battery life.
+
+### [Leveraging Digital Innovation for Environmental Compliance: A Path to Sustainability & Excellence](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sneha_Kalagarla_leveraging_digital_innovation)
+
+By Sneha Kalagarla.
+
+- Replacing paper-based environmental regulation with cloud platforms improved compliance monitoring by 38%, cut incident response time by 42% and made permit processing 67% more streamlined.
+- Digital platforms reduced monitoring costs by 35%, data management costs by 28%, field operation costs by 22% and administrative costs by 40%.
+- The platform architecture combines cloud hosting with 99.9% uptime and disaster recovery, web and mobile access for remote field work, unified databases and an analytics engine with automated compliance alerts.
+- Community science apps raised participation by 57% in pilots, and AI validation of crowdsourced readings improved data accuracy by 43% to research-grade standards.
+- Implementation runs from assessment with baseline metrics to a pilot with select users, full integration with training and governance, then continuous optimization.
+
+### [Designing for Failure using AWS: Resilient System Architectures](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sai_Sahiti_Nemalikanti_designing_failure_using)
+
+By Sai Sahiti Nemalikanti.
+
+- Chasing 100% uptime through prevention has diminishing returns, so systems should be designed to limit blast radius, degrade gracefully and recover quickly instead.
+- Run multiple instances of services, databases and load balancers across availability zones so traffic can shift to healthy copies when one fails.
+- Isolate components like bulkheads on a ship, using separate resource pools, microservices or queues, so a profile service failure cannot take down payments.
+- Circuit breakers stop calls to a failing dependency once errors cross a threshold, and retries should use timeouts, exponential backoff and a cap to avoid retry storms.
+- Start small: pick one critical component, analyze its failure modes, add one resilience pattern and validate it with chaos engineering.
+
+### [Engineering Failure-Resilient Systems: Proactive Strategies for Distributed Network Reliability](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Onyebuchi_Mark_Irozuru_engineering_failure_resilient)
+
+By Onyebuchi Mark Irozuru.
+
+- In distributed systems with thousands of components something is always failing, so uptime and redundancy alone are not enough and systems must be designed to plan for failure.
+- The five pillars of resilience engineering are antifragile architecture, chaos engineering, circuit breaker design, dynamic resource allocation, and monitoring with observability.
+- Circuit breakers isolate degraded services and fail fast, routing traffic only to healthy nodes and preventing cascading failures and retry storms.
+- Five nines means roughly five minutes of downtime a year, which requires removing single points of failure, zero-downtime deployments with rollback, and designing for partial availability.
+- Define SLIs, SLOs and error budgets, and tune monitoring to separate actionable signals from noise so engineers are not woken by alerts they cannot act on.
+
+### [Deployments, Downtime, and Unexpected Fires: An SRE Survival Story](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Pradeep_Gaddamidi_deployments_downtime_unexpected)
+
+By Pradeep Gaddamidi.
+
+- Read cloud replication terms before going live: GCS dual-region buckets by default replicate 99.9% of new objects within an hour and all within 12 hours, while turbo replication guarantees 15 minutes.
+- Track certificate expiry with synthetic monitoring in Datadog or the Infinity plugin in Grafana, and after every renewal verify the full chain with SSL Labs or openssl s_client -showcerts.
+- Make logging, log forwarding to a central platform, and disk alerts part of the pre-deployment checklist; Elasticsearch stops ingesting once disk usage hits its watermark.
+- Prefer well-maintained public modules from the Terraform Registry, run plan and apply in CI/CD for peer review, and scan the code with Trivy for misconfigurations and secrets.
+- Pilot tools in a dev environment before production to catch surprises, such as Slack alerting sitting behind a paid tier.
+
+### [The Curious SRE: Cultivating a Mindset for System Resilience](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Saurabh_Phaltane_curious_sre_cultivating)
+
+By Saurabh Phaltane.
+
+- Match the reliability story to the company's stage: early startups optimize for delivery speed, while growth-stage companies invest in SLOs, published reliability metrics and stronger compliance.
+- Start from the customer experience: a search product optimizes for delivering accurate results within about a second, while a platform may care most about 99.99% availability.
+- Define success metrics and SLOs in writing before diving into a project, and design for failure by simulating failure scenarios and checking alerting and mitigations before launch.
+- Reliability is a continuous process: start with a hacky script or a 99% target and raise it step by step, knowing each extra nine costs exponentially more effort.
+- Follow a T-shaped learning model, run blameless postmortems, move from firefighting to long-term prevention, and invest in principles over tools.
+
+### [Ransomware Readiness: Backup and Recovery in the Cloud](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Srihari_Pakalapati_ransomware_readiness_backup)
+
+By Srihari Pakalapati.
+
+- According to the Sophos 2024 report, 94% of ransomware victims said attackers targeted their backups, so backup infrastructure needs the same protection as production.
+- Follow the 3-2-1-1-0 rule: three copies, two storage types, one offsite, one offline or immutable, and zero errors proven by regular restore tests.
+- Derive RPO and RTO from data classification: mission-critical systems under 10 minutes, business-critical under an hour, administrative systems 24 to 48 hours.
+- Keep immutable backups in a logically air-gapped vault in a dedicated account, locked in compliance mode and encrypted with service-owned keys, such as AWS Backup offers.
+- Never restore into the compromised production account: restore into a fresh clean-room account, and run automated restore tests with malware scans in a separate account.
+
+### [Revolutionizing Recruitment: Leveraging AI and Microsoft Ecosystem for Enhanced Talent Acquisition](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sudeep_Shanubhog_revolutionizing_recruitment_leveraging)
+
+By Sudeep Shanubhog.
+
+- An AI recruitment pipeline can chain resume filtering, AI voice screening calls, tailored skill assessments, automated interview scheduling and offer letters.
+- NLP resume parsing understands that titles like DevOps engineer and cloud automation specialist overlap, improving resume matching accuracy by 43%.
+- AI-driven hiring reports a 45% shorter time to hire, 37% better quality of hire, 32% lower hiring cost and a 58% reduction in unconscious bias.
+- Workflow automation of emails, scheduling and status updates saves up to 25 hours per recruiter per week, especially in high-volume hiring.
+- Combine LinkedIn Talent Solutions, Microsoft Dynamics 365 HR and Azure AI services, then pilot in one department before scaling organization-wide.
+
+### [To observe or Not, is not the question](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Swapnil_Kulkarni_observe_or_not)
+
+By Swapnil Kulkarni.
+
+- Observability serves several contexts at once: technical telemetry, operational SLOs and error budgets, developer feedback, user experience, business outcomes, and security and compliance.
+- User experience observability uses real user monitoring and synthetic checks to answer questions like whether frontend timeouts cause cart abandonment.
+- Observability data also supports compliance with GDPR, HIPAA and SOC 2 by keeping audit data, access logs and configuration change history with suitable retention.
+- Correlate application metrics such as latency and 5xx errors with business metrics such as checkouts, signups and revenue, using labels for region, plan, device and feature flag.
+- Build composite alerts and SLOs that mix system health with user impact, such as an error spike that stops conversions, instead of alerting on raw error rates alone.
+
+### [AI-Driven Claims Adjudication: Revolutionizing Healthcare Efficiency and Fraud Prevention](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Uday_Bag_ai_driven_claims)
+
+By Uday Bag.
+
+- About 30% of US healthcare claims are still processed manually, with a 45-day average claim cycle and a 7.5% error rate driving denials and resubmissions.
+- Combine RPA for rule-based routine claims, machine learning for patterns and anomalies, NLP for unstructured clinical notes and an AI rules engine for payer policy checks.
+- AI adjudication has cut processing time by up to 75%, error rates by up to 80% and operating costs by 30 to 40%.
+- AI fraud detection compares billing on claim files against historical provider patterns and flags suspicious claims before full adjudication, improving accuracy up to 60%.
+- Roll out by assessing workflows, piloting on a small claim set, validating results and then scaling, while addressing data quality, HIPAA compliance and algorithmic bias.
+
+### [Harnessing Generative AI to Optimize Hybrid Cloud Workloads and Infrastructure Management](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Vijayakumar_Jayaseelan_harnessing_generative_ai)
+
+By Vijayakumar Jayaseelan.
+
+- Manual provisioning, static resource allocation and reactive troubleshooting cannot keep up with hybrid cloud workloads that swing, such as e-commerce traffic on Black Friday.
+- AI-driven predictive scaling that forecasts demand from historical metrics and logs can cut infrastructure costs by up to 35% by removing overprovisioning.
+- Adaptive network optimization that analyzes traffic between on-prem and cloud and adjusts routing dynamically can reduce latency by up to 40%.
+- Generative AI can produce synthetic attack scenarios to test defenses and support a zero trust model that verifies every connection across hybrid environments.
+- Adopt AI incrementally: start with one clearly defined workload with measurable optimization potential, keep human oversight early on, and invest in data quality pipelines.
+
+### [Cloud-Native Reliability Strategies: Best Practices for Ensuring Uptime and Performance in Cloud-Based Environments](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Viralkumar_Ahire_cloud_native_reliability)
+
+By Viralkumar Ahire.
+
+- Treat reliability as a core architectural goal, because latency spikes from autoscaling, cascading failures and noisy alerts are amplified by ephemeral cloud-native infrastructure.
+- Multi-region redundancy only protects you if it is tested with regular failover drills, chaos engineering and synthetic traffic before a real incident.
+- Active-active multi-region setups give the best availability but require noticeably more engineering effort than active-passive designs.
+- Combine Kubernetes container restarts, declarative rebuilds with Terraform and Ansible-automated incident response so systems recover without paging a human.
+- Define SLOs, SLIs and error budgets, observe logs, metrics, traces and real user data, and make reliability a shared responsibility beyond the SRE team.
+
+### [AI in SRE: Unlocking Prometheus Insights with Natural Language](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_David_Asamu_ai_sre_prometheus_nl)
+
+By David Asamu.
+
+- PromChat turns a natural language question into PromQL with an LLM, runs it against Prometheus via tool calling, and explains the result back in natural language.
+- Sending the Prometheus metadata API output, with metric names, types and help text, as context lets an off-the-shelf LLM write valid PromQL without fine-tuning.
+- One-shot prompting with an example of the expected output stops the LLM from wrapping queries in extra text that Prometheus cannot parse.
+- Gemini 1.5 Flash produced a valid but empty latency query, while the Gemini 2.0 Flash Thinking model wrote a correct histogram rate query and found the endpoint with 500 errors.
+- Answer quality depends on metric documentation: add help text explaining values and labels, and ask questions with an explicit timeframe for consistent results.
+
+### [Enhancing System Resilience and Efficiency with Microservices: Practical Applications and Real-World Impact](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Suresh_Kumar_Gundala_enhancing_system_resilience)
+
+By Suresh Kumar Gundala.
+
+- Microservices rest on service independence, modularity around business capabilities, fault isolation and loose coupling through well-defined APIs.
+- Circuit breakers stop cascading failures, the saga pattern keeps distributed transactions consistent with compensating actions, and an API gateway centralizes routing, auth and rate limits.
+- A luxury e-commerce retailer moved off a monolith with six-week deployment cycles, dropping infrastructure utilization from 87% to 42% and operating costs by 35%.
+- Test microservices in layers: unit tests per service, integration tests across services, contract tests for API stability and chaos tests for resilience.
+- Migrate by analyzing bounded contexts, starting with a non-critical pilot service and replacing monolith functions incrementally with the strangler pattern.
+
+### [Resilient Cloud-Native Integration: An SRE Approach to Enterprise Digital Transformation](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Tejaswi_Katta_resilient_cloud_native)
+
+By Tejaswi Katta.
+
+- Define integration SLOs on three axes: availability for endpoints, brokers and gateways, latency with percentile targets aware of payload size, and throughput including elasticity.
+- Instrument every integration boundary with tracing, metrics and logs, aggregate centrally and alert on SLOs to cut mean time to diagnose.
+- Run chaos experiments that inject API rate limiting or message broker outages, measure the response against SLOs and refine toward self-healing flows.
+- A global financial firm moved to a cloud-native platform of over 3,000 APIs and 500 million daily transactions, reaching 99.99% availability and 85% automated remediation.
+- Automate integration operations with GitOps configuration, blue-green and canary deployments that roll back on SLO breaches, runbooks and predictive scaling.
+
+### [Harnessing Blockchain for Data Integrity and Security in Modern Enterprises](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sharath_Chandra_Adupa_harnessing_blockchain_data)
+
+By Sharath Chandra Adupa.
+
+- Blockchain replaces single points of failure with a distributed ledger whose cryptographically secured copies are synchronized across independent participants, so records cannot be altered undetected.
+- Hashing and digital signatures secure blockchain data, and pseudonymous addresses keep identities hidden while every transaction stays visible to participants.
+- In financial services, blockchain moves settlement from T+3 toward near real time, shortens cross-border payments from days to minutes and automates KYC and AML checks with smart contracts.
+- Supply chain deployments report up to 95% fewer documentation errors and product recall responses shrinking from weeks to hours.
+- Enterprise adoption faces real limits: 100-300 transactions per second, settlement finality of three to five minutes, scarce talent and only 15% of projects achieving cross-chain interoperability.
+
+### [Ensuring Manufacturing Reliability: Strategic SRE Roadmaps for Digital Transformation](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Kumar_Nayan_ensuring_manufacturing_reliability)
+
+By Kumar Nayan.
+
+- One hour of unplanned manufacturing downtime can cost upward of $260,000, before counting backlog, late deliveries and lost customer trust.
+- Apply SLOs across the whole stack, from PLCs, HMIs and robotics through MES edge systems and on-prem infrastructure to cloud digital twins, because one failing data feed can disable predictive maintenance.
+- Legacy machines without telemetry can be brought into observability with industrial gateways, protocol converters and retrofitted sensors.
+- An automotive manufacturer that set SLOs for welding, paint and final assembly and unified its dashboards cut MTTR by 62% and unplanned downtime by about 45% within 12 months.
+- Roll out SRE in four phases, assess, pilot one or two critical systems, scale across lines, then optimize with ML and digital twins, backed by change management for skeptical staff.
+
+### [Resilient by Design: Data-Driven Migration from Monoliths to Event-Driven Microservices](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Amlan_Ghosh_resilient_design_data)
+
+By Amlan Ghosh.
+
+- Monolith migrations often go wrong: 68% of enterprises cite stability as the main concern, 43% of migrations fail on the first attempt due to poor architecture planning, and 37% overrun on cost.
+- Use domain-driven design with bounded contexts, ubiquitous language and event storming to find service boundaries before splitting the monolith.
+- Event sourcing keeps an append-only log of immutable, timestamped events as the source of truth, enabling state reconstruction, auditing, replay after failures and tailored projections.
+- Design event schemas with explicit versions in metadata, domain-aligned names, timestamps and causal metadata, and self-contained payloads; one Fortune 500 retailer defined 47 event types.
+- Migrate one bounded context at a time, running new services alongside the monolith with circuit breakers, bulkheads, retries with backoff, canary analysis and instant rollback instead of a big-bang cutover.
+
+### [Reliability Patterns in Permissioned Blockchain Systems](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Umegbewe_Nwebedu_reliability_patterns_permissioned)
+
+By Umegbewe Nwebedu.
+
+- Avoid single points of failure in Hyperledger Fabric: run two or three peers per organization, an odd-sized Raft orderer cluster of three to five, and backups for certificate authorities.
+- On Kubernetes, use anti-affinity to spread peers and orderers across nodes and plan placement around failure domains such as region, data center and rack.
+- Raft tolerates crashes but not malicious nodes; Fabric's BFT ordering service needs 3f+1 orderers, so tolerating two bad nodes takes seven.
+- Use flexible endorsement policies such as any two of three organizations, so one offline organization does not stall transactions.
+- Monitor block production, ledger height, Raft leader changes and certificate expiry with Prometheus and Grafana, since expired certificates have caused major Fabric outages.
+
+### [Leveraging AI and Predictive Analytics for Revenue Optimization in Enterprise Architecture](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Vikas_Vallakonda_leveraging_ai_predictive)
+
+By Vikas Vallakonda.
+
+- AI-powered demand forecasting can cut forecasting error by about 45%, which improves cash flow and lowers inventory carrying costs.
+- Retailers using AI-driven dynamic pricing based on market conditions, inventory and customer behavior report 8-12% revenue gains, rising to 16% in peak seasons.
+- Lead scoring models that keep learning from successful conversions let sales teams focus on high-potential leads and reach about 30% higher conversion rates.
+- Next best action engines weigh thousands of possible steps per customer, balancing immediate revenue against long-term relationships and churn risk.
+- Real-time revenue use cases like dynamic pricing need enterprise data infrastructure that processes millions of records per hour, plus governance for fairness, privacy and transparency.
+
+### [Enhancing Cybersecurity with Multi-Factor Authentication and Zero-Trust Security Models: A Data-Driven Approach to Modern Defense Strategies](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sandeep_Jarugula_enhancing_cybersecurity_multi)
+
+By Sandeep Jarugula.
+
+- The average global data breach cost reached $4.45 million in 2023, and 83% of breaches are tied to compromised identities.
+- Properly implemented MFA combining knowledge, possession and inherence factors cuts account compromise by 99.9% and security incidents by 91% compared with passwords alone.
+- Zero trust verifies every access request regardless of network location, shrinking the attack surface and blocking lateral movement inside networks.
+- Roll out MFA and zero trust in phases: security audit, tailored strategy, pilot in selected departments, then expansion starting with the most critical assets.
+- Passwordless login, biometrics with anti-spoofing, behavioral authentication and adaptive risk assessment raise security while reducing friction for users.
+
+### [A Comprehensive Approach to Cloud Security Posture Management: Integrating Infrastructure as Code, AI-Driven Monitoring, and Reactive Security](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Santosh_Bompally_comprehensive_approach_cloud)
+
+By Santosh Bompally.
+
+- Cloud security posture management rests on four pillars: IaC scanning in the pipeline, cloud-native policy validation, runtime remediation and compliance reporting.
+- Scanning infrastructure as code on every pull request, for example with OPA policies, stops misconfigurations before they reach the cloud, where fixing them costs far more.
+- An Azure Policy set to deny, rather than audit, blocks a storage account with minimum TLS 1.0 at deployment and only lets a TLS 1.2 configuration through.
+- GCP organization policy constraints and AWS Service Control Policies enforce the same guardrails, such as blocking public storage access or oversized VM machine types.
+- Event-driven remediation should balance target MTTR against the cost of real-time automation, and security exceptions need documented risk acceptance and scope monitoring.
+
+### [Tackling Alert Fatigue with SLOs](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Mandi_Walls_tackling_alert_fatigue)
+
+By Mandi Walls.
+
+- Remove success notifications, non-actionable alerts and broken monitors from real-time paging, and route low-urgency information to chat channels, tickets or a morning triage queue.
+- Run an alert cleanup sprint starting with the ten noisiest alerts, asking of each one whether it is actionable, urgent and telling you something about service performance.
+- Track chronic issues that responders cannot fix, such as recurring memory leaks, as metrics and use the trend to get engineering time from product managers instead of paging people.
+- Set SLOs inside the SLA and spend the error budget deliberately: with a 95% target, alert at 97% rather than on every single 500 error.
+- Send each alert to the team with the access and knowledge to fix it, and make the first line of every alert show what is different and important.
+
+### [Beyond SLOs: Proactive Failure Prediction Through Anomaly Detection](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Gaurav_Mittal_slos_failute_prediction)
+
+By Gaurav Mittal.
+
+- Statistical methods such as the Z-score (deviation from the mean) and MAD (deviation from the median), plus moving averages and exponential smoothing, flag outliers like a 500 ms spike against a 100 ms average.
+- Anomalies come in three kinds: point anomalies, contextual anomalies like a CPU spike at 3 AM, and collective anomalies like latency creeping up across services.
+- An overlay AIOps model runs AI alongside existing monitoring and alerting, an easier first step than replacing tools with platforms that have AI built in.
+- Detectors must handle seasonality, noisy data and a shifting baseline, so models need continuous retraining as normal behavior changes.
+- Start with one high-value pain point such as alert fatigue, build clean metric pipelines first, then expand along a roadmap.
+
+### [Reliability at Scale: How AutoML is Transforming Enterprise SRE Practices](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Swapna_Anugu_reliability_scale_how)
+
+By Swapna Anugu.
+
+- AutoML lets SRE teams build failure prediction, root cause correlation, capacity forecasting and alert tuning models without deep data science expertise.
+- AutoML automates feature engineering, model selection, training and tuning, then ranks candidate models by accuracy within a given time or cost budget.
+- Automated alert tuning classifies alerts as true or false so engineers only see meaningful ones, and self-healing rules can restart services when thresholds are hit.
+- Adoption reported 68% faster mean time to detection, 42 to 48% faster resolution and about 91% alert accuracy.
+- Start with a pilot on non-critical systems, compare AutoML results side by side with manual analysis, and add data validation pipelines to fix inconsistent monitoring data.
+
+### [Site Reliability at the Quantum Frontier: Ensuring Robustness in Hybrid Quantum-Classical Neural Networks](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Karthikeyan_Rajamani_site_reliability_quantum)
+
+By Karthikeyan Rajamani.
+
+- Hybrid quantum-classical neural networks encode classical input into quantum states, run parameterized quantum circuits, and return results to classical optimizers that tune the gate parameters with gradient descent.
+- Training follows a loop of feature-map encoding, a quantum forward pass, classical backpropagation and iterative hybrid optimization, validated against classical benchmarks.
+- Major open problems are qubit decoherence, immature error mitigation, barren plateaus where gradients vanish as circuits deepen, and data transfer bottlenecks between classical and quantum parts.
+- For SREs, the handoff between classical and quantum systems is a key point of failure that needs robust interfaces with no data loss.
+- Observability must extend to quantum noise, decoherence, latency and model drift, along with new deployment, scaling and orchestration practices for quantum workloads.
+
+### [From Reactive to Resilient: How Agentic AI is Transforming Enterprise Integration Systems](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Balaprabunath_Coimbatore_Ramalingam_reactive_resilient_how)
+
+By Balaprabunath Coimbatore Ramalingam.
+
+- Agentic integration uses non-overlapping specialist agents for validation, translation, monitoring, connectors and security, coordinated by an AI orchestrator that builds each workflow.
+- A customer service agent takes partner requirements in natural language and splits them into tasks the orchestrator assigns to specialist agents over the B2B, ERP and CRM layers.
+- Self-healing pairs anomaly detection, including agent hallucinations, with automated root cause analysis and remediation, logging each fix to a knowledge base.
+- Federated learning and encryption keep sensitive data in secure environments, helping meet HIPAA and data privacy rules when adding AI agents.
+- Roll agents out in phases, starting with one agent on non-sensitive data, rather than a big-bang change, especially around legacy systems without APIs.
+
+### [Enhancing SRE Practices with AI: Building More Resilient Cloud-Native Platforms](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Umamaheswarareddy_Chintam_enhancing_sre_practices)
+
+By Umamaheswarareddy Chintam.
+
+- AI shifts SRE from manual, reactive, static-threshold alerting to predictive monitoring, intelligent alert prioritization and self-healing, with reported 25% faster resolution and 30% better availability.
+- Build AI observability as a stack: comprehensive telemetry, ML-learned dynamic baselines that track seasonality, cross-service pattern recognition and context-aware dashboards.
+- Use AI to design chaos experiments around critical dependencies and run them in low-traffic windows with safety mechanisms against cascading impact.
+- NLP can document incidents, match them to past ones, extract root causes from technical discussions and update runbooks automatically.
+- In a payment platform losing about 150K dollars per hour of downtime, ML prediction cut mean time to resolution from 45 to 12 minutes.
 
 ## Conf42 Golang 2025 (2025-04-03)
 
@@ -15723,6 +17698,268 @@ By Lav Kumar.
 - Companies using AI-driven disassembly report up to 50% better material recovery, compared with shredding that mixes metals and plastics and lowers purity.
 - Recovered metals and refurbished parts can be sold back to manufacturers, creating a closed-loop supply chain that reduces raw material mining.
 
+## Conf42 Site Reliability Engineering (SRE) 2024 (2024-05-09)
+
+### [Journey to Next-Gen AIOps Powered by eBPF and GenAI](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Michele_Dodic_Anastasia_Archangelskaya_journey_nextgen_aio)
+
+By Michele Dodic & Anastasia Archangelskaya.
+
+- The AIOps journey runs from reactive monitoring to observability with metrics, logs and traces, then full-stack contextual and predictive observability, and finally zero-touch operations where systems heal themselves.
+- Organisations sit at different maturity stages and not every team needs full automation, so assess where you are before choosing the next step.
+- eBPF runs sandboxed, event-driven programs in the kernel without changing kernel source or rebooting, giving node-wide visibility into what happens inside containers.
+- AI fed with context-aware eBPF and topology data can detect an unstable production environment and automatically block new deployments until it recovers.
+- A GitLab DevSecOps pipeline demo used Cilium Tetragon in a honeypot to catch exposure of /etc/passwd, fed the events to a GenAI copilot for remediation advice, and showed the results in a Dynatrace dashboard.
+
+### [Future-Proofing SRE: Integrating AI for Resilience and Efficiency](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Asutosh_Mourya_futureproofing_integrating_resilience)
+
+By Asutosh Mourya.
+
+- Supervised models trained on historical incident data can separate genuine alerts from false ones and estimate severity, cutting alert noise so SREs focus on the most damaging issues.
+- Forecast-driven dynamic thresholds replace static ones that flood on-call during peaks and miss early signs at quiet times, a feature available in tools like Grafana's machine learning.
+- Start anomaly detection with a statistical baseline of mean and median, then add PCA to reduce dimensions and DBSCAN to cluster related data points and isolate outliers.
+- Generative AI speeds incident response with automatic summaries, such as Grafana's incident auto summary, and with root cause analysis from services like Amazon DevOps Guru.
+- Adopting AI tools needs clean, well-governed data, staff training, careful integration through flexible APIs and an ROI estimate, starting small and scaling as value is proven.
+
+### [SRE 2.0: Amplifying Reliability with GenAI](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Indika_Wimalasuriya_amplifying_genai_reliability)
+
+By Indika Wimalasuriya.
+
+- A KPMG survey found 77% of participants expect generative AI to have the largest impact of all emerging technologies, with IT, tech and operations the top business function for adoption.
+- Retrieval augmented generation keeps an LLM grounded in organisation data by retrieving observability data, design documents, ITSM tickets and CMDB records from a vector database to enrich the prompt.
+- LLM agents, shown with Amazon Bedrock, break a task into steps that call APIs for real-time data, such as looking up the exact server in a CMDB before generating a remediation script.
+- High-value GenAI use cases for SRE include analysing logs for root causes, predicting resource trends and scaling needs, generating automation scripts, automating chaos experiments, and finding recurring incident patterns from past postmortems.
+- Validate generative AI output with feedback loops, consider ethics and training data from day one, and treat models as evolving systems that need regular refinement rather than static solutions.
+
+### [Stress-testing Azure Resources using Chaos Studio](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Peter_De_Tender_stresstesting_azure_chaos)
+
+By Peter De Tender.
+
+- Chaos engineering means experimenting on a system to build confidence it can withstand turbulent conditions such as CPU pressure, unplanned load or outages, and it dates back to Netflix's move to the cloud in 2008.
+- Azure Chaos Studio supports service-direct faults that need no agent, such as Cosmos DB region failover or NSG and Key Vault faults, and agent-based faults for Windows and Linux VMs.
+- A chaos experiment is a standalone Azure resource made of sequential steps, parallel branches and actions, so it can be deployed with ARM templates or Bicep.
+- To run an experiment, register the Chaos resource provider, enable targets, give Chaos Studio a managed identity, and grant the experiment Reader access on each target resource.
+- AKS faults use Chaos Mesh definitions translated from YAML to JSON, for example killing and restarting pods, while effects like a 99% CPU load are verified in Azure Monitor and Log Analytics.
+
+### [Chaos Engineering in Action: Practical Techniques for Building Fault-Tolerant Systems](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Hareesh_Iyer_chaos_engineering_practical)
+
+By Hareesh Iyer.
+
+- Traditional testing covers cases where both input and output are known; chaos engineering experiments explore the known unknowns and unknown unknowns behind outages like the 2022 Southwest Airlines meltdown.
+- Chaos engineering grew out of Netflix's Chaos Monkey, which randomly terminated EC2 instances in production to push resilience ownership to application teams.
+- Run chaos as a cycle: observe the steady state with correlated logs, metrics and traces, form a hypothesis, run the experiment, act on deviations and repeat.
+- Start experiments with common failures such as single points of failure, excess load, injected latency and misconfiguration, in a lower environment with limited scope and rollback guardrails before moving to production.
+- Automate experiments with tools like AWS Fault Injection Service, Azure Chaos Studio, Gremlin or the open source LitmusChaos, and prioritise findings by business impact.
+
+### [Building Secure and Flexible Multi-Cloud Images with Multi-Boot Mode: A Comprehensive CI/CD Approach](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Ederson_Brilhante_building_secure_flexible)
+
+By Ederson Brilhante.
+
+- Cisco's Resource Connector images are built in stages, each in its own repo: a hardened Ubuntu image, a base image with OS upgrades, and a product image per cloud and boot mode such as secure boot or BIOS.
+- GitHub Actions composite actions and reusable workflows act like functions with input and output contracts, keeping each cloud's specifics self-contained so adding a provider does not affect the others.
+- Packer builds the images in parallel, Terraform deploys test environments and its state file enables clean teardown, and agentless Ansible runs both provisioning and tests over SSH.
+- Pinning every version makes builds reproducible and lets a breaking change be traced to a single commit; a change to the hardened stage triggers a full regression run of temporary images across all clouds.
+- The worst-case full rebuild and test takes about 3 hours, and developers can request an ephemeral test VM with SSH access that tears itself down after the time they choose.
+
+### [No WAFs: Don’t use a Web Application Firewall, and when you should, anyway](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Joshua_Fox_wafs_web_application)
+
+By Joshua Fox.
+
+- A WAF adopted in a hurry after an attack or penetration test tends to become permanent, leaving the application insecure and the team without the security skills it needs.
+- Google Cloud Armor attaches to the load balancer, decrypts HTTPS and applies prioritised rules; prefer the preconfigured OWASP rule sets for SQL injection and cross-site scripting over hand-written rules.
+- WAFs cause false positives, such as blocking code snippets in a forum or traffic spikes during a big sports event, and false negatives, since regexes scan only the first few kilobytes and cannot detect broken access control.
+- Preview or dry-run mode logs what would be blocked, but teams can stay stuck in preview for months if they do not know their own application well.
+- A WAF is worth it for compliance requirements, third-party apps you cannot fix, central security teams blocking a new CVE like Log4j, known bad IPs, and DDoS protection set up in advance.
+
+### [Zero-instrumentation observability based on eBPF](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Nikolay_Sivko_zeroinstrumentation_observability_ebpf)
+
+By Nikolay Sivko.
+
+- Manual OpenTelemetry instrumentation is slow, never finished, and leaves blind spots in legacy and third-party services; eBPF-based agents cover every service without code changes.
+- Prefer kernel tracepoints over kprobes for eBPF programs because tracepoint arguments stay stable across kernel versions, and use maps and perf buffers to keep state and pass data to user space.
+- The open source Coroot node agent tracks TCP connects, retransmissions and OOM kills, and parses protocols such as HTTP, Postgres, gRPC, Redis and Cassandra to build a live service map with latency and errors.
+- Encrypted traffic is captured by hooking OpenSSL and the Go crypto library before encryption, and the kernel verifier plus lossy buffers mean an overloaded agent drops telemetry instead of slowing the system.
+- eBPF traces are individual spans without a propagated trace ID, so combine them with OpenTelemetry traces where possible, and use eBPF-based continuous profiling to explain CPU spikes with flame graphs.
+
+### [2024: I Don't Know K8S and at This Point, I'm Too Afraid To Ask](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Alex_Dejanu_k8s_strategies_ask)
+
+By Alex Dejanu.
+
+- Kubernetes grew out of Google's Borg and Omega cluster managers, saw its first public commit in 2014 and became the seed technology of the CNCF, which now hosts around 200 projects.
+- Behind the YAML, Kubernetes is an HTTP API server handling JSON and protocol buffers, and every resource kind, such as pods or node metrics, is an API endpoint you can call directly.
+- The controller pattern is a watch loop that observes the desired state in the spec, compares it with the observed status and corrects the drift.
+- An operator is a custom controller configured by a custom resource definition; the demo added a LogDrain resource and an operator with RBAC permissions that streamed logs from every pod carrying a target label.
+- Extending the Kubernetes API is easy, so think twice before building an abstraction without a real use case or good developer experience, and remember Kubernetes is only as good as the infrastructure beneath it.
+
+### [Building more reliable product through SRE community of practices](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Jorge_Luis_Castro_Toribio_building_reliable_community)
+
+By Jorge Luis Castro Toribio.
+
+- An SRE community of practice helped a global enterprise of about 600 engineers tackle unreliable products, low availability, scarce SRE skills and poor collaboration across countries and teams.
+- Treat the community as an investment aligned to business strategy, with OKRs such as reducing production incidents by a set percentage, running cross-functional hackathons and raising SRE certification rates.
+- Design the community with a Minimum Viable Community canvas covering purpose, audience, values, goals, member expectations, roles, rules and communication channels.
+- Members asked for real hands-on experiences and stories of failures and successes rather than more slides, so learning followed an experiential, learning-by-doing cycle with psychological safety.
+- Keep the community alive by rotating the core team and using gamification, such as a game pairing experienced SREs with juniors as mentors, which improved availability, turnover and developer experience.
+
+### [Resilient Systems, Resilient Teams: A CTO’s Blueprint for SRE Excellence](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Evgenii_Korneev_resilient_teams_blueprint)
+
+By Evgenii Korneev.
+
+- Small teams can apply SRE principles from day one: define what availability means and an SLA, set up monitoring and alerts, automate builds and deployments, and cover code with tests.
+- Restrict production access, especially to databases, to the operations team, and build service tools such as dashboards, admin panels and feature toggles so developers do not need it.
+- Run developer on-call in one-week shifts with a roster for backup, and keep the on-call person to significant alerts only, so shifts do not lead to burnout.
+- Consider a dedicated SRE role when at least three signals line up: strict availability needs, heavy load, struggling team performance, high system complexity and a budget that allows it.
+- Keep team discussion in shared chats rather than private messages, document the most complex parts of the system as part of onboarding, and hire at least one strongly experienced senior.
+
+### [How to Avoid Being an Agile Victim](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_David_Argent_avoid_agile_victim)
+
+By David Argent.
+
+- Agile is a set of principles, not a methodology, and prioritising working software and responding to change does not remove the need for long-term planning.
+- Define success up front: what makes people use the product, what drives them away, and what would make you stop developing it.
+- Do not design for more reliability or performance than needed, since each extra nine costs roughly an order of magnitude more.
+- Plan for failure, including cold starts from a complete outage with cold caches, degraded modes that still serve some traffic, and automated responses to bad deployments.
+- Treat monitoring, runbooks, documentation, SLOs and deployment tools as deliverables in the backlog, and consider a release sprint with game days before a major release.
+
+### [Clinical troubleshooting: diagnose production issues with scientific precision](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Dan_Slimmon_clinical_troubleshooting_diagnose)
+
+By Dan Slimmon.
+
+- Clinical troubleshooting runs incident diagnosis from one shared doc with three columns: symptoms, hypotheses and actions, so everyone joining the call sees the plan without interrupting the responders.
+- Write symptoms as objective, quantitative facts with no supposition, such as throughput dropping about 40% at 8:41 UTC, and keep guesses about causes in the hypothesis column.
+- Good hypotheses explain one or more symptoms and are falsifiable; the work is about ruling hypotheses out, not proving them.
+- Prefer rule-out actions and diagnostic interventions, like clearing a cache, which either fix the problem or eliminate a hypothesis; research actions such as reading a README feed new symptoms and ideas.
+- Assemble a troubleshooting group with diverse roles, including support or solutions engineers, because more perspectives generate a wider range of hypotheses.
+
+### [Debugging cluster issues as an on-call SRE](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Pravar_Agrawal_debugging_cluster_oncall)
+
+By Pravar Agrawal.
+
+- On-call work follows a pattern: acknowledge and verify the alert, analyse its impact, communicate through the agreed channels, then apply a corrective fix.
+- Common Kubernetes cluster issues include pods stuck in Pending or Terminating, slow API endpoints, unavailable etcd pods, disks near 90% capacity and failing liveness or readiness probes.
+- Start debugging by reading the error message and narrowing the blast radius, then check metrics and logs from before the failure and the state of control plane components.
+- Write well-documented runbooks that link to automation such as Jenkins jobs, and use ChatOps bots like Botkube to gather cluster stats and run kubectl commands or node reboots from Slack.
+- Deploy remediation scripts as DaemonSets or sidecars, for example to clean up a filling disk, and still investigate alerts that auto-resolve.
+
+### [Mastering the Maze: Practical Strategies for Navigating Complexity in Distributed Systems](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Aleksei_Popov_maze_complexity_distributed_systems)
+
+By Aleksei Popov.
+
+- Retries handle unreliable networks only when paired with idempotency keys, so a request processed twice because its response was lost does not create duplicate orders or payments.
+- Prevent lost updates with snapshot isolation in ACID databases or compare-and-set in NoSQL stores such as Cassandra lightweight transactions, and use fencing tokens with leases to survive GC pauses.
+- Avoid the dual write problem of saving to a database and publishing to Kafka by writing events to a transactional outbox table in the same transaction and relaying them with at-least-once delivery.
+- Under the CAP theorem, network partitions force a choice between consistency and availability, and consensus algorithms like Raft elect a new leader when followers stop receiving heartbeats.
+- Control growing complexity with distributed tracing in tools like Jaeger, orchestration over choreography, clear service types and domain macro APIs, and track measures like cyclomatic complexity and time to train new engineers.
+
+### [When Infrastructure as Code Ends - The practical guide to creating Terraform Providers](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Harel_Safra_infrastructure_ends_practical)
+
+By Harel Safra.
+
+- A Terraform provider talks to Terraform Core over RPC and to the infrastructure through a client library, so anyone can write one for any system with a usable API, such as database users or search indexes.
+- Before writing a provider, understand the infrastructure's API, reuse an existing Go client if there is one, and learn enough Go from the Tour of Go, remembering that Go returns errors instead of throwing exceptions.
+- Start from the terraform-provider-scaffolding-framework repo and the Plugin Framework, and implement create, read, update and delete for each resource, returning what Terraform Core needs to update the state.
+- Schemas define each attribute's type, description and validators; descriptions are reused to generate provider documentation, and framework types need conversion with methods like ValueString.
+- Use dev_overrides in a .terraformrc file to run the provider locally, a debugger with the debug flag for breakpoints, make testacc for acceptance tests, and a GPG key plus a v-prefixed tag to publish to the Terraform Registry.
+
+### [Advanced Visualization Techniques for Complex Data Sets](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Serter_Kazim_Solak_visualization_techniques_datasets)
+
+By Serter Kazim Solak.
+
+- Interactive visualizations let users filter, zoom, drill down and sort data themselves, which speeds up insight and decision making compared with static charts.
+- For large datasets, use sampling and aggregation: random sampling suits homogeneous data, while stratified sampling keeps every subgroup such as age or location represented.
+- Reduce data volume with dimensionality reduction such as principal component analysis or with feature selection, and summarise distributions with medians, percentiles, histograms and box plots.
+- Clustering algorithms such as k-means, hierarchical and density-based clustering reveal natural groups, and hierarchical views like treemaps, dendrograms and nested charts support drill-down exploration.
+- Know your audience, pick the visualization type that fits the data and message, tell a clear story, and keep charts simple with clear labels and annotations.
+
+### [The challenges of Platform teams (and a few tips & tricks to overcome them)](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Marco_Pierobon_challenges_platform_tips)
+
+By Marco Pierobon.
+
+- Platform teams face developer experience, business and technology challenges: little insight into product roadmaps, constant firefighting interruptions, high cognitive load across many stacks and vendors, and vendor lock-in.
+- Treat developers as customers with personas and continuous feedback, start with the smallest feature that meets their needs, and favour usability over simplicity when the two conflict.
+- An internal developer portal, good documentation and self-service onboarding should aim for a new developer to commit and deploy to production on their first day.
+- Prefer vendor-agnostic tools such as Terraform over CloudFormation or Bicep, apply a test pyramid to infrastructure code, and use feature toggles to ship platform changes safely.
+- Define done as internal teams actually adopting a new version, act as an enabling team only temporarily, and manage platform products as a portfolio with cost, adoption and ROI metrics.
+
+### [Manage service reliability by managing risk](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Jaiprakash_Pherwani_manage_service_risk)
+
+By Jaiprakash Pherwani.
+
+- Check whether SLOs are realistic by analysing the risks behind each service, from dependency and capacity failures to cloud outages and bad releases.
+- Build a risk catalog with developers, system engineers and cloud architects, covering infrastructure and software, informed by user journeys and past incidents.
+- For each risk, estimate time to detect, time to repair, percentage of users impacted and frequency per year to calculate expected bad minutes per year.
+- Compare each risk's bad minutes against the error budget to decide which risks can be accepted and which need engineering effort to mitigate.
+- Use chaos engineering to validate MTTD, MTTR and MTBF estimates in the catalog and to uncover blind-spot risks nobody had considered.
+
+### [Resilience in Fintech: Scala-Powered Strategies for Building Fault-Tolerant Systems](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Dmitrii_Pakhomov_resilience_fintech_strategies)
+
+By Dmitrii Pakhomov.
+
+- Use the bulkhead pattern to give each HTTP client its own concurrent-request limit, so one slow backend cannot exhaust a shared connection pool and take down the whole application.
+- A simple bulkhead can be built in Scala with one semaphore limiting concurrent requests and a second one forming a small queue that smooths short traffic spikes.
+- In-memory caches lower the error rate below that of the backends; for personalized data, consistent hashing at the load balancer gives enough stickiness without complex session management.
+- Reloading configuration on the fly from a concurrent variable lets teams change timeouts and cache settings without a slow rolling restart, and can also power feature flags.
+- Pair retries with a circuit breaker, and move both into the application when the infrastructure lacks the context to tell retryable errors from expected ones.
+
+### [Code Review: Best Practices, Tips or How To Not Drive Your Colleagues Into Depression With Your Comments](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_German_Urikh_code_review_tips)
+
+By German Urikh.
+
+- Code review is an extra layer of testing that catches bugs, privacy and security issues early, spreads best practices, and stops one developer from pushing changes to production unchecked.
+- For a thorough review, check out the author's branch locally in your editor and book a distraction-free slot; for a syntax-only pass, tell the author that the business logic was not reviewed.
+- Adapt comment style to the person: give polite, full context to juniors and newcomers, and short pointers to seniors who already have the context.
+- Keep only the most significant comments, since ten or more can overwhelm even experienced developers, and add positive comments when something is done well.
+- Move back-and-forth disagreements offline to chat or a call, then note in the review that it was resolved offline.
+
+### [Scaling Opentelemetry Collectors using Kafka](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Pranay_Prateek_scaling_opentelemetry_kafka)
+
+By Pranay Prateek.
+
+- The OpenTelemetry Collector is a pipeline of receivers, processors and exporters, with more than 90 receivers for sources such as host metrics and Kafka.
+- Sending telemetry straight from a load balancer to each tenant's collector loses data when the tenant database has issues or ingestion suddenly spikes tenfold before the backend can scale.
+- SigNoz Cloud puts Kafka between gateway collectors using the Kafka exporter and tenant collectors using the Kafka receiver, configured with 6-hour retention, replication factor 3 and 10 MB max messages, to absorb bursts.
+- Using the trace ID as the Kafka partition key sends all spans of a trace to the same consumer, which makes tail-based sampling much easier than with stateless, horizontally scaled collectors.
+- Monitor consumer lag and producer-to-consumer latency to drive alerts and automatic scaling of tenant collectors; batching before Kafka also gave a 10 to 15 times compression factor.
+
+### [The reality of Platform Engineering at Enterprise Scale](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Adam_Gardner_reality_platform_engineering)
+
+By Adam Gardner.
+
+- The hands-on demo platform combined GitLab, Argo CD, Argo Workflows and Argo Rollouts for GitOps, Backstage as the UI, Keptn for DORA metrics, OpenTelemetry, OpenFeature and security scanners, all runnable in a GitHub Codespace.
+- Across Dynatrace, the common platform needs were disposable environments for sales demos, starter templates for new developers, infrastructure provisioning, and reproducible environments for support tickets.
+- Treat the platform as a product with a roadmap, a product manager and outreach to other teams, since time and attention are the currency it competes for.
+- Simple opt-in checkboxes for DORA metrics, security scans and observability, pre-selected by default, guide teams toward best practices without requiring expertise.
+- Keep the platform small because every feature today is a support ticket tomorrow, and build to the Minimal Viable Secure Product checklist unless the system is throwaway and touches no real data.
+
+### [From Error Budgets to Carbon Budgets: Empowering SREs for Eco-Efficiency](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Pini_Reznik_error_carbon_empowering)
+
+By Pini Reznik.
+
+- The IT industry emits about 3 to 5% of global greenhouse gases, more than aviation, and could reach 14% by 2040, while EU rules such as Fit for 55 and CSRD push companies to report and cut emissions.
+- The Green Software Foundation's Software Carbon Intensity combines energy used, grid carbon intensity and embodied hardware carbon per functional unit such as an API call.
+- Add SCI as a fifth golden signal next to latency, traffic, errors and saturation, so SREs can set carbon objectives and budgets and reduce emissions as systematically as they improve reliability.
+- Open source tools like Kepler, which exports Kubernetes energy data to Prometheus, and Scaphandre for bare metal make energy consumption measurable in near real time.
+- Removing infrastructure waste, such as zombie resources, oversized requests, unused test environments and unneeded high availability, can cut emissions by at least 50%, and keeping servers longer reduces embodied carbon.
+
+### [SLOs for Event-Based Systems: Navigating the Triad of Availability, Freshness, and Correctness](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Ricardo_Castro_slos_eventbased_navigating)
+
+By Ricardo Castro.
+
+- Reliability of event-driven systems rests on three measurable properties: freshness, availability and correctness.
+- Freshness is the time from event creation to consumption and can be self-reported by each service as a histogram, with thresholds that depend on where in the flow it is measured.
+- Availability means critical event flows still deliver within acceptable time, not just that components are up, since a failed consumer can stall processing while everything looks online.
+- In complex flows where one event triggers many others, synthetic monitoring that injects test events and asserts the expected outcome can measure availability and correctness at multiple points.
+- Correctness checks validate event payloads and outcomes against business rules, but add overhead, so balance rigour with speed and refine SLOs over time with business stakeholders.
+
+### [From DevOps to MLOps: Scaling Machine Learning Models to 2 Million+ Requests per Day](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Chinmay_Naik_devops_mlops_scaling)
+
+By Chinmay Naik.
+
+- MLOps applies DevOps to data science: build, version, deploy and monitor models, adding continuous testing and training to CI/CD as the feedback loop.
+- The eKYC APIs for face matching, liveness and OCR used a cloud-agnostic stack of RabbitMQ, Redis, Postgres, S3, GCS or MinIO and HashiCorp Nomad, so the same code ran on any cloud or on premises.
+- A simple autoscaler predicted the needed GPU workers every 20 minutes with linear regression on request growth, pre-scaled before stores opened, notified Slack and allowed manual overrides.
+- Running four workers per GPU through Nomad's raw_exec driver with Docker Compose raised GPU utilization from about 20% to 80% and cut GPU cost roughly fourfold.
+- A latency spike to 25 seconds came not from the ML workers but from only five goroutines consuming RabbitMQ results in the API; raising them to 30 restored sub-3-second p95 latency.
+
 ## Conf42 Golang 2024 (2024-04-25)
 
 ### [How to test your code with Testcontainers in Go, and create your first test container](https://www.conf42.com/Golang_2024_Julien_Breux_test_testcontainers_container)
@@ -19001,6 +21238,138 @@ By Nicolas Takashi.
 - OpenTelemetry auto-instrumentation patches code at runtime to create spans and propagate context, and the collector's spanmetrics connector turns traces into request rate and p99 latency metrics.
 - eBPF tools such as Cilium with Hubble collect L7 HTTP metrics and network flows between Kubernetes workloads at the kernel level, and combining proxy, OpenTelemetry and eBPF gives views at every layer.
 
+## Conf42 Rustlang 2023 (2023-08-24)
+
+### [Learn Rust By Building CLI Tools](https://www.conf42.com/Rustlang_2023_Jim_Lynch_building_cli_tools)
+
+By Jim Lynch.
+
+- CLI tools are a good way to learn Rust because cargo new creates one by default and each tool is a small, isolated project focused on practicing one skill.
+- Rust suits real CLI tools because there is no garbage collector or virtual machine to boot, avoiding the split-second startup delay common in Node.js or Python tools.
+- Put unit tests in the same file as the code under a cfg(test) module and integration tests in the tests folder next to src, where cargo expects them.
+- Each exercise can be run with cargo run and cargo test, with code coverage from tarpaulin and optional mutation testing for extra confidence in your tests.
+- The 20 exercises progress from hello world and argument parsing through environment variables, JSON APIs, dates and interactive prompts to S3 access, database CRUD and a traveling salesman solver.
+
+### [SBB - Secure Building Blocks](https://www.conf42.com/Rustlang_2023_Yashwanth_Singh_M_sbb_secure_building_blocks)
+
+By Yashwanth Singh M.
+
+- Bosch picked Rust for its Secure Building Blocks because roughly 70% of high-severity security bugs in large codebases are memory safety bugs, which safe Rust rules out at compile time.
+- Secure Building Blocks are modular pieces for secure boot, secure update, trusted firmware, authentication, communication, storage and processing that can be dropped into an existing embedded or IoT stack.
+- RustBoot keeps the bootloader minimal, with only UART, GPIO, flash and crypto peripherals and no network stack or heap, because every extra feature widens the attack surface.
+- Firmware is signed by hashing the image and its metadata into a digest and signing it with an elliptic curve private key, while the ROM code holds the public key as the root of trust.
+- Updates land in a separate update partition, are verified by the bootloader and then swapped with the boot partition, with rollback if power fails or authentication does not pass.
+
+### [Deta.Space and Shuttle.rs](https://www.conf42.com/Rustlang_2023_Peter_Kehl_detaspace_shuttlers)
+
+By Peter Kehl.
+
+- Deta.Space configures apps through a YAML Spacefile and needs no special crates, but Rust support is new, so building for the statically linked musl target avoids glibc problems.
+- Shuttle.rs integrates through its own crates and a shuttle_runtime::main attribute macro for Axum or Actix Web, which pins dependency versions and can pull in 300 to 600 crates, slowing builds.
+- Deta.Space supports private single-user apps, unpublished test versions, cron-like actions down to one minute, easy forking of isolated instances, and meshes of up to five micros in different languages.
+- Shuttle.rs suits background and long-running tasks and Discord bots, and offers Postgres, MySQL, MariaDB, MongoDB, a key-value store and Turso, while Deta.Space provides its own NoSQL and file storage.
+- Limits differ sharply: Deta.Space allows about 250 MB of memory per micro and 20 second executions, while Shuttle.rs allows up to 6 GB per container but only four threads per project.
+
+### [LanceDB: A OSS serverless Vector Database in Rust](https://www.conf42.com/Rustlang_2023_Lei_Xu_lancedb_oss_serverless_vector_db)
+
+By Lei Xu.
+
+- Rewriting the Lance columnar format from C++ in Rust took two engineers under a month and ran faster than the original, largely because Cargo replaced painful CMake builds.
+- The IVF_PQ index partitions the vector space into cells and compresses vectors in each cell with product quantization, so a query scans only the few partitions nearest the query vector.
+- Hand-tuned SIMD distance code on stable Rust, written to be L1 and L2 cache friendly with manual loop unrolling, beat NumPy and Arrow implementations in benchmarks.
+- cfg attributes target both x86 and Arm such as Apple M1 and M2, while cargo bench, cargo flamegraph and the Godbolt compiler explorer keep performance work measurable.
+- Lance matches Parquet on scans but delivers about 2000 times faster point queries, with SQL via DataFusion, full-text search via Tantivy, and Python and TypeScript SDKs through PyO3 and Neon.
+
+### [Rust Code Prototyping using XML](https://www.conf42.com/Rustlang_2023_John_Rexes_Murro_code_prototyping_xml)
+
+By John Rexes Murro.
+
+- Inspired by Google Protocol Buffers, the project models Rust structs, enums and traits in XML and auto-generates the Rust code, including constructors, getters and setters.
+- A required prototype root element sets the object name, which also names the generated module, plus a class attribute for struct, enum or trait and a visibility attribute.
+- Child elements declare includes from within the crate or external crates, procedural macros such as derive and serde traits, members with types and visibility, and extra functions with parameters.
+- Members without a visibility attribute default to module-only access, while crate and external values widen access to the crate or to outside callers.
+- Generated code is pulled into a module with a single import_proto macro call naming the prototype, and the demo verifies constructors and setters with assert_eq tests.
+
+### [Using Rust for Numerical Applications](https://www.conf42.com/Rustlang_2023_Felipe_Zapata_numerical_applications)
+
+By Felipe Zapata.
+
+- Start from a correct but slow workflow, build a readable Rust MVP with Clippy and battle-tested libraries, and only optimize after profiling and benchmarking show where time goes.
+- Profile with perf and read flame graphs by bar width, not position, since the x axis is not time; then use Criterion to set a baseline and measure each change with statistical confidence.
+- Run benchmarks on an otherwise idle machine or VM, because background apps on a laptop can swing results by around 15% and produce spurious gains.
+- The biggest optimization is choosing the right algorithm; after that, preallocate vectors with capacity and swap the default cryptographic hasher for a non-cryptographic one in hash maps.
+- Use proptest for property-based tests, rust_decimal for financial math without rounding errors, ndarray, Rayon and Polars for computation, and maturin to expose Rust code to Python.
+
+### [Turning smart contracts into indexers with cross-compilation in Rust](https://www.conf42.com/Rustlang_2023_Michael_Birch_smart_contracts_indexers_crosscompilation)
+
+By Michael Birch.
+
+- Indexers keep a query-optimized view of blockchain state, such as reverse token lookups, because querying a decentralized RPC is slow and only eventually consistent.
+- Sharing one codebase between a smart contract and its indexer cuts maintenance and lets the indexer simulate full transactions off-chain for low-latency error feedback.
+- Keep conditional compilation minimal by putting platform effects like storage behind a trait and writing business logic generic over it, so the same code compiles to Wasm and native.
+- Aurora's EVM contract on NEAR implements its storage trait with host functions in Wasm and with RocksDB plus an in-memory diff in the indexer, enabling historical and uncommitted simulations.
+- Effects such as environment data and asynchronous cross-contract promises become traits too, with no-op implementations on the indexer side, which also makes logic testable with in-memory mocks.
+
+### [Nuclear Rust](https://www.conf42.com/Rustlang_2023_John_Darrington_nuclear_rust)
+
+By John Darrington.
+
+- Memory safety drove the choice of Rust: about 70% of Microsoft CVEs and over 80% of exploited zero-days stem from memory safety bugs, a whole class Rust's compiler rules out.
+- Node.js struggled with CPU-bound data work and Python's runtime cannot fit microcontrollers or lightweight data acquisition systems, while C++ tooling was hard to learn.
+- A Rust fast loader for TimescaleDB-backed Postgres shipped as a native Node module, adding speed inside the existing DeepLynx codebase without standing up a separate service.
+- One Rust library exposed as both a Python and a C# module caches DeepLynx time series locally in DuckDB for data scientists and drives the same data on HoloLens AR headsets.
+- Rust let a small team deliver a working digital twin of the AGN-201 research reactor in under six months, including a lightweight data acquisition tool and an ML pipeline running Jupyter notebooks.
+
+### [Why should you use Rust for Serverless workloads?](https://www.conf42.com/Rustlang_2023_Roman_Boiko_serverless_workloads)
+
+By Roman Boiko.
+
+- Lambda's only hardware setting is memory, and CPU scales with it up to six vCPUs at 10 GB, while billing multiplies memory by duration metered in 1 ms steps, so faster, leaner Rust code directly cuts cost.
+- You do not have to rewrite everything: one team rewrote only the two or three hot Node.js functions that every request passed through and gained most of the latency and cost benefit.
+- cargo lambda bootstraps, tests locally, cross-compiles for x86_64 or arm64 and deploys Rust functions, and works alongside Terraform, AWS SAM or CDK.
+- The Rust runtime for AWS Lambda and lambda_http handle the custom runtime protocol, while SDK clients and config created once in the Tokio main function are reused across invocations.
+- Lambda extensions share the function's CPU and memory, so writing them in Rust minimizes overhead, and they can augment functions written in Node.js, Python or Java, as the Lambda Web Adapter does.
+
+### [Unlocking the Power of Rust: Building Safe and Fast Software for the Future](https://www.conf42.com/Rustlang_2023_David_Oyinbo_building_safe_fast_software_future)
+
+By David Oyinbo.
+
+- Rust avoids both manual deallocation bugs and garbage collector pauses: each value has one owner and is dropped automatically when that owner goes out of scope.
+- Passing a reference instead of moving a value lets a function borrow data without dropping it, so the caller can keep using it after the call.
+- Shared and mutable references make intent visible in function signatures, so the compiler rejects modifying data through a non-mutable borrow, unlike runtime tricks such as Object.freeze in TypeScript.
+- To share one value across several threads, wrap it in Arc and move a separate clone into each thread instead of moving the original into the first thread.
+- Rust iterators are zero-cost abstractions that match or beat hand-written loops, and the inline attribute and const values enable inlining and constant propagation at compile time.
+
+### [Fall in LOVE with Unit Testing!](https://www.conf42.com/Rustlang_2023_Joe_Skeen_love_unit_testing)
+
+By Joe Skeen.
+
+- Invest most in unit tests: they isolate one component, only change when that component's requirements change, and so cost less to maintain than integration or end-to-end tests.
+- Start by writing use cases as plain sentences, optionally in given-when-then form, which exposes missing scenarios and edge cases to discuss with stakeholders before coding.
+- Treat test code with the same care as production code, and aim to cover every use case rather than an arbitrary coverage target; full use case coverage brings near 100% coverage anyway.
+- Structure every test as arrange, act, assert, and in Rust mirror nested use cases with nested test modules that share arrange and action functions, so test names read like sentences.
+- Avoid overtesting by writing one test per class of input, such as empty, small, very large and Unicode strings, instead of many near-identical cases.
+
+### [A journey of Journey Programming Language written in Rust by Tester](https://www.conf42.com/Rustlang_2023_Atmaram_Naik_journey_programming_tester)
+
+By Atmaram Naik.
+
+- Journey turns repetitive testing chores into parameterized commands: any value the script does not know, such as a to-do title, is asked from the person running it at runtime.
+- A first Java version driven by folder conventions and config files was hard to author and required a specific Java install, prompting a rewrite as a code-driven language producing native binaries.
+- Rust was chosen over C++ and Go because it enforces memory safety through the borrow checker, has no garbage collector to skew load tests, and produces cross-platform executables.
+- The implementation uses nom for parsing, Tokio as async runtime, hyper for servers, serde for serialization, clap for the CLI, and async-trait and async-recursion for async code.
+- Beyond test data, the language grew service virtualization for ten-plus third-party systems, direct database seeding and WebSocket load testing, guarded by 263 unit, integration and end-to-end tests.
+
+### [Handling floating point challenges with rust](https://www.conf42.com/Rustlang_2023_Prabhat_handling_floating_point_challenges)
+
+By Prabhat.
+
+- IEEE 754 single precision splits 32 bits into a sign bit, 8 exponent bits and 23 significand bits, so most real numbers can only be stored approximately and rounding errors are unavoidable.
+- When exact results matter, use scaled integers, the rust_decimal crate for decimal arithmetic, or num-bigint and rug for arbitrary precision, and choose f64 over f32 when range and precision are needed.
+- Floating point addition is not associative, so reorder operations, group them explicitly, and postpone subtracting nearly equal numbers to limit loss of significance.
+- Never compare floats with direct equality: check the absolute difference against an epsilon, a relative tolerance, or ULPs via the float-cmp crate, and test for NaN and infinity with is_nan and is_infinite.
+- Kahan summation compensates for error that accumulates across long iterative sums, and interval arithmetic with the inari crate bounds how far rounding can drift.
+
 ## Conf42 Quantum Computing 2023 (2023-06-29)
 
 ### [Journey into Quantum: How do I get started on the journey to realise business benefits from quantum computing?](https://www.conf42.com/Quantum_Computing_2023_Daniel_Goldsmith_Pippa_Spencer_Williams_business_benefits)
@@ -19465,6 +21834,208 @@ By David Kjerrumgaard.
 - Pulsar Functions are a built-in serverless framework like AWS Lambda: implement one process method, name input and output topics, and the framework wires producers and consumers.
 - Third-party machine learning libraries can be bundled into a Java Pulsar Function as a NAR file, as shown with a function that adds sentiment to every incoming tweet.
 - When testing locally on Pulsar standalone, enable the function worker, then deploy with pulsar-admin sources create and functions create, and watch latency with the stats command.
+
+## Conf42 Site Reliability Engineering 2023 (2023-05-04)
+
+### [Replacing Privileged Users With Automated Just-in-Time Access Requests](https://www.conf42.com/Site_Reliability_Engineering_2023_Travis_Rodgers_automated_justintime_access_requests)
+
+By Travis Rodgers.
+
+- The ideal access model has four parts: least privilege for everyone, privilege elevation on request and approval, access that is temporary rather than standing, and automation to ease the workflow.
+- Instead of a super admin account, define a privileged role, for example for production Kubernetes clusters, that nobody holds by default and that must be requested temporarily, shrinking the attack surface.
+- Shared secrets like kubeconfigs, PEM keys and passwords break identity and make audit trails show the wrong person, so access should rely on proven identity and short-lived certificates.
+- Teleport puts an identity-aware proxy with RBAC in front of servers, databases, Kubernetes, desktops and apps; users request roles with tsh request create and admins approve with tctl, with access expiring after the set time.
+- Access request plugins for Slack, PagerDuty, Jira and others let approvers approve with one click, and resource-based requests let a contractor request one server while every session is recorded for audit playback.
+
+### [GPT: Revolutionizing Monitoring and Logging Systems](https://www.conf42.com/Site_Reliability_Engineering_2023_Clay_Langston_gpt_monitoring_logging_systems)
+
+By Clay Langston.
+
+- Few-shot prompts that include worked examples, such as one name already converted to a username, give far more accurate LLM output than single-shot questions.
+- Fine-tuning an OpenAI model with JSON example prompts and outputs improves quality and cuts cost, because the examples no longer consume tokens in every prompt.
+- GPT can extract fields from raw log events such as Azure AD user-disable entries and draft regexes for them, a good starting point that still needs human review.
+- A Kibana plugin written in TypeScript can call the OpenAI API to attach a human-readable summary to each log event, but trim events to fit token limits and strip client ids and usernames.
+- Use a low temperature for deterministic tasks like field extraction and regexes, a higher one for summaries, and set either temperature or top P but not both.
+
+### [Building Automated Quality Gates into your CI pipelines](https://www.conf42.com/Site_Reliability_Engineering_2023_Craig_Risi_automated_quality_gates_ci_pipelines)
+
+By Craig Risi.
+
+- A quality gate is an automated entry and exit check in the CI/CD pipeline that replaces slow manual checkpoints and pushes teams toward a shift-left mindset.
+- Automated gates need foundations first: clear completion criteria, a testable architecture, a strong unit test base, mocked dependencies and small, frequent releases.
+- Aim for a 100% unit test pass rate and at least 90% code coverage across statement, branch and decision coverage, enforced by a tool such as Cobertura in the pipeline YAML.
+- Bring security scans in from the very first code, and fail the build on critical or high findings rather than discovering months-old issues just before production.
+- Send results from every gate to one central store, alert on failures, track which gates fail most over time and keep CI/CD data for only three to six months.
+
+### [Observability: one of the strongest muscles for SRE](https://www.conf42.com/Site_Reliability_Engineering_2023_Jhonnatan_Gil_Chaves_observability_strongest_muscle)
+
+By Jhonnatan Gil Chaves.
+
+- DevOps focuses on getting code to production while SRE makes sure that code works properly there, which depends on performance monitoring, alerting, debugging and troubleshooting.
+- DORA metrics, deployment frequency, lead time for changes, time to restore and change failure rate, show a team's maturity, but collecting them means tying repositories, commits and ticketing tools together.
+- Observability goes beyond APM monitoring by turning logs, metrics and traces into alerts and automated remediation, and traces require instrumenting the application, best agreed with dev and architecture teams.
+- Shared dashboards let other teams, including security, see application behaviour without needing access to the underlying infrastructure or code.
+- A local proof of concept runs cAdvisor to export Docker container metrics, Prometheus to scrape them and Grafana with imported dashboards and alert contact points such as Slack, PagerDuty or webhooks.
+
+### [Chaos Engineering for SRE Enablement](https://www.conf42.com/Site_Reliability_Engineering_2023_Chandra_Dixit_chaos_engineering_enablement)
+
+By Chandra Dixit.
+
+- HCL Cloud Native Labs grew its chaos practice from simple manual experiments such as pod delete and node shutdown into multi-step workflows that mimic real production faults.
+- Chaos experiments become most useful when written as code and attached to CI/CD, so every new microservice deployment is followed by an automated resiliency run.
+- Design each experiment around a hypothesis, choose a blast radius, then test, observe and feed the insights back into improving the service.
+- A reference setup combines LitmusChaos workflows checked into Git, GitHub Actions, Argo Workflows and Prometheus with Grafana to watch golden signals, aborting the chaos engine if latency degrades too far.
+- Tools like Chaos Mesh, LitmusChaos, Gremlin, Harness, Azure Chaos Studio and AWS Fault Injection Simulator are open source or enterprise-backed, letting teams experiment freely before rolling out.
+
+### [Policies and Contracts in Distributed Systems](https://www.conf42.com/Site_Reliability_Engineering_2023_Prathamesh_Sonpatki_policies_contracts_distributed_systems)
+
+By Prathamesh Sonpatki.
+
+- Rasmussen's model describes three boundaries, economic failure, unacceptable workload and acceptable performance, and pushing any one stakeholder's axis too far moves the system toward accidents.
+- Constraints are handled through negotiation, and negotiations become contracts, just as API documentation is a contract for status codes like 201 or 400.
+- SLOs are runtime promises about how a service behaves, such as availability above 99.99% over a day, letting consumers plan redundancy instead of assuming every request succeeds.
+- Every extra nine costs more time, money and people, and if a service is only 80% available, improving reliability should come before shipping new features that hit the same problems.
+- Start from the current baseline with adaptive SLOs and codify them into tiered policies, for example 99.99% for P0 services and 90% for P3, rather than imposing targets top down.
+
+### [CICD - The SRE-DevOps Overlay](https://www.conf42.com/Site_Reliability_Engineering_2023_Safeer_CM_Garima_Bajpai_cicd_sre_devops_overlay)
+
+By Safeer CM & Garima Bajpai.
+
+- Change in code, configuration or infrastructure is what brings business value and also what causes most incidents, so CI/CD is the shared vehicle where SRE and DevOps practices meet.
+- Small incremental changes need a fully automated pipeline, where DevOps usually drives functional tests like unit and integration tests and SRE drives non-functional tests for stability, scalability and security.
+- GitOps declares the desired state in Git, keeps it versioned and immutable, and uses agents or CI/CD to apply changes and continuously reconcile drift.
+- The same as-code approach extends to policy as code, SLOs as code, dashboards as code in tools like Grafana, and the CI/CD pipelines themselves.
+- Measuring delivery should go beyond DORA metrics to include SBOM adoption, portability, observable flow and resource optimization, with Gartner predicting 60% of buyers of critical software will mandate SBOMs by 2025.
+
+### [Avoiding the death of SRE documents that matter](https://www.conf42.com/Site_Reliability_Engineering_2023_Yury_Nino_avoiding_dead_documents)
+
+By Yury Nino.
+
+- In the Stack Overflow 2022 developer survey, technical documentation was the top resource for learning to code yet ranked as the number two challenge developers face.
+- Production readiness review documents should cover architecture and dependencies, capacity planning, failure modes, manual processes to automate and partners who depend on the service.
+- Core documents for running a service are service overviews kept current as dependencies change, playbooks with verification, troubleshooting and escalation per alert, postmortems, policies and SLAs.
+- SRE teams also need a team charter, on-call training checklists and role-play exercises like Wheel of Misfortune, which test whether engineers can find and use the documentation during an incident.
+- Keep documents alive with a centralized repository, templates, success metrics and help from technical writers, and require doc updates in code review whenever a change alters how people must behave.
+
+### [The Disability Inclusion Revolution - It’s a Smart Business Conversation](https://www.conf42.com/Site_Reliability_Engineering_2023_Cam_Beaudoin_disability_inclusion_revolution)
+
+By Cam Beaudoin.
+
+- Start an accessibility program by knowing your current situation: the laws that apply, such as Section 508 and the ADA in the US, a maturity model assessment and links to existing DEI initiatives.
+- Secure executive buy-in early, plan a 6 to 18 month rollout and pick one measurable outcome, such as adding automated accessibility checks to CI/CD to cut defects from 300 to 80 in six months.
+- Target faced a 6 million dollar class action after blind users could not complete checkout with screen readers, and responded by building a structured accessibility program with the community.
+- Following the HTML standard, instead of building buttons from divs, solves most accessibility problems; Intuit added release gates and design system guidelines and grew from 3 to over 1200 accessibility champions.
+- About one in seven people worldwide has a disability, and a VPAT is often required to sell to government, higher education and large enterprises, making accessibility a market and revenue opportunity.
+
+### [The Importance of Open Communication in Site Reliability Engineering](https://www.conf42.com/Site_Reliability_Engineering_2023_Florian_Hoeppner_Marco_Torre_Alexander_Schaper_open_communication)
+
+By Florian Hoeppner, Marco Torre, Alexander Schaper.
+
+- Psychological safety, the belief that no one will be punished for raising ideas, concerns or mistakes, is what lets SREs voice reliability risks and take the calculated risks SLOs allow.
+- Teams with both high psychological safety and high intrinsic motivation land in the flow zone, where they proactively own mistakes, while teams in the fear zone are only held accountable by leaders.
+- Run data-driven blameless retrospectives every two weeks for about three months, using an anonymous 15-question survey, anonymous sticky notes in Miro or Mural and a neutral facilitator.
+- Psychological safety is not permanent: a data leak triggered finger pointing and a strategy change pushed a flow-zone team into apathy, and regular retrospectives helped it recover.
+- Across their projects, teams that internalized these practices raised psychological safety by an average of 30% and motivation by 57%, with about two out of three reaching the flow zone.
+
+### [Bell the “Chaotic Cat” with SRE](https://www.conf42.com/Site_Reliability_Engineering_2023_Mandeep_Ubhi_bell_chaotic_cat)
+
+By Mandeep Ubhi.
+
+- Unintentional chaos in the product development lifecycle comes from three themes: chasing an undefined deployment speed target, cross-team and vendor dependencies, and measuring everything.
+- SLOs give product and service teams a common language: teams may deploy as often as they like as long as, for example, 99% of login requests still succeed while rolling out multi-factor authentication.
+- Waiting on other teams and vendor updates is toil that cannot be eliminated, only reduced over time through an engineering mindset that covers the whole development lifecycle, not just automation.
+- Instead of waiting on a vendor, probe downstream dependencies such as the Discord API or its public status data and use the trend data when setting your own SLOs.
+- Measuring everything is as bad as measuring nothing: align dashboards with SLOs, add dependency monitoring, and define SLOs for new features up front to raise the signal-to-noise ratio and cut MTTR.
+
+### [Overcoming SRE Anti-Pattern Roadblocks: Rebranding the Operations Team](https://www.conf42.com/Site_Reliability_Engineering_2023_Ricardo_Castro_antipattern_roadblocks_rebranding_operations_team)
+
+By Ricardo Castro.
+
+- Rebranding the operations team is an anti-pattern where a team is renamed SRE, maybe adopts Terraform or Kubernetes, but its daily work, processes and interactions stay the same.
+- Like the QWERTY layout designed to stop typewriter arms jamming, a practice that once solved a problem can become an anti-pattern when copied without its original reason.
+- Avoid it by first learning what SRE is from sources like the Google SRE books and other companies' experiences, then starting with why: name the problem SRE should solve before choosing tools.
+- Use the Pareto principle to find the 20% of SRE practices that give 80% of the results, and the Eisenhower matrix to plan important but not yet urgent work.
+- When unsure where to begin, invest in observability and a reliability framework such as SLOs, which also guards against related anti-patterns like poor incident management and the SRE hero.
+
+### [Divided by responsibilities united by the DevOps and SRE cultures!](https://www.conf42.com/Site_Reliability_Engineering_2023_Saurabh_Bangad_divided_responsibilities_united_devops__cultures)
+
+By Saurabh Bangad.
+
+- Practices such as separation of duties and least privilege from ISO 27001 are sound security policy but split developers and operators into groups with opposing incentives of velocity and stability.
+- Undocumented gray areas between teams are unowned risks, and with around 70% of outages caused by changes, uncoordinated change between upstream and downstream teams almost guarantees incidents.
+- Start with a blameless culture that fixes processes rather than people, rewards curiosity and learning, and stops celebrating heroic recoveries.
+- Agree on shared metrics, change management rules and joint documentation and roadmaps, and revisit these agreements after every reorganization.
+- Prefer two-way channels like chat threads over tickets and email for collaboration, and align maintenance windows so dependent teams do not cause downtime on three different days of one week.
+
+### [Introducing a New Reliability](https://www.conf42.com/Site_Reliability_Engineering_2023_Emily_Arnott_new_reliability)
+
+By Emily Arnott.
+
+- Reliability can be defined with three ingredients: product health from monitoring, customer happiness that gives those numbers context, and sociotechnical resilience of the teams who respond.
+- The airline meltdown of the last holiday season, with over 3000 cancelled flights, shows all three failing together: storms and demand, poor communication, and understaffed, untrained people.
+- A service with excellent health but no runbooks, escalation path or trained engineers can be a better place to invest than a failing service few customers depend on.
+- Map user journeys to put numbers on happiness, such as how often and how fast login must work, since logging in usually matters more than searching or favourites.
+- Quantify resilience by listing manual toil per incident type, actual paged hours per engineer and total hours spent fixing each service, then automate, staff up or run drills where outliers appear.
+
+### [How to achieve the scalability, high availability, and elastic ability of your database infrastructure on Kubernetes](https://www.conf42.com/Site_Reliability_Engineering_2023_Trista_Pan_achieve_scalability_availability_database_infrastructur)
+
+By Trista Pan.
+
+- Databases need their own reliability indicators beyond latency and throughput, including handling huge data volumes, elastic scaling, data security, backup and recovery, metrics and portable automated deployment.
+- Distributed databases split into computing nodes that accept queries and do global computation and storage nodes that persist data, the same pattern MongoDB and CockroachDB use.
+- Apache ShardingSphere acts as the computing layer in front of existing PostgreSQL or MySQL instances, adding sharding, read/write splitting, encryption and SQL audit without replacing the databases.
+- Choose ShardingSphere-JDBC as a lightweight driver for Java applications, or deploy ShardingSphere-Proxy as a standalone database server for Go, Rust and other languages.
+- DistSQL statements configure the cluster, for example creating a user table sharded by user id with a mod algorithm into four shards, or a random read strategy across three replicas, while ShardingSphere-on-Cloud deploys it on Kubernetes with Helm charts and operators.
+
+### [Why SRE is the best way to improve efficiency in crises time like these?](https://www.conf42.com/Site_Reliability_Engineering_2023_Fabio_Alves_improve_efficiency_crises_time)
+
+By Fabio Alves.
+
+- With mass layoffs at Amazon, Microsoft, Meta and Accenture, 2023 became a year of efficiency, and structural SRE investment saves more than adding dashboards or low-code tools.
+- SRE pays off through fewer incidents, faster resolution, lower downtime and maintenance costs, and engineers freed from firefighting to build new features.
+- Cited results include LinkedIn cutting its incident rate by 85% and MTTR by 75%, and Dropbox reducing outages by 90% after adopting SRE.
+- In the State of SRE survey cited, about 80% of organizations were not yet fully mature in SRE, and SREs spend most of their time reducing MTTR and building automation.
+- Defining good SLOs is the core of SRE adoption because they produce the error budget, yet too many data sources and metrics make them hard to set.
+
+### [Bridging the Gap: Leveraging Incidents to Align Platform and Product Engineering](https://www.conf42.com/Site_Reliability_Engineering_2023_Gonzalo_Maldonado_incidents_align_platform_product_engineering)
+
+By Gonzalo Maldonado.
+
+- Severe incidents follow the Swiss cheese model: random holes in several good layers of defence line up, so even hundreds of unit tests and end-to-end tests cannot catch a deleted bucket or a DNS mistake.
+- Business value proxy metrics track outcomes such as the share of login page visitors who reach the dashboard, normally around 70%, and alert when that ratio moves far up or down.
+- Map AARRR-style funnel stages to proxy metrics: retention as logins per hour, activation as sign-ups per hour, revenue as subscriptions per day and referral as landing page views.
+- At 2 a.m., check a mission control dashboard of business metrics first: if they look normal, mute the alert until business hours, and if one is off, correlate it with recent deploys and feature flags.
+- After each serious incident, record learnings in incident management software and add a business-metric-backed alert, test or dashboard, treating them as importantly as the bug fix.
+
+### [Product Management in SRE](https://www.conf42.com/Site_Reliability_Engineering_2023_Jayaganesh_Kalyanasundaram_product_management)
+
+By Jayaganesh Kalyanasundaram.
+
+- Write down every critical user journey end to end in one document, so engineers, leads and managers agree what an SLO measures, such as a rollback from button click to finished workflow.
+- Comparing the number of journeys covered by SLOs with all journeys the product offers, for example 5 of 15, gives a simple measure of how much of the product quality is governed.
+- A product manager in an SRE team can negotiate error budget policies with stakeholders, pausing feature work for a quarter to clear postmortem action items when reliability demands it.
+- A rollback SLO started at 99.99% but measured only 40% success because most failures came from users lacking access, so the target was loosened to 45% and the UI now warns about missing access.
+- Centralizing the four common SRE themes, CI/CD, monitoring, capacity planning and incident management, into horizontal products cuts cost and lets teams focus on their own services.
+
+### [Measuring Reliability in Production](https://www.conf42.com/Site_Reliability_Engineering_2023_Ramon_Medrano_Llamas_reliability_production)
+
+By Ramon Medrano Llamas.
+
+- Start building SLOs by listing critical user journeys from the user's point of view and ordering them by business impact, such as checkout, then add to cart, then browsing the catalog.
+- Pick the SLI type to fit the workload: availability, latency and quality for transactional services; freshness, coverage and throughput for data pipelines; throughput and query latency for storage.
+- In the Hipster Shop example, the checkout availability SLI is the share of valid checkout requests served without 5xx errors, measured at the frontend through the Istio service mesh.
+- Each extra nine cuts the error budget by ten and multiplies operational complexity and cost roughly tenfold, so put product, developers and SREs in one room and price each target.
+- Once an SLI and SLO exist, alerting is simple: fire when the SLI stays below the SLO for a window, and use shorter windows for higher SLOs.
+
+### [Starting the SLOs Implementation](https://www.conf42.com/Site_Reliability_Engineering_2023_Muhammad_Jihad_starting_slos_implementation)
+
+By Muhammad Jihad.
+
+- An SLI is the metric you observe and an SLO is the target for it; if you do not know what to measure, start with the four golden signals of latency, traffic, errors and saturation.
+- Write an SLI specification first, then implement it as good events divided by total events times 100%, for example 2xx plus 3xx responses over all requests from the API gateway or service mesh.
+- Choose two time windows: an aggregation window such as 5 minutes for each data point and an SLO window such as 30 days for judging whether the target was met.
+- Set the first SLO below the SLI's observed average, often starting around 90%, because a target above normal performance means you breach it from day one; raise it as the service improves.
+- With a 95% SLO over 30 days and 5-minute points, the allowed error is 36 hours, so more than 432 data points below target means the SLO is breached.
 
 ## Conf42 Golang 2023 (2023-04-20)
 
@@ -20935,6 +23506,58 @@ By Travis Gosselin.
 - Avoid catch-all utility libraries; keep shared packages small and task focused, because copying a little code beats pulling in a big library for one function.
 - A service chassis references versioned packages instead of copying code into a service template, so best practices reach existing services through updates opened by Dependabot or Renovate.
 
+## Conf42 Web 3.0 2022 (2022-12-15)
+
+### [Accepting cryptocurrency with confidence today](https://www.conf42.com/Web_30_2022_Filipe_Castro_cryptocurrency_confidence)
+
+By Filipe Castro.
+
+- Blockchain enables true direct transfer of value between two parties without intermediaries, unlike home banking balances, which are only representations of value.
+- Digital assets differ widely in openness, decentralization and issuer risk, so stablecoins such as USDC and USDT carry different acceptance risks much like different national currencies.
+- Almost 32% of US SMEs accept cryptocurrency, and some saw transaction volume rise by more than 100% after adding crypto payments.
+- A crypto payment gateway that settles in fiat lets merchants accept any wallet without volatility risk or chargebacks, while blockchain screening handles anti-money laundering checks.
+- Payment processors earn on funds while they are in transit; fewer intermediaries make it possible to pass that float back to the merchant and offset processing fees.
+
+### [Attacking Bluetooth LE design and implementation in mobile + wearables ecosystems](https://www.conf42.com/Web_30_2022_Meghana_Rao_Ananya_M_Gowda_bluetooth_mobile_wearables_ecosystems)
+
+By Meghana Rao & Ananya M Gowda.
+
+- BLE link security depends on the pairing method: Just Works uses default all-zero keys and is open to man-in-the-middle attacks, while out-of-band pairing over Wi-Fi Direct or NFC is the strongest option.
+- Wearables are hard to secure because of short time to market, constantly changing requirements, dozens of protocol choices and limited software stacks that struggle with asymmetric cryptography.
+- Sniffing BLE traffic over the air yields only data encrypted with the long-term key, but the phone's Bluetooth layer decrypts it, so any app with Bluetooth permissions can read it.
+- A malicious Android app configured with a Mi Band's Bluetooth address read step counts and calories in real time by subscribing to the same GATT characteristics as the companion app.
+- Narrow the trust boundary from the whole phone to the companion app by encrypting data with an app-specific key above the Bluetooth layer, and build device, app, protocol and cloud security into the SDLC.
+
+### [Build on Ethereum Quickly and Easily with Scaffold-ETH](https://www.conf42.com/Web_30_2022_Kevin_Jones_build_ethereum_easily_scaffoldeth)
+
+By Kevin Jones.
+
+- Scaffold-ETH bundles a local Hardhat EVM chain, a React front end and the Solidity compiler; run yarn chain, yarn start and yarn deploy in three terminals and the generated ABI is injected into the UI automatically.
+- The Debug Contracts tab rebuilds its UI from the deployed contract, and each incognito window gets a new burner wallet, so access control can be tested quickly with multiple identities.
+- Instead of hard-coding an owner address, inherit OpenZeppelin's Ownable to get the onlyOwner modifier plus transferOwnership and renounceOwnership functions.
+- Optimize Solidity contracts because every stored byte on Ethereum is paid for up front, and remember that payable functions transact in wei, where one ether is 10 to the 18th wei.
+- Ship by generating your own deployer account with yarn generate, deploying to a testnet such as Goerli, verifying the source on Etherscan with yarn verify, and publishing the front end with yarn surge or IPFS.
+
+### [Zenroom: cryptographic VM for blockchain interop](https://www.conf42.com/Web_30_2022_Andrea_DIntino_zenroom_cryptographic_vm_blockchain_interop)
+
+By Andrea D'Intino.
+
+- Zenroom is written in C, runs as a CLI, as Android and iOS libraries, as a WASM module in an NPM package and on Cortex-M chips, with a binary around 1 MB and about 500 KB of RAM.
+- Zenroom is fully deterministic, giving the same output for the same input on every platform, which is essential for a blockchain virtual machine.
+- Smart contracts are written in Zencode, an English-like language inspired by BDD and Gherkin, split into a read-only Given step, a When step for computation and a Then step for output.
+- Zenroom supports ECDSA, EdDSA and Schnorr signatures, the quantum-proof Dilithium signature and Kyber key exchange, zk-SNARKs, and creating and signing Ethereum and Bitcoin transactions.
+- An ECDSA signing contract runs in the browser through WASM in 30 to 40 milliseconds, making a browser-based multi-blockchain wallet practical.
+
+### [Zero Trust Security with IoT](https://www.conf42.com/Web_30_2022_Syed_Rehan_zero_trust_security_iot)
+
+By Syed Rehan.
+
+- Following NIST and NCSC zero trust guidance, grant no implicit trust based on network location or device ownership, assume every device and network is hostile, and authenticate and authorize every request instead of caching approvals.
+- Decouple ingestion from processing by separating the data plane from the control plane, so a compromised device can be locked out of the cloud while it keeps working offline.
+- Start IoT policies with least privilege rather than wildcard actions, protect device credentials with a hardware or software TPM, and never share one certificate across devices.
+- Move chatty or compromised devices into a quarantine thing group with a deny-all policy, then use secure tunneling over MQTT to inspect them or restore firmware.
+- AWS IoT Device Defender ML Detect needs 25,000 data points before its model activates, so run a rule-based security profile alongside it until then, plus scheduled audits against its 14 best-practice checks.
+
 ## Conf42 DevSecOps 2022 (2022-12-01)
 
 ### [Making Software Bill of Materials (SBOMs) Actionable](https://www.conf42.com/DevSecOps_2022_Ciara_Carey_software_bill_of_materials_sboms_actionable)
@@ -22052,6 +24675,88 @@ By Kurt Andersen.
 - Adaptive ICS lets technical teams self-direct while the incident commander and communications lead shield them, keep common ground, and watch for responder fatigue.
 - No single model fits every case: one-at-a-time follow-the-sun handoffs or all-hands-on-deck can be right, so weigh each model's strengths and weaknesses for your context.
 
+## Conf42 Rustlang 2022 (2022-09-01)
+
+### [The art of programmatic videos with rust](https://www.conf42.com/Rustlang_2022_Dmitriy_Kovalenko_programmatic_videos)
+
+By Dmitriy Kovalenko.
+
+- MP4 is a container, not a codec: it holds video and audio frames with separate presentation and decoding timestamps, because encoders reorder frames and reuse data from neighbours.
+- Rather than implementing a 700-page codec spec such as HEVC, call libav, the library inside FFmpeg, from Rust to convert frames to YUV, encode packets and mux them into a file.
+- SVG works well as a frame format for programmatic video because it is specified, animatable, debuggable, and can be copied straight from design tools into a Rust macro.
+- CPU rendering scales by giving each core its own chunk of frames with Rayon and concatenating the encoded parts, but shadows, gradients and blurs are the main performance killers.
+- Simplifying SVG to paths ahead of time allows tessellation into vertices and indices for a GPU renderer, which is far faster than the CPU on blur- and gradient-heavy frames.
+
+### [Get maximum benefit from zero-cost abstractions](https://www.conf42.com/Rustlang_2022_Tim_McNamara_maximum_benefit_zerocost_abstractions)
+
+By Tim McNamara.
+
+- Zero-cost abstractions really mean zero additional cost, code you could not have written better by hand, and it is fine to trade longer compile times for faster runtime.
+- A git pre-commit hook that runs cargo fmt, cargo check and then cargo clippy keeps formatting, compilation and idiomatic style enforced before every commit.
+- Accept borrowed types such as a string slice or a slice of T instead of a reference to String or Box, because deref coercion then lets callers pass either form.
+- Reduce monomorphization bloat by making the generic public function a thin wrapper that calls a non-generic private function marked to never inline.
+- Use newtypes for units, return enums instead of bare booleans, validate in constructors that return Result, and consider enum dispatch, which can be about ten times faster than trait objects.
+
+### [Extending Redis with Rust](https://www.conf42.com/Rustlang_2022_Brian_SamBodden_extending_redis)
+
+By Brian Sam-Bodden.
+
+- Redis modules run in the same memory space as the Redis server, so any memory leak can take the server down, which makes Rust's safe memory management a strong fit for writing them.
+- The redis-module crate lets a Rust library built as a cdylib declare commands and custom data types with the redis_module macro, then load it with redis-server --loadmodule.
+- A custom Redis data type name must be exactly nine characters and carries a version number, so the module can manage backwards compatibility with older encodings.
+- Each command declaration marks whether it writes or is read-only and gives the positions of its first key, last key and key step, which Redis uses to understand key access.
+- Registering a hash event handler lets the module react to every HSET, here setting the initial finite state machine state on new hashes whose key prefix matches a stored definition.
+
+### [Pushing Rust to the limit in a Blockchain Environment](https://www.conf42.com/Rustlang_2022_Andrei_Marinica_blockchain_environment)
+
+By Andrei Marinica.
+
+- Elrond compiles Rust smart contracts to WebAssembly and runs them on the Arwen VM with Wasmer, keeping bytecode to a few kilobytes because JIT compilation and replicated storage are costly.
+- Moving big-number arithmetic and crypto into the VM and exposing them through integer handles lets contracts stay tiny, while Rust operator overloading keeps the code readable.
+- Defining contracts as traits with auto-generated implementations makes the same code deployable to WebAssembly, runnable as a library for unit tests, and callable through generated proxies.
+- Generating an ABI generator in macros and assembling it in a meta crate removes stray endpoints from unused modules, so callers cannot reach functions the contract never meant to expose.
+- Replacing Result with an error type based on the never type lets the compiler drop error-checking branches, which shrank some contracts by around 20%.
+
+### [Blazing fast serverless with Rust](https://www.conf42.com/Rustlang_2022_Luca_Bianchi_blazing_fast_serverless)
+
+By Luca Bianchi.
+
+- Serverless removes hardware, virtual machines, OS patching and container scheduling from your stack, so you pay only for used resources and focus on business logic.
+- Put API concerns like scaling, security and web application firewalls on managed services such as Amazon API Gateway or AWS AppSync, and keep only business logic in Lambda functions.
+- Lambda cold starts hit both functions idle for around 30 minutes and every new instance during scale-up, and their cost depends heavily on runtime, with Rust fastest across memory sizes.
+- Running sam init with the AWS SAM CLI scaffolds a Rust Lambda project and template for x86_64 or arm64, using lambda_http, the AWS SDK and Tokio for an async handler.
+- Clients and environment variables set up in main outside the handler persist across invocations, and in the demo Rust ran 2 to over 10 times faster than Node.js, as low as 4 ms versus 60 ms.
+
+### [🚀 Supercharge your Node.JS with Rust](https://www.conf42.com/Rustlang_2022_Dmitry_Kudryavtsev_supercharge_nodejs)
+
+By Dmitry Kudryavtsev.
+
+- Neon builds Rust native modules for Node.js, but needs a glue layer converting untyped JavaScript values to Rust types, while wasm-bindgen turns a Rust function into WebAssembly with one macro.
+- In recursive Fibonacci benchmarks run with hyperfine, native Rust was roughly 60% faster than Node.js and Rust compiled to WebAssembly about 45% faster, with little gain at small inputs.
+- WebAssembly has no access to the file system or network today, so code that needs the standard library must use native modules unless you experiment with the WASI proposal.
+- Native modules are tied to the host architecture, so compile them in the same environment as production, for example inside the same Alpine Docker image.
+- Native modules only work in Node.js through Node-API and never in the browser: use them to extend backend Node code and WebAssembly to replace slow JavaScript in the browser.
+
+### [EpiRust - Building ultra large-scale epidemic simulator using Rust](https://www.conf42.com/Rustlang_2022_Jayanta_Kshirsagar_Sapana_Kale_epirust_ultra_largescale_epidemic_simulator)
+
+By Jayanta Kshirsagar & Sapana Kale.
+
+- EpiRust is an agent-based simulator that at its core runs two loops: an outer hourly clock tick and an inner loop asking every agent to perform its routine and checking for disease spread.
+- Replacing the dense 2D grid matrix with a hash map from grid point to citizen cut memory for a 3.2 million agent city from 5 to 10 GB down to a few hundred MB, with FNV giving the best hashing speed.
+- Double buffering with separate read and write grids removes the order dependency of the agent loop, so agent updates can run in parallel with Rayon and a concurrent DashMap.
+- Splitting a region into separate engines that exchange travelling commuters over Kafka, synchronized by an orchestrator, doubled throughput again over the parallel version.
+- Running 100 engines of 100k agents each gave six times the throughput of 24 larger engines, deployed as Kubernetes jobs packaged with a Helm chart and monitored with Prometheus and Grafana.
+
+### [My Blog is Hilariously Overengineered to the Point People Think it's a Static Site](https://www.conf42.com/Rustlang_2022_Xe_Iaso_blog_hilariously_overengineered)
+
+By Xe Iaso.
+
+- Posts are written in Markdown with YAML front matter, parsed with comrak, and custom HTML elements are expanded into templates with lol_html for things Markdown cannot express.
+- Templates compiled to Rust functions render pages from RAM, which beat nginx, Apache, Axum, warp and Go static file servers in benchmarks, short of a 200 MB precompiled Go binary.
+- A linear lookup over a list of nearly 300 posts is effectively constant time because traffic overwhelmingly hits the most recent post, so the naive design is fine in practice.
+- At startup Tokio spreads loading every post from disk across all CPU cores, up to twelve times faster than loading iteratively, which also keeps the site stateless and easy to move.
+- A separate small service handles state such as webmentions and syndicating new posts to Twitter and Mastodon, while the blog itself runs on NixOS behind nginx on a Unix socket.
+
 ## Conf42 Quantum Computing 2022 (2022-06-30)
 
 ### [Uranium - a visual quantum computing platform](https://www.conf42.com/Quantum_Computing_2022_Radu_Marginean_uranium_visual_platform)
@@ -22083,6 +24788,238 @@ By Robert Slade.
 - The security value of quantum machines lies in least-path optimization, simulation and pattern matching, which could optimize control spending in risk management and improve intrusion, malware and spam detection.
 - Quantum noise can serve as a source of genuine, tunable randomness, which cryptography constantly needs.
 - Running quantum hardware brings new physical risks: extreme cooling, power loss that destroys running work, interference, and remote-access links that must be protected and authenticated.
+
+## Conf42 Site Reliability Engineering 2022 (2022-06-09)
+
+### [Implementing a Learning Team: A real-world case-study](https://www.conf42.com/Site_Reliability_Engineering_2022_Kurt_Andersen_learning_team_casestudy)
+
+By Kurt Andersen.
+
+- When an hourly key business metrics report raised questions at shift change, more data and Holt-Winters seasonality forecasting did not explain the anomalies; bringing the teams together did.
+- Weekly calibration meetings reviewed the past week's data to ask what was seen, what was missed and what knowledge would have answered the question in the moment.
+- Environmental factors such as national holidays and sporting events like the Super Bowl or the World Cup cause regional traffic anomalies that on-call engineers must learn to anticipate.
+- Responders were qualified in stages: an experienced engineer leads, then reviews drafts from learners, then gives offline feedback, until first-line engineers answer the CEO on their own.
+- Learning teams cover four of the five traits of high reliability organizations, and they bridged the three to four years it took for tooling like LinkedIn's open-source ThirdEye to arrive.
+
+### [We can’t all be Shaq: why it’s time for the SRE hero to pass the ball and how to make it happen](https://www.conf42.com/Site_Reliability_Engineering_2022_Malcolm_Preston_We_cant_all_be_shaq_pass_the_ball_make_it_happen)
+
+By Malcolm Preston.
+
+- When one hero always resolves incidents, nobody else feels the pain, so the organization may not see that a better incident management system is needed.
+- Start formalizing your runbook by thinking out loud in an incident channel thread: what you check first, who you call, how you revert the last deploy and what the customer impact is.
+- Step into the incident commander role and act like a point guard or coach, giving assists and guidance so teammates build their own response skills.
+- Skipping on-call for a while and working on documentation instead shows leadership what happens when the hero is not there, which helps direct resources to incident management.
+- Question the status quo on on-call and observability: alert only on customer-impacting issues, adopt service level objectives and check whether teammates can find triage data themselves.
+
+### [Reliability 101](https://www.conf42.com/Site_Reliability_Engineering_2022_Kolton_Andrus_reliability_101)
+
+By Kolton Andrus.
+
+- Only accept extra complexity when it brings an order-of-magnitude improvement; for incremental gains, the side effects of a more complex system usually outweigh the benefit.
+- Test redundancy by asking whether you are comfortable bringing down a host, a zone or a region, starting with a single host and graduating to a full zone or data center.
+- Shed load you cannot complete and use circuit breakers on dependencies, so consumers fail fast and your service can gracefully degrade instead of waiting on a failing call.
+- Find out which dependencies are truly critical by failing them on purpose, turning as many critical failures as possible into non-critical ones, such as hiding a recommendation service.
+- Composing services lowers availability, so a four-nines service built on three-nines dependencies will disappoint, and recovery mechanisms that are never exercised will likely fail when needed.
+
+### [Build the next evolution of composable architecture using GraphQL](https://www.conf42.com/Site_Reliability_Engineering_2022_Priya_Singh_evolution_of_composable_architecture_graphql)
+
+By Priya Singh.
+
+- REST APIs can only be reused one at a time, so combining data still needs multiple requests and custom code; GraphQL lets consumers query many APIs in a single request.
+- APIs that share keys, such as orders and customers linked by a customer ID, can be stitched into one graph behind a single endpoint governed by a unified schema.
+- GraphQL solves over-fetching and under-fetching: a mobile developer asks only for order status and expected delivery date instead of filtering full order and shipment payloads.
+- MuleSoft's Anypoint DataGraph federates REST APIs into one GraphQL endpoint through a GUI, using merged types to combine fields from several APIs and linked types to join them by a shared key.
+- Tracing a GraphQL query shows the response time of every field, which pinpoints the slow backend API, such as the one supplying tax amount, when a query misses its SLA.
+
+### [Future of observability in an experience-driven economy](https://www.conf42.com/Site_Reliability_Engineering_2022_Rajalakshmi_Srinivasan_observability_experiencedriven_economy)
+
+By Rajalakshmi Srinivasan.
+
+- Users who feel the product makes them awesome evangelize it, stay loyal, tolerate problems and resist competitors, so digital experience is a key business differentiator.
+- Observability is the base layer that makes systems measurable, monitoring collects metrics on top of it, and analysis turns the data into value; data that will never be analyzed should not be collected.
+- Collect availability, security, performance, scalability and cost metrics across every layer, including the roughly 30% of cloud resources that surveys find go unused.
+- Distributed tracing pinpoints where time is spent across microservices, while log management turns unstructured logs into queryable data that also answers audit questions of who changed what and when.
+- AIOps can forecast capacity from past events like a sale, set dynamic thresholds, group and route alerts and correlate data across tools, but it is only as good as its training data.
+
+### [Four Golden Signals: Monitoring the health of your service](https://www.conf42.com/Site_Reliability_Engineering_2022_Michael_McAllister_four_golden_signals_monitoring_health_service)
+
+By Michael McAllister.
+
+- The four golden signals, latency, traffic, errors and saturation, give a focused starting point for actionable alerts instead of paging on every host metric, as old Nagios setups did.
+- Track latency of successful and failed requests separately, because a broken backend can return errors quickly and make latency graphs look misleadingly good.
+- Errors include implicit failures: a request slower than the SLO threshold or an HTTP 200 serving the wrong content should count as an error too.
+- Measure saturation on the most constrained resource, such as disk I/O queue depth for a database, or set static limits from load testing, like 500 requests per second, and alert as traffic approaches them.
+- A Grafana dashboard with Nginx request rate, status codes, a Prometheus latency histogram as a heat map and CPU per component showed a bot hammering the frontend while the backend stayed idle.
+
+### [SRE Anti-patterns](https://www.conf42.com/Site_Reliability_Engineering_2022_Niladri_Choudhuri_sre_antipatterns)
+
+By Niladri Choudhuri.
+
+- Renaming operations to SRE and continuing the same work misses the point: SRE exists to keep systems reliable as they scale, automating toil to free time for reliability improvements.
+- Alert on services against SLOs, not on individual metrics, and include diagnostic information in each alert to shorten mean time to detect and therefore mean time to recover.
+- Measure reliability at the customer, not at your edge: 99.99% server availability means little if the user's last-mile network delivers 95%, so use end-user performance monitoring.
+- Replace tiered L1 to L4 support with one cross-functional team that swarms incidents, uses an incident command framework and runs blameless postmortems shared across the organization.
+- Automation is only valuable when measured against its goal; prioritize it on data, and let SREs offer the CI/CD pipeline as a platform instead of acting as a release gatekeeper.
+
+### [What is Data Reliability Engineering? and Why it is Crucial to any Data Organization?](https://www.conf42.com/Site_Reliability_Engineering_2022_Miriah_Peterson_data_reliability_engineering)
+
+By Miriah Peterson.
+
+- Data downtime covers more than unavailable data: erroneous, partial, stale, duplicated or inaccurate data all count, and error budgets give room to respond before users notice.
+- Apply the golden signals to data services, tracking query latency, model training time, gateway errors and traffic, then turn them into SLAs, SLOs and SLIs.
+- For a CRM pipeline that trains a lead-scoring model and feeds sales dashboards, an SLA of data no older than 24 hours becomes an SLO of at least one daily run, with SLIs alerting on failed transforms, training or connections.
+- Software data stores are usually covered by SREs and enterprise warehouses by DBAs, while pipelines, ETL, ML workflows and data mesh gateways need a dedicated data reliability engineer.
+- Data reliability engineers focus on data in motion, streaming and batch ETL, storage types and governance, so outdated dashboards are caught before anyone calls about them.
+
+### [Alerting on SLOs and Error Budget Policies](https://www.conf42.com/Site_Reliability_Engineering_2022_Ricardo_Castro_alerting_slos_error_budget_policies)
+
+By Ricardo Castro.
+
+- An SLI turns a metric into a good or bad event, such as a request served within 200 ms, and an SLO sets how often it must be good over a time window, like 99% over 30 days.
+- Alerting when the SLO itself is breached fires only once users are already unhappy; alerting on error budget consumed, such as 25%, 50% and 75% routed to different channels, gives earlier warning.
+- Burn rate alerts show how fast the budget is spent: a burn rate of 2 over a four-week window exhausts the budget in two weeks.
+- Multi-window, multi-burn-rate alerts catch both fast burns, such as rate 10 over short windows, and slow burns, such as rate 2 over 24 hours, which a single hourly check can miss.
+- An error budget policy agreed in advance defines the response, for example freezing releases except P0 and security fixes when the budget is exhausted, or requiring a postmortem when one incident burns over 20%.
+
+### [A guide to join operational works in your new DevOps team](https://www.conf42.com/Site_Reliability_Engineering_2022_Kazuki_Higashiguchi_join_operational_works_devops_team)
+
+By Kazuki Higashiguchi.
+
+- Lack of service-specific knowledge is the main obstacle for new team members, because judging whether an alert needs action depends on knowing the system's failure patterns.
+- Jump into problem reports and alerts even when you do not understand them yet, but time-box it, for example to 30 minutes, so it does not swallow your main work.
+- Write down what you learn from each investigation, such as in a Notion page or a Datadog investigation note, including related architecture and similar past incidents.
+- Write runbooks for repeated procedures, focusing on dependencies and infrastructure, to spread knowledge held only by subject matter experts and avoid the only-one-person-knows antipattern.
+- An imperfect first draft of documentation is more useful than a perfect one that does not exist, and a newcomer is the best person to spot gaps in existing docs.
+
+### [SRE Best Practices for API Design](https://www.conf42.com/Site_Reliability_Engineering_2022_Navendu_Pottekkat_sre_best_practices_api_design)
+
+By Navendu Pottekkat.
+
+- API reliability is more than uptime: it also means consistency, availability, low latency, security and clear status for both developers and consumers.
+- Adding monitoring, security and authentication to each service separately, often in different languages, does not scale; an API gateway centralizes them at a single entry point.
+- Rate limiting at the gateway protects against intentional or accidental misuse such as denial of service, either rejecting excess requests or delaying them when clients tolerate latency.
+- Canary releases through the gateway send a small share of traffic to a new upstream version and increase it gradually, keeping the old version on standby for an instant rollback.
+- Circuit breaking cuts traffic to a failing or slow upstream to prevent cascading failures, and gateway redirects keep clients working when an API path changes or is deprecated.
+
+### [LMAO Helps During Outages](https://www.conf42.com/Site_Reliability_Engineering_2022_Richard_Lewis_lmao_outages)
+
+By Richard Lewis.
+
+- LMAO stands for logs, metrics, alerts and an observability tool, the four things a team needs in place to get through outages calmly.
+- Split alerts into pages for critical events like a site being offline and tickets for issues like a disk at 80% full, and replace recurring alerts with auto scaling or self-healing runbooks.
+- Never leave one person on call around the clock; spread rotations across the team, or burnout will drive them out along with their tribal knowledge.
+- Keep one playbook per application, reachable even if your SSO provider is down, with dashboard links, golden signal norms, past postmortems and escalation contacts for cloud and third-party providers.
+- Run readiness drills and chaos engineering experiments, hold postmortems within a day of an outage, and date your documents so stale ones stand out.
+
+### [Transformation & Cultural Shift using Site Reliability Engineering (SRE) & Data Science](https://www.conf42.com/Site_Reliability_Engineering_2022_Rohit_Sinha_transformation_cultural_shift_data_science)
+
+By Rohit Sinha.
+
+- SRE transformation is mainly a cultural and data shift, not a technology one; automation is the final output, decided only after analysis shows what to automate.
+- In a services company where each customer unit acts like its own business, a horizontal group of 10 to 12 experienced bootstrap SREs mentored designated SREs inside every squad.
+- A machine learning model with a separate pipeline per customer categorizes incidents from ITSM history, replacing manual spreadsheet analysis by subject matter experts.
+- Log-based predictions with moving averages and dynamic thresholds replace static alerts; when a failure is predicted hours ahead, an SRE-led project works to bend the trend down.
+- A change failure budget gives teams credits based on historical performance that let them skip quality gates, until breaches send them back through the full process.
+
+### [5 Security Best Practices For Production Ready Containers](https://www.conf42.com/Site_Reliability_Engineering_2022_Martin_Wimpress_security_best_practices_production_ready_container)
+
+By Martin Wimpress.
+
+- Run containerized apps as an unprivileged user such as nobody, because without a USER line the app runs as root and an attacker gets the whole container.
+- Pin a stable major and minor base image version instead of latest, and do apply security updates with apt-get upgrade, since base images can lag package fixes by days.
+- Layer caching can bake old, insecure packages into images, so add a nightly rebuild with docker build --pull --no-cache alongside normal code builds.
+- Installing Python on Ubuntu with no-install-recommends cut about 266 MB, and the Ubuntu image had no critical or high vulnerabilities versus 84 in the Debian 11 based official Python image.
+- Minifying containers with DockerSlim cut image sizes three to five times here and removed unused vulnerable components, such as the Python mailcap module, from the final image.
+
+### [Terraform apply secured by Open Policy Agent](https://www.conf42.com/Site_Reliability_Engineering_2022_Peter_ONeill_terraform_apply_secured_open_policy_agent)
+
+By Peter ONeill.
+
+- Run terraform apply from a CI/CD pipeline that follows GitOps practices: Git as the single source of truth, declarative HCL, versioned changes through pull requests and no manual changes.
+- Authorization should guard against unintentional changes too, such as deleting all tags or creating 1000 containers instead of 100 because of a typo, not only malicious actors.
+- Open Policy Agent decouples policy from services: it takes a JSON query and returns JSON, and its declarative Rego policies can be versioned and rolled out separately from infrastructure.
+- A Rego blast radius policy weights deletes at 10, creates at 2 and modifies at 1 against a limit of 30, so creating 16 EC2 instances scores 32 and fails while three instances score 6 and pass.
+- In GitHub Actions, convert the binary Terraform plan to JSON and evaluate it with OPA; engineers can run the same opa eval locally before submitting changes.
+
+### [Building Openmetrics Exporter](https://www.conf42.com/Site_Reliability_Engineering_2022_Piyush_Verma_openmetrics_exporter)
+
+By Piyush Verma.
+
+- Up to 40% of stored metrics may never be accessed, such as the Go GC duration metric every Prometheus exporter emits, which slows dashboards and fills the metric store.
+- Openmetrics-exporter treats observability as code: declare the metrics that matter in HCL scraper files, plan locally, then expose them on an OpenMetrics page for any Prometheus agent to ship.
+- A single scraper can pull load balancer throughput from CloudWatch and latency from PromQL and emit both under the same label set, so correlation happens at collection instead of in post-processing.
+- Lookback and lag settings keep original source timestamps, so historical values that change later are corrected, and pipelines can wait until values settle.
+- HCL was chosen over YAML because it supports expressions, iterators and conditionals, and reusable modules let teams share metric blueprints; one six-core machine ran 500 scrapers emitting 3 to 4 million data points.
+
+### [Exposing Log-Metrics To Prometheus With Best Practice](https://www.conf42.com/Site_Reliability_Engineering_2022_Samuel_Arogbonlo_logmetrics_prometheus)
+
+By Samuel Arogbonlo.
+
+- Logs explain why a problem happens, from memory exceptions to network call failures; for a server that keeps crashing, the last log line before the crash often reveals the cause.
+- Every exported metric should serve a purpose, so resist exporting metrics just because they are easy to generate.
+- Prometheus accepts metrics, not logs, so Vector parses logs first and then transforms them into metrics, for example counters of 200, 404 or failed responses.
+- Configure Vector in its TOML file and use its Prometheus exporter sink to expose an endpoint that Prometheus scrapes.
+- Set actionable alerts, such as service down or CrashLoopBackOff, instead of paging on every pod restart or scaling event, and route them to the right on-call team.
+
+### [A One Woman Show of Migrating an Entire R&D SCM From Bitbucket to GitLab](https://www.conf42.com/Site_Reliability_Engineering_2022_Hila_Fish_migrating_entire_rd_scmbitbucket_gitlab)
+
+By Hila Fish.
+
+- Start a migration with pre-planning questions: the deadline, why the move is happening, and any limitations, such as whether the company runs Kubernetes, before choosing an install method.
+- Turn a high-level plan into milestones with due dates so managers can measure progress, and add dedicated slots for work that depends on other teams, like networking.
+- Test restores, not just backups: full system, repository and branch restores were verified and written up as a step-by-step procedure.
+- Migrate repositories team by team and run the largest, multi-hour import on a weekend so developers are not blocked from pushing.
+- Give developers training, a dev GitLab instance to experiment with, an onboarding doc and a dedicated Slack channel, because change is hard when people are used to BitBucket workflows.
+
+### [Using incidents to level-up your teams](https://www.conf42.com/Site_Reliability_Engineering_2022_Lisa_Karlin_Curtis_incidents_levelup_teams)
+
+By Lisa Karlin Curtis.
+
+- A Postgres incident where a query plan suddenly turned unmanageable led to adding statement timeouts on all database calls, so a bad query gives up after a few seconds instead of overloading the database.
+- Incidents force you to open the black boxes you depend on and cross team boundaries, giving hands-on context about how systems fit together that an architecture diagram cannot.
+- Debugging real incidents teaches you which logs and metrics are useful, which is the best shortcut to building genuinely observable systems.
+- Declare lots of incidents and keep incident channels public by default, so the process gets practiced and junior engineers can follow along and learn.
+- Show your working in the incident channel, share the best debriefs during onboarding, and watch out for heroes who quietly fix everything and take learning away from the rest of the team.
+
+### [How Static Code Analysis Prevents You From Waking Up at 3AM With Production on Fire](https://www.conf42.com/Site_Reliability_Engineering_2022_Xe_Iaso_static_code_analysis)
+
+By Xe Iaso.
+
+- A language specification defines valid code, not correct code, so the Go compiler lets subtle bugs through that static analysis can catch before they reach production.
+- Placing defer resp.Body.Close() before checking the error from http.Get panics when the request fails; go vet flags this, and the fix is to defer the close after the error check.
+- go test runs only the go vet checks with no known false positives, so run go vet and staticcheck in CI, for example with the staticcheck GitHub Action, for broader coverage.
+- staticcheck catches variable shadowing in type assertions and functions that return a typed nil pointer as an error, which makes err != nil always true and causes a nil pointer panic.
+- Static analysis blocks trivial, preventable errors so on-call engineers are woken only by genuinely novel failures, reducing burnout.
+
+### [Postmortem Culture at Google: How do we learn from failures and how can you too?](https://www.conf42.com/Site_Reliability_Engineering_2022_Ramon_Medrano_Llamas_postmortem_culture_google)
+
+By Ramon Medrano Llamas.
+
+- A postmortem separates the root cause, such as a latent bug sitting in the code for months, from the trigger that exercised it, like a feature rollout or a traffic increase.
+- Postmortems must be blameless and should not celebrate heroism: fix the documentation, rollout processes and monitoring, never people.
+- Write postmortems for outages, near misses and learning opportunities, using severity criteria defined in advance, and tie impact to business metrics like revenue lost.
+- Classify action items as mitigation or prevention, ask five whys until root causes are actionable, and treat places where you got lucky as action item candidates.
+- A postmortem without followed-up action items is indistinguishable from no postmortem for customers; share them through review clubs and replay them in wheel of misfortune training.
+
+### [Unleashing Deploy Velocity with Feature Flags](https://www.conf42.com/Site_Reliability_Engineering_2022_Travis_Gosselin_unleashing_deploy_velocity_feature_flags)
+
+By Travis Gosselin.
+
+- Coupling deploy and release blocks the pipeline when a feature must wait for a product owner or a coordinated release; feature flags decouple them so main stays deployable and critical fixes flow through.
+- Pass a user context into flag checks so a feature like a new SendGrid welcome email can be enabled for a single engineer and tested in production without affecting customers.
+- With feature flags and contextual targeting, SPS Commerce cut its environments from five to two and keeps a change failure rate around 2% across about 1000 production changes a month.
+- Flags shift complexity into the code: system state is no longer binary, so you need observability of which flag was on for which user, plus lifecycle management to remove old flags.
+- For monolith migrations, a write flag that writes to both old and new databases plus a read flag that shifts read traffic per user lets you find production load issues while affecting few or no users.
+
+### [Combat sports principles that apply to Site Reliability Engineering](https://www.conf42.com/Site_Reliability_Engineering_2022_Paul_Marsicovetere_combat_sports_principles_sre)
+
+By Paul Marsicovetere.
+
+- Outages like a cloud region or DNS going down cannot all be architected away, so expect to be the nail some days and do not be too hard on yourself.
+- Adding CPU or memory, killing processes or restarting servers are haymakers that may buy time, but the long-term fix comes from investigating the root cause and remediating it.
+- Respond to incidents instead of reacting: blaming colleagues or vendors is hard to undo, while a calm, measured response keeps the team focused.
+- A single action, such as a firewall rule, a package downgrade or moving traffic between availability zones, can resolve an incident, so tell the team before you run any command.
+- Prepare with disaster recovery game days, staging deployments and automated tests, so real incidents feel familiar and the team does not have to wing it.
 
 ## Conf42 Machine Learning 2022 (2022-05-19)
 
@@ -24075,6 +27012,108 @@ By Rob Richardson.
 - This is the thing to the left of the dot: setTimeout callbacks lose it, call overrides it immediately, bind fixes it for later, and arrow functions capture it where they are created.
 - Async and await sit on top of promises, so legacy promise code and async code interoperate without a big refactor, and Promise.all runs independent tasks in parallel.
 
+## Conf42 Site Reliability Engineering 2021 (2021-09-30)
+
+### [SLI Negotiation Tactics for Engineers](https://www.conf42.com/Site_Reliability_Engineering_2021_Alayshia_Knighten_SLI_negociation)
+
+By Alayshia Knighten.
+
+- Survival level indicators measure whether an engineer is okay: the me factor of core values, interests and tolerance levels divided by the moments you consider justifiable.
+- Define and recalibrate expectations with your manager early, framing it as where you see yourself and where you are now, and managers should ask rather than force people into leadership.
+- A personal readme that explains how you work, your values and acceptable ways to reach you sets boundaries in a meaningful way.
+- Protect focus with a no-meeting day each week, and plan the coming week's tasks in advance to drop meetings that do not need you.
+- Nudge colleagues who have not taken time off or seem to be struggling, and keep a hobby unrelated to work to restore your me factor.
+
+### [Keys or Certs for SSH Access? Why should I care?](https://www.conf42.com/Site_Reliability_Engineering_2021_Allen_Vailliencourt_Keys_Certs_SSH_Access)
+
+By Allen Vailliencourt.
+
+- SSH keys do not expire and multiply quickly: 50 servers and 30 developers already mean 1,500 authorized key entries to track, rotate and remove when people change roles.
+- A private AWS key committed to a public repo was found by bots within minutes and used to start over 200 servers within hours, so keep secrets out of Git with a proper gitignore.
+- OpenSSH has supported certificates since version 5.4 in 2010; a certificate authority signs host and user keys, and any tampering breaks the signature.
+- Certificates carry principals, key IDs and a validity window set with ssh-keygen -V, so short-lived user certificates expire on their own and access is refused afterwards.
+- Host certificates trusted through known_hosts remove the unknown host prompt, and a bastion with ProxyJump works with certificates in the same way as with keys.
+
+### [Go global or go home! Monitoring your platform from multiple locations](https://www.conf42.com/Site_Reliability_Engineering_2021_Andrei_Danilov_go_global_monitoring_platform_multiple_locations)
+
+By Andrei Danilov.
+
+- Pick monitored locations from business data such as top locations by visits, customers or premium accounts plus SLA obligations, and decide whether a location means a city, country or region.
+- Running a check once a minute is a good starting point for high-traffic locations, but it means about 45,000 requests per month per monitor that must be flagged with allow-listed IPs, bypass headers or user agents.
+- Alert only after several consecutive failures from a location, since a single failure may come from the monitoring vendor's own probe server rather than real user impact.
+- Start with the tool's default failure definition of HTTP errors and timeouts, then add custom error codes, latency thresholds or response assertions once you understand normal behavior.
+- Keep regional availability monitors simple, usually a GET or ping on a few key URLs chosen from the architecture, rather than full user journeys or every microservice endpoint.
+
+### [Self-service PR-based automated Terraform](https://www.conf42.com/Site_Reliability_Engineering_2021_Andrew_Kirkpatrick_selfservice_PRbased_Terraform)
+
+By Andrew Kirkpatrick.
+
+- Wrap common infrastructure in Terraform modules that expose only a few inputs and fix the rest, so developers can request cookie-cutter resources safely through a pull request.
+- Running Terraform from generic CI is awkward because plan and apply must run on the same commit, approvals can come hours later, and state may change in between.
+- Atlantis runs plan and apply from PR comments, posts the output back as comments and status checks, uses the VCS approval and code owner rules, and locks a project while an unapplied plan exists.
+- Terraform Cloud needs its enhanced backend and confirms applies in its own UI, while env0 targets ephemeral environments with cost limits, time-to-live and per-user environment caps.
+- A central executor moves security controls into version control and holds credentials to everything, so inject secrets with tools like Vault or external secrets and run it outside the infrastructure it manages.
+
+### [How To Use Voice AI For Incident Reporting, Monitoring and Alerts](https://www.conf42.com/Site_Reliability_Engineering_2021_Arthur_Grishkevich_voice_AI_Incident_reporting_monitoring_alerts)
+
+By Arthur Grishkevich.
+
+- A conversational voice app can call the on-call engineer when Better Uptime detects an incident, then acknowledge or resolve it, report service status and notify teammates by voice.
+- Trigger the voice call only for incident-created webhooks, since Better Uptime also sends webhooks when incidents are acknowledged or resolved.
+- Dasha apps have three parts: DashaScript conversation flows written in a VS Code extension, a Node.js SDK for telephony and external functions, and a cloud service for speech and language understanding.
+- Digressions are nodes that can fire at any point in the conversation when an intent is detected, which suits commands like acknowledge, resolve or ignore and makes the call feel natural.
+- A closed named entity set limits status questions to known services such as Kubernetes, TLS and health check, and external functions call the monitoring API with a bearer token.
+
+### [Sustainable Incident Management for happy SRE teams](https://www.conf42.com/Site_Reliability_Engineering_2021_Ajuna_Kyaruzi_sustainable_incident_management_happy_SRE_teams)
+
+By Ajuna Kyaruzi.
+
+- Sustainable incident management means lowering the pain points for responders, since the resource being depleted is the people on call.
+- Shorter on-call shifts, ideally 12 hours with follow-the-sun handoffs, and primary, secondary and tertiary tiers keep responders from carrying a system alone.
+- Incident severity levels signal when to pull in more people and specialist teams, and a culture where escalating is easy makes responders feel supported.
+- Ramp up new responders with shadowing and reverse shadowing, runbooks for common incidents, incident command training, game days and reading old postmortems.
+- Keep incident updates in one shared channel rather than direct messages, and automate draft postmortems that pull in metrics, logs, dashboards and the chat timeline.
+
+### [Games We Play to Improve on Incident Response](https://www.conf42.com/Site_Reliability_Engineering_2021_Austin_King_games_improve_incident_response)
+
+By Austin King.
+
+- Before practicing incident response, adopt an incident management framework such as the open-sourced PagerDuty response guide and train everyone, up to the CEO, on roles like incident commander.
+- Order games like a hierarchy of needs: party games such as Jackbox for trust, Keep Talking and Nobody Explodes for clear communication, and Overcooked for delegation under a leader.
+- Tabletop exercises need only a scenario and a call, expose missing metrics and stale runbooks, and benefit from inviting executives, legal and marketing.
+- Fire drills raise fidelity by paging the on-call engineer to execute a runbook or by deliberately breaking a node in staging to test alerting and failover.
+- Chaos testing and production game days, like cutting power to a building or simulating Prime Day traffic with feature flags, find bugs that only appear under real failure conditions.
+
+### [Microsoft SQL Server HA/DR on AWS](https://www.conf42.com/Site_Reliability_Engineering_2021_Asif_Mujawar_Microsoft_SQL_server_HADR)
+
+By Asif Mujawar.
+
+- Amazon RDS for SQL Server handles patching, backups and Multi-AZ with a checkbox, while SQL Server on EC2 is needed for Always On availability groups, log shipping or third-party maintenance tools.
+- RDS automated backups are retained 7 days by default and up to 35, with transaction log backups enabling point-in-time restore; user-initiated snapshots survive instance deletion for long compliance retention.
+- On EC2, VSS-enabled EBS snapshots run through AWS Systems Manager take application-consistent backups in under 10 seconds, and State Manager can schedule backups across tagged instances.
+- Failover cluster instances can span Availability Zones using shared storage such as FSx for Windows with a file share witness in a third AZ, which makes stretch clusters practical in the cloud.
+- RDS Multi-AZ failover takes one to two minutes with database mirroring but under 10 seconds with Always On, and keeping the secondary passive avoids licensing its cores.
+
+### [Top new CNCF projects to look out for](https://www.conf42.com/Site_Reliability_Engineering_2021_Annie_Talvasto_new_CNCG_projects)
+
+By Annie Talvasto.
+
+- CNCF projects mature from sandbox to incubating to graduated, which roughly matches the adoption curve from innovators to early adopters to the majority.
+- Helm packages complex Kubernetes apps as charts with in-place upgrades and easy rollbacks; one helm install deploys WordPress with MariaDB and stores admin credentials as Kubernetes secrets.
+- Linkerd is a lightweight, security-first service mesh with its own purpose-built proxy that installs in seconds and gives per-service success rates, request volume and latency out of the box.
+- KEDA adds event-driven autoscaling to Kubernetes, scaling on event rates from pluggable scalers before CPU or memory is affected, without rebuilding what Kubernetes already offers.
+- Flux applies GitOps so the desired cluster state lives in Git and can be restored to a new cluster, KUDO builds operators declaratively, and Meshery manages multiple service meshes.
+
+### [Fault isolation using shuffle sharding](https://www.conf42.com/Site_Reliability_Engineering_2021_Andrew_Robinson_fault_isolation_shuffle_sharding)
+
+By Andrew Robinson.
+
+- Without sharding, a poisonous request or a flood from one customer can cascade across every worker and take down the whole service for all customers.
+- Splitting eight workers into four shards limits the impact of a bad request from 100% to 25% of customers, at the cost of more slack capacity per shard.
+- Shuffle sharding gives each customer a unique combination of two out of eight workers, creating 28 possible shards and cutting the blast radius to 1/28, seven times better than regular sharding.
+- Customers who share one worker with a failing customer keep running at reduced capacity because their other shuffle shard is different.
+- The Route 53 Infima library for the AWS Java SDK applies shuffle sharding to DNS endpoints with prebuilt decision logic that quickly removes failed endpoints.
+
 ## Conf42 Machine Learning 2021 (2021-07-29)
 
 ### [From idea to production: Automate your machine learning workflows with pipelines](https://www.conf42.com/Machine_Learning_2021_Antje_Barth_Automate_workflows_pipelines)
@@ -25985,6 +29024,108 @@ By Colby Fayock.
 - Think of a map as a cake: a tiled base map covering the globe, overlays such as heat maps or high-resolution imagery, and data shapes like points, lines and polygons on top.
 - Base maps are split into small tiles addressed by zoom, x and y so users download only the fraction of a map that can exceed 1 GB in full.
 - Mapping apps fit the JAMstack: build with Create React App or Gatsby, serve the static output from object storage, and load GeoJSON with fitBounds and pointToLayer for custom popups.
+
+## Conf42 Site Reliability Engineering 2020 (2020-08-27)
+
+### [Driving Service Ownership with Distributed Tracing](https://www.conf42.com/Site_Reliability_Engineering_2020_Daniel_Spoons_Spoonhower_service_ownership_distributed_tracing)
+
+By Daniel "Spoons" Spoonhower.
+
+- Kubernetes and DevOps give each team control of its own service, but teams stay responsible for latency caused by dependencies they cannot roll back; service ownership closes that gap with accountability plus agency.
+- Keep service documentation in one templated, machine-readable place and make it required for the deploy pipeline, but generate service dependency maps from traces instead of asking humans to maintain them.
+- Zalando routes pages by walking traces from the alerting service down through dependencies with errors until it finds the deepest failing services, then pages those teams first.
+- An SLO has three parts: the indicator such as p99 latency, the threshold, and an evaluation window like the last five minutes, so everyone measures it the same way.
+- Derive internal SLOs from real traces: if service B calls C twice in series to meet a 5 second p99, C needs roughly a 2.5 second bound at about the 99.5th percentile.
+
+### [From application to product ownership: an SRE team's journey](https://www.conf42.com/Site_Reliability_Engineering_2020_Nikolaus_Rath_application_product_ownership)
+
+By Nikolaus Rath.
+
+- Supporting individual services stopped scaling for a Google ads SRE team of 40 people with around 200 binaries, because product reliability ended up limited by the services SRE did not support.
+- Critical user interactions, measured in the browser and reported back to the server, let SLOs track product features rather than individual services.
+- With CUI-based alerting, a page reads like publishers cannot preview video ads with the error budget gone in 78 minutes, so user impact is clear immediately.
+- Developers own and run their services, while SRE acts as a production doctor: second line of defense, time-limited engagements, tooling and a production skills curriculum.
+- Architecture diagrams generated from RPC traces per CUI, with intersections across failing CUIs, plus a production CI that checks services against best practices, show where to focus.
+
+### [SREs love Chaos Engineering](https://www.conf42.com/Site_Reliability_Engineering_2020_Mikolaj_Pawlikowski_sre_chaos_engineering)
+
+By Mikolaj Pawlikowski.
+
+- Chaos engineering is not randomly breaking production: it is controlled experimentation that injects expected failures to verify a hypothesis about how the system behaves.
+- Chaos engineering applies to any system, from a single process with blocked system calls to JVM bytecode injection, Docker containers and Kubernetes clusters.
+- Using Pumba to add 100 ms of network delay to the MySQL container behind a Ghost blog raised response time from about 50 ms to about 500 ms, because each page makes several database calls.
+- PowerfulSeal lets you describe chaos scenarios in a short YAML policy, such as asserting that no pods are outside the running state, and run them continuously in autonomous mode.
+- A PowerfulSeal scenario can verify a deployment SLO by applying a Goldpinger deployment and service, waiting 30 seconds and probing its HTTP endpoint, then cleaning up automatically.
+
+### [Building and Leading Remote Teams](https://www.conf42.com/Site_Reliability_Engineering_2020_Amber_Vanderburg_remote_teams)
+
+By Amber Vanderburg.
+
+- Identify whether a team is globally, domestically, locally or hybrid remote, since that shapes policy, leadership style and culture.
+- Recruit for the three ideal team player traits from Patrick Lencioni: humble, hungry and smart, and adapt interview questions to remote skills like written communication and cross-cultural work.
+- Show value to remote staff with the right communication, project and HR tools, separate work phones and email from personal ones, and ask the team which benefits they actually want.
+- If a topic will take more than about five to seven emails back and forth, switch to a call or video meeting to get answers faster and avoid tension building between messages.
+- Retain remote employees through clear rather than merely brief communication and growth paths that allow both vertical and horizontal moves, with timeline expectations.
+
+### [Applied Security: Crafting Secure and Resilient Distributed Systems using Chaos Engineering](https://www.conf42.com/Site_Reliability_Engineering_2020_Aaron_Rinehart_Jamie_Dicken_applied_security_resilient_distributed)
+
+By Aaron Rinehart & Jamie Dicken.
+
+- Threat modeling from architecture diagrams fails because documentation drifts from the real system; security chaos engineering learns from the running system through experiments instead.
+- Run chaos experiments when things are calm, not during incidents, so people can learn without blame and the post-mortem becomes a preparation exercise.
+- The ChaoSlingr PortSlinger experiment found that a misconfigured port change was detected and blocked by the firewall only about 60% of the time, while the cloud-native config tool caught it every time.
+- Injecting failures also tests observability: the PortSlinger alert reached the SOC, but without account metadata responders could not tell which AWS environment it came from.
+- Cardinal Health's continuous verification and validation process picks a control, sets agreed benchmarks, scripts continuous checks, shows compliance on a dashboard and files drops in the risk register.
+
+### [Machine Learning in Production: An Intro to MLOps](https://www.conf42.com/Site_Reliability_Engineering_2020_Ryan_Dawson_machine_learning_in_production)
+
+By Ryan Dawson.
+
+- MLOps differs from DevOps because models are built from data: pipelines can be triggered by new data as well as code changes, and large training data does not belong in Git.
+- Training platforms such as Kubeflow Pipelines and MLflow run parameterized experiments in parallel, so you need an automated definition of the best model before promoting it.
+- Seldon Core serves a serialized model on Kubernetes from a custom resource that points at a storage bucket URI, with traffic percentages for canaries and Prometheus metrics built in.
+- Use A/B tests, canaries or shadow deployments to roll out models, and judge them on more than one metric, since higher conversion can hide other harms.
+- Watch live data with outlier and drift detectors fed asynchronously, because models can be overconfident on outliers and a winter-trained recommender fails in summer.
+
+### [Security Chaos Engineering: Considerations for Gamedays when the Experiments are Cyberattacks](https://www.conf42.com/Site_Reliability_Engineering_2020_Yury_Nino_security_chaos_engineering_gamedays__experiments__cybera)
+
+By Yury Nino.
+
+- Cyberattacks such as NotPetya, the Equifax breach and the Twitter social engineering attack behave like black swans, and SLAs often exclude security incidents from any time commitment.
+- Red, blue and purple team exercises remain valuable, but security chaos engineering adds proactive experiments that verify security controls actually work in production.
+- Russ Miles' game day framework has before, during and after phases; adding a fourth evolve phase feeds each game day back into the vulnerability database, metrics and the next exercise.
+- For security game days, base the hypothesis on the adversary's motivations and methods, prefer adversarial teams over a single master of disaster, and add a security expert to the roles.
+- A thought experiment on losing the AWS root account owner disproved the hypothesis, because that access was tied to Active Directory and would vanish when the employee left.
+
+### [Increasing Kubernetes Resilience for an SRE](https://www.conf42.com/Site_Reliability_Engineering_2020_Uma_Mukkara_kubernetes_resilience_sre)
+
+By Uma Mukkara.
+
+- About 90% of an application's resilience on Kubernetes depends on components you do not own, such as nodes, Kubernetes services, DNS, Prometheus and Envoy, so it must be checked continuously.
+- Cloud-native chaos engineering means open source tooling, chaos APIs as CRDs, the ability to bring your own experiments, and a community hub of shared experiments.
+- LitmusChaos describes chaos as YAML custom resources: the ChaosExperiment, a ChaosEngine that binds it to an application, and a schedule, all stored in Git and deployed with Argo CD or Flux.
+- Combine Litmus experiments into Argo Workflows to run faults in sequence or in parallel across namespaces, and export chaos metrics and events to Prometheus and Grafana.
+- Start small in CI pipelines, run deeper chaos on long-running test beds and staging, then grow the number of production chaos tests step by step as trust builds.
+
+### [Tinkerbell: An Automated Bare Metal Provisioning Engine](https://www.conf42.com/Site_Reliability_Engineering_2020_Aman_Parauliya_tinkerbell_provisionning_engine)
+
+By Aman Parauliya.
+
+- Bare metal still matters for existing data centers, sensitive data such as banking records, near-zero latency, and consistent, predictable performance.
+- Network booting relies on PXE or iPXE, DHCP for addresses, TFTP for the initial in-memory file system, and optionally NFS for devices like a Raspberry Pi without reliable storage.
+- Tinkerbell is made of five microservices: Tink as the workflow engine, Boots for DHCP and iPXE, Hegel for hardware metadata, OSIE for the install environment, and PBnJ for power and boot control.
+- A Tinkerbell workflow combines a hardware record in JSON (ID, MAC, IP, netboot flags) with a template of tasks and actions, each action being a container image pulled from a private Docker registry.
+- Templates set a global timeout plus per-action timeouts, and a typical OS install runs disk wipe, disk partition, root filesystem install and a distro-specific GRUB step.
+
+### [The Innovation Ninja](https://www.conf42.com/Site_Reliability_Engineering_2020_Amber_Vanderburg_innovation_ninja)
+
+By Amber Vanderburg.
+
+- Name the type of problem first, fixing an existing system, improving one, or creating something new, because each calls for a different method such as root cause analysis or value engineering.
+- Reframing a question opens more answers: asking which two numbers make ten invites many solutions where five plus five has only one, and asking why three to five times reaches the root cause.
+- Creativity thrives with some constraints: leaders should define the what and the why, then give the team ownership of the how.
+- In brainstorming, let ideas be fully voiced before critiquing them, and use quick exercises like the 90-second circle drawing to see who generates many ideas and who adds detail.
+- Hold a proactive conversation at the start of a project about how the team will handle the conflict that will come, which normalizes conflict and gives everyone a plan.
 
 ## Conf42 Open Source Showcase 2020 (2020-06-25)
 

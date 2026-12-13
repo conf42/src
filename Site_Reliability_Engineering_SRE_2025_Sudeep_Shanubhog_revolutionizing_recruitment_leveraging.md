@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=msle7gi_E8s
 
 Unlock the future of recruitment with AI-powered systems integrated into the Microsoft ecosystem! Discover how machine learning, NLP, and automation cut hiring time by 45%, boost candidate quality by 37%, and enhance candidate satisfaction by 41%. Join us to revolutionize your hiring process!
 
+## Key takeaways
+
+- An AI recruitment pipeline can chain resume filtering, AI voice screening calls, tailored skill assessments, automated interview scheduling and offer letters.
+- NLP resume parsing understands that titles like DevOps engineer and cloud automation specialist overlap, improving resume matching accuracy by 43%.
+- AI-driven hiring reports a 45% shorter time to hire, 37% better quality of hire, 32% lower hiring cost and a 58% reduction in unconscious bias.
+- Workflow automation of emails, scheduling and status updates saves up to 25 hours per recruiter per week, especially in high-volume hiring.
+- Combine LinkedIn Talent Solutions, Microsoft Dynamics 365 HR and Azure AI services, then pilot in one department before scaling organization-wide.
+
 ## How to cite this talk
 
 Sudeep Shanubhog, "Revolutionizing Recruitment: Leveraging AI and Microsoft Ecosystem for Enhanced Talent Acquisition", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sudeep_Shanubhog_revolutionizing_recruitment_leveraging

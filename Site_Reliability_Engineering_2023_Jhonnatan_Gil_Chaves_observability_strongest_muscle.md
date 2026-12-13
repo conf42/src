@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=lbT9aA0aLBo
 
 All literature about SRE mentions about, what is the most important thing around SRE implementations and you can found in this the team or tools, it’s the greatest muscle of that, but you forget look quick how to looking in a big picture you IT components
 
+## Key takeaways
+
+- DevOps focuses on getting code to production while SRE makes sure that code works properly there, which depends on performance monitoring, alerting, debugging and troubleshooting.
+- DORA metrics, deployment frequency, lead time for changes, time to restore and change failure rate, show a team's maturity, but collecting them means tying repositories, commits and ticketing tools together.
+- Observability goes beyond APM monitoring by turning logs, metrics and traces into alerts and automated remediation, and traces require instrumenting the application, best agreed with dev and architecture teams.
+- Shared dashboards let other teams, including security, see application behaviour without needing access to the underlying infrastructure or code.
+- A local proof of concept runs cAdvisor to export Docker container metrics, Prometheus to scrape them and Grafana with imported dashboards and alert contact points such as Slack, PagerDuty or webhooks.
+
 ## How to cite this talk
 
 Jhonnatan Gil Chaves, "Observability: one of the strongest muscles for SRE", Conf42 Site Reliability Engineering 2023, May 4 2023. https://www.conf42.com/Site_Reliability_Engineering_2023_Jhonnatan_Gil_Chaves_observability_strongest_muscle

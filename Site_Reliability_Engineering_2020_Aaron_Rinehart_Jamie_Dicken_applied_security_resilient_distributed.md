@@ -10,6 +10,14 @@ Join Jamie Dicken and Aaron Rinehart to learn about how they implemented Securit
 
 In this session Jamie and Aaron will introduce a new concept known as Security Chaos Engineering and share their experiences in  applying Security Chaos Engineering to create highly secure, performant, and resilient distributed systems.
 
+## Key takeaways
+
+- Threat modeling from architecture diagrams fails because documentation drifts from the real system; security chaos engineering learns from the running system through experiments instead.
+- Run chaos experiments when things are calm, not during incidents, so people can learn without blame and the post-mortem becomes a preparation exercise.
+- The ChaoSlingr PortSlinger experiment found that a misconfigured port change was detected and blocked by the firewall only about 60% of the time, while the cloud-native config tool caught it every time.
+- Injecting failures also tests observability: the PortSlinger alert reached the SOC, but without account metadata responders could not tell which AWS environment it came from.
+- Cardinal Health's continuous verification and validation process picks a control, sets agreed benchmarks, scripts continuous checks, shows compliance on a dashboard and files drops in the risk register.
+
 ## How to cite this talk
 
 Aaron Rinehart and Jamie Dicken, "Applied Security: Crafting Secure and Resilient Distributed Systems using Chaos Engineering", Conf42 Site Reliability Engineering 2020, August 27 2020. https://www.conf42.com/Site_Reliability_Engineering_2020_Aaron_Rinehart_Jamie_Dicken_applied_security_resilient_distributed

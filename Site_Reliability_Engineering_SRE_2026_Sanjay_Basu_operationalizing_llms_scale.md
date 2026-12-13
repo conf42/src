@@ -14,6 +14,14 @@ This session explores how to operationalize LLMs across customer experience, mer
 
 Finally, the presentation addresses the operational implications of agentic LLM architectures in logistics, fulfillment centers, and last-mile delivery systems, where autonomous reasoning must be bounded by strict reliability constraints. By grounding cognitive commerce in core SRE principles—fault tolerance, resilience engineering, performance optimization, and measurable SLO governance—this talk provides a pragmatic framework for running LLM-powered platforms at scale in environments where downtime, inconsistency, or model failure directly impact operational continuity and customer confidence.
 
+## Key takeaways
+
+- LLMs break classic SRE assumptions through non-deterministic outputs, latency that scales with output length, and prompts, embeddings and context windows that change continuously.
+- Redefine SLOs for probabilistic systems around semantic accuracy against ground truth, time to first token, a hallucination rate budget and cost per inference.
+- Use a hybrid decision layer: a deterministic rule engine enforces hard business constraints, the LLM reasons within that space, and outputs are rechecked against the rules before reaching customers.
+- Handle AI-induced incidents in five stages: detect with semantic evaluation, contain by shifting traffic to the rule-based fallback, diagnose with prompt telemetry replay, roll back the prompt version, then harden.
+- Put guardrails on both sides of the model: prompt injection classifiers and named entity recognition PII scrubbing on input, and regulatory filters for alcohol, pharmacy and age-restricted products on output.
+
 ## How to cite this talk
 
 Sanjay Basu, "Operationalizing LLMs at Scale: Reliability, Resilience, and Cognitive Commerce in Grocery Retail", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Sanjay_Basu_operationalizing_llms_scale

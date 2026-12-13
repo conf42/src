@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=kjpqRKTi0dg
 
 Failures are inevitable-how your AWS architecture handles them defines its success. Learn to design resilient, fault-tolerant systems using AWS best practices, from automated failover to chaos engineering. Discover how services like Auto Scaling and DynamoDB keep your applications running
 
+## Key takeaways
+
+- Chasing 100% uptime through prevention has diminishing returns, so systems should be designed to limit blast radius, degrade gracefully and recover quickly instead.
+- Run multiple instances of services, databases and load balancers across availability zones so traffic can shift to healthy copies when one fails.
+- Isolate components like bulkheads on a ship, using separate resource pools, microservices or queues, so a profile service failure cannot take down payments.
+- Circuit breakers stop calls to a failing dependency once errors cross a threshold, and retries should use timeouts, exponential backoff and a cap to avoid retry storms.
+- Start small: pick one critical component, analyze its failure modes, add one resilience pattern and validate it with chaos engineering.
+
 ## How to cite this talk
 
 Sai Sahiti Nemalikanti, "Designing for Failure using AWS: Resilient System Architectures", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sai_Sahiti_Nemalikanti_designing_failure_using

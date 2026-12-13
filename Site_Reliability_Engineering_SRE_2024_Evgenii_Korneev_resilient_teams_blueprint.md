@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Zjht3YcdF08
 
 Learn from Eugene Korneev, CTO at MyGig, as he unravels the secrets to building resilient systems and teams. From educational platforms to cloud gaming, discover a leader's approach to SRE, blending architecture, security, and team dynamics for unbeatable system reliability.
 
+## Key takeaways
+
+- Small teams can apply SRE principles from day one: define what availability means and an SLA, set up monitoring and alerts, automate builds and deployments, and cover code with tests.
+- Restrict production access, especially to databases, to the operations team, and build service tools such as dashboards, admin panels and feature toggles so developers do not need it.
+- Run developer on-call in one-week shifts with a roster for backup, and keep the on-call person to significant alerts only, so shifts do not lead to burnout.
+- Consider a dedicated SRE role when at least three signals line up: strict availability needs, heavy load, struggling team performance, high system complexity and a budget that allows it.
+- Keep team discussion in shared chats rather than private messages, document the most complex parts of the system as part of onboarding, and hire at least one strongly experienced senior.
+
 ## How to cite this talk
 
 Evgenii Korneev, "Resilient Systems, Resilient Teams: A CTO’s Blueprint for SRE Excellence", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Evgenii_Korneev_resilient_teams_blueprint

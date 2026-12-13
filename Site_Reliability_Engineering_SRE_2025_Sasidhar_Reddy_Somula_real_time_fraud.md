@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=IxNdPmSBDYc
 
 Revolutionize your fraud defenses with lightning-fast, real-time detection powered by Advanced Machine Learning and SRE principles. Learn how to slash losses by over 50%, cut investigation times by 70%, and ensure bulletproof reliability—transforming MCCA reimbursements from risk to reward! ​​
 
+## Key takeaways
+
+- Rule-based systems and manual review catch MCCA reimbursement fraud late or not at all, because rules go stale, manual work does not scale and data sits in silos.
+- Computer vision on medical documents, pattern analysis of claim histories and transformer models reading claim narratives improved fraud detection accuracy by 23%.
+- Streaming claims through Kafka and Flink screens them in real time before payment, shifting fraud prevention from post-payment recovery to proactive intervention.
+- Federated learning lets insurers and regulators train shared models without exchanging raw data, reaching 85-90% of centralized accuracy while keeping data in its jurisdiction.
+- Pilots cut fraudulent payouts by about 50% and manual review by 70%, and rollout should start with high-risk claim types, keep human review of model decisions and scale gradually.
+
 ## How to cite this talk
 
 Sasidhar Reddy Somula, "Real-Time Fraud Prevention at Scale: SRE + Advanced ML for MCCA Reimbursement Protection ​​", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sasidhar_Reddy_Somula_real_time_fraud

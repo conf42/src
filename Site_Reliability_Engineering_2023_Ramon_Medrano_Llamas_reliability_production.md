@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=IgVj74_bNKQ
 
 We'll use an example application to describe how to define SLIs and SLOs, including an overview of architecture, a how-to for developing SLOs, and suggestions for implementing SLOs. We-ll also focus on how to identify CUJs and recommendations for implementing metrics to use as SLI and SLO targets.
 
+## Key takeaways
+
+- Start building SLOs by listing critical user journeys from the user's point of view and ordering them by business impact, such as checkout, then add to cart, then browsing the catalog.
+- Pick the SLI type to fit the workload: availability, latency and quality for transactional services; freshness, coverage and throughput for data pipelines; throughput and query latency for storage.
+- In the Hipster Shop example, the checkout availability SLI is the share of valid checkout requests served without 5xx errors, measured at the frontend through the Istio service mesh.
+- Each extra nine cuts the error budget by ten and multiplies operational complexity and cost roughly tenfold, so put product, developers and SREs in one room and price each target.
+- Once an SLI and SLO exist, alerting is simple: fire when the SLI stays below the SLO for a window, and use shorter windows for higher SLOs.
+
 ## How to cite this talk
 
 Ramon Medrano Llamas, "Measuring Reliability in Production", Conf42 Site Reliability Engineering 2023, May 4 2023. https://www.conf42.com/Site_Reliability_Engineering_2023_Ramon_Medrano_Llamas_reliability_production

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=eY6NguDGuo0
 
 SREs main task is to keep the operations up and running. An SRE dealing with Kubernetes has many challenges to keep resilience is at the desired level and improving over time. In this talk we will go through techniques to measure and improve resilience of Kubernetes platforms in a Cloud-Native way.
 
+## Key takeaways
+
+- About 90% of an application's resilience on Kubernetes depends on components you do not own, such as nodes, Kubernetes services, DNS, Prometheus and Envoy, so it must be checked continuously.
+- Cloud-native chaos engineering means open source tooling, chaos APIs as CRDs, the ability to bring your own experiments, and a community hub of shared experiments.
+- LitmusChaos describes chaos as YAML custom resources: the ChaosExperiment, a ChaosEngine that binds it to an application, and a schedule, all stored in Git and deployed with Argo CD or Flux.
+- Combine Litmus experiments into Argo Workflows to run faults in sequence or in parallel across namespaces, and export chaos metrics and events to Prometheus and Grafana.
+- Start small in CI pipelines, run deeper chaos on long-running test beds and staging, then grow the number of production chaos tests step by step as trust builds.
+
 ## How to cite this talk
 
 Uma Mukkara, "Increasing Kubernetes Resilience for an SRE", Conf42 Site Reliability Engineering 2020, August 27 2020. https://www.conf42.com/Site_Reliability_Engineering_2020_Uma_Mukkara_kubernetes_resilience_sre

@@ -10,6 +10,14 @@ Planet needs action, your IT holds the key!
 
 SRE can define, monitor, and enforce Carbon budgets and push IT teams to cut emissions, save cash, and avoid greenwashing traps.
 
+## Key takeaways
+
+- The IT industry emits about 3 to 5% of global greenhouse gases, more than aviation, and could reach 14% by 2040, while EU rules such as Fit for 55 and CSRD push companies to report and cut emissions.
+- The Green Software Foundation's Software Carbon Intensity combines energy used, grid carbon intensity and embodied hardware carbon per functional unit such as an API call.
+- Add SCI as a fifth golden signal next to latency, traffic, errors and saturation, so SREs can set carbon objectives and budgets and reduce emissions as systematically as they improve reliability.
+- Open source tools like Kepler, which exports Kubernetes energy data to Prometheus, and Scaphandre for bare metal make energy consumption measurable in near real time.
+- Removing infrastructure waste, such as zombie resources, oversized requests, unused test environments and unneeded high availability, can cut emissions by at least 50%, and keeping servers longer reduces embodied carbon.
+
 ## How to cite this talk
 
 Pini Reznik, "From Error Budgets to Carbon Budgets: Empowering SREs for Eco-Efficiency", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Pini_Reznik_error_carbon_empowering

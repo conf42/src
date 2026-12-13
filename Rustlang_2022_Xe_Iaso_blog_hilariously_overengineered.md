@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=6m6FUsi4kGc
 
 Blog engines are a fantastic opportunity for self-expression and overengineering things. This is the story of my blog engine through the years as I have made it faster and faster. I currently serve pages so fast that timing how long it took ended up taking longer than serving the pages in the first place.  In this talk, I will go over how and why my blog engine in Rust is so fast and what you can learn from it to make your web applications even faster.
 
+## Key takeaways
+
+- Posts are written in Markdown with YAML front matter, parsed with comrak, and custom HTML elements are expanded into templates with lol_html for things Markdown cannot express.
+- Templates compiled to Rust functions render pages from RAM, which beat nginx, Apache, Axum, warp and Go static file servers in benchmarks, short of a 200 MB precompiled Go binary.
+- A linear lookup over a list of nearly 300 posts is effectively constant time because traffic overwhelmingly hits the most recent post, so the naive design is fine in practice.
+- At startup Tokio spreads loading every post from disk across all CPU cores, up to twelve times faster than loading iteratively, which also keeps the site stateless and easy to move.
+- A separate small service handles state such as webmentions and syndicating new posts to Twitter and Mastodon, while the blog itself runs on NixOS behind nginx on a Unix socket.
+
 ## How to cite this talk
 
 Xe Iaso, "My Blog is Hilariously Overengineered to the Point People Think it's a Static Site", Conf42 Rustlang 2022, September 1 2022. https://www.conf42.com/Rustlang_2022_Xe_Iaso_blog_hilariously_overengineered

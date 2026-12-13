@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ImMph1w04ho
 
 When diagnosing an illness, a team of doctors will iteratively catalog symptoms, possible explanations, and a plan of action. If your team needs to troubleshoot software failures, this simple diagnostic framework can move mountains.
 
+## Key takeaways
+
+- Clinical troubleshooting runs incident diagnosis from one shared doc with three columns: symptoms, hypotheses and actions, so everyone joining the call sees the plan without interrupting the responders.
+- Write symptoms as objective, quantitative facts with no supposition, such as throughput dropping about 40% at 8:41 UTC, and keep guesses about causes in the hypothesis column.
+- Good hypotheses explain one or more symptoms and are falsifiable; the work is about ruling hypotheses out, not proving them.
+- Prefer rule-out actions and diagnostic interventions, like clearing a cache, which either fix the problem or eliminate a hypothesis; research actions such as reading a README feed new symptoms and ideas.
+- Assemble a troubleshooting group with diverse roles, including support or solutions engineers, because more perspectives generate a wider range of hypotheses.
+
 ## How to cite this talk
 
 Dan Slimmon, "Clinical troubleshooting: diagnose production issues with scientific precision", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Dan_Slimmon_clinical_troubleshooting_diagnose

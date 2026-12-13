@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Au73jDVCoNg
 
 Learn how to deploy and scale Machine Learning models to 2 Million+ requests/day using MLOps best practices. In this talk, you'll learn how to go from data preparation to deployment to scaling ML models that can run at large scale - all without breaking the bank.
 
+## Key takeaways
+
+- MLOps applies DevOps to data science: build, version, deploy and monitor models, adding continuous testing and training to CI/CD as the feedback loop.
+- The eKYC APIs for face matching, liveness and OCR used a cloud-agnostic stack of RabbitMQ, Redis, Postgres, S3, GCS or MinIO and HashiCorp Nomad, so the same code ran on any cloud or on premises.
+- A simple autoscaler predicted the needed GPU workers every 20 minutes with linear regression on request growth, pre-scaled before stores opened, notified Slack and allowed manual overrides.
+- Running four workers per GPU through Nomad's raw_exec driver with Docker Compose raised GPU utilization from about 20% to 80% and cut GPU cost roughly fourfold.
+- A latency spike to 25 seconds came not from the ML workers but from only five goroutines consuming RabbitMQ results in the API; raising them to 30 restored sub-3-second p95 latency.
+
 ## How to cite this talk
 
 Chinmay Naik, "From DevOps to MLOps: Scaling Machine Learning Models to 2 Million+ Requests per Day", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Chinmay_Naik_devops_mlops_scaling

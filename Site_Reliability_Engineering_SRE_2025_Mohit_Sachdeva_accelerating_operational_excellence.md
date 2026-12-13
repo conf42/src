@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=CaX7XlddV1I
 
 Unlock the power of Intelligent Automation and BPM to revolutionize your operations Learn how integrating  AI, ML, and SRE principles can drive efficiency, boost customer satisfaction, and future-proof your business. Don’t miss out on the future of digital transformation and competitive advantage
 
+## Key takeaways
+
+- Deloitte research cited shows 73% of organizations have started an intelligent automation journey, with an average ROI time of about 11 months.
+- Combining intelligent automation with BPM can cut process cycle times by up to 90% and free around 30% of employee time spent on repetitive tasks.
+- Pick processes to automate by business value rather than technical ease, starting with finance, HR or tax, and use a formal selection framework.
+- Governance matters: 69% of high-performing organizations run an automation center of excellence that balances central standards with local execution.
+- Change management is foundational: involve teams early, be transparent about role impacts, invest in reskilling, and redesign workflows for humans and machines together.
+
 ## How to cite this talk
 
 Mohit Sachdeva, "Accelerating Operational Excellence: Integrating Automation, BPM, and SRE for Digital Enterprise", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Mohit_Sachdeva_accelerating_operational_excellence

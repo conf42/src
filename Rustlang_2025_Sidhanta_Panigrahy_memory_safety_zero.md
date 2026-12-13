@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=e_jm2WikexM
 
 Fortune 500 secret: Rust powers AI agents processing 50M+ interactions with ZERO memory leaks! Watch live demos of Tokio-based systems delivering 40% faster enterprise transformation. Walk away with production templates that eliminate the crashes plaguing Python/Go AI deployments.
 
+## Key takeaways
+
+- Monolithic AI platforms create a single point of failure, and garbage-collected runtimes add unpredictable latency spikes, which a distributed Rust multi-agent design avoids.
+- The architecture has four agent layers: perception for ingestion and normalization, cognitive for inference and decisions, action for executing business logic, and coordination for orchestrating workflows.
+- A Tokio-based async runtime ran 250% more concurrent agents than equivalent Python or Go, with no memory leaks across more than 50 million agent interactions.
+- Static dispatch through custom traits gives zero-overhead agent polymorphism, while PyO3 and WebAssembly bindings connect Rust agents to legacy systems.
+- A manufacturer's quality control system rebuilt as 22 Rust agents cut inspection time by 43% and stayed under 50 ms latency at three times normal load, after a roughly 20-week rollout.
+
 ## How to cite this talk
 
 Sidhanta Panigrahy, "Building High-Performance Multi-Agentic AI Systems in Rust: 40% Faster Enterprise Transformation with Memory Safety Guarantees", Conf42 Rustlang 2025, August 21 2025. https://www.conf42.com/Rustlang_2025_Sidhanta_Panigrahy_memory_safety_zero

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=LTMRLjQ_q_A
 
 Discover how AutoML transforms SRE by converting system data into predictive reliability insights—no data science expertise needed. Learn how enterprises slash MTTR, eliminate false positives, and prevent outages with practical AutoML strategies you can implement immediately.
 
+## Key takeaways
+
+- AutoML lets SRE teams build failure prediction, root cause correlation, capacity forecasting and alert tuning models without deep data science expertise.
+- AutoML automates feature engineering, model selection, training and tuning, then ranks candidate models by accuracy within a given time or cost budget.
+- Automated alert tuning classifies alerts as true or false so engineers only see meaningful ones, and self-healing rules can restart services when thresholds are hit.
+- Adoption reported 68% faster mean time to detection, 42 to 48% faster resolution and about 91% alert accuracy.
+- Start with a pilot on non-critical systems, compare AutoML results side by side with manual analysis, and add data validation pipelines to fix inconsistent monitoring data.
+
 ## How to cite this talk
 
 Swapna Anugu, "Reliability at Scale: How AutoML is Transforming Enterprise SRE Practices", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Swapna_Anugu_reliability_scale_how

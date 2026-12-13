@@ -15,6 +15,14 @@ Finally, we will look at some of the real-world applications of Rust. Rust is us
 
 By the end of this talk, you will have a good understanding of the key features of Rust and how they can be used to build safe, fast, and reliable software. You will also be familiar with some of the real-world applications of Rust.
 
+## Key takeaways
+
+- Rust avoids both manual deallocation bugs and garbage collector pauses: each value has one owner and is dropped automatically when that owner goes out of scope.
+- Passing a reference instead of moving a value lets a function borrow data without dropping it, so the caller can keep using it after the call.
+- Shared and mutable references make intent visible in function signatures, so the compiler rejects modifying data through a non-mutable borrow, unlike runtime tricks such as Object.freeze in TypeScript.
+- To share one value across several threads, wrap it in Arc and move a separate clone into each thread instead of moving the original into the first thread.
+- Rust iterators are zero-cost abstractions that match or beat hand-written loops, and the inline attribute and const values enable inlining and constant propagation at compile time.
+
 ## How to cite this talk
 
 David Oyinbo, "Unlocking the Power of Rust: Building Safe and Fast Software for the Future", Conf42 Rustlang 2023, August 24 2023. https://www.conf42.com/Rustlang_2023_David_Oyinbo_building_safe_fast_software_future

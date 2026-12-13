@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=AGYd8ZU6Ja8
 
 Cloud databases drive robotics and automation. Learn how to optimize Oracle & SQL Server with AWS & Azure tools improving performance, scalability, and efficiency while preparing for serverless and AI-driven futures.
 
+## Key takeaways
+
+- Combine traditional tuning tools such as Oracle AWR reports and SQL Server Query Store with cloud-native ones like AWS Performance Insights and Azure's machine-learning based automatic tuning.
+- Keep execution plans stable by capturing and enforcing known-good plans with Oracle SQL Plan Management and Query Store plan forcing, preventing performance regressions.
+- Range, hash or list partitioning targets specific data sets and shortens maintenance windows, while Oracle Resource Manager and SQL Server Resource Governor reserve CPU, memory and sessions for critical workloads.
+- Compare AWS and Azure with standardized benchmarks on KPIs like query response time and transactions per second before deciding where each workload runs.
+- Control cloud database spend by right-sizing instances, committing to reserved capacity, optimizing storage and setting monitoring alerts, and treat optimization as a continuous process.
+
 ## How to cite this talk
 
 Adithya Sirimalla, "Optimizing Oracle & SQL Server in the Cloud: A Practical Framework for High-Performance Database Management on AWS & Azure", Conf42 Robotics 2025, November 20 2025. https://www.conf42.com/Robotics_2025_Adithya_Sirimalla_oracle_azure_cloud

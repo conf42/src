@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=sQgy-bZQOWE
 
 Learn how to shift from reactive monitoring to proactive prediction. Dive into the world of anomaly detection and find signals hidden in your data before they become outages.
 
+## Key takeaways
+
+- Statistical methods such as the Z-score (deviation from the mean) and MAD (deviation from the median), plus moving averages and exponential smoothing, flag outliers like a 500 ms spike against a 100 ms average.
+- Anomalies come in three kinds: point anomalies, contextual anomalies like a CPU spike at 3 AM, and collective anomalies like latency creeping up across services.
+- An overlay AIOps model runs AI alongside existing monitoring and alerting, an easier first step than replacing tools with platforms that have AI built in.
+- Detectors must handle seasonality, noisy data and a shifting baseline, so models need continuous retraining as normal behavior changes.
+- Start with one high-value pain point such as alert fatigue, build clean metric pipelines first, then expand along a roadmap.
+
 ## How to cite this talk
 
 Gaurav Mittal, "Beyond SLOs: Proactive Failure Prediction Through Anomaly Detection", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Gaurav_Mittal_slos_failute_prediction

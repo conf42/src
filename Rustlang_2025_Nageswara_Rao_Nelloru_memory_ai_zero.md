@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Ek_cKBF771w
 
 See how Rust powers $350B in financial claims with 85% faster processing, sub-90ms response times, and 99.91% uptime. Discover memory-safe APIs handling 26M daily requests, zero-cost abstractions eliminating GC pauses, and fearless concurrency patterns transforming fintech
 
+## Key takeaways
+
+- Rust-based claims processing across insurers cut processing time by 85%, served 26 million daily requests at around 90 ms and lowered infrastructure costs by 40%.
+- A fraud check analyzing 140 data points per claim used Tokio to evaluate signals concurrently with zero-copy deserialization and custom memory pools, finishing 99.96% of checks under 80 ms.
+- Removing garbage collection pauses eliminated the latency spikes that caused transaction timeouts at peak, while the type system prevents data races without coarse locks.
+- Adopt Rust incrementally: replace hot spots such as fraud detection or payments with microservices, put a Rust API gateway in front, or expose Rust to Java through FFI.
+- Tokio, OpenTelemetry tracing and memory-safe TLS libraries cover the async runtime, monitoring and in-transit security needs of production financial APIs.
+
 ## How to cite this talk
 
 Nageswara Rao Nelloru, "Building High-Performance Financial APIs with Rust: Claims Management at Scale", Conf42 Rustlang 2025, August 21 2025. https://www.conf42.com/Rustlang_2025_Nageswara_Rao_Nelloru_memory_ai_zero

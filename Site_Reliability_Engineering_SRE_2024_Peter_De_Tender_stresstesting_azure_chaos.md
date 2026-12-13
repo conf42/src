@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ZjNN4av54e8
 
 Azure Chaos Studio allows organizations to run disaster exercises and stress-test their environments for outages and learn from it. This session will guide you through the concepts, using an action-packed demo scenario to blow you out of your seat.
 
+## Key takeaways
+
+- Chaos engineering means experimenting on a system to build confidence it can withstand turbulent conditions such as CPU pressure, unplanned load or outages, and it dates back to Netflix's move to the cloud in 2008.
+- Azure Chaos Studio supports service-direct faults that need no agent, such as Cosmos DB region failover or NSG and Key Vault faults, and agent-based faults for Windows and Linux VMs.
+- A chaos experiment is a standalone Azure resource made of sequential steps, parallel branches and actions, so it can be deployed with ARM templates or Bicep.
+- To run an experiment, register the Chaos resource provider, enable targets, give Chaos Studio a managed identity, and grant the experiment Reader access on each target resource.
+- AKS faults use Chaos Mesh definitions translated from YAML to JSON, for example killing and restarting pods, while effects like a 99% CPU load are verified in Azure Monitor and Log Analytics.
+
 ## How to cite this talk
 
 Peter De Tender, "Stress-testing Azure Resources using Chaos Studio", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Peter_De_Tender_stresstesting_azure_chaos

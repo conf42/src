@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Nnkh0UuVmWs
 
 Discover how Agentic AI transforms brittle enterprise integrations into self-healing systems. Learn how AI-orchestrated networks detect failures before they cascade, slashing recovery times while maintaining near-perfect uptime. The future of resilient integration is here—and it's autonomous.
 
+## Key takeaways
+
+- Agentic integration uses non-overlapping specialist agents for validation, translation, monitoring, connectors and security, coordinated by an AI orchestrator that builds each workflow.
+- A customer service agent takes partner requirements in natural language and splits them into tasks the orchestrator assigns to specialist agents over the B2B, ERP and CRM layers.
+- Self-healing pairs anomaly detection, including agent hallucinations, with automated root cause analysis and remediation, logging each fix to a knowledge base.
+- Federated learning and encryption keep sensitive data in secure environments, helping meet HIPAA and data privacy rules when adding AI agents.
+- Roll agents out in phases, starting with one agent on non-sensitive data, rather than a big-bang change, especially around legacy systems without APIs.
+
 ## How to cite this talk
 
 Balaprabunath Coimbatore Ramalingam, "From Reactive to Resilient: How Agentic AI is Transforming Enterprise Integration Systems", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Balaprabunath_Coimbatore_Ramalingam_reactive_resilient_how

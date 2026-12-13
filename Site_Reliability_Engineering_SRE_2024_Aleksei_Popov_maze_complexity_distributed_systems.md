@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=hm9Yt_dQ5jo
 
 An overview of strategies for tackling complexity while building and evolving architecture in distributed systems by Aleksei Popov from Stenn International Ltd. We will examine the core principles and practical aspects of establishing reliable and scalable systems, based on practices driven by system engineering, cybernetics, and SRE.
 
+## Key takeaways
+
+- Retries handle unreliable networks only when paired with idempotency keys, so a request processed twice because its response was lost does not create duplicate orders or payments.
+- Prevent lost updates with snapshot isolation in ACID databases or compare-and-set in NoSQL stores such as Cassandra lightweight transactions, and use fencing tokens with leases to survive GC pauses.
+- Avoid the dual write problem of saving to a database and publishing to Kafka by writing events to a transactional outbox table in the same transaction and relaying them with at-least-once delivery.
+- Under the CAP theorem, network partitions force a choice between consistency and availability, and consensus algorithms like Raft elect a new leader when followers stop receiving heartbeats.
+- Control growing complexity with distributed tracing in tools like Jaeger, orchestration over choreography, clear service types and domain macro APIs, and track measures like cyclomatic complexity and time to train new engineers.
+
 ## How to cite this talk
 
 Aleksei Popov, "Mastering the Maze: Practical Strategies for Navigating Complexity in Distributed Systems", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Aleksei_Popov_maze_complexity_distributed_systems

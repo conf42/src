@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=wdp1PSunTiw
 
 The internet of things (IoT) covers billions of interconnected devices reachable through the internet from any location and device. Too often, “reachable” can include unauthorized entities as well as intended users.
 
+## Key takeaways
+
+- Following NIST and NCSC zero trust guidance, grant no implicit trust based on network location or device ownership, assume every device and network is hostile, and authenticate and authorize every request instead of caching approvals.
+- Decouple ingestion from processing by separating the data plane from the control plane, so a compromised device can be locked out of the cloud while it keeps working offline.
+- Start IoT policies with least privilege rather than wildcard actions, protect device credentials with a hardware or software TPM, and never share one certificate across devices.
+- Move chatty or compromised devices into a quarantine thing group with a deny-all policy, then use secure tunneling over MQTT to inspect them or restore firmware.
+- AWS IoT Device Defender ML Detect needs 25,000 data points before its model activates, so run a rule-based security profile alongside it until then, plus scheduled audits against its 14 best-practice checks.
+
 ## How to cite this talk
 
 Syed Rehan, "Zero Trust Security with IoT", Conf42 Web 3.0 2022, December 15 2022. https://www.conf42.com/Web_30_2022_Syed_Rehan_zero_trust_security_iot

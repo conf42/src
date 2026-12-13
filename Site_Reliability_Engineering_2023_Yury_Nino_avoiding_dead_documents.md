@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=upRhNddddbA
 
 SRE teams can prevent the decay of processes by creating high-quality documentation, but the most important keeping them updated. In this talk I am going to describe the various types of documents SREs create during the life cycle of the services and how they could keep updated automatically.
 
+## Key takeaways
+
+- In the Stack Overflow 2022 developer survey, technical documentation was the top resource for learning to code yet ranked as the number two challenge developers face.
+- Production readiness review documents should cover architecture and dependencies, capacity planning, failure modes, manual processes to automate and partners who depend on the service.
+- Core documents for running a service are service overviews kept current as dependencies change, playbooks with verification, troubleshooting and escalation per alert, postmortems, policies and SLAs.
+- SRE teams also need a team charter, on-call training checklists and role-play exercises like Wheel of Misfortune, which test whether engineers can find and use the documentation during an incident.
+- Keep documents alive with a centralized repository, templates, success metrics and help from technical writers, and require doc updates in code review whenever a change alters how people must behave.
+
 ## How to cite this talk
 
 Yury Nino, "Avoiding the death of SRE documents that matter", Conf42 Site Reliability Engineering 2023, May 4 2023. https://www.conf42.com/Site_Reliability_Engineering_2023_Yury_Nino_avoiding_dead_documents

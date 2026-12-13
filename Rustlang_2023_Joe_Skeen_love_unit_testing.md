@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=-fDIPnG6xJc
 
 Most developers I have worked with throughout my career have two things in common. First, they agree unit testing is important. Second, they HATE unit testing or even fear it. What is it really for? How can we make it a pleasure, not a pain? It's a lot easier than you think!
 
+## Key takeaways
+
+- Invest most in unit tests: they isolate one component, only change when that component's requirements change, and so cost less to maintain than integration or end-to-end tests.
+- Start by writing use cases as plain sentences, optionally in given-when-then form, which exposes missing scenarios and edge cases to discuss with stakeholders before coding.
+- Treat test code with the same care as production code, and aim to cover every use case rather than an arbitrary coverage target; full use case coverage brings near 100% coverage anyway.
+- Structure every test as arrange, act, assert, and in Rust mirror nested use cases with nested test modules that share arrange and action functions, so test names read like sentences.
+- Avoid overtesting by writing one test per class of input, such as empty, small, very large and Unicode strings, instead of many near-identical cases.
+
 ## How to cite this talk
 
 Joe Skeen, "Fall in LOVE with Unit Testing!", Conf42 Rustlang 2023, August 24 2023. https://www.conf42.com/Rustlang_2023_Joe_Skeen_love_unit_testing

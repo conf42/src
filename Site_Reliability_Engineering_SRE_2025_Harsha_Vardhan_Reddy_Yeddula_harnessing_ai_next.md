@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Cx3nH_oc5hE
 
 Unlock the future of insurance underwriting with AI! Machine learning, NLP, and computer vision are driving faster, more accurate risk assessments, reducing costs, and improving customer satisfaction. AI is reshaping the industry, enhancing fraud detection, and creating personalized products!
 
+## Key takeaways
+
+- AI underwriting systems analyze over 200 data points per application in real time, against 40 to 50 in traditional underwriting.
+- Gradient boosting reached about 90% precision in risk classification, while logistic regression keeps about 78% accuracy with full transparency for regulators.
+- BERT models trained on insurance documents analyze a 25-page policy in about 20 seconds instead of 52 minutes, and entity recognition reaches about 94% accuracy.
+- Graph neural networks improved fraud detection while cutting false positives by 62%, and autoencoders spot unknown anomalous claim patterns.
+- Computer vision with YOLOv5 and CNN damage models cut property assessment from about 50 minutes to 8.5 minutes per property.
+
 ## How to cite this talk
 
 Harsha Vardhan Reddy Yeddula, "Harnessing AI for Next-Gen Underwriting in Insurance: Boosting Efficiency, Precision, and Innovation", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Harsha_Vardhan_Reddy_Yeddula_harnessing_ai_next

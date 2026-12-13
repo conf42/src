@@ -16,6 +16,14 @@ The session also explores human-in-the-loop controls as reliability mechanisms, 
 
 Attendees will leave with a pragmatic framework for operating agentic automation in high-stakes environments, equipped with concrete patterns that help SRE teams balance autonomy with control, contain failure modes, and build systems that can be trusted under real production pressure.
 
+## Key takeaways
+
+- Give agents maximum reasoning freedom but strict execution boundaries: every proposed action passes guardrails and a policy engine and reaches enterprise systems only through secure tool APIs.
+- Traditional automation assumes deterministic, predefined workflows, so plugging probabilistic agents that plan dynamically and discover tools into RPA-style architectures causes reliability problems.
+- Validate agent output with structured JSON checked by Pydantic, business-rule checks such as invoice line items summing to the total, and an LLM-as-a-judge evaluation step.
+- Treat agents like employees with least-privilege identities: managed identities, session-scoped and time-bound credentials, and fine-grained policies in Open Policy Agent.
+- Require human approval before irreversible actions using interrupt-and-resume checkpoints in LangGraph or Temporal, and log every step with OpenTelemetry-based tracing and offline evals.
+
 ## How to cite this talk
 
 Ajay Athitya Ramanathan, "Autonomy with Guardrails: Operating Agentic Automation in High-Risk Production Systems", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Ajay_Athitya_Ramanathan_autonomy_guardrails_operating

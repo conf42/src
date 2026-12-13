@@ -12,6 +12,14 @@ OPA is an open source general-purpose policy engine that is especially adept at 
 
 Implementing policy can be challenging, but it doesn’t have to be. OPA comes paired with a purpose-built dedicated policy language called Rego. This talk will show how to get started by deploying an OPA into your CI/CD pipeline and writing your first Rego policies to secure some of the primary AWS resources we use every day.
 
+## Key takeaways
+
+- Run terraform apply from a CI/CD pipeline that follows GitOps practices: Git as the single source of truth, declarative HCL, versioned changes through pull requests and no manual changes.
+- Authorization should guard against unintentional changes too, such as deleting all tags or creating 1000 containers instead of 100 because of a typo, not only malicious actors.
+- Open Policy Agent decouples policy from services: it takes a JSON query and returns JSON, and its declarative Rego policies can be versioned and rolled out separately from infrastructure.
+- A Rego blast radius policy weights deletes at 10, creates at 2 and modifies at 1 against a limit of 30, so creating 16 EC2 instances scores 32 and fails while three instances score 6 and pass.
+- In GitHub Actions, convert the binary Terraform plan to JSON and evaluate it with OPA; engineers can run the same opa eval locally before submitting changes.
+
 ## How to cite this talk
 
 Peter ONeill, "Terraform apply secured by Open Policy Agent", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Peter_ONeill_terraform_apply_secured_open_policy_agent

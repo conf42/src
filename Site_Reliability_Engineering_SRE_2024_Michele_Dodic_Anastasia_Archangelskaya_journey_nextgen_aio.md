@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=qMxcF6-W5Vo
 
 Dive deep into the journey to Next-Gen AIOps! Beginning with foundational steps, such as observability, we progress to advanced AI-driven problem-solving powered by eBPF and GenAI, aiming to shift the paradigm from reactive to predictive and beyond to zero-touch-operations.
 
+## Key takeaways
+
+- The AIOps journey runs from reactive monitoring to observability with metrics, logs and traces, then full-stack contextual and predictive observability, and finally zero-touch operations where systems heal themselves.
+- Organisations sit at different maturity stages and not every team needs full automation, so assess where you are before choosing the next step.
+- eBPF runs sandboxed, event-driven programs in the kernel without changing kernel source or rebooting, giving node-wide visibility into what happens inside containers.
+- AI fed with context-aware eBPF and topology data can detect an unstable production environment and automatically block new deployments until it recovers.
+- A GitLab DevSecOps pipeline demo used Cilium Tetragon in a honeypot to catch exposure of /etc/passwd, fed the events to a GenAI copilot for remediation advice, and showed the results in a Dynatrace dashboard.
+
 ## How to cite this talk
 
 Michele Dodic and Anastasia Archangelskaya, "Journey to Next-Gen AIOps Powered by eBPF and GenAI", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Michele_Dodic_Anastasia_Archangelskaya_journey_nextgen_aio

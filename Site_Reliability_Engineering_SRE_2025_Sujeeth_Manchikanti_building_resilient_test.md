@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=mCGCrUDcERQ
 
 Unlock the future of test automation with the Universal Automation Framework (UAF)! A tool-agnostic, scalable solution that tackles software testing challenges, reduces costs, and boosts productivity. Discover how UAF empowers SRE teams to speed up delivery and ensure reliability!
 
+## Key takeaways
+
+- Testing takes 30 to 35% of project cost, and tool fragmentation plus maintenance of ever-growing test code leaves automation suites partly broken at release time.
+- The Universal Automation Framework keeps one tool-agnostic architecture: a standalone object repository generates a virtual application model of the UI.
+- Manual testers enter steps and data into the virtual application, reusing common flows as routines, and the framework generates keyword-driven data sheets that drive any tool.
+- Because automation follows the manual test case, maintenance dropped about 78%, development ran 65% faster and executable coverage rose to 82%.
+- AI fits best around a standardized testing process: generating tests from usage patterns, migrating scripts between tools and predicting failure points from reports.
+
 ## How to cite this talk
 
 Sujeeth Manchikanti, "Building Resilient Test Automation: A Universal Framework for SRE Success", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sujeeth_Manchikanti_building_resilient_test

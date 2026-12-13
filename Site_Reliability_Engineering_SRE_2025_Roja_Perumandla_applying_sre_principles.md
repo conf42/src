@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ppb9QdfbvJ0
 
 Supercharge healthcare with SRE principles for Social Determinants of Health! Harness data, automate workflows, and drive impactful outcomes. Discover proven tactics to cut ER visits, boost care coordination, and bridge health equity gaps—revolutionize your approach now! ​​
 
+## Key takeaways
+
+- Standardized SDOH screening with a Core Five questionnaire covers food insecurity, housing instability, transportation, utilities and interpersonal safety, with high-risk patients screened quarterly.
+- Embedding SDOH screening in the EHR at annual wellness visits, care transitions and chronic disease follow-ups raised screening completion to 86% and cut emergency visits by 28%.
+- Adding social workers and community health workers to clinical teams, with clear roles and protocols, brought about 75% participation in recommended interventions.
+- Structured SDOH data using LOINC, SNOMED and ICD-10 codes plus FHIR-based APIs makes social needs data interoperable between health systems and community organizations.
+- A phased roadmap runs program design in months 1-3, infrastructure in months 4-6, a pilot in months 7-9, then scale-out with advanced analytics and sustainable funding.
+
 ## How to cite this talk
 
 Roja Perumandla, "Applying SRE Principles to SDOH: Building Resilient, Equitable Healthcare Systems", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Roja_Perumandla_applying_sre_principles

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=bWedF6CLCaQ
 
 Supercharge your distributed systems with Kubernetes for lightning-fast, low-latency data processing! Learn how Kubernetes' auto-scaling, fault tolerance, and seamless resource management boost performance and reliability, powering real-time applications in financial, IoT, and other critical sectors
 
+## Key takeaways
+
+- Kubernetes provides the resilience baseline: autoscaling, self-healing, rolling updates without downtime, service discovery with load balancing, affinity rules and resource limits.
+- Use LSTM models to forecast resource spikes and scale before latency creeps in, instead of waiting for CPU thresholds to trigger reactive scaling.
+- A PPO reinforcement learning model for workload placement improved cluster resource usage by 18%, while isolation forests flag anomalies such as cryptojacking or container escapes.
+- AI-driven disaster recovery generates plans from the live cluster state and orchestrates failover, keeping RTO under 15 minutes and RPO under five minutes with real-time replication.
+- Reported results include 31% lower infrastructure cost at 99.99% uptime in e-commerce and 45% fewer incidents with five-nines availability in financial services.
+
 ## How to cite this talk
 
 Nikhil Kassetty, "Ensuring High Availability and Low Latency in Distributed Systems Using Kubernetes", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Nikhil_Kassetty_ensuring_high_availability

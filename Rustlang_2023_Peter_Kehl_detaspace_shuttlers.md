@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=2CCPeb71KUY
 A brief overview of features and differences/specialization of Deta.Space and Shuttle.rs. Those are web application platforms that support Rust.
 Both have their strengths, audience and purpose. Let's explore them.
 
+## Key takeaways
+
+- Deta.Space configures apps through a YAML Spacefile and needs no special crates, but Rust support is new, so building for the statically linked musl target avoids glibc problems.
+- Shuttle.rs integrates through its own crates and a shuttle_runtime::main attribute macro for Axum or Actix Web, which pins dependency versions and can pull in 300 to 600 crates, slowing builds.
+- Deta.Space supports private single-user apps, unpublished test versions, cron-like actions down to one minute, easy forking of isolated instances, and meshes of up to five micros in different languages.
+- Shuttle.rs suits background and long-running tasks and Discord bots, and offers Postgres, MySQL, MariaDB, MongoDB, a key-value store and Turso, while Deta.Space provides its own NoSQL and file storage.
+- Limits differ sharply: Deta.Space allows about 250 MB of memory per micro and 20 second executions, while Shuttle.rs allows up to 6 GB per container but only four threads per project.
+
 ## How to cite this talk
 
 Peter Kehl, "Deta.Space and Shuttle.rs", Conf42 Rustlang 2023, August 24 2023. https://www.conf42.com/Rustlang_2023_Peter_Kehl_detaspace_shuttlers

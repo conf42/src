@@ -10,6 +10,14 @@ Maintaining your whole infrastructure using Terraform and reusable modules makes
 
 However what if you could offload the execution of those changes to a centralised tool and just review both the code and output being submitted for review? Atlantis, Terraform Cloud or env0 can act as a PR-based feedback loop for a hosted Terraform executor to make self-service a little bit easier.
 
+## Key takeaways
+
+- Wrap common infrastructure in Terraform modules that expose only a few inputs and fix the rest, so developers can request cookie-cutter resources safely through a pull request.
+- Running Terraform from generic CI is awkward because plan and apply must run on the same commit, approvals can come hours later, and state may change in between.
+- Atlantis runs plan and apply from PR comments, posts the output back as comments and status checks, uses the VCS approval and code owner rules, and locks a project while an unapplied plan exists.
+- Terraform Cloud needs its enhanced backend and confirms applies in its own UI, while env0 targets ephemeral environments with cost limits, time-to-live and per-user environment caps.
+- A central executor moves security controls into version control and holds credentials to everything, so inject secrets with tools like Vault or external secrets and run it outside the infrastructure it manages.
+
 ## How to cite this talk
 
 Andrew Kirkpatrick, "Self-service PR-based automated Terraform", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Andrew_Kirkpatrick_selfservice_PRbased_Terraform

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=xdZhD50fCyw
 
 Discover how AI is revolutionizing SRE practices, delivering 30% better availability and 25% faster incident resolution. Learn actionable strategies for implementing AI-driven observability, predictive maintenance, and automated response that will transform your cloud-native operations today.
 
+## Key takeaways
+
+- AI shifts SRE from manual, reactive, static-threshold alerting to predictive monitoring, intelligent alert prioritization and self-healing, with reported 25% faster resolution and 30% better availability.
+- Build AI observability as a stack: comprehensive telemetry, ML-learned dynamic baselines that track seasonality, cross-service pattern recognition and context-aware dashboards.
+- Use AI to design chaos experiments around critical dependencies and run them in low-traffic windows with safety mechanisms against cascading impact.
+- NLP can document incidents, match them to past ones, extract root causes from technical discussions and update runbooks automatically.
+- In a payment platform losing about 150K dollars per hour of downtime, ML prediction cut mean time to resolution from 45 to 12 minutes.
+
 ## How to cite this talk
 
 Umamaheswarareddy Chintam, "Enhancing SRE Practices with AI: Building More Resilient Cloud-Native Platforms", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Umamaheswarareddy_Chintam_enhancing_sre_practices

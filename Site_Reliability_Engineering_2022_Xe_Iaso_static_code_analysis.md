@@ -10,6 +10,14 @@ Computer programming is a powerful field. You can tell the computer to do just a
 
 Waking up at 3 AM because of an obviously wrong bit of code is hitting a weird failure case and is causing downstream issues is a uniquely frustrating issue enough that it deserves to be categorically eliminated as much as possible. Static code analysis is an important part of reliability that will make it easier to make reliable systems because code that can't be put into production can't fail at 3 AM while you are trying to sleep.
 
+## Key takeaways
+
+- A language specification defines valid code, not correct code, so the Go compiler lets subtle bugs through that static analysis can catch before they reach production.
+- Placing defer resp.Body.Close() before checking the error from http.Get panics when the request fails; go vet flags this, and the fix is to defer the close after the error check.
+- go test runs only the go vet checks with no known false positives, so run go vet and staticcheck in CI, for example with the staticcheck GitHub Action, for broader coverage.
+- staticcheck catches variable shadowing in type assertions and functions that return a typed nil pointer as an error, which makes err != nil always true and causes a nil pointer panic.
+- Static analysis blocks trivial, preventable errors so on-call engineers are woken only by genuinely novel failures, reducing burnout.
+
 ## How to cite this talk
 
 Xe Iaso, "How Static Code Analysis Prevents You From Waking Up at 3AM With Production on Fire", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Xe_Iaso_static_code_analysis

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=zhtMiZUKDQ8
 
 SLOs allow teams to prioritize the more impactful or important aspects of their services. Metrics that center the user experience gives teams focus and goals. Highlighting the metrics that matter most gives teams space to disable alerts that contribute nothing to over all customer happiness.
 
+## Key takeaways
+
+- Remove success notifications, non-actionable alerts and broken monitors from real-time paging, and route low-urgency information to chat channels, tickets or a morning triage queue.
+- Run an alert cleanup sprint starting with the ten noisiest alerts, asking of each one whether it is actionable, urgent and telling you something about service performance.
+- Track chronic issues that responders cannot fix, such as recurring memory leaks, as metrics and use the trend to get engineering time from product managers instead of paging people.
+- Set SLOs inside the SLA and spend the error budget deliberately: with a 95% target, alert at 97% rather than on every single 500 error.
+- Send each alert to the team with the access and knowledge to fix it, and make the first line of every alert show what is different and important.
+
 ## How to cite this talk
 
 Mandi Walls, "Tackling Alert Fatigue with SLOs", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Mandi_Walls_tackling_alert_fatigue

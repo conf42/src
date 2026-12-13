@@ -41,6 +41,14 @@ This in long run would modify the way in which operations is done when the entir
 
 New addition, usage and definition of Error Budget definition, how proper , guideline based error budget can help
 
+## Key takeaways
+
+- SRE transformation is mainly a cultural and data shift, not a technology one; automation is the final output, decided only after analysis shows what to automate.
+- In a services company where each customer unit acts like its own business, a horizontal group of 10 to 12 experienced bootstrap SREs mentored designated SREs inside every squad.
+- A machine learning model with a separate pipeline per customer categorizes incidents from ITSM history, replacing manual spreadsheet analysis by subject matter experts.
+- Log-based predictions with moving averages and dynamic thresholds replace static alerts; when a failure is predicted hours ahead, an SRE-led project works to bend the trend down.
+- A change failure budget gives teams credits based on historical performance that let them skip quality gates, until breaches send them back through the full process.
+
 ## How to cite this talk
 
 Rohit Sinha, "Transformation & Cultural Shift using Site Reliability Engineering (SRE) & Data Science", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Rohit_Sinha_transformation_cultural_shift_data_science

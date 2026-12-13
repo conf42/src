@@ -12,6 +12,14 @@ Managing difficult clients in stressed situations
 Understanding how SRE roles vary across organizations,how to adapt
 Bringing awareness to what SRE encompasses in various environments
 
+## Key takeaways
+
+- Incident management restores service within agreed SLAs, and lost access to a tool should be logged as a request ticket, not an incident.
+- Problem management uses incident patterns and root cause analysis to permanently fix systemic issues, such as repeated outages traced to a misconfigured application.
+- Change management deploys fixes safely through risk assessment, testing in controlled environments and phased rollouts, closing the loop with incident and problem management.
+- Standardize logging, categorization and priority definitions so a P1 means the same to everyone, and automate incident communications and escalations to meet SLAs.
+- On tense incident bridges, explain priority by actual impact, guide users to next steps with empathy, and hold boundaries on escalation procedures.
+
 ## How to cite this talk
 
 Shaalmali Raychaudhury, "Navigating SRE/Incident Management", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Shaalmali_Raychaudhury_navigating_sre_incident

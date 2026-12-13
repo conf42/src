@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=4_oyFML8INA
 
 In today's fast-paced digital landscape, reliability is the cornerstone of success. Elevate your product reliability with SRE communities! Join my talk to discover how harnessing collective expertise drives innovation and ensures seamless user experiences. Let's build robust products together! #SRE
 
+## Key takeaways
+
+- An SRE community of practice helped a global enterprise of about 600 engineers tackle unreliable products, low availability, scarce SRE skills and poor collaboration across countries and teams.
+- Treat the community as an investment aligned to business strategy, with OKRs such as reducing production incidents by a set percentage, running cross-functional hackathons and raising SRE certification rates.
+- Design the community with a Minimum Viable Community canvas covering purpose, audience, values, goals, member expectations, roles, rules and communication channels.
+- Members asked for real hands-on experiences and stories of failures and successes rather than more slides, so learning followed an experiential, learning-by-doing cycle with psychological safety.
+- Keep the community alive by rotating the core team and using gamification, such as a game pairing experienced SREs with juniors as mentors, which improved availability, turnover and developer experience.
+
 ## How to cite this talk
 
 Jorge Luis Castro Toribio, "Building more reliable product through SRE community of practices", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Jorge_Luis_Castro_Toribio_building_reliable_community

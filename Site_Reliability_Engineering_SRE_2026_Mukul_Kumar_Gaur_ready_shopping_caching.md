@@ -14,6 +14,14 @@ The talk explores multiple caching strategies, including full Offer caches, hybr
 
 Finally, the session outlines governance approaches using request quality scoring, partner-level cache controls, and BI-driven monitoring to balance speed with correctness. Attendees will leave with practical guidance on using intelligent caching to scale NDC retailing without sacrificing pricing transparency, commercial trust, or long-term revenue performance.
 
+## Key takeaways
+
+- Much NDC shopping traffic from OTAs, metasearch and repricing bots is near-duplicate searches, so recomputing every offer scales infrastructure to process repetition instead of revenue.
+- Full offer caching returns the complete precomputed offer for the fastest responses, but fits best where pricing is stable or the cache window is short.
+- Hybrid anchored caches keep stable parts such as fare structure while recomputing availability and dynamic price adjustments, and partial caches store components like taxes, fare rules or schedules separately.
+- Prevent pricing drift with freshness thresholds on cached offers and real-time invalidation triggered by pricing or inventory changes.
+- Track cache hit rates, performance and pricing alignment on BI dashboards with automated alerts on price discrepancies so caching stays trustworthy during promotion spikes.
+
 ## How to cite this talk
 
 Mukul Kumar Gaur, "SRE-Ready NDC Shopping: Caching at Scale Without Pricing Drift", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Mukul_Kumar_Gaur_ready_shopping_caching

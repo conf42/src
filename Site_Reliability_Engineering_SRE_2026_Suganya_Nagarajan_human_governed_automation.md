@@ -23,6 +23,14 @@ Attendees will learn how to:
 - Apply HGAL to real-world platforms such as experimentation, recommendations, and notifications
 - Scale AI automation while preserving reliability, trust, and operational resilience
 
+## Key takeaways
+
+- Offline, asynchronous governance works like a postmortem: it explains last week's outage, while unguarded automation such as a retry storm can burn the error budget in seconds.
+- Human-Governed Automation Loops separate decision generation from decision authorization, so AI keeps proposing actions at scale while a control plane enforces human-defined policy as code.
+- Decision delegation boundaries based on confidence, impact and context decide what runs alone, like disk cleanup at 80% usage, and what escalates, like a database failover.
+- Tighten delegation boundaries when the system is already fragile, for example a policy that blocks automated restarts when less than 10% of the error budget remains.
+- Logging why each automated action was authorized or denied against the SLIs at that moment makes blameless postmortems auditable.
+
 ## How to cite this talk
 
 Suganya Nagarajan, "Human-Governed Automation Loops for Reliable AI at Planet Scale", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Suganya_Nagarajan_human_governed_automation

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=e7QDI44ahsE
 
 Unlock the secrets to rock-solid, high-performance permissioned blockchains! Learn how to bolster fault tolerance and secure dependable transactions in Hyperledger Fabric networks. From consensus resilience to disaster recovery, discover hands-on patterns that guarantee reliability at scale.
 
+## Key takeaways
+
+- Avoid single points of failure in Hyperledger Fabric: run two or three peers per organization, an odd-sized Raft orderer cluster of three to five, and backups for certificate authorities.
+- On Kubernetes, use anti-affinity to spread peers and orderers across nodes and plan placement around failure domains such as region, data center and rack.
+- Raft tolerates crashes but not malicious nodes; Fabric's BFT ordering service needs 3f+1 orderers, so tolerating two bad nodes takes seven.
+- Use flexible endorsement policies such as any two of three organizations, so one offline organization does not stall transactions.
+- Monitor block production, ledger height, Raft leader changes and certificate expiry with Prometheus and Grafana, since expired certificates have caused major Fabric outages.
+
 ## How to cite this talk
 
 Umegbewe Nwebedu, "Reliability Patterns in Permissioned Blockchain Systems", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Umegbewe_Nwebedu_reliability_patterns_permissioned

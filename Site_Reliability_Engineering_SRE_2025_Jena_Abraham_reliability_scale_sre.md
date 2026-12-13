@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=pSmWD9NQ3qw
 
 Discover how to transform high-speed infrastructure monitoring from reactive to predictive! Learn battle-tested SRE techniques that slash MTTR by 60%, eliminate alert fatigue, and prevent outages before they happen. See real-world cases and ML strategies you can deploy today.
 
+## Key takeaways
+
+- Incomplete visibility is behind 68% of extended service outages, and alerts trail incidents by about 42 minutes on average.
+- Dynamic thresholds that adapt to traffic patterns, plus ML-based analysis, catch subtle deviations early without firing during expected load swings.
+- Consolidating alerts from many services hit by one issue cut duplicate notifications by 75%, with dependency mapping and a correlation engine pointing to the root cause.
+- Contain cascading failures with circuit breakers between services, load shedding that protects mission-critical paths, and recovery ordered by dependencies.
+- Roll out in three phases: assess monitoring gaps and define SLOs, deploy the observability platform and train models, then tune alerts and automate runbooks.
+
 ## How to cite this talk
 
 Jena Abraham, "Reliability at Scale: SRE Principles for High-Speed Infrastructure Monitoring and Incident Prevention", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Jena_Abraham_reliability_scale_sre

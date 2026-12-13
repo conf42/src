@@ -16,6 +16,14 @@ The system unifies structured, semi-structured, and unstructured inputs using AI
 
 This session focuses on reliability-driven design tradeoffs, resilience patterns, and operational lessons learned when integrating AI-driven governance into distributed streaming pipelines.
 
+## Key takeaways
+
+- Schema registries only validate structure, so a field that silently switches from dollars to cents passes validation while corrupting every downstream dashboard.
+- Semantic contracts learn value distributions, relationships between attributes such as tax versus total, and temporal patterns from history to catch errors structural checks miss.
+- Embedding similarity can recognize that a renamed field like customer ID and client identifier mean the same thing, and an LLM can then generate the mapping transformation automatically.
+- Apache Flink provides exactly-once writes through checkpoints and two-phase commit, RocksDB-backed state for contract baselines, and Chandy-Lamport asynchronous snapshots without pausing processing.
+- On Kubernetes, scale Flink with KEDA on Kafka consumer lag rather than CPU, fall back to the last known good contracts when AI inference fails, and send failing records to a dead letter queue.
+
 ## How to cite this talk
 
 Jyothish Sreedharan, "AI-Governed Lakehouse Ingestion with Flink on Kubernetes for Reliable DataOps", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Jyothish_Sreedharan_governed_lakehouse_ingestion

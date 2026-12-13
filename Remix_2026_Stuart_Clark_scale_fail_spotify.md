@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=toV7iOCfERg
 
 At Spotify, serving 675M users, hyper-growth in 2014 created system fragmentation that made onboarding engineers difficult. Our abstractions oversimplified complexity, hindering incident response. We learned effective abstraction teaches complexity rather than hiding it.
 
+## Key takeaways
+
+- During Spotify's 2014 hyper-growth the time for a new engineer to reach their tenth pull request ballooned to almost 60 days, despite clean APIs and well-documented interfaces.
+- Abstractions optimized for the 90% of normal operations become opaque walls during incidents, which happen in the edge cases they were never designed to illuminate.
+- Good abstraction reduces cognitive load while preserving the ability to dig deeper; oversimplification hides complexity until it explodes and quietly creates knowledge silos.
+- Backstage reveals complexity in layers, a happy path, a context layer and full deep-dive access, through Golden Path templates, a service catalog with dependency failure modes, and TechDocs.
+- Before building an abstraction, ask three questions: can I trace through it when something goes wrong, does it teach me about the system, and can I graduate to deeper understanding.
+
 ## How to cite this talk
 
 Stuart Clark, "Scale or Fail as Spotify's Growth Exposed the Abstraction Paradox", Conf42 Remix 2026, August 20 2026. https://www.conf42.com/Remix_2026_Stuart_Clark_scale_fail_spotify

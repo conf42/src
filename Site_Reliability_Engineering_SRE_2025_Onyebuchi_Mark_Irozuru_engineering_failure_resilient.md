@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=y0ZcloLq-4U
 
 When systems fail, millions lose access, companies lose millions, and engineers lose sleep. Strategies to build self-healing systems that survive failures. Learn practical chaos engineering techniques, recovery automation, and architecture that keep systems running when—not if—components fail.
 
+## Key takeaways
+
+- In distributed systems with thousands of components something is always failing, so uptime and redundancy alone are not enough and systems must be designed to plan for failure.
+- The five pillars of resilience engineering are antifragile architecture, chaos engineering, circuit breaker design, dynamic resource allocation, and monitoring with observability.
+- Circuit breakers isolate degraded services and fail fast, routing traffic only to healthy nodes and preventing cascading failures and retry storms.
+- Five nines means roughly five minutes of downtime a year, which requires removing single points of failure, zero-downtime deployments with rollback, and designing for partial availability.
+- Define SLIs, SLOs and error budgets, and tune monitoring to separate actionable signals from noise so engineers are not woken by alerts they cannot act on.
+
 ## How to cite this talk
 
 Onyebuchi Mark Irozuru, "Engineering Failure-Resilient Systems: Proactive Strategies for Distributed Network Reliability", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Onyebuchi_Mark_Irozuru_engineering_failure_resilient

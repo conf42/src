@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=dS64XZX3Rck
 
 Struggling to integrate legacy systems with cloud-native architectures? Middleware is the key! Discover how top enterprises boost reliability by 75%, cut manual processing by 48%, and secure hybrid environments. Join us to unlock seamless, scalable, and future-proof integration strategies!
 
+## Key takeaways
+
+- Enterprise architecture has moved from monoliths through service-oriented architecture to hybrid integration and distributed microservices, with middleware bridging legacy and cloud.
+- 72% of technology leaders call system integration a critical priority, and 65% of organizations are modernizing integration to support real-time data processing.
+- An enterprise service bus provides message routing, data transformation and quality-of-service management across protocols that point-to-point connections cannot handle.
+- Middleware integration cut manual processing time by 48% on average, and organizations using it were 42% more likely to meet compliance requirements.
+- Before implementing middleware, analyze existing systems and scalability needs, choose tools by security and monitoring capability, add comprehensive logging and train the team.
+
 ## How to cite this talk
 
 Suman Neela, "Bridging Legacy and Cloud-Native Systems: Middleware Strategies for Scalable, Secure, and Resilient Enterprise Integration", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Suman_Neela_bridging_legacy_cloud

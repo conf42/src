@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=fVcUzO8ZPvk
 Don't let ransomware hold your data hostage! 
 Learn battle-tested techniques to build an unbreakable defense using immutable backups, automated recovery, and zero-trust architecture. Transform your backup infrastructure from a liability into your strongest security asset.
 
+## Key takeaways
+
+- According to the Sophos 2024 report, 94% of ransomware victims said attackers targeted their backups, so backup infrastructure needs the same protection as production.
+- Follow the 3-2-1-1-0 rule: three copies, two storage types, one offsite, one offline or immutable, and zero errors proven by regular restore tests.
+- Derive RPO and RTO from data classification: mission-critical systems under 10 minutes, business-critical under an hour, administrative systems 24 to 48 hours.
+- Keep immutable backups in a logically air-gapped vault in a dedicated account, locked in compliance mode and encrypted with service-owned keys, such as AWS Backup offers.
+- Never restore into the compromised production account: restore into a fresh clean-room account, and run automated restore tests with malware scans in a separate account.
+
 ## How to cite this talk
 
 Srihari Pakalapati, "Ransomware Readiness: Backup and Recovery in the Cloud", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Srihari_Pakalapati_ransomware_readiness_backup

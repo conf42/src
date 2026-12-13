@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Xnr0ut5v9Sk
 
 Cutting-edge data engineering is transforming space exploration! By managing vast data streams and using quantum computing & real-time processing, it's powering missions like the James Webb Space Telescope and driving the $423.8B space economy forward. Explore these groundbreaking innovations!
 
+## Key takeaways
+
+- The International Space Station generates nearly a terabyte of data per day, and the James Webb Space Telescope sends back about 40 GB daily.
+- Distributed architectures with parallel processing across many nodes let space agencies scale on demand and serve many simultaneous data requests from multiple missions.
+- Onboard edge processing filters, compresses and prioritizes data on the spacecraft at under five watts per node, sending only what matters over limited bandwidth.
+- Real-time processing with under 10 ms latency lets spacecraft act autonomously on solar flares or system faults instead of waiting up to 20 minutes for a signal from Mars.
+- Space computing works in three tiers: radiation-hardened processors in orbit, supercomputers on Earth and cloud platforms coordinating between them.
+
 ## How to cite this talk
 
 Siddhartha Parimi, "Unlocking the Cosmos: Revolutionizing Data Engineering for Space Exploration", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Siddhartha_Parimi_unlocking_cosmos_revolutionizing

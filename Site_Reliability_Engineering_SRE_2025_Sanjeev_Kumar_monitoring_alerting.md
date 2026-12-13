@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=B5hBWUTyGYo
 
 Learn how robust monitoring and actionable alerting drive system reliability. Discover best practices, essential metrics, and real-world tools that reduce downtime, prevent alert fatigue, and keep systems running smoothly. Master the art of detecting issues before they impact users!
 
+## Key takeaways
+
+- Prometheus, Datadog and New Relic were evaluated across AWS, Azure and Google Cloud and in a health insurance company running on Azure under real claim-processing load.
+- Integrating monitoring tools cut AWS latency from 100 ms to 80 ms, raised Azure throughput from 1,900 to 2,400 requests per second and reduced overall downtime by around 15%.
+- Monitoring has a price: CPU usage rose 5-8% and operating cost about 12%, so tune collection intervals and track critical KPIs instead of enabling everything.
+- Prevent alert fatigue with sustained thresholds such as CPU above 90% for a period, dynamic baselines, alert correlation and routing to the right team with context.
+- Prometheus suits Kubernetes environments while Datadog fits hybrid cloud setups, and alerts should flow into PagerDuty, Slack or ServiceNow and be reviewed regularly.
+
 ## How to cite this talk
 
 Sanjeev Kumar, "Ensuring IT Infrastructure Reliability Through Robust Monitoring and Actionable Alerting", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sanjeev_Kumar_monitoring_alerting

@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=oiFKNQFUF7I
 Organizations must be innovative to be competitive, valuable, and relevant. In you’re like many organizations today, you might be wondering how our season of widespread isolation will affect the product and service innovation in your organization. 
 Limits can encourage and inspire creativity, but there’s also proactive steps that you can take to unlock creative genius in individuals and in teams.
 
+## Key takeaways
+
+- Name the type of problem first, fixing an existing system, improving one, or creating something new, because each calls for a different method such as root cause analysis or value engineering.
+- Reframing a question opens more answers: asking which two numbers make ten invites many solutions where five plus five has only one, and asking why three to five times reaches the root cause.
+- Creativity thrives with some constraints: leaders should define the what and the why, then give the team ownership of the how.
+- In brainstorming, let ideas be fully voiced before critiquing them, and use quick exercises like the 90-second circle drawing to see who generates many ideas and who adds detail.
+- Hold a proactive conversation at the start of a project about how the team will handle the conflict that will come, which normalizes conflict and gives everyone a plan.
+
 ## How to cite this talk
 
 Amber Vanderburg, "The Innovation Ninja", Conf42 Site Reliability Engineering 2020, August 27 2020. https://www.conf42.com/Site_Reliability_Engineering_2020_Amber_Vanderburg_innovation_ninja

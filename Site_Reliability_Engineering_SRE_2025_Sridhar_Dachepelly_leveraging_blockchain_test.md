@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=nYlsC0DpEwY
 
 Unlock the power of blockchain to revolutionize test data integrity and regulatory compliance in healthcare, finance, and pharmaceuticals. Learn how this game-changing technology is slashing compliance costs, preventing data breaches, and ensuring regulatory success across industries. Don’t miss out
 
+## Key takeaways
+
+- Blockchain immutability, decentralization and smart contracts map directly onto audit demands of HIPAA, Sarbanes-Oxley and FDA 21 CFR Part 11.
+- Financial organizations using blockchain for compliance reported a 72.8% drop in compliance costs and an 86.3% reduction in data integrity incidents.
+- Immutable audit trails record what changed, who changed it and when with cryptographic proof, cutting audit preparation time by about 85%.
+- Integrate with legacy systems through hybrid, API-connected phased rollouts, and use newer consensus mechanisms and sidechains for high transaction volumes.
+- Start with a controlled proof of concept in one regulatory area with clear success metrics, then scale based on measured compliance gains.
+
 ## How to cite this talk
 
 Sridhar Dachepelly, "Leveraging Blockchain for Test Data Integrity and Regulatory Compliance in Healthcare, Finance, and Pharmaceuticals", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sridhar_Dachepelly_leveraging_blockchain_test

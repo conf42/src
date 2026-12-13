@@ -10,6 +10,14 @@ In this age of fast-growing advancement in cloud implementations, there is a gre
 
 First off, you should understand that Vector is a high-performance, end-to-end (agent & aggregator) observability data pipeline that puts you in control of your observability data. It directly orchestrates the operation of collecting, transforming and routing all your logs, metrics, and traces to any vendors you want today or tomorrow. Vector enables dramatic cost reduction, novel data enrichment, and data security where you need it, not where is most convenient for your vendors. Additionally, it is open source and up to 10x faster than every alternative in the space.
 
+## Key takeaways
+
+- Logs explain why a problem happens, from memory exceptions to network call failures; for a server that keeps crashing, the last log line before the crash often reveals the cause.
+- Every exported metric should serve a purpose, so resist exporting metrics just because they are easy to generate.
+- Prometheus accepts metrics, not logs, so Vector parses logs first and then transforms them into metrics, for example counters of 200, 404 or failed responses.
+- Configure Vector in its TOML file and use its Prometheus exporter sink to expose an endpoint that Prometheus scrapes.
+- Set actionable alerts, such as service down or CrashLoopBackOff, instead of paging on every pod restart or scaling event, and route them to the right on-call team.
+
 ## How to cite this talk
 
 Samuel Arogbonlo, "Exposing Log-Metrics To Prometheus With Best Practice", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Samuel_Arogbonlo_logmetrics_prometheus

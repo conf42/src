@@ -10,6 +10,14 @@ From this talk you'll learn how to automate incident reporting, monitoring, esca
 
 Collect incident information, do follow-up calls, acknowledgement, escalation and more in 30 mins.
 
+## Key takeaways
+
+- A conversational voice app can call the on-call engineer when Better Uptime detects an incident, then acknowledge or resolve it, report service status and notify teammates by voice.
+- Trigger the voice call only for incident-created webhooks, since Better Uptime also sends webhooks when incidents are acknowledged or resolved.
+- Dasha apps have three parts: DashaScript conversation flows written in a VS Code extension, a Node.js SDK for telephony and external functions, and a cloud service for speech and language understanding.
+- Digressions are nodes that can fire at any point in the conversation when an intent is detected, which suits commands like acknowledge, resolve or ignore and makes the call feel natural.
+- A closed named entity set limits status questions to known services such as Kubernetes, TLS and health check, and external functions call the monitoring API with a bearer token.
+
 ## How to cite this talk
 
 Arthur Grishkevich, "How To Use Voice AI For Incident Reporting, Monitoring and Alerts", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Arthur_Grishkevich_voice_AI_Incident_reporting_monitoring_alerts

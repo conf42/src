@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=_SQGoTAUCoo
 
 Discover how SRE practices revolutionize healthcare AI! Learn practical strategies for implementing observability, chaos engineering, and error budgeting that maintain reliability while enabling innovation. Get actionable blueprints for resilient healthcare systems
 
+## Key takeaways
+
+- Healthcare AI SLIs should mix technical targets such as inference latency under 200 ms and model drift below 0.5% with clinical and operational indicators like clinician override frequency.
+- Clinician override frequency proved more informative than raw model accuracy, because it directly signals trust in the system and eventual adoption.
+- Run chaos engineering safely with graduated fault injection in sandboxes using synthetic patient data and clinical review; this exposed a cascading failure risk in a sepsis decision model.
+- Allocate error budgets by clinical risk and tie alerting and deployment pace to budget consumption; one hospital cut non-actionable alerts by 64%.
+- Verify models continuously through benchmark validation, shadow deployments, canary rollouts with rollback triggers and live drift monitoring, with GitOps tools like Argo CD or Flux CD for auditability.
+
 ## How to cite this talk
 
 Peeyush Khandelwal, "Implementing AI-Driven Observability: SRE Practices for Reliable Healthcare Systems", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Peeyush_Khandelwal_implementing_ai_driven

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=3lE2cpiBeDM
 
 Discover how to transform monolithic systems into resilient event-driven microservices without sacrificing stability. Learn battle-tested patterns from Fortune 500 case studies that reduce complexity, speed deployments, and enhance recovery times.
 
+## Key takeaways
+
+- Monolith migrations often go wrong: 68% of enterprises cite stability as the main concern, 43% of migrations fail on the first attempt due to poor architecture planning, and 37% overrun on cost.
+- Use domain-driven design with bounded contexts, ubiquitous language and event storming to find service boundaries before splitting the monolith.
+- Event sourcing keeps an append-only log of immutable, timestamped events as the source of truth, enabling state reconstruction, auditing, replay after failures and tailored projections.
+- Design event schemas with explicit versions in metadata, domain-aligned names, timestamps and causal metadata, and self-contained payloads; one Fortune 500 retailer defined 47 event types.
+- Migrate one bounded context at a time, running new services alongside the monolith with circuit breakers, bulkheads, retries with backoff, canary analysis and instant rollback instead of a big-bang cutover.
+
 ## How to cite this talk
 
 Amlan Ghosh, "Resilient by Design: Data-Driven Migration from Monoliths to Event-Driven Microservices", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Amlan_Ghosh_resilient_design_data

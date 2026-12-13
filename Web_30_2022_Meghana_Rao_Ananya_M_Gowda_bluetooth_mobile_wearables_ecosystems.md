@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=FqJfXaAGogI
 
 Consumer IoT devices manifest in many forms, including fitness bands. We deep-dive into the wireless protocol of choice for wearables -Bluetooth Low Energy (BLE), and its impact from a security perspective. We'll perform a live demo on stealing info from a fitness tracker using standard Android app.
 
+## Key takeaways
+
+- BLE link security depends on the pairing method: Just Works uses default all-zero keys and is open to man-in-the-middle attacks, while out-of-band pairing over Wi-Fi Direct or NFC is the strongest option.
+- Wearables are hard to secure because of short time to market, constantly changing requirements, dozens of protocol choices and limited software stacks that struggle with asymmetric cryptography.
+- Sniffing BLE traffic over the air yields only data encrypted with the long-term key, but the phone's Bluetooth layer decrypts it, so any app with Bluetooth permissions can read it.
+- A malicious Android app configured with a Mi Band's Bluetooth address read step counts and calories in real time by subscribing to the same GATT characteristics as the companion app.
+- Narrow the trust boundary from the whole phone to the companion app by encrypting data with an app-specific key above the Bluetooth layer, and build device, app, protocol and cloud security into the SDLC.
+
 ## How to cite this talk
 
 Meghana Rao and Ananya M Gowda, "Attacking Bluetooth LE design and implementation in mobile + wearables ecosystems", Conf42 Web 3.0 2022, December 15 2022. https://www.conf42.com/Web_30_2022_Meghana_Rao_Ananya_M_Gowda_bluetooth_mobile_wearables_ecosystems

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=33V4brj0bQo
 
 Explore how Oracle technologies bridge the digital divide through e-governance, transforming rural communities. From enhancing healthcare and agriculture to improving administration, innovative strategies drive digital inclusion and empower underserved populations for a brighter future!
 
+## Key takeaways
+
+- An Oracle e-governance stack combines Oracle Cloud Infrastructure, Oracle Database and analytics, SOA Suite for integration, and APEX and E-Business Suite for applications.
+- Offline-capable Oracle APEX health record apps improved data accuracy by 40% and cut record retrieval from hours to seconds in clinics with intermittent connectivity.
+- A land registration project using Oracle Blockchain and APEX grew to over 50,000 transactions a month and reduced land-related corruption complaints.
+- Pairing new technology with digital literacy programs raised adoption by 25% compared with technology-only rollouts.
+- Across a 24-month study, administrative processing times fell by an average of 65% and reported corruption incidents dropped by over 30%.
+
 ## How to cite this talk
 
 Vasipally Nagireddy, "Driving Digital Transformation: Using Oracle Tech for E-Governance & Digital Inclusion in Rural Areas", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Vasipally_Nagireddy_driving_digital_transformation

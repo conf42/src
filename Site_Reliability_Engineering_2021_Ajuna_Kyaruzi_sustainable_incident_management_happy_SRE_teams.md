@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=u3Hwu8mw_E8
 
 How you respond to production outages can affect both team morale and development velocity. With the proper Incident Response processes in place, it can reduce this stress, and make it easier to ramp up new teammates, and the focus on reducing TOIL. This talk will look at Incident Management at its core, covering Incident Command and how to scale it with a growing organization sustainably. We’ll go over common areas of pain for Incident Responders and how to ease them to reduce friction between Product and SRE teams such as best practices for playbooks, on-call rotations, error budgets, postmortems and incident communication to streamline incident resolution.
 
+## Key takeaways
+
+- Sustainable incident management means lowering the pain points for responders, since the resource being depleted is the people on call.
+- Shorter on-call shifts, ideally 12 hours with follow-the-sun handoffs, and primary, secondary and tertiary tiers keep responders from carrying a system alone.
+- Incident severity levels signal when to pull in more people and specialist teams, and a culture where escalating is easy makes responders feel supported.
+- Ramp up new responders with shadowing and reverse shadowing, runbooks for common incidents, incident command training, game days and reading old postmortems.
+- Keep incident updates in one shared channel rather than direct messages, and automate draft postmortems that pull in metrics, logs, dashboards and the chat timeline.
+
 ## How to cite this talk
 
 Ajuna Kyaruzi, "Sustainable Incident Management for happy SRE teams", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Ajuna_Kyaruzi_sustainable_incident_management_happy_SRE_teams

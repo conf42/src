@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=mDxi4JQC2hg
 
 Discover how Spring Boot transforms SRE practices by enabling self-healing microservices with built-in observability. Learn to slash MTTR, implement chaos engineering, and create resilient systems that prevent cascading failures—all while reducing on-call burdens.
 
+## Key takeaways
+
+- Spring Initializr generates a ready project with the needed starters, and Spring Boot DevTools watches the classpath to reload code changes automatically.
+- Spring Boot apps embed their server, so a simple Docker file on an OpenJDK image plus Spring profiles gives the same build across dev, SIT and production.
+- Each microservice owns its database and server, so one failing service such as a department service does not stop an employee service from answering.
+- Use a Eureka service registry for discovery and an API gateway as the single entry point for routing, load balancing and security between services.
+- Circuit breakers stop calls to a failing service once failures pass a limit, and rate limiters protect services from exhaustion during traffic spikes.
+
 ## How to cite this talk
 
 Krishna Rao Vemula, "Spring Boot Observability: Building Self-Healing Microservices for Modern SRE Practices", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Krishna_Rao_Vemula_spring_boot_observability

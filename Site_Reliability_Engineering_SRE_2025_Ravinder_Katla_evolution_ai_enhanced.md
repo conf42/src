@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=orUSTrDn1lc
 
 Discover how AI is revolutionizing automotive infotainment systems, enhancing safety, usability, and user experience. Explore groundbreaking advancements in voice recognition, predictive AI, and driver monitoring that reduce distractions, increase engagement, and pave the way for connected
 
+## Key takeaways
+
+- In-car voice recognition accuracy rose from about 82% in 2020 to about 96% in 2023, making voice the fastest and safest way to control infotainment.
+- Infotainment compute grew from one or two processing units in 2018 to five to eight by 2023, while staying within strict cost, space and power budgets for EV range.
+- Camera-based driver monitoring reads eye movement and facial expression to detect fatigue, distraction or distress and can alert emergency services after an incident.
+- Protect driver data with on-device processing of sensitive data, differential privacy, federated learning across the fleet, and time-limited storage that deletes personal data.
+- Workload-adaptive interfaces simplify the UI in demanding driving conditions, validated through NHTSA guideline checks, controlled tests, driving simulators and real-world test fleets.
+
 ## How to cite this talk
 
 Ravinder Katla, "The Evolution of AI-Enhanced Automotive Infotainment Systems: Technical Innovations and Future Prospects", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Ravinder_Katla_evolution_ai_enhanced

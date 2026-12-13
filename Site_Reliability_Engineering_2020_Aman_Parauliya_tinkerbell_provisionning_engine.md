@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=tMow4OAWkwY
 
 In Cloud Native world, bare metal servers are critical for performance & security related applications. Tinkerbell solves the problem of provisioning and lifecycle management for bare metal. Starting with bare metal concepts, we will cover provisioning from small IOT devices to big rack servers.
 
+## Key takeaways
+
+- Bare metal still matters for existing data centers, sensitive data such as banking records, near-zero latency, and consistent, predictable performance.
+- Network booting relies on PXE or iPXE, DHCP for addresses, TFTP for the initial in-memory file system, and optionally NFS for devices like a Raspberry Pi without reliable storage.
+- Tinkerbell is made of five microservices: Tink as the workflow engine, Boots for DHCP and iPXE, Hegel for hardware metadata, OSIE for the install environment, and PBnJ for power and boot control.
+- A Tinkerbell workflow combines a hardware record in JSON (ID, MAC, IP, netboot flags) with a template of tasks and actions, each action being a container image pulled from a private Docker registry.
+- Templates set a global timeout plus per-action timeouts, and a typical OS install runs disk wipe, disk partition, root filesystem install and a distro-specific GRUB step.
+
 ## How to cite this talk
 
 Aman Parauliya, "Tinkerbell: An Automated Bare Metal Provisioning Engine", Conf42 Site Reliability Engineering 2020, August 27 2020. https://www.conf42.com/Site_Reliability_Engineering_2020_Aman_Parauliya_tinkerbell_provisionning_engine

@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=eOe3sxE_AkI
 LanceDB is an lightning fast OSS vector in-process database.
 It is backed by Lance format - a modern columnar data format that is an alternative to parquet. It's optimized for high speed random access and management of AI datasets like vectors, documents, and images.
 
+## Key takeaways
+
+- Rewriting the Lance columnar format from C++ in Rust took two engineers under a month and ran faster than the original, largely because Cargo replaced painful CMake builds.
+- The IVF_PQ index partitions the vector space into cells and compresses vectors in each cell with product quantization, so a query scans only the few partitions nearest the query vector.
+- Hand-tuned SIMD distance code on stable Rust, written to be L1 and L2 cache friendly with manual loop unrolling, beat NumPy and Arrow implementations in benchmarks.
+- cfg attributes target both x86 and Arm such as Apple M1 and M2, while cargo bench, cargo flamegraph and the Godbolt compiler explorer keep performance work measurable.
+- Lance matches Parquet on scans but delivers about 2000 times faster point queries, with SQL via DataFusion, full-text search via Tantivy, and Python and TypeScript SDKs through PyO3 and Neon.
+
 ## How to cite this talk
 
 Lei Xu, "LanceDB: A OSS serverless Vector Database in Rust", Conf42 Rustlang 2023, August 24 2023. https://www.conf42.com/Rustlang_2023_Lei_Xu_lancedb_oss_serverless_vector_db

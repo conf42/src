@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Ms-vcA_96sI
 
 Watch Rust save lives! Real-time AI on wearables, WASM medical translation, blockchain patient records—all in production serving 703M+ seniors. See how memory safety becomes life safety in mission-critical healthcare systems. Code demos + benchmarks included!
 
+## Key takeaways
+
+- A custom Serde serialization pipeline processed medical records about 340% faster than an equivalent Python implementation, with Tokio handling continuous biosensor streams.
+- Health risk models run through ONNX Runtime and tch-rs bindings, shared safely across user sessions with Arc and Mutex and the Send and Sync traits.
+- Rust compiled to WebAssembly translates medical terminology across 23 languages on the device, keeping health data local and cutting latency by up to 60% versus server-side translation.
+- Biosensor firmware uses no_std Rust with embedded-hal, and a custom protocol buffers data locally and forwards it with cryptographic checks when connectivity returns.
+- Medical records stored on a Substrate blockchain give tamper-proof access logs and patient-managed consent through smart contracts for GDPR compliance across 34 countries.
+
 ## How to cite this talk
 
 Raphael Shobi Thomas, "Building High-Performance Healthcare AI Systems in Rust: A Senior Travel Safety Platform", Conf42 Rustlang 2025, August 21 2025. https://www.conf42.com/Rustlang_2025_Raphael_Shobi_Thomas_memory_safety_code

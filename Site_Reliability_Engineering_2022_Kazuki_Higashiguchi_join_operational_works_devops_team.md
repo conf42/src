@@ -23,6 +23,14 @@ In the action phase, let's try service operation (e.g. fixing broken data by man
 #### Top-down approach
 Check the big picture of your service reliability (e.g. is there any SLA? SLO? SLI?)
 
+## Key takeaways
+
+- Lack of service-specific knowledge is the main obstacle for new team members, because judging whether an alert needs action depends on knowing the system's failure patterns.
+- Jump into problem reports and alerts even when you do not understand them yet, but time-box it, for example to 30 minutes, so it does not swallow your main work.
+- Write down what you learn from each investigation, such as in a Notion page or a Datadog investigation note, including related architecture and similar past incidents.
+- Write runbooks for repeated procedures, focusing on dependencies and infrastructure, to spread knowledge held only by subject matter experts and avoid the only-one-person-knows antipattern.
+- An imperfect first draft of documentation is more useful than a perfect one that does not exist, and a newcomer is the best person to spot gaps in existing docs.
+
 ## How to cite this talk
 
 Kazuki Higashiguchi, "A guide to join operational works in your new DevOps team", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Kazuki_Higashiguchi_join_operational_works_devops_team

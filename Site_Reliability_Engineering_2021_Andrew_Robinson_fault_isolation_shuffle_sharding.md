@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Ag0Yn7CzYSY
 
 Distributing user requests to resources in a combinatorial way to reduce the impact of failures and providing logical isolation.
 
+## Key takeaways
+
+- Without sharding, a poisonous request or a flood from one customer can cascade across every worker and take down the whole service for all customers.
+- Splitting eight workers into four shards limits the impact of a bad request from 100% to 25% of customers, at the cost of more slack capacity per shard.
+- Shuffle sharding gives each customer a unique combination of two out of eight workers, creating 28 possible shards and cutting the blast radius to 1/28, seven times better than regular sharding.
+- Customers who share one worker with a failing customer keep running at reduced capacity because their other shuffle shard is different.
+- The Route 53 Infima library for the AWS Java SDK applies shuffle sharding to DNS endpoints with prebuilt decision logic that quickly removes failed endpoints.
+
 ## How to cite this talk
 
 Andrew Robinson, "Fault isolation using shuffle sharding", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Andrew_Robinson_fault_isolation_shuffle_sharding

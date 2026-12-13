@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=0aEwa8KI8D8
 
 It's 2024 and everybody has used or at least heard about Kubernetes… If you're at the start of the journey into Kubernetes, or you'd like to understand why Kubernetes is a compute abstraction and a platform for building platforms, then this talk is for you.
 
+## Key takeaways
+
+- Kubernetes grew out of Google's Borg and Omega cluster managers, saw its first public commit in 2014 and became the seed technology of the CNCF, which now hosts around 200 projects.
+- Behind the YAML, Kubernetes is an HTTP API server handling JSON and protocol buffers, and every resource kind, such as pods or node metrics, is an API endpoint you can call directly.
+- The controller pattern is a watch loop that observes the desired state in the spec, compares it with the observed status and corrects the drift.
+- An operator is a custom controller configured by a custom resource definition; the demo added a LogDrain resource and an operator with RBAC permissions that streamed logs from every pod carrying a target label.
+- Extending the Kubernetes API is easy, so think twice before building an abstraction without a real use case or good developer experience, and remember Kubernetes is only as good as the infrastructure beneath it.
+
 ## How to cite this talk
 
 Alex Dejanu, "2024: I Don't Know K8S and at This Point, I'm Too Afraid To Ask", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Alex_Dejanu_k8s_strategies_ask

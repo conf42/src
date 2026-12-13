@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=L1kRpdRSlMw
 
 Discover how Human-AI symbiotic robotics is transforming precision industries like surgery, boosting efficiency, reducing errors, and enhancing human capabilities. Explore groundbreaking advancements in AI prediction, multimodal communication
 
+## Key takeaways
+
+- Human-AI symbiotic robots are built from four integrated subsystems: multimodal sensor fusion, AI prediction engines, precision physical actuators, and bidirectional human-AI interfaces.
+- AI-assisted surgical platforms reported about 41% fewer minor complications, roughly 25% fewer unnecessary instrument movements and a 28% lower cognitive load for surgeons.
+- Tremor filtering, motion scaling and magnified visual feedback let robotic systems hold sub-millimeter precision beyond natural human limits in microsurgery.
+- Intent prediction reaches about 94% accuracy in predictable scenarios but struggles with novel situations, and latency and formal safety verification remain open challenges.
+- Multimodal interfaces combining voice, gaze tracking, gesture recognition and haptic feedback cut cognitive workload, and need ethical rules for autonomy, data privacy and accountability.
+
 ## How to cite this talk
 
 Rajarshi Tarafdar, "Human-AI Symbiotic Robotics: Revolutionizing Precision in Collaborative Systems with Data-Driven Advancements", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Rajarshi_Tarafdar_human_ai_symbiotic

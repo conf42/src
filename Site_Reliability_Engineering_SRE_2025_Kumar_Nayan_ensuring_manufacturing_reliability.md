@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=d_pl7xtIzSQ
 
 Discover how manufacturing leaders revolutionize reliability through SRE principles. Learn proven strategies that slash downtime, accelerate incident response, and create resilient production systems. Get the roadmap that transformed operations from reactive firefighting to proactive excellence.
 
+## Key takeaways
+
+- One hour of unplanned manufacturing downtime can cost upward of $260,000, before counting backlog, late deliveries and lost customer trust.
+- Apply SLOs across the whole stack, from PLCs, HMIs and robotics through MES edge systems and on-prem infrastructure to cloud digital twins, because one failing data feed can disable predictive maintenance.
+- Legacy machines without telemetry can be brought into observability with industrial gateways, protocol converters and retrofitted sensors.
+- An automotive manufacturer that set SLOs for welding, paint and final assembly and unified its dashboards cut MTTR by 62% and unplanned downtime by about 45% within 12 months.
+- Roll out SRE in four phases, assess, pilot one or two critical systems, scale across lines, then optimize with ML and digital twins, backed by change management for skeptical staff.
+
 ## How to cite this talk
 
 Kumar Nayan, "Ensuring Manufacturing Reliability: Strategic SRE Roadmaps for Digital Transformation", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Kumar_Nayan_ensuring_manufacturing_reliability

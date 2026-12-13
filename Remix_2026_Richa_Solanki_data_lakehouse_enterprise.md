@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=EpC1PDiZ7mM
 
 Discover how Data Lakehouse Architecture unifies the power of data lakes and warehouses to deliver real-time, AI-ready insights at scale. Learn best practices to cut costs, streamline workflows, and fuel next-gen prompt engineering innovation.
 
+## Key takeaways
+
+- A lakehouse combines warehouse reliability and governance with data lake scale and cost, built on ACID transactions, flexible schemas, real-time analytics and unified governance.
+- Organize the lakehouse into raw, refined and curated zones: keep data as it arrives for auditability, apply cleansing and business rules in refined, and serve analytics-ready sets from curated.
+- Data Vault modeling with hubs, links and satellites lets schemas evolve without breaking downstream systems while keeping full history for audit and compliance.
+- Replacing multi-system ETL with in-place ELT, columnar Parquet or ORC files, caching and dynamic partitioning cut maintenance by about 60%, sped workflows by 45% and lowered cost of ownership by roughly 40%.
+- Pick open table formats such as Delta Lake, Apache Iceberg or Hudi to avoid lock-in, migrate non-critical workloads first, and train engineers in both warehouse and lake principles.
+
 ## How to cite this talk
 
 Richa Solanki, "Transforming Enterprise Data with Lakehouse Architecture at Scale", Conf42 Remix 2026, August 20 2026. https://www.conf42.com/Remix_2026_Richa_Solanki_data_lakehouse_enterprise

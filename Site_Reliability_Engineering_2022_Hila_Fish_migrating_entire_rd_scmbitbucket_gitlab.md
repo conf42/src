@@ -12,6 +12,14 @@ In this talk, I’ll share my journey of migrating the entire R&D’s codebase f
 
 I’ll share best practices for managing a technical project with a lot of takeaways you could adopt so your project will be handled smoothly and successfully.
 
+## Key takeaways
+
+- Start a migration with pre-planning questions: the deadline, why the move is happening, and any limitations, such as whether the company runs Kubernetes, before choosing an install method.
+- Turn a high-level plan into milestones with due dates so managers can measure progress, and add dedicated slots for work that depends on other teams, like networking.
+- Test restores, not just backups: full system, repository and branch restores were verified and written up as a step-by-step procedure.
+- Migrate repositories team by team and run the largest, multi-hour import on a weekend so developers are not blocked from pushing.
+- Give developers training, a dev GitLab instance to experiment with, an onboarding doc and a dedicated Slack channel, because change is hard when people are used to BitBucket workflows.
+
 ## How to cite this talk
 
 Hila Fish, "A One Woman Show of Migrating an Entire R&D SCM From Bitbucket to GitLab", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Hila_Fish_migrating_entire_rd_scmbitbucket_gitlab

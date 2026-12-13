@@ -10,6 +10,14 @@ The world of work is constantly changing as we create new products, provide exce
 
 I'll give you tools to overcome remote team challenges from confronting communication frustrations, setting expectations, and strategically building/equipping the right-fit remote team.
 
+## Key takeaways
+
+- Identify whether a team is globally, domestically, locally or hybrid remote, since that shapes policy, leadership style and culture.
+- Recruit for the three ideal team player traits from Patrick Lencioni: humble, hungry and smart, and adapt interview questions to remote skills like written communication and cross-cultural work.
+- Show value to remote staff with the right communication, project and HR tools, separate work phones and email from personal ones, and ask the team which benefits they actually want.
+- If a topic will take more than about five to seven emails back and forth, switch to a call or video meeting to get answers faster and avoid tension building between messages.
+- Retain remote employees through clear rather than merely brief communication and growth paths that allow both vertical and horizontal moves, with timeline expectations.
+
 ## How to cite this talk
 
 Amber Vanderburg, "Building and Leading Remote Teams", Conf42 Site Reliability Engineering 2020, August 27 2020. https://www.conf42.com/Site_Reliability_Engineering_2020_Amber_Vanderburg_remote_teams

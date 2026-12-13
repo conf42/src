@@ -10,6 +10,14 @@ Rust transforms business dashboards with memory-safe, lightning-fast visualizati
 
 The intersection of Rust and business intelligence is transforming how organizations interpret their data, with Rust-powered dashboards delivering memory-safe, lightning-fast visualizations that drive measurable business outcomes. From leveraging Rust’s zero-cost abstractions for visualization rendering to implementing type-safe navigation patterns and memory-safe security protocols, Rust enables dashboard implementations that significantly outperform traditional solutions. The combination of Rust’s performance characteristics with intuitive design principles, responsive layouts, and robust security measures creates high-performance interfaces that reduce decision-making time while maintaining exceptional reliability. By systematically implementing Rust-based solutions for visual hierarchy, personalization features, and quality assurance processes, organizations can develop powerful tools that bridge the gap between complex data and actionable insights with unprecedented speed and safety.
 
+## Key takeaways
+
+- Slow dashboards usually come from heavy aggregation and calculation in interpreted JavaScript; moving only those hot paths to Rust compiled to WebAssembly gives near-native speed in a sandbox.
+- The workflow keeps React or Vue for rendering: write the performance-critical logic in Rust, build it with wasm-pack and import the generated module as just another JavaScript library.
+- SQLx and Polars cover the data layer, Rayon and ndarray the processing layer, and wasm-bindgen, Plotters, Charming and Tauri the visualization layer of a Rust dashboard stack.
+- Figma's Rust multiplayer engine cut memory 3.8 times and CPU 6 times, and moving a Spotify artist graph's calculations to Rust and WebAssembly raised it from under 10 to 60 frames per second.
+- Good dashboards start from the audience's decisions, show metrics against benchmarks or targets, use visual hierarchy, allow drill-down and customization, and use colorblind-safe palettes.
+
 ## How to cite this talk
 
 Shahzeb Akhtar, "Rust-Powered Business Intelligence: Building High-Performance User-Centric Dashboard", Conf42 Rustlang 2025, August 21 2025. https://www.conf42.com/Rustlang_2025_Shahzeb_Akhtar_memory_security_rust

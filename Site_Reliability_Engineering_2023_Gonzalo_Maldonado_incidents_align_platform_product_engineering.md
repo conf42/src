@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=CKv3o9oBu-M
 
 Incidents can be a real eye-opener when it comes to the flaws in your infrastructure and product. In this talk, you'll learn how to turn incidents into opportunities to boost collaboration between Platform Eng and Product Mgmt by implementing Reliability via product-driven monitoring.
 
+## Key takeaways
+
+- Severe incidents follow the Swiss cheese model: random holes in several good layers of defence line up, so even hundreds of unit tests and end-to-end tests cannot catch a deleted bucket or a DNS mistake.
+- Business value proxy metrics track outcomes such as the share of login page visitors who reach the dashboard, normally around 70%, and alert when that ratio moves far up or down.
+- Map AARRR-style funnel stages to proxy metrics: retention as logins per hour, activation as sign-ups per hour, revenue as subscriptions per day and referral as landing page views.
+- At 2 a.m., check a mission control dashboard of business metrics first: if they look normal, mute the alert until business hours, and if one is off, correlate it with recent deploys and feature flags.
+- After each serious incident, record learnings in incident management software and add a business-metric-backed alert, test or dashboard, treating them as importantly as the bug fix.
+
 ## How to cite this talk
 
 Gonzalo Maldonado, "Bridging the Gap: Leveraging Incidents to Align Platform and Product Engineering", Conf42 Site Reliability Engineering 2023, May 4 2023. https://www.conf42.com/Site_Reliability_Engineering_2023_Gonzalo_Maldonado_incidents_align_platform_product_engineering

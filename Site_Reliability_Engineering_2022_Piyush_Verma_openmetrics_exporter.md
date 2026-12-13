@@ -12,6 +12,14 @@ It leverages plugin architecture to support data sources. It relies heavily on d
 
 The talk is mainly about what you can solve using OME. But it also takes a concise journey of “behind-the-scenes” The need to build Openmetrics-exporter, picking a configuration language that was easily editable by humans, creating a DSL around it, and, more importantly, leveraging Golang for Data Science needs.
 
+## Key takeaways
+
+- Up to 40% of stored metrics may never be accessed, such as the Go GC duration metric every Prometheus exporter emits, which slows dashboards and fills the metric store.
+- Openmetrics-exporter treats observability as code: declare the metrics that matter in HCL scraper files, plan locally, then expose them on an OpenMetrics page for any Prometheus agent to ship.
+- A single scraper can pull load balancer throughput from CloudWatch and latency from PromQL and emit both under the same label set, so correlation happens at collection instead of in post-processing.
+- Lookback and lag settings keep original source timestamps, so historical values that change later are corrected, and pipelines can wait until values settle.
+- HCL was chosen over YAML because it supports expressions, iterators and conditionals, and reusable modules let teams share metric blueprints; one six-core machine ran 500 scrapers emitting 3 to 4 million data points.
+
 ## How to cite this talk
 
 Piyush Verma, "Building Openmetrics Exporter", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Piyush_Verma_openmetrics_exporter

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=7iXmBQ8E110
 
 Unlock the future of AI with synthetic data! Revolutionizing privacy, efficiency, and accuracy in industries like healthcare and autonomous vehicles. This game-changing tech cuts costs, speeds up development, and enhances AI models for tomorrow’s innovations.
 
+## Key takeaways
+
+- Synthetic data generated with GANs, variational autoencoders and transformer models lets teams train AI on large, diverse datasets without collecting personal data.
+- In healthcare, synthetic data can keep about 90% of the statistical value of patient data while removing re-identification risk and halving data preparation time.
+- For autonomous vehicles, synthetic generation of over 50,000 traffic scenarios, including rare events and adverse weather, improves responses to unexpected obstacles.
+- Generative models for medical imaging need at least around 1,000 diverse real patient cases; quality metrics degrade sharply on smaller seed datasets.
+- Hybrid training on real plus synthetic data performed best, with cited CT scan accuracy rising from 82% to 94% and rare disease representation from 61% to 88%.
+
 ## How to cite this talk
 
 Pradeep Kumar Vattumilli, "Synthetic Data in AI: Enhancing Privacy, Efficiency, and Accuracy for Future-Ready Solutions", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Pradeep_Kumar_Vattumilli_synthetic_data_ai

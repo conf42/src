@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=BLotdwyHUAk
 
 Learn how we transformed brittle university ERPs into resilient cloud systems with 99.99% uptime and 78% fewer security incidents. Get battle-tested SRE strategies for handling extreme traffic spikes and building infrastructure that never fails—even during finals week.
 
+## Key takeaways
+
+- Breaking monolithic university ERPs into containerized microservices on Kubernetes with Istio lets registration and financial aid services scale independently during peak periods.
+- Education-specific SLOs follow the academic calendar: 99.99% student portal uptime with 500 ms responses during registration, 99.999% financial transaction consistency, looser targets off-peak.
+- Error budgets that vary through the semester allow experimental deployments in quiet periods and enforce change freezes during critical academic events.
+- Tiered automated remediation, with level one fixes running unattended and higher levels needing approval, reduced MTTR by 65%.
+- Security as code with OPA guardrails, Vault dynamic credentials and automated FERPA and GLBA compliance evidence reduced security incidents by 78%.
+
 ## How to cite this talk
 
 Sanjiv Bhagat, "SRE at Scale: Building Resilient Cloud Infrastructure for Higher Education ERPs", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sanjiv_Bhagat_sre_scale_building

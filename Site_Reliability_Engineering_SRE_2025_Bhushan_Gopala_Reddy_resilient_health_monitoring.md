@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=9liSpntNqNc
 
 Discover how SRE principles transformed our BLE health monitoring system to achieve 99.99% uptime in disaster zones. Learn practical techniques for extreme reliability when traditional infrastructure fails and lives hang in the balance.
 
+## Key takeaways
+
+- Multi-path BLE communication with automatic reconnection and mesh relaying raised connection reliability from 92.4% to 99.7% in field tests.
+- Sampling sensors less often for stable patients cut their power use by 62.4%, and edge processing reduced idle current from 4.2 mA to 0.8 mA.
+- Delta OTA updates with checkpointed resume and automatic rollback shrank payloads to about 8-12 KB and reached a 92.2% first-attempt success rate.
+- Tiered error budgets put critical alert delivery above overall system uptime, and non-critical features at 98.5%, so reliability work goes where patient safety depends on it.
+- Healthcare SLOs target vital-sign latency under one second and alert delivery under 200 ms, with graceful degradation that sheds non-essential features before vital-sign monitoring.
+
 ## How to cite this talk
 
 Bhushan Gopala Reddy, "Resilient Health Monitoring: Engineering BLE Systems for Disaster Zone Reliability", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Bhushan_Gopala_Reddy_resilient_health_monitoring

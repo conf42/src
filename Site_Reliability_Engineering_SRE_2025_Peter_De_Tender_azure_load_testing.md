@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=R4diTt1i2go
 
 What if you could hammer your websites running anywhere, through a slick SRE tool in Azure? And integrating it in your CI/CD Application Lifecycle Management? Welcome to Azure Load Testing
 
+## Key takeaways
+
+- Azure Load Testing is a managed service that can hammer any HTTP or HTTPS endpoint, in Azure, another cloud or on-premises, ideally a staging environment rather than production.
+- Tests can be URL-based from the portal, written as Apache JMeter JMX scripts, or written in Python with Locust; portal-built URL tests are converted into a JMeter script behind the scenes.
+- Each test engine instance runs up to 250 virtual users, so simulating 1,000 users needs four instances; load patterns can be linear, stepped or spike.
+- Use a managed identity with role-based access when tests need Key Vault secrets or certificates, and connect Application Insights to capture server-side metrics.
+- Automate tests in CI/CD with the Azure Load Testing task for Azure DevOps, the azure/load-testing GitHub Action, or REST API calls, with pass/fail criteria such as response time.
+
 ## How to cite this talk
 
 Peter De Tender, "Azure Load Testing in action", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Peter_De_Tender_azure_load_testing

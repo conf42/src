@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=47iC6_1xywU
 
 Watch Rust detect microscopic battery defects at 1000 FPS, prevent million-dollar recalls with zero-copy vision pipelines, and power AI that never crashes on the factory floor. Real systems, real impact—see how memory safety saves Tesla-scale production lines!
 
+## Key takeaways
+
+- EV production needs micron-level precision and 100% inspection of safety-critical battery parts at over 10 parts per second, which traditional inspection methods cannot deliver.
+- Rust vision systems resolve down to 5 microns at 4K, use visible, IR and UV imaging, and process multi-camera arrays concurrently without dropped frames or data races.
+- A pipeline of high-speed capture, SIMD pre-processing, neural network classification and automated rejection detected 37% more defects than conventional machine vision.
+- Battery inspection covers electrode alignment with structured light, AI surface checks for cracks that could cause thermal runaway, and IR thermal mapping to catch hotspots during formation cycling.
+- Rust FFI connects to TensorFlow and ONNX Runtime for edge inference on the line, while vision data feeds MES traceability, ADAS calibration under 90 seconds per vehicle and digital twins.
+
 ## How to cite this talk
 
 Sankar Subramanian, "AI-Powered Machine Vision in Rust: Transforming EV Manufacturing Quality & Automation", Conf42 Rustlang 2025, August 21 2025. https://www.conf42.com/Rustlang_2025_Sankar_Subramanian_memory_safety_zero

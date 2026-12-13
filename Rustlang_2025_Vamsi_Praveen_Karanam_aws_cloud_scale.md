@@ -18,6 +18,14 @@ Key takeaways: Understanding when to choose which AWS service, how Rust's compil
 
 You'll leave equipped to build scalable, reliable AWS applications in Rust, focusing on cloud architecture patterns.
 
+## Key takeaways
+
+- Small Rust binaries cut Lambda cold start times and lean memory use lowers cost on Lambda, ECS and EKS compared with Java or .NET runtimes.
+- The AWS SDK for Rust ships each service as its own crate, uses aws-config for shared credentials and regions, and builds retries, pagination and streaming on Tokio.
+- A reference file pipeline uploads to S3, routes events through EventBridge into SQS, processes them with async Rust workers using Serde, and stores results in DynamoDB.
+- Use the tracing crate with OpenTelemetry and CloudWatch for observability, and anyhow plus thiserror to capture detailed error context.
+- For deployment, cross-compile Lambda functions to musl for small static binaries, use multi-stage container builds, least-privilege IAM roles and KMS encryption.
+
 ## How to cite this talk
 
 Vamsi Praveen Karanam, "Rust in the Cloud: Building AWS Applications That Scale", Conf42 Rustlang 2025, August 21 2025. https://www.conf42.com/Rustlang_2025_Vamsi_Praveen_Karanam_aws_cloud_scale

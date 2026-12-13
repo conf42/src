@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=2Wr3n7lnre8
 
 SBB is an open-source initiative by Bosch, consisting of modular blocks that enable the system to securely boot, update, process data, and communicate. This security layer can be utilised across multiple domains, such as embedded systems, IoT, and automotive.
 
+## Key takeaways
+
+- Bosch picked Rust for its Secure Building Blocks because roughly 70% of high-severity security bugs in large codebases are memory safety bugs, which safe Rust rules out at compile time.
+- Secure Building Blocks are modular pieces for secure boot, secure update, trusted firmware, authentication, communication, storage and processing that can be dropped into an existing embedded or IoT stack.
+- RustBoot keeps the bootloader minimal, with only UART, GPIO, flash and crypto peripherals and no network stack or heap, because every extra feature widens the attack surface.
+- Firmware is signed by hashing the image and its metadata into a digest and signing it with an elliptic curve private key, while the ROM code holds the public key as the root of trust.
+- Updates land in a separate update partition, are verified by the bootloader and then swapped with the boot partition, with rollback if power fails or authentication does not pass.
+
 ## How to cite this talk
 
 Yashwanth Singh M, "SBB - Secure Building Blocks", Conf42 Rustlang 2023, August 24 2023. https://www.conf42.com/Rustlang_2023_Yashwanth_Singh_M_sbb_secure_building_blocks

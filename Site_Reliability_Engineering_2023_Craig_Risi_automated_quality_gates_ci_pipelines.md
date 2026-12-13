@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=cBcmk1sn0vw
 
 Letting your automated tests be the guardians for your quality success
 
+## Key takeaways
+
+- A quality gate is an automated entry and exit check in the CI/CD pipeline that replaces slow manual checkpoints and pushes teams toward a shift-left mindset.
+- Automated gates need foundations first: clear completion criteria, a testable architecture, a strong unit test base, mocked dependencies and small, frequent releases.
+- Aim for a 100% unit test pass rate and at least 90% code coverage across statement, branch and decision coverage, enforced by a tool such as Cobertura in the pipeline YAML.
+- Bring security scans in from the very first code, and fail the build on critical or high findings rather than discovering months-old issues just before production.
+- Send results from every gate to one central store, alert on failures, track which gates fail most over time and keep CI/CD data for only three to six months.
+
 ## How to cite this talk
 
 Craig Risi, "Building Automated Quality Gates into your CI pipelines", Conf42 Site Reliability Engineering 2023, May 4 2023. https://www.conf42.com/Site_Reliability_Engineering_2023_Craig_Risi_automated_quality_gates_ci_pipelines

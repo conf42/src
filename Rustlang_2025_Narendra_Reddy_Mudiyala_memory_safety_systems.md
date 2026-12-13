@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=D3-xe2cxq4U
 
 Transform your data architecture with Rust! See real benchmarks: 10x faster processing, zero memory leaks, fearless concurrency. From terabyte datasets to million-transaction systems—Rust powers the future of Data Mesh. Performance meets safety!
 
+## Key takeaways
+
+- Data mesh replaces the monolithic data platform with domain-owned data products, and Rust's ownership model makes the concurrent pipelines behind them safe from data races.
+- Tokio for async processing, Serde to avoid extra copies during serialization and Apache Arrow for columnar operations together give fast, memory-efficient pipelines.
+- The rdkafka crate over librdkafka handles millions of events per second, while iterators and zero-allocation transformations keep memory flat, and Axum with Tower middleware serves the data APIs.
+- Benchmark Rust against Python, Java and Scala on real production workloads, then use Rust for latency-critical stages and keep other languages where development speed matters more.
+- Actors isolate domains, custom derive macros enforce validation across the codebase, WebAssembly sandboxes cross-domain processing and compile-time data contracts stop malformed data between services.
+
 ## How to cite this talk
 
 Narendra Reddy Mudiyala, "Building High-Performance Data Mesh with Rust: From Monolithic Bottlenecks to Distributed Excellence", Conf42 Rustlang 2025, August 21 2025. https://www.conf42.com/Rustlang_2025_Narendra_Reddy_Mudiyala_memory_safety_systems

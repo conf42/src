@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=dfIBtaoXG5M
 
 Unlock the future of DevOps with GitOps! Automate infrastructure management, streamline deployment, and boost system reliability. See how top companies use GitOps to transform workflows and deliver software faster & more efficiently. Don’t miss out on this game-changing approach!
 
+## Key takeaways
+
+- GitOps rests on four pillars: Git as the version-controlled source of truth, declarative config, continuous reconciliation by agents like Argo CD, and pull-request collaboration.
+- Infrastructure changes go through review and merge, a GitOps controller applies them to the cluster, and rollback is a git revert instead of SSH into servers.
+- Argo CD offers a clear UI of deployed versus desired state, Flux CD is lightweight and fits Helm and Kustomize, and Jenkins X combines GitOps with CI pipelines.
+- One team cut post-deployment incidents by 40% in the first quarter of GitOps adoption because everyone knew exactly what was running.
+- Adopt GitOps with a pilot app, least-privilege secrets handling via tools like HashiCorp Vault, and track deployment frequency, MTTR and incident count.
+
 ## How to cite this talk
 
 Kowshik Sakinala, "Revolutionizing Infrastructure Management: The Future of GitOps in Modern DevOps", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Kowshik_Sakinala_revolutionizing_infrastructure_management

@@ -12,6 +12,14 @@ He defines resilience as the ability of business services to withstand system fa
 
 By combining chaos testing, load testing, and disaster recovery testing into a unified resilience strategy, Uma emphasizes that resilience is not optional. It must be proactively validated as a core practice of modern software delivery.
 
+## Key takeaways
+
+- Reliability is about staying available, resilience is about how fast you recover; even four nines leaves room for hours of downtime, and outages at AWS or other providers will eventually hit you.
+- Chaos engineering is not breaking things for fun but gathering data on hidden weaknesses, so teams can fix them, improve runbooks or warn key customers before an incident.
+- Realistic chaos experiments recreate incidents by injecting several faults in sequence, such as a memory leak during a network slowdown, and check SLIs like latency and error rates for subtle degradation.
+- SREs should define the SLIs and blast radius for experiments, push chaos tests into staging, and add resilience gates to deployment pipelines alongside code coverage and regression checks.
+- LLMs fed deployment, configuration and incident data through MCP can produce passive resilience risk reports without running experiments, giving SREs evidence to win approval for chaos testing.
+
 ## How to cite this talk
 
 Uma Mukkara, "Why Is Resilience Testing Non-Negotiable in an Enterprise SDLC?", Conf42 Remix 2026, August 20 2026. https://www.conf42.com/Remix_2026_Uma_Mukkara_resilience_testing_enterprise

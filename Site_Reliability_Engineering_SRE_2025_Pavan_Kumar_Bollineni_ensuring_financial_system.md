@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=msSp8i4PLFo
 
 Discover how SRE principles transformed a global manufacturer's financial backbone from fragile legacy systems to a resilient SAP platform. Learn actionable strategies that revolutionized availability and turned finance teams from skeptics to passionate SRE evangelists.
 
+## Key takeaways
+
+- Treat financial transactions and reporting as services with explicit reliability targets, just like customer-facing applications, rather than as back-office systems.
+- Set finance SLOs such as 99.99% availability and 95% of transactions completing within two seconds, and raise the availability target further during month-end close.
+- Prioritize alerts that affect month-end close, and monitor completion rates of reconciliations and report generation, not only uptime and latency.
+- Finance-specific playbooks, cross-functional IT and finance response teams, and blameless postmortems cut average incident resolution from four hours to one hour.
+- Automating around 90% of recovery procedures and cross-training SREs in finance processes made month-end close predictable and on time.
+
 ## How to cite this talk
 
 Pavan Kumar Bollineni, "Ensuring Financial System Reliability: SRE Principles in SAP S/4HANA Implementation", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Pavan_Kumar_Bollineni_ensuring_financial_system

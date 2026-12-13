@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=p-S1aIJIW4w
 
 Discover how to achieve the holy grail of messaging systems: zero data loss with high performance at scale. Learn battle-tested patterns that prevent catastrophic failures, slash recovery times, and maintain data integrity even when everything goes wrong.
 
+## Key takeaways
+
+- Asynchronous APIs that acknowledge a request once it is queued can lose events silently if the messaging system fails before processing, so the success response is not a delivery guarantee.
+- Prevent message loss by replicating each message across nodes, collecting acknowledgements from every destination, and persisting to multiple nodes before confirming distribution.
+- Combine snapshot-based recovery, replay of transaction logs, and peer-assisted rebuilding from healthy nodes to make recovery fast and predictable.
+- Choose the consistency model per data path: strong or quorum consistency for critical writes, read-your-writes for user-facing views, and eventual consistency where throughput matters most.
+- A regional outage that lost data was fixed with multi-region replication using quorum writes plus end-to-end message tracking, starting with the most critical data paths.
+
 ## How to cite this talk
 
 Vignesh Kuppa Amarnath, "Zero Data Loss at Scale: Building Resilient Asynchronous Messaging Systems for Modern Distributed Architectures", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Vignesh_Kuppa_Amarnath_zero_data_loss

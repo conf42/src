@@ -10,6 +10,14 @@ Assessing your system's reliability through SLOs is a great way to really unders
 
 That's where alerting on SLOs and Error Budget Policies come into the picture. By tracking how happy your users are, through SLOs, and alerting way before their level of insatisfaction reaches critical levels you’ll be able to define policies to deal with issues in a timely manner, ensuring operational excellence.
 
+## Key takeaways
+
+- An SLI turns a metric into a good or bad event, such as a request served within 200 ms, and an SLO sets how often it must be good over a time window, like 99% over 30 days.
+- Alerting when the SLO itself is breached fires only once users are already unhappy; alerting on error budget consumed, such as 25%, 50% and 75% routed to different channels, gives earlier warning.
+- Burn rate alerts show how fast the budget is spent: a burn rate of 2 over a four-week window exhausts the budget in two weeks.
+- Multi-window, multi-burn-rate alerts catch both fast burns, such as rate 10 over short windows, and slow burns, such as rate 2 over 24 hours, which a single hourly check can miss.
+- An error budget policy agreed in advance defines the response, for example freezing releases except P0 and security fixes when the budget is exhausted, or requiring a postmortem when one incident burns over 20%.
+
 ## How to cite this talk
 
 Ricardo Castro, "Alerting on SLOs and Error Budget Policies", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Ricardo_Castro_alerting_slos_error_budget_policies

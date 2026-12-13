@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=fLlI72gv-k0
 
 Setting up Service Level Objectives (SLOs) is one of the foundational tasks of SRE practices, However, there is a pertinent question, whether these SLOs are realistic and if they could be met. So, resiliency can be best managed by understanding your risk & mitigating it.
 
+## Key takeaways
+
+- Check whether SLOs are realistic by analysing the risks behind each service, from dependency and capacity failures to cloud outages and bad releases.
+- Build a risk catalog with developers, system engineers and cloud architects, covering infrastructure and software, informed by user journeys and past incidents.
+- For each risk, estimate time to detect, time to repair, percentage of users impacted and frequency per year to calculate expected bad minutes per year.
+- Compare each risk's bad minutes against the error budget to decide which risks can be accepted and which need engineering effort to mitigate.
+- Use chaos engineering to validate MTTD, MTTR and MTBF estimates in the catalog and to uncover blind-spot risks nobody had considered.
+
 ## How to cite this talk
 
 Jaiprakash Pherwani, "Manage service reliability by managing risk", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Jaiprakash_Pherwani_manage_service_risk

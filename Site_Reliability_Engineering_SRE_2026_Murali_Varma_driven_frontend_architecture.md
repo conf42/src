@@ -12,6 +12,14 @@ This presentation examines the evolution from Virtual DOM based rendering toward
 
 The talk also explores innovations in build systems that support modern frontend architectures, highlighting Rust based tooling such as Turbopack, which achieves up to 10x faster cold starts and improved build stability. Enterprise adoption evidence indicates a 35 percent reduction in time to market and a 47 percent increase in developer productivity when these architectural patterns are combined with performance driven development practices.
 
+## Key takeaways
+
+- Treat frontend latency as an operational reliability problem: in agent-facing B2B tools slow rendering silently adds handle time, errors and fatigue across thousands of daily interactions.
+- SPA bundles of 2 to 3 MB gave 3 to 4 second first contentful paint and high variance on poor networks, which made meaningful frontend SLOs impossible.
+- Move computation from the browser you do not control to servers you do: Server Components send minimal serialized UI and make hydration selective.
+- Streaming SSR sends HTML progressively, giving 42% better time to first meaningful paint and 45% faster initial loads, and its lower variance makes SLOs workable.
+- Rust-based Turbopack gave 10x faster cold-start builds, which means shorter feedback loops and faster rollbacks; overall bundles shrank 60% and cache hit rate rose from 65% to 89%.
+
 ## How to cite this talk
 
 Murali Varma, "SRE Driven Frontend Architecture for High Performance and Reliable Web Systems", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Murali_Varma_driven_frontend_architecture

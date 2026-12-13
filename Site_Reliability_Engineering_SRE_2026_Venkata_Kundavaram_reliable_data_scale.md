@@ -14,6 +14,14 @@ In contrast, unified data platforms built on distributed, horizontally scalable 
 
 The session concludes with practical decision frameworks based on scale, reliability targets, integration needs, and total cost of ownership, equipping SRE leaders to align data architecture choices with service reliability and long-term growth objectives.
 
+## Key takeaways
+
+- For SRE teams, data availability also means the data is correct and fresh enough to act on, because incident response depends on pipelines that correlate signals like app latency, checkouts and inventory updates.
+- Traditional ETL tools fit stable, structured, batch workloads such as end-of-day finance summaries, compliance reporting and weekly dashboards, where predictability matters more than latency.
+- ETL usually scales vertically until it hits a bottleneck, while unified data platforms scale horizontally by adding nodes, handling spikes, real-time ingestion and unstructured data more gracefully.
+- Unified platforms often build in monitoring and fault tolerance that can lower MTTR, whereas ETL pipelines need extra tooling and tighter operational discipline to match.
+- Compare total cost of ownership, including compute, people, incident time and training, and choose by scale, reliability targets and integration needs rather than trends.
+
 ## How to cite this talk
 
 Venkata Kundavaram, "Reliable Data at Scale: ETL vs. Unified Platforms in Modern SRE", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Venkata_Kundavaram_reliable_data_scale

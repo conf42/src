@@ -12,6 +12,14 @@ Through real-world implementation stories, you'll discover how organizations hav
 
 This session bridges theory and practice, translating low-level kernel technology into actionable patterns that SREs and platform engineers can implement immediately. You'll leave with practical strategies for deploying eBPF-based observability in your environment, regardless of your kernel expertise level.
 
+## Key takeaways
+
+- eBPF runs verified, sandboxed programs inside the Linux kernel, capturing every network event at microsecond resolution instead of sampling, with near-zero overhead.
+- Organizations using eBPF-based network observability report cutting MTTR for complex networking issues by over 70%.
+- Because eBPF sees all kernel-level traffic, it can build a live service dependency map that reveals relationships missing from Kubernetes manifests.
+- A global payment processor mapped 200+ microservices with eBPF and triggered automated self-healing for about 85% of common network issues.
+- Start small with one cluster or namespace, try open source tools like Cilium, Hubble or Pixie on kernel 4.18 or later, and feed alerts into Grafana, Datadog or PagerDuty.
+
 ## How to cite this talk
 
 Sai KR Pentaparthi, "Network X-Ray Vision: Harnessing eBPF for Cloud-Native Observability Superpowers", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sai_KR_Pentaparthi_xray_ebpf_o11y

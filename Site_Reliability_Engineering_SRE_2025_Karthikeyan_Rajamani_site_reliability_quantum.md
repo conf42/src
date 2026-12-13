@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=GsR69tPgC20
 
 Experience the quantum edge! Learn how Hybrid Quantum-Classical Neural Networks fuse superposition with proven AI to conquer complex tasks. Unlock unstoppable, scalable performance while bridging science and production reliability—your chance to redefine the future of computing awaits! ​​
 
+## Key takeaways
+
+- Hybrid quantum-classical neural networks encode classical input into quantum states, run parameterized quantum circuits, and return results to classical optimizers that tune the gate parameters with gradient descent.
+- Training follows a loop of feature-map encoding, a quantum forward pass, classical backpropagation and iterative hybrid optimization, validated against classical benchmarks.
+- Major open problems are qubit decoherence, immature error mitigation, barren plateaus where gradients vanish as circuits deepen, and data transfer bottlenecks between classical and quantum parts.
+- For SREs, the handoff between classical and quantum systems is a key point of failure that needs robust interfaces with no data loss.
+- Observability must extend to quantum noise, decoherence, latency and model drift, along with new deployment, scaling and orchestration practices for quantum workloads.
+
 ## How to cite this talk
 
 Karthikeyan Rajamani, "Site Reliability at the Quantum Frontier: Ensuring Robustness in Hybrid Quantum-Classical Neural Networks", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Karthikeyan_Rajamani_site_reliability_quantum

@@ -10,6 +10,14 @@ In the past, my team was responsible for specific applications/ executables. Now
 
 This number was the result of continuous growth over more than 10 years.
 
+## Key takeaways
+
+- Supporting individual services stopped scaling for a Google ads SRE team of 40 people with around 200 binaries, because product reliability ended up limited by the services SRE did not support.
+- Critical user interactions, measured in the browser and reported back to the server, let SLOs track product features rather than individual services.
+- With CUI-based alerting, a page reads like publishers cannot preview video ads with the error budget gone in 78 minutes, so user impact is clear immediately.
+- Developers own and run their services, while SRE acts as a production doctor: second line of defense, time-limited engagements, tooling and a production skills curriculum.
+- Architecture diagrams generated from RPC traces per CUI, with intersections across failing CUIs, plus a production CI that checks services against best practices, show where to focus.
+
 ## How to cite this talk
 
 Nikolaus Rath, "From application to product ownership: an SRE team's journey", Conf42 Site Reliability Engineering 2020, August 27 2020. https://www.conf42.com/Site_Reliability_Engineering_2020_Nikolaus_Rath_application_product_ownership

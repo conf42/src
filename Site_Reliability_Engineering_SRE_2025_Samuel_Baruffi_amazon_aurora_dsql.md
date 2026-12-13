@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=E0RpuwHBifU
 
 Amazon Aurora DSQL is a serverless, distributed SQL database that delivers active-active high availability, automatic scaling, and zero infrastructure management. It ensures 99.999% uptime, making it ideal for high-performance, mission-critical applications
 
+## Key takeaways
+
+- Amazon Aurora DSQL is a serverless, Postgres-compatible distributed SQL database: single-region clusters run active across three availability zones for 99.99% availability, multi-region clusters reach 99.999%.
+- Multi-region linked clusters have equal peer regions with their own endpoints plus a witness region that only replicates the journal, giving synchronous replication with an RPO of zero.
+- DSQL uses optimistic concurrency with snapshot isolation, so reads and writes run locally in the query processor and cross-region latency of roughly 15 to 100+ ms is paid only at commit.
+- Adjudicators detect conflicting writes to the same rows at commit time and abort the later transaction, so applications built on DSQL must be ready to retry aborted transactions.
+- Each transaction runs its Postgres-based query processor in a Firecracker micro VM, and durability comes from the replicated journal rather than the storage layer.
+
 ## How to cite this talk
 
 Samuel Baruffi, "Amazon Aurora DSQL: The Future of Scalable, Distributed Relational Databases", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Samuel_Baruffi_amazon_aurora_dsql

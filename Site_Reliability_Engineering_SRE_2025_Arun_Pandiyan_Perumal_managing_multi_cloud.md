@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=EZsB8OvgUNs
 
 Discover the keys to demystify multi-cloud complexity! Learn to explore how cutting-edge Site Reliability Engineering practices enhance system reliability, drastically reduce operational overhead, and achieve peak performance in multi-cloud infrastructures.
 
+## Key takeaways
+
+- Multi-cloud setups suffer from different APIs per provider, observability gaps and fragmented logging data, so SRE teams need one standard set of processes and tools across clouds.
+- Infrastructure as code plus standardized CI/CD pipelines across providers reduce manual work, prevent configuration drift and speed up releases.
+- Unified monitoring with OpenTelemetry, Prometheus and Grafana, plus distributed tracing, gives a single pane of glass across cloud vendors.
+- Active-active or active-passive designs across clouds, with regularly tested failover and fault injection, keep services available during provider outages.
+- Centralized IAM with least privilege, encryption at rest and in transit, and zero trust principles keep a consistent security baseline across providers.
+
 ## How to cite this talk
 
 Arun Pandiyan Perumal, "Managing Multi-Cloud Complexity: How Effective SRE Can Reduce Operational Overhead and Improve Performance", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Arun_Pandiyan_Perumal_managing_multi_cloud

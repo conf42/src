@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=oWSn7EQRWqM
 
 Adding new functionality to Terraform can be daunting: it’s written only in Go (which you may not know) and you have to understand the architecture and work through less than welcoming documentation. I’ll provide a walkthrough from my experience with it, going from zero to publishing a provider.
 
+## Key takeaways
+
+- A Terraform provider talks to Terraform Core over RPC and to the infrastructure through a client library, so anyone can write one for any system with a usable API, such as database users or search indexes.
+- Before writing a provider, understand the infrastructure's API, reuse an existing Go client if there is one, and learn enough Go from the Tour of Go, remembering that Go returns errors instead of throwing exceptions.
+- Start from the terraform-provider-scaffolding-framework repo and the Plugin Framework, and implement create, read, update and delete for each resource, returning what Terraform Core needs to update the state.
+- Schemas define each attribute's type, description and validators; descriptions are reused to generate provider documentation, and framework types need conversion with methods like ValueString.
+- Use dev_overrides in a .terraformrc file to run the provider locally, a debugger with the debug flag for breakpoints, make testacc for acceptance tests, and a GPG key plus a v-prefixed tag to publish to the Terraform Registry.
+
 ## How to cite this talk
 
 Harel Safra, "When Infrastructure as Code Ends - The practical guide to creating Terraform Providers", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Harel_Safra_infrastructure_ends_practical

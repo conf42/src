@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Pgx9Y0VwdUU
 
 Based on Goolge SRE Workbook, SRE will be driven by SLO, its like the core value of implementing SRE culture for improving company’s products or services. This talk will guide the audience how they can start to implementing it starting from the SLI, SLO definition and calculating it
 
+## Key takeaways
+
+- An SLI is the metric you observe and an SLO is the target for it; if you do not know what to measure, start with the four golden signals of latency, traffic, errors and saturation.
+- Write an SLI specification first, then implement it as good events divided by total events times 100%, for example 2xx plus 3xx responses over all requests from the API gateway or service mesh.
+- Choose two time windows: an aggregation window such as 5 minutes for each data point and an SLO window such as 30 days for judging whether the target was met.
+- Set the first SLO below the SLI's observed average, often starting around 90%, because a target above normal performance means you breach it from day one; raise it as the service improves.
+- With a 95% SLO over 30 days and 5-minute points, the allowed error is 36 hours, so more than 432 data points below target means the SLO is breached.
+
 ## How to cite this talk
 
 Muhammad Jihad, "Starting the SLOs Implementation", Conf42 Site Reliability Engineering 2023, May 4 2023. https://www.conf42.com/Site_Reliability_Engineering_2023_Muhammad_Jihad_starting_slos_implementation

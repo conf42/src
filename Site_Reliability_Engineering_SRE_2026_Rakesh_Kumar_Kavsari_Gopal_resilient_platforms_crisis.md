@@ -14,6 +14,14 @@ From an SRE perspective, the architecture emphasizes dynamic capacity planning t
 
 Organizations adopting this approach can reduce service delivery times by up to 60 percent during crises and achieve financial improvements of 20 to 30 percent through optimized resource allocation and reduced disruption costs. By aligning reliability engineering practices with disaster resilience frameworks, these platforms establish a dependable foundation for crisis-ready healthcare and financial ecosystems.
 
+## Key takeaways
+
+- Legacy health and financial platforms are sized for average load, while hospitals see surges three to five times above baseline during regional disasters.
+- Predictive load balancing models use historical crisis data and real-time signals to pre-scale capacity before demand peaks, and context-aware reconfiguration applies a different workload profile for hurricanes, pandemics or economic shocks.
+- Edge clusters with local inference, ruggedized servers and mesh networking across satellite, LTE and fiber keep essential services running when cloud connectivity is lost, then resync state once it returns.
+- Encode equity-aware routing that prioritizes bandwidth and compute for elderly, disabled and low-income users, and build aid apps for low-end devices and low-bandwidth networks.
+- Migrate in stages: run offline-first modules alongside legacy systems, let AI take over non-critical then mission-critical workloads, and retire legacy only once fallback protocols are proven.
+
 ## How to cite this talk
 
 Rakesh Kumar Kavsari Gopal, "Resilient AI Platforms for Crisis-Ready Health and Financial Systems", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Rakesh_Kumar_Kavsari_Gopal_resilient_platforms_crisis

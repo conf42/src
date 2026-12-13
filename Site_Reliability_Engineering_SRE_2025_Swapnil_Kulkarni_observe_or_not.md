@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=07azTRE4Pos
 
 Observability, is the top of mind from developers to executives for different contexts ranging from application to business metrics. So Whether to observe or not is not the question but whether I am getting the right use cases solved with the observability.
 
+## Key takeaways
+
+- Observability serves several contexts at once: technical telemetry, operational SLOs and error budgets, developer feedback, user experience, business outcomes, and security and compliance.
+- User experience observability uses real user monitoring and synthetic checks to answer questions like whether frontend timeouts cause cart abandonment.
+- Observability data also supports compliance with GDPR, HIPAA and SOC 2 by keeping audit data, access logs and configuration change history with suitable retention.
+- Correlate application metrics such as latency and 5xx errors with business metrics such as checkouts, signups and revenue, using labels for region, plan, device and feature flag.
+- Build composite alerts and SLOs that mix system health with user impact, such as an error spike that stops conversions, instead of alerting on raw error rates alone.
+
 ## How to cite this talk
 
 Swapnil Kulkarni, "To observe or Not, is not the question", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Swapnil_Kulkarni_observe_or_not

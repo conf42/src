@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=VFEM4u4OpJ8
 
 In our upcoming presentation, we'll explore a cutting-edge architectural solution for real-time SMS and email notifications, particularly geared towards responding to earthquake events. This system is designed to handle rapid data transmission, listening for event changes every second, making it ideal for real time critical alert scenarios. Central to our discussion will be the integration of Lambda functions and Confluent Kafka, coupled with advanced multithreading techniques and DynamoDB lock strategies. A focal point of our presentation will be addressing the challenges and innovative solutions involved in integrating Confluent Kafka with Lambda functions to enable serverless operation of both producers and consumers. This is a key element in ensuring the quick and efficient distribution of notifications through parallel methods. Additionally, we will delve into the implementation of an automated scaling mechanism, which is vital for optimising the performance of the Serverless Notification ecosystem. Our aim is to provide a comprehensive insight into how these technologies can be effectively combined to develop a robust and efficient system, capable of delivering critical real-time alerts for situations like earthquake occurrences, ultimately playing a crucial role in saving human lives.
 
+## Key takeaways
+
+- Seismic sensors roughly 500 km from Bucharest give one to three minutes of warning before the strong waves arrive, which is the window the alert system must deliver within.
+- AWS Lambda suits an alert system that sits idle most of the time but must scale in milliseconds when an earthquake hits, avoiding the cost of servers running 24/7.
+- Multithreaded Lambda producers write to separate Confluent Kafka partitions, and each partition triggers its own Lambda consumer so notifications fan out in parallel.
+- Per-subscriber timestamp locks and optimistic versioning in DynamoDB stop parallel consumers from notifying one person twice while missing another.
+- Segmenting the subscriber list and assigning several workers per segment removed race conditions, and Terraform plus GitHub Actions scale threads, partitions and consumers to subscriber count.
+
 ## How to cite this talk
 
 Vlad Onetiu, "Real-time earthquake alert system: Leveraging Serverless architecture with Confluent Kafka", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Vlad_Onetiu_serverless_confluent_kafka

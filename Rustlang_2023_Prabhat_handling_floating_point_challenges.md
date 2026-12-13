@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=uXieRNrVqdg
 
 Dive into Rust's numeric might: Conquer floating-point challenges! Learn precision techniques, NaN handling, & real-world success stories. Unleash numeric prowess in our enlightening presentation!
 
+## Key takeaways
+
+- IEEE 754 single precision splits 32 bits into a sign bit, 8 exponent bits and 23 significand bits, so most real numbers can only be stored approximately and rounding errors are unavoidable.
+- When exact results matter, use scaled integers, the rust_decimal crate for decimal arithmetic, or num-bigint and rug for arbitrary precision, and choose f64 over f32 when range and precision are needed.
+- Floating point addition is not associative, so reorder operations, group them explicitly, and postpone subtracting nearly equal numbers to limit loss of significance.
+- Never compare floats with direct equality: check the absolute difference against an epsilon, a relative tolerance, or ULPs via the float-cmp crate, and test for NaN and infinity with is_nan and is_infinite.
+- Kahan summation compensates for error that accumulates across long iterative sums, and interval arithmetic with the inari crate bounds how far rounding can drift.
+
 ## How to cite this talk
 
 Prabhat, "Handling floating point challenges with rust", Conf42 Rustlang 2023, August 24 2023. https://www.conf42.com/Rustlang_2023_Prabhat_handling_floating_point_challenges

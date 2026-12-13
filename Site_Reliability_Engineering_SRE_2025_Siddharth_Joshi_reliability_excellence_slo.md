@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=0ctN3zcZN5w
 
 Reliability Excellence with SLO Management Products which focuses on ensuring system reliability by setting, measuring, and optimizing Service Level Objectives (SLOs). These products help teams proactively monitor performance, reduce downtime, and align reliability with business goals.
 
+## Key takeaways
+
+- Aiming for 100% reliability blocks feature work, so error budgets define how much unavailability teams can tolerate before shifting focus from features to reliability.
+- SLOs in complex systems often fail because they are not aligned with business goals, ignore historical data, set unrealistic targets or miss interdependencies between microservices.
+- Start SLO design from critical user journeys: in a shopping flow, website and payment availability matter most, while a delayed confirmation email is acceptable.
+- Composite SLOs aggregate individual service SLOs into pre-purchase and post-purchase journeys to give a holistic view of system reliability.
+- Dedicated SLO management products such as Harness and Nobl9 offer composite SLOs and user journey mapping, while incident and monitoring tools cover only part of the lifecycle.
+
 ## How to cite this talk
 
 Siddharth Joshi, "Reliability Excellence with SLO Management Products", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Siddharth_Joshi_reliability_excellence_slo

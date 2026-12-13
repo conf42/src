@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=LhjRCaQAVJc
 
 Is it possible for application resilience and innovation to co-exist? In this talk, we discuss team cultural changes and technical considerations during software development that ensure the co-existence of application resilience and innovation?
 
+## Key takeaways
+
+- Continuous resilience means accepting that applications will fail and building capabilities to cope with failure, instead of chasing robustness alone.
+- Silos between roles slow innovation and breed 'that is not my job' conflicts; collaboration tools such as GitHub code reviews and Trello boards help break them down.
+- Make quality a shared responsibility across code quality, performance, security and functional suitability, and organize teams around products instead of projects.
+- Support shared responsibility technically with microservices, continuous integration through GitHub Actions, infrastructure as code with Terraform, and OpenTelemetry for metrics, logs and traces.
+- Treat security as a cross-cutting concern: protect CI/CD pipelines with proper access control and use the OWASP Top 10 to guide a more secure development culture.
+
 ## How to cite this talk
 
 Veliswa Boya, "Application Resilience - Whose Job Is It Anyway?", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Veliswa_Boya_application_resilience_whose

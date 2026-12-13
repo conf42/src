@@ -12,6 +12,14 @@ This session presents a high-availability infrastructure framework for regulator
 
 Drawing from real-world regulatory implementations, the session highlights measurable improvements in processing throughput, reductions in end-to-end reporting cycle latency, consistently high data accuracy, and minimal unplanned downtime during peak regulatory windows. The talk introduces a repeatable, compliance-aware reference architecture designed for federal and enterprise regulatory ecosystems, with high availability, disaster recovery, and audit readiness treated as first-class design constraints.
 
+## Key takeaways
+
+- In regulatory reporting a missed deadline or wrong output becomes a compliance failure, so SLOs, error budgets and incident response should be aligned to filing deadlines.
+- Set disaster recovery objectives against the time left before a submission cutoff, leaving room to recover, revalidate and submit, and test failover under realistic peak load.
+- Audit readiness requires immutable logs, full data lineage and deterministic replay so any submission can be rerun and reproduce the same result on request.
+- Add business-level telemetry such as record counts, validation pass and fail rates, queue depth, stage latency and acknowledgement status, because server metrics cannot show deadline risk.
+- Silent failures like dropped records or unconfirmed acknowledgements are more dangerous than outages, so put validation gates and explicit confirmations at each pipeline stage.
+
 ## How to cite this talk
 
 Bhargavaram Potharaju, "SRE for National-Scale Regulatory Reporting: HA, DR, and Audit-Ready Design", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Bhargavaram_Potharaju_national_scale_regulatory

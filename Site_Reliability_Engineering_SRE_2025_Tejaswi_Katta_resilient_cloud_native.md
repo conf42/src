@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=No2-DKHt45A
 
 Discover how SRE principles transform cloud-native integration from a reliability risk to a competitive advantage. Learn battle-tested strategies for 99.99% uptime and effective observability across distributed systems. Make your integration platform both resilient and agile.
 
+## Key takeaways
+
+- Define integration SLOs on three axes: availability for endpoints, brokers and gateways, latency with percentile targets aware of payload size, and throughput including elasticity.
+- Instrument every integration boundary with tracing, metrics and logs, aggregate centrally and alert on SLOs to cut mean time to diagnose.
+- Run chaos experiments that inject API rate limiting or message broker outages, measure the response against SLOs and refine toward self-healing flows.
+- A global financial firm moved to a cloud-native platform of over 3,000 APIs and 500 million daily transactions, reaching 99.99% availability and 85% automated remediation.
+- Automate integration operations with GitOps configuration, blue-green and canary deployments that roll back on SLO breaches, runbooks and predictive scaling.
+
 ## How to cite this talk
 
 Tejaswi Katta, "Resilient Cloud-Native Integration: An SRE Approach to Enterprise Digital Transformation", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Tejaswi_Katta_resilient_cloud_native

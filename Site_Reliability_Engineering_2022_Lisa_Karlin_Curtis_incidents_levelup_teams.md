@@ -18,6 +18,14 @@ We'll then talk about how to get the best value from the incidents which you do 
 
 Finally, we'll discuss how to make this part of the culture of an organisation: as part of the leadership team, what can you do to encourage this across your teams?
 
+## Key takeaways
+
+- A Postgres incident where a query plan suddenly turned unmanageable led to adding statement timeouts on all database calls, so a bad query gives up after a few seconds instead of overloading the database.
+- Incidents force you to open the black boxes you depend on and cross team boundaries, giving hands-on context about how systems fit together that an architecture diagram cannot.
+- Debugging real incidents teaches you which logs and metrics are useful, which is the best shortcut to building genuinely observable systems.
+- Declare lots of incidents and keep incident channels public by default, so the process gets practiced and junior engineers can follow along and learn.
+- Show your working in the incident channel, share the best debriefs during onboarding, and watch out for heroes who quietly fix everything and take learning away from the rest of the team.
+
 ## How to cite this talk
 
 Lisa Karlin Curtis, "Using incidents to level-up your teams", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Lisa_Karlin_Curtis_incidents_levelup_teams

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=psG_E_D1g5I
 
 Discover how a Unified AI Data Governance Framework can supercharge robotics in banking cutting AI deployment time by 30%, ensuring global compliance, and enabling real-time oversight across massive, fast-moving data ecosystems.
 
+## Key takeaways
+
+- 80% of financial institutions name data governance as the biggest barrier to scaling AI, with compliance reviews delaying deployments by six to nine months.
+- Legacy governance tools were built for static warehouses and batch reports, so they cannot trace model lineage across auto-retraining pipelines fed by dozens of sources.
+- A unified AI data governance framework rests on four pillars: metadata management, end-to-end lineage tracking, automated quality and drift monitoring, and cloud-native oversight.
+- Regulations such as BCBS 239, Basel III, GDPR and CCPA demand accurate, complete and timely risk data, which is nearly impossible without automated lineage and validation.
+- A tier one bank adopting the framework reported 30% faster AI deployment and 40% stronger audit readiness, tracing a fraud model to its training data in 0.3 seconds.
+
 ## How to cite this talk
 
 Vinaya Nadig, "Unified AI Data Governance for Scalable, Compliant Robotics in Modern Banking", Conf42 Robotics 2025, November 20 2025. https://www.conf42.com/Robotics_2025_Vinaya_Nadig_governance_banking_robots

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=20VMpHWCpbk
 
 Automate security & compliance with Policy as Code (PaC) in Jenkins! Integrate PaC into your DevOps pipeline to enforce policies at every stage, reduce misconfigurations, and ensure continuous compliance. Achieve automated governance & robust security in modern development.
 
+## Key takeaways
+
+- About 60% of security breaches come from misconfigured infrastructure and 87% of security issues from human error, which policy as code automates away.
+- Policies written in Rego, JSON or YAML and stored in Git get version history, review, rollback and an audit trail just like application code.
+- In Jenkins, run Open Policy Agent checks before the build, Conftest on YAML and JSON configs after testing, and validate the Terraform plan before deploying.
+- Critical security or compliance violations should stop the pipeline, while minor style or configuration issues should only be reported so delivery keeps moving.
+- Start with the most critical policies in a non-production environment or warn-only mode, then switch to hard failures and expand the policy set iteratively.
+
 ## How to cite this talk
 
 Sarathe Krisshnan Jutoo Vijayaraghavan, "Enhancing Security and Compliance with Policy as Code (PaC) in Jenkins for DevOps Pipelines", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sarathe_Krisshnan_Jutoo_Vijayaraghavan_enhancing_security_comp

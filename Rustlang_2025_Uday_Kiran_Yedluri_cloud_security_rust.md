@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=T99M7GN66dQ
 
 Discover how Rust is revolutionizing multi-cloud strategy at Fortune 500 companies! I'll reveal how our team slashed cloud costs by 40%, eliminated critical security vulnerabilities, and achieved unprecedented performance with Rust-powered infrastructure.
 
+## Key takeaways
+
+- Rust runs close to C speed without C's memory risks, which makes it a strong fit for tools that must behave the same on AWS, Azure and GCP.
+- Containers and services written in Rust start faster and use less memory because there are no garbage collection pauses, giving more predictable latency.
+- About 70% of high-severity CVEs in cloud infrastructure come from memory safety issues, the class of bug Rust prevents by design.
+- Rust's Result type, pattern matching and the question mark operator force explicit error handling, so services recover cleanly from cross-cloud failures.
+- Adopt Rust by starting with small non-critical services that have clear performance pain, building reusable cross-cloud libraries and measuring gains from day one.
+
 ## How to cite this talk
 
 Uday Kiran Yedluri, "Rust in the Wild: Powering Multi-Cloud Excellence in Enterprise Environments", Conf42 Rustlang 2025, August 21 2025. https://www.conf42.com/Rustlang_2025_Uday_Kiran_Yedluri_cloud_security_rust

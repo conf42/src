@@ -22,6 +22,14 @@ Lastly, we will present the concept of an incident response simulator as an open
 
 This is a talk illustrated with slides.
 
+## Key takeaways
+
+- Before practicing incident response, adopt an incident management framework such as the open-sourced PagerDuty response guide and train everyone, up to the CEO, on roles like incident commander.
+- Order games like a hierarchy of needs: party games such as Jackbox for trust, Keep Talking and Nobody Explodes for clear communication, and Overcooked for delegation under a leader.
+- Tabletop exercises need only a scenario and a call, expose missing metrics and stale runbooks, and benefit from inviting executives, legal and marketing.
+- Fire drills raise fidelity by paging the on-call engineer to execute a runbook or by deliberately breaking a node in staging to test alerting and failover.
+- Chaos testing and production game days, like cutting power to a building or simulating Prime Day traffic with feature flags, find bugs that only appear under real failure conditions.
+
 ## How to cite this talk
 
 Austin King, "Games We Play to Improve on Incident Response", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Austin_King_games_improve_incident_response

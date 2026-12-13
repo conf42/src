@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=agNoLB67PxI
 
 How you can us GPT to improve the performance of your logging and monitoring. We'll go into the specifics of constructing prompts, enriching logs and automating the process through integration with ELK, so you can quickly build extractions in natural language and get more value from your logs.
 
+## Key takeaways
+
+- Few-shot prompts that include worked examples, such as one name already converted to a username, give far more accurate LLM output than single-shot questions.
+- Fine-tuning an OpenAI model with JSON example prompts and outputs improves quality and cuts cost, because the examples no longer consume tokens in every prompt.
+- GPT can extract fields from raw log events such as Azure AD user-disable entries and draft regexes for them, a good starting point that still needs human review.
+- A Kibana plugin written in TypeScript can call the OpenAI API to attach a human-readable summary to each log event, but trim events to fit token limits and strip client ids and usernames.
+- Use a low temperature for deterministic tasks like field extraction and regexes, a higher one for summaries, and set either temperature or top P but not both.
+
 ## How to cite this talk
 
 Clay Langston, "GPT: Revolutionizing Monitoring and Logging Systems", Conf42 Site Reliability Engineering 2023, May 4 2023. https://www.conf42.com/Site_Reliability_Engineering_2023_Clay_Langston_gpt_monitoring_logging_systems

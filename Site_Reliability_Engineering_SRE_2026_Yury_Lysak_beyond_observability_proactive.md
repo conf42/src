@@ -24,6 +24,14 @@ Real impact: 25% LTV uplift sustained across model versions; 15% incremental rev
 
 Walk away with SRE patterns that keep AI personalisation profitable when the models inevitably start decaying.
 
+## Key takeaways
+
+- AI personalization fails silently: dashboards stay green while model drift and stale embeddings can erode client lifetime value by 1 to 2% a month until a quarterly review exposes it.
+- With only around 50 clients, A/B tests and standard ML break down, so use Bayesian priors from telco or retail, Thompson sampling, transfer learning, and relationship manager notes as a structured human signal.
+- A three-level circuit breaker flags a market regime change when volatility exceeds twice the 90-day average, suppresses low-confidence recommendations for human sign-off, and falls back to pre-approved conservative defaults.
+- Tier monitoring into daily data quality and confidence checks, weekly PSI drift and relationship manager override rate, where overrides above 30% signal misalignment, and monthly business metrics.
+- Compliance as code logs every recommendation's inputs and model version, validates it against concentration limits and client restrictions, and turns regulator requests from weeks of work into a download.
+
 ## How to cite this talk
 
 Yury Lysak, "Beyond Observability: Proactive SRE for AI-Driven Personalisation", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Yury_Lysak_beyond_observability_proactive

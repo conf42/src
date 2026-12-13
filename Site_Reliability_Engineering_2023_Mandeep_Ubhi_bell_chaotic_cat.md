@@ -22,6 +22,14 @@ We are not going to talk about SRE concepts, much. We are going to focus on HOW 
 
 In a way, we are going to talk about shifting the SRE to the left! We will look at the top 3 themes that induce unintentional chaos - speed, toil, and lack of monitoring.
 
+## Key takeaways
+
+- Unintentional chaos in the product development lifecycle comes from three themes: chasing an undefined deployment speed target, cross-team and vendor dependencies, and measuring everything.
+- SLOs give product and service teams a common language: teams may deploy as often as they like as long as, for example, 99% of login requests still succeed while rolling out multi-factor authentication.
+- Waiting on other teams and vendor updates is toil that cannot be eliminated, only reduced over time through an engineering mindset that covers the whole development lifecycle, not just automation.
+- Instead of waiting on a vendor, probe downstream dependencies such as the Discord API or its public status data and use the trend data when setting your own SLOs.
+- Measuring everything is as bad as measuring nothing: align dashboards with SLOs, add dependency monitoring, and define SLOs for new features up front to raise the signal-to-noise ratio and cut MTTR.
+
 ## How to cite this talk
 
 Mandeep Ubhi, "Bell the “Chaotic Cat” with SRE", Conf42 Site Reliability Engineering 2023, May 4 2023. https://www.conf42.com/Site_Reliability_Engineering_2023_Mandeep_Ubhi_bell_chaotic_cat

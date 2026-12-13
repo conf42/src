@@ -14,6 +14,14 @@ JavaScript is not great at heavy computations, and the nature of Node.js being a
 
 But there are two solutions to introduce high performance into JavaScript and Node.js: Native Modules and WebAssembly. And what better language than the 2-year-in-a-row-most-loved-language-by-stackoverflow than Rust we can use for that? Join me on an exciting journey into high performance Node.js using Rust Native Modules and WebAssembly, and learn when it better to choose each of them.
 
+## Key takeaways
+
+- Neon builds Rust native modules for Node.js, but needs a glue layer converting untyped JavaScript values to Rust types, while wasm-bindgen turns a Rust function into WebAssembly with one macro.
+- In recursive Fibonacci benchmarks run with hyperfine, native Rust was roughly 60% faster than Node.js and Rust compiled to WebAssembly about 45% faster, with little gain at small inputs.
+- WebAssembly has no access to the file system or network today, so code that needs the standard library must use native modules unless you experiment with the WASI proposal.
+- Native modules are tied to the host architecture, so compile them in the same environment as production, for example inside the same Alpine Docker image.
+- Native modules only work in Node.js through Node-API and never in the browser: use them to extend backend Node code and WebAssembly to replace slow JavaScript in the browser.
+
 ## How to cite this talk
 
 Dmitry Kudryavtsev, "🚀 Supercharge your Node.JS with Rust", Conf42 Rustlang 2022, September 1 2022. https://www.conf42.com/Rustlang_2022_Dmitry_Kudryavtsev_supercharge_nodejs

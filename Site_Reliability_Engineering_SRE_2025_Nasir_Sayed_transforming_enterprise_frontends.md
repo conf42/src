@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=dYXkP-nmHCQ
 
 Discover how ADP transformed their enterprise apps with micro-frontend architectures, achieving 40% faster time-to-market, tripling deployment frequency, and enhancing performance. Join us for actionable insights on scaling, integrating, and optimizing micro-frontends for modern enterprise apps!
 
+## Key takeaways
+
+- Split a monolithic frontend along business domains, keep the parts loosely coupled, and give each team end-to-end ownership of its piece so it can ship independently.
+- The three main ways to build micro-frontends are web components with shadow DOM, webpack Module Federation for sharing JavaScript at runtime, and server-side composition for SEO and fast loads.
+- Teams adopting micro-frontends report deployment time cut by about 60%, around 40% fewer bugs, and release speed roughly tripled.
+- Avoid a messy user experience with a shared design system and component library, and protect performance with progressive lazy loading, shared modules and real-time monitoring.
+- Migrate step by step: map natural boundaries, start with a simple low-risk pilot, set up pipelines, then carve off pieces by business value while monitoring results.
+
 ## How to cite this talk
 
 Nasir Sayed, "Transforming Enterprise Frontends with Micro-Frontend Architectures: ADP’s Client Engagement Hub Journey", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Nasir_Sayed_transforming_enterprise_frontends

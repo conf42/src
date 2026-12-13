@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=yRu07ppC230
 
 Unlock the future of supply chains with AI-driven anomaly detection and self-healing systems! Discover how advanced technologies like AI, blockchain, and real-time data processing can drastically reduce disruption, enhance fraud prevention, and boost operational efficiency in just minutes.
 
+## Key takeaways
+
+- Real-time supply chain event processing with Apache Flink and Kafka Streams on Kubernetes with Knative handles millions of events per minute at millisecond latency.
+- Graph neural networks fit the network shape of supply chains, detecting anomalies with 92.7% accuracy and 68.3% fewer false positives, while transformers flag many anomalies 14 days earlier.
+- SHAP values, counterfactual what-if scenarios and attention visualizations make model predictions explainable and roughly halve investigation time.
+- Self-healing workflows orchestrated with Apache Airflow cut mean time to resolution from 27.3 to 4.8 hours, and AI inventory rebalancing reduced stockouts by 64.7%.
+- Hyperledger Fabric smart contracts automate compliance checks and settle disputes, while ChatOps alerts in Slack and Microsoft Teams cut awareness time from 73 to about 9 minutes.
+
 ## How to cite this talk
 
 Venkata Anil Kumar Nilisetty, "AI-Powered Anomaly Detection and Self-Healing Systems for Resilient and Efficient Supply Chains", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Venkata_Anil_Kumar_Nilisetty_ai_powered_anomaly

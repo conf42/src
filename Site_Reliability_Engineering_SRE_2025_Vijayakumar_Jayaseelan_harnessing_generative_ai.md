@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ZJ21vlXvfS8
 
 Unlock the future of hybrid cloud with Generative AI! Explore how AI-driven solutions optimize workloads, boost security, and reduce costs by 35%. Discover how enterprises save up to 30%, cut latency by 40%, and transform infrastructure for a more scalable, secure future.
 
+## Key takeaways
+
+- Manual provisioning, static resource allocation and reactive troubleshooting cannot keep up with hybrid cloud workloads that swing, such as e-commerce traffic on Black Friday.
+- AI-driven predictive scaling that forecasts demand from historical metrics and logs can cut infrastructure costs by up to 35% by removing overprovisioning.
+- Adaptive network optimization that analyzes traffic between on-prem and cloud and adjusts routing dynamically can reduce latency by up to 40%.
+- Generative AI can produce synthetic attack scenarios to test defenses and support a zero trust model that verifies every connection across hybrid environments.
+- Adopt AI incrementally: start with one clearly defined workload with measurable optimization potential, keep human oversight early on, and invest in data quality pipelines.
+
 ## How to cite this talk
 
 Vijayakumar Jayaseelan, "Harnessing Generative AI to Optimize Hybrid Cloud Workloads and Infrastructure Management", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Vijayakumar_Jayaseelan_harnessing_generative_ai

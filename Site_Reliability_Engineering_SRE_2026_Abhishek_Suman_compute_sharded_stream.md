@@ -16,6 +16,14 @@ Validation results described in the work demonstrate major reductions in detecti
 
 Attendees will gain practical SRE-focused insights into architecture design principles, implementation trade-offs, scalability strategies, and operational lessons learned for building reliable real-time cybersecurity analytics pipelines at petabyte scale.
 
+## Key takeaways
+
+- Batch-based SIEM pipelines add minutes to hours of structural latency, enough for attackers to complete lateral movement and persistence before an alert fires.
+- Consistent hashing on a virtual ring assigns both data streams and compute to nodes, so adding or removing a node remaps only a small key range and a failure affects only its own shard.
+- Schema-agnostic ingestion with runtime schema inference and light normalization lets new telemetry sources such as firewall, EDR and cloud audit logs onboard without pipeline halts.
+- Combine rule-based detection for known signatures with ML anomaly detection on behavioral baselines to catch both known attacks and novel or zero-day behavior.
+- Define SLOs for processing lag, shard rebalance duration and pipeline depth before rollout, and test node loss, region partitions and back-pressure cascades, not just the happy path.
+
 ## How to cite this talk
 
 Abhishek Suman, "Compute-Sharded Stream Processing for Petabyte-Scale Real-Time Cybersecurity Analytics", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Abhishek_Suman_compute_sharded_stream

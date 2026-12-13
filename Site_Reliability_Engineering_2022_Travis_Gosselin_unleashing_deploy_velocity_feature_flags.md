@@ -10,6 +10,14 @@ A lot of development teams have built out fully automated CI/CD pipelines to del
 
 In this talk, we'll get started with some of the feature flagging basics before quickly moving into some practical feature flagging examples that demonstrate its usage beyond the basic scenarios as we talk about UI, API, operations, migrations, and experimentation. We will explore some of the hard questions around "architecting feature flags" for your organization.
 
+## Key takeaways
+
+- Coupling deploy and release blocks the pipeline when a feature must wait for a product owner or a coordinated release; feature flags decouple them so main stays deployable and critical fixes flow through.
+- Pass a user context into flag checks so a feature like a new SendGrid welcome email can be enabled for a single engineer and tested in production without affecting customers.
+- With feature flags and contextual targeting, SPS Commerce cut its environments from five to two and keeps a change failure rate around 2% across about 1000 production changes a month.
+- Flags shift complexity into the code: system state is no longer binary, so you need observability of which flag was on for which user, plus lifecycle management to remove old flags.
+- For monolith migrations, a write flag that writes to both old and new databases plus a read flag that shifts read traffic per user lets you find production load issues while affecting few or no users.
+
 ## How to cite this talk
 
 Travis Gosselin, "Unleashing Deploy Velocity with Feature Flags", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Travis_Gosselin_unleashing_deploy_velocity_feature_flags

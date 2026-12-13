@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=3-cU8kmiNaU
 
 Learn how payment gateways evolved from monoliths to microservices to handle billions of IoT device transactions, enabling real-time processing with 99.99% uptime and 40% cost reduction through scalable, cloud-native architectures.
 
+## Key takeaways
+
+- IoT breaks the assumptions of legacy payment monoliths, which expect human-initiated, infrequent, relatively large transactions, and their vertical scaling and slow deployments cannot keep up.
+- Split the payment platform into single-responsibility services for authentication, authorization, fraud detection and settlement so each deploys independently and failures stay isolated.
+- Devices need cryptographic credentials embedded at manufacturing, secure elements for tamper resistance, and remote credential rotation across ownership changes and decommissioning.
+- Aggregate sub-cent micro-transactions, such as thousands of daily smart meter readings, by threshold or schedule into one payment while keeping detailed logs for transparency.
+- Use event-driven communication with Kafka and an API gateway that translates MQTT, CoAP and HTTP, enforces security and rate limits, and shields backend services from spikes.
+
 ## How to cite this talk
 
 Silpa Potluri, "IoT Payment Systems: Microservices Architecture for Connected Devices", Conf42 Remix 2026, August 20 2026. https://www.conf42.com/Remix_2026_Silpa_Potluri_payments_microservices_architecture

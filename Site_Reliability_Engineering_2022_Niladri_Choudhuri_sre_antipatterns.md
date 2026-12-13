@@ -12,6 +12,14 @@ Some are doing the same as they used to do, and others are doing SRE activities 
 
 In this session, Niladri will be talking about such few anti-patterns and what needs to change, why and how.
 
+## Key takeaways
+
+- Renaming operations to SRE and continuing the same work misses the point: SRE exists to keep systems reliable as they scale, automating toil to free time for reliability improvements.
+- Alert on services against SLOs, not on individual metrics, and include diagnostic information in each alert to shorten mean time to detect and therefore mean time to recover.
+- Measure reliability at the customer, not at your edge: 99.99% server availability means little if the user's last-mile network delivers 95%, so use end-user performance monitoring.
+- Replace tiered L1 to L4 support with one cross-functional team that swarms incidents, uses an incident command framework and runs blameless postmortems shared across the organization.
+- Automation is only valuable when measured against its goal; prioritize it on data, and let SREs offer the CI/CD pipeline as a platform instead of acting as a release gatekeeper.
+
 ## How to cite this talk
 
 Niladri Choudhuri, "SRE Anti-patterns", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Niladri_Choudhuri_sre_antipatterns

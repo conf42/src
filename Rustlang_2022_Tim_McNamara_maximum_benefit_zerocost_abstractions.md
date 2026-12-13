@@ -45,6 +45,14 @@ What is a smart pointer? Which smart pointer should you choose?
 
 There are a few ways to polymorphism in Rust. Generics and trait objects are well-known, but did you know that you can often get quite far with enums and the `match` keyword?
 
+## Key takeaways
+
+- Zero-cost abstractions really mean zero additional cost, code you could not have written better by hand, and it is fine to trade longer compile times for faster runtime.
+- A git pre-commit hook that runs cargo fmt, cargo check and then cargo clippy keeps formatting, compilation and idiomatic style enforced before every commit.
+- Accept borrowed types such as a string slice or a slice of T instead of a reference to String or Box, because deref coercion then lets callers pass either form.
+- Reduce monomorphization bloat by making the generic public function a thin wrapper that calls a non-generic private function marked to never inline.
+- Use newtypes for units, return enums instead of bare booleans, validate in constructors that return Result, and consider enum dispatch, which can be about ten times faster than trait objects.
+
 ## How to cite this talk
 
 Tim McNamara, "Get maximum benefit from zero-cost abstractions", Conf42 Rustlang 2022, September 1 2022. https://www.conf42.com/Rustlang_2022_Tim_McNamara_maximum_benefit_zerocost_abstractions

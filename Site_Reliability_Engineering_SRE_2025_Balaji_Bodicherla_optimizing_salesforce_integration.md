@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=oHLAdOatdp0
 
 Unlock the power of Salesforce integration with a deep dive into APIs, middleware (MuleSoft), and real-time data synchronization. Learn how to optimize performance, scalability, and security while leveraging event-driven architectures for seamless, high-performance enterprise solutions
 
+## Key takeaways
+
+- Put middleware such as MuleSoft between Salesforce and external systems so replacing one system does not force rework of every integration.
+- Use the Bulk API for large volumes, typically scheduled overnight with parallel batches, and REST or SOAP APIs for record-by-record sync.
+- Platform Events, Change Data Capture and the Streaming API provide low-latency event-driven integration, with high-volume platform events scaling to millions of events per day with replay.
+- MuleSoft API-led connectivity organizes integrations into system, process and experience layers to maximize reuse and cut point-to-point dependencies.
+- Make integrations resilient with retries using exponential backoff, dead letter queues and detailed logging, and track Experienced Page Time to find bottlenecks.
+
 ## How to cite this talk
 
 Balaji Bodicherla, "Optimizing Salesforce Integration for Scalable, Real-Time Performance: APIs, Middleware, & Event-Driven Architectures", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Balaji_Bodicherla_optimizing_salesforce_integration

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=TDm-EN_afuY
 
 No developer wants to be part of the morning news due to a security breach, but most application developers would rather write great code and ship cool new features than patch security issues. Thankfully, with simple best practices, developers can significantly reduce the attack surface of their containers before shipping them to production. At Slim.AI, we analyzed hundreds of container images accounting for billions of pulls annually to better understand the risks facing developers today. This talk provides highlights of our investigation and simple steps developers can take to address security issues in their containers BEFORE they get to production.
 
+## Key takeaways
+
+- Run containerized apps as an unprivileged user such as nobody, because without a USER line the app runs as root and an attacker gets the whole container.
+- Pin a stable major and minor base image version instead of latest, and do apply security updates with apt-get upgrade, since base images can lag package fixes by days.
+- Layer caching can bake old, insecure packages into images, so add a nightly rebuild with docker build --pull --no-cache alongside normal code builds.
+- Installing Python on Ubuntu with no-install-recommends cut about 266 MB, and the Ubuntu image had no critical or high vulnerabilities versus 84 in the Debian 11 based official Python image.
+- Minifying containers with DockerSlim cut image sizes three to five times here and removed unused vulnerable components, such as the Python mailcap module, from the final image.
+
 ## How to cite this talk
 
 Martin Wimpress, "5 Security Best Practices For Production Ready Containers", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Martin_Wimpress_security_best_practices_production_ready_container

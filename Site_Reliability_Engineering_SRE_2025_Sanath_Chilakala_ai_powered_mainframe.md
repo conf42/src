@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=KGkjJWkjH18
 
 Discover how AI revolutionizes mainframe modernization while ensuring reliability. Learn practical strategies for using machine learning to transform legacy systems, reduce incidents, and overcome technical challenges—all while maintaining operational stability throughout your modernization journey.
 
+## Key takeaways
+
+- Mainframe modernization is held back by undocumented legacy dependencies, a shrinking pool of COBOL skills, high operational risk and strict performance expectations.
+- NLP over existing manuals and documentation can build semantic dependency maps and knowledge graphs of legacy systems before migration starts.
+- In a 30-year-old core banking system with 5.2 million lines of COBOL, AI-driven migration cut critical production incidents by 72%, saved $4.3 million and kept 99.998% uptime.
+- AI-generated test scenarios, automated execution, pattern recognition across results and continuous test refinement replace slow manual testing during code migration.
+- Roll out in phases: assess and baseline systems, run an MVP pilot, integrate AI into existing SRE practices, then scale with continuous learning loops.
+
 ## How to cite this talk
 
 Sanath Chilakala, "AI-Powered Mainframe Modernization: Enhancing Reliability in Legacy System Transformation", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sanath_Chilakala_ai_powered_mainframe

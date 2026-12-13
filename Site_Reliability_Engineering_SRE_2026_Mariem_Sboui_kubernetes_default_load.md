@@ -12,6 +12,14 @@ The root cause was a misunderstanding of how Kubernetes Services and kube-proxy 
 
 In this talk, I’ll break down what happened, why traditional assumptions about load balancing failed, and how introducing Layer-7 routing through a service mesh resolved the issue. Attendees will gain practical insights into HTTP/2 behavior, kube-proxy limitations, and real-world traffic engineering lessons.
 
+## Key takeaways
+
+- Kubernetes Services balance at Layer 4: kube-proxy picks a pod per new TCP connection, and every request on that connection goes to the same pod.
+- HTTP/2 multiplexes many requests over one long-lived connection, so after enabling it one pod took all traffic and CPU throttled while the other pods sat idle.
+- Spare cluster capacity, a working HPA and even killing the hot pod did not fix the imbalance, because the cause was connection-level routing rather than resources.
+- A short-term fix was tuning client keep-alive settings, reducing HTTP/2 connection reuse and opening more active connections to spread load.
+- For HTTP/2 and gRPC, add Layer 7 request-level balancing through a service mesh such as Istio, an L7 proxy, or an ingress or API gateway; the Istio rollout took about six months.
+
 ## How to cite this talk
 
 Mariem Sboui, "Why Kubernetes Default Load Balancing Doesn’t Work for HTTP/2 Traffic", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Mariem_Sboui_kubernetes_default_load

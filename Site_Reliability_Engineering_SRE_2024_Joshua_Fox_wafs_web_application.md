@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=XQywClfDEJw
 
 Web Application Firewalls give a false sense of security and add new costs and risk. I’ll tell some stories showing why not to use WAFs, and when you should, anyway. I will use various Cloud Armor to illustrate some use cases of an actually useful WAF.
 
+## Key takeaways
+
+- A WAF adopted in a hurry after an attack or penetration test tends to become permanent, leaving the application insecure and the team without the security skills it needs.
+- Google Cloud Armor attaches to the load balancer, decrypts HTTPS and applies prioritised rules; prefer the preconfigured OWASP rule sets for SQL injection and cross-site scripting over hand-written rules.
+- WAFs cause false positives, such as blocking code snippets in a forum or traffic spikes during a big sports event, and false negatives, since regexes scan only the first few kilobytes and cannot detect broken access control.
+- Preview or dry-run mode logs what would be blocked, but teams can stay stuck in preview for months if they do not know their own application well.
+- A WAF is worth it for compliance requirements, third-party apps you cannot fix, central security teams blocking a new CVE like Log4j, known bad IPs, and DDoS protection set up in advance.
+
 ## How to cite this talk
 
 Joshua Fox, "No WAFs: Don’t use a Web Application Firewall, and when you should, anyway", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Joshua_Fox_wafs_web_application

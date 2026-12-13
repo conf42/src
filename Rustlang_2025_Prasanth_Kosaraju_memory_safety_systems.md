@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=SjA4_hOKYQQ
 
 Discover how Rust transforms network infrastructure with memory safety and performance. Learn real-world implementations in educational and industrial environments, featuring async networking, zero-cost abstractions, and secure systems.
 
+## Key takeaways
+
+- Compile-time validated configuration templates in Rust catch protocol and configuration errors before they reach switches and routers, instead of causing an outage in production.
+- The Tokio async runtime enables non-blocking provisioning and QoS policies that prioritize latency-sensitive traffic, and Rust tooling integrates with SDN controllers such as ONOS and OpenDaylight.
+- Zero trust networks combine microsegmentation with VRF-Lite and TrustSec, 802.1X certificate authentication and TLS or IPsec tunnels built on memory-safe cryptography libraries.
+- A New York City public schools rollout of about 50,000 endpoints across 75 locations, with VLANs separating admin, student and IoT traffic, cut security incidents by 47%.
+- Adopt Rust in phases: inventory end-of-life devices, wrap legacy systems that lack modern APIs, prioritize high-impact security components and start with monitoring for quick visibility gains.
+
 ## How to cite this talk
 
 Prasanth Kosaraju, "Rust-Powered Network Infrastructure: Performance & Safety in Critical Systems", Conf42 Rustlang 2025, August 21 2025. https://www.conf42.com/Rustlang_2025_Prasanth_Kosaraju_memory_safety_systems

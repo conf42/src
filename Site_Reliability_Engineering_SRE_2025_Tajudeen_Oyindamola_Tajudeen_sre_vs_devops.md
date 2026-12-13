@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=zjg9BdK20qE
 
 I’ll break down the key differences between SRE and DevOps, how they overlap, and why it matters for building reliable systems. Whether you're in DevOps or SRE, you'll leave with a clear understanding of both roles and how to bridge the gap for better collaboration.
 
+## Key takeaways
+
+- DevOps and SRE share goals but solve different problems: DevOps breaks down dev and ops silos for speed, while SRE, born at Google, engineers reliability in.
+- DevOps typically measures success by deployment frequency through CI/CD, while SRE measures uptime through SLIs, SLOs and monitoring dashboards.
+- Error budgets quantify risk, so an SRE team may pause feature releases once downtime exceeds the budget, a tension best aligned early.
+- Startups often lean on DevOps for speed and enterprises on SRE for reliability, but teams can mix both, as Netflix uses SRE for streaming and DevOps for internal tools.
+- Bridge the gap by inviting SREs to sprint planning and DevOps retros, adding SLOs to the next sprint and tracking error budgets in the CI/CD pipeline.
+
 ## How to cite this talk
 
 Tajudeen Oyindamola Tajudeen, "SRE vs DevOps: What’s the Difference and Why It Matters", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Tajudeen_Oyindamola_Tajudeen_sre_vs_devops

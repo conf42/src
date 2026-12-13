@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=JDNbTUYLt0M
 
 Unlock the power of observability to boost your distributed systems! Learn how metrics, logs, and traces improve performance, reduce downtime, and enhance reliability. Discover strategies, best practices, and tools that drive efficiency and transform user experiences.
 
+## Key takeaways
+
+- Combine all three pillars of observability: metrics for trends and anomalies, logs for context and forensics, and traces for the end-to-end path of a request.
+- Track latency at P95 and P99, error rates with stricter thresholds for mission-critical services, resource utilization, and user experience metrics tied to the backend.
+- Distributed tracing propagates a correlation ID from the front-end request through every microservice, so a slow database span over its threshold stands out.
+- Roll out observability in four steps: define key metrics, instrument code with standard conventions, centralize collection, then build dashboards and low-noise alerts.
+- Avoid alert fatigue, runaway telemetry costs, tool sprawl and vanity metrics by sampling high-volume data and focusing on metrics tied to business outcomes.
+
 ## How to cite this talk
 
 Hardik Patel, "Optimizing System Performance: The Power of Observability in Distributed Environments", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Hardik_Patel_optimizing_system_performance

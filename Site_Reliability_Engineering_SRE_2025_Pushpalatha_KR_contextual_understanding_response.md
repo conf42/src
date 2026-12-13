@@ -8,6 +8,13 @@ Video: https://www.youtube.com/watch?v=IwsHE-L93D4
 
 Solution approach that enhances contextual understanding and response generation by first encoding user inputs into high-dimensional embeddings using Gen AI. Embeddings are then used for efficient semantic search and retrieval of relevant context integrated into prompts for the chat completion model
 
+## Key takeaways
+
+- Encode uploaded documents into high-dimensional text embeddings and store them in a vector database so user queries can be answered from domain-specific content.
+- For each new prompt, run a similarity search over the stored embeddings and add the most relevant passages to the prompt sent to the chat completion model.
+- A similarity threshold keeps only closely matching context in the prompt, which makes answers more accurate for the domain of the uploaded documents.
+- Generic sentiment analysis and NLP models handle domain context poorly, which is the gap that retrieval of document context into prompts addresses.
+
 ## How to cite this talk
 
 Pushpalatha KR, "Contextual understanding and response generation with high-dimensional embeddings using Generative Artificial Intelligence", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Pushpalatha_KR_contextual_understanding_response

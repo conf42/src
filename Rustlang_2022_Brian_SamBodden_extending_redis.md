@@ -15,6 +15,14 @@ In this session, we'll live-code a Redis Module in Rust that implements a Finite
   * Creating a new data structure/data type in Redis
   * Adding commands to manage our FST - one at a time
 
+## Key takeaways
+
+- Redis modules run in the same memory space as the Redis server, so any memory leak can take the server down, which makes Rust's safe memory management a strong fit for writing them.
+- The redis-module crate lets a Rust library built as a cdylib declare commands and custom data types with the redis_module macro, then load it with redis-server --loadmodule.
+- A custom Redis data type name must be exactly nine characters and carries a version number, so the module can manage backwards compatibility with older encodings.
+- Each command declaration marks whether it writes or is read-only and gives the positions of its first key, last key and key step, which Redis uses to understand key access.
+- Registering a hash event handler lets the module react to every HSET, here setting the initial finite state machine state on new hashes whose key prefix matches a stored definition.
+
 ## How to cite this talk
 
 Brian Sam-Bodden, "Extending Redis with Rust", Conf42 Rustlang 2022, September 1 2022. https://www.conf42.com/Rustlang_2022_Brian_SamBodden_extending_redis

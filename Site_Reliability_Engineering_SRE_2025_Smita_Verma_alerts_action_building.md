@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=PFfch2EHEjc
 
 Discover how AI is revolutionizing SRE incident response! Learn how autonomous systems slash resolution times by 60% while cutting false positives to under 5%. I'll share real-world implementation strategies and results from enterprise deployments that delivered exceptional ROI within one year.
 
+## Key takeaways
+
+- AI-powered autonomous incident response has cut MTTR by over 60% with false positive rates as low as 5%, providing round-the-clock coverage without fatigue.
+- Autonomous responses include isolating compromised network segments, quarantining suspicious containers, reallocating compute and rolling back faulty deployments within seconds.
+- In one database incident, an anomalous query pattern was classified in 1.5 s, non-critical queries throttled at 3 s, traffic moved to replicas at 6 s and SREs alerted with diagnostics at 30 s.
+- Build trust with confidence scoring that escalates uncertain cases to humans, read-only rollout first, tiered autonomy and full decision tracing with one-click overrides.
+- Roll out in phases: catalog incident types, improve telemetry, run the AI in observation mode, allow actions with human approval, then grant autonomy for well-understood incidents.
+
 ## How to cite this talk
 
 Smita Verma, "From Alerts to Action: Building SRE-Focused AI-Powered Autonomous Incident Response Systems at Scale", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Smita_Verma_alerts_action_building

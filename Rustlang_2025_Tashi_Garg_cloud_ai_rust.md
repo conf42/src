@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=zpii75N7yns
 
 Static dashboards are killing your uptime! Discover how Rust-powered dynamic UIs slash incident response by 63% and prevent 73% of critical failures. Real data, real results, real-time monitoring that transforms cloud chaos into operational excellence.
 
+## Key takeaways
+
+- Polling dashboards that refresh every 30 to 60 seconds leave blind spots: operators reported an average detection delay of 8.5 minutes, and threshold checks never flagged 73% of anomalies such as intermittent packet loss.
+- Replacing static dashboards with a Rust event-driven monitoring system cut mean time to resolution by 63%, from 52 to 19 minutes, with 44% fewer operator errors.
+- A financial services provider with over 12,000 cloud instances processed 3.2 million telemetry points per second under 5 ms pipeline latency, cutting incident detection from 11 minutes to 47 seconds.
+- A Rust monitoring stack uses Tokio for ingestion, zero-copy serialization, Actix for live updates and crossbeam for multi-core processing, with agents under 15 MB streaming over gRPC or WebSockets.
+- Bridge legacy systems with FFI or gRPC, filter and aggregate telemetry at the agent, and roll out in phases from a baseline audit to staging, production and then ML anomaly detection.
+
 ## How to cite this talk
 
 Tashi Garg, "Beyond Static Dashboards: How Rust-Powered Dynamic UIs Transform Cloud Infrastructure Management", Conf42 Rustlang 2025, August 21 2025. https://www.conf42.com/Rustlang_2025_Tashi_Garg_cloud_ai_rust

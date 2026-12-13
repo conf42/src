@@ -10,6 +10,14 @@ Reliably deploying and maintaining machine learning applications is complex. The
 
 To apply SRE skils to ML, we need to understand the specific challenges of ML build-deploy-monitor workflows. We'll use reference examples to understand the cycle in terms of data prep, training, rollout and monitoring. We'll see that some key challenges relate to training models from slices of large and varying data domains - a problem alien to the mainstream DevOps world.
 
+## Key takeaways
+
+- MLOps differs from DevOps because models are built from data: pipelines can be triggered by new data as well as code changes, and large training data does not belong in Git.
+- Training platforms such as Kubeflow Pipelines and MLflow run parameterized experiments in parallel, so you need an automated definition of the best model before promoting it.
+- Seldon Core serves a serialized model on Kubernetes from a custom resource that points at a storage bucket URI, with traffic percentages for canaries and Prometheus metrics built in.
+- Use A/B tests, canaries or shadow deployments to roll out models, and judge them on more than one metric, since higher conversion can hide other harms.
+- Watch live data with outlier and drift detectors fed asynchronously, because models can be overconfident on outliers and a winter-trained recommender fails in summer.
+
 ## How to cite this talk
 
 Ryan Dawson, "Machine Learning in Production: An Intro to MLOps", Conf42 Site Reliability Engineering 2020, August 27 2020. https://www.conf42.com/Site_Reliability_Engineering_2020_Ryan_Dawson_machine_learning_in_production

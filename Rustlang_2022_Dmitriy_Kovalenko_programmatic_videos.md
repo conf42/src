@@ -22,6 +22,14 @@ Here is a list of things you will know after attending this talk:
 
 And also you will have everything to start making videos programatically with Rust. Gonna be 🔥
 
+## Key takeaways
+
+- MP4 is a container, not a codec: it holds video and audio frames with separate presentation and decoding timestamps, because encoders reorder frames and reuse data from neighbours.
+- Rather than implementing a 700-page codec spec such as HEVC, call libav, the library inside FFmpeg, from Rust to convert frames to YUV, encode packets and mux them into a file.
+- SVG works well as a frame format for programmatic video because it is specified, animatable, debuggable, and can be copied straight from design tools into a Rust macro.
+- CPU rendering scales by giving each core its own chunk of frames with Rayon and concatenating the encoded parts, but shadows, gradients and blurs are the main performance killers.
+- Simplifying SVG to paths ahead of time allows tessellation into vertices and indices for a GPU renderer, which is far faster than the CPU on blur- and gradient-heavy frames.
+
 ## How to cite this talk
 
 Dmitriy Kovalenko, "The art of programmatic videos with rust", Conf42 Rustlang 2022, September 1 2022. https://www.conf42.com/Rustlang_2022_Dmitriy_Kovalenko_programmatic_videos

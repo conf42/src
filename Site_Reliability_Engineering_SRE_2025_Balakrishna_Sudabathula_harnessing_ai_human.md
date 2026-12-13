@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=xCmqQ0vLvU4
 
 AI and human expertise are transforming the insurance industry! This dynamic duo is revolutionizing risk assessment, accelerating claims processing, and enhancing customer experiences. Explore how AI is boosting efficiency and reshaping the future of insurance! #InsuranceInnovation
 
+## Key takeaways
+
+- Let AI approve routine claims, such as a broken window, within minutes, and route complex cases like multi-vehicle accidents or liability disputes to human adjusters.
+- OCR plus AI extraction on uploaded claim documents replaces a manual review that took three to five business days and raised customer satisfaction by about 30%.
+- Fraud detection combines pattern spotting, network analysis of claimants and providers, and behavior analysis of claim stories, raising detection rates by about 35%.
+- Telematics, fitness trackers and smart home devices let insurers price risk per customer and send proactive alerts, for example before storms.
+- Humans stay essential for empathy, negotiation and disputes; AI supplies the data while people handle the conversation.
+
 ## How to cite this talk
 
 Balakrishna Sudabathula, "Harnessing AI and Human Expertise to Drive Operational Excellence in Insurance", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Balakrishna_Sudabathula_harnessing_ai_human

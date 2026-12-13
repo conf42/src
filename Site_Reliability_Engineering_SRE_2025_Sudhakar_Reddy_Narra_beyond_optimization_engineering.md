@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=8AonvzPWEng
 
 Discover how SRE principles transform cloud microservices performance at scale. I'll share battle-tested strategies that slashed response times, optimized resources, and strengthened resilience. Learn practical techniques that deliver both technical excellence and measurable business value.
 
+## Key takeaways
+
+- Most bottlenecks sit in the database: fixing N+1 queries, adding composite indexes and fetching only displayed rows took one query from two seconds to under 50 milliseconds.
+- Separate connection pools for read-heavy and write-heavy services, non-blocking code with RxJava or Spring WebFlux, and cascading timeouts with circuit breakers keep systems responsive under load.
+- Layer caching from client headers and ETags through API gateway edge caching to Redis cache-aside with per-dataset TTLs, and write-through for expensive database results.
+- Use RED metrics for services, USE metrics for infrastructure, correlation IDs in structured logs, OpenTelemetry or Jaeger tracing, and SLO-driven alerts with alert correlation.
+- Put performance tests into CI/CD from unit benchmarks to JMeter or Gatling load tests mapped to SLOs, pausing deployment automatically when a target is missed.
+
 ## How to cite this talk
 
 Sudhakar Reddy Narra, "Beyond Optimization: Engineering Resilient Cloud Microservices with SRE Principles at Scale", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sudhakar_Reddy_Narra_beyond_optimization_engineering

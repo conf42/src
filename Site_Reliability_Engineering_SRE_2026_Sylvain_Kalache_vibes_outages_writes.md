@@ -12,6 +12,14 @@ This talk dives into the quirks of LLM-assisted development with real-world exam
 
 As developers become less familiar with their own code, leaner SRE teams deal with the consequences. We'll explore actionable strategies, from AI-powered incident tools to "incident vibing."
 
+## Key takeaways
+
+- Incident volume can be framed as a baseline rate plus the number of changes times the probability each change fails; AI coding drives the number of changes up, so SREs must keep the failure probability low.
+- Developers using generative AI produced 15% more commits and completed 25% more tasks, and the average number of incidents per Rootly customer roughly tripled from 2023.
+- AI-written unit tests can mirror broken logic or test syntax instead of intent, so generated tests need review against what the code is supposed to do.
+- Slopsquatting exploits hallucinated package names: a researcher's huggingface-cli package was downloaded 30,000 times in three months without any promotion.
+- Use LLMs to push failure probability down: Meta's mutation-testing compliance tool had engineers accept over 70% of generated tests, and MCP-connected AI SRE agents can triage SEV2 and SEV3 incidents and draft postmortems.
+
 ## How to cite this talk
 
 Sylvain Kalache, "From Vibes to Outages: When AI Writes the Code You Debug", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Sylvain_Kalache_vibes_outages_writes

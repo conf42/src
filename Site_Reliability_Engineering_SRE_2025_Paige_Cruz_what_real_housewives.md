@@ -10,6 +10,14 @@ What if I told you that watching The Real Housewives made me better at postmorte
 
 From bringing "receipts" to "the meeting before the meeting", reality TV drama offers unexpectedly useful lessons for running more structured, blame-aware, and productive incident reviews.
 
+## Key takeaways
+
+- An effective postmortem does not hunt for one objective truth; it gathers multiple valid, incomplete and sometimes competing perspectives to learn about the system and the response.
+- Bring receipts but never weaponize them: link dashboards pinned to the incident time range so future engineers can explore the data, and add context for readers outside the team.
+- Counter negativity bias by asking what prevented the incident from getting worse, what the team is most proud of, and where it got lucky.
+- Ask how questions instead of why questions, balance airtime so senior voices do not dominate, and use the Etsy debriefing facilitation guide to build facilitation skills.
+- Hold one-on-one debriefs before the group meeting, time-box the postmortem, skip the I-told-you-so moments, and practice a blame-aware, restorative culture.
+
 ## How to cite this talk
 
 Paige Cruz, "What Real Housewives Taught Me About Postmortem Meetings", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Paige_Cruz_what_real_housewives

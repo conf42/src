@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=qPUBmtFfFTk
 
 Discover how to build bulletproof Conversational AI that never fails under pressure. Learn battle-tested SRE strategies that cut MTTR by 73% while maintaining sub-300ms response times across billions of interactions. Scale CCAI with confidence.
 
+## Key takeaways
+
+- CCAI systems target 99.99% uptime and a maximum 300 ms response time, and threshold-based alerting fails because traffic spikes from launches, sales or social trends are irregular.
+- A four-layer observability model links business metrics like completion rate and CSAT, model metrics like intent accuracy and fallback rate, system performance, and infrastructure health.
+- Automated remediation that detects anomalies with ML, classifies the issue, then scales, reroutes, throttles or restarts services cut MTTR by more than 70%.
+- Handle peaks with predictive autoscaling, token-based routing, conversation sharding and temporary switches to lighter models to stay under 300 ms during 10x bursts.
+- Roll out new models through shadow testing, canary traffic, gradual expansion and automated rollback, and use SLOs to right-size GPUs for 30 to 40% cost savings.
+
 ## How to cite this talk
 
 Raghu Chukkala, "Scaling Conversational AI: SRE Challenges and Solutions for High-Availability CCAI Systems", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Raghu_Chukkala_scaling_conversational_ai

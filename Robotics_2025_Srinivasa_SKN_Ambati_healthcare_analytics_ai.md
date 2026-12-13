@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=iC1E6RKvQK0
 
 Discover how advanced analytics, AI, and robotics are transforming healthcare. From real-time insights to future-ready innovations, this session reveals how to build scalable, compliant systems that improve patient outcomes and redefine clinical care.
 
+## Key takeaways
+
+- A five-layer architecture of ingestion, processing, AI and analytics, integration and presentation brings robot, EHR, IoT and imaging data together to deliver insights at the point of care.
+- Apache Kafka streams robotic telemetry and patient vitals, Apache Spark processes them in parallel, Hadoop HDFS stores them, SAS Viya models them, and HL7 and FHIR connect to hospital EHRs.
+- Machine learning in clinical settings needs an automated ML lifecycle, hybrid cloud for PHI control plus scale, GPU clusters for imaging, and drift monitoring that triggers retraining.
+- AI-assisted robotic surgery was cited as cutting operating times by 23% and complications by about one third, with predictive maintenance forecasting robot component failures at over 90% accuracy.
+- Adopt responsibly: start with a small clinically validated pilot, use HL7 and FHIR with API-first design, monitor for bias, add ethics committees, and explain model decisions with SHAP or LIME.
+
 ## How to cite this talk
 
 Srinivasa SKN Ambati, "Harnessing Advanced Analytics and AI to Transform Clinical Robotics and Healthcare", Conf42 Robotics 2025, November 20 2025. https://www.conf42.com/Robotics_2025_Srinivasa_SKN_Ambati_healthcare_analytics_ai

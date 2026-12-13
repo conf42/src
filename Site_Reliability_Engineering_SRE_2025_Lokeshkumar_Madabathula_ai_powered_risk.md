@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=q1PZfJU4u3I
 
 Unlock the future of finance with AI-driven risk management! See how predictive models are transforming market volatility, enabling smarter decisions, and saving millions. Explore cutting-edge techniques and real-world case studies reshaping financial stability for tomorrow's markets.
 
+## Key takeaways
+
+- A metadata-driven Azure Data Factory architecture lets business logic, source types and schema mappings change without code changes or redeployments.
+- Dynamic scaling and optimized scheduling in Azure Data Factory cut operational costs by 40% and raised pipeline success rates to 99.9%.
+- Build pipelines from modular stages for ingestion, cleansing, transformation and loading, with parameterized templates and incremental delta loads.
+- Lineage tracking, searchable audit logs, and Power BI plus Log Analytics dashboards with threshold alerts catch pipeline problems before they hit the business.
+- Secure financial data with keys in Azure Key Vault, least-privilege access, version-controlled config, data masking and GDPR consent tracking.
+
 ## How to cite this talk
 
 Lokeshkumar Madabathula, "AI-Powered Risk Management: Leveraging Predictive Models for Financial Stability Amid Market Uncertainty", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Lokeshkumar_Madabathula_ai_powered_risk

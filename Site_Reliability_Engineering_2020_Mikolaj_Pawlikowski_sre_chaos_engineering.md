@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=9pBMn3DwHNY
 What's Chaos Engineering? Is it part of SRE? Is it breaking things randomly in production? 
 In this talk, we'll try to settle these questions once and for all, and to give you a life-like demo of what Chaos Engineering looks like in practice!
 
+## Key takeaways
+
+- Chaos engineering is not randomly breaking production: it is controlled experimentation that injects expected failures to verify a hypothesis about how the system behaves.
+- Chaos engineering applies to any system, from a single process with blocked system calls to JVM bytecode injection, Docker containers and Kubernetes clusters.
+- Using Pumba to add 100 ms of network delay to the MySQL container behind a Ghost blog raised response time from about 50 ms to about 500 ms, because each page makes several database calls.
+- PowerfulSeal lets you describe chaos scenarios in a short YAML policy, such as asserting that no pods are outside the running state, and run them continuously in autonomous mode.
+- A PowerfulSeal scenario can verify a deployment SLO by applying a Goldpinger deployment and service, waiting 30 seconds and probing its HTTP endpoint, then cleaning up automatically.
+
 ## How to cite this talk
 
 Mikolaj Pawlikowski, "SREs love Chaos Engineering", Conf42 Site Reliability Engineering 2020, August 27 2020. https://www.conf42.com/Site_Reliability_Engineering_2020_Mikolaj_Pawlikowski_sre_chaos_engineering

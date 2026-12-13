@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=WdXl4mTDKRQ
 
 Watch Rust eliminate 90% of maintenance costs while processing millions of transactions! See real AI agents built in Rust that saved banks months of loan processing, retailers from inventory chaos, and manufacturers from supplier nightmares. Zero crashes, blazing speed!
 
+## Key takeaways
+
+- A Rust AI copilot has three parts: a data extraction engine that parses spreadsheets, documents, databases and old file formats, an agent system that decides and can roll back actions, and an integration layer.
+- Reusable Rust components such as parsers, reporting tools and decision models can be configured for other industries, which cut development time for new automation workflows by 62 to 75%.
+- In loan processing, Rust handles document extraction and validation in real time while approvals can stay in existing tools such as Power Platform, avoiding backlogs at peak load.
+- A Rust integration layer can connect legacy point-of-sale and SCADA systems that lack APIs, enabling real-time inventory updates across stores and fault-tolerant monitoring without disrupting operations.
+- Actor, type state, command, repository and feature flag patterns combined with Tokio, Serde, rust-bert, Rayon and Tonic make automation systems maintainable and safe to roll out gradually.
+
 ## How to cite this talk
 
 Sarat Piridi, "Building Rust-Powered Copilot Automation: Cross-Industry AI Process Systems", Conf42 Rustlang 2025, August 21 2025. https://www.conf42.com/Rustlang_2025_Sarat_Piridi_agents_zero_systems

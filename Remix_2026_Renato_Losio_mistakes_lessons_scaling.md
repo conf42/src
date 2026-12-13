@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=wGuB9vW6ZSY
 
 After five years of managing serverless databases, I have learned that my rollercoaster journey is very similar to the CPU usage you dream of seeing in the console. This session shares five hard-earned lessons learned while working with so-called serverless databases.
 
+## Key takeaways
+
+- Serverless databases remove capacity management but not database engineering: behind Aurora Serverless v2 there is still a MySQL or PostgreSQL engine you need to understand.
+- Judge a database by its elasticity, not by the serverless label: DocumentDB Serverless does not scale to zero, while DynamoDB On-Demand and Athena are effectively serverless without the name.
+- Storage architecture often matters more than compute: inserting 100,000 rows one at a time took 2 to 4 seconds on Aurora but about 5 minutes on RDS for MySQL with gp3 storage.
+- Serverless costs cannot be forecast from a provisioned baseline, since a single Aurora cluster bill has over a thousand line items; trial it, for example with a serverless read replica.
+- Compatibility claims cover wire protocol and SQL but may miss extensions, behaviour, versions and operational tooling, and relational serverless offerings such as Aurora DSQL are converging on PostgreSQL.
+
 ## How to cite this talk
 
 Renato Losio, "Five Hard Lessons from Five Years of So-Called Serverless Databases", Conf42 Remix 2026, August 20 2026. https://www.conf42.com/Remix_2026_Renato_Losio_mistakes_lessons_scaling

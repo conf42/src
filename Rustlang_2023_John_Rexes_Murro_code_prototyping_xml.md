@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=lhk4cSHtduU
 
 Inspired by Google Protocol Buffers, I created an experimental project that generates Rust code from XML prototype or modeling. I will discuss about the project, the concepts and usages. This includes how the XML is formatted. I will also present the demo code with test assertions.
 
+## Key takeaways
+
+- Inspired by Google Protocol Buffers, the project models Rust structs, enums and traits in XML and auto-generates the Rust code, including constructors, getters and setters.
+- A required prototype root element sets the object name, which also names the generated module, plus a class attribute for struct, enum or trait and a visibility attribute.
+- Child elements declare includes from within the crate or external crates, procedural macros such as derive and serde traits, members with types and visibility, and extra functions with parameters.
+- Members without a visibility attribute default to module-only access, while crate and external values widen access to the crate or to outside callers.
+- Generated code is pulled into a module with a single import_proto macro call naming the prototype, and the demo verifies constructors and setters with assert_eq tests.
+
 ## How to cite this talk
 
 John Rexes Murro, "Rust Code Prototyping using XML", Conf42 Rustlang 2023, August 24 2023. https://www.conf42.com/Rustlang_2023_John_Rexes_Murro_code_prototyping_xml

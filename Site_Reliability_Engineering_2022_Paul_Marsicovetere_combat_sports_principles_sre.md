@@ -12,6 +12,14 @@ This talk will help demonstrate how these principles have helped me navigate thr
 
 While there are not a lot of obvious overlaps on paper between being in combat sports and being in SRE, there is advice and guidance from those throwing punches that can help us knock-out certain SRE challenges.
 
+## Key takeaways
+
+- Outages like a cloud region or DNS going down cannot all be architected away, so expect to be the nail some days and do not be too hard on yourself.
+- Adding CPU or memory, killing processes or restarting servers are haymakers that may buy time, but the long-term fix comes from investigating the root cause and remediating it.
+- Respond to incidents instead of reacting: blaming colleagues or vendors is hard to undo, while a calm, measured response keeps the team focused.
+- A single action, such as a firewall rule, a package downgrade or moving traffic between availability zones, can resolve an incident, so tell the team before you run any command.
+- Prepare with disaster recovery game days, staging deployments and automated tests, so real incidents feel familiar and the team does not have to wing it.
+
 ## How to cite this talk
 
 Paul Marsicovetere, "Combat sports principles that apply to Site Reliability Engineering", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Paul_Marsicovetere_combat_sports_principles_sre

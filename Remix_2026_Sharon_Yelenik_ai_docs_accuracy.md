@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=tiJ8Ve2smkE
 
 AI can speed up the workflow, but without the right context, it can just as easily slow it down. This session explores how to balance AI assistance with documentation to maintain accuracy and control inside the IDE. Learn how modern APIs like Cloudinary, Auth0, and Firebase can work hand in hand with AI tools to generate cleaner code, automate tasks safely, and accelerate development without guesswork.
 
+## Key takeaways
+
+- Hallucinations are a symptom of missing context: the AI client does not know your architecture, conventions or API rules, and better context is what builds team trust and adoption.
+- Connect API MCP servers such as Cloudinary's to IDEs like Cursor, Claude Code or VS Code Copilot so the AI can run agentic tasks like uploading assets without leaving the editor.
+- Index the API's documentation site in the IDE and add the Context7 MCP server so generated code comes from documented examples rather than guesses.
+- Write rules files around the four Cs, compatibility, conventions, constraints and canon examples, for instance always applying f_auto and q_auto and never pairing g_face with c_pad.
+- Keep rules files short, one to three pages, review them often and link to official docs, as in a demo where Cursor reused or created named transformations as the rules required.
+
 ## How to cite this talk
 
 Sharon Yelenik, "Making Docs and AI Work Together: Improving Context, Accuracy, and Agentic Coding in the IDE", Conf42 Remix 2026, August 20 2026. https://www.conf42.com/Remix_2026_Sharon_Yelenik_ai_docs_accuracy

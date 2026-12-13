@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=822IC_tptqE
 
 Chaos Engineering is the "new kid on the block" in SRE.This talk explains how we at HCL Cloud Native Labs are on a journey to enable Enterprise Delivery teams in Chaos Engineering. It is a new paradigm to enable for an organisation of such scale and hence a path breaking journey to embark.
 
+## Key takeaways
+
+- HCL Cloud Native Labs grew its chaos practice from simple manual experiments such as pod delete and node shutdown into multi-step workflows that mimic real production faults.
+- Chaos experiments become most useful when written as code and attached to CI/CD, so every new microservice deployment is followed by an automated resiliency run.
+- Design each experiment around a hypothesis, choose a blast radius, then test, observe and feed the insights back into improving the service.
+- A reference setup combines LitmusChaos workflows checked into Git, GitHub Actions, Argo Workflows and Prometheus with Grafana to watch golden signals, aborting the chaos engine if latency degrades too far.
+- Tools like Chaos Mesh, LitmusChaos, Gremlin, Harness, Azure Chaos Studio and AWS Fault Injection Simulator are open source or enterprise-backed, letting teams experiment freely before rolling out.
+
 ## How to cite this talk
 
 Chandra Dixit, "Chaos Engineering for SRE Enablement", Conf42 Site Reliability Engineering 2023, May 4 2023. https://www.conf42.com/Site_Reliability_Engineering_2023_Chandra_Dixit_chaos_engineering_enablement

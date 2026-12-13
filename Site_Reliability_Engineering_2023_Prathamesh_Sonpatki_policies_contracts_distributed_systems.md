@@ -10,6 +10,14 @@ As companies adopt micro-services and distributed systems architecture, maintain
 
 But manageable for whom? Consumer or the Service owner or the Business? The answer lies in SLOs as runtime promises!
 
+## Key takeaways
+
+- Rasmussen's model describes three boundaries, economic failure, unacceptable workload and acceptable performance, and pushing any one stakeholder's axis too far moves the system toward accidents.
+- Constraints are handled through negotiation, and negotiations become contracts, just as API documentation is a contract for status codes like 201 or 400.
+- SLOs are runtime promises about how a service behaves, such as availability above 99.99% over a day, letting consumers plan redundancy instead of assuming every request succeeds.
+- Every extra nine costs more time, money and people, and if a service is only 80% available, improving reliability should come before shipping new features that hit the same problems.
+- Start from the current baseline with adaptive SLOs and codify them into tiered policies, for example 99.99% for P0 services and 90% for P3, rather than imposing targets top down.
+
 ## How to cite this talk
 
 Prathamesh Sonpatki, "Policies and Contracts in Distributed Systems", Conf42 Site Reliability Engineering 2023, May 4 2023. https://www.conf42.com/Site_Reliability_Engineering_2023_Prathamesh_Sonpatki_policies_contracts_distributed_systems

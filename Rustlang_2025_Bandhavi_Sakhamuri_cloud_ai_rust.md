@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=DcOwzf6QfKc
 
 Revolutionary Rust-powered AI transforms Kubernetes into an eco-warrior! Our framework slashes data center carbon emissions by 40% while boosting performance. Real-time carbon-aware scheduling meets blazing-fast Rust implementation. Save the planet AND your cloud costs!
 
+## Key takeaways
+
+- Data centers use about 1% of global electricity, yet the default Kubernetes scheduler places pods only on performance and availability, never on the carbon intensity of the power behind a node.
+- A Rust carbon-aware scheduler replaces the default one and combines carbon intensity APIs, a workload analyzer that classifies and estimates energy per workload, and a metrics collector tracking each workload's energy source.
+- Gradient boosted trees, RNNs for temporal patterns and reinforcement learning feedback loops predict workload energy use so the scheduler can shift jobs in time and place.
+- Temporal optimization moves deferrable batch jobs to low-carbon periods, while spatial optimization places them on nodes powered by wind, solar or hydro, keeping critical workloads within their SLAs.
+- Roll out in four phases: batch jobs first, then monitoring-only mode in production, then stateless services with canary deployments, and full rollout only after reviewing the metrics, aiming for 40% carbon and 15% cost reduction.
+
 ## How to cite this talk
 
 Bandhavi Sakhamuri, "Rust-Based AI-Driven Carbon-Aware Kubernetes Scheduling for Sustainable Cloud Infrastructure", Conf42 Rustlang 2025, August 21 2025. https://www.conf42.com/Rustlang_2025_Bandhavi_Sakhamuri_cloud_ai_rust

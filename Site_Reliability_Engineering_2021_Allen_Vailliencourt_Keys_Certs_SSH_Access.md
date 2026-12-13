@@ -10,6 +10,14 @@ Today's software developers, DevOps teams, SRE's, and SysAdmins are familiar wit
 
 This talk will go over the pros and cons of using keys vs certificates and how to get started using short-term certificates!
 
+## Key takeaways
+
+- SSH keys do not expire and multiply quickly: 50 servers and 30 developers already mean 1,500 authorized key entries to track, rotate and remove when people change roles.
+- A private AWS key committed to a public repo was found by bots within minutes and used to start over 200 servers within hours, so keep secrets out of Git with a proper gitignore.
+- OpenSSH has supported certificates since version 5.4 in 2010; a certificate authority signs host and user keys, and any tampering breaks the signature.
+- Certificates carry principals, key IDs and a validity window set with ssh-keygen -V, so short-lived user certificates expire on their own and access is refused afterwards.
+- Host certificates trusted through known_hosts remove the unknown host prompt, and a bastion with ProxyJump works with certificates in the same way as with keys.
+
 ## How to cite this talk
 
 Allen Vailliencourt, "Keys or Certs for SSH Access? Why should I care?", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Allen_Vailliencourt_Keys_Certs_SSH_Access

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=wAccRwg0qQE
 
 When 911 systems crash, people die. See how Rust's borrow checker becomes a literal lifesaver in emergency response systems processing 100K msgs/sec. Live demos of compile-time safety preventing disasters + real performance gains where milliseconds
 
+## Key takeaways
+
+- Emergency systems must absorb call spikes of around 800% and over 100,000 messages per second, where Java garbage collection pauses and C++ memory bugs are unacceptable.
+- A Rust emergency dispatch system built on async/await, Tokio scheduling, Kafka event streaming and WebAssembly at the edge ran 42% faster than its Java equivalent with lower memory use.
+- Kafka topics and partitions decouple producers from consumers, keep events durable and replicated, and let a consumer in the same group resume from the last committed offset after a crash.
+- Encoding domain rules in types, such as a PatientId that can only be built when valid, moves errors from runtime failures to compile-time checks.
+- Circuit breakers isolate failing components and fallbacks keep critical operations running, which gave 18 months of operation with zero memory-related crashes.
+
 ## How to cite this talk
 
 Lakshmi Vara Prasad Adusumilli, "Building Mission-Critical Emergency Response Systems in Rust: Memory Safety Meets Life-Critical Performance", Conf42 Rustlang 2025, August 21 2025. https://www.conf42.com/Rustlang_2025_Lakshmi_Vara_Prasad_Adusumilli_memory_safety_systems

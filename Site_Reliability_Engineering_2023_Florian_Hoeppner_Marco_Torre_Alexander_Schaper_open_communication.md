@@ -14,6 +14,14 @@ Reach out to:
 * [Marco Torre](https://www.linkedin.com/in/torremarco/)
 * [Alexander Schaper](https://www.linkedin.com/in/acschaper/)
 
+## Key takeaways
+
+- Psychological safety, the belief that no one will be punished for raising ideas, concerns or mistakes, is what lets SREs voice reliability risks and take the calculated risks SLOs allow.
+- Teams with both high psychological safety and high intrinsic motivation land in the flow zone, where they proactively own mistakes, while teams in the fear zone are only held accountable by leaders.
+- Run data-driven blameless retrospectives every two weeks for about three months, using an anonymous 15-question survey, anonymous sticky notes in Miro or Mural and a neutral facilitator.
+- Psychological safety is not permanent: a data leak triggered finger pointing and a strategy change pushed a flow-zone team into apathy, and regular retrospectives helped it recover.
+- Across their projects, teams that internalized these practices raised psychological safety by an average of 30% and motivation by 57%, with about two out of three reaching the flow zone.
+
 ## How to cite this talk
 
 Florian Hoeppner, Marco Torre, Alexander Schaper, "The Importance of Open Communication in Site Reliability Engineering", Conf42 Site Reliability Engineering 2023, May 4 2023. https://www.conf42.com/Site_Reliability_Engineering_2023_Florian_Hoeppner_Marco_Torre_Alexander_Schaper_open_communication

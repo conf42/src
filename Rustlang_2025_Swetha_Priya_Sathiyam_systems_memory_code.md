@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ddAX1IM-K7Q
 
 Discover how Rust is revolutionizing HR tech! Learn to build blazing-fast, memory-safe HRIS systems that boost employee engagement 30% & cut errors 54%. Real case studies + code examples. From recruitment to retention - see why Fortune 500s choose Rust for mission-critical HR!
 
+## Key takeaways
+
+- Even modern cloud HR platforms hit bottlenecks at peak moments such as open enrollment, when thousands of employees log in at once and a single benefits page can take minutes to load.
+- Rust's type system can model HR rules directly, such as a job grade tied to bands and locations or a state machine that stops a candidate being marked hired before the background check is complete.
+- A Rust HRIS can use compile-time checked database queries, Actix Web for self-service portals, role-based access modeled in code, and async background jobs that calculate payroll per tax jurisdiction concurrently.
+- A financial services payroll system migrated from COBOL to Rust cut processing from six hours to under 45 minutes, making mid-cycle payroll corrections possible.
+- Succeed with Rust in HR tech through domain-driven design, consistent error handling that surfaces payroll failures early, end-to-end compliance tests, minimal unsafe code and audited dependencies.
+
 ## How to cite this talk
 
 Swetha Priya Sathiyam, "Building the Future of HR Tech with Rust: Revolutionizing Employee Experience", Conf42 Rustlang 2025, August 21 2025. https://www.conf42.com/Rustlang_2025_Swetha_Priya_Sathiyam_systems_memory_code

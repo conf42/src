@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=8ateiUqJODk
 
 Rust's memory safety + zero-cost abstractions enable telecom AI that processes billions of data points in real-time. We're preventing 60% of failures before they happen, cutting repair times from hours to minutes. See how Rust makes this transformation possible.
 
+## Key takeaways
+
+- Garbage collection pauses in Java or Python can reach around 200 milliseconds, long enough to miss a critical failure signal, while Rust's ownership model avoids them.
+- Isolation forests flag anomalies such as DDoS traffic within seconds, and LSTM models predict hardware failures like degrading cell tower power supplies weeks in advance.
+- In a cell tower case study, LSTM predictions flagged failing hardware 14 days ahead with 89% accuracy, giving 60% fewer outages and 42% fewer truck rolls.
+- Rust FFI can wrap legacy C and COBOL systems without a rewrite, and fuzz testing those wrappers catches memory leaks before production.
+- Roll out in phases: Rust data collectors on one tower type, then isolation-forest anomaly detection, then LSTM prediction on non-safety-critical systems, then automation.
+
 ## How to cite this talk
 
 Venu Madhav Nadella, "Building Rust-Powered AI for Telecom: From Reactive to Predictive Systems", Conf42 Rustlang 2025, August 21 2025. https://www.conf42.com/Rustlang_2025_Venu_Madhav_Nadella_memory_safety_zero

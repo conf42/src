@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=OA0VyIVwCDg
 
 Unlock AI's full potential with virtualized GPU tech! Dell, VMware, and NVIDIA are transforming enterprise AI, delivering 3.9x better performance, cutting costs by 40%, and speeding up deployment, empowering organizations to scale AI solutions efficiently.
 
+## Key takeaways
+
+- Virtualized GPUs built on VMware vSphere and NVIDIA AI Enterprise reach about 96% of bare-metal performance for deep learning training and up to 98% for inference.
+- Virtual GPU setups carry an average overhead of around 18%, which better resource utilization, flexibility and lower cost more than offset for most enterprise AI workloads.
+- Memory-intensive workloads keep roughly 92% of bare-metal performance, so they are the case to benchmark most carefully before virtualizing.
+- Moving AI infrastructure to virtualized GPUs cut deployment time by up to 60%, turning provisioning from weeks into days or hours.
+- Sharing one virtualized GPU platform across departments gave about three times better utilization and roughly 40% lower total cost of ownership over five years.
+
 ## How to cite this talk
 
 Venkatachala Nivas Chainuru, "Streamlining AI Infrastructure for Enterprises: Virtualized GPUs for Scalable, Cost-Efficient AI Solutions", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Venkatachala_Nivas_Chainuru_streamlining_ai_infrastructure

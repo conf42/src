@@ -10,6 +10,14 @@ SREs main task is to keep the operations up and running. An SRE dealing with Kub
 
 In this talk we will go through techniques to measure and improve resilience of Kubernetes platforms in a Cloud-Native way.
 
+## Key takeaways
+
+- Cyberattacks such as NotPetya, the Equifax breach and the Twitter social engineering attack behave like black swans, and SLAs often exclude security incidents from any time commitment.
+- Red, blue and purple team exercises remain valuable, but security chaos engineering adds proactive experiments that verify security controls actually work in production.
+- Russ Miles' game day framework has before, during and after phases; adding a fourth evolve phase feeds each game day back into the vulnerability database, metrics and the next exercise.
+- For security game days, base the hypothesis on the adversary's motivations and methods, prefer adversarial teams over a single master of disaster, and add a security expert to the roles.
+- A thought experiment on losing the AWS root account owner disproved the hypothesis, because that access was tied to Active Directory and would vanish when the employee left.
+
 ## How to cite this talk
 
 Yury Nino, "Security Chaos Engineering: Considerations for Gamedays when the Experiments are Cyberattacks", Conf42 Site Reliability Engineering 2020, August 27 2020. https://www.conf42.com/Site_Reliability_Engineering_2020_Yury_Nino_security_chaos_engineering_gamedays__experiments__cybera

@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=4MKQmnfWAzs
 Do you wish there was a better way to harness the power of modern hardware without sacrificing development speed? Would you rather sell kombucha than using CMake again? Look no further!
 In this talk we will explore the world of Rust for numerical applications and its flourishing ecosystem
 
+## Key takeaways
+
+- Start from a correct but slow workflow, build a readable Rust MVP with Clippy and battle-tested libraries, and only optimize after profiling and benchmarking show where time goes.
+- Profile with perf and read flame graphs by bar width, not position, since the x axis is not time; then use Criterion to set a baseline and measure each change with statistical confidence.
+- Run benchmarks on an otherwise idle machine or VM, because background apps on a laptop can swing results by around 15% and produce spurious gains.
+- The biggest optimization is choosing the right algorithm; after that, preallocate vectors with capacity and swap the default cryptographic hasher for a non-cryptographic one in hash maps.
+- Use proptest for property-based tests, rust_decimal for financial math without rounding errors, ndarray, Rayon and Polars for computation, and maturin to expose Rust code to Python.
+
 ## How to cite this talk
 
 Felipe Zapata, "Using Rust for Numerical Applications", Conf42 Rustlang 2023, August 24 2023. https://www.conf42.com/Rustlang_2023_Felipe_Zapata_numerical_applications

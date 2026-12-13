@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=UPzw7_HPt2E
 
 Discover how to apply SRE principles at the edge to boost reliability! Learn techniques for implementing observable, self-healing systems that reduce latency, optimize bandwidth, and scale efficiently. Transform your distributed infrastructure into a resilient, automated powerhouse.
 
+## Key takeaways
+
+- Adapt SRE practices to the edge: error budgets should account for connectivity gaps and power limits, and SLOs should be set per location or device type, not as a global average.
+- Use lightweight Alpine-based or distroless container images and resumable CI/CD pipelines with canaries and rollbacks for devices on patchy networks.
+- Aggregate telemetry and detect anomalies locally, forwarding only summarized or critical data upstream instead of every log line.
+- Build edge resilience with circuit breakers, intelligent failover, data replication and self-healing mesh networks that route around failed links.
+- Keep real-time control, anomaly detection and basic analytics at the edge and leave historical analysis and model training to the cloud, cutting latency about 40%.
+
 ## How to cite this talk
 
 Srinivas Vallabhaneni, "Edge Intelligence: Optimizing Distributed Systems with Real-Time Analytics at the Source", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Srinivas_Vallabhaneni_edge_intelligence_optimizing

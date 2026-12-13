@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=lKJEj_E_348
 
 Discover how we applied SRE principles to build resilient retail logistics platforms handling 10x traffic spikes while powering AI innovation. Learn practical strategies for observability, chaos engineering, and incident management that keep systems reliable even when delivery robots go rogue.
 
+## Key takeaways
+
+- Set SLOs in three tiers: technical (99.99% availability, sub-100 ms APIs), customer experience (delivery within five minutes, 99.5% order accuracy) and business outcomes.
+- Micro fulfillment centers combine AI-driven inventory placement and demand forecasting with fault-tolerant microservices, regional failover and Kubernetes.
+- Distributed tracing and anomaly detection let logistics platforms absorb 10x peak-season traffic spikes and alert engineers before customers notice.
+- Run incidents through automated detection with PagerDuty and synthetic canaries, structured incident command, playbook-driven rollbacks and blameless postmortems.
+- Practice chaos engineering by forming hypotheses, injecting calibrated failures and correlating technical metrics with customer experience indicators.
+
 ## How to cite this talk
 
 Srinivas Ankam, "Scaling Reliability: SRE Principles in AI-Driven Retail Logistics Platforms", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Srinivas_Ankam_scaling_reliability_sre

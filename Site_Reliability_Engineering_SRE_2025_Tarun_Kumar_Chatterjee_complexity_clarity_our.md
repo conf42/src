@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Lgki-2gTlqk
 
 Discover how we transformed our infrastructure with serverless, slashing costs while boosting developer productivity. I'll share our journey—challenges, solutions, and wins—giving you a practical roadmap to similar results. No theory, just battle-tested strategies you can implement today.
 
+## Key takeaways
+
+- Moving from underutilized servers to AWS Lambda, DynamoDB, API Gateway, S3 and CloudWatch cut infrastructure costs by 62% and operational failures by 78%.
+- Win over skeptical engineers with proof-of-concept projects, visible early adopters and metrics on cost, incidents and deployment frequency.
+- Migrate step by step: break the monolith into functions, pilot on non-critical workloads, refactor code to be stateless and build serverless-specific CI/CD pipelines.
+- Make serverless observable with end-to-end correlation IDs, structured centralized logging, per-function dashboards and alerts based on statistical baselines.
+- Control serverless cost by testing memory settings per function, shrinking deployment packages, using provisioned concurrency on critical paths and enforcing tagging standards.
+
 ## How to cite this talk
 
 Tarun Kumar Chatterjee, "From Complexity to Clarity: Our Serverless Journey That Slashed Costs While Boosting Developer Velocity", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Tarun_Kumar_Chatterjee_complexity_clarity_our

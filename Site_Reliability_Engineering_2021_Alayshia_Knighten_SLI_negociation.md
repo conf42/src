@@ -12,6 +12,14 @@ As Engineers, we have our own SLIs, which are Survival Level Indicators, that me
 
 In this session, I will review different strategies to identify human burnout versus company personal objectives.Engineers share the same importance as customers and we should provide technical love to them as well.
 
+## Key takeaways
+
+- Survival level indicators measure whether an engineer is okay: the me factor of core values, interests and tolerance levels divided by the moments you consider justifiable.
+- Define and recalibrate expectations with your manager early, framing it as where you see yourself and where you are now, and managers should ask rather than force people into leadership.
+- A personal readme that explains how you work, your values and acceptable ways to reach you sets boundaries in a meaningful way.
+- Protect focus with a no-meeting day each week, and plan the coming week's tasks in advance to drop meetings that do not need you.
+- Nudge colleagues who have not taken time off or seem to be struggling, and keep a hobby unrelated to work to restore your me factor.
+
 ## How to cite this talk
 
 Alayshia Knighten, "SLI Negotiation Tactics for Engineers", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Alayshia_Knighten_SLI_negociation

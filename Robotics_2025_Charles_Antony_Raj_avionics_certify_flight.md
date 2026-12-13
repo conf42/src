@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=N-dEvazVukg
 
 Discover how electric aircraft projects are overcoming multicore certification hurdles under DO-178C. Learn proven strategies to cut delays, ensure safety, and accelerate compliance vital for the future of robotic and electric aviation.
 
+## Key takeaways
+
+- Multicore processors let electric aircraft run more avionics functions on fewer boards, cutting weight and wiring, but shared caches, memory buses and I/O create interference that threatens determinism.
+- DO-178C sets the baseline for airborne software while CAST-32A, now superseded by EASA AMC 20-193 and FAA AC 20-193, defines multicore objectives for interference, timing and resource usage.
+- Never reuse single-core worst-case execution times on multicore hardware; validate WCET with measurement-based analysis under interference generators and hardware tracing.
+- Protect flight-critical control with spatial and temporal partitioning, dedicated cores for sensor fusion and safety monitors, and isolation of heavy autonomy workloads from control loops.
+- The PU-3000 achieved DO-178C DAL A multicore certification using the INTEGRITY-178 tuMP RTOS, showing that early platform selection, CAST-32A evidence and early authority engagement make it achievable.
+
 ## How to cite this talk
 
 Charles Antony Raj, "DO-178C in Multicore Avionics: Certification Paths for Electric Aircraft", Conf42 Robotics 2025, November 20 2025. https://www.conf42.com/Robotics_2025_Charles_Antony_Raj_avionics_certify_flight

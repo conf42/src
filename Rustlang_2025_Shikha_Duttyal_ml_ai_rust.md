@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=p2uT7ED2N3o
 
 Discover how digital twins + Rust are slashing supply chain costs by 40% & cutting disruptions 70%! See live demos of microsecond IoT processing, quantum-enhanced routing & ML prediction achieving 95% accuracy. Transform your operations with battle-tested strategies delivering ROI in months
 
+## Key takeaways
+
+- Digital twins let teams test new product launches and supply chain configurations virtually, cutting time to market by 30 to 45% and improving resource utilization by 15 to 25%.
+- Variance-based route optimization favors the most predictable transit time over the fastest, improving shipment tracking accuracy by 37% and letting a manufacturer save about $3.2M a year in safety stock.
+- A Rust trait such as RouteOptimizer lets teams swap optimization strategies with static dispatch, so the flexibility costs nothing at runtime.
+- A Rust edge digital twin monitored over 1,200 parameters per vessel across 147 container ships with an 8 MB footprint, cutting satellite transmission costs by 76% and operating costs by 18%.
+- Digital twin success rests on data integration, algorithm optimization and change management, rolled out in four phases over 18 months starting with a high-visibility pilot.
+
 ## How to cite this talk
 
 Shikha Duttyal, "Transforming Supply Chain Performance Through Digital Twin Technology, Advanced Route Optimization & Rust-Powered Infrastructure", Conf42 Rustlang 2025, August 21 2025. https://www.conf42.com/Rustlang_2025_Shikha_Duttyal_ml_ai_rust

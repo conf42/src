@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=pWt1_bmnPZ8
 
 With Cortex Code and the power of DBT, SQL, Python and autonomous agents we can easily manage and build advanced automation, continuous integration, continuous deployment and version control.   By using Snowflake authored skills, Cortex Code CLI allows for natural language to manage schema creation and change, with full testing and automated deployments.
 
+## Key takeaways
+
+- Before letting Cortex Code touch Snowflake, give it a dedicated role with only the permissions it needs, such as no drops, one schema or read-only, and its own warehouse for tracking cost.
+- An agents markdown file, connected MCP servers and skills give the AI consistent context and best practices; Cortex Code ships with over a hundred built-in skills and a skill for creating skills.
+- Cortex Code can turn a source file or spreadsheet of entities into schemas, tests, procedures, dbt projects, semantic views and agents, then commit everything to version control.
+- Semantic views add a human-reviewed layer that explains cryptically named tables to AI, so generated queries use the right business meaning.
+- Use the CLI to audit an account in natural language, for example listing running tasks, dynamic tables and services, spotting unused objects to drop, and writing the findings to a markdown report.
+
 ## How to cite this talk
 
 Tim Spann, "Automating Database Operations with Cortex Code", Conf42 Remix 2026, August 20 2026. https://www.conf42.com/Remix_2026_Tim_Spann_sql_automation_operations

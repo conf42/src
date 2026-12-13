@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=xJ7vgX4R8yI
 
 Unlock the power of .NET & microservices to transform legacy systems! Migrate from monolithic to modular architectures for enhanced scalability, performance & agility. Learn modern techniques to upgrade your infrastructure & stay ahead in today’s fast-paced digital world!
 
+## Key takeaways
+
+- Legacy modernization has four paths of rising effort: rehosting (lift and shift), refactoring, re-architecting and rebuilding, chosen per component by goals and resources.
+- Before migrating, map stakeholders, draw architecture and dependency diagrams, and assess technical debt and performance bottlenecks.
+- Split a monolith along bounded contexts, design each microservice around one business capability, and use service templates to keep teams consistent.
+- Moving to modern .NET with microservices sped up development by 67% and improved resource efficiency by 40% in the speaker's organization.
+- Start with small pilot projects, upskill the team early, embed security at every stage, and use observability data to refine the migration.
+
 ## How to cite this talk
 
 Asif Mehboob, "Revolutionizing Legacy Systems with .NET and Microservices: Enhancing Scalability and Agility", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Asif_Mehboob_revolutionizing_legacy_systems

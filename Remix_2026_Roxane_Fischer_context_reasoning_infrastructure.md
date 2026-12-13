@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=_v1oPl0oBjY
 
 LLMs fail at infrastructure because they can't capture live dependencies or multi-hop relationships. This talk shows how to treat infrastructure as a graph so AI systems can reason instead of guess. Learn Graph RAG, natural language to Cypher querying, and how to measure context quality.
 
+## Key takeaways
+
+- LLMs like GitHub Copilot write clean Terraform for a VPC peering connection but invent missing resources, because they lack context about IDs defined in other repositories or hardcoded from the cloud console.
+- AI IDEs such as Cursor cannot reconcile a hardcoded cloud ID with code in another repository, since they see code but not live cloud data.
+- Modeling infrastructure as a knowledge graph of resources and relationships, enriched with ownership, commits and timelines, lets AI answer multi-hop dependency questions.
+- Building the graph means choosing a graph database such as Neo4j or Neptune, defining a common ontology across AWS, GCP and Azure, and keeping it fresh with scans plus CloudTrail events.
+- MCP servers are an easy way to give LLMs live cloud context at small scale, but per-call API limits make a prebuilt graph necessary for large infrastructures.
+
 ## How to cite this talk
 
 Roxane Fischer, "Context Engineering for DevOps: Turning Your Infrastructure into a Reasoning Graph", Conf42 Remix 2026, August 20 2026. https://www.conf42.com/Remix_2026_Roxane_Fischer_context_reasoning_infrastructure

@@ -10,6 +10,14 @@ In this talk, we will go through several options for high availability and disas
 
 This session explains those options in the context and Cloud deployments, pros and cons of each, and what other possibilities emerge in a modern Cloud platform, that otherwise would have been unthinkable when on-premise
 
+## Key takeaways
+
+- Amazon RDS for SQL Server handles patching, backups and Multi-AZ with a checkbox, while SQL Server on EC2 is needed for Always On availability groups, log shipping or third-party maintenance tools.
+- RDS automated backups are retained 7 days by default and up to 35, with transaction log backups enabling point-in-time restore; user-initiated snapshots survive instance deletion for long compliance retention.
+- On EC2, VSS-enabled EBS snapshots run through AWS Systems Manager take application-consistent backups in under 10 seconds, and State Manager can schedule backups across tagged instances.
+- Failover cluster instances can span Availability Zones using shared storage such as FSx for Windows with a file share witness in a third AZ, which makes stretch clusters practical in the cloud.
+- RDS Multi-AZ failover takes one to two minutes with database mirroring but under 10 seconds with Always On, and keeping the secondary passive avoids licensing its cores.
+
 ## How to cite this talk
 
 Asif Mujawar, "Microsoft SQL Server HA/DR on AWS", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Asif_Mujawar_Microsoft_SQL_server_HADR

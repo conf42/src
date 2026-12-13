@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=qorw4Vbe5zs
 
 Reliability is important. It's what keeps your service from having costly, infuriating outages. Sociotechnical resilience is the often overlooked heart of reliability. If your team isn’t trained, equipped, and supported, you’ll be scrambling to keep up with outages.
 
+## Key takeaways
+
+- Reliability can be defined with three ingredients: product health from monitoring, customer happiness that gives those numbers context, and sociotechnical resilience of the teams who respond.
+- The airline meltdown of the last holiday season, with over 3000 cancelled flights, shows all three failing together: storms and demand, poor communication, and understaffed, untrained people.
+- A service with excellent health but no runbooks, escalation path or trained engineers can be a better place to invest than a failing service few customers depend on.
+- Map user journeys to put numbers on happiness, such as how often and how fast login must work, since logging in usually matters more than searching or favourites.
+- Quantify resilience by listing manual toil per incident type, actual paged hours per engineer and total hours spent fixing each service, then automate, staff up or run drills where outliers appear.
+
 ## How to cite this talk
 
 Emily Arnott, "Introducing a New Reliability", Conf42 Site Reliability Engineering 2023, May 4 2023. https://www.conf42.com/Site_Reliability_Engineering_2023_Emily_Arnott_new_reliability

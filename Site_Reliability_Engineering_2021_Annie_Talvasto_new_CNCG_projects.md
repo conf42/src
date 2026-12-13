@@ -10,6 +10,14 @@ The Cloud Native Computing Foundation (CNCF) bought you such fan favorites like 
 
 This compact and demo-filled talk will give you ideas and inspiration that you can 1) discover new technologies and tools to use in your future projects as well as 2) be the coolest kid in the block, by being up to date with the latest and greatest.
 
+## Key takeaways
+
+- CNCF projects mature from sandbox to incubating to graduated, which roughly matches the adoption curve from innovators to early adopters to the majority.
+- Helm packages complex Kubernetes apps as charts with in-place upgrades and easy rollbacks; one helm install deploys WordPress with MariaDB and stores admin credentials as Kubernetes secrets.
+- Linkerd is a lightweight, security-first service mesh with its own purpose-built proxy that installs in seconds and gives per-service success rates, request volume and latency out of the box.
+- KEDA adds event-driven autoscaling to Kubernetes, scaling on event rates from pluggable scalers before CPU or memory is affected, without rebuilding what Kubernetes already offers.
+- Flux applies GitOps so the desired cluster state lives in Git and can be restored to a new cluster, KUDO builds operators declaratively, and Meshery manages multiple service meshes.
+
 ## How to cite this talk
 
 Annie Talvasto, "Top new CNCF projects to look out for", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Annie_Talvasto_new_CNCG_projects

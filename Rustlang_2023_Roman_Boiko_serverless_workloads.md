@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=CAnNj-cBGxY
 
 Rust has won Stack Overflow’s most loved programming language award in its annual developer survey—7 years in a row! But we mainly considered it to be a systems language. Is it good for Serverless workloads? In my talk, I will explain how Rust’s focus on performance, efficiency, and safety.
 
+## Key takeaways
+
+- Lambda's only hardware setting is memory, and CPU scales with it up to six vCPUs at 10 GB, while billing multiplies memory by duration metered in 1 ms steps, so faster, leaner Rust code directly cuts cost.
+- You do not have to rewrite everything: one team rewrote only the two or three hot Node.js functions that every request passed through and gained most of the latency and cost benefit.
+- cargo lambda bootstraps, tests locally, cross-compiles for x86_64 or arm64 and deploys Rust functions, and works alongside Terraform, AWS SAM or CDK.
+- The Rust runtime for AWS Lambda and lambda_http handle the custom runtime protocol, while SDK clients and config created once in the Tokio main function are reused across invocations.
+- Lambda extensions share the function's CPU and memory, so writing them in Rust minimizes overhead, and they can augment functions written in Node.js, Python or Java, as the Lambda Web Adapter does.
+
 ## How to cite this talk
 
 Roman Boiko, "Why should you use Rust for Serverless workloads?", Conf42 Rustlang 2023, August 24 2023. https://www.conf42.com/Rustlang_2023_Roman_Boiko_serverless_workloads

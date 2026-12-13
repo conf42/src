@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=9wsrftEBwDw
 
 Rust eliminates network crashes while delivering breakthrough performance! Production systems show 10x faster recovery, zero memory bugs, thousands of concurrent routes. Learn zero-copy + async patterns that crush C++ performance. Real benchmarks, code examples, enterprise wins
 
+## Key takeaways
+
+- A packet can be copied around five times between NIC, kernel and user space; mapping NIC buffers into user space and passing borrowed references in Rust cut packet processing latency by 40 to 65%.
+- At a major US exchange, a Rust routing rewrite cut routing decisions from 120 ms to 32 ms and handled 3.4 times more transactions per second on the same hardware.
+- ML inference can run directly in the forwarding path, with models trained offline on utilization, jitter and drop data and hot swapped without stopping traffic.
+- Pre-allocated buffers with custom allocators and lock-free ring buffers with atomic indexes keep latency deterministic at 400 Gbps line rates.
+- Adopt Rust gradually: target bottlenecks first, bridge to C and C++ through FFI, run parallel deployments under production load, and move core routing last.
+
 ## How to cite this talk
 
 Rahul Tavva, "Building Next-Generation Network Infrastructure in Rust: From Zero-Copy Packet Processing to AI-Driven Routing at Scale", Conf42 Rustlang 2025, August 21 2025. https://www.conf42.com/Rustlang_2025_Rahul_Tavva_memory_code_zero

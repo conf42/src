@@ -15,6 +15,14 @@ In this session we are going to see how developers can automate the API unificat
 
 At MuleSoft, we’re helping customers go digital faster by turning every asset in the organization into reusable building blocks. These building blocks are the foundation of composability. This concept of composability is seen first-hand through MuleSoft’s API-led architecture. In fact, the API-led or “API-first” approach works so well that it has pretty much become the industry standard. However, innovation in how development teams use and interact with the application network is far from over.
 
+## Key takeaways
+
+- REST APIs can only be reused one at a time, so combining data still needs multiple requests and custom code; GraphQL lets consumers query many APIs in a single request.
+- APIs that share keys, such as orders and customers linked by a customer ID, can be stitched into one graph behind a single endpoint governed by a unified schema.
+- GraphQL solves over-fetching and under-fetching: a mobile developer asks only for order status and expected delivery date instead of filtering full order and shipment payloads.
+- MuleSoft's Anypoint DataGraph federates REST APIs into one GraphQL endpoint through a GUI, using merged types to combine fields from several APIs and linked types to join them by a shared key.
+- Tracing a GraphQL query shows the response time of every field, which pinpoints the slow backend API, such as the one supplying tax amount, when a query misses its SLA.
+
 ## How to cite this talk
 
 Priya Singh, "Build the next evolution of composable architecture using GraphQL", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Priya_Singh_evolution_of_composable_architecture_graphql

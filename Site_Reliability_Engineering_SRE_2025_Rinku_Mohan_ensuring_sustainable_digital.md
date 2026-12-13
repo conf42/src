@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=cRtnJMuCYy8
 
 Learn actionable strategies to bridge the digital divide, using tools like SSO and user-focused systems to ensure sustainable inclusion for elderly users.
 
+## Key takeaways
+
+- The study compared five high-income and five middle-income countries over 2019 to 2023, using principal component analysis, chi-square and ANOVA tests to find drivers of digital exclusion among older adults.
+- Digital exclusion varies hugely by country: about 11% of older adults in the UK versus about 91% in India, with Mexico lowest among middle-income countries at 33%.
+- Older age and living without a partner are the strongest predictors of exclusion, and both gaps are much wider in middle-income countries.
+- Factor analysis grouped the causes into socioeconomic factors, health-related barriers and age-related limitations, each calling for different interventions.
+- Expand digital literacy programs to rural areas, provide affordable devices and internet access, and target the most excluded groups, such as people aged 75 and over.
+
 ## How to cite this talk
 
 Rinku Mohan, "Ensuring Sustainable Digital Inclusion for Elderly Users", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Rinku_Mohan_ensuring_sustainable_digital

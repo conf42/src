@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=0t6yWagOwyA
 
 Unlock the power of blockchain to revolutionize data security and integrity! Discover how decentralized systems, smart contracts, and advanced cryptography can transform industries like finance, healthcare, and IoT, driving cost reduction, boosting efficiency, and future-proofing enterprise security
 
+## Key takeaways
+
+- Blockchain replaces single points of failure with a distributed ledger whose cryptographically secured copies are synchronized across independent participants, so records cannot be altered undetected.
+- Hashing and digital signatures secure blockchain data, and pseudonymous addresses keep identities hidden while every transaction stays visible to participants.
+- In financial services, blockchain moves settlement from T+3 toward near real time, shortens cross-border payments from days to minutes and automates KYC and AML checks with smart contracts.
+- Supply chain deployments report up to 95% fewer documentation errors and product recall responses shrinking from weeks to hours.
+- Enterprise adoption faces real limits: 100-300 transactions per second, settlement finality of three to five minutes, scarce talent and only 15% of projects achieving cross-chain interoperability.
+
 ## How to cite this talk
 
 Sharath Chandra Adupa, "Harnessing Blockchain for Data Integrity and Security in Modern Enterprises", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sharath_Chandra_Adupa_harnessing_blockchain_data

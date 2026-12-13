@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=8Y8foEPovEU
 
 Unlock the future of cybersecurity with Multi-Factor Authentication and Zero-Trust Security! Discover how these transformative frameworks reduce breaches by 99.9%, save millions, and protect critical data across industries. Learn actionable strategies to build a resilient
 
+## Key takeaways
+
+- The average global data breach cost reached $4.45 million in 2023, and 83% of breaches are tied to compromised identities.
+- Properly implemented MFA combining knowledge, possession and inherence factors cuts account compromise by 99.9% and security incidents by 91% compared with passwords alone.
+- Zero trust verifies every access request regardless of network location, shrinking the attack surface and blocking lateral movement inside networks.
+- Roll out MFA and zero trust in phases: security audit, tailored strategy, pilot in selected departments, then expansion starting with the most critical assets.
+- Passwordless login, biometrics with anti-spoofing, behavioral authentication and adaptive risk assessment raise security while reducing friction for users.
+
 ## How to cite this talk
 
 Sandeep Jarugula, "Enhancing Cybersecurity with Multi-Factor Authentication and Zero-Trust Security Models: A Data-Driven Approach to Modern Defense Strategies", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sandeep_Jarugula_enhancing_cybersecurity_multi

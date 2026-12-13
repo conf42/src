@@ -14,6 +14,14 @@ The session then examines how cloud native platforms support SRE outcomes. Topic
 
 Finally, the session outlines a structured database migration approach using the 6 Rs framework, covering dependency analysis, total cost evaluation, phased execution, and post migration optimization. High availability principles including redundancy, automated failover, data replication, and resilience testing are presented as core reliability requirements.
 
+## Key takeaways
+
+- Define SLOs, RTO, RPO and P99 latency thresholds before any architecture change; a five nines target leaves only about five minutes of downtime a year.
+- Infrastructure reviews should hunt for standalone database nodes, single-region deployments, end-of-support software, IOPS ceilings, unencrypted connections and overprivileged service accounts.
+- Use NGINX for layer 7 load balancing with health checks and read replica routing, or HAProxy for TCP-level active-passive failover.
+- Kubernetes liveness probes, HPA or KEDA scaling and CI/CD pipelines with rollback triggers on error rate breaches directly lower MTTR and change failure rate.
+- Pick a migration path with the 6 Rs framework (rehost, replatform, repurchase, refactor, retain, retire), since not every database needs refactoring, and test failover with regular chaos drills.
+
 ## How to cite this talk
 
 Rajesh Kumar Balusu, "Building Highly Available Databases with Cloud Native Reliability Practices", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Rajesh_Kumar_Balusu_building_highly_available

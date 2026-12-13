@@ -14,6 +14,14 @@ For Denial Letters, the session explores the controlled use of Generative AI to 
 
 Attendees will learn how SRE principles—fault isolation, automation, traceability, and defensive design—can be applied to AI-enabled correspondence systems in highly regulated healthcare environments, improving reliability while reducing appeals and enhancing the member experience.
 
+## Key takeaways
+
+- Utilization Management letters are regulatory artifacts with turnaround times as tight as 24 to 72 hours, and a matrix of decision types and state-specific language, so treat them as a reliability problem.
+- Approval letters were automated end to end with zero manual intervention: the UM decision triggers rule-driven template selection, real-time generation and direct transmission to the print-and-mail vendor.
+- A denial matrix rule engine maps decision type, state and plan to the correct template, language blocks and regulatory citations, removing manual template selection and copy-paste errors.
+- Generative AI rewrites denial letters into plain, empathetic language and flags missing appeal rights, but it can never publish a letter on its own: a human reviewer approves every one.
+- Log every step with timestamps, including what the AI changed and why, so a full audit trail can be produced instantly for regulators.
+
 ## How to cite this talk
 
 Prakash Easwaran, "Reliable AI-Driven UM Letters: Automating Compliance in Healthcare Systems", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Prakash_Easwaran_reliable_driven_letters

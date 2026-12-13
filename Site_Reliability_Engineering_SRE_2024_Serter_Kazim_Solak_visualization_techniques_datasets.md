@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Exx3BOZz8MM
 
 Join Serter Kazım Solak as he unveils how bridging data science and engineering accelerates data transformation and analysis, optimizing pipelines and enhancing models for strategic growth. Dive into the synergy driving data-driven decisions with Serter's decade of expertise.
 
+## Key takeaways
+
+- Interactive visualizations let users filter, zoom, drill down and sort data themselves, which speeds up insight and decision making compared with static charts.
+- For large datasets, use sampling and aggregation: random sampling suits homogeneous data, while stratified sampling keeps every subgroup such as age or location represented.
+- Reduce data volume with dimensionality reduction such as principal component analysis or with feature selection, and summarise distributions with medians, percentiles, histograms and box plots.
+- Clustering algorithms such as k-means, hierarchical and density-based clustering reveal natural groups, and hierarchical views like treemaps, dendrograms and nested charts support drill-down exploration.
+- Know your audience, pick the visualization type that fits the data and message, tell a clear story, and keep charts simple with clear labels and annotations.
+
 ## How to cite this talk
 
 Serter Kazim Solak, "Advanced Visualization Techniques for Complex Data Sets", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Serter_Kazim_Solak_visualization_techniques_datasets

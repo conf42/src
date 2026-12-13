@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=gGil46sxZJg
 
 Discover how a sustainable, PVC-free non-woven surface platform integrates IoT, sensors, and automation. Validated across ASTM, FINAT, and CDPH standards, it enables smart robotics environments with barrier coatings, adhesive tech, and embedded connectivity.
 
+## Key takeaways
+
+- Traditional vinyl wall coverings hold back smart buildings because they emit VOCs, block wireless signals and are hard to replace when sensors or automation need upgrading.
+- A water-based nano barrier coating replaces solvent-based vinyl coatings with comparable moisture protection validated to ASTM E96, with zero solvent and no VOC emissions.
+- Microsphere pressure-sensitive adhesive bonds through tiny contact points, giving strong hold yet clean removal so sensors, panels and displays can be repositioned without wall repairs.
+- Substrates built for gravure, flexo, inkjet and UV digital printing can carry RFID antennas, QR codes and conductive traces, turning walls into navigation markers for robots.
+- Roll out smart surfaces by matching material capabilities to automation needs, involving facility, IT and sustainability teams early, and running small pilots before scaling.
+
 ## How to cite this talk
 
 Rahul Pingale, "Smart Non-Woven Surfaces: IoT-Enabled Materials Engineering for Sustainable, Connected Environments", Conf42 Robotics 2025, November 20 2025. https://www.conf42.com/Robotics_2025_Rahul_Pingale_iot_materials_smart

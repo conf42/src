@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=-oGG-pYPWOg
 
 In this talk I'll talk about the influence of Product Management in SRE and the future of SRE. We've come a long way from Ops to DevOps to SRE, what will the next step in this path?
 
+## Key takeaways
+
+- Write down every critical user journey end to end in one document, so engineers, leads and managers agree what an SLO measures, such as a rollback from button click to finished workflow.
+- Comparing the number of journeys covered by SLOs with all journeys the product offers, for example 5 of 15, gives a simple measure of how much of the product quality is governed.
+- A product manager in an SRE team can negotiate error budget policies with stakeholders, pausing feature work for a quarter to clear postmortem action items when reliability demands it.
+- A rollback SLO started at 99.99% but measured only 40% success because most failures came from users lacking access, so the target was loosened to 45% and the UI now warns about missing access.
+- Centralizing the four common SRE themes, CI/CD, monitoring, capacity planning and incident management, into horizontal products cuts cost and lets teams focus on their own services.
+
 ## How to cite this talk
 
 Jayaganesh Kalyanasundaram, "Product Management in SRE", Conf42 Site Reliability Engineering 2023, May 4 2023. https://www.conf42.com/Site_Reliability_Engineering_2023_Jayaganesh_Kalyanasundaram_product_management

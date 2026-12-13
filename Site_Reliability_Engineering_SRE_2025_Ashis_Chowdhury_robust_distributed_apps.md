@@ -12,6 +12,14 @@ Attendees will gain actionable insights on building resilient distributed system
 
 I truly hope there is still room for Ashis to contribute his expertise to the conference. I would be happy to provide further details or adjust the proposal if necessary. Thank you for your time and consideration, and I look forward to hearing from you.
 
+## Key takeaways
+
+- Microservices give each service its own database and independent scaling, but bring orchestration complexity, harder testing, data consistency issues and extra network latency.
+- Event-driven architecture uses a pub/sub broker so producers and consumers stay decoupled, which suits real-time fraud detection, IoT and order processing but makes event ordering and debugging harder.
+- CQRS separates commands from queries so read and write models can be optimized, secured and scaled independently, avoiding lock contention on a single data model.
+- A service mesh splits into a data plane of sidecar proxies and a control plane for routing, load balancing and security policies, at the cost of performance and operational overhead.
+- Design for failure from the start: prefer stateless components, invest in observability early, and adopt chaos engineering to test resilience.
+
 ## How to cite this talk
 
 Ashis Chowdhury, "Designing Robust and Scalable Distributed Applications – Architectural Patterns, Challenges, and Best Practices", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Ashis_Chowdhury_robust_distributed_apps

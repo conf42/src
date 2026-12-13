@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=5uZi0W938KQ
 
 Discover how SRE principles power AI fraud detection that processes millions of transactions in milliseconds. Learn battle-tested strategies for scaling ML pipelines, preventing failures, and achieving 99.99% availability while stopping fraudsters in real-time. Real metrics, real solutions.
 
+## Key takeaways
+
+- Moving fraud detection from batch processing to streaming with Kafka, a low-latency feature store and autoscaling microservice models enables real-time scoring of every transaction.
+- Protect ML scoring with circuit breakers that fall back to rule-based checks, graceful degradation that keeps critical checks running, and canary analysis of latency and false positives.
+- Fraud SLOs should be multi-dimensional: 99.9% availability, detection latency under 200 ms, false positives below 0.5%, detection above 98%, and a reason code for every decision.
+- Run chaos experiments in production-like replica environments with synthetic fraudulent and normal transactions, testing hypotheses about degradation paths and recovery.
+- The approach cut detection time by 78% and false positives by 63% while holding 99.99% availability and reducing infrastructure cost by 42%.
+
 ## How to cite this talk
 
 Prakash Vanga, "Building Financial Fortresses: Scaling Cloud-Native AI for Real-Time Fraud Detection", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Prakash_Vanga_building_financial_fortresses

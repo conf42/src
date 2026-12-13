@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=TJzUenrmk6c
 
 Discover how we slashed authentication times to under 50ms globally while cutting infrastructure costs. Our edge-deployed identity proxies and stateless JWT system handle thousands of gaming transactions per second with zero database lookups. Milliseconds matter—learn how we made them count.
 
+## Key takeaways
+
+- When authentication takes more than 100 ms, transaction completion drops sharply on gaming and betting platforms, where faster auth brought an 18% cut in abandonment and 27% higher retention.
+- Edge-deployed identity proxies cut network transmission time by an average of 65 ms, and short-lived ES256-signed JWTs verify thousands of transactions per second with zero database lookups.
+- Because JWTs cannot be revoked instantly, use a five-minute lifetime with silent background refresh plus a distributed revocation list for compromised tokens.
+- Keep auth policy consistent across regions with central policy management and versioned updates pushed to edge nodes, and run KYC in region-specific compliance modules outside the core login path.
+- The edge JWT design averaged 32 ms globally, cut infrastructure cost by 43% and account takeover attempts by 67%; roll it out first as a pilot in the highest-value region.
+
 ## How to cite this talk
 
 Aditi Mallesh, "Zero to Fifty: Engineering Sub-50ms IAM Architecture for High-Stakes Gaming Platforms", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Aditi_Mallesh_zero_fifty_engineering

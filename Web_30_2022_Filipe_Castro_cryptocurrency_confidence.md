@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=EQyN5URz7ak
 
 With blockchain technology and cryptocurrencies increasing in adoption and maturity, what key insights should companies take from these trends? And how can e-commerce and other organisations take part of this web3 centric world, incorporating virtual assets in their payment flow without any of the associated risks?
 
+## Key takeaways
+
+- Blockchain enables true direct transfer of value between two parties without intermediaries, unlike home banking balances, which are only representations of value.
+- Digital assets differ widely in openness, decentralization and issuer risk, so stablecoins such as USDC and USDT carry different acceptance risks much like different national currencies.
+- Almost 32% of US SMEs accept cryptocurrency, and some saw transaction volume rise by more than 100% after adding crypto payments.
+- A crypto payment gateway that settles in fiat lets merchants accept any wallet without volatility risk or chargebacks, while blockchain screening handles anti-money laundering checks.
+- Payment processors earn on funds while they are in transit; fewer intermediaries make it possible to pass that float back to the merchant and offset processing fees.
+
 ## How to cite this talk
 
 Filipe Castro, "Accepting cryptocurrency with confidence today", Conf42 Web 3.0 2022, December 15 2022. https://www.conf42.com/Web_30_2022_Filipe_Castro_cryptocurrency_confidence

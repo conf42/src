@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ULbguBen10E
 
 Join Asutosh Mourya to explore the future of SRE: Merging AI with reliability engineering for smarter, unbreakable systems. Discover tools, strategies, and lessons to not just fix but foresee and forestall failures. Elevate your SRE game and gear up for a resilient tomorrow.
 
+## Key takeaways
+
+- Supervised models trained on historical incident data can separate genuine alerts from false ones and estimate severity, cutting alert noise so SREs focus on the most damaging issues.
+- Forecast-driven dynamic thresholds replace static ones that flood on-call during peaks and miss early signs at quiet times, a feature available in tools like Grafana's machine learning.
+- Start anomaly detection with a statistical baseline of mean and median, then add PCA to reduce dimensions and DBSCAN to cluster related data points and isolate outliers.
+- Generative AI speeds incident response with automatic summaries, such as Grafana's incident auto summary, and with root cause analysis from services like Amazon DevOps Guru.
+- Adopting AI tools needs clean, well-governed data, staff training, careful integration through flexible APIs and an ROI estimate, starting small and scaling as value is proven.
+
 ## How to cite this talk
 
 Asutosh Mourya, "Future-Proofing SRE: Integrating AI for Resilience and Efficiency", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Asutosh_Mourya_futureproofing_integrating_resilience

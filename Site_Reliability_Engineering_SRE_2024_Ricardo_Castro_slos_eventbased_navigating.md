@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Y54wK5rZufw
 
 In the dynamic landscape of event-based systems, ensuring optimal performance is crucial for delivering a seamless user experience. This talk dives into the fascinating world of Service Level Objectives (SLOs) and explores their application in the context of event-driven architectures.
 
+## Key takeaways
+
+- Reliability of event-driven systems rests on three measurable properties: freshness, availability and correctness.
+- Freshness is the time from event creation to consumption and can be self-reported by each service as a histogram, with thresholds that depend on where in the flow it is measured.
+- Availability means critical event flows still deliver within acceptable time, not just that components are up, since a failed consumer can stall processing while everything looks online.
+- In complex flows where one event triggers many others, synthetic monitoring that injects test events and asserts the expected outcome can measure availability and correctness at multiple points.
+- Correctness checks validate event payloads and outcomes against business rules, but add overhead, so balance rigour with speed and refine SLOs over time with business stakeholders.
+
 ## How to cite this talk
 
 Ricardo Castro, "SLOs for Event-Based Systems: Navigating the Triad of Availability, Freshness, and Correctness", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Ricardo_Castro_slos_eventbased_navigating

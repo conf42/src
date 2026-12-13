@@ -14,6 +14,14 @@ To operationalize PWI, the talk introduces an Autonomous Incident Triage mechani
 
 Attendees will gain a practical, SRE-focused perspective on designing predictive, self-regulating resilience for large-scale, distributed systems.
 
+## Key takeaways
+
+- Predictive Workflow Integrity shifts observability from individual services to end-to-end business workflows modeled as distributed state machines.
+- Watch workflow transitions for three red flags: delayed convergence past an expected time, conflicting ownership between teams, and abnormal execution paths that detour from the expected route.
+- Moving to workflow-level anomaly detection cut mean time to detection from about 12 minutes to 58 seconds across deployments spanning thousands of edge and cloud nodes.
+- Autonomous incident triage correlates logs, metrics and traces into one causal map, then prioritizes incidents by severity and triggers automated remediation.
+- Ring-based geolocation routing keeps event processing close to users, cutting edge-to-cloud latency from roughly 5 seconds to under 1 second and containing regional failures.
+
 ## How to cite this talk
 
 Rohit Wadhwa, "Predictive Workflow Integrity for SRE: Autonomous Triage at Global Scale", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Rohit_Wadhwa_predictive_workflow_integrity

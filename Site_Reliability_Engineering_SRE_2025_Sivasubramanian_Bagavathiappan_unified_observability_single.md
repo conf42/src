@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Ua9TWPnVsGE
 
 Managing multiple monitoring tools in an organization can lead to fragmented insights and delayed decision-making. Unified observability provides a solution by integrating diverse data sources into one, enabling teams to quickly identify issues, perform RCA, and take proactive actions.
 
+## Key takeaways
+
+- Observability 1.0 collected metrics, traces, logs, profiles and real user data in siloed tools, forcing manual correlation and leaving blind spots during incidents.
+- Observability 2.0 adds contextual traces with business attributes, structured events, data stream visibility, business metrics and composite alarms that collapse multi-layer failures into one alert.
+- A reference architecture sends telemetry through a collector and a pipeline that enriches, masks PII and converts data into a single enterprise telemetry data lake as the source of truth.
+- OpenTelemetry auto-instrumentation covers HTTP and gRPC calls with little code, but business metrics and custom spans still need SDK calls added to the code.
+- The Grafana LGTM stack (Loki, Grafana, Tempo, Mimir) plus Pyroscope for continuous profiling and k6 for load testing gives a single pane of glass for all signals.
+
 ## How to cite this talk
 
 Sivasubramanian Bagavathiappan, "Unified Observability-A Single Pane of Glass and Single Source of truth", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sivasubramanian_Bagavathiappan_unified_observability_single

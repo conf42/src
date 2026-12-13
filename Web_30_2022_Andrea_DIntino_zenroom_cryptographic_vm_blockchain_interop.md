@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=cjkQeoQKxsM
 
 [Zenroom](https://zenroom.org), is a cryptographic virtual machine programmable in an English-like DSL. Zenroom performs a range of cryptographic flows (different signatures, zero knowledge proof, quantum proof crypto) and can produce a raw transaction for Ethereum and Bitcoin.
 
+## Key takeaways
+
+- Zenroom is written in C, runs as a CLI, as Android and iOS libraries, as a WASM module in an NPM package and on Cortex-M chips, with a binary around 1 MB and about 500 KB of RAM.
+- Zenroom is fully deterministic, giving the same output for the same input on every platform, which is essential for a blockchain virtual machine.
+- Smart contracts are written in Zencode, an English-like language inspired by BDD and Gherkin, split into a read-only Given step, a When step for computation and a Then step for output.
+- Zenroom supports ECDSA, EdDSA and Schnorr signatures, the quantum-proof Dilithium signature and Kyber key exchange, zk-SNARKs, and creating and signing Ethereum and Bitcoin transactions.
+- An ECDSA signing contract runs in the browser through WASM in 30 to 40 milliseconds, making a browser-based multi-blockchain wallet practical.
+
 ## How to cite this talk
 
 Andrea D'Intino, "Zenroom: cryptographic VM for blockchain interop", Conf42 Web 3.0 2022, December 15 2022. https://www.conf42.com/Web_30_2022_Andrea_DIntino_zenroom_cryptographic_vm_blockchain_interop

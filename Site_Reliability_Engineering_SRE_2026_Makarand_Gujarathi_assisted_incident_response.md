@@ -14,6 +14,14 @@ The talk introduces context engineering as a foundational SRE practice for relia
 
 Attendees will leave with concrete architectural patterns and operational lessons for integrating AI into real-world SRE incident response.
 
+## Key takeaways
+
+- Non-trivial incidents in microservice systems often take two to four hours of investigation alone, much of it manually correlating logs, metrics and traces across separate tools.
+- The Model Context Protocol lets an AI agent introspect real telemetry schemas and run only safe, read-only queries with PII masking and an audit trail, instead of having raw database access.
+- Given a plain-language incident description, the agent generates SQL, reads the results and iterates, for example narrowing a 500 error spike to one region, one version and one endpoint.
+- Context engineering makes or breaks the approach: document field meanings and units, provide a curated library of tested queries, and give machine-readable architecture diagrams of dependencies.
+- Start with read-only diagnostics on one or two services, keep rollbacks and traffic shifts under human control, and fix inconsistent telemetry labels first if correlation is not yet reliable.
+
 ## How to cite this talk
 
 Makarand Gujarathi, "AI-Assisted Incident Response Using LLMs and MCP in Distributed Systems", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Makarand_Gujarathi_assisted_incident_response

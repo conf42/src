@@ -8,6 +8,13 @@ Video: https://www.youtube.com/watch?v=fohPVZ_Asoc
 
 Discover how Rust is revolutionizing data engineering with 10x performance gains and zero-cost safety! Learn to build petabyte-scale pipelines that process global climate data in real-time while using 60% less compute. See live demos of memory-safe systems serving billions of users daily.
 
+## Key takeaways
+
+- Garbage collection makes JVM and Python pipelines unpredictable at petabyte scale, while Rust's ownership model catches null pointer bugs and data races at compile time with no runtime overhead.
+- Tokio for async I/O, Apache Arrow for columnar data and DataFusion as a Rust query engine make the Rust data engineering stack practical today.
+- An edge pipeline for satellite climate data on limited hardware processed data 65% faster with 40% cheaper infrastructure, reaching remote monitoring sites.
+- A Tokio pipeline reads streams without blocking, transforms batches in parallel without locks, reuses buffers and hands zero-copy Arrow batches to Python and DataFusion SQL queries.
+
 ## How to cite this talk
 
 Ritesh Kumar Sinha, "Rust-Powered Data Engineering: Building Performance-Critical Systems for Global Impact", Conf42 Rustlang 2025, August 21 2025. https://www.conf42.com/Rustlang_2025_Ritesh_Kumar_Sinha_memory_safety_zero

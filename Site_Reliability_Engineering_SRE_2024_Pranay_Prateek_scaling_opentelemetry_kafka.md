@@ -10,6 +10,14 @@ There have been multiple discussions in observability communities whether to use
 
 In this talk, we will look into ways to scale OpenTelemetry Collectors and the pros and cons of approaches based on our experience maintaining high-scale observability backends at SigNoz
 
+## Key takeaways
+
+- The OpenTelemetry Collector is a pipeline of receivers, processors and exporters, with more than 90 receivers for sources such as host metrics and Kafka.
+- Sending telemetry straight from a load balancer to each tenant's collector loses data when the tenant database has issues or ingestion suddenly spikes tenfold before the backend can scale.
+- SigNoz Cloud puts Kafka between gateway collectors using the Kafka exporter and tenant collectors using the Kafka receiver, configured with 6-hour retention, replication factor 3 and 10 MB max messages, to absorb bursts.
+- Using the trace ID as the Kafka partition key sends all spans of a trace to the same consumer, which makes tail-based sampling much easier than with stateless, horizontally scaled collectors.
+- Monitor consumer lag and producer-to-consumer latency to drive alerts and automatic scaling of tenant collectors; batching before Kafka also gave a 10 to 15 times compression factor.
+
 ## How to cite this talk
 
 Pranay Prateek, "Scaling Opentelemetry Collectors using Kafka", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Pranay_Prateek_scaling_opentelemetry_kafka

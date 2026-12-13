@@ -14,6 +14,14 @@ The session also explores decision traceability and execution lineage as operati
 
 Attendees will gain practical architectural patterns and SRE-aligned strategies for supporting AI analytics at scale without sacrificing availability, predictability, or trust in mission-critical systems.
 
+## Key takeaways
+
+- A recommendation service that took 40% of shared compute at peak slowed checkout; dedicated compute pools, CPU limits and circuit breakers restored reliability within one release.
+- Isolate inference from transactional services with namespace resource quotas, network segmentation and priority-aware scheduling that favors mission-critical workloads.
+- Make inference pipelines deterministic with early input validation, execution timeouts and output schema validation, plus explicit latency budgets and rate limits.
+- Keep input snapshots, version-pinned model artifacts and distributed trace IDs so any automated decision can be replayed during an incident.
+- Monitor AI-specific signals like prediction confidence, feature distribution drift and inference latency percentiles, and roll out models via shadow, canary or champion-challenger releases.
+
 ## How to cite this talk
 
 Ajay Srinivas Kiran Gemidi, "Reliability-First Architectures for AI Analytics in Mission-Critical Platforms", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Ajay_Srinivas_Kiran_Gemidi_reliability_first_architectures

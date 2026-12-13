@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=d2_M-n4DMj8
 
 Revolutionary Rust-powered 5G architecture achieves sub-5ms latency with zero memory safety compromises! See how Rust's ownership model enables 300% throughput gains while eliminating entire classes of bugs. Perfect for systems programmers ready to build tomorrow's infrastructure safely and fast.
 
+## Key takeaways
+
+- 5G needs end-to-end latency under 5 ms with massive concurrency, which C and C++ reach only by giving up memory safety and Java or Go miss because of garbage collection pauses.
+- The 5G traffic manager splits into an async radio interface layer with zero-copy buffers, a type-driven traffic classification engine and a lock-free routing core with memory-safe DMA.
+- Rust slices give zero-copy views of packet data that are freed automatically when they leave scope, avoiding the leaks and crashes of manual memory management in C++.
+- The Rust system reached 4.2 ms end-to-end latency under heavy load, 300% more throughput than a similar C++ implementation and 65% lower CPU usage.
+- Wrapping DMA buffers in safe Rust abstractions and using the type state pattern brings direct hardware access and system states under compile-time checks.
+
 ## How to cite this talk
 
 Riddhi Patel, "Building Ultra-Low Latency 5G Systems in Rust: Memory Safety Meets Performance", Conf42 Rustlang 2025, August 21 2025. https://www.conf42.com/Rustlang_2025_Riddhi_Patel_memory_safety_zero

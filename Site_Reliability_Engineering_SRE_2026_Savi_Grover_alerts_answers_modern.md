@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=tTUOTjWv3tk
 
 Traditional monitoring tells us something is broken—modern observability tells us why. This talk explores how SRE teams can evolve from reactive alert handling to proactive reliability engineering using distributed tracing, golden signals, and AI-powered agents. We’ll discuss real-world patterns for reducing MTTR, eliminating alert fatigue, and using agent-based systems to triage incidents automatically in cloud-native environments.
 
+## Key takeaways
+
+- The move from monoliths to microservices raised telemetry volume about a hundredfold, and static thresholds now produce around 80% flapping, non-actionable alerts.
+- Siloed metrics, logs and traces and dozens of dashboards during an outage raise cognitive load; correlate them with consistent tags for application, environment, service tier and owner.
+- Read the golden signals of latency, errors, traffic and saturation through SLOs, and use distributed trace IDs to stitch the user journey across the service mesh.
+- Use AI to collapse thousands of similar logs, such as connection refusals, into a single database connectivity event instead of thousands of alerts.
+- An agentic ops loop can observe a spike in 500 errors, trace it to a timing-out downstream API, find a bad canary in recent CI/CD logs, trigger a rollback and report the cause to the team.
+
 ## How to cite this talk
 
 Savi Grover, "From Alerts to Answers: Modern SRE with Observability, AI, and Agentic Ops", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Savi_Grover_alerts_answers_modern

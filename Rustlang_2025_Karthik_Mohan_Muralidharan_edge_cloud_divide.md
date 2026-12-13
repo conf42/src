@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=18dTAtDmMgI
 
 Transform enterprise IoT with Rust-powered edge computing! Learn patterns that cut response times from hours to milliseconds, reduce cloud costs 60%, and achieve 99.97% uptime. Real code, real results from 10K+ production devices. Edge+Cloud orchestration that actually works!
 
+## Key takeaways
+
+- Cloud-only IoT breaks down on latency, bandwidth and availability: a 100 to 200 ms round trip is too slow when a robot or medical monitor needs a decision in under 20 ms.
+- In the edge inference, cloud remediation pattern, lightweight models decide locally and send only anomalies to the cloud, which handles larger actions such as dispatching a technician.
+- In the cloud insight, edge reconfiguration pattern, the cloud learns across the whole fleet and pushes new policies to devices, such as retail price changes or traffic light timing.
+- Edge state stays consistent with a hybrid model: strong consistency for financial transactions, eventual consistency for analytics, and CRDTs to merge conflicting versions.
+- Start from a business KPI, design edge apps to keep working when the network fails, add telemetry from day one, and deploy edge workloads in containers for safer updates.
+
 ## How to cite this talk
 
 Karthik Mohan Muralidharan, "Bridging the Edge-Cloud Divide: Orchestration Patterns for Real-Time Enterprise Systems", Conf42 Rustlang 2025, August 21 2025. https://www.conf42.com/Rustlang_2025_Karthik_Mohan_Muralidharan_edge_cloud_divide

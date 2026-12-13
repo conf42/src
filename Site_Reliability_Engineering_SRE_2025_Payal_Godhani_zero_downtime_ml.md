@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=7L28dDQgvBU
 
 Ensuring zero-downtime ML deployments is a challenge for SREs. Traditional observability falls short for ML at scale. This talk explores the ML-SRE gap, breaking down systems and introducing key techniques to enhance observability, monitor performance, and ensure seamless, reliable deployments.
 
+## Key takeaways
+
+- Logs, metrics and traces show a service is up and meeting its SLOs, but they miss silent ML failures such as biased predictions, stale models and data drift.
+- Place a monitoring service next to the prediction service that ingests both the inputs and the predictions, and track quality metrics such as RMSE alongside latency and conversion.
+- Watch four kinds of drift: prediction drift, data drift, feature drift and feature attribution drift; prediction drift can be detected without any ground truth.
+- Track drift on the most heavily weighted features, version every model across retraining, and use tools such as Evidently, Vertex AI or Amazon SageMaker.
+- For zero-downtime model rollouts, send live traffic to a shadow model first, keep monitoring off the inference path, degrade gracefully, and build observability into CI/CD.
+
 ## How to cite this talk
 
 Payal Godhani, "Zero Downtime ML Deployments: SRE Techniques for Seamless Reliability", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Payal_Godhani_zero_downtime_ml

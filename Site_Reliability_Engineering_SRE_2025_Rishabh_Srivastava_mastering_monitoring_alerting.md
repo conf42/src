@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=EjA3HujI3dI
 
 Never let your application fail! Harness the power of real-time alerts and nonstop monitoring to catch issues, block threats, and turbocharge performance before users even notice. Stay one step ahead, eliminate downtime, and keep your app running flawlessly, 24/7!
 
+## Key takeaways
+
+- Cover four monitoring areas together: infrastructure such as CPU and disk, application performance with response times and queries, network latency and packet loss, and security anomalies.
+- An alerting system needs three parts: triggers on clear thresholds, notification channels such as Slack, SMS or PagerDuty, and escalation policies that forward unacknowledged alerts.
+- Fight alert fatigue by tuning thresholds, prioritizing by severity, giving every alert enough context to act on, and automating fixes for common, repetitive issues.
+- Choose tools by team expertise, budget and integration needs, from Prometheus and Grafana to Datadog, New Relic, or native options like CloudWatch and Azure Monitor.
+- Revisit monitoring as architecture changes; moving from a monolith to microservices means tracking inter-service communication and dependencies.
+
 ## How to cite this talk
 
 Rishabh Srivastava, "Mastering Monitoring and Alerting: The Key to Seamless System Performance", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Rishabh_Srivastava_mastering_monitoring_alerting

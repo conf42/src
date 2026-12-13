@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=IOgCtHvRwko
 
 At Dropbox, fragmented logs hindered clarity. I transformed observability with open-source tools, unifying container data. Join me for real-world lessons and personal insights on elevating DevOps culture and operational excellence.
 
+## Key takeaways
+
+- Before Grafana Loki, Dropbox engineers SSHed into hosts to read unstructured logs that vanished with a seven-day host rotation and the move to ephemeral containers.
+- Loki was chosen over SaaS, managed cloud, self-hosted enterprise and build-your-own options for its low cost, native Grafana integration and multi-tenancy, with requirements like P99 ingestion under 30 seconds and queries under 10 seconds.
+- Loki indexes only labels, not log content, so keep labels low cardinality, such as cluster, app or file name, and avoid trace IDs or user IDs that explode the number of streams.
+- Dropbox ingests around 10 GB of logs per second, keeps 30 days in about 10 PB of its own object storage instead of S3, and enforces per-service tenancy through a custom query auth proxy with an audited break-glass option.
+- Replacing etcd with memberlist for the ingester hash ring removed write contention and a single point of failure, allowing the number of ingesters to double.
+
 ## How to cite this talk
 
 Alok Ranjan, "From Fragmented Logs to Unified Insights: A Personal Journey in Scaling Observability", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Alok_Ranjan_fragmented_logs_unified

@@ -22,6 +22,14 @@ The session also clarifies the shared responsibility model in managed Kubernetes
 
 Attendees will leave with a reusable platform-agnostic three-layer framework for structuring observability data so alerts support understanding, not confusion, during incidents.
 
+## Key takeaways
+
+- Most teams do not have a telemetry volume problem but a clarity problem, and the key incident question is usually what changed, not what happened.
+- Organize telemetry by the question it answers: application traces for where the failure is, Kubernetes metrics and events for platform health, and CI/CD telemetry for what changed.
+- Enrich trace spans in the OpenTelemetry Collector with Kubernetes metadata such as node, pod name and pod IP so you can pivot from a slow span straight to the infrastructure that served it.
+- Include the service version and error message in span metadata so an incident that starts after a deploy links directly to the release that introduced it.
+- In managed Kubernetes the provider runs the control plane, including the API server and etcd, while nodes and workloads are yours, so know which telemetry the provider exposes and when to escalate.
+
 ## How to cite this talk
 
 Khushboo Nigam, "Correlation Over Collection: A Layered Observability Framework for SREs", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Khushboo_Nigam_correlation_over_collection

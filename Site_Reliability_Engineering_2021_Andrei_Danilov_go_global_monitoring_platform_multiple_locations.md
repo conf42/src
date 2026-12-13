@@ -32,6 +32,14 @@ After the session you'll be able to:
 * Understand how to create a strategy for monitoring different world areas that applies to the realities of their own company
 * Understand what tools they can use to achieve that
 
+## Key takeaways
+
+- Pick monitored locations from business data such as top locations by visits, customers or premium accounts plus SLA obligations, and decide whether a location means a city, country or region.
+- Running a check once a minute is a good starting point for high-traffic locations, but it means about 45,000 requests per month per monitor that must be flagged with allow-listed IPs, bypass headers or user agents.
+- Alert only after several consecutive failures from a location, since a single failure may come from the monitoring vendor's own probe server rather than real user impact.
+- Start with the tool's default failure definition of HTTP errors and timeouts, then add custom error codes, latency thresholds or response assertions once you understand normal behavior.
+- Keep regional availability monitors simple, usually a GET or ping on a few key URLs chosen from the architecture, rather than full user journeys or every microservice endpoint.
+
 ## How to cite this talk
 
 Andrei Danilov, "Go global or go home! Monitoring your platform from multiple locations", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Andrei_Danilov_go_global_monitoring_platform_multiple_locations

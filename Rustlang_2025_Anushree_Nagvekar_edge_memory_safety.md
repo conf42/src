@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=2DiY2pVybmo
 
 Rust + Edge AI = Game Changer! See how zero-cost abstractions deliver 92% faster inference, 99.997% uptime, and memory safety that C++ can't match. Real autonomous vehicle code, live benchmarks, and the crates powering tomorrow's intelligent devices. The future runs on Rust!
 
+## Key takeaways
+
+- Edge AI targets under 50 ms latency, which cloud inference cannot reliably deliver, so models must run on device where every byte and CPU cycle counts.
+- Rust production deployments reported a 92% performance improvement, 73.2% lower memory usage and 82% cost reduction, which can decide whether a model fits on a device at all.
+- An autonomous vehicle case study reached 12.7 ms inference against a 15 ms obstacle detection budget, with compile-time guarantees removing runtime errors common in C++.
+- Candle Core for inference, Burn for training with modular backends, and SmartCore for classic ML algorithms in no_std form the main Rust edge AI crate ecosystem.
+- Custom neural network operators run fastest with no heap allocation, cache-friendly access, manual loop unrolling, portable SIMD and cfg attributes targeting ARM or RISC-V instruction sets.
+
 ## How to cite this talk
 
 Anushree Nagvekar, "Building the Edge AI Revolution with Rust: Zero-Cost Abstractions Meet Real-World Performance", Conf42 Rustlang 2025, August 21 2025. https://www.conf42.com/Rustlang_2025_Anushree_Nagvekar_edge_memory_safety
